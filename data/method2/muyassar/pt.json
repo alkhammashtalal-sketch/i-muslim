@@ -2029,6 +2029,304 @@
    "reviewer": null
   },
   {
+   "id": "quran:17:92",
+   "ar": "أو تسقط السماء علينا قطعًا كما زَعَمْتَ، أو تأتي لنا بالله وملائكته، فنشاهدهم مقابلة وعِيانًا.",
+   "sentences": [
+    "Ou faças cair o céu sobre nós em pedaços, como afirmaste, ou nos tragas Allah e os Seus anjos, para os vermos defronte e com os nossos olhos."
+   ],
+   "text": "Ou faças cair o céu sobre nós em pedaços, como afirmaste, ou nos tragas Allah e os Seus anjos, para os vermos defronte e com os nossos olhos.",
+   "backSentences": [
+    "Or you make the sky fall upon us in pieces, as you claimed, or bring us Allah and His angels, so that we see them face to face and with our own eyes."
+   ],
+   "backTranslation": "Or you make the sky fall upon us in pieces, as you claimed, or bring us Allah and His angels, so that we see them face to face and with our own eyes.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:94",
+   "ar": "وما منع الكفارَ من الإيمان بالله ورسوله وطاعتهما، حين جاءهم البيان الكافي من عند الله، إلا قولهم جهلا وإنكارًا: أبعث الله رسولا من جنس البشر؟",
+   "sentences": [
+    "E o que impediu os descrentes de crer em Allah e no Seu Mensageiro e de lhes obedecer, quando lhes chegou a explicação suficiente da parte de Allah, foi apenas o seu dizer, por ignorância e negação: Enviou Allah um mensageiro da espécie dos humanos?"
+   ],
+   "text": "E o que impediu os descrentes de crer em Allah e no Seu Mensageiro e de lhes obedecer, quando lhes chegou a explicação suficiente da parte de Allah, foi apenas o seu dizer, por ignorância e negação: Enviou Allah um mensageiro da espécie dos humanos?",
+   "backSentences": [
+    "And what prevented the unbelievers from believing in Allah and in His Messenger and from obeying them, when the sufficient explanation came to them from Allah, was only their saying, out of ignorance and denial: Did Allah send a messenger of the human kind?"
+   ],
+   "backTranslation": "And what prevented the unbelievers from believing in Allah and in His Messenger and from obeying them, when the sufficient explanation came to them from Allah, was only their saying, out of ignorance and denial: Did Allah send a messenger of the human kind?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:95",
+   "ar": "قل -أيها الرسول- ردًّا على المشركين إنكارهم أن يكون الرسول من البشر: لو كان في الأرض ملائكة يمشون عليها مطمئنين، لأرسلنا إليهم رسولا من جنسهم، ولكنَّ أهل الأرض بشر، فالرسول إليهم ينبغي أن يكون من جنسهم؛ ليمكنهم مخاطبته وفَهْم كلامه.",
+   "sentences": [
+    "Diz, ó Mensageiro, em resposta aos idólatras, à sua negação de que o mensageiro seja um ser humano: (law kana fi l-ardi mala'ikatun yamshuna) – nela com tranquilidade, teríamos enviado a eles um mensageiro da sua espécie; mas os habitantes da terra são seres humanos, pelo que o mensageiro enviado a eles deve ser da sua espécie;",
+    "para que possam falar com ele e compreender o seu discurso."
+   ],
+   "text": "Diz, ó Mensageiro, em resposta aos idólatras, à sua negação de que o mensageiro seja um ser humano: (law kana fi l-ardi mala'ikatun yamshuna) – nela com tranquilidade, teríamos enviado a eles um mensageiro da sua espécie; mas os habitantes da terra são seres humanos, pelo que o mensageiro enviado a eles deve ser da sua espécie; para que possam falar com ele e compreender o seu discurso.",
+   "backSentences": [
+    "Say, O Messenger, in reply to the polytheists, to their denial that the messenger should be a human being: (law kana fi l-ardi mala'ikatun yamshuna) – on it in tranquillity, We would have sent them a messenger of their own kind; but the inhabitants of the earth are human beings, so the messenger sent to them must be of their own kind;",
+    "so that they can speak with him and understand his speech."
+   ],
+   "backTranslation": "Say, O Messenger, in reply to the polytheists, to their denial that the messenger should be a human being: (law kana fi l-ardi mala'ikatun yamshuna) – on it in tranquillity, We would have sent them a messenger of their own kind; but the inhabitants of the earth are human beings, so the messenger sent to them must be of their own kind; so that they can speak with him and understand his speech.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "17:95",
+     "ar": "لو كان في الأرض ملائكة يمشون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:96",
+   "ar": "قل لهم: كفى بالله شهيدًا بيني وبينكم على صِدْقي وحقيقة نبوَّتي. إنه سبحانه خبير بأحوال عباده، بصير بأعمالهم، وسيجازيهم عليها.",
+   "sentences": [
+    "Diz-lhes: Basta Allah como testemunha entre mim e vós, da minha veracidade e da verdade da minha profecia.",
+    "Ele, glorificado seja, é conhecedor da situação dos Seus servos, vidente das suas obras, e retribuir-lhes-á por elas."
+   ],
+   "text": "Diz-lhes: Basta Allah como testemunha entre mim e vós, da minha veracidade e da verdade da minha profecia. Ele, glorificado seja, é conhecedor da situação dos Seus servos, vidente das suas obras, e retribuir-lhes-á por elas.",
+   "backSentences": [
+    "Say to them: Allah suffices as a witness between me and you, of my truthfulness and the truth of my prophethood.",
+    "He, glorified be He, is aware of the situation of His servants, seeing their deeds, and will recompense them for them."
+   ],
+   "backTranslation": "Say to them: Allah suffices as a witness between me and you, of my truthfulness and the truth of my prophethood. He, glorified be He, is aware of the situation of His servants, seeing their deeds, and will recompense them for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:97",
+   "ar": "ومن يهده الله فهو المهتدي إلى الحق، ومن يضلله فيخذلْه ويَكِلْه إلى نفسه فلا هادي له من دون الله، وهؤلاء الضُّلال يبعثهم الله يوم القيامة، ويحشرهم على وجوههم، وهم لا يرون ولا ينطقون ولا يسمعون، مصيرهم إلى نار جهنم الملتهبة، كلما سكن لهيبها، وخمدت نارها، زدناهم نارًا ملتهبة متأججة.",
+   "sentences": [
+    "E aquele a quem Allah guia é o bem guiado para a verdade, e aquele a quem Ele extravia, a este abandona e entrega a si mesmo, pelo que não há para ele guia além de Allah; e estes extraviados, Allah ressuscita-os no Dia da Ressurreição e reúne-os sobre os seus rostos, e eles não veem, não falam e não ouvem; o seu destino é o Fogo flamejante do Inferno; sempre que a sua chama abranda e o seu fogo se apaga, aumentamos-lhes brasas flamejantes e ardentes."
+   ],
+   "text": "E aquele a quem Allah guia é o bem guiado para a verdade, e aquele a quem Ele extravia, a este abandona e entrega a si mesmo, pelo que não há para ele guia além de Allah; e estes extraviados, Allah ressuscita-os no Dia da Ressurreição e reúne-os sobre os seus rostos, e eles não veem, não falam e não ouvem; o seu destino é o Fogo flamejante do Inferno; sempre que a sua chama abranda e o seu fogo se apaga, aumentamos-lhes brasas flamejantes e ardentes.",
+   "backSentences": [
+    "And he whom Allah guides is the one rightly guided to the truth, and he whom He leads astray, him He abandons and leaves to himself, so there is no guide for him besides Allah; and these strayed ones, Allah raises them on the Day of Resurrection and gathers them upon their faces, and they do not see, do not speak and do not hear; their destination is the blazing Fire of Hell; whenever its flame subsides and its fire goes out, We increase for them blazing and burning embers."
+   ],
+   "backTranslation": "And he whom Allah guides is the one rightly guided to the truth, and he whom He leads astray, him He abandons and leaves to himself, so there is no guide for him besides Allah; and these strayed ones, Allah raises them on the Day of Resurrection and gathers them upon their faces, and they do not see, do not speak and do not hear; their destination is the blazing Fire of Hell; whenever its flame subsides and its fire goes out, We increase for them blazing and burning embers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:98",
+   "ar": "هذا الذي وُصِف من العذاب عقاب للمشركين؛ بسبب كفرهم بآيات الله وحججه، وتكذيبهم رسله الذين دَعَوْهم إلى عبادته، وقولهم استنكارًا - إذا أُمروا بالتصديق بالبعث -: أإذا متنا وصِرْنا عظامًا بالية وأجزاءً متفتتة نُبعث بعد ذلك خَلْقًا جديدًا؟",
+   "sentences": [
+    "Este castigo descrito é a retribuição para os idólatras;",
+    "pela sua descrença nos versículos de Allah e nas Suas provas, e pelo seu desmentido dos Seus mensageiros que os chamaram à Sua adoração, e pelo seu dizer, em rejeição, quando se lhes ordena que acreditem na ressurreição: Quando tivermos morrido e nos tivermos tornado ossos carcomidos e partes desfeitas, seremos ressuscitados depois disso numa nova criação?"
+   ],
+   "text": "Este castigo descrito é a retribuição para os idólatras; pela sua descrença nos versículos de Allah e nas Suas provas, e pelo seu desmentido dos Seus mensageiros que os chamaram à Sua adoração, e pelo seu dizer, em rejeição, quando se lhes ordena que acreditem na ressurreição: Quando tivermos morrido e nos tivermos tornado ossos carcomidos e partes desfeitas, seremos ressuscitados depois disso numa nova criação?",
+   "backSentences": [
+    "This described punishment is the recompense for the polytheists;",
+    "for their disbelief in the verses of Allah and in His proofs, and for their denial of His messengers who called them to His worship, and for their saying, in rejection, when they are ordered to believe in the resurrection: When we have died and become decayed bones and disintegrated parts, shall we be resurrected after that in a new creation?"
+   ],
+   "backTranslation": "This described punishment is the recompense for the polytheists; for their disbelief in the verses of Allah and in His proofs, and for their denial of His messengers who called them to His worship, and for their saying, in rejection, when they are ordered to believe in the resurrection: When we have died and become decayed bones and disintegrated parts, shall we be resurrected after that in a new creation?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:99",
+   "ar": "أَغَفَل هؤلاء المشركون، فلم يتبصروا ويعلموا أن الله الذي خلق السموات والأرض وما فيهن من المخلوقات على غير مثال سابق، قادر على أن يخلق أمثالهم بعد فنائهم؟ وقد جعل الله لهؤلاء المشركين وقتًا محددًا لموتهم وعذابهم، لا شك أنه آتيهم، ومع وضوح الحق ودلائله أبى الكافرون إلا جحودًا لدين الله عزَّ وجلَّ.",
+   "sentences": [
+    "Estavam estes idólatras desatentos, de modo que não repararam nem souberam (anna llaha lladhi khalaqa s-samawati wa-l-arda) – e o que há neles de criaturas, sem modelo anterior, que Ele é capaz de criar os seus semelhantes depois da sua extinção?",
+    "E Allah fixou para estes idólatras um tempo determinado para a sua morte e o seu castigo, que sem dúvida lhes chegará; e apesar da clareza da verdade e das suas provas, os descrentes recusaram, exceto negando a religião de Allah, o Poderoso e Majestoso."
+   ],
+   "text": "Estavam estes idólatras desatentos, de modo que não repararam nem souberam (anna llaha lladhi khalaqa s-samawati wa-l-arda) – e o que há neles de criaturas, sem modelo anterior, que Ele é capaz de criar os seus semelhantes depois da sua extinção? E Allah fixou para estes idólatras um tempo determinado para a sua morte e o seu castigo, que sem dúvida lhes chegará; e apesar da clareza da verdade e das suas provas, os descrentes recusaram, exceto negando a religião de Allah, o Poderoso e Majestoso.",
+   "backSentences": [
+    "Were these polytheists heedless, so that they did not notice or know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – and what is in them of creatures, without a previous model, that He is able to create their like after their perishing?",
+    "And Allah has fixed for these polytheists a determined time for their death and their punishment, which will undoubtedly come to them; and despite the clarity of the truth and its proofs, the unbelievers refused, except by denying the religion of Allah, the Mighty and Majestic."
+   ],
+   "backTranslation": "Were these polytheists heedless, so that they did not notice or know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – and what is in them of creatures, without a previous model, that He is able to create their like after their perishing? And Allah has fixed for these polytheists a determined time for their death and their punishment, which will undoubtedly come to them; and despite the clarity of the truth and its proofs, the unbelievers refused, except by denying the religion of Allah, the Mighty and Majestic.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "17:99",
+     "ar": "أن الله الذي خلق السموات والأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:100",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: لو كنتم تملكون خزائن رحمة ربي التي لا تنفد ولا تبيد إذًا لبخلتم بها، فلم تعطوا منها غيركم خوفًا مِن نفادها فتصبحوا فقراء. ومن شأن الإنسان أنه بخيل بما في يده إلا مَن عصم الله بالإيمان.",
+   "sentences": [
+    "Diz, ó Mensageiro, a estes idólatras: Se possuísseis os tesouros da misericórdia do meu Senhor, que não se esgotam nem perecem, então seríeis avarentos com eles e não daríeis deles a outros, por medo de que se esgotassem, e ficaríeis pobres.",
+    "E faz parte da natureza do ser humano ser avarento com o que tem na mão, exceto aquele que Allah protege com a fé."
+   ],
+   "text": "Diz, ó Mensageiro, a estes idólatras: Se possuísseis os tesouros da misericórdia do meu Senhor, que não se esgotam nem perecem, então seríeis avarentos com eles e não daríeis deles a outros, por medo de que se esgotassem, e ficaríeis pobres. E faz parte da natureza do ser humano ser avarento com o que tem na mão, exceto aquele que Allah protege com a fé.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: If you possessed the treasures of the mercy of my Lord, which do not run out or perish, then you would be miserly with them and would not give of them to others, for fear that they would run out, and you would become poor.",
+    "And it is part of the nature of the human being to be miserly with what he has in his hand, except he whom Allah protects with faith."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: If you possessed the treasures of the mercy of my Lord, which do not run out or perish, then you would be miserly with them and would not give of them to others, for fear that they would run out, and you would become poor. And it is part of the nature of the human being to be miserly with what he has in his hand, except he whom Allah protects with faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:102",
+   "ar": "فردَّ عليه موسى: لقد تيقَّنتَ -يا فرعون- أنه ما أنزل تلك المعجزات التسع الشاهدة على صدق نبوتي إلا رب السموات والأرض؛ لتكون دلالات يَستدِل بها أولو البصائر على وحدانية الله تعالى في ربوبيته وألوهيته، وإني لعلى يقين أنك -يا فرعون- هالك ملعون مغلوب.",
+   "sentences": [
+    "Então Moisés respondeu-lhe: Bem sabes, ó Faraó, que estes nove milagres, testemunhas da veracidade da minha profecia, só os fez descer o Senhor dos céus e da terra;",
+    "para que fossem provas das quais os dotados de discernimento concluíssem a unicidade de Allah, o Altíssimo, na Sua soberania e na Sua divindade; e estou certo de que tu, ó Faraó, estás perdido, amaldiçoado e vencido."
+   ],
+   "text": "Então Moisés respondeu-lhe: Bem sabes, ó Faraó, que estes nove milagres, testemunhas da veracidade da minha profecia, só os fez descer o Senhor dos céus e da terra; para que fossem provas das quais os dotados de discernimento concluíssem a unicidade de Allah, o Altíssimo, na Sua soberania e na Sua divindade; e estou certo de que tu, ó Faraó, estás perdido, amaldiçoado e vencido.",
+   "backSentences": [
+    "Then Moses answered him: You know well, O Pharaoh, that these nine miracles, witnesses to the truthfulness of my prophethood, were sent down only by the Lord of the heavens and the earth;",
+    "so that they might be proofs from which those endowed with discernment would conclude the oneness of Allah, the Most High, in His sovereignty and His divinity; and I am certain that you, O Pharaoh, are lost, cursed and defeated."
+   ],
+   "backTranslation": "Then Moses answered him: You know well, O Pharaoh, that these nine miracles, witnesses to the truthfulness of my prophethood, were sent down only by the Lord of the heavens and the earth; so that they might be proofs from which those endowed with discernment would conclude the oneness of Allah, the Most High, in His sovereignty and His divinity; and I am certain that you, O Pharaoh, are lost, cursed and defeated.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:104",
+   "ar": "وقلنا من بعد هلاك فرعون وجنده لبني إسرائيل: اسكنوا أرض \"الشام\"، فإذا جاء يوم القيامة جئنا بكم جميعًا مِن قبوركم إلى موقف الحساب.",
+   "sentences": [
+    "E dissemos, depois da destruição do Faraó e das suas tropas, aos filhos de Israel: Habitai a terra de «ash-Sham», e quando chegar o Dia da Ressurreição, traremos todos vós dos vossos túmulos para o lugar do ajuste de contas."
+   ],
+   "text": "E dissemos, depois da destruição do Faraó e das suas tropas, aos filhos de Israel: Habitai a terra de «ash-Sham», e quando chegar o Dia da Ressurreição, traremos todos vós dos vossos túmulos para o lugar do ajuste de contas.",
+   "backSentences": [
+    "And We said, after the destruction of Pharaoh and his troops, to the children of Israel: Dwell in the land of «ash-Sham», and when the Day of Resurrection comes, We will bring all of you from your graves to the place of the settling of accounts."
+   ],
+   "backTranslation": "And We said, after the destruction of Pharaoh and his troops, to the children of Israel: Dwell in the land of «ash-Sham», and when the Day of Resurrection comes, We will bring all of you from your graves to the place of the settling of accounts.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.hisab",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:108",
+   "ar": "ويقول هؤلاء الذين أوتوا العلم عند سماع القرآن: تنزيهًا لربنا وتبرئة له مما يصفه المشركون به، ما كان وعد الله تعالى من ثواب وعقاب إلا واقعًا حقًا.",
+   "sentences": [
+    "E estes a quem foi dado o conhecimento dizem, quando ouvem o Alcorão: Glorificado seja o nosso Senhor, isento do que os idólatras Lhe atribuem; a promessa de Allah, o Altíssimo, de recompensa e castigo não pode ser senão algo que acontece, em verdade."
+   ],
+   "text": "E estes a quem foi dado o conhecimento dizem, quando ouvem o Alcorão: Glorificado seja o nosso Senhor, isento do que os idólatras Lhe atribuem; a promessa de Allah, o Altíssimo, de recompensa e castigo não pode ser senão algo que acontece, em verdade.",
+   "backSentences": [
+    "And these to whom knowledge was given say, when they hear the Quran: Glorified be our Lord, free of what the polytheists attribute to Him; the promise of Allah, the Most High, of reward and punishment cannot be anything but something that comes to pass, in truth."
+   ],
+   "backTranslation": "And these to whom knowledge was given say, when they hear the Quran: Glorified be our Lord, free of what the polytheists attribute to Him; the promise of Allah, the Most High, of reward and punishment cannot be anything but something that comes to pass, in truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:110",
+   "ar": "قل -أيها الرسول- لمشركي قومك الذين أنكروا عليك الدعاء بقولك: يا الله يا رحمن، ادعوا الله، أو ادعوا الرحمن، فبأي أسمائه دعوتموه فإنكم تدعون ربًا واحدًا؛ لأن أسماءه كلها حسنى. ولا تجهر بالقراءة في صلاتك، فيسمعك المشركون، ولا تُسِرَّ بها فلا يسمعك أصحابك، وكن وسطًا بين الجهر والهمس.",
+   "sentences": [
+    "Diz, ó Mensageiro, aos idólatras do teu povo, que te contestaram o invocar com as tuas palavras «Ó Allah, ó Clemente»: Invocai Allah, ou invocai o Clemente; por qualquer um dos Seus nomes que O invoqueis, estais a invocar um só Senhor;",
+    "pois os Seus nomes são todos os mais belos.",
+    "E não recites em voz alta na tua oração, de modo que os idólatras te ouçam, nem a recites em segredo, de modo que os teus companheiros não te ouçam, mas mantém o meio-termo entre a voz alta e o sussurro."
+   ],
+   "text": "Diz, ó Mensageiro, aos idólatras do teu povo, que te contestaram o invocar com as tuas palavras «Ó Allah, ó Clemente»: Invocai Allah, ou invocai o Clemente; por qualquer um dos Seus nomes que O invoqueis, estais a invocar um só Senhor; pois os Seus nomes são todos os mais belos. E não recites em voz alta na tua oração, de modo que os idólatras te ouçam, nem a recites em segredo, de modo que os teus companheiros não te ouçam, mas mantém o meio-termo entre a voz alta e o sussurro.",
+   "backSentences": [
+    "Say, O Messenger, to the polytheists of your people, who objected to your invoking with your words «O Allah, O Merciful»: Invoke Allah, or invoke the Merciful; by whichever of His names you invoke Him, you are invoking a single Lord;",
+    "for His names are all the most beautiful.",
+    "And do not recite aloud in your prayer, so that the polytheists hear you, nor recite it in secret, so that your companions do not hear you, but keep the middle ground between the loud voice and the whisper."
+   ],
+   "backTranslation": "Say, O Messenger, to the polytheists of your people, who objected to your invoking with your words «O Allah, O Merciful»: Invoke Allah, or invoke the Merciful; by whichever of His names you invoke Him, you are invoking a single Lord; for His names are all the most beautiful. And do not recite aloud in your prayer, so that the polytheists hear you, nor recite it in secret, so that your companions do not hear you, but keep the middle ground between the loud voice and the whisper.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:17:111",
+   "ar": "وقل -أيها الرسول-: الحمد لله الذي له الكمال والثناء، الذي تنزَّه عن الولد والشريك في ألوهيته، ولا يكون له سبحانه وليٌّ مِن خلقه فهو الغني القوي، وهم الفقراء المحتاجون إليه، وعظِّمه تعظيمًا تامًا بالثناء عليه وعبادته وحده لا شريك له، وإخلاص الدين كله له.",
+   "sentences": [
+    "E diz, ó Mensageiro: Louvor a Allah, a Quem pertencem a perfeição e o louvor, que é isento de filho e sócio na Sua divindade, e Ele, glorificado seja, não tem protetor dentre a Sua criação; pois Ele é o Rico, o Forte, e eles são os pobres que precisam d'Ele; e engrandece-O com engrandecimento completo, louvando-O e pela adoração só d'Ele, sem que tenha sócio, e consagrando-Lhe toda a religião com sinceridade."
+   ],
+   "text": "E diz, ó Mensageiro: Louvor a Allah, a Quem pertencem a perfeição e o louvor, que é isento de filho e sócio na Sua divindade, e Ele, glorificado seja, não tem protetor dentre a Sua criação; pois Ele é o Rico, o Forte, e eles são os pobres que precisam d'Ele; e engrandece-O com engrandecimento completo, louvando-O e pela adoração só d'Ele, sem que tenha sócio, e consagrando-Lhe toda a religião com sinceridade.",
+   "backSentences": [
+    "And say, O Messenger: Praise be to Allah, to whom belong perfection and praise, who is free of child and partner in His divinity, and He, glorified be He, has no protector from among His creation; for He is the Rich, the Strong, and they are the poor who need Him; and magnify Him with complete magnification, praising Him and worshipping Him alone, without Him having a partner, and devoting the whole religion to Him with sincerity."
+   ],
+   "backTranslation": "And say, O Messenger: Praise be to Allah, to whom belong perfection and praise, who is free of child and partner in His divinity, and He, glorified be He, has no protector from among His creation; for He is the Rich, the Strong, and they are the poor who need Him; and magnify Him with complete magnification, praising Him and worshipping Him alone, without Him having a partner, and devoting the whole religion to Him with sincerity.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:18:2",
    "ar": "جعله الله كتابًا مستقيمًا، لا اختلاف فيه ولا تناقض؛ لينذر الكافرين من عذاب شديد من عنده، ويبشر المصدقين بالله ورسوله الذين يعملون الأعمال الصالحات، بأن لهم ثوابًا جزيلا هو الجنة، يقيمون في هذا النعيم لا يفارقونه أبدًا.",
    "sentences": [
