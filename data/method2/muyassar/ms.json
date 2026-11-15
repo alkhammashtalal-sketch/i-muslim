@@ -51544,29 +51544,33 @@
    "id": "quran:28:59",
    "ar": "وما كان ربك -أيها الرسول- مهلك القرى التي حول \"مكة\" في زمانك حتى يبعث في أمها -وهي \"مكة\"- رسولا يتلو عليهم آياتنا، وما كنا مهلكي القرى إلا وأهلها ظالمون لأنفسهم بكفرهم بالله ومعصيته، فهم بذلك مستحقون للعقوبة والنكال.",
    "sentences": [
-    "Dan Tuhanmu, wahai Rasul, tidak membinasakan negeri-negeri di sekeliling Mekah pada zamanmu sehingga Dia mengutus di ibu negerinya, iaitu Mekah, (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), iaitu menzalimi diri mereka dengan kekufuran mereka kepada Allah dan maksiat kepada-Nya, maka dengan itu mereka layak mendapat hukuman dan seksaan."
+    "Dan Tuhanmu, wahai Rasul, tidak membinasakan negeri-negeri di sekeliling Mekah pada zamanmu (hatta yab'atha fi ummiha) – iaitu Mekah – (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), iaitu menzalimi diri mereka dengan kekufuran mereka kepada Allah dan maksiat kepada-Nya, maka dengan itu mereka layak mendapat hukuman dan seksaan."
    ],
-   "text": "Dan Tuhanmu, wahai Rasul, tidak membinasakan negeri-negeri di sekeliling Mekah pada zamanmu sehingga Dia mengutus di ibu negerinya, iaitu Mekah, (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), iaitu menzalimi diri mereka dengan kekufuran mereka kepada Allah dan maksiat kepada-Nya, maka dengan itu mereka layak mendapat hukuman dan seksaan.",
+   "text": "Dan Tuhanmu, wahai Rasul, tidak membinasakan negeri-negeri di sekeliling Mekah pada zamanmu (hatta yab'atha fi ummiha) – iaitu Mekah – (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), iaitu menzalimi diri mereka dengan kekufuran mereka kepada Allah dan maksiat kepada-Nya, maka dengan itu mereka layak mendapat hukuman dan seksaan.",
    "backSentences": [
-    "And your Lord, O Messenger, did not destroy the towns around Makkah in your time until He sent in their mother-town, which is Makkah, (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), that is, wronging themselves by their disbelief in Allah and disobedience to Him, so by that they deserve punishment and exemplary penalty."
+    "And your Lord, O Messenger, did not destroy the towns around Makkah in your time (hatta yab'atha fi ummiha) – which is Makkah – (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), that is, wronging themselves by their disbelief in Allah and disobedience to Him, so by that they deserve punishment and exemplary penalty."
    ],
-   "backTranslation": "And your Lord, O Messenger, did not destroy the towns around Makkah in your time until He sent in their mother-town, which is Makkah, (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), that is, wronging themselves by their disbelief in Allah and disobedience to Him, so by that they deserve punishment and exemplary penalty.",
+   "backTranslation": "And your Lord, O Messenger, did not destroy the towns around Makkah in your time (hatta yab'atha fi ummiha) – which is Makkah – (rasulan yatlu 'alayhim ayatina wama kunna muhliki l-qura illa wa'ahluha zalimuna), that is, wronging themselves by their disbelief in Allah and disobedience to Him, so by that they deserve punishment and exemplary penalty.",
    "glossaryTerms": [
     "m.allah",
     "m.makkah",
     "m.rabb",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "28:59",
      "ar": "رسولا يتلو عليهم آياتنا، وما كنا مهلكي القرى إلا وأهلها ظالمون"
+    },
+    {
+     "ref": "28:59",
+     "ar": "حتى يبعث في أمها"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:28:60",
@@ -53370,19 +53374,29 @@
    "ar": "قل: كفى بالله بيني وبينكم شاهدًا على صدقي أني رسوله، وعلى تكذيبكم لي وردكم الحق الذي جئتُ به من عند الله، يعلم ما في السموات والأرض، فلا يخفى عليه شيء فيهما. والذين آمنوا بالباطل وكفروا بالله -مع هذه الدلائل الواضحة- أولئك هم الخاسرون في الدنيا والآخرة.",
    "sentences": [
     "Katakanlah: Cukuplah Allah sebagai saksi antara aku dan kamu atas kebenaranku bahawa aku Rasul-Nya, dan atas pendustaan kamu terhadapku dan penolakan kamu terhadap kebenaran yang aku bawa daripada Allah, Dia mengetahui apa yang ada di langit dan bumi, maka tiada sesuatu pun di dalam keduanya yang tersembunyi daripada-Nya.",
-    "Dan orang-orang yang beriman kepada kebatilan dan kufur kepada Allah, walaupun dengan adanya dalil-dalil yang jelas ini, merekalah orang-orang yang rugi di dunia dan akhirat."
+    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – walaupun dengan adanya dalil-dalil yang jelas ini – (ula'ika humu l-khasirun) di dunia dan akhirat."
    ],
-   "text": "Katakanlah: Cukuplah Allah sebagai saksi antara aku dan kamu atas kebenaranku bahawa aku Rasul-Nya, dan atas pendustaan kamu terhadapku dan penolakan kamu terhadap kebenaran yang aku bawa daripada Allah, Dia mengetahui apa yang ada di langit dan bumi, maka tiada sesuatu pun di dalam keduanya yang tersembunyi daripada-Nya. Dan orang-orang yang beriman kepada kebatilan dan kufur kepada Allah, walaupun dengan adanya dalil-dalil yang jelas ini, merekalah orang-orang yang rugi di dunia dan akhirat.",
+   "text": "Katakanlah: Cukuplah Allah sebagai saksi antara aku dan kamu atas kebenaranku bahawa aku Rasul-Nya, dan atas pendustaan kamu terhadapku dan penolakan kamu terhadap kebenaran yang aku bawa daripada Allah, Dia mengetahui apa yang ada di langit dan bumi, maka tiada sesuatu pun di dalam keduanya yang tersembunyi daripada-Nya. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – walaupun dengan adanya dalil-dalil yang jelas ini – (ula'ika humu l-khasirun) di dunia dan akhirat.",
    "backSentences": [
     "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth I brought from Allah, He knows what is in the heavens and the earth, so nothing in them is hidden from Him.",
-    "And those who believed in falsehood and disbelieved in Allah, despite these clear proofs, they are the losers in this world and the Hereafter."
+    "(wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) in this world and the Hereafter."
    ],
-   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth I brought from Allah, He knows what is in the heavens and the earth, so nothing in them is hidden from Him. And those who believed in falsehood and disbelieved in Allah, despite these clear proofs, they are the losers in this world and the Hereafter.",
+   "backTranslation": "Say: Allah suffices as a witness between me and you to my truthfulness that I am His Messenger, and to your denial of me and your rejection of the truth I brought from Allah, He knows what is in the heavens and the earth, so nothing in them is hidden from Him. (wa-lladhina amanu bi-l-batili wa-kafaru bi-llahi) – despite these clear proofs – (ula'ika humu l-khasirun) in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "29:52",
+     "ar": "والذين آمنوا بالباطل وكفروا بالله"
+    },
+    {
+     "ref": "29:52",
+     "ar": "أولئك هم الخاسرون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -54829,19 +54843,29 @@
    "id": "quran:30:47",
    "ar": "ولقد أرسلنا مِن قبلك -أيها الرسول- رسلا إلى قومهم مبشرين ومنذرين يدعونهم إلى التوحيد، ويحذرونهم من الشرك، فجاؤوهم بالمعجزات والبراهين الساطعة، فكفر أكثرهم بربهم، فانتقمنا من الذين اكتسبوا السيئات منهم، فأهلكناهم، ونصرنا المؤمنين أتباع الرسل، وكذلك نفعل بالمكذبين بك إن استمروا على تكذيبك، ولم يؤمنوا.",
    "sentences": [
-    "Dan sesungguhnya Kami telah mengutus sebelum engkau, wahai Rasul, rasul-rasul kepada kaum mereka sebagai pembawa berita gembira dan pemberi amaran yang menyeru mereka kepada tauhid dan memperingatkan mereka daripada syirik, lalu mereka datang kepada mereka dengan mukjizat dan bukti yang terang, tetapi kebanyakan mereka kufur kepada Tuhan mereka, maka Kami menimpakan hukuman ke atas orang-orang yang melakukan kejahatan daripada mereka lalu Kami membinasakan mereka, dan Kami menolong orang-orang beriman yang mengikuti rasul-rasul, dan demikian jugalah Kami lakukan terhadap orang-orang yang mendustakan engkau jika mereka berterusan mendustakan engkau dan tidak beriman."
+    "(wa-laqad arsalna min qablika) – wahai Rasul – (rusulan ila qawmihim) sebagai pembawa berita gembira dan pemberi amaran yang menyeru mereka kepada tauhid dan memperingatkan mereka daripada syirik, lalu mereka datang kepada mereka dengan mukjizat dan bukti yang terang, tetapi kebanyakan mereka kufur kepada Tuhan mereka, maka Kami menimpakan hukuman ke atas orang-orang yang melakukan kejahatan daripada mereka lalu Kami membinasakan mereka, dan Kami menolong orang-orang beriman yang mengikuti rasul-rasul, dan demikian jugalah Kami lakukan terhadap orang-orang yang mendustakan engkau jika mereka berterusan mendustakan engkau dan tidak beriman."
    ],
-   "text": "Dan sesungguhnya Kami telah mengutus sebelum engkau, wahai Rasul, rasul-rasul kepada kaum mereka sebagai pembawa berita gembira dan pemberi amaran yang menyeru mereka kepada tauhid dan memperingatkan mereka daripada syirik, lalu mereka datang kepada mereka dengan mukjizat dan bukti yang terang, tetapi kebanyakan mereka kufur kepada Tuhan mereka, maka Kami menimpakan hukuman ke atas orang-orang yang melakukan kejahatan daripada mereka lalu Kami membinasakan mereka, dan Kami menolong orang-orang beriman yang mengikuti rasul-rasul, dan demikian jugalah Kami lakukan terhadap orang-orang yang mendustakan engkau jika mereka berterusan mendustakan engkau dan tidak beriman.",
+   "text": "(wa-laqad arsalna min qablika) – wahai Rasul – (rusulan ila qawmihim) sebagai pembawa berita gembira dan pemberi amaran yang menyeru mereka kepada tauhid dan memperingatkan mereka daripada syirik, lalu mereka datang kepada mereka dengan mukjizat dan bukti yang terang, tetapi kebanyakan mereka kufur kepada Tuhan mereka, maka Kami menimpakan hukuman ke atas orang-orang yang melakukan kejahatan daripada mereka lalu Kami membinasakan mereka, dan Kami menolong orang-orang beriman yang mengikuti rasul-rasul, dan demikian jugalah Kami lakukan terhadap orang-orang yang mendustakan engkau jika mereka berterusan mendustakan engkau dan tidak beriman.",
    "backSentences": [
-    "And We sent before you, O Messenger, messengers to their peoples as bearers of good news and warners calling them to tawhid and warning them of shirk, and they brought them miracles and bright proofs, but most of them disbelieved in their Lord, so We inflicted punishment on those of them who committed evil deeds and destroyed them, and We helped the believers who followed the messengers, and likewise We will do with those who deny you if they continue denying you and do not believe."
+    "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners calling them to tawhid and warning them of shirk, and they brought them miracles and bright proofs, but most of them disbelieved in their Lord, so We inflicted punishment on those of them who committed evil deeds and destroyed them, and We helped the believers who followed the messengers, and likewise We will do with those who deny you if they continue denying you and do not believe."
    ],
-   "backTranslation": "And We sent before you, O Messenger, messengers to their peoples as bearers of good news and warners calling them to tawhid and warning them of shirk, and they brought them miracles and bright proofs, but most of them disbelieved in their Lord, so We inflicted punishment on those of them who committed evil deeds and destroyed them, and We helped the believers who followed the messengers, and likewise We will do with those who deny you if they continue denying you and do not believe.",
+   "backTranslation": "(wa-laqad arsalna min qablika) – O Messenger – (rusulan ila qawmihim) as bearers of good news and warners calling them to tawhid and warning them of shirk, and they brought them miracles and bright proofs, but most of them disbelieved in their Lord, so We inflicted punishment on those of them who committed evil deeds and destroyed them, and We helped the believers who followed the messengers, and likewise We will do with those who deny you if they continue denying you and do not believe.",
    "glossaryTerms": [
     "m.muminun",
     "m.rabb",
     "m.rasul",
     "m.shirk",
     "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "30:47",
+     "ar": "ولقد أرسلنا مِن قبلك"
+    },
+    {
+     "ref": "30:47",
+     "ar": "رسلا إلى قومهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -57450,19 +57474,19 @@
    "id": "quran:33:37",
    "ar": "وإذ تقول -أيها النبي- للذي أنعم الله عليه بالإسلام -وهو زيد بن حارثة الذي أعتقه وتبنَّاه النبيُّ صلى الله عليه وسلم- وأنعمت عليه بالعتق: أَبْقِ زوجك زينب بنت جحش ولا تطلقها، واتق الله يا زيد، وتخفي -يا محمد- في نفسك ما أوحى الله به إليك من طلاق زيد لزوجه وزواجك منها، والله تعالى مظهر ما أخفيت، وتخاف المنافقين أن يقولوا: تزوج محمد مطلقة متبناه، والله تعالى أحق أن تخافه، فلما قضى زيد منها حاجته، وطلقها، وانقضت عدتها، زوجناكها؛ لتكون أسوة في إبطال عادة تحريم الزواج بزوجة المتبنى بعد طلاقها، ولا يكون على المؤمنين إثم وذنب في أن يتزوجوا من زوجات من كانوا يتبنَّوْنهم بعد طلاقهن إذا قضوا منهن حاجتهم. وكان أمر الله مفعولا لا عائق له ولا مانع. وكانت عادة التبني في الجاهلية، ثم أُبطلت بقوله تعالى: {ادْعُوهُمْ لآبَائِهِمْ (33:5)}.",
    "sentences": [
-    "Dan ingatlah ketika engkau berkata, wahai Nabi, kepada orang yang Allah kurniakan nikmat Islam kepadanya, iaitu Zaid bin Harithah yang dimerdekakan dan diambil sebagai anak angkat oleh Nabi ﷺ, dan engkau juga mengurniakan nikmat kepadanya dengan pembebasan: Kekalkanlah isterimu Zainab binti Jahsy dan janganlah engkau menceraikannya, dan bertakwalah kepada Allah wahai Zaid, dan engkau menyembunyikan dalam dirimu, wahai Muhammad, apa yang Allah wahyukan kepadamu tentang perceraian Zaid daripada isterinya dan perkahwinanmu dengannya, sedangkan Allah Taala menzahirkan apa yang engkau sembunyikan, dan engkau takut kepada orang-orang munafik yang akan berkata: Muhammad mengahwini bekas isteri anak angkatnya, sedangkan Allah Taala lebih berhak untuk engkau takuti; maka apabila Zaid telah selesai keperluannya daripada isterinya dan menceraikannya, dan idahnya telah tamat, Kami mengahwinkan engkau dengannya;",
+    "(wa-idh taqulu) – wahai Nabi – (lilladhi an'ama llahu 'alayhi) dengan nikmat Islam, iaitu Zaid bin Harithah yang dimerdekakan dan diambil sebagai anak angkat oleh Nabi ﷺ, dan engkau juga mengurniakan nikmat kepadanya dengan pembebasan: Kekalkanlah isterimu Zainab binti Jahsy dan janganlah engkau menceraikannya, dan bertakwalah kepada Allah wahai Zaid, dan engkau menyembunyikan dalam dirimu, wahai Muhammad, apa yang Allah wahyukan kepadamu tentang perceraian Zaid daripada isterinya dan perkahwinanmu dengannya, sedangkan Allah Taala menzahirkan apa yang engkau sembunyikan, dan engkau takut kepada orang-orang munafik yang akan berkata: Muhammad mengahwini bekas isteri anak angkatnya, sedangkan Allah Taala lebih berhak untuk engkau takuti; maka apabila Zaid telah selesai keperluannya daripada isterinya dan menceraikannya, dan idahnya telah tamat, Kami mengahwinkan engkau dengannya;",
     "supaya menjadi teladan dalam membatalkan adat mengharamkan perkahwinan dengan isteri anak angkat selepas dia diceraikan, dan supaya orang-orang beriman tidak menanggung dosa dan kesalahan apabila mereka mengahwini isteri-isteri orang yang mereka ambil sebagai anak angkat selepas diceraikan, apabila mereka telah selesai keperluan mereka daripada isteri-isteri itu.",
     "Dan perintah Allah itu pasti terlaksana, tiada penghalang dan tiada pencegah baginya.",
     "Dan adat mengambil anak angkat itu berlaku pada zaman Jahiliah, kemudian dibatalkan dengan firman-Nya Taala: (ud'uhum li-aba'ihim) (surah al-Ahzab 33:5)."
    ],
-   "text": "Dan ingatlah ketika engkau berkata, wahai Nabi, kepada orang yang Allah kurniakan nikmat Islam kepadanya, iaitu Zaid bin Harithah yang dimerdekakan dan diambil sebagai anak angkat oleh Nabi ﷺ, dan engkau juga mengurniakan nikmat kepadanya dengan pembebasan: Kekalkanlah isterimu Zainab binti Jahsy dan janganlah engkau menceraikannya, dan bertakwalah kepada Allah wahai Zaid, dan engkau menyembunyikan dalam dirimu, wahai Muhammad, apa yang Allah wahyukan kepadamu tentang perceraian Zaid daripada isterinya dan perkahwinanmu dengannya, sedangkan Allah Taala menzahirkan apa yang engkau sembunyikan, dan engkau takut kepada orang-orang munafik yang akan berkata: Muhammad mengahwini bekas isteri anak angkatnya, sedangkan Allah Taala lebih berhak untuk engkau takuti; maka apabila Zaid telah selesai keperluannya daripada isterinya dan menceraikannya, dan idahnya telah tamat, Kami mengahwinkan engkau dengannya; supaya menjadi teladan dalam membatalkan adat mengharamkan perkahwinan dengan isteri anak angkat selepas dia diceraikan, dan supaya orang-orang beriman tidak menanggung dosa dan kesalahan apabila mereka mengahwini isteri-isteri orang yang mereka ambil sebagai anak angkat selepas diceraikan, apabila mereka telah selesai keperluan mereka daripada isteri-isteri itu. Dan perintah Allah itu pasti terlaksana, tiada penghalang dan tiada pencegah baginya. Dan adat mengambil anak angkat itu berlaku pada zaman Jahiliah, kemudian dibatalkan dengan firman-Nya Taala: (ud'uhum li-aba'ihim) (surah al-Ahzab 33:5).",
+   "text": "(wa-idh taqulu) – wahai Nabi – (lilladhi an'ama llahu 'alayhi) dengan nikmat Islam, iaitu Zaid bin Harithah yang dimerdekakan dan diambil sebagai anak angkat oleh Nabi ﷺ, dan engkau juga mengurniakan nikmat kepadanya dengan pembebasan: Kekalkanlah isterimu Zainab binti Jahsy dan janganlah engkau menceraikannya, dan bertakwalah kepada Allah wahai Zaid, dan engkau menyembunyikan dalam dirimu, wahai Muhammad, apa yang Allah wahyukan kepadamu tentang perceraian Zaid daripada isterinya dan perkahwinanmu dengannya, sedangkan Allah Taala menzahirkan apa yang engkau sembunyikan, dan engkau takut kepada orang-orang munafik yang akan berkata: Muhammad mengahwini bekas isteri anak angkatnya, sedangkan Allah Taala lebih berhak untuk engkau takuti; maka apabila Zaid telah selesai keperluannya daripada isterinya dan menceraikannya, dan idahnya telah tamat, Kami mengahwinkan engkau dengannya; supaya menjadi teladan dalam membatalkan adat mengharamkan perkahwinan dengan isteri anak angkat selepas dia diceraikan, dan supaya orang-orang beriman tidak menanggung dosa dan kesalahan apabila mereka mengahwini isteri-isteri orang yang mereka ambil sebagai anak angkat selepas diceraikan, apabila mereka telah selesai keperluan mereka daripada isteri-isteri itu. Dan perintah Allah itu pasti terlaksana, tiada penghalang dan tiada pencegah baginya. Dan adat mengambil anak angkat itu berlaku pada zaman Jahiliah, kemudian dibatalkan dengan firman-Nya Taala: (ud'uhum li-aba'ihim) (surah al-Ahzab 33:5).",
    "backSentences": [
-    "And remember when you say, O Prophet, to the one on whom Allah bestowed the favour of Islam, namely Zayd ibn Harithah whom the Prophet ﷺ freed and adopted, and you also bestowed favour on him by freeing him: Keep your wife Zaynab bint Jahsh and do not divorce her, and fear Allah, O Zayd, and you conceal in yourself, O Muhammad, what Allah revealed to you about Zayd's divorcing his wife and your marrying her, while Allah the Exalted makes manifest what you concealed, and you fear the hypocrites who will say: Muhammad married the divorced wife of his adopted son, while Allah the Exalted is more deserving that you fear Him; so when Zayd had finished his need of his wife and divorced her, and her waiting period had ended, We married you to her;",
+    "(wa-idh taqulu) – O Prophet – (lilladhi an'ama llahu 'alayhi) with the favour of Islam, namely Zayd ibn Harithah whom the Prophet ﷺ freed and adopted, and you also bestowed favour on him by freeing him: Keep your wife Zaynab bint Jahsh and do not divorce her, and fear Allah, O Zayd, and you conceal in yourself, O Muhammad, what Allah revealed to you about Zayd's divorcing his wife and your marrying her, while Allah the Exalted makes manifest what you concealed, and you fear the hypocrites who will say: Muhammad married the divorced wife of his adopted son, while Allah the Exalted is more deserving that you fear Him; so when Zayd had finished his need of his wife and divorced her, and her waiting period had ended, We married you to her;",
     "so that it be an example in abolishing the custom of forbidding marriage to the wife of an adopted son after her divorce, and so that there be no sin or fault on the believers in marrying the wives of those they adopted, after their divorce, when they have finished their need of them.",
     "And the command of Allah was bound to be carried out, with no obstacle and no preventer.",
     "And the custom of adoption was in the pre-Islamic period, then it was abolished by His words, the Exalted: (ud'uhum li-aba'ihim) (Surah al-Ahzab 33:5)."
    ],
-   "backTranslation": "And remember when you say, O Prophet, to the one on whom Allah bestowed the favour of Islam, namely Zayd ibn Harithah whom the Prophet ﷺ freed and adopted, and you also bestowed favour on him by freeing him: Keep your wife Zaynab bint Jahsh and do not divorce her, and fear Allah, O Zayd, and you conceal in yourself, O Muhammad, what Allah revealed to you about Zayd's divorcing his wife and your marrying her, while Allah the Exalted makes manifest what you concealed, and you fear the hypocrites who will say: Muhammad married the divorced wife of his adopted son, while Allah the Exalted is more deserving that you fear Him; so when Zayd had finished his need of his wife and divorced her, and her waiting period had ended, We married you to her; so that it be an example in abolishing the custom of forbidding marriage to the wife of an adopted son after her divorce, and so that there be no sin or fault on the believers in marrying the wives of those they adopted, after their divorce, when they have finished their need of them. And the command of Allah was bound to be carried out, with no obstacle and no preventer. And the custom of adoption was in the pre-Islamic period, then it was abolished by His words, the Exalted: (ud'uhum li-aba'ihim) (Surah al-Ahzab 33:5).",
+   "backTranslation": "(wa-idh taqulu) – O Prophet – (lilladhi an'ama llahu 'alayhi) with the favour of Islam, namely Zayd ibn Harithah whom the Prophet ﷺ freed and adopted, and you also bestowed favour on him by freeing him: Keep your wife Zaynab bint Jahsh and do not divorce her, and fear Allah, O Zayd, and you conceal in yourself, O Muhammad, what Allah revealed to you about Zayd's divorcing his wife and your marrying her, while Allah the Exalted makes manifest what you concealed, and you fear the hypocrites who will say: Muhammad married the divorced wife of his adopted son, while Allah the Exalted is more deserving that you fear Him; so when Zayd had finished his need of his wife and divorced her, and her waiting period had ended, We married you to her; so that it be an example in abolishing the custom of forbidding marriage to the wife of an adopted son after her divorce, and so that there be no sin or fault on the believers in marrying the wives of those they adopted, after their divorce, when they have finished their need of them. And the command of Allah was bound to be carried out, with no obstacle and no preventer. And the custom of adoption was in the pre-Islamic period, then it was abolished by His words, the Exalted: (ud'uhum li-aba'ihim) (Surah al-Ahzab 33:5).",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
@@ -57470,13 +57494,21 @@
     "m.nabi",
     "m.saw"
    ],
+   "partialQuotes": [
+    "33:5",
+    {
+     "ref": "33:37",
+     "ar": "وإذ تقول"
+    },
+    {
+     "ref": "33:37",
+     "ar": "للذي أنعم الله عليه"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    "33:5"
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:33:38",
@@ -60095,18 +60127,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60115,10 +60147,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60129,25 +60157,39 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:20",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60156,10 +60198,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60170,25 +60208,39 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:21",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60197,10 +60249,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60211,25 +60259,39 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:22",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60238,10 +60300,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60252,25 +60310,39 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:23",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60279,10 +60351,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60293,25 +60361,39 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:24",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran.",
-    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
+    "Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya.",
     "Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu.",
     "Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya."
    ],
-   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, dan engkau, wahai Rasul, bukanlah orang yang memperdengarkan mereka yang berada dalam kubur, maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
+   "text": "Dan tidak sama orang buta daripada agama Allah dengan orang yang melihat yang telah melihat jalan kebenaran lalu mengikutinya, dan tidak sama kegelapan kekufuran dengan cahaya iman, dan tidak sama naungan dengan angin panas, dan tidak sama orang-orang yang hatinya hidup dengan iman dengan orang-orang yang hatinya mati dengan kekufuran. Sesungguhnya Allah memperdengarkan sesiapa yang Dia kehendaki dengan pendengaran pemahaman dan penerimaan, (wa-ma anta) – wahai Rasul – (bi-musmi'in man fi l-quburi), maka sebagaimana orang-orang mati tidak diperdengarkan dalam kubur mereka demikian juga engkau tidak dapat memperdengarkan orang-orang kafir ini kerana matinya hati mereka, “Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran.” [Fatir 35:23, terjemahan makna Basmeih] kepada mereka tentang kemurkaan Allah dan hukuman-Nya. Sesungguhnya Kami mengutus engkau dengan kebenaran, iaitu iman kepada Allah dan syariat-syariat agama, sebagai pembawa berita gembira tentang syurga kepada sesiapa yang membenarkan engkau dan beramal dengan petunjukmu, dan pemberi amaran tentang neraka kepada sesiapa yang mendustakan engkau dan menderhaka kepadamu. Dan tiada suatu umat daripada umat-umat melainkan datang kepadanya seorang pemberi amaran yang memberi amaran kepadanya tentang akibat kekufuran dan kesesatannya.",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear, so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and those whose hearts are alive through faith and those whose hearts are dead through disbelief are not equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi), so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts, \"[Basmeih's human translation of 35:23]\" [Fatir 35:23, Basmeih translation of the meanings] to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the laws of religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation among the nations but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -60320,10 +60402,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -60334,7 +60412,21 @@
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Engkau tidak lain hanyalah seorang Rasul pemberi ingatan dan amaran."
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:25",
@@ -60874,18 +60966,28 @@
    "id": "quran:36:2",
    "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
    "sentences": [
-    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
+    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
    ],
-   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
+   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
    "backSentences": [
-    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
+    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
    ],
-   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
+   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:3",
+     "ar": "إنك"
+    },
+    {
+     "ref": "36:3",
+     "ar": "لمن المرسلين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -60896,18 +60998,28 @@
    "id": "quran:36:3",
    "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
    "sentences": [
-    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
+    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
    ],
-   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
+   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
    "backSentences": [
-    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
+    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
    ],
-   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
+   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:3",
+     "ar": "إنك"
+    },
+    {
+     "ref": "36:3",
+     "ar": "لمن المرسلين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -60918,18 +61030,28 @@
    "id": "quran:36:4",
    "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
    "sentences": [
-    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
+    "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam."
    ],
-   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah, sesungguhnya engkau, wahai Rasul, termasuk rasul-rasul dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
+   "text": "Allah Taala bersumpah dengan al-Quran yang kukuh dengan apa yang ada padanya daripada hukum, hikmah dan hujah: (innaka) – wahai Rasul – (la-mina l-mursalina) dengan wahyu Allah kepada hamba-hamba-Nya, di atas jalan yang lurus lagi seimbang, iaitu Islam.",
    "backSentences": [
-    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
+    "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam."
    ],
-   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it, indeed you, O Messenger, are among the messengers with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
+   "backTranslation": "Allah, the Exalted, swears by the Quran that is firm with the rulings, wisdom and proofs in it: (innaka) – O Messenger – (la-mina l-mursalina) with Allah's revelation to His servants, upon a straight, balanced path, which is Islam.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:3",
+     "ar": "إنك"
+    },
+    {
+     "ref": "36:3",
+     "ar": "لمن المرسلين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -66039,18 +66161,28 @@
    "id": "quran:37:161",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
+    "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
     "kerana kekufuran dan kezalimannya."
    ],
-   "text": "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
+   "text": "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
    "backSentences": [
-    "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
+    "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
     "because of his disbelief and wrongdoing."
    ],
-   "backTranslation": "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -66061,18 +66193,28 @@
    "id": "quran:37:162",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
+    "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
     "kerana kekufuran dan kezalimannya."
    ],
-   "text": "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
+   "text": "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
    "backSentences": [
-    "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
+    "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
     "because of his disbelief and wrongdoing."
    ],
-   "backTranslation": "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -66083,18 +66225,28 @@
    "id": "quran:37:163",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
+    "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim;",
     "kerana kekufuran dan kezalimannya."
    ],
-   "text": "Maka sesungguhnya kamu, wahai orang-orang musyrik terhadap Allah, dan apa yang kamu sembah selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
+   "text": "(fa-innakum) – wahai orang-orang musyrik terhadap Allah – (wa-ma ta'buduna) selain Allah daripada tuhan-tuhan, kamu tidak dapat menyesatkan sesiapa melainkan orang yang Allah Azza wa Jalla telah takdirkan ke atasnya bahawa dia akan memasuki neraka Jahim; kerana kekufuran dan kezalimannya.",
    "backSentences": [
-    "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
+    "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
     "because of his disbelief and wrongdoing."
    ],
-   "backTranslation": "So indeed you, O polytheists regarding Allah, and what you worship besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists regarding Allah – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -66258,14 +66410,24 @@
    "id": "quran:37:171",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
+    "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
    ],
-   "text": "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
+   "text": "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
    "backSentences": [
-    "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
+    "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
    ],
-   "backTranslation": "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -66275,14 +66437,24 @@
    "id": "quran:37:172",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
+    "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
    ],
-   "text": "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
+   "text": "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
    "backSentences": [
-    "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
+    "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
    ],
-   "backTranslation": "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -66292,14 +66464,24 @@
    "id": "quran:37:173",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
+    "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan."
    ],
-   "text": "Dan sesungguhnya telah terdahulu kalimah Kami yang tiada yang menolaknya bagi hamba-hamba Kami para rasul, bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
+   "text": "(wa-laqad sabaqat kalimatuna) – yang tiada yang menolaknya – (li-'ibadina l-mursalina), bahawa mereka akan mendapat pertolongan terhadap musuh-musuh mereka dengan hujah dan kekuatan, dan bahawa tentera Kami yang berjihad pada jalan Kami merekalah yang menang atas musuh-musuh mereka di setiap keadaan dari segi akibat dan kesudahan.",
    "backSentences": [
-    "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
+    "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result."
    ],
-   "backTranslation": "And indeed Our word, which none can turn back, has already preceded for Our servants the messengers, that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will have help against their enemies by proof and force, and that Our soldiers who strive in Our path are the victorious over their enemies in every situation in terms of outcome and final result.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
