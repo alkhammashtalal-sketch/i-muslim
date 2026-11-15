@@ -2708,6 +2708,45 @@
      "Meca"
     ],
     "back": "Makkah"
+   },
+   "m.rahman": {
+    "ar": "الرحمن",
+    "arForms": [
+     "رحمن"
+    ],
+    "translit": "ar-Raḥmān",
+    "render": "Misericordioso",
+    "back": "the Most Merciful (Nasr: O Misericordioso, 1:3, 17:110, 19:61)"
+   },
+   "m.rahim": {
+    "ar": "الرحيم",
+    "arForms": [
+     "رحيم",
+     "رحيما"
+    ],
+    "translit": "ar-Raḥīm",
+    "render": "Misericordiador",
+    "back": "the Especially Merciful (Nasr: Misericordiador, 1:3, 2:173, 33:24)"
+   },
+   "m.halim": {
+    "ar": "الحليم",
+    "arForms": [
+     "حليم",
+     "حليما"
+    ],
+    "translit": "al-Ḥalīm",
+    "render": "Clemente",
+    "back": "the Forbearing (Nasr: Clemente, 2:225, 17:44, 35:41)"
+   },
+   "m.ghafur": {
+    "ar": "الغفور",
+    "arForms": [
+     "غفور",
+     "غفورا"
+    ],
+    "translit": "al-Ghafūr",
+    "render": "Perdoador",
+    "back": "the Forgiving (Nasr: Perdoador, 2:173, 17:25, 2:225)"
    }
   }
  },
