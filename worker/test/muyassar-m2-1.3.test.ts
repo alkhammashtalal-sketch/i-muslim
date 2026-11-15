@@ -362,6 +362,14 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('فاسأل الذين يقرون الكتاب من قبلك', A)).toBeNull()
     // and another word with the same shape but other letters stays different
     expect(fold('فاسأل الذين يقرؤوا الكتاب من قبلك', A)).toBeNull()
+    // review 14: the fold is the seat before the long «و» only; before another letter the seat is the case ending
+    const B = 'اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ ۖ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُم مِّنَ النُّورِ إِلَى الظُّلُمَاتِ ۗ أُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ'
+    expect(fold('والذين كفروا أولياؤهم الطاغوت', B)).toBe('وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ')
+    expect(fold('والذين كفروا أولياءهم الطاغوت', B)).toBeNull()
+    const C = 'إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَّكُم ۖ بَلْ هُوَ خَيْرٌ لَّكُمْ ۚ لِكُلِّ امْرِئٍ مِّنْهُم مَّا اكْتَسَبَ مِنَ الْإِثْمِ ۚ وَالَّذِي تَوَلَّىٰ كِبْرَهُ مِنْهُمْ لَهُ عَذَابٌ عَظِيمٌ'
+    expect(fold('إن الذين جاؤوا بالإفك عصبة منكم', C)).toBe('إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ')
+    // and no other seat: «امرؤ» is not the ayah's «امْرِئٍ»
+    expect(fold('لكل امرؤ منهم ما اكتسب', C)).toBeNull()
   })
 
   it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {
