@@ -639,7 +639,445 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Abu Huraira, möge Allah mit ihm zufrieden sein, sagte: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, wobei einer der Überlieferer unsicher war, was Abu Huraira sagte: Fasst die Absicht für das Fasten und fasst sie vor der Nacht, oder fastet, wenn die Zeit des Fastens beginnt, nämlich ab dem Morgengrauen des nächsten Tages, wenn ihr den Neumond des Ramadan seht, und brecht das Fasten, wenn ihr den Neumond des Schawwal seht. Wenn euch das Sehen des Neumonds verborgen bleibt, wegen Wolken oder Ähnlichem, so vollendet den Monat Schaban mit dreißig Tagen. Der Zweifelstag, das ist der Dreißigste des Schaban, gehört nur durch die Sichtung zum Ramadan.",
+    "Gemeint ist nicht, dass es verpflichtend wäre, dass jeder ihn sieht, vielmehr ist das Ausschauhalten eine Gemeinschaftspflicht (farḍ kifāya); wenn die Nachricht feststeht, dass er gesehen wurde, fällt es unter die Bestimmung des Hadith, wie es in anderen Hadithen kam."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Huraira, möge Allah mit ihm zufrieden sein, sagte: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, wobei einer der Überlieferer unsicher war, was Abu Huraira sagte: Fasst die Absicht für das Fasten und fasst sie vor der Nacht, oder fastet, wenn die Zeit des Fastens beginnt, nämlich ab dem Morgengrauen des nächsten Tages, wenn ihr den Neumond des Ramadan seht, und brecht das Fasten, wenn ihr den Neumond des Schawwal seht. Wenn euch das Sehen des Neumonds verborgen bleibt, wegen Wolken oder Ähnlichem, so vollendet den Monat Schaban mit dreißig Tagen. Der Zweifelstag, das ist der Dreißigste des Schaban, gehört nur durch die Sichtung zum Ramadan.\n\nGemeint ist nicht, dass es verpflichtend wäre, dass jeder ihn sieht, vielmehr ist das Ausschauhalten eine Gemeinschaftspflicht (farḍ kifāya); wenn die Nachricht feststeht, dass er gesehen wurde, fällt es unter die Bestimmung des Hadith, wie es in anderen Hadithen kam.",
+   "backSentences": [
+    "Abu Huraira, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with one of the transmitters being unsure about what Abu Huraira said: Form the intention for the fasting and form it before the night, or fast when the time of the fasting begins, that is from the dawn of the next day, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal. If the sighting of the new moon is hidden from you, because of clouds or the like, then complete the month of Shaban with thirty days. The day of doubt, that is the thirtieth of Shaban, belongs to Ramadan only through sighting.",
+    "What is meant is not that it would be obligatory for everyone to see it; rather, looking out for it is a communal obligation (fard kifaya); if the report is established that it was seen, it falls under the ruling of the hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Huraira, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with one of the transmitters being unsure about what Abu Huraira said: Form the intention for the fasting and form it before the night, or fast when the time of the fasting begins, that is from the dawn of the next day, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal. If the sighting of the new moon is hidden from you, because of clouds or the like, then complete the month of Shaban with thirty days. The day of doubt, that is the thirtieth of Shaban, belongs to Ramadan only through sighting. What is meant is not that it would be obligatory for everyone to see it; rather, looking out for it is a communal obligation (fard kifaya); if the report is established that it was seen, it falls under the ruling of the hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Der Beginn und das Ende des Monats hängen von der Sichtung des Neumonds ab; wird er nicht gesehen, so wird der Monat vollendet.",
+    "Das Fasten ist nicht verpflichtend, und es steht nicht fest, dass ein Tag zum Ramadan gehört, ohne Sichtung;",
+    "nicht durch die Annahme des Neumonds hinter den Wolken bei bewölktem Himmel und nicht durch Rückgriff auf die astronomische Berechnung.",
+    "Die Genauigkeit der Überlieferer des Hadith."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Der Beginn und das Ende des Monats hängen von der Sichtung des Neumonds ab; wird er nicht gesehen, so wird der Monat vollendet.",
+    "Das Fasten ist nicht verpflichtend, und es steht nicht fest, dass ein Tag zum Ramadan gehört, ohne Sichtung; nicht durch die Annahme des Neumonds hinter den Wolken bei bewölktem Himmel und nicht durch Rückgriff auf die astronomische Berechnung.",
+    "Die Genauigkeit der Überlieferer des Hadith."
+   ],
+   "backSentences": [
+    "The beginning and the end of the month depend on the sighting of the new moon; if it is not seen, the month is completed.",
+    "The fasting is not obligatory, and it is not established that a day belongs to Ramadan without sighting;",
+    "not by assuming the new moon behind the clouds when the sky is overcast and not by recourse to astronomical calculation.",
+    "The accuracy of the transmitters of the hadith."
+   ],
+   "backTranslation": "The beginning and the end of the month depend on the sighting of the new moon; if it is not seen, the month is completed. The fasting is not obligatory, and it is not established that a day belongs to Ramadan without sighting; not by assuming the new moon behind the clouds when the sky is overcast and not by recourse to astronomical calculation. The accuracy of the transmitters of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Silah ibn Zufar, der Nachfolger, möge Allah sich seiner erbarmen, überlieferte, dass sie bei Ammar ibn Yasir, möge Allah mit ihm zufrieden sein, am dreißigsten Tag des Schaban waren, und das ist der Tag, von dem es möglich ist, dass er zum Ramadan gehört, und möglich, dass er zum Schaban gehört; der Neumond wurde nicht gesehen, so gehörte er zum Schaban. Da wurde Schaffleisch gebracht, und einige der Anwesenden gingen auf Abstand und aßen nicht wegen ihres Fastens an jenem Tag, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "denn er, ﷺ, hat das Fasten an diesem Tag verboten; folglich gehört dieser Tag, wenn der Neumond nicht gesehen wurde, zum Schaban;",
+    "das beruht auf dem, was der Gesandte Allahs ﷺ über die Vollendung der Frist sagte; dies ist die Regel, ob der Himmel klar war und sie den Neumond nicht sahen oder ob es bewölkt war und es keine Möglichkeit gab, den Neumond zu sehen: Sie vollenden die Frist. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "Wenn er ihn aber wegen einer Gewohnheit fastet, an die er sich gewöhnt hat, wie jemand, der gewohnt ist, am Montag und Donnerstag zu fasten, und einer von beiden damit zusammenfällt, oder einen Tag zu fasten und einen Tag nicht, und es mit seinem Fastentag zusammenfällt, so fällt er nicht darunter, denn davon wurde ausgenommen, wer eine Gewohnheit hat; das wirkt sich nicht auf das gewohnte Fasten aus, und verboten ist nur das Fasten aus Vorsicht für den Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Silah ibn Zufar, der Nachfolger, möge Allah sich seiner erbarmen, überlieferte, dass sie bei Ammar ibn Yasir, möge Allah mit ihm zufrieden sein, am dreißigsten Tag des Schaban waren, und das ist der Tag, von dem es möglich ist, dass er zum Ramadan gehört, und möglich, dass er zum Schaban gehört; der Neumond wurde nicht gesehen, so gehörte er zum Schaban. Da wurde Schaffleisch gebracht, und einige der Anwesenden gingen auf Abstand und aßen nicht wegen ihres Fastens an jenem Tag, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; denn er, ﷺ, hat das Fasten an diesem Tag verboten; folglich gehört dieser Tag, wenn der Neumond nicht gesehen wurde, zum Schaban; das beruht auf dem, was der Gesandte Allahs ﷺ über die Vollendung der Frist sagte; dies ist die Regel, ob der Himmel klar war und sie den Neumond nicht sahen oder ob es bewölkt war und es keine Möglichkeit gab, den Neumond zu sehen: Sie vollenden die Frist. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.\n\nWenn er ihn aber wegen einer Gewohnheit fastet, an die er sich gewöhnt hat, wie jemand, der gewohnt ist, am Montag und Donnerstag zu fasten, und einer von beiden damit zusammenfällt, oder einen Tag zu fasten und einen Tag nicht, und es mit seinem Fastentag zusammenfällt, so fällt er nicht darunter, denn davon wurde ausgenommen, wer eine Gewohnheit hat; das wirkt sich nicht auf das gewohnte Fasten aus, und verboten ist nur das Fasten aus Vorsicht für den Ramadan.",
+   "backSentences": [
+    "Silah ibn Zufar, the Follower, may Allah have mercy on him, reported that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and that is the day of which it is possible that it belongs to Ramadan and possible that it belongs to Shaban; the new moon was not seen, so it belonged to Shaban. Then the meat of a sheep was brought, and some of those present kept their distance and did not eat because of their fasting on that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "for he, ﷺ, forbade fasting on this day; consequently this day, if the new moon was not seen, belongs to Shaban;",
+    "that is based on what the Messenger of Allah ﷺ said about completing the term; this is the rule, whether the sky was clear and they did not see the new moon or it was cloudy and there was no way to see the new moon: they complete the term. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "But if he fasts it because of a habit that he had become used to, like someone who is used to fasting on Monday and Thursday, and one of them coincides with it, or to fasting one day and not the next, and it coincides with his day of fasting, then he does not fall under that, because whoever has a habit was excluded from it; that does not affect the habitual fasting, and what is forbidden is only the fasting out of caution for Ramadan."
+   ],
+   "backTranslation": "Silah ibn Zufar, the Follower, may Allah have mercy on him, reported that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and that is the day of which it is possible that it belongs to Ramadan and possible that it belongs to Shaban; the new moon was not seen, so it belonged to Shaban. Then the meat of a sheep was brought, and some of those present kept their distance and did not eat because of their fasting on that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; for he, ﷺ, forbade fasting on this day; consequently this day, if the new moon was not seen, belongs to Shaban; that is based on what the Messenger of Allah ﷺ said about completing the term; this is the rule, whether the sky was clear and they did not see the new moon or it was cloudy and there was no way to see the new moon: they complete the term. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. But if he fasts it because of a habit that he had become used to, like someone who is used to fasting on Monday and Thursday, and one of them coincides with it, or to fasting one day and not the next, and it coincides with his day of fasting, then he does not fall under that, because whoever has a habit was excluded from it; that does not affect the habitual fasting, and what is forbidden is only the fasting out of caution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Das Verbot des Fastens am Zweifelstag.",
+    "Die Erlaubnis des Fastens am Zweifelstag für den, dessen Fasten mit einer Gewohnheit von ihm zusammenfällt und nicht aus Vorsicht für den Ramadan geschieht."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Das Verbot des Fastens am Zweifelstag.",
+    "Die Erlaubnis des Fastens am Zweifelstag für den, dessen Fasten mit einer Gewohnheit von ihm zusammenfällt und nicht aus Vorsicht für den Ramadan geschieht."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "The permission of fasting on the day of doubt for the one whose fasting coincides with a habit of his and is not out of caution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. The permission of fasting on the day of doubt for the one whose fasting coincides with a habit of his and is not out of caution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Der Gesandte Allahs ﷺ stellte klar, dass das Fasten an den Tagen des Taschrīq verboten ist, das sind die drei Tage nach dem Opfertag, und sie wurden die Tage des Taschrīq genannt;",
+    "weil das Fleisch der Opfertiere in diesen Tagen in der Sonne ausgebreitet wurde oder weil das Opfertier (hady) nicht geschlachtet wird, bis die Sonne aufgeht, «فهي أيام للأكل والشرب» so ist es nicht vorgeschrieben, sie zu fasten, außer für den, der die drei Tage bei der Tamattuʿ-Pilgerfahrt nicht gefastet hat;",
+    "weil dies in einem anderen authentischen Hadith ausgenommen wurde."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Der Gesandte Allahs ﷺ stellte klar, dass das Fasten an den Tagen des Taschrīq verboten ist, das sind die drei Tage nach dem Opfertag, und sie wurden die Tage des Taschrīq genannt; weil das Fleisch der Opfertiere in diesen Tagen in der Sonne ausgebreitet wurde oder weil das Opfertier (hady) nicht geschlachtet wird, bis die Sonne aufgeht, «فهي أيام للأكل والشرب» so ist es nicht vorgeschrieben, sie zu fasten, außer für den, der die drei Tage bei der Tamattuʿ-Pilgerfahrt nicht gefastet hat; weil dies in einem anderen authentischen Hadith ausgenommen wurde.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ made clear that fasting on the days of Tashriq is forbidden, these are the three days after the day of sacrifice, and they were called the days of Tashriq;",
+    "because the meat of the sacrificial animals used to be spread out in the sun on these days, or because the sacrificial animal (hady) is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» so it is not prescribed to fast them, except for one who did not fast the three days in the Tamattu' pilgrimage;",
+    "because this was excepted in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ made clear that fasting on the days of Tashriq is forbidden, these are the three days after the day of sacrifice, and they were called the days of Tashriq; because the meat of the sacrificial animals used to be spread out in the sun on these days, or because the sacrificial animal (hady) is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» so it is not prescribed to fast them, except for one who did not fast the three days in the Tamattu' pilgrimage; because this was excepted in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Die Klarstellung, dass das Fasten an den Tagen des Taschrīq uneingeschränkt verboten ist, außer dem Ausgenommenen, und das ist das Fasten des Pilgers im Weihezustand, der Tamattuʿ vollzieht und die drei Tage verpasst hat.",
+    "Die Empfehlung, Allahs, des Mächtigen und Majestätischen, an diesen Tagen zu gedenken."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Die Klarstellung, dass das Fasten an den Tagen des Taschrīq uneingeschränkt verboten ist, außer dem Ausgenommenen, und das ist das Fasten des Pilgers im Weihezustand, der Tamattuʿ vollzieht und die drei Tage verpasst hat.",
+    "Die Empfehlung, Allahs, des Mächtigen und Majestätischen, an diesen Tagen zu gedenken."
+   ],
+   "backSentences": [
+    "The clarification that fasting on the days of Tashriq is forbidden without restriction, except what was excepted, and that is the fasting of the pilgrim in the state of ihram who performs Tamattu' and has missed the three days.",
+    "The recommendation to remember Allah, the Mighty and Majestic, on these days."
+   ],
+   "backTranslation": "The clarification that fasting on the days of Tashriq is forbidden without restriction, except what was excepted, and that is the fasting of the pilgrim in the state of ihram who performs Tamattu' and has missed the three days. The recommendation to remember Allah, the Mighty and Majestic, on these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Die Empfehlung, die sechs Tage des Schawwal zu fasten.",
+    "Der Vorzug des Fastens der sechs Tage des Schawwal.",
+    "Die Verpflichtung, den Ramadan zu vervollständigen für den, der etwas nachzuholen hat, und erst danach die sechs Tage des Schawwal zu fasten, wegen seiner Worte: «أتبعه».",
+    "Der Lohn des Fastens der sechs Tage des Schawwal wird dem zuteil, der sie fastet, ob zusammenhängend oder getrennt."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Die Empfehlung, die sechs Tage des Schawwal zu fasten.",
+    "Der Vorzug des Fastens der sechs Tage des Schawwal.",
+    "Die Verpflichtung, den Ramadan zu vervollständigen für den, der etwas nachzuholen hat, und erst danach die sechs Tage des Schawwal zu fasten, wegen seiner Worte: «أتبعه».",
+    "Der Lohn des Fastens der sechs Tage des Schawwal wird dem zuteil, der sie fastet, ob zusammenhängend oder getrennt."
+   ],
+   "backSentences": [
+    "The recommendation to fast the six days of Shawwal.",
+    "The merit of fasting the six days of Shawwal.",
+    "The obligation to complete Ramadan for one who has something to make up, and only then to fast the six days of Shawwal, because of his words: «أتبعه».",
+    "The reward of fasting the six days of Shawwal comes to the one who fasts them, whether together or separate."
+   ],
+   "backTranslation": "The recommendation to fast the six days of Shawwal. The merit of fasting the six days of Shawwal. The obligation to complete Ramadan for one who has something to make up, and only then to fast the six days of Shawwal, because of his words: «أتبعه». The reward of fasting the six days of Shawwal comes to the one who fasts them, whether together or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Ein Mann kam zum Propheten ﷺ und fragte ihn: Wie fastest du?",
+    "Da wurde er, ﷺ, wegen seiner Worte zornig und mochte nicht, ihm zu antworten, aus Furcht, man könne nicht imstande sein, Gleiches zu leisten, oder dass seiner Gemeinschaft wegen seiner Frage etwas auferlegt würde. Als Umar, möge Allah mit ihm zufrieden sein, den Zorn des Propheten ﷺ auf den Fragenden sah, fürchtete er, Allah, der Mächtige und Majestätische, könnte wegen des Zorns Seines Propheten zürnen, und sagte entschuldigend und um ihn zu besänftigen: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, und Umar wiederholte diese Worte, bis der Zorn des Propheten ﷺ sich legte. Dann sagte Umar: O Gesandter Allahs, wer das ganze Jahr fastet, ist sein Fasten getadelt oder gelobt?",
+    "Er, ﷺ, sagte: Er hat kein Fasten mit voller Vorzüglichkeit gefastet und kein Fastenbrechen vollzogen, das seinen Hunger und Durst abhält, und dies weist darauf hin, dass es getadelt ist. Umar sagte: «ومن يصوم يومين ويفطر يومًا» ist sein Fasten getadelt oder gelobt?",
+    "Er, ﷺ, sagte: Und vermag jemand, das zu tun?",
+    "Umar sagte: «ومن يصوم يومًا ويفطر يومًا» ist sein Fasten getadelt oder gelobt?",
+    "Er, ﷺ, sagte: Das gleicht dem Fasten Dawuds, Friede sei auf ihm, und es ist von äußerster Ausgewogenheit und trägt beiden Seiten Rechnung, der Anbetung und dem Recht der Seele, in bestmöglicher Weise. Umar sagte: «ومن يصوم يومًا ويفطر يومين» wie ist sein Fasten?",
+    "Er, ﷺ, sagte: Ich hätte es gern, dass Allah mich dieses Fasten leisten lässt, und die Rechte haben mich nicht davon abgehalten. Dann sagte der Prophet ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», und gemeint ist die Tilgung der kleinen Sünden, nicht der großen."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ein Mann kam zum Propheten ﷺ und fragte ihn: Wie fastest du? Da wurde er, ﷺ, wegen seiner Worte zornig und mochte nicht, ihm zu antworten, aus Furcht, man könne nicht imstande sein, Gleiches zu leisten, oder dass seiner Gemeinschaft wegen seiner Frage etwas auferlegt würde. Als Umar, möge Allah mit ihm zufrieden sein, den Zorn des Propheten ﷺ auf den Fragenden sah, fürchtete er, Allah, der Mächtige und Majestätische, könnte wegen des Zorns Seines Propheten zürnen, und sagte entschuldigend und um ihn zu besänftigen: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, und Umar wiederholte diese Worte, bis der Zorn des Propheten ﷺ sich legte. Dann sagte Umar: O Gesandter Allahs, wer das ganze Jahr fastet, ist sein Fasten getadelt oder gelobt? Er, ﷺ, sagte: Er hat kein Fasten mit voller Vorzüglichkeit gefastet und kein Fastenbrechen vollzogen, das seinen Hunger und Durst abhält, und dies weist darauf hin, dass es getadelt ist. Umar sagte: «ومن يصوم يومين ويفطر يومًا» ist sein Fasten getadelt oder gelobt? Er, ﷺ, sagte: Und vermag jemand, das zu tun? Umar sagte: «ومن يصوم يومًا ويفطر يومًا» ist sein Fasten getadelt oder gelobt? Er, ﷺ, sagte: Das gleicht dem Fasten Dawuds, Friede sei auf ihm, und es ist von äußerster Ausgewogenheit und trägt beiden Seiten Rechnung, der Anbetung und dem Recht der Seele, in bestmöglicher Weise. Umar sagte: «ومن يصوم يومًا ويفطر يومين» wie ist sein Fasten? Er, ﷺ, sagte: Ich hätte es gern, dass Allah mich dieses Fasten leisten lässt, und die Rechte haben mich nicht davon abgehalten. Dann sagte der Prophet ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», und gemeint ist die Tilgung der kleinen Sünden, nicht der großen.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: How do you fast?",
+    "Then he, ﷺ, became angry at his words and did not like to answer him, fearing that one might not be able to do the like, or that something would be imposed on his community because of his question. When Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, the Mighty and Majestic, might be angry because of the anger of His Prophet, and said apologetically and to appease him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated these words until the anger of the Prophet ﷺ subsided. Then Umar said: O Messenger of Allah, whoever fasts the whole year, is his fasting blameworthy or praiseworthy?",
+    "He, ﷺ, said: He has not fasted a fast with full excellence and has not broken a fast that stops his hunger and thirst, and this indicates that it is blameworthy. Umar said: «ومن يصوم يومين ويفطر يومًا» is his fasting blameworthy or praiseworthy?",
+    "He, ﷺ, said: And is anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا» is his fasting blameworthy or praiseworthy?",
+    "He, ﷺ, said: That is like the fasting of Dawud, peace be upon him, and it is of utmost moderation and takes both sides into account, worship and the right of the soul, in the best way. Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fasting?",
+    "He, ﷺ, said: I would like Allah to make me able to do this fasting, and the rights did not keep me from that. Then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», and what is meant is the expiation of the minor sins, not the major ones."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: How do you fast? Then he, ﷺ, became angry at his words and did not like to answer him, fearing that one might not be able to do the like, or that something would be imposed on his community because of his question. When Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, the Mighty and Majestic, might be angry because of the anger of His Prophet, and said apologetically and to appease him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated these words until the anger of the Prophet ﷺ subsided. Then Umar said: O Messenger of Allah, whoever fasts the whole year, is his fasting blameworthy or praiseworthy? He, ﷺ, said: He has not fasted a fast with full excellence and has not broken a fast that stops his hunger and thirst, and this indicates that it is blameworthy. Umar said: «ومن يصوم يومين ويفطر يومًا» is his fasting blameworthy or praiseworthy? He, ﷺ, said: And is anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا» is his fasting blameworthy or praiseworthy? He, ﷺ, said: That is like the fasting of Dawud, peace be upon him, and it is of utmost moderation and takes both sides into account, worship and the right of the soul, in the best way. Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fasting? He, ﷺ, said: I would like Allah to make me able to do this fasting, and the rights did not keep me from that. Then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», and what is meant is the expiation of the minor sins, not the major ones.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Es ist dem Imam oder dem Rechtsgelehrten (Mufti) erlaubt zu zürnen, wenn der Fragende die Art der Frage verfehlt.",
+    "Die Klarstellung, dass es empfohlen ist, drei Tage jedes Monats zu fasten, und dies gleicht dem Fasten der ganzen Zeit an Lohn.",
+    "Die Darlegung, wie sehr Umar den Propheten ﷺ hochachtete und wie sehr er fürchtete, dass er zürne und Allah, der Mächtige und Majestätische, wegen seines Zorns zürne.",
+    "Das Verbot, die ganze Zeit zu fasten.",
+    "Die Darlegung des Vorzugs des Fastens am Tag von ʿArafa: Es tilgt das vergangene und das kommende Jahr; das gilt für den, der nicht auf der Pilgerfahrt ist, für den Pilger aber ist das Fasten an ihm unerwünscht (makrūh).",
+    "Die Darlegung des Vorzugs des Fastens an Aschura: Es tilgt das vergangene Jahr."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Es ist dem Imam oder dem Rechtsgelehrten (Mufti) erlaubt zu zürnen, wenn der Fragende die Art der Frage verfehlt.",
+    "Die Klarstellung, dass es empfohlen ist, drei Tage jedes Monats zu fasten, und dies gleicht dem Fasten der ganzen Zeit an Lohn.",
+    "Die Darlegung, wie sehr Umar den Propheten ﷺ hochachtete und wie sehr er fürchtete, dass er zürne und Allah, der Mächtige und Majestätische, wegen seines Zorns zürne.",
+    "Das Verbot, die ganze Zeit zu fasten.",
+    "Die Darlegung des Vorzugs des Fastens am Tag von ʿArafa: Es tilgt das vergangene und das kommende Jahr; das gilt für den, der nicht auf der Pilgerfahrt ist, für den Pilger aber ist das Fasten an ihm unerwünscht (makrūh).",
+    "Die Darlegung des Vorzugs des Fastens an Aschura: Es tilgt das vergangene Jahr."
+   ],
+   "backSentences": [
+    "It is permitted for the imam or the jurist (mufti) to be angry when the questioner misjudges the manner of the question.",
+    "The clarification that it is recommended to fast three days of every month, and this equals fasting all time in reward.",
+    "The explanation of how much Umar revered the Prophet ﷺ and how much he feared that he would be angry and that Allah, the Mighty and Majestic, would be angry because of his anger.",
+    "The prohibition of fasting all the time.",
+    "The explanation of the merit of fasting on the day of Arafah: it expiates the past and the coming year; this is for one who is not on the pilgrimage, but for the pilgrim fasting on it is undesirable (makruh).",
+    "The explanation of the merit of fasting on Ashura: it expiates the past year."
+   ],
+   "backTranslation": "It is permitted for the imam or the jurist (mufti) to be angry when the questioner misjudges the manner of the question. The clarification that it is recommended to fast three days of every month, and this equals fasting all time in reward. The explanation of how much Umar revered the Prophet ﷺ and how much he feared that he would be angry and that Allah, the Mighty and Majestic, would be angry because of his anger. The prohibition of fasting all the time. The explanation of the merit of fasting on the day of Arafah: it expiates the past and the coming year; this is for one who is not on the pilgrimage, but for the pilgrim fasting on it is undesirable (makruh). The explanation of the merit of fasting on Ashura: it expiates the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
 }
