@@ -30,7 +30,6 @@ import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfit
 import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import { fanStrings } from './strings-fan'
-import { clipRanges } from './video/timeline'
 import './cards.css'
 import './cards-fan.css'
 import { numberLocale } from '../../i18n/digits'
@@ -306,8 +305,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
-  // the video's clips (./video/timeline.ts): over 60 s, several, cut between cards
-  const clips = clipRanges(pages.length).length
+  // the video's clips: 20 cards of 3 s to a clip of 60 s at most (./video/timeline.ts clipRanges, its unit test holds
+  // this count; not imported, so the video's code stays in its own chunk, loaded when the button is pressed)
+  const clips = Math.ceil(pages.length / 20)
   const opts = useMemo(
     () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
     [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
