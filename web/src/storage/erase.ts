@@ -88,6 +88,7 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.occasions.v1',
   'muslim.preAlert.v1',
   'muslim.push.v1',
+  'muslim.wirdReminder.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), and when this device
  *  last asked for a rating (the system counts per device). */
