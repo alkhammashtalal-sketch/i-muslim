@@ -9,8 +9,10 @@
 //   - no panel left in the code; «كوفي»'s text cards its cover's page (§٢: reviewed only).
 // And decision 67: the ayah's Hafs face and Scheherazade New 400 as a body face held by their letters' height, as the
 // decorative faces of add-on 0072-add170: the ayah at 64 px at the least, those bodies at 55.
+import fs from 'node:fs'
+import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { draw, I, L, load, model, T } from './cards-harness'
+import { draw, I, L, load, model, ROOT, T } from './cards-harness'
 
 const ART = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik'] as const
 
@@ -118,6 +120,19 @@ describe('decision 75: the review\'s fixes', () => {
     // where the whole line fits, as it was
     expect(draw.wrapText(ctx, src, 1000)).toEqual([src])
     expect(draw.wrapText(ctx, src, 340)).toEqual(['موسوعة الأحاديث النبوية المترجمة', '✦ الإصدار 1.7.0'])
+  })
+  it('decision 72: the swatch\'s «لا يسع هذه المجموعة» in the 32 languages (the ten beside the cards\' other words, the 22 in their packs)', async () => {
+    const { CARDS } = await import('../../web/src/v2/cards/strings')
+    expect(CARDS.ar.styleNoFit).toBe('لا يسع هذه المجموعة')
+    for (const l of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) expect(CARDS[l].styleNoFit.trim(), l).not.toBe('')
+    const dir = path.join(ROOT, 'web/src/i18n/packs')
+    const packs = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
+    expect(packs.length).toBe(22)
+    for (const f of packs) {
+      const t = (JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) as Record<string, Record<string, string>>)['web/src/v2/cards/strings.ts#CARDS']
+      expect(t.styleNoFit?.trim(), f).toBeTruthy()
+      expect(t.styleNoFit, f).not.toBe(CARDS.en.styleNoFit)
+    }
   })
 })
 

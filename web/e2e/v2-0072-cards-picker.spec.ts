@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { workerRoutes } from './helpers/worker-data'
 
 // Add-on 0072-add107 §1, add-on 0072-add163 §٤: the builder's design picker with the twenty designs, in two rows that
 // scroll sideways, each its real cover small and its name under it; the chosen design larger before «احفظ الكل»; a
@@ -9,6 +10,8 @@ import { expect, test, type Page } from '@playwright/test'
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-picker --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
+// the ayah's panel from the rows D1 is loaded from (as v2-0072-cards-illuminated), so the picker runs on vite dev too
+test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura']))
 const NAMES = {
   ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'السدو', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'],
   en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Sadu weave', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'],
@@ -135,4 +138,29 @@ test('the four shapes, and a few designs drawn in each, none switched', async ({
       expect(fits.every((f) => f === 'true'), `${name} ${shape}`).toBe(true)
     }
   }
+})
+
+// Decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square, whose window holds
+// no set of theirs; and a design whose frame does not hold the set says «لا يسع هذه المجموعة» on its swatch before it is
+// chosen (a description of the button: its name stays the design's), the builder's own line after it.
+test('the square offers eighteen designs, not «زليج» nor «إزنيق»; a swatch says it before it is chosen when its frame does not hold the set', async ({ page }) => {
+  const group = await open(page, 'ar')
+  const tabs = page.locator('.cd-pick .rd-tabs').first().getByRole('tab')
+  await tabs.nth(3).click()
+  await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-shape', 'square')
+  await expect(group).toHaveAttribute('data-count', '18')
+  await expect(group.getByRole('radio')).toHaveCount(18)
+  expect(await group.locator('.cd-style-name').allTextContents()).toEqual(NAMES.ar.filter((n) => n !== 'زليج' && n !== 'إزنيق'))
+  await expect(group.locator('img')).toHaveCount(18, { timeout: 90_000 })
+  // every design measured for this set and shape: the line on exactly the swatches that do not hold it
+  await expect(group).toHaveAttribute('data-measured', 'true', { timeout: 90_000 })
+  for (const b of await group.getByRole('radio').all()) {
+    const no = (await b.getAttribute('data-fits')) === 'false'
+    await expect(b.getByTestId('cards-style-nofit')).toHaveCount(no ? 1 : 0)
+    if (no) await expect(b).toHaveAccessibleDescription('لا يسع هذه المجموعة')
+  }
+  // the post offers the twenty again
+  await tabs.nth(0).click()
+  await expect(group).toHaveAttribute('data-count', '20')
+  await expect(group.getByRole('radio', { name: 'زليج', exact: true })).toHaveCount(1)
 })

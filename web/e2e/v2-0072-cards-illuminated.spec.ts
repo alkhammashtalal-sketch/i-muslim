@@ -50,15 +50,27 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
   for (const shape of lang === 'ur' ? (['post'] as const) : SHAPES) {
     if (lang !== 'ur') await sheet.getByRole('tab', { name: SHAPE[lang][shape], exact: true }).click()
     for (const style of STYLES) {
-      await sheet.getByRole('radio', { name: NAME[lang][style], exact: true }).click()
-      await expect(sheet.getByRole('radio', { name: NAME[lang][style], exact: true })).toHaveAttribute('aria-checked', 'true')
-      // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten)
+      const radio = sheet.getByRole('radio', { name: NAME[lang][style], exact: true })
+      // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
+      if (shape === 'square' && (style === 'zellige' || style === 'iznik')) {
+        await expect(radio).toHaveCount(0)
+        continue
+      }
+      // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
+      // eighteen in the square
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
-      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(20)
+      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 18 : 20)
+      // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then
+      await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-measured', 'true', { timeout: 60_000 })
+      const said = (await radio.getAttribute('data-fits')) === 'false'
+      await expect(radio.getByTestId('cards-style-nofit')).toHaveCount(said ? 1 : 0)
+      await radio.click()
+      await expect(radio).toHaveAttribute('aria-checked', 'true')
       // the design chosen, or, where its frame cannot hold a chosen section at the least sizes (add-on 0072-add162 §1),
       // the first that holds them all, with the line that says so (§2: no section left out)
       const unfitLine = page.getByTestId('cards-style-unfit')
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
+      expect(await unfitLine.count(), `${style} ${shape}: the swatch's line and the builder's agree`).toBe(said ? 1 : 0)
       await expect(strip).toHaveAttribute('data-style', (await unfitLine.count()) ? (await unfitLine.getAttribute('data-drawn'))! : style)
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
@@ -257,7 +269,7 @@ test.describe('the illuminated designs in every set', () => {
       await throughBuilder(page, 'ar')
       await measured(page, name, [[label, 1]])
       // Add-on 0072-add111 §1: in every design at every size, a hadith's first card holds its isnad and its matn's
-      // first words, never the isnad alone; the text joined back whole.
+      // first words, never the isnad alone (but as decision 75 allows it); the text joined back whole.
       const iss = await page.evaluate(async () => {
         const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
         const draw = await load('/src/v2/cards/draw.ts')
@@ -273,7 +285,12 @@ test.describe('the illuminated designs in every set', () => {
                 const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' ? pg.pieces.filter((x: any) => x.block === b) : []))
                 if (!pcs.length) continue
                 if (pcs.map((x: any) => x.text).join('') !== b.text) out.push(`${style} ${shape} ${sec.id}: not whole`)
-                if (pcs[0].text.length <= model.isnadEnd(b.text)) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
+                // decision 75: the isnad alone on its card only where the cut before it ended on the matn's first
+                // word or two (the matn whole from the next card)
+                if (pcs[0].text.length <= model.isnadEnd(b.text)) {
+                  const was = model.layoutOf(sec, draw.measureFor(deck, shape, style), false).cards.flat().filter((x: any) => x.block === b)
+                  if (!(pcs.length > 1 && was.length && !model.soundCut(b.text, was[0].text.length))) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
+                }
               }
         return out
       })
