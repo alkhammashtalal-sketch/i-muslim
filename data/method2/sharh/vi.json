@@ -462,6 +462,77 @@
    "reviewer": null
   },
   {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Nabi ﷺ cấm nhịn chay ngày thứ Sáu, trừ khi nhịn kèm theo một ngày trước hoặc sau nó, hoặc nằm trong việc nhịn chay quen thuộc."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ cấm nhịn chay ngày thứ Sáu, trừ khi nhịn kèm theo một ngày trước hoặc sau nó, hoặc nằm trong việc nhịn chay quen thuộc.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on Friday, unless fasting a day before or after it is joined to it, or it falls within a customary fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on Friday, unless fasting a day before or after it is joined to it, or it falls within a customary fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Cấm nhịn chay «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "Hiền triết của giáo luật Islam, khi phân biệt giữa nhịn chay hai ngày lễ và ngày thứ Sáu."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Cấm nhịn chay «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "Hiền triết của giáo luật Islam, khi phân biệt giữa nhịn chay hai ngày lễ và ngày thứ Sáu."
+   ],
+   "backSentences": [
+    "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "The wisdom of Islamic law, in distinguishing between fasting the two festival days and Friday."
+   ],
+   "backTranslation": "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده». The wisdom of Islamic law, in distinguishing between fasting the two festival days and Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو",
+    "يوما بعده"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوما بعده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4505:sharh",
    "hadith": "4505",
    "field": "sharh",
@@ -1024,6 +1095,99 @@
    "reviewer": null
   },
   {
+   "id": "5908:sharh",
+   "hadith": "5908",
+   "field": "sharh",
+   "ar": "\"تعرض الأعمال\" أي: على الله تعالى ، \"يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم\"، أي: طلباً لزيادة رفعة الدرجة، وحصول الأجر.\nواللفظ الآخر: \"تفتح أبواب الجنة في كل يوم اثنين وخميس\" حقيقة؛ لأن الجنة مخلوقة، قوله: \"فيغفر فيهما لكل عبد لا يشرك بالله شيئاً\" أي: تغفر ذنوبه الصغائر، وأما الكبائر فلابد لها من توبة، قوله: \"إلا رجل\" أي: إنسان، \"كان بينه وبين أخيه\" أي: في الإسلام، \"شحناء\" أي عداوة وبغضاء \"فيقال: انظروا\" يعني: يقول الله للملائكة: أخروا وأمهلوا، \"هذين\" أي: الرجلين الذي بينهما عداوة، زجراً لهما أو من ذنب الهجران \"حتى\" ترتفع الشحناء و\"يصطلحا\" أي: يتصالحا ويزول عنهما الشحناء، فدل ذلك على أنه يجب على الإنسان أن يبادر بإزالة الشحناء والعداوة والبغضاء بينه وبين إخوانه، حتى وإن رأى في نفسه غضاضة وثقلاً في طلب إزالة الشحناء فليصبر وليحتسب؛ لأن العاقبة في ذلك حميدة، والإنسان إذا رأى ما في العمل من الخير والأجر والثواب سهل عليه، وكذلك إذا رأى الوعيد على تركه سهل عليه فعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "«تعرض الأعمال» nghĩa là: trước Allah Tối Cao, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» nghĩa là: để tìm sự nâng cao phẩm cấp và đạt được phần thưởng.",
+    "Và cách diễn đạt khác: «تفتح أبواب الجنة في كل يوم اثنين وخميس» được hiểu theo nghĩa đen;",
+    "vì Thiên Đàng đã được tạo ra. Lời Người: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» nghĩa là: các tội nhỏ của người ấy được tha, còn tội lớn thì nhất thiết phải sám hối. Lời Người: «إلا رجل» nghĩa là: một người, «كان بينه وبين أخيه» nghĩa là: trong Islam, «شحناء» nghĩa là: thù hằn và ghét bỏ, «فيقال: انظروا» nghĩa là: Allah nói với các thiên thần: hãy hoãn lại và cho thời hạn, «هذين» nghĩa là: hai người đàn ông giữa họ có thù hằn, để cảnh cáo họ hoặc vì tội bỏ nhau, «حتى» mối hiềm khích mất đi và «يصطلحا» nghĩa là: họ làm lành và hiềm khích rời khỏi họ. Điều đó chỉ ra rằng con người bắt buộc phải mau chóng xóa bỏ hiềm khích, thù hằn và ghét bỏ giữa mình và anh em mình; dù trong lòng thấy tủi và nặng nề khi tìm cách xóa hiềm khích thì hãy kiên nhẫn và mong phần thưởng nơi Allah;",
+    "vì kết cục của điều đó đáng khen, và con người khi thấy điều tốt, phần thưởng và thưởng công trong việc làm thì thấy dễ, cũng vậy khi thấy lời cảnh báo về việc bỏ nó thì thấy làm nó dễ."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "«تعرض الأعمال» nghĩa là: trước Allah Tối Cao, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» nghĩa là: để tìm sự nâng cao phẩm cấp và đạt được phần thưởng.\n\nVà cách diễn đạt khác: «تفتح أبواب الجنة في كل يوم اثنين وخميس» được hiểu theo nghĩa đen; vì Thiên Đàng đã được tạo ra. Lời Người: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» nghĩa là: các tội nhỏ của người ấy được tha, còn tội lớn thì nhất thiết phải sám hối. Lời Người: «إلا رجل» nghĩa là: một người, «كان بينه وبين أخيه» nghĩa là: trong Islam, «شحناء» nghĩa là: thù hằn và ghét bỏ, «فيقال: انظروا» nghĩa là: Allah nói với các thiên thần: hãy hoãn lại và cho thời hạn, «هذين» nghĩa là: hai người đàn ông giữa họ có thù hằn, để cảnh cáo họ hoặc vì tội bỏ nhau, «حتى» mối hiềm khích mất đi và «يصطلحا» nghĩa là: họ làm lành và hiềm khích rời khỏi họ. Điều đó chỉ ra rằng con người bắt buộc phải mau chóng xóa bỏ hiềm khích, thù hằn và ghét bỏ giữa mình và anh em mình; dù trong lòng thấy tủi và nặng nề khi tìm cách xóa hiềm khích thì hãy kiên nhẫn và mong phần thưởng nơi Allah; vì kết cục của điều đó đáng khen, và con người khi thấy điều tốt, phần thưởng và thưởng công trong việc làm thì thấy dễ, cũng vậy khi thấy lời cảnh báo về việc bỏ nó thì thấy làm nó dễ.",
+   "backSentences": [
+    "«تعرض الأعمال» meaning: before Allah the Most High, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» meaning: seeking the raising of rank and the attainment of reward.",
+    "And the other expression: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is understood literally;",
+    "because Paradise has been created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» meaning: his minor sins are forgiven, while major sins necessarily require repentance. His words: «إلا رجل» meaning: a man, «كان بينه وبين أخيه» meaning: in Islam, «شحناء» meaning: enmity and hatred, «فيقال: انظروا» meaning: Allah says to the angels: postpone and give respite, «هذين» meaning: the two men between whom there is enmity, to warn them or because of the sin of abandoning each other, «حتى» the grudge goes away and «يصطلحا» meaning: they reconcile and the grudge leaves them. That indicates that a person is obliged to hasten to remove grudge, enmity and hatred between himself and his brothers; even if he feels humiliation and heaviness in his heart in seeking to remove the grudge, let him be patient and hope for reward from Allah;",
+    "because the outcome of that is praiseworthy, and when a person sees the good, the reward and the recompense in a deed he finds it easy, likewise when he sees the warning about leaving it he finds doing it easy."
+   ],
+   "backTranslation": "«تعرض الأعمال» meaning: before Allah the Most High, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» meaning: seeking the raising of rank and the attainment of reward. And the other expression: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is understood literally; because Paradise has been created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» meaning: his minor sins are forgiven, while major sins necessarily require repentance. His words: «إلا رجل» meaning: a man, «كان بينه وبين أخيه» meaning: in Islam, «شحناء» meaning: enmity and hatred, «فيقال: انظروا» meaning: Allah says to the angels: postpone and give respite, «هذين» meaning: the two men between whom there is enmity, to warn them or because of the sin of abandoning each other, «حتى» the grudge goes away and «يصطلحا» meaning: they reconcile and the grudge leaves them. That indicates that a person is obliged to hasten to remove grudge, enmity and hatred between himself and his brothers; even if he feels humiliation and heaviness in his heart in seeking to remove the grudge, let him be patient and hope for reward from Allah; because the outcome of that is praiseworthy, and when a person sees the good, the reward and the recompense in a deed he finds it easy, likewise when he sees the warning about leaving it he finds doing it easy.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.jannah",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "تعرض الأعمال",
+    "يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم",
+    "تفتح أبواب الجنة في كل يوم اثنين وخميس",
+    "فيغفر فيهما لكل عبد لا يشرك بالله شيئاً",
+    "إلا رجل",
+    "كان بينه وبين أخيه",
+    "شحناء",
+    "فيقال: انظروا",
+    "هذين",
+    "حتى",
+    "يصطلحا"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا رجل",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:benefits",
+   "hadith": "5908",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم الاثنين والخميس؛ لأن فيهما تعرض الأعمال.",
+    "النهي عن التقاطع لغير سبب يسمح به الشرع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "Khuyến khích nhịn chay thứ Hai và thứ Năm;",
+    "vì các việc làm được trình lên trong hai ngày ấy.",
+    "Cấm cắt đứt quan hệ mà không có lý do được giáo luật cho phép."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Khuyến khích nhịn chay thứ Hai và thứ Năm; vì các việc làm được trình lên trong hai ngày ấy.",
+    "Cấm cắt đứt quan hệ mà không có lý do được giáo luật cho phép."
+   ],
+   "backSentences": [
+    "Encouraging fasting on Monday and Thursday;",
+    "because deeds are presented on those two days.",
+    "The prohibition of cutting off relations without a reason that the law permits."
+   ],
+   "backTranslation": "Encouraging fasting on Monday and Thursday; because deeds are presented on those two days. The prohibition of cutting off relations without a reason that the law permits.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "6183:sharh",
    "hadith": "6183",
    "field": "sharh",
@@ -1507,6 +1671,128 @@
    "reviewer": null
   },
   {
+   "id": "10108:sharh",
+   "hadith": "10108",
+   "field": "sharh",
+   "ar": "عن أبي ذر قال: قال رسول الله –صلى الله عليه وسلم-: \"إذا صمت\"، يا أبا ذر، قوله: \"من الشهر\"، أي: شهر كان، \"ثلاثا\"، أي: أردت صوم ذلك تطوعاً، \"فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة\"، أي: صم الثالث عشر من الشهر واليومين بعده، وسميت هذه الثلاثة الأيام البيض أي أيام الليالي البيض؛ لإضاءتها بالقمر، وصومها من كل شهر مندوب.\nعن ابن عباس قال: \"كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض\"، أي: أيام الليالي البيض، وهي الثالث عشر والرابع عشر والخامس عشر؛ لأنها المقمرات من أوائلها إلى أواخرها، فناسب صيامها شكراً لله تعالى، قوله: \"في حضر ولا سفر\"، أي أنه لازم عليها فيهما، فصيامها سنة مؤكدة، ويترجح صيام أيام البيض بكونها وسط الشهر، ووسط الشيء أعدله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Từ Abu Dharr: Thiên Sứ của Allah ﷺ nói: «إذا صمت» hỡi Abu Dharr. Lời Người: «من الشهر» nghĩa là: tháng nào cũng được, «ثلاثا» nghĩa là: nếu con muốn nhịn chay tự nguyện những ngày đó, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» nghĩa là: hãy nhịn ngày mười ba của tháng và hai ngày sau đó, và ba ngày này được gọi là những ngày trắng, tức là những ngày của các đêm trắng;",
+    "vì chúng được ánh trăng chiếu sáng, và nhịn chay chúng mỗi tháng là điều được khuyến khích.",
+    "Từ Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» nghĩa là: những ngày của các đêm trắng, tức là ngày mười ba, mười bốn và mười lăm;",
+    "vì đó là những đêm có trăng từ đầu đến cuối, nên nhịn chay chúng để tạ ơn Allah Tối Cao là phù hợp. Lời Người: «في حضر ولا سفر» nghĩa là: Người duy trì chúng ở cả hai, nên nhịn chay chúng là Sunnah được nhấn mạnh, và việc nhịn các ngày trắng được ưu tiên vì chúng ở giữa tháng, và phần giữa của một vật là phần cân bằng nhất của nó."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Từ Abu Dharr: Thiên Sứ của Allah ﷺ nói: «إذا صمت» hỡi Abu Dharr. Lời Người: «من الشهر» nghĩa là: tháng nào cũng được, «ثلاثا» nghĩa là: nếu con muốn nhịn chay tự nguyện những ngày đó, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» nghĩa là: hãy nhịn ngày mười ba của tháng và hai ngày sau đó, và ba ngày này được gọi là những ngày trắng, tức là những ngày của các đêm trắng; vì chúng được ánh trăng chiếu sáng, và nhịn chay chúng mỗi tháng là điều được khuyến khích.\n\nTừ Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» nghĩa là: những ngày của các đêm trắng, tức là ngày mười ba, mười bốn và mười lăm; vì đó là những đêm có trăng từ đầu đến cuối, nên nhịn chay chúng để tạ ơn Allah Tối Cao là phù hợp. Lời Người: «في حضر ولا سفر» nghĩa là: Người duy trì chúng ở cả hai, nên nhịn chay chúng là Sunnah được nhấn mạnh, và việc nhịn các ngày trắng được ưu tiên vì chúng ở giữa tháng, và phần giữa của một vật là phần cân bằng nhất của nó.",
+   "backSentences": [
+    "From Abu Dharr: the Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» meaning: whichever month, «ثلاثا» meaning: if you want to fast those days voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» meaning: fast the thirteenth of the month and the two days after it, and these three days are called the white days, that is the days of the white nights;",
+    "because they are lit by the moon, and fasting them every month is recommended.",
+    "From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» meaning: the days of the white nights, which are the thirteenth, the fourteenth and the fifteenth;",
+    "because those are the moonlit nights from beginning to end, so fasting them in thanks to Allah the Most High is fitting. His words: «في حضر ولا سفر» meaning: he kept up with them in both, so fasting them is a stressed Sunnah, and fasting the white days is preferred because they are in the middle of the month, and the middle of a thing is its most balanced part."
+   ],
+   "backTranslation": "From Abu Dharr: the Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» meaning: whichever month, «ثلاثا» meaning: if you want to fast those days voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» meaning: fast the thirteenth of the month and the two days after it, and these three days are called the white days, that is the days of the white nights; because they are lit by the moon, and fasting them every month is recommended. From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» meaning: the days of the white nights, which are the thirteenth, the fourteenth and the fifteenth; because those are the moonlit nights from beginning to end, so fasting them in thanks to Allah the Most High is fitting. His words: «في حضر ولا سفر» meaning: he kept up with them in both, so fasting them is a stressed Sunnah, and fasting the white days is preferred because they are in the middle of the month, and the middle of a thing is its most balanced part.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا صمت",
+    "من الشهر",
+    "ثلاثا",
+    "فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة",
+    "كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض",
+    "في حضر ولا سفر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:benefits",
+   "hadith": "10108",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام هذه الأيام الثلاثة.",
+    "استحباب المداومة على صيام البيض في الحضر والسفر.",
+    "بيان رفق النبي -صلى الله عليه وسلم- بأمته، وإرشاده إياهم إلى ما يصلحهم، وحضهم على ما يطيقون المداومة عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Khuyến khích nhịn chay ba ngày này.",
+    "Khuyến khích duy trì việc nhịn chay các ngày trắng khi ở nhà và khi đi đường.",
+    "Làm rõ lòng nhẹ nhàng của Nabi ﷺ đối với cộng đồng của Người, việc Người chỉ dẫn họ đến điều tốt cho họ, và việc Người khuyến khích họ làm điều họ có thể duy trì."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Khuyến khích nhịn chay ba ngày này.",
+    "Khuyến khích duy trì việc nhịn chay các ngày trắng khi ở nhà và khi đi đường.",
+    "Làm rõ lòng nhẹ nhàng của Nabi ﷺ đối với cộng đồng của Người, việc Người chỉ dẫn họ đến điều tốt cho họ, và việc Người khuyến khích họ làm điều họ có thể duy trì."
+   ],
+   "backSentences": [
+    "Encouraging fasting these three days.",
+    "Encouraging keeping up the fasting of the white days at home and on a journey.",
+    "Making clear the gentleness of the Prophet ﷺ toward his community, his guiding them to what is good for them, and his encouraging them to do what they can keep up."
+   ],
+   "backTranslation": "Encouraging fasting these three days. Encouraging keeping up the fasting of the white days at home and on a journey. Making clear the gentleness of the Prophet ﷺ toward his community, his guiding them to what is good for them, and his encouraging them to do what they can keep up.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10121:benefits",
+   "hadith": "10121",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم عاشوراء، وأنه سُنَّةٌ.",
+    "يسن أن يصوم يومًا قبله معه، وأن يكثر من صيام شهر الله المحرم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10121",
+   "sentences": [
+    "Khuyến khích nhịn chay ngày Ashura, và đó là Sunnah.",
+    "Là Sunnah khi nhịn thêm một ngày trước đó cùng với nó, và nhịn chay nhiều trong tháng của Allah là Muharram."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Khuyến khích nhịn chay ngày Ashura, và đó là Sunnah.",
+    "Là Sunnah khi nhịn thêm một ngày trước đó cùng với nó, và nhịn chay nhiều trong tháng của Allah là Muharram."
+   ],
+   "backSentences": [
+    "Encouraging fasting the day of Ashura, and that it is Sunnah.",
+    "It is Sunnah to fast one more day before it with it, and to fast much in the month of Allah, Muharram."
+   ],
+   "backTranslation": "Encouraging fasting the day of Ashura, and that it is Sunnah. It is Sunnah to fast one more day before it with it, and to fast much in the month of Allah, Muharram.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10552:sharh",
    "hadith": "10552",
    "field": "sharh",
@@ -1697,6 +1983,213 @@
    "reviewer": null
   },
   {
+   "id": "11261:sharh",
+   "hadith": "11261",
+   "field": "sharh",
+   "ar": "أن صوم شهر مُحرم، وهو أول شهور السنة الهجرية أفضل الصيام بعد صوم رمضان؛ لأنه أول السَّنة المستأنفة فافتتاحها بالصوم الذي هو ضياء أفضل الأعمال؛ فينبغي للمسلم أن يحرص عليه ولا يَدعه إلا لعُذر.\nوقوله: \"شَهر الله\" هذا مما يدل على تعظيمه ومَزيته على غيره من الشَّهور. \nوأن صلاة الليل أفضل التَّطوعات بعد الفريضة؛ لأن الخشوع فيه أوفر لاجتماع القلب والخلو بالرَّب قال تعالى:{ إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا}، [ سورة المزمل : 6 ]، ولأن الليل وقت السُّكون والرَّاحة فإذا صُرف إلى العِبادة كانت على النَّفْس أشد وأشق وللبدن أتَعب وأنْصَب فكانت أدخل في معنى التكليف وأفضل عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Việc nhịn chay tháng Muharram, tháng đầu của năm Hijri, là cách nhịn chay tốt nhất sau việc nhịn chay Ramadan;",
+    "vì nó là đầu của năm mới, nên mở đầu nó bằng việc nhịn chay, vốn là ánh sáng của những việc làm tốt nhất;",
+    "nên Muslim cần coi trọng nó và không bỏ trừ khi có lý do.",
+    "Và lời: «شَهر الله» là điều chỉ ra sự tôn kính nó và ưu thế của nó so với các tháng khác.",
+    "Và lễ nguyện ban đêm là việc tự nguyện tốt nhất sau việc bắt buộc;",
+    "vì sự khiêm nhường trong đó đầy đủ hơn, do tâm hồn tập trung và ở riêng với Đấng Chủ Tể. Đấng Tối Cao phán: “Thật vậy, những giờ trong đêm tác động mạnh mẽ nhất (đối với tâm trí và trái tim) và (làm cho) lời nói trở nên ngay thẳng và chính trực nhất.” [73:6]; và vì ban đêm là lúc yên tĩnh và nghỉ ngơi, nên khi dành nó cho việc thờ phượng thì nó nặng nề và vất vả hơn cho tâm hồn, mệt mỏi và nhọc nhằn hơn cho thân thể, nên nó đi vào ý nghĩa của sự giao phó nhiều hơn và tốt hơn trước Allah."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": "Việc nhịn chay tháng Muharram, tháng đầu của năm Hijri, là cách nhịn chay tốt nhất sau việc nhịn chay Ramadan; vì nó là đầu của năm mới, nên mở đầu nó bằng việc nhịn chay, vốn là ánh sáng của những việc làm tốt nhất; nên Muslim cần coi trọng nó và không bỏ trừ khi có lý do.\n\nVà lời: «شَهر الله» là điều chỉ ra sự tôn kính nó và ưu thế của nó so với các tháng khác.\n\nVà lễ nguyện ban đêm là việc tự nguyện tốt nhất sau việc bắt buộc; vì sự khiêm nhường trong đó đầy đủ hơn, do tâm hồn tập trung và ở riêng với Đấng Chủ Tể. Đấng Tối Cao phán: “Thật vậy, những giờ trong đêm tác động mạnh mẽ nhất (đối với tâm trí và trái tim) và (làm cho) lời nói trở nên ngay thẳng và chính trực nhất.” [73:6]; và vì ban đêm là lúc yên tĩnh và nghỉ ngơi, nên khi dành nó cho việc thờ phượng thì nó nặng nề và vất vả hơn cho tâm hồn, mệt mỏi và nhọc nhằn hơn cho thân thể, nên nó đi vào ý nghĩa của sự giao phó nhiều hơn và tốt hơn trước Allah.",
+   "backSentences": [
+    "Fasting the month of Muharram, the first month of the Hijri year, is the best fasting after the fasting of Ramadan;",
+    "because it is the start of the new year, so opening it with fasting, which is the light of the best deeds;",
+    "so a Muslim should be keen on it and not leave it except for an excuse.",
+    "And the words: «شَهر الله» are what indicates its veneration and its superiority over the other months.",
+    "And the night prayer is the best voluntary act after the obligatory;",
+    "because humility in it is fuller, since the heart is collected and alone with the Lord. The Most High says: \"Indeed, the hours of the night have the strongest effect (on mind and heart) and (make) speech most straight and upright.\" [73:6]; and because night is the time of calm and rest, so when it is devoted to worship it is heavier and harder for the soul, more tiring and toilsome for the body, so it enters more into the meaning of the charge and is better before Allah."
+   ],
+   "backTranslation": "Fasting the month of Muharram, the first month of the Hijri year, is the best fasting after the fasting of Ramadan; because it is the start of the new year, so opening it with fasting, which is the light of the best deeds; so a Muslim should be keen on it and not leave it except for an excuse. And the words: «شَهر الله» are what indicates its veneration and its superiority over the other months. And the night prayer is the best voluntary act after the obligatory; because humility in it is fuller, since the heart is collected and alone with the Lord. The Most High says: \"Indeed, the hours of the night have the strongest effect (on mind and heart) and (make) speech most straight and upright.\" [73:6]; and because night is the time of calm and rest, so when it is devoted to worship it is heavier and harder for the soul, more tiring and toilsome for the body, so it enters more into the meaning of the charge and is better before Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "شَهر الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+     "sura": 73,
+     "aya": 6,
+     "whole": true,
+     "sourceKey": "vietnamese_rwwad",
+     "source": "quranenc vietnamese_rwwad",
+     "text": "Thật vậy, những giờ trong đêm tác động mạnh mẽ nhất (đối với tâm trí và trái tim) và (làm cho) lời nói trở nên ngay thẳng và chính trực nhất."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:benefits",
+   "hadith": "11261",
+   "field": "benefits",
+   "ar": [
+    "التَّرغيب في صيام التطوع.",
+    "التَّرغيب في صلاة التطوع.",
+    "التَّرغيب في قيام الليل.",
+    "أن صلاة الليل أفضل من غيرها من التَّطوعات في النَّهار؛ لظاهر النَّص.",
+    "أن أفضل الصيام المستحب ما كان في محرم كصيام عاشوراء وغيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Khuyến khích nhịn chay tự nguyện.",
+    "Khuyến khích lễ nguyện tự nguyện.",
+    "Khuyến khích lễ nguyện ban đêm (qiyam al-layl).",
+    "Lễ nguyện ban đêm tốt hơn các việc tự nguyện khác vào ban ngày;",
+    "theo nghĩa bề ngoài của nguyên văn.",
+    "Cách nhịn chay được khuyến khích tốt nhất là ở Muharram, như nhịn chay Ashura và những ngày khác."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Khuyến khích nhịn chay tự nguyện.",
+    "Khuyến khích lễ nguyện tự nguyện.",
+    "Khuyến khích lễ nguyện ban đêm (qiyam al-layl).",
+    "Lễ nguyện ban đêm tốt hơn các việc tự nguyện khác vào ban ngày; theo nghĩa bề ngoài của nguyên văn.",
+    "Cách nhịn chay được khuyến khích tốt nhất là ở Muharram, như nhịn chay Ashura và những ngày khác."
+   ],
+   "backSentences": [
+    "Encouraging voluntary fasting.",
+    "Encouraging voluntary prayer.",
+    "Encouraging the night prayer (qiyam al-layl).",
+    "The night prayer is better than other voluntary acts in the daytime;",
+    "by the apparent meaning of the text.",
+    "The best recommended fasting is in Muharram, such as fasting Ashura and other days."
+   ],
+   "backTranslation": "Encouraging voluntary fasting. Encouraging voluntary prayer. Encouraging the night prayer (qiyam al-layl). The night prayer is better than other voluntary acts in the daytime; by the apparent meaning of the text. The best recommended fasting is in Muharram, such as fasting Ashura and other days.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Hadith này nêu rõ rằng trong các Tên đẹp nhất của Allah có chín mươi chín tên, ai ghi nhớ chúng, tin vào chúng và hành động theo ý nghĩa của chúng trong những điều không riêng của Ngài, Đấng Toàn Năng, thì được Thiên Đàng; và được phép thề bằng bất kỳ tên nào trong số đó và lời thề thành lập nhờ chúng; vậy lời thề phải chuộc tội khi bội thề là lời thề bằng Allah Tối Cao, bằng Đấng Rất Mực Nhân Từ, Rất Mực Khoan Dung, hoặc bằng một thuộc tính trong các thuộc tính của Ngài, Đấng Tối Cao;",
+    "như Gương mặt của Allah Tối Cao, sự vĩ đại của Ngài, sự uy nghi của Ngài và quyền năng của Ngài."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadith này nêu rõ rằng trong các Tên đẹp nhất của Allah có chín mươi chín tên, ai ghi nhớ chúng, tin vào chúng và hành động theo ý nghĩa của chúng trong những điều không riêng của Ngài, Đấng Toàn Năng, thì được Thiên Đàng; và được phép thề bằng bất kỳ tên nào trong số đó và lời thề thành lập nhờ chúng; vậy lời thề phải chuộc tội khi bội thề là lời thề bằng Allah Tối Cao, bằng Đấng Rất Mực Nhân Từ, Rất Mực Khoan Dung, hoặc bằng một thuộc tính trong các thuộc tính của Ngài, Đấng Tối Cao; như Gương mặt của Allah Tối Cao, sự vĩ đại của Ngài, sự uy nghi của Ngài và quyền năng của Ngài.",
+   "backSentences": [
+    "This hadith makes clear that among the most beautiful names of Allah there are ninety-nine names, whoever memorizes them, believes in them and acts on their meaning in what is not exclusive to Him, the Almighty, will have Paradise; and swearing by any of them is permitted and the oath is established by them; so the oath that requires expiation when broken is the oath by Allah the Most High, by the Most Merciful, the Most Compassionate, or by one of His attributes, the Most High;",
+    "such as the Face of Allah the Most High, His greatness, His majesty and His might."
+   ],
+   "backTranslation": "This hadith makes clear that among the most beautiful names of Allah there are ninety-nine names, whoever memorizes them, believes in them and acts on their meaning in what is not exclusive to Him, the Almighty, will have Paradise; and swearing by any of them is permitted and the oath is established by them; so the oath that requires expiation when broken is the oath by Allah the Most High, by the Most Merciful, the Most Compassionate, or by one of His attributes, the Most High; such as the Face of Allah the Most High, His greatness, His majesty and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Lời thề bằng Allah Tối Cao thành lập nhờ các Tên đẹp nhất của Allah, như Đấng Rất Mực Nhân Từ, Đấng Rất Mực Khoan Dung, Đấng Hằng Sống và các tên khác, theo sự đồng thuận.",
+    "Hadith không giới hạn các tên của Ngài, Đấng Tối Cao, theo sự đồng thuận, mà ý nghĩa của nó là chín mươi chín tên này: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Trong đó có sự vĩ đại của Allah Tối Cao, vì việc có nhiều tên chỉ ra sự vĩ đại của Đấng được gọi tên.",
+    "Trong đó có sự khích lệ nỗ lực tìm các Tên đẹp nhất;",
+    "vì chúng được để mơ hồ.",
+    "Việc đếm kỹ các Tên đẹp nhất bao gồm việc cầu xin bằng chúng."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Lời thề bằng Allah Tối Cao thành lập nhờ các Tên đẹp nhất của Allah, như Đấng Rất Mực Nhân Từ, Đấng Rất Mực Khoan Dung, Đấng Hằng Sống và các tên khác, theo sự đồng thuận.",
+    "Hadith không giới hạn các tên của Ngài, Đấng Tối Cao, theo sự đồng thuận, mà ý nghĩa của nó là chín mươi chín tên này: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Trong đó có sự vĩ đại của Allah Tối Cao, vì việc có nhiều tên chỉ ra sự vĩ đại của Đấng được gọi tên.",
+    "Trong đó có sự khích lệ nỗ lực tìm các Tên đẹp nhất; vì chúng được để mơ hồ.",
+    "Việc đếm kỹ các Tên đẹp nhất bao gồm việc cầu xin bằng chúng."
+   ],
+   "backSentences": [
+    "An oath by Allah the Most High is established by the most beautiful names of Allah, such as the Most Merciful, the Most Compassionate, the Ever-Living and other names, by agreement.",
+    "The hadith does not limit His names, the Most High, by agreement, rather its meaning is these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In it is the greatness of Allah the Most High, because having many names indicates the greatness of the One named.",
+    "In it is encouragement to strive to seek the most beautiful names;",
+    "because they were left vague.",
+    "Counting carefully the most beautiful names includes supplicating by them."
+   ],
+   "backTranslation": "An oath by Allah the Most High is established by the most beautiful names of Allah, such as the Most Merciful, the Most Compassionate, the Ever-Living and other names, by agreement. The hadith does not limit His names, the Most High, by agreement, rather its meaning is these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة». In it is the greatness of Allah the Most High, because having many names indicates the greatness of the One named. In it is encouragement to strive to seek the most beautiful names; because they were left vague. Counting carefully the most beautiful names includes supplicating by them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65361:sharh",
    "hadith": "65361",
    "field": "sharh",
@@ -1776,6 +2269,298 @@
     "s.saw"
    ],
    "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Abu Hurairah, cầu xin Allah hài lòng về ông, nói: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, trong đó một người thuật nghi ngờ điều Abu Hurairah đã nói: hãy lập ý nhịn chay và lập ý ấy vào ban đêm, hoặc nhịn chay khi đến giờ nhịn chay, tức là từ rạng sáng hôm sau, khi các bạn thấy trăng non Ramadan, và hãy ngừng nhịn khi thấy trăng non Shawwal. Nếu việc thấy trăng bị che khuất với các bạn vì mây hoặc tương tự thì hãy hoàn tất tháng Shaban ba mươi ngày. Ngày nghi ngờ, tức ngày thứ ba mươi của Shaban, không thuộc Ramadan trừ khi thấy trăng.",
+    "Không có ý rằng mỗi người đều bắt buộc phải thấy nó, mà việc tìm trăng là nghĩa vụ tập thể (fard kifaya); nếu tin chắc được xác lập rằng đã thấy thì đã vào hiệu lực của Hadith, như đã đến trong các Hadith khác."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Hurairah, cầu xin Allah hài lòng về ông, nói: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, trong đó một người thuật nghi ngờ điều Abu Hurairah đã nói: hãy lập ý nhịn chay và lập ý ấy vào ban đêm, hoặc nhịn chay khi đến giờ nhịn chay, tức là từ rạng sáng hôm sau, khi các bạn thấy trăng non Ramadan, và hãy ngừng nhịn khi thấy trăng non Shawwal. Nếu việc thấy trăng bị che khuất với các bạn vì mây hoặc tương tự thì hãy hoàn tất tháng Shaban ba mươi ngày. Ngày nghi ngờ, tức ngày thứ ba mươi của Shaban, không thuộc Ramadan trừ khi thấy trăng.\n\nKhông có ý rằng mỗi người đều bắt buộc phải thấy nó, mà việc tìm trăng là nghĩa vụ tập thể (fard kifaya); nếu tin chắc được xác lập rằng đã thấy thì đã vào hiệu lực của Hadith, như đã đến trong các Hadith khác.",
+   "backSentences": [
+    "Abu Hurairah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, one of the narrators doubting what Abu Hurairah said: form the intention to fast and form that intention at night, or fast when the time of fasting comes, which is from the dawn of the next day, when you see the new moon of Ramadan, and stop fasting when you see the new moon of Shawwal. If seeing the moon is hidden from you because of clouds or the like, then complete the month of Shaban thirty days. The day of doubt, which is the thirtieth of Shaban, does not belong to Ramadan except by seeing the moon.",
+    "It does not mean that everyone is obliged to see it, rather looking for the moon is a collective obligation (fard kifaya); if the report is established that it was seen then it has entered the force of the hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurairah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, one of the narrators doubting what Abu Hurairah said: form the intention to fast and form that intention at night, or fast when the time of fasting comes, which is from the dawn of the next day, when you see the new moon of Ramadan, and stop fasting when you see the new moon of Shawwal. If seeing the moon is hidden from you because of clouds or the like, then complete the month of Shaban thirty days. The day of doubt, which is the thirtieth of Shaban, does not belong to Ramadan except by seeing the moon. It does not mean that everyone is obliged to see it, rather looking for the moon is a collective obligation (fard kifaya); if the report is established that it was seen then it has entered the force of the hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Việc vào và ra của tháng gắn với việc thấy trăng non, nếu không thấy thì hoàn tất tháng.",
+    "Không bắt buộc nhịn chay, và một ngày không được xác lập thuộc Ramadan khi không thấy trăng;",
+    "không bằng việc ước tính trăng non sau mây, cũng không bằng việc quay về tính toán thiên văn.",
+    "Sự chính xác của những người thuật Hadith."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Việc vào và ra của tháng gắn với việc thấy trăng non, nếu không thấy thì hoàn tất tháng.",
+    "Không bắt buộc nhịn chay, và một ngày không được xác lập thuộc Ramadan khi không thấy trăng; không bằng việc ước tính trăng non sau mây, cũng không bằng việc quay về tính toán thiên văn.",
+    "Sự chính xác của những người thuật Hadith."
+   ],
+   "backSentences": [
+    "The entry and exit of the month is tied to seeing the new moon, if it is not seen the month is completed.",
+    "Fasting is not obligatory, and a day is not established as belonging to Ramadan without seeing the moon;",
+    "not by estimating the new moon behind the clouds, nor by returning to astronomical calculation.",
+    "The accuracy of the narrators of the hadith."
+   ],
+   "backTranslation": "The entry and exit of the month is tied to seeing the new moon, if it is not seen the month is completed. Fasting is not obligatory, and a day is not established as belonging to Ramadan without seeing the moon; not by estimating the new moon behind the clouds, nor by returning to astronomical calculation. The accuracy of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Silah ibn Zufar, thuộc thế hệ Tabi'in, cầu xin Allah thương xót ông, thuật rằng họ ở bên Ammar ibn Yasir, cầu xin Allah hài lòng về ông, vào ngày ba mươi của Shaban, là ngày có thể thuộc Ramadan và có thể thuộc Shaban, và trăng non không được thấy nên nó thuộc Shaban; người ta mang đến thịt cừu, và một số người có mặt tránh ra và không ăn vì họ đang nhịn chay ngày ấy, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "vì Người ﷺ đã cấm nhịn chay ngày này, vậy nên nếu không thấy trăng non thì ngày này thuộc Shaban;",
+    "dựa trên điều Thiên Sứ của Allah ﷺ nói về việc hoàn tất số ngày, đó là phán quyết dù trời quang mà họ không thấy trăng non hay trời mây không có cách nào thấy trăng non, họ hoàn tất số ngày; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "Còn nếu việc nhịn chay ngày ấy theo thói quen đã có như người quen nhịn thứ Hai và thứ Năm rồi trùng một trong hai ngày, hoặc nhịn một ngày bỏ một ngày rồi trùng ngày nhịn của mình, thì không thuộc điều đó, vì người có thói quen được ngoại lệ, điều đó không ảnh hưởng đến việc nhịn chay theo thói quen, và điều bị cấm chỉ là nhịn chay vì thận trọng cho Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Silah ibn Zufar, thuộc thế hệ Tabi'in, cầu xin Allah thương xót ông, thuật rằng họ ở bên Ammar ibn Yasir, cầu xin Allah hài lòng về ông, vào ngày ba mươi của Shaban, là ngày có thể thuộc Ramadan và có thể thuộc Shaban, và trăng non không được thấy nên nó thuộc Shaban; người ta mang đến thịt cừu, và một số người có mặt tránh ra và không ăn vì họ đang nhịn chay ngày ấy, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; vì Người ﷺ đã cấm nhịn chay ngày này, vậy nên nếu không thấy trăng non thì ngày này thuộc Shaban; dựa trên điều Thiên Sứ của Allah ﷺ nói về việc hoàn tất số ngày, đó là phán quyết dù trời quang mà họ không thấy trăng non hay trời mây không có cách nào thấy trăng non, họ hoàn tất số ngày; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.\n\nCòn nếu việc nhịn chay ngày ấy theo thói quen đã có như người quen nhịn thứ Hai và thứ Năm rồi trùng một trong hai ngày, hoặc nhịn một ngày bỏ một ngày rồi trùng ngày nhịn của mình, thì không thuộc điều đó, vì người có thói quen được ngoại lệ, điều đó không ảnh hưởng đến việc nhịn chay theo thói quen, và điều bị cấm chỉ là nhịn chay vì thận trọng cho Ramadan.",
+   "backSentences": [
+    "Silah ibn Zufar, of the generation of the Tabi'in, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, which is a day that may belong to Ramadan and may belong to Shaban, and the new moon was not seen so it belonged to Shaban; mutton was brought, and some of those present stepped aside and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he ﷺ forbade fasting this day, so if the new moon is not seen this day belongs to Shaban;",
+    "based on what the Messenger of Allah ﷺ said about completing the count, that is the ruling whether the sky is clear and they did not see the new moon or it is cloudy and there is no way to see the new moon, they complete the count; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "But if his fasting that day is by a habit he already had, like one accustomed to fasting Monday and Thursday which coincides with one of the two, or fasting a day and skipping a day which coincides with his day of fasting, then it does not fall under that, because one who has a habit is excepted, that does not affect the habitual fast, and what is forbidden is only fasting out of caution for Ramadan."
+   ],
+   "backTranslation": "Silah ibn Zufar, of the generation of the Tabi'in, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, which is a day that may belong to Ramadan and may belong to Shaban, and the new moon was not seen so it belonged to Shaban; mutton was brought, and some of those present stepped aside and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he ﷺ forbade fasting this day, so if the new moon is not seen this day belongs to Shaban; based on what the Messenger of Allah ﷺ said about completing the count, that is the ruling whether the sky is clear and they did not see the new moon or it is cloudy and there is no way to see the new moon, they complete the count; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. But if his fasting that day is by a habit he already had, like one accustomed to fasting Monday and Thursday which coincides with one of the two, or fasting a day and skipping a day which coincides with his day of fasting, then it does not fall under that, because one who has a habit is excepted, that does not affect the habitual fast, and what is forbidden is only fasting out of caution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Cấm nhịn chay ngày nghi ngờ.",
+    "Được phép nhịn chay ngày nghi ngờ đối với người việc nhịn của mình trùng với một thói quen và không phải vì thận trọng cho Ramadan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Cấm nhịn chay ngày nghi ngờ.",
+    "Được phép nhịn chay ngày nghi ngờ đối với người việc nhịn của mình trùng với một thói quen và không phải vì thận trọng cho Ramadan."
+   ],
+   "backSentences": [
+    "The prohibition of fasting the day of doubt.",
+    "It is permitted to fast the day of doubt for one whose fasting coincides with a habit and is not out of caution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting the day of doubt. It is permitted to fast the day of doubt for one whose fasting coincides with a habit and is not out of caution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Thiên Sứ của Allah ﷺ nêu rõ việc cấm nhịn chay những ngày Tashriq, tức ba ngày sau ngày hiến tế, và chúng được gọi là những ngày Tashriq;",
+    "vì thịt các con vật hiến tế được phơi ra nắng vào những ngày này, hoặc vì con vật hiến tế không được giết cho đến khi mặt trời mọc, «فهي أيام للأكل والشرب» nên không được quy định nhịn chay chúng, trừ người không nhịn ba ngày trong Hajj hưởng thụ (tamattu');",
+    "vì điều đó được ngoại lệ trong một Hadith khác là chính xác."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Thiên Sứ của Allah ﷺ nêu rõ việc cấm nhịn chay những ngày Tashriq, tức ba ngày sau ngày hiến tế, và chúng được gọi là những ngày Tashriq; vì thịt các con vật hiến tế được phơi ra nắng vào những ngày này, hoặc vì con vật hiến tế không được giết cho đến khi mặt trời mọc, «فهي أيام للأكل والشرب» nên không được quy định nhịn chay chúng, trừ người không nhịn ba ngày trong Hajj hưởng thụ (tamattu'); vì điều đó được ngoại lệ trong một Hadith khác là chính xác.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ made clear the prohibition of fasting on the days of Tashriq, which are the three days after the day of sacrifice, and they are called the days of Tashriq;",
+    "because the meat of sacrificial animals was spread out in the sun on these days, or because the sacrificial animal is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» so fasting them is not prescribed, except for one who did not fast the three days in the enjoyment Hajj (tamattu');",
+    "because that is excepted in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ made clear the prohibition of fasting on the days of Tashriq, which are the three days after the day of sacrifice, and they are called the days of Tashriq; because the meat of sacrificial animals was spread out in the sun on these days, or because the sacrificial animal is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» so fasting them is not prescribed, except for one who did not fast the three days in the enjoyment Hajj (tamattu'); because that is excepted in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Làm rõ việc cấm nhịn chay những ngày Tashriq nói chung trừ điều được ngoại lệ, đó là việc nhịn chay của người đang ihram làm Hajj hưởng thụ mà lỡ mất ba ngày.",
+    "Khuyến khích nhắc đến Allah Toàn Năng trong những ngày này."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Làm rõ việc cấm nhịn chay những ngày Tashriq nói chung trừ điều được ngoại lệ, đó là việc nhịn chay của người đang ihram làm Hajj hưởng thụ mà lỡ mất ba ngày.",
+    "Khuyến khích nhắc đến Allah Toàn Năng trong những ngày này."
+   ],
+   "backSentences": [
+    "Making clear the prohibition of fasting on the days of Tashriq in general except what is excepted, which is the fasting of the one in ihram performing enjoyment Hajj who missed the three days.",
+    "Encouraging mention of Allah the Almighty on these days."
+   ],
+   "backTranslation": "Making clear the prohibition of fasting on the days of Tashriq in general except what is excepted, which is the fasting of the one in ihram performing enjoyment Hajj who missed the three days. Encouraging mention of Allah the Almighty on these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Khuyến khích nhịn chay sáu ngày của Shawwal.",
+    "Phẩm hạnh của việc nhịn chay sáu ngày của Shawwal.",
+    "Bắt buộc hoàn tất Ramadan đối với người còn nợ nhịn bù, rồi mới nhịn chay sáu ngày Shawwal sau đó, vì lời Người: «أتبعه».",
+    "Phần thưởng nhịn chay sáu ngày Shawwal có được cho người nhịn chúng dù liền nhau hay rời rạc."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Khuyến khích nhịn chay sáu ngày của Shawwal.",
+    "Phẩm hạnh của việc nhịn chay sáu ngày của Shawwal.",
+    "Bắt buộc hoàn tất Ramadan đối với người còn nợ nhịn bù, rồi mới nhịn chay sáu ngày Shawwal sau đó, vì lời Người: «أتبعه».",
+    "Phần thưởng nhịn chay sáu ngày Shawwal có được cho người nhịn chúng dù liền nhau hay rời rạc."
+   ],
+   "backSentences": [
+    "Encouraging fasting the six days of Shawwal.",
+    "The merit of fasting the six days of Shawwal.",
+    "It is obligatory to complete Ramadan for one who owes a make-up, then to fast the six days of Shawwal after it, because of his words: «أتبعه».",
+    "The reward of fasting the six days of Shawwal is obtained by the one who fasts them whether together or separate."
+   ],
+   "backTranslation": "Encouraging fasting the six days of Shawwal. The merit of fasting the six days of Shawwal. It is obligatory to complete Ramadan for one who owes a make-up, then to fast the six days of Shawwal after it, because of his words: «أتبعه». The reward of fasting the six days of Shawwal is obtained by the one who fasts them whether together or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -2102,6 +2887,147 @@
    "reviewer": null
   },
   {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Một người đến gặp Nabi ﷺ và hỏi Người: Người nhịn chay như thế nào?",
+    "Người ﷺ nổi giận vì lời nói của anh ta và không muốn trả lời, sợ người ta không đủ sức làm như vậy, hoặc sợ vì câu hỏi của anh ta mà điều gì đó bị bắt buộc cho cộng đồng của Người; khi Umar, cầu xin Allah hài lòng về ông, thấy Nabi ﷺ giận người hỏi, ông sợ Allah Toàn Năng sẽ giận vì sự giận của Nabi của Ngài, nên ông nói để xin lỗi và làm Người nguôi: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, và Umar cứ lặp lại những lời này cho đến khi cơn giận của Nabi ﷺ dịu đi; rồi Umar nói: thưa Thiên Sứ của Allah, người nhịn chay cả năm thì việc nhịn chay của người ấy bị chê hay được khen?",
+    "Người ﷺ nói: người ấy không nhịn chay một cách trọn vẹn phẩm hạnh, cũng không ăn một cách ngăn được đói và khát của mình, và điều này cho thấy nó bị chê. Umar nói: «ومن يصوم يومين ويفطر يومًا» việc nhịn chay của người ấy bị chê hay được khen?",
+    "Người ﷺ nói: Có ai đủ sức làm điều đó không?",
+    "Umar nói: «ومن يصوم يومًا ويفطر يومًا» việc nhịn chay của người ấy bị chê hay được khen?",
+    "Người ﷺ nói: Đó như cách nhịn chay của Dawud, bình an cho ông, và nó cực kỳ cân bằng, chiếu cố cả hai phía của việc thờ phượng và quyền của bản thân theo cách tốt đẹp nhất. Umar nói: «ومن يصوم يومًا ويفطر يومين» việc nhịn chay của người ấy như thế nào?",
+    "Người ﷺ nói: Tôi mong Allah cho tôi đủ sức nhịn chay như vậy, và các quyền lợi không làm tôi bận khỏi việc đó; rồi Nabi ﷺ nói: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», và điều muốn nói là xóa các tội nhỏ chứ không phải tội lớn."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Một người đến gặp Nabi ﷺ và hỏi Người: Người nhịn chay như thế nào? Người ﷺ nổi giận vì lời nói của anh ta và không muốn trả lời, sợ người ta không đủ sức làm như vậy, hoặc sợ vì câu hỏi của anh ta mà điều gì đó bị bắt buộc cho cộng đồng của Người; khi Umar, cầu xin Allah hài lòng về ông, thấy Nabi ﷺ giận người hỏi, ông sợ Allah Toàn Năng sẽ giận vì sự giận của Nabi của Ngài, nên ông nói để xin lỗi và làm Người nguôi: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, và Umar cứ lặp lại những lời này cho đến khi cơn giận của Nabi ﷺ dịu đi; rồi Umar nói: thưa Thiên Sứ của Allah, người nhịn chay cả năm thì việc nhịn chay của người ấy bị chê hay được khen? Người ﷺ nói: người ấy không nhịn chay một cách trọn vẹn phẩm hạnh, cũng không ăn một cách ngăn được đói và khát của mình, và điều này cho thấy nó bị chê. Umar nói: «ومن يصوم يومين ويفطر يومًا» việc nhịn chay của người ấy bị chê hay được khen? Người ﷺ nói: Có ai đủ sức làm điều đó không? Umar nói: «ومن يصوم يومًا ويفطر يومًا» việc nhịn chay của người ấy bị chê hay được khen? Người ﷺ nói: Đó như cách nhịn chay của Dawud, bình an cho ông, và nó cực kỳ cân bằng, chiếu cố cả hai phía của việc thờ phượng và quyền của bản thân theo cách tốt đẹp nhất. Umar nói: «ومن يصوم يومًا ويفطر يومين» việc nhịn chay của người ấy như thế nào? Người ﷺ nói: Tôi mong Allah cho tôi đủ sức nhịn chay như vậy, và các quyền lợi không làm tôi bận khỏi việc đó; rồi Nabi ﷺ nói: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», và điều muốn nói là xóa các tội nhỏ chứ không phải tội lớn.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: how do you fast?",
+    "He ﷺ became angry at his words and did not want to answer him, fearing that people would not be able to do the same, or that something would be made obligatory on his community because of the man's question; when Umar, may Allah be pleased with him, saw the Prophet ﷺ angry at the questioner, he feared that Allah the Almighty would be angry at the anger of His Prophet, so he said, to apologize and to appease him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating these words until the anger of the Prophet ﷺ subsided; then Umar said: O Messenger of Allah, one who fasts the whole year, is his fasting blamed or praised?",
+    "He ﷺ said: he neither fasted a fast with the fullness of merit, nor ate in a way that holds back his hunger and thirst, and this shows it is blamed. Umar said: «ومن يصوم يومين ويفطر يومًا» is his fasting blamed or praised?",
+    "He ﷺ said: is anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا» is his fasting blamed or praised?",
+    "He ﷺ said: that is like the fasting of Dawud, peace be upon him, and it is extremely balanced, taking care of both sides, worship and the right of the self, in the best way. Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fasting?",
+    "He ﷺ said: I wish that Allah would make me able to fast like that, and the rights did not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», and what is meant is the erasing of the minor sins, not the major ones."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: how do you fast? He ﷺ became angry at his words and did not want to answer him, fearing that people would not be able to do the same, or that something would be made obligatory on his community because of the man's question; when Umar, may Allah be pleased with him, saw the Prophet ﷺ angry at the questioner, he feared that Allah the Almighty would be angry at the anger of His Prophet, so he said, to apologize and to appease him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating these words until the anger of the Prophet ﷺ subsided; then Umar said: O Messenger of Allah, one who fasts the whole year, is his fasting blamed or praised? He ﷺ said: he neither fasted a fast with the fullness of merit, nor ate in a way that holds back his hunger and thirst, and this shows it is blamed. Umar said: «ومن يصوم يومين ويفطر يومًا» is his fasting blamed or praised? He ﷺ said: is anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا» is his fasting blamed or praised? He ﷺ said: that is like the fasting of Dawud, peace be upon him, and it is extremely balanced, taking care of both sides, worship and the right of the self, in the best way. Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fasting? He ﷺ said: I wish that Allah would make me able to fast like that, and the rights did not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», and what is meant is the erasing of the minor sins, not the major ones.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Việc người dẫn dắt hay người ra fatwa nổi giận là được phép nếu người hỏi hỏi sai cách.",
+    "Làm rõ việc khuyến khích nhịn chay ba ngày mỗi tháng, và điều đó như nhịn chay suốt đời về phần thưởng.",
+    "Làm rõ việc Umar tôn kính Nabi ﷺ, và nỗi sợ rất lớn của ông rằng Người sẽ giận, rồi Allah Toàn Năng giận vì sự giận của Người.",
+    "Cấm nhịn chay suốt đời.",
+    "Làm rõ phẩm hạnh nhịn chay ngày Arafah, và nó xóa tội của năm đã qua và năm sắp tới, điều này dành cho người không đang Hajj, còn người đang Hajj thì việc nhịn chay ngày ấy là điều không được ưa chuộng (makruh).",
+    "Làm rõ phẩm hạnh nhịn chay Ashura, và nó xóa tội của năm đã qua."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Việc người dẫn dắt hay người ra fatwa nổi giận là được phép nếu người hỏi hỏi sai cách.",
+    "Làm rõ việc khuyến khích nhịn chay ba ngày mỗi tháng, và điều đó như nhịn chay suốt đời về phần thưởng.",
+    "Làm rõ việc Umar tôn kính Nabi ﷺ, và nỗi sợ rất lớn của ông rằng Người sẽ giận, rồi Allah Toàn Năng giận vì sự giận của Người.",
+    "Cấm nhịn chay suốt đời.",
+    "Làm rõ phẩm hạnh nhịn chay ngày Arafah, và nó xóa tội của năm đã qua và năm sắp tới, điều này dành cho người không đang Hajj, còn người đang Hajj thì việc nhịn chay ngày ấy là điều không được ưa chuộng (makruh).",
+    "Làm rõ phẩm hạnh nhịn chay Ashura, và nó xóa tội của năm đã qua."
+   ],
+   "backSentences": [
+    "It is permitted for the leader or the one who gives fatwa to become angry if the questioner asks in the wrong way.",
+    "Making clear the encouragement of fasting three days every month, and that this is like lifelong fasting in reward.",
+    "Making clear Umar's reverence for the Prophet ﷺ, and his very great fear that he would be angry, and then Allah the Almighty would be angry because of his anger.",
+    "The prohibition of lifelong fasting.",
+    "Making clear the merit of fasting the day of Arafah, and that it erases the sins of the past year and the coming year, and this is for one who is not on Hajj, while for one on Hajj fasting that day is disliked (makruh).",
+    "Making clear the merit of fasting Ashura, and that it erases the sins of the past year."
+   ],
+   "backTranslation": "It is permitted for the leader or the one who gives fatwa to become angry if the questioner asks in the wrong way. Making clear the encouragement of fasting three days every month, and that this is like lifelong fasting in reward. Making clear Umar's reverence for the Prophet ﷺ, and his very great fear that he would be angry, and then Allah the Almighty would be angry because of his anger. The prohibition of lifelong fasting. Making clear the merit of fasting the day of Arafah, and that it erases the sins of the past year and the coming year, and this is for one who is not on Hajj, while for one on Hajj fasting that day is disliked (makruh). Making clear the merit of fasting Ashura, and that it erases the sins of the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "66227:sharh",
    "hadith": "66227",
    "field": "sharh",
@@ -2246,6 +3172,14 @@
   {
    "id": "5776:sharh",
    "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتابعات القاعدة (أ)"
+  },
+  {
+   "id": "10121:sharh",
+   "reason": "الجملة 1 تقتبس حديث عائشة «من شاء فليصمه ومن شاء أفطر» ولا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "65523:sharh",
+   "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
   },
   {
    "id": "66313:sharh",
