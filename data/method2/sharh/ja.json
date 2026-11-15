@@ -948,6 +948,332 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66514:sharh",
+   "hadith": "66514",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبيُّ صلى الله عليه وسلم أنَّ مَن اخترَعَ في الدِّينِ أو عَمِلَ عملًا لم يَدُل عليه دليلٌ من الكتاب والسنة، فهو مَردودٌ على صاحبِه غير مقبول عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66514",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、宗教において何かを創り出した者、あるいは、啓典とスンナのいずれにも証拠のない行いをした者は、その行いは当人に突き返され、アッラーのもとで受け入れられない、と明らかにしている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、宗教において何かを創り出した者、あるいは、啓典とスンナのいずれにも証拠のない行いをした者は、その行いは当人に突き返され、アッラーのもとで受け入れられない、と明らかにしている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever invents something in the religion, or does a deed for which there is no evidence in either the Book or the Sunnah, his deed is thrown back at its doer and is not accepted with Allah."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever invents something in the religion, or does a deed for which there is no evidence in either the Book or the Sunnah, his deed is thrown back at its doer and is not accepted with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66514:benefits",
+   "hadith": "66514",
+   "field": "benefits",
+   "ar": [
+    "العبادات مبناها على ما جاء في الكتاب والسنة، فلا نعبد الله تعالى إلا بما شَرَعَ لا بالبدع والمُحْدَثات.",
+    "الدين ليس بالرأي والاستحسان، وإنما بالاتباع للرسول صلى الله عليه وسلم.",
+    "هذا الحديث دليلٌ على كمال الدين.",
+    "البدعة هي كل ما أُحْدِثَ في الدين ولم يَكنْ على عهدِ النبي صلى الله عليه وسلم وأصحابه من عقيدةٍ أو قولٍ أو عملٍ.",
+    "هذا الحديث أصلٌ من أصول الإسلام، وهو كالميزان للأعمال، فكما أنَّ كلَّ عَمَلٍ لا يُراد به وجه الله تعالى، فليس لعامله فيه ثواب، فكذلك كلُّ عمل لا يكون وِفْقَ ما جاء به رسول الله صلى الله عليه وسلم فهو مردود على عامله.",
+    "الحديث قاعدة في رد البدع المحدثات والمنكرات الواقعات.",
+    "المُحْدَثات المنهي عنها ما كان من أمور الدين وليس الدنيا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66514",
+   "sentences": [
+    "イバーダ（崇拝行為）の基盤は啓典とスンナに来たものにあり、私たちは至高なるアッラーを、法に定められたものによってのみ崇拝し、ビドア（宗教上の革新）や新たに作られたものによっては崇拝しない。",
+    "宗教は意見や好みによるのではなく、使徒（アッラーからの祝福と平安あれ）に従うことによる。",
+    "このハディースは、宗教の完全さの証拠である。",
+    "ビドアとは、宗教において新たに作られた、預言者（アッラーからの祝福と平安あれ）と教友たちの時代にはなかった、信条、言葉、行いのすべてである。",
+    "このハディースはイスラームの原則の一つであり、行いの秤のようなものである。アッラーの御顔を求めない行いのすべてについて、その行う者に報いがないように、使徒（アッラーからの祝福と平安あれ）がもたらしたものに従わない行いのすべても、その行う者に突き返される。",
+    "このハディースは、新たに作られたビドアと、起こっている悪事を退けることの規則である。",
+    "禁じられた新奇なものとは、宗教の事柄に関するものであり、現世の事柄ではない。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "イバーダ（崇拝行為）の基盤は啓典とスンナに来たものにあり、私たちは至高なるアッラーを、法に定められたものによってのみ崇拝し、ビドア（宗教上の革新）や新たに作られたものによっては崇拝しない。",
+    "宗教は意見や好みによるのではなく、使徒（アッラーからの祝福と平安あれ）に従うことによる。",
+    "このハディースは、宗教の完全さの証拠である。",
+    "ビドアとは、宗教において新たに作られた、預言者（アッラーからの祝福と平安あれ）と教友たちの時代にはなかった、信条、言葉、行いのすべてである。",
+    "このハディースはイスラームの原則の一つであり、行いの秤のようなものである。アッラーの御顔を求めない行いのすべてについて、その行う者に報いがないように、使徒（アッラーからの祝福と平安あれ）がもたらしたものに従わない行いのすべても、その行う者に突き返される。",
+    "このハディースは、新たに作られたビドアと、起こっている悪事を退けることの規則である。",
+    "禁じられた新奇なものとは、宗教の事柄に関するものであり、現世の事柄ではない。"
+   ],
+   "backSentences": [
+    "The basis of ibada (acts of worship) is what came in the Book and the Sunnah, so we worship the Exalted Allah only by what He legislated, not by bid'a (innovations in religion) and newly invented things.",
+    "The religion is not by opinion and preference, but by following the Messenger (blessings and peace of Allah be upon him).",
+    "This hadith is evidence of the perfection of the religion.",
+    "Bid'a is everything newly invented in the religion that was not in the time of the Prophet (blessings and peace of Allah be upon him) and his Companions, of belief, word or deed.",
+    "This hadith is one of the principles of Islam, and is like a scale for deeds. Just as for every deed not seeking the face of Allah its doer has no reward, so every deed not following what the Messenger (blessings and peace of Allah be upon him) brought is thrown back at its doer.",
+    "This hadith is a rule for rejecting newly invented innovations and existing evils.",
+    "The forbidden novelties are those that concern matters of religion, not of this world."
+   ],
+   "backTranslation": "The basis of ibada (acts of worship) is what came in the Book and the Sunnah, so we worship the Exalted Allah only by what He legislated, not by bid'a (innovations in religion) and newly invented things. The religion is not by opinion and preference, but by following the Messenger (blessings and peace of Allah be upon him). This hadith is evidence of the perfection of the religion. Bid'a is everything newly invented in the religion that was not in the time of the Prophet (blessings and peace of Allah be upon him) and his Companions, of belief, word or deed. This hadith is one of the principles of Islam, and is like a scale for deeds. Just as for every deed not seeking the face of Allah its doer has no reward, so every deed not following what the Messenger (blessings and peace of Allah be upon him) brought is thrown back at its doer. This hadith is a rule for rejecting newly invented innovations and existing evils. The forbidden novelties are those that concern matters of religion, not of this world.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.rasul",
+    "s.saw",
+    "s.sunnah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66516:sharh",
+   "hadith": "66516",
+   "field": "sharh",
+   "ar": "أَخبَرَ النبيُّ صلى الله عليه وسلم بأنَّ الدين قائمٌ على الإخلاص والصدق، حتى يؤدَّى كما أوجب الله، كاملًا دون تقصير أو غش.\nفقيل للنبي صلى الله عليه وسلم: لمن تكون النصيحة؟ فقال:\n\nأولًا: النصيحة لله سبحانه وتعالى: بإخلاص العمل له، وعدم الإشراك به، وأن نؤمن بربوبيته وألوهيته وأسمائه وصفاته، وتعظيم أمره، والدعوة إلى الإيمان به.\n\nثانيًا: النصيحة لكتابه وهو القرآن الكريم: بأن نعتقد أنه كلامُه، وآخِرُ كتبِه، وأنه ناسخ لجميع الشرائع قبله، ونعظِّمه، ونتلوه حق تلاوته، ونعمل بمُحْكَمِه، ونسلم بمتشابهه، ونَذُبُّ عن تأويل المُحرِّفين له، ونعتبر بمواعظه، وننشر علومه، وندعو إليه.\n\nثالثًا: النصيحة لرسوله محمد صلى الله عليه وسلم: بأن نعتقدَ أنه آخِرُ الرسل، ونصدِّقَه فيما جاء به، ونَمتَثِلَ أمرَه، ونجتنبَ نهيَه، وأن لا نتعبدَ لله إلا بما جاء به، ونُعظِّمَ حقَّه، ونوقرَه، ونَبُثَّ دعوته، ونَنشُرَ شريعتَه، ونَنفيَ التُّهَمَ عنه.\n\nرابعًا: النصيحة لأئمة المسلمين: بمعاونتهم على الحق، وعدم منازعتهم الأمر، والسمع والطاعة لهم في طاعة الله.\n\nخامسًا: النصيحة للمسلمين: بالإحسان إليهم ودعوتهم، وكَفِّ الأذى عنهم، ومحبة الخير لهم، والتعاون معهم على البر والتقوى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66516",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、宗教は誠実さと真実の上に成り立っており、アッラーが義務づけたとおりに、欠けも欺きもなく完全に果たされるのだと伝えた。",
+    "そこで預言者（アッラーからの祝福と平安あれ）に、忠告は誰に対するものか、と尋ねられた。",
+    "すると彼は言った。",
+    "第一に、アッラー（称えあれ、至高なる御方）に対する忠告。それは、行いを純粋に彼のために行い、彼に何も並べず、彼の主性と神性と美名と属性を信じ、彼の命令を尊び、彼への信仰へ呼びかけることによる。",
+    "第二に、その書、すなわち尊いクルアーンに対する忠告。それは、それが彼の言葉であり、彼の最後の啓典であり、それ以前のすべての法を廃止するものだと信じ、それを尊び、読み方にふさわしく朗誦し、その明確な節に従って行い、曖昧な節には委ね、それを歪める者たちの解釈から守り、その訓戒から教訓を得て、その知識を広め、それへ呼びかけることによる。",
+    "第三に、その使徒ムハンマド（アッラーからの祝福と平安あれ）に対する忠告。それは、彼が使徒たちの最後であると信じ、彼がもたらしたことを真実と認め、彼の命令に従い、禁止を避け、彼がもたらしたものによってのみアッラーを崇拝し、彼の権利を重んじ、彼を敬い、彼の呼びかけを広め、彼の法を普及させ、彼にかけられた疑いを退けることによる。",
+    "第四に、ムスリムの指導者たちに対する忠告。それは、真理において彼らを助け、その権限を彼らと争わず、アッラーへの服従における彼らへの聴従と服従による。",
+    "第五に、ムスリムたちに対する忠告。それは、彼らに善くし、彼らに呼びかけ、彼らから害を除き、彼らのために善を望み、善行と敬虔において彼らと協力することによる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、宗教は誠実さと真実の上に成り立っており、アッラーが義務づけたとおりに、欠けも欺きもなく完全に果たされるのだと伝えた。\n\nそこで預言者（アッラーからの祝福と平安あれ）に、忠告は誰に対するものか、と尋ねられた。 すると彼は言った。\n\n第一に、アッラー（称えあれ、至高なる御方）に対する忠告。それは、行いを純粋に彼のために行い、彼に何も並べず、彼の主性と神性と美名と属性を信じ、彼の命令を尊び、彼への信仰へ呼びかけることによる。\n\n第二に、その書、すなわち尊いクルアーンに対する忠告。それは、それが彼の言葉であり、彼の最後の啓典であり、それ以前のすべての法を廃止するものだと信じ、それを尊び、読み方にふさわしく朗誦し、その明確な節に従って行い、曖昧な節には委ね、それを歪める者たちの解釈から守り、その訓戒から教訓を得て、その知識を広め、それへ呼びかけることによる。\n\n第三に、その使徒ムハンマド（アッラーからの祝福と平安あれ）に対する忠告。それは、彼が使徒たちの最後であると信じ、彼がもたらしたことを真実と認め、彼の命令に従い、禁止を避け、彼がもたらしたものによってのみアッラーを崇拝し、彼の権利を重んじ、彼を敬い、彼の呼びかけを広め、彼の法を普及させ、彼にかけられた疑いを退けることによる。\n\n第四に、ムスリムの指導者たちに対する忠告。それは、真理において彼らを助け、その権限を彼らと争わず、アッラーへの服従における彼らへの聴従と服従による。\n\n第五に、ムスリムたちに対する忠告。それは、彼らに善くし、彼らに呼びかけ、彼らから害を除き、彼らのために善を望み、善行と敬虔において彼らと協力することによる。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveyed that the religion rests on sincerity and truthfulness, so that it is performed in full as Allah made obligatory, without shortcoming or deceit.",
+    "Then the Prophet (blessings and peace of Allah be upon him) was asked: to whom is the advice owed?",
+    "Then he said:",
+    "First, advice toward Allah (glory be to Him, the Exalted). It is by doing deeds purely for Him, setting nothing alongside Him, believing in His lordship, His divinity, His beautiful names and attributes, honoring His command, and calling to belief in Him.",
+    "Second, advice toward His Book, that is, the noble Quran. It is by believing that it is His speech, His last scripture, and that it abrogates all the laws before it, honoring it, reciting it as it deserves to be recited, acting on its clear verses, leaving the ambiguous verses to Him, defending it from the interpretations of those who distort it, taking lessons from its admonitions, spreading its knowledge, and calling to it.",
+    "Third, advice toward His messenger Muhammad (blessings and peace of Allah be upon him). It is by believing that he is the last of the messengers, affirming what he brought, following his command, avoiding his prohibition, worshipping Allah only by what he brought, regarding his right as great, revering him, spreading his call, disseminating his law, and removing suspicions cast upon him.",
+    "Fourth, advice toward the leaders of the Muslims. It is by helping them in the truth, not contending with them over authority, and listening to and obeying them in obedience to Allah.",
+    "Fifth, advice toward the Muslims. It is by being good to them, calling them, removing harm from them, wishing good for them, and cooperating with them in righteousness and piety."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveyed that the religion rests on sincerity and truthfulness, so that it is performed in full as Allah made obligatory, without shortcoming or deceit. Then the Prophet (blessings and peace of Allah be upon him) was asked: to whom is the advice owed? Then he said: First, advice toward Allah (glory be to Him, the Exalted). It is by doing deeds purely for Him, setting nothing alongside Him, believing in His lordship, His divinity, His beautiful names and attributes, honoring His command, and calling to belief in Him. Second, advice toward His Book, that is, the noble Quran. It is by believing that it is His speech, His last scripture, and that it abrogates all the laws before it, honoring it, reciting it as it deserves to be recited, acting on its clear verses, leaving the ambiguous verses to Him, defending it from the interpretations of those who distort it, taking lessons from its admonitions, spreading its knowledge, and calling to it. Third, advice toward His messenger Muhammad (blessings and peace of Allah be upon him). It is by believing that he is the last of the messengers, affirming what he brought, following his command, avoiding his prohibition, worshipping Allah only by what he brought, regarding his right as great, revering him, spreading his call, disseminating his law, and removing suspicions cast upon him. Fourth, advice toward the leaders of the Muslims. It is by helping them in the truth, not contending with them over authority, and listening to and obeying them in obedience to Allah. Fifth, advice toward the Muslims. It is by being good to them, calling them, removing harm from them, wishing good for them, and cooperating with them in righteousness and piety.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.iman",
+    "s.muslim",
+    "s.nabi",
+    "s.quran",
+    "s.rasul",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66516:benefits",
+   "hadith": "66516",
+   "field": "benefits",
+   "ar": [
+    "الأمر بالنصيحة للجميع.",
+    "عِظَم منزلة النصيحة من الدين.",
+    "اشتمال الدين على الاعتقادات والأقوال والأعمال.",
+    "من النصيحة تصفية النفس من الغش للمنصوح له وإرادة الخير له.",
+    "حسن تعليم الرسول صلى الله عليه وسلم حيث يذكر الشيء مُجملًا ثم يُفصّله.",
+    "البداءة بالأهم فالأهم، حيث بدأ النبي صلى الله عليه وسلم بالنصيحة لله، ثم لكتابه، ثم لرسوله صلى الله عليه وسلم ثم لأئمة المسلمين، ثم عامتهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66516",
+   "sentences": [
+    "すべての人への忠告の命令。",
+    "宗教における忠告の位置の大きさ。",
+    "宗教が、信条、言葉、行いを含んでいること。",
+    "忠告には、助言される者に対する欺瞞から心を清めることと、その者への善を望むことが含まれる。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の見事さ。事柄をまず概略で述べ、それから詳しく説明するからである。",
+    "より重要なものから始めること。預言者（アッラーからの祝福と平安あれ）は、アッラーに対する忠告から始め、次にその書、次にその使徒（アッラーからの祝福と平安あれ）、次にムスリムの指導者たち、次にその一般の人々へと進んだ。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "すべての人への忠告の命令。",
+    "宗教における忠告の位置の大きさ。",
+    "宗教が、信条、言葉、行いを含んでいること。",
+    "忠告には、助言される者に対する欺瞞から心を清めることと、その者への善を望むことが含まれる。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の見事さ。事柄をまず概略で述べ、それから詳しく説明するからである。",
+    "より重要なものから始めること。預言者（アッラーからの祝福と平安あれ）は、アッラーに対する忠告から始め、次にその書、次にその使徒（アッラーからの祝福と平安あれ）、次にムスリムの指導者たち、次にその一般の人々へと進んだ。"
+   ],
+   "backSentences": [
+    "The command of advice for everyone.",
+    "The greatness of the place of advice in the religion.",
+    "That the religion contains beliefs, words and deeds.",
+    "Part of advice is purifying the heart from deceit toward the one advised, and wishing good for him.",
+    "The excellence of the Prophet's (blessings and peace of Allah be upon him) teaching, in that he mentions a matter in brief and then explains it in detail.",
+    "Beginning with the more important and then the next: the Prophet (blessings and peace of Allah be upon him) began with advice toward Allah, then His Book, then His messenger (blessings and peace of Allah be upon him), then the leaders of the Muslims, then their general public."
+   ],
+   "backTranslation": "The command of advice for everyone. The greatness of the place of advice in the religion. That the religion contains beliefs, words and deeds. Part of advice is purifying the heart from deceit toward the one advised, and wishing good for him. The excellence of the Prophet's (blessings and peace of Allah be upon him) teaching, in that he mentions a matter in brief and then explains it in detail. Beginning with the more important and then the next: the Prophet (blessings and peace of Allah be upon him) began with advice toward Allah, then His Book, then His messenger (blessings and peace of Allah be upon him), then the leaders of the Muslims, then their general public.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66517:sharh",
+   "hadith": "66517",
+   "field": "sharh",
+   "ar": "بين لنا رسول الله صلى الله عليه وسلم أنه إذا نهانا عن شيء وجب علينا اجتنابه بدون استثناء، وإذا أمرنا بشيء فعلينا أن نفعل منه ما نطيق.\n\nثم حذرنا حتى لا نكون كبعض الأمم السابقة حينما أكثروا من الأسئلة على أنبيائهم مع مخالفتهم لهم فعاقبهم الله بأنواع من الهلاك والدمار، فينبغي أن لا نكون مثلهم حتى لا نهلك كما هلكوا.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66517",
+   "sentences": [
+    "使徒（アッラーからの祝福と平安あれ）は、彼が私たちに何かを禁じたなら、例外なくそれを避けることが私たちに義務となり、何かを命じたなら、私たちはできる限りそれを行わなければならない、と明らかにした。",
+    "さらに預言者は、私たちが、預言者たちに質問を重ね、しかも彼らに背いた過去の一部の共同体のようにならないよう警告した。そこでアッラーは彼らを様々な滅びと破壊で罰した。私たちは彼らが滅びたように滅びないために、彼らのようになってはならない。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "使徒（アッラーからの祝福と平安あれ）は、彼が私たちに何かを禁じたなら、例外なくそれを避けることが私たちに義務となり、何かを命じたなら、私たちはできる限りそれを行わなければならない、と明らかにした。\n\nさらに預言者は、私たちが、預言者たちに質問を重ね、しかも彼らに背いた過去の一部の共同体のようにならないよう警告した。そこでアッラーは彼らを様々な滅びと破壊で罰した。私たちは彼らが滅びたように滅びないために、彼らのようになってはならない。",
+   "backSentences": [
+    "The Messenger (blessings and peace of Allah be upon him) made clear that if he forbids us something, avoiding it becomes obligatory on us without exception, and if he commands us something, we must do of it as much as we can.",
+    "Then the Prophet warned us not to be like some of the past communities who multiplied questions to their prophets while opposing them, so Allah punished them with various kinds of destruction and ruin. We must not be like them, so that we do not perish as they perished."
+   ],
+   "backTranslation": "The Messenger (blessings and peace of Allah be upon him) made clear that if he forbids us something, avoiding it becomes obligatory on us without exception, and if he commands us something, we must do of it as much as we can. Then the Prophet warned us not to be like some of the past communities who multiplied questions to their prophets while opposing them, so Allah punished them with various kinds of destruction and ruin. We must not be like them, so that we do not perish as they perished.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66517:benefits",
+   "hadith": "66517",
+   "field": "benefits",
+   "ar": [
+    "الحديث قاعدة في بيان الواجب في إتيان المأمور واجتناب المحظور.",
+    "النهي لم يرخص في ارتكاب شيء منه، والأمر قيد بالاستطاعة؛ لأن الترك مقدور والفعل يحتاج إلى قدرة على إيجاد الفعل المأمور به.",
+    "النهي عن كثرة السؤال، قد قسم العلماء السؤال إلى قسمين: أحدهما: ما كان على وجه التعليم لما يحتاج إليه من أمر الدين، فهذا مأمور به ومن هذا النوع أسئلة الصحابة. والثاني: ما كان على وجه التعنت والتكلف وهذا هو المنهي عنه.",
+    "تحذير هذه الأمة من مخالفة نبيها، كما وقع في الأمم التي قبلها.",
+    "المنهي عنه يشمل القليل والكثير؛ لأنه لا يتأتّى اجتنابه إلا باجتناب قليله وكثيره، فمثلًا: نهانا عن الرِّبا فيشمل قليله وكثيره.",
+    "ترك الأسباب المفضية إلى المحرم؛ لأن ذلك من معنى الاجتناب.",
+    "لا ينبغي للإنسان إذا سمع أمر الرسول صلى الله عليه وسلم أن يقول: هل هو واجب أم مستحبّ، بل عليه بالمبادرة إلى الفعل؛ لقوله: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ».",
+    "كثرة المسائل سبب للهلاك ولا سيّما في الأمور التي لا يمكن الوصول إليها مثل المسائل الغيبية، وكيفية أحوال يوم القيامة، لا تكثر السؤال فيها فتهلك، وتكون متنطّعًا متعمّقًا."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66517",
+   "sentences": [
+    "このハディースは、命じられたことを行い、禁じられたことを避けることにおける義務を説明する規則である。",
+    "禁止は、そのいかなる部分を犯すことも許さず、命令は能力によって限定されている。",
+    "なぜなら、放棄は可能であるが、行為は命じられた行為を成し遂げる能力を必要とするからである。",
+    "質問の多さの禁止。学者たちは質問を二つに分けた。一つは、教えを受けるために、宗教の事柄のうち必要なものについて尋ねるもので、これは命じられており、教友たちの質問はこの種類である。",
+    "もう一つは、難癖や無理な詮索による質問であり、これが禁じられているものである。",
+    "この共同体に、前の諸共同体に起こったように、その預言者に背くことを警告すること。",
+    "禁じられたことは、少量も多量も含む。",
+    "なぜなら、その少量も多量も避けなければ避けることができないからである。たとえば、彼は私たちに利子（リバー）を禁じたので、それはその少量も多量も含む。",
+    "禁じられたことに至らせる原因を捨てること。",
+    "なぜなら、それも避けることの意味に含まれるからである。",
+    "人は、使徒（アッラーからの祝福と平安あれ）の命令を聞いたとき、それが義務か推奨かと言うべきではなく、行いへ急ぐべきである。",
+    "彼の言葉による。«فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "質問の多さは滅びの原因であり、特に、幽玄界の問題や審判の日の状況のように、到達できない事柄ではそうである。それについて質問を重ねてはならない。そうすれば滅び、深追いして行き過ぎる者となる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "text": [
+    "このハディースは、命じられたことを行い、禁じられたことを避けることにおける義務を説明する規則である。",
+    "禁止は、そのいかなる部分を犯すことも許さず、命令は能力によって限定されている。 なぜなら、放棄は可能であるが、行為は命じられた行為を成し遂げる能力を必要とするからである。",
+    "質問の多さの禁止。学者たちは質問を二つに分けた。一つは、教えを受けるために、宗教の事柄のうち必要なものについて尋ねるもので、これは命じられており、教友たちの質問はこの種類である。 もう一つは、難癖や無理な詮索による質問であり、これが禁じられているものである。",
+    "この共同体に、前の諸共同体に起こったように、その預言者に背くことを警告すること。",
+    "禁じられたことは、少量も多量も含む。 なぜなら、その少量も多量も避けなければ避けることができないからである。たとえば、彼は私たちに利子（リバー）を禁じたので、それはその少量も多量も含む。",
+    "禁じられたことに至らせる原因を捨てること。 なぜなら、それも避けることの意味に含まれるからである。",
+    "人は、使徒（アッラーからの祝福と平安あれ）の命令を聞いたとき、それが義務か推奨かと言うべきではなく、行いへ急ぐべきである。 彼の言葉による。«فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "質問の多さは滅びの原因であり、特に、幽玄界の問題や審判の日の状況のように、到達できない事柄ではそうである。それについて質問を重ねてはならない。そうすれば滅び、深追いして行き過ぎる者となる。"
+   ],
+   "backSentences": [
+    "This hadith is a rule explaining what is obligatory in doing what is commanded and avoiding what is forbidden.",
+    "The prohibition does not permit committing any part of it, and the command is limited by ability.",
+    "Because leaving is possible, while doing requires the ability to carry out the commanded act.",
+    "The prohibition of excessive questioning. The scholars divided questioning into two kinds. One is asking, in order to be taught, about what is needed of matters of religion; this is commanded, and the Companions' questions are of this kind.",
+    "The other is questioning out of fault-finding and overreaching, and this is what is forbidden.",
+    "A warning to this community against opposing its prophet, as happened to the communities before.",
+    "What is forbidden includes the little and the much.",
+    "Because it cannot be avoided except by avoiding both its little and its much. For example, he forbade us usury (riba), so it includes its little and its much.",
+    "Leaving the causes that lead to the forbidden.",
+    "Because that is also part of the meaning of avoidance.",
+    "A person, when he hears the command of the Messenger (blessings and peace of Allah be upon him), should not say: is it obligatory or recommended? Rather he should hasten to do it.",
+    "It is by his saying: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ»",
+    "Excessive questioning is a cause of destruction, especially in matters that cannot be reached, such as questions of the unseen and the states of the Day of Judgment. Do not multiply questions about them, for you will perish and become one who over-reaches and goes too deep."
+   ],
+   "backTranslation": "This hadith is a rule explaining what is obligatory in doing what is commanded and avoiding what is forbidden. The prohibition does not permit committing any part of it, and the command is limited by ability. Because leaving is possible, while doing requires the ability to carry out the commanded act. The prohibition of excessive questioning. The scholars divided questioning into two kinds. One is asking, in order to be taught, about what is needed of matters of religion; this is commanded, and the Companions' questions are of this kind. The other is questioning out of fault-finding and overreaching, and this is what is forbidden. A warning to this community against opposing its prophet, as happened to the communities before. What is forbidden includes the little and the much. Because it cannot be avoided except by avoiding both its little and its much. For example, he forbade us usury (riba), so it includes its little and its much. Leaving the causes that lead to the forbidden. Because that is also part of the meaning of avoidance. A person, when he hears the command of the Messenger (blessings and peace of Allah be upon him), should not say: is it obligatory or recommended? Rather he should hasten to do it. It is by his saying: «فَأْتُوا مِنْهُ مَا استَطَعْتُمْ» Excessive questioning is a cause of destruction, especially in matters that cannot be reached, such as questions of the unseen and the states of the Day of Judgment. Do not multiply questions about them, for you will perish and become one who over-reaches and goes too deep.",
+   "glossaryTerms": [
+    "s.qiyamah",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "فَأْتُوا مِنْهُ مَا استَطَعْتُمْ"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": []
