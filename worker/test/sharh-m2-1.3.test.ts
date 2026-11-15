@@ -17,7 +17,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
 import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
-import { analyse, applyKeptMore, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
+import { analyse, applyKeptMore, conjunctionForms, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
 // @ts-expect-error a plain .mjs script
 import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
 // @ts-expect-error a plain .mjs script
@@ -110,6 +110,29 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     expect(r.keptArabic).toEqual([KEPT1, KEPT2])
     expect(r.glossaryTerms).toEqual(['s.nabi', 's.salah', 's.saw', 's.taala'])
     expect(await errorsOf(r, 'en')).toEqual([])
+  })
+
+  it('folds a leading ف or و on the first word of a quoted span or a run at matching only, and rejects any other difference (decision 92)', { timeout: T }, async () => {
+    const H = 'فأي بلد هذا قالوا الله ورسوله أعلم فقال أليس ذا الحجة قالوا بلى'
+    expect(conjunctionForms('اي')).toEqual(['اي', 'فاي', 'واي'])
+    expect(conjunctionForms('فاي')).toEqual(['فاي', 'اي', 'واي'])
+    expect(holdsRun(' فاي بلد هذا ', ['اي', 'بلد', 'هذا'])).toBe(true)
+    expect(holdsRun(' اي بلد هذا ', ['واي', 'بلد', 'هذا'])).toBe(true)
+    expect(holdsRun(' فاي بلد هذا ', ['اي', 'بلد', 'ذاك'])).toBe(false)
+    // only the first word folds: a conjunction inside the run is a difference
+    expect(holdsRun(' اي بلد وهذا ', ['اي', 'بلد', 'هذا'])).toBe(false)
+    // the quoted span «أي بلد هذا؟» (the hadith has «فأي») and «وأي بلد هذا؟», and the Companions' answer
+    const A = await analyse('فسأل: «أي بلد هذا؟» ثم قال: «وأي بلد هذا؟» وأجابوا: «الله ورسوله أعلم».', ID, H)
+    expect(A.flatMap((x: Any) => x.kept)).toEqual(['أي بلد هذا؟', 'وأي بلد هذا؟', 'الله ورسوله أعلم'])
+    // any other difference is not the hadith's words
+    const B = await analyse('فسأل: «أي بلد ذاك؟» وقال: «أي مدينة هذه؟» وقال: «أين بلد هذا؟».', ID, H)
+    expect(B.flatMap((x: Any) => x.kept)).toEqual([])
+    // an unquoted run of six words starting with a conjunction in the explanation
+    const C = await analyse('ثم قال: وأليس ذا الحجة قالوا بلى نعم فسكتوا.', ID, 'أليس ذا الحجة قالوا بلى نعم فقال')
+    expect(C.flatMap((x: Any) => x.kept)).toEqual(['وأليس ذا الحجة قالوا بلى نعم'])
+    // the same words with a different second word are not a run
+    const D = await analyse('ثم قال: وأليس هذا الحجة قالوا بلى نعم فسكتوا.', ID, 'أليس ذا الحجة قالوا بلى نعم فقال')
+    expect(D.flatMap((x: Any) => x.kept)).toEqual([])
   })
 
   it('refuses an Arabic that is not the data byte for byte, and a hadith out of scope', { timeout: T }, async () => {
