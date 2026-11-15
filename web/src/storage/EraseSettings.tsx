@@ -1,27 +1,16 @@
 // «احذف نشاطي» in the settings of the iOS/Android app (add-on 0072-add174 §1, idea #12), under «بياناتك»: a press
 // opens a confirmation that names what is erased, says it cannot be recovered (but from a backup file saved before),
 // says iCloud's copy goes too when it is on, and offers the language and city as a separate choice, off. Only «امسح»
-// there erases (./erase.ts), then the app opens again so every screen reads the erased storage. On the iPhone the Fajr
-// alarm, which the system keeps by itself, is turned off with the other alerts. No network call. Shown in the app only
-// (SettingsSheet, behind isNative()), like the backup: in a browser, the bells live on our server (Web Push).
+// there erases (./erase.ts), then the app opens again so every screen reads the erased storage. The settings and the
+// alert choices stay (decision 104), the Fajr alarm with them, and the confirmation says so. No network call. Shown in
+// the app only (SettingsSheet, behind isNative()), like the backup: in a browser, the bells live on our server.
 import { useEffect, useMemo, useState } from 'react'
 import type { Lang } from '../../../shared/api'
-import { platform } from '../native/platform'
 import { cloudOn } from './erase-cloud'
 import { storageStatus } from './device'
 import { createEraseFlow, ERASE_IDLE, eraseActivity, type EraseState } from './erase'
 import { ERASE_TEXT } from './erase-strings'
 import './erase.css'
-
-async function afterErase() {
-  if (platform() !== 'ios') return
-  try {
-    const { FajrAlarm } = await import('../native/fajr-alarm')
-    await FajrAlarm.disable()
-  } catch {
-    // not iOS 26, or no alarm: nothing to turn off
-  }
-}
 
 export function EraseSettings({ lang }: { lang: Lang }) {
   const t = ERASE_TEXT[lang] ?? ERASE_TEXT.ar
@@ -31,7 +20,6 @@ export function EraseSettings({ lang }: { lang: Lang }) {
     () =>
       createEraseFlow(async (o) => {
         await eraseActivity(o)
-        await afterErase()
         location.reload()
       }, setState),
     [],
@@ -80,7 +68,7 @@ export function EraseSettings({ lang }: { lang: Lang }) {
             <span>{t.withLangPlace}</span>
           </label>
           <p className="small">
-            {state.withLangPlace ? t.keptDownloads : `${t.keptLangPlace} ${t.keptDownloads}`}
+            {state.withLangPlace ? `${t.keptSettings} ${t.keptDownloads}` : `${t.keptSettings} ${t.keptLangPlace} ${t.keptDownloads}`}
           </p>
           <p className="small erase-undo">{t.noUndo}</p>
           <div className="actions">

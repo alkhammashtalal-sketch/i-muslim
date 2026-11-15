@@ -16,7 +16,7 @@ export type EraseText = {
   button: string
   /** The confirmation's first line, over the list. */
   confirmTitle: string
-  /** What is erased, by what the person sees (erase.ts says it by key). */
+  /** What is erased (the person's activity, decision 104), by what the person sees (erase.ts says it by key). */
   items: string[]
   /** When iCloud's copy is on (the iPhone signed in to iCloud). */
   icloud: string
@@ -25,6 +25,8 @@ export type EraseText = {
   /** While that choice is off. */
   keptLangPlace: string
   keptDownloads: string
+  /** The settings and the alert choices stay (decision 104). */
+  keptSettings: string
   noUndo: string
   confirmYes: string
   cancel: string
@@ -42,14 +44,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "العلامات والملاحظات وآخر موضع قراءة",
       "الورد والختمة وخطة الحفظ ومراجعتها",
-      "التقدم في الدروس، والأهداف، والصلوات المعلَّمة، والمسبحة، والأذكار، وأيام القضاء",
+      "التقدم في الدروس، والأهداف، والصلوات المعلَّمة، وعدّ المسبحة والأذكار، وأيام القضاء",
       "ترتيب «يومك» وحالك اليوم",
-      "إعداداتك وتنبيهاتك، فتعود كما كانت أول مرة",
     ],
     icloud: "ومن نسختك في آي كلاود، فقد يُمسح من أجهزتك الأخرى التي تستعملها.",
     withLangPlace: "وامسح اللغة والمدينة أيضًا",
     keptLangPlace: "وتبقى اللغة والمدينة ما لم تخترهما.",
     keptDownloads: "ويبقى ما نزّلته من تلاوات ومصاحف.",
+    keptSettings: "وتبقى إعداداتك وتنبيهاتك كما هي.",
     noUndo: "ولا يمكن استرجاع ما يُمسح، إلا من نسخة احتياطية حفظتها قبل ذلك.",
     confirmYes: "امسح",
     cancel: "إلغاء",
@@ -64,14 +66,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Bookmarks, notes and your last reading place",
       "Your daily portion, khatma, memorisation plan and its reviews",
-      "Your progress in the lessons, goals, prayers marked, tasbih, adhkar and fasts to make up",
+      "Your progress in the lessons, goals, prayers marked, tasbih and adhkar counts, and fasts to make up",
       "The arrangement of «Your day» and your state today",
-      "Your settings and alerts, back to how they were at first",
     ],
     icloud: "And from your copy in iCloud, so it may also be erased from your other devices that use it.",
     withLangPlace: "Also erase the language and city",
     keptLangPlace: "The language and city stay unless you choose them.",
     keptDownloads: "Downloaded recitations and Mushaf prints stay.",
+    keptSettings: "Your settings and alerts stay as they are.",
     noUndo: "What is erased cannot be recovered, except from a backup you saved before.",
     confirmYes: "Erase",
     cancel: "Cancel",
@@ -86,14 +88,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "نشانات، نوٹس اور پڑھنے کی آخری جگہ",
       "روزانہ ورد، ختم، حفظ کا منصوبہ اور اس کی دہرائی",
-      "اسباق میں پیش رفت، اہداف، نشان زدہ نمازیں، تسبیح، اذکار اور قضا روزے",
+      "اسباق میں پیش رفت، اہداف، نشان زدہ نمازیں، تسبیح اور اذکار کی گنتی، اور قضا روزے",
       "«آپ کا دن» کی ترتیب اور آج آپ کی حالت",
-      "آپ کی ترتیبات اور اطلاعات، جو پہلی بار جیسی ہو جائیں گی",
     ],
     icloud: "اور آپ کی آئی کلاؤڈ کاپی سے بھی، اس لیے یہ آپ کے دوسرے آلات سے بھی مٹ سکتا ہے جو اسے استعمال کرتے ہیں۔",
     withLangPlace: "زبان اور شہر بھی مٹا دیں",
     keptLangPlace: "زبان اور شہر باقی رہیں گے جب تک آپ انہیں منتخب نہ کریں۔",
     keptDownloads: "ڈاؤن لوڈ کی گئی تلاوتیں اور مصاحف باقی رہیں گے۔",
+    keptSettings: "آپ کی ترتیبات اور اطلاعات جیسی ہیں ویسی رہیں گی۔",
     noUndo: "جو مٹ جائے وہ واپس نہیں آ سکتا، سوائے اس بیک اپ کے جو آپ نے پہلے محفوظ کیا ہو۔",
     confirmYes: "مٹا دیں",
     cancel: "منسوخ",
@@ -108,14 +110,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Penanda, catatan, dan tempat baca terakhir",
       "Wirid harian, khatam, rencana hafalan dan murajaahnya",
-      "Kemajuan dalam pelajaran, target, salat yang ditandai, tasbih, zikir, dan puasa yang harus diqada",
+      "Kemajuan dalam pelajaran, target, salat yang ditandai, hitungan tasbih dan zikir, dan puasa yang harus diqada",
       "Susunan «Hari Anda» dan keadaan Anda hari ini",
-      "Pengaturan dan pengingat Anda, kembali seperti semula",
     ],
     icloud: "Juga dari salinan Anda di iCloud, jadi mungkin terhapus juga dari perangkat Anda yang lain yang memakainya.",
     withLangPlace: "Hapus juga bahasa dan kota",
     keptLangPlace: "Bahasa dan kota tetap ada kecuali Anda memilihnya.",
     keptDownloads: "Tilawah dan mushaf yang diunduh tetap ada.",
+    keptSettings: "Pengaturan dan pengingat Anda tetap seperti semula.",
     noUndo: "Yang terhapus tidak dapat dikembalikan, kecuali dari cadangan yang Anda simpan sebelumnya.",
     confirmYes: "Hapus",
     cancel: "Batal",
@@ -130,14 +132,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Penanda, nota dan tempat bacaan terakhir",
       "Wirid harian, khatam, pelan hafazan dan ulang kajinya",
-      "Kemajuan dalam pelajaran, matlamat, solat yang ditanda, tasbih, zikir dan puasa qada",
+      "Kemajuan dalam pelajaran, matlamat, solat yang ditanda, kiraan tasbih dan zikir, dan puasa qada",
       "Susunan «Hari anda» dan keadaan anda hari ini",
-      "Tetapan dan peringatan anda, kembali seperti asal",
     ],
     icloud: "Juga daripada salinan anda dalam iCloud, jadi ia mungkin turut dipadam daripada peranti anda yang lain yang menggunakannya.",
     withLangPlace: "Padam juga bahasa dan bandar",
     keptLangPlace: "Bahasa dan bandar kekal melainkan anda memilihnya.",
     keptDownloads: "Bacaan dan mushaf yang dimuat turun kekal.",
+    keptSettings: "Tetapan dan peringatan anda kekal seperti sedia ada.",
     noUndo: "Yang dipadam tidak boleh dipulihkan, kecuali daripada sandaran yang anda simpan sebelum ini.",
     confirmYes: "Padam",
     cancel: "Batal",
@@ -152,14 +154,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Yer imleri, notlar ve son okuma yeri",
       "Günlük vird, hatim, hafızlık planı ve tekrarları",
-      "Derslerdeki ilerleme, hedefler, işaretlenen namazlar, tesbih, zikirler ve kaza oruçları",
+      "Derslerdeki ilerleme, hedefler, işaretlenen namazlar, tesbih ve zikir sayıları ve kaza oruçları",
       "«Gününüz» düzeni ve bugünkü durumunuz",
-      "Ayarlarınız ve bildirimleriniz, ilk hallerine döner",
     ],
     icloud: "iCloud’daki kopyanızdan da silinir; bu yüzden onu kullanan diğer cihazlarınızdan da silinebilir.",
     withLangPlace: "Dili ve şehri de sil",
     keptLangPlace: "Siz seçmedikçe dil ve şehir kalır.",
     keptDownloads: "İndirilen tilavetler ve mushaflar kalır.",
+    keptSettings: "Ayarlarınız ve bildirimleriniz olduğu gibi kalır.",
     noUndo: "Silinen geri getirilemez; ancak daha önce kaydettiğiniz bir yedekten geri yüklenebilir.",
     confirmYes: "Sil",
     cancel: "Vazgeç",
@@ -174,14 +176,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Les signets, les notes et votre dernier endroit de lecture",
       "Votre portion quotidienne, la khatma, le plan de mémorisation et ses révisions",
-      "Votre progression dans les leçons, les objectifs, les prières cochées, le tasbih, les adhkar et les jours de jeûne à rattraper",
+      "Votre progression dans les leçons, les objectifs, les prières cochées, les comptes du tasbih et des adhkar, et les jours de jeûne à rattraper",
       "L’ordre de «Votre journée» et votre état aujourd’hui",
-      "Vos réglages et vos alertes, qui reviennent à leur état de départ",
     ],
     icloud: "Et de votre copie dans iCloud, donc cela peut aussi être effacé de vos autres appareils qui l’utilisent.",
     withLangPlace: "Effacer aussi la langue et la ville",
     keptLangPlace: "La langue et la ville restent, sauf si vous les choisissez.",
     keptDownloads: "Les récitations et les mushafs téléchargés restent.",
+    keptSettings: "Vos réglages et vos alertes restent tels quels.",
     noUndo: "Ce qui est effacé ne peut pas être récupéré, sauf depuis une sauvegarde faite auparavant.",
     confirmYes: "Effacer",
     cancel: "Annuler",
@@ -196,14 +198,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "Los marcadores, las notas y tu último lugar de lectura",
       "Tu porción diaria, la jatma, el plan de memorización y sus repasos",
-      "Tu progreso en las lecciones, las metas, las oraciones marcadas, el tasbih, los adhkar y los días de ayuno por recuperar",
+      "Tu progreso en las lecciones, las metas, las oraciones marcadas, las cuentas del tasbih y los adhkar, y los días de ayuno por recuperar",
       "El orden de «Tu día» y tu estado de hoy",
-      "Tus ajustes y avisos, que vuelven a como estaban al principio",
     ],
     icloud: "Y de tu copia en iCloud, así que también puede borrarse de tus otros dispositivos que la usan.",
     withLangPlace: "Borrar también el idioma y la ciudad",
     keptLangPlace: "El idioma y la ciudad se quedan, salvo que los elijas.",
     keptDownloads: "Las recitaciones y los mushafs descargados se quedan.",
+    keptSettings: "Tus ajustes y avisos se quedan como están.",
     noUndo: "Lo que se borra no se puede recuperar, salvo desde una copia de seguridad que hayas guardado antes.",
     confirmYes: "Borrar",
     cancel: "Cancelar",
@@ -218,14 +220,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "বুকমার্ক, নোট ও শেষ পড়ার জায়গা",
       "দৈনিক অংশ, খতম, হিফজের পরিকল্পনা ও তার পুনরাবৃত্তি",
-      "পাঠে অগ্রগতি, লক্ষ্য, চিহ্নিত নামাজ, তাসবিহ, যিকির ও কাজা রোজা",
+      "পাঠে অগ্রগতি, লক্ষ্য, চিহ্নিত নামাজ, তাসবিহ ও যিকিরের গণনা, ও কাজা রোজা",
       "«আপনার দিন»-এর বিন্যাস ও আজ আপনার অবস্থা",
-      "আপনার সেটিংস ও সতর্কতা, যা শুরুর মতো হয়ে যাবে",
     ],
     icloud: "আর আপনার আইক্লাউড কপি থেকেও, তাই যে অন্য ডিভাইসগুলো এটি ব্যবহার করে সেগুলো থেকেও মুছে যেতে পারে।",
     withLangPlace: "ভাষা ও শহরও মুছুন",
     keptLangPlace: "আপনি বেছে না নিলে ভাষা ও শহর থেকে যাবে।",
     keptDownloads: "ডাউনলোড করা তিলাওয়াত ও মুসহাফ থেকে যাবে।",
+    keptSettings: "আপনার সেটিংস ও সতর্কতা যেমন আছে তেমনই থাকবে।",
     noUndo: "যা মুছে যায় তা ফেরত আনা যায় না, তবে আগে সংরক্ষণ করা ব্যাকআপ থেকে আনা যায়।",
     confirmYes: "মুছুন",
     cancel: "বাতিল",
@@ -240,14 +242,14 @@ const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
     items: [
       "बुकमार्क, नोट्स और पढ़ने की आख़िरी जगह",
       "रोज़ का विर्द, ख़त्म, हिफ़्ज़ की योजना और उसका दोहराव",
-      "पाठों में प्रगति, लक्ष्य, चिह्नित नमाज़ें, तस्बीह, अज़कार और क़ज़ा रोज़े",
+      "पाठों में प्रगति, लक्ष्य, चिह्नित नमाज़ें, तस्बीह और अज़कार की गिनती, और क़ज़ा रोज़े",
       "«आपका दिन» की व्यवस्था और आज आपकी स्थिति",
-      "आपकी सेटिंग्स और सूचनाएँ, जो पहली बार जैसी हो जाएँगी",
     ],
     icloud: "और आपकी आईक्लाउड कॉपी से भी, इसलिए यह आपके उन दूसरे डिवाइसों से भी मिट सकता है जो इसे इस्तेमाल करते हैं।",
     withLangPlace: "भाषा और शहर भी मिटाएँ",
     keptLangPlace: "जब तक आप इन्हें न चुनें, भाषा और शहर बने रहेंगे।",
     keptDownloads: "डाउनलोड की गई तिलावतें और मुसहफ़ बने रहेंगे।",
+    keptSettings: "आपकी सेटिंग्स और सूचनाएँ जैसी हैं वैसी ही रहेंगी।",
     noUndo: "जो मिट जाता है वह वापस नहीं आ सकता, सिवाय उस बैकअप के जो आपने पहले सहेजा हो।",
     confirmYes: "मिटाएँ",
     cancel: "रद्द करें",
