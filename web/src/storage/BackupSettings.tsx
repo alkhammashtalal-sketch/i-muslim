@@ -1,12 +1,14 @@
 // «بياناتك» in the settings of the iOS/Android app (add-on 0072-add25 §5): «نسخة احتياطية من بياناتي» writes the data
 // as a JSON file in the app's cache folder and hands it to the share sheet («Save to Files», AirDrop, …); «استعادة من
 // نسخة» reads a file the person picks, checks it strictly (./backup.ts), asks once, writes it and opens the app again.
-// Shown in the app only (SettingsSheet, behind isNative()). Nothing goes to a server.
+// Shown in the app only (SettingsSheet, behind isNative()). Nothing goes to a server. Under the line, the iPhone's
+// switch for its iCloud copy, or Android's line on its Auto Backup (./SyncSettings.tsx, add-on 0072-add174 §5).
 import { useRef, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { backupFileName, makeBackup, parseBackup, restoreBackup } from './backup'
 import { BACKUP_TEXT } from './backup-strings'
 import { storageStatus } from './device'
+import { SyncSettings } from './SyncSettings'
 
 export function BackupSettings({ lang }: { lang: Lang }) {
   const t = BACKUP_TEXT[lang] ?? BACKUP_TEXT.ar
@@ -74,6 +76,8 @@ export function BackupSettings({ lang }: { lang: Lang }) {
     <section className="v2-set-section" aria-labelledby="set-data" data-testid="backup-settings">
       <h3 id="set-data">{t.section}</h3>
       <p className="v2-set-hint">{t.hint}</p>
+      {/* the iPhone's «مزامنة آي كلاود», or Android's Auto Backup line (add-on 0072-add174 §5) */}
+      <SyncSettings lang={lang} />
       <div className="v2-set-group">
         <button type="button" className="v2-set-row" disabled={busy || !ready} onClick={() => void save()} data-testid="backup-save">
           <span className="v2-set-label">{t.backup}</span>

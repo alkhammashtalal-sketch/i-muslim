@@ -2,10 +2,11 @@
 // apart from cloud.ts, which loads before the first screen; this file loads with the settings.
 import { registerPlugin } from '@capacitor/core'
 import { platform } from '../native/platform'
-import { CLOUD_KEYS, ICLOUD_SYNC, parseEntry, readStamps, silenceCloud, toCloud, type CloudApi, type CloudKey, type Stamps } from './cloud'
+import { CLOUD_KEYS, ICLOUD_SYNC, parseEntry, readStamps, silenceCloud, syncOn, toCloud, type CloudApi, type CloudKey, type Stamps } from './cloud'
 import { deviceStorage, STAMPS_KEY, type KeyValue } from './device'
 
-/** iCloud's copy is on here: the iPhone app, the switch on, and the device signed in to iCloud. */
+/** iCloud's copy may hold the person's data here: the iPhone app, the build's switch on, and the device signed in to
+ *  iCloud; whatever «مزامنة آي كلاود» says, since a copy made before it was turned off is erased too (eraseCloud). */
 export async function cloudOn(opts?: { cloud?: CloudApi; ios?: boolean }): Promise<boolean> {
   if (!ICLOUD_SYNC || !(opts?.ios ?? platform() === 'ios')) return false
   try {
@@ -21,7 +22,9 @@ export async function cloudOn(opts?: { cloud?: CloudApi; ios?: boolean }): Promi
  *  and no adds, so no bookmark or goal id stays behind in iCloud, and another phone that merges it takes the erase (its
  *  own writes made after it stay newer). Nothing goes to our server. From here on this launch's live copy is silent.
  *  Returns the stamps to keep, which the caller writes after the erase on the phone; null when there is no iCloud copy
- *  here. Throws when a key could not be written: the caller then erases nothing on the phone. */
+ *  here. Throws when a key could not be written: the caller then erases nothing on the phone.
+ *  With «مزامنة آي كلاود» off, only the erasing goes (the keys written null): nothing of what stays is copied, and the
+ *  activity erased here cannot come back from iCloud when the switch is turned on again. */
 export async function eraseCloud(opts: {
   after: (key: CloudKey) => string | null | undefined
   cloud?: CloudApi
@@ -45,9 +48,10 @@ export async function eraseCloud(opts: {
   const t = (opts.now ?? Date.now)()
   const out: Stamps = { ...st, clock: c, init: true, contact: true, keys: { ...st.keys }, x: { ...st.x }, a: { ...st.a }, own: { ...st.own }, held: { ...st.held }, ownItems: { ...st.ownItems }, acct: { ...st.acct }, acctItems: { ...st.acctItems } }
   delete out.emptyAt
+  const on = syncOn(storage)
   for (const key of Object.keys(CLOUD_KEYS) as CloudKey[]) {
     const after = opts.after(key)
-    if (after === undefined) continue
+    if (after === undefined || (after !== null && !on)) continue
     const v = toCloud(key, after)
     const r = await cloud.set({ key, value: JSON.stringify({ c, t, d: st.dev, v, x: {}, a: {} }) })
     if (!r.ok) throw new Error(`iCloud: ${key} was not written`)

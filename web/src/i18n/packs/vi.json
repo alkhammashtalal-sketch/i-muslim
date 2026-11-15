@@ -769,7 +769,7 @@
   "savedTitle": "Đã lưu",
   "tabBookmarks": "Dấu trang ({n})",
   "tabNotes": "Ghi chú ({n})",
-  "savedPrivacy": "Dấu trang và ghi chú của bạn chỉ được lưu trên điện thoại của bạn và không bao giờ đến với chúng tôi.",
+  "savedPrivacy": "Dấu trang và ghi chú của bạn được lưu trên điện thoại của bạn và không bao giờ đến với chúng tôi.",
   "today": "Hôm nay",
   "yesterday": "Hôm qua",
   "daysAgo": "{n} ngày trước",
@@ -787,7 +787,7 @@
   "bookmarkRemoved": "Đã xóa dấu trang",
   "noteTitle": "Ghi chú về câu Kinh",
   "noteLabel": "Ghi chú của bạn về câu Kinh",
-  "notePrivacy": "Ghi chú chỉ ở trên điện thoại của bạn và không bao giờ đến với chúng tôi.",
+  "notePrivacy": "Ghi chú được lưu trên điện thoại của bạn và không bao giờ đến với chúng tôi.",
   "noteSave": "Lưu ghi chú",
   "noteDelete": "Xóa ghi chú",
   "noteSaved": "Đã lưu ghi chú",
@@ -1155,7 +1155,7 @@
   "presets.1": "Các lễ nguyện Sunnah thường lệ",
   "presets.2": "Một trang Kinh Qur'an",
   "presets.3": "Azkar buổi sáng và buổi chiều",
-  "privacyGoals": "Các mục tiêu của bạn chỉ được lưu trên điện thoại và không đến với chúng tôi.",
+  "privacyGoals": "Các mục tiêu của bạn được lưu trên điện thoại và không đến với chúng tôi.",
   "mosquesTitle": "Masjid",
   "around": "Quanh bạn",
   "within": "trong phạm vi {d}",
@@ -2608,7 +2608,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Dữ liệu của bạn",
-  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn được lưu trên thiết bị này. Trên iPhone, nếu iCloud đang bật, dấu trang, phần đọc hằng ngày và một số cài đặt của bạn được sao chép vào tài khoản iCloud của bạn; ghi chú không được sao chép lên đó. Nếu bạn đã bật sao lưu điện thoại, tất cả cũng có thể nằm trong bản sao lưu mà hệ thống điện thoại của bạn tạo ra. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
+  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn được lưu trên thiết bị này. Nếu bạn đã bật sao lưu điện thoại, tất cả cũng có thể nằm trong bản sao lưu mà hệ thống điện thoại của bạn tạo ra. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
   "backup": "Sao lưu dữ liệu của tôi",
   "restore": "Khôi phục từ bản sao lưu",
   "confirm": "Dữ liệu trong tệp sẽ thay thế dữ liệu tương ứng trên thiết bị này, rồi ứng dụng sẽ mở lại.",
@@ -2618,6 +2618,13 @@
   "failed": "Hiện không thể thực hiện, và không có gì thay đổi.",
   "fileTitle": "Bản sao lưu dữ liệu Muslim",
   "later": "Lần này không tải được dữ liệu của bạn; sao lưu và khôi phục sẽ có khi bạn mở lại ứng dụng."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Đồng bộ iCloud",
+  "on": "Dấu trang và chỗ đọc gần nhất, Wird hằng ngày, Khatm, kế hoạch học thuộc và các lần ôn, cùng một số cài đặt của bạn được sao chép vào tài khoản iCloud của bạn, để bạn thấy chúng khi mở ứng dụng trên các thiết bị khác dùng cùng tài khoản, và trên điện thoại mới. Ghi chú không được sao chép lên đó.",
+  "off": "Đồng bộ đang tắt trên thiết bị này: không có gì được sao chép từ đây lên iCloud, và không có gì được lấy từ đó về. Những gì đã sao chép trước đó vẫn ở trong tài khoản của bạn, trừ những gì bạn xóa bằng “Xóa hoạt động của tôi”.",
+  "noAccount": "iCloud chưa bật trên thiết bị này, nên không có gì được sao chép lên đó.",
+  "android": "Trên Android không có đồng bộ giữa các thiết bị. Nếu sao lưu của Google đang bật trong cài đặt điện thoại, hệ thống lưu dữ liệu của bạn vào tài khoản Google tối đa mỗi ngày một lần, và trả lại khi bạn cài lại ứng dụng, hoặc trên điện thoại mới dùng cùng tài khoản. Đây không phải đồng bộ trực tiếp: những gì bạn đổi trên một điện thoại không hiện trên điện thoại khác. Các bài đọc, Mushaf và âm báo đã tải xuống không nằm trong đó; chúng được tải lại."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Các quan điểm và người chủ trương",

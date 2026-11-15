@@ -13,6 +13,9 @@ import { registerPack } from '../../web/src/i18n/pack-core'
 import { PROMISE, PROMISE_LINES, promiseLines, type PromiseText } from '../../web/src/trust/promise-strings'
 import { ERASE_TEXT, joinSentences, type EraseText } from '../../web/src/storage/erase-strings'
 import { BACKUP_TEXT } from '../../web/src/storage/backup-strings'
+import { SYNC_TEXT } from '../../web/src/storage/sync-strings'
+import { READING as READING_TEXT } from '../../web/src/v2/reading/strings'
+import { TODAY as TODAY_TEXT } from '../../web/src/v2/daily/strings-today'
 import { ACTIVITY_FIELDS, ACTIVITY_KEYS, ALERT_KEYS, cloudAfter, createEraseFlow, eraseActivity, erasedKey, isJuzKey, keptKey, LANG_KEYS, NOT_ERASED, partKept, PLACE_KEYS, PLACE_PREFIX, planErase, SETTINGS_KEY, SETTINGS_KEYS, type EraseDeps, type EraseOptions } from '../../web/src/storage/erase'
 import { CLOUD_KEYS, ICLOUD_SYNC, mergeKey, parseEntry, readStamps, startCloud, toCloud, unsilenceForTests, type CloudApi, type CloudKey } from '../../web/src/storage/cloud'
 import { cloudOn, eraseCloud } from '../../web/src/storage/erase-cloud'
@@ -139,24 +142,32 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
   })
 
   it('the person’s data layer and its erase call no server', () => {
-    for (const f of ['web/src/storage/device.ts', 'web/src/storage/cloud.ts', 'web/src/storage/backup.ts', 'web/src/storage/erase.ts', 'web/src/storage/erase-cloud.ts', 'web/src/storage/EraseSettings.tsx']) {
+    for (const f of ['web/src/storage/device.ts', 'web/src/storage/cloud.ts', 'web/src/storage/backup.ts', 'web/src/storage/erase.ts', 'web/src/storage/erase-cloud.ts', 'web/src/storage/EraseSettings.tsx', 'web/src/storage/cloud-fit.ts', 'web/src/storage/SyncSettings.tsx']) {
       const s = read(f)
       expect(s, f).not.toMatch(/\bfetch\(|from '\.\.\/api\/|XMLHttpRequest|navigator\.sendBeacon/)
     }
   })
 
-  it('«بياناتك» says where the data is, as the code keeps it: on this device; on the iPhone in the person’s iCloud but the notes; in the phone’s own backup if turned on', () => {
+  it('«بياناتك» says where the data is, as the code keeps it: on this device; in the phone’s own backup if turned on; the iPhone’s iCloud copy under its switch (add174 #7), but the notes', () => {
     expect(BACKUP_TEXT.ar.hint).toBe(
-      'تُحفظ علاماتك وملاحظاتك وورْدك وإعداداتك على هذا الجهاز. وفي الآيفون تُنسخ علاماتك وورْدك وبعض إعداداتك إلى حسابك في آي كلاود إن كان مفعّلًا، ولا تُنسخ الملاحظات إليه. وقد تدخل كلها في النسخة الاحتياطية التي يصنعها نظام جوالك إن فعّلتها. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
+      'تُحفظ علاماتك وملاحظاتك وورْدك وإعداداتك على هذا الجهاز. وقد تدخل كلها في النسخة الاحتياطية التي يصنعها نظام جوالك إن فعّلتها. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
     )
     // no «on this device alone, sent nowhere» in any language: iCloud and the phone's backup both take a copy
     loadPacks()
     expect(BACKUP_TEXT.ar.hint).not.toMatch(/وحده|أي مكان/)
     expect(BACKUP_TEXT.en.hint).not.toMatch(/\balone\b|nowhere/i)
     for (const l of ALL_LANGS) expect(BACKUP_TEXT[l].hint, l).not.toBe(l === 'en' ? '' : BACKUP_TEXT.en.hint)
-    // the iPhone: the bookmarks, the portion and the settings go to iCloud while the switch is on; the notes never
+    // the iPhone (SyncSettings under «بياناتك», shown while the switch is on): the bookmarks, the last place read, the
+    // khatma, the wird and the memorisation plan and some settings go to iCloud; the notes never
+    expect(SYNC_TEXT.ar.on).toBe(
+      'تُنسخ علاماتك وآخر موضع قرأته، والورد والختمة وخطة الحفظ ومراجعتها، وبعض إعداداتك، إلى حسابك في آي كلاود، فتجدها حين تفتح التطبيق على أجهزتك الأخرى بالحساب نفسه وعلى جوالك الجديد. ولا تُنسخ الملاحظات إليه.',
+    )
     expect(ICLOUD_SYNC).toBe(true)
-    expect(CLOUD_KEYS['muslim.reading.v1']).toBe('reading')
+    expect(CLOUD_KEYS['muslim.reading.v1']).toBe('reading') // the bookmarks and the khatma
+    expect(CLOUD_KEYS['imuslim.reader.v1']).toBe('fields') // the last place read
+    expect(CLOUD_KEYS['muslim.wird.v1']).toBe('plan') // the wird: the memorisation plan
+    expect(CLOUD_KEYS['muslim.wird.cards.v1']).toBe('cards') // and its reviews
+    expect(CLOUD_KEYS['imuslim.hifz.j01.v1']).toBe('cards')
     expect(CLOUD_KEYS[SETTINGS_KEY as CloudKey]).toBe('newest')
     const sent = JSON.parse(toCloud('muslim.reading.v1', READING) ?? 'null')
     expect(sent.notes).toBeUndefined()
@@ -164,8 +175,9 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
     expect(sent.ward).toBeTruthy()
     // «بعض إعداداتك»: not all of them go
     expect(SETTINGS_KEYS.some((k) => !(k in CLOUD_KEYS))).toBe(true)
-    // the phone's own backup: Android backs up the data (no <include>, the preferences not left out); the iPhone keeps
-    // it in UserDefaults, and the app leaves out of the backup only the downloaded recitations and alert sounds
+    // the phone's own backup: Android backs up the data (no <include>, the preferences not left out; only what is
+    // downloaded again is left out, add174 #7); the iPhone keeps it in UserDefaults, and the app leaves out of the
+    // backup only the downloaded recitations and alert sounds
     expect(read('web/android/app/src/main/AndroidManifest.xml')).toMatch(/android:allowBackup="true"/)
     for (const x of ['backup_rules.xml', 'data_extraction_rules.xml']) {
       const xml = read(`web/android/app/src/main/res/xml/${x}`).replace(/<!--[\s\S]*?-->/g, '')
@@ -173,6 +185,29 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
     }
     const excluded = files(path.join(ROOT, 'web/ios/App'), /\.swift$/).filter((f) => /isExcludedFromBackup = true/.test(fs.readFileSync(f, 'utf8')))
     expect(excluded.map((f) => path.basename(f)).sort()).toEqual(['AlertSoundsPlugin.swift', 'RecitationStorePlugin.swift'])
+  })
+
+  it('«on your phone», never «only»: the bookmarks, the notes and the goals lines in 32 languages (decision 117: the notes skip iCloud but are in the phone’s own backup when it is on)', () => {
+    loadPacks()
+    expect(READING_TEXT.ar.notePrivacy).toBe('تبقى على جوالك، ولا تصلنا.')
+    expect(READING_TEXT.ar.savedPrivacy).toBe('علاماتك وملاحظاتك محفوظة على جوالك، ولا تصلنا.')
+    expect(TODAY_TEXT.ar.privacyGoals).toBe('أهدافك محفوظة على جوالك، ولا تصلنا.')
+    // the notes stay off iCloud (what «تبقى على جوالك» rests on), but go into the phone's backup like the rest
+    expect(JSON.parse(toCloud('muslim.reading.v1', READING) ?? 'null').notes).toBeUndefined()
+    // each language's word for «only» / «alone» (strings-review-7.md)
+    const ONLY: Record<string, RegExp> = {
+      ar: /فقط|وحده|وحدها/, en: /\bonly\b|\balone\b/i, ur: /صرف/, id: /\bsaja\b|\bhanya\b/i, ms: /\bsahaja\b|\bhanya\b/i, tr: /yalnızca|sadece/i,
+      fr: /seulement|uniquement/i, es: /(?<!\p{L})s[oó]lo(?!\p{L})|únicamente/iu, bn: /কেবল|শুধু/, hi: /केवल|सिर्फ़|सिर्फ/, am: /ብቻ/, az: /yalnız|ancaq/i,
+      bs: /\bsamo\b/i, de: /\bnur\b|ausschließlich/i, fa: /تنها|فقط/, ha: /kaɗai|kawai/i, it: /\bsolo\b|soltanto/i, ja: /だけ|のみ/, ku: /تەنها|تەنیا/,
+      ml: /മാത്രം/, ps: /یوازې|یواځې|فقط/, pt: /apenas|somente|(?<!\p{L})só(?!\p{L})/iu, ru: /только/i, so: /keliya|kaliya/i, sw: /(?<!\p{L})tu(?!\p{L})/iu,
+      ta: /மட்டு/, th: /เท่านั้น/, tl: /\blamang\b|\blang\b/i, uz: /фақат|faqat/i, vi: /(?<!\p{L})chỉ(?!\p{L})/iu, yo: /\bnikan\b/i, zh: /只|仅/,
+    }
+    expect(Object.keys(ONLY).sort()).toEqual([...ALL_LANGS].sort())
+    for (const l of ALL_LANGS)
+      for (const line of [READING_TEXT[l].notePrivacy, READING_TEXT[l].savedPrivacy, TODAY_TEXT[l].privacyGoals]) {
+        expect(line, l).toBeTruthy()
+        expect(line, `${l}: ${line}`).not.toMatch(ONLY[l])
+      }
   })
 
   it('the daily limit’s code: from the address and the day with a secret, a new one each day, never the address; deleted after seven days by the daily job on next', async () => {
@@ -257,6 +292,10 @@ const KEPT = (k: string) => SETTINGS_KEYS.includes(k) || ALERT_KEYS.includes(k) 
 const READING_AFTER = { favReciters: [7], ward: { reminder: true } }
 const TASBIH_AFTER = { word: 1, limit: 33, custom: 'x', vibrate: false, after: true }
 const READER_AFTER = { mode: 'mushaf', paper: 'cream', edition: 'hafs' }
+/** The reader after the erase: its choices, and the place marked erased at the erase's time (iCloud merges it field by
+ *  field, add-on 0072-add174 §5), so a place another device read before it does not come back. */
+const MARK = { last: expect.any(String), lastPage: expect.any(String) }
+const READER_ERASED = { ...READER_AFTER, at: MARK }
 
 describe('#12 «احذف نشاطي»: what is erased (decision 104: the activity, not the settings or the alerts)', () => {
   it('every key of the inventory has one group: activity, activity beside preferences, settings, alerts, language and city, downloads', () => {
@@ -280,7 +319,7 @@ describe('#12 «احذف نشاطي»: what is erased (decision 104: the activit
     // goes, its choices stay; the last place read goes, the reader's choices stay
     expect(JSON.parse(s.getItem('muslim.reading.v1')!)).toEqual(READING_AFTER)
     expect(JSON.parse(s.getItem('muslim.tasbih.v1')!)).toEqual(TASBIH_AFTER)
-    expect(JSON.parse(s.getItem('imuslim.reader.v1')!)).toEqual(READER_AFTER)
+    expect(JSON.parse(s.getItem('imuslim.reader.v1')!)).toEqual(READER_ERASED)
     // the settings whole (theme, font size, language), the alerts (the Fajr alarm among them) untouched
     expect(s.getItem(SETTINGS_KEY)).toBe(SETTINGS)
     for (const k of ['muslim.fajrAlarm.v1', 'muslim.adhan.v1', 'muslim.push.v1', 'muslim.alertSound.v1', 'imuslim.reciter.v1', 'muslim.cards.style.v1']) expect(s.getItem(k), k).toBe(before[k])
@@ -300,12 +339,18 @@ describe('#12 «احذف نشاطي»: what is erased (decision 104: the activit
     expect(d.cache.getItem(WEATHER_KEY)).toBeNull()
   })
 
-  it('the plan: a key holding only activity goes whole; one holding only preferences is untouched; a broken one goes', () => {
+  it('the plan: a key holding only activity goes whole; a broken one goes; the reader keeps only the erase’s mark of its place, held or not (iCloud may hold another device’s)', () => {
     const o: EraseOptions = { withLangPlace: false }
-    expect(planErase(new Map([['imuslim.reader.v1', '{"last":{"sura":1,"aya":1}}']]), o).remove).toEqual(['imuslim.reader.v1'])
-    expect(planErase(new Map([['imuslim.reader.v1', '{"mode":"ayah"}']]), o)).toEqual({ remove: [], write: {}, keep: ['imuslim.reader.v1'] })
+    const AT = '2026-11-15T10:00:00.000Z'
+    const mark = JSON.stringify({ at: { last: AT, lastPage: AT } })
+    expect(planErase(new Map([['imuslim.reader.v1', '{"last":{"sura":1,"aya":1}}']]), o, AT)).toEqual({ remove: [], write: { 'imuslim.reader.v1': mark }, keep: [] })
+    expect(planErase(new Map([['imuslim.reader.v1', '{"mode":"ayah","at":{"mode":"2026-11-01T00:00:00.000Z"}}']]), o, AT).write['imuslim.reader.v1']).toBe(
+      JSON.stringify({ mode: 'ayah', at: { mode: '2026-11-01T00:00:00.000Z', last: AT, lastPage: AT } }),
+    )
+    expect(planErase(new Map([['muslim.goals.v1', '[]']]), o, AT).write).toEqual({ 'imuslim.reader.v1': mark })
     expect(partKept('muslim.tasbih.v1', 'not json', o)).toBeNull()
-    expect(planErase(new Map([['storage.moved.v1', 'x'], ['sky-weather-cache.v1', 'x']]), o)).toEqual({ remove: [], write: {}, keep: [] })
+    expect(partKept('imuslim.reader.v1', 'not json', o, AT)).toBe(mark)
+    expect(planErase(new Map([['storage.moved.v1', 'x'], ['sky-weather-cache.v1', 'x']]), o, AT)).toEqual({ remove: [], write: { 'imuslim.reader.v1': mark }, keep: [] })
     expect(planErase(new Map([[SETTINGS_KEY, '{"lang":"ar","content":"ar"}']]), { withLangPlace: true }).remove).toEqual([SETTINGS_KEY])
     expect(keptKey('muslim.place.v1', o)).toBe(true)
     expect(keptKey('muslim.place.v1', { withLangPlace: true })).toBe(false)
@@ -358,10 +403,11 @@ describe('#12 «احذف نشاطي»: iCloud’s copy, through the one list CLO
     return { cloud, s }
   }
 
-  /** What iCloud holds for a key after the erase: the reader's choices (two copies: the newest wins), nothing for an
-   *  erased key or one merged item by item (bookmarks, tasbih), and no write at all for a key that stays. */
+  /** What iCloud holds for a key after the erase: the reader's choices with the place marked erased (merged field by
+   *  field), nothing for an erased key or one merged item by item (bookmarks, tasbih), and no write at all for a key
+   *  that stays. */
   const expected = (k: CloudKey, o: EraseOptions): string | null | undefined =>
-    k === 'imuslim.reader.v1' ? JSON.stringify(READER_AFTER) : ERASED(k) || PART(k) ? null : k === SETTINGS_KEY && o.withLangPlace ? JSON.stringify({ fontSize: 'lg', simple: true, look: 'sky' }) : undefined
+    k === 'imuslim.reader.v1' ? 'reader' : ERASED(k) || PART(k) ? null : k === SETTINGS_KEY && o.withLangPlace ? JSON.stringify({ fontSize: 'lg', simple: true, look: 'sky' }) : undefined
 
   it('every erased cloud key written once more, newer than all seen, with no value, tombstones or adds; the settings and alerts not written', async () => {
     const { cloud, s } = setup()
@@ -378,7 +424,8 @@ describe('#12 «احذف نشاطي»: iCloud’s copy, through the one list CLO
       expect(e.d).toBe('me')
       expect(e.x).toEqual({})
       expect(e.a).toEqual({})
-      expect(e.v, k).toBe(expected(k, o))
+      if (k === 'imuslim.reader.v1') expect(JSON.parse(e.v!)).toEqual(READER_ERASED)
+      else expect(e.v, k).toBe(expected(k, o))
     }
     for (const k of ['muslim.adhan.v1', 'imuslim.reciter.v1', 'muslim.sources.v1', SETTINGS_KEY]) expect(cloud.sets, k).not.toContain(k)
     // the stamps kept: this erase as the last write of each key it wrote, nothing of the erased items
@@ -451,7 +498,9 @@ describe('#12 «احذف نشاطي»: iCloud’s copy, through the one list CLO
     for (const k of Object.keys(CLOUD_KEYS)) expect([ERASED(k), PART(k), KEPT(k), isLangPlace(k)].filter(Boolean), k).toHaveLength(1)
     const o = { withLangPlace: false }
     const after = cloudAfter(planErase(new Map(), o), o) // keys this phone never held, which another phone may have put there
-    for (const k of Object.keys(CLOUD_KEYS) as CloudKey[]) expect(after(k), k).toBe(ERASED(k) || PART(k) ? null : undefined)
+    for (const k of Object.keys(CLOUD_KEYS) as CloudKey[])
+      if (k === 'imuslim.reader.v1') expect(JSON.parse(after(k)!)).toEqual({ at: MARK })
+      else expect(after(k), k).toBe(ERASED(k) || PART(k) ? null : undefined)
     expect(read('web/src/storage/erase-cloud.ts')).toMatch(/for \(const key of Object\.keys\(CLOUD_KEYS\) as CloudKey\[\]\) \{\n\s+const after = opts\.after\(key\)/)
     // the erase stays out of the code before the first screen: main-native.tsx loads cloud.ts, not erase-cloud.ts
     expect(read('web/src/main-native.tsx')).not.toMatch(/erase/)

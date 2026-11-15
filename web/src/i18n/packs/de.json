@@ -767,7 +767,7 @@
   "savedTitle": "Gespeichert",
   "tabBookmarks": "Lesezeichen ({n})",
   "tabNotes": "Notizen ({n})",
-  "savedPrivacy": "Ihre Lesezeichen und Notizen bleiben nur auf Ihrem Handy und erreichen uns nie.",
+  "savedPrivacy": "Ihre Lesezeichen und Notizen bleiben auf Ihrem Handy und erreichen uns nie.",
   "today": "Heute",
   "yesterday": "Gestern",
   "daysAgo": "Vor {n} Tagen",
@@ -785,7 +785,7 @@
   "bookmarkRemoved": "Lesezeichen entfernt",
   "noteTitle": "Notiz zum Vers",
   "noteLabel": "Ihre Notiz zum Vers",
-  "notePrivacy": "Sie bleibt nur auf Ihrem Handy und erreicht uns nie.",
+  "notePrivacy": "Sie bleibt auf Ihrem Handy und erreicht uns nie.",
   "noteSave": "Notiz speichern",
   "noteDelete": "Notiz löschen",
   "noteSaved": "Notiz gespeichert",
@@ -1159,7 +1159,7 @@
   "presets.1": "Die regelmäßigen Sunna-Gebete",
   "presets.2": "Eine Seite des Quran",
   "presets.3": "Adhkar für Morgen und Abend",
-  "privacyGoals": "Ihre Ziele bleiben nur auf Ihrem Handy und erreichen uns nicht.",
+  "privacyGoals": "Ihre Ziele bleiben auf Ihrem Handy und erreichen uns nicht.",
   "mosquesTitle": "Moscheen",
   "around": "In Ihrer Nähe",
   "within": "im Umkreis von {d}",
@@ -2619,7 +2619,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Ihre Daten",
-  "hint": "Ihre Lesezeichen, Notizen, Ihr tägliches Pensum und Ihre Einstellungen werden auf diesem Gerät gespeichert. Auf dem iPhone werden Ihre Lesezeichen, Ihr tägliches Pensum und ein Teil Ihrer Einstellungen in Ihr iCloud-Konto kopiert, wenn es eingeschaltet ist; die Notizen werden nicht dorthin kopiert. All das kann auch in der Sicherung enthalten sein, die das System Ihres Telefons anlegt, wenn Sie sie eingeschaltet haben. Sie können eine Kopie davon in einer Datei speichern und auf diesem oder einem anderen Gerät wiederherstellen.",
+  "hint": "Ihre Lesezeichen, Notizen, Ihr tägliches Pensum und Ihre Einstellungen werden auf diesem Gerät gespeichert. All das kann auch in der Sicherung enthalten sein, die das System Ihres Telefons anlegt, wenn Sie sie eingeschaltet haben. Sie können eine Kopie davon in einer Datei speichern und auf diesem oder einem anderen Gerät wiederherstellen.",
   "backup": "Meine Daten sichern",
   "restore": "Aus einer Sicherung wiederherstellen",
   "confirm": "Die Daten in der Datei ersetzen die entsprechenden Daten auf diesem Gerät, dann öffnet sich die App neu.",
@@ -2629,6 +2629,13 @@
   "failed": "Das ging gerade nicht, und nichts wurde geändert.",
   "fileTitle": "Muslim-Datensicherung",
   "later": "Ihre Daten konnten diesmal nicht geladen werden; Sichern und Wiederherstellen sind beim nächsten Öffnen der App verfügbar."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "iCloud-Synchronisierung",
+  "on": "Ihre Lesezeichen und Ihre letzte Lesestelle, Ihr täglicher Abschnitt, die Khatma, der Memorierplan und seine Wiederholungen sowie ein Teil Ihrer Einstellungen werden in Ihr iCloud-Konto kopiert; so finden Sie sie, wenn Sie die App auf Ihren anderen Geräten mit demselben Konto öffnen, und auf einem neuen Telefon. Die Notizen werden nicht dorthin kopiert.",
+  "off": "Die Synchronisierung ist auf diesem Gerät ausgeschaltet: Von hier wird nichts in iCloud kopiert und von dort nichts übernommen. Was vorher kopiert wurde, bleibt in Ihrem Konto, außer was Sie mit „Meine Aktivität löschen“ löschen.",
+  "noAccount": "iCloud ist auf diesem Gerät nicht eingeschaltet, daher wird nichts dorthin kopiert.",
+  "android": "Unter Android gibt es keine Synchronisierung zwischen Geräten. Wenn die Google-Sicherung in den Einstellungen Ihres Telefons eingeschaltet ist, speichert das System Ihre Daten höchstens einmal am Tag in Ihrem Google-Konto und stellt sie wieder her, wenn Sie die App neu installieren oder auf einem neuen Telefon mit demselben Konto. Das ist keine Live-Synchronisierung: Was Sie auf einem Telefon ändern, erscheint nicht auf dem anderen. Heruntergeladene Rezitationen, Mushafe und Hinweistöne gehören nicht dazu; sie werden neu heruntergeladen."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Die Ansichten und wer sie vertrat",
