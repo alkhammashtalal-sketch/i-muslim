@@ -17,8 +17,8 @@
 //   previous and next names, «كل الأسماء», and the name in «القواعد المثلى».
 // - On the home, the card opens in place, with no navigation: the header, the evidence, the first meaning quote and
 //   one saying of the Salaf, then «أكمل القراءة» shows the rest in place (the focus goes to the first part it shows).
-// - Outside Arabic (add-on 0071-add5 §2.3): the name in Arabic alone (no source of ours gives it in Latin letters, and
-//   none is written by the app); the ayah with its meaning in the reader's language from our sources; the quotes and
+// - Outside Arabic (add-on 0071-add5 §2.3; add-on 0072-add177 §3د): the name in Arabic as it is, and under it its
+//   pronunciation in the reader's script and its meaning in the reader's language once reviewed (NameGloss.tsx); the ayah with its meaning in the reader's language from our sources; the quotes and
 //   the readings in Arabic under a line in the reader's language; the tafsir in the reader's language where we have
 //   it (Ibn Kathir abridged in English, Quran Foundation), else the Arabic.
 // - The listen button (add-on 0072-add14, its own branch) in its two places: under the name, «استمع» to the name in its
@@ -55,6 +55,7 @@ import { bookNamesOf, NameSheet, useSuraNames, type Name } from './Names'
 import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
+import { NameGloss, useNamesI18n } from './NameGloss'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { nameDeck } from '../../cards/decks'
@@ -636,6 +637,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const [open, setOpen] = useState(!home)
   const [focusFirst, setFocusFirst] = useState(false)
   const [cards, setCards] = useState(false)
+  const gloss = useNamesI18n()
   // The set of cards from what the card shows (its sections in order), made once per opening.
   const deck = useMemo(() => (cards ? nameDeck(data, parts, lang, !!day) : null), [cards, data, parts, lang, day])
   const moreId = useId()
@@ -713,6 +715,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
           </p>
         )}
         <ShamsaName name={e.name} />
+        {/* Outside Arabic, under the name: its pronunciation and meaning in the reader's language (add-on 0072-add177 §3د). */}
+        <NameGloss name={e.name} n={e.n} place="head" file={gloss.file} lang={gloss.lang} />
         <p className="nc-line" data-testid="name-line">
           {line.map((x, i) => (
             <Fragment key={i}>

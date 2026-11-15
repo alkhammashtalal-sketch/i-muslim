@@ -688,7 +688,12 @@ export async function audit(opts = {}) {
   if (hd) {
     for (const [id, a] of arRows) if (!a.weak && (a.grade || a.attribution)) each('cards', 'hadithBy', 1, (l) => lineCls(l, a, hasTr(l, id) ? trOf(l, id) : null) ?? 'arabicOnly')
   } else T.notes.push('cards: the hadith cards not counted (data/processed/hadith.jsonl absent)')
-  each('cards', 'nameTitle', readJson(P('data/names-daily.json')).entries.length, () => 'arabicOnly')
+  // The name card's title: the Arabic name, and since add-on 0072-add177 §3د its meaning in the reader's language under
+  // it where data/names-i18n/<lang>.json has one (a human book's, or a reviewed method 2 row: scripts/names/i18n-build.mjs).
+  {
+    const gloss = Object.fromEntries(NON_AR.map((l) => [l, has(P(`data/names-i18n/${l}.json`)) ? readJson(P(`data/names-i18n/${l}.json`)).meaning : {}]))
+    for (const e of readJson(P('data/names-daily.json')).entries) each('cards', 'nameTitle', 1, (l) => (gloss[l][String(e.n)] ? (gloss[l][String(e.n)].human ? 'human' : 'machine') : 'arabicOnly'))
+  }
 
   // == native strings: widgets, notifications, Siri (web/ios/App/App/<tag>.lproj, web/android/.../values-xx). ========
   // A key the language's file lacks falls back: on Android to values/ (Arabic), on iOS to the development region (en).

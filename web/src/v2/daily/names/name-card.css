@@ -639,3 +639,44 @@
   font-size: 1.0625rem;
   line-height: 2;
 }
+
+/* Under the name, outside Arabic (add-on 0072-add177 §3د; NameGloss.tsx): its pronunciation in the reader's script, in
+ * the line's gold (#e2c27c, 8:1 on the sky), and its meaning in the paper's cream (#f6eedb, 11:1 on #162d5b), each on
+ * its own line with room between them (no two lines touch); the «ترجمة آلية» mark in the gold, not the paper's grey. */
+.nc-head .ng {
+  position: relative;
+  z-index: 1;
+  margin: 10px 12px 0;
+}
+.nc-head .ng-pron {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  color: var(--nc-gold2);
+}
+.nc-head .ng-pron:lang(ar) {
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  line-height: 2;
+}
+.nc-head .ng-mean {
+  margin: 4px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #f6eedb;
+}
+.nc-head .ng .m2-mark {
+  color: var(--nc-gold2);
+  border-color: rgba(226, 194, 124, 0.55);
+}
+.nc-head .ng-src {
+  display: inline-block;
+  margin-inline-start: 6px;
+  font-size: 0.8125rem;
+  color: var(--nc-gold2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
