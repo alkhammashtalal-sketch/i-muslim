@@ -17,6 +17,11 @@
 //                                                                  not rendered" }, "q": [ayahQuotes], "h": [hadithQuotes],
 //                                                                  "o": [otherQuotes], "k": [keptMore: { ar, why }] } | { "leave": "why the row is
 //                                                                  left out" (decision 37) }, "_translator": "<model>" }
+//   node scripts/translate/sharh-m2.mjs prune <lang>               remove the draft rows (and left-out entries) whose
+//                                                                  field the language's scope no longer asks for (a
+//                                                                  human twin, decisions-1.3 #116; a human explanation),
+//                                                                  printing each id and why; a row in scope is never
+//                                                                  touched
 //
 // `add` takes the Arabic from data/processed/hadith.jsonl itself (byte for byte, by id), builds each row (keptArabic and
 // glossaryTerms computed, never typed) and checks it with checkSharhRow; a chunk with any error is refused whole and
@@ -56,10 +61,9 @@ const orderKey = (id) => {
   const [h, f] = String(id).split(':')
   return Number(h) * 2 + (f === 'benefits' ? 1 : 0)
 }
-function writeFile(lang, d) {
+function writeFile(lang, d, f = fileOf(lang)) {
   d.rows.sort((a, b) => orderKey(a.id) - orderKey(b.id))
   d.left.sort((a, b) => orderKey(a.id) - orderKey(b.id))
-  const f = fileOf(lang)
   fs.mkdirSync(path.dirname(f), { recursive: true })
   const tmp = `${f}.tmp-${process.pid}`
   fs.writeFileSync(tmp, JSON.stringify(d, null, 1) + '\n')
@@ -219,6 +223,42 @@ async function add(lang, chunkFile) {
   console.log(`${lang}: added ${rows.length}, left out ${leaves.length}; ${d.rows.length}/${d.planned.rows} rows (${d.left.length} left out)`)
 }
 
+/** Why a draft id is out of the language's scope, or null when the scope still asks for it. ctx: sharhContext. */
+export function outOfScope(id, ctx) {
+  const [hadith, field] = String(id).split(':')
+  if (ctx.scope.get(hadith)?.includes(field)) return null
+  const twin = ctx.twinHuman?.get(`${hadith}:${field}`)
+  return twin ? `human twin ${twin}` : 'not in the scope: a human explanation, a weak hadith, or not shown by the app'
+}
+
+/** The draft without the rows and left-out entries the scope no longer asks for, and each one removed with why. Pure. */
+export function pruneDraft(d, ctx) {
+  const removed = []
+  const keep = (kind) => (r) => {
+    const reason = outOfScope(r.id, ctx)
+    if (reason) removed.push({ id: r.id, kind, reason })
+    return !reason
+  }
+  return { draft: { ...d, rows: d.rows.filter(keep('row')), left: (d.left ?? []).filter(keep('left')) }, removed }
+}
+
+/** prune <lang>: the draft file rewritten without what left the scope (nothing written when nothing left it). */
+export async function prune(lang, { file = fileOf(lang), ctx = null, log = console.log } = {}) {
+  ctx ??= await sharhContext(lang)
+  if (!fs.existsSync(file)) {
+    log(`${lang}: no draft`)
+    return []
+  }
+  const { draft, removed } = pruneDraft(JSON.parse(fs.readFileSync(file, 'utf8')), ctx)
+  for (const r of removed) log(`${lang}: removed ${r.kind === 'left' ? 'left-out entry ' : ''}${r.id}: ${r.reason}`)
+  if (removed.length) {
+    draft.planned = plannedOf(ctx)
+    writeFile(lang, draft, file)
+  }
+  log(`${lang}: ${removed.length} removed; ${draft.rows.length} rows kept (${draft.left.length} left out)`)
+  return removed
+}
+
 async function status() {
   for (const l of await sharhLangs()) {
     const ctx = await sharhContext(l)
@@ -233,5 +273,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   if (cmd === 'next') await next(lang, Number(arg ?? 10), arg2)
   else if (cmd === 'add') await add(lang, arg)
   else if (cmd === 'status') await status()
-  else throw new Error('status | next <lang> [n] [set] | add <lang> <chunk.json>')
+  else if (cmd === 'prune') await prune(lang)
+  else throw new Error('status | next <lang> [n] [set] | add <lang> <chunk.json> | prune <lang>')
 }
