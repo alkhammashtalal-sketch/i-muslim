@@ -1807,7 +1807,8 @@
   "shareLabel": "Podijeli „{name}“",
   "navLabel": "Allahova imena",
   "pairedBy": "Es-Sa‘di ova dva imena spominje zajedno",
-  "pairOpen": "Idi na „{name}“"
+  "pairOpen": "Idi na „{name}“",
+  "sharhInArabic": "Objašnjenje na arapskom"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikrovi posta",
@@ -2073,7 +2074,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Ovaj hadis nije pronađen u izvoru.",
   "loading": "Preuzima se hadis…",
-  "networkError": "Povezivanje nije uspjelo. Pokušajte ponovo."
+  "networkError": "Povezivanje nije uspjelo. Pokušajte ponovo.",
+  "untranslatedFold": "Hadisi u arapskom tekstu, još nisu prevedeni na vaš jezik ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Izgled vašeg dana",

@@ -4,7 +4,7 @@ import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { describe, expect, it } from 'vitest'
 import dayConfig from '../src/config/hadith-day.json'
-import { dayEligible, dayIndex, daySeq, handleHadith, hadithUrl } from '../src/hadith'
+import { dayEligible, dayIndex, daySeq, daySeqIn, handleHadith, hadithUrl } from '../src/hadith'
 import type { Env } from '../src/index'
 import { SqliteD1 } from './d1-sqlite'
 import { hadithLines } from './hadith-data'
@@ -75,7 +75,12 @@ describe('GET /api/hadith/:id', () => {
 
 describe('GET /api/today', () => {
   it('the tier-1 hadith whose seq is the Riyadh day index modulo N, cached briefly', async () => {
-    const r = await get(envWith(ROWS), '/api/today?lang=en')
+    const ar = await get(envWith(ROWS), '/api/today?lang=ar')
+    expect(ar.body.hadith.ar.id).toBe('100')
+    // outside Arabic, the day's seq among the language's own (add-on 0072-add177 §2): here English's is given to 100
+    const en = daySeqIn('en')!
+    const rows = ROWS.map((x) => (x.id === '100' && x.lang === 'ar' ? { ...x, seq: en } : x))
+    const r = await get(envWith(rows), '/api/today?lang=en')
     expect(r.body.hadith.ar.id).toBe('100')
     expect(r.body.hadith.tr.text).toBe('English text')
     expect(r.body.day).toMatch(/^\d{4}-\d{2}-\d{2}$/)

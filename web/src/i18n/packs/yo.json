@@ -1852,7 +1852,8 @@
   "shareLabel": "Pin «{name}»",
   "navLabel": "Awọn Orukọ Allahu",
   "pairedBy": "Al-Saʿdi so awọn orukọ mejeeji pọ",
-  "pairOpen": "Lọ si «{name}»"
+  "pairOpen": "Lọ si «{name}»",
+  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Awọn iranti awẹ",
@@ -2112,7 +2113,8 @@
   "dorarName": "Dorar.net",
   "notFound": "A ko ri hadiisi yii ninu orisun naa.",
   "loading": "A n gbe hadiisi naa wa…",
-  "networkError": "Ko ṣee ṣe lati sopọ. Ẹ tun gbiyanju."
+  "networkError": "Ko ṣee ṣe lati sopọ. Ẹ tun gbiyanju.",
+  "untranslatedFold": "Awọn hadiisi ni ọrọ Larubawa wọn, ti a ko tii tumọ si ede rẹ ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Irisi ọjọ yin",

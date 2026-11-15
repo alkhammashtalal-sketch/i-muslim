@@ -1762,7 +1762,8 @@
   "shareLabel": "「{name}」を共有",
   "navLabel": "アッラーの御名",
   "pairedBy": "サアディーはこの二つの御名を対にして挙げています",
-  "pairOpen": "「{name}」へ"
+  "pairOpen": "「{name}」へ",
+  "sharhInArabic": "アラビア語の説明"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斎戒のズィクル",
@@ -2022,7 +2023,8 @@
   "dorarName": "Dorar.net",
   "notFound": "典拠にこのハディースは見つかりませんでした。",
   "loading": "ハディースを取得中…",
-  "networkError": "接続できませんでした。もう一度お試しください。"
+  "networkError": "接続できませんでした。もう一度お試しください。",
+  "untranslatedFold": "まだあなたの言語に翻訳されていない、アラビア語原文のハディース（{n}）"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "一日の見た目",

@@ -1881,7 +1881,8 @@
   "shareLabel": "„{name}“ teilen",
   "navLabel": "Die Namen Allahs",
   "pairedBy": "As-Sa‘di nennt die beiden Namen zusammen",
-  "pairOpen": "Zu „{name}“"
+  "pairOpen": "Zu „{name}“",
+  "sharhInArabic": "Die Erklärung auf Arabisch"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar des Fastens",
@@ -2144,7 +2145,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Dieser Hadith wurde in der Quelle nicht gefunden.",
   "loading": "Der Hadith wird geholt…",
-  "networkError": "Keine Verbindung. Versuchen Sie es erneut."
+  "networkError": "Keine Verbindung. Versuchen Sie es erneut.",
+  "untranslatedFold": "Hadithe im arabischen Wortlaut, noch nicht in Ihre Sprache übersetzt ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Das Aussehen Ihres Tages",

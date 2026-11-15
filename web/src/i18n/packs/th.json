@@ -1767,7 +1767,8 @@
   "shareLabel": "แชร์ «{name}»",
   "navLabel": "พระนาม​ของ​อัลลอฮ์",
   "pairedBy": "อัสสะอ์ดีย์กล่าวถึงพระนามทั้งสองนี้คู่กัน",
-  "pairOpen": "ไปที่ «{name}»"
+  "pairOpen": "ไปที่ «{name}»",
+  "sharhInArabic": "คำอธิบายภาษาอาหรับ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "อัซการการถือศีลอด",
@@ -2027,7 +2028,8 @@
   "dorarName": "Dorar.net",
   "notFound": "ไม่พบหะดีษนี้ในแหล่งที่มา",
   "loading": "กำลังดึงหะดีษ…",
-  "networkError": "เชื่อมต่อไม่ได้ ลองอีกครั้ง"
+  "networkError": "เชื่อมต่อไม่ได้ ลองอีกครั้ง",
+  "untranslatedFold": "หะดีษในตัวบทภาษาอาหรับ ยังไม่ได้แปลเป็นภาษาของคุณ ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "รูปลักษณ์ของวันคุณ",

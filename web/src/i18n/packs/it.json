@@ -1914,7 +1914,8 @@
   "shareLabel": "Condividi «{name}»",
   "navLabel": "I Nomi di Allah",
   "pairedBy": "Al-Saʿdi accosta i due nomi",
-  "pairOpen": "Vai a «{name}»"
+  "pairOpen": "Vai a «{name}»",
+  "sharhInArabic": "La spiegazione in arabo"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar del digiuno",
@@ -2180,7 +2181,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Questo hadith non è stato trovato nella fonte.",
   "loading": "Recupero dell’hadith…",
-  "networkError": "Impossibile connettersi. Riprova."
+  "networkError": "Impossibile connettersi. Riprova.",
+  "untranslatedFold": "Hadith nel loro testo arabo, non ancora tradotti nella tua lingua ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "L’aspetto della tua giornata",

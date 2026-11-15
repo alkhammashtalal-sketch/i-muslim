@@ -1789,7 +1789,8 @@
   "shareLabel": "Поделиться «{name}»",
   "navLabel": "Имена Аллаха",
   "pairedBy": "Ас-Саади упоминает эти два имени вместе",
-  "pairOpen": "Перейти к «{name}»"
+  "pairOpen": "Перейти к «{name}»",
+  "sharhInArabic": "Разъяснение на арабском"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Азкары поста",
@@ -2058,7 +2059,8 @@
   "dorarName": "Dorar.net («ад-Дурар ас-Сания»)",
   "notFound": "Этот хадис не найден в источнике.",
   "loading": "Получаем хадис…",
-  "networkError": "Не удалось подключиться. Попробуйте ещё раз."
+  "networkError": "Не удалось подключиться. Попробуйте ещё раз.",
+  "untranslatedFold": "Хадисы в арабском тексте, ещё не переведённые на ваш язык ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Вид вашего дня",

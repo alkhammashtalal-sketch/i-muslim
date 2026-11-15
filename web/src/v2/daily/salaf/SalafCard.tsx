@@ -13,7 +13,7 @@
 import { lazy, useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { IcShare } from '../../reading/icons'
-import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
+import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafOfDayIn, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
 import { hadithPath, navigate } from '../../../quran/route'
 import { contentDir } from '../../lang/served'
 import { HADITH } from '../../hadith/strings'
@@ -239,15 +239,21 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
 export function SalafCard() {
   const { lang, content, t } = useI18n()
   const view = useCardView()
-  const [card] = useState(() => salafOfDay())
-  const [day] = useState(() => salafDay())
+  // One date per visit of the page, as the other day cards.
+  const [now] = useState(() => Date.now())
+  const [day] = useState(() => salafDay(now))
   const [sharing, setSharing] = useState(false)
   const [cards, setCards] = useState(false)
-  const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   // outside Arabic, the card shows in a language whose rows are reviewed (add-on 0072-add163 §ب), in its words once read
   const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : null
   const m2 = useMethod2(trLang ?? 'ar')
+  // outside Arabic, the day's card only among those whose saying has its meaning in the language (add-on 0072-add177 §2)
+  const card = useMemo(
+    () => (trLang ? (m2 ? salafOfDayIn((c) => !!salafIn(m2, trLang, c.n)?.card?.text?.trim(), now) : null) : salafOfDay(now)),
+    [trLang, m2, now],
+  )
   const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
+  const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!card || !(salafShown(lang) || inLang)) return null
   // «يومك» compact (add-on 0072-add161 §2): the topic and who said it, in the reader's words where reviewed, else the card's Arabic.
   if (isCompact(view)) {

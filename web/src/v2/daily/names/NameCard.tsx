@@ -640,11 +640,18 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const deck = useMemo(() => (cards ? nameDeck(data, parts, lang, !!day) : null), [cards, data, parts, lang, day])
   const moreId = useId()
 
+  // «اسم الله اليوم» outside Arabic (add-on 0072-add177 §2, Talal 15 November 20:44): on the home the card shows only what
+  // the reader can understand in the language (the name, the ayat with their meaning, the hadiths with HadeethEnc's
+  // translation, and English's Ibn Kathir); the scholars' Arabic words, the readings and the Arabic tafsir are not shown
+  // alone in the card: they are one link away, «الشرح بالعربية», on the name's own page, whole.
+  const trimmed = home && lang !== 'ar'
+  const understood = (x: Loaded) => !trimmed || x.kind === 'ayah' || !!x.h.translation?.text?.trim()
   // The parts by section: the evidence (the ayah or hadith, and the ayah for the meaning), the duas, and the tafsir's ayah.
   const isEvidence = (x: Loaded) => (x.kind === 'ayah' ? x.id === e.ayah || x.id === e.meaningAyah : x.id === e.hadith)
-  const evidence = parts.filter(isEvidence)
-  const duas = parts.filter((x) => !isEvidence(x))
-  const tafsir = parts.find((x): x is Extract<Loaded, { kind: 'ayah' }> => x.kind === 'ayah' && x.tafsir && !!x.p.tafsir?.some((t) => t.key === 'saadi' || t.key === 'katheer'))
+  const evidence = parts.filter(isEvidence).filter(understood)
+  const duas = parts.filter((x) => !isEvidence(x)).filter(understood)
+  const tafsirAny = parts.find((x): x is Extract<Loaded, { kind: 'ayah' }> => x.kind === 'ayah' && x.tafsir && !!x.p.tafsir?.some((t) => t.key === 'saadi' || t.key === 'katheer'))
+  const tafsir = trimmed && lang !== 'en' ? undefined : tafsirAny
   // The ayah «استمع» under the name recites: the evidence ayah itself, when it is shown.
   const nameAyah = evidence.find((x): x is Extract<Loaded, { kind: 'ayah' }> => x.kind === 'ayah' && x.id === e.ayah)
   const meaningOf = (x: Extract<Loaded, { kind: 'ayah' }>) =>
@@ -657,14 +664,18 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   // the last parts of «معنى الاسم عند العلماء» (the three, each under its own label); they take the old reading's place.
   const quoted = data.quoted
   const qparts = quoted ? (['meaning', 'easy', 'deep'] as const).filter((k) => quoted[k]?.length).map((k) => ({ kind: 'qpart' as const, part: k, items: quoted[k] })) : []
-  const meaningItems: ({ kind: 'hadith'; h: ToolHadith } | { kind: 'quote'; q: NameQuote } | { kind: 'qpart'; part: 'meaning' | 'easy' | 'deep'; items: QuotedItem[] })[] = [
-    ...(sunnah ? [{ kind: 'hadith' as const, h: sunnah }] : []),
-    ...meanings.map((q) => ({ kind: 'quote' as const, q })),
-    ...qparts,
-  ]
-  const salaf = shownQuotes(data.salaf)
+  const meaningItems: ({ kind: 'hadith'; h: ToolHadith } | { kind: 'quote'; q: NameQuote } | { kind: 'qpart'; part: 'meaning' | 'easy' | 'deep'; items: QuotedItem[] })[] = trimmed
+    ? sunnah?.translation?.text?.trim()
+      ? [{ kind: 'hadith' as const, h: sunnah }]
+      : []
+    : [...(sunnah ? [{ kind: 'hadith' as const, h: sunnah }] : []), ...meanings.map((q) => ({ kind: 'quote' as const, q })), ...qparts]
+  const salafAll = shownQuotes(data.salaf)
+  const salaf = trimmed ? [] : salafAll
   const heartAny = heartOf(data)
-  const heart = qparts.length && heartAny?.kind === 'readings' ? null : heartAny
+  const heart = trimmed || (qparts.length && heartAny?.kind === 'readings') ? null : heartAny
+  // What the trimmed card leaves on the name's page, in Arabic: then the link «الشرح بالعربية».
+  const arabicElsewhere =
+    trimmed && (meanings.length > 0 || qparts.length > 0 || salafAll.length > 0 || !!heartAny || !!data.khilaf || (!!tafsirAny && !tafsir) || parts.some((x) => !understood(x)))
   const has: Record<SectionKey, number> = { evidence: evidence.length, meaning: meaningItems.length, salaf: salaf.length, heart: heart ? 1 : 0, dua: duas.length, tafsir: tafsir ? 1 : 0 }
   const plan = cardPlan(has, mode)
   const n = (k: SectionKey) => shownCount(k, has[k], open, plan)
@@ -773,7 +784,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
               ),
             )}
             {/* A matter of more than one view on the name (add-on 0072-add157 §2), once the section shows all it has. */}
-            {data.khilaf && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
+            {data.khilaf && !trimmed && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
           </Section>
         )}
         {n('salaf') > 0 && (
@@ -800,6 +811,14 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
           <Section k="tafsir" title={c.tafsir}>
             <TafsirFolds part={tafsir} />
           </Section>
+        )}
+        {arabicElsewhere && (
+          <p className="nc-ar-link-wrap">
+            <a className="nc-ar-link" href={namePath(e.n)} onClick={go(namePath(e.n), home)} data-testid="name-sharh-ar">
+              <span>{c.sharhInArabic}</span>
+              <IcChevron />
+            </a>
+          </p>
         )}
         {!open && plan.more && (
           <div className="nc-more-wrap">

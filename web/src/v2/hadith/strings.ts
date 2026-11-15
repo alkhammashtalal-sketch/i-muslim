@@ -33,6 +33,8 @@ export type HadithStrings = {
   openSource: string
   close: string
   sameTopic: string
+  /** Outside Arabic, over the hadiths with no translation in the reader's language, folded (add-on 0072-add177 §2). */
+  untranslatedFold: string
   weakNote: string
   gradeTitle: string
   gradeLoading: string
@@ -78,6 +80,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'افتح الحديث في موقعه',
     close: 'إغلاق',
     sameTopic: 'أحاديث صحيحة في الموضوع نفسه',
+    untranslatedFold: 'أحاديث بنصها العربي، لم تُترجم بعد إلى لغتك ({n})',
     weakNote: 'لا يُبنى عليه جواب، ويُعرض بدرجته كما في المصدر.',
     gradeTitle: 'درجة الحديث',
     gradeLoading: 'نجيب الحكم من الدرر السنية…',
@@ -121,6 +124,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Open the hadith on its site',
     close: 'Close',
     sameTopic: 'Authentic hadiths on the same topic',
+    untranslatedFold: 'Hadiths in their Arabic text, not yet translated into your language ({n})',
     weakNote: 'No answer is built on it; it is shown with its grade as in the source.',
     gradeTitle: 'Grade of the hadith',
     gradeLoading: 'Fetching the ruling from Dorar…',
@@ -164,6 +168,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'حدیث اس کی سائٹ پر کھولیں',
     close: 'بند کریں',
     sameTopic: 'اسی موضوع پر صحیح احادیث',
+    untranslatedFold: 'عربی متن والی احادیث، جن کا ابھی آپ کی زبان میں ترجمہ نہیں ہوا ({n})',
     weakNote: 'اس پر کوئی جواب نہیں بنایا جاتا؛ یہ ماخذ کے درجے کے ساتھ دکھائی جاتی ہے۔',
     gradeTitle: 'حدیث کا درجہ',
     gradeLoading: 'الدرر السنیہ سے حکم لا رہے ہیں…',
@@ -207,6 +212,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Buka hadis di situsnya',
     close: 'Tutup',
     sameTopic: 'Hadis sahih dengan topik yang sama',
+    untranslatedFold: 'Hadis dengan teks Arab, belum diterjemahkan ke bahasa Anda ({n})',
     weakNote: 'Tidak ada jawaban yang dibangun di atasnya; ditampilkan dengan derajatnya seperti di sumber.',
     gradeTitle: 'Derajat hadis',
     gradeLoading: 'Mengambil hukum dari Dorar…',
@@ -250,6 +256,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Buka hadis di lamannya',
     close: 'Tutup',
     sameTopic: 'Hadis sahih dalam topik yang sama',
+    untranslatedFold: 'Hadis dengan teks Arab, belum diterjemahkan ke bahasa anda ({n})',
     weakNote: 'Tiada jawapan dibina di atasnya; dipaparkan dengan darjatnya seperti dalam sumber.',
     gradeTitle: 'Darjat hadis',
     gradeLoading: 'Mengambil hukum daripada Dorar…',
@@ -293,6 +300,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Hadisi kendi sitesinde aç',
     close: 'Kapat',
     sameTopic: 'Aynı konudaki sahih hadisler',
+    untranslatedFold: 'Arapça metniyle hadisler, henüz dilinize çevrilmedi ({n})',
     weakNote: 'Üzerine cevap kurulmaz; kaynaktaki derecesiyle gösterilir.',
     gradeTitle: 'Hadisin derecesi',
     gradeLoading: 'Hüküm ed-Dürer’den getiriliyor…',
@@ -336,6 +344,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Ouvrir le hadith sur son site',
     close: 'Fermer',
     sameTopic: 'Hadiths authentiques sur le même sujet',
+    untranslatedFold: 'Hadiths dans leur texte arabe, pas encore traduits dans votre langue ({n})',
     weakNote: 'Aucune réponse ne s’appuie sur lui ; il est affiché avec son degré tel que dans la source.',
     gradeTitle: 'Degré du hadith',
     gradeLoading: 'Récupération du jugement depuis Dorar…',
@@ -379,6 +388,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'Abrir el hadiz en su sitio',
     close: 'Cerrar',
     sameTopic: 'Hadices auténticos sobre el mismo tema',
+    untranslatedFold: 'Hadices en su texto árabe, aún sin traducir a su idioma ({n})',
     weakNote: 'No se construye ninguna respuesta sobre él; se muestra con su grado como en la fuente.',
     gradeTitle: 'Grado del hadiz',
     gradeLoading: 'Trayendo el juicio de Dorar…',
@@ -422,6 +432,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'হাদীসটি তার সাইটে খুলুন',
     close: 'বন্ধ করুন',
     sameTopic: 'একই বিষয়ে সহীহ হাদীস',
+    untranslatedFold: 'আরবি মূলপাঠে হাদীস, এখনো আপনার ভাষায় অনূদিত হয়নি ({n})',
     weakNote: 'এর উপর কোনো উত্তর গড়া হয় না; উৎসের মান সহ দেখানো হয়।',
     gradeTitle: 'হাদীসের মান',
     gradeLoading: 'আদ-দুরার থেকে হুকুম আনা হচ্ছে…',
@@ -465,6 +476,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     openSource: 'हदीस उसकी साइट पर खोलें',
     close: 'बंद करें',
     sameTopic: 'इसी विषय पर सहीह हदीसें',
+    untranslatedFold: 'अरबी पाठ वाली हदीसें, जिनका अभी आपकी भाषा में अनुवाद नहीं हुआ ({n})',
     weakNote: 'इस पर कोई उत्तर नहीं बनाया जाता; यह स्रोत के दर्जे के साथ दिखाई जाती है।',
     gradeTitle: 'हदीस का दर्जा',
     gradeLoading: 'अद-दुरर से हुक्म ला रहे हैं…',

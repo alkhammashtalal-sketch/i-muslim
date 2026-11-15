@@ -1863,7 +1863,8 @@
   "shareLabel": "Ibahagi ang «{name}»",
   "navLabel": "Ang mga Pangalan ni Allāh",
   "pairedBy": "Ipinapares ni al-Saʿdi ang dalawang pangalang ito",
-  "pairOpen": "Pumunta sa «{name}»"
+  "pairOpen": "Pumunta sa «{name}»",
+  "sharhInArabic": "Ang paliwanag sa Arabe"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkār sa pag-aayuno",
@@ -2126,7 +2127,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Hindi natagpuan ang ḥadīth na ito sa pinagmulan.",
   "loading": "Kinukuha ang ḥadīth…",
-  "networkError": "Hindi makakonekta. Subukang muli."
+  "networkError": "Hindi makakonekta. Subukang muli.",
+  "untranslatedFold": "Mga ḥadīth sa tekstong Arabe nito, hindi pa naisasalin sa iyong wika ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Ang itsura ng araw mo",

@@ -1822,7 +1822,8 @@
   "shareLabel": "Shiriki «{name}»",
   "navLabel": "Majina ya Allah",
   "pairedBy": "As-Sa‘di huyataja majina haya mawili pamoja",
-  "pairOpen": "Nenda kwa «{name}»"
+  "pairOpen": "Nenda kwa «{name}»",
+  "sharhInArabic": "Maelezo kwa Kiarabu"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkari za funga",
@@ -2085,7 +2086,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Hadithi hii haikupatikana katika chanzo.",
   "loading": "Inaleta hadithi…",
-  "networkError": "Imeshindwa kuunganisha. Jaribu tena."
+  "networkError": "Imeshindwa kuunganisha. Jaribu tena.",
+  "untranslatedFold": "Hadithi kwa maandishi yake ya Kiarabu, bado hazijatafsiriwa kwa lugha yako ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Mwonekano wa siku yako",

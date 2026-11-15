@@ -1778,7 +1778,8 @@
   "shareLabel": "«{name}» ஐப் பகிர்",
   "navLabel": "அல்லாஹ்வின் திருநாமங்கள்",
   "pairedBy": "அஸ்-ஸஅதீ இவ்விரு திருநாமங்களையும் சேர்த்தே கூறுகிறார்",
-  "pairOpen": "«{name}» க்குச் செல்க"
+  "pairOpen": "«{name}» க்குச் செல்க",
+  "sharhInArabic": "அரபியில் விளக்கம்"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "நோன்பின் அத்கார்",
@@ -2041,7 +2042,8 @@
   "dorarName": "Dorar.net",
   "notFound": "இந்த ஹதீஸ் மூலத்தில் காணப்படவில்லை.",
   "loading": "ஹதீஸைப் பெறுகிறது…",
-  "networkError": "இணைக்க முடியவில்லை. மீண்டும் முயலுங்கள்."
+  "networkError": "இணைக்க முடியவில்லை. மீண்டும் முயலுங்கள்.",
+  "untranslatedFold": "அரபு மூலத்தில் உள்ள ஹதீஸ்கள், இன்னும் உங்கள் மொழியில் மொழிபெயர்க்கப்படவில்லை ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "உங்கள் நாளின் தோற்றம்",

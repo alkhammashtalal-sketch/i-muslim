@@ -52,6 +52,14 @@ export function salafIndex(now = Date.now(), n = SALAF_CARDS.length): number {
 
 export const salafOfDay = (now = Date.now()): SalafCard | null => SALAF_CARDS[salafIndex(now)] ?? null
 
+/** Outside Arabic (add-on 0072-add177 §2, Talal 15 November 20:44): the day's card among those whose saying has its
+ *  meaning in the reader's language (`understood`), in the list's order, the cycle repeating over them; never one
+ *  without it. Every card understood: the same card as salafOfDay. Null: none. */
+export function salafOfDayIn(understood: (c: SalafCard) => boolean, now = Date.now()): SalafCard | null {
+  const ok = SALAF_CARDS.filter(understood)
+  return ok[salafIndex(now, ok.length)] ?? null
+}
+
 /** The Riyadh date of `now` (UTC+3): the day whose saying it is, for the share image's Hijri date. */
 export const salafDay = (now = Date.now()) => new Date(now + 3 * 3600_000).toISOString().slice(0, 10)
 

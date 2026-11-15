@@ -8,9 +8,11 @@ import { namesRoute } from './names-stub'
 
 // «يومك» as cards (add-on 0072-add161 §2; the coordinator's choices by Talal's mandate, 0072-add163 §1), on a preview
 // (never a deployed link), in Arabic and English at 390 and 360:
-//   D  the default: the home page's sections in the same order and with the same text as 9a44ce3f's build (the
-//      reference e2e/fixtures/home-dom-9a44ce3f.json, written by this spec with REF_OUT against that build), nothing
-//      compact, nothing stored; the one thing added is «+ أضف كرتًا» at the end
+//   D  every card expanded by the reader («وسّع الكل»): the home page's sections in the same order and with the same
+//      text as 9a44ce3f's build (the reference e2e/fixtures/home-dom-9a44ce3f.json, written by this spec with REF_OUT
+//      against that build); the one thing added is «+ أضف كرتًا» at the end. Since add-on 0072-add177 §0 (Talal, 15
+//      November 20:44) every card is compact by default (e2e/daily-short-0072-add177.spec.ts): the tests that need the
+//      sections as they were start from that expanded layout
 //   U  «رتّب يومك» by «أعلى / أسفل» and the arrow keys on the handle: announced, kept after a reload
 //   G  by dragging the handle
 //   H  hide by the long press's sheet, show again from «أضف كرتًا»
@@ -30,6 +32,12 @@ const REF = path.resolve(import.meta.dirname, 'fixtures/home-dom-9a44ce3f.json')
 const DAY = new Date('2026-10-25T10:00:00+03:00')
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const KEY = 'muslim.home.cards.v1'
+/** The reader's «وسّع الكل» on the default (add-on 0072-add177 §0: the default is every card compact). */
+const EXPANDED = {
+  cards: ['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather'].map((id, k) => ({ id, on: k < 8, size: k < 8 ? 'expanded' : 'compact' })),
+  tilesOff: [],
+  v: 2,
+}
 const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
 /** The cards drawn by default on the fixed day: «رمضان» has its frame (out of season it draws nothing); «من أقوال
  *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan. */
@@ -79,7 +87,10 @@ async function stubDay(page: Page) {
   await page.route('**/api/**', (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
-    if (u.pathname === '/api/today') return r.fulfill({ json: { day: '2026-10-25', hadith: { ar: hadith } } })
+    // outside Arabic the Worker gives only a hadith the reader understands (add-on 0072-add177 §2): with its row in the
+    // language, the sample's own text standing in for it here
+    if (u.pathname === '/api/today')
+      return r.fulfill({ json: { day: '2026-10-25', hadith: u.searchParams.get('lang') === 'ar' ? { ar: hadith } : { ar: hadith, tr: { ...hadith, lang: u.searchParams.get('lang') } } } })
     return r.fallback()
   })
   await namesRoute(page)
@@ -182,7 +193,7 @@ for (const [lang, width] of COMBOS) {
   test.describe(`${lang} at ${width}`, () => {
     test('D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored', async ({ page }) => {
       test.skip(!!REF_OUT)
-      await setup(page)
+      await setup(page, { layout: EXPANDED })
       await open(page, lang, width)
       const ref = JSON.parse(fs.readFileSync(REF, 'utf8')) as { sections: Record<string, string[]> }
       const now = await signature(page)
@@ -201,13 +212,13 @@ for (const [lang, width] of COMBOS) {
       expect(box.height).toBeGreaterThanOrEqual(44)
       expect(box.x).toBeGreaterThanOrEqual(0)
       expect(box.x + box.width).toBeLessThanOrEqual(width)
-      expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
+      expect(JSON.parse((await page.evaluate((k) => localStorage.getItem(k), KEY))!)).toEqual(EXPANDED)
       // nothing wider than the screen
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
     })
 
     test('U: «أعلى / أسفل» and the arrow keys, announced, kept after a reload', async ({ page }) => {
-      await setup(page)
+      await setup(page, { layout: EXPANDED })
       await open(page, lang, width)
       await openArrange(page)
       const rows = page.locator('.yd-rows[data-group="shown"] .yd-row')
@@ -242,7 +253,7 @@ for (const [lang, width] of COMBOS) {
     })
 
     test('G: dragged by the handle', async ({ page }) => {
-      await setup(page)
+      await setup(page, { layout: EXPANDED })
       await open(page, lang, width)
       await openArrange(page)
       // the hadith's row dragged above the grid's (both in view in the sheet)
@@ -263,32 +274,32 @@ for (const [lang, width] of COMBOS) {
     test('H: hidden from the long press’s sheet, shown again from «أضف كرتًا»', async ({ page }) => {
       await setup(page)
       await open(page, lang, width)
-      await hold(page, page.locator('.dc-ayah-card'))
+      await hold(page, page.locator('.yd-frame[data-card="ayah"] > .yd-kc'))
       const menu = page.getByTestId('yd-menu')
       await expect(menu).toBeVisible()
       // the press did not open the ayah's page
       expect(new URL(page.url()).pathname).toBe('/')
       await expect(page.locator('dialog[open] .sheet-head h2')).toHaveText(ayah)
       await menu.getByRole('button', { name: H.hideThis }).click()
-      await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
+      await expect(page.locator('.yd-frame[data-card="ayah"]')).toHaveCount(0)
       await expect(page.getByTestId('yd-live')).toHaveText(fill(H.hiddenSaid, { name: ayah }))
       await page.getByTestId('yd-add').click()
       const row = page.locator('.yd-addrow[data-id="ayah"]')
       await expect(row).toBeVisible()
       await row.getByRole('button', { name: fill(H.addNamed, { name: ayah }) }).click()
       await closeSheet(page)
-      await expect(page.locator('.dc-ayah-card')).toBeVisible()
+      await expect(page.locator('.yd-frame[data-card="ayah"] > .yd-kc')).toBeVisible()
       expect((await cardOrder(page)).slice(0, 3)).toEqual(['shortcuts', 'ayah', 'hadith'])
       expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
     })
 
-    test('C: «اختصر الكل», a compact card opens in place and folds; «وسّع الكل»', async ({ page }) => {
-      await setup(page)
+    test('C: «اختصر الكل», a compact card opens in place under its line and folds; «وسّع الكل»', async ({ page }) => {
+      await setup(page, { layout: EXPANDED })
       await open(page, lang, width)
       await openArrange(page)
       await page.getByRole('button', { name: H.compactAll, exact: true }).click()
       await closeSheet(page)
-      const kc = page.locator('[data-card="ayah"] .yd-kc')
+      const kc = page.locator('.yd-frame[data-card="ayah"] > .yd-kc')
       await expect(kc).toBeVisible()
       await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
       await expect(page.locator('.yd-kgrid')).toBeVisible()
@@ -300,21 +311,23 @@ for (const [lang, width] of COMBOS) {
       // nothing wider than the screen, every compact card 44 px tall at least
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
       for (const c of await page.locator('.yd-kc').all()) expect((await c.boundingBox())!.height).toBeGreaterThanOrEqual(44)
-      // a tap opens it in place, 180 ms, with its fold arrow focused
+      // a tap opens it in place under its own line (add-on 0072-add177 §0), 180 ms, the line focused and «موسّع»
       await kc.click()
-      await expect(page.locator('.yd-opened[data-card="ayah"] .dc-ayah-card')).toBeVisible()
-      expect(await page.locator('.yd-opened[data-card="ayah"]').evaluate((e) => getComputedStyle(e).animationDuration)).toBe('0.18s')
-      const fold = page.getByRole('button', { name: fill(H.fold, { name: ayah }) })
-      await expect(fold).toBeFocused()
-      await fold.click()
-      await expect(kc).toBeVisible()
+      const body = page.locator('.yd-opened[data-card="ayah"] .yd-body')
+      await expect(body.locator('.dc-ayah-card')).toBeVisible()
+      expect(await body.evaluate((e) => getComputedStyle(e).animationDuration)).toBe('0.18s')
+      await expect(kc).toHaveAttribute('aria-expanded', 'true')
+      await expect(kc).toBeFocused()
+      await kc.click()
+      await expect(body).toHaveCount(0)
+      await expect(kc).toHaveAttribute('aria-expanded', 'false')
       await expect(kc).toBeFocused()
       // still on the home page
       expect(new URL(page.url()).pathname).toBe('/')
       await openArrange(page)
       await page.getByRole('button', { name: H.expandAll, exact: true }).click()
       await closeSheet(page)
-      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      await expect(page.locator('[data-card="ayah"] .yd-kc')).toHaveCount(0)
       await expect(page.locator('.dc-ayah-card')).toBeVisible()
     })
 
@@ -327,8 +340,9 @@ for (const [lang, width] of COMBOS) {
       await expect(page.getByTestId('yd-arrange-live')).toHaveText(H.resetDone)
       await expect(page.getByTestId('yd-reset')).toHaveCount(0)
       await closeSheet(page)
-      await expect(page.locator('.dc-ayah-card')).toBeVisible()
-      await expect(page.locator('.yd-kc')).toHaveCount(0)
+      // the default since add-on 0072-add177 §0: every card compact
+      await expect(page.locator('.yd-frame[data-card="ayah"] > .yd-kc')).toBeVisible()
+      await expect(page.locator('.dc-ayah-card')).toHaveCount(0)
       expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang))
       expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBeNull()
       await expect(page.locator('[data-testid="shortcuts"] .sc-tile[data-id="ask"]')).toHaveCount(1)
@@ -338,7 +352,7 @@ for (const [lang, width] of COMBOS) {
       await setup(page, { reduce: true, layout: { cards: [{ id: 'hadith', on: true, size: 'compact' }] } })
       await open(page, lang, width)
       await page.locator('[data-card="hadith"] .yd-kc').click()
-      const opened = page.locator('.yd-opened[data-card="hadith"]')
+      const opened = page.locator('.yd-opened[data-card="hadith"] .yd-body')
       await expect(opened.locator('.dc-hadith-card')).toBeVisible()
       expect(await opened.evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
     })

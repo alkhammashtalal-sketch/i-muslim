@@ -1877,7 +1877,8 @@
   "shareLabel": "Chia sẻ «{name}»",
   "navLabel": "Các tên gọi của Allah",
   "pairedBy": "Al-Saʿdi ghép đôi hai tên gọi này",
-  "pairOpen": "Đến «{name}»"
+  "pairOpen": "Đến «{name}»",
+  "sharhInArabic": "Lời giải thích bằng tiếng Ả Rập"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Azkar nhịn chay",
@@ -2137,7 +2138,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Không tìm thấy Hadith này trong nguồn.",
   "loading": "Đang lấy Hadith…",
-  "networkError": "Không thể kết nối. Hãy thử lại."
+  "networkError": "Không thể kết nối. Hãy thử lại.",
+  "untranslatedFold": "Các Hadith bằng văn bản tiếng Ả Rập, chưa được dịch sang ngôn ngữ của bạn ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Diện mạo ngày của bạn",
