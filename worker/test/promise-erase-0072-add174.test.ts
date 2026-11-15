@@ -11,9 +11,10 @@ import { afterEach, describe, expect, it } from 'vitest'
 import { ALL_LANGS } from '../../shared/langs'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { PROMISE, PROMISE_LINES, promiseLines, type PromiseText } from '../../web/src/trust/promise-strings'
-import { ERASE_TEXT, type EraseText } from '../../web/src/storage/erase-strings'
+import { ERASE_TEXT, joinSentences, type EraseText } from '../../web/src/storage/erase-strings'
+import { BACKUP_TEXT } from '../../web/src/storage/backup-strings'
 import { ACTIVITY_FIELDS, ACTIVITY_KEYS, ALERT_KEYS, cloudAfter, createEraseFlow, eraseActivity, erasedKey, isJuzKey, keptKey, LANG_KEYS, NOT_ERASED, partKept, PLACE_KEYS, PLACE_PREFIX, planErase, SETTINGS_KEY, SETTINGS_KEYS, type EraseDeps, type EraseOptions } from '../../web/src/storage/erase'
-import { CLOUD_KEYS, mergeKey, parseEntry, readStamps, startCloud, toCloud, unsilenceForTests, type CloudApi, type CloudKey } from '../../web/src/storage/cloud'
+import { CLOUD_KEYS, ICLOUD_SYNC, mergeKey, parseEntry, readStamps, startCloud, toCloud, unsilenceForTests, type CloudApi, type CloudKey } from '../../web/src/storage/cloud'
 import { cloudOn, eraseCloud } from '../../web/src/storage/erase-cloud'
 import { isUserKey, STAMPS_KEY, type KeyValue } from '../../web/src/storage/device'
 import { WEATHER_KEY } from '../../web/src/v2/home/sky/weather'
@@ -142,6 +143,36 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
       const s = read(f)
       expect(s, f).not.toMatch(/\bfetch\(|from '\.\.\/api\/|XMLHttpRequest|navigator\.sendBeacon/)
     }
+  })
+
+  it('«بياناتك» says where the data is, as the code keeps it: on this device; on the iPhone in the person’s iCloud but the notes; in the phone’s own backup if turned on', () => {
+    expect(BACKUP_TEXT.ar.hint).toBe(
+      'تُحفظ علاماتك وملاحظاتك وورْدك وإعداداتك على هذا الجهاز. وفي الآيفون تُنسخ علاماتك وورْدك وبعض إعداداتك إلى حسابك في آي كلاود إن كان مفعّلًا، ولا تُنسخ الملاحظات إليه. وقد تدخل كلها في النسخة الاحتياطية التي يصنعها نظام جوالك إن فعّلتها. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
+    )
+    // no «on this device alone, sent nowhere» in any language: iCloud and the phone's backup both take a copy
+    loadPacks()
+    expect(BACKUP_TEXT.ar.hint).not.toMatch(/وحده|أي مكان/)
+    expect(BACKUP_TEXT.en.hint).not.toMatch(/\balone\b|nowhere/i)
+    for (const l of ALL_LANGS) expect(BACKUP_TEXT[l].hint, l).not.toBe(l === 'en' ? '' : BACKUP_TEXT.en.hint)
+    // the iPhone: the bookmarks, the portion and the settings go to iCloud while the switch is on; the notes never
+    expect(ICLOUD_SYNC).toBe(true)
+    expect(CLOUD_KEYS['muslim.reading.v1']).toBe('reading')
+    expect(CLOUD_KEYS[SETTINGS_KEY as CloudKey]).toBe('newest')
+    const sent = JSON.parse(toCloud('muslim.reading.v1', READING) ?? 'null')
+    expect(sent.notes).toBeUndefined()
+    expect(sent.bookmarks).toHaveLength(1)
+    expect(sent.ward).toBeTruthy()
+    // «بعض إعداداتك»: not all of them go
+    expect(SETTINGS_KEYS.some((k) => !(k in CLOUD_KEYS))).toBe(true)
+    // the phone's own backup: Android backs up the data (no <include>, the preferences not left out); the iPhone keeps
+    // it in UserDefaults, and the app leaves out of the backup only the downloaded recitations and alert sounds
+    expect(read('web/android/app/src/main/AndroidManifest.xml')).toMatch(/android:allowBackup="true"/)
+    for (const x of ['backup_rules.xml', 'data_extraction_rules.xml']) {
+      const xml = read(`web/android/app/src/main/res/xml/${x}`).replace(/<!--[\s\S]*?-->/g, '')
+      expect(xml, x).not.toMatch(/<include|domain="sharedpref"|domain="root"|domain="database"/)
+    }
+    const excluded = files(path.join(ROOT, 'web/ios/App'), /\.swift$/).filter((f) => /isExcludedFromBackup = true/.test(fs.readFileSync(f, 'utf8')))
+    expect(excluded.map((f) => path.basename(f)).sort()).toEqual(['AlertSoundsPlugin.swift', 'RecitationStorePlugin.swift'])
   })
 
   it('the daily limit’s code: from the address and the day with a secret, a new one each day, never the address; deleted after seven days by the daily job on next', async () => {
@@ -287,6 +318,31 @@ describe('#12 «احذف نشاطي»: what is erased (decision 104: the activit
     expect(keptKey('muslim.place.pending.v1', o)).toBe(true)
     expect(keptKey('muslim.place.pending.v1', { withLangPlace: true })).toBe(false)
     for (const k of PLACE_KEYS) expect(k.startsWith(PLACE_PREFIX)).toBe(true)
+  })
+})
+
+describe('#12 «احذف نشاطي»: the confirmation says what the code does', () => {
+  it('every erased key is named: the questions waiting for their answer with «يومك»', () => {
+    expect(ACTIVITY_KEYS).toContain('ask.pending')
+    expect(ERASE_TEXT.ar.items[3]).toBe('ترتيب «يومك» وحالك اليوم، وأسئلتك التي تنتظر جوابها')
+  })
+
+  it('iCloud: the reading and tasbih keys go there whole, so their choices may go back on the other devices, and the line says so; on this device they stay', () => {
+    const o = { withLangPlace: false }
+    const after = cloudAfter(planErase(new Map(Object.entries(RICH)), o), o)
+    expect(after('muslim.reading.v1')).toBeNull()
+    expect(after('muslim.tasbih.v1')).toBeNull()
+    expect(ERASE_TEXT.ar.icloud).toBe('ومن نسختك في آي كلاود، فقد يُمسح من أجهزتك الأخرى التي تستعملها، وقد يرجع فيها القرّاء المفضلون وتذكير الورد وخيارات المسبحة إلى ما كانت عليه أول التثبيت.')
+    expect(ERASE_TEXT.ar.keptSettings).toBe('وتبقى إعداداتك وتنبيهاتك على هذا الجهاز كما هي.')
+    expect(JSON.parse(partKept('muslim.reading.v1', READING, o) ?? 'null')).toEqual(READING_AFTER)
+    expect(JSON.parse(partKept('muslim.tasbih.v1', TASBIH, o) ?? 'null')).toEqual(TASBIH_AFTER)
+  })
+
+  it('what stays, joined as each language writes: no space between sentences in Chinese and Japanese', () => {
+    expect(joinSentences('zh', ['甲。', '乙。'])).toBe('甲。乙。')
+    expect(joinSentences('ja', ['甲。', '乙。'])).toBe('甲。乙。')
+    for (const l of ALL_LANGS.filter((x) => x !== 'zh' && x !== 'ja')) expect(joinSentences(l, ['a.', 'b.']), l).toBe('a. b.')
+    expect(read('web/src/storage/EraseSettings.tsx')).toMatch(/joinSentences\(lang, state\.withLangPlace \? \[t\.keptSettings, t\.keptDownloads\] : \[t\.keptSettings, t\.keptLangPlace, t\.keptDownloads\]\)/)
   })
 })
 

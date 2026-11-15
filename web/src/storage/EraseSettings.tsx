@@ -9,7 +9,7 @@ import type { Lang } from '../../../shared/api'
 import { cloudOn } from './erase-cloud'
 import { storageStatus } from './device'
 import { createEraseFlow, ERASE_IDLE, eraseActivity, type EraseState } from './erase'
-import { ERASE_TEXT } from './erase-strings'
+import { ERASE_TEXT, joinSentences } from './erase-strings'
 import './erase.css'
 
 export function EraseSettings({ lang }: { lang: Lang }) {
@@ -68,7 +68,7 @@ export function EraseSettings({ lang }: { lang: Lang }) {
             <span>{t.withLangPlace}</span>
           </label>
           <p className="small">
-            {state.withLangPlace ? `${t.keptSettings} ${t.keptDownloads}` : `${t.keptSettings} ${t.keptLangPlace} ${t.keptDownloads}`}
+            {joinSentences(lang, state.withLangPlace ? [t.keptSettings, t.keptDownloads] : [t.keptSettings, t.keptLangPlace, t.keptDownloads])}
           </p>
           <p className="small erase-undo">{t.noUndo}</p>
           <div className="actions">
