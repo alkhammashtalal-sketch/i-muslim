@@ -118,6 +118,317 @@
    "reviewer": null
   },
   {
+   "id": "3755:sharh",
+   "hadith": "3755",
+   "field": "sharh",
+   "ar": "كَانَ النبيُّ صلى الله عليه وسلم إذا جاء العَشر الأواخر من رمضان يَجتهد فيها بالعبادة والطاعة، ويُبالِغ في أنواع الخيرات وأصناف المَبَرَّات والعبادات أكثر مما يجتهد في غيره؛ وذلك لِعِظَم وفضل تلك الليالي، وطلبًا لليلة القدر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Ramazanın son on günü gələndə Peyğəmbər ﷺ onlarda ibadət və itaətlə çalışardı, və xeyir növlərində, yaxşılıq və ibadət çeşidlərində, «يجتهد في غيره» daha artıq mübaliğə edərdi;",
+    "bunun səbəbi o gecələrin böyüklüyü və fəzilətidir və Qədr gecəsini axtarmaqdır."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ramazanın son on günü gələndə Peyğəmbər ﷺ onlarda ibadət və itaətlə çalışardı, və xeyir növlərində, yaxşılıq və ibadət çeşidlərində, «يجتهد في غيره» daha artıq mübaliğə edərdi; bunun səbəbi o gecələrin böyüklüyü və fəzilətidir və Qədr gecəsini axtarmaqdır.",
+   "backSentences": [
+    "When the last ten days of Ramadan arrived, the Prophet ﷺ strove in them with worship and obedience, and «يجتهد في غيره» he would go to greater lengths in kinds of good, varieties of righteousness and acts of worship;",
+    "the reason for this is the greatness and excellence of those nights, and the search for the Night of Decree."
+   ],
+   "backTranslation": "When the last ten days of Ramadan arrived, the Prophet ﷺ strove in them with worship and obedience, and «يجتهد في غيره» he would go to greater lengths in kinds of good, varieties of righteousness and acts of worship; the reason for this is the greatness and excellence of those nights, and the search for the Night of Decree.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يجتهد في غيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجتهد في غيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:benefits",
+   "hadith": "3755",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار مِن البِرِّ ووجوه الطاعات في شهر رمضان عامة والعشر الأخيرة منه خاصة.",
+    "العشر الأواخر من رمضان تبدأ من الليلة الحادية والعشرين إلى نهاية الشهر.",
+    "استحباب اغْتِنَام الأوقات الفاضلة بالطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Ramazan ayında ümumən, onun son on günündə isə xüsusən, xeyir və itaət yollarını çoxaltmağa təşviq.",
+    "Ramazanın son on günü iyirmi birinci gecədən ayın sonuna qədər başlayır.",
+    "Fəzilətli vaxtları itaətlərlə qənimət bilmək müstəhəbdir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ramazan ayında ümumən, onun son on günündə isə xüsusən, xeyir və itaət yollarını çoxaltmağa təşviq.",
+    "Ramazanın son on günü iyirmi birinci gecədən ayın sonuna qədər başlayır.",
+    "Fəzilətli vaxtları itaətlərlə qənimət bilmək müstəhəbdir."
+   ],
+   "backSentences": [
+    "Encouragement to increase good and ways of obedience in the month of Ramadan in general, and in its last ten days in particular.",
+    "The last ten days of Ramadan begin from the twenty-first night until the end of the month.",
+    "It is recommended to make the most of virtuous times with acts of obedience."
+   ],
+   "backTranslation": "Encouragement to increase good and ways of obedience in the month of Ramadan in general, and in its last ten days in particular. The last ten days of Ramadan begin from the twenty-first night until the end of the month. It is recommended to make the most of virtuous times with acts of obedience.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Peyğəmbər ﷺ cümə günü oruc tutmağı qadağan etdi, yalnız ona ondan əvvəlki və ya sonrakı günün orucu qoşularsa və ya adət olunmuş orucun içinə düşərsə."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Peyğəmbər ﷺ cümə günü oruc tutmağı qadağan etdi, yalnız ona ondan əvvəlki və ya sonrakı günün orucu qoşularsa və ya adət olunmuş orucun içinə düşərsə.",
+   "backSentences": [
+    "The Prophet ﷺ prohibited fasting on Friday, except when the fast of the day before it or after it is joined to it, or it falls inside a fast that is already customary."
+   ],
+   "backTranslation": "The Prophet ﷺ prohibited fasting on Friday, except when the fast of the day before it or after it is joined to it, or it falls inside a fast that is already customary.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Oruc tutmaqdan çəkindirmək, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "İslam şəriətinin hikməti: bunda iki bayram günü orucu ilə cümə günü arasında fərq qoyulub."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Oruc tutmaqdan çəkindirmək, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "İslam şəriətinin hikməti: bunda iki bayram günü orucu ilə cümə günü arasında fərq qoyulub."
+   ],
+   "backSentences": [
+    "Forbidding fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "The wisdom of the Islamic law: here a distinction is drawn between the fast of the two festival days and Friday."
+   ],
+   "backTranslation": "Forbidding fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده». The wisdom of the Islamic law: here a distinction is drawn between the fast of the two festival days and Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو",
+    "يوما بعده"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوما بعده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:sharh",
+   "hadith": "4508",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم أنْ يصوم المسلم قبل رمضان بيوم أو يومين على نية الاحتياط لرمضان؛ لأنّ وجوبَ صيام رمضان عُلِّق برؤية الهلال، ولا حاجة للتكلُّف، إلا أحد كان يصوم صومًا اعتاد عليه كصوم يوم وفطر يوم، أو يوم الاثنين أو الخميس فصادفه فليصمْه؛ وليس ذلك من استقبال رمضان في شيء، ويلحق بذلك ما كان صيامًا واجبًا كالقضاء والنَّذْر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Peyğəmbər ﷺ müsəlmanın Ramazandan əvvəl Ramazan üçün ehtiyat niyyəti ilə bir və ya iki gün oruc tutmasını qadağan etdi;",
+    "çünki Ramazan orucunun vacibliyi hilalı görməklə bağlıdır, və artıq əziyyətə ehtiyac yoxdur, yalnız bir adam «كان يصوم صومًا» özü adət etdiyi, məsələn bir gün oruc və bir gün iftar, ya bazar ertəsi və ya cümə axşamı orucu olsa və o ona təsadüf etsə, «فليصمْه»;",
+    "bu isə Ramazanı qarşılamaq deyil, və buna qəza və nəzir kimi vacib oruc da qoşulur."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Peyğəmbər ﷺ müsəlmanın Ramazandan əvvəl Ramazan üçün ehtiyat niyyəti ilə bir və ya iki gün oruc tutmasını qadağan etdi; çünki Ramazan orucunun vacibliyi hilalı görməklə bağlıdır, və artıq əziyyətə ehtiyac yoxdur, yalnız bir adam «كان يصوم صومًا» özü adət etdiyi, məsələn bir gün oruc və bir gün iftar, ya bazar ertəsi və ya cümə axşamı orucu olsa və o ona təsadüf etsə, «فليصمْه»; bu isə Ramazanı qarşılamaq deyil, və buna qəza və nəzir kimi vacib oruc da qoşulur.",
+   "backSentences": [
+    "The Prophet ﷺ forbade a Muslim to fast one or two days before Ramadan with the intention of taking precaution for Ramadan;",
+    "because the obligation of the Ramadan fast is tied to sighting the crescent, and there is no need for extra hardship, unless a person «كان يصوم صومًا» that he was used to, for example fasting one day and breaking the fast one day, or a Monday or Thursday fast, and it happens to fall on it, «فليصمْه»;",
+    "this is not welcoming Ramadan, and an obligatory fast, like a make-up fast and a vowed fast, is joined to it."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade a Muslim to fast one or two days before Ramadan with the intention of taking precaution for Ramadan; because the obligation of the Ramadan fast is tied to sighting the crescent, and there is no need for extra hardship, unless a person «كان يصوم صومًا» that he was used to, for example fasting one day and breaking the fast one day, or a Monday or Thursday fast, and it happens to fall on it, «فليصمْه»; this is not welcoming Ramadan, and an obligatory fast, like a make-up fast and a vowed fast, is joined to it.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان يصوم صومًا",
+    "فليصمْه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يصوم صومًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "فليصمْه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:benefits",
+   "hadith": "4508",
+   "field": "benefits",
+   "ar": [
+    "النهي عن التكلف، ووجوب المحافظة على العبادة كما شُرعت بدون زيادة أو نقص.",
+    "من حكمة ذلك -والله أعلم- تمييز فرائض العبادات من نوافلها، والاستعداد لرمضان بنشاط ورغبة، وليكون الصيام شعار ذلك الشهر الفاضل المميز به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Artıq əziyyətdən çəkindirmək və ibadəti şəriətdə qoyulduğu kimi artırmadan və azaltmadan qorumağın vacibliyi.",
+    "Bunun hikmətindən — Allah daha biləndir — ibadətlərin fərzlərini nafilələrindən ayırmaq, Ramazana şövq və rəğbətlə hazırlaşmaq və orucun həmin fəzilətli ayın özünəməxsus şüarı olmasıdır."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Artıq əziyyətdən çəkindirmək və ibadəti şəriətdə qoyulduğu kimi artırmadan və azaltmadan qorumağın vacibliyi.",
+    "Bunun hikmətindən — Allah daha biləndir — ibadətlərin fərzlərini nafilələrindən ayırmaq, Ramazana şövq və rəğbətlə hazırlaşmaq və orucun həmin fəzilətli ayın özünəməxsus şüarı olmasıdır."
+   ],
+   "backSentences": [
+    "Forbidding extra hardship, and the obligation to keep worship as it was laid down in the law, without adding or reducing.",
+    "Among the wisdom of this — Allah knows best — is separating the obligatory acts of worship from the voluntary ones, preparing for Ramadan with eagerness and desire, and making the fast the distinctive emblem of that virtuous month."
+   ],
+   "backTranslation": "Forbidding extra hardship, and the obligation to keep worship as it was laid down in the law, without adding or reducing. Among the wisdom of this — Allah knows best — is separating the obligatory acts of worship from the voluntary ones, preparing for Ramadan with eagerness and desire, and making the fast the distinctive emblem of that virtuous month.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:sharh",
+   "hadith": "4527",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم عن صيام يوم عيد الفطر وعيد الأضحى؛ فأما عيد الفطر فيوم الفطر من صيام شهر رمضان، وأما يوم عيد الأضحى فيوم الأكل من الأضاحي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Peyğəmbər ﷺ Ramazan bayramı və Qurban bayramı günlərində oruc tutmağı qadağan etdi;",
+    "Ramazan bayramına gəlincə, o Ramazan ayının orucundan iftar günüdür, Qurban bayramı günü isə qurbanlıqlardan yeyilən gündür."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Peyğəmbər ﷺ Ramazan bayramı və Qurban bayramı günlərində oruc tutmağı qadağan etdi; Ramazan bayramına gəlincə, o Ramazan ayının orucundan iftar günüdür, Qurban bayramı günü isə qurbanlıqlardan yeyilən gündür.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on the days of the Ramadan festival and the Sacrifice festival;",
+    "As for the Ramadan festival, it is the day of breaking the fast from the fast of the month of Ramadan, while the day of the Sacrifice festival is the day on which the sacrificial animals are eaten."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on the days of the Ramadan festival and the Sacrifice festival; As for the Ramadan festival, it is the day of breaking the fast from the fast of the month of Ramadan, while the day of the Sacrifice festival is the day on which the sacrificial animals are eaten.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:benefits",
+   "hadith": "4527",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يَوْمَيْ عيد الفطر والأضحى وأيام التشريق؛ لأنها تابعة ليوم الأضحى إلا مَن لم يجدِ الهديَ فيجوز له صيام أيام التشريق.",
+    "قال ابن حجر: قيل: وفائدة وصف اليومين الإشارة إلى العلة في وجوب فطرهما، وهو الفَصْل من الصوم، وإظهار تمامه وحده بفطر ما بعده، والآخر لأجل النسك المتقرب بذبحه ليؤكل منه.",
+    "يستحب للخطيب أن يذكر في خطبته ما يتعلق بوقته من الأحكام ويتحرى المناسبات.",
+    "مشروعية الأكل من النُّسك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Ramazan bayramı və Qurban bayramının iki günündə və təşriq günlərində oruc tutmağın haram olması;",
+    "çünki onlar Qurban bayramı gününə tabedir, yalnız həcc qurbanlığını (hədyi) tapa bilməyən istisnadır, ona təşriq günlərində oruc tutmaq caizdir.",
+    "İbn Həcər dedi: Deyilib ki: iki günü təsvir etməyin faydası onlarda iftarın vacibliyinin səbəbinə işarədir, o da oruc ibadətindən ayrılmaq və ondan sonrakı gün iftar etməklə onun tamamlanmasını təkcə göstərməkdir; digəri isə qurbanlıq ibadəti üçündür, onun kəsilməsi ilə Allaha yaxınlaşılır ki, ondan yeyilsin.",
+    "Xətibin xütbəsində vaxtına aid hökmləri zikr etməsi və münasibətləri gözləməsi müstəhəbdir.",
+    "Qurbanlıqdan yeməyin məşruluğu."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ramazan bayramı və Qurban bayramının iki günündə və təşriq günlərində oruc tutmağın haram olması; çünki onlar Qurban bayramı gününə tabedir, yalnız həcc qurbanlığını (hədyi) tapa bilməyən istisnadır, ona təşriq günlərində oruc tutmaq caizdir.",
+    "İbn Həcər dedi: Deyilib ki: iki günü təsvir etməyin faydası onlarda iftarın vacibliyinin səbəbinə işarədir, o da oruc ibadətindən ayrılmaq və ondan sonrakı gün iftar etməklə onun tamamlanmasını təkcə göstərməkdir; digəri isə qurbanlıq ibadəti üçündür, onun kəsilməsi ilə Allaha yaxınlaşılır ki, ondan yeyilsin.",
+    "Xətibin xütbəsində vaxtına aid hökmləri zikr etməsi və münasibətləri gözləməsi müstəhəbdir.",
+    "Qurbanlıqdan yeməyin məşruluğu."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the two days of the Ramadan festival and the Sacrifice festival and on the days of Tashriq;",
+    "because they follow the day of the Sacrifice festival, except for one who cannot find a pilgrimage sacrifice (hady), for whom fasting the days of Tashriq is permitted.",
+    "Ibn Hajar said: it has been said: the benefit of describing the two days is a pointer to the reason for the obligation of breaking the fast on them, which is separation from the worship of fasting and showing its completion alone by breaking the fast the day after it; the other is for the sake of the sacrificial worship, by whose slaughter one draws near to Allah, so that it may be eaten from.",
+    "It is recommended for the preacher to mention in his sermon the rulings related to its time and to watch for occasions.",
+    "The lawfulness of eating from the sacrifice."
+   ],
+   "backTranslation": "The prohibition of fasting on the two days of the Ramadan festival and the Sacrifice festival and on the days of Tashriq; because they follow the day of the Sacrifice festival, except for one who cannot find a pilgrimage sacrifice (hady), for whom fasting the days of Tashriq is permitted. Ibn Hajar said: it has been said: the benefit of describing the two days is a pointer to the reason for the obligation of breaking the fast on them, which is separation from the worship of fasting and showing its completion alone by breaking the fast the day after it; the other is for the sake of the sacrificial worship, by whose slaughter one draws near to Allah, so that it may be eaten from. It is recommended for the preacher to mention in his sermon the rulings related to its time and to watch for occasions. The lawfulness of eating from the sacrifice.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5908:sharh",
    "hadith": "5908",
    "field": "sharh",
@@ -211,6 +522,261 @@
    "reviewer": null
   },
   {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "Möminlərin anası Aişə (Allah ondan razı olsun) Allahın Rəsulu ﷺ barədə xəbər verir ki, o bazar ertəsi və cümə axşamı orucuna can atar və onu qəsd edərdi;",
+    "çünki onlarda əməllər Uca Allaha ərz olunur, buna görə o ﷺ əməlinin oruclu halda ərz olunmasını sevdi, və çünki O — Uca — onlarda bir-birinə kin bəsləyənlərdən başqa hər müsəlmanı bağışlayır, digər hədislərdə gəldiyi kimi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Möminlərin anası Aişə (Allah ondan razı olsun) Allahın Rəsulu ﷺ barədə xəbər verir ki, o bazar ertəsi və cümə axşamı orucuna can atar və onu qəsd edərdi; çünki onlarda əməllər Uca Allaha ərz olunur, buna görə o ﷺ əməlinin oruclu halda ərz olunmasını sevdi, və çünki O — Uca — onlarda bir-birinə kin bəsləyənlərdən başqa hər müsəlmanı bağışlayır, digər hədislərdə gəldiyi kimi.",
+   "backSentences": [
+    "The mother of the believers Aisha (may Allah be pleased with her) reports about the Messenger of Allah ﷺ that he used to try hard for the Monday and Thursday fast and to aim for it;",
+    "because deeds are presented to Allah the Exalted on them, so he ﷺ loved his deed to be presented while he was fasting, and because He — Exalted — forgives on them every Muslim except those who bear grudges against each other, as came in the other hadiths."
+   ],
+   "backTranslation": "The mother of the believers Aisha (may Allah be pleased with her) reports about the Messenger of Allah ﷺ that he used to try hard for the Monday and Thursday fast and to aim for it; because deeds are presented to Allah the Exalted on them, so he ﷺ loved his deed to be presented while he was fasting, and because He — Exalted — forgives on them every Muslim except those who bear grudges against each other, as came in the other hadiths.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "İki günün fəziləti böyük olduğu üçün bazar ertəsi və cümə axşamı orucunun müstəhəb olması.",
+    "Qəbul və icabət vaxtlarını gözləmək və onları itaət və ibadətlə doldurmaq müstəhəbdir."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "İki günün fəziləti böyük olduğu üçün bazar ertəsi və cümə axşamı orucunun müstəhəb olması.",
+    "Qəbul və icabət vaxtlarını gözləmək və onları itaət və ibadətlə doldurmaq müstəhəbdir."
+   ],
+   "backSentences": [
+    "The recommendation of the Monday and Thursday fast because the excellence of these two days is great.",
+    "It is recommended to watch for the times of acceptance and response and to fill them with obedience and worship."
+   ],
+   "backTranslation": "The recommendation of the Monday and Thursday fast because the excellence of these two days is great. It is recommended to watch for the times of acceptance and response and to fill them with obedience and worship.",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:sharh",
+   "hadith": "6213",
+   "field": "sharh",
+   "ar": "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله. وفي رواية: كان يصوم شعبان إلا قليلاً. الثاني تفسير للأول وبيان أن قولها: كله، أي: غالبه، وقيل: كان يصومه كله في وقت، ويصوم بعضه في سنة أخرى، وقيل: كان يصوم تارة من أوله، وتارة من آخره، وتارة بينهما، وما يخلي منه شيئاً بلا صيام لكن في سنين، فلهذا ينبغي للإنسان أن يكثر من الصيام في شهر شعبان أكثر من غيره؛ لأن النبي صلى الله عليه وسلم كان يصومه، والحكمة من ذلك أنه يكون بين يدي رمضان كالرواتب بين يدي الفريضة، وقيل: في تخصيص شعبان بكثرة الصوم لكونه ترفع فيه أعمال العباد، كما دلت عليه السنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "İkincisi birincinin izahıdır və «قولها: كله» yəni: çoxu olduğunu bəyan edir. Deyilib ki: onun hamısını bir vaxt oruc tutardı, başqa ilin bir hissəsini tutardı, və deyilib ki: gah əvvəlindən, gah sonundan, gah ortasından oruc tutardı, və ondan heç bir şeyi orucsuz qoymazdı, lakin bir neçə ildə. Buna görə insanın Şaban ayında başqa aylardan çox oruc tutması gərəkdir;",
+    "çünki Peyğəmbər ﷺ onu oruc tutardı, və bunun hikməti odur ki, o Ramazanın qarşısında fərzin qarşısındakı müntəzəm sünnə namazları kimi olur. Deyilib ki: Şabanı çox oruc ilə xüsusiləşdirmək həmin ayda bəndələrin əməllərinin qaldırılmasına görədir, sünnənin buna dəlalət etdiyi kimi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» İkincisi birincinin izahıdır və «قولها: كله» yəni: çoxu olduğunu bəyan edir. Deyilib ki: onun hamısını bir vaxt oruc tutardı, başqa ilin bir hissəsini tutardı, və deyilib ki: gah əvvəlindən, gah sonundan, gah ortasından oruc tutardı, və ondan heç bir şeyi orucsuz qoymazdı, lakin bir neçə ildə. Buna görə insanın Şaban ayında başqa aylardan çox oruc tutması gərəkdir; çünki Peyğəmbər ﷺ onu oruc tutardı, və bunun hikməti odur ki, o Ramazanın qarşısında fərzin qarşısındakı müntəzəm sünnə namazları kimi olur. Deyilib ki: Şabanı çox oruc ilə xüsusiləşdirmək həmin ayda bəndələrin əməllərinin qaldırılmasına görədir, sünnənin buna dəlalət etdiyi kimi.",
+   "backSentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "The second explains the first and makes clear that «قولها: كله» means: most of it. It has been said: he would fast all of it at one time and some of it in another year, and it has been said: he would fast sometimes from its beginning, sometimes from its end, sometimes from its middle, and he would leave nothing of it without fasting, but over several years. For this reason a person should fast more in the month of Shaban than in other months;",
+    "because the Prophet ﷺ used to fast it, and the wisdom of that is that it comes ahead of Ramadan like the regular sunnah prayers ahead of the obligatory one. It has been said: singling out Shaban with much fasting is because in that month the servants' deeds are lifted up, as the Sunnah points to."
+   ],
+   "backTranslation": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» The second explains the first and makes clear that «قولها: كله» means: most of it. It has been said: he would fast all of it at one time and some of it in another year, and it has been said: he would fast sometimes from its beginning, sometimes from its end, sometimes from its middle, and he would leave nothing of it without fasting, but over several years. For this reason a person should fast more in the month of Shaban than in other months; because the Prophet ﷺ used to fast it, and the wisdom of that is that it comes ahead of Ramadan like the regular sunnah prayers ahead of the obligatory one. It has been said: singling out Shaban with much fasting is because in that month the servants' deeds are lifted up, as the Sunnah points to.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله",
+    "وفي رواية: كان يصوم شعبان إلا قليلاً",
+    "قولها: كله"
+   ],
+   "keptMore": [
+    {
+     "ar": "قولها: كله",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:benefits",
+   "hadith": "6213",
+   "field": "benefits",
+   "ar": [
+    "فضل صيام شعبان.",
+    "الحكمة في تفضيله أنه بمثابة الاستعداد لرمضان، وهو شهر ترفع فيه الأعمال إلى الله -تعالى-.",
+    "أنه لا يشرع صومه كله، وإنما الثابت عنه -عليه الصلاة والسلام- صوم أكثره كما هو مقتضى الروايات، وبه تفتي اللجنة الدائمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "Şaban orucunun fəziləti.",
+    "Onu üstün tutmağın hikməti odur ki, o, Ramazana hazırlıq yerindədir, və əməllərin Uca Allaha qaldırıldığı aydır.",
+    "Onun hamısını oruc tutmaq şəriət edilməyib, yalnız ondan ﷺ sabit olan çoxunu oruc tutmaqdır, rəvayətlərin tələbi belədir, Daimi Komitə də bununla fətva verir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Şaban orucunun fəziləti.",
+    "Onu üstün tutmağın hikməti odur ki, o, Ramazana hazırlıq yerindədir, və əməllərin Uca Allaha qaldırıldığı aydır.",
+    "Onun hamısını oruc tutmaq şəriət edilməyib, yalnız ondan ﷺ sabit olan çoxunu oruc tutmaqdır, rəvayətlərin tələbi belədir, Daimi Komitə də bununla fətva verir."
+   ],
+   "backSentences": [
+    "The excellence of fasting Shaban.",
+    "The wisdom of preferring it is that it stands in the place of preparation for Ramadan, and it is the month in which deeds are lifted to Allah the Exalted.",
+    "Fasting all of it is not prescribed, only what is established from him ﷺ, fasting most of it, which is what the narrations require, and the Permanent Committee also issues a fatwa accordingly."
+   ],
+   "backTranslation": "The excellence of fasting Shaban. The wisdom of preferring it is that it stands in the place of preparation for Ramadan, and it is the month in which deeds are lifted to Allah the Exalted. Fasting all of it is not prescribed, only what is established from him ﷺ, fasting most of it, which is what the narrations require, and the Permanent Committee also issues a fatwa accordingly.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:sharh",
+   "hadith": "6217",
+   "field": "sharh",
+   "ar": "لئن بقيت\"، أي: لئن عشت، \"إلى قابل\"، أي عشت إلى المحرم الآتي، \"لأصومن\"، اليوم \"التاسع\" مع عاشوراء؛ مخالفة لليهود، فلم يأت المحرم القابل حتى مات، فيسن صومه وإن لم يصمه -عليه الصلاة والسلام-؛ لأن ما عزم عليه فهو سنة، والسبب في صوم التاسع مع العاشر أن لا يتشبه باليهود في إفراد العاشر، وقيل: للاحتياط في تحصيل عاشوراء، والأول أولى فقد جاء النص في ذلك، والله أعلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "«لئن بقيت» yəni: yaşasam, «إلى قابل» yəni: gələn Məhərrəmə qədər yaşasam, «لأصومن» günü «التاسع» Aşura ilə birlikdə;",
+    "yəhudilərə müxalif olmaq üçün. Gələn Məhərrəm gəlməmiş o vəfat etdi, buna görə də onu oruc tutmaq sünnədir, o ﷺ onu tutmasa da;",
+    "çünki o ﷺ qəsd etdiyi şey sünnədir, doqquzuncunu onuncu ilə birlikdə oruc tutmağın səbəbi onuncunu təkcə tutmaqla yəhudilərə bənzəməməkdir. Deyilib ki: Aşuraya çatmaqda ehtiyat üçün. Birincisi daha yaxşıdır, çünki bu barədə mətn gəlib, Allah daha biləndir."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«لئن بقيت» yəni: yaşasam, «إلى قابل» yəni: gələn Məhərrəmə qədər yaşasam, «لأصومن» günü «التاسع» Aşura ilə birlikdə; yəhudilərə müxalif olmaq üçün. Gələn Məhərrəm gəlməmiş o vəfat etdi, buna görə də onu oruc tutmaq sünnədir, o ﷺ onu tutmasa da; çünki o ﷺ qəsd etdiyi şey sünnədir, doqquzuncunu onuncu ilə birlikdə oruc tutmağın səbəbi onuncunu təkcə tutmaqla yəhudilərə bənzəməməkdir. Deyilib ki: Aşuraya çatmaqda ehtiyat üçün. Birincisi daha yaxşıdır, çünki bu barədə mətn gəlib, Allah daha biləndir.",
+   "backSentences": [
+    "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» along with Ashura;",
+    "to differ from the Jews. The coming Muharram did not arrive before he died, so fasting it is a sunnah, even though he ﷺ did not fast it;",
+    "because what he intended is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. It has been said: for caution in reaching Ashura. The first is better, since a text has come about it, and Allah knows best."
+   ],
+   "backTranslation": "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» along with Ashura; to differ from the Jews. The coming Muharram did not arrive before he died, so fasting it is a sunnah, even though he ﷺ did not fast it; because what he intended is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. It has been said: for caution in reaching Ashura. The first is better, since a text has come about it, and Allah knows best.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن بقيت",
+    "إلى قابل",
+    "لأصومن",
+    "التاسع"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "أي عشت إلى المحرم الآتي",
+     "kind": "phrase",
+     "why": "تفسير الشارح لقوله «إلى قابل»، وهو كلامه لا لفظ حديث"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لئن بقيت",
+     "why": "citation"
+    },
+    {
+     "ar": "إلى قابل",
+     "why": "citation"
+    },
+    {
+     "ar": "لأصومن",
+     "why": "citation"
+    },
+    {
+     "ar": "التاسع",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:benefits",
+   "hadith": "6217",
+   "field": "benefits",
+   "ar": [
+    "ندب صيام يوم التاسع والعاشر من شهر المحرم.",
+    "يشرع مخالفة أهل الكتاب من اليهود والنصارى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "Məhərrəm ayının doqquzuncu və onuncu gününü oruc tutmağın məndubluğu.",
+    "Əhli-kitaba — yəhudilərə və xaçpərəstlərə müxalif olmaq şəriət edilmişdir."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Məhərrəm ayının doqquzuncu və onuncu gününü oruc tutmağın məndubluğu.",
+    "Əhli-kitaba — yəhudilərə və xaçpərəstlərə müxalif olmaq şəriət edilmişdir."
+   ],
+   "backSentences": [
+    "The recommendation of fasting the ninth and the tenth days of the month of Muharram.",
+    "Differing from the People of the Book, the Jews and the Christians, is prescribed."
+   ],
+   "backTranslation": "The recommendation of fasting the ninth and the tenth days of the month of Muharram. Differing from the People of the Book, the Jews and the Christians, is prescribed.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10108:sharh",
    "hadith": "10108",
    "field": "sharh",
@@ -289,6 +855,118 @@
     "s.nabi",
     "s.saw",
     "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:sharh",
+   "hadith": "11261",
+   "field": "sharh",
+   "ar": "أن صوم شهر مُحرم، وهو أول شهور السنة الهجرية أفضل الصيام بعد صوم رمضان؛ لأنه أول السَّنة المستأنفة فافتتاحها بالصوم الذي هو ضياء أفضل الأعمال؛ فينبغي للمسلم أن يحرص عليه ولا يَدعه إلا لعُذر.\nوقوله: \"شَهر الله\" هذا مما يدل على تعظيمه ومَزيته على غيره من الشَّهور. \nوأن صلاة الليل أفضل التَّطوعات بعد الفريضة؛ لأن الخشوع فيه أوفر لاجتماع القلب والخلو بالرَّب قال تعالى:{ إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا}، [ سورة المزمل : 6 ]، ولأن الليل وقت السُّكون والرَّاحة فإذا صُرف إلى العِبادة كانت على النَّفْس أشد وأشق وللبدن أتَعب وأنْصَب فكانت أدخل في معنى التكليف وأفضل عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Məhərrəm ayının orucu — o hicri ilin aylarının birincisidir — Ramazan orucundan sonra orucların ən üstünüdür;",
+    "çünki o təzə başlayan ilin başlanğıcıdır, buna görə onu oruc ilə — o işıqdır — açmaq əməllərin ən üstünüdür;",
+    "buna görə müsəlman ona can atmalı və üzrsüz onu tərk etməməlidir.",
+    "Onun «شَهر الله» sözü onu ucaltmağa və digər aylardan üstünlüyünə dəlalət edir.",
+    "Və gecə namazı fərzdən sonra nafilələrin ən üstünüdür;",
+    "çünki onda xüşu daha çoxdur, qəlbin toplanması və Rəbb ilə təkliyə çəkilmək səbəbilə. Uca Allah buyurdu: “Sözsüz ki, gecə (namaz qılmaq üçün) qalxmaq çox çətin və (Quran) oxumaq daha münasibdir.” [73:6]; və çünki gecə sakitlik və rahatlıq vaxtıdır, buna görə o ibadətə sərf edilsə, nəfsə daha ağır və çətin, bədənə yorucu və əziyyətli olur, belə ki, o təklif mənasına daha çox daxil olur və Allah yanında daha üstündür."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": "Məhərrəm ayının orucu — o hicri ilin aylarının birincisidir — Ramazan orucundan sonra orucların ən üstünüdür; çünki o təzə başlayan ilin başlanğıcıdır, buna görə onu oruc ilə — o işıqdır — açmaq əməllərin ən üstünüdür; buna görə müsəlman ona can atmalı və üzrsüz onu tərk etməməlidir.\n\nOnun «شَهر الله» sözü onu ucaltmağa və digər aylardan üstünlüyünə dəlalət edir.\n\nVə gecə namazı fərzdən sonra nafilələrin ən üstünüdür; çünki onda xüşu daha çoxdur, qəlbin toplanması və Rəbb ilə təkliyə çəkilmək səbəbilə. Uca Allah buyurdu: “Sözsüz ki, gecə (namaz qılmaq üçün) qalxmaq çox çətin və (Quran) oxumaq daha münasibdir.” [73:6]; və çünki gecə sakitlik və rahatlıq vaxtıdır, buna görə o ibadətə sərf edilsə, nəfsə daha ağır və çətin, bədənə yorucu və əziyyətli olur, belə ki, o təklif mənasına daha çox daxil olur və Allah yanında daha üstündür.",
+   "backSentences": [
+    "The fast of the month of Muharram — it is the first of the months of the Hijri year — is the best of fasts after the Ramadan fast;",
+    "because it is the beginning of the newly begun year, so opening it with fasting — which is light — is the best of deeds;",
+    "so a Muslim should be keen on it and not leave it without an excuse.",
+    "His words «شَهر الله» point to exalting it and to its superiority over other months.",
+    "And the night prayer is the best of the voluntary prayers after the obligatory;",
+    "because humility in it is greater, because of the gathering of the heart and being alone with the Lord. Allah the Exalted said: “Surely, getting up at night (to pray) is very hard, and (reciting the Quran) is more fitting.” [73:6]; and because the night is a time of stillness and rest, so when it is spent on worship it is heavier and harder on the soul, tiring and toilsome for the body, so that it enters more into the meaning of the charge and is better in Allah's sight."
+   ],
+   "backTranslation": "The fast of the month of Muharram — it is the first of the months of the Hijri year — is the best of fasts after the Ramadan fast; because it is the beginning of the newly begun year, so opening it with fasting — which is light — is the best of deeds; so a Muslim should be keen on it and not leave it without an excuse. His words «شَهر الله» point to exalting it and to its superiority over other months. And the night prayer is the best of the voluntary prayers after the obligatory; because humility in it is greater, because of the gathering of the heart and being alone with the Lord. Allah the Exalted said: “Surely, getting up at night (to pray) is very hard, and (reciting the Quran) is more fitting.” [73:6]; and because the night is a time of stillness and rest, so when it is spent on worship it is heavier and harder on the soul, tiring and toilsome for the body, so that it enters more into the meaning of the charge and is better in Allah's sight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "شَهر الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+     "sura": 73,
+     "aya": 6,
+     "whole": true,
+     "sourceKey": "azeri_musayev",
+     "source": "quranenc azeri_musayev",
+     "text": "Sözsüz ki, gecə (namaz qılmaq üçün) qalxmaq çox çətin və (Quran) oxumaq daha münasibdir."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:benefits",
+   "hadith": "11261",
+   "field": "benefits",
+   "ar": [
+    "التَّرغيب في صيام التطوع.",
+    "التَّرغيب في صلاة التطوع.",
+    "التَّرغيب في قيام الليل.",
+    "أن صلاة الليل أفضل من غيرها من التَّطوعات في النَّهار؛ لظاهر النَّص.",
+    "أن أفضل الصيام المستحب ما كان في محرم كصيام عاشوراء وغيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Könüllü oruca təşviq.",
+    "Könüllü namaza təşviq.",
+    "Gecə qiyamına təşviq.",
+    "Gecə namazı gündüzdəki digər nafilələrdən üstündür;",
+    "mətnin zahirinə görə.",
+    "Müstəhəb orucların ən üstünü Məhərrəmdə olandır, Aşura orucu və başqası kimi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Könüllü oruca təşviq.",
+    "Könüllü namaza təşviq.",
+    "Gecə qiyamına təşviq.",
+    "Gecə namazı gündüzdəki digər nafilələrdən üstündür; mətnin zahirinə görə.",
+    "Müstəhəb orucların ən üstünü Məhərrəmdə olandır, Aşura orucu və başqası kimi."
+   ],
+   "backSentences": [
+    "Encouragement to the voluntary fast.",
+    "Encouragement to the voluntary prayer.",
+    "Encouragement to the night vigil.",
+    "The night prayer is better than the other voluntary prayers in the daytime;",
+    "according to the apparent sense of the text.",
+    "The best of the recommended fasts is the one in Muharram, such as the fast of Ashura and another."
+   ],
+   "backTranslation": "Encouragement to the voluntary fast. Encouragement to the voluntary prayer. Encouragement to the night vigil. The night prayer is better than the other voluntary prayers in the daytime; according to the apparent sense of the text. The best of the recommended fasts is the one in Muharram, such as the fast of Ashura and another.",
+   "glossaryTerms": [
+    "s.siyam"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -386,6 +1064,83 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Əbu Hureyra (Allah ondan razı olsun) dedi: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — rəvilərdən birinin Əbu Hureyranın dediyində şübhə etməsi ilə — oruca niyyət edin və gecədən niyyət edin, ya da oruc vaxtı girəndə, o sabahın sübhündən başlayır, oruc tutun, Ramazan hilalını görəndə, və Şəvval hilalını görəndə iftar edin. Əgər hilalın görünməsi bulud və ya buna bənzər bir şeyə görə sizə gizli qalsa, Şaban ayını otuz gün tamamlayın; şübhə günü, o Şabanın otuzuncusudur, yalnız görmə ilə Ramazandan olur.",
+    "Hər kəsin onu görməsinin vacib olduğu mənası deyil, əksinə hilalı axtarmaq cəmiyyətin üzərindəki fərzlərdəndir (kifayə fərzi); əgər onun görüldüyü xəbəri sabit olsa, hədisin hökminə daxil olmuş olur, digər hədislərdə gəldiyi kimi."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Əbu Hureyra (Allah ondan razı olsun) dedi: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — rəvilərdən birinin Əbu Hureyranın dediyində şübhə etməsi ilə — oruca niyyət edin və gecədən niyyət edin, ya da oruc vaxtı girəndə, o sabahın sübhündən başlayır, oruc tutun, Ramazan hilalını görəndə, və Şəvval hilalını görəndə iftar edin. Əgər hilalın görünməsi bulud və ya buna bənzər bir şeyə görə sizə gizli qalsa, Şaban ayını otuz gün tamamlayın; şübhə günü, o Şabanın otuzuncusudur, yalnız görmə ilə Ramazandan olur.\n\nHər kəsin onu görməsinin vacib olduğu mənası deyil, əksinə hilalı axtarmaq cəmiyyətin üzərindəki fərzlərdəndir (kifayə fərzi); əgər onun görüldüyü xəbəri sabit olsa, hədisin hökminə daxil olmuş olur, digər hədislərdə gəldiyi kimi.",
+   "backSentences": [
+    "Abu Hurayra (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — with one of the narrators doubting what Abu Hurayra said — make the intention for fasting and make the intention from the night, or when the time of fasting comes, which starts at dawn of the next morning, fast when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal. If seeing the crescent is hidden from you because of clouds or something like it, complete the month of Shaban as thirty days; the day of doubt, which is the thirtieth of Shaban, belongs to Ramadan only through sighting.",
+    "It does not mean that every person must see it, rather searching for the crescent is among the duties resting on the community (collective duty); if the report that it was seen is established, he has come under the ruling of the hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayra (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — with one of the narrators doubting what Abu Hurayra said — make the intention for fasting and make the intention from the night, or when the time of fasting comes, which starts at dawn of the next morning, fast when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal. If seeing the crescent is hidden from you because of clouds or something like it, complete the month of Shaban as thirty days; the day of doubt, which is the thirtieth of Shaban, belongs to Ramadan only through sighting. It does not mean that every person must see it, rather searching for the crescent is among the duties resting on the community (collective duty); if the report that it was seen is established, he has come under the ruling of the hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Ayın girməsi və çıxması hilalı görməyə bağlıdır; əgər görünməsə, ay tamamlanır.",
+    "Görmədən oruc vacib olmur, və bir günün Ramazandan olduğu sabit olmur;",
+    "nə hilalı buludun altında buludlu havada təxmin etməklə, nə də astronomik hesaba qayıtmaqla.",
+    "Hədis rəvilərinin dəqiqliyi."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Ayın girməsi və çıxması hilalı görməyə bağlıdır; əgər görünməsə, ay tamamlanır.",
+    "Görmədən oruc vacib olmur, və bir günün Ramazandan olduğu sabit olmur; nə hilalı buludun altında buludlu havada təxmin etməklə, nə də astronomik hesaba qayıtmaqla.",
+    "Hədis rəvilərinin dəqiqliyi."
+   ],
+   "backSentences": [
+    "The beginning and ending of the month depend on sighting the crescent; if it is not seen, the month is completed.",
+    "Fasting does not become obligatory without sighting, and it is not established that a day belongs to Ramadan;",
+    "neither by estimating the crescent behind the clouds in cloudy weather, nor by going back to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The beginning and ending of the month depend on sighting the crescent; if it is not seen, the month is completed. Fasting does not become obligatory without sighting, and it is not established that a day belongs to Ramadan; neither by estimating the crescent behind the clouds in cloudy weather, nor by going back to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
