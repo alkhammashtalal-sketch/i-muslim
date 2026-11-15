@@ -1500,6 +1500,50 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:68",
+   "ar": "كأنهم في سرعة زوالهم وفنائهم لم يعيشوا فيها. ألا إن ثمود جحدوا بآيات ربهم وحججه. ألا بُعْدًا لثمود وطردًا لهم من رحمة الله، فما أشقاهم وأذلَّهم!!",
+   "sentences": [
+    "Como se, na rapidez da sua desaparição e extinção, nunca tivessem vivido nela.",
+    "Sabei que, por certo, Thamud negaram os sinais do seu Senhor e as Suas provas.",
+    "Sabei que há afastamento para Thamud e expulsão da misericórdia de Allah; como são desgraçados e humilhados."
+   ],
+   "text": "Como se, na rapidez da sua desaparição e extinção, nunca tivessem vivido nela. Sabei que, por certo, Thamud negaram os sinais do seu Senhor e as Suas provas. Sabei que há afastamento para Thamud e expulsão da misericórdia de Allah; como são desgraçados e humilhados.",
+   "backSentences": [
+    "As if, in the speed of their disappearance and extinction, they had never lived in it.",
+    "Know that, indeed, Thamud denied the signs of their Lord and His proofs.",
+    "Know that there is removal for Thamud and expulsion from the mercy of Allah; how wretched and humiliated they are."
+   ],
+   "backTranslation": "As if, in the speed of their disappearance and extinction, they had never lived in it. Know that, indeed, Thamud denied the signs of their Lord and His proofs. Know that there is removal for Thamud and expulsion from the mercy of Allah; how wretched and humiliated they are.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:72",
+   "ar": "قالت سارة لما بُشِّرت بإسحاق متعجبة: يا ويلتا كيف يكون لي ولد وأنا عجوز، وهذا زوجي في حال الشيخوخة والكبر؟ إن إنجاب الولد مِن مثلي ومثل زوجي مع كبر السن لَشيء عجيب.",
+   "sentences": [
+    "Disse Sara, quando lhe foi anunciado Isaac, admirada: Ai de mim, como terei um filho sendo eu uma velha, e este é o meu marido em estado de velhice e idade avançada?",
+    "Por certo, gerar um filho de alguém como eu e como o meu marido, com a idade avançada, é de facto algo admirável."
+   ],
+   "text": "Disse Sara, quando lhe foi anunciado Isaac, admirada: Ai de mim, como terei um filho sendo eu uma velha, e este é o meu marido em estado de velhice e idade avançada? Por certo, gerar um filho de alguém como eu e como o meu marido, com a idade avançada, é de facto algo admirável.",
+   "backSentences": [
+    "Sarah said, when Isaac was announced to her, astonished: Woe is me, how shall I have a son while I am an old woman, and this is my husband in a state of old age and advanced years?",
+    "Indeed, begetting a son from one like me and like my husband, with advanced age, is indeed something astonishing."
+   ],
+   "backTranslation": "Sarah said, when Isaac was announced to her, astonished: Woe is me, how shall I have a son while I am an old woman, and this is my husband in a state of old age and advanced years? Indeed, begetting a son from one like me and like my husband, with advanced age, is indeed something astonishing.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:11:73",
    "ar": "قالت الرسل لها: أتعجبين من أمر الله وقضائه؟ رحمة الله وبركاته عليكم معشر أهل بيت النبوة. إنه سبحانه وتعالى حميد الصفات والأفعال، ذو مَجْد وعظمة فيها.",
    "sentences": [
@@ -1517,6 +1561,741 @@
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:75",
+   "ar": "إن إبراهيم كثير الحلم لا يحب المعاجلة بالعقاب، كثير التضرع إلى الله والدعاء له، تائب يرجع إلى الله في أموره كلها.",
+   "sentences": [
+    "Por certo, Abraão é muito clemente, não gosta de se apressar no castigo, muito suplicante a Allah e invocador dEle, arrependido que volta a Allah em todos os seus assuntos."
+   ],
+   "text": "Por certo, Abraão é muito clemente, não gosta de se apressar no castigo, muito suplicante a Allah e invocador dEle, arrependido que volta a Allah em todos os seus assuntos.",
+   "backSentences": [
+    "Indeed, Abraham is very clement, does not like to hasten with punishment, very imploring to Allah and invoker of Him, repentant, who returns to Allah in all his affairs."
+   ],
+   "backTranslation": "Indeed, Abraham is very clement, does not like to hasten with punishment, very imploring to Allah and invoker of Him, repentant, who returns to Allah in all his affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:76",
+   "ar": "قالت رسل الله: يا إبراهيم أعرض عن هذا الجدال في أمر قوم لوط والتماس الرحمة لهم؛ فإنه قد حق عليهم العذاب، وجاء أمر ربك الذي قدَّره عليهم بهلاكهم، وإنهم نازل بهم عذاب من الله غير مصروف عنهم ولا مدفوع.",
+   "sentences": [
+    "Disseram os Mensageiros de Allah: Ó Abraão, abstém-te desta discussão acerca do povo de Lot e de pedir misericórdia para eles;",
+    "pois já se cumpriu sobre eles o castigo, e veio a ordem do teu Senhor, que decretou sobre eles, da sua aniquilação, e por certo desce sobre eles um castigo de Allah que não é desviado deles nem repelido."
+   ],
+   "text": "Disseram os Mensageiros de Allah: Ó Abraão, abstém-te desta discussão acerca do povo de Lot e de pedir misericórdia para eles; pois já se cumpriu sobre eles o castigo, e veio a ordem do teu Senhor, que decretou sobre eles, da sua aniquilação, e por certo desce sobre eles um castigo de Allah que não é desviado deles nem repelido.",
+   "backSentences": [
+    "The Messengers of Allah said: O Abraham, refrain from this argument about the people of Lot and from asking mercy for them;",
+    "for the punishment has already been fulfilled upon them, and the command of your Lord has come, which He decreed upon them, of their annihilation, and indeed there descends upon them a punishment from Allah that is not turned away from them nor repelled."
+   ],
+   "backTranslation": "The Messengers of Allah said: O Abraham, refrain from this argument about the people of Lot and from asking mercy for them; for the punishment has already been fulfilled upon them, and the command of your Lord has come, which He decreed upon them, of their annihilation, and indeed there descends upon them a punishment from Allah that is not turned away from them nor repelled.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:77",
+   "ar": "ولما جاءت ملائكتنا لوطًا ساءه مجيئهم واغتمَّ لذلك؛ وذلك لأنه لم يكن يعلم أنهم رسل الله، فخاف عليهم من قومه، وقال: هذا يوم بلاء وشدة.",
+   "sentences": [
+    "E quando os Nossos anjos vieram a Lot, desagradou-lhe a sua vinda e ficou aflito com isso;",
+    "e isso porque ele não sabia que eram mensageiros de Allah, então temeu por eles da parte do seu povo, e disse: Este é um dia de provação e dureza."
+   ],
+   "text": "E quando os Nossos anjos vieram a Lot, desagradou-lhe a sua vinda e ficou aflito com isso; e isso porque ele não sabia que eram mensageiros de Allah, então temeu por eles da parte do seu povo, e disse: Este é um dia de provação e dureza.",
+   "backSentences": [
+    "And when Our angels came to Lot, their coming displeased him and he became distressed at that;",
+    "and this because he did not know that they were messengers of Allah, so he feared for them from his people, and said: This is a day of trial and hardship."
+   ],
+   "backTranslation": "And when Our angels came to Lot, their coming displeased him and he became distressed at that; and this because he did not know that they were messengers of Allah, so he feared for them from his people, and said: This is a day of trial and hardship.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:79",
+   "ar": "قال قوم لوط له: لقد علمتَ من قبلُ أنه ليس لنا في النساء من حاجة أو رغبة، وإنك لتعلم ما نريد، أي لا نريد إلا الرجال ولا رغبة لنا في نكاح النساء.",
+   "sentences": [
+    "Disse o povo de Lot a ele: Tu já sabias antes que não temos nas mulheres necessidade ou desejo, e por certo sabes o que queremos, isto é, só queremos os homens e não temos desejo de casar com mulheres."
+   ],
+   "text": "Disse o povo de Lot a ele: Tu já sabias antes que não temos nas mulheres necessidade ou desejo, e por certo sabes o que queremos, isto é, só queremos os homens e não temos desejo de casar com mulheres.",
+   "backSentences": [
+    "The people of Lot said to him: You already knew before that we have no need or desire for women, and indeed you know what we want, that is, we want only men and have no desire to marry women."
+   ],
+   "backTranslation": "The people of Lot said to him: You already knew before that we have no need or desire for women, and indeed you know what we want, that is, we want only men and have no desire to marry women.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:80",
+   "ar": "قال لهم حين أبوا إلا فعل الفاحشة: لو أن لي بكم قوة وأنصارًا معي، أو أركَن إلى عشيرة تمنعني منكم، لَحُلْتُ بينكم وبين ما تريدون.",
+   "sentences": [
+    "Disse-lhes quando recusaram senão a prática da obscenidade: Se eu tivesse poder sobre vós e partidários comigo, ou me apoiasse numa tribo que me protegesse de vós, ter-me-ia interposto entre vós e o que quereis."
+   ],
+   "text": "Disse-lhes quando recusaram senão a prática da obscenidade: Se eu tivesse poder sobre vós e partidários comigo, ou me apoiasse numa tribo que me protegesse de vós, ter-me-ia interposto entre vós e o que quereis.",
+   "backSentences": [
+    "He said to them when they refused anything but the practice of obscenity: If I had power over you and supporters with me, or leaned on a tribe that would protect me from you, I would have stood between you and what you want."
+   ],
+   "backTranslation": "He said to them when they refused anything but the practice of obscenity: If I had power over you and supporters with me, or leaned on a tribe that would protect me from you, I would have stood between you and what you want.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:85",
+   "ar": "ويا قوم أتمُّوا المكيال والميزان بالعدل، ولا تُنْقِصوا الناس حقهم في عموم أشيائهم، ولا تسيروا في الأرض تعملون فيها بمعاصي الله ونشر الفساد.",
+   "sentences": [
+    "E ó meu povo, completai a medida e a balança com justiça, e não diminuais às pessoas o seu direito em todas as suas coisas, e não andeis pela terra praticando nela desobediências a Allah e espalhando corrupção."
+   ],
+   "text": "E ó meu povo, completai a medida e a balança com justiça, e não diminuais às pessoas o seu direito em todas as suas coisas, e não andeis pela terra praticando nela desobediências a Allah e espalhando corrupção.",
+   "backSentences": [
+    "And O my people, complete the measure and the scale with justice, and do not diminish for people their right in all their things, and do not walk about on the earth committing disobediences to Allah in it and spreading corruption."
+   ],
+   "backTranslation": "And O my people, complete the measure and the scale with justice, and do not diminish for people their right in all their things, and do not walk about on the earth committing disobediences to Allah in it and spreading corruption.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:86",
+   "ar": "إن ما يبقى لكم بعد إيفاء الكيل والميزان من الربح الحلال خير لكم ممَّا تأخذونه بالتطفيف ونحوه من الكسب الحرام، إن كنتم تؤمنون بالله حقا، فامتثلوا أمره، وما أنا عليكم برقيب أحصي عليكم أعمالكم.",
+   "sentences": [
+    "Por certo, o que vos resta, depois de cumprirdes a medida e a balança, do lucro lícito é melhor para vós do que o que tomais pela fraude e semelhantes de ganho ilícito, se credes em Allah verdadeiramente, então submetei-vos à Sua ordem; e eu não sou sobre vós um vigia que contabiliza as vossas obras."
+   ],
+   "text": "Por certo, o que vos resta, depois de cumprirdes a medida e a balança, do lucro lícito é melhor para vós do que o que tomais pela fraude e semelhantes de ganho ilícito, se credes em Allah verdadeiramente, então submetei-vos à Sua ordem; e eu não sou sobre vós um vigia que contabiliza as vossas obras.",
+   "backSentences": [
+    "Indeed, what remains for you, after fulfilling the measure and the scale, of lawful profit is better for you than what you take by cheating and the like of unlawful gain, if you believe in Allah truly, then comply with His command; and I am not a watcher over you who counts your works."
+   ],
+   "backTranslation": "Indeed, what remains for you, after fulfilling the measure and the scale, of lawful profit is better for you than what you take by cheating and the like of unlawful gain, if you believe in Allah truly, then comply with His command; and I am not a watcher over you who counts your works.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:87",
+   "ar": "قالوا: يا شعيب أهذه الصلاة التي تداوم عليها تأمرك بأن نترك ما يعبده آباؤنا من الأصنام والأوثان، أو أن نمتنع عن التصرف في كسب أموالنا بما نستطيع من احتيال ومكر؟ وقالوا -استهزاءً به-: إنك لأنت الحليم الرشيد.",
+   "sentences": [
+    "Disseram: Ó Shuaib, é esta a tua oração, a que perseveras, que te ordena que deixemos o que os nossos pais adoram, de ídolos e deuses falsos, ou que nos abstenhamos de dispor do ganho dos nossos bens como podemos, com astúcia e ardil?",
+    "E disseram, zombando dele: Por certo, tu és o clemente, o bem-guiado."
+   ],
+   "text": "Disseram: Ó Shuaib, é esta a tua oração, a que perseveras, que te ordena que deixemos o que os nossos pais adoram, de ídolos e deuses falsos, ou que nos abstenhamos de dispor do ganho dos nossos bens como podemos, com astúcia e ardil? E disseram, zombando dele: Por certo, tu és o clemente, o bem-guiado.",
+   "backSentences": [
+    "They said: O Shuaib, is it your prayer, to which you hold fast, that commands you that we leave what our fathers worship, of idols and false gods, or that we refrain from disposing of the earnings of our property as we can, with cunning and trickery?",
+    "And they said, mocking him: Indeed, you are the clement, the rightly guided."
+   ],
+   "backTranslation": "They said: O Shuaib, is it your prayer, to which you hold fast, that commands you that we leave what our fathers worship, of idols and false gods, or that we refrain from disposing of the earnings of our property as we can, with cunning and trickery? And they said, mocking him: Indeed, you are the clement, the rightly guided.",
+   "glossaryTerms": [
+    "m.halim",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:90",
+   "ar": "واطلبوا من ربِّكم المغفرة لذنوبكم، ثم ارجعوا إلى طاعته واستمروا عليها. إن ربِّي رحيم كثير المودة والمحبة لمن تاب إليه وأناب، يرحمه ويقبل توبته. وفي الآية إثبات صفة الرحمة والمودة لله تعالى، كما يليق به سبحانه.",
+   "sentences": [
+    "E pedi ao vosso Senhor perdão dos vossos pecados, depois voltai à Sua obediência e persisti nela.",
+    "Por certo, o meu Senhor é Misericordiador, de muito afeto e amor para quem se arrepende e volta a Ele, tem misericórdia dele e aceita o seu arrependimento.",
+    "E no versículo há a afirmação do atributo da misericórdia e do afeto para Allah, o Altíssimo, como convém a Ele, glorificado seja."
+   ],
+   "text": "E pedi ao vosso Senhor perdão dos vossos pecados, depois voltai à Sua obediência e persisti nela. Por certo, o meu Senhor é Misericordiador, de muito afeto e amor para quem se arrepende e volta a Ele, tem misericórdia dele e aceita o seu arrependimento. E no versículo há a afirmação do atributo da misericórdia e do afeto para Allah, o Altíssimo, como convém a Ele, glorificado seja.",
+   "backSentences": [
+    "And ask your Lord for forgiveness of your sins, then return to His obedience and persist in it.",
+    "Indeed, my Lord is Mercy-Giver, of much affection and love for whoever repents and returns to Him, has mercy on him and accepts his repentance.",
+    "And in the verse there is the affirmation of the attribute of mercy and affection for Allah, the Most High, as befits Him, glorified be He."
+   ],
+   "backTranslation": "And ask your Lord for forgiveness of your sins, then return to His obedience and persist in it. Indeed, my Lord is Mercy-Giver, of much affection and love for whoever repents and returns to Him, has mercy on him and accepts his repentance. And in the verse there is the affirmation of the attribute of mercy and affection for Allah, the Most High, as befits Him, glorified be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:91",
+   "ar": "قالوا: يا شعيب ما نفقه كثيرًا مما تقول، وإننا لَنراك فينا ضعيفًا لست من الكبراء ولا من الرؤساء، ولولا مراعاة عشيرتك لقتلناك رَجْما بالحجارة -وكان رهطه من أهل ملتهم-، وليس لك قَدْر واحترام في نفوسنا.",
+   "sentences": [
+    "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), e por certo vemos-te fraco entre nós, não és dos grandes nem dos chefes, e não fosse a consideração pelo teu clã, tínhamos-te matado por apedrejamento – e o seu clã era da sua religião –, e não tens valor nem respeito nas nossas almas."
+   ],
+   "text": "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), e por certo vemos-te fraco entre nós, não és dos grandes nem dos chefes, e não fosse a consideração pelo teu clã, tínhamos-te matado por apedrejamento – e o seu clã era da sua religião –, e não tens valor nem respeito nas nossas almas.",
+   "backSentences": [
+    "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), and indeed we see you weak among us, you are not of the great ones nor of the chiefs, and were it not for consideration of your clan, we would have killed you by stoning – and his clan was of their religion –, and you have no worth or respect in our souls."
+   ],
+   "backTranslation": "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), and indeed we see you weak among us, you are not of the great ones nor of the chiefs, and were it not for consideration of your clan, we would have killed you by stoning – and his clan was of their religion –, and you have no worth or respect in our souls.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "11:91",
+     "ar": "قالوا: يا شعيب ما نفقه كثيرًا مما تقول"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:92",
+   "ar": "قال: يا قوم أعشيرتي أعزُّ وأكرم عليكم من الله؟ ونبذتم أمر ربكم فجعلتموه خلف ظهوركم، لا تأتمرون به ولا تنتهون بنهيه، إن ربي بما تعملون محيط، لا يخفى عليه من أعمالكم مثقال ذرة، وسيجازيكم عليها عاجلا وآجلا.",
+   "sentences": [
+    "Disse: Ó meu povo, é o meu clã mais poderoso e mais honrado junto de vós do que Allah?",
+    "E pusestes a ordem do vosso Senhor atrás das vossas costas, sem lhe obedecerdes nem vos absterdes das Suas proibições; por certo, o meu Senhor envolve o que fazeis, nem o peso de um átomo das vossas obras Lhe está oculto, e retribuir-vos-á por elas, em breve e mais tarde."
+   ],
+   "text": "Disse: Ó meu povo, é o meu clã mais poderoso e mais honrado junto de vós do que Allah? E pusestes a ordem do vosso Senhor atrás das vossas costas, sem lhe obedecerdes nem vos absterdes das Suas proibições; por certo, o meu Senhor envolve o que fazeis, nem o peso de um átomo das vossas obras Lhe está oculto, e retribuir-vos-á por elas, em breve e mais tarde.",
+   "backSentences": [
+    "He said: O my people, is my clan mightier and more honoured with you than Allah?",
+    "And you put the command of your Lord behind your backs, neither obeying it nor refraining from His prohibitions; indeed, my Lord encompasses what you do, not even the weight of an atom of your works is hidden from Him, and He will recompense you for them, sooner and later."
+   ],
+   "backTranslation": "He said: O my people, is my clan mightier and more honoured with you than Allah? And you put the command of your Lord behind your backs, neither obeying it nor refraining from His prohibitions; indeed, my Lord encompasses what you do, not even the weight of an atom of your works is hidden from Him, and He will recompense you for them, sooner and later.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:93",
+   "ar": "ويا قوم اعملوا كل ما تستطيعون على طريقتكم وحالتكم، إني عامل مثابر على طريقتي وما وهبني ربي مِن دعوتكم إلى التوحيد، سوف تعلمون مَن منا يأتيه عذاب يذلُّه، ومَن منا كاذب في قوله، أنا أم أنتم؟ وانتظروا ما سيحل بكم إني معكم من المنتظرين. وهذا تهديد شديد لهم.",
+   "sentences": [
+    "E ó meu povo, fazei tudo o que puderdes à vossa maneira e na vossa situação, eu sou um que age perseverante à minha maneira e no que o meu Senhor me concedeu de convidar-vos ao monoteísmo, em breve sabereis quem de nós receberá um castigo que o humilha e quem de nós é mentiroso na sua palavra, eu ou vós?",
+    "E esperai o que vos acontecerá, eu estou convosco entre os que esperam.",
+    "E isto é uma ameaça severa para eles."
+   ],
+   "text": "E ó meu povo, fazei tudo o que puderdes à vossa maneira e na vossa situação, eu sou um que age perseverante à minha maneira e no que o meu Senhor me concedeu de convidar-vos ao monoteísmo, em breve sabereis quem de nós receberá um castigo que o humilha e quem de nós é mentiroso na sua palavra, eu ou vós? E esperai o que vos acontecerá, eu estou convosco entre os que esperam. E isto é uma ameaça severa para eles.",
+   "backSentences": [
+    "And O my people, do everything you can in your way and in your situation, I am one who acts perseveringly in my way and in what my Lord granted me of inviting you to monotheism, soon you will know who of us will receive a punishment that humiliates him and who of us is a liar in his word, I or you?",
+    "And wait for what will befall you, I am with you among those who wait.",
+    "And this is a severe threat to them."
+   ],
+   "backTranslation": "And O my people, do everything you can in your way and in your situation, I am one who acts perseveringly in my way and in what my Lord granted me of inviting you to monotheism, soon you will know who of us will receive a punishment that humiliates him and who of us is a liar in his word, I or you? And wait for what will befall you, I am with you among those who wait. And this is a severe threat to them.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:94",
+   "ar": "ولما جاء أمرنا بإهلاك قوم شعيب نجَّينا رسولنا شعيبًا والذين آمنوا معه برحمة منا، وأخذت الذين ظلموا الصيحة من السماء، فأهلكتهم، فأصبحوا في ديارهم باركين على رُكَبهم ميتين لا حِرَاك بهم.",
+   "sentences": [
+    "E quando veio a Nossa ordem de aniquilar o povo de Shuaib, salvámos o Nosso Mensageiro (shu'ayban wa-lladhina amanu ma'ahu bi-rahmatin minna wa-akhadhati lladhina zalamu s-sayhatu) – o grito do céu, que os aniquilou, e amanheceram nas suas casas ajoelhados, mortos, sem movimento."
+   ],
+   "text": "E quando veio a Nossa ordem de aniquilar o povo de Shuaib, salvámos o Nosso Mensageiro (shu'ayban wa-lladhina amanu ma'ahu bi-rahmatin minna wa-akhadhati lladhina zalamu s-sayhatu) – o grito do céu, que os aniquilou, e amanheceram nas suas casas ajoelhados, mortos, sem movimento.",
+   "backSentences": [
+    "And when Our command to annihilate the people of Shuaib came, We saved Our Messenger (shu'ayban wa-lladhina amanu ma'ahu bi-rahmatin minna wa-akhadhati lladhina zalamu s-sayhatu) – the cry from the sky, which annihilated them, and they woke up in their homes kneeling, dead, without movement."
+   ],
+   "backTranslation": "And when Our command to annihilate the people of Shuaib came, We saved Our Messenger (shu'ayban wa-lladhina amanu ma'ahu bi-rahmatin minna wa-akhadhati lladhina zalamu s-sayhatu) – the cry from the sky, which annihilated them, and they woke up in their homes kneeling, dead, without movement.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:94",
+     "ar": "شعيبًا والذين آمنوا معه برحمة منا، وأخذت الذين ظلموا الصيحة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:95",
+   "ar": "كأن لم يقيموا في ديارهم وقتًا من الأوقات. ألا بُعدًا لـ \"مدين\" -إذ أهلكها الله وأخزاها- كما بَعِدت ثمود، فقد اشتركت هاتان القبيلتان في البعد والهلاك.",
+   "sentences": [
+    "Como se nunca tivessem permanecido nas suas casas por tempo algum.",
+    "Sabei que há afastamento para Madian – quando Allah a aniquilou e humilhou – como se afastou Thamud, pois estas duas tribos partilharam o afastamento e a aniquilação."
+   ],
+   "text": "Como se nunca tivessem permanecido nas suas casas por tempo algum. Sabei que há afastamento para Madian – quando Allah a aniquilou e humilhou – como se afastou Thamud, pois estas duas tribos partilharam o afastamento e a aniquilação.",
+   "backSentences": [
+    "As if they had never stayed in their homes for any time.",
+    "Know that there is removal for Midian – when Allah annihilated and humiliated it – as Thamud was removed, for these two tribes shared the removal and the annihilation."
+   ],
+   "backTranslation": "As if they had never stayed in their homes for any time. Know that there is removal for Midian – when Allah annihilated and humiliated it – as Thamud was removed, for these two tribes shared the removal and the annihilation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:96",
+   "ar": "ولقد أرسلنا موسى بأدلتنا على توحيدنا وحجة تبين لمن عاينها وتأملها -بقلب صحيح- أنها تدل على وحدانية الله، وكَذِبِ كلِّ من ادَّعى الربوبية دونه سبحانه وتعالى.",
+   "sentences": [
+    "E enviámos Moisés com as Nossas provas da Nossa unicidade e uma prova que mostra a quem a vê e a considera – com um coração são – que ela indica a unicidade de Allah e a falsidade de todo aquele que alegou a soberania senão Ele, glorificado e exaltado seja."
+   ],
+   "text": "E enviámos Moisés com as Nossas provas da Nossa unicidade e uma prova que mostra a quem a vê e a considera – com um coração são – que ela indica a unicidade de Allah e a falsidade de todo aquele que alegou a soberania senão Ele, glorificado e exaltado seja.",
+   "backSentences": [
+    "And We sent Moses with Our proofs of Our oneness and a proof that shows to whoever sees it and considers it – with a sound heart – that it indicates the oneness of Allah and the falsehood of everyone who claimed lordship other than Him, glorified and exalted be He."
+   ],
+   "backTranslation": "And We sent Moses with Our proofs of Our oneness and a proof that shows to whoever sees it and considers it – with a sound heart – that it indicates the oneness of Allah and the falsehood of everyone who claimed lordship other than Him, glorified and exalted be He.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:97",
+   "ar": "أرسلنا موسى إلى فرعون وأكابر أتباعه وأشراف قومه، فكفر فرعون وأمر قومه أن يتبعوه، فأطاعوه، وخالفوا أمر موسى، وليس في أمر فرعون رشد ولا هدى، وإنما هو جهل وضلال وكفر وعناد.",
+   "sentences": [
+    "Enviámos Moisés a Faraó e aos grandes dos seus seguidores e aos nobres do seu povo, e Faraó descreu e ordenou ao seu povo que o seguisse, e obedeceram-lhe, e desobedeceram à ordem de Moisés, e na ordem de Faraó não há retidão nem orientação, mas apenas ignorância, desvio, descrença e obstinação."
+   ],
+   "text": "Enviámos Moisés a Faraó e aos grandes dos seus seguidores e aos nobres do seu povo, e Faraó descreu e ordenou ao seu povo que o seguisse, e obedeceram-lhe, e desobedeceram à ordem de Moisés, e na ordem de Faraó não há retidão nem orientação, mas apenas ignorância, desvio, descrença e obstinação.",
+   "backSentences": [
+    "We sent Moses to Pharaoh and the great ones of his followers and the nobles of his people, and Pharaoh disbelieved and ordered his people to follow him, and they obeyed him, and disobeyed the command of Moses, and in the command of Pharaoh there is no rectitude nor guidance, but only ignorance, error, disbelief and obstinacy."
+   ],
+   "backTranslation": "We sent Moses to Pharaoh and the great ones of his followers and the nobles of his people, and Pharaoh disbelieved and ordered his people to follow him, and they obeyed him, and disobeyed the command of Moses, and in the command of Pharaoh there is no rectitude nor guidance, but only ignorance, error, disbelief and obstinacy.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:99",
+   "ar": "وأتبعهم الله في هذه الدنيا مع العذاب الذي عجَّله لهم فيها من الغرق في البحر لعنةً، ويوم القيامة كذلك لعنة أخرى بإدخالهم النار، وبئس ما اجتمع لهم وترادَف عليهم من عذاب الله، ولعنة الدنيا والآخرة.",
+   "sentences": [
+    "E Allah fê-los seguir neste mundo, com o castigo que lhes apressou nele, do afogamento no mar, por uma maldição, e no Dia da Ressurreição igualmente outra maldição, ao entrarem no Fogo, e como é mau o que se juntou para eles e se acumulou sobre eles do castigo de Allah e da maldição do mundo e da Outra Vida."
+   ],
+   "text": "E Allah fê-los seguir neste mundo, com o castigo que lhes apressou nele, do afogamento no mar, por uma maldição, e no Dia da Ressurreição igualmente outra maldição, ao entrarem no Fogo, e como é mau o que se juntou para eles e se acumulou sobre eles do castigo de Allah e da maldição do mundo e da Outra Vida.",
+   "backSentences": [
+    "And Allah made them followed in this world, with the punishment that He hastened for them in it, of drowning in the sea, by a curse, and on the Day of Resurrection likewise another curse, by their entering the Fire, and how evil is what was gathered for them and accumulated upon them of the punishment of Allah and the curse of the world and of the Other Life."
+   ],
+   "backTranslation": "And Allah made them followed in this world, with the punishment that He hastened for them in it, of drowning in the sea, by a curse, and on the Day of Resurrection likewise another curse, by their entering the Fire, and how evil is what was gathered for them and accumulated upon them of the punishment of Allah and the curse of the world and of the Other Life.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:100",
+   "ar": "ذلك الذي ذكرناه لك -أيها الرسول- من أخبار القرى التي أهلكنا أهلها نخبرك به، ومن تلك القرى ما له آثار باقية، ومنها ما قد مُحِيَتْ آثاره، فلم يَبْق منه شيء.",
+   "sentences": [
+    "Isso que te mencionámos, ó Mensageiro, das notícias das cidades cujos habitantes aniquilámos, informamos-te disso, e dessas cidades há as que têm vestígios que permanecem, e delas há as cujos vestígios foram apagados, e nada delas restou."
+   ],
+   "text": "Isso que te mencionámos, ó Mensageiro, das notícias das cidades cujos habitantes aniquilámos, informamos-te disso, e dessas cidades há as que têm vestígios que permanecem, e delas há as cujos vestígios foram apagados, e nada delas restou.",
+   "backSentences": [
+    "That which We mentioned to you, O Messenger, of the news of the towns whose inhabitants We annihilated, We inform you of it, and of those towns there are those that have remains that persist, and of them there are those whose remains were erased, and nothing of them remained."
+   ],
+   "backTranslation": "That which We mentioned to you, O Messenger, of the news of the towns whose inhabitants We annihilated, We inform you of it, and of those towns there are those that have remains that persist, and of them there are those whose remains were erased, and nothing of them remained.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:102",
+   "ar": "وكما أخذتُ أهل القرى الظالمة بالعذاب لمخالفتهم أمري وتكذيبهم برسلي، آخذ غيرهم مِن أهل القرى إذا ظلموا أنفسهم بكفرهم بالله ومعصيتهم له وتكذيبهم لرسله. إنَّ أَخْذه بالعقوبة لأليم موجع شديد.",
+   "sentences": [
+    "E assim como tomei os habitantes das cidades injustas com o castigo pela sua oposição à Minha ordem e o seu desmentido dos Meus Mensageiros, tomo outros dentre os habitantes das cidades quando forem injustos para consigo mesmos pela sua descrença em Allah e a sua desobediência a Ele e o seu desmentido dos Seus Mensageiros.",
+    "Por certo, a Sua tomada com o castigo é de facto dolorosa, aflitiva, severa."
+   ],
+   "text": "E assim como tomei os habitantes das cidades injustas com o castigo pela sua oposição à Minha ordem e o seu desmentido dos Meus Mensageiros, tomo outros dentre os habitantes das cidades quando forem injustos para consigo mesmos pela sua descrença em Allah e a sua desobediência a Ele e o seu desmentido dos Seus Mensageiros. Por certo, a Sua tomada com o castigo é de facto dolorosa, aflitiva, severa.",
+   "backSentences": [
+    "And just as I seized the inhabitants of the unjust towns with the punishment for their opposition to My command and their denial of My Messengers, I seize others among the inhabitants of the towns when they are unjust to themselves through their disbelief in Allah and their disobedience to Him and their denial of His Messengers.",
+    "Indeed, His seizing with the punishment is indeed painful, distressing, severe."
+   ],
+   "backTranslation": "And just as I seized the inhabitants of the unjust towns with the punishment for their opposition to My command and their denial of My Messengers, I seize others among the inhabitants of the towns when they are unjust to themselves through their disbelief in Allah and their disobedience to Him and their denial of His Messengers. Indeed, His seizing with the punishment is indeed painful, distressing, severe.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:103",
+   "ar": "إن في أخذنا لأهل القرى السابقة الظالمة لعبرةً وعظة لمن خاف عقاب الله وعذابه في الآخرة، ذلك اليوم الذي يُجمع له الناس جميعًا للمحاسبة والجزاء، ويشهده الخلائق كلهم.",
+   "sentences": [
+    "Por certo, na Nossa tomada dos habitantes das cidades anteriores injustas há de facto uma lição e uma advertência para quem teme o castigo de Allah e o Seu suplício na Outra Vida, aquele dia para o qual as pessoas são todas reunidas para o ajuste de contas e a retribuição, e que todas as criaturas testemunham."
+   ],
+   "text": "Por certo, na Nossa tomada dos habitantes das cidades anteriores injustas há de facto uma lição e uma advertência para quem teme o castigo de Allah e o Seu suplício na Outra Vida, aquele dia para o qual as pessoas são todas reunidas para o ajuste de contas e a retribuição, e que todas as criaturas testemunham.",
+   "backSentences": [
+    "Indeed, in Our seizing of the inhabitants of the earlier unjust towns there is indeed a lesson and an admonition for whoever fears the punishment of Allah and His torment in the Other Life, that day for which people are all gathered for the settling of accounts and the recompense, and which all the creatures witness."
+   ],
+   "backTranslation": "Indeed, in Our seizing of the inhabitants of the earlier unjust towns there is indeed a lesson and an admonition for whoever fears the punishment of Allah and His torment in the Other Life, that day for which people are all gathered for the settling of accounts and the recompense, and which all the creatures witness.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:104",
+   "ar": "وما نؤخر يوم القيامة عنكم إلا لانتهاء مدة معدودة في علمنا، لا تزيد ولا تنقص عن تقديرنا لها بحكمتنا.",
+   "sentences": [
+    "E não adiamos o Dia da Ressurreição para vós senão até ao fim de um prazo contado no Nosso conhecimento, que não aumenta nem diminui em relação à Nossa determinação dele com a Nossa sabedoria."
+   ],
+   "text": "E não adiamos o Dia da Ressurreição para vós senão até ao fim de um prazo contado no Nosso conhecimento, que não aumenta nem diminui em relação à Nossa determinação dele com a Nossa sabedoria.",
+   "backSentences": [
+    "And We do not postpone the Day of Resurrection for you except until the end of a term counted in Our knowledge, which neither increases nor decreases in relation to Our determination of it with Our wisdom."
+   ],
+   "backTranslation": "And We do not postpone the Day of Resurrection for you except until the end of a term counted in Our knowledge, which neither increases nor decreases in relation to Our determination of it with Our wisdom.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:106",
+   "ar": "فأما الذين شَقُوا في الدنيا لفساد عقيدتهم وسوء أعمالهم، فالنار مستقرهم، لهم فيها من شدة ما هم فيه من العذاب زفير وشهيق، وهما أشنع الأصوات وأقبحها، ماكثين في النار أبدًا ما دامت السموات والأرض، فلا ينقطع عذابهم ولا ينتهي، بل هو دائم مؤكَّد، إلا ما شاء ربك من إخراج عصاة الموحدين بعد مدَّة من مكثهم في النار. إن ربك -أيها الرسول- فعَّال لما يريد.",
+   "sentences": [
+    "Quanto aos que foram desgraçados no mundo pela corrupção da sua crença e a maldade das suas obras, o Fogo é a sua morada, e têm nele, pela severidade do castigo em que estão, gemido e suspiro, que são os sons mais horríveis e mais feios, permanecendo no Fogo para sempre enquanto durarem os céus e a terra, de modo que o seu castigo não cessa nem acaba, mas é permanente e certo, exceto o que o teu Senhor quiser, que é a saída dos desobedientes monoteístas após um período da sua permanência no Fogo.",
+    "Por certo, o teu Senhor, ó Mensageiro, faz sempre o que quer."
+   ],
+   "text": "Quanto aos que foram desgraçados no mundo pela corrupção da sua crença e a maldade das suas obras, o Fogo é a sua morada, e têm nele, pela severidade do castigo em que estão, gemido e suspiro, que são os sons mais horríveis e mais feios, permanecendo no Fogo para sempre enquanto durarem os céus e a terra, de modo que o seu castigo não cessa nem acaba, mas é permanente e certo, exceto o que o teu Senhor quiser, que é a saída dos desobedientes monoteístas após um período da sua permanência no Fogo. Por certo, o teu Senhor, ó Mensageiro, faz sempre o que quer.",
+   "backSentences": [
+    "As for those who were wretched in the world through the corruption of their belief and the evil of their works, the Fire is their abode, and they have in it, from the severity of the punishment they are in, groaning and sighing, which are the most horrible and ugliest sounds, remaining in the Fire forever as long as the heavens and the earth endure, so that their punishment neither ceases nor ends, but is permanent and certain, except what your Lord wills, which is the exit of the disobedient monotheists after a period of their stay in the Fire.",
+    "Indeed, your Lord, O Messenger, always does what He wills."
+   ],
+   "backTranslation": "As for those who were wretched in the world through the corruption of their belief and the evil of their works, the Fire is their abode, and they have in it, from the severity of the punishment they are in, groaning and sighing, which are the most horrible and ugliest sounds, remaining in the Fire forever as long as the heavens and the earth endure, so that their punishment neither ceases nor ends, but is permanent and certain, except what your Lord wills, which is the exit of the disobedient monotheists after a period of their stay in the Fire. Indeed, your Lord, O Messenger, always does what He wills.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:108",
+   "ar": "وأما الذين رزقهم الله السعادة فيدخلون الجنة خالدين فيها ما دامت السموات والأرض، إلا الفريق الذي شاء الله تأخيره، وهم عصاة الموحدين، فإنهم يبقون في النار فترة من الزمن، ثم يخرجون منها إلى الجنة بمشيئة الله ورحمته، ويعطي ربك هؤلاء السعداء في الجنة عطاء غير مقطوع عنهم.",
+   "sentences": [
+    "E quanto àqueles a quem Allah concedeu a felicidade, entrarão (l-jannata khalidina fiha ma damati s-samawatu wa-l-ardu illa) – exceto o grupo cuja demora Allah quis, que são os desobedientes monoteístas, que permanecem no Fogo por um período de tempo, depois saem dele para o Paraíso pela vontade de Allah e a Sua misericórdia, e o teu Senhor dá a esses felizes, no Paraíso, uma dádiva que não lhes é cortada."
+   ],
+   "text": "E quanto àqueles a quem Allah concedeu a felicidade, entrarão (l-jannata khalidina fiha ma damati s-samawatu wa-l-ardu illa) – exceto o grupo cuja demora Allah quis, que são os desobedientes monoteístas, que permanecem no Fogo por um período de tempo, depois saem dele para o Paraíso pela vontade de Allah e a Sua misericórdia, e o teu Senhor dá a esses felizes, no Paraíso, uma dádiva que não lhes é cortada.",
+   "backSentences": [
+    "And as for those to whom Allah granted happiness, they will enter (l-jannata khalidina fiha ma damati s-samawatu wa-l-ardu illa) – except the group whose delay Allah willed, who are the disobedient monotheists, who remain in the Fire for a period of time, then leave it for Paradise by the will of Allah and His mercy, and your Lord gives these happy ones, in Paradise, a gift that is not cut off from them."
+   ],
+   "backTranslation": "And as for those to whom Allah granted happiness, they will enter (l-jannata khalidina fiha ma damati s-samawatu wa-l-ardu illa) – except the group whose delay Allah willed, who are the disobedient monotheists, who remain in the Fire for a period of time, then leave it for Paradise by the will of Allah and His mercy, and your Lord gives these happy ones, in Paradise, a gift that is not cut off from them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:108",
+     "ar": "الجنة خالدين فيها ما دامت السموات والأرض، إلا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:111",
+   "ar": "وإن كل أولئك الأقوام المختلفين الذين ذكرنا لك -أيها الرسول- أخبارهم ليوفينهم ربك جزاء أعمالهم يوم القيامة، إن خيرًا فخير، وإن شرًا فشر، إن ربك بما يعمل هؤلاء المشركون خبير، لا يخفى عليه شيء من عملهم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "E por certo, a todos esses povos diversos cujas notícias te mencionámos, ó Mensageiro, o teu Senhor retribuirá plenamente o pagamento das suas obras no Dia da Ressurreição, se bem, então bem, e se mal, então mal; por certo, o teu Senhor é Conhecedor do que fazem estes idólatras, nada das suas obras Lhe está oculto.",
+    "E nisto há uma ameaça e um aviso para eles."
+   ],
+   "text": "E por certo, a todos esses povos diversos cujas notícias te mencionámos, ó Mensageiro, o teu Senhor retribuirá plenamente o pagamento das suas obras no Dia da Ressurreição, se bem, então bem, e se mal, então mal; por certo, o teu Senhor é Conhecedor do que fazem estes idólatras, nada das suas obras Lhe está oculto. E nisto há uma ameaça e um aviso para eles.",
+   "backSentences": [
+    "And indeed, to all those diverse peoples whose news We mentioned to you, O Messenger, your Lord will recompense in full the payment of their works on the Day of Resurrection, if good, then good, and if evil, then evil; indeed, your Lord is Knower of what these idolaters do, nothing of their works is hidden from Him.",
+    "And in this there is a threat and a warning for them."
+   ],
+   "backTranslation": "And indeed, to all those diverse peoples whose news We mentioned to you, O Messenger, your Lord will recompense in full the payment of their works on the Day of Resurrection, if good, then good, and if evil, then evil; indeed, your Lord is Knower of what these idolaters do, nothing of their works is hidden from Him. And in this there is a threat and a warning for them.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:113",
+   "ar": "ولا تميلوا إلى هؤلاء الكفار الظلمة، فتصيبكم النار، وما لكم من دون الله من ناصر ينصركم، ويتولى أموركم.",
+   "sentences": [
+    "E não vos inclineis para estes descrentes injustos, pois vos atingirá (n-nari wa-ma lakum min duni llahi min) – não tendes quem vos ajude e se encarregue dos vossos assuntos."
+   ],
+   "text": "E não vos inclineis para estes descrentes injustos, pois vos atingirá (n-nari wa-ma lakum min duni llahi min) – não tendes quem vos ajude e se encarregue dos vossos assuntos.",
+   "backSentences": [
+    "And do not incline toward these unjust disbelievers, for it will strike you (n-nari wa-ma lakum min duni llahi min) – you have no one who helps you and takes charge of your affairs."
+   ],
+   "backTranslation": "And do not incline toward these unjust disbelievers, for it will strike you (n-nari wa-ma lakum min duni llahi min) – you have no one who helps you and takes charge of your affairs.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "termExceptions": {
+    "m.nar": "inside the ayah words kept in transliteration (decision 64), not translated",
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "11:113",
+     "ar": "النار، وما لكم من دون الله من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:115",
+   "ar": "واصبر -أيها النبي- على الصلاة، وعلى ما تَلْقى من الأذى من مشركي قومك؛ فإن الله لا يضيع ثواب المحسنين في أعمالهم.",
+   "sentences": [
+    "E sê paciente, ó Profeta, na oração e no dano que encontras da parte dos idólatras do teu povo;",
+    "pois Allah não deixa perder a recompensa dos benfeitores nas suas obras."
+   ],
+   "text": "E sê paciente, ó Profeta, na oração e no dano que encontras da parte dos idólatras do teu povo; pois Allah não deixa perder a recompensa dos benfeitores nas suas obras.",
+   "backSentences": [
+    "And be patient, O Prophet, in the prayer and in the harm you meet from the idolaters of your people;",
+    "for Allah does not let the reward of the doers of good in their works be lost."
+   ],
+   "backTranslation": "And be patient, O Prophet, in the prayer and in the harm you meet from the idolaters of your people; for Allah does not let the reward of the doers of good in their works be lost.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:116",
+   "ar": "فهلاَّ وُجد من القرون الماضية بقايا من أهل الخير والصلاح، ينهون أهل الكفر عن كفرهم، وعن الفساد في الأرض، لم يوجد من أولئك الأقوام إلا قليل ممن آمن، فنجَّاهم الله بسبب ذلك مِن عذابه حين أخذ الظالمين. واتَّبع عامتهم من الذين ظلموا أنفسهم ما مُتِّعوا فيه من لذات الدنيا ونعيمها، وكانوا مجرمين ظالمين باتباعهم ما تنعموا فيه، فحقَّ عليهم العذاب.",
+   "sentences": [
+    "Por que não houve, entre as gerações passadas, remanescentes de gente de bem e de retidão, que proibissem a gente da descrença da sua descrença e da corrupção na terra; não houve desses povos senão poucos dos que creram, e Allah salvou-os por isso do Seu castigo quando tomou os injustos.",
+    "E a maioria deles, dos que foram injustos para consigo mesmos, seguiu o que lhes foi dado a gozar dos prazeres e do deleite do mundo, e foram criminosos injustos ao seguirem aquilo em que se deleitavam, então cumpriu-se sobre eles o castigo."
+   ],
+   "text": "Por que não houve, entre as gerações passadas, remanescentes de gente de bem e de retidão, que proibissem a gente da descrença da sua descrença e da corrupção na terra; não houve desses povos senão poucos dos que creram, e Allah salvou-os por isso do Seu castigo quando tomou os injustos. E a maioria deles, dos que foram injustos para consigo mesmos, seguiu o que lhes foi dado a gozar dos prazeres e do deleite do mundo, e foram criminosos injustos ao seguirem aquilo em que se deleitavam, então cumpriu-se sobre eles o castigo.",
+   "backSentences": [
+    "Why were there not, among the past generations, remnants of people of good and righteousness, who forbade the people of disbelief their disbelief and corruption on the earth; there were of those peoples only a few of those who believed, and Allah saved them for that from His punishment when He seized the unjust.",
+    "And most of them, of those who were unjust to themselves, followed what they were given to enjoy of the pleasures and delight of the world, and were unjust criminals in following that in which they delighted, so the punishment was due upon them."
+   ],
+   "backTranslation": "Why were there not, among the past generations, remnants of people of good and righteousness, who forbade the people of disbelief their disbelief and corruption on the earth; there were of those peoples only a few of those who believed, and Allah saved them for that from His punishment when He seized the unjust. And most of them, of those who were unjust to themselves, followed what they were given to enjoy of the pleasures and delight of the world, and were unjust criminals in following that in which they delighted, so the punishment was due upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:117",
+   "ar": "وما كان ربك -أيها الرسول- ليهلك قرية من القرى وأهلها مصلحون في الأرض، مجتنبون للفساد والظلم، وإنما يهلكهم بسبب ظلمهم وفسادهم.",
+   "sentences": [
+    "E o teu Senhor, ó Mensageiro, não aniquilaria uma cidade das cidades enquanto os seus habitantes fossem reformadores na terra, evitando a corrupção e a injustiça, mas aniquila-os apenas por causa da sua injustiça e da sua corrupção."
+   ],
+   "text": "E o teu Senhor, ó Mensageiro, não aniquilaria uma cidade das cidades enquanto os seus habitantes fossem reformadores na terra, evitando a corrupção e a injustiça, mas aniquila-os apenas por causa da sua injustiça e da sua corrupção.",
+   "backSentences": [
+    "And your Lord, O Messenger, would not annihilate a town of the towns while its inhabitants were reformers on the earth, avoiding corruption and injustice, but He annihilates them only because of their injustice and their corruption."
+   ],
+   "backTranslation": "And your Lord, O Messenger, would not annihilate a town of the towns while its inhabitants were reformers on the earth, avoiding corruption and injustice, but He annihilates them only because of their injustice and their corruption.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:118",
+   "ar": "ولو شاء ربك لجعل الناس كلهم جماعة واحدة على دين واحد وهو دين الإسلام، ولكنه سبحانه لم يشأ ذلك، فلا يزال الناس مختلفين في أديانهم؛ وذلك مقتضى حكمته.",
+   "sentences": [
+    "E se o teu Senhor quisesse, teria feito todas as pessoas uma só comunidade com uma só religião, que é a religião do Islam, mas Ele, glorificado seja, não o quis, então as pessoas continuam a divergir nas suas religiões;",
+    "e isso é o que a Sua sabedoria exige."
+   ],
+   "text": "E se o teu Senhor quisesse, teria feito todas as pessoas uma só comunidade com uma só religião, que é a religião do Islam, mas Ele, glorificado seja, não o quis, então as pessoas continuam a divergir nas suas religiões; e isso é o que a Sua sabedoria exige.",
+   "backSentences": [
+    "And if your Lord had willed, He would have made all people one single community with one single religion, which is the religion of Islam, but He, glorified be He, did not will that, so people continue to differ in their religions;",
+    "and that is what His wisdom requires."
+   ],
+   "backTranslation": "And if your Lord had willed, He would have made all people one single community with one single religion, which is the religion of Islam, but He, glorified be He, did not will that, so people continue to differ in their religions; and that is what His wisdom requires.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:120",
+   "ar": "ونقصُّ عليك -أيها النبي- من أخبار الرسل الذين كانوا قبلك، كل ما تحتاج إليه مما يقوِّي قلبك للقيام بأعباء الرسالة، وقد جاءك في هذه السورة وما اشتملت عليه من أخبار، بيان الحق الذي أنت عليه، وجاءك فيها موعظة يرتدع بها الكافرون، وذكرى يتذكر بها المؤمنون بالله ورسله.",
+   "sentences": [
+    "E narramos-te, ó Profeta, das notícias dos Mensageiros que foram antes de ti, tudo de que precisas para fortalecer o teu coração para cumprires os encargos da mensagem, e veio-te nesta surata, e no que contém de notícias, a explicação da verdade em que estás, e veio-te nela uma exortação com que se dissuadem os descrentes, e uma lembrança com que se lembram os crentes em Allah e nos Seus Mensageiros."
+   ],
+   "text": "E narramos-te, ó Profeta, das notícias dos Mensageiros que foram antes de ti, tudo de que precisas para fortalecer o teu coração para cumprires os encargos da mensagem, e veio-te nesta surata, e no que contém de notícias, a explicação da verdade em que estás, e veio-te nela uma exortação com que se dissuadem os descrentes, e uma lembrança com que se lembram os crentes em Allah e nos Seus Mensageiros.",
+   "backSentences": [
+    "And We narrate to you, O Prophet, of the news of the Messengers who were before you, everything you need to strengthen your heart to carry out the burdens of the message, and there has come to you in this sura, and in what it contains of news, the explanation of the truth on which you are, and there has come to you in it an exhortation by which the disbelievers are deterred, and a reminder by which the believers in Allah and His Messengers are reminded."
+   ],
+   "backTranslation": "And We narrate to you, O Prophet, of the news of the Messengers who were before you, everything you need to strengthen your heart to carry out the burdens of the message, and there has come to you in this sura, and in what it contains of news, the explanation of the truth on which you are, and there has come to you in it an exhortation by which the disbelievers are deterred, and a reminder by which the believers in Allah and His Messengers are reminded.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.surah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:121",
+   "ar": "وقل -أيها الرسول- للكافرين الذين لا يقرُّون بوحدانية الله: اعملوا ما أنتم عاملون على حالتكم وطريقتكم في مقاومة الدعوة وإيذاء الرسول والمستجيبين له، فإنَّا عاملون على مكانتنا وطريقتنا من الثبات على ديننا وتنفيذ أمر الله. وانتظروا عاقبة أمرنا، فإنَّا منتظرون عاقبة أمركم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "E diz, ó Mensageiro, aos descrentes que não reconhecem a unicidade de Allah: Fazei o que estais fazendo, à vossa situação e à vossa maneira na oposição ao apelo e no dano ao Mensageiro e aos que lhe respondem; por certo, nós agimos à nossa posição e maneira, de firmeza na nossa religião e execução da ordem de Allah.",
+    "E esperai o resultado do nosso assunto, pois nós esperamos o resultado do vosso assunto.",
+    "E nisto há uma ameaça e um aviso para eles."
+   ],
+   "text": "E diz, ó Mensageiro, aos descrentes que não reconhecem a unicidade de Allah: Fazei o que estais fazendo, à vossa situação e à vossa maneira na oposição ao apelo e no dano ao Mensageiro e aos que lhe respondem; por certo, nós agimos à nossa posição e maneira, de firmeza na nossa religião e execução da ordem de Allah. E esperai o resultado do nosso assunto, pois nós esperamos o resultado do vosso assunto. E nisto há uma ameaça e um aviso para eles.",
+   "backSentences": [
+    "And say, O Messenger, to the disbelievers who do not acknowledge the oneness of Allah: Do what you are doing, in your situation and your way in opposing the call and harming the Messenger and those who respond to him; indeed, we act in our position and way, of steadfastness in our religion and carrying out the command of Allah.",
+    "And wait for the outcome of our affair, for we are waiting for the outcome of your affair.",
+    "And in this there is a threat and a warning for them."
+   ],
+   "backTranslation": "And say, O Messenger, to the disbelievers who do not acknowledge the oneness of Allah: Do what you are doing, in your situation and your way in opposing the call and harming the Messenger and those who respond to him; indeed, we act in our position and way, of steadfastness in our religion and carrying out the command of Allah. And wait for the outcome of our affair, for we are waiting for the outcome of your affair. And in this there is a threat and a warning for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:122",
+   "ar": "وقل -أيها الرسول- للكافرين الذين لا يقرُّون بوحدانية الله: اعملوا ما أنتم عاملون على حالتكم وطريقتكم في مقاومة الدعوة وإيذاء الرسول والمستجيبين له، فإنَّا عاملون على مكانتنا وطريقتنا من الثبات على ديننا وتنفيذ أمر الله. وانتظروا عاقبة أمرنا، فإنَّا منتظرون عاقبة أمركم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "E diz, ó Mensageiro, aos descrentes que não reconhecem a unicidade de Allah: Fazei o que estais fazendo, à vossa situação e à vossa maneira na oposição ao apelo e no dano ao Mensageiro e aos que lhe respondem; por certo, nós agimos à nossa posição e maneira, de firmeza na nossa religião e execução da ordem de Allah.",
+    "E esperai o resultado do nosso assunto, pois nós esperamos o resultado do vosso assunto.",
+    "E nisto há uma ameaça e um aviso para eles."
+   ],
+   "text": "E diz, ó Mensageiro, aos descrentes que não reconhecem a unicidade de Allah: Fazei o que estais fazendo, à vossa situação e à vossa maneira na oposição ao apelo e no dano ao Mensageiro e aos que lhe respondem; por certo, nós agimos à nossa posição e maneira, de firmeza na nossa religião e execução da ordem de Allah. E esperai o resultado do nosso assunto, pois nós esperamos o resultado do vosso assunto. E nisto há uma ameaça e um aviso para eles.",
+   "backSentences": [
+    "And say, O Messenger, to the disbelievers who do not acknowledge the oneness of Allah: Do what you are doing, in your situation and your way in opposing the call and harming the Messenger and those who respond to him; indeed, we act in our position and way, of steadfastness in our religion and carrying out the command of Allah.",
+    "And wait for the outcome of our affair, for we are waiting for the outcome of your affair.",
+    "And in this there is a threat and a warning for them."
+   ],
+   "backTranslation": "And say, O Messenger, to the disbelievers who do not acknowledge the oneness of Allah: Do what you are doing, in your situation and your way in opposing the call and harming the Messenger and those who respond to him; indeed, we act in our position and way, of steadfastness in our religion and carrying out the command of Allah. And wait for the outcome of our affair, for we are waiting for the outcome of your affair. And in this there is a threat and a warning for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:123",
+   "ar": "ولله سبحانه وتعالى علم كل ما غاب في السموات والأرض، وإليه يُرْجَع الأمر كله يوم القيامة، فاعبده -أيها النبي- وفوِّض أمرك إليه، وما ربك بغافل عما تعملون من الخير والشر، وسيجازي كلاًّ بعمله.",
+   "sentences": [
+    "E a Allah, glorificado e exaltado seja, pertence o conhecimento de tudo o que se ocultou em (s-samawati wa-l-ardi wa-ilayhi yurja'u l-amru kulluhu) – será devolvido no Dia da Ressurreição; então adora-O, ó Profeta, e entrega a Ele o teu assunto, e o teu Senhor não está desatento ao que fazeis de bem e de mal, e retribuirá a cada um pela sua obra."
+   ],
+   "text": "E a Allah, glorificado e exaltado seja, pertence o conhecimento de tudo o que se ocultou em (s-samawati wa-l-ardi wa-ilayhi yurja'u l-amru kulluhu) – será devolvido no Dia da Ressurreição; então adora-O, ó Profeta, e entrega a Ele o teu assunto, e o teu Senhor não está desatento ao que fazeis de bem e de mal, e retribuirá a cada um pela sua obra.",
+   "backSentences": [
+    "And to Allah, glorified and exalted be He, belongs the knowledge of everything that was hidden in (s-samawati wa-l-ardi wa-ilayhi yurja'u l-amru kulluhu) – it will be returned on the Day of Resurrection; so worship Him, O Prophet, and entrust to Him your affair, and your Lord is not heedless of what you do of good and evil, and He will recompense each according to his work."
+   ],
+   "backTranslation": "And to Allah, glorified and exalted be He, belongs the knowledge of everything that was hidden in (s-samawati wa-l-ardi wa-ilayhi yurja'u l-amru kulluhu) – it will be returned on the Day of Resurrection; so worship Him, O Prophet, and entrust to Him your affair, and your Lord is not heedless of what you do of good and evil, and He will recompense each according to his work.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:123",
+     "ar": "السموات والأرض، وإليه يُرْجَع الأمر كله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
