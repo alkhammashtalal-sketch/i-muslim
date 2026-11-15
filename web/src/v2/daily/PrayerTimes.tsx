@@ -21,6 +21,7 @@ import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
 import { isNative } from '../../native/platform'
+import { SHEET_EVENT } from '../../native/adhan-sheet'
 import { writtenInLatin } from '../../../../shared/langs'
 import { LockCountdown } from '../../native/LockCountdown'
 import type { SoundManifest } from '../../native/alert-sounds'
@@ -112,6 +113,8 @@ export function PrayerTimes() {
     if (r === 'ok') {
       setPush(next)
       setBellMsg(null)
+      // A prayer's alert switched on: in the app, «بأي صوت ينبّهك وقت الصلاة؟» once (add-on 0072-add172 §٣, NativeDevice.tsx).
+      if (isNative() && next.bells.includes(n)) window.dispatchEvent(new CustomEvent(SHEET_EVENT, { detail: next.bells }))
     } else setBellMsg(r === 'denied' ? (deniedIn() === 'app' ? s.bellDeniedApp : s.bellDenied) : r === 'no_place' ? s.bellNoPlace : s.bellError)
   }
   const state = useMemo(() => (place ? prayerState(place, now, choices) : null), [place, now, choices])

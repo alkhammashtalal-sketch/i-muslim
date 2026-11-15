@@ -15,9 +15,12 @@
 //     shows on the lock screen through the app's media session (reply 0067, android/media.ts), and the app icon's
 //     shortcuts open «سبّح»، «اسأل»، «القبلة»، «أذكار الوقت» in the interface language (android/shortcuts.ts, add-on
 //     0072-add30 §3; on iOS the app's own quick actions, QuickActions.swift).
+//   - «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣, adhan-sheet.ts): once, when a prayer's alert is first switched
+//     on (the times page's event), or at the first open after the update for a person whose alerts were on, never over
+//     the welcome page; read from the storage layer alone, so nothing at start waits for it.
 // It renders nothing else.
 import { App as CapApp } from '@capacitor/app'
-import { useEffect, useRef } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { watchAccessibilityPrefs } from './a11y-prefs'
 import { endStaleFasting } from './fasting-countdown'
 import { refreshAlarmSoundNow } from './fajr-alarm'
@@ -34,6 +37,11 @@ import { isAndroid } from './platform'
 import { isLang } from '../i18n'
 import { ASK_PATH } from './quick-actions'
 import { focusAskSoon } from '../v2/home/focus-ask'
+import { loadPushPrefs } from '../v2/daily/push'
+import { markSoundSheetAsked, soundSheetAsked } from './alert-sounds'
+import { SHEET_EVENT, shouldAsk } from './adhan-sheet'
+
+const AdhanSoundSheet = lazy(() => import('./AdhanSoundSheet').then((m) => ({ default: m.AdhanSoundSheet })))
 
 /** imuslim://today/times → /today/times; imuslim://quran/2/32 → /quran/2/32 (the host is the first segment). */
 export const widgetPath = (url: string) => {
@@ -47,11 +55,29 @@ const warmKept = async (content: string) => {
   for (const l of new Set([content, 'ar'])) if ((await offline?.ensureKept(l)) === 'partial') return
 }
 
-export function NativeDevice({ lang, content, go }: { lang: string; content: string; go: (path: string) => void }) {
+export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: string; content: string; go: (path: string) => void; welcomeUp?: boolean }) {
   const now = useRef({ lang, content })
   useEffect(() => {
     now.current = { lang, content }
   }, [lang, content])
+
+  // «بأي صوت ينبّهك وقت الصلاة؟» (adhan-sheet.ts): asked once; the mark is set as it opens, so it never comes twice.
+  const [soundSheet, setSoundSheet] = useState(false)
+  const [soundWanted, setSoundWanted] = useState(() => shouldAsk(loadPushPrefs().bells, soundSheetAsked()))
+  useEffect(() => {
+    const ask = (e: Event) => {
+      const bells = (e as CustomEvent<unknown>).detail
+      if (shouldAsk(Array.isArray(bells) ? (bells as string[]) : loadPushPrefs().bells, soundSheetAsked())) setSoundWanted(true)
+    }
+    window.addEventListener(SHEET_EVENT, ask)
+    return () => window.removeEventListener(SHEET_EVENT, ask)
+  }, [])
+  useEffect(() => {
+    if (!soundWanted || welcomeUp) return
+    markSoundSheetAsked()
+    setSoundWanted(false)
+    setSoundSheet(true)
+  }, [soundWanted, welcomeUp])
 
   useEffect(() => {
     void rescheduleAlerts(lang)
@@ -162,5 +188,14 @@ export function NativeDevice({ lang, content, go }: { lang: string; content: str
     }
   }, [go])
 
-  return offline ? <MeaningsStrip offline={offline} content={content} /> : null
+  return (
+    <>
+      {offline && <MeaningsStrip offline={offline} content={content} />}
+      {soundSheet && (
+        <Suspense fallback={null}>
+          <AdhanSoundSheet lang={isLang(lang) ? lang : 'ar'} open onClose={() => setSoundSheet(false)} />
+        </Suspense>
+      )}
+    </>
+  )
 }

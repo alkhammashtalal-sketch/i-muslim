@@ -20,6 +20,8 @@ import { REMINDER_TEXT } from './reminder-strings'
 import { EXTRA_MINUTES, minKey, type ExtraReminders, type ReminderKind } from './reminders'
 import { PRE_MINUTES, type PreAlert } from './pre-prayer'
 import { AdhanSettings } from './AdhanSettings'
+import { silentLine } from './adhan-sheet'
+import { ADHAN_SHEET_TEXT } from './adhan-sheet-strings'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -64,6 +66,10 @@ export function AlertSettings({ lang }: { lang: Lang }) {
     }
   }, [])
   const shown: SoundChoice = offered.includes(choice) ? choice : 'system'
+  // Under «صوت تنبيه الصلاة» (add-on 0072-add172 §٣): the phone on silent or in a Focus, when the app can read it; it
+  // cannot yet on either system (no native reader of the ring/silent switch or of Focus in the app), so the fixed line
+  // of guidance stands (adhan-sheet.ts silentLine).
+  const silent = silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)
   const labels: Record<SoundChoice, string> = { system: t.system, calm: t.calm, adhan: t.adhan }
 
   const pick = async (c: SoundChoice) => {
@@ -191,6 +197,11 @@ export function AlertSettings({ lang }: { lang: Lang }) {
           </div>
         </div>
         {offered.includes('adhan') && <p className="v2-set-hint">{t.adhanNote}</p>}
+        {silent && (
+          <p className="v2-set-hint" data-testid="alert-silent">
+            {silent}
+          </p>
+        )}
       </div>
       <AdhanSettings lang={lang} legacy={shown} />
       {(android || (tsSetting && tsSetting !== 'notSupported')) && (
