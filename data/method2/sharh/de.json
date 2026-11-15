@@ -1006,29 +1006,51 @@
     "Abu Qilaba sagt: Malik ibn al-Huwairith, möge Allah mit ihm zufrieden sein, einer der Gefährten, kam zu uns in unsere Moschee und sagte: Ich bin zu euch gekommen, um mit euch ein Gebet zu verrichten, mit dem ich beabsichtigte, euch das Gebet des Propheten ﷺ auf praktische Weise zu lehren;",
     "damit die Lehre in Form der Tat näher und in euren Köpfen bleibender ist,",
     "Da sagte der Überlieferer von Abu Qilaba: Wie betete Malik ibn al-Huwairith, der euch das Gebet des Propheten ﷺ lehrte?",
-    "Da sagte er: Wie das Gebet unseres Schaichs Abu Yazid Amr ibn Salama al-Dscharmi, und er setzte sich kurz, wenn er den Kopf aus der Niederwerfung hob, um aufzustehen, bevor er sich aufrichtete."
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Dscharmi, «وكان يجلس» kurz «إذا رفع رأسه من السجود» um aufzustehen, «قبل أن ينهض» aufrecht."
    ],
    "breaks": [
     0,
     2,
     3
    ],
-   "text": "Abu Qilaba sagt: Malik ibn al-Huwairith, möge Allah mit ihm zufrieden sein, einer der Gefährten, kam zu uns in unsere Moschee und sagte: Ich bin zu euch gekommen, um mit euch ein Gebet zu verrichten, mit dem ich beabsichtigte, euch das Gebet des Propheten ﷺ auf praktische Weise zu lehren; damit die Lehre in Form der Tat näher und in euren Köpfen bleibender ist,\n\nDa sagte der Überlieferer von Abu Qilaba: Wie betete Malik ibn al-Huwairith, der euch das Gebet des Propheten ﷺ lehrte?\n\nDa sagte er: Wie das Gebet unseres Schaichs Abu Yazid Amr ibn Salama al-Dscharmi, und er setzte sich kurz, wenn er den Kopf aus der Niederwerfung hob, um aufzustehen, bevor er sich aufrichtete.",
+   "text": "Abu Qilaba sagt: Malik ibn al-Huwairith, möge Allah mit ihm zufrieden sein, einer der Gefährten, kam zu uns in unsere Moschee und sagte: Ich bin zu euch gekommen, um mit euch ein Gebet zu verrichten, mit dem ich beabsichtigte, euch das Gebet des Propheten ﷺ auf praktische Weise zu lehren; damit die Lehre in Form der Tat näher und in euren Köpfen bleibender ist,\n\nDa sagte der Überlieferer von Abu Qilaba: Wie betete Malik ibn al-Huwairith, der euch das Gebet des Propheten ﷺ lehrte?\n\n«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Dscharmi, «وكان يجلس» kurz «إذا رفع رأسه من السجود» um aufzustehen, «قبل أن ينهض» aufrecht.",
    "backSentences": [
     "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque and said: I have come to you to perform a prayer with you, with which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
     "so that the teaching in the form of the deed is closer and lasts longer in your minds,",
     "Then the narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray?",
-    "Then he said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he would sit briefly when he raised his head from the prostration, in order to stand up, before he rose upright."
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» briefly «إذا رفع رأسه من السجود» in order to stand up, «قبل أن ينهض» upright."
    ],
-   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque and said: I have come to you to perform a prayer with you, with which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching in the form of the deed is closer and lasts longer in your minds, Then the narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? Then he said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he would sit briefly when he raised his head from the prostration, in order to stand up, before he rose upright.",
+   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque and said: I have come to you to perform a prayer with you, with which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching in the form of the deed is closer and lasts longer in your minds, Then the narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? «فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» briefly «إذا رفع رأسه من السجود» in order to stand up, «قبل أن ينهض» upright.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
     "s.sahabah",
-    "s.saw",
-    "s.sujud"
+    "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "فقال: مثل صلاة شيخنا",
+    "وكان يجلس",
+    "إذا رفع رأسه من السجود",
+    "قبل أن ينهض"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: مثل صلاة شيخنا",
+     "why": "speech"
+    },
+    {
+     "ar": "وكان يجلس",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا رفع رأسه من السجود",
+     "why": "speech"
+    },
+    {
+     "ar": "قبل أن ينهض",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",

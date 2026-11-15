@@ -743,29 +743,51 @@
     "Abu Qilaba anasema: Malik ibn al-Huwairith, Mwenyezi Mungu amuwiye radhi, mmoja wa maswahaba, alitujia msikitini kwetu, akasema: Nimekuja kwenu ili niwaswalishe swala ambayo nimekusudia kuwafundisha swala ya Mtume ﷺ kwa njia ya vitendo;",
     "ili kufundisha kwa sura ya kitendo kuwe karibu zaidi na kubaki zaidi katika akili zenu,",
     "Msimulizi kutoka kwa Abu Qilaba akasema: Malik ibn al-Huwairith aliyewafundisha swala ya Mtume ﷺ alikuwa akiswali vipi?",
-    "Akasema: Kama swala ya sheikh wetu Abu Yazid Amr ibn Salama al-Jarmi, na alikuwa akikaa kikao chepesi anapoinua kichwa chake kutoka sijida ili kusimama, kabla ya kuinuka akiwa amesimama."
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» kikao chepesi «إذا رفع رأسه من السجود» ili kusimama, «قبل أن ينهض» akiwa amesimama."
    ],
    "breaks": [
     0,
     2,
     3
    ],
-   "text": "Abu Qilaba anasema: Malik ibn al-Huwairith, Mwenyezi Mungu amuwiye radhi, mmoja wa maswahaba, alitujia msikitini kwetu, akasema: Nimekuja kwenu ili niwaswalishe swala ambayo nimekusudia kuwafundisha swala ya Mtume ﷺ kwa njia ya vitendo; ili kufundisha kwa sura ya kitendo kuwe karibu zaidi na kubaki zaidi katika akili zenu,\n\nMsimulizi kutoka kwa Abu Qilaba akasema: Malik ibn al-Huwairith aliyewafundisha swala ya Mtume ﷺ alikuwa akiswali vipi?\n\nAkasema: Kama swala ya sheikh wetu Abu Yazid Amr ibn Salama al-Jarmi, na alikuwa akikaa kikao chepesi anapoinua kichwa chake kutoka sijida ili kusimama, kabla ya kuinuka akiwa amesimama.",
+   "text": "Abu Qilaba anasema: Malik ibn al-Huwairith, Mwenyezi Mungu amuwiye radhi, mmoja wa maswahaba, alitujia msikitini kwetu, akasema: Nimekuja kwenu ili niwaswalishe swala ambayo nimekusudia kuwafundisha swala ya Mtume ﷺ kwa njia ya vitendo; ili kufundisha kwa sura ya kitendo kuwe karibu zaidi na kubaki zaidi katika akili zenu,\n\nMsimulizi kutoka kwa Abu Qilaba akasema: Malik ibn al-Huwairith aliyewafundisha swala ya Mtume ﷺ alikuwa akiswali vipi?\n\n«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» kikao chepesi «إذا رفع رأسه من السجود» ili kusimama, «قبل أن ينهض» akiwa amesimama.",
    "backSentences": [
     "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque, and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
     "so that teaching in the form of an action is closer and stays more in your minds,",
     "The narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray?",
-    "He said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he used to sit a light sitting when he raised his head from the prostration in order to stand, before rising standing."
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» a light sitting «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» while standing."
    ],
-   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque, and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that teaching in the form of an action is closer and stays more in your minds, The narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? He said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he used to sit a light sitting when he raised his head from the prostration in order to stand, before rising standing.",
+   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque, and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that teaching in the form of an action is closer and stays more in your minds, The narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? «فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» a light sitting «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» while standing.",
    "glossaryTerms": [
     "s.nabi",
     "s.ra",
     "s.sahabah",
-    "s.saw",
-    "s.sujud"
+    "s.saw"
    ],
-   "keptArabic": [],
+   "keptArabic": [
+    "فقال: مثل صلاة شيخنا",
+    "وكان يجلس",
+    "إذا رفع رأسه من السجود",
+    "قبل أن ينهض"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: مثل صلاة شيخنا",
+     "why": "speech"
+    },
+    {
+     "ar": "وكان يجلس",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا رفع رأسه من السجود",
+     "why": "speech"
+    },
+    {
+     "ar": "قبل أن ينهض",
+     "why": "sentence"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
