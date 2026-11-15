@@ -3374,8 +3374,9 @@
    "s.tawhid": {
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
-    "render": "Tauhid",
+    "render": "Monotheismus (Tauhid)",
     "forms": [
+     "Tauhid",
      "Monotheismus"
     ],
     "back": "the Oneness of Allah",
@@ -3391,7 +3392,8 @@
       "3414"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "note": "Decision 97: meaning first, then the pronunciation, as HadeethEnc de writes it (3389 «Monotheismus (Tauhid)», 3390 «Tauhid (d. h. Monotheismus)»); «Tauhid» alone stays accepted where the explainer already uses it."
    },
    "s.tawbah": {
     "ar": "التوبة",
@@ -3503,6 +3505,14 @@
     },
     "status": "draft"
    }
+  },
+  "decision97": {
+   "about": "Decision 97 (batch 6): the three German forms from HadeethEnc de, meaning first then the pronunciation. s.tawhid above renders «Monotheismus (Tauhid)»; the two below are phrases that are not among the 42 recurring terms, so they are recorded here and checked by the reviewer, not by the term checker.",
+   "forms": {
+    "جلسة الاستراحة": "das kurze Sitzen zum Ausruhen (Dschalsat al-istirāḥa)",
+    "كرامات الأولياء": "Wunder der Gottesfreunde (Karāmāt al-Awliyāʾ)"
+   },
+   "status": "draft"
   }
  }
 }

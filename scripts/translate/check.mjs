@@ -430,12 +430,23 @@ export function ayahWordsOf(span, ayah) {
   //  - a final «ي» on one word only: the word without it ends in a kasra (the ayah's «يَهْدِينِ», «عِبَادِ», «قَوْمِ»);
   //  - a final «ا» on one word only: the ayah's word carries tanween («فَوْجًا» for «فوج», «رُسُلٌ» for the Muyassar's «رسلا»).
   // Any other spelling difference stays a difference (بارك/بورك are two words).
+  // decision 99: the open taa of the Mushaf's spelling («كَلِمَتُ», «رَحْمَتَ», «نِعْمَتَ», «سُنَّتُ», «امْرَأَتُ») and the
+  // Muyassar's «كلمة», «رحمة»: two words that differ only by a final «ة» on one and a final «ت» on the other are one word, at
+  // matching only; the bytes returned stay the ayah's. Read on the written letters (diacritics aside), so that a final
+  // «ه» (a pronoun: «كلمه») is not taken for «ة», and «كلمات» (a plural) stays another word.
   const kasraEnd = (raw) => (/\p{Mn}*$/u.exec(String(raw).replace(/[^\p{L}\p{M}]+$/u, ''))?.[0] ?? '').includes('ِ')
+  const lastLetter = (raw) => unmark(raw).replace(/[^\p{L}]+$/u, '').slice(-1)
+  const openTaa = (t, w) => {
+    const a = lastLetter(t.raw)
+    const b = lastLetter(w.raw)
+    return ((a === 'ة' && b === 'ت') || (a === 'ت' && b === 'ة')) && t.w.length === w.w.length && t.w.length > 1 && t.w.slice(0, -1) === w.w.slice(0, -1)
+  }
   const same = (t, w) =>
     t.w === w.w ||
     (t.w === w.w + 'ي' && kasraEnd(w.raw)) ||
     (w.w === t.w + 'ي' && kasraEnd(t.raw)) ||
-    ((t.w === w.w + 'ا' || w.w === t.w + 'ا') && /[ً-ٍ]/.test(t.raw))
+    ((t.w === w.w + 'ا' || w.w === t.w + 'ا') && /[ً-ٍ]/.test(t.raw)) ||
+    openTaa(t, w)
   const want = [...String(span ?? '').matchAll(/\S+/g)].flatMap((m) =>
     m[0].split(/[^\p{L}\p{M}\p{N}]+/u).filter((p) => unmark(p)).map((p) => ({ raw: p, w: fold(unmark(p)) })),
   )

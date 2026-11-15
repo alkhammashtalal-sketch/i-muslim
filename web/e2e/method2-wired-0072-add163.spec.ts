@@ -129,7 +129,7 @@ for (const lang of LANGS)
     await shot(page, `card-${lang}-390.png`, page.locator('dialog.sheet[open]'))
     // the hadith's own card (the second): the Arabic «grade · takhrij», and under it the reader's line
     if (SHOTS) {
-      await page.getByTestId('cards-next').click()
+      // the fan opens on it (add-on 0072-add173)
       await expect(page.getByTestId('cards-pager')).toHaveAttribute('data-at', '1')
       await page.waitForTimeout(400)
       await shot(page, `card-${lang}-390-hadith.png`, page.locator('.cd-thumb').nth(1))

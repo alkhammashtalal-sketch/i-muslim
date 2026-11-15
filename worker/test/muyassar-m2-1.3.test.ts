@@ -372,6 +372,24 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('لكل امرؤ منهم ما اكتسب', C)).toBeNull()
   })
 
+  it('decision 99: the open taa («كَلِمَتُ», «رَحْمَتَ» in the ayah) and the Muyassar’s «كلمة», «رحمة» are one word at matching; the bytes returned are the ayah’s; a pair that differs in anything else stays two words', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 7:137: the Muyassar's «وتمت كلمة ربك الحسنى» for the ayah's «وَتَمَّتْ كَلِمَتُ رَبِّكَ الْحُسْنَىٰ»
+    const A = 'وَأَوْرَثْنَا الْقَوْمَ الَّذِينَ كَانُوا يُسْتَضْعَفُونَ مَشَارِقَ الْأَرْضِ وَمَغَارِبَهَا الَّتِي بَارَكْنَا فِيهَا ۖ وَتَمَّتْ كَلِمَتُ رَبِّكَ الْحُسْنَىٰ عَلَىٰ بَنِي إِسْرَائِيلَ بِمَا صَبَرُوا ۖ وَدَمَّرْنَا مَا كَانَ يَصْنَعُ فِرْعَوْنُ وَقَوْمُهُ وَمَا كَانُوا يَعْرِشُونَ'
+    expect(fold('وتمت كلمة ربك الحسنى على بني إسرائيل', A)).toBe('وَتَمَّتْ كَلِمَتُ رَبِّكَ الْحُسْنَىٰ عَلَىٰ بَنِي إِسْرَائِيلَ')
+    // the ayah's own spelling still matches
+    expect(fold('وتمت كلمت ربك الحسنى', A)).toBe('وَتَمَّتْ كَلِمَتُ رَبِّكَ الْحُسْنَىٰ')
+    // 7:56: «رحمة» for the ayah's «رَحْمَتَ»
+    const B = 'وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ'
+    expect(fold('إن رحمة الله قريب من المحسنين', B)).toBe('إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ')
+    // a pair that differs in anything else stays two words: the plural «كلمات», the pronoun «كلمه» (a final «ه», not «ة»),
+    // «رحمته» (a suffix), and «رحمات»
+    expect(fold('وتمت كلمات ربك الحسنى', A)).toBeNull()
+    expect(fold('وتمت كلمه ربك الحسنى', A)).toBeNull()
+    expect(fold('إن رحمته الله قريب من المحسنين', B)).toBeNull()
+    expect(fold('إن رحمات الله قريب من المحسنين', B)).toBeNull()
+  })
+
   it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {
     for (const lang of ['ms', 'ur', 'de', 'pt']) {
       const g = JSON.parse(fs.readFileSync(path.join(ROOT, `scripts/translate/glossary/${lang}.json`), 'utf8'))
