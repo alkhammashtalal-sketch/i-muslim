@@ -189,6 +189,34 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     expect(UNQUOTED_RUN).toBe(6)
   })
 
+  it('wants a kept span that stands twice in the Arabic sentence twice in the translation (decision 116: 65255 «ما لا يعنيه»)', { timeout: T }, async () => {
+    const ar = 'وقال النبي صلى الله عليه وسلم: «في حفظ الله» أي: في رعايته، وأعاد قوله: «في حفظ الله» أي: في عنايته.'
+    const c = ctxFor('en', { explanation: ar })
+    const one = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: that is, in His protection.'
+    const two = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: «في حفظ الله» that is, in His protection.'
+    // once in the translation, twice in the Arabic: refused
+    const short = await joined(await rowFor('en', 'sharh', [one], [one], {}, c), 'en', c)
+    expect(short).toMatch(/«في حفظ الله» stand 2 times in the Arabic and 1 time\(s\) in Arabic inside quotation marks/)
+    // twice, each in quotation marks: accepted
+    expect(await errorsOf(await rowFor('en', 'sharh', [two], [two], {}, c), 'en', c)).toEqual([])
+    // twice, the second without quotation marks: refused
+    const bare = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: في حفظ الله that is, in His protection.'
+    expect(await joined(await rowFor('en', 'sharh', [bare], [bare], {}, c), 'en', c)).toMatch(/stand 2 times/)
+    // a span declared by keptMore (decision 114: 65255) counts the same: both occurrences, written twice
+    const ar2 = 'بين النبي ﷺ أن من الكمال ابتعاده عن في حفظ الله أو عن غيره مما في حفظ الله من أمور الدين.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const k = [{ ar: 'في حفظ الله', why: 'sentence' }]
+    const t1 = 'The Prophet ﷺ made clear that part of perfection is to keep away from «في حفظ الله» or from others of what is in His care, of matters of the religion.'
+    expect(await joined(await rowFor('en', 'sharh', [t1], [t1], { k }, c2), 'en', c2)).toMatch(/stand 2 times/)
+    const t2 = 'The Prophet ﷺ made clear that part of perfection is to keep away from «في حفظ الله» or from others of what is «في حفظ الله», of matters of the religion.'
+    expect(await joined(await rowFor('en', 'sharh', [t2], [t2], { k }, c2), 'en', c2)).not.toMatch(/stand 2 times/)
+    // a word or two quoted and used again by the commentator in his own words is not a repeated kept span
+    const ar3 = 'وقوله: «شحناء» أي عداوة، فإذا زالت الشحناء بينهما، فإن الشحناء تفسد القلوب، قوله: «شحناء» تكرر.'
+    const c3 = ctxFor('en', { explanation: ar3 })
+    const t3 = 'His words «شحناء» means enmity, so when the grudge between them is gone, since grudge corrupts hearts, his words «شحناء» are repeated.'
+    expect(await joined(await rowFor('en', 'sharh', [t3], [t3], {}, c3), 'en', c3)).not.toMatch(/stand \d+ times/)
+  })
+
   it('gives a whole ayah by its human translation from our data with its reference; a part by its transliteration (decision 48)', { timeout: T }, async () => {
     expect(await joined(await rowFor('en', 'sharh', EN, BACK), 'en')).toMatch(/has no ayahQuotes entry/)
     expect(await joined(await rowFor('en', 'sharh', EN, BACK, { q: [{ ...AYAH_WHOLE, text: 'Say, He is God, One.' }] }), 'en')).toMatch(/not in the sentence verbatim|not in sahih_international/)

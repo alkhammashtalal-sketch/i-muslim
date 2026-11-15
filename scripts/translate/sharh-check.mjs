@@ -542,6 +542,41 @@ const without = (s, parts) => {
   for (const x of parts) if (x) t = t.split(x).join(' ')
   return t
 }
+/** How many times `piece` stands in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets). */
+export function quotedCount(s, piece, brackets = false) {
+  const OPEN = brackets ? OPEN_B : OPEN_Q
+  const CLOSE = brackets ? CLOSE_B : CLOSE_Q
+  let n = 0
+  let at = s.indexOf(piece)
+  while (at >= 0) {
+    let a = at - 1
+    let b = at + piece.length
+    while (a >= 0 && s[a] === ' ') a--
+    while (b < s.length && /[\s.،,؛:]/.test(s[b]) && !CLOSE.includes(s[b])) b++
+    if (a >= 0 && OPEN.includes(s[a]) && b < s.length && CLOSE.includes(s[b])) n++
+    at = s.indexOf(piece, at + piece.length)
+  }
+  return n
+}
+/**
+ * A kept span that stands twice in the Arabic sentence must stand twice, quoted, in its translation (decision 116: the
+ * one occurrence of a repeated span was enough). `kept` is the sentence's kept spans, `ar` its Arabic, `t` its
+ * translation (a span of QUOTED_RUN words or more). A span inside a longer kept span of the sentence is counted outside that one. Returns the spans short:
+ * [{ k, need, have }].
+ */
+export function keptShort(kept, ar, t) {
+  const out = []
+  for (const k of new Set(kept)) {
+    const longer = kept.filter((y) => y !== k && y.length > k.length && y.includes(k))
+    const strip = (s) => longer.reduce((u, y) => u.split(y).join('\u0000'), s)
+    const need = strip(ar).split(k).length - 1
+    const have = quotedCount(strip(t), k)
+    // only a run of QUOTED_RUN words or more: by the rule (decision 114) each occurrence is the hadith's wording again;
+    // a quoted word or two («شحناء», «حتى») is used by the commentator in his own words elsewhere in the sentence
+    if (need > 1 && have < need && tokens(k).length >= QUOTED_RUN) out.push({ k, need, have })
+  }
+  return out
+}
 /** Is `piece` in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets), byte for byte? */
 export function quotedIn(s, piece, brackets = false) {
   const OPEN = brackets ? OPEN_B : OPEN_Q
@@ -611,6 +646,7 @@ export async function checkSharhRow(row, lang, ctx) {
       continue
     }
     for (const k of x.kept) if (!quotedIn(t, k)) err(`sentence ${i + 1}: the hadith's own words «${k.slice(0, 50)}» are not kept in Arabic, byte for byte, inside quotation marks`)
+    for (const y of keptShort(x.kept, x.ar, t)) err(`sentence ${i + 1}: the hadith's own words «${y.k.slice(0, 50)}» stand ${y.need} times in the Arabic and ${y.have} time(s) in Arabic inside quotation marks in the translation: keep each (decision 116)`)
     // 6. ayat
     for (const y of x.ayah) {
       const q = aq.find((q) => q.ar === y.ar)
