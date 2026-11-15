@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): de, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">Name Allahs für heute</string>
+    <string name="widget_name_name">Er ist Allah</string>
     <string name="widget_name_small_desc">Der Name im Sonnenmedaillon und seine Nummer von 99</string>
     <string name="widget_name_medium_desc">Der Name im Sonnenmedaillon, daneben sein Beleg</string>
     <string name="widget_name_large_desc">Der Name, sein Beleg und seine Seiten, geblättert mit „Weiter“</string>

@@ -45,7 +45,7 @@
 "shortcut.tasbih.title" = "افتح المسبحة";
 "shortcut.tasbih.short" = "المسبحة";
 "shortcut.tasbih.description" = "يفتح المسبحة في التطبيق.";
-"shortcut.name.title" = "اسم الله لليوم";
-"shortcut.name.short" = "اسم الله لليوم";
-"shortcut.name.description" = "يخبرك باسم الله لليوم كما في التطبيق، دون فتحه.";
+"shortcut.name.title" = "هو الله";
+"shortcut.name.short" = "هو الله";
+"shortcut.name.description" = "يخبرك باسم الله اليوم كما في التطبيق، دون فتحه.";
 "shortcut.name.none" = "افتح التطبيق ليظهر اسم اليوم";

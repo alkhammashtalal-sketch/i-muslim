@@ -806,7 +806,7 @@ struct NameLargeView<Btn: View>: View {
 
     private func titleLine(_ data: WidgetData, _ day: WidgetData.NameDay, _ s: CGFloat) -> some View {
         // «✦» in Arabic: a «·» beside «٢» reads as a zero (add-on 0072-add23 §4.4).
-        Text("\(data.labels.nameOfDay ?? "اسم الله لليوم") \(data.lang == "ar" ? "✦" : "·") \(day.of)")
+        Text("\(data.labels.nameOfDay ?? "هو الله") \(data.lang == "ar" ? "✦" : "·") \(day.of)")
             .font(MWFont.plex(11.5 * s, .semibold))
             .foregroundColor(fullColor ? MW.gold2 : .white.opacity(0.85))
             .lineLimit(1)
@@ -979,7 +979,7 @@ struct NameRectangularView: View {
                 .minimumScaleFactor(0.6)
                 .environment(\.layoutDirection, .rightToLeft)
                 .mwAccentable()
-            Text(day == nil ? (data?.labels.openApp ?? MWFallback.openApp) : (data?.labels.nameOfDay ?? "اسم الله لليوم"))
+            Text(day == nil ? (data?.labels.openApp ?? MWFallback.openApp) : (data?.labels.nameOfDay ?? "هو الله"))
                 .font(MWFont.plex(12, .medium))
                 .opacity(0.8)
                 .lineLimit(1)
@@ -996,7 +996,7 @@ struct NameInlineView: View {
     var date: Date
 
     var body: some View {
-        Text(NameNow.name(data, date)?.name ?? (data?.labels.nameOfDay ?? "اسم الله لليوم"))
+        Text(NameNow.name(data, date)?.name ?? (data?.labels.nameOfDay ?? "هو الله"))
     }
 }
 
