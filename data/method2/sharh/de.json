@@ -13,6 +13,111 @@
  },
  "rows": [
   {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Muʿādha al-ʿAdawiyya fragte die Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, und sagte: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Da sagte sie zu ihr: Gehörst du zu den Charidschiten, den Harūriyya, die viele Fragen stellen aus Spitzfindigkeit und Strenge?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» die Menstruation beim Propheten ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Muʿādha al-ʿAdawiyya fragte die Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, und sagte: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»\n\nDa sagte sie zu ihr: Gehörst du zu den Charidschiten, den Harūriyya, die viele Fragen stellen aus Spitzfindigkeit und Strenge?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» die Menstruation beim Propheten ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Muadha al-Adawiyya asked the Mother of the Believers Aisha, may Allah be pleased with her, and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Then she said to her: Are you one of the Kharijites, the Haruriyya, who ask many questions out of captiousness and harshness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Muadha al-Adawiyya asked the Mother of the Believers Aisha, may Allah be pleased with her, and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» Then she said to her: Are you one of the Kharijites, the Haruriyya, who ask many questions out of captiousness and harshness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Die Missbilligung gegenüber jedem, der eine Frage aus Spitzfindigkeit und Streitsucht stellt.",
+    "Die Harūriyya, zugeschrieben einer Ortschaft nahe Kufa namens „Harūrāʾ“: eine Gruppe der Charidschiten; sie verglich sie mit ihnen wegen ihrer Strenge in ihrer Sache, der Vielzahl ihrer Fragen und ihrer Spitzfindigkeit darin.",
+    "Der Lehrer erklärt es dem, der es zum Lernen und zur Rechtleitung verlangt.",
+    "Die Antwort mit dem Text ist vorzuziehen;",
+    "denn Aischa, möge Allah mit ihr zufrieden sein, ging nicht auf den Sinn ein, nach dem die Fragende gefragt hatte;",
+    "und das, weil die Antwort mit dem Text den Widerspruch am entschiedensten abschneidet.",
+    "Die Unterwerfung unter das Urteil Allahs und Seines Gesandten ﷺ, auch wenn der Diener die Weisheit nicht kennt.",
+    "An-Nawawī sagte: Der Sinn der Worte von Aischa, möge Allah mit ihr zufrieden sein, ist, dass eine Gruppe der Charidschiten der Menstruierenden die Nachholung des während der Menstruation versäumten Gebets zur Pflicht macht, und das widerspricht dem Konsens der Muslime. Diese Frage, die Aischa stellte, ist eine Frage der Zurückweisung, das heißt: Das ist der Weg der Harūriyya, und was für ein schlechter Weg."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "Die Missbilligung gegenüber jedem, der eine Frage aus Spitzfindigkeit und Streitsucht stellt.",
+    "Die Harūriyya, zugeschrieben einer Ortschaft nahe Kufa namens „Harūrāʾ“: eine Gruppe der Charidschiten; sie verglich sie mit ihnen wegen ihrer Strenge in ihrer Sache, der Vielzahl ihrer Fragen und ihrer Spitzfindigkeit darin.",
+    "Der Lehrer erklärt es dem, der es zum Lernen und zur Rechtleitung verlangt.",
+    "Die Antwort mit dem Text ist vorzuziehen; denn Aischa, möge Allah mit ihr zufrieden sein, ging nicht auf den Sinn ein, nach dem die Fragende gefragt hatte; und das, weil die Antwort mit dem Text den Widerspruch am entschiedensten abschneidet.",
+    "Die Unterwerfung unter das Urteil Allahs und Seines Gesandten ﷺ, auch wenn der Diener die Weisheit nicht kennt.",
+    "An-Nawawī sagte: Der Sinn der Worte von Aischa, möge Allah mit ihr zufrieden sein, ist, dass eine Gruppe der Charidschiten der Menstruierenden die Nachholung des während der Menstruation versäumten Gebets zur Pflicht macht, und das widerspricht dem Konsens der Muslime. Diese Frage, die Aischa stellte, ist eine Frage der Zurückweisung, das heißt: Das ist der Weg der Harūriyya, und was für ein schlechter Weg."
+   ],
+   "backSentences": [
+    "The disapproval of anyone who asks a question out of captiousness and argumentativeness.",
+    "The Haruriyya, attributed to a town near Kufa called “Harura”: a group of the Kharijites; she likened her to them because of their harshness in their affair, the multitude of their questions and their captiousness in them.",
+    "The teacher explains it to the one who asks for it for learning and guidance.",
+    "Answering with the text is preferable;",
+    "for Aisha, may Allah be pleased with her, did not address the meaning that the questioner had asked about;",
+    "and that is because answering with the text cuts off objection most decisively.",
+    "Submission to the ruling of Allah and His Messenger ﷺ, even if the servant does not know the wisdom.",
+    "An-Nawawi said: The meaning of the words of Aisha, may Allah be pleased with her, is that a group of the Kharijites make it obligatory for the menstruating woman to make up the prayer missed during the time of menstruation, and that contradicts the consensus of the Muslims. This question that Aisha asked is a question of rejection, that is: That is the way of the Haruriyya, and what a bad way."
+   ],
+   "backTranslation": "The disapproval of anyone who asks a question out of captiousness and argumentativeness. The Haruriyya, attributed to a town near Kufa called “Harura”: a group of the Kharijites; she likened her to them because of their harshness in their affair, the multitude of their questions and their captiousness in them. The teacher explains it to the one who asks for it for learning and guidance. Answering with the text is preferable; for Aisha, may Allah be pleased with her, did not address the meaning that the questioner had asked about; and that is because answering with the text cuts off objection most decisively. Submission to the ruling of Allah and His Messenger ﷺ, even if the servant does not know the wisdom. An-Nawawi said: The meaning of the words of Aisha, may Allah be pleased with her, is that a group of the Kharijites make it obligatory for the menstruating woman to make up the prayer missed during the time of menstruation, and that contradicts the consensus of the Muslims. This question that Aisha asked is a question of rejection, that is: That is the way of the Haruriyya, and what a bad way.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -1267,6 +1372,96 @@
    "reviewer": null
   },
   {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aischa, möge Allah mit ihr zufrieden sein, sagte: Allah, der Erhabene, ordnete die Gebete an, «حين فرضها ركعتين ركعتين», und sie wiederholte das Wort «ركعتين», um die Geltung der Zweizahl für jedes Gebet auszudrücken, «في الحضر والسفر»,",
+    "So blieb das Reisegebet, wie es war, und die Zahl der Gebetseinheiten (Rakʿa) wurde im Gebet am Aufenthaltsort erhöht, als er, ﷺ, nach Medina kam; das Morgengebet blieb wegen der langen Rezitation darin unverändert, und in einigen Überlieferungen ist das Maghrib-Gebet ausgenommen, denn es wurde von Anfang an mit drei Gebetseinheiten vorgeschrieben;",
+    "denn es ist das Witr des Tages."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aischa, möge Allah mit ihr zufrieden sein, sagte: Allah, der Erhabene, ordnete die Gebete an, «حين فرضها ركعتين ركعتين», und sie wiederholte das Wort «ركعتين», um die Geltung der Zweizahl für jedes Gebet auszudrücken, «في الحضر والسفر»,\n\nSo blieb das Reisegebet, wie es war, und die Zahl der Gebetseinheiten (Rakʿa) wurde im Gebet am Aufenthaltsort erhöht, als er, ﷺ, nach Medina kam; das Morgengebet blieb wegen der langen Rezitation darin unverändert, und in einigen Überlieferungen ist das Maghrib-Gebet ausgenommen, denn es wurde von Anfang an mit drei Gebetseinheiten vorgeschrieben; denn es ist das Witr des Tages.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah, the Exalted, ordered the prayers, «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to express the validity of the pair for every prayer, «في الحضر والسفر»,",
+    "So the travel prayer remained as it was, and the number of prayer units (rak'a) was increased in the prayer at the place of residence when he, ﷺ, came to Medina; the morning prayer remained unchanged because of the long recitation in it, and in some reports the Maghrib prayer is excepted, for it was prescribed from the beginning with three prayer units;",
+    "for it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah, the Exalted, ordered the prayers, «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to express the validity of the pair for every prayer, «في الحضر والسفر», So the travel prayer remained as it was, and the number of prayer units (rak'a) was increased in the prayer at the place of residence when he, ﷺ, came to Medina; the morning prayer remained unchanged because of the long recitation in it, and in some reports the Maghrib prayer is excepted, for it was prescribed from the beginning with three prayer units; for it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Die Darlegung dessen, wie die Zahl der Gebete war.",
+    "Die Verkürzung im Reisegebet."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Die Darlegung dessen, wie die Zahl der Gebete war.",
+    "Die Verkürzung im Reisegebet."
+   ],
+   "backSentences": [
+    "The explanation of how the number of prayers was.",
+    "The shortening in the travel prayer."
+   ],
+   "backTranslation": "The explanation of how the number of prayers was. The shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65874:sharh",
    "hadith": "65874",
    "field": "sharh",
@@ -1402,6 +1597,82 @@
    "termExceptions": {
     "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
    },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Der Prophet ﷺ wurde gefragt: Was sind die liebsten Werke bei Allah?",
+    "Er sagte: Dasjenige, bei dem sein Ausübender am beständigsten und standhaftesten bleibt, auch wenn das Werk gering ist; denn die Beständigkeit bei einem der guten Werke, auch wenn es das weniger vorzügliche ist, ist Allah lieber als ein Werk von größerem Lohn, bei dem es keine Beständigkeit gibt. Und er, ﷺ, sagte: Nehmt euch das empfohlene Werk vor und müht euch darum, das ihr zu leisten vermögt;",
+    "damit ihr künftig ohne Unterbrechung dabei bleiben könnt."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Der Prophet ﷺ wurde gefragt: Was sind die liebsten Werke bei Allah? Er sagte: Dasjenige, bei dem sein Ausübender am beständigsten und standhaftesten bleibt, auch wenn das Werk gering ist; denn die Beständigkeit bei einem der guten Werke, auch wenn es das weniger vorzügliche ist, ist Allah lieber als ein Werk von größerem Lohn, bei dem es keine Beständigkeit gibt. Und er, ﷺ, sagte: Nehmt euch das empfohlene Werk vor und müht euch darum, das ihr zu leisten vermögt; damit ihr künftig ohne Unterbrechung dabei bleiben könnt.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which are the most beloved deeds to Allah?",
+    "He said: That in which its doer remains most constant and steadfast, even if the deed is small; for constancy in one of the righteous deeds, even if it is the less excellent one, is dearer to Allah than a deed of greater reward in which there is no constancy. And he, ﷺ, said: Take on the recommended deed and strive at it, the one you are able to do;",
+    "so that you can keep to it in the future without interruption."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which are the most beloved deeds to Allah? He said: That in which its doer remains most constant and steadfast, even if the deed is small; for constancy in one of the righteous deeds, even if it is the less excellent one, is dearer to Allah than a deed of greater reward in which there is no constancy. And he, ﷺ, said: Take on the recommended deed and strive at it, the one you are able to do; so that you can keep to it in the future without interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Die Aufforderung, beständig bei einem Werk zu bleiben, und dass das Wenige, das dauerhaft ist, besser ist als das Viele, das abbricht; und das Wenige, das dauerhaft ist, ist nur deshalb besser als das Viele, das abbricht;",
+    "weil durch die Dauer des Wenigen der Gehorsam, das Gedenken und die Wachsamkeit vor Allah (murāqaba) andauern.",
+    "Das Verbot, sich selbst Werke aufzubürden, die man nicht zu leisten vermag.",
+    "Mit dem Hadith ist das freiwillige und das zusätzliche Werk gemeint."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Die Aufforderung, beständig bei einem Werk zu bleiben, und dass das Wenige, das dauerhaft ist, besser ist als das Viele, das abbricht; und das Wenige, das dauerhaft ist, ist nur deshalb besser als das Viele, das abbricht; weil durch die Dauer des Wenigen der Gehorsam, das Gedenken und die Wachsamkeit vor Allah (murāqaba) andauern.",
+    "Das Verbot, sich selbst Werke aufzubürden, die man nicht zu leisten vermag.",
+    "Mit dem Hadith ist das freiwillige und das zusätzliche Werk gemeint."
+   ],
+   "backSentences": [
+    "The urging to remain constant in a deed, and that the little that is lasting is better than the much that is cut off; and the little that is lasting is better than the much that is cut off only because;",
+    "through the continuation of the little, obedience, remembrance and watchfulness before Allah (muraqaba) continue.",
+    "The prohibition of burdening oneself with deeds that one cannot do.",
+    "What is meant by the hadith is the voluntary and the supererogatory deed."
+   ],
+   "backTranslation": "The urging to remain constant in a deed, and that the little that is lasting is better than the much that is cut off; and the little that is lasting is better than the much that is cut off only because; through the continuation of the little, obedience, remembrance and watchfulness before Allah (muraqaba) continue. The prohibition of burdening oneself with deeds that one cannot do. What is meant by the hadith is the voluntary and the supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
