@@ -130,6 +130,153 @@
    "reviewer": null
   },
   {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Alipokuwa mtu mmoja wa maswahaba amesimama Arafa juu ya kipando chake katika hija ya kuaga akiwa amevaa ihramu, alianguka kutoka kwake, shingo yake ikavunjika akafa;",
+    "Mtume ﷺ akawaamuru wamuoshe kama wafu wengine, kwa maji na mkunazi (sidr), na wamkafini katika kikoi (izar) chake na joho (rida) lake, ambavyo alivalia ihramu;",
+    "Na kwa kuwa yuko katika ihramu ya hija na athari za ibada zinamjia, Mtume ﷺ aliwakataza kumpaka manukato na kufunika kichwa chake,",
+    "na akawataja hekima ya hilo;",
+    "nayo ni kwamba Mwenyezi Mungu atamfufua katika hali aliyokufa nayo, nayo ni talbiya («Labbaik») ambayo ni alama ya hija."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Alipokuwa mtu mmoja wa maswahaba amesimama Arafa juu ya kipando chake katika hija ya kuaga akiwa amevaa ihramu, alianguka kutoka kwake, shingo yake ikavunjika akafa; Mtume ﷺ akawaamuru wamuoshe kama wafu wengine, kwa maji na mkunazi (sidr), na wamkafini katika kikoi (izar) chake na joho (rida) lake, ambavyo alivalia ihramu;\n\nNa kwa kuwa yuko katika ihramu ya hija na athari za ibada zinamjia, Mtume ﷺ aliwakataza kumpaka manukato na kufunika kichwa chake,\n\nna akawataja hekima ya hilo; nayo ni kwamba Mwenyezi Mungu atamfufua katika hali aliyokufa nayo, nayo ni talbiya («Labbaik») ambayo ni alama ya hija.",
+   "backSentences": [
+    "While a man of the Companions was standing at Arafah on his mount in the farewell pilgrimage wearing ihram, he fell from it, his neck broke and he died;",
+    "The Prophet ﷺ commanded them to wash him like other dead, with water and lote (sidr), and to shroud him in his waist-wrapper (izar) and his cloak (rida), in which he had put on ihram;",
+    "And since he is in the ihram of pilgrimage and the traces of worship are upon him, the Prophet ﷺ forbade them to apply perfume to him and to cover his head,",
+    "and he mentioned to them the wisdom of that;",
+    "it is that Allah will raise him in the state in which he died, and that is the talbiya (“Labbayk”) which is the sign of the pilgrimage."
+   ],
+   "backTranslation": "While a man of the Companions was standing at Arafah on his mount in the farewell pilgrimage wearing ihram, he fell from it, his neck broke and he died; The Prophet ﷺ commanded them to wash him like other dead, with water and lote (sidr), and to shroud him in his waist-wrapper (izar) and his cloak (rida), in which he had put on ihram; And since he is in the ihram of pilgrimage and the traces of worship are upon him, the Prophet ﷺ forbade them to apply perfume to him and to cover his head, and he mentioned to them the wisdom of that; it is that Allah will raise him in the state in which he died, and that is the talbiya (“Labbayk”) which is the sign of the pilgrimage.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Wajibu wa kumuosha maiti, na kwamba ni faradhi ya kutosheleza (fardh kifaya).",
+    "Kuruhusiwa mwenye ihramu kuoga, kama ilivyothibiti pia katika hadithi ya Abu Ayyub.",
+    "Kuijali usafi wa maiti na kumtakasa, kwa kuwa aliwaamuru kuweka mkunazi pamoja na maji.",
+    "Kwamba kubadilika kwa maji kwa vitu safi hakuyatoi maji katika kuwa yanayotwahirisha mengine.",
+    "Wajibu wa kumkafini maiti, na kwamba sanda hutangulia haki ya mdai, mrithiwa wasia, na mrithi.",
+    "Kuwekwa sheria kumkafini mwenye ihramu katika nguo mbili za ihramu yake.",
+    "Kuruhusiwa kujiwekea kwenye sanda kikoi na joho, na kwa hili inajulikana kuwa kitambaa kimoja kinamtosha maiti.",
+    "Kuharamishwa manukato kwa mwenye ihramu: akiwa hai au maiti, mwanamume au mwanamke.",
+    "Kuwekwa sheria kumpaka manukato (tahniti) maiti asiye na ihramu.",
+    "Kwamba mwenye ihramu haikatazwi kushika vitu visivyo na manukato: kama mkunazi, ushnan (mmea wa kusafishia), sabuni isiyo na manukato, na mfano wake.",
+    "Kuharamishwa kufunika kichwa cha maiti mwenye ihramu, na uso kwa mwanamke maadamu hakuna wanaume wageni mbele yake.",
+    "Ubora wa aliyekufa akiwa na ihramu, na kwamba amali yake haikatiki hadi Siku ya Kiyama, atakapofufuliwa juu yake.",
+    "Kwamba aliyeanza amali njema, kama kutafuta elimu au jihadi au mengineyo, na nia yake kuikamilisha, kisha akafa kabla ya hilo, nia yake njema inafika na matunda yake yanamjia hadi Siku ya Kiyama.",
+    "Mwenye ihramu akifa, hakamilishiwi mabaki ya ibada zake, hata kama ni faradhi.",
+    "Uzuri wa ufundishaji wa Mtume ﷺ kwa kuambatanisha hukumu na sababu yake;",
+    "ili kuongeza utulivu kwayo, na kwa hilo ujulikane ukuu wa sheria na kupatana kwake na hekima."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Wajibu wa kumuosha maiti, na kwamba ni faradhi ya kutosheleza (fardh kifaya).",
+    "Kuruhusiwa mwenye ihramu kuoga, kama ilivyothibiti pia katika hadithi ya Abu Ayyub.",
+    "Kuijali usafi wa maiti na kumtakasa, kwa kuwa aliwaamuru kuweka mkunazi pamoja na maji.",
+    "Kwamba kubadilika kwa maji kwa vitu safi hakuyatoi maji katika kuwa yanayotwahirisha mengine.",
+    "Wajibu wa kumkafini maiti, na kwamba sanda hutangulia haki ya mdai, mrithiwa wasia, na mrithi.",
+    "Kuwekwa sheria kumkafini mwenye ihramu katika nguo mbili za ihramu yake.",
+    "Kuruhusiwa kujiwekea kwenye sanda kikoi na joho, na kwa hili inajulikana kuwa kitambaa kimoja kinamtosha maiti.",
+    "Kuharamishwa manukato kwa mwenye ihramu: akiwa hai au maiti, mwanamume au mwanamke.",
+    "Kuwekwa sheria kumpaka manukato (tahniti) maiti asiye na ihramu.",
+    "Kwamba mwenye ihramu haikatazwi kushika vitu visivyo na manukato: kama mkunazi, ushnan (mmea wa kusafishia), sabuni isiyo na manukato, na mfano wake.",
+    "Kuharamishwa kufunika kichwa cha maiti mwenye ihramu, na uso kwa mwanamke maadamu hakuna wanaume wageni mbele yake.",
+    "Ubora wa aliyekufa akiwa na ihramu, na kwamba amali yake haikatiki hadi Siku ya Kiyama, atakapofufuliwa juu yake.",
+    "Kwamba aliyeanza amali njema, kama kutafuta elimu au jihadi au mengineyo, na nia yake kuikamilisha, kisha akafa kabla ya hilo, nia yake njema inafika na matunda yake yanamjia hadi Siku ya Kiyama.",
+    "Mwenye ihramu akifa, hakamilishiwi mabaki ya ibada zake, hata kama ni faradhi.",
+    "Uzuri wa ufundishaji wa Mtume ﷺ kwa kuambatanisha hukumu na sababu yake; ili kuongeza utulivu kwayo, na kwa hilo ujulikane ukuu wa sheria na kupatana kwake na hekima."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a collective obligation (fard kifaya).",
+    "The permission for one in ihram to bathe, as is also established in the hadith of Abu Ayyub.",
+    "Care for the cleanliness of the dead and purifying him, since he commanded them to put lote with the water.",
+    "That the change of water by pure things does not remove the water from being purifying for others.",
+    "The obligation of shrouding the dead, and that the shroud precedes the right of the creditor, the legatee and the heir.",
+    "The legislating of shrouding the one in ihram in the two garments of his ihram.",
+    "The permission to limit the shroud to waist-wrapper and cloak, and by this it is known that one cloth suffices the dead.",
+    "The prohibition of perfume for the one in ihram: alive or dead, man or woman.",
+    "The legislating of applying perfume (tahnit) to the dead who is not in ihram.",
+    "That the one in ihram is not forbidden to handle things without perfume: like lote, ushnan (a cleaning plant), unperfumed soap, and the like.",
+    "The prohibition of covering the head of the dead one in ihram, and the face for a woman as long as there are no strange men before her.",
+    "The excellence of one who died in ihram, and that his deed does not cease until the Day of Resurrection, when he will be raised upon it.",
+    "That one who began a good deed, such as seeking knowledge or jihad or other, intending to complete it, then died before that, his good intention arrives and its fruits come to him until the Day of Resurrection.",
+    "If one in ihram dies, the remainder of his rites is not completed for him, even if obligatory.",
+    "The beauty of the Prophet's ﷺ teaching by attaching the ruling to its reason;",
+    "so as to increase calm toward it, and by that the greatness of the law and its agreement with wisdom be known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a collective obligation (fard kifaya). The permission for one in ihram to bathe, as is also established in the hadith of Abu Ayyub. Care for the cleanliness of the dead and purifying him, since he commanded them to put lote with the water. That the change of water by pure things does not remove the water from being purifying for others. The obligation of shrouding the dead, and that the shroud precedes the right of the creditor, the legatee and the heir. The legislating of shrouding the one in ihram in the two garments of his ihram. The permission to limit the shroud to waist-wrapper and cloak, and by this it is known that one cloth suffices the dead. The prohibition of perfume for the one in ihram: alive or dead, man or woman. The legislating of applying perfume (tahnit) to the dead who is not in ihram. That the one in ihram is not forbidden to handle things without perfume: like lote, ushnan (a cleaning plant), unperfumed soap, and the like. The prohibition of covering the head of the dead one in ihram, and the face for a woman as long as there are no strange men before her. The excellence of one who died in ihram, and that his deed does not cease until the Day of Resurrection, when he will be raised upon it. That one who began a good deed, such as seeking knowledge or jihad or other, intending to complete it, then died before that, his good intention arrives and its fruits come to him until the Day of Resurrection. If one in ihram dies, the remainder of his rites is not completed for him, even if obligatory. The beauty of the Prophet's ﷺ teaching by attaching the ruling to its reason; so as to increase calm toward it, and by that the greatness of the law and its agreement with wisdom be known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4252:sharh",
    "hadith": "4252",
    "field": "sharh",
@@ -449,6 +596,240 @@
    "glossaryTerms": [
     "s.allah",
     "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Katika hadithi hii kuna riwaya mbili, na inayoonekana kutokana na muktadha ni kwamba ni matukio mawili si tukio moja.",
+    "Ya kwanza: Mtu mmoja alikuja kwa Mtume ﷺ akamjulisha kwamba mama yake amekufa na ana deni la funga ya mwezi, je, aitimize kwa niaba yake.",
+    "Na riwaya ya pili: Mwanamke alikuja kwake ﷺ akamjulisha kwamba mama yake amekufa na ana funga ya nadhiri: je, afunge kwa niaba yake?",
+    "Akawapa wote wawili fatwa ya kulipa funga iliyokuwa juu ya wazazi wao, kisha akawapigia mfano unaowakaribishia maana na kuongeza ufafanuzi.",
+    "Nao ni: lau wazazi wao wangekuwa na deni la mwanadamu, je, wangelilipa kwa niaba yao?",
+    "Wakasema: Ndiyo.",
+    "Akawajulisha: Funga hii ni deni la Mwenyezi Mungu juu ya wazazi wao; ikiwa deni la mwanadamu hulipwa, basi deni la Mwenyezi Mungu lina haki zaidi ya kulipwa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Katika hadithi hii kuna riwaya mbili, na inayoonekana kutokana na muktadha ni kwamba ni matukio mawili si tukio moja.\n\nYa kwanza: Mtu mmoja alikuja kwa Mtume ﷺ akamjulisha kwamba mama yake amekufa na ana deni la funga ya mwezi, je, aitimize kwa niaba yake.\n\nNa riwaya ya pili: Mwanamke alikuja kwake ﷺ akamjulisha kwamba mama yake amekufa na ana funga ya nadhiri: je, afunge kwa niaba yake?\n\nAkawapa wote wawili fatwa ya kulipa funga iliyokuwa juu ya wazazi wao, kisha akawapigia mfano unaowakaribishia maana na kuongeza ufafanuzi.\n\nNao ni: lau wazazi wao wangekuwa na deni la mwanadamu, je, wangelilipa kwa niaba yao? Wakasema: Ndiyo.\n\nAkawajulisha: Funga hii ni deni la Mwenyezi Mungu juu ya wazazi wao; ikiwa deni la mwanadamu hulipwa, basi deni la Mwenyezi Mungu lina haki zaidi ya kulipwa.",
+   "backSentences": [
+    "In this hadith there are two reports, and what appears from the context is that they are two events, not one event.",
+    "The first: A man came to the Prophet ﷺ and informed him that his mother had died and had a debt of a month's fast, should he fulfill it on her behalf.",
+    "And the second report: A woman came to him ﷺ and informed him that her mother had died and had a vow fast: should she fast on her behalf?",
+    "He gave both of them a ruling to pay the fast that was upon their parents, then struck them a parable that brings the meaning near to them and adds clarification.",
+    "It is: if their parents had a debt of a human, would they pay it on their behalf?",
+    "They said: Yes.",
+    "He informed them: This fast is a debt of Allah upon their parents; if the debt of a human is paid, then the debt of Allah has more right to be paid."
+   ],
+   "backTranslation": "In this hadith there are two reports, and what appears from the context is that they are two events, not one event. The first: A man came to the Prophet ﷺ and informed him that his mother had died and had a debt of a month's fast, should he fulfill it on her behalf. And the second report: A woman came to him ﷺ and informed him that her mother had died and had a vow fast: should she fast on her behalf? He gave both of them a ruling to pay the fast that was upon their parents, then struck them a parable that brings the meaning near to them and adds clarification. It is: if their parents had a debt of a human, would they pay it on their behalf? They said: Yes. He informed them: This fast is a debt of Allah upon their parents; if the debt of a human is paid, then the debt of Allah has more right to be paid.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Inachukuliwa kutoka kwenye riwaya ya kwanza: kulipa funga kwa niaba ya maiti, iwe ni nadhiri au ni wajibu kwa asili ya sheria.",
+    "Riwaya ya pili: inaonyesha kulipa funga ya nadhiri kwa niaba ya maiti.",
+    "Uzuri wa ufundishaji wa Mtume ﷺ.",
+    "Kwamba katika ufundishaji mzuri ni kupiga mifano inayoonekana ambayo kwayo maana inaeleweka na hukumu zinafafanuka.",
+    "Kwamba kiyasi (qiyas, kulinganisha) ni hoja ya kisheria ambayo kwayo hukumu zinathibiti.",
+    "Kwamba ikiwa kulipa deni la mwanadamu aliyekufa kunaruhusiwa, basi deni la Mwenyezi Mungu Mtukufu lina haki zaidi ya kulipwa.",
+    "Kutanguliza zaka na haki za kifedha za Mwenyezi Mungu pale haki zake na haki za wanadamu zinapogongana katika mirathi ya maiti.",
+    "Hamu ya maswahaba, Mwenyezi Mungu awawie radhi, kuhusu elimu;",
+    "ili wamwabudu Mwenyezi Mungu kwa ufahamu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Inachukuliwa kutoka kwenye riwaya ya kwanza: kulipa funga kwa niaba ya maiti, iwe ni nadhiri au ni wajibu kwa asili ya sheria.",
+    "Riwaya ya pili: inaonyesha kulipa funga ya nadhiri kwa niaba ya maiti.",
+    "Uzuri wa ufundishaji wa Mtume ﷺ.",
+    "Kwamba katika ufundishaji mzuri ni kupiga mifano inayoonekana ambayo kwayo maana inaeleweka na hukumu zinafafanuka.",
+    "Kwamba kiyasi (qiyas, kulinganisha) ni hoja ya kisheria ambayo kwayo hukumu zinathibiti.",
+    "Kwamba ikiwa kulipa deni la mwanadamu aliyekufa kunaruhusiwa, basi deni la Mwenyezi Mungu Mtukufu lina haki zaidi ya kulipwa.",
+    "Kutanguliza zaka na haki za kifedha za Mwenyezi Mungu pale haki zake na haki za wanadamu zinapogongana katika mirathi ya maiti.",
+    "Hamu ya maswahaba, Mwenyezi Mungu awawie radhi, kuhusu elimu; ili wamwabudu Mwenyezi Mungu kwa ufahamu."
+   ],
+   "backSentences": [
+    "It is taken from the first report: paying the fast on behalf of the dead, whether it is a vow or obligatory by the origin of the law.",
+    "The second report: shows paying the vowed fast on behalf of the dead.",
+    "The beauty of the Prophet's ﷺ teaching.",
+    "That part of good teaching is striking tangible parables by which the meaning is understood and the rulings are clarified.",
+    "That analogy (qiyas, comparison) is a legal proof by which rulings are established.",
+    "That if paying the debt of a dead human is permitted, then the debt of Allah the Exalted has more right to be paid.",
+    "Giving precedence to zakah and the financial rights of Allah when His rights and the rights of humans collide in the estate of the dead.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge;",
+    "so that they worship Allah with understanding."
+   ],
+   "backTranslation": "It is taken from the first report: paying the fast on behalf of the dead, whether it is a vow or obligatory by the origin of the law. The second report: shows paying the vowed fast on behalf of the dead. The beauty of the Prophet's ﷺ teaching. That part of good teaching is striking tangible parables by which the meaning is understood and the rulings are clarified. That analogy (qiyas, comparison) is a legal proof by which rulings are established. That if paying the debt of a dead human is permitted, then the debt of Allah the Exalted has more right to be paid. Giving precedence to zakah and the financial rights of Allah when His rights and the rights of humans collide in the estate of the dead. The eagerness of the Companions, may Allah be pleased with them, for knowledge; so that they worship Allah with understanding.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Abu Qilaba anasema: Malik ibn al-Huwairith, Mwenyezi Mungu amuwiye radhi, mmoja wa maswahaba, alitujia msikitini kwetu, akasema: Nimekuja kwenu ili niwaswalishe swala ambayo nimekusudia kuwafundisha swala ya Mtume ﷺ kwa njia ya vitendo;",
+    "ili kufundisha kwa sura ya kitendo kuwe karibu zaidi na kubaki zaidi katika akili zenu,",
+    "Msimulizi kutoka kwa Abu Qilaba akasema: Malik ibn al-Huwairith aliyewafundisha swala ya Mtume ﷺ alikuwa akiswali vipi?",
+    "Akasema: Kama swala ya sheikh wetu Abu Yazid Amr ibn Salama al-Jarmi, na alikuwa akikaa kikao chepesi anapoinua kichwa chake kutoka sijida ili kusimama, kabla ya kuinuka akiwa amesimama."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Abu Qilaba anasema: Malik ibn al-Huwairith, Mwenyezi Mungu amuwiye radhi, mmoja wa maswahaba, alitujia msikitini kwetu, akasema: Nimekuja kwenu ili niwaswalishe swala ambayo nimekusudia kuwafundisha swala ya Mtume ﷺ kwa njia ya vitendo; ili kufundisha kwa sura ya kitendo kuwe karibu zaidi na kubaki zaidi katika akili zenu,\n\nMsimulizi kutoka kwa Abu Qilaba akasema: Malik ibn al-Huwairith aliyewafundisha swala ya Mtume ﷺ alikuwa akiswali vipi?\n\nAkasema: Kama swala ya sheikh wetu Abu Yazid Amr ibn Salama al-Jarmi, na alikuwa akikaa kikao chepesi anapoinua kichwa chake kutoka sijida ili kusimama, kabla ya kuinuka akiwa amesimama.",
+   "backSentences": [
+    "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque, and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that teaching in the form of an action is closer and stays more in your minds,",
+    "The narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray?",
+    "He said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he used to sit a light sitting when he raised his head from the prostration in order to stand, before rising standing."
+   ],
+   "backTranslation": "Abu Qilaba says: Malik ibn al-Huwairith, may Allah be pleased with him, one of the Companions, came to us in our mosque, and said: I have come to you to lead you in a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that teaching in the form of an action is closer and stays more in your minds, The narrator from Abu Qilaba said: How did Malik ibn al-Huwairith, who taught you the prayer of the Prophet ﷺ, pray? He said: Like the prayer of our sheikh Abu Yazid Amr ibn Salama al-Jarmi, and he used to sit a light sitting when he raised his head from the prostration in order to stand, before rising standing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Kuruhusiwa kufanya ibada;",
+    "kwa ajili ya kufundisha pamoja na nia ya ibada, na kwamba hilo si kuchanganya nia (tashrik) katika tendo, kwa kuwa chanzo cha swala hii ni kutaka kufundisha, nako ni ibada ya kujikurubisha (qurba) kama swala ilivyo ibada ya kujikurubisha.",
+    "Kuruhusiwa kufundisha kwa kitendo;",
+    "ili kibaki zaidi katika akili ya mwanafunzi.",
+    "Kutumia njia za karibu zaidi kufikisha elimu kwenye fahamu za watu.",
+    "Hamu ya maswahaba katika kueneza sunna.",
+    "Kupendekezwa kikao cha kupumzika (jalsat al-istiraha).",
+    "Kwamba mahali pa kikao cha kupumzika ni wakati wa kuinuka kutoka sijida kuelekea kusimama.",
+    "Kwamba lengo lake ni kupumzika;",
+    "kwa sababu ya umbali wa sijida na kusimama;",
+    "ndiyo maana haikuwekwa sheria kwake takbira wala dhikri."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Kuruhusiwa kufanya ibada; kwa ajili ya kufundisha pamoja na nia ya ibada, na kwamba hilo si kuchanganya nia (tashrik) katika tendo, kwa kuwa chanzo cha swala hii ni kutaka kufundisha, nako ni ibada ya kujikurubisha (qurba) kama swala ilivyo ibada ya kujikurubisha.",
+    "Kuruhusiwa kufundisha kwa kitendo; ili kibaki zaidi katika akili ya mwanafunzi.",
+    "Kutumia njia za karibu zaidi kufikisha elimu kwenye fahamu za watu.",
+    "Hamu ya maswahaba katika kueneza sunna.",
+    "Kupendekezwa kikao cha kupumzika (jalsat al-istiraha).",
+    "Kwamba mahali pa kikao cha kupumzika ni wakati wa kuinuka kutoka sijida kuelekea kusimama.",
+    "Kwamba lengo lake ni kupumzika; kwa sababu ya umbali wa sijida na kusimama; ndiyo maana haikuwekwa sheria kwake takbira wala dhikri."
+   ],
+   "backSentences": [
+    "The permission to perform an act of worship;",
+    "for the sake of teaching along with the intention of worship, and that this is not mixing intentions (tashrik) in the act, since the origin of this prayer is wanting to teach, and that is worship of drawing near (qurba) just as prayer is worship of drawing near.",
+    "The permission to teach by action;",
+    "so that it stays more in the mind of the learner.",
+    "Using the nearest ways to bring knowledge to people's understanding.",
+    "The eagerness of the Companions in spreading the sunna.",
+    "The recommendation of the resting sitting (jalsat al-istiraha).",
+    "That the place of the resting sitting is at rising from the prostration toward standing.",
+    "That its aim is resting;",
+    "because of the distance of the prostration and standing;",
+    "that is why takbir and remembrance were not legislated for it."
+   ],
+   "backTranslation": "The permission to perform an act of worship; for the sake of teaching along with the intention of worship, and that this is not mixing intentions (tashrik) in the act, since the origin of this prayer is wanting to teach, and that is worship of drawing near (qurba) just as prayer is worship of drawing near. The permission to teach by action; so that it stays more in the mind of the learner. Using the nearest ways to bring knowledge to people's understanding. The eagerness of the Companions in spreading the sunna. The recommendation of the resting sitting (jalsat al-istiraha). That the place of the resting sitting is at rising from the prostration toward standing. That its aim is resting; because of the distance of the prostration and standing; that is why takbir and remembrance were not legislated for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -983,6 +1364,111 @@
    "reviewer": null
   },
   {
+   "id": "10100:sharh",
+   "hadith": "10100",
+   "field": "sharh",
+   "ar": "بينا رجل يمشي في الطريق مسافرًا، أصابه العطش، فنزل بئرًا فشرب منها، وانتهى عطشه، فلما خرج وجد كلباً يأكل الطين المبتل الرطب بسبب العطش، من أجل أن يمص ما فيه من الماء، من شدة عطشه، فقال الرجل: والله لقد أصاب الكلب من العطش ما أصابني، ثم نزل البئر وملأ خفه ماء وأمسكه بفيه، وجعل يصعد بيديه، حتى صعد من البئر، فسقى الكلب، فلما سقى الكلب شكر الله له ذلك العمل وغفر له، وأدخله الجنة بسببه.\nولَمَّا حَدَّثَ صلى الله عليه وسلم الصحابةَ بهذا الحديث، سألوا النبي -عليه الصلاة والسلام- قالوا: يا رسول الله، إن لنا في البهائم أجرًا؟ يعني: تكون سببًا لنا في الأجر إذا سقيناها، قال: (في كل كبدٍ رطبةٍ أجر)؛ أي: في إروائها، فالكبد الرطبة تحتاج إلى الماء؛ لأنه لولا الماء ليبست وهلك الحيوان.\nوفي رواية: أن امرأة زانية من بني إسرائيل رأت كلباً يدور حول بئر عطشان، لكن لا يمكن أن يصل إلى الماء؛ فنزعت خفها فملأته ماء وسقت الكلب فغفر الله لها بسبب ذلك العمل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "Alipokuwa mtu akitembea njiani akiwa msafiri, kiu ilimpata; akashuka kisimani akanywa humo, na kiu yake ikaisha. Alipotoka alikuta mbwa anakula udongo wenye unyevu kwa sababu ya kiu, ili anyonye maji yaliyomo, kwa ukali wa kiu yake. Mtu huyo akasema: Kwa Mwenyezi Mungu, mbwa huyu amepatwa na kiu kama kilichonipata. Kisha akashuka kisimani, akajaza kiatu chake cha ngozi (khuff) maji na kuishika kwa mdomo wake, akawa anapanda kwa mikono yake hadi akatoka kisimani, akamnywesha mbwa. Alipomnywesha mbwa, Mwenyezi Mungu alimshukuru kwa tendo hilo, akamsamehe na kumwingiza peponi kwa sababu yake.",
+    "Alipowasimulia, ﷺ, maswahaba hadithi hii, walimuuliza Mtume, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»",
+    "yaani: zinakuwa sababu kwetu ya malipo tukizinywesha. Akasema: «في كل كبدٍ رطبةٍ أجر»;",
+    "yaani: katika kuzinywesha, kwa kuwa ini lenye unyevu linahitaji maji;",
+    "kwa kuwa bila maji lingekauka na mnyama angeangamia.",
+    "Na katika riwaya: Mwanamke mzinifu miongoni mwa Wana wa Israili alimwona mbwa anayezunguka kisima akiwa na kiu, lakini hawezi kufika kwenye maji;",
+    "akavua kiatu chake cha ngozi akakijaza maji na kumnywesha mbwa, Mwenyezi Mungu akamsamehe kwa sababu ya tendo hilo."
+   ],
+   "breaks": [
+    0,
+    1,
+    5
+   ],
+   "text": "Alipokuwa mtu akitembea njiani akiwa msafiri, kiu ilimpata; akashuka kisimani akanywa humo, na kiu yake ikaisha. Alipotoka alikuta mbwa anakula udongo wenye unyevu kwa sababu ya kiu, ili anyonye maji yaliyomo, kwa ukali wa kiu yake. Mtu huyo akasema: Kwa Mwenyezi Mungu, mbwa huyu amepatwa na kiu kama kilichonipata. Kisha akashuka kisimani, akajaza kiatu chake cha ngozi (khuff) maji na kuishika kwa mdomo wake, akawa anapanda kwa mikono yake hadi akatoka kisimani, akamnywesha mbwa. Alipomnywesha mbwa, Mwenyezi Mungu alimshukuru kwa tendo hilo, akamsamehe na kumwingiza peponi kwa sababu yake.\n\nAlipowasimulia, ﷺ, maswahaba hadithi hii, walimuuliza Mtume, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا» yaani: zinakuwa sababu kwetu ya malipo tukizinywesha. Akasema: «في كل كبدٍ رطبةٍ أجر»; yaani: katika kuzinywesha, kwa kuwa ini lenye unyevu linahitaji maji; kwa kuwa bila maji lingekauka na mnyama angeangamia.\n\nNa katika riwaya: Mwanamke mzinifu miongoni mwa Wana wa Israili alimwona mbwa anayezunguka kisima akiwa na kiu, lakini hawezi kufika kwenye maji; akavua kiatu chake cha ngozi akakijaza maji na kumnywesha mbwa, Mwenyezi Mungu akamsamehe kwa sababu ya tendo hilo.",
+   "backSentences": [
+    "While a man was walking on the road as a traveler, thirst afflicted him; he went down into a well and drank from it, and his thirst ended. When he came out he found a dog eating moist earth because of thirst, to suck the water in it, from the severity of its thirst. That man said: By Allah, this dog has been afflicted with thirst like what afflicted me. Then he went down into the well, filled his leather sock (khuff) with water and held it with his mouth, climbing with his hands until he came out of the well, and gave the dog to drink. When he gave the dog to drink, Allah thanked him for that deed, forgave him and admitted him to Paradise because of it.",
+    "When he, ﷺ, told the Companions this hadith, they asked the Prophet, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»",
+    "that is: they become a cause of reward for us if we give them to drink. He said: «في كل كبدٍ رطبةٍ أجر»;",
+    "that is: in giving them to drink, since the moist liver needs water;",
+    "since without water it would dry out and the animal would perish.",
+    "And in a report: A fornicating woman among the Children of Israel saw a dog circling a well thirsty, but unable to reach the water;",
+    "she took off her leather sock, filled it with water and gave the dog to drink, and Allah forgave her because of that deed."
+   ],
+   "backTranslation": "While a man was walking on the road as a traveler, thirst afflicted him; he went down into a well and drank from it, and his thirst ended. When he came out he found a dog eating moist earth because of thirst, to suck the water in it, from the severity of its thirst. That man said: By Allah, this dog has been afflicted with thirst like what afflicted me. Then he went down into the well, filled his leather sock (khuff) with water and held it with his mouth, climbing with his hands until he came out of the well, and gave the dog to drink. When he gave the dog to drink, Allah thanked him for that deed, forgave him and admitted him to Paradise because of it. When he, ﷺ, told the Companions this hadith, they asked the Prophet, ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا» that is: they become a cause of reward for us if we give them to drink. He said: «في كل كبدٍ رطبةٍ أجر»; that is: in giving them to drink, since the moist liver needs water; since without water it would dry out and the animal would perish. And in a report: A fornicating woman among the Children of Israel saw a dog circling a well thirsty, but unable to reach the water; she took off her leather sock, filled it with water and gave the dog to drink, and Allah forgave her because of that deed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "قالوا: يا رسول الله، إن لنا في البهائم أجرًا",
+    "في كل كبدٍ رطبةٍ أجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10100:benefits",
+   "hadith": "10100",
+   "field": "benefits",
+   "ar": [
+    "فضل الإحسان إلى كل مخلوق ذي حياة والحث عليه، وأن ذلك من أعمال الخير التي يكافئ الله عليها بالثواب العظيم.",
+    "فضل سقي الماء.",
+    "عموم رحمة الله -تعالى- حتى شملت الحيوان.",
+    "سعة فضل الله -سبحانه وتعالى- فقد يغفر الذنوب الكبيرة بعمل الخير اليسير.",
+    "لا ينبغي احتقار شيء من أعمال البر؛ لأنها قد تكون سبب غفران الذنوب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "Ubora wa kufanya wema kwa kila kiumbe chenye uhai na kuhimiza hilo, na kwamba hilo ni katika matendo ya kheri ambayo Mwenyezi Mungu huyalipa kwa malipo makubwa.",
+    "Ubora wa kunywesha maji.",
+    "Kuenea kwa rehema ya Mwenyezi Mungu Mtukufu hadi ikajumuisha wanyama.",
+    "Ukubwa wa fadhila za Mwenyezi Mungu Mtukufu na Ametakasika: huenda akasamehe madhambi makubwa kwa tendo la kheri jepesi.",
+    "Haipasi kudharau lolote katika matendo ya wema;",
+    "kwa kuwa huenda likawa sababu ya kusamehewa madhambi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Ubora wa kufanya wema kwa kila kiumbe chenye uhai na kuhimiza hilo, na kwamba hilo ni katika matendo ya kheri ambayo Mwenyezi Mungu huyalipa kwa malipo makubwa.",
+    "Ubora wa kunywesha maji.",
+    "Kuenea kwa rehema ya Mwenyezi Mungu Mtukufu hadi ikajumuisha wanyama.",
+    "Ukubwa wa fadhila za Mwenyezi Mungu Mtukufu na Ametakasika: huenda akasamehe madhambi makubwa kwa tendo la kheri jepesi.",
+    "Haipasi kudharau lolote katika matendo ya wema; kwa kuwa huenda likawa sababu ya kusamehewa madhambi."
+   ],
+   "backSentences": [
+    "The excellence of doing good to every living creature and urging that, and that this is among the good deeds that Allah repays with great reward.",
+    "The excellence of giving water to drink.",
+    "The pervasiveness of the mercy of Allah the Exalted until it included animals.",
+    "The greatness of the bounties of Allah the Exalted and Glorified: He may forgive great sins for a light good deed.",
+    "One should not belittle any of the righteous deeds;",
+    "since it may be a cause of the forgiveness of sins."
+   ],
+   "backTranslation": "The excellence of doing good to every living creature and urging that, and that this is among the good deeds that Allah repays with great reward. The excellence of giving water to drink. The pervasiveness of the mercy of Allah the Exalted until it included animals. The greatness of the bounties of Allah the Exalted and Glorified: He may forgive great sins for a light good deed. One should not belittle any of the righteous deeds; since it may be a cause of the forgiveness of sins.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10104:sharh",
    "hadith": "10104",
    "field": "sharh",
@@ -1423,6 +1909,97 @@
     "s.malaikah",
     "s.quran",
     "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:sharh",
+   "hadith": "10656",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف أن النبي صلى الله عليه وسلم كان يصلي بالناس وهو حامل أمامة بنت العاص بنت ابنته زينب رضي الله عنهما حتى إنه حال ركوعه وسجوده يضعها فإذا قام حملها وهكذا، ويدل ذلك على أنه لا حرج في حمل الأطفال حال الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Hadithi tukufu inabainisha kwamba Mtume ﷺ alikuwa akiwaswalisha watu huku amembeba Umama binti al-As, binti wa binti yake Zainab, Mwenyezi Mungu awawie radhi wote wawili, hata akawa wakati wa rukuu na sujudu yake anamweka chini, na anaposimama anambeba, na kadhalika; na hilo linaonyesha kuwa hakuna ubaya kubeba watoto wakati wa swala."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadithi tukufu inabainisha kwamba Mtume ﷺ alikuwa akiwaswalisha watu huku amembeba Umama binti al-As, binti wa binti yake Zainab, Mwenyezi Mungu awawie radhi wote wawili, hata akawa wakati wa rukuu na sujudu yake anamweka chini, na anaposimama anambeba, na kadhalika; na hilo linaonyesha kuwa hakuna ubaya kubeba watoto wakati wa swala.",
+   "backSentences": [
+    "The noble hadith clarifies that the Prophet ﷺ used to lead the people in prayer while carrying Umama bint al-As, the daughter of his daughter Zainab, may Allah be pleased with both of them, so that during his bowing and prostration he would put her down, and when he stood he would carry her, and so on; and that shows there is no harm in carrying children during prayer."
+   ],
+   "backTranslation": "The noble hadith clarifies that the Prophet ﷺ used to lead the people in prayer while carrying Umama bint al-As, the daughter of his daughter Zainab, may Allah be pleased with both of them, so that during his bowing and prostration he would put her down, and when he stood he would carry her, and so on; and that shows there is no harm in carrying children during prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:benefits",
+   "hadith": "10656",
+   "field": "benefits",
+   "ar": [
+    "تواضع النبي -صلى الله عليه وسلم-، وحسن خلقه، ورحمته بالكبير والصغير، فصلوات الله وسلامه عليه، فهو -صلى الله عليه وسلم- قدوة في حسن الخلق، وفي الرأفة، والرحمة، والحنان، ولا سيَّما على الصغار والضعفاء، كما أنَّ في الحديث بيان سماحة ويسر الشريعة.",
+    "جواز مثل هذه الحركة في الصلاة فرضًا أو نفلًا، من الإمام والمأموم والمنفرد، ولو بلا ضرورة إليها.",
+    "جواز ملامسة وحمل من تُخشى نجاسته، تغليبًا للأصل، وهو الطهارة على غلبة الظن، فاليقين لا يزول بالشك، فاليقين هو أصل طهارة الأشياء، والشك هو مظنة نجاسة ثياب الأطفال وأبدانهم، وأمامة وقت حمله لها بنت ثلاث سنين.",
+    "جواز دخول الأطفال المساجد إذا لم يحصل منهم أذية للمصلين، وإشغال لهم عن صلاتهم، وحُفِظوا من توسيخ المسجد وتنجيسه.",
+    "ترك مستحبات الصلاة عند الحاجة إلى تركها، فالحامل لهذه الطفلة لن يتمكن من وضع اليدين مقبوضتين على الصدر، ولا يتمكن من وضع الراحتين على الركبتين في الركوع، وغير ذلك من فضائل الصلاة.",
+    "في الحديث دليل على يسر الشريعة الإسلامية وسماحتها، حيث إن العمل القليل لا يبطل الصلاة، وكذا الكثير المتفرق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Unyenyekevu wa Mtume ﷺ, tabia yake nzuri na rehema yake kwa mkubwa na mdogo, swala za Mwenyezi Mungu na amani yake ziwe juu yake; yeye ﷺ ni kigezo katika tabia njema, huruma, rehema na upole, hasa kwa wadogo na wanyonge, kama vile hadithi inavyobainisha wepesi na urahisi wa sheria.",
+    "Kuruhusiwa harakati kama hii katika swala, iwe ya faradhi au ya hiari, kwa imamu, maamuma na anayeswali peke yake, hata bila dharura.",
+    "Kuruhusiwa kugusa na kubeba yule anayehofiwa najisi yake, kwa kutanguliza asili, nayo ni usafi, juu ya dhana ya kushinda; kwani yakini haiondoki kwa shaka: yakini ndiyo asili ya usafi wa vitu, na shaka ni mahali pa dhana ya najisi ya nguo na miili ya watoto; Umama wakati wa kumbeba alikuwa na umri wa miaka mitatu.",
+    "Kuruhusiwa watoto kuingia misikitini ikiwa hakuna kero kutoka kwao kwa waswalaji na kuwashughulisha na swala yao, na wamelindwa kuchafua msikiti na kuutia najisi.",
+    "Kuacha yanayopendekezwa ya swala wakati wa haja ya kuyaacha: anayembeba mtoto huyu hataweza kuweka mikono imekunjwa kifuani, wala kuweka viganja kwenye magoti katika rukuu, na mengineyo ya fadhila za swala.",
+    "Katika hadithi kuna ushahidi wa wepesi na urahisi wa sheria ya Uislamu, kwa kuwa kitendo kidogo hakibatilishi swala, vilevile kingi kilichotawanyika."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Unyenyekevu wa Mtume ﷺ, tabia yake nzuri na rehema yake kwa mkubwa na mdogo, swala za Mwenyezi Mungu na amani yake ziwe juu yake; yeye ﷺ ni kigezo katika tabia njema, huruma, rehema na upole, hasa kwa wadogo na wanyonge, kama vile hadithi inavyobainisha wepesi na urahisi wa sheria.",
+    "Kuruhusiwa harakati kama hii katika swala, iwe ya faradhi au ya hiari, kwa imamu, maamuma na anayeswali peke yake, hata bila dharura.",
+    "Kuruhusiwa kugusa na kubeba yule anayehofiwa najisi yake, kwa kutanguliza asili, nayo ni usafi, juu ya dhana ya kushinda; kwani yakini haiondoki kwa shaka: yakini ndiyo asili ya usafi wa vitu, na shaka ni mahali pa dhana ya najisi ya nguo na miili ya watoto; Umama wakati wa kumbeba alikuwa na umri wa miaka mitatu.",
+    "Kuruhusiwa watoto kuingia misikitini ikiwa hakuna kero kutoka kwao kwa waswalaji na kuwashughulisha na swala yao, na wamelindwa kuchafua msikiti na kuutia najisi.",
+    "Kuacha yanayopendekezwa ya swala wakati wa haja ya kuyaacha: anayembeba mtoto huyu hataweza kuweka mikono imekunjwa kifuani, wala kuweka viganja kwenye magoti katika rukuu, na mengineyo ya fadhila za swala.",
+    "Katika hadithi kuna ushahidi wa wepesi na urahisi wa sheria ya Uislamu, kwa kuwa kitendo kidogo hakibatilishi swala, vilevile kingi kilichotawanyika."
+   ],
+   "backSentences": [
+    "The humility of the Prophet ﷺ, his good character and his mercy to old and young, the blessings of Allah and His peace be upon him; he ﷺ is a model in good character, compassion, mercy and gentleness, especially to the young and weak, just as the hadith clarifies the ease and facility of the law.",
+    "The permission of such movement in prayer, whether obligatory or voluntary, for the imam, the follower and the one praying alone, even without necessity.",
+    "The permission to touch and carry one whose impurity is feared, by giving precedence to the original state, which is cleanliness, over the preponderant assumption; for certainty does not vanish by doubt: certainty is the origin of the cleanliness of things, and doubt is the place of the assumption of impurity of the clothes and bodies of children; Umama was three years old at the time of carrying her.",
+    "The permission for children to enter mosques if there is no nuisance from them to the worshippers and distraction from their prayer, and they are protected from soiling the mosque and making it impure.",
+    "Leaving the recommended acts of prayer when there is a need to leave them: the one carrying this girl cannot put his hands folded on the chest, nor put the palms on the knees in bowing, and other virtues of prayer.",
+    "In the hadith is evidence of the ease and facility of the law of Islam, since a little action does not invalidate the prayer, likewise much that is scattered."
+   ],
+   "backTranslation": "The humility of the Prophet ﷺ, his good character and his mercy to old and young, the blessings of Allah and His peace be upon him; he ﷺ is a model in good character, compassion, mercy and gentleness, especially to the young and weak, just as the hadith clarifies the ease and facility of the law. The permission of such movement in prayer, whether obligatory or voluntary, for the imam, the follower and the one praying alone, even without necessity. The permission to touch and carry one whose impurity is feared, by giving precedence to the original state, which is cleanliness, over the preponderant assumption; for certainty does not vanish by doubt: certainty is the origin of the cleanliness of things, and doubt is the place of the assumption of impurity of the clothes and bodies of children; Umama was three years old at the time of carrying her. The permission for children to enter mosques if there is no nuisance from them to the worshippers and distraction from their prayer, and they are protected from soiling the mosque and making it impure. Leaving the recommended acts of prayer when there is a need to leave them: the one carrying this girl cannot put his hands folded on the chest, nor put the palms on the knees in bowing, and other virtues of prayer. In the hadith is evidence of the ease and facility of the law of Islam, since a little action does not invalidate the prayer, likewise much that is scattered.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
     "s.saw"
    ],
    "keptArabic": [],
