@@ -588,7 +588,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 16383,
+    "arabicOnly": 16340,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1862,7 +1862,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 15452,
+    "arabicOnly": 15442,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3234,7 +3234,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 15287,
+    "arabicOnly": 15274,
     "absent": 0,
     "latinLeak": 0
    },
