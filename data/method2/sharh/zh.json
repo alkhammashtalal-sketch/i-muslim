@@ -995,6 +995,290 @@
    "reviewer": null
   },
   {
+   "id": "5775:sharh",
+   "hadith": "5775",
+   "field": "sharh",
+   "ar": "كان المَلك جبريل عليه السلام قاعدًا عند النبي صلى الله عليه وسلم، فسمع صوتًا من السماء كصوت الباب إذا فُتح، فرفع جبريل رأسه وبصره إلى السماء، ثم أخبر النبي صلى الله عليه وسلم أن هذا باب من السماء فُتح اليوم، ولم يَسبق أنْ فُتح قط إلا هذا اليوم، فنزل منه ملك من الملائكة إلى الأرض، لم ينزل من قبل إلا هذا اليوم، فسلّم الملك على النبي صلى الله عليه وسلم، وقال له: \n\nأبشر بنورين أعطيتهما لم يعطهما نبي قبلك؛ وهما: سورة الفاتحة، وآخر آيتين من سورة البقرة. \n\nثم قال الملك: لن يقرأ أحد بحرف منهما إلا آتاه الله تعالى ما فيهما من الخير والدعاء والطلب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "天使吉卜利勒（愿主赐他平安）坐在先知（愿主福安之）身边，听到天上传来如开门般的声音，吉卜利勒便抬起头和目光望向天空，然后告知先知（愿主福安之）：«هذا باب من السماء فُتح اليوم» 而此前从未开过，唯独今日；于是一位天使从那门里降到地上，此前从未降下，唯独今日，那位天使便向先知（愿主福安之）问安，并对他说：",
+    "你当为你所得到的两道光明而喜悦，在你之前没有任何先知得到过它们；",
+    "那就是：开端章，以及黄牛章的最后两节经文。",
+    "然后天使说：谁也不会诵读其中«بحرف منهما إلا»，至高的安拉必赐予他其中所含的福祉、祈祷和请求。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "天使吉卜利勒（愿主赐他平安）坐在先知（愿主福安之）身边，听到天上传来如开门般的声音，吉卜利勒便抬起头和目光望向天空，然后告知先知（愿主福安之）：«هذا باب من السماء فُتح اليوم» 而此前从未开过，唯独今日；于是一位天使从那门里降到地上，此前从未降下，唯独今日，那位天使便向先知（愿主福安之）问安，并对他说：\n\n你当为你所得到的两道光明而喜悦，在你之前没有任何先知得到过它们； 那就是：开端章，以及黄牛章的最后两节经文。\n\n然后天使说：谁也不会诵读其中«بحرف منهما إلا»，至高的安拉必赐予他其中所含的福祉、祈祷和请求。",
+   "backSentences": [
+    "The angel Jibril (peace be upon him) was sitting beside the Prophet (peace and blessings of Allah be upon him) and heard a sound from heaven like the sound of a door when it is opened; Jibril raised his head and his gaze to heaven, then informed the Prophet (peace and blessings of Allah be upon him): «هذا باب من السماء فُتح اليوم» and it had never been opened before except this day; then an angel of the angels descended from it to the earth, who had never descended before except this day, and the angel greeted the Prophet (peace and blessings of Allah be upon him) and said to him:",
+    "Rejoice in two lights that you have been given, which no prophet before you was given;",
+    "they are: the Chapter of the Opening and the last two verses of the Chapter of the Cow.",
+    "Then the angel said: no one will recite of them «بحرف منهما إلا» Allah the Most High will give him what is in them of good, supplication and request."
+   ],
+   "backTranslation": "The angel Jibril (peace be upon him) was sitting beside the Prophet (peace and blessings of Allah be upon him) and heard a sound from heaven like the sound of a door when it is opened; Jibril raised his head and his gaze to heaven, then informed the Prophet (peace and blessings of Allah be upon him): «هذا باب من السماء فُتح اليوم» and it had never been opened before except this day; then an angel of the angels descended from it to the earth, who had never descended before except this day, and the angel greeted the Prophet (peace and blessings of Allah be upon him) and said to him: Rejoice in two lights that you have been given, which no prophet before you was given; they are: the Chapter of the Opening and the last two verses of the Chapter of the Cow. Then the angel said: no one will recite of them «بحرف منهما إلا» Allah the Most High will give him what is in them of good, supplication and request.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.dua",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا باب من السماء فُتح اليوم",
+    "بحرف منهما إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بحرف منهما إلا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:benefits",
+   "hadith": "5775",
+   "field": "benefits",
+   "ar": [
+    "فضل سورة الفاتحة وخواتيم سورة البقرة، والحث على قراءتهما والعمل بما فيهما.",
+    "السماء لها أبواب ينزل منها الأمر الإلهي، ولا تفتح إلا بأمر الله تعالى.",
+    "بيان كرامة النبي صلى الله عليه وسلم على ربه، حيث أكرمه بما لم يكرم الأنبياء الذين قبله، فأعطاه هذين النورين.",
+    "من أساليب الدعوة إلى الله البشارة بالخير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "开端章和黄牛章末尾诸节的优越，以及鼓励诵读它们并依其所含而行。",
+    "天有诸门，神圣的命令由其降下，而只有凭至高的安拉之命才会开启。",
+    "阐明先知（愿主福安之）在其主那里的尊荣，祂以未曾赐予他之前众先知的恩赐优待他，赐给他这两道光明。",
+    "号召人归向安拉的方法之一是报喜讯。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "开端章和黄牛章末尾诸节的优越，以及鼓励诵读它们并依其所含而行。",
+    "天有诸门，神圣的命令由其降下，而只有凭至高的安拉之命才会开启。",
+    "阐明先知（愿主福安之）在其主那里的尊荣，祂以未曾赐予他之前众先知的恩赐优待他，赐给他这两道光明。",
+    "号召人归向安拉的方法之一是报喜讯。"
+   ],
+   "backSentences": [
+    "The merit of the Chapter of the Opening and of the closing verses of the Chapter of the Cow, and the urging to recite them and act on what is in them.",
+    "Heaven has doors from which the divine command descends, and they are opened only by the command of Allah the Most High.",
+    "Explaining the honor of the Prophet (peace and blessings of Allah be upon him) with his Lord, in that He honored him with what He did not give to the prophets before him, so He gave him these two lights.",
+    "One of the methods of calling to Allah is giving glad tidings of good."
+   ],
+   "backTranslation": "The merit of the Chapter of the Opening and of the closing verses of the Chapter of the Cow, and the urging to recite them and act on what is in them. Heaven has doors from which the divine command descends, and they are opened only by the command of Allah the Most High. Explaining the honor of the Prophet (peace and blessings of Allah be upon him) with his Lord, in that He honored him with what He did not give to the prophets before him, so He gave him these two lights. One of the methods of calling to Allah is giving glad tidings of good.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5776:benefits",
+   "hadith": "5776",
+   "field": "benefits",
+   "ar": [
+    "فضل الصدقة والإحسان إلى المساكين وأبناء السبيل.",
+    "الصدقة تنتج بالبركة والمعونة من الله -تعالى-.",
+    "فضل أكل الإنسان من كسبه والإنفاق على العيال.",
+    "من الملائكة من هو موكل بالأرزاق أو السحاب.",
+    "إثبات كرامات الأولياء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5776",
+   "sentences": [
+    "施舍以及善待贫者和旅人的优越。",
+    "施舍带来至高的安拉的吉庆与帮助。",
+    "人食用自己所挣之物，以及供养家小的优越。",
+    "天使中有一些受委托掌管给养或云的。",
+    "确认安拉的朋友们的奇迹（卡拉马特·敖里雅）。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "施舍以及善待贫者和旅人的优越。",
+    "施舍带来至高的安拉的吉庆与帮助。",
+    "人食用自己所挣之物，以及供养家小的优越。",
+    "天使中有一些受委托掌管给养或云的。",
+    "确认安拉的朋友们的奇迹（卡拉马特·敖里雅）。"
+   ],
+   "backSentences": [
+    "The merit of charity and of kindness to the poor and to the wayfarers.",
+    "Charity brings forth blessing and help from Allah the Most High.",
+    "The merit of a person eating from his own earnings and of spending on his dependents.",
+    "Among the angels are some who are entrusted with provisions or with clouds.",
+    "Affirming the miracles of the friends of Allah (karamat al-awliya)."
+   ],
+   "backTranslation": "The merit of charity and of kindness to the poor and to the wayfarers. Charity brings forth blessing and help from Allah the Most High. The merit of a person eating from his own earnings and of spending on his dependents. Among the angels are some who are entrusted with provisions or with clouds. Affirming the miracles of the friends of Allah (karamat al-awliya).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.malaikah",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "艾布·赛义德·胡德里（愿主喜悦之）提到，他们与先知（愿主福安之）在旅途中，有一个人骑着一峰母驼前来，左顾右盼，想找点东西解决他的需要，先知（愿主福安之）便说：凡有多余坐骑的，就让他施舍给没有坐骑的人；凡有多余食物的，就让他施舍给没有食物的人。",
+    "传述者说：以至我们以为，«أنه لا حق لأحدنا» 在超出自己需要的部分上。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "艾布·赛义德·胡德里（愿主喜悦之）提到，他们与先知（愿主福安之）在旅途中，有一个人骑着一峰母驼前来，左顾右盼，想找点东西解决他的需要，先知（愿主福安之）便说：凡有多余坐骑的，就让他施舍给没有坐骑的人；凡有多余食物的，就让他施舍给没有食物的人。\n\n传述者说：以至我们以为，«أنه لا حق لأحدنا» 在超出自己需要的部分上。",
+   "backSentences": [
+    "Abu Said al-Khudri (may Allah be pleased with him) mentioned that they were on a journey with the Prophet (peace and blessings of Allah be upon him), and a man came on a she-camel looking right and left to find something with which to meet his need, so the Prophet (peace and blessings of Allah be upon him) said: whoever has an excess of mount, let him give it in charity to the one who has none, and whoever has an excess of food, let him give it in charity to the one who has none.",
+    "The narrator says: until we thought «أنه لا حق لأحدنا» in what is in excess of his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri (may Allah be pleased with him) mentioned that they were on a journey with the Prophet (peace and blessings of Allah be upon him), and a man came on a she-camel looking right and left to find something with which to meet his need, so the Prophet (peace and blessings of Allah be upon him) said: whoever has an excess of mount, let him give it in charity to the one who has none, and whoever has an excess of food, let him give it in charity to the one who has none. The narrator says: until we thought «أنه لا حق لأحدنا» in what is in excess of his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "鼓励在危难中互助互济。",
+    "命令有余者去接济他人。",
+    "领袖照管其属民，并把他们引向他们最正确的事务。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "鼓励在危难中互助互济。",
+    "命令有余者去接济他人。",
+    "领袖照管其属民，并把他们引向他们最正确的事务。"
+   ],
+   "backSentences": [
+    "Urging cooperation and mutual support in times of crisis.",
+    "The command to console others from what one has in excess.",
+    "The leader takes care of those he leads and guides them to the soundest of their affairs."
+   ],
+   "backTranslation": "Urging cooperation and mutual support in times of crisis. The command to console others from what one has in excess. The leader takes care of those he leads and guides them to the soundest of their affairs.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6207:benefits",
+   "hadith": "6207",
+   "field": "benefits",
+   "ar": [
+    "كراهية رفع الصوت بالذكر والدعاء.",
+    "إثبات السمع والبصر والقرب لله تعالى بلا تحريف ولا تمثيل، ولا تكييف ولا تعطيل.",
+    "تفسير معية الله، وأنها معية علم بكافة الخلق، ورعاية وقرب للمؤمنين.",
+    "إشفاق النبي -صلى الله عليه وسلم- على أصحابه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6207",
+   "sentences": [
+    "提高嗓音记念与祈祷是被厌恶的。",
+    "确认听、看与亲近属于至高的安拉，不篡改，不比拟，不追问其情状，也不否定。",
+    "阐释安拉的“同在”，它对全体受造物是知晓之同在，对信士们则是照顾与亲近之同在。",
+    "先知（愿主福安之）对其弟子们的怜惜。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "提高嗓音记念与祈祷是被厌恶的。",
+    "确认听、看与亲近属于至高的安拉，不篡改，不比拟，不追问其情状，也不否定。",
+    "阐释安拉的“同在”，它对全体受造物是知晓之同在，对信士们则是照顾与亲近之同在。",
+    "先知（愿主福安之）对其弟子们的怜惜。"
+   ],
+   "backSentences": [
+    "Raising the voice in remembrance and supplication is disliked.",
+    "Affirming hearing, seeing and nearness for Allah the Most High, without distortion, without likening, without asking how, and without denial.",
+    "Explaining the withness of Allah, and that it is a withness of knowledge with all creation, and of care and nearness for the believers.",
+    "The compassion of the Prophet (peace and blessings of Allah be upon him) for his companions."
+   ],
+   "backTranslation": "Raising the voice in remembrance and supplication is disliked. Affirming hearing, seeing and nearness for Allah the Most High, without distortion, without likening, without asking how, and without denial. Explaining the withness of Allah, and that it is a withness of knowledge with all creation, and of care and nearness for the believers. The compassion of the Prophet (peace and blessings of Allah be upon him) for his companions.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65532:sharh",
    "hadith": "65532",
    "field": "sharh",
@@ -1161,5 +1445,14 @@
    "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "5776:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتابعات القاعدة (أ)"
+  },
+  {
+   "id": "6207:sharh",
+   "reason": "يقتبس «تدعون سميعاً بصيراً قريباً» من رواية أخرى للحديث بلا رقم في بياناتنا (القرار 37)"
+  }
+ ]
 }
