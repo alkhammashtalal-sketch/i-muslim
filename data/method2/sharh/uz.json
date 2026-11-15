@@ -118,6 +118,84 @@
    "reviewer": null
   },
   {
+   "id": "3755:sharh",
+   "hadith": "3755",
+   "field": "sharh",
+   "ar": "كَانَ النبيُّ صلى الله عليه وسلم إذا جاء العَشر الأواخر من رمضان يَجتهد فيها بالعبادة والطاعة، ويُبالِغ في أنواع الخيرات وأصناف المَبَرَّات والعبادات أكثر مما يجتهد في غيره؛ وذلك لِعِظَم وفضل تلك الليالي، وطلبًا لليلة القدر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Рамазоннинг охирги ўн куни келганда Набий ﷺ уларда ибодат ва тоат билан жидду жаҳд қилар, ва хайрлар турлари, эзгуликлар ва ибодатлар навларида муболаға қилар эди, ундан кўпроқ, «يجتهد في غيره»;",
+    "бунинг сабаби ўша кечаларнинг улуғлиги ва фазли, ва Қадр кечасини талаб қилишдир."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Рамазоннинг охирги ўн куни келганда Набий ﷺ уларда ибодат ва тоат билан жидду жаҳд қилар, ва хайрлар турлари, эзгуликлар ва ибодатлар навларида муболаға қилар эди, ундан кўпроқ, «يجتهد في غيره»; бунинг сабаби ўша кечаларнинг улуғлиги ва фазли, ва Қадр кечасини талаб қилишдир.",
+   "backSentences": [
+    "When the last ten days of Ramadan came, the Prophet ﷺ strove in them with worship and obedience, and went to extremes in the kinds of good, the sorts of righteous deeds and acts of worship, more than «يجتهد في غيره»;",
+    "and that is because of the greatness and virtue of those nights, and seeking the Night of Decree."
+   ],
+   "backTranslation": "When the last ten days of Ramadan came, the Prophet ﷺ strove in them with worship and obedience, and went to extremes in the kinds of good, the sorts of righteous deeds and acts of worship, more than «يجتهد في غيره»; and that is because of the greatness and virtue of those nights, and seeking the Night of Decree.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "يجتهد في غيره"
+   ],
+   "keptMore": [
+    {
+     "ar": "يجتهد في غيره",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3755:benefits",
+   "hadith": "3755",
+   "field": "benefits",
+   "ar": [
+    "الحث على الإكثار مِن البِرِّ ووجوه الطاعات في شهر رمضان عامة والعشر الأخيرة منه خاصة.",
+    "العشر الأواخر من رمضان تبدأ من الليلة الحادية والعشرين إلى نهاية الشهر.",
+    "استحباب اغْتِنَام الأوقات الفاضلة بالطاعات."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3755",
+   "sentences": [
+    "Рамазон ойида умуман, ва унинг охирги ўн кунида хусусан, эзгулик ва тоат йўлларини кўпайтиришга ундаш.",
+    "Рамазоннинг охирги ўн кунлиги йигирма биринчи кечадан ой охирига қадар бошланади.",
+    "Фазилатли вақтларни тоатлар билан ғанимат билиш мустаҳабдир."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Рамазон ойида умуман, ва унинг охирги ўн кунида хусусан, эзгулик ва тоат йўлларини кўпайтиришга ундаш.",
+    "Рамазоннинг охирги ўн кунлиги йигирма биринчи кечадан ой охирига қадар бошланади.",
+    "Фазилатли вақтларни тоатлар билан ғанимат билиш мустаҳабдир."
+   ],
+   "backSentences": [
+    "Urging to increase righteous deeds and ways of obedience in the month of Ramadan in general, and in its last ten days in particular.",
+    "The last ten days of Ramadan begin from the twenty-first night to the end of the month.",
+    "It is recommended to make the most of virtuous times with acts of obedience."
+   ],
+   "backTranslation": "Urging to increase righteous deeds and ways of obedience in the month of Ramadan in general, and in its last ten days in particular. The last ten days of Ramadan begin from the twenty-first night to the end of the month. It is recommended to make the most of virtuous times with acts of obedience.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -273,6 +351,84 @@
    "reviewer": null
   },
   {
+   "id": "4527:sharh",
+   "hadith": "4527",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم عن صيام يوم عيد الفطر وعيد الأضحى؛ فأما عيد الفطر فيوم الفطر من صيام شهر رمضان، وأما يوم عيد الأضحى فيوم الأكل من الأضاحي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Набий ﷺ Рўза ҳайити ва Қурбон ҳайити кунлари рўза тутишдан қайтарди;",
+    "Рўза ҳайитига келсак, у Рамазон ойи рўзасидан оғиз очиш куни, Қурбон ҳайити куни эса қурбонликлардан ейиладиган кундир."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Набий ﷺ Рўза ҳайити ва Қурбон ҳайити кунлари рўза тутишдан қайтарди; Рўза ҳайитига келсак, у Рамазон ойи рўзасидан оғиз очиш куни, Қурбон ҳайити куни эса қурбонликлардан ейиладиган кундир.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on the day of the Fast-Breaking festival and the Sacrifice festival;",
+    "As for the Fast-Breaking festival, it is the day of breaking the fast of the month of Ramadan, and the day of the Sacrifice festival is the day of eating from the sacrificial animals."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on the day of the Fast-Breaking festival and the Sacrifice festival; As for the Fast-Breaking festival, it is the day of breaking the fast of the month of Ramadan, and the day of the Sacrifice festival is the day of eating from the sacrificial animals.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:benefits",
+   "hadith": "4527",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يَوْمَيْ عيد الفطر والأضحى وأيام التشريق؛ لأنها تابعة ليوم الأضحى إلا مَن لم يجدِ الهديَ فيجوز له صيام أيام التشريق.",
+    "قال ابن حجر: قيل: وفائدة وصف اليومين الإشارة إلى العلة في وجوب فطرهما، وهو الفَصْل من الصوم، وإظهار تمامه وحده بفطر ما بعده، والآخر لأجل النسك المتقرب بذبحه ليؤكل منه.",
+    "يستحب للخطيب أن يذكر في خطبته ما يتعلق بوقته من الأحكام ويتحرى المناسبات.",
+    "مشروعية الأكل من النُّسك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Рўза ҳайити ва Қурбон ҳайитининг икки куни ва ташриқ кунлари рўза тутиш ҳаромлиги;",
+    "чунки улар Қурбон ҳайити кунига тобедир, магар ҳаж қурбонлигини (ҳадийни) топа олмаган киши бундан мустасно, унга ташриқ кунлари рўза тутиш жоиздир.",
+    "Ибн Ҳажар деди: Айтилдики: икки кунни сифатлаш фойдаси уларда оғиз очиш вожиблигининг иллатига ишорадир, у рўзадан ажралиш ва ундан кейинги кунни оғиз очиш билан унинг тамомини ёлғиз зоҳир қилишдир; иккинчи кун эса қурбонлик ибодати учундир, у сўйилиши билан Аллоҳга яқинлашилади, ундан ейилсин деб.",
+    "Хатибга ўз хутбасида ўз вақтига тегишли аҳкомларни зикр қилиш ва муносабатларни кузатиш мустаҳабдир.",
+    "Қурбонликдан ейишнинг машруълиги."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Рўза ҳайити ва Қурбон ҳайитининг икки куни ва ташриқ кунлари рўза тутиш ҳаромлиги; чунки улар Қурбон ҳайити кунига тобедир, магар ҳаж қурбонлигини (ҳадийни) топа олмаган киши бундан мустасно, унга ташриқ кунлари рўза тутиш жоиздир.",
+    "Ибн Ҳажар деди: Айтилдики: икки кунни сифатлаш фойдаси уларда оғиз очиш вожиблигининг иллатига ишорадир, у рўзадан ажралиш ва ундан кейинги кунни оғиз очиш билан унинг тамомини ёлғиз зоҳир қилишдир; иккинчи кун эса қурбонлик ибодати учундир, у сўйилиши билан Аллоҳга яқинлашилади, ундан ейилсин деб.",
+    "Хатибга ўз хутбасида ўз вақтига тегишли аҳкомларни зикр қилиш ва муносабатларни кузатиш мустаҳабдир.",
+    "Қурбонликдан ейишнинг машруълиги."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the two days of the Fast-Breaking and Sacrifice festivals and the days of Tashriq;",
+    "because they follow the day of the Sacrifice festival, except for the one who did not find the pilgrimage sacrifice (hady), for whom it is permitted to fast the days of Tashriq.",
+    "Ibn Hajar said: it was said: the benefit of describing the two days is the pointing to the reason for the obligation of breaking the fast in them, which is separation from the fast and showing its completeness alone by breaking the fast of the day after it; and the other day is for the sacrificial rite, by whose slaughter one draws near to Allah, so that it may be eaten from.",
+    "It is recommended for the preacher to mention in his sermon the rulings that relate to its time and to watch for the occasions.",
+    "The permissibility of eating from the sacrifice."
+   ],
+   "backTranslation": "The prohibition of fasting on the two days of the Fast-Breaking and Sacrifice festivals and the days of Tashriq; because they follow the day of the Sacrifice festival, except for the one who did not find the pilgrimage sacrifice (hady), for whom it is permitted to fast the days of Tashriq. Ibn Hajar said: it was said: the benefit of describing the two days is the pointing to the reason for the obligation of breaking the fast in them, which is separation from the fast and showing its completeness alone by breaking the fast of the day after it; and the other day is for the sacrificial rite, by whose slaughter one draws near to Allah, so that it may be eaten from. It is recommended for the preacher to mention in his sermon the rulings that relate to its time and to watch for the occasions. The permissibility of eating from the sacrifice.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5908:sharh",
    "hadith": "5908",
    "field": "sharh",
@@ -359,6 +515,76 @@
    ],
    "backTranslation": "The recommendation of fasting on Monday and Thursday; because on them the deeds are presented. Forbidding cutting off relations with one another without a reason that the Sharia allows.",
    "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "Мўминлар онаси Оиша разияллоҳу анҳо Расулуллоҳ ﷺ душанба ва пайшанба рўзасига интилиб, уни қасд қилганини хабар беради;",
+    "чунки уларда амаллар Аллоҳ таолога арз қилинади, шунинг учун у зот ﷺ амали рўзадор ҳолида арз қилинишини яхши кўрдилар, ва чунки У таоло уларда бир-бирига ғараз тутганлардан бошқа ҳар бир мусулмонни мағфират қилади, бошқа ҳадисларда келгани каби."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Мўминлар онаси Оиша разияллоҳу анҳо Расулуллоҳ ﷺ душанба ва пайшанба рўзасига интилиб, уни қасд қилганини хабар беради; чунки уларда амаллар Аллоҳ таолога арз қилинади, шунинг учун у зот ﷺ амали рўзадор ҳолида арз қилинишини яхши кўрдилар, ва чунки У таоло уларда бир-бирига ғараз тутганлардан бошқа ҳар бир мусулмонни мағфират қилади, бошқа ҳадисларда келгани каби.",
+   "backSentences": [
+    "The mother of the believers Aisha, may Allah be pleased with her, reports about the Messenger of Allah ﷺ that he used to strive for and aim at the fast of Monday and Thursday;",
+    "because on them the deeds are presented to Allah the Exalted, so he ﷺ loved that his deed be presented while he was fasting, and because He, the Exalted, forgives on them every Muslim except those who hold spite against one another, as came in the other hadiths."
+   ],
+   "backTranslation": "The mother of the believers Aisha, may Allah be pleased with her, reports about the Messenger of Allah ﷺ that he used to strive for and aim at the fast of Monday and Thursday; because on them the deeds are presented to Allah the Exalted, so he ﷺ loved that his deed be presented while he was fasting, and because He, the Exalted, forgives on them every Muslim except those who hold spite against one another, as came in the other hadiths.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "Икки кунинг фазли улуғлиги сабабли душанба ва пайшанба рўзасининг мустаҳаблиги.",
+    "Ижобат ва қабул вақтларини кузатиш ва уларни тоат ва ибодат билан тўлдириш мустаҳабдир."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Икки кунинг фазли улуғлиги сабабли душанба ва пайшанба рўзасининг мустаҳаблиги.",
+    "Ижобат ва қабул вақтларини кузатиш ва уларни тоат ва ибодат билан тўлдириш мустаҳабдир."
+   ],
+   "backSentences": [
+    "The recommendation of fasting Monday and Thursday because of the greatness of the virtue of the two.",
+    "It is recommended to watch for the times of response and acceptance and to fill them with obedience and worship."
+   ],
+   "backTranslation": "The recommendation of fasting Monday and Thursday because of the greatness of the virtue of the two. It is recommended to watch for the times of response and acceptance and to fill them with obedience and worship.",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
    "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -637,6 +863,118 @@
    "reviewer": null
   },
   {
+   "id": "11261:sharh",
+   "hadith": "11261",
+   "field": "sharh",
+   "ar": "أن صوم شهر مُحرم، وهو أول شهور السنة الهجرية أفضل الصيام بعد صوم رمضان؛ لأنه أول السَّنة المستأنفة فافتتاحها بالصوم الذي هو ضياء أفضل الأعمال؛ فينبغي للمسلم أن يحرص عليه ولا يَدعه إلا لعُذر.\nوقوله: \"شَهر الله\" هذا مما يدل على تعظيمه ومَزيته على غيره من الشَّهور. \nوأن صلاة الليل أفضل التَّطوعات بعد الفريضة؛ لأن الخشوع فيه أوفر لاجتماع القلب والخلو بالرَّب قال تعالى:{ إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا}، [ سورة المزمل : 6 ]، ولأن الليل وقت السُّكون والرَّاحة فإذا صُرف إلى العِبادة كانت على النَّفْس أشد وأشق وللبدن أتَعب وأنْصَب فكانت أدخل في معنى التكليف وأفضل عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Муҳаррам ойи рўзаси, у ҳижрий йил ойларининг биринчисидир, Рамазон рўзасидан кейин рўзаларнинг афзалидир;",
+    "чунки у янги бошланган йилнинг бошидир, шунинг учун уни рўза билан — у ёруғликдир — очиш амалларнинг энг афзалидир;",
+    "шунинг учун мусулмон унга интилиши ва узр бўлмаса уни тарк этмаслиги лозим.",
+    "Унинг «شَهر الله» деган сўзи уни улуғлашга ва бошқа ойлардан афзаллигига далолат қилади.",
+    "Ва тунги намоз фарздан кейин нафлларнинг афзалидир;",
+    "чунки унда хушуъ кўпроқ, қалб жам бўлиши ва Парвардигор билан холи бўлиш сабабли. Аллоҳ таоло деди: “Албатта, кечаси туриш муносиб палладир ва энг тўғри сўздир.” [73:6]; ва чунки тун сукунат ва роҳат вақтидир, шунинг учун у ибодатга сарфланса, нафсга оғирроқ ва қийинроқ, баданга чарчатувчи ва машаққатлироқ бўлади, шунда у таклиф маъносига кўпроқ кирган ва Аллоҳ ҳузурида афзалроқ бўлади."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": "Муҳаррам ойи рўзаси, у ҳижрий йил ойларининг биринчисидир, Рамазон рўзасидан кейин рўзаларнинг афзалидир; чунки у янги бошланган йилнинг бошидир, шунинг учун уни рўза билан — у ёруғликдир — очиш амалларнинг энг афзалидир; шунинг учун мусулмон унга интилиши ва узр бўлмаса уни тарк этмаслиги лозим.\n\nУнинг «شَهر الله» деган сўзи уни улуғлашга ва бошқа ойлардан афзаллигига далолат қилади.\n\nВа тунги намоз фарздан кейин нафлларнинг афзалидир; чунки унда хушуъ кўпроқ, қалб жам бўлиши ва Парвардигор билан холи бўлиш сабабли. Аллоҳ таоло деди: “Албатта, кечаси туриш муносиб палладир ва энг тўғри сўздир.” [73:6]; ва чунки тун сукунат ва роҳат вақтидир, шунинг учун у ибодатга сарфланса, нафсга оғирроқ ва қийинроқ, баданга чарчатувчи ва машаққатлироқ бўлади, шунда у таклиф маъносига кўпроқ кирган ва Аллоҳ ҳузурида афзалроқ бўлади.",
+   "backSentences": [
+    "The fast of the month of Muharram, which is the first of the months of the Hijri year, is the best of fasts after the fast of Ramadan;",
+    "because it is the beginning of the newly begun year, so opening it with fasting, which is light, is the best of deeds;",
+    "so it is fitting for the Muslim to be eager for it and not to leave it except for an excuse.",
+    "His saying «شَهر الله» indicates its being held great and its superiority over the other months.",
+    "And the night prayer is the best of the voluntary acts after the obligatory;",
+    "because humility in it is greater, through the gathering of the heart and being alone with the Lord. Allah the Exalted said: “Indeed, rising at night is a firmer tread and the most upright speech.” [73:6]; and because night is the time of stillness and rest, so when it is spent on worship it is heavier and harder on the soul, more tiring and toilsome for the body, so it has entered more into the meaning of the charge and is better in the sight of Allah."
+   ],
+   "backTranslation": "The fast of the month of Muharram, which is the first of the months of the Hijri year, is the best of fasts after the fast of Ramadan; because it is the beginning of the newly begun year, so opening it with fasting, which is light, is the best of deeds; so it is fitting for the Muslim to be eager for it and not to leave it except for an excuse. His saying «شَهر الله» indicates its being held great and its superiority over the other months. And the night prayer is the best of the voluntary acts after the obligatory; because humility in it is greater, through the gathering of the heart and being alone with the Lord. Allah the Exalted said: “Indeed, rising at night is a firmer tread and the most upright speech.” [73:6]; and because night is the time of stillness and rest, so when it is spent on worship it is heavier and harder on the soul, more tiring and toilsome for the body, so it has entered more into the meaning of the charge and is better in the sight of Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "شَهر الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+     "sura": 73,
+     "aya": 6,
+     "whole": true,
+     "sourceKey": "uzbek_rwwad",
+     "source": "quranenc uzbek_rwwad",
+     "text": "Албатта, кечаси туриш муносиб палладир ва энг тўғри сўздир."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:benefits",
+   "hadith": "11261",
+   "field": "benefits",
+   "ar": [
+    "التَّرغيب في صيام التطوع.",
+    "التَّرغيب في صلاة التطوع.",
+    "التَّرغيب في قيام الليل.",
+    "أن صلاة الليل أفضل من غيرها من التَّطوعات في النَّهار؛ لظاهر النَّص.",
+    "أن أفضل الصيام المستحب ما كان في محرم كصيام عاشوراء وغيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Нафл рўзага ундаш.",
+    "Нафл намозга ундаш.",
+    "Тунги қиёмга ундаш.",
+    "Тунги намоз кундузги бошқа нафллардан афзалдир;",
+    "матннинг зоҳирига кўра.",
+    "Мустаҳаб рўзаларнинг афзали Муҳаррамдагисидир, Ошуро рўзаси ва бошқалари каби."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Нафл рўзага ундаш.",
+    "Нафл намозга ундаш.",
+    "Тунги қиёмга ундаш.",
+    "Тунги намоз кундузги бошқа нафллардан афзалдир; матннинг зоҳирига кўра.",
+    "Мустаҳаб рўзаларнинг афзали Муҳаррамдагисидир, Ошуро рўзаси ва бошқалари каби."
+   ],
+   "backSentences": [
+    "Encouragement to the voluntary fast.",
+    "Encouragement to the voluntary prayer.",
+    "Encouragement to standing in the night.",
+    "The night prayer is better than the other voluntary acts in the daytime;",
+    "according to the apparent meaning of the text.",
+    "The best of the recommended fasts is that which is in Muharram, such as the fast of Ashura and others."
+   ],
+   "backTranslation": "Encouragement to the voluntary fast. Encouragement to the voluntary prayer. Encouragement to standing in the night. The night prayer is better than the other voluntary acts in the daytime; according to the apparent meaning of the text. The best of the recommended fasts is that which is in Muharram, such as the fast of Ashura and others.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "64673:sharh",
    "hadith": "64673",
    "field": "sharh",
@@ -726,6 +1064,83 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Абу Ҳурайра разияллоҳу анҳу деди: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — ровийлардан бирининг Абу Ҳурайра айтган нарсада шак қилгани билан — рўзага ният қилинг ва кечадан ният қилинг, ёки рўза вақти кирганда, у эртанги тонгдан бошланади, рўза тутинг, Рамазон ҳилолини кўрсангиз, ва Шаввол ҳилолини кўрсангиз оғиз очинг. Агар ҳилолни кўриш булут ёки шунга ўхшаш нарса сабабли сизга яширин қолса, Шаъбон ойини ўттиз кун тўлдиринг; шак куни, у Шаъбоннинг ўттизинчисидир, фақат кўриш билан Рамазондан бўлади.",
+    "Ҳар бир киши уни кўриши вожиб, деган маъно эмас, балки ҳилолни қидириш жамоа зиммасидаги фарзлардандир (фарзи кифоя); агар уни кўришгани хабари собит бўлса, у ҳадис ҳукмига кирган бўлади, бошқа ҳадисларда келгани каби."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Абу Ҳурайра разияллоҳу анҳу деди: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — ровийлардан бирининг Абу Ҳурайра айтган нарсада шак қилгани билан — рўзага ният қилинг ва кечадан ният қилинг, ёки рўза вақти кирганда, у эртанги тонгдан бошланади, рўза тутинг, Рамазон ҳилолини кўрсангиз, ва Шаввол ҳилолини кўрсангиз оғиз очинг. Агар ҳилолни кўриш булут ёки шунга ўхшаш нарса сабабли сизга яширин қолса, Шаъбон ойини ўттиз кун тўлдиринг; шак куни, у Шаъбоннинг ўттизинчисидир, фақат кўриш билан Рамазондан бўлади.\n\nҲар бир киши уни кўриши вожиб, деган маъно эмас, балки ҳилолни қидириш жамоа зиммасидаги фарзлардандир (фарзи кифоя); агар уни кўришгани хабари собит бўлса, у ҳадис ҳукмига кирган бўлади, бошқа ҳадисларда келгани каби.",
+   "backSentences": [
+    "Abu Hurayra, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — with doubt from one of the narrators about what Abu Hurayra said — intend the fast and make the intention from the night, or fast when the time of fasting enters, which is from the dawn of the next day, when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal. If seeing the crescent is hidden from you because of cloud or the like, complete the month of Shaban as thirty days; the day of doubt, which is the thirtieth of Shaban, is of Ramadan only by sighting.",
+    "It does not mean that it is obligatory for every person to see it, rather looking for the crescent is among the obligations on the community (a collective obligation); if the report that it was seen is established, then it has come under the ruling of the hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayra, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ — with doubt from one of the narrators about what Abu Hurayra said — intend the fast and make the intention from the night, or fast when the time of fasting enters, which is from the dawn of the next day, when you see the crescent of Ramadan, and break the fast when you see the crescent of Shawwal. If seeing the crescent is hidden from you because of cloud or the like, complete the month of Shaban as thirty days; the day of doubt, which is the thirtieth of Shaban, is of Ramadan only by sighting. It does not mean that it is obligatory for every person to see it, rather looking for the crescent is among the obligations on the community (a collective obligation); if the report that it was seen is established, then it has come under the ruling of the hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Ойнинг кириши ва чиқиши ҳилолни кўриш билан боғлиқ; агар кўринмаса, ой тўлдирилади.",
+    "Кўрмасдан рўза лозим бўлмайди, ва бирор куннинг Рамазондан эканлиги собит бўлмайди;",
+    "на ҳилолни булут ичида булут остида тахмин қилиш билан, на фалакий ҳисобга қайтиш билан.",
+    "Ҳадис ровийларининг аниқлиги."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Ойнинг кириши ва чиқиши ҳилолни кўриш билан боғлиқ; агар кўринмаса, ой тўлдирилади.",
+    "Кўрмасдан рўза лозим бўлмайди, ва бирор куннинг Рамазондан эканлиги собит бўлмайди; на ҳилолни булут ичида булут остида тахмин қилиш билан, на фалакий ҳисобга қайтиш билан.",
+    "Ҳадис ровийларининг аниқлиги."
+   ],
+   "backSentences": [
+    "The entry of the month and its exit are tied to seeing the crescent; if it is not seen, the month is completed.",
+    "Fasting is not obligatory without sighting, and a day is not established as being of Ramadan;",
+    "neither by estimating the crescent under the cloud when it is cloudy, nor by returning to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The entry of the month and its exit are tied to seeing the crescent; if it is not seen, the month is completed. Fasting is not obligatory without sighting, and a day is not established as being of Ramadan; neither by estimating the crescent under the cloud when it is cloudy, nor by returning to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
