@@ -3792,9 +3792,9 @@
    "id": "quran:19:84",
    "ar": "فلا تستعجل - أيها الرسول - بطلب العذاب على هؤلاء الكافرين، إنما نحصي أعمارهم وأعمالهم إحصاءً لا تفريط فيه ولا تأخير.",
    "sentences": [
-    "So sei nicht ungeduldig, o Gesandter, indem du die Strafe über diese Ungläubigen forderst; Wir zählen ihre Lebenszeiten und ihre Taten genau, ohne Versäumnis und ohne Verzögerung."
+    "So sei nicht ungeduldig, o Gesandter, indem du die Strafe über diese Ungläubigen forderst; Wir zählen nur ihre Lebenszeiten und ihre Taten genau, ohne Versäumnis und ohne Verzögerung."
    ],
-   "text": "So sei nicht ungeduldig, o Gesandter, indem du die Strafe über diese Ungläubigen forderst; Wir zählen ihre Lebenszeiten und ihre Taten genau, ohne Versäumnis und ohne Verzögerung.",
+   "text": "So sei nicht ungeduldig, o Gesandter, indem du die Strafe über diese Ungläubigen forderst; Wir zählen nur ihre Lebenszeiten und ihre Taten genau, ohne Versäumnis und ohne Verzögerung.",
    "backSentences": [
     "So do not be hasty, O Messenger, in asking for punishment upon these disbelievers; We only count their lifespans and their deeds with a count without neglect or delay."
    ],
@@ -4617,20 +4617,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4646,20 +4657,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4675,20 +4697,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4704,20 +4737,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4733,20 +4777,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4762,20 +4817,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4791,20 +4857,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4820,20 +4897,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4849,20 +4937,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4878,20 +4977,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4907,20 +5017,31 @@
     "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
     "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
     "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
-    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+    "„Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen."
    ],
-   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. „Wahrlich, Du siehst uns wohl.“ [20:35, Rowwad] – nichts von unseren Taten bleibt Dir verborgen.",
    "backSentences": [
     "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
     "so that they understand my words.",
     "And make for me a helper from my family, Harun, my brother.",
     "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
     "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
-    "You were always seeing of us, nothing of our deeds is hidden from You."
+    "\"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You."
    ],
-   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. \"Indeed, You are of us ever Seeing.\" [20:35, in the Sahih International translation] – nothing of our deeds is hidden from You.",
    "glossaryTerms": [
     "m.musa"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:35",
+     "sura": 20,
+     "aya": 35,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, Du siehst uns wohl.“"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -54798,17 +54919,17 @@
    "id": "quran:49:14",
    "ar": "قالت الأعراب (وهم البدو): آمنا بالله ورسوله إيمانًا كاملا قل لهم -أيها النبي-: لا تدَّعوا لأنفسكم الإيمان الكامل، ولكن قولوا: أسلمنا، ولم يدخل بعدُ الإيمان في قلوبكم، وإن تطيعوا الله ورسوله لا ينقصكم من ثواب أعمالكم شيئًا. إن الله غفور لمن تاب مِن ذنوبه، رحيم به. وفي الآية زجر لمن يُظهر الإيمان، ومتابعة السنة، وأعماله تشهد بخلاف ذلك.",
    "sentences": [
-    "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – wenn ihr das tut –, schmälert Er euch nichts vom Lohn eurer Werke.",
+    "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), so schmälert Er euch nichts vom Lohn eurer Werke.",
     "Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm.",
     "In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen."
    ],
-   "text": "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – wenn ihr das tut –, schmälert Er euch nichts vom Lohn eurer Werke. Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm. In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen.",
+   "text": "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), so schmälert Er euch nichts vom Lohn eurer Werke. Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm. In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen.",
    "backSentences": [
-    "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – if you do that –, He does not diminish for you anything of the reward of your deeds.",
+    "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), so He does not diminish for you anything of the reward of your deeds.",
     "Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him.",
     "In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary."
    ],
-   "backTranslation": "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – if you do that –, He does not diminish for you anything of the reward of your deeds. Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him. In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary.",
+   "backTranslation": "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), so He does not diminish for you anything of the reward of your deeds. Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him. In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
