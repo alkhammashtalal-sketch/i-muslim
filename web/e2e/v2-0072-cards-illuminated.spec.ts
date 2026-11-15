@@ -230,15 +230,18 @@ test.describe('the illuminated designs in every set', () => {
     await throughBuilder(page, 'en')
     // The ayah's cards, then its meaning's (the meaning with its translator, on cards of its own here).
     const r = await measured(page, 'ayah-2-255-en', [])
-    const f = r.forms.find((x) => x.style === STYLES[0] && x.shape === 'post')!
+    // the first design that draws the ayah on its post (add-on 0072-add172 §٤: one that cannot hold it whole gives the set
+    // to «المخطوطة» and draws no card of it)
+    const f = r.forms.find((x) => x.shape === 'post' && x.cards.some((c) => c.kind === 'ayah'))!
     const firstMeaning = f.cards.findIndex((c) => c.kind === 'ayah' && !c.ayahPx)
     if (BOARD) {
-      const again = await page.evaluate(illCheck, { styles: [...STYLES], shapes: ['post'], board: STYLES.map((style) => {
+      const drawsIt = STYLES.filter((style) => r.forms.some((x) => x.style === style && x.shape === 'post' && x.cards.some((c) => c.kind === 'ayah')))
+      const again = await page.evaluate(illCheck, { styles: drawsIt, shapes: ['post'], board: drawsIt.map((style) => {
         const g = r.forms.find((x) => x.style === style && x.shape === 'post')!
         return { style, shape: 'post', pages: [g.cards.findIndex((c) => c.kind === 'ayah' && !c.ayahPx)] }
       }) })
       results[results.length - 1].r.board = again.board
-      results[results.length - 1].picks = STYLES.map((style) => ({ label: 'معنى الآية بالإنجليزية', style, shape: 'post', page: again.board.find((b) => b.style === style)!.page }))
+      results[results.length - 1].picks = drawsIt.map((style) => ({ label: 'معنى الآية بالإنجليزية', style, shape: 'post', page: again.board.find((b) => b.style === style)!.page }))
     }
     expect(firstMeaning).toBeGreaterThan(0)
   })

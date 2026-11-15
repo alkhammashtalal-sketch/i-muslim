@@ -448,6 +448,9 @@ export type Measure = {
    *  whole on one card, at its least sizes if it must: a design that cannot does not hold the section, and the set is
    *  drawn in the first that does (decision 83). Where none does, the matn is cut inside it in every design. */
   wholeElsewhere?: (block: Block, text: string, section: Section) => boolean
+  /** `fits` for a whole matn (add-on 0072-add172 §٤): as `fits`, but an ayah in a design whose short lines are drawn
+   *  larger is held only at its least (64 px), so it stays the card's largest text (CLAUDE.md §11). */
+  fitsWhole?: (block: Block, text: string, first: boolean, section: Section) => boolean
 }
 
 /** The smallest scale any card's text is drawn at (of its base size): no text is ever drawn under its role's least size
@@ -509,7 +512,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): { cards: P
     let whole: string[] | null = null
     if (sound && fits && matnAt >= 0) {
       const t = block.text
-      const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= m.room || m.fits(block, x, first, section)
+      const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= m.room || (m.fitsWhole ?? m.fits)(block, x, first, section)
       if (holds(t, true)) whole = [t]
       else if (matnAt > 0 && holds(t.slice(matnAt), false)) whole = [t.slice(0, matnAt), t.slice(matnAt)]
       else if (m.wholeElsewhere?.(block, t.slice(matnAt), section)) return { cards: [], fits: false }

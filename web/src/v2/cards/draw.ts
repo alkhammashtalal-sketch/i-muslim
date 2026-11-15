@@ -809,6 +809,7 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
   const ctx = measureCtx()
   const heights = new WeakMap<Block, Map<string, number>>()
   const fitting = new WeakMap<Block, Map<string, boolean>>()
+  const fittingWhole = new WeakMap<Block, Map<string, boolean>>()
   const once = <T,>(memo: WeakMap<Block, Map<string, T>>, block: Block, key: string, f: () => T): T => {
     let byText = memo.get(block)
     if (!byText) memo.set(block, (byText = new Map()))
@@ -834,7 +835,7 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
       LAST_RESORT.some((st) => {
         if (st === style) return false
         const x = measureFor(deck, shape, st, opt)
-        return x.piece(block, text, false, section) <= x.room || x.fits(block, text, false, section)
+        return x.piece(block, text, false, section) <= x.room || (x.fitsWhole ?? x.fits)(block, text, false, section)
       }),
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
@@ -862,6 +863,22 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
         const at64 = fitsIn(d) || (!!dp && fitsIn(dp))
         return at64 || (block.kind === 'ayah' && (fitsIn(low(d)) || (!!dp && fitsIn(low(dp)))))
       }),
+    // a whole ayah (add-on 0072-add172 §٤) drawn as small as 45 px, as an ayah's part is (decision 73), but not in a design
+    // whose decorative short lines are larger by their letters (decoUp): there they reach 45 px, and the ayah would no
+    // longer be the card's largest text (CLAUDE.md §11; «زليج»'s story): there the ayah whole at its least, 64 px
+    fitsWhole: (block, text, first, section) => {
+      if (block.kind !== 'ayah' || !dp) return m.fits(block, text, first, section)
+      return once(fittingWhole, block, keyOf(text, first, section), () => {
+        const piece = pieceOf(block, text, first)
+        const tone = toneOf(deck, section.tone)
+        const fitsIn = (dd: Spec) => {
+          const rows = [rowsOf(ctx, deck, piece, dd, smallestOf(dd), section.heading, tone, true)]
+          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+          return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
+        }
+        return fitsIn(d) || (!!dp && fitsIn(dp))
+      })
+    },
   }
   kept.byForm.set(form, m)
   return m

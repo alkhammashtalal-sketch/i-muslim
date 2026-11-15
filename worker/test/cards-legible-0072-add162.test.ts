@@ -110,7 +110,9 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // the longest saying) is never cut, and a design that cannot hold it whole on one card, drawn smaller to the least
     // sizes or after its isnad, gives the set to «المخطوطة» (or, where «المخطوطة» cannot either, «الورق» or «الهندسة»:
     // Ayat al-Kursi in the square, 10108 in the post). Before §٤: the six as above, the rest 12 at the most.
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 74, goldleaf: 41, tashjir: 68, mamluk: 60, zellige: 69, iznik: 74, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25 }
+    // And a whole ayah stays the card's largest text (CLAUDE.md §11): in a design whose short lines are drawn larger by
+    // their letters it is held whole only at its least, 64 px, else the set goes to «المخطوطة» (Ayat al-Kursi).
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 45, marble: 30, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })
