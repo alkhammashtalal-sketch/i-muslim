@@ -13,6 +13,111 @@
  },
  "rows": [
   {
+   "id": "3365:sharh",
+   "hadith": "3365",
+   "field": "sharh",
+   "ar": "سُئلَ النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله؟ \nفقال: الصلاة المفروضة في وقتِها الذي حَدَّده الشارع، \nثم بر الوالدين، بالإحسان إليهما، والقيام بحقهما، وترك عقوقهما، \nثم الجهاد في سبيل الله، لإعلاء كلمة الله عز وجل، والدفاع عن دين الإسلام وأهله، وإظهار شعائره، وذلك بالنفس والمال.\n\nقال ابن مسعود رضي الله عنه: أخبرني بهذه الأعمال؛ ولو قلت له: ثم أي؟ لزادني.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» と尋ねられた。",
+    "すると彼は言った。義務づけられた礼拝を、法の制定者が定めたその時間に行うことである。",
+    "«ثم بر الوالدين» 、すなわち両親に善くし、その権利を果たし、不孝を捨てることによる。",
+    "«ثم الجهاد في سبيل الله» 、すなわち偉大にして荘厳なるアッラーの御言葉を高め、イスラームの宗教とその民を守り、その象徴を示すためであり、それは自らと財産によって行う。",
+    "イブン・マスウード（アッラーのご満悦あれ）は言った。彼は私にこれらの行いを教えてくれた。",
+    "もし私が彼に、それから何か、と言っていたなら、",
+    "彼は私にさらに与えてくれただろう。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» と尋ねられた。\n\nすると彼は言った。義務づけられた礼拝を、法の制定者が定めたその時間に行うことである。\n\n«ثم بر الوالدين» 、すなわち両親に善くし、その権利を果たし、不孝を捨てることによる。\n\n«ثم الجهاد في سبيل الله» 、すなわち偉大にして荘厳なるアッラーの御言葉を高め、イスラームの宗教とその民を守り、その象徴を示すためであり、それは自らと財産によって行う。\n\nイブン・マスウード（アッラーのご満悦あれ）は言った。彼は私にこれらの行いを教えてくれた。 もし私が彼に、それから何か、と言っていたなら、 彼は私にさらに与えてくれただろう。",
+   "backSentences": [
+    "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» he was asked.",
+    "Then he said: performing the obligatory prayer at its time, which the lawgiver set.",
+    "«ثم بر الوالدين», that is, by being good to them, fulfilling their right, and abandoning disobedience to them.",
+    "«ثم الجهاد في سبيل الله», that is, to raise the word of Allah (great and majestic), to defend the religion of Islam and its people, and to show its symbols, and that is with oneself and wealth.",
+    "Ibn Mas'ud (may Allah be pleased with him) said: he taught me these deeds.",
+    "If I had said to him, what next,",
+    "he would have given me more."
+   ],
+   "backTranslation": "«النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله» he was asked. Then he said: performing the obligatory prayer at its time, which the lawgiver set. «ثم بر الوالدين», that is, by being good to them, fulfilling their right, and abandoning disobedience to them. «ثم الجهاد في سبيل الله», that is, to raise the word of Allah (great and majestic), to defend the religion of Islam and its people, and to show its symbols, and that is with oneself and wealth. Ibn Mas'ud (may Allah be pleased with him) said: he taught me these deeds. If I had said to him, what next, he would have given me more.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله",
+    "ثم بر الوالدين",
+    "ثم الجهاد في سبيل الله"
+   ],
+   "keptMore": [
+    {
+     "ar": "ثم بر الوالدين",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم الجهاد في سبيل الله",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3365:benefits",
+   "hadith": "3365",
+   "field": "benefits",
+   "ar": [
+    "تَفَاضُل الأعمال فيما بينها بحسب محبة الله لها.",
+    "حثُّ المسلم على الحرص على الأعمال الأفضل فالأفضل.",
+    "تَتَفاوَتُ إجاباتُ النبيِّ صلى الله عليه وسلم عن أفضل الأعمال بحسب اختلاف الأشخاص وأحوالهم، وما هو أكثر نفعًا لكل واحد منهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "行いは、アッラーがそれを愛する度合いに応じて、互いに優劣がある。",
+    "ムスリムが、より優れた行いを順に求めることに熱心であるよう促すこと。",
+    "最も優れた行いについての預言者（アッラーからの祝福と平安あれ）の答えは、人々とその状況の違い、そして彼らの一人一人にとってより益となるものに応じて異なる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "行いは、アッラーがそれを愛する度合いに応じて、互いに優劣がある。",
+    "ムスリムが、より優れた行いを順に求めることに熱心であるよう促すこと。",
+    "最も優れた行いについての預言者（アッラーからの祝福と平安あれ）の答えは、人々とその状況の違い、そして彼らの一人一人にとってより益となるものに応じて異なる。"
+   ],
+   "backSentences": [
+    "The deeds differ in merit among themselves according to Allah's love for them.",
+    "Urging the Muslim to be keen on the better deeds, in order.",
+    "The Prophet's (blessings and peace of Allah be upon him) answers about the best deeds differ according to the difference of people and their situations, and what is more beneficial for each of them."
+   ],
+   "backTranslation": "The deeds differ in merit among themselves according to Allah's love for them. Urging the Muslim to be keen on the better deeds, in order. The Prophet's (blessings and peace of Allah be upon him) answers about the best deeds differ according to the difference of people and their situations, and what is more beneficial for each of them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3449:sharh",
    "hadith": "3449",
    "field": "sharh",
@@ -482,6 +587,80 @@
     "s.muslim",
     "s.nabi",
     "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:sharh",
+   "hadith": "4968",
+   "field": "sharh",
+   "ar": "شَبَّهَ النبيُّ صلى الله عليه وسلم الصلواتِ الخمس في كلِّ يومٍ وليلةٍ في إزالتِها وتكفيرِها لصغائر الذنوب والخطايا بِنَهْرٍ على بابِ الإنسان يَغتسلُ منه كلَّ يومٍ خمسَ مرات، فلا يبقى مِن دَرَنِهِ ووَسَخِهِ شيءٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、昼夜の五回の礼拝が、小さな罪と過ちを消し去り償うことにおいて、人の家の戸口にあり、毎日五回そこで水浴びする川のようなものだとたとえた。そして «فلا يبقى مِن دَرَنِهِ» 、またその汚れも、何一つとして。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、昼夜の五回の礼拝が、小さな罪と過ちを消し去り償うことにおいて、人の家の戸口にあり、毎日五回そこで水浴びする川のようなものだとたとえた。そして «فلا يبقى مِن دَرَنِهِ» 、またその汚れも、何一つとして。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) likened the five daily prayers, in removing and expiating minor sins and mistakes, to a river at a person's door in which he bathes five times each day. And «فلا يبقى مِن دَرَنِهِ», and also its filth, not a thing."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) likened the five daily prayers, in removing and expiating minor sins and mistakes, to a river at a person's door in which he bathes five times each day. And «فلا يبقى مِن دَرَنِهِ», and also its filth, not a thing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فلا يبقى مِن دَرَنِهِ"
+   ],
+   "keptMore": [
+    {
+     "ar": "فلا يبقى مِن دَرَنِهِ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:benefits",
+   "hadith": "4968",
+   "field": "benefits",
+   "ar": [
+    "هذا الفضلُ خاصٌّ بتكفير الصغائر، أما الكبائر فلا بُد من التوبة منها.",
+    "فضل أداء الصلوات الخمس والمحافظة عليها بشروطِها وأركانِها وواجباتِها وسننِها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "この徳は、小さな罪の償いに限られる。大きな罪については、それから悔悟することが不可欠である。",
+    "五回の礼拝を、その条件、柱、義務、そして推奨される行い（スンナ）とともに行い、それを守ることの徳。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "この徳は、小さな罪の償いに限られる。大きな罪については、それから悔悟することが不可欠である。",
+    "五回の礼拝を、その条件、柱、義務、そして推奨される行い（スンナ）とともに行い、それを守ることの徳。"
+   ],
+   "backSentences": [
+    "This merit is specific to the expiation of minor sins. As for major sins, repentance from them is essential.",
+    "The merit of performing the five prayers and keeping them with their conditions, pillars, obligations, and recommended acts (sunna)."
+   ],
+   "backTranslation": "This merit is specific to the expiation of minor sins. As for major sins, repentance from them is essential. The merit of performing the five prayers and keeping them with their conditions, pillars, obligations, and recommended acts (sunna).",
+   "glossaryTerms": [
+    "s.salah",
+    "s.tawbah"
    ],
    "keptArabic": [],
    "mark": "machine",
