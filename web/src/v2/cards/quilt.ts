@@ -5,8 +5,8 @@
 // enlarged past the cover's scale, redrawn or mirrored.
 //   - the lapis field beside a story's taller cartouche (quiltRows): rows let into the painting, built of pieces of its
 //     own lapis that best continue the rows above and below them;
-//   - the gold leaf in the window (quiltLeaf): pieces of the cartouche's own gold, each turned or not (the leaf's
-//     creases keep their direction), so no speck comes back on a grid.
+//   - the gold leaf in the window (quiltLeaf): pieces of the cartouche's own gold, each as it is or turned half round
+//     (the leaf's creases keep their direction; no piece mirrored beside its like), so no speck comes back on a grid.
 // Pieces are chosen from a fixed number of candidates by a seeded draw, so a card is the same each time it is drawn.
 
 export type P = [number, number]
@@ -115,13 +115,18 @@ const sq = (a: Uint8ClampedArray, i: number, b: Uint8ClampedArray, k: number) =>
 /** The cheapest path across a band of rows (from row `y0`, `n` rows, columns x0..x0+w of the canvas `out`) where the
  *  piece placed at (px, py) differs least from what is there: for each column, the first row the piece shows from
  *  (`down`: it shows from there down; else down to there). */
-function seamAcross(out: Px, src: Px, b: Piece, px: number, py: number, x0: number, w: number, y0: number, n: number): Int16Array {
+function seamAcross(out: Px, src: Px, b: Piece, px: number, py: number, x0: number, w: number, y0: number, n: number, spare = false): Int16Array {
   const cost = new Float64Array(w * n)
+  // `spare`: a seam through the gold of a palmette or a stem costs more than one through the lapis (the second review:
+  // a seam sliced a palmette's top flat)
+  const gold = (d: Uint8ClampedArray, k: number) => d[k] > 140 && d[k] > d[k + 2] + 50
   for (let j = 0; j < n; j++)
     for (let i = 0; i < w; i++) {
       const X = x0 + i
       const Y = y0 + j
-      cost[j * w + i] = sq(out.d, (Y * out.w + X) * 4, src.d, srcAt(src, b, X - px, Y - py))
+      const o = (Y * out.w + X) * 4
+      const k = srcAt(src, b, X - px, Y - py)
+      cost[j * w + i] = sq(out.d, o, src.d, k) + (spare && (gold(out.d, o) || gold(src.d, k)) ? 40000 : 0)
     }
   // down the columns: the least sum to each cell from the first column, a step of a row at most
   const acc = new Float64Array(w * n)
@@ -293,8 +298,8 @@ export function quiltRows(art: HTMLImageElement, o: { top: number; inserts: { at
         const found = best as { b: Piece; e: number }
         for (let dy = -6; dy <= 6; dy++) for (let dx = -6; dx <= 6; dx++) tryAt(found.b.x + dx, found.b.y + dy)
         const b = (best as { b: Piece }).b
-        const topSeam = seamAcross(out, src, b, x0, y0, x0, w, y0, ov)
-        const footSeam = last ? seamAcross(out, src, b, x0, y0, x0, w, y0 + h - ov, ov) : null
+        const topSeam = seamAcross(out, src, b, x0, y0, x0, w, y0, ov, true)
+        const footSeam = last ? seamAcross(out, src, b, x0, y0, x0, w, y0 + h - ov, ov, true) : null
         lay(out, src, b, x0, y0, (X, Y) => Y >= topSeam[X - x0] && (!footSeam || Y < footSeam[X - x0]))
       }
     }
@@ -304,8 +309,7 @@ export function quiltRows(art: HTMLImageElement, o: { top: number; inserts: { at
 // MARK: - The gold leaf in the window
 
 /** A leaf of `w` × `h` (the painting's pixels) quilted from pieces of the gold inside `cartouche` (a polygon in the
- *  painting's pixels; a piece at least `margin` px inside its edge), each turned left for right, top for bottom, both or
- *  neither: the best of a draw of candidates against the pieces laid left of and above it. Its colours are the
+ *  painting's pixels; a piece at least `margin` px inside its edge), each as it is or turned half round: the best of a draw of candidates against the pieces laid left of and above it. Its colours are the
  *  cartouche's own. Null where the pixels cannot be read. */
 export function quiltLeaf(art: HTMLImageElement, cartouche: P[], w: number, h: number, key: string, margin = 14): HTMLCanvasElement | null {
   const src = pixelsOf(art)
@@ -327,8 +331,13 @@ export function quiltLeaf(art: HTMLImageElement, cartouche: P[], w: number, h: n
     const dark = integral((i) => (inside[i] && luma(i) < 140 ? 1 : 0), src.w, src.h)
     const all: P[] = []
     for (let y = 0; y + B <= src.h; y += 3) for (let x = 0; x + B <= src.w; x += 3) if (ok(x, y, B, B) === B * B) all.push([x, y])
-    const q = B / 2
-    const darkest = ([x, y]: P) => Math.max(dark(x, y, q, q), dark(x + q, y, q, q), dark(x, y + q, q, q), dark(x + q, y + q, q, q)) / (q * q)
+    // in ninths: a small spot of the leaf too (the second review: a brown spot came back four times in «تذهيب»)
+    const q = B / 3
+    const darkest = ([x, y]: P) => {
+      let most = 0
+      for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++) most = Math.max(most, dark(x + i * q, y + j * q, q, q))
+      return most / (q * q)
+    }
     let out: P[] = []
     for (let cap = 0.04; all.length && !out.length && cap < 0.2; cap += 0.02) out = all.filter((p) => darkest(p) <= cap)
     return out
@@ -343,7 +352,8 @@ export function quiltLeaf(art: HTMLImageElement, cartouche: P[], w: number, h: n
       let best: { b: Piece; e: number } | null = null
       for (let c = 0; c < 40; c++) {
         const [x, y] = places[Math.floor(rand() * places.length)]
-        const b: Piece = { x, y, w: B, h: B, t: Math.floor(rand() * 4) }
+        // as it is or turned half round: never a piece mirrored beside its own like (the second review: a «( )» ghost)
+        const b: Piece = { x, y, w: B, h: B, t: rand() < 0.5 ? 0 : 3 }
         let e = 0
         if (left) e += diff(out, src, b, px, py, px, py, left, bh)
         if (up) e += diff(out, src, b, px, py, px, py, bw, up)
