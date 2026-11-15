@@ -32,6 +32,7 @@ import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 import { WORD } from '../word-strings'
 import './mushaf.css'
+import './spread.css'
 
 // The mushaf reader (add-on 0072-add129 §6–§7, add132 §3): the page alone on clean paper, with its thin head line and
 // number; a tap on the paper shows the two bars («مسلم»'s own, in its colours) and hides the head line; a tap on a word

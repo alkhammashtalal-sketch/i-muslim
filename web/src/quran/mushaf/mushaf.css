@@ -84,10 +84,6 @@
 .mr-slider { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; direction: rtl; }
 .mr-top-acts { display: flex; gap: 0; }
 .mr-top-acts .icon-btn { width: 44px; height: 44px; color: var(--mp-ink); }
-/* A spread's two bookmarks (add174 #11): each with its page's number under it, the right page's on the right. */
-.mr-bms { display: flex; }
-.mr-top-acts .mr-bm { display: grid; place-items: center; align-content: center; gap: 1px; }
-.mr-bm-n { font: 600 11px/1 var(--font-ui); color: var(--mp-muted); }
 .mr-slider .icon-btn { width: 44px; height: 44px; color: var(--mp-ink); }
 .mr-slider input { width: 100%; accent-color: var(--primary); }
 .mr-tools { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
