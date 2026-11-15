@@ -405,8 +405,9 @@ const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).
  *  of the ayah, word by word with the diacritics (and the Muyassar's punctuation) set aside, and a strict part of it.
  *  Returns the ayah's bytes for those words, as data/processed/quran.jsonl writes them. */
 export function ayahWordsOf(span, ayah) {
-  const want = arWords(span)
-  const toks = [...String(ayah ?? '').matchAll(/\S+/g)].map((m) => ({ at: m.index, end: m.index + m[0].length, w: arWords(m[0]).join(' ') })).filter((t) => t.w)
+  const fold = (w) => w.replace(/ة/g, 'ه') // decision 71: «ة» and «ه» are one letter here (the Muyassar writes «درجه» for the ayah's «درجة»)
+  const want = arWords(span).map(fold)
+  const toks = [...String(ayah ?? '').matchAll(/\S+/g)].map((m) => ({ at: m.index, end: m.index + m[0].length, w: fold(arWords(m[0]).join(' ')) })).filter((t) => t.w)
   if (!want.length || want.length >= toks.length) return null
   for (let i = 0; i + want.length <= toks.length; i++) if (want.every((w, j) => toks[i + j].w === w)) return ayah.slice(toks[i].at, toks[i + want.length - 1].end)
   return null
