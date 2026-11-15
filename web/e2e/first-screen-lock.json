@@ -21,8 +21,21 @@
     "language-16promax-mobile-darwin.png": "01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d",
     "language-se-mobile-darwin.png": "a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87",
     "today-16promax-mobile-darwin.png": "afa806553af812a50f94305c709a7ed293170c19ee0760105f9006b3649de346",
+    "today-cards-16promax-mobile-darwin.png": "20fc06f18cf4e83826133da36ab1c8cf0abad25fdb14d52de4597a658b16bb14",
+    "today-cards-se-mobile-darwin.png": "93e9c6f46dcb49315c5f337010ec11f37b88fb67c28c8206937ece2c471e25b5",
     "today-se-mobile-darwin.png": "6cdde0a65b72dfe0a8f36ffbe26fd106f0a52567643d7293814c8d775374eddc",
     "welcome-16promax-mobile-darwin.png": "511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37",
     "welcome-se-mobile-darwin.png": "5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86"
+  },
+  "add177": {
+    "approval": "قرار طلال 15/11 20:44 (0072-add177 §٠)",
+    "relay": "relay/w1/0072-add177.md §0",
+    "date": "2026-11-15T20:44+03:00",
+    "words": "الافتراضي للجميع، الجدد والحاليين: كل كروت «يومك» مختصرة … قفل الشاشة الأولى يُحدَّث بلقطات الحالة الجديدة، مع سطر اعتماد: «قرار طلال 15/11 20:44».",
+    "files": [
+      "today-cards-16promax-mobile-darwin.png",
+      "today-cards-se-mobile-darwin.png"
+    ],
+    "above": "The six references of build 17 are unchanged. Above the blue date card the build of this change differs from build 17's today references in 0 of 267,520 pixels (16 Pro Max) and 0 of 211,125 (SE), compared channel by channel in the spec; only the cards under it are new."
   }
 }
