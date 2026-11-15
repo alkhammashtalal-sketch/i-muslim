@@ -130,6 +130,153 @@
    "reviewer": null
   },
   {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Während ein Mann von den Gefährten in Arafa auf seinem Reittier stand, bei der Abschiedspilgerfahrt, im Weihezustand, fiel er plötzlich von ihm herab, brach sich das Genick und starb;",
+    "da befahl ihnen der Prophet ﷺ, ihn wie die übrigen Toten mit Wasser und Sidr (Lotusblättern) zu waschen und ihn in seinem Lendentuch (Izār) und seinem Umhang (Ridāʾ) zu verhüllen, in denen er den Weihezustand eingegangen war.",
+    "Und da er im Weihezustand für die Pilgerfahrt war und die Spuren des Gottesdienstes an ihm blieben, untersagte ihnen der Prophet ﷺ, ihn zu parfümieren und seinen Kopf zu bedecken,",
+    "und er nannte ihnen die Weisheit darin;",
+    "nämlich, dass Allah ihn in dem Zustand auferweckt, in dem er gestorben ist, und das ist der Ruf „Labbaik“ (Talbiya), der das Kennzeichen der Pilgerfahrt ist."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Während ein Mann von den Gefährten in Arafa auf seinem Reittier stand, bei der Abschiedspilgerfahrt, im Weihezustand, fiel er plötzlich von ihm herab, brach sich das Genick und starb; da befahl ihnen der Prophet ﷺ, ihn wie die übrigen Toten mit Wasser und Sidr (Lotusblättern) zu waschen und ihn in seinem Lendentuch (Izār) und seinem Umhang (Ridāʾ) zu verhüllen, in denen er den Weihezustand eingegangen war.\n\nUnd da er im Weihezustand für die Pilgerfahrt war und die Spuren des Gottesdienstes an ihm blieben, untersagte ihnen der Prophet ﷺ, ihn zu parfümieren und seinen Kopf zu bedecken,\n\nund er nannte ihnen die Weisheit darin; nämlich, dass Allah ihn in dem Zustand auferweckt, in dem er gestorben ist, und das ist der Ruf „Labbaik“ (Talbiya), der das Kennzeichen der Pilgerfahrt ist.",
+   "backSentences": [
+    "While a man of the Companions was standing at Arafah on his mount, at the Farewell Pilgrimage, in the state of ihram, he fell from it, broke his neck and died;",
+    "then the Prophet ﷺ commanded them to wash him like the other dead, with water and sidr (lotus leaves), and to shroud him in his waist-wrapper (izar) and his cloak (rida'), in which he had entered the state of ihram.",
+    "And since he was in the state of ihram for the pilgrimage and the traces of the act of worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head,",
+    "and he told them the wisdom in that;",
+    "namely, that Allah raises him in the state in which he died, and that is the call “Labbayk” (talbiya), which is the emblem of the pilgrimage."
+   ],
+   "backTranslation": "While a man of the Companions was standing at Arafah on his mount, at the Farewell Pilgrimage, in the state of ihram, he fell from it, broke his neck and died; then the Prophet ﷺ commanded them to wash him like the other dead, with water and sidr (lotus leaves), and to shroud him in his waist-wrapper (izar) and his cloak (rida'), in which he had entered the state of ihram. And since he was in the state of ihram for the pilgrimage and the traces of the act of worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head, and he told them the wisdom in that; namely, that Allah raises him in the state in which he died, and that is the call “Labbayk” (talbiya), which is the emblem of the pilgrimage.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Die Pflicht, den Toten zu waschen, und dass es eine Gemeinschaftspflicht (farḍ kifāya) ist.",
+    "Die Erlaubnis für den Pilger im Weihezustand, die Ganzkörperwaschung vorzunehmen, wie es auch im Hadith des Abu Aiyub feststeht.",
+    "Die Sorgfalt um die Sauberkeit und Reinigung des Toten, da er ihnen befahl, Sidr zum Wasser zu geben.",
+    "Dass die Veränderung des Wassers durch reine Stoffe das Wasser nicht daran hindert, anderes reinigend zu sein.",
+    "Die Pflicht, den Toten einzukleiden, und dass das Leichentuch Vorrang hat vor dem Recht des Gläubigers, des Testamentsempfängers und des Erben.",
+    "Die Rechtmäßigkeit, den Pilger im Weihezustand in seine beiden Weihegewänder einzukleiden.",
+    "Die Erlaubnis, sich beim Leichentuch auf Lendentuch und Umhang zu beschränken, und daran erkennt man, dass für den Toten ein einziges Tuch genügt.",
+    "Das Verbot von Duftstoffen für den Pilger im Weihezustand: lebendig oder tot, Mann oder Frau.",
+    "Die Rechtmäßigkeit der Duftbehandlung (Taḥnīṭ) des Toten außerhalb des Weihezustands.",
+    "Dass dem Pilger im Weihezustand der Umgang mit Dingen, in denen kein Duftstoff ist, nicht verboten ist: wie Sidr, Aschnān (Seifenkraut), nicht parfümierte Seife und Ähnliches.",
+    "Das Verbot, den Kopf des verstorbenen Pilgers im Weihezustand zu bedecken, und das Gesicht bei der Frau, solange keine fremden Männer anwesend sind.",
+    "Der Vorzug dessen, der im Weihezustand stirbt, und dass sein Werk bis zum Tag der Auferstehung nicht abbricht, wenn er darauf auferweckt wird.",
+    "Dass bei dem, der eine gute Tat begonnen hat, sei es Wissenssuche oder Einsatz auf dem Weg Allahs (Dschihad) oder anderes, in der Absicht, sie zu vollenden, und davor stirbt, seine gute Absicht ankommt und ihre Frucht ihm bis zum Tag der Auferstehung zuteilwird.",
+    "Wenn der Pilger im Weihezustand stirbt, wird der Rest seiner Riten nicht für ihn vollendet, auch wenn sie Pflicht waren.",
+    "Die Schönheit der Lehrweise des Propheten ﷺ, indem er das Urteil mit seinem Grund verbindet;",
+    "damit das Vertrauen darauf zunimmt und man daran die Erhabenheit der Scharia und ihre Übereinstimmung mit der Weisheit erkennt."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Die Pflicht, den Toten zu waschen, und dass es eine Gemeinschaftspflicht (farḍ kifāya) ist.",
+    "Die Erlaubnis für den Pilger im Weihezustand, die Ganzkörperwaschung vorzunehmen, wie es auch im Hadith des Abu Aiyub feststeht.",
+    "Die Sorgfalt um die Sauberkeit und Reinigung des Toten, da er ihnen befahl, Sidr zum Wasser zu geben.",
+    "Dass die Veränderung des Wassers durch reine Stoffe das Wasser nicht daran hindert, anderes reinigend zu sein.",
+    "Die Pflicht, den Toten einzukleiden, und dass das Leichentuch Vorrang hat vor dem Recht des Gläubigers, des Testamentsempfängers und des Erben.",
+    "Die Rechtmäßigkeit, den Pilger im Weihezustand in seine beiden Weihegewänder einzukleiden.",
+    "Die Erlaubnis, sich beim Leichentuch auf Lendentuch und Umhang zu beschränken, und daran erkennt man, dass für den Toten ein einziges Tuch genügt.",
+    "Das Verbot von Duftstoffen für den Pilger im Weihezustand: lebendig oder tot, Mann oder Frau.",
+    "Die Rechtmäßigkeit der Duftbehandlung (Taḥnīṭ) des Toten außerhalb des Weihezustands.",
+    "Dass dem Pilger im Weihezustand der Umgang mit Dingen, in denen kein Duftstoff ist, nicht verboten ist: wie Sidr, Aschnān (Seifenkraut), nicht parfümierte Seife und Ähnliches.",
+    "Das Verbot, den Kopf des verstorbenen Pilgers im Weihezustand zu bedecken, und das Gesicht bei der Frau, solange keine fremden Männer anwesend sind.",
+    "Der Vorzug dessen, der im Weihezustand stirbt, und dass sein Werk bis zum Tag der Auferstehung nicht abbricht, wenn er darauf auferweckt wird.",
+    "Dass bei dem, der eine gute Tat begonnen hat, sei es Wissenssuche oder Einsatz auf dem Weg Allahs (Dschihad) oder anderes, in der Absicht, sie zu vollenden, und davor stirbt, seine gute Absicht ankommt und ihre Frucht ihm bis zum Tag der Auferstehung zuteilwird.",
+    "Wenn der Pilger im Weihezustand stirbt, wird der Rest seiner Riten nicht für ihn vollendet, auch wenn sie Pflicht waren.",
+    "Die Schönheit der Lehrweise des Propheten ﷺ, indem er das Urteil mit seinem Grund verbindet; damit das Vertrauen darauf zunimmt und man daran die Erhabenheit der Scharia und ihre Übereinstimmung mit der Weisheit erkennt."
+   ],
+   "backSentences": [
+    "The obligation to wash the dead, and that it is a communal obligation (fard kifaya).",
+    "The permission for the pilgrim in ihram to perform the full-body wash, as is also established in the hadith of Abu Ayyub.",
+    "The care for the cleanliness and purification of the dead, since he commanded them to put sidr with the water.",
+    "That the change of the water by pure substances does not stop the water from being purifying for other things.",
+    "The obligation to shroud the dead, and that the shroud takes precedence over the right of the creditor, the legatee and the heir.",
+    "The legitimacy of shrouding the pilgrim in ihram in his two garments of ihram.",
+    "The permission to limit the shroud to waist-wrapper and cloak, and from this one knows that a single cloth is enough for the dead.",
+    "The prohibition of perfume for the pilgrim in ihram: alive or dead, man or woman.",
+    "The legitimacy of the perfume treatment (tahnit) of the dead outside the state of ihram.",
+    "That the pilgrim in ihram is not forbidden to handle things in which there is no perfume: such as sidr, ushnan (soapwort), unperfumed soap and the like.",
+    "The prohibition of covering the head of the dead pilgrim in ihram, and the face for the woman, as long as no strange men are present.",
+    "The merit of the one who dies in ihram, and that his deed does not break off until the Day of Resurrection, when he is raised upon it.",
+    "That for one who began a good deed, whether seeking knowledge or striving in the way of Allah (jihad) or other, intending to complete it, and died before that, his good intention arrives and its fruit continues for him until the Day of Resurrection.",
+    "If the pilgrim in ihram dies, the rest of his rites is not completed for him, even if they were obligatory.",
+    "The beauty of the Prophet's ﷺ way of teaching, in that he joins the ruling with its reason;",
+    "so that trust in it increases and one recognizes by it the loftiness of the law and its agreement with wisdom."
+   ],
+   "backTranslation": "The obligation to wash the dead, and that it is a communal obligation (fard kifaya). The permission for the pilgrim in ihram to perform the full-body wash, as is also established in the hadith of Abu Ayyub. The care for the cleanliness and purification of the dead, since he commanded them to put sidr with the water. That the change of the water by pure substances does not stop the water from being purifying for other things. The obligation to shroud the dead, and that the shroud takes precedence over the right of the creditor, the legatee and the heir. The legitimacy of shrouding the pilgrim in ihram in his two garments of ihram. The permission to limit the shroud to waist-wrapper and cloak, and from this one knows that a single cloth is enough for the dead. The prohibition of perfume for the pilgrim in ihram: alive or dead, man or woman. The legitimacy of the perfume treatment (tahnit) of the dead outside the state of ihram. That the pilgrim in ihram is not forbidden to handle things in which there is no perfume: such as sidr, ushnan (soapwort), unperfumed soap and the like. The prohibition of covering the head of the dead pilgrim in ihram, and the face for the woman, as long as no strange men are present. The merit of the one who dies in ihram, and that his deed does not break off until the Day of Resurrection, when he is raised upon it. That for one who began a good deed, whether seeking knowledge or striving in the way of Allah (jihad) or other, intending to complete it, and died before that, his good intention arrives and its fruit continues for him until the Day of Resurrection. If the pilgrim in ihram dies, the rest of his rites is not completed for him, even if they were obligatory. The beauty of the Prophet's ﷺ way of teaching, in that he joins the ruling with its reason; so that trust in it increases and one recognizes by it the loftiness of the law and its agreement with wisdom.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3185:sharh",
    "hadith": "3185",
    "field": "sharh",
@@ -2966,6 +3113,142 @@
    "backTranslation": "The explanation of how the number of prayers was. The shortening in the travel prayer.",
    "glossaryTerms": [
     "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Wenn bei den Arabern ein Konflikt zwischen zwei Stämmen aufbrach und dadurch auf beiden Seiten Tote zu beklagen waren, stand einer von ihnen auf und übernahm freiwillig die Blutgelder für beide Seiten, damit dieser Konflikt beigelegt würde, und das heißt Hamāla (Bürgschaft für Blutgeld). Zweifellos gehört das zu den edlen Charakterzügen, und so etwas geht nur von den Herren der Menschen und ihren Besten aus. Die Araber beeilten sich in ihrer Großzügigkeit, wenn sie erfuhren, dass jemand eine Hamāla übernommen hatte, ihm zu helfen und gaben ihm, bis seine Verpflichtung von dem erfüllt war, was er wegen der Versöhnung übernommen hatte; und wenn der Bürge in dieser Hamāla bat, galt das nicht als Makel, sondern als Ehre und Stolz. Deshalb bat dieser Gefährte, möge Allah mit ihm zufrieden sein, den Gesandten Allahs ﷺ um Hilfe für seine Hamāla, die er nach ihren Gewohnheiten übernommen hatte, und er ﷺ gewährte ihm dies im Sinne der Hilfe zu einer edlen Tat, und der Prophet ﷺ versprach ihm Geld aus der Spende;",
+    "denn er ist einer der Schuldner, die im Vers der Spenden erwähnt sind.",
+    "Dann erklärte ihnen der Prophet ﷺ, dass «المسألة لا تحل إلا لثلاثة» Arten:",
+    "Der Erste: ein Mann, der eine Bürgschaft (Hamāla) übernommen hat; ihm ist erlaubt, die Leute zu bitten, bis er so viel Geld erhält, dass er diese Bürgschaft begleicht, und dann lässt er das Bitten der Leute;",
+    "denn der Grund, dass ihr Bitten erlaubt ist, ist erloschen, nämlich dass er die Bürgschaft übernommen hatte; als er sein Bedürfnis erhielt, entfiel die Erlaubnis, und er muss davon ablassen.",
+    "Der Zweite: ein Mann, den ein Unglück traf, das sein Vermögen verheerte und es offenkundig vernichtete, wie Flut, Regen, Brand, Diebstahl, Überwältigung durch den Feind und anderes, dessen Zerstörung des Vermögens offenkundig ist; ihm ist das Bitten erlaubt, bis er findet, womit das Leben bestehen kann.",
+    "Der Dritte: ein Mann, den Armut traf; da stehen drei Verständige aus seinem Volk auf und sagen: «لقد أصابت فلانًا فاقة»; und vielleicht drückte er, ﷺ, mit diesem Wort das aus, was an Bedingungen beim Mitteilenden und Zeugen gilt, an Dingen, die Vertrauen in ihre Worte begründen, und dass der damit Beschriebene gerecht und wohlgelitten ist.",
+    "Und seine Worte: «من قومه»;",
+    "weil sie mehr über die Wahrheit seiner Lage wissen, und bei dem, den ein Unglück traf, braucht man so etwas nicht;",
+    "wegen der Offenkundigkeit der Sache des Unglücks, die Armut dagegen bleibt verborgen.",
+    "Das Bitten außer diesen dreien ist verboten; der Bittende isst es als etwas, das ihm verboten ist."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Wenn bei den Arabern ein Konflikt zwischen zwei Stämmen aufbrach und dadurch auf beiden Seiten Tote zu beklagen waren, stand einer von ihnen auf und übernahm freiwillig die Blutgelder für beide Seiten, damit dieser Konflikt beigelegt würde, und das heißt Hamāla (Bürgschaft für Blutgeld). Zweifellos gehört das zu den edlen Charakterzügen, und so etwas geht nur von den Herren der Menschen und ihren Besten aus. Die Araber beeilten sich in ihrer Großzügigkeit, wenn sie erfuhren, dass jemand eine Hamāla übernommen hatte, ihm zu helfen und gaben ihm, bis seine Verpflichtung von dem erfüllt war, was er wegen der Versöhnung übernommen hatte; und wenn der Bürge in dieser Hamāla bat, galt das nicht als Makel, sondern als Ehre und Stolz. Deshalb bat dieser Gefährte, möge Allah mit ihm zufrieden sein, den Gesandten Allahs ﷺ um Hilfe für seine Hamāla, die er nach ihren Gewohnheiten übernommen hatte, und er ﷺ gewährte ihm dies im Sinne der Hilfe zu einer edlen Tat, und der Prophet ﷺ versprach ihm Geld aus der Spende; denn er ist einer der Schuldner, die im Vers der Spenden erwähnt sind.\n\nDann erklärte ihnen der Prophet ﷺ, dass «المسألة لا تحل إلا لثلاثة» Arten:\n\nDer Erste: ein Mann, der eine Bürgschaft (Hamāla) übernommen hat; ihm ist erlaubt, die Leute zu bitten, bis er so viel Geld erhält, dass er diese Bürgschaft begleicht, und dann lässt er das Bitten der Leute; denn der Grund, dass ihr Bitten erlaubt ist, ist erloschen, nämlich dass er die Bürgschaft übernommen hatte; als er sein Bedürfnis erhielt, entfiel die Erlaubnis, und er muss davon ablassen.\n\nDer Zweite: ein Mann, den ein Unglück traf, das sein Vermögen verheerte und es offenkundig vernichtete, wie Flut, Regen, Brand, Diebstahl, Überwältigung durch den Feind und anderes, dessen Zerstörung des Vermögens offenkundig ist; ihm ist das Bitten erlaubt, bis er findet, womit das Leben bestehen kann.\n\nDer Dritte: ein Mann, den Armut traf; da stehen drei Verständige aus seinem Volk auf und sagen: «لقد أصابت فلانًا فاقة»; und vielleicht drückte er, ﷺ, mit diesem Wort das aus, was an Bedingungen beim Mitteilenden und Zeugen gilt, an Dingen, die Vertrauen in ihre Worte begründen, und dass der damit Beschriebene gerecht und wohlgelitten ist.\n\nUnd seine Worte: «من قومه»; weil sie mehr über die Wahrheit seiner Lage wissen, und bei dem, den ein Unglück traf, braucht man so etwas nicht; wegen der Offenkundigkeit der Sache des Unglücks, die Armut dagegen bleibt verborgen.\n\nDas Bitten außer diesen dreien ist verboten; der Bittende isst es als etwas, das ihm verboten ist.",
+   "backSentences": [
+    "When a conflict broke out among the Arabs between two tribes and dead resulted on both sides, one of them would stand up and voluntarily take on the blood money for both sides, so that this conflict would be settled, and that is called hamala (guarantee of blood money). Without doubt this belongs to the noble traits of character, and such a thing comes only from the masters of people and their best. In their generosity, when the Arabs learned that someone had taken on a hamala, they hastened to help him and gave him until his obligation was fulfilled of what he had taken on because of the reconciliation; and if the guarantor asked in this hamala, that was not counted as a flaw but as honor and pride. Therefore this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for help for his hamala, which he had taken on according to their customs, and he ﷺ granted him this in the sense of help toward a noble deed, and the Prophet ﷺ promised him money from the charity;",
+    "for he is one of the debtors mentioned in the verse of the charities.",
+    "Then the Prophet ﷺ explained to them that «المسألة لا تحل إلا لثلاثة» kinds:",
+    "The first: a man who has taken on a guarantee (hamala); it is permitted for him to ask people until he receives so much money that he settles this guarantee, and then he leaves asking people;",
+    "for the reason that made asking them permitted has ceased, namely that he took on the guarantee; when he received his need, the permission ended, and he must refrain from it.",
+    "The second: a man whom a calamity struck that devastated his property and destroyed it visibly, like flood, rain, fire, theft, overpowering by the enemy and other things whose destruction of property is visible; asking is permitted for him until he finds what life can be sustained with.",
+    "The third: a man whom poverty struck; then three sensible people of his people stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he, ﷺ, expressed by this word what is required of the informant and witness, of things that establish trust in their words, and that the one described by it is just and well-regarded.",
+    "And his words: «من قومه»;",
+    "because they know more about the truth of his situation, and in the case of one whom a calamity struck one does not need such a thing;",
+    "because of the visibility of the matter of the calamity, whereas poverty stays hidden.",
+    "Asking other than these three is forbidden; the one who asks eats it as something forbidden to him."
+   ],
+   "backTranslation": "When a conflict broke out among the Arabs between two tribes and dead resulted on both sides, one of them would stand up and voluntarily take on the blood money for both sides, so that this conflict would be settled, and that is called hamala (guarantee of blood money). Without doubt this belongs to the noble traits of character, and such a thing comes only from the masters of people and their best. In their generosity, when the Arabs learned that someone had taken on a hamala, they hastened to help him and gave him until his obligation was fulfilled of what he had taken on because of the reconciliation; and if the guarantor asked in this hamala, that was not counted as a flaw but as honor and pride. Therefore this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for help for his hamala, which he had taken on according to their customs, and he ﷺ granted him this in the sense of help toward a noble deed, and the Prophet ﷺ promised him money from the charity; for he is one of the debtors mentioned in the verse of the charities. Then the Prophet ﷺ explained to them that «المسألة لا تحل إلا لثلاثة» kinds: The first: a man who has taken on a guarantee (hamala); it is permitted for him to ask people until he receives so much money that he settles this guarantee, and then he leaves asking people; for the reason that made asking them permitted has ceased, namely that he took on the guarantee; when he received his need, the permission ended, and he must refrain from it. The second: a man whom a calamity struck that devastated his property and destroyed it visibly, like flood, rain, fire, theft, overpowering by the enemy and other things whose destruction of property is visible; asking is permitted for him until he finds what life can be sustained with. The third: a man whom poverty struck; then three sensible people of his people stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he, ﷺ, expressed by this word what is required of the informant and witness, of things that establish trust in their words, and that the one described by it is just and well-regarded. And his words: «من قومه»; because they know more about the truth of his situation, and in the case of one whom a calamity struck one does not need such a thing; because of the visibility of the matter of the calamity, whereas poverty stays hidden. Asking other than these three is forbidden; the one who asks eats it as something forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Die Grenze der Erlaubnis des Bittens: Sie endet mit dem Wegfall dessen, was sie nötig machte, und dann kehrt es zum früheren, verbotenen Grundzustand zurück.",
+    "Die Darlegung, dass das Bitten der Leute für andere als die in diesem Hadith Genannten verboten ist.",
+    "Die Darlegung einiger edler Charakterzüge in der Dschahiliyya.",
+    "Die Darlegung, dass der, der eine Bürgschaft (Hamāla) übernommen hat, Anspruch auf die Spende hat, und das ist der Sinn des Schuldners, der im Vers der Spende erwähnt ist.",
+    "Die Erlaubnis, die Geldspende von einem Ort in einen anderen zu überführen, bei einer Meinungsverschiedenheit darüber.",
+    "Die Grenze, bis zu der das Geben bei der Spende reicht, ist die Genüge, durch die das Leben besteht und die Not gedeckt wird, und das wird bei jedem Menschen nach seinem Zustand und Lebensunterhalt bemessen; es gibt dafür keine bekannte Grenze, auf die man alle Menschen bei ihrer Verschiedenheit festlegt.",
+    "Wer zu keinem Erwerb imstande ist, dem ist das Bitten nach dem Maß seines Unterhalts erlaubt."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Die Grenze der Erlaubnis des Bittens: Sie endet mit dem Wegfall dessen, was sie nötig machte, und dann kehrt es zum früheren, verbotenen Grundzustand zurück.",
+    "Die Darlegung, dass das Bitten der Leute für andere als die in diesem Hadith Genannten verboten ist.",
+    "Die Darlegung einiger edler Charakterzüge in der Dschahiliyya.",
+    "Die Darlegung, dass der, der eine Bürgschaft (Hamāla) übernommen hat, Anspruch auf die Spende hat, und das ist der Sinn des Schuldners, der im Vers der Spende erwähnt ist.",
+    "Die Erlaubnis, die Geldspende von einem Ort in einen anderen zu überführen, bei einer Meinungsverschiedenheit darüber.",
+    "Die Grenze, bis zu der das Geben bei der Spende reicht, ist die Genüge, durch die das Leben besteht und die Not gedeckt wird, und das wird bei jedem Menschen nach seinem Zustand und Lebensunterhalt bemessen; es gibt dafür keine bekannte Grenze, auf die man alle Menschen bei ihrer Verschiedenheit festlegt.",
+    "Wer zu keinem Erwerb imstande ist, dem ist das Bitten nach dem Maß seines Unterhalts erlaubt."
+   ],
+   "backSentences": [
+    "The limit of the permission of asking: it ends with the disappearance of what made it necessary, and then it returns to the earlier forbidden basic state.",
+    "The explanation that asking people is forbidden for others than those mentioned in this hadith.",
+    "The explanation of some noble traits of character in the Jahiliyya.",
+    "The explanation that one who has taken on a guarantee (hamala) is entitled to the charity, and that is the meaning of the debtor mentioned in the verse of the charity.",
+    "The permission to transfer money charity from one town to another, with a difference of opinion about it.",
+    "The limit to which giving in the charity extends is the sufficiency by which life is sustained and the need is met, and that is reckoned for each person according to his condition and livelihood; there is no known limit for it on which all people are fixed despite the differences of their conditions.",
+    "For one who is unable to earn, asking is permitted according to the measure of his sustenance."
+   ],
+   "backTranslation": "The limit of the permission of asking: it ends with the disappearance of what made it necessary, and then it returns to the earlier forbidden basic state. The explanation that asking people is forbidden for others than those mentioned in this hadith. The explanation of some noble traits of character in the Jahiliyya. The explanation that one who has taken on a guarantee (hamala) is entitled to the charity, and that is the meaning of the debtor mentioned in the verse of the charity. The permission to transfer money charity from one town to another, with a difference of opinion about it. The limit to which giving in the charity extends is the sufficiency by which life is sustained and the need is met, and that is reckoned for each person according to his condition and livelihood; there is no known limit for it on which all people are fixed despite the differences of their conditions. For one who is unable to earn, asking is permitted according to the measure of his sustenance.",
+   "glossaryTerms": [
+    "s.sadaqah"
    ],
    "keptArabic": [],
    "mark": "machine",
