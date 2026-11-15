@@ -390,6 +390,51 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('إن رحمات الله قريب من المحسنين', B)).toBeNull()
   })
 
+  it('decision 107: «أن لا» (two words) and «ألّا» (one word) are one word at matching, either way round; the bytes returned are the ayah’s; «إلا» and the opening «ألا» are not folded', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 11:26: the Muyassar's «ألا تعبدوا» for the ayah's «أَن لَّا تَعْبُدُوا»
+    const A = 'أَن لَّا تَعْبُدُوا إِلَّا اللَّهَ ۖ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍ'
+    expect(fold('ألا تعبدوا إلا الله، إني أخاف عليكم', A)).toBe('أَن لَّا تَعْبُدُوا إِلَّا اللَّهَ ۖ إِنِّي أَخَافُ عَلَيْكُمْ')
+    expect(fold('ألّا تعبدوا إلا الله', A)).toBe('أَن لَّا تَعْبُدُوا إِلَّا اللَّهَ')
+    // 19:24: the Muyassar's «أن لا تحزني» for the ayah's «أَلَّا تَحْزَنِي»
+    const B = 'فَنَادَاهَا مِن تَحْتِهَا أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا'
+    expect(fold('أن لا تَحزني، قد جعل ربك تحتك', B)).toBe('أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ')
+    // the same «و» before both: the ayah's «وَأَن لَّا» (11:14) for the Muyassar's «وألا»
+    const C = 'فَإِلَّمْ يَسْتَجِيبُوا لَكُمْ فَاعْلَمُوا أَنَّمَا أُنزِلَ بِعِلْمِ اللَّهِ وَأَن لَّا إِلَٰهَ إِلَّا هُوَ ۖ فَهَلْ أَنتُم مُّسْلِمُونَ'
+    expect(fold('بعلم الله وألا إله إلا هو', C)).toBe('بِعِلْمِ اللَّهِ وَأَن لَّا إِلَٰهَ إِلَّا هُوَ')
+    expect(fold('بعلم الله ألا إله إلا هو', C)).toBeNull()
+    // «إلا» is another word
+    expect(fold('إلا تعبدوا إلا الله', A)).toBeNull()
+    expect(fold('إن لا تحزني قد جعل ربك', B)).toBeNull()
+    // the opening «أَلَا» (a fatha on its lam, no shadda: 10:62) is not «أن لا», either way round; it matches only itself
+    const D = 'أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ'
+    expect(fold('أن لا إن أولياء الله', D)).toBeNull()
+    expect(fold('ألا إن أولياء الله', D)).toBe('أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ')
+    expect(fold('أَلَا تعبدوا إلا الله', A)).toBeNull()
+    // and an opening «ألا» of the Muyassar where the ayah has no «أن لا» finds nothing
+    expect(fold('ألا إن أولياء الله لا خوف', 'إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ')).toBeNull()
+    // the whole ayah through the fold is still not a strict part
+    expect(fold('ألا تعبدوا إلا الله إني أخاف عليكم عذاب يوم أليم', A)).toBeNull()
+  })
+
+  it('decision 107: a one-word partialQuote is found where it stands as a word, not inside another (ms 67:3 «من» after «الرحمن»)', async () => {
+    const AYAH_M = 'الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ'
+    const arM = 'ما ترى في خلق الرحمن- أيها الناظر- من اختلاف. فأعد النظر.'
+    const c = { ...ctxFor('ms', { 'quran:1:1': arM }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const ms = ["(Ma tara fi khalqi r-rahmani) – wahai orang yang melihat – (min) perbezaan.", 'Maka ulangilah pandangan.']
+    const back = ['(Ma tara fi khalqi r-rahmani) – O you who look – (min) difference.', 'So repeat the look.']
+    const r = row('ms', 'quran:1:1', arM, ms, back, { partialQuotes: [{ ref: '67:3', ar: 'ما ترى في خلق الرحمن' }, { ref: '67:3', ar: 'من' }] })
+    expect(((await partialQuotesOf(r, 'ms', c)) as { errors: string[] }).errors).toEqual([])
+    // a run of letters found only inside a word is still refused
+    const r2 = row('ms', 'quran:1:1', arM, ms, back, { partialQuotes: [{ ref: '67:3', ar: 'رحمن' }] })
+    expect(((await partialQuotesOf(r2, 'ms', c)) as { errors: string[] }).errors.join()).toMatch(/not the Muyassar's own words/)
+    // the sentence read is the one that holds the word: «من» in the second sentence only, and the second has no transliteration
+    const arN = 'خلق الرحمن خلقا. ثم قال من شاء.'
+    const cN = { ...c, ...ctxFor('ms', { 'quran:1:1': arN }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const r3 = row('ms', 'quran:1:1', arN, ['(Khalqi r-rahmani) ciptaan.', 'Kemudian dia berkata sesiapa yang mahu.'], ['(Khalqi r-rahmani) creation.', 'Then he said whoever wills.'], { partialQuotes: [{ ref: '67:3', ar: 'من' }] })
+    expect(((await partialQuotesOf(r3, 'ms', cN)) as { errors: string[] }).errors.join()).toMatch(/in parentheses, in transliteration/)
+  })
+
   it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {
     for (const lang of ['ms', 'ur', 'de', 'pt']) {
       const g = JSON.parse(fs.readFileSync(path.join(ROOT, `scripts/translate/glossary/${lang}.json`), 'utf8'))
