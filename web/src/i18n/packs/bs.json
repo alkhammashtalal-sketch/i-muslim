@@ -2700,7 +2700,7 @@
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Moj današnji vird",
   "withPrayers": "uz vaše namaze",
-  "afterPrayer": "Nakon {prayer}",
+  "afterPrayer": "Nakon namaza: {prayer}",
   "partNew": "Novo učenje napamet",
   "partReview": "Ponavljanje",
   "partKhatma": "Moja hatma",

@@ -77,7 +77,7 @@ const AR: AdhanText = {
   exactLater: 'ليس الآن',
   alarmDenied: 'لم يُسمح بالمنبّه في إعدادات الجهاز، فيُسمع مطلع الأذان في التنبيه.',
   iqama: 'تذكير الإقامة',
-  iqamaWhen: 'بعد الأذان بـ{n} دقيقة',
+  iqamaWhen: 'بعد الأذان {min}',
   iqamaBody: 'حان وقت إقامة صلاة {p}',
   playing: 'أذان {p}',
   stop: 'إيقاف',

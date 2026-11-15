@@ -13,7 +13,7 @@ import { ADHAN_MODES, IQAMA_MINUTES, loadAdhanPrefs, modeFor, muezzinFor, PRAYER
 import { fullId, muezzinsFor, shortId } from './adhan-sound'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { isAndroid, platform } from './platform'
-import { ALERT_TEXT } from './alert-strings'
+import { ALERT_TEXT, withMin } from './alert-strings'
 import { numberLocale } from '../i18n'
 import './adhan-settings.css'
 
@@ -319,7 +319,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
             <select id={`adhan-iqama-${p}`} className="adhan-select" value={prefs.iqama.min[p]} onChange={(e) => void iqama({ ...prefs, iqama: { ...prefs.iqama, min: { ...prefs.iqama.min, [p]: Number(e.target.value) } } })}>
               {IQAMA_MINUTES.map((n) => (
                 <option key={n} value={n}>
-                  {t.iqamaWhen.replace('{n}', num(n, lang))}
+                  {withMin(t.iqamaWhen, n, lang)}
                 </option>
               ))}
             </select>

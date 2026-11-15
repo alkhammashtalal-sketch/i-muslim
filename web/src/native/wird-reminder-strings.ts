@@ -23,7 +23,7 @@ export type WirdReminderText = {
 const WIRD_REMINDER_TEXT_BASE: Record<BaseLang, WirdReminderText> = {
   ar: {
     title: 'تذكير بوِرد اليوم',
-    when: 'بعد {p} بـ{n} دقيقة',
+    when: 'بعد {p} {min}',
     afterWhich: 'بعد أي صلاة',
     note: 'تذكير هادئ واحد في اليوم، يفتح وِردك',
     body: 'وِرد اليوم، متى تيسّر لك',

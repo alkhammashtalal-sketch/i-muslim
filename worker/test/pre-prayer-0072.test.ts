@@ -100,7 +100,7 @@ describe('the words', () => {
       expect(m.body, lang).not.toMatch(/[!！]/)
       expect(m.title).toBe(s.title)
       const t = ALERT_TEXT[lang]
-      expect(t.pre.length && t.preWhen.includes('{n}'), lang).toBeTruthy()
+      expect(t.pre.length && (t.preWhen.includes('{n}') || t.preWhen.includes('{min}')), lang).toBeTruthy()
     }
     expect(preMessage('ar', 'asr', 15).body).toBe('صلاة العصر بعد ١٥ دقيقة')
     expect(preMessage('en', 'isha', 30).body).toBe('Isha prayer in 30 minutes')

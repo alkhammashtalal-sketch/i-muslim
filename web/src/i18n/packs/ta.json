@@ -2664,7 +2664,7 @@
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "இன்றைய என் விர்து",
   "withPrayers": "உங்கள் தொழுகைகளுடன்",
-  "afterPrayer": "{prayer}க்குப் பிறகு",
+  "afterPrayer": "தொழுகைக்குப் பின்: {prayer}",
   "partNew": "புதிய மனனம்",
   "partReview": "மீளாய்வு",
   "partKhatma": "என் கத்தம்",

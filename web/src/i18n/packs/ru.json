@@ -2689,7 +2689,7 @@
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Мой вирд на сегодня",
   "withPrayers": "вместе с вашими намазами",
-  "afterPrayer": "После {prayer}",
+  "afterPrayer": "После молитвы: {prayer}",
   "partNew": "Новое заучивание",
   "partReview": "Повторение",
   "partKhatma": "Мой хатм",

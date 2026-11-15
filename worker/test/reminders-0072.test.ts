@@ -358,10 +358,10 @@ describe('the words: ten languages, our tone', () => {
       expect(Object.keys(REMINDER_TEXT[l]).sort(), l).toEqual([...keys].sort())
       const all = JSON.stringify(REMINDER_TEXT[l])
       expect(all, l).not.toMatch(/[!！¡]/)
-      for (const k of ['fridayWhen', 'fastBidWhen', 'fastMonThuWhen', 'nameDayWhen'] as const) expect(REMINDER_TEXT[l][k], `${l} ${k}`).toContain('{n}')
+      for (const k of ['fridayWhen', 'fastBidWhen', 'fastMonThuWhen', 'nameDayWhen'] as const) expect(REMINDER_TEXT[l][k].replace('{min}', '{n}'), `${l} ${k}`).toContain('{n}')
     }
     const values = (o: object): string[] => Object.values(o).flatMap((v) => (typeof v === 'string' ? [v] : values(v)))
-    for (const v of values(REMINDER_TEXT.ar)) expect(v.replaceAll('{n}', ''), v).not.toMatch(/[A-Za-z]/)
+    for (const v of values(REMINDER_TEXT.ar)) expect(v.replaceAll('{n}', '').replaceAll('{min}', ''), v).not.toMatch(/[A-Za-z]/)
   })
 
   it('every reminder in every language: the Arabic quote always, the grade line last, the page by its kind', () => {

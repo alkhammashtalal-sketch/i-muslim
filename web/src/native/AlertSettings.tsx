@@ -14,7 +14,7 @@ import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, l
 import { OCCASION_HOUR, OCCASIONS, type OccasionId, type OccasionPrefs } from './occasions'
 import { OCCASION_TEXT } from './occasion-strings'
 import { loadSoundPrefs, loadTimeSensitive, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
-import { ALERT_TEXT, withN } from './alert-strings'
+import { ALERT_TEXT, withMin, withN } from './alert-strings'
 import { ADHKAR_MINUTES, type AdhkarReminders } from './bells'
 import { ENTRY_TEXT } from './android/alert-channels'
 import { isAndroid } from './platform'
@@ -148,7 +148,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={on} aria-labelledby={id} data-testid={id} onClick={() => applyExtra({ ...ex, [k]: !on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(when, num(min, lang))}</p>
+        <p className="v2-set-hint">{withMin(when, min, lang)}</p>
         {on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby={id}>
@@ -178,7 +178,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={on} aria-labelledby={id} data-testid={id} onClick={() => apply({ ...ad, [part]: !on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(part === 'morning' ? t.morningWhen : t.eveningWhen, num(min, lang))}</p>
+        <p className="v2-set-hint">{withMin(part === 'morning' ? t.morningWhen : t.eveningWhen, min, lang)}</p>
         {on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby={id}>
@@ -245,7 +245,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={pre.on} aria-labelledby="alert-pre" data-testid="alert-pre" onClick={() => applyPre({ ...pre, on: !pre.on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(t.preWhen, num(pre.min, lang))}</p>
+        <p className="v2-set-hint">{withMin(t.preWhen, pre.min, lang)}</p>
         {pre.on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby="alert-pre">
@@ -276,7 +276,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={wird.on} aria-labelledby="alert-wird" data-testid="alert-wird" onClick={() => applyWird({ ...wird, on: !wird.on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(wt.when, num(wird.min, lang)).replace('{p}', TODAY[lang].prayers[wird.prayer])}</p>
+        <p className="v2-set-hint">{withMin(wt.when, wird.min, lang).replace('{p}', TODAY[lang].prayers[wird.prayer])}</p>
         {wird.on && (
           <>
             <div className="row">

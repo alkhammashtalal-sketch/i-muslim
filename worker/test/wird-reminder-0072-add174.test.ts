@@ -151,7 +151,7 @@ describe('4. the words: no count, no streak, no blame, in the 32 languages', () 
   it('every language: all its strings, the placeholders English has, no exclamation, no counting word', () => {
     for (const code of PACK_LANGS) registerPack(code, JSON.parse(read(`web/src/i18n/packs/${code}.json`)) as Pack)
     const keys = Object.keys(WIRD_REMINDER_TEXT.en).sort()
-    const vars = (s: string) => (s.match(/\{\w+\}/g) ?? []).sort().join()
+    const vars = (s: string) => (s.replace('{min}', '{n}').match(/\{\w+\}/g) ?? []).sort().join()
     expect(LANG_REGISTRY).toHaveLength(32)
     for (const { code, strings } of LANG_REGISTRY) {
       const t = WIRD_REMINDER_TEXT[code] as unknown as Record<string, string>
@@ -164,7 +164,7 @@ describe('4. the words: no count, no streak, no blame, in the 32 languages', () 
         expect(t[k], `${code} ${k}`).not.toMatch(COUNTING)
       }
       expect(t.when, code).toContain('{p}')
-      expect(t.when, code).toContain('{n}')
+      expect(t.when.replace('{min}', '{n}'), code).toContain('{n}')
       if (strings === 'pack') {
         const tab = JSON.parse(read(`web/src/i18n/packs/${code}.json`))['web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT']
         expect(Object.keys(tab ?? {}).sort(), code).toEqual(keys)
