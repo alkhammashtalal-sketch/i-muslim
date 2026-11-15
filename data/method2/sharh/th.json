@@ -220,6 +220,139 @@
    "reviewer": null
   },
   {
+   "id": "5776:benefits",
+   "hadith": "5776",
+   "field": "benefits",
+   "ar": [
+    "فضل الصدقة والإحسان إلى المساكين وأبناء السبيل.",
+    "الصدقة تنتج بالبركة والمعونة من الله -تعالى-.",
+    "فضل أكل الإنسان من كسبه والإنفاق على العيال.",
+    "من الملائكة من هو موكل بالأرزاق أو السحاب.",
+    "إثبات كرامات الأولياء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5776",
+   "sentences": [
+    "ความประเสริฐของการบริจาคทานและการทำดีต่อคนยากจนและผู้เดินทางที่ขาดเสบียง (อิบนุสสะบีล)",
+    "การบริจาคทานให้ผลเป็นความจำเริญและความช่วยเหลือจากอัลลอฮ์ผู้ทรงสูงส่ง",
+    "ความประเสริฐของการที่คนหนึ่งกินจากรายได้ของตนและใช้จ่ายแก่ครอบครัว",
+    "ในบรรดามะลาอิกะฮฺมีผู้ที่ได้รับมอบหมายดูแลริสกีหรือเมฆ",
+    "การยืนยันปรากฏการณ์เหนือธรรมดาของเหล่าวะลี (กะรอมะฮฺ)"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "ความประเสริฐของการบริจาคทานและการทำดีต่อคนยากจนและผู้เดินทางที่ขาดเสบียง (อิบนุสสะบีล)",
+    "การบริจาคทานให้ผลเป็นความจำเริญและความช่วยเหลือจากอัลลอฮ์ผู้ทรงสูงส่ง",
+    "ความประเสริฐของการที่คนหนึ่งกินจากรายได้ของตนและใช้จ่ายแก่ครอบครัว",
+    "ในบรรดามะลาอิกะฮฺมีผู้ที่ได้รับมอบหมายดูแลริสกีหรือเมฆ",
+    "การยืนยันปรากฏการณ์เหนือธรรมดาของเหล่าวะลี (กะรอมะฮฺ)"
+   ],
+   "backSentences": [
+    "The virtue of giving charity and doing good to the poor and the traveller who has run out of provisions (ibn as-sabil)",
+    "Giving charity yields blessing and help from Allah the Exalted",
+    "The virtue of a person eating from his own earnings and spending on his family",
+    "Among the angels are those entrusted with provisions or the clouds",
+    "The affirmation of the extraordinary phenomena of the friends of Allah (karamah)"
+   ],
+   "backTranslation": "The virtue of giving charity and doing good to the poor and the traveller who has run out of provisions (ibn as-sabil) Giving charity yields blessing and help from Allah the Exalted The virtue of a person eating from his own earnings and spending on his family Among the angels are those entrusted with provisions or the clouds The affirmation of the extraordinary phenomena of the friends of Allah (karamah)",
+   "glossaryTerms": [
+    "s.allah",
+    "s.malaikah",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "อบูสะอีด อัลคุดรี ขออัลลอฮ์ทรงพอพระทัยในท่าน กล่าวถึงว่าพวกเขาอยู่ในการเดินทางกับท่านนบี ﷺ แล้วชายคนหนึ่งมาบนอูฐตัวเมีย มองไปทางขวาและซ้ายเพื่อหาสิ่งที่จะใช้ตอบสนองความต้องการของเขา ท่านนบี ﷺ จึงกล่าวว่า ผู้ใดมีพาหนะเหลือใช้ ก็จงบริจาคมันแก่ผู้ที่ไม่มี และผู้ใดมีอาหารเหลือใช้ ก็จงบริจาคมันแก่ผู้ที่ไม่มี",
+    "ผู้รายงานกล่าวว่า จนเราคิดว่า «أنه لا حق لأحدنا» ในสิ่งที่เกินความจำเป็นของเขา"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "อบูสะอีด อัลคุดรี ขออัลลอฮ์ทรงพอพระทัยในท่าน กล่าวถึงว่าพวกเขาอยู่ในการเดินทางกับท่านนบี ﷺ แล้วชายคนหนึ่งมาบนอูฐตัวเมีย มองไปทางขวาและซ้ายเพื่อหาสิ่งที่จะใช้ตอบสนองความต้องการของเขา ท่านนบี ﷺ จึงกล่าวว่า ผู้ใดมีพาหนะเหลือใช้ ก็จงบริจาคมันแก่ผู้ที่ไม่มี และผู้ใดมีอาหารเหลือใช้ ก็จงบริจาคมันแก่ผู้ที่ไม่มี\n\nผู้รายงานกล่าวว่า จนเราคิดว่า «أنه لا حق لأحدنا» ในสิ่งที่เกินความจำเป็นของเขา",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, mentions that they were on a journey with the Prophet ﷺ, then a man came on a female camel looking right and left for something to meet his need. The Prophet ﷺ said: whoever has a surplus of mounts, let him donate it to one who has none, and whoever has a surplus of food, let him donate it to one who has none",
+    "The narrator said: until we thought «أنه لا حق لأحدنا» in what exceeds his need"
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, mentions that they were on a journey with the Prophet ﷺ, then a man came on a female camel looking right and left for something to meet his need. The Prophet ﷺ said: whoever has a surplus of mounts, let him donate it to one who has none, and whoever has a surplus of food, let him donate it to one who has none The narrator said: until we thought «أنه لا حق لأحدنا» in what exceeds his need",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "การส่งเสริมการช่วยเหลือกันและการค้ำจุนกันในยามวิกฤต",
+    "คำสั่งให้แบ่งปันจากส่วนที่เหลือ",
+    "ผู้นำ (อิมาม) ดูแลราษฎรของตนและชี้แนะพวกเขาสู่แนวทางที่ถูกต้องที่สุดในกิจการของพวกเขา"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "การส่งเสริมการช่วยเหลือกันและการค้ำจุนกันในยามวิกฤต",
+    "คำสั่งให้แบ่งปันจากส่วนที่เหลือ",
+    "ผู้นำ (อิมาม) ดูแลราษฎรของตนและชี้แนะพวกเขาสู่แนวทางที่ถูกต้องที่สุดในกิจการของพวกเขา"
+   ],
+   "backSentences": [
+    "Encouragement of mutual help and mutual support in times of crisis",
+    "The command to share from what is left over",
+    "The leader (imam) looks after his subjects and guides them to the most correct way in their affairs"
+   ],
+   "backTranslation": "Encouragement of mutual help and mutual support in times of crisis The command to share from what is left over The leader (imam) looks after his subjects and guides them to the most correct way in their affairs",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "6183:sharh",
    "hadith": "6183",
    "field": "sharh",
@@ -288,7 +421,108 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "6217:sharh",
+   "hadith": "6217",
+   "field": "sharh",
+   "ar": "لئن بقيت\"، أي: لئن عشت، \"إلى قابل\"، أي عشت إلى المحرم الآتي، \"لأصومن\"، اليوم \"التاسع\" مع عاشوراء؛ مخالفة لليهود، فلم يأت المحرم القابل حتى مات، فيسن صومه وإن لم يصمه -عليه الصلاة والسلام-؛ لأن ما عزم عليه فهو سنة، والسبب في صوم التاسع مع العاشر أن لا يتشبه باليهود في إفراد العاشر، وقيل: للاحتياط في تحصيل عاشوراء، والأول أولى فقد جاء النص في ذلك، والله أعلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "«لئن بقيت» คือ: หากฉันมีชีวิตอยู่ «إلى قابل» คือ: ฉันมีชีวิตอยู่ถึงเดือนมุหะร็อมที่จะมาถึง «لأصومن» วัน «التاسع» พร้อมกับอาชูรออ์",
+    "เพื่อขัดแย้งกับชาวยิว แล้วเดือนมุหะร็อมที่จะมาถึงก็ยังมาไม่ถึงจนท่านเสียชีวิต ดังนั้นจึงเป็นสุนัตที่จะถือศีลอดในเดือนนั้น แม้ท่าน ﷺ ไม่ได้ถือก็ตาม",
+    "เพราะสิ่งที่ท่านตั้งใจแน่วแน่จะทำนั้นเป็นซุนนะฮฺ และเหตุผลที่ถือศีลอดวันที่เก้าควบคู่กับวันที่สิบคือไม่ให้เหมือนชาวยิวที่ถือเพียงวันที่สิบวันเดียว และมีผู้กล่าวว่า เพื่อความรอบคอบในการได้อาชูรออ์ แต่ข้อแรกเหมาะสมกว่า เพราะมีตัวบทมาในเรื่องนั้น และอัลลอฮ์ทรงรู้ดียิ่ง"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«لئن بقيت» คือ: หากฉันมีชีวิตอยู่ «إلى قابل» คือ: ฉันมีชีวิตอยู่ถึงเดือนมุหะร็อมที่จะมาถึง «لأصومن» วัน «التاسع» พร้อมกับอาชูรออ์ เพื่อขัดแย้งกับชาวยิว แล้วเดือนมุหะร็อมที่จะมาถึงก็ยังมาไม่ถึงจนท่านเสียชีวิต ดังนั้นจึงเป็นสุนัตที่จะถือศีลอดในเดือนนั้น แม้ท่าน ﷺ ไม่ได้ถือก็ตาม เพราะสิ่งที่ท่านตั้งใจแน่วแน่จะทำนั้นเป็นซุนนะฮฺ และเหตุผลที่ถือศีลอดวันที่เก้าควบคู่กับวันที่สิบคือไม่ให้เหมือนชาวยิวที่ถือเพียงวันที่สิบวันเดียว และมีผู้กล่าวว่า เพื่อความรอบคอบในการได้อาชูรออ์ แต่ข้อแรกเหมาะสมกว่า เพราะมีตัวบทมาในเรื่องนั้น และอัลลอฮ์ทรงรู้ดียิ่ง",
+   "backSentences": [
+    "«لئن بقيت» that is: if I live, «إلى قابل» that is: I live until the coming month of Muharram, «لأصومن» the day «التاسع» together with Ashura",
+    "to differ from the Jews. The coming Muharram did not arrive until he died, so it is recommended to fast in that month, even though he ﷺ did not fast it",
+    "because what he resolved firmly to do is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews who fast only the tenth day, and some said: for caution in obtaining Ashura, but the first is more fitting because the text came about that, and Allah knows best"
+   ],
+   "backTranslation": "«لئن بقيت» that is: if I live, «إلى قابل» that is: I live until the coming month of Muharram, «لأصومن» the day «التاسع» together with Ashura to differ from the Jews. The coming Muharram did not arrive until he died, so it is recommended to fast in that month, even though he ﷺ did not fast it because what he resolved firmly to do is a sunnah, and the reason for fasting the ninth together with the tenth is not to resemble the Jews who fast only the tenth day, and some said: for caution in obtaining Ashura, but the first is more fitting because the text came about that, and Allah knows best",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن بقيت",
+    "إلى قابل",
+    "لأصومن",
+    "التاسع"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "أي عشت إلى المحرم الآتي",
+     "kind": "phrase",
+     "why": "تفسير الشارح لقوله «إلى قابل»، وهو كلامه لا لفظ حديث"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لئن بقيت",
+     "why": "citation"
+    },
+    {
+     "ar": "إلى قابل",
+     "why": "citation"
+    },
+    {
+     "ar": "لأصومن",
+     "why": "citation"
+    },
+    {
+     "ar": "التاسع",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:benefits",
+   "hadith": "6217",
+   "field": "benefits",
+   "ar": [
+    "ندب صيام يوم التاسع والعاشر من شهر المحرم.",
+    "يشرع مخالفة أهل الكتاب من اليهود والنصارى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "เป็นที่ส่งเสริมให้ถือศีลอดวันที่เก้าและวันที่สิบของเดือนมุหะร็อม",
+    "บัญญัติให้ขัดแย้งกับชาวคัมภีร์ คือชาวยิวและชาวคริสต์"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "เป็นที่ส่งเสริมให้ถือศีลอดวันที่เก้าและวันที่สิบของเดือนมุหะร็อม",
+    "บัญญัติให้ขัดแย้งกับชาวคัมภีร์ คือชาวยิวและชาวคริสต์"
+   ],
+   "backSentences": [
+    "Fasting on the ninth and tenth day of the month of Muharram is encouraged",
+    "It is legislated to differ from the People of the Book, the Jews and the Christians"
+   ],
+   "backTranslation": "Fasting on the ninth and tenth day of the month of Muharram is encouraged It is legislated to differ from the People of the Book, the Jews and the Christians",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "5776:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتبع أطول"
+  }
+ ]
 }
