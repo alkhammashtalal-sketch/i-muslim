@@ -1274,6 +1274,241 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66519:sharh",
+   "hadith": "66519",
+   "field": "sharh",
+   "ar": "أَمَرَ النبيُّ صلى الله عليه وسلم بِتَرْك ما تَشُكُّ فيه مِن الأقوال والأعمال أنه مَنهيٌّ عنه أو لا، أهو حرام أو حلال، إلى ما لا شَكَّ فيه مما تَيَقَّنت حُسْنَه وحِلَّه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66519",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、言葉や行いのうち、禁じられているか否か、ハラームかハラールかについて自分が疑うものを捨て、疑いがなく、その良さと許容を確信しているものへ向かうよう命じた。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、言葉や行いのうち、禁じられているか否か、ハラームかハラールかについて自分が疑うものを捨て、疑いがなく、その良さと許容を確信しているものへ向かうよう命じた。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) commanded to leave what one doubts of words and deeds, whether it is forbidden or not, whether it is haram or halal, and to turn to what is not doubted, of which one is certain of its goodness and permissibility."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) commanded to leave what one doubts of words and deeds, whether it is forbidden or not, whether it is haram or halal, and to turn to what is not doubted, of which one is certain of its goodness and permissibility.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66519:benefits",
+   "hadith": "66519",
+   "field": "benefits",
+   "ar": [
+    "على المسلم بناء أموره على اليقين وترك المشكوك فيه، وأن يكون في دينه على بصيرة.",
+    "النهي عن الوقوع في الشبهات.",
+    "إذا أردتَ الطمأنينةَ والاستراحة فاترك المشكوك فيه واطرحه جانبًا.",
+    "رحمة الله بعباده إذ أمرَهم بما فيه راحة النفس والبال ونهاهم عمّا فيه قَلَقٌ وحَيْرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66519",
+   "sentences": [
+    "ムスリムは、自分の事柄を確信の上に築き、疑わしいものを捨て、宗教において明確な洞察を持つべきである。",
+    "疑わしいものに陥ることの禁止。",
+    "安心と安らぎを望むなら、疑わしいものを捨て、脇に置きなさい。",
+    "アッラーのしもべたちへの慈悲。心と気持ちの安らぎがあるものを命じ、不安と戸惑いがあるものを禁じたからである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ムスリムは、自分の事柄を確信の上に築き、疑わしいものを捨て、宗教において明確な洞察を持つべきである。",
+    "疑わしいものに陥ることの禁止。",
+    "安心と安らぎを望むなら、疑わしいものを捨て、脇に置きなさい。",
+    "アッラーのしもべたちへの慈悲。心と気持ちの安らぎがあるものを命じ、不安と戸惑いがあるものを禁じたからである。"
+   ],
+   "backSentences": [
+    "The Muslim should build his affairs on certainty, leave what is doubtful, and be upon clear insight in his religion.",
+    "The prohibition of falling into doubtful things.",
+    "If you want reassurance and rest, leave what is doubtful and put it aside.",
+    "The mercy of Allah toward His servants, since He commanded what has rest of the soul and mind and forbade what has anxiety and bewilderment."
+   ],
+   "backTranslation": "The Muslim should build his affairs on certainty, leave what is doubtful, and be upon clear insight in his religion. The prohibition of falling into doubtful things. If you want reassurance and rest, leave what is doubtful and put it aside. The mercy of Allah toward His servants, since He commanded what has rest of the soul and mind and forbade what has anxiety and bewilderment.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66521:sharh",
+   "hadith": "66521",
+   "field": "sharh",
+   "ar": "يُخبرُ النبيُّ صلى الله عليه وسلم أن الله تعالى أوجبَ علينا الإحسانَ في كل الأشياء، والإحسان: هو مراقبة الله على الدوام، في عبادته وفي بذل الخير وكف الأذى عن المخلوقين، ومن ذلك الإحسان في القتل والذبح.\nفالإحسان في القتل عند القصاص: بأن يختار أسهلَ الطُّرُق وأخَفَّها وأسرعَها زهوقًا للمقتول.\nوالإحسان في الذبح عند الذكاة: بأن يرفق بالبهيمة بإحداد الآلة، وألّا تُحَدَّ أمام الذبيحة وهي تنظر إليها، وألَّا تُذبح وهناك من الماشية ما ينظر إليها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66521",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、至高なるアッラーが、あらゆる物事におけるイフサーン（善を尽くすこと）を私たちに義務づけたと伝えている。イフサーンとは、アッラーに見守られているという意識（ムラーカバ）を常に持つことであり、その崇拝において、善を施すことにおいて、被造物から害を除くことにおいてそうである。その中に、殺すことと屠ることにおけるイフサーンも含まれる。",
+    "報復刑における殺すことのイフサーンとは、最も容易で、最も軽く、殺される者が最も速く息絶える方法を選ぶことである。",
+    "法に則った屠殺におけるイフサーンとは、道具を研いで家畜に優しくし、屠られる家畜が見ている前で研がず、他の家畜が見ている所で屠らないことである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、至高なるアッラーが、あらゆる物事におけるイフサーン（善を尽くすこと）を私たちに義務づけたと伝えている。イフサーンとは、アッラーに見守られているという意識（ムラーカバ）を常に持つことであり、その崇拝において、善を施すことにおいて、被造物から害を除くことにおいてそうである。その中に、殺すことと屠ることにおけるイフサーンも含まれる。\n\n報復刑における殺すことのイフサーンとは、最も容易で、最も軽く、殺される者が最も速く息絶える方法を選ぶことである。\n\n法に則った屠殺におけるイフサーンとは、道具を研いで家畜に優しくし、屠られる家畜が見ている前で研がず、他の家畜が見ている所で屠らないことである。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) conveys that the Exalted Allah made ihsan (doing good to perfection) in all things obligatory on us. Ihsan is to have constant awareness of being watched by Allah (muraqaba), in His worship, in giving good, and in removing harm from creatures. Among that is ihsan in killing and slaughtering.",
+    "Ihsan in killing in retaliation is to choose the easiest, lightest way, by which the one killed dies fastest.",
+    "Ihsan in slaughter in accordance with the law is to be gentle with the animal by sharpening the tool, not to sharpen it in front of the animal being slaughtered while it watches, and not to slaughter where other cattle are watching."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) conveys that the Exalted Allah made ihsan (doing good to perfection) in all things obligatory on us. Ihsan is to have constant awareness of being watched by Allah (muraqaba), in His worship, in giving good, and in removing harm from creatures. Among that is ihsan in killing and slaughtering. Ihsan in killing in retaliation is to choose the easiest, lightest way, by which the one killed dies fastest. Ihsan in slaughter in accordance with the law is to be gentle with the animal by sharpening the tool, not to sharpen it in front of the animal being slaughtered while it watches, and not to slaughter where other cattle are watching.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66521:benefits",
+   "hadith": "66521",
+   "field": "benefits",
+   "ar": [
+    "رحمة الله عزّ وجل ولطفه بالخلق.",
+    "إحسان القتل والذبح بأن يكون على الوجه المشروع.",
+    "كمال الشريعة واشتمالها على كل خير، ومن ذلك رحمة الحيوان والرفق به.",
+    "النهي عن المُثْلة بالإنسان بعد قتله.",
+    "تحريم كل ما فيه تعذيب للحيوان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66521",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）の、被造物への慈悲と優しさ。",
+    "殺すことと屠ることのイフサーンとは、それが法に適った方法で行われることである。",
+    "法の完全さと、あらゆる善を含んでいること。その中に、動物への慈悲と優しさがある。",
+    "人を殺した後にその遺体を損壊することの禁止。",
+    "動物への虐待を伴うあらゆるものの禁止。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）の、被造物への慈悲と優しさ。",
+    "殺すことと屠ることのイフサーンとは、それが法に適った方法で行われることである。",
+    "法の完全さと、あらゆる善を含んでいること。その中に、動物への慈悲と優しさがある。",
+    "人を殺した後にその遺体を損壊することの禁止。",
+    "動物への虐待を伴うあらゆるものの禁止。"
+   ],
+   "backSentences": [
+    "The mercy and gentleness of Allah (great and majestic) toward creation.",
+    "The ihsan of killing and slaughtering is that it is done in the lawful manner.",
+    "The perfection of the law and its containing every good. Among that is mercy and gentleness toward animals.",
+    "The prohibition of mutilating a person after killing him.",
+    "The prohibition of everything that involves tormenting animals."
+   ],
+   "backTranslation": "The mercy and gentleness of Allah (great and majestic) toward creation. The ihsan of killing and slaughtering is that it is done in the lawful manner. The perfection of the law and its containing every good. Among that is mercy and gentleness toward animals. The prohibition of mutilating a person after killing him. The prohibition of everything that involves tormenting animals.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66525:sharh",
+   "hadith": "66525",
+   "field": "sharh",
+   "ar": "يُبَيِّنُ النبي صلى الله عليه وسلم أن من صلى الصلوات الخمس المفروضات ولم يزد عليها شيئًا من النوافل، وصام رمضان ولم يتطوع، واعتقد حِلَّ الحلال وفَعَله، واعتقد حُرمة الحرام واجتنبه، أنه يدخل الجنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66525",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、定められた五回の礼拝を行い、それに加えて任意の礼拝を何も増やさず、ラマダーンの断食を行い、自発的な断食は行わず、ハラールを許されたものと信じてそれを行い、ハラームを禁じられたものと信じてそれを避けた者は、天国に入ると明らかにしている。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、定められた五回の礼拝を行い、それに加えて任意の礼拝を何も増やさず、ラマダーンの断食を行い、自発的な断食は行わず、ハラールを許されたものと信じてそれを行い、ハラームを禁じられたものと信じてそれを避けた者は、天国に入ると明らかにしている。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever performs the five prescribed prayers and adds nothing optional to them, fasts Ramadan and does not fast voluntarily, believes the halal to be permitted and does it, and believes the haram to be forbidden and avoids it, will enter Paradise."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) makes clear that whoever performs the five prescribed prayers and adds nothing optional to them, fasts Ramadan and does not fast voluntarily, believes the halal to be permitted and does it, and believes the haram to be forbidden and avoids it, will enter Paradise.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66525:benefits",
+   "hadith": "66525",
+   "field": "benefits",
+   "ar": [
+    "حرص المسلم على فعل الفرائض وترك المحرمات، وأن تكون غايته دخول الجنة.",
+    "أهمية فعل الحلال واعتقاد حِلَّه، وتحريم الحرام واعتقاد حرمته.",
+    "فعل الواجبات وترك المحرمات سبب لدخول الجنة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66525",
+   "sentences": [
+    "ムスリムが、義務を行い、禁じられたことを捨てることに熱心であること、そしてその目的が天国に入ることであること。",
+    "許されたことを行い、それが許されていると信じ、禁じられたことを禁じられたものとして、それが禁じられていると信じることの重要性。",
+    "義務を行い、禁じられたことを捨てることは、天国に入る原因である。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "ムスリムが、義務を行い、禁じられたことを捨てることに熱心であること、そしてその目的が天国に入ることであること。",
+    "許されたことを行い、それが許されていると信じ、禁じられたことを禁じられたものとして、それが禁じられていると信じることの重要性。",
+    "義務を行い、禁じられたことを捨てることは、天国に入る原因である。"
+   ],
+   "backSentences": [
+    "The Muslim's eagerness to do the obligations and leave the forbidden, and that his goal is entering Paradise.",
+    "The importance of doing the permitted and believing it is permitted, and of regarding the forbidden as forbidden and believing it is forbidden.",
+    "Doing the obligations and leaving the forbidden is a cause of entering Paradise."
+   ],
+   "backTranslation": "The Muslim's eagerness to do the obligations and leave the forbidden, and that his goal is entering Paradise. The importance of doing the permitted and believing it is permitted, and of regarding the forbidden as forbidden and believing it is forbidden. Doing the obligations and leaving the forbidden is a cause of entering Paradise.",
+   "glossaryTerms": [
+    "s.jannah",
+    "s.muslim"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": []
