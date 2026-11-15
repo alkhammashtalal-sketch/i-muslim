@@ -202,10 +202,10 @@ export function latinLeft(text) {
  * decisions-1.3 #116) has a human row for the field in the language ({ text, sharh, benefits }) or null. The language
  * row's own explanation wins and ours is not shown; else the Arabic, with the twin's human field under it, else ours
  * where published (decisions-1.3 #82; web/src/v2/hadith/twins.ts twinShown). The text: the language row's, else the
- * twin's human text, else understood from our published explanation (machine), else Arabic alone. A text whose only
- * meaning in the language is the twin's human explanation stays Arabic alone here, noted in `via`
- * (hadith.text:understood-from-twin-human-sharh): the text itself is not translated by people, so it is not counted
- * human; a coordinator's decision may count it so.
+ * twin's human text, else understood from the explanation shown in the language: the twin's human one, else our
+ * published one. Understood from an explanation, the text counts as decision 82 counts it (machine: the text itself
+ * stays Arabic, never translated), each with its reason in `via` (hadith.text:understood-from-twin-human-sharh,
+ * hadith.text:understood-from-published-sharh); else Arabic alone.
  */
 export function hadithPageClasses(a, tr, pub, twin = null) {
   const showTr = !!tr?.text
@@ -217,7 +217,7 @@ export function hadithPageClasses(a, tr, pub, twin = null) {
   const viaTwin = !showTr && !twText && twSharh
   const viaSharh = !showTr && !twText && !viaTwin && !!a.explanation && !!mine?.sharh
   return {
-    text: showTr || twText ? 'human' : viaSharh ? 'machine' : 'arabicOnly',
+    text: showTr || twText ? 'human' : viaTwin || viaSharh ? 'machine' : 'arabicOnly',
     via: viaTwin ? 'hadith.text:understood-from-twin-human-sharh' : viaSharh ? 'hadith.text:understood-from-published-sharh' : !showTr && !twText && a.explanation ? 'hadith.text:arabic-sharh-for-method-2' : null,
     sharh: a.explanation || exTr ? (exTr || twSharh ? 'human' : mine?.sharh ? 'machine' : 'arabicOnly') : null,
     benefits: exTr ? (tr.hints || twBenefits ? 'human' : a.hints ? 'absent' : null) : a.hints ? (twBenefits ? 'human' : mine?.benefits ? 'machine' : 'arabicOnly') : null,

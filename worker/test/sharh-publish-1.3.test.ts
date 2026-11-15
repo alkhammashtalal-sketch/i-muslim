@@ -272,8 +272,9 @@ describe('A2: the audit counts a published «معناه» (decision 82)', () => 
       // the 23 had no machine sharh or benefits before «معناه»: every machine one is a published row
       expect(f.sharh.machine, l).toBe(files.filter((x) => x.rows.sharh).length)
       expect(f.benefits.machine, l).toBe(files.filter((x) => x.rows.benefits).length)
-      expect(f.text.machine, l).toBe(r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0)
-      expect(f.text.machine, l).toBeGreaterThan(0)
+      // and a text understood from a twin's human explanation, counted the same (decision 116), with its own reason
+      expect(f.text.machine, l).toBe((r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0) + (r.via[l]['hadith.text:understood-from-twin-human-sharh'] ?? 0))
+      expect(r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0, l).toBeGreaterThan(0)
     }
   })
 })

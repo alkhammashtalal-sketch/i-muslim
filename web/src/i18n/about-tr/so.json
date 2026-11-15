@@ -43,9 +43,9 @@
   },
   "hadithText": {
    "human": 365,
-   "machine": 0,
+   "machine": 4,
    "englishOnly": 0,
-   "arabicOnly": 3208,
+   "arabicOnly": 3204,
    "absent": 0
   },
   "hadithMore": {

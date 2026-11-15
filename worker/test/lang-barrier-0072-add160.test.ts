@@ -69,13 +69,17 @@ describe('the language-barrier audit (add-on 0072-add160)', () => {
     }
   })
 
-  it.skipIf(!DATA)('the hadiths: every language row is HadeethEnc’s, and a hadith with none is Arabic alone, or understood from its published «معناه» (decision 82)', () => {
+  it.skipIf(!DATA)('the hadiths: every language row is HadeethEnc’s, and a hadith with none is Arabic alone, or understood from its published «معناه» (decision 82) or a twin’s human explanation (decision 116)', () => {
     for (const l of r.langs) {
       const t = r.rows[l].hadith.fields.text
       expect(t.total, l).toBeGreaterThan(3500)
-      // the text is never translated: machine only where it is understood from its translated explanation, published
-      expect(t.machine, l).toBe(r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0)
-      expect(t.machine, l).toBeLessThanOrEqual(r.rows[l].hadith.fields.sharh?.machine ?? 0)
+      // the text is never translated: machine only where it is understood from an explanation shown in the language,
+      // our published one or a twin's human one, each with its reason
+      const pub = r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0
+      const twin = r.via[l]['hadith.text:understood-from-twin-human-sharh'] ?? 0
+      expect(t.machine, l).toBe(pub + twin)
+      expect(pub, l).toBeLessThanOrEqual(r.rows[l].hadith.fields.sharh?.machine ?? 0)
+      expect(twin, l).toBeLessThanOrEqual(r.rows[l].hadith.fields.sharh?.human ?? 0)
       expect(t.englishOnly, l).toBe(0)
     }
     // German: HadeethEnc has 622 rows (data/served-langs.json), so most hadiths are Arabic alone there
