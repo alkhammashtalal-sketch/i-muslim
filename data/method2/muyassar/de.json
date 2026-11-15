@@ -4019,6 +4019,362 @@
    "reviewer": null
   },
   {
+   "id": "quran:19:95",
+   "ar": "وسوف يأتي كل فرد من الخلق ربه يوم القيامة وحده، لا مال له ولا ولد معه.",
+   "sentences": [
+    "Und jeder Einzelne unter den Geschöpfen kommt am Tag der Auferstehung allein zu seinem Herrn, ohne Vermögen und ohne Kind bei sich."
+   ],
+   "text": "Und jeder Einzelne unter den Geschöpfen kommt am Tag der Auferstehung allein zu seinem Herrn, ohne Vermögen und ohne Kind bei sich.",
+   "backSentences": [
+    "And every individual among the creatures will come to his Lord on the Day of Resurrection alone, with no wealth and no child with him."
+   ],
+   "backTranslation": "And every individual among the creatures will come to his Lord on the Day of Resurrection alone, with no wealth and no child with him.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:96",
+   "ar": "إن الذين آمنوا بالله واتَّبَعوا رسله وعملوا الصالحات وَفْق شرعه، سيجعل لهم الرحمن محبة ومودة في قلوب عباده.",
+   "sentences": [
+    "Wahrlich, für die, die an Allah glaubten und Seinen Gesandten folgten und gute Werke nach Seinem Gesetz taten, wird der Allbarmherzige Liebe und Zuneigung in die Herzen Seiner Diener legen."
+   ],
+   "text": "Wahrlich, für die, die an Allah glaubten und Seinen Gesandten folgten und gute Werke nach Seinem Gesetz taten, wird der Allbarmherzige Liebe und Zuneigung in die Herzen Seiner Diener legen.",
+   "backSentences": [
+    "Indeed, for those who believed in Allah and followed His messengers and did good deeds according to His law, the Most Merciful will place love and affection in the hearts of His servants."
+   ],
+   "backTranslation": "Indeed, for those who believed in Allah and followed His messengers and did good deeds according to His law, the Most Merciful will place love and affection in the hearts of His servants.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:97",
+   "ar": "فإنما يسَّرنا هذا القرآن بلسانك العربي أيها الرسول؛ لتبشر به المتقين من أتباعك، وتخوِّف به المكذبين شديدي الخصومة بالباطل.",
+   "sentences": [
+    "Wir haben diesen Koran nur in deiner arabischen Sprache leicht gemacht, o Gesandter;",
+    "damit du den Gottesfürchtigen unter deinen Anhängern damit frohe Botschaft bringst und die Leugner, die heftig im Streit um das Falsche sind, damit warnst."
+   ],
+   "text": "Wir haben diesen Koran nur in deiner arabischen Sprache leicht gemacht, o Gesandter; damit du den Gottesfürchtigen unter deinen Anhängern damit frohe Botschaft bringst und die Leugner, die heftig im Streit um das Falsche sind, damit warnst.",
+   "backSentences": [
+    "We only made this Quran easy in your Arabic tongue, O Messenger;",
+    "so that you give glad tidings with it to the God-fearing among your followers and warn with it the deniers who are fierce in quarrelling for falsehood."
+   ],
+   "backTranslation": "We only made this Quran easy in your Arabic tongue, O Messenger; so that you give glad tidings with it to the God-fearing among your followers and warn with it the deniers who are fierce in quarrelling for falsehood.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:19:98",
+   "ar": "وكثيرًا أهلكنا - أيها الرسول - من الأمم السابقة قبل قومك، ما ترى منهم أحدًا وما تسمع لهم صوتًا، فكذلك الكفار من قومك، نهلكهم كما أهلكنا السابقين من قبلهم. وفي هذا تهديد ووعيد بإهلاك المكذبين المعاندين.",
+   "sentences": [
+    "Und wie viele der früheren Völker vor deinem Volk haben Wir vernichtet, o Gesandter; du siehst keinen von ihnen und hörst keinen Laut von ihnen; ebenso die Ungläubigen deines Volkes: Wir vernichten sie, wie Wir die Früheren vor ihnen vernichtet haben.",
+    "Darin liegt eine Drohung und Androhung der Vernichtung der Leugner und Widerspenstigen."
+   ],
+   "text": "Und wie viele der früheren Völker vor deinem Volk haben Wir vernichtet, o Gesandter; du siehst keinen von ihnen und hörst keinen Laut von ihnen; ebenso die Ungläubigen deines Volkes: Wir vernichten sie, wie Wir die Früheren vor ihnen vernichtet haben. Darin liegt eine Drohung und Androhung der Vernichtung der Leugner und Widerspenstigen.",
+   "backSentences": [
+    "And how many of the earlier nations before your people We destroyed, O Messenger; you see none of them and hear no sound from them; likewise the disbelievers of your people: We will destroy them as We destroyed those before them.",
+    "And in this is a threat and warning of the destruction of the obstinate deniers."
+   ],
+   "backTranslation": "And how many of the earlier nations before your people We destroyed, O Messenger; you see none of them and hear no sound from them; likewise the disbelievers of your people: We will destroy them as We destroyed those before them. And in this is a threat and warning of the destruction of the obstinate deniers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:2",
+   "ar": "ما أنزلنا عليك - أيها الرسول - القرآن؛ لتشقى بما لا طاقة لك به من العمل.",
+   "sentences": [
+    "Wir haben dir, o Gesandter, den Koran nicht herabgesandt;",
+    "damit du dich mit einer Arbeit plagst, der du nicht gewachsen bist."
+   ],
+   "text": "Wir haben dir, o Gesandter, den Koran nicht herabgesandt; damit du dich mit einer Arbeit plagst, der du nicht gewachsen bist.",
+   "backSentences": [
+    "We did not send down the Quran to you, O Messenger;",
+    "so that you toil with work you have no strength for."
+   ],
+   "backTranslation": "We did not send down the Quran to you, O Messenger; so that you toil with work you have no strength for.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:3",
+   "ar": "لكن أنزلناه موعظة؛ ليتذكر به مَن يخاف عقاب الله، فيتقيه بأداء الفرائض واجتناب المحارم.",
+   "sentences": [
+    "Vielmehr haben Wir ihn als Ermahnung herabgesandt;",
+    "damit sich jeder, der die Strafe Allahs fürchtet, dadurch ermahnen lässt und Ihn fürchtet, indem er die Pflichten erfüllt und das Verbotene meidet."
+   ],
+   "text": "Vielmehr haben Wir ihn als Ermahnung herabgesandt; damit sich jeder, der die Strafe Allahs fürchtet, dadurch ermahnen lässt und Ihn fürchtet, indem er die Pflichten erfüllt und das Verbotene meidet.",
+   "backSentences": [
+    "Rather We sent it down as an admonition;",
+    "so that whoever fears the punishment of Allah is reminded by it and fears Him by performing the obligations and avoiding the forbidden things."
+   ],
+   "backTranslation": "Rather We sent it down as an admonition; so that whoever fears the punishment of Allah is reminded by it and fears Him by performing the obligations and avoiding the forbidden things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:4",
+   "ar": "هذا القرآن تنزيل من الله الذي خلق الأرض والسموات العلى.",
+   "sentences": [
+    "Dieser Koran ist eine Offenbarung von Allah, der die Erde und die hohen Himmel erschaffen hat."
+   ],
+   "text": "Dieser Koran ist eine Offenbarung von Allah, der die Erde und die hohen Himmel erschaffen hat.",
+   "backSentences": [
+    "This Quran is a revelation from Allah, who created the earth and the high heavens."
+   ],
+   "backTranslation": "This Quran is a revelation from Allah, who created the earth and the high heavens.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:5",
+   "ar": "الرحمن على العرش استوى أي ارتفع وعلا استواء يليق بجلاله وعظمته.",
+   "sentences": [
+    "„Der Allerbarmer hat Sich (mit Seinem Wesen) über den Thron erhoben.“ [20:5, Übersetzung der Bedeutungen von Rowwad] – das heißt, Er stieg empor und wurde hoch, in einer Erhebung, die Seiner Majestät und Seiner Größe gebührt."
+   ],
+   "text": "„Der Allerbarmer hat Sich (mit Seinem Wesen) über den Thron erhoben.“ [20:5, Übersetzung der Bedeutungen von Rowwad] – das heißt, Er stieg empor und wurde hoch, in einer Erhebung, die Seiner Majestät und Seiner Größe gebührt.",
+   "backSentences": [
+    "\"The Most Merciful [who is] above the Throne established.\" [20:5, in the Sahih International translation] – that is, He ascended and became high, in a rising that befits His majesty and His greatness."
+   ],
+   "backTranslation": "\"The Most Merciful [who is] above the Throne established.\" [20:5, in the Sahih International translation] – that is, He ascended and became high, in a rising that befits His majesty and His greatness.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "20:5",
+     "sura": 20,
+     "aya": 5,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Der Allerbarmer hat Sich (mit Seinem Wesen) über den Thron erhoben."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:6",
+   "ar": "له ما في السموات وما في الأرض وما بينهما وما تحت الأرض، خَلْقًا ومُلْكًا وتدبيرًا.",
+   "sentences": [
+    "Ihm gehört, was in den Himmeln ist, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) der Erde, an Erschaffung, Herrschaft und Lenkung."
+   ],
+   "text": "Ihm gehört, was in den Himmeln ist, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) der Erde, an Erschaffung, Herrschaft und Lenkung.",
+   "backSentences": [
+    "To Him belongs what is in the heavens, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) the earth, in creation, dominion and management."
+   ],
+   "backTranslation": "To Him belongs what is in the heavens, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) the earth, in creation, dominion and management.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "20:6",
+     "ar": "وما في الأرض وما بينهما وما تحت"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:7",
+   "ar": "وإن تجهر - أيها الرسول - بالقول، فتعلنه أو تخفه، فإن الله لا يخفى عليه شيء، يعلم السر وما هو أخفى من السر مما تحدِّث به نفسك.",
+   "sentences": [
+    "Und wenn du, o Gesandter, das Wort laut aussprichst, indem du es verkündest oder verbirgst - nichts bleibt Allah verborgen; Er kennt das Geheimnis und das, was noch verborgener ist als das Geheimnis, von dem, was deine Seele dir zuflüstert."
+   ],
+   "text": "Und wenn du, o Gesandter, das Wort laut aussprichst, indem du es verkündest oder verbirgst - nichts bleibt Allah verborgen; Er kennt das Geheimnis und das, was noch verborgener ist als das Geheimnis, von dem, was deine Seele dir zuflüstert.",
+   "backSentences": [
+    "And if you, O Messenger, speak the word aloud, whether you announce it or conceal it - nothing is hidden from Allah; He knows the secret and what is more hidden than the secret, of what your soul whispers to you."
+   ],
+   "backTranslation": "And if you, O Messenger, speak the word aloud, whether you announce it or conceal it - nothing is hidden from Allah; He knows the secret and what is more hidden than the secret, of what your soul whispers to you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:8",
+   "ar": "الله الذي لا معبود بحق إلا هو، له وحده الأسماء الكاملة في الحسن.",
+   "sentences": [
+    "Allah, es gibt keinen zu Recht Angebeteten außer Ihm; Ihm allein gehören die Namen, die in der Schönheit vollkommen sind."
+   ],
+   "text": "Allah, es gibt keinen zu Recht Angebeteten außer Ihm; Ihm allein gehören die Namen, die in der Schönheit vollkommen sind.",
+   "backSentences": [
+    "Allah, there is none worshipped with right except Him; to Him alone belong the names perfect in beauty."
+   ],
+   "backTranslation": "Allah, there is none worshipped with right except Him; to Him alone belong the names perfect in beauty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:9",
+   "ar": "وهل أتاك - أيها الرسول - خبر موسى بن عمران عليه السلام؟",
+   "sentences": [
+    "Ist die Nachricht von Musa, dem Sohn Imrans, Friede sei auf ihm, zu dir gekommen, o Gesandter?"
+   ],
+   "text": "Ist die Nachricht von Musa, dem Sohn Imrans, Friede sei auf ihm, zu dir gekommen, o Gesandter?",
+   "backSentences": [
+    "Has the account of Musa, the son of Imran, peace be upon him, come to you, O Messenger?"
+   ],
+   "backTranslation": "Has the account of Musa, the son of Imran, peace be upon him, come to you, O Messenger?",
+   "glossaryTerms": [
+    "m.as",
+    "m.musa",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:10",
+   "ar": "حين رأى في الليل نارًا موقدة فقال لأهله: انتظروا لقد أبصرت نارًا، لعلي أجيئكم منها بشعلة تستدفئون بها، وتوقدون بها نارًا أخرى، أو أجد عندها هاديًا يدلنا على الطريق.",
+   "sentences": [
+    "Als er in der Nacht ein entfachtes Feuer sah und zu seiner Familie sagte: Wartet, ich habe ein Feuer gesehen, vielleicht bringe ich euch davon einen Brand, an dem ihr euch wärmt und mit dem ihr ein anderes Feuer entzündet, oder ich finde bei ihm einen Wegkundigen, der uns den Weg weist."
+   ],
+   "text": "Als er in der Nacht ein entfachtes Feuer sah und zu seiner Familie sagte: Wartet, ich habe ein Feuer gesehen, vielleicht bringe ich euch davon einen Brand, an dem ihr euch wärmt und mit dem ihr ein anderes Feuer entzündet, oder ich finde bei ihm einen Wegkundigen, der uns den Weg weist.",
+   "backSentences": [
+    "When he saw a kindled fire in the night and said to his family: Wait, I have seen a fire, perhaps I will bring you from it a brand with which you warm yourselves and kindle another fire, or I will find by it a guide who will show us the way."
+   ],
+   "backTranslation": "When he saw a kindled fire in the night and said to his family: Wait, I have seen a fire, perhaps I will bring you from it a brand with which you warm yourselves and kindle another fire, or I will find by it a guide who will show us the way.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:11",
+   "ar": "فلما أتى موسى تلك النار ناداه الله: يا موسى، إني أنا ربك فاخلع نعليك، إنك الآن بوادي \"طوى\" الذي باركته، وذلك استعدادًا لمناجاة ربه.",
+   "sentences": [
+    "Als Musa zu jenem Feuer kam, rief Allah ihm zu: Musa, (inni ana rabbuka fa-khla' na'layka), du bist nun im Tal „Tuwa“, das Er gesegnet hat, und zwar zur Vorbereitung auf das vertraute Gespräch mit seinem Herrn."
+   ],
+   "text": "Als Musa zu jenem Feuer kam, rief Allah ihm zu: Musa, (inni ana rabbuka fa-khla' na'layka), du bist nun im Tal „Tuwa“, das Er gesegnet hat, und zwar zur Vorbereitung auf das vertraute Gespräch mit seinem Herrn.",
+   "backSentences": [
+    "When Musa came to that fire, Allah called to him: Musa, (inni ana rabbuka fa-khla' na'layka), you are now in the valley \"Tuwa\", which He blessed, in preparation for the private speech with his Lord."
+   ],
+   "backTranslation": "When Musa came to that fire, Allah called to him: Musa, (inni ana rabbuka fa-khla' na'layka), you are now in the valley \"Tuwa\", which He blessed, in preparation for the private speech with his Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربك» is inside the ayah words kept in transliteration (decision 64); «ربه» later is rendered"
+   },
+   "partialQuotes": [
+    {
+     "ref": "20:12",
+     "ar": "إني أنا ربك فاخلع نعليك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:12",
+   "ar": "فلما أتى موسى تلك النار ناداه الله: يا موسى، إني أنا ربك فاخلع نعليك، إنك الآن بوادي \"طوى\" الذي باركته، وذلك استعدادًا لمناجاة ربه.",
+   "sentences": [
+    "Als Musa zu jenem Feuer kam, rief Allah ihm zu: Musa, (inni ana rabbuka fa-khla' na'layka), du bist nun im Tal „Tuwa“, das Er gesegnet hat, und zwar zur Vorbereitung auf das vertraute Gespräch mit seinem Herrn."
+   ],
+   "text": "Als Musa zu jenem Feuer kam, rief Allah ihm zu: Musa, (inni ana rabbuka fa-khla' na'layka), du bist nun im Tal „Tuwa“, das Er gesegnet hat, und zwar zur Vorbereitung auf das vertraute Gespräch mit seinem Herrn.",
+   "backSentences": [
+    "When Musa came to that fire, Allah called to him: Musa, (inni ana rabbuka fa-khla' na'layka), you are now in the valley \"Tuwa\", which He blessed, in preparation for the private speech with his Lord."
+   ],
+   "backTranslation": "When Musa came to that fire, Allah called to him: Musa, (inni ana rabbuka fa-khla' na'layka), you are now in the valley \"Tuwa\", which He blessed, in preparation for the private speech with his Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nar",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربك» is inside the ayah words kept in transliteration (decision 64); «ربه» later is rendered"
+   },
+   "partialQuotes": [
+    {
+     "ref": "20:12",
+     "ar": "إني أنا ربك فاخلع نعليك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:13",
+   "ar": "وإني اخترتك يا موسى لرسالتي، فاستمع لما يوحى إليك مني.",
+   "sentences": [
+    "Und Ich habe dich, Musa, für Meine Botschaft erwählt, so hör auf das, was dir von Mir offenbart wird."
+   ],
+   "text": "Und Ich habe dich, Musa, für Meine Botschaft erwählt, so hör auf das, was dir von Mir offenbart wird.",
+   "backSentences": [
+    "And I have chosen you, Musa, for My message, so listen to what is revealed to you from Me."
+   ],
+   "backTranslation": "And I have chosen you, Musa, for My message, so listen to what is revealed to you from Me.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:20:14",
    "ar": "إنني أنا الله لا معبود بحق إلا أنا، لا شريك لي، فاعبدني وحدي، وأقم الصلاة لتذكرني فيها.",
    "sentences": [
@@ -4032,6 +4388,1237 @@
    "glossaryTerms": [
     "m.allah",
     "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:15",
+   "ar": "إن الساعة التي يُبعث فيها الناس آتية لا بد من وقوعها، أكاد أخفيها من نفسي، فكيف يعلمها أحد من المخلوقين؛ لكي تُجزى كل نفس بما عملت في الدنيا من خير أو شر.",
+   "sentences": [
+    "Gewiss, die Stunde, in der die Menschen auferweckt werden, kommt, ihr Eintreten ist unvermeidlich; Ich bin nahe daran, sie vor Mir selbst zu verbergen, wie sollte dann irgendein Geschöpf sie kennen;",
+    "damit jede Seele für das belohnt wird, was sie im Diesseits an Gutem oder Bösem getan hat."
+   ],
+   "text": "Gewiss, die Stunde, in der die Menschen auferweckt werden, kommt, ihr Eintreten ist unvermeidlich; Ich bin nahe daran, sie vor Mir selbst zu verbergen, wie sollte dann irgendein Geschöpf sie kennen; damit jede Seele für das belohnt wird, was sie im Diesseits an Gutem oder Bösem getan hat.",
+   "backSentences": [
+    "Indeed, the Hour in which people will be resurrected is coming, its occurrence is unavoidable; I almost conceal it from Myself, so how could any of the creatures know it;",
+    "so that every soul is recompensed for what it did in the worldly life of good or evil."
+   ],
+   "backTranslation": "Indeed, the Hour in which people will be resurrected is coming, its occurrence is unavoidable; I almost conceal it from Myself, so how could any of the creatures know it; so that every soul is recompensed for what it did in the worldly life of good or evil.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:16",
+   "ar": "فلا يصرفنَّك - يا موسى - عن الإيمان بها والاستعداد لها مَن لا يصدق بوقوعها ولا يعمل لها، واتبع هوى نفسه، فكذَّب بها، فتهلك.",
+   "sentences": [
+    "So soll dich nicht, Musa, davon abbringen, an sie zu glauben und dich auf sie vorzubereiten, wer nicht an ihr Eintreten glaubt und nicht für sie handelt, und seiner Neigung folgt und sie leugnet, sodass du zugrunde gehst."
+   ],
+   "text": "So soll dich nicht, Musa, davon abbringen, an sie zu glauben und dich auf sie vorzubereiten, wer nicht an ihr Eintreten glaubt und nicht für sie handelt, und seiner Neigung folgt und sie leugnet, sodass du zugrunde gehst.",
+   "backSentences": [
+    "So let him not turn you away, Musa, from believing in it and preparing for it, he who does not believe in its occurrence and does not act for it, and follows the desire of his soul and denies it, so that you perish."
+   ],
+   "backTranslation": "So let him not turn you away, Musa, from believing in it and preparing for it, he who does not believe in its occurrence and does not act for it, and follows the desire of his soul and denies it, so that you perish.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:17",
+   "ar": "وما هذه التي في يمينك يا موسى؟",
+   "sentences": [
+    "Und was ist das in deiner Rechten, Musa?"
+   ],
+   "text": "Und was ist das in deiner Rechten, Musa?",
+   "backSentences": [
+    "And what is that in your right hand, Musa?"
+   ],
+   "backTranslation": "And what is that in your right hand, Musa?",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:18",
+   "ar": "قال موسى: هي عصاي أعتمد عليها في المشي، وأهزُّ بها الشجر؛ لترعى غنمي ما يتساقط من ورقه، ولي فيها منافع أخرى.",
+   "sentences": [
+    "Musa sagte: Das ist mein Stab, auf den ich mich beim Gehen stütze und mit dem ich die Bäume schüttle;",
+    "damit meine Schafe das fressen, was von ihrem Laub herabfällt, und ich habe an ihm noch andere Nutzen."
+   ],
+   "text": "Musa sagte: Das ist mein Stab, auf den ich mich beim Gehen stütze und mit dem ich die Bäume schüttle; damit meine Schafe das fressen, was von ihrem Laub herabfällt, und ich habe an ihm noch andere Nutzen.",
+   "backSentences": [
+    "Musa said: It is my staff, on which I lean while walking and with which I shake the trees;",
+    "so that my sheep graze on what falls from their leaves, and I have other uses in it."
+   ],
+   "backTranslation": "Musa said: It is my staff, on which I lean while walking and with which I shake the trees; so that my sheep graze on what falls from their leaves, and I have other uses in it.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:19",
+   "ar": "قال الله لموسى: ألق عصاك.",
+   "sentences": [
+    "Allah sagte zu Musa: Wirf deinen Stab."
+   ],
+   "text": "Allah sagte zu Musa: Wirf deinen Stab.",
+   "backSentences": [
+    "Allah said to Musa: Throw your staff."
+   ],
+   "backTranslation": "Allah said to Musa: Throw your staff.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:20",
+   "ar": "فألقاها موسى على الأرض، فانقلبت بإذن الله حية تسعى، فرأى موسى أمرًا عظيمًا وولى هاربًا.",
+   "sentences": [
+    "Da warf Musa ihn auf die Erde, und er verwandelte sich mit der Erlaubnis Allahs in eine Schlange, die sich regte; da sah Musa etwas Gewaltiges und wandte sich fliehend ab."
+   ],
+   "text": "Da warf Musa ihn auf die Erde, und er verwandelte sich mit der Erlaubnis Allahs in eine Schlange, die sich regte; da sah Musa etwas Gewaltiges und wandte sich fliehend ab.",
+   "backSentences": [
+    "So Musa threw it on the ground, and by the permission of Allah it turned into a snake moving; Musa saw something tremendous and turned away fleeing."
+   ],
+   "backTranslation": "So Musa threw it on the ground, and by the permission of Allah it turned into a snake moving; Musa saw something tremendous and turned away fleeing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:21",
+   "ar": "قال الله لموسى: خذ الحية، ولا تَخَفْ منها، سوف نعيدها عصًا كما كانت في حالتها الأولى. واضمم يدك إلى جنبك تحت العَضُد تخرج بيضاء كالثلج من غير برص؛ لتكون لك علامة أخرى.",
+   "sentences": [
+    "Allah sagte zu Musa: Nimm die Schlange und fürchte dich nicht vor ihr, Wir werden sie bald wieder zu einem Stab machen, wie sie in ihrem ersten Zustand war.",
+    "Und drücke deine Hand an deine Seite unter den Oberarm, so kommt sie weiß wie Schnee heraus, ohne Aussatz;",
+    "damit sie dir ein weiteres Zeichen sei."
+   ],
+   "text": "Allah sagte zu Musa: Nimm die Schlange und fürchte dich nicht vor ihr, Wir werden sie bald wieder zu einem Stab machen, wie sie in ihrem ersten Zustand war. Und drücke deine Hand an deine Seite unter den Oberarm, so kommt sie weiß wie Schnee heraus, ohne Aussatz; damit sie dir ein weiteres Zeichen sei.",
+   "backSentences": [
+    "Allah said to Musa: Take the snake and do not fear it, We will soon return it to a staff as it was in its first state.",
+    "And press your hand to your side under the upper arm, it will come out white like snow, without leprosy;",
+    "so that it be another sign for you."
+   ],
+   "backTranslation": "Allah said to Musa: Take the snake and do not fear it, We will soon return it to a staff as it was in its first state. And press your hand to your side under the upper arm, it will come out white like snow, without leprosy; so that it be another sign for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:22",
+   "ar": "قال الله لموسى: خذ الحية، ولا تَخَفْ منها، سوف نعيدها عصًا كما كانت في حالتها الأولى. واضمم يدك إلى جنبك تحت العَضُد تخرج بيضاء كالثلج من غير برص؛ لتكون لك علامة أخرى.",
+   "sentences": [
+    "Allah sagte zu Musa: Nimm die Schlange und fürchte dich nicht vor ihr, Wir werden sie bald wieder zu einem Stab machen, wie sie in ihrem ersten Zustand war.",
+    "Und drücke deine Hand an deine Seite unter den Oberarm, so kommt sie weiß wie Schnee heraus, ohne Aussatz;",
+    "damit sie dir ein weiteres Zeichen sei."
+   ],
+   "text": "Allah sagte zu Musa: Nimm die Schlange und fürchte dich nicht vor ihr, Wir werden sie bald wieder zu einem Stab machen, wie sie in ihrem ersten Zustand war. Und drücke deine Hand an deine Seite unter den Oberarm, so kommt sie weiß wie Schnee heraus, ohne Aussatz; damit sie dir ein weiteres Zeichen sei.",
+   "backSentences": [
+    "Allah said to Musa: Take the snake and do not fear it, We will soon return it to a staff as it was in its first state.",
+    "And press your hand to your side under the upper arm, it will come out white like snow, without leprosy;",
+    "so that it be another sign for you."
+   ],
+   "backTranslation": "Allah said to Musa: Take the snake and do not fear it, We will soon return it to a staff as it was in its first state. And press your hand to your side under the upper arm, it will come out white like snow, without leprosy; so that it be another sign for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:23",
+   "ar": "فعلنا ذلك؛ لكي نريك - يا موسى - من أدلتنا الكبرى ما يدلُّ على قدرتنا، وعظيم سلطاننا، وصحة رسالتك.",
+   "sentences": [
+    "Wir haben dies getan;",
+    "damit Wir dir - Musa - von Unseren größten Beweisen zeigen, was auf Unsere Macht, Unsere gewaltige Herrschaft und die Richtigkeit deiner Botschaft hinweist."
+   ],
+   "text": "Wir haben dies getan; damit Wir dir - Musa - von Unseren größten Beweisen zeigen, was auf Unsere Macht, Unsere gewaltige Herrschaft und die Richtigkeit deiner Botschaft hinweist.",
+   "backSentences": [
+    "We did this;",
+    "so that We show you - Musa - of Our greatest proofs what indicates Our power, Our great authority and the truth of your message."
+   ],
+   "backTranslation": "We did this; so that We show you - Musa - of Our greatest proofs what indicates Our power, Our great authority and the truth of your message.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:24",
+   "ar": "اذهب - يا موسى - إلى فرعون؛ إنه قد تجاوز قدره وتمرَّد على ربه، فادعه إلى توحيد الله وعبادته.",
+   "sentences": [
+    "Geh - Musa - zu Pharao;",
+    "er hat sein Maß überschritten und sich gegen seinen Herrn aufgelehnt, so rufe ihn zum Tauhid Allahs und zu Seiner Anbetung."
+   ],
+   "text": "Geh - Musa - zu Pharao; er hat sein Maß überschritten und sich gegen seinen Herrn aufgelehnt, so rufe ihn zum Tauhid Allahs und zu Seiner Anbetung.",
+   "backSentences": [
+    "Go - Musa - to Pharaoh;",
+    "he has exceeded his measure and rebelled against his Lord, so call him to the oneness of Allah and His worship."
+   ],
+   "backTranslation": "Go - Musa - to Pharaoh; he has exceeded his measure and rebelled against his Lord, so call him to the oneness of Allah and His worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:25",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:26",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:27",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:28",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:29",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:30",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:31",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:32",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:33",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:34",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:35",
+   "ar": "قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق؛ ليفهموا كلامي. واجعل لي معينا من أهلي، هارون أخي. قَوِّني به وشدَّ به ظهري، وأشركه معي في النبوة وتبليغ الرسالة؛ كي ننزهك بالتسبيح كثيرًا، ونذكرك كثيرا فنحمدك. إنك كنت بنا بصيرًا، لا يخفى عليك شيء من أفعالنا.",
+   "sentences": [
+    "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache;",
+    "damit sie meine Rede verstehen.",
+    "Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder.",
+    "Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft;",
+    "damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen.",
+    "Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen."
+   ],
+   "text": "Musa sagte: Mein Herr, weite mir meine Brust und erleichtere mir meine Angelegenheit und löse meine Zunge mit deutlicher Sprache; damit sie meine Rede verstehen. Und mache mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Stärke mich durch ihn und festige durch ihn meinen Rücken, und lass ihn mit mir teilhaben am Prophetentum und an der Übermittlung der Botschaft; damit wir Dich oft durch den Lobpreis von allen Mängeln freisprechen und Deiner oft gedenken und Dich so rühmen. Du warst uns gegenüber stets sehend, nichts von unseren Taten bleibt Dir verborgen.",
+   "backSentences": [
+    "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech;",
+    "so that they understand my words.",
+    "And make for me a helper from my family, Harun, my brother.",
+    "Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message;",
+    "so that we may declare You free of all defects with praise often and remember You often and so extol You.",
+    "You were always seeing of us, nothing of our deeds is hidden from You."
+   ],
+   "backTranslation": "Musa said: My Lord, expand for me my chest and ease for me my affair and loosen my tongue with eloquent speech; so that they understand my words. And make for me a helper from my family, Harun, my brother. Strengthen me through him and fortify my back through him, and let him share with me in prophethood and in conveying the message; so that we may declare You free of all defects with praise often and remember You often and so extol You. You were always seeing of us, nothing of our deeds is hidden from You.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:36",
+   "ar": "قال الله: قد أعطيتك كل ما سألت يا موسى.",
+   "sentences": [
+    "Allah sagte: Ich habe dir alles gegeben, worum du gebeten hast, Musa."
+   ],
+   "text": "Allah sagte: Ich habe dir alles gegeben, worum du gebeten hast, Musa.",
+   "backSentences": [
+    "Allah said: I have given you everything you asked for, Musa."
+   ],
+   "backTranslation": "Allah said: I have given you everything you asked for, Musa.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:37",
+   "ar": "ولقد أنعمنا عليك - يا موسى - قبل هذه النعمة نعمة أخرى، حين كنت رضيعًا، فأنجيناك مِن بطش فرعون.",
+   "sentences": [
+    "Und Wir haben dir, Musa, vor dieser Gnade eine andere Gnade erwiesen, als du ein Säugling warst, und Wir haben dich vor der Gewalt Pharaos gerettet."
+   ],
+   "text": "Und Wir haben dir, Musa, vor dieser Gnade eine andere Gnade erwiesen, als du ein Säugling warst, und Wir haben dich vor der Gewalt Pharaos gerettet.",
+   "backSentences": [
+    "And We bestowed on you, Musa, before this favor another favor, when you were a nursing infant, and We saved you from the violence of Pharaoh."
+   ],
+   "backTranslation": "And We bestowed on you, Musa, before this favor another favor, when you were a nursing infant, and We saved you from the violence of Pharaoh.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:38",
+   "ar": "وذلك حين ألهمْنا أمَّك: أن ضعي ابنك موسى بعد ولادته في التابوت، ثم اطرحيه في النيل، فسوف يلقيه النيل على الساحل، فيأخذه فرعون عدوي وعدوه. وألقيت عليك محبة مني فصرت بذلك محبوبًا بين العباد، ولِتربى على عيني وفي حفظي. وفي الآية إثبات صفة العين لله - سبحانه وتعالى - كما يليق بجلاله وكماله.",
+   "sentences": [
+    "Und das war, als Wir deiner Mutter eingaben: Lege deinen Sohn Musa nach seiner Geburt in die Truhe, dann wirf sie in den Nil, so wird der Nil sie bald ans Ufer spülen, und Pharao, Mein Feind und sein Feind, wird ihn nehmen.",
+    "Und Ich legte Liebe von Mir auf dich, sodass du dadurch unter den Dienern beliebt wurdest, und damit du unter Meinem Auge und in Meiner Obhut aufwächst.",
+    "Und in dem Vers liegt die Bestätigung des Attributs des Auges für Allah - gepriesen und erhaben ist Er -, wie es Seiner Erhabenheit und Vollkommenheit gebührt."
+   ],
+   "text": "Und das war, als Wir deiner Mutter eingaben: Lege deinen Sohn Musa nach seiner Geburt in die Truhe, dann wirf sie in den Nil, so wird der Nil sie bald ans Ufer spülen, und Pharao, Mein Feind und sein Feind, wird ihn nehmen. Und Ich legte Liebe von Mir auf dich, sodass du dadurch unter den Dienern beliebt wurdest, und damit du unter Meinem Auge und in Meiner Obhut aufwächst. Und in dem Vers liegt die Bestätigung des Attributs des Auges für Allah - gepriesen und erhaben ist Er -, wie es Seiner Erhabenheit und Vollkommenheit gebührt.",
+   "backSentences": [
+    "And that was when We inspired your mother: Put your son Musa, after his birth, in the chest, then throw it into the Nile, and the Nile will soon cast it on the shore, and Pharaoh, My enemy and his enemy, will take him.",
+    "And I cast love from Me upon you, so that you became beloved among the servants, and so that you be raised under My eye and in My protection.",
+    "And in the verse is the affirmation of the attribute of the eye for Allah - glorified and exalted is He -, as befits His majesty and perfection."
+   ],
+   "backTranslation": "And that was when We inspired your mother: Put your son Musa, after his birth, in the chest, then throw it into the Nile, and the Nile will soon cast it on the shore, and Pharaoh, My enemy and his enemy, will take him. And I cast love from Me upon you, so that you became beloved among the servants, and so that you be raised under My eye and in My protection. And in the verse is the affirmation of the attribute of the eye for Allah - glorified and exalted is He -, as befits His majesty and perfection.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:39",
+   "ar": "وذلك حين ألهمْنا أمَّك: أن ضعي ابنك موسى بعد ولادته في التابوت، ثم اطرحيه في النيل، فسوف يلقيه النيل على الساحل، فيأخذه فرعون عدوي وعدوه. وألقيت عليك محبة مني فصرت بذلك محبوبًا بين العباد، ولِتربى على عيني وفي حفظي. وفي الآية إثبات صفة العين لله - سبحانه وتعالى - كما يليق بجلاله وكماله.",
+   "sentences": [
+    "Und das war, als Wir deiner Mutter eingaben: Lege deinen Sohn Musa nach seiner Geburt in die Truhe, dann wirf sie in den Nil, so wird der Nil sie bald ans Ufer spülen, und Pharao, Mein Feind und sein Feind, wird ihn nehmen.",
+    "Und Ich legte Liebe von Mir auf dich, sodass du dadurch unter den Dienern beliebt wurdest, und damit du unter Meinem Auge und in Meiner Obhut aufwächst.",
+    "Und in dem Vers liegt die Bestätigung des Attributs des Auges für Allah - gepriesen und erhaben ist Er -, wie es Seiner Erhabenheit und Vollkommenheit gebührt."
+   ],
+   "text": "Und das war, als Wir deiner Mutter eingaben: Lege deinen Sohn Musa nach seiner Geburt in die Truhe, dann wirf sie in den Nil, so wird der Nil sie bald ans Ufer spülen, und Pharao, Mein Feind und sein Feind, wird ihn nehmen. Und Ich legte Liebe von Mir auf dich, sodass du dadurch unter den Dienern beliebt wurdest, und damit du unter Meinem Auge und in Meiner Obhut aufwächst. Und in dem Vers liegt die Bestätigung des Attributs des Auges für Allah - gepriesen und erhaben ist Er -, wie es Seiner Erhabenheit und Vollkommenheit gebührt.",
+   "backSentences": [
+    "And that was when We inspired your mother: Put your son Musa, after his birth, in the chest, then throw it into the Nile, and the Nile will soon cast it on the shore, and Pharaoh, My enemy and his enemy, will take him.",
+    "And I cast love from Me upon you, so that you became beloved among the servants, and so that you be raised under My eye and in My protection.",
+    "And in the verse is the affirmation of the attribute of the eye for Allah - glorified and exalted is He -, as befits His majesty and perfection."
+   ],
+   "backTranslation": "And that was when We inspired your mother: Put your son Musa, after his birth, in the chest, then throw it into the Nile, and the Nile will soon cast it on the shore, and Pharaoh, My enemy and his enemy, will take him. And I cast love from Me upon you, so that you became beloved among the servants, and so that you be raised under My eye and in My protection. And in the verse is the affirmation of the attribute of the eye for Allah - glorified and exalted is He -, as befits His majesty and perfection.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:40",
+   "ar": "ومننَّا عليك حين تمشي أختك تتبعك ثم تقول لمن أخذوك: هل أدلكم على من يكفُله، ويرضعه لكم؟ فرددناك إلى أمِّك بعد ما صرتَ في أيدي فرعون؛ كي تطيب نفسها بسلامتك من الغرق والقتل، ولا تحزن على فَقْدك، وقتلت الرجل القبطي خطأ فنجيناك من غَمِّ فِعْلك وخوف القتل، وابتليناك ابتلاء، فخرجت خائفًا إلى أهل \"مدين\"، فمكثت سنين فيهم، ثم جئت من \"مدين\" في الموعد الذي قدَّرناه لإرسالك مجيئًا موافقًا لقدر الله وإرادته، والأمر كله لله تبارك وتعالى.",
+   "sentences": [
+    "Und Wir haben dir Gnade erwiesen, als deine Schwester ging und dir folgte und dann zu denen, die dich genommen hatten, sagte: Soll ich euch auf jemanden hinweisen, der für ihn sorgt und ihn für euch stillt?",
+    "Da brachten Wir dich zu deiner Mutter zurück, nachdem du in die Hände Pharaos geraten warst;",
+    "damit ihr Herz sich beruhigt über deine Rettung vor dem Ertrinken und dem Tod und sie nicht um deinen Verlust trauert; und du tötetest den koptischen Mann aus Versehen, da retteten Wir dich vor dem Kummer deiner Tat und der Furcht vor der Tötung, und Wir prüften dich mit einer Prüfung, da gingst du voller Furcht zu den Leuten von „Madyan“, und du bliebst Jahre unter ihnen, dann kamst du aus „Madyan“ zu der Zeit, die Wir für deine Sendung bestimmt hatten, ein Kommen im Einklang mit dem Ratschluss Allahs und Seinem Willen, und die ganze Angelegenheit gehört Allah, dem Segensreichen und Erhabenen."
+   ],
+   "text": "Und Wir haben dir Gnade erwiesen, als deine Schwester ging und dir folgte und dann zu denen, die dich genommen hatten, sagte: Soll ich euch auf jemanden hinweisen, der für ihn sorgt und ihn für euch stillt? Da brachten Wir dich zu deiner Mutter zurück, nachdem du in die Hände Pharaos geraten warst; damit ihr Herz sich beruhigt über deine Rettung vor dem Ertrinken und dem Tod und sie nicht um deinen Verlust trauert; und du tötetest den koptischen Mann aus Versehen, da retteten Wir dich vor dem Kummer deiner Tat und der Furcht vor der Tötung, und Wir prüften dich mit einer Prüfung, da gingst du voller Furcht zu den Leuten von „Madyan“, und du bliebst Jahre unter ihnen, dann kamst du aus „Madyan“ zu der Zeit, die Wir für deine Sendung bestimmt hatten, ein Kommen im Einklang mit dem Ratschluss Allahs und Seinem Willen, und die ganze Angelegenheit gehört Allah, dem Segensreichen und Erhabenen.",
+   "backSentences": [
+    "And We showed you favor when your sister was walking following you and then said to those who had taken you: Shall I direct you to someone who will take care of him and nurse him for you?",
+    "So We returned you to your mother after you had come into the hands of Pharaoh;",
+    "so that her soul be at ease through your safety from drowning and killing and she not grieve over losing you; and you killed the Coptic man by mistake, so We saved you from the distress of your act and the fear of being killed, and We tried you with a trial, so you went out afraid to the people of \"Madyan\", and you stayed years among them, then you came from \"Madyan\" at the time We had decreed for your mission, a coming in accord with the decree of Allah and His will, and the whole matter belongs to Allah, the Blessed and Exalted."
+   ],
+   "backTranslation": "And We showed you favor when your sister was walking following you and then said to those who had taken you: Shall I direct you to someone who will take care of him and nurse him for you? So We returned you to your mother after you had come into the hands of Pharaoh; so that her soul be at ease through your safety from drowning and killing and she not grieve over losing you; and you killed the Coptic man by mistake, so We saved you from the distress of your act and the fear of being killed, and We tried you with a trial, so you went out afraid to the people of \"Madyan\", and you stayed years among them, then you came from \"Madyan\" at the time We had decreed for your mission, a coming in accord with the decree of Allah and His will, and the whole matter belongs to Allah, the Blessed and Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:41",
+   "ar": "وأنعمتُ عليك - يا موسى - هذه النعم اجتباء مني لك، واختيارًا لرسالتي، والبلاغ عني، والقيام بأمري ونهيي.",
+   "sentences": [
+    "Und Ich habe dir, Musa, diese Gnaden erwiesen, als Erwählung von Mir für dich und als Auswahl für Meine Botschaft, die Übermittlung von Mir und das Einhalten Meines Gebots und Meines Verbots."
+   ],
+   "text": "Und Ich habe dir, Musa, diese Gnaden erwiesen, als Erwählung von Mir für dich und als Auswahl für Meine Botschaft, die Übermittlung von Mir und das Einhalten Meines Gebots und Meines Verbots.",
+   "backSentences": [
+    "And I bestowed on you, Musa, these favors as a choosing from Me for you, and a selection for My message, the conveying from Me, and the carrying out of My command and prohibition."
+   ],
+   "backTranslation": "And I bestowed on you, Musa, these favors as a choosing from Me for you, and a selection for My message, the conveying from Me, and the carrying out of My command and prohibition.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:42",
+   "ar": "اذهب - يا موسى - أنت وأخوك هارون بآياتي الدالة على ألوهيتي وكمال قدرتي وصدق رسالتك، ولا تَضْعُفا عن مداومة ذكري. اذهبا معًا إلى فرعون؛ إنه قد جاوز الحد في الكفر والظلم، فقولا له قولا لطيفًا؛ لعله يتذكر أو يخاف ربه.",
+   "sentences": [
+    "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken.",
+    "Geht beide zusammen zu Pharao;",
+    "er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort;",
+    "vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn."
+   ],
+   "text": "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken. Geht beide zusammen zu Pharao; er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort; vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn.",
+   "backSentences": [
+    "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me.",
+    "Go together to Pharaoh;",
+    "he has exceeded the limit in disbelief and injustice, so speak to him a gentle word;",
+    "perhaps he will remember or fear his Lord."
+   ],
+   "backTranslation": "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me. Go together to Pharaoh; he has exceeded the limit in disbelief and injustice, so speak to him a gentle word; perhaps he will remember or fear his Lord.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:43",
+   "ar": "اذهب - يا موسى - أنت وأخوك هارون بآياتي الدالة على ألوهيتي وكمال قدرتي وصدق رسالتك، ولا تَضْعُفا عن مداومة ذكري. اذهبا معًا إلى فرعون؛ إنه قد جاوز الحد في الكفر والظلم، فقولا له قولا لطيفًا؛ لعله يتذكر أو يخاف ربه.",
+   "sentences": [
+    "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken.",
+    "Geht beide zusammen zu Pharao;",
+    "er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort;",
+    "vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn."
+   ],
+   "text": "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken. Geht beide zusammen zu Pharao; er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort; vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn.",
+   "backSentences": [
+    "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me.",
+    "Go together to Pharaoh;",
+    "he has exceeded the limit in disbelief and injustice, so speak to him a gentle word;",
+    "perhaps he will remember or fear his Lord."
+   ],
+   "backTranslation": "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me. Go together to Pharaoh; he has exceeded the limit in disbelief and injustice, so speak to him a gentle word; perhaps he will remember or fear his Lord.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:44",
+   "ar": "اذهب - يا موسى - أنت وأخوك هارون بآياتي الدالة على ألوهيتي وكمال قدرتي وصدق رسالتك، ولا تَضْعُفا عن مداومة ذكري. اذهبا معًا إلى فرعون؛ إنه قد جاوز الحد في الكفر والظلم، فقولا له قولا لطيفًا؛ لعله يتذكر أو يخاف ربه.",
+   "sentences": [
+    "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken.",
+    "Geht beide zusammen zu Pharao;",
+    "er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort;",
+    "vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn."
+   ],
+   "text": "Geh, Musa, du und dein Bruder Harun, mit Meinen Zeichen, die auf Meine Göttlichkeit, die Vollkommenheit Meiner Macht und die Wahrhaftigkeit deiner Botschaft hinweisen, und werdet nicht schwach darin, Meiner stets zu gedenken. Geht beide zusammen zu Pharao; er hat das Maß im Unglauben und in der Ungerechtigkeit überschritten, so sprecht zu ihm ein sanftes Wort; vielleicht lässt er sich ermahnen oder fürchtet seinen Herrn.",
+   "backSentences": [
+    "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me.",
+    "Go together to Pharaoh;",
+    "he has exceeded the limit in disbelief and injustice, so speak to him a gentle word;",
+    "perhaps he will remember or fear his Lord."
+   ],
+   "backTranslation": "Go, Musa, you and your brother Harun, with My signs that indicate My divinity, the perfection of My power and the truth of your message, and do not become weak in persisting in remembering Me. Go together to Pharaoh; he has exceeded the limit in disbelief and injustice, so speak to him a gentle word; perhaps he will remember or fear his Lord.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:45",
+   "ar": "قال موسى وهارون: ربنا إننا نخاف أن يعاجلنا بالعقوبة، أو أن يتمرد على الحق فلا يقبله.",
+   "sentences": [
+    "Musa und Harun sagten: Unser Herr, wir fürchten, dass er uns schnell mit Strafe überfällt oder dass er sich gegen die Wahrheit auflehnt und sie nicht annimmt."
+   ],
+   "text": "Musa und Harun sagten: Unser Herr, wir fürchten, dass er uns schnell mit Strafe überfällt oder dass er sich gegen die Wahrheit auflehnt und sie nicht annimmt.",
+   "backSentences": [
+    "Musa and Harun said: Our Lord, we fear that he will hasten to punish us or that he will rebel against the truth and not accept it."
+   ],
+   "backTranslation": "Musa and Harun said: Our Lord, we fear that he will hasten to punish us or that he will rebel against the truth and not accept it.",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:46",
+   "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
+   "sentences": [
+    "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao;",
+    "denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt.",
+    "Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet."
+   ],
+   "text": "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao; denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt. Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet.",
+   "backSentences": [
+    "Allah said to Musa and Harun: Do not fear Pharaoh;",
+    "for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
+    "Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law."
+   ],
+   "backTranslation": "Allah said to Musa and Harun: Do not fear Pharaoh; for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:47",
+   "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
+   "sentences": [
+    "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao;",
+    "denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt.",
+    "Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet."
+   ],
+   "text": "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao; denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt. Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet.",
+   "backSentences": [
+    "Allah said to Musa and Harun: Do not fear Pharaoh;",
+    "for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
+    "Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law."
+   ],
+   "backTranslation": "Allah said to Musa and Harun: Do not fear Pharaoh; for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:48",
+   "ar": "قال الله لموسى وهارون: لا تخافا من فرعون؛ فإنني معكما أسمع كلامكما وأرى أفعالكما، فاذهبا إليه وقولا له: إننا رسولان إليك من ربك أن أطلق بني إسرائيل، ولا تكلِّفهم ما لا يطيقون من الأعمال، قد أتيناك بدلالة معجزة من ربك تدل على صدقنا في دعوتنا، والسلامة من عذاب الله تعالى لمن اتبع هداه. إن ربك قد أوحى إلينا أن عذابه على مَن كذَّب وأعرض عن دعوته وشريعته.",
+   "sentences": [
+    "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao;",
+    "denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt.",
+    "Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet."
+   ],
+   "text": "Allah sagte zu Musa und Harun: Fürchtet euch nicht vor Pharao; denn Ich bin mit euch beiden, Ich höre eure Rede und sehe eure Taten; so geht zu ihm und sprecht zu ihm: Wir sind zwei Gesandte zu dir von deinem Herrn, dass du die Kinder Israels freilässt und ihnen nicht auferlegst, was sie an Arbeit nicht ertragen können; wir haben dir ein Zeichen als Wunder von deinem Herrn gebracht, das auf unsere Wahrhaftigkeit in unserem Ruf hinweist, und Sicherheit vor der Strafe Allahs, des Erhabenen, für den, der Seiner Rechtleitung folgt. Dein Herr hat uns offenbart, dass Seine Strafe über den kommt, der leugnet und sich von Seinem Ruf und Seinem Gesetz abwendet.",
+   "backSentences": [
+    "Allah said to Musa and Harun: Do not fear Pharaoh;",
+    "for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance.",
+    "Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law."
+   ],
+   "backTranslation": "Allah said to Musa and Harun: Do not fear Pharaoh; for I am with you both, I hear your speech and see your deeds; so go to him and say to him: We are two messengers to you from your Lord, that you release the Children of Israel and not burden them with work they cannot bear; we have brought you a miraculous sign from your Lord that indicates our truthfulness in our call, and safety from the punishment of Allah, the Exalted, for whoever follows His guidance. Your Lord has revealed to us that His punishment is upon whoever denies and turns away from His call and His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:49",
+   "ar": "قال فرعون لهما: فمَن ربكما يا موسى؟",
+   "sentences": [
+    "Pharao sagte zu den beiden: Wer ist denn euer Herr, Musa?"
+   ],
+   "text": "Pharao sagte zu den beiden: Wer ist denn euer Herr, Musa?",
+   "backSentences": [
+    "Pharaoh said to them both: Who then is your Lord, Musa?"
+   ],
+   "backTranslation": "Pharaoh said to them both: Who then is your Lord, Musa?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:50",
+   "ar": "قال له موسى: ربنا الذي أعطى كل شيء خَلْقَه اللائق به على حسن صنعه، ثم هدى كل مخلوق إلى الانتفاع بما خلقه الله له.",
+   "sentences": [
+    "Musa sagte zu ihm: (rabbuna lladhi a'ta kulla shay'in khalqahu), das ihm gebührt, in der Schönheit Seines Werkes, dann leitete Er jedes Geschöpf zum Nutzen dessen, wofür Allah es erschaffen hat."
+   ],
+   "text": "Musa sagte zu ihm: (rabbuna lladhi a'ta kulla shay'in khalqahu), das ihm gebührt, in der Schönheit Seines Werkes, dann leitete Er jedes Geschöpf zum Nutzen dessen, wofür Allah es erschaffen hat.",
+   "backSentences": [
+    "Musa said to him: (rabbuna lladhi a'ta kulla shay'in khalqahu), that which befits it, in the beauty of His work, then He guided every creature to benefit from what Allah created it for."
+   ],
+   "backTranslation": "Musa said to him: (rabbuna lladhi a'ta kulla shay'in khalqahu), that which befits it, in the beauty of His work, then He guided every creature to benefit from what Allah created it for.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "termExceptions": {
+    "m.rabb": "«ربنا» is inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "20:50",
+     "ar": "ربنا الذي أعطى كل شيء خَلْقَه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:51",
+   "ar": "قال فرعون لموسى: فما شأن الأمم السابقة؟ وما خبر القرون الماضية، فقد سبقونا إلى الإنكار والكفر؟",
+   "sentences": [
+    "Pharao sagte zu Musa: Wie steht es denn um die früheren Völker?",
+    "Und was ist mit den vergangenen Generationen, denn sie sind uns in Verleugnung und Unglauben vorausgegangen?"
+   ],
+   "text": "Pharao sagte zu Musa: Wie steht es denn um die früheren Völker? Und was ist mit den vergangenen Generationen, denn sie sind uns in Verleugnung und Unglauben vorausgegangen?",
+   "backSentences": [
+    "Pharaoh said to Musa: And what is the state of the earlier nations?",
+    "And what is the account of the past generations, for they preceded us in denial and disbelief?"
+   ],
+   "backTranslation": "Pharaoh said to Musa: And what is the state of the earlier nations? And what is the account of the past generations, for they preceded us in denial and disbelief?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:52",
+   "ar": "قال موسى لفرعون: عِلْمُ تلك القرون فيما فَعَلَت من ذلك عند ربي في اللوح المحفوظ، ولا عِلْمَ لي به، لا يضل ربي في أفعاله وأحكامه، ولا ينسى شيئًا ممَّا علمه منها.",
+   "sentences": [
+    "Musa sagte zu Pharao: Das Wissen über jene Generationen in dem, was sie davon getan haben, ist bei meinem Herrn in der wohlverwahrten Tafel, und ich habe kein Wissen darüber; mein Herr irrt nicht in Seinen Taten und Urteilen und vergisst nichts von dem, was Er davon gewusst hat."
+   ],
+   "text": "Musa sagte zu Pharao: Das Wissen über jene Generationen in dem, was sie davon getan haben, ist bei meinem Herrn in der wohlverwahrten Tafel, und ich habe kein Wissen darüber; mein Herr irrt nicht in Seinen Taten und Urteilen und vergisst nichts von dem, was Er davon gewusst hat.",
+   "backSentences": [
+    "Musa said to Pharaoh: The knowledge of those generations, of what they did of that, is with my Lord in the preserved tablet, and I have no knowledge of it; my Lord does not err in His acts and judgments, and does not forget anything of what He knew of them."
+   ],
+   "backTranslation": "Musa said to Pharaoh: The knowledge of those generations, of what they did of that, is with my Lord in the preserved tablet, and I have no knowledge of it; my Lord does not err in His acts and judgments, and does not forget anything of what He knew of them.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:53",
+   "ar": "هو الذي جعل لكم الأرض ميسَّرة للانتفاع بها، وجعل لكم فيها طرقًا كثيرة، وأنزل من السماء مطرًا، فأخرج به أنواعًا مختلفة من النبات.",
+   "sentences": [
+    "Er ist es, der euch die Erde zum Nutzen bereitet und euch darauf viele Wege gemacht hat und Regen vom Himmel herabsandte und damit verschiedene Arten von Pflanzen hervorbrachte."
+   ],
+   "text": "Er ist es, der euch die Erde zum Nutzen bereitet und euch darauf viele Wege gemacht hat und Regen vom Himmel herabsandte und damit verschiedene Arten von Pflanzen hervorbrachte.",
+   "backSentences": [
+    "It is He who made the earth easy for you to benefit from, and made for you many roads on it, and sent down rain from the sky, and brought forth with it various kinds of plants."
+   ],
+   "backTranslation": "It is He who made the earth easy for you to benefit from, and made for you many roads on it, and sent down rain from the sky, and brought forth with it various kinds of plants.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:54",
+   "ar": "كلوا - أيها الناس - من طيبات ما أنبتنا لكم، وارعوا حيواناتكم وبهائمكم. إن في كل ما ذُكر لَعلامات على قدرة الله، ودعوة لوحدانيته وإفراده بالعبادة، لذوي العقول السليمة.",
+   "sentences": [
+    "Esst - ihr Menschen - von den guten Dingen dessen, was Wir euch haben wachsen lassen, und lasst eure Tiere und euer Vieh weiden.",
+    "Gewiss, in allem, was erwähnt wurde, sind Zeichen für die Macht Allahs und ein Ruf zu Seiner Einzigkeit und dazu, Ihn in der Anbetung allein zu nennen, für die Besitzer gesunden Verstandes."
+   ],
+   "text": "Esst - ihr Menschen - von den guten Dingen dessen, was Wir euch haben wachsen lassen, und lasst eure Tiere und euer Vieh weiden. Gewiss, in allem, was erwähnt wurde, sind Zeichen für die Macht Allahs und ein Ruf zu Seiner Einzigkeit und dazu, Ihn in der Anbetung allein zu nennen, für die Besitzer gesunden Verstandes.",
+   "backSentences": [
+    "Eat - O people - of the good things of what We have caused to grow for you, and pasture your animals and livestock.",
+    "Indeed, in all that was mentioned are signs of the power of Allah and a call to His oneness and to single Him out in worship, for those of sound minds."
+   ],
+   "backTranslation": "Eat - O people - of the good things of what We have caused to grow for you, and pasture your animals and livestock. Indeed, in all that was mentioned are signs of the power of Allah and a call to His oneness and to single Him out in worship, for those of sound minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:55",
+   "ar": "من الأرض خَلَقْناكم - أيها الناس -، وفيها نعيدكم بعد الموت، ومنها نخرجكم أحياء مرة أخرى للحساب والجزاء.",
+   "sentences": [
+    "Aus der Erde haben Wir euch erschaffen - ihr Menschen -, und in sie bringen Wir euch nach dem Tod zurück, und aus ihr bringen Wir euch noch einmal lebendig hervor zur Abrechnung und Vergeltung."
+   ],
+   "text": "Aus der Erde haben Wir euch erschaffen - ihr Menschen -, und in sie bringen Wir euch nach dem Tod zurück, und aus ihr bringen Wir euch noch einmal lebendig hervor zur Abrechnung und Vergeltung.",
+   "backSentences": [
+    "From the earth We created you - O people -, and into it We return you after death, and from it We bring you out alive another time for reckoning and recompense."
+   ],
+   "backTranslation": "From the earth We created you - O people -, and into it We return you after death, and from it We bring you out alive another time for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:56",
+   "ar": "ولقد أرينا فرعون أدلتنا وحججنا جميعها، الدالة على ألوهيتنا وقدرتنا وصِدْقِ رسالة موسى فكذَّب بها، وامتنع عن قَبول الحق.",
+   "sentences": [
+    "Und Wir haben Pharao alle Unsere Beweise und Argumente gezeigt, die auf Unsere Göttlichkeit, Unsere Macht und die Wahrhaftigkeit der Botschaft Musas hinweisen, doch er verleugnete sie und weigerte sich, die Wahrheit anzunehmen."
+   ],
+   "text": "Und Wir haben Pharao alle Unsere Beweise und Argumente gezeigt, die auf Unsere Göttlichkeit, Unsere Macht und die Wahrhaftigkeit der Botschaft Musas hinweisen, doch er verleugnete sie und weigerte sich, die Wahrheit anzunehmen.",
+   "backSentences": [
+    "And We showed Pharaoh all Our proofs and arguments, which indicate Our divinity, Our power and the truth of the message of Musa, but he denied them and refused to accept the truth."
+   ],
+   "backTranslation": "And We showed Pharaoh all Our proofs and arguments, which indicate Our divinity, Our power and the truth of the message of Musa, but he denied them and refused to accept the truth.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:57",
+   "ar": "قال فرعون: هل جئتنا - يا موسى - لتخرجنا من ديارنا بسحرك هذا؟",
+   "sentences": [
+    "Pharao sagte: Bist du zu uns gekommen - Musa -, um uns mit diesem deinem Zauber aus unseren Wohnstätten zu vertreiben?"
+   ],
+   "text": "Pharao sagte: Bist du zu uns gekommen - Musa -, um uns mit diesem deinem Zauber aus unseren Wohnstätten zu vertreiben?",
+   "backSentences": [
+    "Pharaoh said: Have you come to us - Musa - to drive us out of our homes with this magic of yours?"
+   ],
+   "backTranslation": "Pharaoh said: Have you come to us - Musa - to drive us out of our homes with this magic of yours?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:58",
+   "ar": "فسوف نأتيك بسحر مثل سحرك، فاجعل بيننا وبينك موعدًا محددًا، لا نخلفه نحن ولا تخلفه أنت، في مكان مستوٍ معتدل بيننا وبينك.",
+   "sentences": [
+    "So werden wir dir bald Zauber wie deinen Zauber bringen; setze also zwischen uns und dir einen bestimmten Termin fest, den weder wir noch du versäumen, an einem ebenen, gleichmäßigen Ort zwischen uns und dir."
+   ],
+   "text": "So werden wir dir bald Zauber wie deinen Zauber bringen; setze also zwischen uns und dir einen bestimmten Termin fest, den weder wir noch du versäumen, an einem ebenen, gleichmäßigen Ort zwischen uns und dir.",
+   "backSentences": [
+    "So we will soon bring you magic like your magic; set, then, between us and you a fixed appointment which neither we nor you will break, in a level, even place between us and you."
+   ],
+   "backTranslation": "So we will soon bring you magic like your magic; set, then, between us and you a fixed appointment which neither we nor you will break, in a level, even place between us and you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:59",
+   "ar": "قال موسى لفرعون: موعدكم للاجتماع يوم العيد، حين يتزيَّن الناس، ويجتمعون من كل فج وناحية وقت الضحى.",
+   "sentences": [
+    "Musa sagte zu Pharao: Euer Termin für die Zusammenkunft ist der Festtag, wenn die Menschen sich schmücken und von jedem Weg und jeder Gegend zusammenkommen, zur Vormittagszeit."
+   ],
+   "text": "Musa sagte zu Pharao: Euer Termin für die Zusammenkunft ist der Festtag, wenn die Menschen sich schmücken und von jedem Weg und jeder Gegend zusammenkommen, zur Vormittagszeit.",
+   "backSentences": [
+    "Musa said to Pharaoh: Your appointment for the gathering is the day of the festival, when the people adorn themselves and gather from every path and region, at mid-morning."
+   ],
+   "backTranslation": "Musa said to Pharaoh: Your appointment for the gathering is the day of the festival, when the people adorn themselves and gather from every path and region, at mid-morning.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:60",
+   "ar": "فأدبر فرعون معرضًا عما أتاه به موسى من الحق، فجمع سحرته، ثم جاء بعد ذلك لموعد الاجتماع.",
+   "sentences": [
+    "Da wandte Pharao sich ab, indem er sich von der Wahrheit abkehrte, die Musa ihm gebracht hatte, und versammelte seine Zauberer, dann kam er danach zum Termin der Zusammenkunft."
+   ],
+   "text": "Da wandte Pharao sich ab, indem er sich von der Wahrheit abkehrte, die Musa ihm gebracht hatte, und versammelte seine Zauberer, dann kam er danach zum Termin der Zusammenkunft.",
+   "backSentences": [
+    "So Pharaoh turned away, turning from the truth that Musa had brought him, and gathered his magicians, then came after that to the appointment of the gathering."
+   ],
+   "backTranslation": "So Pharaoh turned away, turning from the truth that Musa had brought him, and gathered his magicians, then came after that to the appointment of the gathering.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:61",
+   "ar": "قال موسى لسحرة فرعون يعظهم: احذروا، لا تختلقوا على الله الكذب، فيستأصلكم بعذاب مِن عنده ويُبيدكم، وقد خسر من اختلق على الله كذبًا.",
+   "sentences": [
+    "Musa sagte zu den Zauberern Pharaos und ermahnte sie: Hütet euch, erdichtet gegen Allah keine Lüge, sonst rottet Er euch mit einer Strafe von Ihm aus und vernichtet euch; und es hat verloren, wer gegen Allah eine Lüge erdichtet hat."
+   ],
+   "text": "Musa sagte zu den Zauberern Pharaos und ermahnte sie: Hütet euch, erdichtet gegen Allah keine Lüge, sonst rottet Er euch mit einer Strafe von Ihm aus und vernichtet euch; und es hat verloren, wer gegen Allah eine Lüge erdichtet hat.",
+   "backSentences": [
+    "Musa said to the magicians of Pharaoh, admonishing them: Beware, do not fabricate a lie against Allah, or He will uproot you with a punishment from Him and destroy you; and he has lost who fabricated a lie against Allah."
+   ],
+   "backTranslation": "Musa said to the magicians of Pharaoh, admonishing them: Beware, do not fabricate a lie against Allah, or He will uproot you with a punishment from Him and destroy you; and he has lost who fabricated a lie against Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:62",
+   "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
+   "sentences": [
+    "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal;",
+    "damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang."
+   ],
+   "text": "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal; damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang.",
+   "backSentences": [
+    "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once;",
+    "so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him."
+   ],
+   "backTranslation": "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:63",
+   "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
+   "sentences": [
+    "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal;",
+    "damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang."
+   ],
+   "text": "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal; damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang.",
+   "backSentences": [
+    "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once;",
+    "so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him."
+   ],
+   "backTranslation": "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:64",
+   "ar": "فتجاذب السحرة أمرهم بينهم وتحادثوا سرًا، قالوا: إن موسى وهارون ساحران يريدان أن يخرجاكم من بلادكم بسحرهما، ويذهبا بطريقة السحر العظيمة التي أنتم عليها، فأحكموا كيدكم، واعزموا عليه من غير اختلاف بينكم، ثم ائتوا صفًا واحدًا، وألقوا ما في أيديكم مرة واحدة؛ لتَبْهَروا الأبصار، وتغلبوا سحر موسى وأخيه، وقد ظفر بحاجته اليوم مَن علا على صاحبه، فغلبه وقهره.",
+   "sentences": [
+    "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal;",
+    "damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang."
+   ],
+   "text": "Da stritten die Zauberer untereinander über ihre Angelegenheit und redeten heimlich, sie sagten: Musa und Harun sind zwei Zauberer, die euch mit ihrem Zauber aus eurem Land vertreiben und eure großartige Zauberweise, auf der ihr seid, beseitigen wollen; so festigt eure List und entschließt euch dazu ohne Uneinigkeit untereinander, dann kommt in einer einzigen Reihe und werft, was in euren Händen ist, auf einmal; damit ihr die Blicke blendet und den Zauber Musas und seines Bruders besiegt; und heute hat sein Ziel erreicht, wer über seinen Gegner die Oberhand gewann, ihn besiegte und bezwang.",
+   "backSentences": [
+    "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once;",
+    "so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him."
+   ],
+   "backTranslation": "Then the magicians disputed among themselves about their affair and talked secretly, they said: Musa and Harun are two magicians who want to drive you out of your land with their magic and do away with your great way of magic that you follow; so firm up your scheme and resolve on it without disagreement among you, then come in a single row and throw what is in your hands all at once; so that you dazzle the eyes and overcome the magic of Musa and his brother; and today he has attained his aim who gained the upper hand over his opponent, defeating and overpowering him.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:65",
+   "ar": "قال السحرة: يا موسى إما أن تلقي عصاك أولا وإما أن نبدأ نحن فنلقي ما معنا.",
+   "sentences": [
+    "Die Zauberer sagten: Musa, entweder wirfst du deinen Stab zuerst, oder wir beginnen und werfen, was wir haben."
+   ],
+   "text": "Die Zauberer sagten: Musa, entweder wirfst du deinen Stab zuerst, oder wir beginnen und werfen, was wir haben.",
+   "backSentences": [
+    "The magicians said: Musa, either you throw your staff first, or we begin and throw what we have."
+   ],
+   "backTranslation": "The magicians said: Musa, either you throw your staff first, or we begin and throw what we have.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:66",
+   "ar": "قال لهم موسى: بل ألقُوا أنتم ما معكم أولا فألقَوا حبالهم وعصيَّهم، فتخيل موسى مِن قوة سحرهم أنها حيات تسعى، فشعر موسى في نفسه بالخوف.",
+   "sentences": [
+    "Musa sagte zu ihnen: Nein, werft ihr zuerst, was ihr habt; da warfen sie ihre Seile und Stöcke, und Musa kam es wegen der Stärke ihres Zaubers vor, als wären sie Schlangen, die sich regen, und Musa empfand in sich Furcht."
+   ],
+   "text": "Musa sagte zu ihnen: Nein, werft ihr zuerst, was ihr habt; da warfen sie ihre Seile und Stöcke, und Musa kam es wegen der Stärke ihres Zaubers vor, als wären sie Schlangen, die sich regen, und Musa empfand in sich Furcht.",
+   "backSentences": [
+    "Musa said to them: Rather, you throw first what you have; so they threw their ropes and staffs, and it seemed to Musa, because of the strength of their magic, that they were snakes moving, and Musa felt fear within himself."
+   ],
+   "backTranslation": "Musa said to them: Rather, you throw first what you have; so they threw their ropes and staffs, and it seemed to Musa, because of the strength of their magic, that they were snakes moving, and Musa felt fear within himself.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:20:67",
+   "ar": "قال لهم موسى: بل ألقُوا أنتم ما معكم أولا فألقَوا حبالهم وعصيَّهم، فتخيل موسى مِن قوة سحرهم أنها حيات تسعى، فشعر موسى في نفسه بالخوف.",
+   "sentences": [
+    "Musa sagte zu ihnen: Nein, werft ihr zuerst, was ihr habt; da warfen sie ihre Seile und Stöcke, und Musa kam es wegen der Stärke ihres Zaubers vor, als wären sie Schlangen, die sich regen, und Musa empfand in sich Furcht."
+   ],
+   "text": "Musa sagte zu ihnen: Nein, werft ihr zuerst, was ihr habt; da warfen sie ihre Seile und Stöcke, und Musa kam es wegen der Stärke ihres Zaubers vor, als wären sie Schlangen, die sich regen, und Musa empfand in sich Furcht.",
+   "backSentences": [
+    "Musa said to them: Rather, you throw first what you have; so they threw their ropes and staffs, and it seemed to Musa, because of the strength of their magic, that they were snakes moving, and Musa felt fear within himself."
+   ],
+   "backTranslation": "Musa said to them: Rather, you throw first what you have; so they threw their ropes and staffs, and it seemed to Musa, because of the strength of their magic, that they were snakes moving, and Musa felt fear within himself.",
+   "glossaryTerms": [
+    "m.musa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
