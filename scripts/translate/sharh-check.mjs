@@ -117,6 +117,17 @@ function weights(toks) {
   return w
 }
 const padded = (ws) => ` ${ws.join(' ')} `
+/** The first word of a run as the hadith may spell it with a conjunction (decision 92): «أي», «فأي» and «وأي» read alike. Only the first word, only ف or و, only at matching. */
+export function conjunctionForms(w) {
+  const base = /^[فو]./.test(w) && w.length > 2 ? w.slice(1) : w
+  return [...new Set([w, base, `ف${base}`, `و${base}`])]
+}
+/** Does the padded hadith string HS hold the words ws together, the first word read with or without a leading ف or و? */
+export function holdsRun(HS, ws) {
+  if (!ws.length) return false
+  const rest = ws.slice(1)
+  return conjunctionForms(ws[0]).some((f) => HS.includes(padded([f, ...rest])))
+}
 
 // --- the indexes: the Quran, and every HadeethEnc Arabic text ----------------------------------------------------
 let quranIdx = null
@@ -267,7 +278,7 @@ const AYAH_DELIM = new Set(['﴿', '{'])
 export async function analyse(ar, hadithId, ownText = null) {
   const idx = await hadithIndex()
   const HS = ownText != null ? padded(tokens(ownText).map((t) => t.w)) : (idx.texts.get(String(hadithId))?.s ?? '  ')
-  const inOwn = (ws) => ws.length > 0 && HS.includes(padded(ws))
+  const inOwn = (ws) => ws.length > 0 && holdsRun(HS, ws)
   const out = []
   for (const p of paragraphsOf(ar)) {
     const sents = sentencesWithOffsets(p)
@@ -328,7 +339,7 @@ export async function analyse(ar, hadithId, ownText = null) {
         let i = 0
         while (i < seg.length) {
           let L = 0
-          while (i + L < seg.length && HS.includes(padded(seg.slice(i, i + L + 1).map((t) => t.w)))) L++
+          while (i + L < seg.length && holdsRun(HS, seg.slice(i, i + L + 1).map((t) => t.w))) L++
           let a = i
           let b = i + L - 1
           while (a <= b && wt[a] === 0) a++
@@ -369,12 +380,17 @@ export async function analyse(ar, hadithId, ownText = null) {
   }
   return out
 }
-/** The longest run of the words ws found together in the hadith string HS, counted by weight. */
-function maxRun(ws, wt, HS) {
+/** The longest run of the words ws found together in the hadith string HS, counted by weight. Decision 92 folds the
+ *  conjunction on the first word of the quoted span only (i = 0). Review 5: folded at the start of a run inside the
+ *  quote, three words were enough to pass another narration as the hadith's own words («…بي، فمن رآني في النوم فقد
+ *  رآني» against «من رآني في المنام», 4192; «وفي رواية: …ثم يقومون فيصلون ولا يتوضئون», 8394; «خذ من كل حالم دينارًا»,
+ *  64632). Inside the quote the words match as they are. */
+export function maxRun(ws, wt, HS) {
   let best = 0
   for (let i = 0; i < ws.length; i++) {
     let L = 0
-    while (i + L < ws.length && HS.includes(padded(ws.slice(i, i + L + 1)))) L++
+    const holds = (run) => (i === 0 ? holdsRun(HS, run) : HS.includes(padded(run)))
+    while (i + L < ws.length && holds(ws.slice(i, i + L + 1))) L++
     best = Math.max(best, wt.slice(i, i + L).reduce((a, b) => a + b, 0))
   }
   return best
