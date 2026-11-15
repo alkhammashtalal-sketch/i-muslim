@@ -1,0 +1,1670 @@
+{
+ "lang": "tl",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Filipino (Tagalog) by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Filipino (Tagalog) has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 471,
+  "rows": 942
+ },
+ "rows": [
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Nagkaroon sa ḥadīth na ito ng dalawang salaysay, at ang lumilitaw mula sa daloy ay na dalawang pangyayari ang mga ito, hindi isang pangyayari.",
+    "Ang una: na isang lalaki ang pumunta sa Propeta ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayuno ng isang buwan na nakaatang dito, kaya babayaran ba niya ito para sa kanya?",
+    "At ang ikalawang salaysay: na isang babae ang pumunta sa kanya ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayunong ipinanata na nakaatang dito: mag-aayuno ba siya para rito?",
+    "Kaya nagbigay siya ng fatwā sa kanilang dalawa na bayaran ang pag-aayuno na nakaatang sa mga magulang nila, pagkatapos ay nagbigay siya sa kanila ng isang halimbawang nagpapalapit sa kanila sa kahulugan at nagdaragdag sa paglilinaw.",
+    "At iyon ay na kung may utang ang mga magulang nila sa isang tao, babayaran ba nila ito para sa mga ito?",
+    "Kaya sinabi nila: Oo.",
+    "Kaya ipinabatid niya sa kanilang dalawa na ang pag-aayunong ito ay utang kay Allah na nakaatang sa mga magulang nila; kaya kung ang utang sa tao ay binabayaran, ang utang kay Allah ay higit na karapat-dapat na bayaran."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Nagkaroon sa ḥadīth na ito ng dalawang salaysay, at ang lumilitaw mula sa daloy ay na dalawang pangyayari ang mga ito, hindi isang pangyayari.\n\nAng una: na isang lalaki ang pumunta sa Propeta ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayuno ng isang buwan na nakaatang dito, kaya babayaran ba niya ito para sa kanya?\n\nAt ang ikalawang salaysay: na isang babae ang pumunta sa kanya ﷺ at ipinabatid sa kanya na namatay ang ina niya at may pag-aayunong ipinanata na nakaatang dito: mag-aayuno ba siya para rito?\n\nKaya nagbigay siya ng fatwā sa kanilang dalawa na bayaran ang pag-aayuno na nakaatang sa mga magulang nila, pagkatapos ay nagbigay siya sa kanila ng isang halimbawang nagpapalapit sa kanila sa kahulugan at nagdaragdag sa paglilinaw.\n\nAt iyon ay na kung may utang ang mga magulang nila sa isang tao, babayaran ba nila ito para sa mga ito? Kaya sinabi nila: Oo.\n\nKaya ipinabatid niya sa kanilang dalawa na ang pag-aayunong ito ay utang kay Allah na nakaatang sa mga magulang nila; kaya kung ang utang sa tao ay binabayaran, ang utang kay Allah ay higit na karapat-dapat na bayaran.",
+   "backSentences": [
+    "There occurred in this hadith two narrations, and what appears from the flow is that these are two events, not one event.",
+    "The first: that a man came to the Prophet ﷺ and informed him that his mother died and there is a fasting of one month placed upon her, so will he pay it for her?",
+    "And the second narration: that a woman came to him ﷺ and informed him that her mother died and there is a vowed fasting placed upon her: will she fast for her?",
+    "So he gave a fatwa to the two of them to pay the fasting that is placed upon their parents, then he gave them an example that brings them near to the meaning and adds to the clarification.",
+    "And that is that if their parents had a debt to a person, would they pay it for them?",
+    "So they said: Yes.",
+    "So he informed the two of them that this fasting is a debt to Allah placed upon their parents; so if the debt to a person is paid, the debt to Allah is more deserving to be paid."
+   ],
+   "backTranslation": "There occurred in this hadith two narrations, and what appears from the flow is that these are two events, not one event. The first: that a man came to the Prophet ﷺ and informed him that his mother died and there is a fasting of one month placed upon her, so will he pay it for her? And the second narration: that a woman came to him ﷺ and informed him that her mother died and there is a vowed fasting placed upon her: will she fast for her? So he gave a fatwa to the two of them to pay the fasting that is placed upon their parents, then he gave them an example that brings them near to the meaning and adds to the clarification. And that is that if their parents had a debt to a person, would they pay it for them? So they said: Yes. So he informed the two of them that this fasting is a debt to Allah placed upon their parents; so if the debt to a person is paid, the debt to Allah is more deserving to be paid.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Nauunawaan mula sa unang salaysay: ang pagbabayad ng pag-aayuno para sa patay, maging ito man ay panata o obligado mula sa orihinal na batas.",
+    "Ang ikalawang salaysay: nagpapatunay sa pagbabayad ng ipinanatang pag-aayuno para sa patay.",
+    "Ang kagandahan ng pagtuturo ng Propeta ﷺ.",
+    "Na kabilang sa kagandahan ng pagtuturo ang paglalahad ng mga halimbawang nadarama na sa pamamagitan ng mga ito ay naiintindihan ang kahulugan at luminaw ang mga hatol.",
+    "Na ang qiyās ay isang katibayang ayon sa batas na sa pamamagitan nito ay napatutunayan ang mga hatol.",
+    "Na kung pinahihintulutan ang pagbabayad sa utang ng patay na tao, ang utang kay Allah, pagkataas-taas Siya, ay higit na karapat-dapat na bayaran.",
+    "Ang pagpapauna sa zakāh at mga karapatan ni Allah na kaugnay sa yaman, kapag nagsalungatan ang mga karapatan Niya at ang mga karapatan ng mga tao sa naiwan ng namatay.",
+    "Ang kasigasigan ng mga Kasamahan, malugod si Allah sa kanila, sa kaalaman;",
+    "upang sumamba sila kay Allah nang may malinaw na pananaw."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Nauunawaan mula sa unang salaysay: ang pagbabayad ng pag-aayuno para sa patay, maging ito man ay panata o obligado mula sa orihinal na batas.",
+    "Ang ikalawang salaysay: nagpapatunay sa pagbabayad ng ipinanatang pag-aayuno para sa patay.",
+    "Ang kagandahan ng pagtuturo ng Propeta ﷺ.",
+    "Na kabilang sa kagandahan ng pagtuturo ang paglalahad ng mga halimbawang nadarama na sa pamamagitan ng mga ito ay naiintindihan ang kahulugan at luminaw ang mga hatol.",
+    "Na ang qiyās ay isang katibayang ayon sa batas na sa pamamagitan nito ay napatutunayan ang mga hatol.",
+    "Na kung pinahihintulutan ang pagbabayad sa utang ng patay na tao, ang utang kay Allah, pagkataas-taas Siya, ay higit na karapat-dapat na bayaran.",
+    "Ang pagpapauna sa zakāh at mga karapatan ni Allah na kaugnay sa yaman, kapag nagsalungatan ang mga karapatan Niya at ang mga karapatan ng mga tao sa naiwan ng namatay.",
+    "Ang kasigasigan ng mga Kasamahan, malugod si Allah sa kanila, sa kaalaman; upang sumamba sila kay Allah nang may malinaw na pananaw."
+   ],
+   "backSentences": [
+    "It is understood from the first narration: the paying of fasting for the dead, whether it be a vow or obligatory from the original law.",
+    "The second narration: it proves the paying of the vowed fasting for the dead.",
+    "The goodness of the teaching of the Prophet ﷺ.",
+    "That among the goodness of teaching is the presenting of examples that are felt, by means of which the meaning is understood and the rulings become clear.",
+    "That qiyas is a legal evidence by means of which the rulings are established.",
+    "That if the paying of the debt of a dead person is permitted, the debt to Allah, exalted is He, is more deserving to be paid.",
+    "The putting first of zakah and the rights of Allah related to wealth, when His rights and the rights of people conflict in what the deceased left.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge;",
+    "so that they may worship Allah with clear insight."
+   ],
+   "backTranslation": "It is understood from the first narration: the paying of fasting for the dead, whether it be a vow or obligatory from the original law. The second narration: it proves the paying of the vowed fasting for the dead. The goodness of the teaching of the Prophet ﷺ. That among the goodness of teaching is the presenting of examples that are felt, by means of which the meaning is understood and the rulings become clear. That qiyas is a legal evidence by means of which the rulings are established. That if the paying of the debt of a dead person is permitted, the debt to Allah, exalted is He, is more deserving to be paid. The putting first of zakah and the rights of Allah related to wealth, when His rights and the rights of people conflict in what the deceased left. The eagerness of the Companions, may Allah be pleased with them, for knowledge; so that they may worship Allah with clear insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:sharh",
+   "hadith": "10552",
+   "field": "sharh",
+   "ar": "كان أُسيد بن حُضير رضي الله عنه في ليلة من الليالي يقرأ القرآن في المكان الذي يخزن فيه التمر، وفرسه مربوطة بجانبه، وولده يحيى نائم بجواره، فلما قرأ تحركت فرسه واضطربت، فلما سكت سكنت، ثم قرأ مرة أخرى فتحركت فرسه واضطربت، وهكذا حدث ثلاث مرات، فخاف أسيد أن تدوس ابنه يحيى، فقطع القراءة وقام إلى فرسه لينظر ما السبب في حركتها واضطرابها، فرأى فوقه مثل السحابة فيها أشياء تشبه المصابيح، وإذا بها تصعد في السماء حتى لم يستطع رؤيتها، فذهب أسيد في الصباح إلى النبي صلى الله عليه وسلم فحكى له ما حدث له فقال له النبي صلى الله عليه وسلم مزيلًا لفزعه ومُعْلِمًا له بعلو مرتبته ومؤكدًا له فيما يزيد في طمأنينته: «اقرأ يا ابن حضير» ثلاث مرات للتأكيد، أي: ردِّد وداوم على القراءة التي سببت هذه الحالة العجيبة إشعارًا بأنه لا يتركها إن وقع له ذلك بعد في المستقبل، بل يستمر عليها لعظيم فضيلتها، ثم أخبره رسول الله صلى الله عليه وسلم أن هذه الملائكة كانت تستمِعُ لقراءة القرآن، ولو أنه قرأ إلى الصباح لأصبحت الملائكة يراها الناسُ ما تستترُ منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Si Usayd bin Ḥuḍayr, malugod si Allah sa kanya, ay nagbabasa ng Qur'ān isang gabi sa lugar kung saan iniimbak ang datiles, at ang kabayo niya ay nakatali sa tabi niya, at ang anak niyang si Yaḥyā ay natutulog sa tabi niya; kaya nang bumasa siya ay gumalaw ang kabayo niya at nabagabag, at nang tumahimik siya ay tumahimik ito, pagkatapos ay bumasa siya muli at gumalaw ang kabayo niya at nabagabag, at ganoon ang nangyari nang tatlong ulit, kaya natakot si Usayd na yapakan nito ang anak niyang si Yaḥyā, kaya itinigil niya ang pagbasa at tumindig siya papunta sa kabayo niya upang tingnan kung ano ang dahilan ng paggalaw nito at pagkabagabag, at nakita niya sa ibabaw niya ang tulad ng ulap na may mga bagay na kawangis ng mga ilawan, at ang mga ito ay umaakyat sa langit hanggang sa hindi na niya makita ang mga ito; kaya pumunta si Usayd kinaumagahan sa Propeta ﷺ at isinalaysay niya rito ang nangyari sa kanya, at sinabi sa kanya ng Propeta ﷺ, bilang pag-aalis sa pagkatakot niya at pagpapabatid sa kanya ng taas ng antas niya at pagtitiyak sa kanya sa nagdaragdag sa katiwasayan niya: «اقرأ يا ابن حضير» nang tatlong ulit para sa pagdidiin, ibig sabihin: ulit-ulitin mo at ipagpatuloy mo ang pagbasang nagdulot ng kamangha-manghang kalagayang ito bilang pagpapahiwatig na hindi niya iiwan ito kung mangyari ito sa kanya sa hinaharap, bagkus ay magpapatuloy siya rito dahil sa laki ng kalamangan nito, pagkatapos ay ipinabatid sa kanya ng Sugo ni Allah ﷺ na ang mga anghel na ito ay «الملائكة كانت تستمِعُ» sa pagbasa ng Qur'ān, at kung bumasa siya hanggang sa umaga, ang mga anghel ay «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Si Usayd bin Ḥuḍayr, malugod si Allah sa kanya, ay nagbabasa ng Qur'ān isang gabi sa lugar kung saan iniimbak ang datiles, at ang kabayo niya ay nakatali sa tabi niya, at ang anak niyang si Yaḥyā ay natutulog sa tabi niya; kaya nang bumasa siya ay gumalaw ang kabayo niya at nabagabag, at nang tumahimik siya ay tumahimik ito, pagkatapos ay bumasa siya muli at gumalaw ang kabayo niya at nabagabag, at ganoon ang nangyari nang tatlong ulit, kaya natakot si Usayd na yapakan nito ang anak niyang si Yaḥyā, kaya itinigil niya ang pagbasa at tumindig siya papunta sa kabayo niya upang tingnan kung ano ang dahilan ng paggalaw nito at pagkabagabag, at nakita niya sa ibabaw niya ang tulad ng ulap na may mga bagay na kawangis ng mga ilawan, at ang mga ito ay umaakyat sa langit hanggang sa hindi na niya makita ang mga ito; kaya pumunta si Usayd kinaumagahan sa Propeta ﷺ at isinalaysay niya rito ang nangyari sa kanya, at sinabi sa kanya ng Propeta ﷺ, bilang pag-aalis sa pagkatakot niya at pagpapabatid sa kanya ng taas ng antas niya at pagtitiyak sa kanya sa nagdaragdag sa katiwasayan niya: «اقرأ يا ابن حضير» nang tatlong ulit para sa pagdidiin, ibig sabihin: ulit-ulitin mo at ipagpatuloy mo ang pagbasang nagdulot ng kamangha-manghang kalagayang ito bilang pagpapahiwatig na hindi niya iiwan ito kung mangyari ito sa kanya sa hinaharap, bagkus ay magpapatuloy siya rito dahil sa laki ng kalamangan nito, pagkatapos ay ipinabatid sa kanya ng Sugo ni Allah ﷺ na ang mga anghel na ito ay «الملائكة كانت تستمِعُ» sa pagbasa ng Qur'ān, at kung bumasa siya hanggang sa umaga, ang mga anghel ay «يراها الناسُ ما تستترُ منهم».",
+   "backSentences": [
+    "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, and his horse was tied beside him, and his son Yahya was sleeping beside him; so when he read, his horse moved and was disturbed, and when he fell silent it became calm, then he read again and his horse moved and was disturbed, and so it happened three times, so Usayd feared that it would trample his son Yahya, so he stopped the reading and stood up toward his horse in order to look at what the reason of its moving and its disturbance was, and he saw above him something like a cloud with things like lamps, and these were going up to the sky until he could no longer see them; so Usayd went in the morning to the Prophet ﷺ and he narrated to him what happened to him, and the Prophet ﷺ said to him, as a removal of his fright and an informing him of the height of his rank and an assuring him of what adds to his calm: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the reading that caused this amazing condition as an indication that he will not leave it if this happens to him in the future, rather he will continue in it because of the greatness of its excellence, then the Messenger of Allah ﷺ informed him that these angels were «الملائكة كانت تستمِعُ» in the reading of the Qur'an, and if he had read until the morning, the angels were «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "backTranslation": "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, and his horse was tied beside him, and his son Yahya was sleeping beside him; so when he read, his horse moved and was disturbed, and when he fell silent it became calm, then he read again and his horse moved and was disturbed, and so it happened three times, so Usayd feared that it would trample his son Yahya, so he stopped the reading and stood up toward his horse in order to look at what the reason of its moving and its disturbance was, and he saw above him something like a cloud with things like lamps, and these were going up to the sky until he could no longer see them; so Usayd went in the morning to the Prophet ﷺ and he narrated to him what happened to him, and the Prophet ﷺ said to him, as a removal of his fright and an informing him of the height of his rank and an assuring him of what adds to his calm: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the reading that caused this amazing condition as an indication that he will not leave it if this happens to him in the future, rather he will continue in it because of the greatness of its excellence, then the Messenger of Allah ﷺ informed him that these angels were «الملائكة كانت تستمِعُ» in the reading of the Qur'an, and if he had read until the morning, the angels were «يراها الناسُ ما تستترُ منهم».",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اقرأ يا ابن حضير",
+    "الملائكة كانت تستمِعُ",
+    "يراها الناسُ ما تستترُ منهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "اقرأ يا ابن حضير",
+     "why": "speech"
+    },
+    {
+     "ar": "الملائكة كانت تستمِعُ",
+     "why": "speech"
+    },
+    {
+     "ar": "يراها الناسُ ما تستترُ منهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:benefits",
+   "hadith": "10552",
+   "field": "benefits",
+   "ar": [
+    "جواز رؤية آحاد الأمة للملائكة، ولكن من يدعي بعد عصر النبوة أنه رأى ملكًا في اليقظة فلا يُصدَّق لأنه لا دليل على صدقه، وإنما كان معرفة ذلك ممكنًا في عهده -صلى الله عليه وسلم- عن طريق الوحي.",
+    "فضيلة قراءة القرآن الكريم، وأنها سبب نزول الرحمة وحضور الملائكة.",
+    "فضيلة استماع القرآن.",
+    "فيه فضيلة ظاهرة لأُسيد بن حُضير -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Ang pagpapahintulot sa pagkakita ng mga indibidwal ng kalipunan sa mga anghel, ngunit ang sinumang nag-aangkin pagkatapos ng panahon ng pagkapropeta na nakakita siya ng anghel sa pagkagising ay hindi pinaniniwalaan sapagkat walang katibayan sa katapatan niya, at ang pagkaalam doon ay naging posible lamang sa panahon niya ﷺ sa pamamagitan ng paghahayag.",
+    "Ang kalamangan ng pagbasa ng marangal na Qur'ān, at na ito ay sanhi ng pagbaba ng awa at pagdalo ng mga anghel.",
+    "Ang kalamangan ng pakikinig sa Qur'ān.",
+    "Nasa ḥadīth ang hayag na kalamangan para kay Usayd bin Ḥuḍayr, malugod si Allah sa kanya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ang pagpapahintulot sa pagkakita ng mga indibidwal ng kalipunan sa mga anghel, ngunit ang sinumang nag-aangkin pagkatapos ng panahon ng pagkapropeta na nakakita siya ng anghel sa pagkagising ay hindi pinaniniwalaan sapagkat walang katibayan sa katapatan niya, at ang pagkaalam doon ay naging posible lamang sa panahon niya ﷺ sa pamamagitan ng paghahayag.",
+    "Ang kalamangan ng pagbasa ng marangal na Qur'ān, at na ito ay sanhi ng pagbaba ng awa at pagdalo ng mga anghel.",
+    "Ang kalamangan ng pakikinig sa Qur'ān.",
+    "Nasa ḥadīth ang hayag na kalamangan para kay Usayd bin Ḥuḍayr, malugod si Allah sa kanya."
+   ],
+   "backSentences": [
+    "The permission of the seeing of the individuals of the community of the angels, but whoever claims after the era of prophethood that he saw an angel while awake is not believed because there is no evidence of his truthfulness, and the knowing of that was possible only in his era ﷺ by means of the revelation.",
+    "The excellence of reading the noble Qur'an, and that it is a cause of the descending of mercy and the attending of the angels.",
+    "The excellence of listening to the Qur'an.",
+    "In the hadith is a clear excellence for Usayd ibn Hudayr, may Allah be pleased with him."
+   ],
+   "backTranslation": "The permission of the seeing of the individuals of the community of the angels, but whoever claims after the era of prophethood that he saw an angel while awake is not believed because there is no evidence of his truthfulness, and the knowing of that was possible only in his era ﷺ by means of the revelation. The excellence of reading the noble Qur'an, and that it is a cause of the descending of mercy and the attending of the angels. The excellence of listening to the Qur'an. In the hadith is a clear excellence for Usayd ibn Hudayr, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.quran",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10622:sharh",
+   "hadith": "10622",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف كيفية حج النبي صلى الله عليه وسلم ، وأن حجته كانت في السنة العاشرة للهجرة، وأنه كان قارناً الحج والعمرة وساق معه الهدي، ولم يحرم بمثل ما أحرم به إلا قلة من الصحابة ممن ساقوا الهدي، منهم علي بن أبي طالب رضي الله عنه ، قال الإمام النووي في شرحه على مسلم: \"حديث جابر حديث عظيم مشتمل على جُمل من الفوائد، ونفائس من مهمات القواعد، وهو من أفراد مسلم، لم يروه البخاري في صحيحه، ورواه أبو داود كرواية مسلم، قال القاضي: وقد تكلَّم الناس على ما فيه من الفقه وأكثروا، وصنَّف فيه ابن المنذر جزءًا كبيرًا، وخرَّج من الفقه مائة ونيفًا وخمسين نوعًا، ولو تقصى لزيد على هذا القدر قريب منه\" اهـ",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10622",
+   "sentences": [
+    "Nililinaw ng marangal na ḥadīth kung paano nagsagawa ng ḥajj ang Propeta ﷺ, at na ang ḥajj niya ay noong ikasampung taon ng Hijrah, at na siya ay nagsagawa ng qirān ng ḥajj at umrah at nagdala ng hady kasama niya, at hindi nag-iḥrām ng tulad ng ginawa niyang iḥrām kundi kakaunti sa mga Kasamahan na mga nagdala ng hady, kabilang sa kanila si `Alī bin Abī Ṭālib, malugod si Allah sa kanya; sinabi ni Imām An-Nawawīy sa paliwanag niya sa Muslim: “Ang ḥadīth ni Jābir ay isang dakilang ḥadīth na naglalaman ng maraming mga pakinabang at mahahalagang pangunahing alituntunin, at ito ay kabilang sa mga nag-iisang salaysay ni Muslim, hindi ito isinalaysay ni Al-Bukhārī sa Ṣaḥīḥ niya, at isinalaysay ito ni Abū Dāwūd gaya ng salaysay ni Muslim; sinabi ng qāḍī: pinag-usapan ng mga tao ang nasa loob nito na fiqh at dinami nila, at sumulat si Ibn Al-Mundhir ukol dito ng isang malaking akda, at kumuha siya mula rito ng isandaan at limampung higit pang uri ng fiqh, at kung sinuri niya sana nang lubusan, madaragdagan pa sana ng malapit sa dami na ito” katapusan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nililinaw ng marangal na ḥadīth kung paano nagsagawa ng ḥajj ang Propeta ﷺ, at na ang ḥajj niya ay noong ikasampung taon ng Hijrah, at na siya ay nagsagawa ng qirān ng ḥajj at umrah at nagdala ng hady kasama niya, at hindi nag-iḥrām ng tulad ng ginawa niyang iḥrām kundi kakaunti sa mga Kasamahan na mga nagdala ng hady, kabilang sa kanila si `Alī bin Abī Ṭālib, malugod si Allah sa kanya; sinabi ni Imām An-Nawawīy sa paliwanag niya sa Muslim: “Ang ḥadīth ni Jābir ay isang dakilang ḥadīth na naglalaman ng maraming mga pakinabang at mahahalagang pangunahing alituntunin, at ito ay kabilang sa mga nag-iisang salaysay ni Muslim, hindi ito isinalaysay ni Al-Bukhārī sa Ṣaḥīḥ niya, at isinalaysay ito ni Abū Dāwūd gaya ng salaysay ni Muslim; sinabi ng qāḍī: pinag-usapan ng mga tao ang nasa loob nito na fiqh at dinami nila, at sumulat si Ibn Al-Mundhir ukol dito ng isang malaking akda, at kumuha siya mula rito ng isandaan at limampung higit pang uri ng fiqh, at kung sinuri niya sana nang lubusan, madaragdagan pa sana ng malapit sa dami na ito” katapusan.",
+   "backSentences": [
+    "The noble hadith clarifies how the Prophet ﷺ performed hajj, and that his hajj was in the tenth year of the Hijrah, and that he performed qiran of hajj and umrah and brought a hady with him, and that none entered ihram like what he did as his ihram except a few of the Companions who brought hady, among them Ali ibn Abi Talib, may Allah be pleased with him; Imam An-Nawawi said in his explanation of Muslim: “The hadith of Jabir is a great hadith that contains many benefits and important basic principles, and it is among the single narrations of Muslim, Al-Bukhari did not narrate it in his Sahih, and Abu Dawud narrated it like the narration of Muslim; the qadi said: the people discussed what is in it of fiqh and made much of it, and Ibn Al-Mundhir wrote about it a large work, and he drew from it one hundred and fifty more kinds of fiqh, and if he had investigated thoroughly, something close to this amount would have been added” end."
+   ],
+   "backTranslation": "The noble hadith clarifies how the Prophet ﷺ performed hajj, and that his hajj was in the tenth year of the Hijrah, and that he performed qiran of hajj and umrah and brought a hady with him, and that none entered ihram like what he did as his ihram except a few of the Companions who brought hady, among them Ali ibn Abi Talib, may Allah be pleased with him; Imam An-Nawawi said in his explanation of Muslim: “The hadith of Jabir is a great hadith that contains many benefits and important basic principles, and it is among the single narrations of Muslim, Al-Bukhari did not narrate it in his Sahih, and Abu Dawud narrated it like the narration of Muslim; the qadi said: the people discussed what is in it of fiqh and made much of it, and Ibn Al-Mundhir wrote about it a large work, and he drew from it one hundred and fifty more kinds of fiqh, and if he had investigated thoroughly, something close to this amount would have been added” end.",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [],
+   "otherQuotes": [
+    {
+     "ar": "حديث جابر حديث عظيم مشتمل على جُمل من الفوائد، ونفائس من مهمات القواعد، وهو من أفراد مسلم، لم يروه البخاري في صحيحه، ورواه أبو داود كرواية مسلم، قال القاضي: وقد تكلَّم الناس على ما فيه من الفقه وأكثروا، وصنَّف فيه ابن المنذر جزءًا كبيرًا، وخرَّج من الفقه مائة ونيفًا وخمسين نوعًا، ولو تقصى لزيد على هذا القدر قريب منه",
+     "kind": "scholar",
+     "why": "قول الإمام النووي في شرح صحيح مسلم (وفيه نقله عن القاضي عياض)، وهو كلام عالم لا حديث"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة العاشرة للهجرة» هي السنة بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10622:benefits",
+   "hadith": "10622",
+   "field": "benefits",
+   "ar": [
+    "أنَّ الحُليفة هي ميقات أهل المدينة، ومن أتى عليها من غير أهلها.",
+    "استحباب اغتسال الحائض والنفساء للإحرام، فغيرهما يكون أولى بذلك.",
+    "استحباب استثفار الحائض والنفساء في حالة الإحرام، ويقوم مقامها الحفائظ المستعملة الآن.",
+    "صحة إحرام الحائض والنفساء، فإذا طرأ الحيض والنفاس بعد الإحرام، فجواز المضي فيه من باب أولى.",
+    "إذا كان الإحرام وقت فريضة أو بعد نافلة لها سبب، كسنة الوضوء، استحب أن يكون الإحرام بعد تلك الصلاة، وإن لم يكن شيء من ذلك، فلا يصلي لأجل الإحرام صلاة خاصة؛ لأنَّه لا دليل عليه، والعبادات توقيفية، وهذا اختيار شيخ الإسلام ابن تيمية، وهو أولى.",
+    "الإهلال بالتلبية حينما يستقل المحرم مركوبه، وتقدَّم أنَّ النَّبيَّ -صلى الله عليه وسلم- أَهلَّ بالإحرام بالمسجد بعد انصرافه من الصلاة، ولعلَّ جابرًا من الذين لم يسمعوا إهلاله إلاَّ بعد استوائه على ناقته فحدَّث بما سمع ورأى.",
+    "تسمية التلبية توحيدًا لاشتمالها عليه، ففيها أنواع التوحيد الثلاثة، فتوحيد الإلهية في \"لبيك لا شريك لك لبيك\" فهو الاستقامة على عبوديته وحده، وتوحيد الربوبية في إثبات \"أنَّ النعمة لك والملك لا شريك لك\" وتوحيد الأسماء والصفات في إثبات \"الحمد\" المتضمن إثبات صفاته تعالى الكاملة.",
+    "الإشارة إلى إهلاله -صلى الله عليه وسلم- بالتوحيد مخالفة لتلبية المشركين الشركية.",
+    "أنَّ تحيَّة المسجد البدء بالطواف في البيت، فأول شيء بدأ به -صلى الله عليه وسلم- الطواف.",
+    "شرط الطواف البدء من الركن الذي فيه الحجر الأسود.",
+    "استحباب الرمل في الأشواط الثلاث الأُول، والمشي في الأربعة الباقية، والرمل خاص في طواف القدوم.",
+    "استحباب صلاة ركعتي الطواف خلف مقام إبراهيم، وقد تلا عليه الصلاة والسلام قوله تعالى: {مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى} [البقرة: 125[فيكون فعله تفسيرًا للصلاة المذكورة في الآية، وتعيين مقام إبراهيم في هذا الحجر المعروف.",
+    "استحباب استلام الحجر بعد صلاة ركعتي الطواف وقبل السعي، وليس بواجب بإجماع العلماء.",
+    "كل طواف بعده سعي، يسن أن يعود المُحرم إِلى الحجر فليستلمه قبل السعي إن أمكن، بخلاف ما إذا لم يكن بعده سعي، فلا يستلم بعد الركعتين.",
+    "أنَّ السَّعي يكون بعد طواف النسك ولا يتقدمه،  وإن سعى قبل أن يطوف لم يجزئه السعي.",
+    "استحباب الموالاة بين الطواف والسعي.",
+    "البداءة بالسعي من الصفا، فلو بدأ بالمروة لم يعتد بالشوط الأول، والبدء بالصفا هو تفسير لقوله تعالى: {إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ} [البقرة: 158]، فقد بدأ بما قدَّم الله ذكره.",
+    "استحباب رقي الصفا واستقبال القبلة حينما يطلع عليه، وهو سنة، فيوحد الله، ويكبره، ويحمده بما ورد، ولو ترك صعوده فلا شيء عليه.",
+    "الذكر المشروع على الصفا والمروة مناسب للمقام؛ لأنَّه في حجة الوداع التي تجلت فيها قوة الإسلام بعد ضعفه، وظهور الدين بعد خفائه، والجهر بعبادة الله تعالى بعد إسرارها في مكة، والقيام بركنية الحج ذلك العام خالصًا لله تعالى، بعد أن كان الحج لا يؤدى إلاَّ من المشركين وحدهم، فمن يقول يستشعر ويتذكر هذ المعاني.",
+    "الذكر المشروع يكرره على الصفا ثلاث مرات يتخللهن الدعاء؛ لأنَّ هذا المشعر العظيم من مواطن الإجابة.",
+    "بعد الذكر والدعاء يتجه إلى المروة، فما بين الصفا والمروة هو المسعى.",
+    "لا تشترط الطهارة للسعي، بل تسن؛ لأنَّه -صلى الله عليه وسلم- لم يأمر بالطهارة فيه.",
+    "إذا حاذى الحاج العَلَم الأخضر هرول حتى العلم الثاني لأنَّ ما بينهما كان هو بطن الوادي، والهرولة خاصة للرجال، وبعد مجاوزة العَلَم الثاني يمشي حتى يصل المروة.",
+    "يرقى الحاج على المروة ويقول ويفعل عليها مثل ما قاله وفعله على الصفا، من قراءة الآية المذكورة، واستقبال القبلة، والذكر، والدعاء، وبعد تمام السعي يحل من عمرته إن كان متمتعًا، وإن كان يشرع له البقاء في إحرامه بقي محرمًا حتى يتحلل من حجه.",
+    "يقصر الحاج من شعره ويحلَّ بعد الطواف والسعي إن أراد التمتع، ما لم يكن ساق الهدي.",
+    "استحباب التوجه إلى منى للحج يوم التروية، وهو الثامن من ذي الحجة، وصلاة الظهر، والعصر، والمغرب، والعشاء، وفجر يوم التاسع فيها، ثم البقاء فيها حتى تطلع الشمس، واستحبابه إجماع العلماء.",
+    "إذا طلعت الشمس توجه الحاج إِلى نمرة، وأقام فيها حتى تزول الشمس.",
+    "قوله: \"ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة\" هذا الكلام يشعر بأنَّ نمرة في عرفة، وهي ليست بعرفة وإنما \"نمرة\" شعب بين جبلين\"، هما نهاية حد الحرم من الشرق الجنوبي، وبجانبها أنصاب الحرم المنصوبة على طريق المأزمين، وبين عرفات والحرم \"وادي عرنة\" الذي ليس من الحرم وليس من عرفات.",
+    "استحباب البقاء بنمرة إلى ما بعد الزوال، وصلاة الظهر والعصر فيها جمعًا، وهذا الجمع متَّفق على مشروعيته.",
+    "استحباب الخطبة للإمام؛ ليعلم الناس صفة الوقوف، ويذكرهم بعِظم هذا اليوم، ويحثهم على الاجتهاد فيه بالدعاء والذكر.",
+    "بعد الزوال يذهب إلى مسجد نمرة، فيصلي بها مع الإمام الظهر والعصر جمعًا وقصرًا، واستحب جمع التقديم هنا ليتسع وقت الوقوف، ولا يصلي بينهما، ولا بعدهما سنة.",
+    "استقبال القبلة حين الدعاء والذكر، أفضل من استقبال الجبل لمن لم يسهل عليه استقبالها معًا.",
+    "من وقف بعرفة نهارًا فيجب عليه الاستمرار فيها حتى غروب الشمس.",
+    "الدفع من عرفة إلى مزدلفة يكون بعد الغروب، وقبل الصلاة.",
+    "استحباب الدفع بسكينةٍ ووقارٍ وخضوعٍ، وخشوعٍ وتكبيرٍ، وتلبيةٍ، فإن وجد سائق السيارة طريقًا مشى، وإلاَّ انتظر حتى يمشي الذي أمامه، ولا يتجاوز السيارات، بل عليه بالنظام، ومراعاة خُطَّة السير، فهو آمن له، وأسهل لمن معه ولغيرهم من الحجاج.",
+    "لم يعين النبي -صلى الله عليه وسلم- لعرفة دعاءً خاصًا، ولا ذِكْرًا خاصًا، بل يدعو الحاج بما شاء من الأدعية الشرعية، ويكبر، ويهلل، ويذكر الله تعالى حتى تغرب الشمس.",
+    "الإكثار من الاستغفار والتضرع، والخشوع، وإظهار الضعف، والافتقار، ويُلحَّ في الدعاء، فإنَّه موقف عظيم، تسكب فيه العبرات، وتُقال فيه العثرات، وهو أعظم مجامع الدنيا.فإنَّ تلك أسباب نصبها الله مقتضية لحصول الخير، ونزول الرحمة، فإن لم يقدر على البكاء فليتباك.",
+    "استحباب جمع صلاتي المغرب والعشاء بمزدلفة تأخيرًا.",
+    "استحباب البقاء بمزدلفة حتى طلوع الفجر، والصلاة، والبقاء إلى قرب طلوع الشمس.",
+    "البداءة برمي جمرة العقبة يوم النحر، ويكون ذلك بعد طلوع الشمس، ولا يرمي غيرها هذا اليوم",
+    "أن يكون الحصى بقدر الباقلاء أو الفول.",
+    "وجوب النحر على الآفاقي: القارن والمتمتع.",
+    "قوله: \"ثم ركب ... فأفاض إلى البيت\" يعني طاف طواف الإفاضة، وهو ركن لا يتم الحج إلاَّ به، فمن لم يطف لم يحل له أن ينفر حتى يطوف، وأول وقته بعد نصف ليلة النحر لمن وقف قبل ذلك بعرفات، ويسن فعله يوم النحر بعد الرمي، والنحر، والحلق، وإن أخَّره عن أيام منى جاز، بلا نزاع بين العلماء.",
+    "جواز السجع إذا كان غير متكلف: نصر عبده هزم الأحزاب وحده..."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10622",
+   "sentences": [
+    "Na ang Al-Ḥulayfah ay ang mīqāt ng mga tao ng Madīnah at ng sinumang dumaan doon na hindi taga-roon.",
+    "Ang pagiging kanais-nais ng pagligo ng babaing may regla at ng babaing may nifās para sa iḥrām, kaya ang iba sa kanila ay higit pang karapat-dapat doon.",
+    "Ang pagiging kanais-nais ng pagbabalot ng babaing may regla at ng babaing may nifās sa kalagayan ng iḥrām, at ang pumapalit dito ay ang mga pambalot na ginagamit ngayon.",
+    "Ang bisa ng iḥrām ng babaing may regla at ng babaing may nifās; kaya kapag dumating ang regla at nifās pagkatapos ng iḥrām, ang pagpayag na ipagpatuloy ito ay higit pang karapat-dapat.",
+    "Kapag ang iḥrām ay sa oras ng obligadong dasal o pagkatapos ng boluntaryong dasal na may dahilan, gaya ng sunnah ng wuḍū', kanais-nais na ang iḥrām ay pagkatapos ng dasal na iyon, at kung wala sa mga iyon, hindi siya magdarasal ng natatanging dasal para sa iḥrām;",
+    "dahil walang katibayan dito, at ang mga pagsamba ay nakabatay sa patnubay, at ito ang pinili ni Shaykh Al-Islām Ibn Taymiyyah, at ito ay higit na karapat-dapat.",
+    "Ang pagbigkas ng talbiyah kapag sumakay ang nasa iḥrām sa sasakyan niya, at nauna nang nabanggit na ang Propeta ﷺ ay nag-iḥrām sa masjid pagkatapos ng pagtalikod niya mula sa dasal, at marahil si Jābir ay kabilang sa mga hindi nakarinig sa pagbigkas niya hanggang matapos siyang umupo sa kamelyo niya, kaya nagsalaysay siya ng narinig at nakita niya.",
+    "Ang pagtawag sa talbiyah bilang tawḥīd dahil sa pagkakasama nito rito, sapagkat nasa ito ang tatlong uri ng tawḥīd: ang tawḥīd ng pagka-diyos sa «لبيك لا شريك لك لبيك», at ito ay ang pagpapatuloy sa pagpapaalipin sa Kanya lamang; ang tawḥīd ng pagka-Panginoon sa pagpapatunay ng «أنَّ النعمة لك والملك لا شريك لك»; at ang tawḥīd ng mga pangalan at katangian sa pagpapatunay ng «الحمد» na kinabibilangan ng pagpapatunay sa kumpletong mga katangian Niya, pagkataas-taas Siya.",
+    "Ang pagpapahiwatig sa pagbigkas niya ﷺ ng talbiyah nang may tawḥīd bilang pagsalungat sa talbiyah ng mga mushrik na may shirk.",
+    "Na ang pagbati sa masjid ay ang pagsisimula sa ṭawāf sa Tahanan, kaya ang unang bagay na sinimulan niya ﷺ ay ang ṭawāf.",
+    "Ang kondisyon ng ṭawāf ay ang pagsisimula mula sa sulok na nasa loob nito ang Itim na Bato.",
+    "Ang pagiging kanais-nais ng ramal sa unang tatlong ikot at ang paglakad sa natitirang apat, at ang ramal ay nasa ṭawāf ng pagdating lamang.",
+    "Ang pagiging kanais-nais ng dasal ng dalawang rak`ah ng ṭawāf sa likod ng Maqām Ibrāhīm, at binigkas niya ﷺ ang sinabi ni Allah, pagkataas-taas Siya: (min maqāmi Ibrāhīma muṣallā) (2:125), kaya ang ginawa niya ay paliwanag sa dasal na binanggit sa talata, at pagtukoy sa Maqām Ibrāhīm sa batong ito na kilala.",
+    "Ang pagiging kanais-nais ng paghipo sa Bato pagkatapos ng dasal ng dalawang rak`ah ng ṭawāf at bago ang sa`y, at hindi ito obligado ayon sa pagkakaisa ng mga maalam.",
+    "Sa bawat ṭawāf na may sa`y pagkatapos nito, sunnah na bumalik ang nasa iḥrām sa Bato at hipuin ito bago ang sa`y kung posible, kabaligtaran ng kapag walang sa`y pagkatapos nito, kaya hindi niya hinihipo pagkatapos ng dalawang rak`ah.",
+    "Na ang sa`y ay pagkatapos ng ṭawāf ng pagsamba at hindi ito nauuna rito, at kung nag-sa`y siya bago siya nag-ṭawāf, hindi ito sapat sa kanya.",
+    "Ang pagiging kanais-nais ng pagkakasunod-sunod sa pagitan ng ṭawāf at ng sa`y.",
+    "Ang pagsisimula ng sa`y mula sa Aṣ-Ṣafā, kaya kung nagsimula siya sa Al-Marwah, hindi bibilangin ang unang ikot, at ang pagsisimula sa Aṣ-Ṣafā ay paliwanag sa sinabi ni Allah, pagkataas-taas Siya: (inna aṣ-ṣafā wal-marwata min sha'ā'irillāh) (2:158), sapagkat nagsimula siya sa ipinauna ni Allah sa pagbanggit.",
+    "Ang pagiging kanais-nais ng pag-akyat sa Aṣ-Ṣafā at pagharap sa qiblah kapag umakyat siya rito, at ito ay sunnah, kaya magpapahayag siya ng kaisahan ni Allah, magsasabi ng takbīr, at magpupuri sa Kanya gaya ng nasalaysay, at kung iwan niya ang pag-akyat dito, walang pananagutan sa kanya.",
+    "Ang dhikr na isinasabatas sa Aṣ-Ṣafā at Al-Marwah ay angkop sa kalagayan;",
+    "sapagkat ito ay noong Ḥajj ng Pamamaalam na kung saan lumitaw ang lakas ng Islām matapos ang kahinaan nito, ang paglitaw ng relihiyon matapos ang pagkakatago nito, ang hayagang pagsamba kay Allah, pagkataas-taas Siya, matapos ang paglilihim nito sa Makkah, at ang pagsasagawa ng haligi ng ḥajj sa taong iyon nang dalisay para kay Allah, pagkataas-taas Siya, matapos na ang ḥajj ay hindi isinasagawa kundi ng mga mushrik lamang, kaya ang nagsasabi nito ay nadarama at naaalala ang mga kahulugang ito.",
+    "Ang dhikr na isinasabatas ay inuulit niya sa Aṣ-Ṣafā nang tatlong ulit na pinagitnaan ng pagdalangin;",
+    "sapagkat ang dakilang lugar na ito ay isa sa mga lugar ng pagtugon.",
+    "Pagkatapos ng dhikr at pagdalangin ay pupunta siya sa Al-Marwah, at ang nasa pagitan ng Aṣ-Ṣafā at Al-Marwah ay ang lugar ng sa`y.",
+    "Hindi kondisyon ang kadalisayan para sa sa`y, bagkus ito ay sunnah;",
+    "sapagkat hindi siya ﷺ nag-utos ng kadalisayan dito.",
+    "Kapag nakapantay ng peregrino ang berdeng palatandaan, mabilis siyang lalakad hanggang sa ikalawang palatandaan sapagkat ang nasa pagitan ng dalawa ay dating ilalim ng lambak, at ang mabilis na paglakad ay para sa mga lalaki lamang, at pagkatapos lumampas sa ikalawang palatandaan ay lalakad siya hanggang makarating sa Al-Marwah.",
+    "Aakyat ang peregrino sa Al-Marwah at sasabihin at gagawin niya roon ang sinabi at ginawa niya sa Aṣ-Ṣafā, gaya ng pagbasa ng binanggit na talata, pagharap sa qiblah, dhikr, at pagdalangin, at pagkatapos ng pagtatapos ng sa`y ay lalabas siya sa iḥrām ng umrah niya kung siya ay nagsasagawa ng tamattu`, at kung isinasabatas para sa kanya na manatili sa iḥrām niya ay mananatili siyang nasa iḥrām hanggang sa lumabas siya sa ḥajj niya.",
+    "Gugupitin ng peregrino ang buhok niya at lalabas sa iḥrām pagkatapos ng ṭawāf at ng sa`y kung nais niya ang tamattu`, malibang nagdala siya ng hady.",
+    "Ang pagiging kanais-nais ng pagtungo sa Minā para sa ḥajj sa Araw ng Tarwiyah, at ito ay ang ikawalo ng Dhū Al-Ḥijjah, at ng pagdarasal doon ng Ẓuhr, `Aṣr, Maghrib, `Ishā', at Fajr ng ikasiyam na araw, pagkatapos ay ang pananatili roon hanggang sa sumikat ang araw, at ang pagiging kanais-nais nito ay pagkakaisa ng mga maalam.",
+    "Kapag sumikat ang araw, pupunta ang peregrino sa Namirah at mananatili roon hanggang sa lumihis ang araw.",
+    "Ang sinabi niya: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» ay nagpapahiwatig na ang Namirah ay nasa `Arafah, at hindi ito nasa `Arafah, bagkus ang “Namirah” ay isang daanan sa pagitan ng dalawang bundok, na dalawang ito ang dulo ng hangganan ng Ḥaram sa timog-silangan, at sa tabi nito ay ang mga palatandaan ng Ḥaram na itinayo sa daan ng Al-Ma'zamayn, at sa pagitan ng `Arafāt at ng Ḥaram ay ang “Wādī `Uranah” na hindi kabilang sa Ḥaram at hindi kabilang sa `Arafāt.",
+    "Ang pagiging kanais-nais ng pananatili sa Namirah hanggang sa pagkatapos ng paglihis ng araw, at ng pagdarasal ng Ẓuhr at `Aṣr doon nang magkasama, at ang pagsasamang ito ay napagkaisahan ang pagiging isinasabatas.",
+    "Ang pagiging kanais-nais ng khuṭbah para sa imām;",
+    "upang malaman ng mga tao ang paraan ng pagtayo, at paalalahanan niya sila sa kadakilaan ng araw na ito, at himukin sila sa pagsisikap dito sa pamamagitan ng pagdalangin at dhikr.",
+    "Pagkatapos ng paglihis ng araw ay pupunta siya sa masjid ng Namirah, at magdarasal doon kasama ng imām ng Ẓuhr at `Aṣr nang magkasama at pinaikli, at ang pagsasama bilang pagpapauna ay itinuturing na kanais-nais dito upang lumawak ang oras ng pagtayo, at hindi siya magdarasal sa pagitan ng dalawa, at hindi pagkatapos ng mga ito, ng isang sunnah.",
+    "Ang pagharap sa qiblah sa oras ng pagdalangin at dhikr ay higit na mainam kaysa sa pagharap sa bundok para sa sinumang hindi madali para sa kanya ang pagharap sa dalawa nang sabay.",
+    "Ang sinumang tumayo sa `Arafah sa araw ay kailangan siyang magpatuloy roon hanggang sa paglubog ng araw.",
+    "Ang pag-alis mula sa `Arafah patungong Muzdalifah ay pagkatapos ng paglubog at bago ng dasal.",
+    "Ang pagiging kanais-nais ng pag-alis nang may kapanatagan, kagalang-galang, pagpapakumbaba, pagpapakumbaba ng puso, takbīr, at talbiyah; kaya kung nakatagpo ang tsuper ng daan ay lalakad siya, at kung hindi, maghihintay siya hanggang sa lumakad ang nasa harap niya, at hindi siya lalampas sa mga sasakyan, bagkus ay susunod siya sa kaayusan at isasaalang-alang ang plano ng paglalakbay, sapagkat ito ay mas ligtas para sa kanya at mas madali para sa mga kasama niya at sa iba pang mga peregrino.",
+    "Hindi nagtakda ang Propeta ﷺ para sa `Arafah ng natatanging dalangin at hindi ng natatanging dhikr, bagkus dumadalangin ang peregrino ng anumang nais niya mula sa mga isinasabatas na dalangin, at nagsasabi siya ng takbīr, tahlīl, at nag-aalaala kay Allah, pagkataas-taas Siya, hanggang sa lumubog ang araw.",
+    "Ang pagpaparami ng paghingi ng kapatawaran, pagsusumamo, pagpapakumbaba ng puso, pagpapakita ng kahinaan at pangangailangan, at pamimilit sa pagdalangin, sapagkat ito ay isang dakilang kinatatayuan na kung saan pinapatulo ang mga luha at pinapatawad ang mga pagkakamali, at ito ang pinakadakila sa mga pagtitipon ng mundo. Sapagkat ang mga iyon ay mga kadahilanang itinatag ni Allah na humihiling sa pagkamit ng kabutihan at pagbaba ng awa, at kung hindi siya makakaiyak, magpanggap siyang umiiyak.",
+    "Ang pagiging kanais-nais ng pagsasama ng dalawang dasal na Maghrib at `Ishā' sa Muzdalifah nang may pagpapaliban.",
+    "Ang pagiging kanais-nais ng pananatili sa Muzdalifah hanggang sa pagsikat ng bukang-liwayway, at pagdarasal, at pananatili hanggang sa malapit sa pagsikat ng araw.",
+    "Ang pagsisimula sa pagbato ng Jamrat Al-`Aqabah sa Araw ng Pag-aalay, at ito ay pagkatapos ng pagsikat ng araw, at hindi siya babato ng iba sa araw na ito.",
+    "Na ang mga bato ay kasinglaki ng bitsuwelas (al-bāqillā' o al-fūl).",
+    "Obligado ang pag-aalay sa dayo: sa nagsasagawa ng qirān at tamattu`.",
+    "Ang sinabi niya: «ثم ركب» ...",
+    "«فأفاض إلى البيت» ay nangangahulugang nagsagawa siya ng ṭawāf ng ifāḍah, at ito ay haligi na hindi nagtatapos ang ḥajj kundi dito, kaya ang hindi nag-ṭawāf ay hindi pinahihintulutang umalis hanggang sa makapag-ṭawāf siya, at ang unang oras nito ay pagkatapos ng kalagitnaan ng gabi ng pag-aalay para sa sinumang tumayo bago noon sa `Arafāt, at sunnah ang pagsasagawa nito sa Araw ng Pag-aalay pagkatapos ng pagbato, pag-aalay, at pag-ahit, at kung ipinagpaliban niya ito lampas sa mga araw ng Minā, pinahihintulutan, nang walang pagtatalo sa pagitan ng mga maalam.",
+    "Ang pagpapahintulot sa tugmaang tuluyan (saj`) kapag hindi ito pinilit: «نصر عبده هزم الأحزاب وحده» ..."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49
+   ],
+   "text": [
+    "Na ang Al-Ḥulayfah ay ang mīqāt ng mga tao ng Madīnah at ng sinumang dumaan doon na hindi taga-roon.",
+    "Ang pagiging kanais-nais ng pagligo ng babaing may regla at ng babaing may nifās para sa iḥrām, kaya ang iba sa kanila ay higit pang karapat-dapat doon.",
+    "Ang pagiging kanais-nais ng pagbabalot ng babaing may regla at ng babaing may nifās sa kalagayan ng iḥrām, at ang pumapalit dito ay ang mga pambalot na ginagamit ngayon.",
+    "Ang bisa ng iḥrām ng babaing may regla at ng babaing may nifās; kaya kapag dumating ang regla at nifās pagkatapos ng iḥrām, ang pagpayag na ipagpatuloy ito ay higit pang karapat-dapat.",
+    "Kapag ang iḥrām ay sa oras ng obligadong dasal o pagkatapos ng boluntaryong dasal na may dahilan, gaya ng sunnah ng wuḍū', kanais-nais na ang iḥrām ay pagkatapos ng dasal na iyon, at kung wala sa mga iyon, hindi siya magdarasal ng natatanging dasal para sa iḥrām; dahil walang katibayan dito, at ang mga pagsamba ay nakabatay sa patnubay, at ito ang pinili ni Shaykh Al-Islām Ibn Taymiyyah, at ito ay higit na karapat-dapat.",
+    "Ang pagbigkas ng talbiyah kapag sumakay ang nasa iḥrām sa sasakyan niya, at nauna nang nabanggit na ang Propeta ﷺ ay nag-iḥrām sa masjid pagkatapos ng pagtalikod niya mula sa dasal, at marahil si Jābir ay kabilang sa mga hindi nakarinig sa pagbigkas niya hanggang matapos siyang umupo sa kamelyo niya, kaya nagsalaysay siya ng narinig at nakita niya.",
+    "Ang pagtawag sa talbiyah bilang tawḥīd dahil sa pagkakasama nito rito, sapagkat nasa ito ang tatlong uri ng tawḥīd: ang tawḥīd ng pagka-diyos sa «لبيك لا شريك لك لبيك», at ito ay ang pagpapatuloy sa pagpapaalipin sa Kanya lamang; ang tawḥīd ng pagka-Panginoon sa pagpapatunay ng «أنَّ النعمة لك والملك لا شريك لك»; at ang tawḥīd ng mga pangalan at katangian sa pagpapatunay ng «الحمد» na kinabibilangan ng pagpapatunay sa kumpletong mga katangian Niya, pagkataas-taas Siya.",
+    "Ang pagpapahiwatig sa pagbigkas niya ﷺ ng talbiyah nang may tawḥīd bilang pagsalungat sa talbiyah ng mga mushrik na may shirk.",
+    "Na ang pagbati sa masjid ay ang pagsisimula sa ṭawāf sa Tahanan, kaya ang unang bagay na sinimulan niya ﷺ ay ang ṭawāf.",
+    "Ang kondisyon ng ṭawāf ay ang pagsisimula mula sa sulok na nasa loob nito ang Itim na Bato.",
+    "Ang pagiging kanais-nais ng ramal sa unang tatlong ikot at ang paglakad sa natitirang apat, at ang ramal ay nasa ṭawāf ng pagdating lamang.",
+    "Ang pagiging kanais-nais ng dasal ng dalawang rak`ah ng ṭawāf sa likod ng Maqām Ibrāhīm, at binigkas niya ﷺ ang sinabi ni Allah, pagkataas-taas Siya: (min maqāmi Ibrāhīma muṣallā) (2:125), kaya ang ginawa niya ay paliwanag sa dasal na binanggit sa talata, at pagtukoy sa Maqām Ibrāhīm sa batong ito na kilala.",
+    "Ang pagiging kanais-nais ng paghipo sa Bato pagkatapos ng dasal ng dalawang rak`ah ng ṭawāf at bago ang sa`y, at hindi ito obligado ayon sa pagkakaisa ng mga maalam.",
+    "Sa bawat ṭawāf na may sa`y pagkatapos nito, sunnah na bumalik ang nasa iḥrām sa Bato at hipuin ito bago ang sa`y kung posible, kabaligtaran ng kapag walang sa`y pagkatapos nito, kaya hindi niya hinihipo pagkatapos ng dalawang rak`ah.",
+    "Na ang sa`y ay pagkatapos ng ṭawāf ng pagsamba at hindi ito nauuna rito, at kung nag-sa`y siya bago siya nag-ṭawāf, hindi ito sapat sa kanya.",
+    "Ang pagiging kanais-nais ng pagkakasunod-sunod sa pagitan ng ṭawāf at ng sa`y.",
+    "Ang pagsisimula ng sa`y mula sa Aṣ-Ṣafā, kaya kung nagsimula siya sa Al-Marwah, hindi bibilangin ang unang ikot, at ang pagsisimula sa Aṣ-Ṣafā ay paliwanag sa sinabi ni Allah, pagkataas-taas Siya: (inna aṣ-ṣafā wal-marwata min sha'ā'irillāh) (2:158), sapagkat nagsimula siya sa ipinauna ni Allah sa pagbanggit.",
+    "Ang pagiging kanais-nais ng pag-akyat sa Aṣ-Ṣafā at pagharap sa qiblah kapag umakyat siya rito, at ito ay sunnah, kaya magpapahayag siya ng kaisahan ni Allah, magsasabi ng takbīr, at magpupuri sa Kanya gaya ng nasalaysay, at kung iwan niya ang pag-akyat dito, walang pananagutan sa kanya.",
+    "Ang dhikr na isinasabatas sa Aṣ-Ṣafā at Al-Marwah ay angkop sa kalagayan; sapagkat ito ay noong Ḥajj ng Pamamaalam na kung saan lumitaw ang lakas ng Islām matapos ang kahinaan nito, ang paglitaw ng relihiyon matapos ang pagkakatago nito, ang hayagang pagsamba kay Allah, pagkataas-taas Siya, matapos ang paglilihim nito sa Makkah, at ang pagsasagawa ng haligi ng ḥajj sa taong iyon nang dalisay para kay Allah, pagkataas-taas Siya, matapos na ang ḥajj ay hindi isinasagawa kundi ng mga mushrik lamang, kaya ang nagsasabi nito ay nadarama at naaalala ang mga kahulugang ito.",
+    "Ang dhikr na isinasabatas ay inuulit niya sa Aṣ-Ṣafā nang tatlong ulit na pinagitnaan ng pagdalangin; sapagkat ang dakilang lugar na ito ay isa sa mga lugar ng pagtugon.",
+    "Pagkatapos ng dhikr at pagdalangin ay pupunta siya sa Al-Marwah, at ang nasa pagitan ng Aṣ-Ṣafā at Al-Marwah ay ang lugar ng sa`y.",
+    "Hindi kondisyon ang kadalisayan para sa sa`y, bagkus ito ay sunnah; sapagkat hindi siya ﷺ nag-utos ng kadalisayan dito.",
+    "Kapag nakapantay ng peregrino ang berdeng palatandaan, mabilis siyang lalakad hanggang sa ikalawang palatandaan sapagkat ang nasa pagitan ng dalawa ay dating ilalim ng lambak, at ang mabilis na paglakad ay para sa mga lalaki lamang, at pagkatapos lumampas sa ikalawang palatandaan ay lalakad siya hanggang makarating sa Al-Marwah.",
+    "Aakyat ang peregrino sa Al-Marwah at sasabihin at gagawin niya roon ang sinabi at ginawa niya sa Aṣ-Ṣafā, gaya ng pagbasa ng binanggit na talata, pagharap sa qiblah, dhikr, at pagdalangin, at pagkatapos ng pagtatapos ng sa`y ay lalabas siya sa iḥrām ng umrah niya kung siya ay nagsasagawa ng tamattu`, at kung isinasabatas para sa kanya na manatili sa iḥrām niya ay mananatili siyang nasa iḥrām hanggang sa lumabas siya sa ḥajj niya.",
+    "Gugupitin ng peregrino ang buhok niya at lalabas sa iḥrām pagkatapos ng ṭawāf at ng sa`y kung nais niya ang tamattu`, malibang nagdala siya ng hady.",
+    "Ang pagiging kanais-nais ng pagtungo sa Minā para sa ḥajj sa Araw ng Tarwiyah, at ito ay ang ikawalo ng Dhū Al-Ḥijjah, at ng pagdarasal doon ng Ẓuhr, `Aṣr, Maghrib, `Ishā', at Fajr ng ikasiyam na araw, pagkatapos ay ang pananatili roon hanggang sa sumikat ang araw, at ang pagiging kanais-nais nito ay pagkakaisa ng mga maalam.",
+    "Kapag sumikat ang araw, pupunta ang peregrino sa Namirah at mananatili roon hanggang sa lumihis ang araw.",
+    "Ang sinabi niya: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» ay nagpapahiwatig na ang Namirah ay nasa `Arafah, at hindi ito nasa `Arafah, bagkus ang “Namirah” ay isang daanan sa pagitan ng dalawang bundok, na dalawang ito ang dulo ng hangganan ng Ḥaram sa timog-silangan, at sa tabi nito ay ang mga palatandaan ng Ḥaram na itinayo sa daan ng Al-Ma'zamayn, at sa pagitan ng `Arafāt at ng Ḥaram ay ang “Wādī `Uranah” na hindi kabilang sa Ḥaram at hindi kabilang sa `Arafāt.",
+    "Ang pagiging kanais-nais ng pananatili sa Namirah hanggang sa pagkatapos ng paglihis ng araw, at ng pagdarasal ng Ẓuhr at `Aṣr doon nang magkasama, at ang pagsasamang ito ay napagkaisahan ang pagiging isinasabatas.",
+    "Ang pagiging kanais-nais ng khuṭbah para sa imām; upang malaman ng mga tao ang paraan ng pagtayo, at paalalahanan niya sila sa kadakilaan ng araw na ito, at himukin sila sa pagsisikap dito sa pamamagitan ng pagdalangin at dhikr.",
+    "Pagkatapos ng paglihis ng araw ay pupunta siya sa masjid ng Namirah, at magdarasal doon kasama ng imām ng Ẓuhr at `Aṣr nang magkasama at pinaikli, at ang pagsasama bilang pagpapauna ay itinuturing na kanais-nais dito upang lumawak ang oras ng pagtayo, at hindi siya magdarasal sa pagitan ng dalawa, at hindi pagkatapos ng mga ito, ng isang sunnah.",
+    "Ang pagharap sa qiblah sa oras ng pagdalangin at dhikr ay higit na mainam kaysa sa pagharap sa bundok para sa sinumang hindi madali para sa kanya ang pagharap sa dalawa nang sabay.",
+    "Ang sinumang tumayo sa `Arafah sa araw ay kailangan siyang magpatuloy roon hanggang sa paglubog ng araw.",
+    "Ang pag-alis mula sa `Arafah patungong Muzdalifah ay pagkatapos ng paglubog at bago ng dasal.",
+    "Ang pagiging kanais-nais ng pag-alis nang may kapanatagan, kagalang-galang, pagpapakumbaba, pagpapakumbaba ng puso, takbīr, at talbiyah; kaya kung nakatagpo ang tsuper ng daan ay lalakad siya, at kung hindi, maghihintay siya hanggang sa lumakad ang nasa harap niya, at hindi siya lalampas sa mga sasakyan, bagkus ay susunod siya sa kaayusan at isasaalang-alang ang plano ng paglalakbay, sapagkat ito ay mas ligtas para sa kanya at mas madali para sa mga kasama niya at sa iba pang mga peregrino.",
+    "Hindi nagtakda ang Propeta ﷺ para sa `Arafah ng natatanging dalangin at hindi ng natatanging dhikr, bagkus dumadalangin ang peregrino ng anumang nais niya mula sa mga isinasabatas na dalangin, at nagsasabi siya ng takbīr, tahlīl, at nag-aalaala kay Allah, pagkataas-taas Siya, hanggang sa lumubog ang araw.",
+    "Ang pagpaparami ng paghingi ng kapatawaran, pagsusumamo, pagpapakumbaba ng puso, pagpapakita ng kahinaan at pangangailangan, at pamimilit sa pagdalangin, sapagkat ito ay isang dakilang kinatatayuan na kung saan pinapatulo ang mga luha at pinapatawad ang mga pagkakamali, at ito ang pinakadakila sa mga pagtitipon ng mundo. Sapagkat ang mga iyon ay mga kadahilanang itinatag ni Allah na humihiling sa pagkamit ng kabutihan at pagbaba ng awa, at kung hindi siya makakaiyak, magpanggap siyang umiiyak.",
+    "Ang pagiging kanais-nais ng pagsasama ng dalawang dasal na Maghrib at `Ishā' sa Muzdalifah nang may pagpapaliban.",
+    "Ang pagiging kanais-nais ng pananatili sa Muzdalifah hanggang sa pagsikat ng bukang-liwayway, at pagdarasal, at pananatili hanggang sa malapit sa pagsikat ng araw.",
+    "Ang pagsisimula sa pagbato ng Jamrat Al-`Aqabah sa Araw ng Pag-aalay, at ito ay pagkatapos ng pagsikat ng araw, at hindi siya babato ng iba sa araw na ito.",
+    "Na ang mga bato ay kasinglaki ng bitsuwelas (al-bāqillā' o al-fūl).",
+    "Obligado ang pag-aalay sa dayo: sa nagsasagawa ng qirān at tamattu`.",
+    "Ang sinabi niya: «ثم ركب» ... «فأفاض إلى البيت» ay nangangahulugang nagsagawa siya ng ṭawāf ng ifāḍah, at ito ay haligi na hindi nagtatapos ang ḥajj kundi dito, kaya ang hindi nag-ṭawāf ay hindi pinahihintulutang umalis hanggang sa makapag-ṭawāf siya, at ang unang oras nito ay pagkatapos ng kalagitnaan ng gabi ng pag-aalay para sa sinumang tumayo bago noon sa `Arafāt, at sunnah ang pagsasagawa nito sa Araw ng Pag-aalay pagkatapos ng pagbato, pag-aalay, at pag-ahit, at kung ipinagpaliban niya ito lampas sa mga araw ng Minā, pinahihintulutan, nang walang pagtatalo sa pagitan ng mga maalam.",
+    "Ang pagpapahintulot sa tugmaang tuluyan (saj`) kapag hindi ito pinilit: «نصر عبده هزم الأحزاب وحده» ..."
+   ],
+   "backSentences": [
+    "That Al-Hulayfah is the miqat of the people of Madinah and of whoever passed there who is not from there.",
+    "The desirability of the bathing of the woman with menstruation and the woman with nifas for ihram, so others than them are more deserving of that.",
+    "The desirability of the wrapping of the woman with menstruation and the woman with nifas in the state of ihram, and what replaces it is the wrappings used now.",
+    "The validity of the ihram of the woman with menstruation and the woman with nifas; so when the menstruation and nifas come after the ihram, the permission to continue it is more deserving.",
+    "When the ihram is at the time of an obligatory prayer or after a voluntary prayer that has a reason, like the sunnah of wudu', it is desirable that the ihram be after that prayer, and if there is none of those, he will not pray a special prayer for the ihram;",
+    "because there is no evidence for it, and the acts of worship are based on guidance, and this is the choice of Shaykh Al-Islam Ibn Taymiyyah, and it is more deserving.",
+    "The pronouncing of the talbiyah when the one in ihram mounts his vehicle, and it was already mentioned that the Prophet ﷺ entered ihram in the mosque after his turning away from the prayer, and perhaps Jabir was among those who did not hear his pronouncing until after he sat on his camel, so he narrated what he heard and saw.",
+    "The calling of the talbiyah tawhid because of its containing it, because in it are the three kinds of tawhid: the tawhid of divinity in «لبيك لا شريك لك لبيك», and this is the continuing in servitude to Him alone; the tawhid of Lordship in the affirming of «أنَّ النعمة لك والملك لا شريك لك»; and the tawhid of the names and attributes in the affirming of «الحمد» which includes the affirming of His perfect attributes, exalted is He.",
+    "The indication of his pronouncing ﷺ of the talbiyah with tawhid as opposed to the talbiyah of the mushrik with shirk.",
+    "That the greeting of the mosque is the beginning with the tawaf at the House, so the first thing he began with ﷺ was the tawaf.",
+    "The condition of the tawaf is the beginning from the corner in which is the Black Stone.",
+    "The desirability of ramal in the first three circuits and the walking in the remaining four, and the ramal is in the tawaf of arrival only.",
+    "The desirability of the prayer of two rak'ahs of the tawaf behind the Maqam Ibrahim, and he recited ﷺ what Allah said, exalted is He: (min maqami Ibrahima musalla) (2:125), so what he did is an explanation of the prayer mentioned in the verse, and a specifying of the Maqam Ibrahim in this stone that is known.",
+    "The desirability of touching the Stone after the prayer of two rak'ahs of the tawaf and before the sa'y, and it is not obligatory according to the agreement of the knowledgeable.",
+    "In every tawaf that has a sa'y after it, it is a sunnah that the one in ihram return to the Stone and touch it before the sa'y if possible, the opposite of when there is no sa'y after it, so he does not touch after the two rak'ahs.",
+    "That the sa'y is after the tawaf of worship and does not precede it, and if he did sa'y before he did tawaf, it is not sufficient for him.",
+    "The desirability of the sequence between the tawaf and the sa'y.",
+    "The beginning of the sa'y from As-Safa, so if he began at Al-Marwah, the first circuit will not be counted, and the beginning at As-Safa is an explanation of what Allah said, exalted is He: (inna as-safa wal-marwata min sha'a'irillah) (2:158), because he began with what Allah put first in mention.",
+    "The desirability of climbing As-Safa and facing the qiblah when he climbs it, and this is a sunnah, so he will declare the oneness of Allah, say takbir, and praise Him as narrated, and if he leaves the climbing it, there is no responsibility on him.",
+    "The dhikr that is legislated at As-Safa and Al-Marwah is fitting to the situation;",
+    "because it was in the Farewell Hajj in which the strength of Islam appeared after its weakness, the appearance of the religion after its hiddenness, the open worship of Allah, exalted is He, after its secrecy in Makkah, and the performing of the pillar of hajj in that year purely for Allah, exalted is He, after the hajj was not performed except by the mushrik only, so the one who says it feels and remembers these meanings.",
+    "The dhikr that is legislated he repeats at As-Safa three times with supplication between them;",
+    "because this great place is one of the places of response.",
+    "After the dhikr and supplication he goes to Al-Marwah, and what is between As-Safa and Al-Marwah is the place of the sa'y.",
+    "Purity is not a condition for the sa'y, rather it is a sunnah;",
+    "because he ﷺ did not command purity in it.",
+    "When the pilgrim is level with the green marker, he will walk quickly until the second marker because what is between the two was the bottom of the valley, and the quick walking is for men only, and after passing the second marker he walks until he reaches Al-Marwah.",
+    "The pilgrim will climb Al-Marwah and will say and do there what he said and did at As-Safa, like the reading of the mentioned verse, facing the qiblah, dhikr, and supplication, and after the finishing of the sa'y he comes out of the ihram of his umrah if he is performing tamattu', and if it is legislated for him to remain in his ihram he will remain in ihram until he comes out of his hajj.",
+    "The pilgrim will cut his hair and come out of ihram after the tawaf and the sa'y if he wants tamattu', unless he brought a hady.",
+    "The desirability of going to Mina for hajj on the Day of Tarwiyah, and this is the eighth of Dhu Al-Hijjah, and of praying there Zuhr, Asr, Maghrib, Isha', and Fajr of the ninth day, then staying there until the sun rises, and its being desirable is an agreement of the knowledgeable.",
+    "When the sun rises, the pilgrim will go to Namirah and will stay there until the sun passes its middle.",
+    "What he said: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» indicates that Namirah is in Arafah, and it is not in Arafah, rather “Namirah” is a pass between two mountains, these two being the end of the boundary of the Haram on the south-east, and beside it are the markers of the Haram that were set up on the road of Al-Ma'zamayn, and between Arafat and the Haram is “Wadi Uranah” which is not part of the Haram and not part of Arafat.",
+    "The desirability of staying at Namirah until after the sun passes its middle, and of praying Zuhr and Asr there together, and this combining is agreed upon as legislated.",
+    "The desirability of the khutbah for the imam;",
+    "so that the people know the manner of standing, and he reminds them of the greatness of this day, and urges them to strive in it with supplication and dhikr.",
+    "After the sun passes its middle he goes to the mosque of Namirah, and prays there with the imam Zuhr and Asr together and shortened, and the combining by advancing is considered desirable here so that the time of standing be wide, and he does not pray between the two, and not after them, a sunnah.",
+    "Facing the qiblah at the time of supplication and dhikr is better than facing the mountain for whoever finds it not easy to face the two at once.",
+    "Whoever stood at Arafah in the day, it is necessary for him to continue there until the setting of the sun.",
+    "The departure from Arafah to Muzdalifah is after the setting and before the prayer.",
+    "The desirability of departing with calm, dignity, humility, humility of the heart, takbir, and talbiyah; so if the driver finds a way he will move, and if not, he waits until the one in front of him moves, and he does not pass the vehicles, rather he follows the order and takes into account the plan of travel, because it is safer for him and easier for those with him and for the other pilgrims.",
+    "The Prophet ﷺ did not set for Arafah a special supplication nor a special dhikr, rather the pilgrim supplicates with whatever he wishes of the legislated supplications, and says takbir, tahlil, and remembers Allah, exalted is He, until the sun sets.",
+    "The increasing of asking forgiveness, beseeching, humility of the heart, showing weakness and need, and insisting in supplication, because it is a great standing in which tears are poured out and slips are forgiven, and it is the greatest of the gatherings of the world. Because those are reasons that Allah set up that call for the attaining of good and the descending of mercy, and if he cannot weep, let him pretend to weep.",
+    "The desirability of combining the two prayers Maghrib and Isha' at Muzdalifah with delay.",
+    "The desirability of staying at Muzdalifah until the rising of the dawn, and praying, and staying until near the rising of the sun.",
+    "The beginning with the stoning of Jamrat Al-Aqabah on the Day of Sacrifice, and this is after the rising of the sun, and he does not stone another on this day.",
+    "That the stones be the size of a bean (al-baqilla' or al-ful).",
+    "The sacrifice is obligatory on the outsider: on the one performing qiran and tamattu'.",
+    "What he said: «ثم ركب» ...",
+    "«فأفاض إلى البيت» means that he performed the tawaf of ifadah, and this is a pillar without which the hajj is not completed, so whoever did not perform tawaf is not permitted to depart until he performs tawaf, and its first time is after the middle of the night of sacrifice for whoever stood before that at Arafat, and it is a sunnah to perform it on the Day of Sacrifice after the stoning, sacrifice, and shaving, and if he delayed it beyond the days of Mina, it is permitted, without dispute between the knowledgeable.",
+    "The permission of rhymed prose (saj') when it is not forced: «نصر عبده هزم الأحزاب وحده» ..."
+   ],
+   "backTranslation": "That Al-Hulayfah is the miqat of the people of Madinah and of whoever passed there who is not from there. The desirability of the bathing of the woman with menstruation and the woman with nifas for ihram, so others than them are more deserving of that. The desirability of the wrapping of the woman with menstruation and the woman with nifas in the state of ihram, and what replaces it is the wrappings used now. The validity of the ihram of the woman with menstruation and the woman with nifas; so when the menstruation and nifas come after the ihram, the permission to continue it is more deserving. When the ihram is at the time of an obligatory prayer or after a voluntary prayer that has a reason, like the sunnah of wudu', it is desirable that the ihram be after that prayer, and if there is none of those, he will not pray a special prayer for the ihram; because there is no evidence for it, and the acts of worship are based on guidance, and this is the choice of Shaykh Al-Islam Ibn Taymiyyah, and it is more deserving. The pronouncing of the talbiyah when the one in ihram mounts his vehicle, and it was already mentioned that the Prophet ﷺ entered ihram in the mosque after his turning away from the prayer, and perhaps Jabir was among those who did not hear his pronouncing until after he sat on his camel, so he narrated what he heard and saw. The calling of the talbiyah tawhid because of its containing it, because in it are the three kinds of tawhid: the tawhid of divinity in «لبيك لا شريك لك لبيك», and this is the continuing in servitude to Him alone; the tawhid of Lordship in the affirming of «أنَّ النعمة لك والملك لا شريك لك»; and the tawhid of the names and attributes in the affirming of «الحمد» which includes the affirming of His perfect attributes, exalted is He. The indication of his pronouncing ﷺ of the talbiyah with tawhid as opposed to the talbiyah of the mushrik with shirk. That the greeting of the mosque is the beginning with the tawaf at the House, so the first thing he began with ﷺ was the tawaf. The condition of the tawaf is the beginning from the corner in which is the Black Stone. The desirability of ramal in the first three circuits and the walking in the remaining four, and the ramal is in the tawaf of arrival only. The desirability of the prayer of two rak'ahs of the tawaf behind the Maqam Ibrahim, and he recited ﷺ what Allah said, exalted is He: (min maqami Ibrahima musalla) (2:125), so what he did is an explanation of the prayer mentioned in the verse, and a specifying of the Maqam Ibrahim in this stone that is known. The desirability of touching the Stone after the prayer of two rak'ahs of the tawaf and before the sa'y, and it is not obligatory according to the agreement of the knowledgeable. In every tawaf that has a sa'y after it, it is a sunnah that the one in ihram return to the Stone and touch it before the sa'y if possible, the opposite of when there is no sa'y after it, so he does not touch after the two rak'ahs. That the sa'y is after the tawaf of worship and does not precede it, and if he did sa'y before he did tawaf, it is not sufficient for him. The desirability of the sequence between the tawaf and the sa'y. The beginning of the sa'y from As-Safa, so if he began at Al-Marwah, the first circuit will not be counted, and the beginning at As-Safa is an explanation of what Allah said, exalted is He: (inna as-safa wal-marwata min sha'a'irillah) (2:158), because he began with what Allah put first in mention. The desirability of climbing As-Safa and facing the qiblah when he climbs it, and this is a sunnah, so he will declare the oneness of Allah, say takbir, and praise Him as narrated, and if he leaves the climbing it, there is no responsibility on him. The dhikr that is legislated at As-Safa and Al-Marwah is fitting to the situation; because it was in the Farewell Hajj in which the strength of Islam appeared after its weakness, the appearance of the religion after its hiddenness, the open worship of Allah, exalted is He, after its secrecy in Makkah, and the performing of the pillar of hajj in that year purely for Allah, exalted is He, after the hajj was not performed except by the mushrik only, so the one who says it feels and remembers these meanings. The dhikr that is legislated he repeats at As-Safa three times with supplication between them; because this great place is one of the places of response. After the dhikr and supplication he goes to Al-Marwah, and what is between As-Safa and Al-Marwah is the place of the sa'y. Purity is not a condition for the sa'y, rather it is a sunnah; because he ﷺ did not command purity in it. When the pilgrim is level with the green marker, he will walk quickly until the second marker because what is between the two was the bottom of the valley, and the quick walking is for men only, and after passing the second marker he walks until he reaches Al-Marwah. The pilgrim will climb Al-Marwah and will say and do there what he said and did at As-Safa, like the reading of the mentioned verse, facing the qiblah, dhikr, and supplication, and after the finishing of the sa'y he comes out of the ihram of his umrah if he is performing tamattu', and if it is legislated for him to remain in his ihram he will remain in ihram until he comes out of his hajj. The pilgrim will cut his hair and come out of ihram after the tawaf and the sa'y if he wants tamattu', unless he brought a hady. The desirability of going to Mina for hajj on the Day of Tarwiyah, and this is the eighth of Dhu Al-Hijjah, and of praying there Zuhr, Asr, Maghrib, Isha', and Fajr of the ninth day, then staying there until the sun rises, and its being desirable is an agreement of the knowledgeable. When the sun rises, the pilgrim will go to Namirah and will stay there until the sun passes its middle. What he said: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» indicates that Namirah is in Arafah, and it is not in Arafah, rather “Namirah” is a pass between two mountains, these two being the end of the boundary of the Haram on the south-east, and beside it are the markers of the Haram that were set up on the road of Al-Ma'zamayn, and between Arafat and the Haram is “Wadi Uranah” which is not part of the Haram and not part of Arafat. The desirability of staying at Namirah until after the sun passes its middle, and of praying Zuhr and Asr there together, and this combining is agreed upon as legislated. The desirability of the khutbah for the imam; so that the people know the manner of standing, and he reminds them of the greatness of this day, and urges them to strive in it with supplication and dhikr. After the sun passes its middle he goes to the mosque of Namirah, and prays there with the imam Zuhr and Asr together and shortened, and the combining by advancing is considered desirable here so that the time of standing be wide, and he does not pray between the two, and not after them, a sunnah. Facing the qiblah at the time of supplication and dhikr is better than facing the mountain for whoever finds it not easy to face the two at once. Whoever stood at Arafah in the day, it is necessary for him to continue there until the setting of the sun. The departure from Arafah to Muzdalifah is after the setting and before the prayer. The desirability of departing with calm, dignity, humility, humility of the heart, takbir, and talbiyah; so if the driver finds a way he will move, and if not, he waits until the one in front of him moves, and he does not pass the vehicles, rather he follows the order and takes into account the plan of travel, because it is safer for him and easier for those with him and for the other pilgrims. The Prophet ﷺ did not set for Arafah a special supplication nor a special dhikr, rather the pilgrim supplicates with whatever he wishes of the legislated supplications, and says takbir, tahlil, and remembers Allah, exalted is He, until the sun sets. The increasing of asking forgiveness, beseeching, humility of the heart, showing weakness and need, and insisting in supplication, because it is a great standing in which tears are poured out and slips are forgiven, and it is the greatest of the gatherings of the world. Because those are reasons that Allah set up that call for the attaining of good and the descending of mercy, and if he cannot weep, let him pretend to weep. The desirability of combining the two prayers Maghrib and Isha' at Muzdalifah with delay. The desirability of staying at Muzdalifah until the rising of the dawn, and praying, and staying until near the rising of the sun. The beginning with the stoning of Jamrat Al-Aqabah on the Day of Sacrifice, and this is after the rising of the sun, and he does not stone another on this day. That the stones be the size of a bean (al-baqilla' or al-ful). The sacrifice is obligatory on the outsider: on the one performing qiran and tamattu'. What he said: «ثم ركب» ... «فأفاض إلى البيت» means that he performed the tawaf of ifadah, and this is a pillar without which the hajj is not completed, so whoever did not perform tawaf is not permitted to depart until he performs tawaf, and its first time is after the middle of the night of sacrifice for whoever stood before that at Arafat, and it is a sunnah to perform it on the Day of Sacrifice after the stoning, sacrifice, and shaving, and if he delayed it beyond the days of Mina, it is permitted, without dispute between the knowledgeable. The permission of rhymed prose (saj') when it is not forced: «نصر عبده هزم الأحزاب وحده» ...",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.dunya",
+    "s.hajj",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tawhid",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "لبيك لا شريك لك لبيك",
+    "أنَّ النعمة لك والملك لا شريك لك",
+    "الحمد",
+    "ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة",
+    "ثم ركب",
+    "فأفاض إلى البيت",
+    "نصر عبده هزم الأحزاب وحده"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى",
+     "sura": 2,
+     "aya": 125,
+     "whole": false,
+     "translit": "min maqāmi Ibrāhīma muṣallā"
+    },
+    {
+     "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+     "sura": 2,
+     "aya": 158,
+     "whole": false,
+     "translit": "inna aṣ-ṣafā wal-marwata min sha'ā'irillāh"
+    }
+   ],
+   "otherQuotes": [
+    {
+     "ar": "هما نهاية حد الحرم من الشرق الجنوبي، وبجانبها أنصاب الحرم المنصوبة على طريق المأزمين، وبين عرفات والحرم",
+     "kind": "phrase",
+     "why": "وصف الشارح لحدّ نمرة وموضعها، وهو كلامه لا حديث ولا أثر"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "نصر عبده هزم الأحزاب وحده",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Ang ḥadīth na ito ay may paglilinaw na kabilang sa magagandang pangalan ni Allah ang 99 na pangalan; ang sinumang magsaulo sa mga ito, sumampalataya sa mga ito, at gumawa ayon sa kahulugan ng mga ito sa mga bagay na hindi natatangi sa Kanya, napakamaluwalhati Siya, ay para sa kanya ang Paraiso; at pinahihintulutan ang panunumpa sa alinman sa mga ito, at nagiging may bisa ito sa pamamagitan ng mga ito; ang panunumpang nagiging kailangan ang kaffārah dahil dito kapag nilabag ito ay ang panunumpa kay Allah, pagkataas-taas Siya, at sa Ar-Raḥmān Ar-Raḥīm, o sa isang katangian mula sa mga katangian Niya, pagkataas-taas Siya;",
+    "gaya ng mukha ni Allah, pagkataas-taas Siya, at ng kadakilaan Niya, karingalan Niya, at kapangyarihan Niya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ang ḥadīth na ito ay may paglilinaw na kabilang sa magagandang pangalan ni Allah ang 99 na pangalan; ang sinumang magsaulo sa mga ito, sumampalataya sa mga ito, at gumawa ayon sa kahulugan ng mga ito sa mga bagay na hindi natatangi sa Kanya, napakamaluwalhati Siya, ay para sa kanya ang Paraiso; at pinahihintulutan ang panunumpa sa alinman sa mga ito, at nagiging may bisa ito sa pamamagitan ng mga ito; ang panunumpang nagiging kailangan ang kaffārah dahil dito kapag nilabag ito ay ang panunumpa kay Allah, pagkataas-taas Siya, at sa Ar-Raḥmān Ar-Raḥīm, o sa isang katangian mula sa mga katangian Niya, pagkataas-taas Siya; gaya ng mukha ni Allah, pagkataas-taas Siya, at ng kadakilaan Niya, karingalan Niya, at kapangyarihan Niya.",
+   "backSentences": [
+    "This hadith has a clarification that among the beautiful names of Allah are 99 names; whoever memorizes them, believes in them, and acts according to their meaning in the matters that are not unique to Him, most glorious is He, for him is the Paradise; and the swearing by any of them is permitted, and it becomes valid by means of them; the oath for which the kaffarah becomes necessary because of it when it is broken is the oath by Allah, exalted is He, and by Ar-Rahman Ar-Rahim, or by one attribute from His attributes, exalted is He;",
+    "like the face of Allah, exalted is He, and His greatness, His majesty, and His power."
+   ],
+   "backTranslation": "This hadith has a clarification that among the beautiful names of Allah are 99 names; whoever memorizes them, believes in them, and acts according to their meaning in the matters that are not unique to Him, most glorious is He, for him is the Paradise; and the swearing by any of them is permitted, and it becomes valid by means of them; the oath for which the kaffarah becomes necessary because of it when it is broken is the oath by Allah, exalted is He, and by Ar-Rahman Ar-Rahim, or by one attribute from His attributes, exalted is He; like the face of Allah, exalted is He, and His greatness, His majesty, and His power.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Ang panunumpa kay Allah, pagkataas-taas Siya, ay may bisa sa pamamagitan ng magagandang pangalan ni Allah, gaya ng Ar-Raḥmān, Ar-Raḥīm, at Al-Ḥayy, at ng iba pa, nang may pagkakaisa.",
+    "Walang paglilimita sa mga pangalan Niya, pagkataas-taas Siya, sa ḥadīth, nang may pagkakaisa; ang tinutukoy lamang nito ay na ang siyamnapu't siyam na pangalang ito: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Nasa ḥadīth ang kadakilaan ni Allah, pagkataas-taas Siya, sapagkat ang pagdami ng mga pangalan ay nagpapatunay sa kadakilaan ng pinangalanan.",
+    "Nasa ḥadīth ang paghimok sa pagsisikap sa paghahanap sa magagandang pangalan;",
+    "dahil hindi ito tiyak.",
+    "Kabilang sa iḥṣā' ng magagandang pangalan ang pagdalangin sa pamamagitan ng mga ito."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Ang panunumpa kay Allah, pagkataas-taas Siya, ay may bisa sa pamamagitan ng magagandang pangalan ni Allah, gaya ng Ar-Raḥmān, Ar-Raḥīm, at Al-Ḥayy, at ng iba pa, nang may pagkakaisa.",
+    "Walang paglilimita sa mga pangalan Niya, pagkataas-taas Siya, sa ḥadīth, nang may pagkakaisa; ang tinutukoy lamang nito ay na ang siyamnapu't siyam na pangalang ito: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Nasa ḥadīth ang kadakilaan ni Allah, pagkataas-taas Siya, sapagkat ang pagdami ng mga pangalan ay nagpapatunay sa kadakilaan ng pinangalanan.",
+    "Nasa ḥadīth ang paghimok sa pagsisikap sa paghahanap sa magagandang pangalan; dahil hindi ito tiyak.",
+    "Kabilang sa iḥṣā' ng magagandang pangalan ang pagdalangin sa pamamagitan ng mga ito."
+   ],
+   "backSentences": [
+    "The oath by Allah, exalted is He, is valid by means of the beautiful names of Allah, like Ar-Rahman, Ar-Rahim, and Al-Hayy, and others, with agreement.",
+    "There is no limiting of His names, exalted is He, in the hadith, with agreement; what is meant by it only is that these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In the hadith is the greatness of Allah, exalted is He, because the multiplication of names proves the greatness of the one named.",
+    "In the hadith is the encouragement to striving in the seeking of the beautiful names;",
+    "because it is not specific.",
+    "Among the ihsa' of the beautiful names is the supplication by means of them."
+   ],
+   "backTranslation": "The oath by Allah, exalted is He, is valid by means of the beautiful names of Allah, like Ar-Rahman, Ar-Rahim, and Al-Hayy, and others, with agreement. There is no limiting of His names, exalted is He, in the hadith, with agreement; what is meant by it only is that these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة». In the hadith is the greatness of Allah, exalted is He, because the multiplication of names proves the greatness of the one named. In the hadith is the encouragement to striving in the seeking of the beautiful names; because it is not specific. Among the ihsa' of the beautiful names is the supplication by means of them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Pumunta si Al-Muhājir bin Qunfudh sa Propeta ﷺ samantalang umiihi ito, kaya bumati si Al-Muhājir sa kanya, ngunit hindi sinagot ng Propeta ﷺ ang lalaki sa pagbati nito, pagkatapos nang matapos ang Propeta ﷺ ay nag-wuḍū' siya at humingi ng paumanhin sa hindi pagsagot sa kanya, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», kaya ipinagpaliban ng Propeta ﷺ ang pagsagot hanggang sa maglinis siya;",
+    "dahil sa pagdakila sa pangalan ni Allah, pagkataas-taas Siya, at ito ay nagpapahiwatig na hindi binabanggit si Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumabati sa kalagayang iyon ay hindi karapat-dapat sa sagot, at nasa ḥadīth na nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot, at maaaring ang pagbabawal na ito ay kahit natatakot siyang mawala ang bumabati."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Pumunta si Al-Muhājir bin Qunfudh sa Propeta ﷺ samantalang umiihi ito, kaya bumati si Al-Muhājir sa kanya, ngunit hindi sinagot ng Propeta ﷺ ang lalaki sa pagbati nito, pagkatapos nang matapos ang Propeta ﷺ ay nag-wuḍū' siya at humingi ng paumanhin sa hindi pagsagot sa kanya, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», kaya ipinagpaliban ng Propeta ﷺ ang pagsagot hanggang sa maglinis siya; dahil sa pagdakila sa pangalan ni Allah, pagkataas-taas Siya, at ito ay nagpapahiwatig na hindi binabanggit si Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumabati sa kalagayang iyon ay hindi karapat-dapat sa sagot, at nasa ḥadīth na nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot, at maaaring ang pagbabawal na ito ay kahit natatakot siyang mawala ang bumabati.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, so Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man in his greeting, then when the Prophet ﷺ finished he performed wudu' and apologized for not answering him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the answering until he cleaned himself;",
+    "because of the glorifying of the name of Allah, exalted is He, and this indicates that Allah is not mentioned in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not deserving of an answer, and in the hadith it is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers, and it is possible that this prohibition is even if he fears the greeter will be gone."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, so Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man in his greeting, then when the Prophet ﷺ finished he performed wudu' and apologized for not answering him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the answering until he cleaned himself; because of the glorifying of the name of Allah, exalted is He, and this indicates that Allah is not mentioned in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not deserving of an answer, and in the hadith it is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers, and it is possible that this prohibition is even if he fears the greeter will be gone.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Ang hindi pagbanggit kay Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumati sa isang nasa kalagayang iyon ay hindi karapat-dapat sa sagot.",
+    "Ang kagandahan at kataasan ng ugali niya ﷺ, sapagkat humingi siya ng paumanhin sa Kasamahan matapos siyang mag-wuḍū' at nilinaw niya rito ang dahilan ng hindi pagsagot sa kanya.",
+    "Nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ang hindi pagbanggit kay Allah sa kalagayan ng pagtugon sa pangangailangan, kahit pa ito ay obligado gaya ng pagsagot sa pagbati, at ang bumati sa isang nasa kalagayang iyon ay hindi karapat-dapat sa sagot.",
+    "Ang kagandahan at kataasan ng ugali niya ﷺ, sapagkat humingi siya ng paumanhin sa Kasamahan matapos siyang mag-wuḍū' at nilinaw niya rito ang dahilan ng hindi pagsagot sa kanya.",
+    "Nararapat sa binati sa kalagayang iyon na iwan ang pagsagot hanggang sa mag-wuḍū' siya o magtayammum, pagkatapos ay sumagot."
+   ],
+   "backSentences": [
+    "The not mentioning of Allah in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greeted someone in that state is not deserving of an answer.",
+    "The goodness and height of his character ﷺ, because he apologized to the Companion after he performed wudu' and he clarified to him the reason for not answering him.",
+    "It is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers."
+   ],
+   "backTranslation": "The not mentioning of Allah in the state of relieving oneself, even if it is obligatory like answering a greeting, and the one who greeted someone in that state is not deserving of an answer. The goodness and height of his character ﷺ, because he apologized to the Companion after he performed wudu' and he clarified to him the reason for not answering him. It is fitting for the one greeted in that state to leave the answering until he performs wudu' or does tayammum, then answers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Sinabi ni Abū Hurayrah, malugod si Allah sa kanya: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dahil sa pag-aalinlangan ng isa sa mga tagapagsalaysay sa sinabi ni Abū Hurayrah: magkaroon kayo ng layunin ng pag-aayuno at pagtibayin ninyo iyon sa gabi, o mag-ayuno kayo kapag pumasok ang oras ng pag-aayuno, at iyon ay mula sa bukang-liwayway ng kinabukasan, kapag nakita ninyo ang bagong buwan ng Ramaḍān, at magwakas kayo ng ayuno kapag nakita ninyo ang bagong buwan ng Shawwāl; ngunit kapag nakatago sa inyo ang pagkakita sa bagong buwan dahil sa ulap o tulad nito, kumpletuhin ninyo ang buwan ng Sha`bān nang tatlumpung araw; at ang araw ng pag-aalinlangan, na ito ang ikatatlumpu ng Sha`bān, ay hindi nagiging bahagi ng Ramaḍān maliban sa pamamagitan ng pagkakita.",
+    "At hindi ang tinutukoy ay na kailangang makita ito ng bawat isa, bagkus ang pagsisikap na makita ito ay isang farḍ kifāyah; kaya kapag napatunayan ang balita na nakita ito, umiiral na rito ang hatol ng ḥadīth, gaya ng dumating sa ibang mga ḥadīth."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Sinabi ni Abū Hurayrah, malugod si Allah sa kanya: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dahil sa pag-aalinlangan ng isa sa mga tagapagsalaysay sa sinabi ni Abū Hurayrah: magkaroon kayo ng layunin ng pag-aayuno at pagtibayin ninyo iyon sa gabi, o mag-ayuno kayo kapag pumasok ang oras ng pag-aayuno, at iyon ay mula sa bukang-liwayway ng kinabukasan, kapag nakita ninyo ang bagong buwan ng Ramaḍān, at magwakas kayo ng ayuno kapag nakita ninyo ang bagong buwan ng Shawwāl; ngunit kapag nakatago sa inyo ang pagkakita sa bagong buwan dahil sa ulap o tulad nito, kumpletuhin ninyo ang buwan ng Sha`bān nang tatlumpung araw; at ang araw ng pag-aalinlangan, na ito ang ikatatlumpu ng Sha`bān, ay hindi nagiging bahagi ng Ramaḍān maliban sa pamamagitan ng pagkakita.\n\nAt hindi ang tinutukoy ay na kailangang makita ito ng bawat isa, bagkus ang pagsisikap na makita ito ay isang farḍ kifāyah; kaya kapag napatunayan ang balita na nakita ito, umiiral na rito ang hatol ng ḥadīth, gaya ng dumating sa ibang mga ḥadīth.",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the uncertainty of one of the narrators in what Abu Hurayrah said: have an intention of the fasting and make it firm in the night, or fast when the time of fasting enters, and that is from the dawn of the next day, when you see the new moon of Ramadan, and end the fast when you see the new moon of Shawwal; but when the seeing of the new moon is hidden from you because of cloud or the like, complete the month of Shaban with thirty days; and the day of uncertainty, which is the thirtieth of Shaban, does not become part of Ramadan except by means of the seeing.",
+    "And what is meant is not that everyone must see it, rather the striving to see it is a farḍ kifāyah; so when the news is established that it was seen, the ruling of the hadith now applies to it, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the uncertainty of one of the narrators in what Abu Hurayrah said: have an intention of the fasting and make it firm in the night, or fast when the time of fasting enters, and that is from the dawn of the next day, when you see the new moon of Ramadan, and end the fast when you see the new moon of Shawwal; but when the seeing of the new moon is hidden from you because of cloud or the like, complete the month of Shaban with thirty days; and the day of uncertainty, which is the thirtieth of Shaban, does not become part of Ramadan except by means of the seeing. And what is meant is not that everyone must see it, rather the striving to see it is a farḍ kifāyah; so when the news is established that it was seen, the ruling of the hadith now applies to it, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Ang pagpasok ng buwan at paglabas nito ay nakasalalay sa pagkakita sa bagong buwan; kaya kapag hindi ito nakita, kinukumpleto ang buwan.",
+    "Hindi kailangan ang pag-aayuno, at hindi napatutunayan na ang isang araw ay bahagi ng Ramaḍān nang walang pagkakita;",
+    "hindi sa pamamagitan ng pagtataya sa bagong buwan sa ilalim ng ulap kapag maulap, at hindi sa pamamagitan ng pag-asa sa pagkukuwenta ng astronomiya.",
+    "Ang katumpakan ng mga tagapagsalaysay ng ḥadīth."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Ang pagpasok ng buwan at paglabas nito ay nakasalalay sa pagkakita sa bagong buwan; kaya kapag hindi ito nakita, kinukumpleto ang buwan.",
+    "Hindi kailangan ang pag-aayuno, at hindi napatutunayan na ang isang araw ay bahagi ng Ramaḍān nang walang pagkakita; hindi sa pamamagitan ng pagtataya sa bagong buwan sa ilalim ng ulap kapag maulap, at hindi sa pamamagitan ng pag-asa sa pagkukuwenta ng astronomiya.",
+    "Ang katumpakan ng mga tagapagsalaysay ng ḥadīth."
+   ],
+   "backSentences": [
+    "The entering of the month and its going out depends on the seeing of the new moon; so when it is not seen, the month is completed.",
+    "The fasting is not necessary, and it is not established that a day is part of Ramadan without seeing;",
+    "not by means of estimating the new moon under the cloud when it is cloudy, and not by means of relying on the calculation of astronomy.",
+    "The accuracy of the narrators of the hadith."
+   ],
+   "backTranslation": "The entering of the month and its going out depends on the seeing of the new moon; so when it is not seen, the month is completed. The fasting is not necessary, and it is not established that a day is part of Ramadan without seeing; not by means of estimating the new moon under the cloud when it is cloudy, and not by means of relying on the calculation of astronomy. The accuracy of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Isinalaysay ni Ṣilah bin Zufar, ang tābi`ī, kaawaan siya ni Allah, na sila ay nasa piling ni `Ammār bin Yāsir, malugod si Allah sa kanya, sa ikatatlumpung araw ng Sha`bān, at ito ang araw na maaaring maging bahagi ng Ramaḍān at maaaring maging bahagi ng Sha`bān, at hindi nakita ang bagong buwan, kaya ito ay naging bahagi ng Sha`bān; at dinala ang karne ng tupa, at lumayo ang ilan sa mga naroroon at hindi sila kumain dahil sa pag-aayuno nila sa araw na iyon, kaya: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "sapagkat siya, ﷺ, ay nagbawal ng pag-aayuno sa araw na ito; kaya ang araw na ito, kapag hindi nakita ang bagong buwan, ay bahagi ng Sha`bān;",
+    "batay sa sinabi ng Sugo ni Allah, ﷺ, tungkol sa pagkukumpleto ng bilang; kaya ito ang hatol, maging maaliwalas man ang langit at hindi nila nakita ang bagong buwan, o maulap at walang paraan upang makita ang bagong buwan, kukumpletuhin nila ang bilang, at «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.",
+    "Ngunit kung ang pag-aayuno niya roon ay dahil sa nakagawian na nakasanayan niya, gaya ng nakasanayan ang pag-aayuno tuwing Lunes at Huwebes, at tumapat ang isa sa mga ito, o pag-aayuno ng isang araw at pag-iwan sa isang araw, at tumapat ito sa araw ng pag-aayuno niya, hindi siya napapabilang doon, sapagkat hindi kasama roon ang may nakagawian, sapagkat hindi iyon nakaaapekto sa pag-aayuno ng nakagawian; at ang ipinagbabawal lamang ay ang pag-aayuno bilang pag-iingat para sa Ramaḍān."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Isinalaysay ni Ṣilah bin Zufar, ang tābi`ī, kaawaan siya ni Allah, na sila ay nasa piling ni `Ammār bin Yāsir, malugod si Allah sa kanya, sa ikatatlumpung araw ng Sha`bān, at ito ang araw na maaaring maging bahagi ng Ramaḍān at maaaring maging bahagi ng Sha`bān, at hindi nakita ang bagong buwan, kaya ito ay naging bahagi ng Sha`bān; at dinala ang karne ng tupa, at lumayo ang ilan sa mga naroroon at hindi sila kumain dahil sa pag-aayuno nila sa araw na iyon, kaya: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; sapagkat siya, ﷺ, ay nagbawal ng pag-aayuno sa araw na ito; kaya ang araw na ito, kapag hindi nakita ang bagong buwan, ay bahagi ng Sha`bān; batay sa sinabi ng Sugo ni Allah, ﷺ, tungkol sa pagkukumpleto ng bilang; kaya ito ang hatol, maging maaliwalas man ang langit at hindi nila nakita ang bagong buwan, o maulap at walang paraan upang makita ang bagong buwan, kukumpletuhin nila ang bilang, at «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.\n\nNgunit kung ang pag-aayuno niya roon ay dahil sa nakagawian na nakasanayan niya, gaya ng nakasanayan ang pag-aayuno tuwing Lunes at Huwebes, at tumapat ang isa sa mga ito, o pag-aayuno ng isang araw at pag-iwan sa isang araw, at tumapat ito sa araw ng pag-aayuno niya, hindi siya napapabilang doon, sapagkat hindi kasama roon ang may nakagawian, sapagkat hindi iyon nakaaapekto sa pag-aayuno ng nakagawian; at ang ipinagbabawal lamang ay ang pag-aayuno bilang pag-iingat para sa Ramaḍān.",
+   "backSentences": [
+    "Ṣilah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were in the company of Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and this is the day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it became part of Shaban; and the meat of a sheep was brought, and some of those present moved away and they did not eat because of their fasting on that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he, ﷺ, forbade fasting on this day; so this day, when the new moon is not seen, is part of Shaban;",
+    "based on what the Messenger of Allah, ﷺ, said about completing the count; so this is the ruling, whether the sky is clear and they did not see the new moon, or cloudy and there is no way to see the new moon, they will complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.",
+    "But if his fasting on it is because of a habit that he has become used to, like the one used to fasting on Monday and Thursday, and one of them coincided, or fasting one day and leaving one day, and it coincided with the day of his fasting, he is not counted in that, because the one who has a habit is not included in it, because that does not affect the fasting of the habit; and what is forbidden only is the fasting as a precaution for Ramadan."
+   ],
+   "backTranslation": "Ṣilah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were in the company of Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and this is the day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it became part of Shaban; and the meat of a sheep was brought, and some of those present moved away and they did not eat because of their fasting on that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he, ﷺ, forbade fasting on this day; so this day, when the new moon is not seen, is part of Shaban; based on what the Messenger of Allah, ﷺ, said about completing the count; so this is the ruling, whether the sky is clear and they did not see the new moon, or cloudy and there is no way to see the new moon, they will complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ. But if his fasting on it is because of a habit that he has become used to, like the one used to fasting on Monday and Thursday, and one of them coincided, or fasting one day and leaving one day, and it coincided with the day of his fasting, he is not counted in that, because the one who has a habit is not included in it, because that does not affect the fasting of the habit; and what is forbidden only is the fasting as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Ang pagbabawal sa pag-aayuno sa araw ng pag-aalinlangan.",
+    "Ang pahintulot sa pag-aayuno sa araw ng pag-aalinlangan para sa tumapat dito ang nakagawian niya, at hindi bilang pag-iingat para sa Ramaḍān."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ang pagbabawal sa pag-aayuno sa araw ng pag-aalinlangan.",
+    "Ang pahintulot sa pag-aayuno sa araw ng pag-aalinlangan para sa tumapat dito ang nakagawian niya, at hindi bilang pag-iingat para sa Ramaḍān."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of uncertainty.",
+    "The permission of fasting on the day of uncertainty for the one whose habit coincided with it, and not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of uncertainty. The permission of fasting on the day of uncertainty for the one whose habit coincided with it, and not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Nilinaw ng Sugo ni Allah, ﷺ, ang pagbabawal ng pag-aayuno sa mga araw ng Tashrīq, at ang mga ito ay ang tatlong araw pagkatapos ng araw ng pag-aalay, at tinawag itong mga araw ng Tashrīq;",
+    "sapagkat ang mga karne ng mga hayop na inialay ay ibinibilad sa araw sa mga araw na ito, o sapagkat ang hayop na pang-alay ay hindi kinakatay hanggang sa sumikat ang araw, kaya «فهي أيام للأكل والشرب», at hindi isinasabatas ang pag-aayuno sa mga ito, maliban sa sinumang hindi nag-ayuno ng tatlong araw sa tamattu`;",
+    "dahil sa pagbubukod niyon sa ibang ḥadīth na ṣaḥīḥ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nilinaw ng Sugo ni Allah, ﷺ, ang pagbabawal ng pag-aayuno sa mga araw ng Tashrīq, at ang mga ito ay ang tatlong araw pagkatapos ng araw ng pag-aalay, at tinawag itong mga araw ng Tashrīq; sapagkat ang mga karne ng mga hayop na inialay ay ibinibilad sa araw sa mga araw na ito, o sapagkat ang hayop na pang-alay ay hindi kinakatay hanggang sa sumikat ang araw, kaya «فهي أيام للأكل والشرب», at hindi isinasabatas ang pag-aayuno sa mga ito, maliban sa sinumang hindi nag-ayuno ng tatlong araw sa tamattu`; dahil sa pagbubukod niyon sa ibang ḥadīth na ṣaḥīḥ.",
+   "backSentences": [
+    "The Messenger of Allah, ﷺ, clarified the prohibition of fasting on the days of Tashriq, and these are the three days after the day of sacrifice, and these were called the days of Tashriq;",
+    "because the meats of the animals that were sacrificed are spread in the sun on these days, or because the animal for sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and fasting on them is not legislated, except for whoever did not fast three days in tamattu';",
+    "because of the exception of that in another sahih hadith."
+   ],
+   "backTranslation": "The Messenger of Allah, ﷺ, clarified the prohibition of fasting on the days of Tashriq, and these are the three days after the day of sacrifice, and these were called the days of Tashriq; because the meats of the animals that were sacrificed are spread in the sun on these days, or because the animal for sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and fasting on them is not legislated, except for whoever did not fast three days in tamattu'; because of the exception of that in another sahih hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Paglilinaw sa pagbabawal ng pag-aayuno sa mga araw ng Tashrīq nang pangkalahatan maliban sa ibinukod, at iyon ay ang pag-aayuno ng nasa iḥrām na nagsasagawa ng tamattu` na hindi niya naabutan ang tatlong araw.",
+    "Ang pagiging kanais-nais ng dhikr kay Allah, kapita-pitagan Siya, sa mga araw na ito."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Paglilinaw sa pagbabawal ng pag-aayuno sa mga araw ng Tashrīq nang pangkalahatan maliban sa ibinukod, at iyon ay ang pag-aayuno ng nasa iḥrām na nagsasagawa ng tamattu` na hindi niya naabutan ang tatlong araw.",
+    "Ang pagiging kanais-nais ng dhikr kay Allah, kapita-pitagan Siya, sa mga araw na ito."
+   ],
+   "backSentences": [
+    "Clarification of the prohibition of fasting on the days of Tashriq in general except what was excepted, and that is the fasting of the one in ihram who performs tamattu' who did not reach the three days.",
+    "The desirability of dhikr of Allah, honored is He, in these days."
+   ],
+   "backTranslation": "Clarification of the prohibition of fasting on the days of Tashriq in general except what was excepted, and that is the fasting of the one in ihram who performs tamattu' who did not reach the three days. The desirability of dhikr of Allah, honored is He, in these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Ang pagiging kanais-nais ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang kalamangan ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang pagiging kailangang kumpletuhin ang Ramaḍān ng sinumang may qaḍā' na kailangang bayaran, pagkatapos ay ang pag-aayuno ng anim na araw ng Shawwāl pagkatapos nito, dahil sa sinabi: «أتبعه».",
+    "Ang gantimpala ng pag-aayuno ng anim na araw ng Shawwāl ay natatamo ng nag-aayuno nito, magkakasama man ang mga ito o magkakahiwalay."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ang pagiging kanais-nais ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang kalamangan ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang pagiging kailangang kumpletuhin ang Ramaḍān ng sinumang may qaḍā' na kailangang bayaran, pagkatapos ay ang pag-aayuno ng anim na araw ng Shawwāl pagkatapos nito, dahil sa sinabi: «أتبعه».",
+    "Ang gantimpala ng pag-aayuno ng anim na araw ng Shawwāl ay natatamo ng nag-aayuno nito, magkakasama man ang mga ito o magkakahiwalay."
+   ],
+   "backSentences": [
+    "The being desirable of fasting six days of Shawwal.",
+    "The excellence of fasting six days of Shawwal.",
+    "The being necessary to complete Ramadan for whoever has a qada' that must be paid, then the fasting of six days of Shawwal after it, because of the saying: «أتبعه».",
+    "The reward of fasting six days of Shawwal is attained by the one who fasts them, whether they are together or separated."
+   ],
+   "backTranslation": "The being desirable of fasting six days of Shawwal. The excellence of fasting six days of Shawwal. The being necessary to complete Ramadan for whoever has a qada' that must be paid, then the fasting of six days of Shawwal after it, because of the saying: «أتبعه». The reward of fasting six days of Shawwal is attained by the one who fasts them, whether they are together or separated.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Sinabi ni `Ā'ishah, malugod si Allah sa kanya: Nag-utos si Allah, pagkataas-taas Siya, ng mga dasal «حين فرضها ركعتين ركعتين», at inulit niya ang salitang «ركعتين» upang ipakita ang pangkalahatan ng pagdadalawa sa bawat dasal, «في الحضر والسفر»,",
+    "kaya nanatili ang dasal sa paglalakbay ayon sa dati nitong kalagayan, at nadagdagan ang bilang ng mga rak`ah sa dasal sa pananatili sa bayan nang dumating siya, ﷺ, sa Madīnah, at iniwan ang dasal sa Ṣubḥ gaya ng dati dahil sa haba ng pagbigkas dito, at sa ilan sa mga salaysay ay may pagbubukod sa dasal sa Maghrib, sapagkat itinakda ito sa simula bilang tatlong rak`ah;",
+    "sapagkat ito ay ang witr ng maghapon."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Sinabi ni `Ā'ishah, malugod si Allah sa kanya: Nag-utos si Allah, pagkataas-taas Siya, ng mga dasal «حين فرضها ركعتين ركعتين», at inulit niya ang salitang «ركعتين» upang ipakita ang pangkalahatan ng pagdadalawa sa bawat dasal, «في الحضر والسفر»,\n\nkaya nanatili ang dasal sa paglalakbay ayon sa dati nitong kalagayan, at nadagdagan ang bilang ng mga rak`ah sa dasal sa pananatili sa bayan nang dumating siya, ﷺ, sa Madīnah, at iniwan ang dasal sa Ṣubḥ gaya ng dati dahil sa haba ng pagbigkas dito, at sa ilan sa mga salaysay ay may pagbubukod sa dasal sa Maghrib, sapagkat itinakda ito sa simula bilang tatlong rak`ah; sapagkat ito ay ang witr ng maghapon.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah, exalted is He, commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» in order to show the generality of the pairing in every prayer, «في الحضر والسفر»,",
+    "so the prayer in travel stayed according to its former condition, and the number of rak'ahs in the prayer in staying in town was increased when he, ﷺ, arrived in Madinah, and the prayer at Subh was left as before because of the length of the recitation in it, and in some of the narrations there is an exception of the prayer at Maghrib, because it was set at the beginning as three rak'ahs;",
+    "because it is the witr of the whole day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah, exalted is He, commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» in order to show the generality of the pairing in every prayer, «في الحضر والسفر», so the prayer in travel stayed according to its former condition, and the number of rak'ahs in the prayer in staying in town was increased when he, ﷺ, arrived in Madinah, and the prayer at Subh was left as before because of the length of the recitation in it, and in some of the narrations there is an exception of the prayer at Maghrib, because it was set at the beginning as three rak'ahs; because it is the witr of the whole day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Paglilinaw sa dating kalagayan ng bilang ng mga dasal.",
+    "Ang pagpapaiksi sa dasal sa paglalakbay."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Paglilinaw sa dating kalagayan ng bilang ng mga dasal.",
+    "Ang pagpapaiksi sa dasal sa paglalakbay."
+   ],
+   "backSentences": [
+    "Clarification of the former condition of the number of the prayers.",
+    "The shortening of the prayer in travel."
+   ],
+   "backTranslation": "Clarification of the former condition of the number of the prayers. The shortening of the prayer in travel.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Noong may sumiklab sa pagitan ng dalawang tribo sa mga Arabe at nagkaroon ng mga napatay sa magkabilang panig, tumayo ang isa sa kanila at kusang-loob na tinanggap ang pananagutan sa mga diyyah para sa dalawang panig, hanggang sa humupa ang sigalot na iyon, at tinatawag itong ḥamālah; at walang duda na ito ay kabilang sa mararangal na ugali, at hindi nagmumula ang tulad nito maliban sa mga pinuno ng mga tao at ang pinakamabuti sa kanila; at ang mga Arabe, dahil sa kabutihang-loob nila, kapag nalaman nilang may isang taong tumanggap ng ḥamālah, nagmamadali silang tumulong sa kanya, at nagbibigay sila sa kanya hanggang sa mawala ang pananagutan niya sa tinanggap niya dahil sa pagkakasundo; at kung humiling ang tumanggap ng ḥamālah na iyon, hindi iyon itinuturing na pagkukulang, bagkus karangalan at pagmamalaki; kaya naman humiling ang Kasamahang ito, malugod si Allah sa kanya, sa Sugo ni Allah ﷺ hinggil sa ḥamālah niya na tinanggap niya ayon sa mga kaugalian nila, at tumugon siya rito ﷺ ayon sa hatol ng pagtulong sa kabutihang-asal, at nangako sa kanya ang Propeta ﷺ ng pera mula sa kawanggawa;",
+    "sapagkat siya ay isa sa mga may pagkakautang, kabilang sa mga may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Pagkatapos ay nilinaw sa kanila ng Propeta ﷺ na «المسألة لا تحل إلا لثلاثة» na mga uri:",
+    "Ang una: lalaking tumanggap ng ḥamālah, kaya pinahihintulutan siyang humiling sa mga tao hanggang sa makamit niya mula sa pera ang magbabayad sa ḥamālah na iyon, pagkatapos ay iiwan niya ang paghiling sa mga tao;",
+    "sapagkat natapos ang dahilan ng pagpayag sa paghiling sa kanila, at iyon ay ang pagtanggap niya ng ḥamālah, kaya nang natamo niya ang pangangailangan niya ay nawala ang pahintulot, kaya kailangan niyang pigilan ito.",
+    "At ang ikalawa: lalaking dinapuan ng sakuna na tumangay sa yaman niya at sumira rito nang hayag na pagsira, gaya ng baha, ulan, sunog, pagnanakaw, at pagkapanalo ng kaaway, at ng iba pa na ang pagsira nito sa yaman ay hayag, kaya pinahihintulutan siyang humiling hanggang sa makatagpo niya ang magtatatag sa ikabubuhay.",
+    "At ang ikatlo: lalaking dinapuan ng karukhaan, kaya tatayo ang tatlo mula sa mga matatalino sa lahi niya at magsasabi: «لقد أصابت فلانًا فاقة»; at marahil ay ipinahayag niya sa pamamagitan nito ang itinatakda sa nagbabalita at saksi na mga bagay na nagpapatiwala sa mga sinasabi nila, at ang inilalarawan sa pamamagitan ng mga ito ay maging makatarungan at kinalulugdan.",
+    "At ang sinabi niya: «من قومه»;",
+    "sapagkat sila ang pinakamaalam sa katotohanan ng kalagayan niya, at hindi kinailangan sa dinapuan ng sakuna ang tulad nito;",
+    "dahil sa hayag na kalagayan ng sakuna, samantalang ang karukhaan ay natatago.",
+    "Ang anumang higit sa tatlong ito sa paghiling ay ipinagbabawal; kinakain ito ng may-ari nito samantalang ipinagbabawal ito sa kanya."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Noong may sumiklab sa pagitan ng dalawang tribo sa mga Arabe at nagkaroon ng mga napatay sa magkabilang panig, tumayo ang isa sa kanila at kusang-loob na tinanggap ang pananagutan sa mga diyyah para sa dalawang panig, hanggang sa humupa ang sigalot na iyon, at tinatawag itong ḥamālah; at walang duda na ito ay kabilang sa mararangal na ugali, at hindi nagmumula ang tulad nito maliban sa mga pinuno ng mga tao at ang pinakamabuti sa kanila; at ang mga Arabe, dahil sa kabutihang-loob nila, kapag nalaman nilang may isang taong tumanggap ng ḥamālah, nagmamadali silang tumulong sa kanya, at nagbibigay sila sa kanya hanggang sa mawala ang pananagutan niya sa tinanggap niya dahil sa pagkakasundo; at kung humiling ang tumanggap ng ḥamālah na iyon, hindi iyon itinuturing na pagkukulang, bagkus karangalan at pagmamalaki; kaya naman humiling ang Kasamahang ito, malugod si Allah sa kanya, sa Sugo ni Allah ﷺ hinggil sa ḥamālah niya na tinanggap niya ayon sa mga kaugalian nila, at tumugon siya rito ﷺ ayon sa hatol ng pagtulong sa kabutihang-asal, at nangako sa kanya ang Propeta ﷺ ng pera mula sa kawanggawa; sapagkat siya ay isa sa mga may pagkakautang, kabilang sa mga may pagkakautang na binanggit sa talata ng kawanggawa.\n\nPagkatapos ay nilinaw sa kanila ng Propeta ﷺ na «المسألة لا تحل إلا لثلاثة» na mga uri:\n\nAng una: lalaking tumanggap ng ḥamālah, kaya pinahihintulutan siyang humiling sa mga tao hanggang sa makamit niya mula sa pera ang magbabayad sa ḥamālah na iyon, pagkatapos ay iiwan niya ang paghiling sa mga tao; sapagkat natapos ang dahilan ng pagpayag sa paghiling sa kanila, at iyon ay ang pagtanggap niya ng ḥamālah, kaya nang natamo niya ang pangangailangan niya ay nawala ang pahintulot, kaya kailangan niyang pigilan ito.\n\nAt ang ikalawa: lalaking dinapuan ng sakuna na tumangay sa yaman niya at sumira rito nang hayag na pagsira, gaya ng baha, ulan, sunog, pagnanakaw, at pagkapanalo ng kaaway, at ng iba pa na ang pagsira nito sa yaman ay hayag, kaya pinahihintulutan siyang humiling hanggang sa makatagpo niya ang magtatatag sa ikabubuhay.\n\nAt ang ikatlo: lalaking dinapuan ng karukhaan, kaya tatayo ang tatlo mula sa mga matatalino sa lahi niya at magsasabi: «لقد أصابت فلانًا فاقة»; at marahil ay ipinahayag niya sa pamamagitan nito ang itinatakda sa nagbabalita at saksi na mga bagay na nagpapatiwala sa mga sinasabi nila, at ang inilalarawan sa pamamagitan ng mga ito ay maging makatarungan at kinalulugdan.\n\nAt ang sinabi niya: «من قومه»; sapagkat sila ang pinakamaalam sa katotohanan ng kalagayan niya, at hindi kinailangan sa dinapuan ng sakuna ang tulad nito; dahil sa hayag na kalagayan ng sakuna, samantalang ang karukhaan ay natatago.\n\nAng anumang higit sa tatlong ito sa paghiling ay ipinagbabawal; kinakain ito ng may-ari nito samantalang ipinagbabawal ito sa kanya.",
+   "backSentences": [
+    "When strife broke out between two tribes among the Arabs and there were people killed on both sides, one of them stood up and voluntarily took on the responsibility for the blood-moneys for the two sides, until that strife subsided, and this is called hamalah; and there is no doubt that this is among the noble characters, and the like of it does not come out except from the leaders of the people and the best of them; and the Arabs, because of their kindness, when they learned that a person had taken on a hamalah, hurried to help him, and gave him until his responsibility for what he took on because of the reconciliation was gone; and if the one who took on that hamalah asked, that was not considered a shortcoming, rather honor and pride; so this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ about his hamalah that he took on according to their customs, and he responded to him ﷺ according to the ruling of helping in good conduct, and the Prophet ﷺ promised him money from charity;",
+    "because he is one of those in debt, among those in debt mentioned in the verse of charity.",
+    "Then the Prophet ﷺ clarified to them that «المسألة لا تحل إلا لثلاثة» types:",
+    "The first: a man who took on a hamalah, so he is permitted to ask the people until he gains from money what will pay that hamalah, then he will leave asking the people;",
+    "because the reason for the permission of asking them ended, and that is his taking on the hamalah, so when he gained his need the permission went away, so he must hold back from it.",
+    "And the second: a man whom a calamity struck that swept away his wealth and destroyed it with an evident destruction, like flood, rain, fire, theft, and the winning of the enemy, and others whose destruction of wealth is evident, so he is permitted to ask until he finds what will establish living.",
+    "And the third: a man whom poverty struck, so three of the wise from his kin will stand and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed by it what is stipulated in the reporter and witness of matters that make their sayings trusted, and that the one described by them be just and pleasing.",
+    "And what he said: «من قومه»;",
+    "because they are the most knowing of the reality of his condition, and it was not needed for the one a calamity struck to have the like of this;",
+    "because of the evident condition of the calamity, whereas poverty is hidden.",
+    "Whatever is beyond these three in asking is forbidden; its owner eats it while it is forbidden to him."
+   ],
+   "backTranslation": "When strife broke out between two tribes among the Arabs and there were people killed on both sides, one of them stood up and voluntarily took on the responsibility for the blood-moneys for the two sides, until that strife subsided, and this is called hamalah; and there is no doubt that this is among the noble characters, and the like of it does not come out except from the leaders of the people and the best of them; and the Arabs, because of their kindness, when they learned that a person had taken on a hamalah, hurried to help him, and gave him until his responsibility for what he took on because of the reconciliation was gone; and if the one who took on that hamalah asked, that was not considered a shortcoming, rather honor and pride; so this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ about his hamalah that he took on according to their customs, and he responded to him ﷺ according to the ruling of helping in good conduct, and the Prophet ﷺ promised him money from charity; because he is one of those in debt, among those in debt mentioned in the verse of charity. Then the Prophet ﷺ clarified to them that «المسألة لا تحل إلا لثلاثة» types: The first: a man who took on a hamalah, so he is permitted to ask the people until he gains from money what will pay that hamalah, then he will leave asking the people; because the reason for the permission of asking them ended, and that is his taking on the hamalah, so when he gained his need the permission went away, so he must hold back from it. And the second: a man whom a calamity struck that swept away his wealth and destroyed it with an evident destruction, like flood, rain, fire, theft, and the winning of the enemy, and others whose destruction of wealth is evident, so he is permitted to ask until he finds what will establish living. And the third: a man whom poverty struck, so three of the wise from his kin will stand and say: «لقد أصابت فلانًا فاقة»; and perhaps he expressed by it what is stipulated in the reporter and witness of matters that make their sayings trusted, and that the one described by them be just and pleasing. And what he said: «من قومه»; because they are the most knowing of the reality of his condition, and it was not needed for the one a calamity struck to have the like of this; because of the evident condition of the calamity, whereas poverty is hidden. Whatever is beyond these three in asking is forbidden; its owner eats it while it is forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Ang hangganan ng pagpayag sa paghiling ay ang pagkawala ng dahilan nito, pagkatapos ay ang pagbalik nito sa naunang bawal na orihinal na kalagayan.",
+    "Paglilinaw sa pagbabawal ng paghiling sa mga tao para sa iba sa mga binanggit sa ḥadīth na ito.",
+    "Paglilinaw sa ilan sa mararangal na ugali noong Jāhiliyyah.",
+    "Paglilinaw na ang tumanggap ng ḥamālah ay karapat-dapat sa kawanggawa, at ito ang kahulugan ng may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Ang pagpayag na ilipat ang kawanggawang pera mula sa isang bayan patungo sa iba, na may hindi pagkakasundo hinggil dito.",
+    "Ang hangganang tinatapos ng pagbibigay sa kawanggawa ay ang sapat na nagiging sanhi ng ikabubuhay at pagpuno sa pangangailangan, at ito ay isinasaalang-alang sa bawat tao ayon sa kalagayan at ikinabubuhay niya, at walang kilalang hangganan na pinapasan sa lahat ng tao sa kabila ng pagkakaiba ng mga kalagayan nila.",
+    "Ang sinumang hindi nakakakaya ng pagkita ay pinahihintulutan siyang humiling ayon sa kailangan niyang pagkain."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ang hangganan ng pagpayag sa paghiling ay ang pagkawala ng dahilan nito, pagkatapos ay ang pagbalik nito sa naunang bawal na orihinal na kalagayan.",
+    "Paglilinaw sa pagbabawal ng paghiling sa mga tao para sa iba sa mga binanggit sa ḥadīth na ito.",
+    "Paglilinaw sa ilan sa mararangal na ugali noong Jāhiliyyah.",
+    "Paglilinaw na ang tumanggap ng ḥamālah ay karapat-dapat sa kawanggawa, at ito ang kahulugan ng may pagkakautang na binanggit sa talata ng kawanggawa.",
+    "Ang pagpayag na ilipat ang kawanggawang pera mula sa isang bayan patungo sa iba, na may hindi pagkakasundo hinggil dito.",
+    "Ang hangganang tinatapos ng pagbibigay sa kawanggawa ay ang sapat na nagiging sanhi ng ikabubuhay at pagpuno sa pangangailangan, at ito ay isinasaalang-alang sa bawat tao ayon sa kalagayan at ikinabubuhay niya, at walang kilalang hangganan na pinapasan sa lahat ng tao sa kabila ng pagkakaiba ng mga kalagayan nila.",
+    "Ang sinumang hindi nakakakaya ng pagkita ay pinahihintulutan siyang humiling ayon sa kailangan niyang pagkain."
+   ],
+   "backSentences": [
+    "The limit of the permission of asking is the disappearance of its reason, then its return to the former forbidden original condition.",
+    "Clarification of the prohibition of asking people for others than these mentioned in this hadith.",
+    "Clarification of some of the noble characters in the Jahiliyyah.",
+    "Clarification that the one who took on a hamalah is deserving of charity, and this is the meaning of the one in debt mentioned in the verse of charity.",
+    "The permission to move the charity money from one town to another, with disagreement about it.",
+    "The limit at which the giving in charity ends is the sufficient that becomes the cause of living and the filling of the need, and this is considered in every person according to his condition and his livelihood, and there is no known limit carried on all people despite the difference of their conditions.",
+    "Whoever is not able to earn is permitted to ask according to the food he needs."
+   ],
+   "backTranslation": "The limit of the permission of asking is the disappearance of its reason, then its return to the former forbidden original condition. Clarification of the prohibition of asking people for others than these mentioned in this hadith. Clarification of some of the noble characters in the Jahiliyyah. Clarification that the one who took on a hamalah is deserving of charity, and this is the meaning of the one in debt mentioned in the verse of charity. The permission to move the charity money from one town to another, with disagreement about it. The limit at which the giving in charity ends is the sufficient that becomes the cause of living and the filling of the need, and this is considered in every person according to his condition and his livelihood, and there is no known limit carried on all people despite the difference of their conditions. Whoever is not able to earn is permitted to ask according to the food he needs.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "May isang babaing pumunta «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», kaya magiging wasto ba na ako ang kahalili niya upang magsagawa ng ḥajj para sa kanya?",
+    "Ang sagot ng Propeta ﷺ ay: «نعم حجي عنها»; sabihin mo sa akin, «لو كان على أمك دين» sa isang nilikha, babayaran mo ba ito para sa kanya?",
+    "Sinabi ng babae: Oo, sinabi niya: kaya tuparin ninyo, O mga Muslim, ang karapatang nauukol sa Kanya, napakamaluwalhati Siya, at ang babae ay unang-una na kasama sa pananalitang ito, «فإن الله تعالى أحق بالوفاء» higit kaysa sa iba."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "May isang babaing pumunta «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», kaya magiging wasto ba na ako ang kahalili niya upang magsagawa ng ḥajj para sa kanya? Ang sagot ng Propeta ﷺ ay: «نعم حجي عنها»; sabihin mo sa akin, «لو كان على أمك دين» sa isang nilikha, babayaran mo ba ito para sa kanya? Sinabi ng babae: Oo, sinabi niya: kaya tuparin ninyo, O mga Muslim, ang karapatang nauukol sa Kanya, napakamaluwalhati Siya, at ang babae ay unang-una na kasama sa pananalitang ito, «فإن الله تعالى أحق بالوفاء» higit kaysa sa iba.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so will it be valid that I be her substitute to perform hajj for her?",
+    "The answer of the Prophet ﷺ was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» to a creature, would you pay it for her?",
+    "The woman said: Yes, he said: so fulfil, O Muslims, the right that belongs to Him, most glorious is He, and the woman is first of all included in this saying, «فإن الله تعالى أحق بالوفاء» more than others."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so will it be valid that I be her substitute to perform hajj for her? The answer of the Prophet ﷺ was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» to a creature, would you pay it for her? The woman said: Yes, he said: so fulfil, O Muslims, the right that belongs to Him, most glorious is He, and the woman is first of all included in this saying, «فإن الله تعالى أحق بالوفاء» more than others.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Katibayan sa pagkaganap ng qiyās mula sa kanya ﷺ.",
+    "Ang katumpakan ng qiyās.",
+    "Ang pagkakasama ng mga babae sa pananalita sa mga lalaki, lalo na kapag may palatandaang nagpapapasok sa kanila rito."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Katibayan sa pagkaganap ng qiyās mula sa kanya ﷺ.",
+    "Ang katumpakan ng qiyās.",
+    "Ang pagkakasama ng mga babae sa pananalita sa mga lalaki, lalo na kapag may palatandaang nagpapapasok sa kanila rito."
+   ],
+   "backSentences": [
+    "Evidence of the occurrence of qiyas from him ﷺ.",
+    "The correctness of qiyas.",
+    "The inclusion of women in the speech to men, especially when there is an indication that makes them enter it."
+   ],
+   "backTranslation": "Evidence of the occurrence of qiyas from him ﷺ. The correctness of qiyas. The inclusion of women in the speech to men, especially when there is an indication that makes them enter it.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "May lalaking pumunta sa Propeta ﷺ at nagtanong sa kanya: Paano ka nag-aayuno?",
+    "Nagalit siya, ﷺ, dahil sa sinabi nito, at ayaw niyang sagutin ito dahil sa takot na hindi makakayanan ng nagtanong na gumawa ng tulad nito, o na ito ay gawing tungkulin sa kalipunan niya dahil sa tanong nito; kaya nang nakita ni `Umar, malugod si Allah sa kanya, ang galit ng Propeta ﷺ sa nagtanong, natakot siyang magalit si Allah, kapita-pitagan Siya, dahil sa galit ng Propeta Niya, kaya sinabi niya bilang paghingi ng paumanhin sa kanya at paghingi ng kasiyahan mula sa kanya: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, at inulit-ulit ni `Umar ang salitang ito hanggang sa humupa ang galit ng Propeta ﷺ, saka nagsabi si `Umar: O Sugo ni Allah, ang nag-aayuno ng buong taon, ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: Hindi siya nag-ayuno ng pag-aayunong nasa kanya ang ganap na kabutihan, at hindi rin siya nagwakas ng ayuno nang pumipigil sa gutom at uhaw niya, at ito ay nagpapahiwatig na ito ay pinupula; sinabi ni `Umar: «ومن يصوم يومين ويفطر يومًا», kaya ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: At may nakakakaya bang gumawa niyon?",
+    "Sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومًا», ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: Iyon ay gaya ng pag-aayuno ni Dāwūd, sumakanya ang pangangalaga, at ito ay nasa wakas ng pagkakatamtaman, at pag-aalaga sa dalawang panig ng pagsamba at karapatan ng sarili sa pinakamainam na mga kalagayan; sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومين», ano ang pag-aayuno niya?",
+    "Sinabi niya, ﷺ: Naibigan kong gawin ako ni Allah na may kakayahan sa pag-aayunong ito, at na hindi ako maabala ng mga karapatan mula roon; pagkatapos ay sinabi ng Propeta ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; at ang tinutukoy ay ang pagpapawi ng maliliit na kasalanan, hindi ng malalaking kasalanan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "May lalaking pumunta sa Propeta ﷺ at nagtanong sa kanya: Paano ka nag-aayuno? Nagalit siya, ﷺ, dahil sa sinabi nito, at ayaw niyang sagutin ito dahil sa takot na hindi makakayanan ng nagtanong na gumawa ng tulad nito, o na ito ay gawing tungkulin sa kalipunan niya dahil sa tanong nito; kaya nang nakita ni `Umar, malugod si Allah sa kanya, ang galit ng Propeta ﷺ sa nagtanong, natakot siyang magalit si Allah, kapita-pitagan Siya, dahil sa galit ng Propeta Niya, kaya sinabi niya bilang paghingi ng paumanhin sa kanya at paghingi ng kasiyahan mula sa kanya: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, at inulit-ulit ni `Umar ang salitang ito hanggang sa humupa ang galit ng Propeta ﷺ, saka nagsabi si `Umar: O Sugo ni Allah, ang nag-aayuno ng buong taon, ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: Hindi siya nag-ayuno ng pag-aayunong nasa kanya ang ganap na kabutihan, at hindi rin siya nagwakas ng ayuno nang pumipigil sa gutom at uhaw niya, at ito ay nagpapahiwatig na ito ay pinupula; sinabi ni `Umar: «ومن يصوم يومين ويفطر يومًا», kaya ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: At may nakakakaya bang gumawa niyon? Sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومًا», ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: Iyon ay gaya ng pag-aayuno ni Dāwūd, sumakanya ang pangangalaga, at ito ay nasa wakas ng pagkakatamtaman, at pag-aalaga sa dalawang panig ng pagsamba at karapatan ng sarili sa pinakamainam na mga kalagayan; sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومين», ano ang pag-aayuno niya? Sinabi niya, ﷺ: Naibigan kong gawin ako ni Allah na may kakayahan sa pag-aayunong ito, at na hindi ako maabala ng mga karapatan mula roon; pagkatapos ay sinabi ng Propeta ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; at ang tinutukoy ay ang pagpapawi ng maliliit na kasalanan, hindi ng malalaking kasalanan.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: How do you fast?",
+    "He became angry, ﷺ, because of his saying, and did not want to answer him because of fear that the asker would not be able to do the like of it, or that it would be made a duty on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the asker, he feared that Allah, honored is He, would be angry because of the anger of His Prophet, so he said as a seeking of pardon from him and a seeking of satisfaction from him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated this word until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fasting condemned or praised?",
+    "He said, ﷺ: He did not fast a fasting that has the complete goodness, and he also did not end the fast in a way that prevents his hunger and thirst, and this indicates that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fasting condemned or praised?",
+    "He said, ﷺ: And is there anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fasting condemned or praised?",
+    "He said, ﷺ: That is like the fasting of Dawud, upon him be protection, and it is at the end of moderation, and care for the two sides of worship and the right of the self in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», what is his fasting?",
+    "He said, ﷺ: I loved that Allah make me one with ability for this fasting, and that the rights not busy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the wiping out of small sins, not large sins."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: How do you fast? He became angry, ﷺ, because of his saying, and did not want to answer him because of fear that the asker would not be able to do the like of it, or that it would be made a duty on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the asker, he feared that Allah, honored is He, would be angry because of the anger of His Prophet, so he said as a seeking of pardon from him and a seeking of satisfaction from him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated this word until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fasting condemned or praised? He said, ﷺ: He did not fast a fasting that has the complete goodness, and he also did not end the fast in a way that prevents his hunger and thirst, and this indicates that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fasting condemned or praised? He said, ﷺ: And is there anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fasting condemned or praised? He said, ﷺ: That is like the fasting of Dawud, upon him be protection, and it is at the end of moderation, and care for the two sides of worship and the right of the self in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», what is his fasting? He said, ﷺ: I loved that Allah make me one with ability for this fasting, and that the rights not busy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the wiping out of small sins, not large sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Ang pagiging pinahihintulutan ng galit para sa imām o muftī kapag ang nagtanong ay naging masama ang paraan ng pagtatanong.",
+    "Paglilinaw sa pagiging kanais-nais ng pag-aayuno ng tatlong araw sa bawat buwan, at iyon ay tulad ng pag-aayuno ng buong panahon sa gantimpala.",
+    "Paglilinaw sa kung ano ang kalagayan ni `Umar sa pagdakila sa Propeta ﷺ, at ang tindi ng takot niyang magalit ito, kaya magagalit si Allah, kapita-pitagan Siya, dahil sa galit nito.",
+    "Ang pagbabawal sa pag-aayuno ng buong panahon.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Arafah, at na nagpapawi ito sa nagdaang taon at sa darating, at ito ay para sa hindi nagsasagawa ng ḥajj, samantalang para sa nagsasagawa ng ḥajj, makrūh para sa kanya ang pag-aayuno niya.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Āshūrā', at na nagpapawi ito sa nagdaang taon."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ang pagiging pinahihintulutan ng galit para sa imām o muftī kapag ang nagtanong ay naging masama ang paraan ng pagtatanong.",
+    "Paglilinaw sa pagiging kanais-nais ng pag-aayuno ng tatlong araw sa bawat buwan, at iyon ay tulad ng pag-aayuno ng buong panahon sa gantimpala.",
+    "Paglilinaw sa kung ano ang kalagayan ni `Umar sa pagdakila sa Propeta ﷺ, at ang tindi ng takot niyang magalit ito, kaya magagalit si Allah, kapita-pitagan Siya, dahil sa galit nito.",
+    "Ang pagbabawal sa pag-aayuno ng buong panahon.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Arafah, at na nagpapawi ito sa nagdaang taon at sa darating, at ito ay para sa hindi nagsasagawa ng ḥajj, samantalang para sa nagsasagawa ng ḥajj, makrūh para sa kanya ang pag-aayuno niya.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Āshūrā', at na nagpapawi ito sa nagdaang taon."
+   ],
+   "backSentences": [
+    "The being permitted of anger for the imam or mufti when the asker made the way of asking bad.",
+    "Clarification of the desirability of fasting three days in every month, and that is like fasting the whole period in reward.",
+    "Clarification of what the condition of Umar was in glorifying the Prophet ﷺ, and the intensity of his fear that he would be angry, so Allah, honored is He, would be angry because of his anger.",
+    "The prohibition of fasting the whole period.",
+    "Clarification of the excellence of fasting on the Day of Arafah, and that it wipes out the past year and the coming one, and this is for the one who does not perform hajj, whereas for the one who performs hajj, his fasting is makruh for him.",
+    "Clarification of the excellence of fasting on the Day of Ashura, and that it wipes out the past year."
+   ],
+   "backTranslation": "The being permitted of anger for the imam or mufti when the asker made the way of asking bad. Clarification of the desirability of fasting three days in every month, and that is like fasting the whole period in reward. Clarification of what the condition of Umar was in glorifying the Prophet ﷺ, and the intensity of his fear that he would be angry, so Allah, honored is He, would be angry because of his anger. The prohibition of fasting the whole period. Clarification of the excellence of fasting on the Day of Arafah, and that it wipes out the past year and the coming one, and this is for the one who does not perform hajj, whereas for the one who performs hajj, his fasting is makruh for him. Clarification of the excellence of fasting on the Day of Ashura, and that it wipes out the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Tinanong ang Propeta ﷺ: Alin sa mga gawa ang pinakamamahal kay Allah?",
+    "Sinabi niya: ang gawang ang gumagawa nito ay pinakamatagal sa pagpapatuloy at pagpapamalagi rito, kahit na kaunti ang gawa; sapagkat ang pagpapatuloy sa isang gawa ng kabutihan, kahit na ito ay mas mababa ang kabutihan, ay higit na minamahal kay Allah kaysa sa isang gawang mas dakila ang gantimpala ngunit walang pagpapatuloy; at sinabi niya, ﷺ: pasanin ninyo at pagsikapan ninyo ang kanais-nais na gawang kaya ninyo;",
+    "upang makamit ninyo ang pagpapatuloy rito nang walang paghinto sa hinaharap."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Tinanong ang Propeta ﷺ: Alin sa mga gawa ang pinakamamahal kay Allah? Sinabi niya: ang gawang ang gumagawa nito ay pinakamatagal sa pagpapatuloy at pagpapamalagi rito, kahit na kaunti ang gawa; sapagkat ang pagpapatuloy sa isang gawa ng kabutihan, kahit na ito ay mas mababa ang kabutihan, ay higit na minamahal kay Allah kaysa sa isang gawang mas dakila ang gantimpala ngunit walang pagpapatuloy; at sinabi niya, ﷺ: pasanin ninyo at pagsikapan ninyo ang kanais-nais na gawang kaya ninyo; upang makamit ninyo ang pagpapatuloy rito nang walang paghinto sa hinaharap.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which of the deeds is the most beloved to Allah?",
+    "He said: the deed whose doer is the most lasting in continuing and persisting in it, even if the deed is little; because the continuing in a deed of goodness, even if its goodness is lower, is more beloved to Allah than a deed greater in reward but without continuing; and he said, ﷺ: bear and strive at the desirable deed that you are able to do;",
+    "so that you may attain the continuing in it without stopping in the future."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which of the deeds is the most beloved to Allah? He said: the deed whose doer is the most lasting in continuing and persisting in it, even if the deed is little; because the continuing in a deed of goodness, even if its goodness is lower, is more beloved to Allah than a deed greater in reward but without continuing; and he said, ﷺ: bear and strive at the desirable deed that you are able to do; so that you may attain the continuing in it without stopping in the future.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Ang paghimok sa pagpapatuloy sa gawa, at na ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol; at ang dahilan kung bakit ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol ay na,",
+    "dahil sa pagpapatuloy ng kaunti ay nagpapatuloy ang pagtalima, ang dhikr, at ang pagsasaalang-alang.",
+    "Ang pagbabawal sa pagpapasan sa sarili ng mga gawang hindi nito kaya.",
+    "Ang tinutukoy sa ḥadīth ay ang gawang kusang-loob at karagdagan."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Ang paghimok sa pagpapatuloy sa gawa, at na ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol; at ang dahilan kung bakit ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol ay na, dahil sa pagpapatuloy ng kaunti ay nagpapatuloy ang pagtalima, ang dhikr, at ang pagsasaalang-alang.",
+    "Ang pagbabawal sa pagpapasan sa sarili ng mga gawang hindi nito kaya.",
+    "Ang tinutukoy sa ḥadīth ay ang gawang kusang-loob at karagdagan."
+   ],
+   "backSentences": [
+    "The encouragement to continuing in the deed, and that the little but continuous is better than the much but cut off; and the reason why the little but continuous is better than the much but cut off is that,",
+    "because of the continuing of the little the obedience, the dhikr, and the consideration continue.",
+    "The prohibition of burdening oneself with deeds that it cannot do.",
+    "What is meant in the hadith is the deed that is voluntary and additional."
+   ],
+   "backTranslation": "The encouragement to continuing in the deed, and that the little but continuous is better than the much but cut off; and the reason why the little but continuous is better than the much but cut off is that, because of the continuing of the little the obedience, the dhikr, and the consideration continue. The prohibition of burdening oneself with deeds that it cannot do. What is meant in the hadith is the deed that is voluntary and additional.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Ang karunungan sa pagbuka ng puso ng Propeta ﷺ sa kabila ng kakayahang mapuno ang puso niya ng pananampalataya at karunungan nang walang pagbuka ay ang pagdaragdag sa lakas ng katiyakan;",
+    "sapagkat ibinigay sa kanya sa pamamagitan ng pagkakita sa pagbuka ng tiyan niya, at ang hindi niya pagkaapekto rito, ang nagbigay sa kanya ng katiwasayan mula sa lahat ng karaniwang mga takot.",
+    "Ang pinagmulan ng Nilo at ng Eufrates ay mula sa Paraiso, at hindi kinakailangan mula roon na ang tubig ng mga ito na umiiral ngayon ay mula sa Paraiso.",
+    "Ang karunungan sa pagbubukod kay Mūsā, sumakanya ang pangangalaga, sa pagbalik-balik sa Propeta ﷺ sa usapin ng dasal, marahil dahil ang kalipunan ni Mūsā ay inatasan ng mga dasal na hindi inatasan ang iba pang mga kalipunan, kaya bumigat ito sa kanila, kaya nag-alala si Mūsā para sa kalipunan ni Muḥammad ﷺ sa tulad niyon.",
+    "Ang pagbubukod ng pagiging obligado ng dasal sa gabi ng Isrā' ay isang pagpapahiwatig sa kadakilaan ng katayuan nito, at dahil dito ay nabukod ang pagiging obligado nito sa pagiging walang tagapamagitan.",
+    "Na si Allah, napakamaluwalhati Siya, ay nakipag-usap sa Propeta Niyang si Muḥammad ﷺ sa gabi ng Isrā' nang walang tagapamagitan.",
+    "Ang karanasan ay higit na malakas sa pagtatamo ng hinihiling kaysa sa maraming kaalaman; nauunawaan iyon mula sa sinabi ni Mūsā, sumakanya ang pangangalaga, sa Propeta ﷺ: na nakitungo siya sa mga tao bago nito at sinubok niya ang mga ito."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Ang karunungan sa pagbuka ng puso ng Propeta ﷺ sa kabila ng kakayahang mapuno ang puso niya ng pananampalataya at karunungan nang walang pagbuka ay ang pagdaragdag sa lakas ng katiyakan; sapagkat ibinigay sa kanya sa pamamagitan ng pagkakita sa pagbuka ng tiyan niya, at ang hindi niya pagkaapekto rito, ang nagbigay sa kanya ng katiwasayan mula sa lahat ng karaniwang mga takot.",
+    "Ang pinagmulan ng Nilo at ng Eufrates ay mula sa Paraiso, at hindi kinakailangan mula roon na ang tubig ng mga ito na umiiral ngayon ay mula sa Paraiso.",
+    "Ang karunungan sa pagbubukod kay Mūsā, sumakanya ang pangangalaga, sa pagbalik-balik sa Propeta ﷺ sa usapin ng dasal, marahil dahil ang kalipunan ni Mūsā ay inatasan ng mga dasal na hindi inatasan ang iba pang mga kalipunan, kaya bumigat ito sa kanila, kaya nag-alala si Mūsā para sa kalipunan ni Muḥammad ﷺ sa tulad niyon.",
+    "Ang pagbubukod ng pagiging obligado ng dasal sa gabi ng Isrā' ay isang pagpapahiwatig sa kadakilaan ng katayuan nito, at dahil dito ay nabukod ang pagiging obligado nito sa pagiging walang tagapamagitan.",
+    "Na si Allah, napakamaluwalhati Siya, ay nakipag-usap sa Propeta Niyang si Muḥammad ﷺ sa gabi ng Isrā' nang walang tagapamagitan.",
+    "Ang karanasan ay higit na malakas sa pagtatamo ng hinihiling kaysa sa maraming kaalaman; nauunawaan iyon mula sa sinabi ni Mūsā, sumakanya ang pangangalaga, sa Propeta ﷺ: na nakitungo siya sa mga tao bago nito at sinubok niya ang mga ito."
+   ],
+   "backSentences": [
+    "The wisdom in the splitting open of the heart of the Prophet ﷺ despite the ability for his heart to be filled with faith and wisdom without splitting is the adding to the strength of certainty;",
+    "because it was given to him by means of seeing the splitting open of his belly, and his not being affected by it, that which gave him safety from all ordinary fears.",
+    "The origin of the Nile and of the Euphrates is from Paradise, and it is not necessary from that that their water that exists now is from Paradise.",
+    "The wisdom in the singling out of Musa, upon him be protection, in the going back and forth to the Prophet ﷺ in the matter of prayer, perhaps because the community of Musa was assigned prayers that the other communities were not assigned, so it became heavy on them, so Musa was concerned for the community of Muhammad ﷺ about the like of that.",
+    "The singling out of the obligation of prayer on the night of the Isra' is an indication of the greatness of its standing, and because of this its obligation was singled out by being without an intermediary.",
+    "That Allah, most glorious is He, spoke with His Prophet Muhammad ﷺ on the night of the Isra' without an intermediary.",
+    "Experience is stronger in attaining what is sought than much knowledge; that is understood from the saying of Musa, upon him be protection, to the Prophet ﷺ: that he dealt with people before him and tested them."
+   ],
+   "backTranslation": "The wisdom in the splitting open of the heart of the Prophet ﷺ despite the ability for his heart to be filled with faith and wisdom without splitting is the adding to the strength of certainty; because it was given to him by means of seeing the splitting open of his belly, and his not being affected by it, that which gave him safety from all ordinary fears. The origin of the Nile and of the Euphrates is from Paradise, and it is not necessary from that that their water that exists now is from Paradise. The wisdom in the singling out of Musa, upon him be protection, in the going back and forth to the Prophet ﷺ in the matter of prayer, perhaps because the community of Musa was assigned prayers that the other communities were not assigned, so it became heavy on them, so Musa was concerned for the community of Muhammad ﷺ about the like of that. The singling out of the obligation of prayer on the night of the Isra' is an indication of the greatness of its standing, and because of this its obligation was singled out by being without an intermediary. That Allah, most glorious is He, spoke with His Prophet Muhammad ﷺ on the night of the Isra' without an intermediary. Experience is stronger in attaining what is sought than much knowledge; that is understood from the saying of Musa, upon him be protection, to the Prophet ﷺ: that he dealt with people before him and tested them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79)"
+  }
+ ]
+}
