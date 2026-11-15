@@ -132,7 +132,7 @@ test.describe('the home card', () => {
 test.describe('the name’s page', () => {
   test('ar: the approved look, the book’s sheet, «الاسم السابق / التالي» round the order, and «كل الأسماء»', async ({ page }) => {
     const p = await namePage(page, 'ar', 2)
-    await expect(page.locator('.dt-head h1')).toHaveText('اسم من أسماء الله')
+    await expect(page.locator('.dt-head h1')).toHaveText('هو الله')
     await expect(p.locator('h2.nd-name')).toHaveText('الحفيظ')
     // The sections in Talal's order (add-on 0072-add11 §1): the evidence, the readings under their heading, the dua, then
     // the tafsir, al-Saʿdi and Ibn Kathir folded.
@@ -164,7 +164,7 @@ test.describe('the name’s page', () => {
 
   test('en: the labels in English, the readings in Arabic under the line, the name in Arabic alone', async ({ page }) => {
     const p = await namePage(page, 'en', 2)
-    await expect(page.locator('.dt-head h1')).toHaveText('A Name of Allah')
+    await expect(page.locator('.dt-head h1')).toHaveText('He is Allah')
     await expect(p.locator('h2.nd-name')).toHaveText('الحفيظ')
     await expect(p.getByTestId('name-day-in-arabic')).toHaveText('The explanation is available in Arabic')
     await expect(p.getByTestId('name-day-readings-ar')).toHaveAttribute('lang', 'ar')
