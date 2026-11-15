@@ -112,6 +112,70 @@
    "was": 26,
    "now": 38,
    "why": "Decision 40 (decisions-1.3): the salaf card grew from 26 to 38 sayings (the 12 of batch 1 that stand after decision 41). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ha",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ps",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "so",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "am",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "yo",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ta",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ml",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "ku",
+   "kind": "salaf",
+   "count": "absent",
+   "was": 38,
+   "now": 49,
+   "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
   }
  ],
  "written": "2026-11-11",
@@ -230,7 +294,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 9843,
+    "arabicOnly": 9814,
     "absent": 1473,
     "latinLeak": 0
    },
@@ -321,14 +385,14 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 769,
+    "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10177,
+    "arabicOnly": 10145,
     "absent": 1532,
     "latinLeak": 0
    },
@@ -426,7 +490,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10059,
+    "arabicOnly": 10027,
     "absent": 1400,
     "latinLeak": 0
    },
@@ -517,7 +581,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 3516,
+    "englishOnly": 1279,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -622,7 +686,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10377,
+    "arabicOnly": 10342,
     "absent": 1307,
     "latinLeak": 0
    },
@@ -720,7 +784,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11457,
+    "arabicOnly": 11398,
     "absent": 1485,
     "latinLeak": 0
    },
@@ -818,7 +882,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10981,
+    "arabicOnly": 10943,
     "absent": 1510,
     "latinLeak": 0
    },
@@ -916,7 +980,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11049,
+    "arabicOnly": 11008,
     "absent": 1071,
     "latinLeak": 0
    },
@@ -1014,7 +1078,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 11861,
+    "arabicOnly": 11817,
     "absent": 547,
     "latinLeak": 0
    },
@@ -1112,7 +1176,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10002,
+    "arabicOnly": 9973,
     "absent": 1539,
     "latinLeak": 0
    },
@@ -1210,7 +1274,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10080,
+    "arabicOnly": 10048,
     "absent": 1450,
     "latinLeak": 0
    },
@@ -1523,7 +1587,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -1595,7 +1659,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 3526,
+    "englishOnly": 1842,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1719,7 +1783,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -1896,7 +1960,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 9849,
+    "arabicOnly": 9820,
     "absent": 1524,
     "latinLeak": 0
    },
@@ -2013,7 +2077,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2111,7 +2175,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2209,7 +2273,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2288,7 +2352,7 @@
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 10979,
+    "arabicOnly": 10942,
     "absent": 1107,
     "latinLeak": 0
    },
@@ -2405,7 +2469,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2503,7 +2567,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2601,7 +2665,7 @@
    "salaf": {
     "englishOnly": 0,
     "arabicOnly": 0,
-    "absent": 38,
+    "absent": 49,
     "latinLeak": 0
    },
    "lessons": {
@@ -2967,14 +3031,14 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 2353,
+    "englishOnly": 1010,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
    },
    "hadith": {
     "englishOnly": 0,
-    "arabicOnly": 12678,
+    "arabicOnly": 12621,
     "absent": 529,
     "latinLeak": 0
    },

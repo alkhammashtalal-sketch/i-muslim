@@ -7,7 +7,7 @@
 // several posts, each with its cover and closing card, listed «المنشور ١ (١–٢٠)»; «احفظ الكل» saves them all; a story
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -53,6 +53,11 @@ function keep(key: string, v: string) {
 /** The designs a set is drawn in when the chosen one cannot hold a section (the last resort, add-on 0072-add163 §٤),
  *  their faces loaded with the sheet. */
 const FALLBACK: Style[] = ['manuscript', 'paper', 'geometry']
+/** The designs not offered in the square (decision 72, the review of add-on 0072-add171): their windows, the arch and the
+ *  lobed oval at their cover's composition, hold no set there, so choosing one gave «المخطوطة» every time. */
+const NOT_SQUARE: Style[] = ['zellige', 'iznik']
+/** The designs measured first for their swatch's line: the six whose text cards are their cover's window (decision 72). */
+const WINDOWS: Style[] = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
 /** Whether a set has Urdu text: the toggle «خط الأردو» is shown only then. */
 const hasUrdu = (d: Deck) => d.lang === 'ur' || d.sections.some((x) => x.blocks.some((b) => (b.kind === 'ayah' ? b.meaning?.lang === 'ur' : b.lang === 'ur')))
 function savedStyle(): Style {
@@ -182,6 +187,37 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return { drawn: other ?? style, unfit: mine }
   }, [deck, fontsFor, kitReady, shape, style, opt, chosen])
   const pages = useMemo(() => (deck && fontsFor === deck && kitReady && chosen.length ? layoutFor(deck, shape, chosen, drawn, opt) : []), [deck, fontsFor, kitReady, shape, chosen, drawn, opt])
+  // The designs offered at this shape (decision 72: not «زليج» and «إزنيق» in the square). A design chosen at another
+  // shape and not offered here is kept for the next set; its cards are drawn in «المخطوطة» with the line, as ever.
+  const offered = useMemo(() => (shape === 'square' ? STYLES.filter((st) => !NOT_SQUARE.includes(st)) : STYLES), [shape])
+  const picked = offered.includes(style) ? style : drawn
+  // The designs whose frame does not hold this set at this shape and size (decision 72): said on each one's swatch
+  // before it is chosen («لا يسع هذه المجموعة»), measured after the covers, one design at a time (its faces loaded
+  // first: no measure before them), the six window designs first; the chosen one's own as the builder measured it.
+  const fitKey = deck && chosen.length ? `${shape}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}` : ''
+  const [noFit, setNoFit] = useState<{ key: string; deck: Deck; styles: Style[]; done: boolean } | null>(null)
+  const nofitId = useId()
+  const coversIn = covers?.deck === deck && covers?.shape === shape
+  useEffect(() => {
+    if (!open || !deck || fontsFor !== deck || !fitKey || !coversIn) return
+    let alive = true
+    const out: Style[] = []
+    const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
+    void (async () => {
+      for (const [k, st] of todo.entries()) {
+        await loadKit(st, deck, opt)
+        await new Promise((ok) => setTimeout(ok, 0))
+        if (!alive) return
+        if (unfitIn(chosen, measureFor(deck, shape, st, opt)).length) out.push(st)
+        setNoFit({ key: fitKey, deck, styles: out.slice(), done: k === todo.length - 1 })
+      }
+    })()
+    return () => {
+      alive = false
+    }
+  }, [open, deck, fontsFor, fitKey, coversIn, shape, offered, chosen, opt])
+  const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
+  if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
   const opts = useMemo(
     () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt } : null),
@@ -307,14 +343,15 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const onStripTouch = () => (asked.current = null)
   // The arrows along the designs (right-to-left: the right arrow goes back), Home and End to the first and last.
   const onStyleKey = (e: KeyboardEvent<HTMLDivElement>) => {
-    const i = STYLES.indexOf(style)
+    const i = offered.indexOf(picked)
+    const n = offered.length
     const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft'
     const fwd = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight'
-    const to = e.key === fwd || e.key === 'ArrowDown' ? (i + 1) % STYLES.length : e.key === back || e.key === 'ArrowUp' ? (i - 1 + STYLES.length) % STYLES.length : e.key === 'Home' ? 0 : e.key === 'End' ? STYLES.length - 1 : -1
+    const to = e.key === fwd || e.key === 'ArrowDown' ? (i + 1) % n : e.key === back || e.key === 'ArrowUp' ? (i - 1 + n) % n : e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : -1
     if (to < 0) return
     e.preventDefault()
-    setStyle(STYLES[to])
-    ;(e.currentTarget.querySelector(`[data-style="${STYLES[to]}"]`) as HTMLButtonElement | null)?.focus()
+    setStyle(offered[to])
+    ;(e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null)?.focus()
   }
   // the chosen design in view in the picker when its covers come (the twenty scroll sideways)
   const stylesRef = useRef<HTMLDivElement>(null)
@@ -449,11 +486,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           {/* The twenty designs (add-on 0072-add163 §٤): a grid of their real covers with this set's text, in two rows
               that scroll sideways, each its name under it. A radio group: one stop in the tab order, the arrows move the
               choice (and the focus) along the designs, and the chosen one is brought into view. */}
-          <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={STYLES.length} onKeyDown={onStyleKey}>
-            {STYLES.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={style === st} tabIndex={style === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} onClick={() => setStyle(st)}>
+          <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
+            {offered.map((st) => (
+              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => setStyle(st)}>
                 {covers?.deck === deck && covers.shape === shape ? <img src={covers.urls[st]} alt="" data-shape={shape} /> : <span className="cd-style-wait" data-shape={shape} />}
                 <span className="cd-style-name">{s[st]}</span>
+                {unfitStyles.has(st) && (
+                  <span className="cd-style-unfit" id={`${nofitId}-${st}`} data-testid="cards-style-nofit">
+                    {s.styleNoFit}
+                  </span>
+                )}
               </button>
             ))}
           </div>
@@ -490,7 +532,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       </>
     )
   return (
-    <Sheet open={open} onClose={onClose} title={s.sheetTitle}>
+    <Sheet open={open} onClose={onClose} title={s.sheetTitle} sub={s.sheetSub}>
       <div className="cd-sheet" data-testid="cards-sheet">
         {body}
       </div>

@@ -65,7 +65,7 @@ export const marble: Kit = {
       circle(ctx, cx, cy, 445 * k, null, C.gold, 1.5 * k)
       strokePoly(ctx, starPts(12, cx, cy, 420 * k, 330 * k), C.gold, 4 * k)
       circle(ctx, cx, cy, 300 * k, C.disc, C.gold, 2 * k)
-      return { color: '#2a2824', ground: C.disc, width: 500 * k, at: cy }
+      return { color: '#2a2824', ground: C.disc, width: 500 * k, at: cy, well: { kind: 'circle', cx, cy, r: 300 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       ctx.fillStyle = C.gold

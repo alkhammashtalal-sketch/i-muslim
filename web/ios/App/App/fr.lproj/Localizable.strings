@@ -45,7 +45,7 @@
 "shortcut.tasbih.title" = "Ouvrir le tasbih";
 "shortcut.tasbih.short" = "Tasbih";
 "shortcut.tasbih.description" = "Ouvre le tasbih dans l’application.";
-"shortcut.name.title" = "Le nom d’Allah du jour";
-"shortcut.name.short" = "Le nom d’Allah du jour";
+"shortcut.name.title" = "هو الله (Huwa Allāh)";
+"shortcut.name.short" = "هو الله (Huwa Allāh)";
 "shortcut.name.description" = "Indique le nom d’Allah du jour tel que l’application le montre, sans l’ouvrir.";
 "shortcut.name.none" = "Ouvre l’application pour afficher le nom du jour";

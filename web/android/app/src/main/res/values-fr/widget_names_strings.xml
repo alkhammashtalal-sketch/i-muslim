@@ -3,7 +3,7 @@
      the others machine translation like the rest of the interface (CLAUDE.md §4). Written by hand, apart from
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
-    <string name="widget_name_name">Le nom d’Allah du jour</string>
+    <string name="widget_name_name">هو الله (Huwa Allāh)</string>
     <string name="widget_name_small_desc">Le nom dans le médaillon, et son numéro sur 99</string>
     <string name="widget_name_medium_desc">Le nom dans le médaillon, sa preuve à côté</string>
     <string name="widget_name_large_desc">Le nom, sa preuve et ses pages, tournées avec «Suivant»</string>

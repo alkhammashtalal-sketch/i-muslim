@@ -75,6 +75,7 @@ export function buildRow(id, ar, entry, gl) {
     ...(entry.x && Object.keys(entry.x).length ? { termExceptions: entry.x } : {}),
     ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
     ...(hq.length ? { hadithQuotes: hq } : {}),
+    ...(entry.partialQuotes?.length ? { partialQuotes: entry.partialQuotes } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',

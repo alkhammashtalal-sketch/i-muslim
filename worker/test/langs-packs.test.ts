@@ -92,6 +92,7 @@ describe('the packs (web/src/i18n/packs)', () => {
   })
 
   it('no pack brings Arabic words of its own: only what its English has (names typed as examples), and the Shahadah asked about in the starting path', () => {
+    const HU_ALLAH = new Set(['az', 'uz'])
     const ALLOWED = new Set(['web/src/config/starter-path.json\u0000steps.shahada.q', 'web/src/quran/mushaf/root-strings.ts#ROOTS\u0000rootHint'])
     for (const code of PACK_LANGS) {
       const pack = readPack(code)
@@ -102,7 +103,8 @@ describe('the packs (web/src/i18n/packs)', () => {
         for (const [k, v] of Object.entries(own)) {
           const base = k.replace(/\.(zero|one|two|few|many|other)$/, '')
           const english = en[k] ?? en[`${base}.other`] ?? ''
-          const runs = (v.match(/[\u0621-\u064A\u0671-\u06D3]{2,}/g) ?? []).filter((r) => !english.includes(r))
+          // Decision 60 (add-on 0072-add169 §5): «هو الله» stays Arabic, with its pronunciation, in az and uz, where the human translation of 59:22 does not set the phrase apart.
+          const runs = (v.match(/[\u0621-\u064A\u0671-\u06D3]{2,}/g) ?? []).filter((r) => !english.includes(r) && !(HU_ALLAH.has(code) && (r === 'هو' || r === 'الله')))
           if (!ALLOWED.has(`${t.id}\u0000${k}`)) expect(runs, `${code} ${t.id} ${k}`).toEqual([])
         }
       }

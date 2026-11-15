@@ -211,14 +211,31 @@ export function loadSoundPrefs(): AlertSoundPrefs {
     return { prayer: 'system', timeSensitive: true }
   }
 }
-/** Saves what is given; what is left out keeps its saved value. The switch is written only when off, so a saved
- *  choice reads as before (`{"prayer":"calm"}`). */
-export function saveSoundPrefs(p: Partial<AlertSoundPrefs>) {
-  const next = { ...loadSoundPrefs(), ...p }
+/** The key as stored, whatever it holds (an object, else nothing). */
+const storedSound = (): Record<string, unknown> => {
   try {
-    deviceStorage.setItem(KEY, JSON.stringify(next.timeSensitive ? { prayer: next.prayer } : next))
+    const v = JSON.parse(deviceStorage.getItem(KEY) ?? '{}') as unknown
+    return v && typeof v === 'object' && !Array.isArray(v) ? (v as Record<string, unknown>) : {}
+  } catch {
+    return {}
+  }
+}
+const writeSound = (p: AlertSoundPrefs, asked: boolean) => {
+  try {
+    deviceStorage.setItem(KEY, JSON.stringify({ prayer: p.prayer, ...(p.timeSensitive ? {} : { timeSensitive: false }), ...(asked ? { asked: true } : {}) }))
   } catch {}
 }
+/** Saves what is given; what is left out keeps its saved value. The switch is written only when off, and the sheet's
+ *  mark only when set, so a saved choice reads as before (`{"prayer":"calm"}`). */
+export function saveSoundPrefs(p: Partial<AlertSoundPrefs>) {
+  writeSound({ ...loadSoundPrefs(), ...p }, soundSheetAsked())
+}
+
+// «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣, adhan-sheet.ts): the sheet is shown once, and this mark says it
+// has been. It rides in the same key as the choice («asked»), as «حساس للوقت» does, so the storage inventory does not
+// grow; the key stays on the device (not in iCloud: storage/cloud.ts CLOUD_KEYS), so each phone asks once.
+export const soundSheetAsked = (): boolean => storedSound().asked === true
+export const markSoundSheetAsked = () => writeSound(loadSoundPrefs(), true)
 
 // «حساس للوقت» (add-on 0072-add34 §ب5): the five prayers' entry alerts may show through a Focus and the notification
 // summary, on by default, with a switch in the settings. On the iPhone the system honours the level when the app carries

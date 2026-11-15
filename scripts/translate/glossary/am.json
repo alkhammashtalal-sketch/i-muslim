@@ -1702,6 +1702,134 @@
    "translit": "al-dunyā",
    "render": "ዱንያ",
    "back": "this world"
+  },
+  "topic.mudawama": {
+   "ar": "المداومة",
+   "translit": "al-mudāwamah",
+   "render": "በሥራ መጽናት",
+   "back": "Constancy in deeds",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.insat": {
+   "ar": "الإنصات",
+   "translit": "al-inṣāt",
+   "render": "በዝምታ ማዳመጥ",
+   "back": "Listening in silence",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.muhasabah": {
+   "ar": "محاسبة النفس",
+   "translit": "muḥāsabat al-nafs",
+   "render": "ራስን መተሳሰብ (ሙሐሰባ)",
+   "back": "Holding oneself to account",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.tazim": {
+   "ar": "تعظيم الله",
+   "translit": "taʿẓīm Allāh",
+   "render": "አላህን ማላቅ",
+   "back": "Revering Allah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.sujud": {
+   "ar": "السجود",
+   "translit": "al-sujūd",
+   "render": "ሱጁድ",
+   "back": "Prostration",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.fiqh": {
+   "ar": "الفقه",
+   "translit": "al-fiqh",
+   "render": "ሃይማኖትን በጥልቀት መረዳት (ፊቅህ)",
+   "back": "Understanding the religion (fiqh)",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.dhikr": {
+   "ar": "ذكر الله",
+   "translit": "dhikr Allāh",
+   "render": "አላህን ማስታወስ",
+   "back": "Remembering Allah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "topic.amalsalih": {
+   "ar": "العمل الصالح",
+   "translit": "al-ʿamal al-ṣāliḥ",
+   "render": "መልካም ሥራ",
+   "back": "Righteous deeds",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.yazid": {
+   "ar": "يزيد بن أبي حبيب",
+   "translit": "Yazīd ibn Abī Ḥabīb",
+   "render": "ያዚድ ቢን አቢ ሐቢብ",
+   "back": "Yazid ibn Abi Habib",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.zubayd": {
+   "ar": "زبيد اليامي",
+   "translit": "Zubayd al-Yāmī",
+   "render": "ዙበይድ አል-የሚ",
+   "back": "Zubayd al-Yami",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.jafar": {
+   "ar": "جعفر بن حيان أبو الأشهب",
+   "translit": "Jaʿfar ibn Ḥayyān Abū al-Ashʿab",
+   "render": "ጀዕፈር ቢን ሐያን አቡ አል-አሽዐብ",
+   "back": "Ja'far ibn Hayyan Abu al-Ash'ab",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.name.abuuthman": {
+   "ar": "أبو عثمان النهدي",
+   "translit": "Abū ʿUthmān al-Nahdī",
+   "render": "አቡ ዑስማን አን-ነህዲ",
+   "back": "Abu Uthman al-Nahdi",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.book.zuhdraqaiq": {
+   "ar": "الزهد والرقائق",
+   "translit": "al-Zuhd wa-al-Raqāʾiq",
+   "render": "አዝ-ዙህድ ወር-ረቃኢቅ",
+   "back": "al-Zuhd wa-l-Raqa'iq",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.book.musannaf": {
+   "ar": "المصنف",
+   "translit": "al-Muṣannaf",
+   "render": "አል-ሙሰንነፍ",
+   "back": "al-Musannaf",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.author.ibnmubarak": {
+   "ar": "لعبد الله بن المبارك",
+   "translit": "ʿAbd Allāh ibn al-Mubārak",
+   "render": "ዐብደላህ ቢን አል-ሙባረክ",
+   "back": "Abdullah ibn al-Mubarak",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md)"
+  },
+  "s.author.ibnabishaybah": {
+   "ar": "لابن أبي شيبة",
+   "translit": "Ibn Abī Shaybah",
+   "render": "ኢብኑ አቢ ሸይባ",
+   "back": "Ibn Abi Shaybah",
+   "status": "draft",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; draft until the independent review (relay/w1/0072-review-queue/salaf365-1.3/translation-brief-2.md); render set to the glossary's own c.ibnabishaybah by the independent Opus review (2026-11-14)"
   }
  },
  "templates": {

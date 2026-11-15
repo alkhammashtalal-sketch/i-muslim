@@ -1950,6 +1950,142 @@
    "translit": "al-dunyā",
    "render": "dunjaluk",
    "back": "this world"
+  },
+  "topic.mudawama": {
+   "ar": "المداومة",
+   "translit": "al-mudāwamah",
+   "render": "Ustrajnost",
+   "back": "Perseverance",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the first independent Opus review (salaf-tr-verdicts-2.jsonl) and fixed in the second round; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-3.jsonl)"
+  },
+  "topic.insat": {
+   "ar": "الإنصات",
+   "translit": "al-inṣāt",
+   "render": "Šutljivo slušanje",
+   "back": "Listening in silence",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.muhasabah": {
+   "ar": "محاسبة النفس",
+   "translit": "muḥāsabat al-nafs",
+   "render": "Preispitivanje samog sebe",
+   "back": "Holding oneself to account",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.tazim": {
+   "ar": "تعظيم الله",
+   "translit": "taʿẓīm Allāh",
+   "render": "Veličanje Allaha",
+   "back": "Revering Allah",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.sujud": {
+   "ar": "السجود",
+   "translit": "al-sujūd",
+   "render": "Sedžda",
+   "back": "Prostration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.fiqh": {
+   "ar": "الفقه",
+   "translit": "al-fiqh",
+   "render": "Duboko razumijevanje vjere (fikh)",
+   "back": "Deep understanding of the religion (fiqh)",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; failed the first independent Opus review (salaf-tr-verdicts-2.jsonl) and fixed in the second round; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-3.jsonl)"
+  },
+  "topic.dhikr": {
+   "ar": "ذكر الله",
+   "translit": "dhikr Allāh",
+   "render": "Spominjanje Allaha",
+   "back": "Remembering Allah",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "topic.amalsalih": {
+   "ar": "العمل الصالح",
+   "translit": "al-ʿamal al-ṣāliḥ",
+   "render": "Dobra djela",
+   "back": "Righteous deeds",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.yazid": {
+   "ar": "يزيد بن أبي حبيب",
+   "translit": "Yazīd ibn Abī Ḥabīb",
+   "render": "Yazid ibn Abi Habib",
+   "back": "Yazid ibn Abi Habib",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.zubayd": {
+   "ar": "زبيد اليامي",
+   "translit": "Zubayd al-Yāmī",
+   "render": "Zubayd al-Yami",
+   "back": "Zubayd al-Yami",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.jafar": {
+   "ar": "جعفر بن حيان أبو الأشهب",
+   "translit": "Jaʿfar ibn Ḥayyān Abū al-Ashʿab",
+   "render": "Ja'far ibn Hayyan Abu al-Ash'ab",
+   "back": "Ja'far ibn Hayyan Abu al-Ash'ab",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.name.abuuthman": {
+   "ar": "أبو عثمان النهدي",
+   "translit": "Abū ʿUthmān al-Nahdī",
+   "render": "Abu Uthman al-Nahdi",
+   "back": "Abu Uthman al-Nahdi",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.book.zuhdraqaiq": {
+   "ar": "الزهد والرقائق",
+   "translit": "al-Zuhd wa-al-Raqāʾiq",
+   "render": "al-Zuhd wa-l-Raqa'iq",
+   "back": "al-Zuhd wa-l-Raqa'iq",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.book.musannaf": {
+   "ar": "المصنف",
+   "translit": "al-Muṣannaf",
+   "render": "al-Musannaf",
+   "back": "al-Musannaf",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.author.ibnmubarak": {
+   "ar": "لعبد الله بن المبارك",
+   "translit": "ʿAbd Allāh ibn al-Mubārak",
+   "render": "Abdullah ibn al-Mubarak",
+   "back": "Abdullah ibn al-Mubarak",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "s.author.ibnabishaybah": {
+   "ar": "لابن أبي شيبة",
+   "translit": "Ibn Abī Shaybah",
+   "render": "Ibn Ebi Šejbe",
+   "back": "Ibn Abi Shaybah",
+   "how": "transliteration",
+   "reviewer": "opus-independent",
+   "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
   }
  },
  "templates": {
@@ -2250,7 +2386,10 @@
       "2759"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "arForms": [
+     "عليه الصلاة والسلام"
+    ]
    },
    "s.nabi": {
     "ar": "النبي",
@@ -2284,7 +2423,9 @@
     "render": "Poslanik",
     "forms": [
      "Allahov Poslanik",
-     "Poslanika"
+     "Poslanika",
+     "Poslaniče",
+     "Allahov Poslaniče"
     ],
     "back": "the Messenger of Allah",
     "hadeethenc": {
@@ -2345,14 +2486,22 @@
       "2976"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "forms": [
+     "Uzvišenog",
+     "Uzvišenom"
+    ]
    },
    "s.azza": {
     "ar": "عز وجل",
     "translit": "ʿazza wa-jall",
     "render": "Uzvišeni",
     "forms": [
-     "Veličanstveni"
+     "Veličanstveni",
+     "Uzvišenog",
+     "Uzvišenom",
+     "Veličanstvenog",
+     "Veličanstvenom"
     ],
     "back": "the Mighty and Majestic",
     "hadeethenc": {
@@ -2377,7 +2526,10 @@
     "translit": "subḥānahu wa-taʿālā",
     "render": "Uzvišeni",
     "forms": [
-     "Slavljen"
+     "Slavljen",
+     "Uzvišenog",
+     "Uzvišenom",
+     "Slavljenog"
     ],
     "back": "Glorified and Exalted is He",
     "hadeethenc": {
@@ -2399,7 +2551,10 @@
     "translit": "tabāraka wa-taʿālā",
     "render": "Uzvišeni",
     "forms": [
-     "Blagoslovljen"
+     "Blagoslovljen",
+     "Uzvišenog",
+     "Uzvišenom",
+     "Blagoslovljenog"
     ],
     "back": "Blessed and Exalted is He",
     "hadeethenc": {

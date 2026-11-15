@@ -4,6 +4,6 @@
 "NSLocationWhenInUseUsageDescription" = "您的位置在您的设备上用于礼拜时间、朝向和天空。只有大致区域会被发送出去，用于天气和附近的清真寺；您的确切位置绝不会发送到任何服务器。";
 "NSLocationAlwaysAndWhenInUseUsageDescription" = "您的位置在您的设备上用于礼拜时间、朝向和天空。只有大致区域会被发送出去，用于天气和附近的清真寺；您的确切位置绝不会发送到任何服务器。";
 "NSMicrophoneUsageDescription" = "仅在您按下麦克风按钮进行语音提问时使用。录音会被发送并转换为文字，显示在提问框中，供您检查并发送。音频不会被保存。";
-"NSPhotoLibraryAddUsageDescription" = "仅在您选择保存在应用中制作的图片（经文图片或“制作卡片”）时使用，以将其添加到您的照片中。";
+"NSPhotoLibraryAddUsageDescription" = "仅在您选择保存在应用中制作的图片（经文图片或“分享知识”）时使用，以将其添加到您的照片中。";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "仅在您选择将某个事件或节日添加到日历时使用。应用可以添加事件，但无法读取您的日历。";
-"NSAlarmKitUsageDescription" = "仅在您于设置中开启“晨礼闹钟”时使用，以便在晨礼时间响铃，即使手机处于静音状态。您可以随时将其关闭。 以及您为某次礼拜选择“完整宣礼词”时，以便按时播放。";
+"NSAlarmKitUsageDescription" = "仅在您于设置中开启“晨礼闹钟”时使用，以便在晨礼时间响铃，即使手机处于静音状态。您可以随时将其关闭。";

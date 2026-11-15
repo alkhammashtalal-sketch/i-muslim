@@ -3,9 +3,9 @@ import { useI18n } from '../i18n'
 import { IconClose } from './Icons'
 import { Tashjir } from './Ornaments'
 
-type Props = { open: boolean; onClose: () => void; title: string; children: ReactNode }
+type Props = { open: boolean; onClose: () => void; title: string; /** A small line under the title. */ sub?: string; children: ReactNode }
 
-export function Sheet({ open, onClose, title, children }: Props) {
+export function Sheet({ open, onClose, title, sub, children }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
   const titleId = useId()
   const { t } = useI18n()
@@ -45,7 +45,10 @@ export function Sheet({ open, onClose, title, children }: Props) {
         <>
           <Tashjir />
           <div className="sheet-head">
-            <h2 id={titleId}>{title}</h2>
+            <div className="sheet-title">
+              <h2 id={titleId}>{title}</h2>
+              {sub && <p className="sheet-sub">{sub}</p>}
+            </div>
             <button type="button" className="icon-btn" onClick={onClose} aria-label={t.close}>
               <IconClose />
             </button>

@@ -49,7 +49,8 @@ export const ruqaa: Kit = {
       }
       circle(ctx, cx, cy, 330 * k, C.paper, C.red, 8 * k)
       circle(ctx, cx, cy, 300 * k, null, C.rule, 2 * k)
-      return { color: C.red, ground: C.paper, width: 520 * k, at: cy }
+      // inside the inner rule
+      return { color: C.red, ground: C.paper, width: 520 * k, at: cy, well: { kind: 'circle', cx, cy, r: 300 * k } }
     },
     sep(ctx, cx, _x0, _x1, y) {
       for (let k = -6; k <= 6; k++) circle(ctx, cx + k * 24, y, 3, C.rule)

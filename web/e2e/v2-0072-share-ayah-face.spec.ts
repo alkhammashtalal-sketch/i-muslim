@@ -81,7 +81,7 @@ async function check(page: Page, kind: Kind, a: Ayah, f: Form): Promise<Report> 
             ? await share.drawAyahImage({ text: a.text, suraName: `سورة ${a.sura}`, ayaLabel: a.num, refLine: `${a.sura} · ${a.num}`, sourceLine: 'نص المصحف · المصحف الإلكتروني', store, shape: f.shape, look: f.look })
             : await share.drawNameImage({
                 name: 'الحي القيوم',
-                title: 'اسم الله لليوم',
+                title: 'هو الله',
                 evidence: kind === 'name' ? { kind: 'ayah', text: a.text, ayaLabel: a.num, refLine: `سورة ${a.sura} ✦ ${a.num}` } : { kind: 'hadith', text: hadith, grade: 'صحيح', attribution: 'متفق عليه' },
                 quoteNote: null,
                 hijri: '١٢ جمادى الأولى ١٤٤٨ هـ',

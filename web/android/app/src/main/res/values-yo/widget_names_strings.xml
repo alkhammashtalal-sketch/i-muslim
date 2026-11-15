@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): yo, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">Orukọ Allahu ti oni</string>
+    <string name="widget_name_name">Òun ni Allāhu</string>
     <string name="widget_name_small_desc">Orukọ naa ninu ọṣọ oorun, pẹlu nọmba rẹ ninu 99</string>
     <string name="widget_name_medium_desc">Orukọ naa ninu ọṣọ oorun, pẹlu ẹri rẹ lẹgbẹẹ rẹ</string>
     <string name="widget_name_large_desc">Orukọ naa, ẹri rẹ ati awọn oju-iwe rẹ, ti a n yi pẹlu bọtini “To kan”</string>

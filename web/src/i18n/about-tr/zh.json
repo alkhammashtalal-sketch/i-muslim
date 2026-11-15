@@ -12,7 +12,11 @@
   "key": "chinese_mokhtasar",
   "ayat": 6236
  },
- "saadi": null,
+ "saadi": {
+  "key": "chinese_saadi",
+  "version": "1.0.0",
+  "ayat": 6216
+ },
  "hadith": {
   "rows": 2255,
   "explained": 680,
@@ -72,7 +76,7 @@
   },
   "salaf": {
    "human": 1,
-   "machine": 37,
+   "machine": 48,
    "englishOnly": 0,
    "arabicOnly": 0,
    "absent": 0

@@ -50,15 +50,27 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
   for (const shape of lang === 'ur' ? (['post'] as const) : SHAPES) {
     if (lang !== 'ur') await sheet.getByRole('tab', { name: SHAPE[lang][shape], exact: true }).click()
     for (const style of STYLES) {
-      await sheet.getByRole('radio', { name: NAME[lang][style], exact: true }).click()
-      await expect(sheet.getByRole('radio', { name: NAME[lang][style], exact: true })).toHaveAttribute('aria-checked', 'true')
-      // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten)
+      const radio = sheet.getByRole('radio', { name: NAME[lang][style], exact: true })
+      // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
+      if (shape === 'square' && (style === 'zellige' || style === 'iznik')) {
+        await expect(radio).toHaveCount(0)
+        continue
+      }
+      // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
+      // eighteen in the square
       await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
-      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(20)
+      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 18 : 20)
+      // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then
+      await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-measured', 'true', { timeout: 60_000 })
+      const said = (await radio.getAttribute('data-fits')) === 'false'
+      await expect(radio.getByTestId('cards-style-nofit')).toHaveCount(said ? 1 : 0)
+      await radio.click()
+      await expect(radio).toHaveAttribute('aria-checked', 'true')
       // the design chosen, or, where its frame cannot hold a chosen section at the least sizes (add-on 0072-add162 §1),
       // the first that holds them all, with the line that says so (§2: no section left out)
       const unfitLine = page.getByTestId('cards-style-unfit')
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
+      expect(await unfitLine.count(), `${style} ${shape}: the swatch's line and the builder's agree`).toBe(said ? 1 : 0)
       await expect(strip).toHaveAttribute('data-style', (await unfitLine.count()) ? (await unfitLine.getAttribute('data-drawn'))! : style)
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
@@ -196,7 +208,10 @@ test.describe('the illuminated designs in every set', () => {
     // r3 cut it in two with lines 9–11 px apart; at 10 px apart at the least (add-on 0072-add107) the two cartouches of
     // r3 hold it in three, the same at the three sizes (the same cartouche); the designs of r7 in one to three, the story
     // a little more room (r7 spec §0.6). Where it is cut, only after a waqf mark (worker/test/cards-illuminated-0072).
-    for (const f of r.forms) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
+    // The six whose text cards are their cover's window (add-on 0072-add171): where its window holds no part of it
+    // («زليج»'s square), the builder draws the set in «المخطوطة» with its line (decision 72; throughBuilder checks it).
+    const WINDOWS = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik']
+    for (const f of r.forms) if (!WINDOWS.includes(f.style)) expect(f.cards.filter((c) => c.kind === 'ayah').length, `${f.style} ${f.shape}`).toBeGreaterThanOrEqual(1)
     // Since add-on 0072-add163 §4 a text card of the seven is drawn in its panel, the larger frame of its own size, not in
     // r3's one cartouche: so «تذهيب» and «ورق الذهب» no longer cut it the same at the three sizes (the count by size kept
     // in the annotations). Each card still fits, inside its frame, its lines 10 px apart (measured above).
@@ -215,15 +230,18 @@ test.describe('the illuminated designs in every set', () => {
     await throughBuilder(page, 'en')
     // The ayah's cards, then its meaning's (the meaning with its translator, on cards of its own here).
     const r = await measured(page, 'ayah-2-255-en', [])
-    const f = r.forms.find((x) => x.style === STYLES[0] && x.shape === 'post')!
+    // the first design that draws the ayah on its post (add-on 0072-add172 §٤: one that cannot hold it whole gives the set
+    // to «المخطوطة» and draws no card of it)
+    const f = r.forms.find((x) => x.shape === 'post' && x.cards.some((c) => c.kind === 'ayah'))!
     const firstMeaning = f.cards.findIndex((c) => c.kind === 'ayah' && !c.ayahPx)
     if (BOARD) {
-      const again = await page.evaluate(illCheck, { styles: [...STYLES], shapes: ['post'], board: STYLES.map((style) => {
+      const drawsIt = STYLES.filter((style) => r.forms.some((x) => x.style === style && x.shape === 'post' && x.cards.some((c) => c.kind === 'ayah')))
+      const again = await page.evaluate(illCheck, { styles: drawsIt, shapes: ['post'], board: drawsIt.map((style) => {
         const g = r.forms.find((x) => x.style === style && x.shape === 'post')!
         return { style, shape: 'post', pages: [g.cards.findIndex((c) => c.kind === 'ayah' && !c.ayahPx)] }
       }) })
       results[results.length - 1].r.board = again.board
-      results[results.length - 1].picks = STYLES.map((style) => ({ label: 'معنى الآية بالإنجليزية', style, shape: 'post', page: again.board.find((b) => b.style === style)!.page }))
+      results[results.length - 1].picks = drawsIt.map((style) => ({ label: 'معنى الآية بالإنجليزية', style, shape: 'post', page: again.board.find((b) => b.style === style)!.page }))
     }
     expect(firstMeaning).toBeGreaterThan(0)
   })
@@ -254,7 +272,7 @@ test.describe('the illuminated designs in every set', () => {
       await throughBuilder(page, 'ar')
       await measured(page, name, [[label, 1]])
       // Add-on 0072-add111 §1: in every design at every size, a hadith's first card holds its isnad and its matn's
-      // first words, never the isnad alone; the text joined back whole.
+      // first words, never the isnad alone but before its whole matn (add-on 0072-add172 §٤); the text joined back whole.
       const iss = await page.evaluate(async () => {
         const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
         const draw = await load('/src/v2/cards/draw.ts')
@@ -270,7 +288,8 @@ test.describe('the illuminated designs in every set', () => {
                 const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' ? pg.pieces.filter((x: any) => x.block === b) : []))
                 if (!pcs.length) continue
                 if (pcs.map((x: any) => x.text).join('') !== b.text) out.push(`${style} ${shape} ${sec.id}: not whole`)
-                if (pcs[0].text.length <= model.isnadEnd(b.text)) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
+                // the isnad alone only with the whole matn on the next card (add-on 0072-add172 §٤ step 3, decision 83)
+                if (pcs[0].text.length <= model.isnadEnd(b.text) && !(pcs.length === 2 && pcs[1].text === b.text.slice(model.isnadEnd(b.text)))) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
               }
         return out
       })
@@ -286,7 +305,7 @@ test.describe('the illuminated designs in every set', () => {
     await expect(page.getByTestId('name-page')).toHaveAttribute('data-n', String(n))
     await page.getByTestId('name-cards').click()
     await throughBuilder(page, 'ar')
-    await measured(page, `name-${n}-ar`, [['اسم الله لليوم', 0], ['الدليل', 'evidence'], ['أثره في قلبك (كلام التطبيق)', 'heart']])
+    await measured(page, `name-${n}-ar`, [['هو الله', 0], ['الدليل', 'evidence'], ['أثره في قلبك (كلام التطبيق)', 'heart']])
   })
 
   test('a saying of the Salaf', async ({ page }) => {

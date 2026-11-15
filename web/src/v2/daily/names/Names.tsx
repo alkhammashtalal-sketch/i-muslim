@@ -183,7 +183,7 @@ export function Names() {
   }
   return (
     <>
-      <ToolHead title={s.namesTitle} />
+      <ToolHead title={s.namesTitle} sub={s.namesSub} />
       <main id="main" className="tool scroll">
         <section className="tool-card pad">
           <p style={{ margin: 0, fontSize: '0.96875rem', lineHeight: 1.8 }}>{fill(s.namesIntro, { q: num(fromQ), s: num(fromS) })}</p>

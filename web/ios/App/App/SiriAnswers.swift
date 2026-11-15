@@ -59,7 +59,7 @@ enum SiriAnswers {
         let t = now.timeIntervalSince1970 * 1000
         guard let f = f, let day = f.nameDays?.first(where: { $0.start <= t && t < $0.end }) else { return noData }
         // Outside Arabic and Urdu the Name is an Arabic word in a left-to-right line: isolated (FSI … PDI), so the digits
-        // after it stay after it («Name of Allah for today: الوكيل, 5 of 96», not «5 ,الوكيل»; simulator, 26 October).
+        // after it stay after it («He is Allah: الوكيل, 5 of 96», not «5 ,الوكيل»; simulator, 26 October).
         let name = rtl(f.lang) ? day.name : "\u{2068}\(day.name)\u{2069}"
         return "\(f.labels.nameOfDay ?? title): \(name)\(separator(f.lang))\(day.of)"
     }

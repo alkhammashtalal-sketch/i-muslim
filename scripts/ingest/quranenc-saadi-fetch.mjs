@@ -1,5 +1,5 @@
 // al-Saʿdi's tafsir translated, from QuranEnc's own pages (decision 10, relay/w1/0072-review-queue/decisions-1.3.md;
-// source ط under its seven conditions): Urdu, Russian, Swahili, Turkish and Indonesian. QuranEnc's official API
+// source ط under its seven conditions): Urdu, Russian, Swahili, Turkish, Indonesian and (12 Nov 2026) Chinese. QuranEnc's official API
 // (/api/v1/translation/sura/<key>/<n>) answered 404 for these five keys on 11 and 12 November 2026, so each sura's
 // page on quranenc.com is read and kept as it came; when the API answers for a key, its JSON is kept instead.
 //
@@ -17,7 +17,7 @@ import path from 'node:path'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 export const CACHE = path.join(ROOT, 'data/raw/staging-1.3/quranenc-saadi')
-export const KEYS = { ur: 'urdu_saadi', ru: 'russian_saadi', sw: 'swahili_saadi', tr: 'turkish_saadi', id: 'indonesian_saadi' }
+export const KEYS = { ur: 'urdu_saadi', ru: 'russian_saadi', sw: 'swahili_saadi', tr: 'turkish_saadi', id: 'indonesian_saadi', zh: 'chinese_saadi' }
 const UA = 'Muslim-app/1.0 (al-Saadi tafsir pages, one request a second)'
 const HOME = 'https://quranenc.com/en/home'
 export const PAGE = (key, n) => `https://quranenc.com/en/browse/${key}/${n}`

@@ -112,6 +112,49 @@ function checkRow(lang, set, row, gl, entries, err) {
 /** Letters only, for the «is this a hadith's text» check. */
 const letters = (s) => stripMarks(s).replace(/[إأآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^ء-ي]/g, '')
 
+let quranTextCache = null
+/** The ayah's text in data/processed/quran.jsonl (KSU, source أ), or null. */
+function quranText(sura, aya) {
+  if (!quranTextCache) {
+    quranTextCache = new Map()
+    for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); quranTextCache.set(`${r.sura}:${r.aya}`, r.text) }
+  }
+  return quranTextCache.get(`${sura}:${aya}`) ?? null
+}
+
+/** decisions-1.3 #48 and #62: a saying that quotes part of an ayah gives it neither by a cut of a human translation nor
+ *  by a translation of ours. In a language written in Latin letters: the quoted words in transliteration, in
+ *  parentheses. In any other: the quoted words in Arabic, byte for byte a part of the ayah's text in
+ *  data/processed/quran.jsonl (whole words), inside quotation marks. Either way with its reference in the same
+ *  sentence. The errors of a row's `partialAyahQuotes` ({ sura, aya, ar, form, text, refText }). */
+export function partialAyahQuoteErrors(lang, row, ayahText = quranText) {
+  const out = []
+  const END = /[.!?。！？।۔؟።]/
+  const asciiDigits = (s) => s.replace(/\p{Nd}/gu, (d) => { let cp = d.codePointAt(0), n = 0; while (n < 9 && /\p{Nd}/u.test(String.fromCodePoint(cp - 1))) cp--, n++; return String(n) })
+  const quoted = [...(row.ar ?? '').matchAll(/﴿([^﴾]*)﴾/g)].map((m) => letters(m[1]))
+  for (const q of row.partialAyahQuotes ?? []) {
+    const ayah = ayahText(q.sura, q.aya) ?? ''
+    const at = q.ar ? ayah.indexOf(q.ar) : -1
+    const edge = (i) => i < 0 || i >= ayah.length || /\s/.test(ayah[i])
+    if (at < 0 || q.ar.length >= ayah.length || !edge(at - 1) || !edge(at + q.ar.length)) out.push(`«${q.ar}» is not a part of ${q.sura}:${q.aya} in data/processed/quran.jsonl, whole words, byte for byte`)
+    if (!quoted.includes(letters(q.ar ?? ''))) out.push(`«${q.ar}» is not the ayah the Arabic quotes`)
+    const arabic = NON_LATIN.has(lang)
+    if (q.form !== (arabic ? 'arabic' : 'transliteration')) out.push(`the quoted words of ${q.sura}:${q.aya} are ${arabic ? 'in Arabic' : 'in transliteration'} in ${lang} (form ${q.form})`)
+    if (!arabic && !/^[A-Za-z][A-Za-z' -]*$/.test(q.text ?? '')) out.push(`the transliteration of ${q.sura}:${q.aya} is not in plain Latin letters`)
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const m = arabic ? new RegExp(`[“”«»"„「『]${esc(q.ar ?? '')}[“”«»"」』]`).exec(row.tr) : new RegExp(esc(`(${q.text})`)).exec(row.tr)
+    if (!m) {
+      out.push(arabic ? `the Arabic of ${q.sura}:${q.aya} is not in the translation inside quotation marks` : `(${q.text}) is not in the translation`)
+      continue
+    }
+    const from = row.tr.slice(0, m.index).search(new RegExp(`${END.source}[^${END.source.slice(1, -1)}]*$`))
+    const tail = row.tr.slice(m.index + m[0].length).search(END)
+    const sentence = row.tr.slice(from < 0 ? 0 : from + 1, tail < 0 ? row.tr.length : m.index + m[0].length + tail)
+    if (!q.refText || !sentence.includes(q.refText) || !asciiDigits(q.refText).includes(String(q.aya))) out.push(`the reference of ${q.sura}:${q.aya} is not in the sentence of its quoted words`)
+  }
+  return out
+}
+
 export async function check({ quiet = false, only = null } = {}) {
   const errors = []
   const err = (m) => errors.push(m)
@@ -216,7 +259,8 @@ export async function check({ quiet = false, only = null } = {}) {
           if (!row.tr.includes(q.text)) err(`${lang} set 2 ${row.id}: the human translation of ${q.ref} is not in the translation`)
           if (!humanMeaning(lang, q).includes(q.text)) err(`${lang} set 2 ${row.id}: «${q.text.slice(0, 40)}» is not in ${q.source} ${q.ref} in our data`)
         }
-        if (/﴿/.test(row.ar) && !(row.humanQuotes ?? []).some((q) => q.kind === 'ayah') && !(row.arabicKeptQuotes ?? []).length) err(`${lang} set 2 ${row.id}: a quoted ayah with no human translation and not kept in Arabic`)
+        if (/﴿/.test(row.ar) && !(row.humanQuotes ?? []).some((q) => q.kind === 'ayah') && !(row.arabicKeptQuotes ?? []).length && !(row.partialAyahQuotes ?? []).length) err(`${lang} set 2 ${row.id}: a quoted ayah with no human translation and not kept in Arabic`)
+        for (const e of partialAyahQuoteErrors(lang, row)) err(`${lang} set 2 ${row.id}: ${e}`)
         for (const q of row.arabicKeptQuotes ?? []) if (!row.tr.includes(q)) err(`${lang} set 2 ${row.id}: the quote kept in Arabic is not there`)
         // 6. not a hadith's text
         if (row.id.endsWith('.text') || row.id.endsWith('.explain')) {
@@ -337,40 +381,144 @@ async function normalizer() {
 }
 const words = (s) => s.toLowerCase().replace(/[[\]]/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
 
+/** A translator's footnote mark in a QuranEnc translation of the meanings: «[1]». */
+export const FOOTNOTE_MARK = /\[\d+\]/
+/** decisions-1.3 #74: a human translation of an ayah as the app shows it with its footnote marks taken off. The rule is
+ *  the app's own, byte for byte (web/src/v2/cards/decks.ts meaningOf, add-on 0072-add115 §3): a mark before a comma or a
+ *  stop goes with the spaces about it («چاہے[1] ،» → «چاہے،»), every other mark with the spaces before it. The footnote
+ *  is not in the text (QuranEnc gives it in a field of its own, folded under the meaning in the reader), and the
+ *  translator's own words in parentheses stay. A text with no mark is returned as it is. */
+export const shownMeaning = (t) => String(t ?? '').replace(/\s*\[\d+\]\s*(?=[،,.۔])/g, '').replace(/\s*\[\d+\]/g, '')
+
 /** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
  *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
- *  sentence-length guards, which are about our own writing. */
+ *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
+ *  footnote marks off (shownMeaning); for a translation with no mark that is the data's text itself. */
 export function exemptQuoteSpans(row, lang, ctx) {
   const meaning = ctx.meaning ?? humanMeaning
   const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
   return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
-    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && meaning(lang, q) === q.text && text.includes(q.text) && text.includes(q.ref),
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && shownMeaning(meaning(lang, q)) === q.text && text.includes(q.text) && text.includes(q.ref),
   )
 }
 
-let quranCache = null
-/** How many of the named refs ("S:A") are a quoted span of the Muyassar that is a strict part of that ayah's text. */
-async function partialQuoteCount(quoted, refs) {
-  if (!Array.isArray(refs) || !refs.length) return 0
-  if (!quranCache) {
-    quranCache = new Map()
-    for (const l of fs.readFileSync(P('data/processed/quran.jsonl'), 'utf8').split('\n')) if (l.trim()) { const r = JSON.parse(l); quranCache.set(`${r.sura}:${r.aya}`, r.text) }
+/** The ayah's text of a "S:A" in data/processed/quran.jsonl, or null (ctx.ayahText, when given, stands in for the data). */
+const ayahTextOf = (ctx, ref) => {
+  const m = /^(\d{1,3}):(\d{1,3})$/.exec(String(ref ?? ''))
+  if (!m) return null
+  return ctx?.ayahText ? ctx.ayahText(ref) ?? null : quranText(Number(m[1]), Number(m[2]))
+}
+/** Diacritics set aside, nothing else (the letters, hamza forms included, stay as they are). */
+const unmark = (s) => String(s ?? '').replace(/[\p{Mn}ـ]/gu, '')
+const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
+/** decisions-1.3 #48/#62: the ayah's own words that a span of the Muyassar gives, or null. The span must be whole words
+ *  of the ayah, word by word with the diacritics (and the Muyassar's punctuation) set aside, and a strict part of it.
+ *  Returns the ayah's bytes for those words, as data/processed/quran.jsonl writes them. */
+export function ayahWordsOf(span, ayah) {
+  // decision 71: «ة» and «ه» are one letter here (the Muyassar writes «درجه» for the ayah's «درجة»); decision 76: «سموات» and
+  // «سماوات» are one word. These two are folded in the words themselves.
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات')
+  // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
+  // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
+  // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
+  //  - a final «ي» on one word only: the word without it ends in a kasra (the ayah's «يَهْدِينِ», «عِبَادِ», «قَوْمِ»);
+  //  - a final «ا» on one word only: the ayah's word carries tanween («فَوْجًا» for «فوج», «رُسُلٌ» for the Muyassar's «رسلا»).
+  // Any other spelling difference stays a difference (بارك/بورك are two words).
+  const kasraEnd = (raw) => (/\p{Mn}*$/u.exec(String(raw).replace(/[^\p{L}\p{M}]+$/u, ''))?.[0] ?? '').includes('ِ')
+  const same = (t, w) =>
+    t.w === w.w ||
+    (t.w === w.w + 'ي' && kasraEnd(w.raw)) ||
+    (w.w === t.w + 'ي' && kasraEnd(t.raw)) ||
+    ((t.w === w.w + 'ا' || w.w === t.w + 'ا') && /[ً-ٍ]/.test(t.raw))
+  const want = [...String(span ?? '').matchAll(/\S+/g)].flatMap((m) =>
+    m[0].split(/[^\p{L}\p{M}\p{N}]+/u).filter((p) => unmark(p)).map((p) => ({ raw: p, w: fold(unmark(p)) })),
+  )
+  const toks = [...String(ayah ?? '').matchAll(/\S+/g)].map((m) => ({ raw: m[0], at: m.index, end: m.index + m[0].length, w: fold(arWords(m[0]).join(' ')) })).filter((t) => t.w)
+  if (!want.length || want.length >= toks.length) return null
+  for (let i = 0; i + want.length <= toks.length; i++) if (want.every((w, j) => same(toks[i + j], w))) return ayah.slice(toks[i].at, toks[i + want.length - 1].end)
+  return null
+}
+/** A quote the Muyassar marks with no reference: its spans in «…», "…" or “…”. */
+const markedSpans = (ar) => [...String(ar ?? '').matchAll(/«([^»]+)»|"([^"]+)"|“([^”]+)”/g)].map((m) => (m[1] ?? m[2] ?? m[3]).trim())
+
+/** decisions-1.3 #48 and #62 in the Muyassar: a quote of PART of an ayah is never translated. Each entry of
+ *  `row.partialQuotes` names one:
+ *   - "S:A" for a quote the Muyassar braces with its reference ({… (S:A)} or ﴿… (S:A)﴾), a strict part of that ayah
+ *     (the form of batches 4–6; the translation is reviewed, not read here);
+ *   - "S:A" for a quote the Muyassar marks in «…» or "…" with no reference (27:30's basmala);
+ *   - { ref: "S:A", ar } for the ayah's words the Muyassar gives with no mark at all (the row names the span, `ar`, byte
+ *     for byte the Muyassar's own words, whole words).
+ *  In the last two, the span must be whole words of the named ayah (diacritics aside) and a strict part of it; and the
+ *  translation's sentence that carries it must give it in parentheses in transliteration (a Latin-script language), or as
+ *  the ayah's Arabic words byte for byte from data/processed/quran.jsonl inside parentheses or quotation marks (Urdu,
+ *  decision 62). Those bytes, and only those, are then set aside from the four-word rule.
+ *  Returns { braced: how many braced quotes are given so, errors, exempt: the ayah bytes kept in the translation }. */
+export async function partialQuotesOf(row, lang, ctx = {}) {
+  const out = { braced: 0, errors: [], exempt: [] }
+  const list = row?.partialQuotes
+  if (list === undefined) return out
+  if (!Array.isArray(list)) return (out.errors.push('partialQuotes: a list of "S:A" or { ref, ar }'), out)
+  const ar = String(row.ar ?? '')
+  const arS = splitSentences(ar)
+  const sentences = Array.isArray(row.sentences) ? row.sentences.map(String) : []
+  const braces = [...ar.matchAll(/\{[^}]*\}|﴿[^﴾]*﴾/g)].map((x) => x[0])
+  const arabic = lang === 'ur' || NON_LATIN.has(lang)
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  for (const entry of list) {
+    const named = entry && typeof entry === 'object'
+    const ref = named ? entry.ref : entry
+    const ayah = ayahTextOf(ctx, ref)
+    if (!ayah) {
+      out.errors.push(`partialQuotes: ${JSON.stringify(entry)} names no ayah in data/processed/quran.jsonl`)
+      continue
+    }
+    if (!named && braces.length) {
+      const norm = await normalizer()
+      const a = norm(ayah)
+      const braced = braces.some((qt) => {
+        const m = /\((\d+:\d+)\)/.exec(qt)
+        if (!m || m[1] !== ref) return false
+        const body = norm(qt.replace(/\(\d+:\d+\)/, '').replace(/[{}﴿﴾]/g, ''))
+        return body.length > 0 && body.length < a.length && a.includes(body)
+      })
+      if (braced) {
+        out.braced++
+        continue
+      }
+    }
+    let span = null
+    let words = null
+    if (named) {
+      const s = typeof entry.ar === 'string' ? entry.ar : ''
+      const at = s ? ar.indexOf(s) : -1
+      const edge = (i) => i < 0 || i >= ar.length || !/[\p{L}\p{M}]/u.test(ar[i])
+      if (at < 0 || !edge(at - 1) || !edge(at + s.length)) {
+        out.errors.push(`partialQuotes ${ref}: «${s}» is not the Muyassar's own words, whole words, byte for byte`)
+        continue
+      }
+      span = s
+      words = ayahWordsOf(s, ayah)
+    } else
+      for (const s of markedSpans(ar)) {
+        words = ayahWordsOf(s, ayah)
+        if (words) {
+          span = s
+          break
+        }
+      }
+    if (!words) {
+      out.errors.push(`partialQuotes: each must be the "S:A" of a quote that is a strict part of that ayah (${ref}: no quoted span of the Muyassar is whole words of it)`)
+      continue
+    }
+    const i = arS.findIndex((s) => s.includes(span))
+    const where = sentences.length === arS.length && i >= 0 ? sentences[i] : sentences.join(' ')
+    if (arabic) {
+      const m = new RegExp(`[(“”«»"]${esc(words)}[)“”«»"]`).exec(where)
+      if (!m) out.errors.push(`partialQuotes ${ref}: the ayah's Arabic words «${words}» are not in the translation byte for byte, in parentheses or quotation marks (decision 62)`)
+      else out.exempt.push(words)
+    } else if (!/\('?[A-Za-z][A-Za-z' -]*\)/.test(where)) out.errors.push(`partialQuotes ${ref}: the quoted words are not in the translation in parentheses, in transliteration (decision 48)`)
   }
-  const norm = await normalizer()
-  let n = 0
-  for (const ref of refs) {
-    const ayah = quranCache.get(ref)
-    if (!ayah) continue
-    const a = norm(ayah)
-    const hit = quoted.some((qt) => {
-      const m = /\((\d+:\d+)\)/.exec(qt)
-      if (!m || m[1] !== ref) return false
-      const body = norm(qt.replace(/\(\d+:\d+\)/, '').replace(/[{}﴿﴾]/g, ''))
-      return body.length > 0 && body.length < a.length && a.includes(body)
-    })
-    if (hit) n++
-  }
-  return n
+  return out
 }
 
 /** The errors (and warnings) of one row. ctx: { gl, source(id) → Arabic Muyassar, ayah(id) → { ar, en }, scope: Set | null }. */
@@ -438,11 +586,16 @@ export async function checkMuyassarRow(row, lang, ctx) {
   const ay = ctx.ayah?.(row.id)
   // the ayah, and any ayah the Muyassar quotes: no four consecutive words of them (the Arabic is never carried over)
   const protectedTexts = [ay?.ar, ...[...(row.ar ?? '').matchAll(/\{([^}]*)\}|﴿([^﴾]*)﴾/g)].map((x) => x[1] ?? x[2])].filter(Boolean)
+  // decisions-1.3 #48/#62: a declared partial quote kept as the ayah's Arabic words byte for byte (Urdu) is set aside, and
+  // nothing else: the four-word rule stands for every word not so declared
+  const pq = await partialQuotesOf(row, lang, ctx)
   if (protectedTexts.length) {
     const norm = await normalizer()
-    const out4 = ` ${norm(text)} `
+    // read word by word: a quotation mark or a bracket against a word does not hide it
+    const bare = (s) => norm(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim()
+    const out4 = ` ${bare(pq.exempt.reduce((a, w) => a.split(w).join(' '), text))} `
     outer: for (const p of protectedTexts) {
-      const w = norm(p).split(' ').filter(Boolean)
+      const w = bare(p).split(' ').filter(Boolean)
       for (let i = 0; i + 4 <= w.length; i++)
         if (out4.includes(` ${w.slice(i, i + 4).join(' ')} `)) {
           err('copies_protected_text: four words of an ayah')
@@ -475,16 +628,21 @@ export async function checkMuyassarRow(row, lang, ctx) {
   const quoted = [...(row.ar ?? '').matchAll(/\{[^}]*\}|﴿[^﴾]*﴾/g)].map((x) => x[0])
   const hq = row.humanQuotes ?? []
   // decision 48: a quote of only PART of an ayah is written by its transliteration in parentheses (no human translation is cut,
-  // no ayah word is translated); the checker verifies each named ref is a strict part of the ayah it names
-  const partialOk = await partialQuoteCount(quoted, row.partialQuotes)
-  if (row.partialQuotes !== undefined && partialOk !== (row.partialQuotes ?? []).length) err('partialQuotes: each must be the "S:A" of a quote that is a strict part of that ayah')
-  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length + partialOk < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
+  // no ayah word is translated); the checker verifies each named ref is a strict part of the ayah it names (partialQuotesOf)
+  for (const e of pq.errors) err(e)
+  if (quoted.length && hq.filter((q) => q.kind === 'ayah').length + pq.braced < quoted.length) err(`the Muyassar quotes ${quoted.length} ayah(s); each is given by its human translation in humanQuotes`)
   const meaning = ctx.meaning ?? humanMeaning
   for (const q of hq) {
     if (q.kind !== 'ayah' || !q.text || !q.sourceKey || !(q.sura > 0) || !(q.aya > 0)) err('a humanQuotes entry is { kind: "ayah", sura, aya, ref, sourceKey, source, text }')
     else {
       if (!text.includes(q.text)) err(`the human translation of ${q.ref} is not in the translation verbatim`)
-      if (!meaning(lang, q).includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      // decision 74: compared with the translation as the app shows it (its footnote marks off). A translation that
+      // carries a mark is quoted whole in that form: not with the mark left in, and not cut before it (decision 48)
+      const raw = meaning(lang, q)
+      const shown = shownMeaning(raw)
+      if (FOOTNOTE_MARK.test(q.text)) err(`the human translation of ${q.ref} keeps a footnote mark «[n]»: it is quoted as the app shows it, the mark off (decision 74)`)
+      else if (FOOTNOTE_MARK.test(raw) && q.text !== shown) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
+      else if (!shown.includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
     }
   }
   // 4. the rest
