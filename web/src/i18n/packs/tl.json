@@ -749,7 +749,7 @@
   "savedTitle": "Mga naka-save",
   "tabBookmarks": "Mga bookmark ({n})",
   "tabNotes": "Mga tala ({n})",
-  "savedPrivacy": "Nasa telepono mo lamang ang mga bookmark at tala mo at hindi kailanman nakararating sa amin.",
+  "savedPrivacy": "Nasa telepono mo ang mga bookmark at tala mo at hindi kailanman nakararating sa amin.",
   "today": "Ngayon",
   "yesterday": "Kahapon",
   "daysAgo": "{n} araw ang nakalipas",
@@ -767,7 +767,7 @@
   "bookmarkRemoved": "Inalis ang bookmark",
   "noteTitle": "Tala sa talata",
   "noteLabel": "Ang tala mo sa talata",
-  "notePrivacy": "Nananatili lamang ito sa telepono mo at hindi kailanman nakararating sa amin.",
+  "notePrivacy": "Nananatili ito sa telepono mo at hindi kailanman nakararating sa amin.",
   "noteSave": "I-save ang tala",
   "noteDelete": "Burahin ang tala",
   "noteSaved": "Na-save ang tala",
@@ -1141,7 +1141,7 @@
   "presets.1": "Ang mga regular na sunnah na ṣalāh",
   "presets.2": "Isang pahina ng Qur'ān",
   "presets.3": "Mga adhkār sa umaga at gabi",
-  "privacyGoals": "Nasa telepono mo lamang ang mga layunin mo, at hindi nakararating sa amin.",
+  "privacyGoals": "Nasa telepono mo ang mga layunin mo, at hindi nakararating sa amin.",
   "mosquesTitle": "Mga masjid",
   "around": "Sa paligid mo",
   "within": "sa loob ng {d}",
@@ -1863,7 +1863,8 @@
   "shareLabel": "Ibahagi ang «{name}»",
   "navLabel": "Ang mga Pangalan ni Allāh",
   "pairedBy": "Ipinapares ni al-Saʿdi ang dalawang pangalang ito",
-  "pairOpen": "Pumunta sa «{name}»"
+  "pairOpen": "Pumunta sa «{name}»",
+  "sharhInArabic": "Ang paliwanag sa Arabe"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkār sa pag-aayuno",
@@ -2126,7 +2127,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Hindi natagpuan ang ḥadīth na ito sa pinagmulan.",
   "loading": "Kinukuha ang ḥadīth…",
-  "networkError": "Hindi makakonekta. Subukang muli."
+  "networkError": "Hindi makakonekta. Subukang muli.",
+  "untranslatedFold": "Mga ḥadīth sa tekstong Arabe nito, hindi pa naisasalin sa iyong wika ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Ang itsura ng araw mo",
@@ -2368,6 +2370,7 @@
   "sources.alifta.take": "Dito namin ipinapasa ang mga tanong sa fatwā at ang mga personal na kaso, at wala kaming sinisiping teksto mula rito",
   "sources.mp3quran.take": "Mga pagbigkas sa mga tinig ng mga mambibigkas, at ang mga timing ng mga talata",
   "sources.mp3quran.terms": "Mula sa kanilang pampublikong API; tumutugtog ang audio mula sa kanilang mga server kapag pinindot mo, at hindi namin ito kailanman hino-host.",
+  "sources.adhan-doha.take": "Mga rekording ng adhan mula sa Doha para sa limang salah, kasama ang sariling adhan ng Fajr",
   "sources.photo-alqatami.name": "Larawan ni Shaykh Nasser Alqatami",
   "sources.photo-alqatami.take": "Ang larawan niya sa pahina ng mga mambibigkas, sa bahagi ng pakikinig at sa mga setting, pinutol hanggang ulo at balikat at inilagay sa puting likuran",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2601,7 +2604,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Ang iyong data",
-  "hint": "Ang iyong mga bookmark, tala, pang-araw-araw na bahagi at mga setting ay nakatago sa device na ito. Sa iPhone, kung naka-on ang iCloud, kinokopya sa iyong iCloud account ang iyong mga bookmark, pang-araw-araw na bahagi at ilang setting; hindi kinokopya roon ang mga tala. Kung in-on mo ang backup ng telepono, maaari ring kasama ang lahat ng ito sa backup na ginagawa ng sistema ng iyong telepono. Maaari mong i-save ang kopya ng mga ito sa isang file, at ibalik ito sa device na ito o sa iba.",
+  "hint": "Ang iyong mga bookmark, tala, pang-araw-araw na bahagi at mga setting ay nakatago sa device na ito. Kung in-on mo ang backup ng telepono, maaari ring kasama ang lahat ng ito sa backup na ginagawa ng sistema ng iyong telepono. Maaari mong i-save ang kopya ng mga ito sa isang file, at ibalik ito sa device na ito o sa iba.",
   "backup": "I-back up ang aking data",
   "restore": "Ibalik mula sa backup",
   "confirm": "Papalitan ng data sa file ang katugmang data sa device na ito, pagkatapos ay muling magbubukas ang app.",
@@ -2611,6 +2614,13 @@
   "failed": "Hindi ito magawa ngayon, at walang binago.",
   "fileTitle": "Backup ng data ng Muslim",
   "later": "Hindi na-load ang iyong data sa pagkakataong ito, kaya magagamit ang pag-back up at pagbabalik kapag binuksan mong muli ang app."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Pag-sync sa iCloud",
+  "on": "Kinokopya sa iyong iCloud account ang iyong mga bookmark at huling binasang bahagi, ang araw-araw na wird, khatmah, plano ng pagsasaulo at mga pagbabalik-aral nito, at ilang setting, kaya makikita mo ang mga ito kapag binuksan mo ang app sa iba mong device na may parehong account, at sa bagong telepono. Hindi kinokopya roon ang mga tala.",
+  "off": "Naka-off ang pag-sync sa device na ito: walang kinokopya mula rito papunta sa iCloud, at walang kinukuha mula roon. Mananatili sa iyong account ang nakopya na dati, maliban sa buburahin mo gamit ang “Burahin ang aking aktibidad”.",
+  "noAccount": "Hindi naka-on ang iCloud sa device na ito, kaya walang kinokopya roon.",
+  "android": "Walang pag-sync sa pagitan ng mga device sa Android. Kung naka-on ang Google backup sa mga setting ng iyong telepono, ise-save ng sistema ang iyong data sa iyong Google account nang hindi hihigit sa isang beses sa isang araw, at ibabalik ito kapag in-install mo ulit ang app, o sa bagong telepono na may parehong account. Hindi ito live na pag-sync: ang binago mo sa isang telepono ay hindi lumalabas sa iba. Hindi kasama ang mga na-download na pagbigkas, Mushaf at tunog ng alerto; muli silang dina-download."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Ang mga pananaw at ang mga nagsabi nito",

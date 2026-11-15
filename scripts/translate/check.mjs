@@ -423,7 +423,10 @@ export function ayahWordsOf(span, ayah) {
   // Review 14: only before the long «و» («ؤو» = «ءو»: يقرؤون/يقرءون، رؤوس/رءوس، جاؤوا/جاءوا), where the two are spellings of
   // one sound. Before any other letter the seat is the case ending: «أولياؤهم» (nominative) is not «أولياءهم» (accusative),
   // nor «جزاؤه» «جزاءه», nor «أهواؤهم» «أهواءهم»; those stay two words.
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو')
+  // Review 18 (as decision 77: a spelling added by name after measurement): the name «داود» (the Muyassar) and the ayah's
+  // «دَاوُودَ» (two waws) are one word, at matching only; the bytes returned stay the ayah's. Measured on the four files: it
+  // brings out ms 6:84 alone (the six names «داود وسليمان وأيوب ويوسف وموسى وهارون»).
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود')
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
@@ -503,7 +506,8 @@ const markedSpans = (ar) => [...String(ar ?? '').matchAll(/«([^»]+)»|"([^"]+)
  *     (the form of batches 4–6; the translation is reviewed, not read here);
  *   - "S:A" for a quote the Muyassar marks in «…» or "…" with no reference (27:30's basmala);
  *   - { ref: "S:A", ar } for the ayah's words the Muyassar gives with no mark at all (the row names the span, `ar`, byte
- *     for byte the Muyassar's own words, whole words).
+ *     for byte the Muyassar's own words, whole words); { ref, ar, at: n } when the quote is the n-th whole-word
+ *     occurrence of `ar` in the Muyassar, not the first (review 16).
  *  In the last two, the span must be whole words of the named ayah (diacritics aside) and a strict part of it; and the
  *  translation's sentence that carries it must give it in parentheses in transliteration (a Latin-script language), or as
  *  the ayah's Arabic words byte for byte from data/processed/quran.jsonl inside parentheses or quotation marks (Urdu,
@@ -552,8 +556,18 @@ export async function partialQuotesOf(row, lang, ctx = {}) {
       // first found inside «الرحمن», and only its second occurrence is the word)
       let at = s ? ar.indexOf(s) : -1
       while (at >= 0 && !(edge(at - 1) && edge(at + s.length))) at = ar.indexOf(s, at + 1)
+      // review 16: `at` (1-based) names which whole-word occurrence is the quote, when the Muyassar repeats the words
+      // (12:66 «قال» twice, 24:59 «يبيِّن الله» twice) and the quote is not the first; absent, the first
+      if (entry.at !== undefined && !(Number.isInteger(entry.at) && entry.at >= 1)) {
+        out.errors.push(`partialQuotes ${ref}: at must be a whole number from 1 (which occurrence of «${s}»)`)
+        continue
+      }
+      for (let n = 1; n < (entry.at ?? 1) && at >= 0; n++) {
+        at = ar.indexOf(s, at + 1)
+        while (at >= 0 && !(edge(at - 1) && edge(at + s.length))) at = ar.indexOf(s, at + 1)
+      }
       if (at < 0) {
-        out.errors.push(`partialQuotes ${ref}: «${s}» is not the Muyassar's own words, whole words, byte for byte`)
+        out.errors.push(entry.at > 1 ? `partialQuotes ${ref}: «${s}» does not stand ${entry.at} times as whole words in the Muyassar` : `partialQuotes ${ref}: «${s}» is not the Muyassar's own words, whole words, byte for byte`)
         continue
       }
       span = s

@@ -21,7 +21,9 @@ export type Hadith = {
   url: string
 }
 export type HadithPair = { ar: Hadith; tr?: Hadith }
-export type HadithBrief = { id: string; text: string; grade: string | null; attribution: string | null }
+/** `tr`: HadeethEnc's own text in the reader's language, where it has one (same-topic outside Arabic, add-on
+ *  0072-add177 §2; the widgets' days). */
+export type HadithBrief = { id: string; text: string; grade: string | null; attribution: string | null; tr?: { lang: string; text: string } }
 /** «تأكد من فهمك» (reply 0033 §أ2; worker/src/hadith-quiz.ts): the options are HadeethEnc benefits as stored; the
  *  answer (at `answer`) is this hadith's benefit n, the others name the hadith they come from. */
 export type QuizOption = { text: string; id: string; title: string | null }
@@ -50,8 +52,8 @@ const once = <T,>(key: string, f: () => Promise<T>): Promise<T> => {
 
 export const getHadith = (id: string, lang: string) =>
   once(`h:${id}:${lang}`, () => getJson<HadithPair>(api(`/api/hadith/${encodeURIComponent(id)}?lang=${lang}`)))
-export const getSameTopic = (id: string) =>
-  once(`s:${id}`, () => getJson<{ items: HadithBrief[] }>(api(`/api/hadith/${encodeURIComponent(id)}/same-topic`)).then((r) => r.items))
+export const getSameTopic = (id: string, lang = 'ar') =>
+  once(`s:${id}:${lang}`, () => getJson<{ items: HadithBrief[] }>(api(`/api/hadith/${encodeURIComponent(id)}/same-topic${lang !== 'ar' ? `?lang=${lang}` : ''}`)).then((r) => r.items))
 /** The language of the quiz and of the benefits it asks about: the language of the HadeethEnc row the page shows,
  *  the reader's content language (reply 0033 §أ1); a language HadeethEnc lacks has no row, so no quiz. */
 export const quizLang = (contentLang: string) => contentLang

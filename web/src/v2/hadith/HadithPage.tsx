@@ -21,6 +21,7 @@ import { Understand } from './Understand'
 import { getSharhM2, type SharhFile } from './sharh-m2'
 import { sharhShown } from './sharh-m2-model'
 import { SharhM2 } from './SharhM2'
+import { splitTranslated, UntranslatedFold } from './Untranslated'
 import './hadith.css'
 import { shareLink } from '../../native/share'
 import { CardsSheet } from '../cards/LazyCardsSheet'
@@ -131,7 +132,8 @@ export function HadithPage({ id }: { id: string }) {
   // Results are kept with the request they answer, so a new id, language or retry reads as loading by itself.
   const key = `${id}|${content}|${n}`
   const [res, setRes] = useState<{ key: string; state: 'ok' | 'missing' | 'error'; pair?: HadithPair } | null>(null)
-  const [sameRes, setSameRes] = useState<{ id: string; items: HadithBrief[] } | null>(null)
+  // `understood`: outside Arabic, HadeethEnc's text in the content language or our reviewed «معناه» (add-on 0072-add177 §2).
+  const [sameRes, setSameRes] = useState<{ id: string; items: (HadithBrief & { understood: boolean })[] } | null>(null)
   // «معناه» (item A2 of 1.3): the reviewed translation of the Arabic explanation and benefits in the content language,
   // read from its static file once the page opens (null: Arabic, none published, offline).
   const [sharhRes, setSharhRes] = useState<{ key: string; file: SharhFile | null } | null>(null)
@@ -160,10 +162,15 @@ export function HadithPage({ id }: { id: string }) {
             () => alive && setQuizRes({ key, questions: [] }),
           )
         if (isWeak(p.ar))
-          getSameTopic(id).then(
-            (items) => alive && setSameRes({ id, items }),
-            () => alive && setSameRes({ id, items: [] }),
-          )
+          getSameTopic(id, content)
+            .then((items) =>
+              // outside Arabic, a hadith with no translation of its own is understood from a published «معناه»
+              Promise.all(items.map(async (x) => ({ ...x, understood: content === 'ar' || !!x.tr?.text || !!(await getSharhM2(x.id, content).catch(() => null)) }))),
+            )
+            .then(
+              (items) => alive && setSameRes({ id, items }),
+              () => alive && setSameRes({ id, items: [] }),
+            )
       },
       (e) => alive && setRes({ key, state: e instanceof NotFound ? 'missing' : 'error' }),
     )
@@ -379,13 +386,20 @@ export function HadithPage({ id }: { id: string }) {
 
         {weak && same && same.length > 0 && (
           <Part id="hd-same" title={s.sameTopic}>
-            <ul className="hd-same">
-              {same.map((x) => (
-                <li key={x.id}>
+            {/* Outside Arabic (add-on 0072-add177 §2): the translated first, the others folded under their own heading. */}
+            {(() => {
+              const { translated, untranslated } = splitTranslated(same, (x) => x.understood)
+              const item = (x: (typeof same)[number]) => (
+                <li key={x.id} data-understood={x.understood ? '' : undefined}>
                   <a href={hadithPath(x.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(x.id)))}>
                     <span className="hd-same-text" lang="ar" dir="rtl">
                       {x.text}
                     </span>
+                    {x.tr?.text && content !== 'ar' && (
+                      <span className="hd-same-tr" lang={x.tr.lang} dir={contentDir(x.tr.lang)}>
+                        {x.tr.text}
+                      </span>
+                    )}
                     <span className="hd-same-meta">
                       <GradeBadge h={{ grade: x.grade, class: 'sahih' }} />
                       {x.attribution && (
@@ -396,8 +410,16 @@ export function HadithPage({ id }: { id: string }) {
                     </span>
                   </a>
                 </li>
-              ))}
-            </ul>
+              )
+              return (
+                <>
+                  {translated.length > 0 && <ul className="hd-same">{translated.map(item)}</ul>}
+                  <UntranslatedFold n={untranslated.length}>
+                    <ul className="hd-same">{untranslated.map(item)}</ul>
+                  </UntranslatedFold>
+                </>
+              )
+            })()}
           </Part>
         )}
 

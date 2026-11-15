@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Download, type Page } from '@playwright/test'
+import { openCard } from './helpers/yourday-open'
 
 // Add-on 0072-add104 §2 and §4, «اصنع كروت»:
 //   §2 the hadith page's button and its set (the hadith with its grade and takhrij, «المعنى الإجمالي», «من فوائد
@@ -135,6 +136,7 @@ test.describe('home', () => {
   test('§2 «حديث اليوم»: its page, then its set', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
+    await openCard(page, 'hadith')
     const card = page.locator('article.dc-hadith-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     await card.locator('a.dc-hadith').click()
@@ -147,6 +149,7 @@ test.describe('home', () => {
   test('§4 «آية اليوم»: one tap opens the ayah’s panel, with «اصنع كروت» in it', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
+    await openCard(page, 'ayah')
     const card = page.locator('article.dc-ayah-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     const id = await card.locator('[data-ayah]').getAttribute('data-ayah')
@@ -165,6 +168,7 @@ test.describe('home', () => {
   test('§4 «التفسير» under «آية اليوم» opens the same panel', async ({ page }) => {
     await stub(page)
     await page.goto('/?lang=ar&theme=light')
+    await openCard(page, 'ayah')
     const card = page.locator('article.dc-ayah-card')
     await expect(card).toBeVisible({ timeout: 20_000 })
     await card.locator('.dc-pill').click()

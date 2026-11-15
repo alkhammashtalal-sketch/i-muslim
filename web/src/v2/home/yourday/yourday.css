@@ -13,9 +13,13 @@ dialog.sheet {
   display: contents;
   -webkit-touch-callout: none;
 }
-/* A compact card opened in place by a tap (H3): the full card, its fold arrow above it. */
+/* A compact card opened in place by a tap (H3; add-on 0072-add177 §0): its line stays as the header, the full card
+ * under it, coming in within 180 ms. */
 .yd-frame.yd-opened {
   display: block;
+}
+.yd-body {
+  margin-top: 10px;
   animation: yd-open 0.18s ease-out;
 }
 @keyframes yd-open {
@@ -28,23 +32,20 @@ dialog.sheet {
     transform: none;
   }
 }
-.yd-fold-row {
-  display: flex;
-  justify-content: flex-end;
-  margin: -6px 0 2px;
-}
-.yd-fold {
-  width: 44px;
-  height: 44px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* The card's own title under its header says the same words: kept for screen readers (the card is labelled by it),
+ * not drawn twice. */
+.yd-body .dc-title,
+.yd-body .sl-title,
+.yd-body .wd-head h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
   padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--card);
-  color: var(--primary);
-  cursor: pointer;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 /* The long press lifts the card a little before its sheet opens (H6). */
 .yd-held {
@@ -57,8 +58,11 @@ dialog.sheet {
     box-shadow 0.18s ease-out;
 }
 @media (prefers-reduced-motion: reduce) {
-  .yd-frame.yd-opened {
+  .yd-body {
     animation: none;
+  }
+  .yd-kc .yd-turn svg {
+    transition: none;
   }
   .yd-held {
     transform: none;
@@ -89,6 +93,51 @@ dialog.sheet {
 }
 div.yd-kc {
   cursor: default;
+}
+/* The folded card that opens in place: one line, its title and a glimpse (add-on 0072-add177 §0). */
+.yd-kc.is-line {
+  min-height: 56px;
+  padding: 8px 14px;
+}
+.yd-kc.is-line .yd-seal {
+  width: 36px;
+  height: 36px;
+  margin-inline-end: 12px;
+}
+.yd-kc.is-line .yd-seal svg {
+  width: 18px;
+  height: 18px;
+}
+.yd-kc.is-line .yd-tx {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 10px;
+}
+.yd-kc.is-line .yd-k1 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+.yd-kc.is-line .yd-k2 {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.yd-kc.is-line .yd-k2.is-ar {
+  font-size: 1.0625rem;
+  line-height: 1.9;
+  color: var(--text);
+}
+.yd-kc.is-line .yd-corner {
+  top: 6px;
+}
+/* The arrow down while folded, up while open. */
+.yd-turn svg {
+  transform: rotate(180deg);
+  transition: transform 0.18s ease-out;
+}
+.yd-kc[aria-expanded='true'] .yd-turn svg {
+  transform: none;
 }
 .yd-kc:focus-visible,
 .yd-fold:focus-visible,

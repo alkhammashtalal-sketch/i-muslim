@@ -708,7 +708,7 @@
   "savedTitle": "Vilivyohifadhiwa",
   "tabBookmarks": "Alamisho ({n})",
   "tabNotes": "Madokezo ({n})",
-  "savedPrivacy": "Alamisho na madokezo yako huhifadhiwa kwenye simu yako tu na kamwe hayatufikii.",
+  "savedPrivacy": "Alamisho na madokezo yako huhifadhiwa kwenye simu yako na kamwe hayatufikii.",
   "today": "Leo",
   "yesterday": "Jana",
   "daysAgo": "Siku {n} zilizopita",
@@ -726,7 +726,7 @@
   "bookmarkRemoved": "Alamisho limeondolewa",
   "noteTitle": "Dokezo kuhusu aya",
   "noteLabel": "Dokezo lako kuhusu aya",
-  "notePrivacy": "Linabaki kwenye simu yako tu na kamwe halitufikii.",
+  "notePrivacy": "Linabaki kwenye simu yako na kamwe halitufikii.",
   "noteSave": "Hifadhi dokezo",
   "noteDelete": "Futa dokezo",
   "noteSaved": "Dokezo limehifadhiwa",
@@ -1100,7 +1100,7 @@
   "presets.1": "Swala za sunna za kawaida",
   "presets.2": "Ukurasa mmoja wa Qur'ani",
   "presets.3": "Adhkari za asubuhi na jioni",
-  "privacyGoals": "Malengo yako huhifadhiwa kwenye simu yako tu, na hayatufikii.",
+  "privacyGoals": "Malengo yako huhifadhiwa kwenye simu yako, na hayatufikii.",
   "mosquesTitle": "Misikiti",
   "around": "Karibu nawe",
   "within": "ndani ya {d}",
@@ -1822,7 +1822,8 @@
   "shareLabel": "Shiriki «{name}»",
   "navLabel": "Majina ya Allah",
   "pairedBy": "As-Sa‘di huyataja majina haya mawili pamoja",
-  "pairOpen": "Nenda kwa «{name}»"
+  "pairOpen": "Nenda kwa «{name}»",
+  "sharhInArabic": "Maelezo kwa Kiarabu"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkari za funga",
@@ -2085,7 +2086,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Hadithi hii haikupatikana katika chanzo.",
   "loading": "Inaleta hadithi…",
-  "networkError": "Imeshindwa kuunganisha. Jaribu tena."
+  "networkError": "Imeshindwa kuunganisha. Jaribu tena.",
+  "untranslatedFold": "Hadithi kwa maandishi yake ya Kiarabu, bado hazijatafsiriwa kwa lugha yako ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Mwonekano wa siku yako",
@@ -2327,6 +2329,7 @@
   "sources.alifta.take": "Tunaelekeza kwake maswali ya fatwa na hali za watu binafsi, na hatunukuu andiko lolote kutoka kwake",
   "sources.mp3quran.take": "Usomaji kwa sauti za wasomaji, na nyakati za aya",
   "sources.mp3quran.terms": "Kutoka kiolesura chao cha umma; sauti huchezwa kutoka seva zao unapobonyeza, na kamwe hatuihifadhi kwetu.",
+  "sources.adhan-doha.take": "Rekodi za adhana kutoka Doha kwa sala tano, ikiwemo adhana ya Alfajiri yenyewe",
   "sources.photo-alqatami.name": "Picha ya Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Picha yake kwenye ukurasa wa wasomaji, katika sehemu ya kusikiliza na katika mipangilio, imekatwa hadi kichwa na mabega na kuwekwa juu ya mandharinyuma meupe",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2560,7 +2563,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Data yako",
-  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki. Kwenye iPhone, ikiwa iCloud imewashwa, alama zako, sehemu yako ya kila siku na baadhi ya mipangilio hunakiliwa kwenye akaunti yako ya iCloud; maelezo hayanakiliwi huko. Ikiwa uliwasha nakala rudufu ya simu, vyote pia vinaweza kuwemo kwenye nakala rudufu ambayo mfumo wa simu yako hutengeneza. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
+  "hint": "Alamisho zako, madokezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki. Ikiwa uliwasha nakala rudufu ya simu, vyote pia vinaweza kuwemo kwenye nakala rudufu ambayo mfumo wa simu yako hutengeneza. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
   "backup": "Hifadhi nakala ya data yangu",
   "restore": "Rejesha kutoka kwa nakala",
   "confirm": "Data iliyo katika faili itachukua nafasi ya data inayolingana kwenye kifaa hiki, kisha programu itafunguka upya.",
@@ -2570,6 +2573,13 @@
   "failed": "Hilo halikuweza kufanyika sasa hivi, na hakuna kilichobadilishwa.",
   "fileTitle": "Nakala ya data ya Muslim",
   "later": "Data yako haikuweza kupakiwa wakati huu, kwa hiyo kuhifadhi na kurejesha nakala kutapatikana utakapofungua programu tena."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Usawazishaji wa iCloud",
+  "on": "Alamisho zako na mahali pa mwisho pa kusoma, wirdi ya kila siku, khitima, mpango wa kuhifadhi na marudio yake, na baadhi ya mipangilio yako hunakiliwa kwenye akaunti yako ya iCloud, ili uvipate unapofungua programu kwenye vifaa vyako vingine vyenye akaunti hiyo hiyo, na kwenye simu mpya. Madokezo hayanakiliwi huko.",
+  "off": "Usawazishaji umezimwa kwenye kifaa hiki: hakuna kinachonakiliwa kutoka hapa kwenda iCloud, wala hakuna kinachochukuliwa kutoka huko. Kilichonakiliwa awali kinabaki kwenye akaunti yako, isipokuwa unachofuta kwa “Futa shughuli zangu”.",
+  "noAccount": "iCloud haijawashwa kwenye kifaa hiki, kwa hiyo hakuna kinachonakiliwa huko.",
+  "android": "Kwenye Android hakuna usawazishaji kati ya vifaa. Ikiwa nakala rudufu ya Google imewashwa kwenye mipangilio ya simu yako, mfumo huhifadhi data yako kwenye akaunti yako ya Google si zaidi ya mara moja kwa siku, na huirejesha unaposakinisha programu upya, au kwenye simu mpya yenye akaunti hiyo hiyo. Si usawazishaji wa moja kwa moja: unachobadilisha kwenye simu moja hakionekani kwenye nyingine. Visomo, misahafu na sauti za arifa zilizopakuliwa hazimo; hupakuliwa tena."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rai na waliozishika",

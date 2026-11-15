@@ -319,6 +319,52 @@
   font-size: 1.0625rem;
   line-height: 1.8;
 }
+.hd-same-tr {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 4px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+/* The hadiths with no translation in the reader's language, folded under their heading (add-on 0072-add177 §2). */
+.hd-untr {
+  margin: 4px 0 8px;
+}
+.hd-untr-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  text-align: start;
+  cursor: pointer;
+}
+.hd-untr-head:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.hd-untr-arrow {
+  flex: none;
+  transition: transform 0.18s ease-out;
+}
+.hd-untr-head[aria-expanded='true'] .hd-untr-arrow {
+  transform: rotate(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hd-untr-arrow {
+    transition: none;
+  }
+}
 .hd-same-meta {
   display: flex;
   align-items: center;

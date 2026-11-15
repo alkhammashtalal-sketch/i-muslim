@@ -59,7 +59,9 @@ function write(d: Stored) {
       const was = Object.entries(before.cards).filter(([p]) => pageJuz(Number(p)) === i + 1)
       const same = !moving && JSON.stringify(Object.fromEntries(was)) === JSON.stringify(cards ?? {})
       if (same) return
-      if (cards) deviceStorage.setItem(k, JSON.stringify({ v: 1, cards }))
+      // a juz whose last card goes keeps an empty key: iCloud merges it card by card (a card added meanwhile on another
+      // phone stays); a removed key would erase the juz there whole (storage/cloud.ts)
+      if (cards || was.length) deviceStorage.setItem(k, JSON.stringify({ v: 1, cards: cards ?? {} }))
       else deviceStorage.removeItem(k)
     })
     deviceStorage.setItem(KEY, JSON.stringify({ v: 1, cards: {}, ...(d.dismissed ? { dismissed: d.dismissed } : {}) }))

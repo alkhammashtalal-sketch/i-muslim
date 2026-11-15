@@ -1,0 +1,34 @@
+{
+ "doha-asr": {
+  "kind": "other",
+  "verdict": "pass"
+ },
+ "doha-dhuhr": {
+  "kind": "other",
+  "verdict": "pass"
+ },
+ "doha-fajr": {
+  "kind": "fajr",
+  "verdict": "pass"
+ },
+ "doha-isha": {
+  "kind": "other",
+  "verdict": "pass"
+ },
+ "doha-maghrib": {
+  "kind": "other",
+  "verdict": "pass"
+ },
+ "doha-short": {
+  "kind": "clip2",
+  "verdict": "pass"
+ },
+ "egypt-short": {
+  "kind": "clip1",
+  "verdict": "pass"
+ },
+ "egypt": {
+  "kind": "other",
+  "verdict": "borderline"
+ }
+}

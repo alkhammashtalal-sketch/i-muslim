@@ -1,6 +1,7 @@
 // The texts of «بياناتك» in the app's settings (add-on 0072-add25 §5), in the app's ten languages: Arabic and English
 // reviewed, the other eight machine translation like the rest of the interface; the later languages from their packs
-// (withPacks, add-on 0072-add157 §7.1: they read Arabic before). No sacred text here.
+// (withPacks, add-on 0072-add157 §7.1: they read Arabic before). No sacred text here. What the iPhone copies to iCloud,
+// and Android's Auto Backup, are said under the switch beside it (./sync-strings.ts, add-on 0072-add174 §5), not here.
 import type { BaseLang, Lang } from '../../../shared/langs'
 import { withPacks } from '../i18n/pack-core'
 
@@ -22,7 +23,7 @@ export type BackupText = {
 const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   ar: {
     section: 'بياناتك',
-    hint: 'تُحفظ علاماتك وملاحظاتك وورْدك وإعداداتك على هذا الجهاز. وفي الآيفون تُنسخ علاماتك وورْدك وبعض إعداداتك إلى حسابك في آي كلاود إن كان مفعّلًا، ولا تُنسخ الملاحظات إليه. وقد تدخل كلها في النسخة الاحتياطية التي يصنعها نظام جوالك إن فعّلتها. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
+    hint: 'تُحفظ علاماتك وملاحظاتك وورْدك وإعداداتك على هذا الجهاز. وقد تدخل كلها في النسخة الاحتياطية التي يصنعها نظام جوالك إن فعّلتها. ويمكنك أن تحفظ نسخة منها في ملف، وتستعيدها منه على هذا الجهاز أو غيره.',
     backup: 'نسخة احتياطية من بياناتي',
     restore: 'استعادة من نسخة',
     confirm: 'تحل بيانات الملف محل ما يقابلها على هذا الجهاز، ثم يُعاد فتح التطبيق.',
@@ -35,7 +36,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   en: {
     section: 'Your data',
-    hint: 'Your bookmarks, notes, daily portion and settings are kept on this device. On the iPhone, your bookmarks, daily portion and some settings are copied to your iCloud account if it is on; the notes are not copied there. All of them may also be in the backup your phone’s system makes, if you turned it on. You can save a copy of them in a file, and restore it on this device or another.',
+    hint: 'Your bookmarks, notes, daily portion and settings are kept on this device. All of them may also be in the backup your phone’s system makes, if you turned it on. You can save a copy of them in a file, and restore it on this device or another.',
     backup: 'Back up my data',
     restore: 'Restore from a backup',
     confirm: 'The data in the file will take the place of the matching data on this device, then the app opens again.',
@@ -48,7 +49,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   ur: {
     section: 'آپ کا ڈیٹا',
-    hint: 'آپ کے نشانات، نوٹس، روزانہ کا ورد اور ترتیبات اس آلے پر محفوظ کیے جاتے ہیں۔ آئی فون پر، اگر آئی کلاؤڈ فعال ہو، تو آپ کے نشانات، روزانہ کا ورد اور کچھ ترتیبات آپ کے آئی کلاؤڈ اکاؤنٹ میں نقل کیے جاتے ہیں؛ نوٹس وہاں نقل نہیں کیے جاتے۔ اور اگر آپ نے فون کا بیک اپ فعال کیا ہو تو یہ سب اس بیک اپ میں بھی شامل ہو سکتے ہیں جو آپ کے فون کا سسٹم بناتا ہے۔ آپ ان کی ایک نقل فائل میں محفوظ کر سکتے ہیں، اور اسی آلے یا کسی دوسرے پر اسے بحال کر سکتے ہیں۔',
+    hint: 'آپ کے نشانات، نوٹس، روزانہ کا ورد اور ترتیبات اس آلے پر محفوظ کیے جاتے ہیں۔ اور اگر آپ نے فون کا بیک اپ فعال کیا ہو تو یہ سب اس بیک اپ میں بھی شامل ہو سکتے ہیں جو آپ کے فون کا سسٹم بناتا ہے۔ آپ ان کی ایک نقل فائل میں محفوظ کر سکتے ہیں، اور اسی آلے یا کسی دوسرے پر اسے بحال کر سکتے ہیں۔',
     backup: 'میرے ڈیٹا کی بیک اپ نقل',
     restore: 'نقل سے بحال کریں',
     confirm: 'فائل کا ڈیٹا اس آلے پر موجود متعلقہ ڈیٹا کی جگہ لے لے گا، پھر ایپ دوبارہ کھلے گی۔',
@@ -61,7 +62,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   id: {
     section: 'Data Anda',
-    hint: 'Penanda, catatan, wirid harian, dan pengaturan Anda disimpan di perangkat ini. Di iPhone, penanda, wirid harian, dan sebagian pengaturan Anda disalin ke akun iCloud Anda jika iCloud aktif; catatan tidak disalin ke sana. Semuanya juga bisa masuk ke cadangan yang dibuat sistem ponsel Anda, jika Anda mengaktifkannya. Anda dapat menyimpan salinannya dalam sebuah berkas, lalu memulihkannya di perangkat ini atau perangkat lain.',
+    hint: 'Penanda, catatan, wirid harian, dan pengaturan Anda disimpan di perangkat ini. Semuanya juga bisa masuk ke cadangan yang dibuat sistem ponsel Anda, jika Anda mengaktifkannya. Anda dapat menyimpan salinannya dalam sebuah berkas, lalu memulihkannya di perangkat ini atau perangkat lain.',
     backup: 'Cadangkan data saya',
     restore: 'Pulihkan dari cadangan',
     confirm: 'Data dalam berkas akan menggantikan data yang sesuai di perangkat ini, lalu aplikasi dibuka kembali.',
@@ -74,7 +75,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   ms: {
     section: 'Data anda',
-    hint: 'Penanda, nota, wirid harian dan tetapan anda disimpan pada peranti ini. Pada iPhone, penanda, wirid harian dan sebahagian tetapan anda disalin ke akaun iCloud anda jika iCloud aktif; nota tidak disalin ke sana. Semuanya juga mungkin termasuk dalam sandaran yang dibuat oleh sistem telefon anda, jika anda mengaktifkannya. Anda boleh menyimpan salinannya dalam fail, dan memulihkannya pada peranti ini atau peranti lain.',
+    hint: 'Penanda, nota, wirid harian dan tetapan anda disimpan pada peranti ini. Semuanya juga mungkin termasuk dalam sandaran yang dibuat oleh sistem telefon anda, jika anda mengaktifkannya. Anda boleh menyimpan salinannya dalam fail, dan memulihkannya pada peranti ini atau peranti lain.',
     backup: 'Sandarkan data saya',
     restore: 'Pulihkan daripada sandaran',
     confirm: 'Data dalam fail akan menggantikan data yang sepadan pada peranti ini, kemudian aplikasi dibuka semula.',
@@ -87,7 +88,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   tr: {
     section: 'Verileriniz',
-    hint: 'Yer işaretleriniz, notlarınız, günlük virdiniz ve ayarlarınız bu cihazda saklanır. iPhone’da yer işaretleriniz, günlük virdiniz ve bazı ayarlarınız, iCloud açıksa iCloud hesabınıza kopyalanır; notlar oraya kopyalanmaz. Açtıysanız hepsi telefonunuzun sisteminin aldığı yedeğe de girebilir. Bunların bir kopyasını bir dosyaya kaydedebilir, bu cihazda ya da başka birinde geri yükleyebilirsiniz.',
+    hint: 'Yer işaretleriniz, notlarınız, günlük virdiniz ve ayarlarınız bu cihazda saklanır. Açtıysanız hepsi telefonunuzun sisteminin aldığı yedeğe de girebilir. Bunların bir kopyasını bir dosyaya kaydedebilir, bu cihazda ya da başka birinde geri yükleyebilirsiniz.',
     backup: 'Verilerimi yedekle',
     restore: 'Yedekten geri yükle',
     confirm: 'Dosyadaki veriler bu cihazdaki karşılıklarının yerini alacak, ardından uygulama yeniden açılacak.',
@@ -100,7 +101,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   fr: {
     section: 'Vos données',
-    hint: 'Vos signets, vos notes, votre portion quotidienne et vos réglages sont gardés sur cet appareil. Sur iPhone, vos signets, votre portion quotidienne et une partie de vos réglages sont copiés dans votre compte iCloud s’il est activé ; les notes n’y sont pas copiées. Tout cela peut aussi figurer dans la sauvegarde que fait le système de votre téléphone, si vous l’avez activée. Vous pouvez en enregistrer une copie dans un fichier, et la restaurer sur cet appareil ou un autre.',
+    hint: 'Vos signets, vos notes, votre portion quotidienne et vos réglages sont gardés sur cet appareil. Tout cela peut aussi figurer dans la sauvegarde que fait le système de votre téléphone, si vous l’avez activée. Vous pouvez en enregistrer une copie dans un fichier, et la restaurer sur cet appareil ou un autre.',
     backup: 'Sauvegarder mes données',
     restore: 'Restaurer une sauvegarde',
     confirm: 'Les données du fichier remplaceront les données correspondantes de cet appareil, puis l’application se rouvrira.',
@@ -113,7 +114,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   es: {
     section: 'Tus datos',
-    hint: 'Tus marcadores, notas, porción diaria y ajustes se guardan en este dispositivo. En el iPhone, tus marcadores, tu porción diaria y parte de tus ajustes se copian a tu cuenta de iCloud si está activada; las notas no se copian allí. Todo ello también puede estar en la copia de seguridad que hace el sistema de tu teléfono, si la activaste. Puedes guardar una copia en un archivo y restaurarla en este dispositivo o en otro.',
+    hint: 'Tus marcadores, notas, porción diaria y ajustes se guardan en este dispositivo. Todo ello también puede estar en la copia de seguridad que hace el sistema de tu teléfono, si la activaste. Puedes guardar una copia en un archivo y restaurarla en este dispositivo o en otro.',
     backup: 'Copia de seguridad de mis datos',
     restore: 'Restaurar desde una copia',
     confirm: 'Los datos del archivo ocuparán el lugar de los datos correspondientes de este dispositivo y luego la aplicación se abrirá de nuevo.',
@@ -126,7 +127,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   bn: {
     section: 'আপনার তথ্য',
-    hint: 'আপনার বুকমার্ক, নোট, দৈনিক ওয়ির্দ ও সেটিংস এই ডিভাইসে রাখা থাকে। আইফোনে আইক্লাউড চালু থাকলে আপনার বুকমার্ক, দৈনিক ওয়ির্দ ও কিছু সেটিংস আপনার আইক্লাউড অ্যাকাউন্টে কপি হয়; নোট সেখানে কপি হয় না। আপনি চালু করে থাকলে এগুলোর সবই আপনার ফোনের সিস্টেমের তৈরি ব্যাকআপেও থাকতে পারে। আপনি এগুলোর একটি কপি ফাইলে সংরক্ষণ করতে পারেন, এবং এই ডিভাইসে বা অন্য কোনোটিতে তা পুনরুদ্ধার করতে পারেন।',
+    hint: 'আপনার বুকমার্ক, নোট, দৈনিক ওয়ির্দ ও সেটিংস এই ডিভাইসে রাখা থাকে। আপনি চালু করে থাকলে এগুলোর সবই আপনার ফোনের সিস্টেমের তৈরি ব্যাকআপেও থাকতে পারে। আপনি এগুলোর একটি কপি ফাইলে সংরক্ষণ করতে পারেন, এবং এই ডিভাইসে বা অন্য কোনোটিতে তা পুনরুদ্ধার করতে পারেন।',
     backup: 'আমার তথ্যের ব্যাকআপ',
     restore: 'ব্যাকআপ থেকে পুনরুদ্ধার',
     confirm: 'ফাইলের তথ্য এই ডিভাইসের সংশ্লিষ্ট তথ্যের জায়গা নেবে, তারপর অ্যাপটি আবার খুলবে।',
@@ -139,7 +140,7 @@ const BACKUP_TEXT_BASE: Record<BaseLang, BackupText> = {
   },
   hi: {
     section: 'आपका डेटा',
-    hint: 'आपके बुकमार्क, नोट्स, रोज़ का विर्द और सेटिंग्स इस डिवाइस पर रखे जाते हैं। आईफ़ोन पर, अगर आईक्लाउड चालू हो, तो आपके बुकमार्क, रोज़ का विर्द और कुछ सेटिंग्स आपके आईक्लाउड खाते में कॉपी होते हैं; नोट्स वहाँ कॉपी नहीं होते। अगर आपने चालू किया है, तो ये सब आपके फ़ोन के सिस्टम के बनाए बैकअप में भी हो सकते हैं। आप इनकी एक प्रति फ़ाइल में सहेज सकते हैं, और इसी डिवाइस या किसी दूसरे पर उसे बहाल कर सकते हैं।',
+    hint: 'आपके बुकमार्क, नोट्स, रोज़ का विर्द और सेटिंग्स इस डिवाइस पर रखे जाते हैं। अगर आपने चालू किया है, तो ये सब आपके फ़ोन के सिस्टम के बनाए बैकअप में भी हो सकते हैं। आप इनकी एक प्रति फ़ाइल में सहेज सकते हैं, और इसी डिवाइस या किसी दूसरे पर उसे बहाल कर सकते हैं।',
     backup: 'मेरे डेटा का बैकअप',
     restore: 'बैकअप से बहाल करें',
     confirm: 'फ़ाइल का डेटा इस डिवाइस पर मिलते-जुलते डेटा की जगह ले लेगा, फिर ऐप दोबारा खुलेगा।',

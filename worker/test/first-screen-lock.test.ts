@@ -17,6 +17,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   approved?: { date: string; relay: string; words: string }
   from: string
   files: Record<string, string>
+  add177?: { approval: string; relay: string; date: string; files: string[]; above: string }
 }
 
 describe('the first screens are locked to their approved references', () => {
@@ -40,10 +41,18 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.words).toMatch(/نموذج البناء 17/)
     expect(LOCK.words).toMatch(/حدّث القفل البصري على النموذج المعتمد لا على الحالي/)
   })
-  it('the six references (three screens, two phones) are there, each with the hash the record approves', () => {
+  // Add-on 0072-add177 §0 (Talal, 15 November 20:44): «يومك» under the date card with every card folded, two more
+  // references under their own approval line; the six above the date card unchanged.
+  it('the folded cards under the date card: two references under Talal’s line of 15 November 20:44 (add177 §0)', () => {
+    expect(LOCK.add177?.approval).toBe('قرار طلال 15/11 20:44 (0072-add177 §٠)')
+    expect(LOCK.add177?.relay).toBe('relay/w1/0072-add177.md §0')
+    expect(LOCK.add177?.date).toMatch(/^2026-11-15T20:44/)
+    expect(LOCK.add177?.files.sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
+  })
+  it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()
     expect(files).toEqual(Object.keys(LOCK.files).sort())
-    for (const kind of ['welcome', 'language', 'today']) for (const size of ['16promax', 'se']) expect(files.some((f) => f.startsWith(`${kind}-${size}-`)), `${kind} ${size}`).toBe(true)
+    for (const kind of ['welcome', 'language', 'today', 'today-cards']) for (const size of ['16promax', 'se']) expect(files.some((f) => f.startsWith(`${kind}-${size}-`)), `${kind} ${size}`).toBe(true)
     for (const f of files) expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(LOCK.files[f])
   })
 })

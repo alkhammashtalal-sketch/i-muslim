@@ -468,7 +468,8 @@ describe('storage: the round trips, and what goes to iCloud (README «iCloud ك�
     FS.rateHadith('66511', 3)
     expect(FS.isDue('66511')).toBe(false)
     FS.removeHadith('66511')
-    expect(mem.getItem(FS.CARDS_KEY)).toBeNull()
+    // the key stays, empty: iCloud merges it card by card (a removed key would erase it whole there; add-on 0072-add174 §5)
+    expect(JSON.parse(mem.getItem(FS.CARDS_KEY)!)).toEqual({ v: 1, cards: {} })
   })
 })
 

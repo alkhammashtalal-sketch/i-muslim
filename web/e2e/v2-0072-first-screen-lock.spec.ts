@@ -54,6 +54,51 @@ for (const [name, width, height, scale] of SIZES)
       await expect(page).toHaveScreenshot(`language-${name}.png`, DIFF)
     })
 
+    // Add-on 0072-add177 §0 (Talal, 15 November 20:44; the approval line in e2e/first-screen-lock.json, «قرار طلال 15/11
+    // 20:44 (0072-add177 §٠)»): every card of «يومك» folded. Above the blue date card nothing changes: the region is
+    // compared pixel by pixel with build 17's reference (the count of differing pixels, written to the run, at most the
+    // lock's own tolerance); the cards under it are the new reference, scrolled to the date card's foot.
+    test('«يومك» under the date card with every card folded, and above it build 17’s pixels (add177 §0)', async ({ page }) => {
+      await quiet(page, true)
+      await page.goto('/?lang=ar')
+      const date = page.locator('.day-date')
+      await date.waitFor({ timeout: 15000 })
+      await page.clock.runFor(1500)
+      const box = (await date.boundingBox())!
+      const h = Math.min(height, Math.ceil(box.y + box.height))
+      const shot = await page.screenshot({ clip: { x: 0, y: 0, width, height: h }, animations: 'disabled', caret: 'hide', scale: 'css' })
+      const ref = fs.readFileSync(path.resolve(`e2e/v2-0072-first-screen-lock.spec.ts-snapshots/today-${name}-mobile-darwin.png`))
+      // both images decoded by the same canvas, every pixel's four channels compared
+      const { diff, total, same } = await page.evaluate(async ([a, b]) => {
+        const load = (src: string) => new Promise<HTMLImageElement>((ok, ko) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, onerror: ko, src }))
+        const [x, y] = await Promise.all([load(a), load(b)])
+        const px = (im: HTMLImageElement) => {
+          const c = Object.assign(document.createElement('canvas'), { width: im.naturalWidth, height: im.naturalHeight })
+          const g = c.getContext('2d', { colorSpace: 'srgb' })!
+          g.drawImage(im, 0, 0)
+          return g.getImageData(0, 0, c.width, c.height).data
+        }
+        const p = px(x)
+        const q = px(y)
+        let d = 0
+        for (let i = 0; i < p.length; i += 4) if (p[i] !== q[i] || p[i + 1] !== q[i + 1] || p[i + 2] !== q[i + 2] || p[i + 3] !== q[i + 3]) d++
+        return { diff: d, total: p.length / 4, same: x.naturalWidth === y.naturalWidth && x.naturalHeight === y.naturalHeight }
+      }, [`data:image/png;base64,${ref.toString('base64')}`, `data:image/png;base64,${shot.toString('base64')}`] as const)
+      expect(same).toBe(true)
+      test.info().annotations.push({ type: 'pixels above the date card that differ from build 17', description: `${diff} of ${total}` })
+      console.log(`${name}: pixels above the date card that differ from build 17: ${diff} of ${total}`)
+      expect(diff / total).toBeLessThanOrEqual(DIFF.maxDiffPixelRatio)
+      // the cards: each a folded line, none opened
+      await expect(page.locator('.yd-body')).toHaveCount(0)
+      await page.evaluate((y) => {
+        const s = document.querySelector('.day-date')!.closest('.scroll') as HTMLElement | null
+        if (s) s.scrollTop += y
+        else window.scrollBy(0, y)
+      }, Math.floor(box.y + box.height))
+      await page.clock.runFor(500)
+      await expect(page).toHaveScreenshot(`today-cards-${name}.png`, DIFF)
+    })
+
     test('the first screen of «يومك» down to the blue date card, as in build 17', async ({ page }) => {
       await quiet(page, true)
       await page.goto('/?lang=ar')

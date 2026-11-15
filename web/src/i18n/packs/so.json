@@ -700,7 +700,7 @@
   "savedTitle": "La kaydiyay",
   "tabBookmarks": "Calaamadaha ({n})",
   "tabNotes": "Qoraallada ({n})",
-  "savedPrivacy": "Calaamadahaaga iyo qoraalladaadu waxay ku jiraan taleefankaaga oo keliya marnaba nama soo gaaraan.",
+  "savedPrivacy": "Calaamadahaaga iyo qoraalladaadu waxay ku jiraan taleefankaaga, marnaba nama soo gaaraan.",
   "today": "Maanta",
   "yesterday": "Shalay",
   "daysAgo": "{n} maalmood ka hor",
@@ -718,7 +718,7 @@
   "bookmarkRemoved": "Calaamadda waa laga saaray",
   "noteTitle": "Qoraal ku saabsan aayadda",
   "noteLabel": "Qoraalkaaga ku saabsan aayadda",
-  "notePrivacy": "Wuxuu ku jiraa taleefankaaga oo keliya marnaba nama soo gaaro.",
+  "notePrivacy": "Wuxuu ku jiraa taleefankaaga, marnaba nama soo gaaro.",
   "noteSave": "Kaydi qoraalka",
   "noteDelete": "Tirtir qoraalka",
   "noteSaved": "Qoraalka waa la kaydiyay",
@@ -1092,7 +1092,7 @@
   "presets.1": "Sunnooyinka ratiibka ah",
   "presets.2": "Bog Quraan ah",
   "presets.3": "Adkaarta subaxa iyo galabta",
-  "privacyGoals": "Yoolalkaaga waxaa lagu hayaa taleefankaaga oo keliya, nama soo gaaraan.",
+  "privacyGoals": "Yoolalkaaga waxaa lagu hayaa taleefankaaga, nama soo gaaraan.",
   "mosquesTitle": "Masaajidda",
   "around": "Agagaarkaaga",
   "within": "{d} gudahood",
@@ -1814,7 +1814,8 @@
   "shareLabel": "La wadaag «{name}»",
   "navLabel": "Magacyada Alle",
   "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
-  "pairOpen": "U gudub «{name}»"
+  "pairOpen": "U gudub «{name}»",
+  "sharhInArabic": "Sharaxaadda Carabiga"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",
@@ -2077,7 +2078,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Xadiiskan isha laguma helin.",
   "loading": "Xadiiska ayaa la keenayaa…",
-  "networkError": "Lama xiriirin karo. Mar kale isku day."
+  "networkError": "Lama xiriirin karo. Mar kale isku day.",
+  "untranslatedFold": "Axaadiis qoraalkoodii Carabiga ah, aan weli loo turjumin luqaddaada ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Muuqaalka maalintaada",
@@ -2319,6 +2321,7 @@
   "sources.alifta.take": "Waxaan u gudbinnaa su'aalaha fatwada iyo xaaladaha gaarka ah, qoraalna kama soo xigano",
   "sources.mp3quran.take": "Akhrisyada codadka akhristayaasha, iyo waqtiyada aayadaha",
   "sources.mp3quran.terms": "API-gooda dadweynaha; codku wuxuu ka shidmaa adeegayaashooda markaad riixdo, marnaba ma marti-gelinno.",
+  "sources.adhan-doha.take": "Duubista addimada Doha ee shanta salaadood, oo ay ku jirto addimada gaarka ah ee Subax",
   "sources.photo-alqatami.name": "Sawirka Sheekh Naasir al-Qadaami",
   "sources.photo-alqatami.take": "Sawirkiisa bogga akhristayaasha, qaybta dhegeysiga iyo dejinta, oo la jaray ilaa madaxa iyo garbaha lana dul dhigay asal cad",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2552,7 +2555,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Xogtaada",
-  "hint": "Calaamadahaaga, qoraalladaada, wirdigaaga maalinlaha ah iyo dejimahaaga waxaa lagu kaydiyaa qalabkan. iPhone-ka, haddii iCloud uu shidan yahay, calaamadahaaga, wirdigaaga maalinlaha ah iyo qaar ka mid ah dejimahaaga waxaa loo koobiyeeyaa akoonkaaga iCloud; qoraallada halkaas looma koobiyeeyo. Haddii aad shiday kaydinta taleefanka, dhammaantood waxay sidoo kale ku jiri karaan nuqulka kaydka ah ee nidaamka taleefankaagu sameeyo. Waxaad nuqul ka mid ah ku kaydin kartaa fayl, oo aad ku soo celin kartaa qalabkan ama mid kale.",
+  "hint": "Calaamadahaaga, qoraalladaada, wirdigaaga maalinlaha ah iyo dejimahaaga waxaa lagu kaydiyaa qalabkan. Haddii aad shiday kaydinta taleefanka, dhammaantood waxay sidoo kale ku jiri karaan nuqulka kaydka ah ee nidaamka taleefankaagu sameeyo. Waxaad nuqul ka mid ah ku kaydin kartaa fayl, oo aad ku soo celin kartaa qalabkan ama mid kale.",
   "backup": "Kaydi nuqul xogtayda",
   "restore": "Ka soo celi nuqul kayd ah",
   "confirm": "Xogta faylka ku jirta ayaa beddeli doonta xogta u dhiganta ee qalabkan, kadibna barnaamijku dib ayuu u furmi doonaa.",
@@ -2562,6 +2565,13 @@
   "failed": "Taas hadda lama samayn karin, waxna lama beddelin.",
   "fileTitle": "Nuqulka kaydka xogta Muslim",
   "later": "Xogtaada lama soo dejin karin markan, sidaas darteed kaydinta iyo soo celinta waxay diyaar noqon doonaan marka aad dib u furto barnaamijka."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Isku-xidhka iCloud",
+  "on": "Calaamadahaaga iyo meeshii ugu dambaysay ee aad akhriday, wirdigaaga maalinlaha ah, khatmiga, qorshaha xifdinta iyo dib-u-eegistiisa, iyo qaar ka mid ah dejimahaaga waxaa loo koobiyeeyaa akoonkaaga iCloud, si aad u hesho markaad app-ka ka furto qalabkaaga kale ee isla akoonka leh iyo taleefan cusub. Qoraallada halkaas looma koobiyeeyo.",
+  "off": "Isku-xidhku wuu ka dansan yahay qalabkan: waxba looma koobiyeeyo iCloud, waxna lagama soo qaado iCloud. Wixii hore loo koobiyeeyay waxay ku jiraan akoonkaaga, marka laga reebo waxaad ku tirtirto “Tirtir dhaqdhaqaaqayga”.",
+  "noAccount": "iCloud kuma shidna qalabkan, sidaas darteed waxba looma koobiyeeyo.",
+  "android": "Android-ka ma jiro isku-xidh u dhexeeya qalabka. Haddii kaydinta Google ay ka shidan tahay dejimaha taleefankaaga, nidaamku wuxuu xogtaada ku kaydiyaa akoonkaaga Google ugu badnaan hal mar maalintii, wuuna soo celiyaa markaad app-ka dib u rakibto ama taleefan cusub oo isla akoonka leh. Ma aha isku-xidh toos ah: waxaad ku beddesho hal taleefan kuma muuqdo kan kale. Akhrisyada, mushafyada iyo codadka digniinta ee la soo dejiyay kuma jiraan; mar kale ayaa la soo dejiyaa."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Aragtiyada iyo cidda qabtay",

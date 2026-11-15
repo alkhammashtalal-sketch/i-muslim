@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The same for Android 10 and 11 (data_extraction_rules.xml is Android 12+; reply 0066). No <include>: the person's
-     data in SharedPreferences (CapacitorStorage.xml, add-on 0072-add25) is backed up with everything not excluded. -->
+<!-- The same for Android 10 and 11 (data_extraction_rules.xml is Android 12+; reply 0066, add-on 0072-add174 §5). No
+     <include>: the person's data in SharedPreferences (CapacitorStorage.xml, add-on 0072-add25) is backed up with
+     everything not excluded. Left out only what is downloaded again: the offline copy, the recitations, the alert
+     sounds (files/sounds, AlertSoundsPlugin.java, up to 5 MB each: they would take the backup past Android's 25 MB). -->
 <full-backup-content>
     <exclude domain="file" path="muslim-offline/" />
     <exclude domain="file" path="Application Support/recitations/" />
+    <exclude domain="file" path="sounds/" />
 </full-backup-content>

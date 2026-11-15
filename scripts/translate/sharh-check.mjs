@@ -273,6 +273,9 @@ const AYAH_DELIM = new Set(['﴿', '{'])
  *   hadith:  another hadith quoted (rule 7): { ar, ids };
  *   other:   a quoted span of OTHER_MIN words or more that is none of these: { ar } (declared in otherQuotes);
  *   warn:    an unquoted run of WARN_RUN words of another hadith (for the reviewer's eyes).
+ *   unquoted: the same runs as { ar, ids } (ids: the hadiths whose text holds the whole run), which a row may keep in
+ *            Arabic with their number by hadithQuotes { …, unquoted: true } (review 13: 66530, a fuller narration of the
+ *            explained hadith copied by the commentator word for word, unabridged).
  * `ownText` is the explained hadith's Arabic text (by default the one data/processed holds for hadithId).
  */
 export async function analyse(ar, hadithId, ownText = null) {
@@ -282,7 +285,7 @@ export async function analyse(ar, hadithId, ownText = null) {
   const out = []
   for (const p of paragraphsOf(ar)) {
     const sents = sentencesWithOffsets(p)
-    const res = sents.map(() => ({ kept: [], ayah: [], hadith: [], other: [], warn: [] }))
+    const res = sents.map(() => ({ kept: [], ayah: [], hadith: [], other: [], warn: [], unquoted: [] }))
     const masked = new Array(p.length).fill(false)
     // the quoted spans, cut at the sentence bounds
     for (const m of p.matchAll(QUOTE)) {
@@ -367,7 +370,12 @@ export async function analyse(ar, hadithId, ownText = null) {
             let R = 6
             while (others.length && i + R < seg.length && others.some((id) => idx.texts.get(id).s.includes(padded(seg.slice(i, i + R + 1).map((t) => t.w))))) R++
             if (others.length && R >= WARN_RUN && weights(seg.slice(i, i + R)).filter((x) => x).length >= WARN_RUN) {
-              res[si].warn.push(`${R} words of HadeethEnc ${others.filter((id) => id !== String(hadithId)).slice(0, 3).join(', ')} unquoted: «${s.s.slice(seg[i].start, seg[i + R - 1].end)}»`)
+              const piece = s.s.slice(seg[i].start, seg[i + R - 1].end)
+              const w = `${R} words of HadeethEnc ${others.filter((id) => id !== String(hadithId)).slice(0, 3).join(', ')} unquoted: «${piece}»`
+              res[si].warn.push(w)
+              const run = padded(seg.slice(i, i + R).map((t) => t.w))
+              const ids = others.filter((id) => id !== String(hadithId) && idx.texts.get(id).s.includes(run))
+              if (ids.length) res[si].unquoted.push({ ar: piece, ids, warn: w })
               i += R
               continue
             }
@@ -503,6 +511,20 @@ export function applyKeptMore(A, keptMore, hadithText) {
   })
   return { A: out, errors }
 }
+/**
+ * An unquoted run of WARN_RUN words or more of another hadith, unabridged (analyse's `unquoted`), that the row keeps in
+ * Arabic with its number (hadithQuotes { kind: "hadith", ar, source, hadith, url, unquoted: true }) is held to the
+ * rule of a quoted one (decision 31; review 13: 66530, a fuller narration of the explained hadith, 4303, copied word for
+ * word). An abridged one (66511) is not one run, so it cannot be named, and stays left out (decision 116).
+ */
+export function withUnquoted(A, hadithQuotes) {
+  const hq = Array.isArray(hadithQuotes) ? hadithQuotes : []
+  return A.map((x) => {
+    const u = (x.unquoted ?? []).filter((y) => hq.some((q) => q?.unquoted === true && q.ar === y.ar))
+    if (!u.length) return x
+    return { ...x, hadith: [...x.hadith, ...u.map((y) => ({ ar: y.ar, ids: y.ids }))], warn: x.warn.filter((w) => !u.some((y) => y.warn === w)) }
+  })
+}
 /** Are the words ws the hadith's own words (HS, padded) with one word added or one word changed? */
 export function nearOwn(ws, HS) {
   if (ws.length < 3) return false
@@ -542,17 +564,87 @@ const without = (s, parts) => {
   for (const x of parts) if (x) t = t.split(x).join(' ')
   return t
 }
-/** Is `piece` in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets), byte for byte? */
-export function quotedIn(s, piece, brackets = false) {
+/** Does the text at s[at, at + len) stand inside quotation marks (or, with brackets: true, quotation marks or brackets)? */
+function quotedAt(s, at, len, brackets = false) {
   const OPEN = brackets ? OPEN_B : OPEN_Q
   const CLOSE = brackets ? CLOSE_B : CLOSE_Q
+  let a = at - 1
+  let b = at + len
+  while (a >= 0 && s[a] === ' ') a--
+  while (b < s.length && /[\s.،,؛:]/.test(s[b]) && !CLOSE.includes(s[b])) b++
+  return a >= 0 && OPEN.includes(s[a]) && b < s.length && CLOSE.includes(s[b])
+}
+/** How many times `piece` stands in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets). */
+export function quotedCount(s, piece, brackets = false) {
+  let n = 0
   let at = s.indexOf(piece)
   while (at >= 0) {
-    let a = at - 1
-    let b = at + piece.length
-    while (a >= 0 && s[a] === ' ') a--
-    while (b < s.length && /[\s.،,؛:]/.test(s[b]) && !CLOSE.includes(s[b])) b++
-    if (a >= 0 && OPEN.includes(s[a]) && b < s.length && CLOSE.includes(s[b])) return true
+    if (quotedAt(s, at, piece.length, brackets)) n++
+    at = s.indexOf(piece, at + piece.length)
+  }
+  return n
+}
+/**
+ * Where `piece` stands in the Arabic `s`, read as the checker reads words (no marks; one alef, ya, ha): each as it is
+ * spelled in `s` ({ at, sub }), so a second occurrence with other marks is found too. Within words, as the byte search
+ * was («مما لا يعنيه» holds «ما لا يعنيه», decision 116: 65255).
+ */
+function arabicOccurrences(s, piece) {
+  const fold = (c) => normWord(c)
+  const map = []
+  let ns = ''
+  for (let i = 0; i < s.length; i++) {
+    const f = fold(s[i])
+    if (!f) continue
+    ns += f
+    map.push(i)
+  }
+  const np = [...piece].map(fold).join('')
+  const out = []
+  if (!np) return out
+  let p = ns.indexOf(np)
+  while (p >= 0) {
+    const at = map[p]
+    let end = map[p + np.length - 1] + 1
+    while (end < s.length && !fold(s[end])) end++
+    out.push({ at, sub: s.slice(at, end) })
+    p = ns.indexOf(np, p + np.length)
+  }
+  return out
+}
+/**
+ * A kept span that stands twice in the Arabic sentence must stand twice, quoted, in its translation (decision 116: the
+ * one occurrence of a repeated span was enough). `kept` is the sentence's kept spans, `ar` its Arabic, `t` its
+ * translation. Each occurrence is kept as it is spelled there, so one spelled with other marks counts too.
+ * - a span of QUOTED_RUN words or more: every occurrence (decision 114: each is the hadith's wording again);
+ * - a shorter one: only an occurrence the commentator himself quotes again («سلوني», «آمين»); a word or two used again in
+ *   his own words, unquoted («شحناء», «حتى»), is his speech.
+ * A span inside a longer kept span of the sentence is counted outside that one. Returns the spans short:
+ * [{ k, need, have }].
+ */
+export function keptShort(kept, ar, t) {
+  const out = []
+  for (const k of new Set(kept)) {
+    const longer = kept.filter((y) => y !== k && y.length > k.length && y.includes(k))
+    const strip = (s) => longer.reduce((u, y) => u.split(y).join('\u0000'), s)
+    const A = strip(ar)
+    const T = strip(t)
+    const short = tokens(k).length < QUOTED_RUN
+    const occ = arabicOccurrences(A, k).filter((o) => !short || quotedAt(A, o.at, o.sub.length, true))
+    if (occ.length < 2) continue
+    const by = new Map()
+    for (const o of occ) by.set(o.sub, (by.get(o.sub) ?? 0) + 1)
+    let have = 0
+    for (const [sub, n] of by) have += Math.min(n, quotedCount(T, sub))
+    if (have < occ.length) out.push({ k, need: occ.length, have })
+  }
+  return out
+}
+/** Is `piece` in `s` inside quotation marks (or, with brackets: true, quotation marks or brackets), byte for byte? */
+export function quotedIn(s, piece, brackets = false) {
+  let at = s.indexOf(piece)
+  while (at >= 0) {
+    if (quotedAt(s, at, piece.length, brackets)) return true
     at = s.indexOf(piece, at + 1)
   }
   return false
@@ -589,7 +681,7 @@ export async function checkSharhRow(row, lang, ctx) {
   const A0 = await analyse(row.ar ?? '', hadith, a?.hadeeth ?? null)
   const km = applyKeptMore(A0, row.keptMore, a?.hadeeth ?? null)
   for (const e of km.errors) err(e)
-  const A = km.A
+  const A = withUnquoted(km.A, row.hadithQuotes)
   const share = keptShare(A)
   if (share > KEPT_SHARE_MAX) err(`kept_share ${share.toFixed(2)}: more than half of the Arabic words stay in Arabic: leave the row out («الشرح يعيد الحديث بلفظه», decision 79)`)
   else if (share > 0.35) warnings.push(`${where}: ${(share * 100).toFixed(0)}% of the Arabic words are kept in Arabic`)
@@ -611,6 +703,7 @@ export async function checkSharhRow(row, lang, ctx) {
       continue
     }
     for (const k of x.kept) if (!quotedIn(t, k)) err(`sentence ${i + 1}: the hadith's own words «${k.slice(0, 50)}» are not kept in Arabic, byte for byte, inside quotation marks`)
+    for (const y of keptShort(x.kept, x.ar, t)) err(`sentence ${i + 1}: the hadith's own words «${y.k.slice(0, 50)}» stand ${y.need} times in the Arabic and ${y.have} time(s) in Arabic inside quotation marks in the translation: keep each (decision 116)`)
     // 6. ayat
     for (const y of x.ayah) {
       const q = aq.find((q) => q.ar === y.ar)

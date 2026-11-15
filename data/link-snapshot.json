@@ -1928,6 +1928,10 @@
    "status": 200,
    "ok": true
   },
+  "https://creativecommons.org/publicdomain/mark/1.0/": {
+   "status": 200,
+   "ok": true
+  },
   "https://creativecommons.org/publicdomain/zero/1.0/": {
    "status": 200,
    "ok": true

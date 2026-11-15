@@ -6,9 +6,8 @@ import { WORD } from '../src/quran/word-strings'
 // Item A7 of 1.3 (decisions 9 and 24 of relay/w1/0072-review-queue/decisions-1.3.md): the word sheet shows each word's
 // meaning in the reader's language from a fixed source only. Persian and Tamil from Quran Foundation through our Worker
 // (/api/qf/wbw, mocked here with marked test words: no QF call), credited «Quran Foundation»; a QUL language (Turkish)
-// from its QUL resource; any other language (German) the English word, said to be English, with the ayah's human
-// meaning in the reader's language beside it; and Persian with the Worker's flag off the same as German. Never a
-// machine translation. At 390 px (the mobile project). Runs on a build (web or native) with /api mocked from
+// from its QUL resource; any other language (German), and Persian with the Worker's flag off, no word meaning at all
+// (add-on 0072-add177 §2: never the English word in its place). Never a machine translation. At 390 px (the mobile project). Runs on a build (web or native) with /api mocked from
 // data/processed:
 //   cd web && BASE_URL=http://localhost:5232 npx playwright test e2e/wbw-1.3.spec.ts --project=mobile
 const DATA = path.resolve(import.meta.dirname, '../../data/processed')
@@ -124,27 +123,25 @@ test('tr (QUL): the word\'s meaning from QUL\'s Turkish resource, credited to Qu
   await shot(page, 'word-sheet-tr-390.png')
 })
 
-test('de (no source): the English word, said to be English, with the ayah\'s human meaning in German beside it', async ({ page }) => {
+// Add-on 0072-add177 §2 (Talal, 15 November 20:44): a language with no source of its own shows no word meaning at all,
+// never the English word (or the Arabic) in its place; the word sheet keeps the word, its tajweed and its recitation.
+test('de (no source): no word meaning, neither English nor Arabic in its place (add177 §2)', async ({ page }) => {
   await readerApi(page, 'de')
   const ws = await openWord(page, 'de', 1)
-  await expect(ws.getByTestId('word-meaning')).toHaveText(wbw('en', 2).a['2'][1]!)
-  await expect(ws.getByTestId('word-meaning')).toHaveAttribute('lang', 'en')
-  await expect(ws.getByTestId('word-meaning-lang')).toHaveText('Englisch')
-  await expect(ws.getByTestId('word-meaning-credit')).toHaveText(pack('de')['web/src/quran/word-strings.ts#WORD'].meaningBy)
-  const m = meaningOf('de', 2, 2)!
-  await expect(ws.getByTestId('word-ayah-meaning')).toContainText(m.text)
-  await expect(ws.getByTestId('word-ayah-meaning').locator('p.translation')).toHaveAttribute('lang', 'de')
+  await expect(ws.getByTestId('word-text')).toBeVisible()
+  await expect(ws.getByTestId('word-meaning')).toHaveCount(0)
+  await expect(ws.getByTestId('word-meaning-lang')).toHaveCount(0)
+  await expect(ws.getByTestId('word-ayah-meaning')).toHaveCount(0)
   await shot(page, 'word-sheet-de-390.png')
 })
 
-test('fa with the Worker\'s QF_WBW off: the English word and the Persian meaning of the ayah, nothing machine-made', async ({ page }) => {
+test('fa with the Worker\'s QF_WBW off: no word meaning, never the English word in its place (add177 §2)', async ({ page }) => {
   await readerApi(page, 'fa')
   await qfWbw(page, 'fa', false)
   const ws = await openWord(page, 'fa', 1)
-  await expect(ws.getByTestId('word-meaning')).toHaveText(wbw('en', 2).a['2'][1]!)
-  await expect(ws.getByTestId('word-meaning')).toHaveAttribute('lang', 'en')
-  await expect(ws.getByTestId('word-meaning-lang')).toBeVisible()
-  await expect(ws.getByTestId('word-ayah-meaning')).toContainText(meaningOf('fa', 2, 2)!.text)
+  await expect(ws.getByTestId('word-text')).toBeVisible()
+  await expect(ws.getByTestId('word-meaning')).toHaveCount(0)
+  await expect(ws.getByTestId('word-meaning-lang')).toHaveCount(0)
   await shot(page, 'word-sheet-fa-off-390.png')
 })
 

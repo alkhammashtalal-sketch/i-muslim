@@ -25,7 +25,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { hadeethencUrl, humanMeaning } from './check.mjs'
-import { analyse, applyKeptMore, ayahRef, checkSharhRow, rebuildText, sentencesOf, sharhContext, sharhEntries, sharhGlossaryTerms, SHARH_DIR } from './sharh-check.mjs'
+import { analyse, applyKeptMore, ayahRef, checkSharhRow, rebuildText, sentencesOf, sharhContext, sharhEntries, sharhGlossaryTerms, SHARH_DIR, withUnquoted } from './sharh-check.mjs'
 import { arabicOf, scopeIds, sharhLangs, SETS } from './sharh-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -76,6 +76,7 @@ export function buildRow(hadith, field, a, entry, A, gl) {
   const backSentences = (entry.b ?? []).map((s) => s.trim())
   const km = entry.k?.length ? applyKeptMore(A, entry.k, a.hadeeth) : { A } // decision 79: the row's own keptMore
   if (entry.k?.length) A = km.A
+  A = withUnquoted(A, entry.h) // review 13: an unquoted run of another hadith kept with its number
   const keptArabic = A.flatMap((x) => x.kept)
   const aq = entry.q ?? []
   const hq = entry.h ?? []

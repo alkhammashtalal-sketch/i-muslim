@@ -499,6 +499,24 @@
   font-size: 0.8125rem;
   color: var(--dc-muted-text);
 }
+/* The hadith of the day in the reader's language (add-on 0072-add177 §2): HadeethEnc's translation, or «معناه». */
+.dc-hadith-tr {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline);
+  color: var(--dc-text);
+}
+.dc-tr-label {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--dc-muted-text);
+}
+.dc-tr-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+}
 /* The cards keep their paper colours at night too; the badge follows the paper, not the night tokens. Its green and
  * warning colours a step darker than the day card's #2f6b57 and #a4472d (4.4:1 and 4.2:1 on this paper), to AA. */
 .dc-card .grade-badge {

@@ -26,7 +26,8 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as co
  *  add-on 0072-add161 §2; «يومك وحفظك», add-on 0072-add163 §٢: muslim.wird.v1 the memorisation plan, muslim.wird.cards.v1
  *  the hadiths' review cards, muslim.qada.v1 the count of fasts to make up, muslim.today.state.v1 «حالي اليوم» on the
  *  device only, v2/wird/model.ts and forty-store.ts; imuslim.hifz.j01.v1 … j30.v1 the pages' review cards one key a
- *  juz for iCloud, quran/mushaf/hifz-keys.ts). */
+ *  juz for iCloud, quran/mushaf/hifz-keys.ts; muslim.icloud.v1, «مزامنة آي كلاود», this iPhone's switch for the iCloud
+ *  copy, storage/cloud.ts SYNC_KEY, add-on 0072-add174 §5). */
 const JUZ_KEYS = Array.from({ length: 30 }, (_, i) => `imuslim.hifz.j${String(i + 1).padStart(2, '0')}.v1`)
 const INVENTORY = [
   'ask.pending',
@@ -54,6 +55,7 @@ const INVENTORY = [
   'muslim.fajrAlarm.v1',
   'muslim.goals.v1',
   'muslim.home.cards.v1',
+  'muslim.icloud.v1',
   'muslim.hijri.offset.v1',
   'muslim.lang.v1',
   // the gentle reminders of the calendar's seasons (add-on 0072-add160 §ب10, native/alert-prefs.ts)
@@ -195,12 +197,12 @@ describe('1. the inventory: one storage for every file', () => {
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
-  it('every key literal of web/src is in the inventory and is a user key (77: the calendar’s seasons, add160 §ب10; «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; the question after a journey and the wird’s reminder, add174 §2 §4; 34 more); the session tab is not', () => {
+  it('every key literal of web/src is in the inventory and is a user key (78: the calendar’s seasons, add160 §ب10; «المسلم الجديد», add160 §ج2; home cards and the adhan, add163 §١ §٣; «يومك وحفظك», add163 §٢; the cards’ font size and Urdu face, add163 §٤; the question after a journey and the wird’s reminder, add174 §2 §4; the iCloud switch, add174 §5; 34 more); the session tab is not', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(77)
+    expect(INVENTORY).toHaveLength(78)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
@@ -763,7 +765,7 @@ describe('2, 4. the plugin and the backups of the phone', () => {
     expect(read('docs/COMPONENTS.csv')).toMatch(/^library,@capacitor\/preferences 8\.0\.1,/m)
   })
 
-  it('Android Auto Backup keeps the SharedPreferences: allowed, and the rules only leave out the two downloaded folders', () => {
+  it('Android Auto Backup keeps the SharedPreferences: allowed, and the rules only leave out the three downloaded folders (the alert sounds since add-on 0072-add174 §5)', () => {
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
     expect(manifest).toContain('android:allowBackup="true"')
     expect(manifest).toContain('android:dataExtractionRules="@xml/data_extraction_rules"')
@@ -773,7 +775,7 @@ describe('2, 4. the plugin and the backups of the phone', () => {
       // An <include> would back up only what it names; none, so everything but the excluded folders is kept.
       expect(x).not.toMatch(/<include\b/)
       expect(x).not.toMatch(/domain="sharedpref"/)
-      expect([...x.matchAll(/<exclude domain="([a-z]+)" path="([^"]+)" \/>/g)].map((m) => `${m[1]}:${m[2]}`).every((e) => ['file:muslim-offline/', 'file:Application Support/recitations/'].includes(e))).toBe(true)
+      expect([...x.matchAll(/<exclude domain="([a-z]+)" path="([^"]+)" \/>/g)].map((m) => `${m[1]}:${m[2]}`).every((e) => ['file:muslim-offline/', 'file:Application Support/recitations/', 'file:sounds/'].includes(e))).toBe(true)
     }
   })
 })

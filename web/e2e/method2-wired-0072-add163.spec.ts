@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { openCard } from './helpers/yourday-open'
 import salafData from '../../data/salaf-daily.json' with { type: 'json' }
 import { HAS_HADITH, hadithLinesOf } from '../../worker/test/hadith-data'
 
@@ -171,6 +172,7 @@ for (const lang of LANGS)
       await page.clock.setFixedTime(dayAt(day))
       await page.goto(`/?lang=${lang}&theme=light`)
       await expect(page.locator('.dt-today')).toBeVisible()
+      await openCard(page, 'salaf')
       const card = page.getByTestId('salaf-day')
       await expect(card).toHaveAttribute('data-n', String(n))
       const c = cardOf(n)

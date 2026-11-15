@@ -25,8 +25,8 @@ const subs = new Set<() => void>()
 function write(d: Stored) {
   data = d
   try {
-    if (Object.keys(d.cards).length) deviceStorage.setItem(CARDS_KEY, JSON.stringify(d))
-    else deviceStorage.removeItem(CARDS_KEY)
+    // kept when its last card goes: iCloud merges it card by card, and a removed key would erase it there whole
+    deviceStorage.setItem(CARDS_KEY, JSON.stringify(d))
   } catch {
     // kept for this visit only
   }

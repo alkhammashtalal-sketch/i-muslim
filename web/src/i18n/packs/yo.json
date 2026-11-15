@@ -744,7 +744,7 @@
   "savedTitle": "Ti a fipamọ",
   "tabBookmarks": "Awọn ami iwe ({n})",
   "tabNotes": "Awọn akọsilẹ ({n})",
-  "savedPrivacy": "Awọn ami iwe ati akọsilẹ yin wa lori foonu yin nikan, wọn ki i de ọdọ wa.",
+  "savedPrivacy": "Awọn ami iwe ati akọsilẹ yin wa lori foonu yin, wọn ki i de ọdọ wa.",
   "today": "Oni",
   "yesterday": "Ana",
   "daysAgo": "Ọjọ {n} sẹyin",
@@ -762,7 +762,7 @@
   "bookmarkRemoved": "A ti yọ ami iwe kuro",
   "noteTitle": "Akọsilẹ lori aaya naa",
   "noteLabel": "Akọsilẹ yin lori aaya naa",
-  "notePrivacy": "O wa lori foonu yin nikan, ko si ni de ọdọ wa.",
+  "notePrivacy": "O wa lori foonu yin, ko si ni de ọdọ wa.",
   "noteSave": "Fi akọsilẹ pamọ",
   "noteDelete": "Paarẹ akọsilẹ naa",
   "noteSaved": "A ti fi akọsilẹ pamọ",
@@ -1130,7 +1130,7 @@
   "presets.1": "Awọn irun sunnah ti o maa n tẹle irun ọranyan",
   "presets.2": "Oju-iwe kan ninu Al-Kuraani",
   "presets.3": "Awọn iranti owurọ ati irọlẹ",
-  "privacyGoals": "Awọn afojusun yin wa lori foonu yin nikan, wọn ki i de ọdọ wa.",
+  "privacyGoals": "Awọn afojusun yin wa lori foonu yin, wọn ki i de ọdọ wa.",
   "mosquesTitle": "Awọn mọṣalaaṣi",
   "around": "Ni ayika yin",
   "within": "laarin {d}",
@@ -1852,7 +1852,8 @@
   "shareLabel": "Pin «{name}»",
   "navLabel": "Awọn Orukọ Allahu",
   "pairedBy": "Al-Saʿdi so awọn orukọ mejeeji pọ",
-  "pairOpen": "Lọ si «{name}»"
+  "pairOpen": "Lọ si «{name}»",
+  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Awọn iranti awẹ",
@@ -2112,7 +2113,8 @@
   "dorarName": "Dorar.net",
   "notFound": "A ko ri hadiisi yii ninu orisun naa.",
   "loading": "A n gbe hadiisi naa wa…",
-  "networkError": "Ko ṣee ṣe lati sopọ. Ẹ tun gbiyanju."
+  "networkError": "Ko ṣee ṣe lati sopọ. Ẹ tun gbiyanju.",
+  "untranslatedFold": "Awọn hadiisi ni ọrọ Larubawa wọn, ti a ko tii tumọ si ede rẹ ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Irisi ọjọ yin",
@@ -2351,6 +2353,7 @@
   "sources.alifta.take": "A n tọ awọn ibeere fatwa ati awọn ọrọ ti ara ẹni lọ si ọdọ rẹ, a ko si fa ọrọ kankan yọ lati ibẹ",
   "sources.mp3quran.take": "Awọn kika ni ohun awọn oluka, ati akoko awọn aaya",
   "sources.mp3quran.terms": "Lati API gbangba wọn; ohun naa n dun lati awọn olupin wọn nigba ti ẹ ba tẹ ẹ, a ki i gbalejo rẹ rara.",
+  "sources.adhan-doha.take": "Àwọn àkọsílẹ̀ ìpè ìrun láti Doha fún ìrun márààrún, pẹ̀lú ìpè ìrun Àfẹ̀mọ́júmọ́ tirẹ̀",
   "sources.photo-alqatami.name": "Aworan Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Aworan rẹ lori oju-iwe awọn oluka, ninu abala igbọran ati ninu eto, ti a ge ku si ori ati ejika ti a si fi si ori ẹhin funfun",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2583,7 +2586,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Data rẹ",
-  "hint": "Awọn ami-iwe rẹ, awọn akọsilẹ rẹ, ipin ojoojumọ rẹ ati awọn eto rẹ wa lori ẹrọ yii. Lori iPhone, ti iCloud ba wa ni titan, a n da awọn ami-iwe rẹ, ipin ojoojumọ rẹ ati diẹ ninu awọn eto rẹ kọ si akanti iCloud rẹ; a ko da awọn akọsilẹ kọ sibẹ. Ti o ba tan afẹyinti foonu rẹ, gbogbo wọn tun le wa ninu afẹyinti ti eto foonu rẹ n ṣe. O le fi ẹda wọn pamọ sinu faili kan, ki o si da a pada sori ẹrọ yii tabi omiiran.",
+  "hint": "Awọn ami-iwe rẹ, awọn akọsilẹ rẹ, ipin ojoojumọ rẹ ati awọn eto rẹ wa lori ẹrọ yii. Ti o ba tan afẹyinti foonu rẹ, gbogbo wọn tun le wa ninu afẹyinti ti eto foonu rẹ n ṣe. O le fi ẹda wọn pamọ sinu faili kan, ki o si da a pada sori ẹrọ yii tabi omiiran.",
   "backup": "Ṣe ẹda afẹyinti data mi",
   "restore": "Da pada lati inu afẹyinti",
   "confirm": "Data inu faili naa yoo rọpo data ti o baamu lori ẹrọ yii, lẹyin naa ohun elo naa yoo tun ṣi.",
@@ -2593,6 +2596,13 @@
   "failed": "A ko le ṣe iyẹn nisinsinyi, a ko si yi nnkankan pada.",
   "fileTitle": "Afẹyinti data Muslim",
   "later": "A ko le gbe data rẹ wọle ni akoko yii; afẹyinti ati dida pada yoo wa nigba ti o ba tun ṣi ohun elo naa."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Ìmúṣiṣẹ́pọ̀ iCloud",
+  "on": "A n da awọn ami-iwe rẹ ati ibi kika rẹ to kẹyin, wiridi ojoojumọ, khatma, eto hifz ati atunyẹwo rẹ, ati diẹ ninu awọn eto rẹ kọ si akanti iCloud rẹ, ki o le ri wọn nigbati o ba ṣi app naa lori awọn ẹrọ rẹ miiran ti o ni akanti kan naa, ati lori foonu tuntun. A ko da awọn akọsilẹ kọ sibẹ.",
+  "off": "Ìmúṣiṣẹ́pọ̀ ti wa ni pipa lori ẹrọ yii: a ko da ohunkohun kọ lati ibi si iCloud, a ko si mu ohunkohun lati ibẹ. Ohun ti a ti da kọ tẹlẹ wa ninu akanti rẹ, ayafi ohun ti o ba pa rẹ pẹlu “Pa iṣẹ mi rẹ”.",
+  "noAccount": "iCloud ko tan lori ẹrọ yii, nitorinaa a ko da ohunkohun kọ sibẹ.",
+  "android": "Ko si ìmúṣiṣẹ́pọ̀ laarin awọn ẹrọ lori Android. Ti afẹyinti Google ba wa ni titan ninu awọn eto foonu rẹ, eto naa yoo fi data rẹ pamọ sinu akanti Google rẹ ni ẹẹkan lojumọ julọ, yoo si da a pada nigbati o ba tun fi app naa sori ẹrọ, tabi lori foonu tuntun ti o ni akanti kan naa. Kii ṣe ìmúṣiṣẹ́pọ̀ laaye: ohun ti o yipada lori foonu kan ko ni han lori omiiran. Awọn kika, mushafu ati awọn ohun itaniji ti a gba silẹ ko si ninu rẹ; a tun gba wọn silẹ."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Awọn erongba ati awọn ti o sọ wọn",

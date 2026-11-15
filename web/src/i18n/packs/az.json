@@ -678,7 +678,7 @@
   "savedTitle": "Saxlanılanlar",
   "tabBookmarks": "Əlfəcinlər ({n})",
   "tabNotes": "Qeydlər ({n})",
-  "savedPrivacy": "Əlfəcinləriniz və qeydləriniz yalnız telefonunuzda saxlanılır və heç vaxt bizə çatmır.",
+  "savedPrivacy": "Əlfəcinləriniz və qeydləriniz telefonunuzda saxlanılır və heç vaxt bizə çatmır.",
   "today": "Bu gün",
   "yesterday": "Dünən",
   "daysAgo": "{n} gün əvvəl",
@@ -696,7 +696,7 @@
   "bookmarkRemoved": "Əlfəcin silindi",
   "noteTitle": "Ayəyə qeyd",
   "noteLabel": "Ayəyə qeydiniz",
-  "notePrivacy": "Yalnız telefonunuzda qalır və heç vaxt bizə çatmır.",
+  "notePrivacy": "Telefonunuzda qalır və heç vaxt bizə çatmır.",
   "noteSave": "Qeydi saxla",
   "noteDelete": "Qeydi sil",
   "noteSaved": "Qeyd saxlanıldı",
@@ -1070,7 +1070,7 @@
   "presets.1": "Daimi sünnə namazları",
   "presets.2": "Qurandan bir səhifə",
   "presets.3": "Səhər və axşam zikrləri",
-  "privacyGoals": "Hədəfləriniz yalnız telefonunuzda saxlanılır və bizə çatmır.",
+  "privacyGoals": "Hədəfləriniz telefonunuzda saxlanılır və bizə çatmır.",
   "mosquesTitle": "Məscidlər",
   "around": "Ətrafınızda",
   "within": "{d} daxilində",
@@ -1792,7 +1792,8 @@
   "shareLabel": "Paylaş: «{name}»",
   "navLabel": "Allahın adları",
   "pairedBy": "əs-Sədi bu iki adı birlikdə zikr edir",
-  "pairOpen": "«{name}» adına keçin"
+  "pairOpen": "«{name}» adına keçin",
+  "sharhInArabic": "Ərəbcə izah"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Oruc zikrləri",
@@ -2055,7 +2056,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Bu hədis mənbədə tapılmadı.",
   "loading": "Hədis gətirilir…",
-  "networkError": "Qoşulmaq mümkün olmadı. Yenidən cəhd edin."
+  "networkError": "Qoşulmaq mümkün olmadı. Yenidən cəhd edin.",
+  "untranslatedFold": "Ərəb mətni ilə hədislər, hələ dilinizə tərcümə olunmayıb ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Gününüzün görünüşü",
@@ -2297,6 +2299,7 @@
   "sources.alifta.take": "Fətva suallarını və şəxsi halları ora yönləndiririk və ondan heç bir mətn sitat gətirmirik",
   "sources.mp3quran.take": "Qarilərin səsi ilə tilavətlər və ayələrin vaxtları",
   "sources.mp3quran.terms": "Onların açıq API-sindən; səs sizin basmağınızla onların serverlərindən səslənir və biz onu heç vaxt öz serverimizdə saxlamırıq.",
+  "sources.adhan-doha.take": "Beş namaz üçün Dohadan azan yazıları, sübh namazının öz azanı da daxil",
   "sources.photo-alqatami.name": "Şeyx Nasir əl-Qatəminin şəkli",
   "sources.photo-alqatami.take": "Onun şəkli qarilər səhifəsində, dinləmə bölməsində və ayarlarda, baş və çiyinlərə qədər kəsilib və ağ fon üzərinə qoyulub",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2530,7 +2533,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Məlumatlarınız",
-  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız bu cihazda saxlanılır. iPhone-da iCloud açıqdırsa, əlfəcinləriniz, gündəlik virdiniz və bəzi ayarlarınız iCloud hesabınıza kopyalanır; qeydlər ora kopyalanmır. Açmısınızsa, hamısı telefonunuzun sisteminin çıxardığı ehtiyat nüsxəyə də düşə bilər. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
+  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız bu cihazda saxlanılır. Açmısınızsa, hamısı telefonunuzun sisteminin çıxardığı ehtiyat nüsxəyə də düşə bilər. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
   "backup": "Məlumatlarımın ehtiyat nüsxəsini çıxar",
   "restore": "Ehtiyat nüsxədən bərpa et",
   "confirm": "Fayldakı məlumatlar bu cihazdakı uyğun məlumatların yerini tutacaq, sonra tətbiq yenidən açılacaq.",
@@ -2540,6 +2543,13 @@
   "failed": "Bunu indi etmək mümkün olmadı və heç nə dəyişmədi.",
   "fileTitle": "Muslim məlumatlarının ehtiyat nüsxəsi",
   "later": "Bu dəfə məlumatlarınız yüklənmədi; ehtiyat nüsxə və bərpa tətbiqi yenidən açdığınızda mümkün olacaq."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "iCloud sinxronizasiyası",
+  "on": "Əlfəcinləriniz və son oxu yeriniz, gündəlik virdiniz, xətminiz, hifz planınız və təkrarları, həmçinin bəzi ayarlarınız iCloud hesabınıza kopyalanır; beləliklə, eyni hesabdakı digər cihazlarınızda tətbiqi açanda və yeni telefonda onları taparsınız. Qeydlər ora kopyalanmır.",
+  "off": "Bu cihazda sinxronizasiya söndürülüb: buradan iCloud-a heç nə kopyalanmır və oradan heç nə götürülmür. Əvvəl kopyalananlar “Fəaliyyətimi sil” ilə sildikləriniz istisna olmaqla hesabınızda qalır.",
+  "noAccount": "Bu cihazda iCloud açıq deyil, ona görə ora heç nə kopyalanmır.",
+  "android": "Android-də cihazlar arasında sinxronizasiya yoxdur. Telefonunuzun ayarlarında Google ehtiyat nüsxəsi açıqdırsa, sistem məlumatlarınızı gündə ən çoxu bir dəfə Google hesabınıza saxlayır və tətbiqi yenidən quraşdıranda və ya eyni hesabla yeni telefonda geri qaytarır. Bu canlı sinxronizasiya deyil: bir telefonda dəyişdiyiniz digərində görünmür. Yüklənmiş tilavətlər, mushaflar və xəbərdarlıq səsləri buna daxil deyil; yenidən yüklənir."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rəylər və onları deyənlər",

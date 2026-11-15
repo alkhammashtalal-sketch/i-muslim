@@ -794,7 +794,7 @@
   "savedTitle": "Salvati",
   "tabBookmarks": "Segnalibri ({n})",
   "tabNotes": "Note ({n})",
-  "savedPrivacy": "I tuoi segnalibri e le tue note restano solo sul tuo telefono e non ci arrivano mai.",
+  "savedPrivacy": "I tuoi segnalibri e le tue note restano sul tuo telefono e non ci arrivano mai.",
   "today": "Oggi",
   "yesterday": "Ieri",
   "daysAgo": "{n} giorni fa",
@@ -812,7 +812,7 @@
   "bookmarkRemoved": "Segnalibro rimosso",
   "noteTitle": "Nota sul versetto",
   "noteLabel": "La tua nota sul versetto",
-  "notePrivacy": "Resta solo sul tuo telefono e non ci arriva mai.",
+  "notePrivacy": "Resta sul tuo telefono e non ci arriva mai.",
   "noteSave": "Salva la nota",
   "noteDelete": "Elimina la nota",
   "noteSaved": "Nota salvata",
@@ -1192,7 +1192,7 @@
   "presets.1": "Le preghiere sunna regolari",
   "presets.2": "Una pagina del Corano",
   "presets.3": "Gli adhkar del mattino e della sera",
-  "privacyGoals": "I tuoi obiettivi restano solo sul tuo telefono e non ci arrivano.",
+  "privacyGoals": "I tuoi obiettivi restano sul tuo telefono e non ci arrivano.",
   "mosquesTitle": "Moschee",
   "around": "Intorno a te",
   "within": "entro {d}",
@@ -1914,7 +1914,8 @@
   "shareLabel": "Condividi «{name}»",
   "navLabel": "I Nomi di Allah",
   "pairedBy": "Al-Saʿdi accosta i due nomi",
-  "pairOpen": "Vai a «{name}»"
+  "pairOpen": "Vai a «{name}»",
+  "sharhInArabic": "La spiegazione in arabo"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar del digiuno",
@@ -2180,7 +2181,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Questo hadith non è stato trovato nella fonte.",
   "loading": "Recupero dell’hadith…",
-  "networkError": "Impossibile connettersi. Riprova."
+  "networkError": "Impossibile connettersi. Riprova.",
+  "untranslatedFold": "Hadith nel loro testo arabo, non ancora tradotti nella tua lingua ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "L’aspetto della tua giornata",
@@ -2425,6 +2427,7 @@
   "sources.alifta.take": "Le rimandiamo le domande di fatwa e i casi personali, e non citiamo alcun testo da essa",
   "sources.mp3quran.take": "Recitazioni con le voci dei recitatori, e i tempi dei versetti",
   "sources.mp3quran.terms": "Dalla loro API pubblica; l’audio viene riprodotto dai loro server quando premi, e non lo ospitiamo mai.",
+  "sources.adhan-doha.take": "Le registrazioni dell'adhan da Doha per le cinque preghiere, tra cui quello proprio del Fajr",
   "sources.photo-alqatami.name": "Foto dello Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "La sua foto nella pagina dei recitatori, nella sezione di ascolto e nelle impostazioni, ritagliata a testa e spalle e posta su uno sfondo bianco",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2659,7 +2662,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "I tuoi dati",
-  "hint": "I tuoi segnalibri, le note, la porzione quotidiana e le impostazioni sono salvati su questo dispositivo. Su iPhone, i segnalibri, la porzione quotidiana e parte delle impostazioni vengono copiati nel tuo account iCloud, se è attivo; le note non vi vengono copiate. Tutto questo può trovarsi anche nel backup che fa il sistema del tuo telefono, se lo hai attivato. Puoi salvarne una copia in un file e ripristinarla su questo o su un altro dispositivo.",
+  "hint": "I tuoi segnalibri, le note, la porzione quotidiana e le impostazioni sono salvati su questo dispositivo. Tutto questo può trovarsi anche nel backup che fa il sistema del tuo telefono, se lo hai attivato. Puoi salvarne una copia in un file e ripristinarla su questo o su un altro dispositivo.",
   "backup": "Fai un backup dei miei dati",
   "restore": "Ripristina da un backup",
   "confirm": "I dati del file sostituiranno i dati corrispondenti su questo dispositivo, poi l’app si riaprirà.",
@@ -2669,6 +2672,13 @@
   "failed": "Non è stato possibile farlo ora, e nulla è stato modificato.",
   "fileTitle": "Backup dei dati di Muslim",
   "later": "Questa volta i tuoi dati non sono stati caricati; backup e ripristino saranno disponibili quando riaprirai l’app."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Sincronizzazione iCloud",
+  "on": "I tuoi segnalibri e l’ultimo punto di lettura, la porzione quotidiana, la khatma, il piano di memorizzazione e i suoi ripassi, e parte delle impostazioni vengono copiati nel tuo account iCloud, così li ritrovi aprendo l’app sugli altri dispositivi con lo stesso account e su un nuovo telefono. Le note non vi vengono copiate.",
+  "off": "La sincronizzazione è disattivata su questo dispositivo: da qui non viene copiato nulla su iCloud, e da lì non viene preso nulla. Ciò che è stato copiato prima resta nel tuo account, tranne ciò che cancelli con «Elimina la mia attività».",
+  "noAccount": "iCloud non è attivo su questo dispositivo, quindi non vi viene copiato nulla.",
+  "android": "Su Android non c’è sincronizzazione tra dispositivi. Se il backup di Google è attivo nelle impostazioni del telefono, il sistema salva i tuoi dati nel tuo account Google al massimo una volta al giorno e li ripristina quando reinstalli l’app, o su un nuovo telefono con lo stesso account. Non è una sincronizzazione in tempo reale: ciò che cambi su un telefono non compare sull’altro. Le recitazioni, i mushaf e i suoni di avviso scaricati non sono inclusi; vengono scaricati di nuovo."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Le opinioni e chi le ha sostenute",

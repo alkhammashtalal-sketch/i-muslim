@@ -390,6 +390,22 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('إن رحمات الله قريب من المحسنين', B)).toBeNull()
   })
 
+  it('review 18: the name «داود» (Muyassar) and the ayah’s «دَاوُودَ» are one word at matching; the bytes returned are the ayah’s; another word stays different', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 6:84: the Muyassar's «داود وسليمان وأيوب ويوسف وموسى وهارون» for the ayah's six names
+    const A = 'وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِ دَاوُودَ وَسُلَيْمَانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَارُونَ ۚ وَكَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ'
+    expect(fold('داود وسليمان وأيوب ويوسف وموسى وهارون', A)).toBe('دَاوُودَ وَسُلَيْمَانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَارُونَ')
+    // the ayah's own spelling still matches
+    expect(fold('داوود وسليمان', A)).toBe('دَاوُودَ وَسُلَيْمَانَ')
+    // 4:163: with a word before it
+    const B = '۞ إِنَّا أَوْحَيْنَا إِلَيْكَ كَمَا أَوْحَيْنَا إِلَىٰ نُوحٍ وَالنَّبِيِّينَ مِن بَعْدِهِ ۚ وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَارُونَ وَسُلَيْمَانَ ۚ وَآتَيْنَا دَاوُودَ زَبُورًا'
+    expect(fold('وآتينا داود', B)).toBe('وَآتَيْنَا دَاوُودَ')
+    // no general waw fold: «دود», «داوم» and «داودي» are other words
+    expect(fold('دود وسليمان', A)).toBeNull()
+    expect(fold('داوم وسليمان', A)).toBeNull()
+    expect(fold('داودي وسليمان', A)).toBeNull()
+  })
+
   it('decision 107: «أن لا» (two words) and «ألّا» (one word) are one word at matching, either way round; the bytes returned are the ayah’s; «إلا» and the opening «ألا» are not folded', () => {
     const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
     // 11:26: the Muyassar's «ألا تعبدوا» for the ayah's «أَن لَّا تَعْبُدُوا»
@@ -433,6 +449,33 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     const cN = { ...c, ...ctxFor('ms', { 'quran:1:1': arN }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
     const r3 = row('ms', 'quran:1:1', arN, ['(Khalqi r-rahmani) ciptaan.', 'Kemudian dia berkata sesiapa yang mahu.'], ['(Khalqi r-rahmani) creation.', 'Then he said whoever wills.'], { partialQuotes: [{ ref: '67:3', ar: 'من' }] })
     expect(((await partialQuotesOf(r3, 'ms', cN)) as { errors: string[] }).errors.join()).toMatch(/in parentheses, in transliteration/)
+  })
+
+  it('review 16: `at` names the n-th whole-word occurrence of a repeated span (12:66 «قال» twice), and the sentence read is the one that holds it', async () => {
+    const AYAH_M = 'الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ'
+    // «ترى» first in the first sentence (not the quote), then in the second, where the quote is
+    const arT = 'لا ترى شيئا. ثم قال: هل ترى من فطور.'
+    const c = { ...ctxFor('ms', { 'quran:1:1': arT }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const ms = ['Engkau tidak melihat sesuatu.', 'Kemudian dia berkata: (hal tara min futurin).']
+    const back = ['You do not see anything.', 'Then he said: (hal tara min futurin).']
+    const pq = (extra: Record<string, unknown>) => row('ms', 'quran:1:1', arT, ms, back, { partialQuotes: [{ ref: '67:3', ar: 'ترى', ...extra }, { ref: '67:3', ar: 'هل ترى من فطور' }] })
+    const errs = async (r: Row) => ((await partialQuotesOf(r, 'ms', c)) as { errors: string[] }).errors.join()
+    // the first occurrence stands in the first sentence, which has no transliteration
+    expect(await errs(pq({}))).toMatch(/in parentheses, in transliteration/)
+    expect(await errs(pq({ at: 1 }))).toMatch(/in parentheses, in transliteration/)
+    // the second is the quote
+    expect(await errs(pq({ at: 2 }))).toBe('')
+    // no third occurrence, and a bad index
+    expect(await errs(pq({ at: 3 }))).toMatch(/does not stand 3 times/)
+    expect(await errs(pq({ at: 0 }))).toMatch(/at must be a whole number/)
+    expect(await errs(pq({ at: 1.5 }))).toMatch(/at must be a whole number/)
+    // an occurrence inside another word is not counted (decision 107): «ترى» inside «تراه» is skipped
+    const arU = 'لا تراه. ولا ترى شيئا. ثم قال: هل ترى من فطور.'
+    const cU = { ...c, ...ctxFor('ms', { 'quran:1:1': arU }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const msU = ['Engkau tidak melihatnya.', 'Dan engkau tidak melihat sesuatu.', 'Kemudian dia berkata: (hal tara min futurin).']
+    const backU = ['You do not see it.', 'And you do not see anything.', 'Then he said: (hal tara min futurin).']
+    const rU = row('ms', 'quran:1:1', arU, msU, backU, { partialQuotes: [{ ref: '67:3', ar: 'ترى', at: 2 }] })
+    expect(((await partialQuotesOf(rU, 'ms', cU)) as { errors: string[] }).errors).toEqual([])
   })
 
   it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {

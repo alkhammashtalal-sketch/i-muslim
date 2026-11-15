@@ -62,6 +62,9 @@ export const NOT_TEXT_FILES = new Set([
   'web/src/v2/wird/wird-hadiths.json',
   'web/src/v2/wird/state-sources.json',
   'web/src/v2/wird/forty.json',
+  // the day hadiths each language can understand (add-on 0072-add177 §2, scripts/index/hadith-day-langs.mjs): bitsets of
+  // seqs by language code, no text
+  'worker/src/config/hadith-day-langs.json',
 ])
 
 // Maps that hold the eight languages only, their Arabic and English being another map's (by its id): the lessons'
