@@ -429,6 +429,113 @@
    "reviewer": null
   },
   {
+   "id": "4540:sharh",
+   "hadith": "4540",
+   "field": "sharh",
+   "ar": "حَثَّ النبيُّ صلى الله عليه وسلم على الاجتهاد في التماس وتَحرِّي وطلب ليلة القدر بالإكثار من العمل الصالح، وهي أرجى أن تكون في الليالي الوترية من العشر الأواخر من رمضان كل عام، وهي: الحادية والعشرون، والثالثة والعشرون، والخامسة والعشرون، والسابعة والعشرون، والتاسعة والعشرون.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Peyğəmbər ﷺ Qədr gecəsini axtarmaqda, tələb etməkdə və istəməkdə çoxlu saleh əməllə çalışmağa təşviq etdi; o, hər il Ramazanın son on gününün tək gecələrində olmasına ən çox ümid olunandır, onlar: iyirmi birinci, iyirmi üçüncü, iyirmi beşinci, iyirmi yeddinci və iyirmi doqquzuncu gecələrdir."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Peyğəmbər ﷺ Qədr gecəsini axtarmaqda, tələb etməkdə və istəməkdə çoxlu saleh əməllə çalışmağa təşviq etdi; o, hər il Ramazanın son on gününün tək gecələrində olmasına ən çox ümid olunandır, onlar: iyirmi birinci, iyirmi üçüncü, iyirmi beşinci, iyirmi yeddinci və iyirmi doqquzuncu gecələrdir.",
+   "backSentences": [
+    "The Prophet ﷺ encouraged striving, with many righteous deeds, in looking for, seeking and requesting the Night of Decree; it is the one most hoped to be in the odd nights of the last ten days of Ramadan each year, and they are: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth nights."
+   ],
+   "backTranslation": "The Prophet ﷺ encouraged striving, with many righteous deeds, in looking for, seeking and requesting the Night of Decree; it is the one most hoped to be in the odd nights of the last ten days of Ramadan each year, and they are: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth nights.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4540:benefits",
+   "hadith": "4540",
+   "field": "benefits",
+   "ar": [
+    "فضل ليلة القَدْر والحثّ على تَحَرِّيها.",
+    "من حكمة الله ورحمته أخفى هذه الليلة لِيَجِدَّ الناس في العبادة، طلبًا لها، فيَكثُر ثوابُهم.",
+    "ليلة القَدْر في العشر الأواخر من رمضان، وفي الأوتار منه أرجى.",
+    "ليلة القدر هي إحدى ليالي العشر الأواخر من رمضان، وهي الليلة التي أنزل الله عز وجل فيها القرآن على النبي صلى الله عليه وسلم، وجعل هذه الليلة خيرًا من ألف شهر في بركتها، وعظيم قدرها، وأثر العمل الصالح فيها.",
+    "سميت (ليلة القدْر) بسكون الدال بذلك، إما من الشرف، فيُقال: فلان عظيم القدر، فتكون إضافة الليلة من باب إضافة الشيء إلى صفته، أي الليلة الشريفة، يعني أنها عظيمة القدر شرفًا وفخامة ومكانة إلى آخره، ﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ ﴾ [الدخان: 3]، وإما من التقدير: فتكون إضافتها إليه من إضافة الظرف إلى ما يحتويه، أي هذه الليلة التي يكون فيها تقدير ما يجري في السنة، ﴿ فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ ﴾ [الدخان: 4]."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Qədr gecəsinin fəziləti və onu axtarmağa təşviq.",
+    "Allahın hikmətindən və rəhmətindən — O bu gecəni gizlətdi ki, insanlar onu axtararaq ibadətdə çalışsınlar, beləliklə savabları artsın.",
+    "Qədr gecəsi Ramazanın son on günündədir, onun tək gecələrində isə daha çox ümid edilir.",
+    "Qədr gecəsi Ramazanın son on gecəsindən biridir, bu — Allah, Qüdrət və Cəlal sahibi, onda Quranı Peyğəmbərə ﷺ nazil etdiyi gecədir, və bu gecəni bərəkəti, qədrinin böyüklüyü və onda saleh əməlin təsiri baxımından min aydan yaxşı etdi.",
+    "«ليلة القدْر» (dal hərfi sükunla) belə adlandı, ya şərəfdən: «filankəsin qədri böyükdür» deyilir, onda gecənin ona izafəsi şeyin sifətinə izafə edilməsi qəbilindəndir, yəni şərəfli gecə, mənası odur ki, o, şərəf, əzəmət və məqam baxımından qədri böyükdür və s., (innâ anzalnâhu fî laylatin mubârakah) [44:3]; ya təqdirdən: onda ona izafəsi zərfin onun içindəkinə izafə edilməsi qəbilindəndir, yəni bu gecə ildə baş verəcək şeylərin təqdir edildiyi gecədir, “Hər bir hikmətli iş o gecədə ayırd edilir –” [44:4]."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Qədr gecəsinin fəziləti və onu axtarmağa təşviq.",
+    "Allahın hikmətindən və rəhmətindən — O bu gecəni gizlətdi ki, insanlar onu axtararaq ibadətdə çalışsınlar, beləliklə savabları artsın.",
+    "Qədr gecəsi Ramazanın son on günündədir, onun tək gecələrində isə daha çox ümid edilir.",
+    "Qədr gecəsi Ramazanın son on gecəsindən biridir, bu — Allah, Qüdrət və Cəlal sahibi, onda Quranı Peyğəmbərə ﷺ nazil etdiyi gecədir, və bu gecəni bərəkəti, qədrinin böyüklüyü və onda saleh əməlin təsiri baxımından min aydan yaxşı etdi.",
+    "«ليلة القدْر» (dal hərfi sükunla) belə adlandı, ya şərəfdən: «filankəsin qədri böyükdür» deyilir, onda gecənin ona izafəsi şeyin sifətinə izafə edilməsi qəbilindəndir, yəni şərəfli gecə, mənası odur ki, o, şərəf, əzəmət və məqam baxımından qədri böyükdür və s., (innâ anzalnâhu fî laylatin mubârakah) [44:3]; ya təqdirdən: onda ona izafəsi zərfin onun içindəkinə izafə edilməsi qəbilindəndir, yəni bu gecə ildə baş verəcək şeylərin təqdir edildiyi gecədir, “Hər bir hikmətli iş o gecədə ayırd edilir –” [44:4]."
+   ],
+   "backSentences": [
+    "The virtue of the Night of Decree and encouragement to look for it.",
+    "Part of Allah's wisdom and mercy — He hid this night so that people strive in worship while looking for it, so that their reward increases.",
+    "The Night of Decree is in the last ten days of Ramadan, and it is more hoped for in its odd nights.",
+    "The Night of Decree is one of the last ten nights of Ramadan, this is the night in which Allah, Owner of Might and Majesty, sent down the Quran on the Prophet ﷺ, and He made this night better than a thousand months in its blessing, the greatness of its worth and the effect of a righteous deed in it.",
+    "«ليلة القدْر» (with the letter dal having sukun) was named so, either from honour: it is said «so-and-so's worth is great», and then the attribution of the night to it is from the category of attributing a thing to its attribute, that is the honourable night, meaning that it is of great worth in honour, grandeur and standing, and so on, (innâ anzalnâhu fî laylatin mubârakah) [44:3]; or from decree: then its attribution to it is from the category of attributing the container to what is in it, that is this night is the night in which what will happen in the year is decreed, “Every wise matter is distinguished in that night –” [44:4]."
+   ],
+   "backTranslation": "The virtue of the Night of Decree and encouragement to look for it. Part of Allah's wisdom and mercy — He hid this night so that people strive in worship while looking for it, so that their reward increases. The Night of Decree is in the last ten days of Ramadan, and it is more hoped for in its odd nights. The Night of Decree is one of the last ten nights of Ramadan, this is the night in which Allah, Owner of Might and Majesty, sent down the Quran on the Prophet ﷺ, and He made this night better than a thousand months in its blessing, the greatness of its worth and the effect of a righteous deed in it. «ليلة القدْر» (with the letter dal having sukun) was named so, either from honour: it is said «so-and-so's worth is great», and then the attribution of the night to it is from the category of attributing a thing to its attribute, that is the honourable night, meaning that it is of great worth in honour, grandeur and standing, and so on, (innâ anzalnâhu fî laylatin mubârakah) [44:3]; or from decree: then its attribution to it is from the category of attributing the container to what is in it, that is this night is the night in which what will happen in the year is decreed, “Every wise matter is distinguished in that night –” [44:4].",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ليلة القدْر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ",
+     "sura": 44,
+     "aya": 3,
+     "whole": false,
+     "translit": "innâ anzalnâhu fî laylatin mubârakah"
+    },
+    {
+     "ar": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+     "sura": 44,
+     "aya": 4,
+     "whole": true,
+     "sourceKey": "azeri_musayev",
+     "source": "quranenc azeri_musayev",
+     "text": "Hər bir hikmətli iş o gecədə ayırd edilir –"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5908:sharh",
    "hadith": "5908",
    "field": "sharh",
@@ -863,6 +970,42 @@
    "reviewer": null
   },
   {
+   "id": "10121:benefits",
+   "hadith": "10121",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم عاشوراء، وأنه سُنَّةٌ.",
+    "يسن أن يصوم يومًا قبله معه، وأن يكثر من صيام شهر الله المحرم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10121",
+   "sentences": [
+    "Aşura günü oruc tutmağın müstəhəb olması və onun sünnə olması.",
+    "Ondan əvvəlki bir günü onunla birlikdə oruc tutmaq sünnədir, və Allahın ayı Məhərrəmdə orucu çoxaltmaq."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Aşura günü oruc tutmağın müstəhəb olması və onun sünnə olması.",
+    "Ondan əvvəlki bir günü onunla birlikdə oruc tutmaq sünnədir, və Allahın ayı Məhərrəmdə orucu çoxaltmaq."
+   ],
+   "backSentences": [
+    "The recommendation of fasting on the day of Ashura, and that it is a sunnah.",
+    "It is a sunnah to fast one day before it together with it, and to increase fasting in Allah's month of Muharram."
+   ],
+   "backTranslation": "The recommendation of fasting on the day of Ashura, and that it is a sunnah. It is a sunnah to fast one day before it together with it, and to increase fasting in Allah's month of Muharram.",
+   "glossaryTerms": [
+    "s.allah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "11261:sharh",
    "hadith": "11261",
    "field": "sharh",
@@ -1147,6 +1290,221 @@
    "reviewer": null
   },
   {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Tabii Sila ibn Zufər, Allah ona rəhmət etsin, rəvayət etdi ki, onlar Şabanın otuzuncu günü Ammar ibn Yasirin (Allah ondan razı olsun) yanında idilər, bu Ramazandan da, Şabandan da ola bilən gündür; hilal görünmədi, beləliklə o Şabandan oldu. Sonra qoyun əti gətirildi, hazır olanlardan bəziləri həmin gün oruc tutduqları üçün kənara çəkilib yemədilər, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "çünki o ﷺ bu günün orucundan çəkindirib, deməli hilal görünməzsə, bu gün Şabandandır;",
+    "Allahın Rəsulunun ﷺ sayı tamamlamaq barədəki sözünə əsasən, hökm budur, hava aydın olub hilalı görməsinlər, ya buludlu olub hilalı görməyə yol olmasın, onlar sayı tamamlayırlar. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "Əgər onun orucu adət etdiyi adətə görə olsa, məsələn bazar ertəsi və cümə axşamı orucunu adət edən biri, onlardan birinə təsadüf etsə, ya bir gün oruc və bir gün iftar olsa və oruc günü ona təsadüf etsə, bu ona daxil deyil, çünki adəti olan ondan istisna edilib, çünki bu adət orucuna təsir etmir, qadağan edilən yalnız Ramazan üçün ehtiyat orucudur."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Tabii Sila ibn Zufər, Allah ona rəhmət etsin, rəvayət etdi ki, onlar Şabanın otuzuncu günü Ammar ibn Yasirin (Allah ondan razı olsun) yanında idilər, bu Ramazandan da, Şabandan da ola bilən gündür; hilal görünmədi, beləliklə o Şabandan oldu. Sonra qoyun əti gətirildi, hazır olanlardan bəziləri həmin gün oruc tutduqları üçün kənara çəkilib yemədilər, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; çünki o ﷺ bu günün orucundan çəkindirib, deməli hilal görünməzsə, bu gün Şabandandır; Allahın Rəsulunun ﷺ sayı tamamlamaq barədəki sözünə əsasən, hökm budur, hava aydın olub hilalı görməsinlər, ya buludlu olub hilalı görməyə yol olmasın, onlar sayı tamamlayırlar. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.\n\nƏgər onun orucu adət etdiyi adətə görə olsa, məsələn bazar ertəsi və cümə axşamı orucunu adət edən biri, onlardan birinə təsadüf etsə, ya bir gün oruc və bir gün iftar olsa və oruc günü ona təsadüf etsə, bu ona daxil deyil, çünki adəti olan ondan istisna edilib, çünki bu adət orucuna təsir etmir, qadağan edilən yalnız Ramazan üçün ehtiyat orucudur.",
+   "backSentences": [
+    "The Follower Sila ibn Zufar, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir (may Allah be pleased with him) on the thirtieth day of Shaban, which is a day that could be of Ramadan and could be of Shaban; the crescent was not seen, so it was of Shaban. Then lamb meat was brought, and some of those present drew aside and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he ﷺ forbade the fast of this day, so if the crescent is not seen, this day belongs to Shaban;",
+    "based on the saying of the Messenger of Allah ﷺ about completing the count, this is the ruling, whether the sky was clear and they did not see the crescent, or it was cloudy and there was no way to see the crescent, they complete the count. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "If his fasting is due to a habit he had formed, for example someone used to fasting Mondays and Thursdays, and it coincides with one of them, or a day of fasting and a day of breaking, and his fasting day coincides with it, this does not come under it, because the one who has a habit is excepted from it, since this does not affect his habitual fast, and what is forbidden is only the fast of precaution for Ramadan."
+   ],
+   "backTranslation": "The Follower Sila ibn Zufar, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir (may Allah be pleased with him) on the thirtieth day of Shaban, which is a day that could be of Ramadan and could be of Shaban; the crescent was not seen, so it was of Shaban. Then lamb meat was brought, and some of those present drew aside and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he ﷺ forbade the fast of this day, so if the crescent is not seen, this day belongs to Shaban; based on the saying of the Messenger of Allah ﷺ about completing the count, this is the ruling, whether the sky was clear and they did not see the crescent, or it was cloudy and there was no way to see the crescent, they complete the count. «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. If his fasting is due to a habit he had formed, for example someone used to fasting Mondays and Thursdays, and it coincides with one of them, or a day of fasting and a day of breaking, and his fasting day coincides with it, this does not come under it, because the one who has a habit is excepted from it, since this does not affect his habitual fast, and what is forbidden is only the fast of precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Şübhə günü oruc tutmağın haram olması.",
+    "Orucu adətinə təsadüf edən, Ramazan üçün ehtiyat etməyən üçün şübhə günü oruc tutmağın caiz olması."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Şübhə günü oruc tutmağın haram olması.",
+    "Orucu adətinə təsadüf edən, Ramazan üçün ehtiyat etməyən üçün şübhə günü oruc tutmağın caiz olması."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "The permissibility of fasting on the day of doubt for one whose fast coincides with a habit of his and who is not taking precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. The permissibility of fasting on the day of doubt for one whose fast coincides with a habit of his and who is not taking precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Allahın Rəsulu ﷺ təşriq günlərində oruc tutmağın haram olduğunu bəyan etdi, bunlar qurban günündən sonrakı üç gündür, və təşriq günləri adlandırıldı;",
+    "çünki bu günlərdə qurbanlıq ətləri günəşdə yayılırdı, ya da qurbanlıq günəş çıxmayınca kəsilmədiyi üçün, «فهي أيام للأكل والشرب» buna görə onları oruc tutmaq şəriət edilməyib, yalnız təməttü həccində üç günü tutmayan istisnadır;",
+    "çünki bu başqa səhih hədisdə istisna edilib."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Allahın Rəsulu ﷺ təşriq günlərində oruc tutmağın haram olduğunu bəyan etdi, bunlar qurban günündən sonrakı üç gündür, və təşriq günləri adlandırıldı; çünki bu günlərdə qurbanlıq ətləri günəşdə yayılırdı, ya da qurbanlıq günəş çıxmayınca kəsilmədiyi üçün, «فهي أيام للأكل والشرب» buna görə onları oruc tutmaq şəriət edilməyib, yalnız təməttü həccində üç günü tutmayan istisnadır; çünki bu başqa səhih hədisdə istisna edilib.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ made clear that fasting on the days of Tashriq is forbidden, these being the three days after the day of sacrifice, and they were called the days of Tashriq;",
+    "because the meat of the sacrifices used to be spread in the sun on these days, or because the sacrifice is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» therefore fasting them is not prescribed, except for the one who did not fast the three days in the tamattu' pilgrimage;",
+    "because this is an exception in another sound hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ made clear that fasting on the days of Tashriq is forbidden, these being the three days after the day of sacrifice, and they were called the days of Tashriq; because the meat of the sacrifices used to be spread in the sun on these days, or because the sacrifice is not slaughtered until the sun rises, «فهي أيام للأكل والشرب» therefore fasting them is not prescribed, except for the one who did not fast the three days in the tamattu' pilgrimage; because this is an exception in another sound hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Təşriq günlərində oruc tutmağın istisna edilənlərdən başqa mütləq haram olduğunun bəyanı: o, üç günü buraxmış təməttü edən ehramlının orucudur.",
+    "Bu günlərdə Allahın, Qüdrət və Cəlal sahibinin, zikri müstəhəbdir."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Təşriq günlərində oruc tutmağın istisna edilənlərdən başqa mütləq haram olduğunun bəyanı: o, üç günü buraxmış təməttü edən ehramlının orucudur.",
+    "Bu günlərdə Allahın, Qüdrət və Cəlal sahibinin, zikri müstəhəbdir."
+   ],
+   "backSentences": [
+    "The statement that fasting on the days of Tashriq is absolutely forbidden except what was excepted, which is the fast of the pilgrim in ihram performing tamattu' who missed the three days.",
+    "The remembrance of Allah, Owner of Might and Majesty, is recommended on these days."
+   ],
+   "backTranslation": "The statement that fasting on the days of Tashriq is absolutely forbidden except what was excepted, which is the fast of the pilgrim in ihram performing tamattu' who missed the three days. The remembrance of Allah, Owner of Might and Majesty, is recommended on these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Şəvval ayından altı gün oruc tutmağın müstəhəb olması.",
+    "Şəvvaldan altı gün oruc tutmağın fəziləti.",
+    "Ramazanı tamamlamaq — onda qəzası olan üçün vacibdir, ondan sonra Şəvvaldan altı gün oruc tutmaq, Onun «أتبعه» sözünə görə.",
+    "Şəvvalın altı gün orucunun əcri onu tutana hasil olur, onlar birlikdə olsun, ya ayrı."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Şəvval ayından altı gün oruc tutmağın müstəhəb olması.",
+    "Şəvvaldan altı gün oruc tutmağın fəziləti.",
+    "Ramazanı tamamlamaq — onda qəzası olan üçün vacibdir, ondan sonra Şəvvaldan altı gün oruc tutmaq, Onun «أتبعه» sözünə görə.",
+    "Şəvvalın altı gün orucunun əcri onu tutana hasil olur, onlar birlikdə olsun, ya ayrı."
+   ],
+   "backSentences": [
+    "The recommendation of fasting six days of the month of Shawwal.",
+    "The excellence of fasting six days of Shawwal.",
+    "Completing Ramadan is obligatory for the one who has a make-up fast in it, and then fasting six days of Shawwal after it, because of his word «أتبعه».",
+    "The reward of the six-day fast of Shawwal comes to the one who fasts them, whether they are together or separate."
+   ],
+   "backTranslation": "The recommendation of fasting six days of the month of Shawwal. The excellence of fasting six days of Shawwal. Completing Ramadan is obligatory for the one who has a make-up fast in it, and then fasting six days of Shawwal after it, because of his word «أتبعه». The reward of the six-day fast of Shawwal comes to the one who fasts them, whether they are together or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65532:sharh",
    "hadith": "65532",
    "field": "sharh",
@@ -1313,5 +1671,14 @@
    "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "10121:sharh",
+   "reason": "الجملة 1 تقتبس حديث عائشة «من شاء فليصمه ومن شاء أفطر» ولا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "65523:sharh",
+   "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
 }
