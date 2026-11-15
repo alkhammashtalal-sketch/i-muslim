@@ -1,0 +1,1795 @@
+{
+ "lang": "ms",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Malay by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Malay has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 1237,
+  "rows": 2474
+ },
+ "rows": [
+  {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Dalam hadis ini, Rasulullah ﷺ sedang duduk «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» lelaki, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "lalu kedua-duanya berhenti di halaqah Rasulullah ﷺ; salah seorang daripada mereka melihat tempat kosong dalam halaqah lalu duduk di situ, dan halaqah itu ialah lelaki-lelaki yang duduk berbentuk bulatan di hadapan Nabi ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» dia berpatah balik dan beredar. Apabila Rasulullah ﷺ selesai daripada pertuturannya yang sedang dibicarakannya, baginda berkata kepada para sahabat: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» iaitu: dia duduk di tempat kosong itu mendengar zikir Allah, lalu Allah memuliakannya dengan keutamaan majlis yang diberkati itu, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» iaitu: dia menahan diri daripada berhimpit;",
+    "dia duduk di belakang halaqah lalu tidak dihalang daripada keberkatan majlis itu, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» iaitu: dia pergi tanpa uzur lalu dihalang daripada keberkatan majlis itu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Dalam hadis ini, Rasulullah ﷺ sedang duduk «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» lelaki, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; lalu kedua-duanya berhenti di halaqah Rasulullah ﷺ; salah seorang daripada mereka melihat tempat kosong dalam halaqah lalu duduk di situ, dan halaqah itu ialah lelaki-lelaki yang duduk berbentuk bulatan di hadapan Nabi ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» dia berpatah balik dan beredar. Apabila Rasulullah ﷺ selesai daripada pertuturannya yang sedang dibicarakannya, baginda berkata kepada para sahabat: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» iaitu: dia duduk di tempat kosong itu mendengar zikir Allah, lalu Allah memuliakannya dengan keutamaan majlis yang diberkati itu, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» iaitu: dia menahan diri daripada berhimpit; dia duduk di belakang halaqah lalu tidak dihalang daripada keberkatan majlis itu, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» iaitu: dia pergi tanpa uzur lalu dihalang daripada keberkatan majlis itu.",
+   "backSentences": [
+    "In the hadith, the Messenger of Allah ﷺ was sitting «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»;",
+    "so the two stopped at the circle of the Messenger of Allah ﷺ; one of them saw an empty place in the circle and sat in it, and the circle is men sitting in the form of a ring in front of the Prophet ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» he turned back and went away. When the Messenger of Allah ﷺ finished his talk in which he was engaged, he said to the companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» that is: he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the virtue of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» that is: he held back from crowding in;",
+    "he sat behind the circle and was not kept from the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» that is: he went away without an excuse and was kept from the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith, the Messenger of Allah ﷺ was sitting «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men, «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد»; so the two stopped at the circle of the Messenger of Allah ﷺ; one of them saw an empty place in the circle and sat in it, and the circle is men sitting in the form of a ring in front of the Prophet ﷺ, «وأما الآخر فجلس خلفهم، وأما الثالث» he turned back and went away. When the Messenger of Allah ﷺ finished his talk in which he was engaged, he said to the companions: «ألا أُخْبِرُكُم عن الرجال» «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» that is: he sat in the empty place listening to the remembrance of Allah, so Allah honoured him with the virtue of that blessed gathering, «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» that is: he held back from crowding in; he sat behind the circle and was not kept from the blessing of the gathering, «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» that is: he went away without an excuse and was kept from the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن الرجال",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "ألا أُخْبِرُكُم عن الرجال",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "Disunatkan duduk dalam majlis ilmu.",
+    "Disunatkan duduk di tempat kosong untuk menutup kekosongan.",
+    "Disunatkan membentuk halaqah (bulatan) dalam majlis ilmu.",
+    "Penjelasan tentang keutamaan malu dan tidak menyusahkan orang ramai apabila tidak mendapati tempat kosong.",
+    "Menetapkan sifat malu bagi Allah Taala menurut apa yang layak bagi-Nya, Maha Suci Dia, dan ia tidak seperti malu makhluk.",
+    "Berpaling daripada majlis ilmu tanpa uzur adalah sebab Allah berpaling daripada hamba.",
+    "Disunatkan bagi penuntut ilmu duduk di tempat majlis itu berakhir jika dia tidak mendapati ruang kosong.",
+    "Harus menyampaikan perihal pelaku maksiat dan keadaan mereka untuk menghalang daripada maksiat itu, dan itu tidak dikira sebagai mengumpat (ghibah)."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Disunatkan duduk dalam majlis ilmu.",
+    "Disunatkan duduk di tempat kosong untuk menutup kekosongan.",
+    "Disunatkan membentuk halaqah (bulatan) dalam majlis ilmu.",
+    "Penjelasan tentang keutamaan malu dan tidak menyusahkan orang ramai apabila tidak mendapati tempat kosong.",
+    "Menetapkan sifat malu bagi Allah Taala menurut apa yang layak bagi-Nya, Maha Suci Dia, dan ia tidak seperti malu makhluk.",
+    "Berpaling daripada majlis ilmu tanpa uzur adalah sebab Allah berpaling daripada hamba.",
+    "Disunatkan bagi penuntut ilmu duduk di tempat majlis itu berakhir jika dia tidak mendapati ruang kosong.",
+    "Harus menyampaikan perihal pelaku maksiat dan keadaan mereka untuk menghalang daripada maksiat itu, dan itu tidak dikira sebagai mengumpat (ghibah)."
+   ],
+   "backSentences": [
+    "It is recommended to sit in gatherings of knowledge.",
+    "It is recommended to sit in an empty place to close the gap.",
+    "It is recommended to form a circle (halaqah) in gatherings of knowledge.",
+    "The explanation of the virtue of modesty and of not troubling people when one does not find an empty place.",
+    "Affirming the attribute of modesty for Allah the Exalted as befits Him, Glory be to Him, and it is not like the modesty of creatures.",
+    "Turning away from gatherings of knowledge without an excuse is a cause for Allah to turn away from the servant.",
+    "It is recommended for the student of knowledge to sit where the gathering ends if he does not find an empty space.",
+    "It is permissible to report about the people of disobedience and their conditions in order to deter from it, and that is not counted as backbiting (ghibah)."
+   ],
+   "backTranslation": "It is recommended to sit in gatherings of knowledge. It is recommended to sit in an empty place to close the gap. It is recommended to form a circle (halaqah) in gatherings of knowledge. The explanation of the virtue of modesty and of not troubling people when one does not find an empty place. Affirming the attribute of modesty for Allah the Exalted as befits Him, Glory be to Him, and it is not like the modesty of creatures. Turning away from gatherings of knowledge without an excuse is a cause for Allah to turn away from the servant. It is recommended for the student of knowledge to sit where the gathering ends if he does not find an empty space. It is permissible to report about the people of disobedience and their conditions in order to deter from it, and that is not counted as backbiting (ghibah).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3087:sharh",
+   "hadith": "3087",
+   "field": "sharh",
+   "ar": "سَألَ النبيَّ صلى الله عليه وسلم رجلٌ أعرابيٌّ مِمّن يَسكن الصحراء: عن وقت قيام الساعة؟ \n\nفقال له صلى الله عليه وسلم: وما أعددتَ لها من العمل الصالح؟ \n\nفقال السائل: ما أعددتُ لها كبيرَ عملٍ إلا أني أحبُّ اللهَ ورسولَه، ولم يذكر غيرَها من العبادات القلبية والبدنية والمالية؛ لأنها كلُّها فروع للمحبة مترتبة عليها، ولأن المحبة الصادقة باعثة للاجتهاد في العمل الصالح.\n\nفقال له صلى الله عليه وسلم: إنك مع مَن أحببتَ في الجنة. \n\nففرح أصحابُ النبيِّ صلى الله عليه وسلم بهذه البشرى فرحًا شديدًا.\n\nثم أَخبرَ أنسٌ رضي الله عنه أنه يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر، ويرجو أن يكون معهم، وإن كان عملُه ليس مثلَ عملِهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "Seorang lelaki Arab Badwi, daripada mereka yang tinggal di padang pasir, bertanya Nabi ﷺ tentang masa berlakunya Kiamat.",
+    "Maka baginda ﷺ bersabda kepadanya: Apakah amalan soleh yang telah engkau sediakan untuknya?",
+    "Si penanya berkata: Aku tidak menyediakan untuknya amalan yang banyak, «إلا أني أحبُّ اللهَ ورسولَه», dan dia tidak menyebut ibadah-ibadah hati, badan dan harta yang lain;",
+    "kerana kesemuanya adalah cabang kepada cinta yang bergantung kepadanya, dan kerana cinta yang benar mendorong untuk bersungguh-sungguh dalam amalan soleh.",
+    "Maka baginda ﷺ bersabda kepadanya: Sesungguhnya engkau berada di syurga «مع مَن أحببتَ».",
+    "Maka para sahabat Nabi ﷺ sangat bergembira dengan berita gembira ini.",
+    "Kemudian Anas, semoga Allah meredhainya, memberitahu bahawa dia mencintai Nabi ﷺ, Abu Bakar dan Umar, dan berharap dapat bersama mereka, walaupun amalannya tidak seperti amalan mereka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": "Seorang lelaki Arab Badwi, daripada mereka yang tinggal di padang pasir, bertanya Nabi ﷺ tentang masa berlakunya Kiamat.\n\nMaka baginda ﷺ bersabda kepadanya: Apakah amalan soleh yang telah engkau sediakan untuknya?\n\nSi penanya berkata: Aku tidak menyediakan untuknya amalan yang banyak, «إلا أني أحبُّ اللهَ ورسولَه», dan dia tidak menyebut ibadah-ibadah hati, badan dan harta yang lain; kerana kesemuanya adalah cabang kepada cinta yang bergantung kepadanya, dan kerana cinta yang benar mendorong untuk bersungguh-sungguh dalam amalan soleh.\n\nMaka baginda ﷺ bersabda kepadanya: Sesungguhnya engkau berada di syurga «مع مَن أحببتَ».\n\nMaka para sahabat Nabi ﷺ sangat bergembira dengan berita gembira ini.\n\nKemudian Anas, semoga Allah meredhainya, memberitahu bahawa dia mencintai Nabi ﷺ, Abu Bakar dan Umar, dan berharap dapat bersama mereka, walaupun amalannya tidak seperti amalan mereka.",
+   "backSentences": [
+    "A Bedouin man, of those who live in the desert, asked the Prophet ﷺ about the time of the coming of the Hour.",
+    "So he ﷺ said to him: What righteous deed have you prepared for it?",
+    "The questioner said: I have not prepared for it a great deal of deeds, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention other acts of worship of the heart, body and wealth;",
+    "because all of them are branches of love that depend on it, and because true love motivates striving in righteous deeds.",
+    "So he ﷺ said to him: Indeed you are in Paradise «مع مَن أحببتَ».",
+    "So the companions of the Prophet ﷺ were greatly delighted with this glad tiding.",
+    "Then Anas, may Allah be pleased with him, reported that he loves the Prophet ﷺ, Abu Bakr and Umar, and hopes to be with them, even though his deeds are not like their deeds."
+   ],
+   "backTranslation": "A Bedouin man, of those who live in the desert, asked the Prophet ﷺ about the time of the coming of the Hour. So he ﷺ said to him: What righteous deed have you prepared for it? The questioner said: I have not prepared for it a great deal of deeds, «إلا أني أحبُّ اللهَ ورسولَه», and he did not mention other acts of worship of the heart, body and wealth; because all of them are branches of love that depend on it, and because true love motivates striving in righteous deeds. So he ﷺ said to him: Indeed you are in Paradise «مع مَن أحببتَ». So the companions of the Prophet ﷺ were greatly delighted with this glad tiding. Then Anas, may Allah be pleased with him, reported that he loves the Prophet ﷺ, Abu Bakr and Umar, and hopes to be with them, even though his deeds are not like their deeds.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا أني أحبُّ اللهَ ورسولَه",
+    "مع مَن أحببتَ"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أني أحبُّ اللهَ ورسولَه",
+     "why": "speech"
+    },
+    {
+     "ar": "مع مَن أحببتَ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3087:benefits",
+   "hadith": "3087",
+   "field": "benefits",
+   "ar": [
+    "حكمة رسول الله صلى الله عليه وسلم في إجابة السائل، حيث دلَّه على الذي يهمه وينجيه، وهو: الاستعداد للآخرة بما ينفع والعمل الصالح.",
+    "أخفى اللهُ علمَ الساعة على العباد ليبقى المرء مستعدًّا متجهزًا للقاء الله.",
+    "فضل محبة الله ورسوله والصالحين من المؤمنين، والتحذير من محبة المشركين.",
+    "قوله صلى الله عليه وسلم: أنت مع من أحببت. ليس المراد التساوي في الدرجة والمنزلة، بل المراد كونهم في الجنة بحيث يتمكَّن كل واحد منهم من رؤية الآخر وإن بَعُد المكان.",
+    "توجيه المسلم للانشغال بالأصلح والأنفع له، وترك السؤال عما لا ينفعه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "Hikmah Rasulullah ﷺ dalam menjawab si penanya, kerana baginda menunjukkan kepadanya apa yang penting baginya dan menyelamatkannya, iaitu bersedia untuk akhirat dengan apa yang bermanfaat dan amalan soleh.",
+    "Allah menyembunyikan ilmu tentang Kiamat daripada para hamba supaya seseorang kekal bersedia dan bersiap sedia untuk bertemu Allah.",
+    "Keutamaan mencintai Allah dan Rasul-Nya serta orang-orang soleh daripada kalangan mukmin, dan amaran daripada mencintai orang musyrik.",
+    "Sabda baginda ﷺ: «أنت مع من أحببت».",
+    "Maksudnya bukanlah persamaan dari segi darjat dan kedudukan, tetapi maksudnya ialah mereka berada di syurga sehingga setiap seorang daripada mereka dapat melihat yang lain walaupun tempatnya jauh.",
+    "Membimbing seorang Muslim supaya sibuk dengan apa yang lebih baik dan lebih bermanfaat baginya, dan meninggalkan bertanya tentang apa yang tidak bermanfaat baginya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Hikmah Rasulullah ﷺ dalam menjawab si penanya, kerana baginda menunjukkan kepadanya apa yang penting baginya dan menyelamatkannya, iaitu bersedia untuk akhirat dengan apa yang bermanfaat dan amalan soleh.",
+    "Allah menyembunyikan ilmu tentang Kiamat daripada para hamba supaya seseorang kekal bersedia dan bersiap sedia untuk bertemu Allah.",
+    "Keutamaan mencintai Allah dan Rasul-Nya serta orang-orang soleh daripada kalangan mukmin, dan amaran daripada mencintai orang musyrik.",
+    "Sabda baginda ﷺ: «أنت مع من أحببت». Maksudnya bukanlah persamaan dari segi darjat dan kedudukan, tetapi maksudnya ialah mereka berada di syurga sehingga setiap seorang daripada mereka dapat melihat yang lain walaupun tempatnya jauh.",
+    "Membimbing seorang Muslim supaya sibuk dengan apa yang lebih baik dan lebih bermanfaat baginya, dan meninggalkan bertanya tentang apa yang tidak bermanfaat baginya."
+   ],
+   "backSentences": [
+    "The wisdom of the Messenger of Allah ﷺ in answering the questioner, as he guided him to what concerns him and saves him, which is preparing for the Hereafter with what benefits and righteous deeds.",
+    "Allah hid the knowledge of the Hour from the servants so that a person stays prepared and equipped for meeting Allah.",
+    "The virtue of loving Allah and His Messenger and the righteous among the believers, and the warning against loving the polytheists.",
+    "His saying ﷺ: «أنت مع من أحببت».",
+    "What is meant is not equality in rank and standing, but what is meant is that they are in Paradise so that each of them is able to see the other even if the place is far.",
+    "Guiding the Muslim to be busy with what is best and most beneficial for him, and to leave asking about what does not benefit him."
+   ],
+   "backTranslation": "The wisdom of the Messenger of Allah ﷺ in answering the questioner, as he guided him to what concerns him and saves him, which is preparing for the Hereafter with what benefits and righteous deeds. Allah hid the knowledge of the Hour from the servants so that a person stays prepared and equipped for meeting Allah. The virtue of loving Allah and His Messenger and the righteous among the believers, and the warning against loving the polytheists. His saying ﷺ: «أنت مع من أحببت». What is meant is not equality in rank and standing, but what is meant is that they are in Paradise so that each of them is able to see the other even if the place is far. Guiding the Muslim to be busy with what is best and most beneficial for him, and to leave asking about what does not benefit him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنت مع من أحببت"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنت مع من أحببت",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Ketika seorang lelaki daripada kalangan sahabat berada di Arafah di atas tunggangannya dalam Haji Wada' dalam keadaan berihram, tiba-tiba dia terjatuh daripadanya, lalu patah lehernya dan dia meninggal;",
+    "maka Nabi ﷺ memerintahkan mereka memandikannya seperti jenazah yang lain, dengan air dan daun bidara, dan mengkafankannya dengan kain bawah dan kain atas (izar dan rida) yang dia berihram dengannya.",
+    "Oleh kerana dia berihram untuk haji dan kesan ibadah masih ada padanya, Nabi ﷺ melarang mereka memakaikannya wangian dan menutup kepalanya,",
+    "dan baginda menyebut kepada mereka hikmah dalam hal itu;",
+    "iaitu bahawa Allah membangkitkannya atas keadaan dia meninggal, iaitu talbiah yang merupakan syiar haji."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Ketika seorang lelaki daripada kalangan sahabat berada di Arafah di atas tunggangannya dalam Haji Wada' dalam keadaan berihram, tiba-tiba dia terjatuh daripadanya, lalu patah lehernya dan dia meninggal; maka Nabi ﷺ memerintahkan mereka memandikannya seperti jenazah yang lain, dengan air dan daun bidara, dan mengkafankannya dengan kain bawah dan kain atas (izar dan rida) yang dia berihram dengannya.\n\nOleh kerana dia berihram untuk haji dan kesan ibadah masih ada padanya, Nabi ﷺ melarang mereka memakaikannya wangian dan menutup kepalanya,\n\ndan baginda menyebut kepada mereka hikmah dalam hal itu; iaitu bahawa Allah membangkitkannya atas keadaan dia meninggal, iaitu talbiah yang merupakan syiar haji.",
+   "backSentences": [
+    "While a man from among the companions was standing at Arafah on his mount in the Farewell Hajj in the state of ihram, he suddenly fell from it, his neck broke and he died;",
+    "so the Prophet ﷺ commanded them to wash him like other dead people, with water and lote-tree leaves, and to shroud him in his lower and upper garments (izar and rida) in which he had entered ihram.",
+    "Since he was in ihram for the pilgrimage and the traces of the worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head,",
+    "and he mentioned to them the wisdom in that;",
+    "which is that Allah will raise him in the state in which he died, which is the talbiyah that is the emblem of the pilgrimage."
+   ],
+   "backTranslation": "While a man from among the companions was standing at Arafah on his mount in the Farewell Hajj in the state of ihram, he suddenly fell from it, his neck broke and he died; so the Prophet ﷺ commanded them to wash him like other dead people, with water and lote-tree leaves, and to shroud him in his lower and upper garments (izar and rida) in which he had entered ihram. Since he was in ihram for the pilgrimage and the traces of the worship remained on him, the Prophet ﷺ forbade them to perfume him and to cover his head, and he mentioned to them the wisdom in that; which is that Allah will raise him in the state in which he died, which is the talbiyah that is the emblem of the pilgrimage.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Kewajipan memandikan jenazah, dan bahawa ia adalah kewajipan atas masyarakat (fardu kifayah).",
+    "Harus mandi bagi orang yang berihram, dan ini juga sabit dalam hadis Abu Ayyub.",
+    "Memberi perhatian kepada kebersihan dan penyucian jenazah, kerana baginda memerintahkan mereka meletakkan daun bidara bersama air.",
+    "Perubahan air dengan benda-benda yang suci tidak mengeluarkannya daripada menyucikan yang lain.",
+    "Kewajipan mengkafankan jenazah, dan kafan didahulukan daripada hak pemiutang, penerima wasiat dan waris.",
+    "Disyariatkan mengkafankan orang yang berihram dengan dua helai kain ihramnya.",
+    "Harus memadai dengan kain bawah dan kain atas (izar dan rida) pada kafan, dan daripadanya diketahui bahawa satu lilitan memadai bagi jenazah.",
+    "Pengharaman wangian ke atas orang yang berihram: hidup atau mati, lelaki atau perempuan.",
+    "Disyariatkan memakaikan wangian kepada jenazah yang tidak berihram.",
+    "Orang yang berihram tidak dilarang menyentuh benda yang tiada wangian padanya: seperti daun bidara, tumbuhan pencuci (ushnan), sabun tanpa wangian dan seumpamanya.",
+    "Pengharaman menutup kepala jenazah yang berihram, dan menutup muka bagi wanita, selagi dia tidak berada di hadapan lelaki bukan mahramnya.",
+    "Keutamaan orang yang meninggal dalam ihram, dan amalannya tidak terputus sehingga Hari Kiamat, kerana dia dibangkitkan dalam keadaan itu.",
+    "Sesiapa yang memulakan amalan soleh — menuntut ilmu atau berjihad atau selainnya — dan berniat untuk menyempurnakannya, lalu meninggal sebelum itu, niat baiknya sampai kepada tempatnya dan buahnya berterusan baginya sehingga Hari Kiamat.",
+    "Jika orang yang berihram meninggal, baki amalan haji (manasik) tidak disempurnakan bagi pihaknya, walaupun ia fardu.",
+    "Baiknya pengajaran Nabi ﷺ: baginda menyebut hukum bersama sebabnya;",
+    "agar bertambah ketenangan padanya dan diketahui dengannya ketinggian syariat dan kesesuaiannya dengan hikmah."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Kewajipan memandikan jenazah, dan bahawa ia adalah kewajipan atas masyarakat (fardu kifayah).",
+    "Harus mandi bagi orang yang berihram, dan ini juga sabit dalam hadis Abu Ayyub.",
+    "Memberi perhatian kepada kebersihan dan penyucian jenazah, kerana baginda memerintahkan mereka meletakkan daun bidara bersama air.",
+    "Perubahan air dengan benda-benda yang suci tidak mengeluarkannya daripada menyucikan yang lain.",
+    "Kewajipan mengkafankan jenazah, dan kafan didahulukan daripada hak pemiutang, penerima wasiat dan waris.",
+    "Disyariatkan mengkafankan orang yang berihram dengan dua helai kain ihramnya.",
+    "Harus memadai dengan kain bawah dan kain atas (izar dan rida) pada kafan, dan daripadanya diketahui bahawa satu lilitan memadai bagi jenazah.",
+    "Pengharaman wangian ke atas orang yang berihram: hidup atau mati, lelaki atau perempuan.",
+    "Disyariatkan memakaikan wangian kepada jenazah yang tidak berihram.",
+    "Orang yang berihram tidak dilarang menyentuh benda yang tiada wangian padanya: seperti daun bidara, tumbuhan pencuci (ushnan), sabun tanpa wangian dan seumpamanya.",
+    "Pengharaman menutup kepala jenazah yang berihram, dan menutup muka bagi wanita, selagi dia tidak berada di hadapan lelaki bukan mahramnya.",
+    "Keutamaan orang yang meninggal dalam ihram, dan amalannya tidak terputus sehingga Hari Kiamat, kerana dia dibangkitkan dalam keadaan itu.",
+    "Sesiapa yang memulakan amalan soleh — menuntut ilmu atau berjihad atau selainnya — dan berniat untuk menyempurnakannya, lalu meninggal sebelum itu, niat baiknya sampai kepada tempatnya dan buahnya berterusan baginya sehingga Hari Kiamat.",
+    "Jika orang yang berihram meninggal, baki amalan haji (manasik) tidak disempurnakan bagi pihaknya, walaupun ia fardu.",
+    "Baiknya pengajaran Nabi ﷺ: baginda menyebut hukum bersama sebabnya; agar bertambah ketenangan padanya dan diketahui dengannya ketinggian syariat dan kesesuaiannya dengan hikmah."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a duty upon the community (a collective duty).",
+    "It is permissible for the one in ihram to wash, and this is also established in the hadith of Abu Ayyub.",
+    "Paying attention to the cleanliness and purification of the dead, because he commanded them to put lote-tree leaves with the water.",
+    "The change of water through pure things does not take it out of purifying others.",
+    "The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor of the will and the heir.",
+    "The lawfulness of shrouding the one in ihram in the two pieces of his ihram garments.",
+    "It is permissible to suffice with the lower and upper garments (izar and rida) for the shroud, and from it it is known that one wrapping suffices for the dead.",
+    "The prohibition of perfume for the one in ihram: alive or dead, male or female.",
+    "The lawfulness of perfuming the dead person who is not in ihram.",
+    "The one in ihram is not forbidden to touch things that have no perfume in them: such as lote-tree leaves, soapwort (ushnan), unperfumed soap and the like.",
+    "The prohibition of covering the head of the dead person in ihram, and covering the face for a woman, as long as she is not in front of men who are not her mahram.",
+    "The virtue of one who died in ihram, and that his deeds do not stop until the Day of Resurrection, because he is raised in that state.",
+    "Whoever begins a righteous deed — seeking knowledge or fighting or other — and intends to complete it, then dies before that, his good intention reaches its place and its fruit continues for him until the Day of Resurrection.",
+    "If the one in ihram dies, the rest of the pilgrimage rites (manasik) are not completed on his behalf, even if obligatory.",
+    "The goodness of the Prophet's ﷺ teaching: he states the ruling together with its reason;",
+    "so that reassurance in it increases and through it the loftiness of the law and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a duty upon the community (a collective duty). It is permissible for the one in ihram to wash, and this is also established in the hadith of Abu Ayyub. Paying attention to the cleanliness and purification of the dead, because he commanded them to put lote-tree leaves with the water. The change of water through pure things does not take it out of purifying others. The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor of the will and the heir. The lawfulness of shrouding the one in ihram in the two pieces of his ihram garments. It is permissible to suffice with the lower and upper garments (izar and rida) for the shroud, and from it it is known that one wrapping suffices for the dead. The prohibition of perfume for the one in ihram: alive or dead, male or female. The lawfulness of perfuming the dead person who is not in ihram. The one in ihram is not forbidden to touch things that have no perfume in them: such as lote-tree leaves, soapwort (ushnan), unperfumed soap and the like. The prohibition of covering the head of the dead person in ihram, and covering the face for a woman, as long as she is not in front of men who are not her mahram. The virtue of one who died in ihram, and that his deeds do not stop until the Day of Resurrection, because he is raised in that state. Whoever begins a righteous deed — seeking knowledge or fighting or other — and intends to complete it, then dies before that, his good intention reaches its place and its fruit continues for him until the Day of Resurrection. If the one in ihram dies, the rest of the pilgrimage rites (manasik) are not completed on his behalf, even if obligatory. The goodness of the Prophet's ﷺ teaching: he states the ruling together with its reason; so that reassurance in it increases and through it the loftiness of the law and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:sharh",
+   "hadith": "3185",
+   "field": "sharh",
+   "ar": "دخل النبي صلى الله عليه وسلم المسجد، فدخل بعده رجل فصلى ركعتين مسرعًا، ولم يطمئن في قيامه وركوعه وسجوده، وكان النبي صلى الله عليه وسلم يَرْمُقُه في صلاته، فجاء إلى النبي صلى الله عليه وسلم وهو جالس في ناحية المسجد فسلم عليه، فردَّ عليه السلام، وقال له: \n\nارجع فأعد صلاتك؛ فإنك لم تصل. \n\nفرجع يصلي مسرعًا كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال له: \n\nارجع فصل؛ فإنك لم تصل، فَعَل ذلك ثلاثًا. \n\nفقال الرجل: والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني، فقال له صلى الله عليه وسلم: \n\nإذا قُمتَ إلى الصلاة فكبّر تكبيرة الإحرام، ثم اقرأ بأم القرآن وبما شاء الله أن تقرأ، ثم اركع حتى تطمئن راكعًا بأن تجعل راحتيك على ركبتيك وامدد ظهرك وتمكَّن لركوعك، ثم ارفع وأقم صلبك حتى ترجع العظام إلى مفاصلها وتستوي قائمًا، ثم اسجد حتى تطمئن ساجدًا بأن تمكِّن الجبهة مع الأنف، واليدين والركبتين وأطراف أصابع القدمين على الأرض، ثم ارفع حتى تطمئن جالسًا بين السجدتين، ثم افعل ذلك في كل ركعة من صلاتك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Nabi ﷺ memasuki masjid, lalu seorang lelaki masuk selepas baginda dan solat dua rakaat dengan tergesa-gesa, tanpa tenang ketika berdirinya, rukuknya dan sujudnya, dan Nabi ﷺ memerhatikannya dalam solatnya. Lalu dia datang kepada Nabi ﷺ yang sedang duduk di satu sudut masjid, lalu memberi salam kepadanya, maka baginda menjawab salam itu dan bersabda kepadanya:",
+    "Kembalilah dan ulangi solatmu;",
+    "«فإنك لم تصل».",
+    "Dia pulang solat tergesa, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» kepadanya:",
+    "Kembalilah dan solatlah;",
+    "«فإنك لم تصل». Dia melakukan demikian tiga kali.",
+    "Lalu lelaki itu berkata: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Maka baginda ﷺ bersabda kepadanya:",
+    "«إذا قُمتَ إلى الصلاة فكبّر» takbir pengharaman (takbiratul ihram), kemudian bacalah induk al-Quran (al-Fatihah) dan apa yang Allah kehendaki engkau baca, kemudian «ثم اركع حتى تطمئن راكعًا» dengan meletakkan kedua tapak tanganmu di atas lututmu, meluruskan belakangmu dan menetapkan rukukmu, kemudian bangunlah dan luruskan tulang belakangmu sehingga tulang-tulang kembali ke sendi-sendinya dan engkau berdiri tegak «قائمًا، ثم اسجد حتى تطمئن ساجدًا» dengan menetapkan dahi bersama hidung, kedua tangan, kedua lutut dan hujung jari kedua kaki di atas tanah, kemudian «ثم ارفع حتى تطمئن جالسًا» di antara dua sujud, kemudian lakukan itu dalam setiap rakaat solatmu."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Nabi ﷺ memasuki masjid, lalu seorang lelaki masuk selepas baginda dan solat dua rakaat dengan tergesa-gesa, tanpa tenang ketika berdirinya, rukuknya dan sujudnya, dan Nabi ﷺ memerhatikannya dalam solatnya. Lalu dia datang kepada Nabi ﷺ yang sedang duduk di satu sudut masjid, lalu memberi salam kepadanya, maka baginda menjawab salam itu dan bersabda kepadanya:\n\nKembalilah dan ulangi solatmu; «فإنك لم تصل».\n\nDia pulang solat tergesa, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» kepadanya:\n\nKembalilah dan solatlah; «فإنك لم تصل». Dia melakukan demikian tiga kali.\n\nLalu lelaki itu berkata: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Maka baginda ﷺ bersabda kepadanya:\n\n«إذا قُمتَ إلى الصلاة فكبّر» takbir pengharaman (takbiratul ihram), kemudian bacalah induk al-Quran (al-Fatihah) dan apa yang Allah kehendaki engkau baca, kemudian «ثم اركع حتى تطمئن راكعًا» dengan meletakkan kedua tapak tanganmu di atas lututmu, meluruskan belakangmu dan menetapkan rukukmu, kemudian bangunlah dan luruskan tulang belakangmu sehingga tulang-tulang kembali ke sendi-sendinya dan engkau berdiri tegak «قائمًا، ثم اسجد حتى تطمئن ساجدًا» dengan menetapkan dahi bersama hidung, kedua tangan, kedua lutut dan hujung jari kedua kaki di atas tanah, kemudian «ثم ارفع حتى تطمئن جالسًا» di antara dua sujud, kemudian lakukan itu dalam setiap rakaat solatmu.",
+   "backSentences": [
+    "The Prophet ﷺ entered the mosque, and a man entered after him and prayed two units hurriedly, without being at ease in his standing, his bowing and his prostration, and the Prophet ﷺ was watching him in his prayer. Then he came to the Prophet ﷺ who was sitting in a corner of the mosque and greeted him, so he returned the greeting and said to him:",
+    "Go back and repeat your prayer;",
+    "«فإنك لم تصل».",
+    "He went back and prayed in haste, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» to him:",
+    "Go back and pray;",
+    "«فإنك لم تصل». He did that three times.",
+    "Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». So he ﷺ said to him:",
+    "«إذا قُمتَ إلى الصلاة فكبّر» the opening takbir (takbirat al-ihram), then recite the mother of the Quran (al-Fatihah) and what Allah wills you to recite, then «ثم اركع حتى تطمئن راكعًا» by putting your two palms on your knees, straightening your back and giving your bowing steadiness, then rise and straighten your spine until the bones return to their joints and you stand upright «قائمًا، ثم اسجد حتى تطمئن ساجدًا» by settling the forehead with the nose, the hands, the knees and the tips of the toes on the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every unit of your prayer."
+   ],
+   "backTranslation": "The Prophet ﷺ entered the mosque, and a man entered after him and prayed two units hurriedly, without being at ease in his standing, his bowing and his prostration, and the Prophet ﷺ was watching him in his prayer. Then he came to the Prophet ﷺ who was sitting in a corner of the mosque and greeted him, so he returned the greeting and said to him: Go back and repeat your prayer; «فإنك لم تصل». He went back and prayed in haste, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» to him: Go back and pray; «فإنك لم تصل». He did that three times. Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». So he ﷺ said to him: «إذا قُمتَ إلى الصلاة فكبّر» the opening takbir (takbirat al-ihram), then recite the mother of the Quran (al-Fatihah) and what Allah wills you to recite, then «ثم اركع حتى تطمئن راكعًا» by putting your two palms on your knees, straightening your back and giving your bowing steadiness, then rise and straighten your spine until the bones return to their joints and you stand upright «قائمًا، ثم اسجد حتى تطمئن ساجدًا» by settling the forehead with the nose, the hands, the knees and the tips of the toes on the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every unit of your prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فإنك لم تصل",
+    "كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال",
+    "فإنك لم تصل",
+    "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+    "إذا قُمتَ إلى الصلاة فكبّر",
+    "ثم اركع حتى تطمئن راكعًا",
+    "قائمًا، ثم اسجد حتى تطمئن ساجدًا",
+    "ثم ارفع حتى تطمئن جالسًا"
+   ],
+   "keptMore": [
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا قُمتَ إلى الصلاة فكبّر",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم اركع حتى تطمئن راكعًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم ارفع حتى تطمئن جالسًا",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.as": "«عليه السلام» in «فردَّ عليه السلام» is the greeting returned (the words of the salutation), not the formula of blessing"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:benefits",
+   "hadith": "3185",
+   "field": "benefits",
+   "ar": [
+    "هذه الأركان للصلاة، لا تسقط لا سهوًا ولا جهلًا، بدليل أمر المصلي بالإعادة، ولم يَكتفِ النبي عليه الصلاة والسلام بتعليمه.",
+    "الطمأنينة ركن من أركان الصلاة.",
+    "قال النووي: وفيه أن من أخلَّ ببعض واجبات الصلاة لا تصح صلاته.",
+    "قال النووي: وفيه الرفق بالمتعلم والجاهل وملاطفته، وإيضاح المسألة له وتلخيص المقاصد، والاقتصار في حقه على المهم دون المكملات التي لا يحتمل حاله حفظها والقيام بها.",
+    "قال النووي: وفيه أن المفتي إذا سئل عن شيء وكان هناك شيء آخر يحتاج إليه السائل ولم يسأله عنه يستحب له أن يذكره له، ويكون هذا من النصيحة لا من الكلام فيما لا يعني.",
+    "فضيلة الاعتراف بالتقصير لقوله: \"لا أحسن غيره فعلمني\".",
+    "قال ابن حجر: وفيه الأمر بالمعروف والنهي عن المنكر، وطلب المتعلم من العالم أن يعلمه.",
+    "استحباب السلام عند اللقاء، ووجوب رده، وأنه يستحب تكراره إذا تكرر اللقاء وإنْ قرُب العهد، وأنه يجب رده في كل مرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Rukun-rukun solat ini tidak gugur sama ada kerana terlupa atau tidak tahu, dengan dalil perintah kepada orang yang solat untuk mengulang, dan Nabi ﷺ tidak memadai dengan mengajarnya sahaja.",
+    "Ketenangan (tuma'ninah) ialah salah satu rukun solat.",
+    "An-Nawawi berkata: Padanya terdapat bahawa sesiapa yang mengabaikan sebahagian kewajipan solat, solatnya tidak sah.",
+    "An-Nawawi berkata: Padanya terdapat kelembutan terhadap orang yang belajar dan yang jahil serta berlemah lembut dengannya, menjelaskan masalah kepadanya dan meringkaskan maksud-maksud, dan memadai baginya dengan yang penting tanpa penyempurna yang keadaannya tidak mampu menghafal dan melaksanakannya.",
+    "An-Nawawi berkata: Padanya terdapat bahawa mufti, apabila ditanya tentang sesuatu sedangkan ada perkara lain yang diperlukan oleh penanya tetapi dia tidak bertanya tentangnya, disunatkan baginya menyebutnya kepadanya, dan ini termasuk nasihat, bukan percakapan tentang perkara yang tidak bermakna.",
+    "Keutamaan mengakui kekurangan, berdasarkan katanya: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar berkata: Padanya terdapat menyuruh kepada yang makruf dan melarang daripada yang mungkar, dan penuntut ilmu meminta daripada orang alim supaya mengajarnya.",
+    "Disunatkan memberi salam ketika bertemu dan wajib menjawabnya, dan disunatkan mengulanginya apabila pertemuan berulang walaupun jaraknya dekat, dan wajib menjawabnya setiap kali."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Rukun-rukun solat ini tidak gugur sama ada kerana terlupa atau tidak tahu, dengan dalil perintah kepada orang yang solat untuk mengulang, dan Nabi ﷺ tidak memadai dengan mengajarnya sahaja.",
+    "Ketenangan (tuma'ninah) ialah salah satu rukun solat.",
+    "An-Nawawi berkata: Padanya terdapat bahawa sesiapa yang mengabaikan sebahagian kewajipan solat, solatnya tidak sah.",
+    "An-Nawawi berkata: Padanya terdapat kelembutan terhadap orang yang belajar dan yang jahil serta berlemah lembut dengannya, menjelaskan masalah kepadanya dan meringkaskan maksud-maksud, dan memadai baginya dengan yang penting tanpa penyempurna yang keadaannya tidak mampu menghafal dan melaksanakannya.",
+    "An-Nawawi berkata: Padanya terdapat bahawa mufti, apabila ditanya tentang sesuatu sedangkan ada perkara lain yang diperlukan oleh penanya tetapi dia tidak bertanya tentangnya, disunatkan baginya menyebutnya kepadanya, dan ini termasuk nasihat, bukan percakapan tentang perkara yang tidak bermakna.",
+    "Keutamaan mengakui kekurangan, berdasarkan katanya: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar berkata: Padanya terdapat menyuruh kepada yang makruf dan melarang daripada yang mungkar, dan penuntut ilmu meminta daripada orang alim supaya mengajarnya.",
+    "Disunatkan memberi salam ketika bertemu dan wajib menjawabnya, dan disunatkan mengulanginya apabila pertemuan berulang walaupun jaraknya dekat, dan wajib menjawabnya setiap kali."
+   ],
+   "backSentences": [
+    "These pillars of the prayer do not lapse, neither through forgetfulness nor through ignorance, by the evidence of commanding the one praying to repeat, and the Prophet ﷺ did not suffice with teaching him only.",
+    "Ease (tuma'ninah) is one of the pillars of the prayer.",
+    "An-Nawawi said: In it is that whoever neglects some of the obligations of the prayer, his prayer is not valid.",
+    "An-Nawawi said: In it is gentleness toward the learner and the ignorant and being kind to him, clarifying the matter to him and summarising the aims, and sufficing him with the important without the complements that his condition cannot bear to memorise and carry out.",
+    "An-Nawawi said: In it is that the mufti, when asked about something while there is another thing the questioner needs but did not ask about, it is recommended for him to mention it to him, and this counts as advice, not as speaking about what does not concern.",
+    "The virtue of acknowledging shortcoming, because of his saying: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar said: In it is enjoining the good and forbidding the evil, and the learner asking the scholar to teach him.",
+    "It is recommended to give the greeting upon meeting and obligatory to return it, and it is recommended to repeat it when the meeting is repeated even if the time is close, and it is obligatory to return it every time."
+   ],
+   "backTranslation": "These pillars of the prayer do not lapse, neither through forgetfulness nor through ignorance, by the evidence of commanding the one praying to repeat, and the Prophet ﷺ did not suffice with teaching him only. Ease (tuma'ninah) is one of the pillars of the prayer. An-Nawawi said: In it is that whoever neglects some of the obligations of the prayer, his prayer is not valid. An-Nawawi said: In it is gentleness toward the learner and the ignorant and being kind to him, clarifying the matter to him and summarising the aims, and sufficing him with the important without the complements that his condition cannot bear to memorise and carry out. An-Nawawi said: In it is that the mufti, when asked about something while there is another thing the questioner needs but did not ask about, it is recommended for him to mention it to him, and this counts as advice, not as speaking about what does not concern. The virtue of acknowledging shortcoming, because of his saying: «لا أحسن غيره فعلمني». Ibn Hajar said: In it is enjoining the good and forbidding the evil, and the learner asking the scholar to teach him. It is recommended to give the greeting upon meeting and obligatory to return it, and it is recommended to repeat it when the meeting is repeated even if the time is close, and it is obligatory to return it every time.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا أحسن غيره فعلمني"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3313:sharh",
+   "hadith": "3313",
+   "field": "sharh",
+   "ar": "عَلَّمَ عثمانُ رضي الله عنه صفةَ وضوءِ النبيِّ صلى الله عليه وسلم بطريقة عَمَليّة؛ ليكون أبلغ إيضاحًا، فطلب ماءً في إناء، فَصَبَّ على يديه ثلاثَ مرات، وبعد ذلك أدخل يدَه اليمنى في الإناء، وأخذ بها ماءً فأدَارَه في فَمِه وأخرجه، ثم سحب الماء بِنَفَسِهِ إلى باطن أَنفِهِ، ثم أخرجه ونثره، ثم غَسَلَ وجهَه ثلاث مرات، ثم غسل يديه مع المِرْفقين ثلاثًا، ثم أَمَرَّ يده على رأسه مَبلولةً بالماء مرة واحدة، ثم غسل رجليه مع الكعبين ثلاثًا.\n\n\nفلما فرغ رضي الله عنه أخبرهم أنه رأى النبيَّ صلى الله عليه وسلم توضأ مثل هذا الوضوء، وبشَّرهم صلى الله عليه وسلم أنه مَن توضأ مثل وضوئه، وصلى ركعتين، خاشعًا مُحْضرًا قلبَه بين يدي ربه عز وجل فيهما، فإن الله يجازيه على هذا الوضوء الكامل وهذه الصلاة الخالصة بغفران ما سبق من ذنوبه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3313",
+   "sentences": [
+    "Uthman, semoga Allah meredhainya, mengajarkan cara wuduk Nabi ﷺ dengan cara amali;",
+    "supaya lebih jelas penerangannya, lalu dia meminta air dalam bekas, lalu menuangkan ke atas kedua tangannya tiga kali, kemudian memasukkan tangan kanannya ke dalam bekas, mengambil air dengannya lalu memutarkannya di dalam mulutnya dan mengeluarkannya, kemudian menyedut air dengan nafasnya ke dalam hidungnya, kemudian mengeluarkannya dan menghembusnya, kemudian membasuh mukanya tiga kali, kemudian membasuh kedua tangannya bersama kedua siku tiga kali, kemudian menyapukan tangannya ke atas kepalanya dalam keadaan basah dengan air sekali, kemudian membasuh kedua kakinya bersama kedua buku lali tiga kali.",
+    "Apabila dia selesai, semoga Allah meredhainya, dia memberitahu mereka bahawa dia melihat Nabi ﷺ berwuduk seperti wuduk ini, dan baginda ﷺ memberi berita gembira kepada mereka bahawa sesiapa yang berwuduk seperti wuduknya, lalu solat dua rakaat dengan khusyuk dan menghadirkan hatinya di hadapan Tuhannya Azza wa Jalla pada kedua-duanya, maka Allah membalasnya atas wuduk yang sempurna ini dan solat yang ikhlas ini dengan pengampunan dosa-dosanya yang lalu."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Uthman, semoga Allah meredhainya, mengajarkan cara wuduk Nabi ﷺ dengan cara amali; supaya lebih jelas penerangannya, lalu dia meminta air dalam bekas, lalu menuangkan ke atas kedua tangannya tiga kali, kemudian memasukkan tangan kanannya ke dalam bekas, mengambil air dengannya lalu memutarkannya di dalam mulutnya dan mengeluarkannya, kemudian menyedut air dengan nafasnya ke dalam hidungnya, kemudian mengeluarkannya dan menghembusnya, kemudian membasuh mukanya tiga kali, kemudian membasuh kedua tangannya bersama kedua siku tiga kali, kemudian menyapukan tangannya ke atas kepalanya dalam keadaan basah dengan air sekali, kemudian membasuh kedua kakinya bersama kedua buku lali tiga kali.\n\nApabila dia selesai, semoga Allah meredhainya, dia memberitahu mereka bahawa dia melihat Nabi ﷺ berwuduk seperti wuduk ini, dan baginda ﷺ memberi berita gembira kepada mereka bahawa sesiapa yang berwuduk seperti wuduknya, lalu solat dua rakaat dengan khusyuk dan menghadirkan hatinya di hadapan Tuhannya Azza wa Jalla pada kedua-duanya, maka Allah membalasnya atas wuduk yang sempurna ini dan solat yang ikhlas ini dengan pengampunan dosa-dosanya yang lalu.",
+   "backSentences": [
+    "Uthman, may Allah be pleased with him, taught the manner of the Prophet's ﷺ ablution in a practical way;",
+    "so that the explanation would be clearer, so he asked for water in a vessel, then poured over his hands three times, then put his right hand into the vessel, took water with it and turned it round in his mouth and brought it out, then drew water with his breath into the inside of his nose, then brought it out and blew it out, then washed his face three times, then washed his hands with the elbows three times, then passed his hand over his head wet with water once, then washed his feet with the ankles three times.",
+    "When he finished, may Allah be pleased with him, he told them that he saw the Prophet ﷺ perform ablution like this ablution, and he ﷺ gave them glad tidings that whoever performs ablution like his ablution, then prays two units with humility, bringing his heart present before his Lord Azza wa Jalla in both, then Allah rewards him for this complete ablution and this sincere prayer with forgiveness of his past sins."
+   ],
+   "backTranslation": "Uthman, may Allah be pleased with him, taught the manner of the Prophet's ﷺ ablution in a practical way; so that the explanation would be clearer, so he asked for water in a vessel, then poured over his hands three times, then put his right hand into the vessel, took water with it and turned it round in his mouth and brought it out, then drew water with his breath into the inside of his nose, then brought it out and blew it out, then washed his face three times, then washed his hands with the elbows three times, then passed his hand over his head wet with water once, then washed his feet with the ankles three times. When he finished, may Allah be pleased with him, he told them that he saw the Prophet ﷺ perform ablution like this ablution, and he ﷺ gave them glad tidings that whoever performs ablution like his ablution, then prays two units with humility, bringing his heart present before his Lord Azza wa Jalla in both, then Allah rewards him for this complete ablution and this sincere prayer with forgiveness of his past sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3313:benefits",
+   "hadith": "3313",
+   "field": "benefits",
+   "ar": [
+    "استحباب غسل اليدين قبل إدخالهما في الإناء في ابتداء الوضوء، وإن لم يكن قائمًا من النوم، فإن كان مستيقظًا من نوم الليل فيجب غسلهما.",
+    "ينبغي للمعلم أنْ يَسلك أقرب الطرق إلى الفهم ورسوخ العلم لدى المتعلم، ومن ذلك التعليم بالفعل.",
+    "ينبغي للمصلي دفع الخواطر المتعلِّقة بأشغال الدنيا، فتمام الصلاة وكمالها في حضور القلب فيها، وإلا فالأفكار يتعذر السلامة منها، فعليه أن يجاهد نفسه ولا يسترسل في ذلك.",
+    "استحباب التيامن في الوضوء.",
+    "مشروعية الترتيب بين التمضمض والاستنشاق والاستنثار.",
+    "استحباب غسل الوجه واليدين والرجلين ثلاثًا، والواجب مرة.",
+    "مغفرة الله ما سبق من الذنوب يترتب على مجموع الأمرين: الوضوء، وصلاة ركعتين، على الصفة المذكورة في الحديث.",
+    "لكل عضو من أعضاء الوضوء حد: فحد الوجه: من منابت شعر الرأس المعتاد، إلى ما نزل من اللحية والذقن طولًا، ومن الأذن إلى الأذن عرضًا. وحد اليد: من أطراف الأصابع إلى المرفق وهو المفصل بين الساعد والعَضُد. وحد الرأس: من منابت الشعر المعتاد من جوانب الوجه إلى أعلى الرقبة، ومسح الأذنين من الرأس. وحد الرِّجْل: القدم كاملة مع المفصل بينها وبين الساق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3313",
+   "sentences": [
+    "Disunatkan membasuh kedua tangan sebelum memasukkannya ke dalam bekas pada permulaan wuduk, walaupun dia tidak bangun daripada tidur; jika dia bangun daripada tidur malam maka wajib membasuhnya.",
+    "Seorang guru seharusnya menempuh jalan yang paling dekat kepada kefahaman dan mantapnya ilmu pada penuntut, dan antaranya ialah mengajar dengan perbuatan.",
+    "Orang yang solat seharusnya menolak bisikan hati yang berkaitan dengan urusan dunia, kerana sempurna dan lengkapnya solat ialah dengan hadirnya hati di dalamnya; jika tidak, maka lintasan fikiran sukar dielakkan daripadanya, maka dia hendaklah bersungguh-sungguh melawan dirinya dan tidak terbawa-bawa dalam hal itu.",
+    "Disunatkan mendahulukan yang kanan dalam wuduk.",
+    "Disyariatkan tertib antara berkumur, menyedut air ke hidung dan menghembusnya.",
+    "Disunatkan membasuh muka, kedua tangan dan kedua kaki tiga kali, dan yang wajib ialah sekali.",
+    "Pengampunan Allah terhadap dosa-dosa yang lalu bergantung pada gabungan dua perkara: wuduk, dan solat dua rakaat, menurut sifat yang disebut dalam hadis.",
+    "Bagi setiap anggota wuduk ada had: had muka: dari tempat tumbuh rambut kepala yang biasa, hingga apa yang turun daripada janggut dan dagu memanjang, dan dari telinga ke telinga melebar.",
+    "Had tangan: dari hujung jari hingga siku, iaitu sendi antara lengan bawah dan lengan atas.",
+    "Had kepala: dari tempat tumbuh rambut yang biasa di sisi muka hingga ke atas leher, dan menyapu kedua telinga adalah sebahagian daripada kepala.",
+    "Had kaki: seluruh tapak kaki bersama sendi antara kaki dan betis."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Disunatkan membasuh kedua tangan sebelum memasukkannya ke dalam bekas pada permulaan wuduk, walaupun dia tidak bangun daripada tidur; jika dia bangun daripada tidur malam maka wajib membasuhnya.",
+    "Seorang guru seharusnya menempuh jalan yang paling dekat kepada kefahaman dan mantapnya ilmu pada penuntut, dan antaranya ialah mengajar dengan perbuatan.",
+    "Orang yang solat seharusnya menolak bisikan hati yang berkaitan dengan urusan dunia, kerana sempurna dan lengkapnya solat ialah dengan hadirnya hati di dalamnya; jika tidak, maka lintasan fikiran sukar dielakkan daripadanya, maka dia hendaklah bersungguh-sungguh melawan dirinya dan tidak terbawa-bawa dalam hal itu.",
+    "Disunatkan mendahulukan yang kanan dalam wuduk.",
+    "Disyariatkan tertib antara berkumur, menyedut air ke hidung dan menghembusnya.",
+    "Disunatkan membasuh muka, kedua tangan dan kedua kaki tiga kali, dan yang wajib ialah sekali.",
+    "Pengampunan Allah terhadap dosa-dosa yang lalu bergantung pada gabungan dua perkara: wuduk, dan solat dua rakaat, menurut sifat yang disebut dalam hadis.",
+    "Bagi setiap anggota wuduk ada had: had muka: dari tempat tumbuh rambut kepala yang biasa, hingga apa yang turun daripada janggut dan dagu memanjang, dan dari telinga ke telinga melebar. Had tangan: dari hujung jari hingga siku, iaitu sendi antara lengan bawah dan lengan atas. Had kepala: dari tempat tumbuh rambut yang biasa di sisi muka hingga ke atas leher, dan menyapu kedua telinga adalah sebahagian daripada kepala. Had kaki: seluruh tapak kaki bersama sendi antara kaki dan betis."
+   ],
+   "backSentences": [
+    "It is recommended to wash the two hands before putting them in the vessel at the start of ablution, even if he has not risen from sleep; if he has woken from night sleep, then washing them is obligatory.",
+    "A teacher should take the closest ways to understanding and the firmness of knowledge in the learner, and among that is teaching by action.",
+    "The one praying should push away thoughts connected with the affairs of the world, for the completeness and perfection of prayer is in the presence of the heart in it; otherwise it is hard to be safe from thoughts, so he must strive against himself and not be carried along in that.",
+    "It is recommended to begin with the right in ablution.",
+    "The lawfulness of the order among rinsing the mouth, sniffing water into the nose and blowing it out.",
+    "It is recommended to wash the face, the hands and the feet three times, and what is obligatory is once.",
+    "Allah's forgiveness of past sins depends on the two things together: ablution, and praying two units, in the manner mentioned in the hadith.",
+    "For every limb of ablution there is a limit: the limit of the face: from where the usual hair of the head grows to what hangs down of the beard and chin in length, and from ear to ear in width.",
+    "The limit of the hand: from the tips of the fingers to the elbow, which is the joint between the forearm and the upper arm.",
+    "The limit of the head: from where the usual hair grows on the sides of the face to the top of the neck, and wiping the two ears is part of the head.",
+    "The limit of the foot: the whole foot with the joint between it and the shin."
+   ],
+   "backTranslation": "It is recommended to wash the two hands before putting them in the vessel at the start of ablution, even if he has not risen from sleep; if he has woken from night sleep, then washing them is obligatory. A teacher should take the closest ways to understanding and the firmness of knowledge in the learner, and among that is teaching by action. The one praying should push away thoughts connected with the affairs of the world, for the completeness and perfection of prayer is in the presence of the heart in it; otherwise it is hard to be safe from thoughts, so he must strive against himself and not be carried along in that. It is recommended to begin with the right in ablution. The lawfulness of the order among rinsing the mouth, sniffing water into the nose and blowing it out. It is recommended to wash the face, the hands and the feet three times, and what is obligatory is once. Allah's forgiveness of past sins depends on the two things together: ablution, and praying two units, in the manner mentioned in the hadith. For every limb of ablution there is a limit: the limit of the face: from where the usual hair of the head grows to what hangs down of the beard and chin in length, and from ear to ear in width. The limit of the hand: from the tips of the fingers to the elbow, which is the joint between the forearm and the upper arm. The limit of the head: from where the usual hair grows on the sides of the face to the top of the neck, and wiping the two ears is part of the head. The limit of the foot: the whole foot with the joint between it and the shin.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dunya",
+    "s.salah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3365:sharh",
+   "hadith": "3365",
+   "field": "sharh",
+   "ar": "سُئلَ النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله؟ \nفقال: الصلاة المفروضة في وقتِها الذي حَدَّده الشارع، \nثم بر الوالدين، بالإحسان إليهما، والقيام بحقهما، وترك عقوقهما، \nثم الجهاد في سبيل الله، لإعلاء كلمة الله عز وجل، والدفاع عن دين الإسلام وأهله، وإظهار شعائره، وذلك بالنفس والمال.\n\nقال ابن مسعود رضي الله عنه: أخبرني بهذه الأعمال؛ ولو قلت له: ثم أي؟ لزادني.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "Ditanya «النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله»?",
+    "Maka baginda bersabda: Solat fardu pada waktunya yang telah ditetapkan oleh pembuat syariat,",
+    "kemudian berbakti kepada kedua ibu bapa, dengan berbuat baik kepada mereka, menunaikan hak mereka dan meninggalkan menderhakai mereka,",
+    "kemudian berjihad di jalan Allah, untuk meninggikan kalimah Allah Azza wa Jalla, mempertahankan agama Islam dan penganutnya, dan menzahirkan syiar-syiarnya, dan itu dengan jiwa dan harta.",
+    "Ibn Mas'ud, semoga Allah meredhainya, berkata: Baginda memberitahuku tentang amalan-amalan ini;",
+    "Jika aku berkata kepadanya: Kemudian apa?",
+    "nescaya baginda menambahkan untukku."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "Ditanya «النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله»?\n\nMaka baginda bersabda: Solat fardu pada waktunya yang telah ditetapkan oleh pembuat syariat,\n\nkemudian berbakti kepada kedua ibu bapa, dengan berbuat baik kepada mereka, menunaikan hak mereka dan meninggalkan menderhakai mereka,\n\nkemudian berjihad di jalan Allah, untuk meninggikan kalimah Allah Azza wa Jalla, mempertahankan agama Islam dan penganutnya, dan menzahirkan syiar-syiarnya, dan itu dengan jiwa dan harta.\n\nIbn Mas'ud, semoga Allah meredhainya, berkata: Baginda memberitahuku tentang amalan-amalan ini; Jika aku berkata kepadanya: Kemudian apa? nescaya baginda menambahkan untukku.",
+   "backSentences": [
+    "He was asked «النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله»?",
+    "So he said: The obligatory prayer at its time that the Lawgiver has set,",
+    "then being dutiful to the parents, by doing good to them, fulfilling their right and leaving disobedience to them,",
+    "then striving in the way of Allah, to raise the word of Allah Azza wa Jalla, defend the religion of Islam and its people, and make its rites manifest, and that is with self and wealth.",
+    "Ibn Mas'ud, may Allah be pleased with him, said: He told me about these deeds;",
+    "If I had said to him: Then what?",
+    "he would have given me more."
+   ],
+   "backTranslation": "He was asked «النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله»? So he said: The obligatory prayer at its time that the Lawgiver has set, then being dutiful to the parents, by doing good to them, fulfilling their right and leaving disobedience to them, then striving in the way of Allah, to raise the word of Allah Azza wa Jalla, defend the religion of Islam and its people, and make its rites manifest, and that is with self and wealth. Ibn Mas'ud, may Allah be pleased with him, said: He told me about these deeds; If I had said to him: Then what? he would have given me more.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.islam",
+    "s.ra",
+    "s.salah"
+   ],
+   "keptArabic": [
+    "النبيُّ صلى الله عليه وسلم: أيُّ العمل أحب إلى الله"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3365:benefits",
+   "hadith": "3365",
+   "field": "benefits",
+   "ar": [
+    "تَفَاضُل الأعمال فيما بينها بحسب محبة الله لها.",
+    "حثُّ المسلم على الحرص على الأعمال الأفضل فالأفضل.",
+    "تَتَفاوَتُ إجاباتُ النبيِّ صلى الله عليه وسلم عن أفضل الأعمال بحسب اختلاف الأشخاص وأحوالهم، وما هو أكثر نفعًا لكل واحد منهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3365",
+   "sentences": [
+    "Amalan-amalan berbeza keutamaannya antara satu sama lain menurut kecintaan Allah terhadapnya.",
+    "Galakan kepada seorang Muslim supaya bersungguh-sungguh melakukan amalan yang lebih utama, kemudian yang lebih utama.",
+    "Jawapan Nabi ﷺ tentang amalan yang paling utama berbeza-beza menurut perbezaan orang dan keadaan mereka, dan apa yang lebih bermanfaat bagi setiap seorang daripada mereka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Amalan-amalan berbeza keutamaannya antara satu sama lain menurut kecintaan Allah terhadapnya.",
+    "Galakan kepada seorang Muslim supaya bersungguh-sungguh melakukan amalan yang lebih utama, kemudian yang lebih utama.",
+    "Jawapan Nabi ﷺ tentang amalan yang paling utama berbeza-beza menurut perbezaan orang dan keadaan mereka, dan apa yang lebih bermanfaat bagi setiap seorang daripada mereka."
+   ],
+   "backSentences": [
+    "Deeds differ in excellence among themselves according to Allah's love for them.",
+    "Encouraging the Muslim to be keen on the more excellent deeds, then the more excellent.",
+    "The Prophet's ﷺ answers about the most excellent deeds vary according to the difference of persons and their conditions, and what is more beneficial for each one of them."
+   ],
+   "backTranslation": "Deeds differ in excellence among themselves according to Allah's love for them. Encouraging the Muslim to be keen on the more excellent deeds, then the more excellent. The Prophet's ﷺ answers about the most excellent deeds vary according to the difference of persons and their conditions, and what is more beneficial for each one of them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Muʿazah al-ʿAdawiyyah bertanya kepada Ummul Mukminin Aisyah, semoga Allah meredhainya, lalu berkata: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Maka Aisyah berkata kepadanya: Adakah engkau daripada golongan Khawarij Haruriyyah yang banyak mengemukakan soalan kerana mencari-cari kesulitan dan bersikap keras?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» haid bersama Nabi ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Muʿazah al-ʿAdawiyyah bertanya kepada Ummul Mukminin Aisyah, semoga Allah meredhainya, lalu berkata: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»\n\nMaka Aisyah berkata kepadanya: Adakah engkau daripada golongan Khawarij Haruriyyah yang banyak mengemukakan soalan kerana mencari-cari kesulitan dan bersikap keras?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» haid bersama Nabi ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Mu'adhah al-'Adawiyyah asked the Mother of the Believers Aisha, may Allah be pleased with her, and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "So Aisha said to her: Are you one of the Khawarij Haruriyyah who ask many questions out of seeking difficulty and being harsh?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Mu'adhah al-'Adawiyyah asked the Mother of the Believers Aisha, may Allah be pleased with her, and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» So Aisha said to her: Are you one of the Khawarij Haruriyyah who ask many questions out of seeking difficulty and being harsh? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Menegur setiap orang yang bertanya soalan yang berdolak-dalih dan bertujuan berbalah.",
+    "Haruriyyah dinisbahkan kepada sebuah pekan berhampiran Kufah yang bernama \"Harura\": sekumpulan daripada Khawarij. Aisyah menyamakan wanita itu dengan mereka kerana sikap keras mereka dalam urusan mereka, banyaknya soalan mereka dan sikap mereka yang menyusahkan dengannya.",
+    "Penjelasan guru kepada sesiapa yang memintanya untuk belajar dan mencari petunjuk.",
+    "Menjawab dengan nas adalah lebih utama;",
+    "kerana Aisyah, semoga Allah meredhainya, tidak menyentuh makna yang ditanya oleh wanita yang bertanya itu;",
+    "dan itu kerana menjawab dengan nas lebih tegas dalam memutuskan bantahan.",
+    "Menyerah kepada hukum Allah dan Rasul-Nya ﷺ walaupun hamba tidak mengetahui hikmahnya.",
+    "An-Nawawi berkata: Makna kata-kata Aisyah, semoga Allah meredhainya, ialah sekumpulan Khawarij mewajibkan wanita haid mengqada solat yang terlepas pada masa haid, dan itu menyalahi ijmak kaum Muslimin. Soalan yang diajukan oleh Aisyah ini ialah soalan penolakan, iaitu: Ini ialah cara Haruriyyah, dan seburuk-buruk cara."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "Menegur setiap orang yang bertanya soalan yang berdolak-dalih dan bertujuan berbalah.",
+    "Haruriyyah dinisbahkan kepada sebuah pekan berhampiran Kufah yang bernama \"Harura\": sekumpulan daripada Khawarij. Aisyah menyamakan wanita itu dengan mereka kerana sikap keras mereka dalam urusan mereka, banyaknya soalan mereka dan sikap mereka yang menyusahkan dengannya.",
+    "Penjelasan guru kepada sesiapa yang memintanya untuk belajar dan mencari petunjuk.",
+    "Menjawab dengan nas adalah lebih utama; kerana Aisyah, semoga Allah meredhainya, tidak menyentuh makna yang ditanya oleh wanita yang bertanya itu; dan itu kerana menjawab dengan nas lebih tegas dalam memutuskan bantahan.",
+    "Menyerah kepada hukum Allah dan Rasul-Nya ﷺ walaupun hamba tidak mengetahui hikmahnya.",
+    "An-Nawawi berkata: Makna kata-kata Aisyah, semoga Allah meredhainya, ialah sekumpulan Khawarij mewajibkan wanita haid mengqada solat yang terlepas pada masa haid, dan itu menyalahi ijmak kaum Muslimin. Soalan yang diajukan oleh Aisyah ini ialah soalan penolakan, iaitu: Ini ialah cara Haruriyyah, dan seburuk-buruk cara."
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question of evasion and aimed at disputation.",
+    "The Haruriyyah are attributed to a town near Kufa called \"Harura\": a group of the Khawarij. Aisha likened the woman to them because of their harshness in their affair, the abundance of their questions and their troublesome manner with them.",
+    "The teacher's explanation to whoever asks him for the sake of learning and seeking guidance.",
+    "Answering with the text is more fitting;",
+    "because Aisha, may Allah be pleased with her, did not touch on the meaning the woman who asked had asked about;",
+    "and that is because answering with the text is firmer in cutting off objection.",
+    "Submission to the ruling of Allah and His Messenger ﷺ even if the servant does not know the wisdom.",
+    "An-Nawawi said: The meaning of Aisha's words, may Allah be pleased with her, is that a group of the Khawarij make it obligatory on the menstruating woman to make up the prayer missed during the time of menstruation, and that goes against the consensus of the Muslims. This question that Aisha asked is a question of rejection, that is: This is the way of the Haruriyyah, and what an evil way."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question of evasion and aimed at disputation. The Haruriyyah are attributed to a town near Kufa called \"Harura\": a group of the Khawarij. Aisha likened the woman to them because of their harshness in their affair, the abundance of their questions and their troublesome manner with them. The teacher's explanation to whoever asks him for the sake of learning and seeking guidance. Answering with the text is more fitting; because Aisha, may Allah be pleased with her, did not touch on the meaning the woman who asked had asked about; and that is because answering with the text is firmer in cutting off objection. Submission to the ruling of Allah and His Messenger ﷺ even if the servant does not know the wisdom. An-Nawawi said: The meaning of Aisha's words, may Allah be pleased with her, is that a group of the Khawarij make it obligatory on the menstruating woman to make up the prayer missed during the time of menstruation, and that goes against the consensus of the Muslims. This question that Aisha asked is a question of rejection, that is: This is the way of the Haruriyyah, and what an evil way.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3461:sharh",
+   "hadith": "3461",
+   "field": "sharh",
+   "ar": "بَعَثَ النبيُّ صلى الله عليه وسلم عَمّارَ بن ياسر رضي الله عنه في سَفَرٍ لبعض حاجاته، فأصابته جنابة بجماع أو نزول المني بشهوة، فلم يجد الماء ليغتسل منه، \nوكان لا يعلم حكم التيمم للجنابة، وإنما يعلم حكمَه للحدث الأصغر، \nفاجتهد وظَنّ أنه كما يَمسح بالتراب الذي على وجه الأرض بعض أعضاء الوضوء عن الحدث الأصغر، فلابد أن يكون التيمم من الجنابة بتعميم البدن بالتراب؛ قياسًا على الماء، فَتَقَلَّبَ في التراب حتى عَمَّم البدنَ وصَلَّى، \nفلما جاء إلى النبيِّ صلى الله عليه وسلم، ذَكَرَ له ذلك؛ ليرى هل هو على صواب أو لا؟ \nفَبَيَّنَ له النبيُّ صلى الله عليه وسلم كيفيةَ التَّطَهُّر مِن الحَدَثَين الأصغر كالبول، والأكبر كالجنابة: وهو أن يضرب بيديه على التراب ضربة واحدة، ثم يمسح الشمال على اليمين، وظاهر كفيه ووجهه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3461",
+   "sentences": [
+    "Nabi ﷺ mengutus Ammar bin Yasir, semoga Allah meredhainya, dalam suatu perjalanan untuk sebahagian keperluannya, lalu dia ditimpa janabah kerana bersetubuh atau keluar mani dengan syahwat, tetapi dia tidak mendapati air untuk mandi,",
+    "dan dia tidak mengetahui hukum tayamum (bersuci dengan tanah) bagi janabah, dia hanya mengetahui hukumnya bagi hadas kecil,",
+    "maka dia berijtihad dan menyangka bahawa sebagaimana dia menyapu dengan tanah yang ada di permukaan bumi sebahagian anggota wuduk bagi hadas kecil, maka tayamum daripada janabah mestilah dengan meratakan tanah pada seluruh badan;",
+    "dengan mengqiaskan kepada air (qiyas), lalu dia berguling-guling di atas tanah sehingga meratakan badannya dan dia solat,",
+    "Apabila dia datang kepada Nabi ﷺ, dia menyebut hal itu kepada baginda;",
+    "untuk melihat adakah dia betul atau tidak.",
+    "Maka Nabi ﷺ menjelaskan kepadanya cara bersuci daripada dua hadas: yang kecil seperti kencing, dan yang besar seperti janabah: iaitu dia menepuk tanah dengan kedua tangannya sekali tepukan, kemudian menyapu «الشمال على اليمين، وظاهر كفيه ووجهه»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    6
+   ],
+   "text": "Nabi ﷺ mengutus Ammar bin Yasir, semoga Allah meredhainya, dalam suatu perjalanan untuk sebahagian keperluannya, lalu dia ditimpa janabah kerana bersetubuh atau keluar mani dengan syahwat, tetapi dia tidak mendapati air untuk mandi,\n\ndan dia tidak mengetahui hukum tayamum (bersuci dengan tanah) bagi janabah, dia hanya mengetahui hukumnya bagi hadas kecil,\n\nmaka dia berijtihad dan menyangka bahawa sebagaimana dia menyapu dengan tanah yang ada di permukaan bumi sebahagian anggota wuduk bagi hadas kecil, maka tayamum daripada janabah mestilah dengan meratakan tanah pada seluruh badan; dengan mengqiaskan kepada air (qiyas), lalu dia berguling-guling di atas tanah sehingga meratakan badannya dan dia solat,\n\nApabila dia datang kepada Nabi ﷺ, dia menyebut hal itu kepada baginda; untuk melihat adakah dia betul atau tidak.\n\nMaka Nabi ﷺ menjelaskan kepadanya cara bersuci daripada dua hadas: yang kecil seperti kencing, dan yang besar seperti janabah: iaitu dia menepuk tanah dengan kedua tangannya sekali tepukan, kemudian menyapu «الشمال على اليمين، وظاهر كفيه ووجهه».",
+   "backSentences": [
+    "The Prophet ﷺ sent Ammar ibn Yasir, may Allah be pleased with him, on a journey for some of his needs, and he was afflicted with major impurity through intercourse or the emission of semen with desire, but he did not find water to wash with,",
+    "and he did not know the ruling of tayammum (purifying with earth) for major impurity, he only knew its ruling for minor impurity,",
+    "so he reasoned and thought that just as he wipes with the earth on the surface of the ground some of the limbs of ablution for minor impurity, then tayammum from major impurity must be by spreading earth over the whole body;",
+    "by analogy with water (qiyas), so he rolled in the earth until he covered the body and he prayed,",
+    "When he came to the Prophet ﷺ, he mentioned that to him;",
+    "to see whether he was right or not.",
+    "So the Prophet ﷺ explained to him the manner of purifying from the two impurities: the minor like urine, and the major like janabah: which is that he strikes the earth with his hands one strike, then wipes «الشمال على اليمين، وظاهر كفيه ووجهه»."
+   ],
+   "backTranslation": "The Prophet ﷺ sent Ammar ibn Yasir, may Allah be pleased with him, on a journey for some of his needs, and he was afflicted with major impurity through intercourse or the emission of semen with desire, but he did not find water to wash with, and he did not know the ruling of tayammum (purifying with earth) for major impurity, he only knew its ruling for minor impurity, so he reasoned and thought that just as he wipes with the earth on the surface of the ground some of the limbs of ablution for minor impurity, then tayammum from major impurity must be by spreading earth over the whole body; by analogy with water (qiyas), so he rolled in the earth until he covered the body and he prayed, When he came to the Prophet ﷺ, he mentioned that to him; to see whether he was right or not. So the Prophet ﷺ explained to him the manner of purifying from the two impurities: the minor like urine, and the major like janabah: which is that he strikes the earth with his hands one strike, then wipes «الشمال على اليمين، وظاهر كفيه ووجهه».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "الشمال على اليمين، وظاهر كفيه ووجهه"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3461:benefits",
+   "hadith": "3461",
+   "field": "benefits",
+   "ar": [
+    "وجوب طلب الماء قبل التيمم.",
+    "مشروعية التيمم لمن عليه جنابة ولم يجد الماء.",
+    "التيمم للحدث الأكبر، كالتيمم للحدث الأصغر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3461",
+   "sentences": [
+    "Kewajipan mencari air sebelum bertayamum.",
+    "Disyariatkan tayamum bagi orang yang berjanabah dan tidak mendapati air.",
+    "Tayamum bagi hadas besar sama seperti tayamum bagi hadas kecil."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kewajipan mencari air sebelum bertayamum.",
+    "Disyariatkan tayamum bagi orang yang berjanabah dan tidak mendapati air.",
+    "Tayamum bagi hadas besar sama seperti tayamum bagi hadas kecil."
+   ],
+   "backSentences": [
+    "The obligation of seeking water before tayammum.",
+    "The lawfulness of tayammum for one in major impurity who does not find water.",
+    "Tayammum for major impurity is like tayammum for minor impurity."
+   ],
+   "backTranslation": "The obligation of seeking water before tayammum. The lawfulness of tayammum for one in major impurity who does not find water. Tayammum for major impurity is like tayammum for minor impurity.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3700:sharh",
+   "hadith": "3700",
+   "field": "sharh",
+   "ar": "جاء رجلٌ من أهل نَجْدٍ إلى النبي صلى الله عليه وسلم وكان شعره مُنْتَفِشًا، وصوته مرتفعًا، ولا يُفقه ما يقول، حتى اقترب من النبي صلى الله عليه وسلم، فسأل عن فرائض الإسلام؟ \n\nفبدأ النبيُّ صلى الله عليه وسلم بالصلاة، وأخبره أنَّ الله قد افترض عليه خمسَ صلوات في كل يوم وليلة.\n\nفقال: هل يلزمني شيء من الصلوات غير هذه الخَمس؟ \n\nفقال: لا، إلا إذا تطوَّعت من صلوات النوافل. \n\nثم قال صلى الله عليه وسلم: ومما أوجبه الله عليك صوم شهر رمضان.\n\nفقال الرجل: هل يلزمني شيء من الصيام غير صوم رمضان؟ \n\nفقال: لا، إلا أن تتطوّع بصوم. \n\nثم ذكر له صلى الله عليه وسلم الزكاة.\n\nفقال الرجل: هل يلزمني شيء من الصدقات بعد زكاة الفرض؟ \n\nقال: لا، إلا أن تتطوّع. \n\nوبعد أن سمع الرجل من النبي صلى الله عليه وسلم هذه الفرائض ولّى مدبرًا وأقسم بالله تعالى أنه سيلتزم بها من غير زيادة ولا نقصان، فقال صلى الله عليه وسلم على إثر ذلك: إذا صَدَقَ الرجل على ما حَلفَ عليه فإنه يكون من المُفلحين.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3700",
+   "sentences": [
+    "Seorang lelaki daripada penduduk Najd datang kepada Nabi ﷺ, rambutnya kusut, suaranya tinggi, dan apa yang dikatakannya tidak difahami, sehingga dia menghampiri Nabi ﷺ, lalu bertanya tentang kefarduan-kefarduan Islam?",
+    "Maka Nabi ﷺ memulakan dengan solat, dan memberitahunya bahawa Allah telah memfardukan ke atasnya lima solat pada setiap siang dan malam.",
+    "Dia berkata: Adakah wajib ke atasku sesuatu daripada solat selain lima ini?",
+    "Baginda bersabda: Tidak, kecuali jika engkau melakukan solat-solat sunat secara sukarela.",
+    "Kemudian baginda ﷺ bersabda: Dan antara yang Allah wajibkan ke atasmu ialah puasa bulan Ramadan.",
+    "Lelaki itu berkata: Adakah wajib ke atasku sesuatu daripada puasa selain puasa Ramadan?",
+    "Baginda bersabda: Tidak, kecuali jika engkau berpuasa secara sukarela.",
+    "Kemudian baginda ﷺ menyebut zakat kepadanya.",
+    "Lelaki itu berkata: Adakah wajib ke atasku sesuatu daripada sedekah selepas zakat fardu?",
+    "Baginda bersabda: Tidak, kecuali jika sukarela.",
+    "Selepas lelaki itu mendengar daripada Nabi ﷺ kefarduan-kefarduan ini, dia berpaling pergi dan bersumpah dengan Allah Taala bahawa dia akan melaksanakannya tanpa menambah dan tanpa mengurangi, maka baginda ﷺ bersabda selepas itu: Jika lelaki itu benar dengan apa yang dia bersumpah ke atasnya, maka dia termasuk orang-orang yang beruntung."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Seorang lelaki daripada penduduk Najd datang kepada Nabi ﷺ, rambutnya kusut, suaranya tinggi, dan apa yang dikatakannya tidak difahami, sehingga dia menghampiri Nabi ﷺ, lalu bertanya tentang kefarduan-kefarduan Islam?\n\nMaka Nabi ﷺ memulakan dengan solat, dan memberitahunya bahawa Allah telah memfardukan ke atasnya lima solat pada setiap siang dan malam.\n\nDia berkata: Adakah wajib ke atasku sesuatu daripada solat selain lima ini?\n\nBaginda bersabda: Tidak, kecuali jika engkau melakukan solat-solat sunat secara sukarela.\n\nKemudian baginda ﷺ bersabda: Dan antara yang Allah wajibkan ke atasmu ialah puasa bulan Ramadan.\n\nLelaki itu berkata: Adakah wajib ke atasku sesuatu daripada puasa selain puasa Ramadan?\n\nBaginda bersabda: Tidak, kecuali jika engkau berpuasa secara sukarela.\n\nKemudian baginda ﷺ menyebut zakat kepadanya.\n\nLelaki itu berkata: Adakah wajib ke atasku sesuatu daripada sedekah selepas zakat fardu?\n\nBaginda bersabda: Tidak, kecuali jika sukarela.\n\nSelepas lelaki itu mendengar daripada Nabi ﷺ kefarduan-kefarduan ini, dia berpaling pergi dan bersumpah dengan Allah Taala bahawa dia akan melaksanakannya tanpa menambah dan tanpa mengurangi, maka baginda ﷺ bersabda selepas itu: Jika lelaki itu benar dengan apa yang dia bersumpah ke atasnya, maka dia termasuk orang-orang yang beruntung.",
+   "backSentences": [
+    "A man from the people of Najd came to the Prophet ﷺ, his hair dishevelled, his voice raised, and what he said was not understood, until he came near the Prophet ﷺ, and asked about the obligations of Islam?",
+    "So the Prophet ﷺ began with prayer, and told him that Allah has made obligatory upon him five prayers every day and night.",
+    "He said: Is anything of prayers other than these five obligatory upon me?",
+    "He said: No, unless you volunteer with supererogatory prayers.",
+    "Then he ﷺ said: And among what Allah has made obligatory upon you is fasting the month of Ramadan.",
+    "The man said: Is anything of fasting other than the fast of Ramadan obligatory upon me?",
+    "He said: No, unless you volunteer with fasting.",
+    "Then he ﷺ mentioned zakat to him.",
+    "The man said: Is anything of charity after the obligatory zakat obligatory upon me?",
+    "He said: No, unless voluntary.",
+    "After the man heard these obligations from the Prophet ﷺ, he turned away and swore by Allah the Exalted that he would keep to them without addition and without decrease, so he ﷺ said after that: If the man is truthful in what he swore to, then he is among the successful."
+   ],
+   "backTranslation": "A man from the people of Najd came to the Prophet ﷺ, his hair dishevelled, his voice raised, and what he said was not understood, until he came near the Prophet ﷺ, and asked about the obligations of Islam? So the Prophet ﷺ began with prayer, and told him that Allah has made obligatory upon him five prayers every day and night. He said: Is anything of prayers other than these five obligatory upon me? He said: No, unless you volunteer with supererogatory prayers. Then he ﷺ said: And among what Allah has made obligatory upon you is fasting the month of Ramadan. The man said: Is anything of fasting other than the fast of Ramadan obligatory upon me? He said: No, unless you volunteer with fasting. Then he ﷺ mentioned zakat to him. The man said: Is anything of charity after the obligatory zakat obligatory upon me? He said: No, unless voluntary. After the man heard these obligations from the Prophet ﷺ, he turned away and swore by Allah the Exalted that he would keep to them without addition and without decrease, so he ﷺ said after that: If the man is truthful in what he swore to, then he is among the successful.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3700:benefits",
+   "hadith": "3700",
+   "field": "benefits",
+   "ar": [
+    "سماحةُ الشريعة الإسلامية وتيسيرها على المكلفين.",
+    "حسن معاملته صلى الله عليه وسلم لهذا الرجل، فقد مَكَّنَه من الاقتراب منه وسؤاله.",
+    "البدء في الدعوة إلى الله تعالى بالأهم فالأهم.",
+    "الإسلام عقيدة وعمل، فلا ينفع عمل من غير إيمان، ولا ينفع إيمان من غير عمل.",
+    "أهمية هذه الأعمال وأنها من أركان الإسلام.",
+    "صلاة الجمعة داخلة في الصلوات الخمس الواجبة؛ لأنها بدلًا عن صلاة ظهر يوم الجمعة لمن وجبت عليه.",
+    "بدأ النبيُّ صلى الله عليه وسلم تعليمه بآكد فرائض الإسلام وهي أركانه بعد الشهادتين؛ لأنه كان مسلمًا، ولم يذكر الحج؛ لأنه قبل فرضهِ، أو لأنه لم يأتِ وقته.",
+    "الإنسان إذا اقتصر على الواجب في الشرع فإنه مُفلح، ولكن لا يعني هذا أنه لا يُسن أن يأتي بالتطوع؛ لأن التطوع تكمل به الفرائض يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3700",
+   "sentences": [
+    "Kemudahan dan kelonggaran syariat Islam bagi orang yang dibebani syariat (mukalaf).",
+    "Baiknya layanan baginda ﷺ terhadap lelaki ini, kerana baginda membolehkannya mendekati baginda dan bertanya.",
+    "Memulakan dakwah kepada Allah Taala dengan yang terpenting kemudian yang penting.",
+    "Islam ialah akidah dan amalan, maka tiada manfaat amalan tanpa iman, dan tiada manfaat iman tanpa amalan.",
+    "Pentingnya amalan-amalan ini dan bahawa ia termasuk rukun Islam.",
+    "Solat Jumaat termasuk dalam lima solat yang wajib;",
+    "kerana ia menggantikan solat Zohor pada hari Jumaat bagi sesiapa yang wajib ke atasnya.",
+    "Nabi ﷺ memulakan pengajarannya dengan kefarduan Islam yang paling dituntut, iaitu rukun-rukunnya selepas dua kalimah syahadah;",
+    "kerana dia sudah seorang Muslim, dan baginda tidak menyebut haji;",
+    "kerana ia sebelum difardukan, atau kerana waktunya belum tiba.",
+    "Seseorang yang memadai dengan yang wajib dalam syarak maka dia beruntung, tetapi ini tidak bermakna tidak disunatkan baginya melakukan amalan sukarela;",
+    "kerana amalan sukarela menyempurnakan amalan fardu pada Hari Kiamat."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10
+   ],
+   "text": [
+    "Kemudahan dan kelonggaran syariat Islam bagi orang yang dibebani syariat (mukalaf).",
+    "Baiknya layanan baginda ﷺ terhadap lelaki ini, kerana baginda membolehkannya mendekati baginda dan bertanya.",
+    "Memulakan dakwah kepada Allah Taala dengan yang terpenting kemudian yang penting.",
+    "Islam ialah akidah dan amalan, maka tiada manfaat amalan tanpa iman, dan tiada manfaat iman tanpa amalan.",
+    "Pentingnya amalan-amalan ini dan bahawa ia termasuk rukun Islam.",
+    "Solat Jumaat termasuk dalam lima solat yang wajib; kerana ia menggantikan solat Zohor pada hari Jumaat bagi sesiapa yang wajib ke atasnya.",
+    "Nabi ﷺ memulakan pengajarannya dengan kefarduan Islam yang paling dituntut, iaitu rukun-rukunnya selepas dua kalimah syahadah; kerana dia sudah seorang Muslim, dan baginda tidak menyebut haji; kerana ia sebelum difardukan, atau kerana waktunya belum tiba.",
+    "Seseorang yang memadai dengan yang wajib dalam syarak maka dia beruntung, tetapi ini tidak bermakna tidak disunatkan baginya melakukan amalan sukarela; kerana amalan sukarela menyempurnakan amalan fardu pada Hari Kiamat."
+   ],
+   "backSentences": [
+    "The tolerance of the Islamic law and its ease for those under obligation (mukallaf).",
+    "The goodness of his ﷺ treatment of this man, as he allowed him to come near him and ask.",
+    "Beginning the call to Allah the Exalted with the most important, then the important.",
+    "Islam is belief and action, so action without faith does not benefit, and faith without action does not benefit.",
+    "The importance of these deeds and that they are among the pillars of Islam.",
+    "The Friday prayer is included in the five obligatory prayers;",
+    "because it replaces the noon prayer on Friday for whoever it is obligatory upon.",
+    "The Prophet ﷺ began his teaching with the most emphasised obligations of Islam, which are its pillars after the two testimonies;",
+    "because he was already a Muslim, and he did not mention the pilgrimage;",
+    "because it was before its obligation, or because its time had not come.",
+    "A person who limits himself to what is obligatory in the law is successful, but this does not mean it is not recommended for him to do voluntary deeds;",
+    "because the voluntary deed completes the obligations on the Day of Resurrection."
+   ],
+   "backTranslation": "The tolerance of the Islamic law and its ease for those under obligation (mukallaf). The goodness of his ﷺ treatment of this man, as he allowed him to come near him and ask. Beginning the call to Allah the Exalted with the most important, then the important. Islam is belief and action, so action without faith does not benefit, and faith without action does not benefit. The importance of these deeds and that they are among the pillars of Islam. The Friday prayer is included in the five obligatory prayers; because it replaces the noon prayer on Friday for whoever it is obligatory upon. The Prophet ﷺ began his teaching with the most emphasised obligations of Islam, which are its pillars after the two testimonies; because he was already a Muslim, and he did not mention the pilgrimage; because it was before its obligation, or because its time had not come. A person who limits himself to what is obligatory in the law is successful, but this does not mean it is not recommended for him to do voluntary deeds; because the voluntary deed completes the obligations on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.islam",
+    "s.nabi",
+    "s.qiyamah",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Seorang lelaki datang kepada Nabi ﷺ bertanya tentang sedekah yang paling utama, maka baginda bersabda kepadanya: Engkau bersedekah ketika engkau sihat badan lagi kedekut, takut miskin jika hidupmu panjang, dan mengharap kekayaan;",
+    "dan janganlah engkau melewatkan sedekah sehingga apabila datang kematian kepadamu dan engkau tahu bahawa engkau akan keluar dari dunia, engkau berkata untuk si fulan sekian harta sebagai sedekah atau wasiat, dan untuk si fulan sekian harta sebagai sedekah atau wasiat;",
+    "sedangkan harta itu telah menjadi milik orang lain yang mewarisimu."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Seorang lelaki datang kepada Nabi ﷺ bertanya tentang sedekah yang paling utama, maka baginda bersabda kepadanya: Engkau bersedekah ketika engkau sihat badan lagi kedekut, takut miskin jika hidupmu panjang, dan mengharap kekayaan; dan janganlah engkau melewatkan sedekah sehingga apabila datang kematian kepadamu dan engkau tahu bahawa engkau akan keluar dari dunia, engkau berkata untuk si fulan sekian harta sebagai sedekah atau wasiat, dan untuk si fulan sekian harta sebagai sedekah atau wasiat; sedangkan harta itu telah menjadi milik orang lain yang mewarisimu.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ asking about the best charity, so he said to him: That you give charity while you are healthy in body and stingy, fearing poverty if your life is long, and hoping for wealth;",
+    "and do not delay charity until, when death comes to you and you know that you are leaving the world, you say to so-and-so such an amount of money as charity or bequest, and to so-and-so such an amount of money as charity or bequest;",
+    "while the money had become that of another who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ asking about the best charity, so he said to him: That you give charity while you are healthy in body and stingy, fearing poverty if your life is long, and hoping for wealth; and do not delay charity until, when death comes to you and you know that you are leaving the world, you say to so-and-so such an amount of money as charity or bequest, and to so-and-so such an amount of money as charity or bequest; while the money had become that of another who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Sedekah ketika sihat lebih utama daripada sedekah ketika sakit;",
+    "kerana sifat kedekut menguasai manusia ketika sihat, maka apabila dia bermurah hati dengannya dan bersedekah, itu menunjukkan kebenaran niatnya dan besarnya cintanya kepada Allah Taala.",
+    "Galakan untuk bersegera kepada kebaikan, dan menunaikan sedekah sebelum tanda-tanda kematian menimpa manusia."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Sedekah ketika sihat lebih utama daripada sedekah ketika sakit; kerana sifat kedekut menguasai manusia ketika sihat, maka apabila dia bermurah hati dengannya dan bersedekah, itu menunjukkan kebenaran niatnya dan besarnya cintanya kepada Allah Taala.",
+    "Galakan untuk bersegera kepada kebaikan, dan menunaikan sedekah sebelum tanda-tanda kematian menimpa manusia."
+   ],
+   "backSentences": [
+    "Charity when healthy is better than charity when ill;",
+    "because stinginess dominates a person when healthy, so when he is generous with it and gives charity, that shows the truth of his intention and the greatness of his love for Allah the Exalted.",
+    "Encouragement to hasten to good deeds, and to give charity before the signs of death befall a person."
+   ],
+   "backTranslation": "Charity when healthy is better than charity when ill; because stinginess dominates a person when healthy, so when he is generous with it and gives charity, that shows the truth of his intention and the greatness of his love for Allah the Exalted. Encouragement to hasten to good deeds, and to give charity before the signs of death befall a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:sharh",
+   "hadith": "4302",
+   "field": "sharh",
+   "ar": "يأمر النبي صلى الله عليه وسلم بثلاثة أمور:\n\nالأول: تقوى الله وذلك بفعل الواجبات، وترك المحرمات، في كل مكان وزمان وحال، في السر والعلانية، وفي العافية والبلاء وغير ذلك.\n\nالثاني: إذا وقعت في سيئة، فافعل بعدها حسنة من صلاة وصدقة وبر وصلة وتوبة وغير ذلك، فإن ذلك يمحو السيئة. \n\nالثالث: عامل الناس بأخلاق حسنة، مِنْ تبسم في وجوههم، ورفق ولين وبذل معروف وكف أذى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "Nabi ﷺ memerintahkan tiga perkara:",
+    "Pertama: bertakwa kepada Allah, iaitu dengan melaksanakan kewajipan dan meninggalkan perkara yang haram, di setiap tempat, masa dan keadaan, secara sembunyi dan terang-terangan, ketika sejahtera dan ketika diuji, dan selain itu.",
+    "Kedua: apabila engkau terjerumus ke dalam suatu kejahatan, maka lakukanlah selepasnya suatu kebaikan seperti solat, sedekah, perbuatan baik, menyambung silaturahim, taubat dan selain itu, kerana yang demikian itu menghapuskan kejahatan.",
+    "Ketiga: bergaullah dengan manusia dengan akhlak yang baik, daripada tersenyum di hadapan mereka, kelembutan, sikap lemah-lembut, memberi kebaikan dan menahan gangguan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": "Nabi ﷺ memerintahkan tiga perkara:\n\nPertama: bertakwa kepada Allah, iaitu dengan melaksanakan kewajipan dan meninggalkan perkara yang haram, di setiap tempat, masa dan keadaan, secara sembunyi dan terang-terangan, ketika sejahtera dan ketika diuji, dan selain itu.\n\nKedua: apabila engkau terjerumus ke dalam suatu kejahatan, maka lakukanlah selepasnya suatu kebaikan seperti solat, sedekah, perbuatan baik, menyambung silaturahim, taubat dan selain itu, kerana yang demikian itu menghapuskan kejahatan.\n\nKetiga: bergaullah dengan manusia dengan akhlak yang baik, daripada tersenyum di hadapan mereka, kelembutan, sikap lemah-lembut, memberi kebaikan dan menahan gangguan.",
+   "backSentences": [
+    "The Prophet ﷺ commands three things:",
+    "First: being mindful of Allah, that is by doing the obligations and leaving the forbidden things, in every place, time and state, in secret and in public, in well-being and in trial, and other than that.",
+    "Second: if you fall into an evil deed, then do after it a good deed such as prayer, charity, a good act, keeping family ties, repentance and other than that, for that wipes out the evil deed.",
+    "Third: deal with people with good character, from smiling before them, gentleness, mildness, giving good and withholding harm."
+   ],
+   "backTranslation": "The Prophet ﷺ commands three things: First: being mindful of Allah, that is by doing the obligations and leaving the forbidden things, in every place, time and state, in secret and in public, in well-being and in trial, and other than that. Second: if you fall into an evil deed, then do after it a good deed such as prayer, charity, a good act, keeping family ties, repentance and other than that, for that wipes out the evil deed. Third: deal with people with good character, from smiling before them, gentleness, mildness, giving good and withholding harm.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4302:benefits",
+   "hadith": "4302",
+   "field": "benefits",
+   "ar": [
+    "فضل الله عزّ وجل على العباد في رحمته ومغفرته وعفوه.",
+    "اشتمل الحديث على الحقوق الثالثة: حق الله بالتقوى، وحق النفس بفعل الحسنات بعد السيئات، وحق الناس بالمعاملة بالأخلاق الحسنة.",
+    "الترغيب في فعل الحسنات بعد السيئات، وحسن الخلق من خصال التقوى، وإنما أفرد بالذكر للحاجة إلى بيانها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4302",
+   "sentences": [
+    "Kurnia Allah Azza wa Jalla kepada hamba-hamba-Nya dalam rahmat-Nya, keampunan-Nya dan kemaafan-Nya.",
+    "Hadis ini merangkumi tiga hak: hak Allah dengan ketakwaan, hak diri dengan melakukan kebaikan selepas kejahatan, dan hak manusia dengan bergaul menggunakan akhlak yang baik.",
+    "Galakan melakukan kebaikan selepas kejahatan; dan akhlak yang baik termasuk dalam sifat-sifat takwa, tetapi ia disebut secara tersendiri kerana perlunya menjelaskannya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kurnia Allah Azza wa Jalla kepada hamba-hamba-Nya dalam rahmat-Nya, keampunan-Nya dan kemaafan-Nya.",
+    "Hadis ini merangkumi tiga hak: hak Allah dengan ketakwaan, hak diri dengan melakukan kebaikan selepas kejahatan, dan hak manusia dengan bergaul menggunakan akhlak yang baik.",
+    "Galakan melakukan kebaikan selepas kejahatan; dan akhlak yang baik termasuk dalam sifat-sifat takwa, tetapi ia disebut secara tersendiri kerana perlunya menjelaskannya."
+   ],
+   "backSentences": [
+    "The bounty of Allah Azza wa Jalla upon the servants in His mercy, His forgiveness and His pardon.",
+    "The hadith comprises three rights: the right of Allah through mindfulness of Him, the right of the self through doing good after evil deeds, and the right of people through dealing with them using good character.",
+    "Encouragement to do good deeds after evil deeds; and good character is among the qualities of mindfulness of Allah, but it was mentioned separately because of the need to explain it."
+   ],
+   "backTranslation": "The bounty of Allah Azza wa Jalla upon the servants in His mercy, His forgiveness and His pardon. The hadith comprises three rights: the right of Allah through mindfulness of Him, the right of the self through doing good after evil deeds, and the right of people through dealing with them using good character. Encouragement to do good deeds after evil deeds; and good character is among the qualities of mindfulness of Allah, but it was mentioned separately because of the need to explain it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.dhikr": "«الذكر» here is the mention (being mentioned), not dhikr"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4439:sharh",
+   "hadith": "4439",
+   "field": "sharh",
+   "ar": "كان الصحابة مع النبي صلى الله عليه وسلم في أحد أسفاره، ويحتمل أنها غزوة الفتح، فكان بعضهم مفطرًا، وبعضهم صائمًا، والنبي صلى الله عليه وسلم يُقر كلًّا منهم على حاله.\nفنزلوا في يوم حار ليستريحوا من عناء السفر وحر الهاجرة، فلما نزلوا في هذه الهاجرة، سقط الصائمون من الحر والظمأ، فلم يستطيعوا العمل، وقام المفطرون، فضربوا الأبنية، بنصب الخيام والأخبية، وسقوا الإبل، وخدموا إخوانهم الصائمين، فلما رأى النبي صلى الله عليه وسلم فعلهم وما قاموا به من خدمة الجيش شجعهم، وبين فضلهم وزيادة أجرهم وقال: \"ذهب المفطرون اليوم بالأجر\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Para sahabat bersama Nabi ﷺ dalam salah satu perjalanan baginda, dan kemungkinan ia ialah peperangan Pembukaan Makkah, maka sebahagian mereka tidak berpuasa dan sebahagian berpuasa, dan Nabi ﷺ mengakui setiap daripada mereka atas keadaannya.",
+    "Lalu mereka singgah pada hari yang panas untuk berehat daripada kepenatan perjalanan dan panas terik tengah hari. Apabila mereka singgah pada tengah hari yang terik ini, mereka yang berpuasa jatuh kerana panas dan dahaga, lalu tidak mampu bekerja, dan mereka yang tidak berpuasa bangun lalu mendirikan binaan dengan memasang khemah dan khemah kecil, memberi minum unta, dan berkhidmat kepada saudara-saudara mereka yang berpuasa. Apabila Nabi ﷺ melihat perbuatan mereka dan apa yang mereka lakukan daripada khidmat kepada tentera, baginda menggalakkan mereka, menjelaskan keutamaan mereka dan tambahan pahala mereka dan bersabda: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Para sahabat bersama Nabi ﷺ dalam salah satu perjalanan baginda, dan kemungkinan ia ialah peperangan Pembukaan Makkah, maka sebahagian mereka tidak berpuasa dan sebahagian berpuasa, dan Nabi ﷺ mengakui setiap daripada mereka atas keadaannya.\n\nLalu mereka singgah pada hari yang panas untuk berehat daripada kepenatan perjalanan dan panas terik tengah hari. Apabila mereka singgah pada tengah hari yang terik ini, mereka yang berpuasa jatuh kerana panas dan dahaga, lalu tidak mampu bekerja, dan mereka yang tidak berpuasa bangun lalu mendirikan binaan dengan memasang khemah dan khemah kecil, memberi minum unta, dan berkhidmat kepada saudara-saudara mereka yang berpuasa. Apabila Nabi ﷺ melihat perbuatan mereka dan apa yang mereka lakukan daripada khidmat kepada tentera, baginda menggalakkan mereka, menjelaskan keutamaan mereka dan tambahan pahala mereka dan bersabda: «ذهب المفطرون اليوم بالأجر».",
+   "backSentences": [
+    "The companions were with the Prophet ﷺ on one of his journeys, and it is possible that it was the Conquest expedition, so some of them were not fasting and some were fasting, and the Prophet ﷺ approved each of them in his condition.",
+    "So they halted on a hot day to rest from the hardship of travel and the midday heat. When they halted in this scorching noon, those fasting fell from heat and thirst, and could not work, and those not fasting got up and put up the structures by setting up tents and small tents, watered the camels, and served their fasting brothers. When the Prophet ﷺ saw what they did and the service to the army they carried out, he encouraged them, explained their virtue and their additional reward and said: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "backTranslation": "The companions were with the Prophet ﷺ on one of his journeys, and it is possible that it was the Conquest expedition, so some of them were not fasting and some were fasting, and the Prophet ﷺ approved each of them in his condition. So they halted on a hot day to rest from the hardship of travel and the midday heat. When they halted in this scorching noon, those fasting fell from heat and thirst, and could not work, and those not fasting got up and put up the structures by setting up tents and small tents, watered the camels, and served their fasting brothers. When the Prophet ﷺ saw what they did and the service to the army they carried out, he encouraged them, explained their virtue and their additional reward and said: «ذهب المفطرون اليوم بالأجر».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ذهب المفطرون اليوم بالأجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4439:benefits",
+   "hadith": "4439",
+   "field": "benefits",
+   "ar": [
+    "جواز الإفطار والصيام في السفر؛ لأن النبي -صلى الله عليه وسلم- أقر كلًّا على ما هو عليه.",
+    "ما كان عليه الصحابة -رضي الله عنهم- من رقة الحال في الدنيا، ومع ذلك لم تمنعهم رقة الحال من ارتكاب الصعاب في الجهاد في سبيل الله -تعالى-.",
+    "فضل خدمة الإخوان والأهل، وأنها من الدين ومن الرجولة التي سبقنا فيها صفوة هذه الأمة، خلافًا لفعل كثير من المترفعين المتكبرين.",
+    "أن الفطر في السفر أفضل لا سيما إذا اقترن بذلك مصلحة من التقوي على الأعداء ونحوه، فإن فائدة الصوم تلزم صاحبها، أما فائدة الإفطار في مثل ذلك اليوم فإنها تتعدى المفطر إلى غيره.",
+    "حث الإسلام على العمل وترك الكسل، فقد جعل للعامل نصيبًا كبيرًا من الأجر، وفضله على المنقطع للعبادة، وأين هذه من الناعقين الذين يرونه دِينا عائقا عن العمل والتقدم والرقي؟",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-.",
+    "أن الثواب على الأعمال بحسب مصالحها.",
+    "مشروعية التشجيع على العمل الصالح والترغيب فيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Harus berbuka dan berpuasa dalam perjalanan;",
+    "kerana Nabi ﷺ mengakui setiap daripadanya atas keadaannya.",
+    "Sempitnya keadaan para sahabat, semoga Allah meredhainya, di dunia, namun sempitnya keadaan tidak menghalang mereka daripada memikul kesukaran dalam berjihad di jalan Allah Taala.",
+    "Keutamaan berkhidmat kepada saudara dan keluarga, dan ia termasuk daripada agama dan kejantanan yang telah dipelopori oleh golongan pilihan umat ini mendahului kita, berbeza dengan perbuatan ramai orang yang meninggikan diri lagi takbur.",
+    "Berbuka dalam perjalanan lebih baik, terutama jika disertai maslahat seperti menguatkan diri menentang musuh dan seumpamanya; kerana manfaat puasa tertentu bagi pelakunya, sedangkan manfaat berbuka pada hari seperti itu melampaui orang yang berbuka kepada orang lain.",
+    "Galakan Islam kepada bekerja dan meninggalkan kemalasan, kerana ia menjadikan bagi pekerja bahagian pahala yang besar dan mengutamakannya atas orang yang memutuskan diri untuk ibadah; maka di manakah ini daripada para pelaung yang menganggapnya agama yang menghalang daripada kerja, kemajuan dan peningkatan?",
+    "Berwaspada daripada sebab-sebab mudarat tidak bercanggah dengan kesempurnaan bertawakal kepada Allah Taala.",
+    "Bahawa pahala amalan adalah menurut maslahatnya.",
+    "Disyariatkan memberi semangat untuk amalan soleh dan menggalakkannya."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Harus berbuka dan berpuasa dalam perjalanan; kerana Nabi ﷺ mengakui setiap daripadanya atas keadaannya.",
+    "Sempitnya keadaan para sahabat, semoga Allah meredhainya, di dunia, namun sempitnya keadaan tidak menghalang mereka daripada memikul kesukaran dalam berjihad di jalan Allah Taala.",
+    "Keutamaan berkhidmat kepada saudara dan keluarga, dan ia termasuk daripada agama dan kejantanan yang telah dipelopori oleh golongan pilihan umat ini mendahului kita, berbeza dengan perbuatan ramai orang yang meninggikan diri lagi takbur.",
+    "Berbuka dalam perjalanan lebih baik, terutama jika disertai maslahat seperti menguatkan diri menentang musuh dan seumpamanya; kerana manfaat puasa tertentu bagi pelakunya, sedangkan manfaat berbuka pada hari seperti itu melampaui orang yang berbuka kepada orang lain.",
+    "Galakan Islam kepada bekerja dan meninggalkan kemalasan, kerana ia menjadikan bagi pekerja bahagian pahala yang besar dan mengutamakannya atas orang yang memutuskan diri untuk ibadah; maka di manakah ini daripada para pelaung yang menganggapnya agama yang menghalang daripada kerja, kemajuan dan peningkatan?",
+    "Berwaspada daripada sebab-sebab mudarat tidak bercanggah dengan kesempurnaan bertawakal kepada Allah Taala.",
+    "Bahawa pahala amalan adalah menurut maslahatnya.",
+    "Disyariatkan memberi semangat untuk amalan soleh dan menggalakkannya."
+   ],
+   "backSentences": [
+    "It is permissible to break the fast and to fast on a journey;",
+    "because the Prophet ﷺ approved each of them in his condition.",
+    "The narrowness of the companions' condition, may Allah be pleased with them, in this world, yet the narrowness of condition did not keep them from taking on hardships in striving in the way of Allah the Exalted.",
+    "The virtue of serving brothers and family, and that it is part of religion and manliness in which the chosen of this community preceded us, unlike the conduct of many who hold themselves high and are arrogant.",
+    "Breaking the fast on a journey is better, especially if a benefit is joined to it such as strengthening oneself against enemies and the like; because the benefit of fasting is particular to its doer, while the benefit of breaking the fast on such a day goes beyond the one who breaks it to others.",
+    "Islam's encouragement of work and leaving laziness, for it gave the worker a large share of the reward and preferred him over the one cut off for worship; so where is this from the clamourers who regard it as a religion hindering work, progress and advancement?",
+    "Guarding against causes of harm does not contradict the perfection of trust in Allah the Exalted.",
+    "That the reward of deeds is according to their benefits.",
+    "The lawfulness of encouraging righteous deeds and urging them."
+   ],
+   "backTranslation": "It is permissible to break the fast and to fast on a journey; because the Prophet ﷺ approved each of them in his condition. The narrowness of the companions' condition, may Allah be pleased with them, in this world, yet the narrowness of condition did not keep them from taking on hardships in striving in the way of Allah the Exalted. The virtue of serving brothers and family, and that it is part of religion and manliness in which the chosen of this community preceded us, unlike the conduct of many who hold themselves high and are arrogant. Breaking the fast on a journey is better, especially if a benefit is joined to it such as strengthening oneself against enemies and the like; because the benefit of fasting is particular to its doer, while the benefit of breaking the fast on such a day goes beyond the one who breaks it to others. Islam's encouragement of work and leaving laziness, for it gave the worker a large share of the reward and preferred him over the one cut off for worship; so where is this from the clamourers who regard it as a religion hindering work, progress and advancement? Guarding against causes of harm does not contradict the perfection of trust in Allah the Exalted. That the reward of deeds is according to their benefits. The lawfulness of encouraging righteous deeds and urging them.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:sharh",
+   "hadith": "4714",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ دمَ المسلم حرام، إلا إنْ فعل واحدة من خصال ثلاث: \n\nالأولى: مَن وقع في فاحشة الزنا، وقد تزوج بعقد صحيح؛ فيحل قتله بالرجم. \n\nالثانية: من قَتل نفسًا معصومة عمدًا بغير حق، قُتل بشروطه. \n\nالثالثة: الخارج عن جماعة المسلمين؛ إما بترك دينه الإسلام كله بالردة، أو المفارق بغير ردة بترك بعضه كأهل البغي، وقطاع الطريق، والمحاربين من الخوارج وغيرهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "Nabi ﷺ menjelaskan bahawa darah seorang Muslim adalah haram, kecuali jika dia melakukan salah satu daripada tiga perkara:",
+    "Pertama: orang yang terjerumus ke dalam perbuatan keji zina, sedangkan dia telah berkahwin dengan akad yang sah;",
+    "maka halal membunuhnya dengan rejam.",
+    "Kedua: orang yang membunuh jiwa yang terpelihara dengan sengaja tanpa hak, dia dibunuh dengan syarat-syaratnya.",
+    "Ketiga: orang yang keluar daripada jemaah kaum Muslimin;",
+    "sama ada dengan meninggalkan agamanya Islam seluruhnya dengan murtad, atau yang berpisah tanpa murtad dengan meninggalkan sebahagian daripadanya seperti golongan pemberontak, perompak jalanan dan pemerang daripada kalangan Khawarij dan selain mereka."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "text": "Nabi ﷺ menjelaskan bahawa darah seorang Muslim adalah haram, kecuali jika dia melakukan salah satu daripada tiga perkara:\n\nPertama: orang yang terjerumus ke dalam perbuatan keji zina, sedangkan dia telah berkahwin dengan akad yang sah; maka halal membunuhnya dengan rejam.\n\nKedua: orang yang membunuh jiwa yang terpelihara dengan sengaja tanpa hak, dia dibunuh dengan syarat-syaratnya.\n\nKetiga: orang yang keluar daripada jemaah kaum Muslimin; sama ada dengan meninggalkan agamanya Islam seluruhnya dengan murtad, atau yang berpisah tanpa murtad dengan meninggalkan sebahagian daripadanya seperti golongan pemberontak, perompak jalanan dan pemerang daripada kalangan Khawarij dan selain mereka.",
+   "backSentences": [
+    "The Prophet ﷺ explained that the blood of a Muslim is forbidden, unless he does one of three things:",
+    "First: one who falls into the shameful act of fornication, while he has married by a valid contract;",
+    "so it becomes lawful to kill him by stoning.",
+    "Second: one who kills a protected soul intentionally without right, he is killed with its conditions.",
+    "Third: one who leaves the community of the Muslims;",
+    "either by leaving his religion Islam entirely through apostasy, or one who separates without apostasy by leaving some of it, like the group of rebels, highway robbers and fighters from among the Khawarij and others."
+   ],
+   "backTranslation": "The Prophet ﷺ explained that the blood of a Muslim is forbidden, unless he does one of three things: First: one who falls into the shameful act of fornication, while he has married by a valid contract; so it becomes lawful to kill him by stoning. Second: one who kills a protected soul intentionally without right, he is killed with its conditions. Third: one who leaves the community of the Muslims; either by leaving his religion Islam entirely through apostasy, or one who separates without apostasy by leaving some of it, like the group of rebels, highway robbers and fighters from among the Khawarij and others.",
+   "glossaryTerms": [
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4714:benefits",
+   "hadith": "4714",
+   "field": "benefits",
+   "ar": [
+    "تحريم فعل هذه الخصال الثلاث، وأن من فعل واحدة منها استحق عقوبة القتل: إما كفرًا، وهو المرتد عن الإسلام، وإما حدًّا، وهما: الثيب الزاني، والقاتل عمدًا.",
+    "وجوب حفظ الأعراض ونقائها.",
+    "وجوب احترام المسلم، وأنه معصوم الدم.",
+    "الحث على التزام جماعة المسلمين وعدم مفارقتهم.",
+    "حسن تعليم النبي صلى الله عليه وسلم حيث يَرِدُ كلامُه أحيانًا بالتقسيم؛ لأن التقسيم يحصر المسائل ويجمعها وهو أسرع حفظًا.",
+    "شرع الله الحدودَ؛ لردع الجناة، ولحماية المجتمع ووقايتِه من الجرائم.",
+    "تطبيق هذه الحدود هو من اختصاص ولي الأمر.",
+    "أسباب القتل أكثر من ثلاثة، ولكنها لا تخرج عنها، قال ابن العربي المالكي: ولا تخرج عن هذه الثلاثة بحال، فإنَّ مَن سَحَرَ أو سب نبيَّ الله كفر، فهو داخل في التارك لدينه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4714",
+   "sentences": [
+    "Pengharaman melakukan tiga perkara ini, dan sesiapa yang melakukan salah satunya berhak dikenakan hukuman bunuh: sama ada kerana kekufuran, iaitu orang yang murtad daripada Islam, atau sebagai hukuman yang ditetapkan syariat (had), iaitu dua golongan: orang yang telah berkahwin lalu berzina, dan pembunuh yang sengaja.",
+    "Kewajipan memelihara kehormatan dan kesuciannya.",
+    "Kewajipan menghormati seorang Muslim, dan darahnya terpelihara.",
+    "Galakan untuk berpegang kepada jemaah kaum Muslimin dan tidak berpisah daripada mereka.",
+    "Baiknya pengajaran Nabi ﷺ apabila kata-katanya kadang-kadang datang dalam bentuk pembahagian;",
+    "kerana pembahagian menghadkan dan menghimpunkan permasalahan, dan ia lebih cepat dihafal.",
+    "Allah mensyariatkan hukuman had;",
+    "untuk menggerunkan penjenayah, dan melindungi masyarakat serta menjaganya daripada jenayah.",
+    "Pelaksanaan hukuman had ini adalah daripada bidang kuasa pemerintah.",
+    "Sebab-sebab pembunuhan lebih daripada tiga, tetapi ia tidak terkeluar daripadanya. Ibn al-Arabi al-Maliki berkata: Ia tidak terkeluar daripada tiga ini dalam apa jua keadaan, kerana sesiapa yang melakukan sihir atau mencela Nabi Allah, dia kafir, maka dia termasuk dalam orang yang meninggalkan agamanya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9
+   ],
+   "text": [
+    "Pengharaman melakukan tiga perkara ini, dan sesiapa yang melakukan salah satunya berhak dikenakan hukuman bunuh: sama ada kerana kekufuran, iaitu orang yang murtad daripada Islam, atau sebagai hukuman yang ditetapkan syariat (had), iaitu dua golongan: orang yang telah berkahwin lalu berzina, dan pembunuh yang sengaja.",
+    "Kewajipan memelihara kehormatan dan kesuciannya.",
+    "Kewajipan menghormati seorang Muslim, dan darahnya terpelihara.",
+    "Galakan untuk berpegang kepada jemaah kaum Muslimin dan tidak berpisah daripada mereka.",
+    "Baiknya pengajaran Nabi ﷺ apabila kata-katanya kadang-kadang datang dalam bentuk pembahagian; kerana pembahagian menghadkan dan menghimpunkan permasalahan, dan ia lebih cepat dihafal.",
+    "Allah mensyariatkan hukuman had; untuk menggerunkan penjenayah, dan melindungi masyarakat serta menjaganya daripada jenayah.",
+    "Pelaksanaan hukuman had ini adalah daripada bidang kuasa pemerintah.",
+    "Sebab-sebab pembunuhan lebih daripada tiga, tetapi ia tidak terkeluar daripadanya. Ibn al-Arabi al-Maliki berkata: Ia tidak terkeluar daripada tiga ini dalam apa jua keadaan, kerana sesiapa yang melakukan sihir atau mencela Nabi Allah, dia kafir, maka dia termasuk dalam orang yang meninggalkan agamanya."
+   ],
+   "backSentences": [
+    "The prohibition of doing these three things, and whoever does one of them deserves the punishment of killing: either for disbelief, which is the one who apostatises from Islam, or as a punishment fixed by the law (hadd), which are two groups: the one who was married and then fornicates, and the one who kills intentionally.",
+    "The obligation of preserving honour and its purity.",
+    "The obligation of respecting a Muslim, and that his blood is protected.",
+    "Encouragement to hold to the community of the Muslims and not to separate from them.",
+    "The goodness of the Prophet's ﷺ teaching when his words sometimes come in the form of division;",
+    "because division limits and gathers the issues, and it is quicker to memorise.",
+    "Allah legislated the fixed punishments;",
+    "to deter the offenders, and to protect society and guard it from crimes.",
+    "The carrying out of these fixed punishments is among the authority of the ruler.",
+    "The causes of killing are more than three, but they do not go outside them. Ibn al-Arabi al-Maliki said: It does not go outside these three in any case, for whoever practises sorcery or insults the Prophet of Allah is a disbeliever, so he falls within the one who leaves his religion."
+   ],
+   "backTranslation": "The prohibition of doing these three things, and whoever does one of them deserves the punishment of killing: either for disbelief, which is the one who apostatises from Islam, or as a punishment fixed by the law (hadd), which are two groups: the one who was married and then fornicates, and the one who kills intentionally. The obligation of preserving honour and its purity. The obligation of respecting a Muslim, and that his blood is protected. Encouragement to hold to the community of the Muslims and not to separate from them. The goodness of the Prophet's ﷺ teaching when his words sometimes come in the form of division; because division limits and gathers the issues, and it is quicker to memorise. Allah legislated the fixed punishments; to deter the offenders, and to protect society and guard it from crimes. The carrying out of these fixed punishments is among the authority of the ruler. The causes of killing are more than three, but they do not go outside them. Ibn al-Arabi al-Maliki said: It does not go outside these three in any case, for whoever practises sorcery or insults the Prophet of Allah is a disbeliever, so he falls within the one who leaves his religion.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.islam",
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5907:sharh",
+   "hadith": "5907",
+   "field": "sharh",
+   "ar": "أَمَرَ النبيُّ صلى الله عليه وسلم بمُعاهَدةِ القرآنِ والمواظبةِ على تلاوتِهِ كي لا ينساه بعد أن كان حافظًا له في صدرِهِ، وأَكَّدَ ذلك بِحَلِفِهِ صلى الله عليه وسلم على أنَّ القرآنَ أشدُّ تَخَلُّصًا وذهابًا من الصدور مِن الإبل المَعقولة وهي المشدودة بحبلٍ في وسط الذراع، إنْ تَعاهدَها الإنسانُ أَمْسَكَها وإنْ أَطْلَقَها ذهبتْ وضاعتْ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5907",
+   "sentences": [
+    "Nabi ﷺ memerintahkan agar menjaga al-Quran dengan sentiasa mengulanginya dan berterusan membacanya supaya dia tidak melupakannya selepas dia menghafalnya di dalam dadanya, dan baginda ﷺ menegaskan perkara itu dengan bersumpah bahawa al-Quran lebih cepat terlepas dan hilang daripada dada berbanding unta yang diikat, iaitu yang diikat dengan tali pada pertengahan lengan; jika seseorang menjaganya, dia dapat menahannya, dan jika dia melepaskannya, ia pergi dan hilang."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ memerintahkan agar menjaga al-Quran dengan sentiasa mengulanginya dan berterusan membacanya supaya dia tidak melupakannya selepas dia menghafalnya di dalam dadanya, dan baginda ﷺ menegaskan perkara itu dengan bersumpah bahawa al-Quran lebih cepat terlepas dan hilang daripada dada berbanding unta yang diikat, iaitu yang diikat dengan tali pada pertengahan lengan; jika seseorang menjaganya, dia dapat menahannya, dan jika dia melepaskannya, ia pergi dan hilang.",
+   "backSentences": [
+    "The Prophet ﷺ commanded taking care of the Quran by repeating it constantly and keeping up its recitation so that he does not forget it after having memorised it in his chest, and he ﷺ stressed that by swearing that the Quran escapes and goes from the chests faster than the tethered camels, which are those tied with a rope at the middle of the foreleg; if a person takes care of it, he holds it, and if he lets it loose, it goes and is lost."
+   ],
+   "backTranslation": "The Prophet ﷺ commanded taking care of the Quran by repeating it constantly and keeping up its recitation so that he does not forget it after having memorised it in his chest, and he ﷺ stressed that by swearing that the Quran escapes and goes from the chests faster than the tethered camels, which are those tied with a rope at the middle of the foreleg; if a person takes care of it, he holds it, and if he lets it loose, it goes and is lost.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5907:benefits",
+   "hadith": "5907",
+   "field": "benefits",
+   "ar": [
+    "إنْ واظَبَ حافظُ القرآنِ على تلاوتِه مرَّة بعد مرَّة بقي محفوظًا في قلبه، وإلا ذهبَ عنه ونسيَه.",
+    "من فوائد تعاهُدِ القرآن: الأجر والثواب، ورفعة الدرجات يوم القيامة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5907",
+   "sentences": [
+    "Jika penghafal al-Quran berterusan membacanya berulang kali, ia kekal dihafal dalam hatinya; jika tidak, ia pergi daripadanya dan dia melupakannya.",
+    "Antara faedah menjaga al-Quran: pahala dan ganjaran, serta ketinggian darjat pada Hari Kiamat."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Jika penghafal al-Quran berterusan membacanya berulang kali, ia kekal dihafal dalam hatinya; jika tidak, ia pergi daripadanya dan dia melupakannya.",
+    "Antara faedah menjaga al-Quran: pahala dan ganjaran, serta ketinggian darjat pada Hari Kiamat."
+   ],
+   "backSentences": [
+    "If the memoriser of the Quran keeps up its recitation time after time, it stays memorised in his heart; otherwise it goes from him and he forgets it.",
+    "Among the benefits of taking care of the Quran: reward and recompense, and the raising of ranks on the Day of Resurrection."
+   ],
+   "backTranslation": "If the memoriser of the Quran keeps up its recitation time after time, it stays memorised in his heart; otherwise it goes from him and he forgets it. Among the benefits of taking care of the Quran: reward and recompense, and the raising of ranks on the Day of Resurrection.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.qiyamah",
+    "s.quran"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10951:sharh",
+   "hadith": "10951",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ الأصلَ في الصلاةِ القيامُ، إلّا في حال عدم الاستطاعة فيُصلِّي جالسًا، وإنْ لم يستطع الصلاةَ جالسًا فله أن يُصلِّي على جَنْبِه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10951",
+   "sentences": [
+    "Nabi ﷺ menjelaskan bahawa asal dalam solat ialah berdiri, kecuali ketika tidak mampu maka dia solat sambil duduk, dan jika dia tidak mampu solat sambil duduk maka dia boleh solat sambil berbaring pada sisinya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ menjelaskan bahawa asal dalam solat ialah berdiri, kecuali ketika tidak mampu maka dia solat sambil duduk, dan jika dia tidak mampu solat sambil duduk maka dia boleh solat sambil berbaring pada sisinya.",
+   "backSentences": [
+    "The Prophet ﷺ explained that the basis in prayer is standing, except when unable, then he prays sitting, and if he cannot pray sitting then he may pray lying on his side."
+   ],
+   "backTranslation": "The Prophet ﷺ explained that the basis in prayer is standing, except when unable, then he prays sitting, and if he cannot pray sitting then he may pray lying on his side.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10951:benefits",
+   "hadith": "10951",
+   "field": "benefits",
+   "ar": [
+    "الصلاة لا تسقط ما دام العقلُ ثابتًا، فيكون الانتقال من حال إلى حال حسب  الاستطاعة.",
+    "سماحة ويُسْر الإسلام في أنَّ العبدَ يفعل من العبادة ما يستطيع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10951",
+   "sentences": [
+    "Solat tidak gugur selama akal masih ada, maka perpindahan daripada satu keadaan kepada keadaan lain adalah mengikut kemampuan.",
+    "Kemudahan dan kelapangan Islam, iaitu hamba melakukan ibadah menurut apa yang dia mampu."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Solat tidak gugur selama akal masih ada, maka perpindahan daripada satu keadaan kepada keadaan lain adalah mengikut kemampuan.",
+    "Kemudahan dan kelapangan Islam, iaitu hamba melakukan ibadah menurut apa yang dia mampu."
+   ],
+   "backSentences": [
+    "Prayer does not lapse as long as the mind remains, so the move from one state to another is according to ability.",
+    "The ease and leniency of Islam, in that the servant does of worship what he is able to."
+   ],
+   "backTranslation": "Prayer does not lapse as long as the mind remains, so the move from one state to another is according to ability. The ease and leniency of Islam, in that the servant does of worship what he is able to.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.islam",
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aisyah, semoga Allah meredhainya, berkata: Allah Taala memerintahkan solat-solat «حين فرضها ركعتين ركعتين», dan dia mengulang perkataan «ركعتين» untuk menunjukkan umum dua rakaat bagi setiap solat, «في الحضر والسفر»,",
+    "maka solat musafir kekal seperti sedia ada, dan bilangan rakaat ditambah dalam solat ketika bermukim apabila baginda ﷺ tiba di Madinah, dan solat Subuh ditinggalkan kerana panjangnya bacaan di dalamnya, dan dalam sebahagian riwayat solat Maghrib dikecualikan, kerana ia difardukan pada mulanya tiga rakaat;",
+    "kerana ia adalah witir bagi siang hari."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aisyah, semoga Allah meredhainya, berkata: Allah Taala memerintahkan solat-solat «حين فرضها ركعتين ركعتين», dan dia mengulang perkataan «ركعتين» untuk menunjukkan umum dua rakaat bagi setiap solat, «في الحضر والسفر»,\n\nmaka solat musafir kekal seperti sedia ada, dan bilangan rakaat ditambah dalam solat ketika bermukim apabila baginda ﷺ tiba di Madinah, dan solat Subuh ditinggalkan kerana panjangnya bacaan di dalamnya, dan dalam sebahagian riwayat solat Maghrib dikecualikan, kerana ia difardukan pada mulanya tiga rakaat; kerana ia adalah witir bagi siang hari.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to indicate the generality of two for every prayer, «في الحضر والسفر»,",
+    "so the traveller's prayer stayed as it was, and the number of units was increased in the prayer when resident when he ﷺ came to Madinah, and the Fajr prayer was left because of the length of recitation in it, and in some narrations the Maghrib prayer is excepted, for it was made obligatory at the start as three units;",
+    "because it is the witr of the daytime."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to indicate the generality of two for every prayer, «في الحضر والسفر», so the traveller's prayer stayed as it was, and the number of units was increased in the prayer when resident when he ﷺ came to Madinah, and the Fajr prayer was left because of the length of recitation in it, and in some narrations the Maghrib prayer is excepted, for it was made obligatory at the start as three units; because it is the witr of the daytime.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Penjelasan tentang bilangan solat sebagaimana adanya dahulu.",
+    "Memendekkan solat musafir (qasar)."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Penjelasan tentang bilangan solat sebagaimana adanya dahulu.",
+    "Memendekkan solat musafir (qasar)."
+   ],
+   "backSentences": [
+    "The explanation of what the number of prayers was.",
+    "Shortening the traveller's prayer (qasr)."
+   ],
+   "backTranslation": "The explanation of what the number of prayers was. Shortening the traveller's prayer (qasr).",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Nabi ﷺ ditanya: Apakah amalan yang paling dicintai Allah?",
+    "Baginda bersabda: Yang pelakunya paling berterusan dan tetap melakukannya, walaupun amalan itu sedikit. Maka berterusan melakukan sesuatu amalan kebajikan walaupun ia kurang utama lebih dicintai Allah daripada amalan yang lebih besar pahalanya tetapi tiada keberterusan padanya, dan baginda ﷺ bersabda: Bebankanlah diri dan usahakanlah amalan yang disunatkan yang kamu mampu lakukan;",
+    "supaya kamu dapat berterusan melakukannya tanpa berhenti pada masa hadapan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ ditanya: Apakah amalan yang paling dicintai Allah? Baginda bersabda: Yang pelakunya paling berterusan dan tetap melakukannya, walaupun amalan itu sedikit. Maka berterusan melakukan sesuatu amalan kebajikan walaupun ia kurang utama lebih dicintai Allah daripada amalan yang lebih besar pahalanya tetapi tiada keberterusan padanya, dan baginda ﷺ bersabda: Bebankanlah diri dan usahakanlah amalan yang disunatkan yang kamu mampu lakukan; supaya kamu dapat berterusan melakukannya tanpa berhenti pada masa hadapan.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: What are the deeds most beloved to Allah?",
+    "He said: Those whose doer is most continuous and steadfast in them, even if the deed is little. So continuing a deed of righteousness, even if it is less excellent, is more beloved to Allah than a deed greater in reward but with no continuity in it, and he ﷺ said: Take upon yourselves and strive at the recommended deed that you are able to do;",
+    "so that you may continue it without stopping in the future."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: What are the deeds most beloved to Allah? He said: Those whose doer is most continuous and steadfast in them, even if the deed is little. So continuing a deed of righteousness, even if it is less excellent, is more beloved to Allah than a deed greater in reward but with no continuity in it, and he ﷺ said: Take upon yourselves and strive at the recommended deed that you are able to do; so that you may continue it without stopping in the future.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Galakan untuk berterusan melakukan amalan, dan bahawa yang sedikit tetapi berterusan lebih baik daripada yang banyak tetapi terputus. Yang sedikit tetapi berterusan lebih baik daripada yang banyak tetapi terputus;",
+    "kerana dengan berterusan melakukan yang sedikit, ketaatan, zikir dan rasa diawasi Allah (muraqabah) berterusan.",
+    "Larangan membebankan diri dengan amalan yang tidak mampu dilakukannya.",
+    "Yang dimaksudkan dengan hadis ini ialah amalan sukarela dan sunat."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Galakan untuk berterusan melakukan amalan, dan bahawa yang sedikit tetapi berterusan lebih baik daripada yang banyak tetapi terputus. Yang sedikit tetapi berterusan lebih baik daripada yang banyak tetapi terputus; kerana dengan berterusan melakukan yang sedikit, ketaatan, zikir dan rasa diawasi Allah (muraqabah) berterusan.",
+    "Larangan membebankan diri dengan amalan yang tidak mampu dilakukannya.",
+    "Yang dimaksudkan dengan hadis ini ialah amalan sukarela dan sunat."
+   ],
+   "backSentences": [
+    "Encouragement to continue deeds, and that the little that is continuous is better than the much that is cut off. The little that is continuous is better than the much that is cut off;",
+    "because through continuing the little, obedience, remembrance and the sense of being watched by Allah (muraqabah) continue.",
+    "The prohibition of burdening oneself with deeds one cannot bear.",
+    "What is meant by the hadith is the voluntary and supererogatory deed."
+   ],
+   "backTranslation": "Encouragement to continue deeds, and that the little that is continuous is better than the much that is cut off. The little that is continuous is better than the much that is cut off; because through continuing the little, obedience, remembrance and the sense of being watched by Allah (muraqabah) continue. The prohibition of burdening oneself with deeds one cannot bear. What is meant by the hadith is the voluntary and supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
