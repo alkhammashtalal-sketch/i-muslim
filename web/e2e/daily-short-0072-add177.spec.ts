@@ -22,6 +22,8 @@ const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
 const firstLine = (f: string) => JSON.parse(fs.readFileSync(path.join(SAMPLES, f), 'utf8').split('\n')[0]) as Record<string, unknown>
 const q = firstLine('quran.sample.jsonl')
 const h = firstLine('hadith.sample.jsonl')
+/** HadeethEnc's English row stands in here: the sample's own words. */
+const EN_TEXT = 'Actions are only by intentions, and every person shall have only what he intended (the sample stands in for HadeethEnc’s English).'
 
 /** The day's texts from the repository's samples (the sources' own rows), as e2e/v2-0072-home-cards.spec.ts. */
 async function stubDay(page: Page) {
@@ -32,7 +34,7 @@ async function stubDay(page: Page) {
   }
   // outside Arabic the day's hadith comes with HadeethEnc's row in the language (add-on 0072-add177 §2): the sample's
   // English row stands in for it here
-  const en = { ...hadith, lang: 'en', text: 'Actions are only by intentions (the sample row stands in for HadeethEnc’s English).' }
+  const en = { ...hadith, lang: 'en', text: EN_TEXT }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/api/**', (r) => {
     const u = new URL(r.request().url())
@@ -88,7 +90,6 @@ for (const lang of ['ar', 'en'] as const) {
         const b = head(page, id)
         await expect(b, id).toBeVisible()
         await expect(b).toHaveAttribute('aria-expanded', 'false')
-        await expect(b.getByTestId('yd-state')).toHaveText(new RegExp(`${H.folded}$`))
         // one line: the title and the glimpse side by side, the header 56 px and no taller than a line of text allows
         const box = (await b.boundingBox())!
         expect(box.height, id).toBeGreaterThanOrEqual(44)
@@ -114,11 +115,12 @@ for (const lang of ['ar', 'en'] as const) {
       const a = at.replace(/…$/, '')
       expect(text.startsWith(a)).toBe(true)
       if (at.endsWith('…')) expect(text[a.length]).toMatch(/\s/)
+      // the hadith: outside Arabic the first words of HadeethEnc's translation (the lead's decision), else the Arabic
       const hd = (await head(page, 'hadith').locator('.yd-k2').textContent())!
-      const body = String(h.hadeeth)
+      const body = lang === 'ar' ? String(h.hadeeth) : EN_TEXT
       const hb = hd.replace(/…$/, '')
-      expect(body.includes(hb)).toBe(true)
-      await expect(head(page, 'hadith').locator('.yd-k2')).toHaveAttribute('lang', 'ar')
+      expect(body.startsWith(hb)).toBe(true)
+      await expect(head(page, 'hadith').locator('.yd-k2')).toHaveAttribute('lang', lang)
       await expect(head(page, 'ayah').locator('.yd-k1')).toHaveText(HOME[lang].ayahDayTitle)
       await expect(head(page, 'hadith').locator('.yd-k1')).toHaveText(HOME[lang].hadithDayTitle)
     })
@@ -131,7 +133,8 @@ for (const lang of ['ar', 'en'] as const) {
       const body = page.locator('.yd-frame[data-card="ayah"] .yd-body')
       await expect(body.locator('.dc-ayah-card')).toBeVisible()
       await expect(b).toHaveAttribute('aria-expanded', 'true')
-      await expect(b.getByTestId('yd-state')).toHaveText(new RegExp(`${H.unfolded}$`))
+      // aria-controls names the card's body
+      expect(await body.getAttribute('id')).toBe(await b.getAttribute('aria-controls'))
       await expect(b).toBeFocused()
       // the header stays above its card
       expect((await b.boundingBox())!.y).toBeLessThan((await body.boundingBox())!.y)
@@ -158,16 +161,16 @@ for (const lang of ['ar', 'en'] as const) {
       await expect(b).toBeFocused()
     })
 
-    test('the screen reader: a button named by its title and its state, «مطوي» then «موسّع»', async ({ page }) => {
+    test('the screen reader: a button named by its title, its state in aria-expanded alone, aria-controls on its body', async ({ page }) => {
       await setup(page)
       await open(page, lang)
       const b = head(page, 'hadith')
-      const name = HOME_CARDS[lang]
-      await expect(page.getByRole('button', { name: new RegExp(`${name.folded}$`) }).first()).toBeVisible()
-      const snap = await b.ariaSnapshot()
-      expect(snap).toContain(name.folded)
+      await expect(b).toHaveAttribute('aria-expanded', 'false')
+      // no word of ours beside the state: the screen reader says it in its own voice, once
+      await expect(b.locator('.sr-only')).toHaveCount(0)
       await b.click()
-      expect(await b.ariaSnapshot()).toContain(name.unfolded)
+      await expect(b).toHaveAttribute('aria-expanded', 'true')
+      await expect(page.locator(`[id="${await b.getAttribute('aria-controls')}"]`)).toBeVisible()
       // the ayah's header is named by its reference, not its words
       const ay = await head(page, 'ayah').ariaSnapshot()
       expect(ay).not.toContain(String(q.text).split(/\s+/)[0])

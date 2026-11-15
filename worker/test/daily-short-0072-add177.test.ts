@@ -4,12 +4,15 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { INTERFACE_LANGS } from '../../shared/langs'
 import dayConfig from '../src/config/hadith-day.json'
 import dayLangs from '../src/config/hadith-day-langs.json'
-import { dayIndex, daySeq, daySeqIn, daySeqsIn, HADITH_LANGS } from '../src/hadith'
-import { ELLIPSIS, glimpse, visibleLength } from '../../web/src/v2/home/yourday/glimpse'
+import { dayIndex, dayLangsCurrent, daySeq, daySeqIn, daySeqsIn, handleHadith, HADITH_LANGS, humanSeqsIn } from '../src/hadith'
+import { DatabaseSync } from 'node:sqlite'
+import type { Env } from '../src/index'
+import { SqliteD1 } from './d1-sqlite'
+import { ELLIPSIS, glimpse, glimpseRoom, visibleLength } from '../../web/src/v2/home/yourday/glimpse'
 import { defaultLayout, loadLayout, normalizeLayout, saveLayout, setAllSizes, LAYOUT_KEY } from '../../web/src/v2/home/yourday/model'
 import { SALAF_CARDS, salafIndex, salafOfDay, salafOfDayIn } from '../../web/src/v2/daily/salaf/salaf-model'
 import { splitTranslated } from '../../web/src/v2/hadith/Untranslated'
@@ -53,6 +56,19 @@ describe('§0 the glimpse: whole words from the start of the text, «…» when 
     const long = 'ا'.repeat(40)
     expect(glimpse(`${long} ب`)).toBe(`${long}${ELLIPSIS}`)
   })
+  it('a last token of Quranic marks alone is left out before «…»', () => {
+    expect(glimpse('اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۚ الْحَيُّ الْقَيُّومُ', 19)).toBe(`اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ${ELLIPSIS}`)
+  })
+  it('Chinese and Japanese count two each, cut after a whole character, at a clause mark when there is one', () => {
+    expect(visibleLength('漢字')).toBe(4)
+    expect(glimpseRoom('每日圣训每日圣训每日')).toBeLessThan(glimpseRoom('حديث اليوم'))
+    const zh = '据欧麦尔·本·赫塔布（愿主喜悦之）传述：真主的使者说：一切行为只凭举意'
+    const g = glimpse(zh, 20)
+    expect(g.endsWith(ELLIPSIS)).toBe(true)
+    expect(zh.startsWith(g.slice(0, -1))).toBe(true)
+    expect(visibleLength(g.slice(0, -1))).toBeLessThanOrEqual(20)
+    expect(g).not.toMatch(/（…$/)
+  })
   it('the marks take no room; a comma before the cut is not kept', () => {
     expect(visibleLength('بِسْمِ')).toBe(3)
     expect(glimpse('عن أبي هريرة رضي الله عنه، قال: قال رسول الله', 21)).toBe(`عن أبي هريرة رضي الله${ELLIPSIS}`)
@@ -85,7 +101,10 @@ describe('§0 every card compact, for new and existing readers', () => {
     const stored = JSON.parse(s.m.get(LAYOUT_KEY)!)
     expect(stored.v).toBe(2)
     expect(loadLayout(s).cards.every((c) => c.size === 'expanded')).toBe(true)
-    expect(normalizeLayout({ ...stored, v: 3 }).cards.every((c) => c.size === 'expanded')).toBe(true)
+    // a later build's version is kept (iCloud carries the layout between devices)
+    const later = normalizeLayout({ ...stored, v: 3 })
+    expect(later.cards.every((c) => c.size === 'expanded')).toBe(true)
+    expect(later.v).toBe(3)
   })
 })
 
@@ -118,6 +137,11 @@ const sharhPublished = (lang: string, id: string) => {
 }
 
 describe('§2 the hadith of the day outside Arabic', () => {
+  it('the per-language lists were written for this day list (no data needed)', () => {
+    expect(dayLangs.n).toBe(dayConfig.tier1_ar)
+    expect(dayLangsCurrent()).toBe(true)
+    for (const l of NON_AR) expect((dayLangs.human as Record<string, string>)[l], l).toBeTruthy()
+  })
   it('Arabic keeps its own cycle, unchanged', () => {
     for (let d = 0; d < 30; d++) {
       const t = DAY + d * 86_400_000
@@ -198,33 +222,29 @@ describe('§2 the hadith lists: the translated first, the others apart', () => {
 
 describe('§0 §2 the new words, in the ten tables and the 22 packs', () => {
   const packs = fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => /^[a-z]{2}\.json$/.test(f))
-  it('Arabic and English as written for Talal', () => {
-    expect(HOME_CARDS.ar.folded).toBe('مطوي')
-    expect(HOME_CARDS.ar.unfolded).toBe('موسّع')
+  it('Arabic and English as written for Talal; the header’s state is aria-expanded alone (no word of ours beside it)', () => {
+    expect('folded' in HOME_CARDS.ar).toBe(false)
     expect(HADITH.ar.untranslatedFold).toBe('أحاديث بنصها العربي، لم تُترجم بعد إلى لغتك ({n})')
     expect(NAME_CARD.ar.sharhInArabic).toBe('الشرح بالعربية')
-    expect(HOME_CARDS.en.folded).toBe('Collapsed')
     expect(HADITH.en.untranslatedFold).toBe('Hadiths in their Arabic text, not yet translated into your language ({n})')
   })
   it('every language has them, {n} kept, no exclamation mark', () => {
     for (const l of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) {
-      for (const v of [HOME_CARDS[l].folded, HOME_CARDS[l].unfolded, NAME_CARD[l].sharhInArabic]) expect(v, l).toMatch(/\S/)
+      expect(NAME_CARD[l].sharhInArabic, l).toMatch(/\S/)
       expect(HADITH[l].untranslatedFold, l).toContain('{n}')
     }
     expect(packs).toHaveLength(22)
     for (const f of packs) {
       const p = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/i18n/packs', f), 'utf8'))
-      const all = [
-        p['web/src/v2/home/yourday/strings.ts#HOME_CARDS'].folded,
-        p['web/src/v2/home/yourday/strings.ts#HOME_CARDS'].unfolded,
-        p['web/src/v2/hadith/strings.ts#HADITH'].untranslatedFold,
-        p['web/src/v2/daily/names/strings-name-card.ts#NAME_CARD'].sharhInArabic,
-      ]
+      const all = [p['web/src/v2/hadith/strings.ts#HADITH'].untranslatedFold, p['web/src/v2/daily/names/strings-name-card.ts#NAME_CARD'].sharhInArabic]
       for (const v of all) {
         expect(typeof v, f).toBe('string')
         expect(v, f).not.toMatch(/[!！¡]/)
       }
-      expect(all[2], f).toContain('{n}')
+      expect(all[0], f).toContain('{n}')
+      // one pair of brackets around the count only
+      expect(all[0].replace(/[（(]\{n\}[）)]$/, ''), f).not.toMatch(/[（）()]/)
+      expect('folded' in p['web/src/v2/home/yourday/strings.ts#HOME_CARDS'], f).toBe(false)
     }
   })
 })
@@ -234,5 +254,58 @@ describe('§2 the word by word', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/quran/word-meanings.ts'), 'utf8')
     expect(src).toMatch(/if \(lang !== 'en'\) return null/)
     expect(src).not.toMatch(/english: lang !== 'en'/)
+  })
+})
+
+describe('§2 the Worker never gives the Arabic alone outside Arabic (review fixes)', () => {
+  const MIGRATION = path.join(ROOT, 'worker/migrations/0008_hadiths.sql')
+  const cat = dayConfig.categories.find((c) => !['3', '5'].includes(String(c))) ?? '5'
+  function envWith(rows: { id: string; lang: string; seq?: number | null }[]) {
+    const db = new DatabaseSync(':memory:')
+    db.exec(fs.readFileSync(MIGRATION, 'utf8'))
+    const ins = db.prepare(
+      'INSERT INTO hadiths (id, lang, title, text, intro, attribution, grade, explanation, hints, words_meanings, reference, categories, class, tier, version, seq) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    )
+    for (const r of rows) ins.run(r.id, r.lang, 't', r.lang === 'ar' ? 'نص' : `text ${r.lang}`, null, 'متفق عليه', 'صحيح', 'شرح', '[]', '[]', 'مرجع', JSON.stringify([cat]), 'sahih', '1', 'v1', r.seq ?? null)
+    return { DB: new SqliteD1(db) } as unknown as Env
+  }
+  const get = async (env: Env, p: string) => {
+    const url = new URL(`https://x.test${p}`)
+    return (await (await handleHadith(new Request(url), env, url))!.json()) as any
+  }
+  // a language with both kinds in its list: German (human rows and published «معناه»)
+  const lang = 'de'
+  const human = humanSeqsIn(lang)
+  const all = daySeqsIn(lang)
+  const dayOf = (want: (s: number) => boolean) => {
+    for (let d = 0; d < 2000; d++) {
+      const t = Date.parse('2026-11-16T09:00:00+03:00') + d * 86_400_000
+      if (want(daySeqIn(lang, t)!)) return t
+    }
+    throw new Error('no such day')
+  }
+  it('a human day whose row D1 lacks: no hadith (not the Arabic alone); with the row: the pair', async () => {
+    const t = dayOf((s) => human.has(s))
+    const seq = daySeqIn(lang, t)!
+    vi.setSystemTime(t)
+    expect((await get(envWith([{ id: '900', lang: 'ar', seq }]), `/api/today?lang=${lang}`)).hadith).toBeNull()
+    const ok = await get(envWith([{ id: '900', lang: 'ar', seq }, { id: '900', lang }]), `/api/today?lang=${lang}`)
+    expect(ok.hadith.tr.text).toBe('text de')
+    // the widgets' days: the brief with its row
+    const days = await get(envWith([{ id: '900', lang: 'ar', seq }, { id: '900', lang }]), `/api/today/days?n=1&lang=${lang}`)
+    expect(days.days[0].hadith.tr.text).toBe('text de')
+    vi.useRealTimers()
+  })
+  it('a «معناه» day: the pair for the app (its «معناه» shown under the Arabic), and no hadith for the widgets', async () => {
+    expect(all.some((s) => !human.has(s))).toBe(true)
+    const t = dayOf((s) => !human.has(s))
+    const seq = daySeqIn(lang, t)!
+    vi.setSystemTime(t)
+    const env = envWith([{ id: '901', lang: 'ar', seq }])
+    expect((await get(env, `/api/today?lang=${lang}`)).hadith.ar.id).toBe('901')
+    const days = await get(env, `/api/today/days?n=1&lang=${lang}`)
+    expect(days.days[0].hadith).toBeNull()
+    // Arabic's widgets keep theirs
+    vi.useRealTimers()
   })
 })
