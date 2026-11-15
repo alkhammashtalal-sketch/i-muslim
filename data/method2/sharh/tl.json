@@ -1,0 +1,716 @@
+{
+ "lang": "tl",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Filipino (Tagalog) by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Filipino (Tagalog) has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 471,
+  "rows": 942
+ },
+ "rows": [
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Ang ḥadīth na ito ay may paglilinaw na kabilang sa magagandang pangalan ni Allah ang 99 na pangalan; ang sinumang magsaulo sa mga ito, sumampalataya sa mga ito, at gumawa ayon sa kahulugan ng mga ito sa mga bagay na hindi natatangi sa Kanya, napakamaluwalhati Siya, ay para sa kanya ang Paraiso; at pinahihintulutan ang panunumpa sa alinman sa mga ito, at nagiging may bisa ito sa pamamagitan ng mga ito; ang panunumpang nagiging kailangan ang kaffārah dahil dito kapag nilabag ito ay ang panunumpa kay Allah, pagkataas-taas Siya, at sa Ar-Raḥmān Ar-Raḥīm, o sa isang katangian mula sa mga katangian Niya, pagkataas-taas Siya;",
+    "gaya ng mukha ni Allah, pagkataas-taas Siya, at ng kadakilaan Niya, karingalan Niya, at kapangyarihan Niya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ang ḥadīth na ito ay may paglilinaw na kabilang sa magagandang pangalan ni Allah ang 99 na pangalan; ang sinumang magsaulo sa mga ito, sumampalataya sa mga ito, at gumawa ayon sa kahulugan ng mga ito sa mga bagay na hindi natatangi sa Kanya, napakamaluwalhati Siya, ay para sa kanya ang Paraiso; at pinahihintulutan ang panunumpa sa alinman sa mga ito, at nagiging may bisa ito sa pamamagitan ng mga ito; ang panunumpang nagiging kailangan ang kaffārah dahil dito kapag nilabag ito ay ang panunumpa kay Allah, pagkataas-taas Siya, at sa Ar-Raḥmān Ar-Raḥīm, o sa isang katangian mula sa mga katangian Niya, pagkataas-taas Siya; gaya ng mukha ni Allah, pagkataas-taas Siya, at ng kadakilaan Niya, karingalan Niya, at kapangyarihan Niya.",
+   "backSentences": [
+    "This hadith has a clarification that among the beautiful names of Allah are 99 names; whoever memorizes them, believes in them, and acts according to their meaning in the matters that are not unique to Him, most glorious is He, for him is the Paradise; and the swearing by any of them is permitted, and it becomes valid by means of them; the oath for which the kaffarah becomes necessary because of it when it is broken is the oath by Allah, exalted is He, and by Ar-Rahman Ar-Rahim, or by one attribute from His attributes, exalted is He;",
+    "like the face of Allah, exalted is He, and His greatness, His majesty, and His power."
+   ],
+   "backTranslation": "This hadith has a clarification that among the beautiful names of Allah are 99 names; whoever memorizes them, believes in them, and acts according to their meaning in the matters that are not unique to Him, most glorious is He, for him is the Paradise; and the swearing by any of them is permitted, and it becomes valid by means of them; the oath for which the kaffarah becomes necessary because of it when it is broken is the oath by Allah, exalted is He, and by Ar-Rahman Ar-Rahim, or by one attribute from His attributes, exalted is He; like the face of Allah, exalted is He, and His greatness, His majesty, and His power.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Ang panunumpa kay Allah, pagkataas-taas Siya, ay may bisa sa pamamagitan ng magagandang pangalan ni Allah, gaya ng Ar-Raḥmān, Ar-Raḥīm, at Al-Ḥayy, at ng iba pa, nang may pagkakaisa.",
+    "Walang paglilimita sa mga pangalan Niya, pagkataas-taas Siya, sa ḥadīth, nang may pagkakaisa; ang tinutukoy lamang nito ay na ang siyamnapu't siyam na pangalang ito: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Nasa ḥadīth ang kadakilaan ni Allah, pagkataas-taas Siya, sapagkat ang pagdami ng mga pangalan ay nagpapatunay sa kadakilaan ng pinangalanan.",
+    "Nasa ḥadīth ang paghimok sa pagsisikap sa paghahanap sa magagandang pangalan;",
+    "dahil hindi ito tiyak.",
+    "Kabilang sa iḥṣā' ng magagandang pangalan ang pagdalangin sa pamamagitan ng mga ito."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Ang panunumpa kay Allah, pagkataas-taas Siya, ay may bisa sa pamamagitan ng magagandang pangalan ni Allah, gaya ng Ar-Raḥmān, Ar-Raḥīm, at Al-Ḥayy, at ng iba pa, nang may pagkakaisa.",
+    "Walang paglilimita sa mga pangalan Niya, pagkataas-taas Siya, sa ḥadīth, nang may pagkakaisa; ang tinutukoy lamang nito ay na ang siyamnapu't siyam na pangalang ito: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Nasa ḥadīth ang kadakilaan ni Allah, pagkataas-taas Siya, sapagkat ang pagdami ng mga pangalan ay nagpapatunay sa kadakilaan ng pinangalanan.",
+    "Nasa ḥadīth ang paghimok sa pagsisikap sa paghahanap sa magagandang pangalan; dahil hindi ito tiyak.",
+    "Kabilang sa iḥṣā' ng magagandang pangalan ang pagdalangin sa pamamagitan ng mga ito."
+   ],
+   "backSentences": [
+    "The oath by Allah, exalted is He, is valid by means of the beautiful names of Allah, like Ar-Rahman, Ar-Rahim, and Al-Hayy, and others, with agreement.",
+    "There is no limiting of His names, exalted is He, in the hadith, with agreement; what is meant by it only is that these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In the hadith is the greatness of Allah, exalted is He, because the multiplication of names proves the greatness of the one named.",
+    "In the hadith is the encouragement to striving in the seeking of the beautiful names;",
+    "because it is not specific.",
+    "Among the ihsa' of the beautiful names is the supplication by means of them."
+   ],
+   "backTranslation": "The oath by Allah, exalted is He, is valid by means of the beautiful names of Allah, like Ar-Rahman, Ar-Rahim, and Al-Hayy, and others, with agreement. There is no limiting of His names, exalted is He, in the hadith, with agreement; what is meant by it only is that these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة». In the hadith is the greatness of Allah, exalted is He, because the multiplication of names proves the greatness of the one named. In the hadith is the encouragement to striving in the seeking of the beautiful names; because it is not specific. Among the ihsa' of the beautiful names is the supplication by means of them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Sinabi ni Abū Hurayrah, malugod si Allah sa kanya: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dahil sa pag-aalinlangan ng isa sa mga tagapagsalaysay sa sinabi ni Abū Hurayrah: magkaroon kayo ng layunin ng pag-aayuno at pagtibayin ninyo iyon sa gabi, o mag-ayuno kayo kapag pumasok ang oras ng pag-aayuno, at iyon ay mula sa bukang-liwayway ng kinabukasan, kapag nakita ninyo ang bagong buwan ng Ramaḍān, at magwakas kayo ng ayuno kapag nakita ninyo ang bagong buwan ng Shawwāl; ngunit kapag nakatago sa inyo ang pagkakita sa bagong buwan dahil sa ulap o tulad nito, kumpletuhin ninyo ang buwan ng Sha`bān nang tatlumpung araw; at ang araw ng pag-aalinlangan, na ito ang ikatatlumpu ng Sha`bān, ay hindi nagiging bahagi ng Ramaḍān maliban sa pamamagitan ng pagkakita.",
+    "At hindi ang tinutukoy ay na kailangang makita ito ng bawat isa, bagkus ang pagsisikap na makita ito ay isang farḍ kifāyah; kaya kapag napatunayan ang balita na nakita ito, umiiral na rito ang hatol ng ḥadīth, gaya ng dumating sa ibang mga ḥadīth."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Sinabi ni Abū Hurayrah, malugod si Allah sa kanya: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dahil sa pag-aalinlangan ng isa sa mga tagapagsalaysay sa sinabi ni Abū Hurayrah: magkaroon kayo ng layunin ng pag-aayuno at pagtibayin ninyo iyon sa gabi, o mag-ayuno kayo kapag pumasok ang oras ng pag-aayuno, at iyon ay mula sa bukang-liwayway ng kinabukasan, kapag nakita ninyo ang bagong buwan ng Ramaḍān, at magwakas kayo ng ayuno kapag nakita ninyo ang bagong buwan ng Shawwāl; ngunit kapag nakatago sa inyo ang pagkakita sa bagong buwan dahil sa ulap o tulad nito, kumpletuhin ninyo ang buwan ng Sha`bān nang tatlumpung araw; at ang araw ng pag-aalinlangan, na ito ang ikatatlumpu ng Sha`bān, ay hindi nagiging bahagi ng Ramaḍān maliban sa pamamagitan ng pagkakita.\n\nAt hindi ang tinutukoy ay na kailangang makita ito ng bawat isa, bagkus ang pagsisikap na makita ito ay isang farḍ kifāyah; kaya kapag napatunayan ang balita na nakita ito, umiiral na rito ang hatol ng ḥadīth, gaya ng dumating sa ibang mga ḥadīth.",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the uncertainty of one of the narrators in what Abu Hurayrah said: have an intention of the fasting and make it firm in the night, or fast when the time of fasting enters, and that is from the dawn of the next day, when you see the new moon of Ramadan, and end the fast when you see the new moon of Shawwal; but when the seeing of the new moon is hidden from you because of cloud or the like, complete the month of Shaban with thirty days; and the day of uncertainty, which is the thirtieth of Shaban, does not become part of Ramadan except by means of the seeing.",
+    "And what is meant is not that everyone must see it, rather the striving to see it is a farḍ kifāyah; so when the news is established that it was seen, the ruling of the hadith now applies to it, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the uncertainty of one of the narrators in what Abu Hurayrah said: have an intention of the fasting and make it firm in the night, or fast when the time of fasting enters, and that is from the dawn of the next day, when you see the new moon of Ramadan, and end the fast when you see the new moon of Shawwal; but when the seeing of the new moon is hidden from you because of cloud or the like, complete the month of Shaban with thirty days; and the day of uncertainty, which is the thirtieth of Shaban, does not become part of Ramadan except by means of the seeing. And what is meant is not that everyone must see it, rather the striving to see it is a farḍ kifāyah; so when the news is established that it was seen, the ruling of the hadith now applies to it, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Ang pagpasok ng buwan at paglabas nito ay nakasalalay sa pagkakita sa bagong buwan; kaya kapag hindi ito nakita, kinukumpleto ang buwan.",
+    "Hindi kailangan ang pag-aayuno, at hindi napatutunayan na ang isang araw ay bahagi ng Ramaḍān nang walang pagkakita;",
+    "hindi sa pamamagitan ng pagtataya sa bagong buwan sa ilalim ng ulap kapag maulap, at hindi sa pamamagitan ng pag-asa sa pagkukuwenta ng astronomiya.",
+    "Ang katumpakan ng mga tagapagsalaysay ng ḥadīth."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Ang pagpasok ng buwan at paglabas nito ay nakasalalay sa pagkakita sa bagong buwan; kaya kapag hindi ito nakita, kinukumpleto ang buwan.",
+    "Hindi kailangan ang pag-aayuno, at hindi napatutunayan na ang isang araw ay bahagi ng Ramaḍān nang walang pagkakita; hindi sa pamamagitan ng pagtataya sa bagong buwan sa ilalim ng ulap kapag maulap, at hindi sa pamamagitan ng pag-asa sa pagkukuwenta ng astronomiya.",
+    "Ang katumpakan ng mga tagapagsalaysay ng ḥadīth."
+   ],
+   "backSentences": [
+    "The entering of the month and its going out depends on the seeing of the new moon; so when it is not seen, the month is completed.",
+    "The fasting is not necessary, and it is not established that a day is part of Ramadan without seeing;",
+    "not by means of estimating the new moon under the cloud when it is cloudy, and not by means of relying on the calculation of astronomy.",
+    "The accuracy of the narrators of the hadith."
+   ],
+   "backTranslation": "The entering of the month and its going out depends on the seeing of the new moon; so when it is not seen, the month is completed. The fasting is not necessary, and it is not established that a day is part of Ramadan without seeing; not by means of estimating the new moon under the cloud when it is cloudy, and not by means of relying on the calculation of astronomy. The accuracy of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Isinalaysay ni Ṣilah bin Zufar, ang tābi`ī, kaawaan siya ni Allah, na sila ay nasa piling ni `Ammār bin Yāsir, malugod si Allah sa kanya, sa ikatatlumpung araw ng Sha`bān, at ito ang araw na maaaring maging bahagi ng Ramaḍān at maaaring maging bahagi ng Sha`bān, at hindi nakita ang bagong buwan, kaya ito ay naging bahagi ng Sha`bān; at dinala ang karne ng tupa, at lumayo ang ilan sa mga naroroon at hindi sila kumain dahil sa pag-aayuno nila sa araw na iyon, kaya: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "sapagkat siya, ﷺ, ay nagbawal ng pag-aayuno sa araw na ito; kaya ang araw na ito, kapag hindi nakita ang bagong buwan, ay bahagi ng Sha`bān;",
+    "batay sa sinabi ng Sugo ni Allah, ﷺ, tungkol sa pagkukumpleto ng bilang; kaya ito ang hatol, maging maaliwalas man ang langit at hindi nila nakita ang bagong buwan, o maulap at walang paraan upang makita ang bagong buwan, kukumpletuhin nila ang bilang, at «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.",
+    "Ngunit kung ang pag-aayuno niya roon ay dahil sa nakagawian na nakasanayan niya, gaya ng nakasanayan ang pag-aayuno tuwing Lunes at Huwebes, at tumapat ang isa sa mga ito, o pag-aayuno ng isang araw at pag-iwan sa isang araw, at tumapat ito sa araw ng pag-aayuno niya, hindi siya napapabilang doon, sapagkat hindi kasama roon ang may nakagawian, sapagkat hindi iyon nakaaapekto sa pag-aayuno ng nakagawian; at ang ipinagbabawal lamang ay ang pag-aayuno bilang pag-iingat para sa Ramaḍān."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Isinalaysay ni Ṣilah bin Zufar, ang tābi`ī, kaawaan siya ni Allah, na sila ay nasa piling ni `Ammār bin Yāsir, malugod si Allah sa kanya, sa ikatatlumpung araw ng Sha`bān, at ito ang araw na maaaring maging bahagi ng Ramaḍān at maaaring maging bahagi ng Sha`bān, at hindi nakita ang bagong buwan, kaya ito ay naging bahagi ng Sha`bān; at dinala ang karne ng tupa, at lumayo ang ilan sa mga naroroon at hindi sila kumain dahil sa pag-aayuno nila sa araw na iyon, kaya: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; sapagkat siya, ﷺ, ay nagbawal ng pag-aayuno sa araw na ito; kaya ang araw na ito, kapag hindi nakita ang bagong buwan, ay bahagi ng Sha`bān; batay sa sinabi ng Sugo ni Allah, ﷺ, tungkol sa pagkukumpleto ng bilang; kaya ito ang hatol, maging maaliwalas man ang langit at hindi nila nakita ang bagong buwan, o maulap at walang paraan upang makita ang bagong buwan, kukumpletuhin nila ang bilang, at «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.\n\nNgunit kung ang pag-aayuno niya roon ay dahil sa nakagawian na nakasanayan niya, gaya ng nakasanayan ang pag-aayuno tuwing Lunes at Huwebes, at tumapat ang isa sa mga ito, o pag-aayuno ng isang araw at pag-iwan sa isang araw, at tumapat ito sa araw ng pag-aayuno niya, hindi siya napapabilang doon, sapagkat hindi kasama roon ang may nakagawian, sapagkat hindi iyon nakaaapekto sa pag-aayuno ng nakagawian; at ang ipinagbabawal lamang ay ang pag-aayuno bilang pag-iingat para sa Ramaḍān.",
+   "backSentences": [
+    "Ṣilah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were in the company of Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and this is the day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it became part of Shaban; and the meat of a sheep was brought, and some of those present moved away and they did not eat because of their fasting on that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he, ﷺ, forbade fasting on this day; so this day, when the new moon is not seen, is part of Shaban;",
+    "based on what the Messenger of Allah, ﷺ, said about completing the count; so this is the ruling, whether the sky is clear and they did not see the new moon, or cloudy and there is no way to see the new moon, they will complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ.",
+    "But if his fasting on it is because of a habit that he has become used to, like the one used to fasting on Monday and Thursday, and one of them coincided, or fasting one day and leaving one day, and it coincided with the day of his fasting, he is not counted in that, because the one who has a habit is not included in it, because that does not affect the fasting of the habit; and what is forbidden only is the fasting as a precaution for Ramadan."
+   ],
+   "backTranslation": "Ṣilah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were in the company of Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Shaban, and this is the day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it became part of Shaban; and the meat of a sheep was brought, and some of those present moved away and they did not eat because of their fasting on that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he, ﷺ, forbade fasting on this day; so this day, when the new moon is not seen, is part of Shaban; based on what the Messenger of Allah, ﷺ, said about completing the count; so this is the ruling, whether the sky is clear and they did not see the new moon, or cloudy and there is no way to see the new moon, they will complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم», ﷺ. But if his fasting on it is because of a habit that he has become used to, like the one used to fasting on Monday and Thursday, and one of them coincided, or fasting one day and leaving one day, and it coincided with the day of his fasting, he is not counted in that, because the one who has a habit is not included in it, because that does not affect the fasting of the habit; and what is forbidden only is the fasting as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Ang pagbabawal sa pag-aayuno sa araw ng pag-aalinlangan.",
+    "Ang pahintulot sa pag-aayuno sa araw ng pag-aalinlangan para sa tumapat dito ang nakagawian niya, at hindi bilang pag-iingat para sa Ramaḍān."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Ang pagbabawal sa pag-aayuno sa araw ng pag-aalinlangan.",
+    "Ang pahintulot sa pag-aayuno sa araw ng pag-aalinlangan para sa tumapat dito ang nakagawian niya, at hindi bilang pag-iingat para sa Ramaḍān."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of uncertainty.",
+    "The permission of fasting on the day of uncertainty for the one whose habit coincided with it, and not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of uncertainty. The permission of fasting on the day of uncertainty for the one whose habit coincided with it, and not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Nilinaw ng Sugo ni Allah, ﷺ, ang pagbabawal ng pag-aayuno sa mga araw ng Tashrīq, at ang mga ito ay ang tatlong araw pagkatapos ng araw ng pag-aalay, at tinawag itong mga araw ng Tashrīq;",
+    "sapagkat ang mga karne ng mga hayop na inialay ay ibinibilad sa araw sa mga araw na ito, o sapagkat ang hayop na pang-alay ay hindi kinakatay hanggang sa sumikat ang araw, kaya «فهي أيام للأكل والشرب», at hindi isinasabatas ang pag-aayuno sa mga ito, maliban sa sinumang hindi nag-ayuno ng tatlong araw sa tamattu`;",
+    "dahil sa pagbubukod niyon sa ibang ḥadīth na ṣaḥīḥ."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nilinaw ng Sugo ni Allah, ﷺ, ang pagbabawal ng pag-aayuno sa mga araw ng Tashrīq, at ang mga ito ay ang tatlong araw pagkatapos ng araw ng pag-aalay, at tinawag itong mga araw ng Tashrīq; sapagkat ang mga karne ng mga hayop na inialay ay ibinibilad sa araw sa mga araw na ito, o sapagkat ang hayop na pang-alay ay hindi kinakatay hanggang sa sumikat ang araw, kaya «فهي أيام للأكل والشرب», at hindi isinasabatas ang pag-aayuno sa mga ito, maliban sa sinumang hindi nag-ayuno ng tatlong araw sa tamattu`; dahil sa pagbubukod niyon sa ibang ḥadīth na ṣaḥīḥ.",
+   "backSentences": [
+    "The Messenger of Allah, ﷺ, clarified the prohibition of fasting on the days of Tashriq, and these are the three days after the day of sacrifice, and these were called the days of Tashriq;",
+    "because the meats of the animals that were sacrificed are spread in the sun on these days, or because the animal for sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and fasting on them is not legislated, except for whoever did not fast three days in tamattu';",
+    "because of the exception of that in another sahih hadith."
+   ],
+   "backTranslation": "The Messenger of Allah, ﷺ, clarified the prohibition of fasting on the days of Tashriq, and these are the three days after the day of sacrifice, and these were called the days of Tashriq; because the meats of the animals that were sacrificed are spread in the sun on these days, or because the animal for sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and fasting on them is not legislated, except for whoever did not fast three days in tamattu'; because of the exception of that in another sahih hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Paglilinaw sa pagbabawal ng pag-aayuno sa mga araw ng Tashrīq nang pangkalahatan maliban sa ibinukod, at iyon ay ang pag-aayuno ng nasa iḥrām na nagsasagawa ng tamattu` na hindi niya naabutan ang tatlong araw.",
+    "Ang pagiging kanais-nais ng dhikr kay Allah, kapita-pitagan Siya, sa mga araw na ito."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Paglilinaw sa pagbabawal ng pag-aayuno sa mga araw ng Tashrīq nang pangkalahatan maliban sa ibinukod, at iyon ay ang pag-aayuno ng nasa iḥrām na nagsasagawa ng tamattu` na hindi niya naabutan ang tatlong araw.",
+    "Ang pagiging kanais-nais ng dhikr kay Allah, kapita-pitagan Siya, sa mga araw na ito."
+   ],
+   "backSentences": [
+    "Clarification of the prohibition of fasting on the days of Tashriq in general except what was excepted, and that is the fasting of the one in ihram who performs tamattu' who did not reach the three days.",
+    "The desirability of dhikr of Allah, honored is He, in these days."
+   ],
+   "backTranslation": "Clarification of the prohibition of fasting on the days of Tashriq in general except what was excepted, and that is the fasting of the one in ihram who performs tamattu' who did not reach the three days. The desirability of dhikr of Allah, honored is He, in these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Ang pagiging kanais-nais ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang kalamangan ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang pagiging kailangang kumpletuhin ang Ramaḍān ng sinumang may qaḍā' na kailangang bayaran, pagkatapos ay ang pag-aayuno ng anim na araw ng Shawwāl pagkatapos nito, dahil sa sinabi: «أتبعه».",
+    "Ang gantimpala ng pag-aayuno ng anim na araw ng Shawwāl ay natatamo ng nag-aayuno nito, magkakasama man ang mga ito o magkakahiwalay."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Ang pagiging kanais-nais ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang kalamangan ng pag-aayuno ng anim na araw ng Shawwāl.",
+    "Ang pagiging kailangang kumpletuhin ang Ramaḍān ng sinumang may qaḍā' na kailangang bayaran, pagkatapos ay ang pag-aayuno ng anim na araw ng Shawwāl pagkatapos nito, dahil sa sinabi: «أتبعه».",
+    "Ang gantimpala ng pag-aayuno ng anim na araw ng Shawwāl ay natatamo ng nag-aayuno nito, magkakasama man ang mga ito o magkakahiwalay."
+   ],
+   "backSentences": [
+    "The being desirable of fasting six days of Shawwal.",
+    "The excellence of fasting six days of Shawwal.",
+    "The being necessary to complete Ramadan for whoever has a qada' that must be paid, then the fasting of six days of Shawwal after it, because of the saying: «أتبعه».",
+    "The reward of fasting six days of Shawwal is attained by the one who fasts them, whether they are together or separated."
+   ],
+   "backTranslation": "The being desirable of fasting six days of Shawwal. The excellence of fasting six days of Shawwal. The being necessary to complete Ramadan for whoever has a qada' that must be paid, then the fasting of six days of Shawwal after it, because of the saying: «أتبعه». The reward of fasting six days of Shawwal is attained by the one who fasts them, whether they are together or separated.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Sinabi ni `Ā'ishah, malugod si Allah sa kanya: Nag-utos si Allah, pagkataas-taas Siya, ng mga dasal «حين فرضها ركعتين ركعتين», at inulit niya ang salitang «ركعتين» upang ipakita ang pangkalahatan ng pagdadalawa sa bawat dasal, «في الحضر والسفر»,",
+    "kaya nanatili ang dasal sa paglalakbay ayon sa dati nitong kalagayan, at nadagdagan ang bilang ng mga rak`ah sa dasal sa pananatili sa bayan nang dumating siya, ﷺ, sa Madīnah, at iniwan ang dasal sa Ṣubḥ gaya ng dati dahil sa haba ng pagbigkas dito, at sa ilan sa mga salaysay ay may pagbubukod sa dasal sa Maghrib, sapagkat itinakda ito sa simula bilang tatlong rak`ah;",
+    "sapagkat ito ay ang witr ng maghapon."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Sinabi ni `Ā'ishah, malugod si Allah sa kanya: Nag-utos si Allah, pagkataas-taas Siya, ng mga dasal «حين فرضها ركعتين ركعتين», at inulit niya ang salitang «ركعتين» upang ipakita ang pangkalahatan ng pagdadalawa sa bawat dasal, «في الحضر والسفر»,\n\nkaya nanatili ang dasal sa paglalakbay ayon sa dati nitong kalagayan, at nadagdagan ang bilang ng mga rak`ah sa dasal sa pananatili sa bayan nang dumating siya, ﷺ, sa Madīnah, at iniwan ang dasal sa Ṣubḥ gaya ng dati dahil sa haba ng pagbigkas dito, at sa ilan sa mga salaysay ay may pagbubukod sa dasal sa Maghrib, sapagkat itinakda ito sa simula bilang tatlong rak`ah; sapagkat ito ay ang witr ng maghapon.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah, exalted is He, commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» in order to show the generality of the pairing in every prayer, «في الحضر والسفر»,",
+    "so the prayer in travel stayed according to its former condition, and the number of rak'ahs in the prayer in staying in town was increased when he, ﷺ, arrived in Madinah, and the prayer at Subh was left as before because of the length of the recitation in it, and in some of the narrations there is an exception of the prayer at Maghrib, because it was set at the beginning as three rak'ahs;",
+    "because it is the witr of the whole day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah, exalted is He, commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» in order to show the generality of the pairing in every prayer, «في الحضر والسفر», so the prayer in travel stayed according to its former condition, and the number of rak'ahs in the prayer in staying in town was increased when he, ﷺ, arrived in Madinah, and the prayer at Subh was left as before because of the length of the recitation in it, and in some of the narrations there is an exception of the prayer at Maghrib, because it was set at the beginning as three rak'ahs; because it is the witr of the whole day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Paglilinaw sa dating kalagayan ng bilang ng mga dasal.",
+    "Ang pagpapaiksi sa dasal sa paglalakbay."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Paglilinaw sa dating kalagayan ng bilang ng mga dasal.",
+    "Ang pagpapaiksi sa dasal sa paglalakbay."
+   ],
+   "backSentences": [
+    "Clarification of the former condition of the number of the prayers.",
+    "The shortening of the prayer in travel."
+   ],
+   "backTranslation": "Clarification of the former condition of the number of the prayers. The shortening of the prayer in travel.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "May lalaking pumunta sa Propeta ﷺ at nagtanong sa kanya: Paano ka nag-aayuno?",
+    "Nagalit siya, ﷺ, dahil sa sinabi nito, at ayaw niyang sagutin ito dahil sa takot na hindi makakayanan ng nagtanong na gumawa ng tulad nito, o na ito ay gawing tungkulin sa kalipunan niya dahil sa tanong nito; kaya nang nakita ni `Umar, malugod si Allah sa kanya, ang galit ng Propeta ﷺ sa nagtanong, natakot siyang magalit si Allah, kapita-pitagan Siya, dahil sa galit ng Propeta Niya, kaya sinabi niya bilang paghingi ng paumanhin sa kanya at paghingi ng kasiyahan mula sa kanya: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, at inulit-ulit ni `Umar ang salitang ito hanggang sa humupa ang galit ng Propeta ﷺ, saka nagsabi si `Umar: O Sugo ni Allah, ang nag-aayuno ng buong taon, ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: Hindi siya nag-ayuno ng pag-aayunong nasa kanya ang ganap na kabutihan, at hindi rin siya nagwakas ng ayuno nang pumipigil sa gutom at uhaw niya, at ito ay nagpapahiwatig na ito ay pinupula; sinabi ni `Umar: «ومن يصوم يومين ويفطر يومًا», kaya ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: At may nakakakaya bang gumawa niyon?",
+    "Sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومًا», ang pag-aayuno ba niya ay pinupula o pinupuri?",
+    "Sinabi niya, ﷺ: Iyon ay gaya ng pag-aayuno ni Dāwūd, sumakanya ang pangangalaga, at ito ay nasa wakas ng pagkakatamtaman, at pag-aalaga sa dalawang panig ng pagsamba at karapatan ng sarili sa pinakamainam na mga kalagayan; sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومين», ano ang pag-aayuno niya?",
+    "Sinabi niya, ﷺ: Naibigan kong gawin ako ni Allah na may kakayahan sa pag-aayunong ito, at na hindi ako maabala ng mga karapatan mula roon; pagkatapos ay sinabi ng Propeta ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; at ang tinutukoy ay ang pagpapawi ng maliliit na kasalanan, hindi ng malalaking kasalanan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "May lalaking pumunta sa Propeta ﷺ at nagtanong sa kanya: Paano ka nag-aayuno? Nagalit siya, ﷺ, dahil sa sinabi nito, at ayaw niyang sagutin ito dahil sa takot na hindi makakayanan ng nagtanong na gumawa ng tulad nito, o na ito ay gawing tungkulin sa kalipunan niya dahil sa tanong nito; kaya nang nakita ni `Umar, malugod si Allah sa kanya, ang galit ng Propeta ﷺ sa nagtanong, natakot siyang magalit si Allah, kapita-pitagan Siya, dahil sa galit ng Propeta Niya, kaya sinabi niya bilang paghingi ng paumanhin sa kanya at paghingi ng kasiyahan mula sa kanya: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, at inulit-ulit ni `Umar ang salitang ito hanggang sa humupa ang galit ng Propeta ﷺ, saka nagsabi si `Umar: O Sugo ni Allah, ang nag-aayuno ng buong taon, ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: Hindi siya nag-ayuno ng pag-aayunong nasa kanya ang ganap na kabutihan, at hindi rin siya nagwakas ng ayuno nang pumipigil sa gutom at uhaw niya, at ito ay nagpapahiwatig na ito ay pinupula; sinabi ni `Umar: «ومن يصوم يومين ويفطر يومًا», kaya ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: At may nakakakaya bang gumawa niyon? Sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومًا», ang pag-aayuno ba niya ay pinupula o pinupuri? Sinabi niya, ﷺ: Iyon ay gaya ng pag-aayuno ni Dāwūd, sumakanya ang pangangalaga, at ito ay nasa wakas ng pagkakatamtaman, at pag-aalaga sa dalawang panig ng pagsamba at karapatan ng sarili sa pinakamainam na mga kalagayan; sinabi ni `Umar: «ومن يصوم يومًا ويفطر يومين», ano ang pag-aayuno niya? Sinabi niya, ﷺ: Naibigan kong gawin ako ni Allah na may kakayahan sa pag-aayunong ito, at na hindi ako maabala ng mga karapatan mula roon; pagkatapos ay sinabi ng Propeta ﷺ: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; at ang tinutukoy ay ang pagpapawi ng maliliit na kasalanan, hindi ng malalaking kasalanan.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: How do you fast?",
+    "He became angry, ﷺ, because of his saying, and did not want to answer him because of fear that the asker would not be able to do the like of it, or that it would be made a duty on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the asker, he feared that Allah, honored is He, would be angry because of the anger of His Prophet, so he said as a seeking of pardon from him and a seeking of satisfaction from him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated this word until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fasting condemned or praised?",
+    "He said, ﷺ: He did not fast a fasting that has the complete goodness, and he also did not end the fast in a way that prevents his hunger and thirst, and this indicates that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fasting condemned or praised?",
+    "He said, ﷺ: And is there anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fasting condemned or praised?",
+    "He said, ﷺ: That is like the fasting of Dawud, upon him be protection, and it is at the end of moderation, and care for the two sides of worship and the right of the self in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», what is his fasting?",
+    "He said, ﷺ: I loved that Allah make me one with ability for this fasting, and that the rights not busy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the wiping out of small sins, not large sins."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: How do you fast? He became angry, ﷺ, because of his saying, and did not want to answer him because of fear that the asker would not be able to do the like of it, or that it would be made a duty on his ummah because of his question; so when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the asker, he feared that Allah, honored is He, would be angry because of the anger of His Prophet, so he said as a seeking of pardon from him and a seeking of satisfaction from him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar repeated this word until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, the one who fasts the whole year, is his fasting condemned or praised? He said, ﷺ: He did not fast a fasting that has the complete goodness, and he also did not end the fast in a way that prevents his hunger and thirst, and this indicates that it is condemned; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fasting condemned or praised? He said, ﷺ: And is there anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fasting condemned or praised? He said, ﷺ: That is like the fasting of Dawud, upon him be protection, and it is at the end of moderation, and care for the two sides of worship and the right of the self in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», what is his fasting? He said, ﷺ: I loved that Allah make me one with ability for this fasting, and that the rights not busy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the wiping out of small sins, not large sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Ang pagiging pinahihintulutan ng galit para sa imām o muftī kapag ang nagtanong ay naging masama ang paraan ng pagtatanong.",
+    "Paglilinaw sa pagiging kanais-nais ng pag-aayuno ng tatlong araw sa bawat buwan, at iyon ay tulad ng pag-aayuno ng buong panahon sa gantimpala.",
+    "Paglilinaw sa kung ano ang kalagayan ni `Umar sa pagdakila sa Propeta ﷺ, at ang tindi ng takot niyang magalit ito, kaya magagalit si Allah, kapita-pitagan Siya, dahil sa galit nito.",
+    "Ang pagbabawal sa pag-aayuno ng buong panahon.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Arafah, at na nagpapawi ito sa nagdaang taon at sa darating, at ito ay para sa hindi nagsasagawa ng ḥajj, samantalang para sa nagsasagawa ng ḥajj, makrūh para sa kanya ang pag-aayuno niya.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Āshūrā', at na nagpapawi ito sa nagdaang taon."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Ang pagiging pinahihintulutan ng galit para sa imām o muftī kapag ang nagtanong ay naging masama ang paraan ng pagtatanong.",
+    "Paglilinaw sa pagiging kanais-nais ng pag-aayuno ng tatlong araw sa bawat buwan, at iyon ay tulad ng pag-aayuno ng buong panahon sa gantimpala.",
+    "Paglilinaw sa kung ano ang kalagayan ni `Umar sa pagdakila sa Propeta ﷺ, at ang tindi ng takot niyang magalit ito, kaya magagalit si Allah, kapita-pitagan Siya, dahil sa galit nito.",
+    "Ang pagbabawal sa pag-aayuno ng buong panahon.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Arafah, at na nagpapawi ito sa nagdaang taon at sa darating, at ito ay para sa hindi nagsasagawa ng ḥajj, samantalang para sa nagsasagawa ng ḥajj, makrūh para sa kanya ang pag-aayuno niya.",
+    "Paglilinaw sa kalamangan ng pag-aayuno sa Araw ng `Āshūrā', at na nagpapawi ito sa nagdaang taon."
+   ],
+   "backSentences": [
+    "The being permitted of anger for the imam or mufti when the asker made the way of asking bad.",
+    "Clarification of the desirability of fasting three days in every month, and that is like fasting the whole period in reward.",
+    "Clarification of what the condition of Umar was in glorifying the Prophet ﷺ, and the intensity of his fear that he would be angry, so Allah, honored is He, would be angry because of his anger.",
+    "The prohibition of fasting the whole period.",
+    "Clarification of the excellence of fasting on the Day of Arafah, and that it wipes out the past year and the coming one, and this is for the one who does not perform hajj, whereas for the one who performs hajj, his fasting is makruh for him.",
+    "Clarification of the excellence of fasting on the Day of Ashura, and that it wipes out the past year."
+   ],
+   "backTranslation": "The being permitted of anger for the imam or mufti when the asker made the way of asking bad. Clarification of the desirability of fasting three days in every month, and that is like fasting the whole period in reward. Clarification of what the condition of Umar was in glorifying the Prophet ﷺ, and the intensity of his fear that he would be angry, so Allah, honored is He, would be angry because of his anger. The prohibition of fasting the whole period. Clarification of the excellence of fasting on the Day of Arafah, and that it wipes out the past year and the coming one, and this is for the one who does not perform hajj, whereas for the one who performs hajj, his fasting is makruh for him. Clarification of the excellence of fasting on the Day of Ashura, and that it wipes out the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Tinanong ang Propeta ﷺ: Alin sa mga gawa ang pinakamamahal kay Allah?",
+    "Sinabi niya: ang gawang ang gumagawa nito ay pinakamatagal sa pagpapatuloy at pagpapamalagi rito, kahit na kaunti ang gawa; sapagkat ang pagpapatuloy sa isang gawa ng kabutihan, kahit na ito ay mas mababa ang kabutihan, ay higit na minamahal kay Allah kaysa sa isang gawang mas dakila ang gantimpala ngunit walang pagpapatuloy; at sinabi niya, ﷺ: pasanin ninyo at pagsikapan ninyo ang kanais-nais na gawang kaya ninyo;",
+    "upang makamit ninyo ang pagpapatuloy rito nang walang paghinto sa hinaharap."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Tinanong ang Propeta ﷺ: Alin sa mga gawa ang pinakamamahal kay Allah? Sinabi niya: ang gawang ang gumagawa nito ay pinakamatagal sa pagpapatuloy at pagpapamalagi rito, kahit na kaunti ang gawa; sapagkat ang pagpapatuloy sa isang gawa ng kabutihan, kahit na ito ay mas mababa ang kabutihan, ay higit na minamahal kay Allah kaysa sa isang gawang mas dakila ang gantimpala ngunit walang pagpapatuloy; at sinabi niya, ﷺ: pasanin ninyo at pagsikapan ninyo ang kanais-nais na gawang kaya ninyo; upang makamit ninyo ang pagpapatuloy rito nang walang paghinto sa hinaharap.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which of the deeds is the most beloved to Allah?",
+    "He said: the deed whose doer is the most lasting in continuing and persisting in it, even if the deed is little; because the continuing in a deed of goodness, even if its goodness is lower, is more beloved to Allah than a deed greater in reward but without continuing; and he said, ﷺ: bear and strive at the desirable deed that you are able to do;",
+    "so that you may attain the continuing in it without stopping in the future."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which of the deeds is the most beloved to Allah? He said: the deed whose doer is the most lasting in continuing and persisting in it, even if the deed is little; because the continuing in a deed of goodness, even if its goodness is lower, is more beloved to Allah than a deed greater in reward but without continuing; and he said, ﷺ: bear and strive at the desirable deed that you are able to do; so that you may attain the continuing in it without stopping in the future.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Ang paghimok sa pagpapatuloy sa gawa, at na ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol; at ang dahilan kung bakit ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol ay na,",
+    "dahil sa pagpapatuloy ng kaunti ay nagpapatuloy ang pagtalima, ang dhikr, at ang pagsasaalang-alang.",
+    "Ang pagbabawal sa pagpapasan sa sarili ng mga gawang hindi nito kaya.",
+    "Ang tinutukoy sa ḥadīth ay ang gawang kusang-loob at karagdagan."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Ang paghimok sa pagpapatuloy sa gawa, at na ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol; at ang dahilan kung bakit ang kaunti ngunit tuloy-tuloy ay higit na mabuti kaysa sa marami ngunit naputol ay na, dahil sa pagpapatuloy ng kaunti ay nagpapatuloy ang pagtalima, ang dhikr, at ang pagsasaalang-alang.",
+    "Ang pagbabawal sa pagpapasan sa sarili ng mga gawang hindi nito kaya.",
+    "Ang tinutukoy sa ḥadīth ay ang gawang kusang-loob at karagdagan."
+   ],
+   "backSentences": [
+    "The encouragement to continuing in the deed, and that the little but continuous is better than the much but cut off; and the reason why the little but continuous is better than the much but cut off is that,",
+    "because of the continuing of the little the obedience, the dhikr, and the consideration continue.",
+    "The prohibition of burdening oneself with deeds that it cannot do.",
+    "What is meant in the hadith is the deed that is voluntary and additional."
+   ],
+   "backTranslation": "The encouragement to continuing in the deed, and that the little but continuous is better than the much but cut off; and the reason why the little but continuous is better than the much but cut off is that, because of the continuing of the little the obedience, the dhikr, and the consideration continue. The prohibition of burdening oneself with deeds that it cannot do. What is meant in the hadith is the deed that is voluntary and additional.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
+}
