@@ -4005,13 +4005,13 @@
    "id": "quran:5:120",
    "ar": "لله وحده لا شريك له ملك السموات والأرض وما فيهن، وهو -سبحانه- على كل شيء قدير لا يعجزه شيء.",
    "sentences": [
-    "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ)، یعنی وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔"
+    "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ) – پاک ہے وہ – (عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ)، کوئی چیز اسے عاجز نہیں کرتی۔"
    ],
-   "text": "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ)، یعنی وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔",
+   "text": "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ) – پاک ہے وہ – (عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ)، کوئی چیز اسے عاجز نہیں کرتی۔",
    "backSentences": [
-    "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless."
+    "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa) – glorified is He – ('ala kulli shay'in qadirun), nothing makes Him helpless."
    ],
-   "backTranslation": "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless.",
+   "backTranslation": "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa) – glorified is He – ('ala kulli shay'in qadirun), nothing makes Him helpless.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -4019,6 +4019,10 @@
     {
      "ref": "5:120",
      "ar": "ملك السموات والأرض وما فيهن، وهو"
+    },
+    {
+     "ref": "5:120",
+     "ar": "على كل شيء قدير"
     }
    ],
    "mark": "machine",
@@ -6382,20 +6386,30 @@
    "id": "quran:10:67",
    "ar": "هو الذي جعل لكم -أيها الناس- الليل لتسكنوا فيه وتهدؤوا من عناء الحركة في طلب المعاش، وجعل لكم النهار؛ لتبصروا فيه، ولتسعَوْا لطلب رزقكم. إن في اختلاف الليل والنهار وحال أهلهما فيهما لَدلالةً وحججًا على أن الله وحده هو المستحق للعبادة، لقوم يسمعون هذه الحجج، ويتفكرون فيها.",
    "sentences": [
-    "وہی ہے جس نے تمہارے لیے، اے لوگو، رات بنائی تاکہ تم اس میں سکون پاؤ اور روزی کی طلب میں حرکت کی تھکن سے آرام کرو، اور تمہارے لیے دن بنایا؛",
+    "(هُوَ الَّذِي جَعَلَ لَكُمُ) – اے لوگو – (اللَّيْلَ لِتَسْكُنُوا فِيهِ) اور تاکہ تم روزی کی طلب میں حرکت کی تھکن سے آرام کرو، اور تمہارے لیے دن بنایا؛",
     "تاکہ تم اس میں دیکھو اور اپنی روزی کی تلاش میں دوڑ دھوپ کرو۔",
     "بے شک رات اور دن کے بدلنے میں اور ان میں بسنے والوں کے حال میں اس بات پر دلیلیں اور حجتیں ہیں کہ اللہ اکیلا ہی عبادت کا مستحق ہے، ان لوگوں کے لیے جو ان حجتوں کو سنتے ہیں اور ان میں غور کرتے ہیں۔"
    ],
-   "text": "وہی ہے جس نے تمہارے لیے، اے لوگو، رات بنائی تاکہ تم اس میں سکون پاؤ اور روزی کی طلب میں حرکت کی تھکن سے آرام کرو، اور تمہارے لیے دن بنایا؛ تاکہ تم اس میں دیکھو اور اپنی روزی کی تلاش میں دوڑ دھوپ کرو۔ بے شک رات اور دن کے بدلنے میں اور ان میں بسنے والوں کے حال میں اس بات پر دلیلیں اور حجتیں ہیں کہ اللہ اکیلا ہی عبادت کا مستحق ہے، ان لوگوں کے لیے جو ان حجتوں کو سنتے ہیں اور ان میں غور کرتے ہیں۔",
+   "text": "(هُوَ الَّذِي جَعَلَ لَكُمُ) – اے لوگو – (اللَّيْلَ لِتَسْكُنُوا فِيهِ) اور تاکہ تم روزی کی طلب میں حرکت کی تھکن سے آرام کرو، اور تمہارے لیے دن بنایا؛ تاکہ تم اس میں دیکھو اور اپنی روزی کی تلاش میں دوڑ دھوپ کرو۔ بے شک رات اور دن کے بدلنے میں اور ان میں بسنے والوں کے حال میں اس بات پر دلیلیں اور حجتیں ہیں کہ اللہ اکیلا ہی عبادت کا مستحق ہے، ان لوگوں کے لیے جو ان حجتوں کو سنتے ہیں اور ان میں غور کرتے ہیں۔",
    "backSentences": [
-    "He is the One who made for you, O people, the night so that you may find rest in it and relax from the toil of moving about seeking livelihood, and made for you the day;",
+    "(huwa lladhi ja'ala lakum) – O people – (al-layla litaskunu fihi) and so that you may relax from the toil of moving about seeking livelihood, and made for you the day;",
     "so that you may see in it and strive to seek your provision.",
     "Indeed in the alternation of night and day and the condition of their inhabitants in them are proofs and arguments that Allah alone deserves worship, for people who hear these arguments and reflect on them."
    ],
-   "backTranslation": "He is the One who made for you, O people, the night so that you may find rest in it and relax from the toil of moving about seeking livelihood, and made for you the day; so that you may see in it and strive to seek your provision. Indeed in the alternation of night and day and the condition of their inhabitants in them are proofs and arguments that Allah alone deserves worship, for people who hear these arguments and reflect on them.",
+   "backTranslation": "(huwa lladhi ja'ala lakum) – O people – (al-layla litaskunu fihi) and so that you may relax from the toil of moving about seeking livelihood, and made for you the day; so that you may see in it and strive to seek your provision. Indeed in the alternation of night and day and the condition of their inhabitants in them are proofs and arguments that Allah alone deserves worship, for people who hear these arguments and reflect on them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:67",
+     "ar": "هو الذي جعل لكم"
+    },
+    {
+     "ref": "10:67",
+     "ar": "الليل لتسكنوا فيه"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6488,17 +6502,25 @@
    "id": "quran:10:96",
    "ar": "إن الذين حقَّت عليهم كلمة ربك -أيها الرسول- بطردهم من رحمته وعذابه لهم، لا يؤمنون بحجج الله، ولا يقرُّون بوحدانيته، ولا يعملون بشرعه.",
    "sentences": [
-    "بے شک جن پر آپ کے رب کی بات، اے رسول، ثابت ہو چکی کہ انہیں اپنی رحمت سے دھتکار دیا جائے گا اور ان پر عذاب ہوگا، وہ اللہ کی حجتوں پر ایمان نہیں لاتے، نہ اس کی وحدانیت کا اقرار کرتے ہیں، اور نہ اس کی شریعت پر عمل کرتے ہیں۔"
+    "(إِنَّ الَّذِينَ حَقَّتْ عَلَيْهِمْ كَلِمَتُ رَبِّكَ) – اے رسول – یعنی انہیں اپنی رحمت سے دھتکار دیا جائے گا اور ان پر عذاب ہوگا، وہ اللہ کی حجتوں پر ایمان نہیں لاتے، نہ اس کی وحدانیت کا اقرار کرتے ہیں، اور نہ اس کی شریعت پر عمل کرتے ہیں۔"
    ],
-   "text": "بے شک جن پر آپ کے رب کی بات، اے رسول، ثابت ہو چکی کہ انہیں اپنی رحمت سے دھتکار دیا جائے گا اور ان پر عذاب ہوگا، وہ اللہ کی حجتوں پر ایمان نہیں لاتے، نہ اس کی وحدانیت کا اقرار کرتے ہیں، اور نہ اس کی شریعت پر عمل کرتے ہیں۔",
+   "text": "(إِنَّ الَّذِينَ حَقَّتْ عَلَيْهِمْ كَلِمَتُ رَبِّكَ) – اے رسول – یعنی انہیں اپنی رحمت سے دھتکار دیا جائے گا اور ان پر عذاب ہوگا، وہ اللہ کی حجتوں پر ایمان نہیں لاتے، نہ اس کی وحدانیت کا اقرار کرتے ہیں، اور نہ اس کی شریعت پر عمل کرتے ہیں۔",
    "backSentences": [
-    "Indeed those upon whom your Lord's word, O Messenger, has become due, that they are driven from His mercy and punished, do not believe in Allah's proofs, do not acknowledge His oneness, and do not act by His law."
+    "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – that is, they are driven from His mercy and punished, they do not believe in Allah's proofs, do not acknowledge His oneness, and do not act by His law."
    ],
-   "backTranslation": "Indeed those upon whom your Lord's word, O Messenger, has become due, that they are driven from His mercy and punished, do not believe in Allah's proofs, do not acknowledge His oneness, and do not act by His law.",
+   "backTranslation": "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – that is, they are driven from His mercy and punished, they do not believe in Allah's proofs, do not acknowledge His oneness, and do not act by His law.",
    "glossaryTerms": [
     "m.allah",
-    "m.rabb",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:96",
+     "ar": "إن الذين حقَّت عليهم كلمة ربك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -17675,18 +17697,18 @@
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔",
-    "بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، اور آپ، اے رسول، قبروں والوں کو سنانے والے نہیں، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔",
+    "بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، (وَمَا أَنتَ) – اے رسول – (بِمُسْمِعٍ مَّن فِي الْقُبُورِ)، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔",
     "بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔",
     "اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔"
    ],
-   "text": "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔ بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، اور آپ، اے رسول، قبروں والوں کو سنانے والے نہیں، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔ بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔ اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔",
+   "text": "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔ بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، (وَمَا أَنتَ) – اے رسول – (بِمُسْمِعٍ مَّن فِي الْقُبُورِ)، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔ بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔ اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear; so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi); so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear; so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi); so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -17695,10 +17717,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -17709,25 +17727,39 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "تم تو صرف ڈرانے والے ہو"
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:24",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
     "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔",
-    "بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، اور آپ، اے رسول، قبروں والوں کو سنانے والے نہیں، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔",
+    "بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، (وَمَا أَنتَ) – اے رسول – (بِمُسْمِعٍ مَّن فِي الْقُبُورِ)، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔",
     "بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔",
     "اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔"
    ],
-   "text": "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔ بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، اور آپ، اے رسول، قبروں والوں کو سنانے والے نہیں، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔ بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔ اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔",
+   "text": "اور اللہ کے دین سے اندھا اور بینا برابر نہیں ہو سکتے، جس نے حق کا راستہ دیکھا اور اس کی پیروی کی، اور کفر کے اندھیرے اور ایمان کا نور برابر نہیں، نہ سایہ اور نہ گرم ہوا، اور وہ لوگ جن کے دل ایمان سے زندہ ہیں اور وہ جن کے دل کفر سے مردہ ہیں برابر نہیں ہو سکتے۔ بے شک اللہ جسے چاہتا ہے سمجھنے اور قبول کرنے کی سماعت عطا کرتا ہے، (وَمَا أَنتَ) – اے رسول – (بِمُسْمِعٍ مَّن فِي الْقُبُورِ)، پس جیسے مردے اپنی قبروں میں سنائے نہیں جا سکتے ویسے ہی آپ ان کافروں کو ان کے دلوں کے مر جانے کی وجہ سے نہیں سنا سکتے، [تم تو صرف ڈرانے والے ہو] (سورہ فاطر 35:23)، یعنی ان کے لیے اللہ کے غضب اور اس کی سزا سے۔ بے شک ہم نے آپ کو حق کے ساتھ بھیجا، اور وہ اللہ اور دین کے احکام پر ایمان ہے، اس کو جنت کی خوشخبری دینے والا جس نے آپ کی تصدیق کی اور آپ کی ہدایت پر عمل کیا، اور اس کو آگ سے خبردار کرنے والا جس نے آپ کو جھٹلایا اور آپ کی نافرمانی کی۔ اور کوئی امت ایسی نہیں مگر اس کے پاس ایک ڈرانے والا آیا جو اسے اس کے کفر اور گمراہی کے انجام سے خبردار کرتا تھا۔",
    "backSentences": [
     "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal.",
-    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear; so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment.",
+    "Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi); so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment.",
     "Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you.",
     "And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance."
    ],
-   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, and you, O Messenger, are not one who makes those in the graves hear; so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
+   "backTranslation": "And the one blind to Allah's religion and the seeing one who saw the path of truth and followed it are not equal, nor are the darknesses of disbelief and the light of faith, nor the shade and the hot wind, and and those whose hearts are alive with faith and those whose hearts are dead with disbelief cannot be equal. Indeed Allah makes hear whom He wills a hearing of understanding and acceptance, (wa-ma anta) – O Messenger – (bi-musmi'in man fi l-quburi); so just as the dead are not made to hear in their graves, likewise you cannot make these disbelievers hear because of the death of their hearts; \"You, [O Muhammad], are not but a warner.\" [35:23, in the Sahih International translation], that is, to them of Allah's anger and punishment. Indeed We sent you with the truth, which is faith in Allah and the rulings of the religion, as a bearer of good news of Paradise to whoever affirmed you and acted on your guidance, and a warner of the Fire to whoever denied you and disobeyed you. And there is no nation but a warner came to it who warned it of the outcome of its disbelief and misguidance.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -17736,10 +17768,6 @@
     "m.nar",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -17750,7 +17778,21 @@
      "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "تم تو صرف ڈرانے والے ہو"
     }
-   ]
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:22",
+     "ar": "وما أنت"
+    },
+    {
+     "ref": "35:22",
+     "ar": "بمسمع مَن في القبور"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:35:34",
@@ -19768,18 +19810,28 @@
    "id": "quran:37:161",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "پس اے مشرکو، تم اور وہ معبود جن کی تم اللہ کے سوا عبادت کرتے ہو، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛",
+    "(فَإِنَّكُمْ) – اے مشرکو – (وَمَا تَعْبُدُونَ) اللہ کے سوا جو معبود ہیں، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛",
     "اس کے کفر اور ظلم کی وجہ سے۔"
    ],
-   "text": "پس اے مشرکو، تم اور وہ معبود جن کی تم اللہ کے سوا عبادت کرتے ہو، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛ اس کے کفر اور ظلم کی وجہ سے۔",
+   "text": "(فَإِنَّكُمْ) – اے مشرکو – (وَمَا تَعْبُدُونَ) اللہ کے سوا جو معبود ہیں، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛ اس کے کفر اور ظلم کی وجہ سے۔",
    "backSentences": [
-    "So, O polytheists, you and the gods you worship besides Allah, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
+    "(fa-innakum) – O polytheists – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
     "because of his disbelief and wrongdoing."
    ],
-   "backTranslation": "So, O polytheists, you and the gods you worship besides Allah, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19790,18 +19842,28 @@
    "id": "quran:37:162",
    "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
    "sentences": [
-    "پس اے مشرکو، تم اور وہ معبود جن کی تم اللہ کے سوا عبادت کرتے ہو، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛",
+    "(فَإِنَّكُمْ) – اے مشرکو – (وَمَا تَعْبُدُونَ) اللہ کے سوا جو معبود ہیں، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛",
     "اس کے کفر اور ظلم کی وجہ سے۔"
    ],
-   "text": "پس اے مشرکو، تم اور وہ معبود جن کی تم اللہ کے سوا عبادت کرتے ہو، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛ اس کے کفر اور ظلم کی وجہ سے۔",
+   "text": "(فَإِنَّكُمْ) – اے مشرکو – (وَمَا تَعْبُدُونَ) اللہ کے سوا جو معبود ہیں، تم کسی کو گمراہ نہیں کر سکتے سوائے اس کے جس کے لیے اللہ عز و جل نے مقدر کر دیا ہو کہ وہ دوزخ میں داخل ہو؛ اس کے کفر اور ظلم کی وجہ سے۔",
    "backSentences": [
-    "So, O polytheists, you and the gods you worship besides Allah, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
+    "(fa-innakum) – O polytheists – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire;",
     "because of his disbelief and wrongdoing."
    ],
-   "backTranslation": "So, O polytheists, you and the gods you worship besides Allah, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
+   "backTranslation": "(fa-innakum) – O polytheists – (wa-ma ta'buduna) besides Allah of gods, you cannot lead anyone astray except the one for whom Allah, Mighty and Majestic, has decreed that he enter the Blazing Fire; because of his disbelief and wrongdoing.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:161",
+     "ar": "فإنكم"
+    },
+    {
+     "ref": "37:161",
+     "ar": "وما تعبدون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19880,14 +19942,24 @@
    "id": "quran:37:171",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "اور بے شک ہماری بات، جسے کوئی رد کرنے والا نہیں، ہمارے رسول بندوں کے لیے پہلے ہی طے ہو چکی کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔"
+    "(وَلَقَدْ سَبَقَتْ كَلِمَتُنَا) – جسے کوئی رد کرنے والا نہیں – (لِعِبَادِنَا الْمُرْسَلِينَ)، کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔"
    ],
-   "text": "اور بے شک ہماری بات، جسے کوئی رد کرنے والا نہیں، ہمارے رسول بندوں کے لیے پہلے ہی طے ہو چکی کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔",
+   "text": "(وَلَقَدْ سَبَقَتْ كَلِمَتُنَا) – جسے کوئی رد کرنے والا نہیں – (لِعِبَادِنَا الْمُرْسَلِينَ)، کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔",
    "backSentences": [
-    "And indeed Our word, which none can turn back, has already been fixed for Our messenger servants, that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result."
+    "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result."
    ],
-   "backTranslation": "And indeed Our word, which none can turn back, has already been fixed for Our messenger servants, that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -19897,14 +19969,24 @@
    "id": "quran:37:172",
    "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
    "sentences": [
-    "اور بے شک ہماری بات، جسے کوئی رد کرنے والا نہیں، ہمارے رسول بندوں کے لیے پہلے ہی طے ہو چکی کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔"
+    "(وَلَقَدْ سَبَقَتْ كَلِمَتُنَا) – جسے کوئی رد کرنے والا نہیں – (لِعِبَادِنَا الْمُرْسَلِينَ)، کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔"
    ],
-   "text": "اور بے شک ہماری بات، جسے کوئی رد کرنے والا نہیں، ہمارے رسول بندوں کے لیے پہلے ہی طے ہو چکی کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔",
+   "text": "(وَلَقَدْ سَبَقَتْ كَلِمَتُنَا) – جسے کوئی رد کرنے والا نہیں – (لِعِبَادِنَا الْمُرْسَلِينَ)، کہ انہیں اپنے دشمنوں پر حجت اور طاقت کے ساتھ مدد ملے گی، اور یہ کہ ہمارے لشکر، جو ہماری راہ میں جہاد کرنے والے ہیں، انجام اور آخری نتیجے کے اعتبار سے ہر موقع پر اپنے دشمنوں پر غالب آنے والے ہیں۔",
    "backSentences": [
-    "And indeed Our word, which none can turn back, has already been fixed for Our messenger servants, that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result."
+    "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result."
    ],
-   "backTranslation": "And indeed Our word, which none can turn back, has already been fixed for Our messenger servants, that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result.",
+   "backTranslation": "(wa-laqad sabaqat kalimatuna) – which none can turn back – (li-'ibadina l-mursalina), that they will be helped against their enemies by proof and by force, and that Our soldiers, who strive in Our path, are the victorious over their enemies in every situation in terms of outcome and final result.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "37:171",
+     "ar": "ولقد سبقت كلمتنا"
+    },
+    {
+     "ref": "37:171",
+     "ar": "لعبادنا المرسلين"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -20675,17 +20757,27 @@
    "id": "quran:39:30",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "بے شک آپ، اے رسول، مرنے والے ہیں اور وہ بھی مرنے والے ہیں، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔"
+    "(إِنَّكَ) – اے رسول – (مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ)، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔"
    ],
-   "text": "بے شک آپ، اے رسول، مرنے والے ہیں اور وہ بھی مرنے والے ہیں، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔",
+   "text": "(إِنَّكَ) – اے رسول – (مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ)، پھر تم سب، اے لوگو، قیامت کے دن اپنے رب کے پاس جھگڑو گے، تو وہ تمہارے درمیان عدل اور انصاف کے ساتھ فیصلہ کرے گا۔",
    "backSentences": [
-    "Indeed you, O Messenger, will die and they will die, then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
    ],
-   "backTranslation": "Indeed you, O Messenger, will die and they will die, then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:30",
+     "ar": "إنك"
+    },
+    {
+     "ref": "39:30",
+     "ar": "ميت وإنهم ميتون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -21528,15 +21620,25 @@
    "id": "quran:43:23",
    "ar": "وكذلك ما أرسلنا من قبلك -أيها الرسول- في قرية مِن نذير ينذرهم عقابنا على كفرهم بنا، فأنذروهم وحذَّروهم سخَطنا وحلول عقوبتنا، إلا قال الذين أبطرتهم النعمة من الرؤساء والكبراء: إنَّا وجدنا آباءنا على ملة ودين، وإنا على منهاجهم وطريقتهم مقتدون.",
    "sentences": [
-    "اور اسی طرح ہم نے آپ سے پہلے، اے رسول، کسی بستی میں کوئی ڈرانے والا نہیں بھیجا جو انہیں ہمارے ساتھ ان کے کفر پر ہماری سزا سے ڈراتا، پس انہوں نے انہیں ڈرایا اور ہماری ناراضی اور ہماری سزا کے آ پہنچنے سے خبردار کیا، مگر ان کے رئیسوں اور سرداروں میں سے ان لوگوں نے جنہیں نعمت نے مغرور کر دیا تھا یہی کہا: ہم نے اپنے باپ دادا کو ایک ملت اور دین پر پایا، اور ہم ان کے طریقے اور راہ کی اقتدا کرنے والے ہیں۔"
+    "(وَكَذَٰلِكَ مَا أَرْسَلْنَا مِن قَبْلِكَ) – اے رسول – (فِي قَرْيَةٍ مِّن نَّذِيرٍ)، یعنی کوئی ڈرانے والا نہیں جو انہیں ہمارے ساتھ ان کے کفر پر ہماری سزا سے ڈراتا، پس انہوں نے انہیں ڈرایا اور ہماری ناراضی اور ہماری سزا کے آ پہنچنے سے خبردار کیا، مگر ان کے رئیسوں اور سرداروں میں سے ان لوگوں نے جنہیں نعمت نے مغرور کر دیا تھا یہی کہا: ہم نے اپنے باپ دادا کو ایک ملت اور دین پر پایا، اور ہم ان کے طریقے اور راہ کی اقتدا کرنے والے ہیں۔"
    ],
-   "text": "اور اسی طرح ہم نے آپ سے پہلے، اے رسول، کسی بستی میں کوئی ڈرانے والا نہیں بھیجا جو انہیں ہمارے ساتھ ان کے کفر پر ہماری سزا سے ڈراتا، پس انہوں نے انہیں ڈرایا اور ہماری ناراضی اور ہماری سزا کے آ پہنچنے سے خبردار کیا، مگر ان کے رئیسوں اور سرداروں میں سے ان لوگوں نے جنہیں نعمت نے مغرور کر دیا تھا یہی کہا: ہم نے اپنے باپ دادا کو ایک ملت اور دین پر پایا، اور ہم ان کے طریقے اور راہ کی اقتدا کرنے والے ہیں۔",
+   "text": "(وَكَذَٰلِكَ مَا أَرْسَلْنَا مِن قَبْلِكَ) – اے رسول – (فِي قَرْيَةٍ مِّن نَّذِيرٍ)، یعنی کوئی ڈرانے والا نہیں جو انہیں ہمارے ساتھ ان کے کفر پر ہماری سزا سے ڈراتا، پس انہوں نے انہیں ڈرایا اور ہماری ناراضی اور ہماری سزا کے آ پہنچنے سے خبردار کیا، مگر ان کے رئیسوں اور سرداروں میں سے ان لوگوں نے جنہیں نعمت نے مغرور کر دیا تھا یہی کہا: ہم نے اپنے باپ دادا کو ایک ملت اور دین پر پایا، اور ہم ان کے طریقے اور راہ کی اقتدا کرنے والے ہیں۔",
    "backSentences": [
-    "And likewise We did not send before you, O Messenger, any warner to a town who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our displeasure and the coming of Our punishment, but those of their chiefs and leaders whom blessing had made arrogant said: we found our fathers on a creed and a religion, and we imitate their way and path."
+    "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin), that is, no warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our displeasure and the coming of Our punishment, but those of their chiefs and leaders whom blessing had made arrogant said: we found our fathers on a creed and a religion, and we imitate their way and path."
    ],
-   "backTranslation": "And likewise We did not send before you, O Messenger, any warner to a town who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our displeasure and the coming of Our punishment, but those of their chiefs and leaders whom blessing had made arrogant said: we found our fathers on a creed and a religion, and we imitate their way and path.",
+   "backTranslation": "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin), that is, no warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our displeasure and the coming of Our punishment, but those of their chiefs and leaders whom blessing had made arrogant said: we found our fathers on a creed and a religion, and we imitate their way and path.",
    "glossaryTerms": [
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:23",
+     "ar": "وكذلك ما أرسلنا من قبلك"
+    },
+    {
+     "ref": "43:23",
+     "ar": "في قرية مِن نذير"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -22208,16 +22310,27 @@
    "id": "quran:44:43",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "بے شک زقوم کا وہ درخت جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔"
+    "[بلاشبہ تھوہر کا درخت] (سورہ الدخان 44:43) جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔"
    ],
-   "text": "بے شک زقوم کا وہ درخت جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔",
+   "text": "[بلاشبہ تھوہر کا درخت] (سورہ الدخان 44:43) جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔",
    "backSentences": [
-    "Indeed the tree of Zaqqum that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
+    "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
    ],
-   "backTranslation": "Indeed the tree of Zaqqum that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
+   "backTranslation": "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بلاشبہ تھوہر کا درخت"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -22228,16 +22341,27 @@
    "id": "quran:44:44",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "بے شک زقوم کا وہ درخت جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔"
+    "[بلاشبہ تھوہر کا درخت] (سورہ الدخان 44:43) جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔"
    ],
-   "text": "بے شک زقوم کا وہ درخت جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔",
+   "text": "[بلاشبہ تھوہر کا درخت] (سورہ الدخان 44:43) جو دوزخ کی جڑ میں اگتا ہے، اس کا پھل بہت گناہ کرنے والے کا کھانا ہے، اور سب سے بڑا گناہ اللہ کے ساتھ شرک ہے۔",
    "backSentences": [
-    "Indeed the tree of Zaqqum that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
+    "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
    ],
-   "backTranslation": "Indeed the tree of Zaqqum that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
+   "backTranslation": "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the root of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "بلاشبہ تھوہر کا درخت"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -22784,19 +22908,29 @@
    "id": "quran:48:1",
    "ar": "إنا فتحنا لك -أيها الرسول- فتحًا مبينًا، يظهر الله فيه دينك، وينصرك على عدوك، وهو هدنة \"الحديبية\" التي أمن الناس بسببها بعضهم بعضًا، فاتسعت دائرة الدعوة لدين الله، وتمكن من يريد الوقوف على حقيقة الإسلام مِن معرفته، فدخل الناس تلك المدة في دين الله أفواجًا؛ ولذلك سمَّاه الله فتحًا مبينًا، أي ظاهرًا جليًّا.",
    "sentences": [
-    "بے شک اے رسول، ہم نے آپ کو ایک واضح فتح عطا کی، جس میں اللہ آپ کے دین کو غالب کرتا ہے اور دشمن کے مقابلے میں آپ کی مدد کرتا ہے، اور وہ \"حدیبیہ\" کی صلح ہے جس کی وجہ سے لوگ ایک دوسرے سے بے خوف ہو گئے، تو اللہ کے دین کی دعوت کا دائرہ وسیع ہو گیا، اور جو اسلام کی حقیقت جاننا چاہتا تھا وہ اسے پہچان سکا، تو اس عرصے میں لوگ فوج در فوج اللہ کے دین میں داخل ہوئے؛",
+    "(إِنَّا فَتَحْنَا لَكَ) – اے رسول – (فَتْحًا مُّبِينًا)، یعنی وہ فتح جس میں اللہ آپ کے دین کو غالب کرتا ہے اور دشمن کے مقابلے میں آپ کی مدد کرتا ہے، اور وہ \"حدیبیہ\" کی صلح ہے جس کی وجہ سے لوگ ایک دوسرے سے بے خوف ہو گئے، تو اللہ کے دین کی دعوت کا دائرہ وسیع ہو گیا، اور جو اسلام کی حقیقت جاننا چاہتا تھا وہ اسے پہچان سکا، تو اس عرصے میں لوگ فوج در فوج اللہ کے دین میں داخل ہوئے؛",
     "اور اسی لیے اللہ نے اسے واضح فتح کا نام دیا، یعنی ظاہر اور روشن۔"
    ],
-   "text": "بے شک اے رسول، ہم نے آپ کو ایک واضح فتح عطا کی، جس میں اللہ آپ کے دین کو غالب کرتا ہے اور دشمن کے مقابلے میں آپ کی مدد کرتا ہے، اور وہ \"حدیبیہ\" کی صلح ہے جس کی وجہ سے لوگ ایک دوسرے سے بے خوف ہو گئے، تو اللہ کے دین کی دعوت کا دائرہ وسیع ہو گیا، اور جو اسلام کی حقیقت جاننا چاہتا تھا وہ اسے پہچان سکا، تو اس عرصے میں لوگ فوج در فوج اللہ کے دین میں داخل ہوئے؛ اور اسی لیے اللہ نے اسے واضح فتح کا نام دیا، یعنی ظاہر اور روشن۔",
+   "text": "(إِنَّا فَتَحْنَا لَكَ) – اے رسول – (فَتْحًا مُّبِينًا)، یعنی وہ فتح جس میں اللہ آپ کے دین کو غالب کرتا ہے اور دشمن کے مقابلے میں آپ کی مدد کرتا ہے، اور وہ \"حدیبیہ\" کی صلح ہے جس کی وجہ سے لوگ ایک دوسرے سے بے خوف ہو گئے، تو اللہ کے دین کی دعوت کا دائرہ وسیع ہو گیا، اور جو اسلام کی حقیقت جاننا چاہتا تھا وہ اسے پہچان سکا، تو اس عرصے میں لوگ فوج در فوج اللہ کے دین میں داخل ہوئے؛ اور اسی لیے اللہ نے اسے واضح فتح کا نام دیا، یعنی ظاہر اور روشن۔",
    "backSentences": [
-    "We have granted you, O Messenger, a clear victory, in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period;",
+    "(inna fatahna laka) – O Messenger – (fathan mubinan), that is, a victory in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period;",
     "and for that reason Allah called it a clear victory, that is, manifest and evident."
    ],
-   "backTranslation": "We have granted you, O Messenger, a clear victory, in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period; and for that reason Allah called it a clear victory, that is, manifest and evident.",
+   "backTranslation": "(inna fatahna laka) – O Messenger – (fathan mubinan), that is, a victory in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period; and for that reason Allah called it a clear victory, that is, manifest and evident.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "48:1",
+     "ar": "إنا فتحنا لك"
+    },
+    {
+     "ref": "48:1",
+     "ar": "فتحًا مبينًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -31302,18 +31436,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔",
-    "اے رسول، بے شک آپ کا رب اپنی نافرمانی کرنے والے کی گھات میں ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔"
+    "(إِنَّ رَبَّكَ) – اے رسول – (لَبِالْمِرْصَادِ) اس کے لیے جو اس کی نافرمانی کرتا ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔"
    ],
-   "text": "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔ اے رسول، بے شک آپ کا رب اپنی نافرمانی کرنے والے کی گھات میں ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔",
+   "text": "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔ (إِنَّ رَبَّكَ) – اے رسول – (لَبِالْمِرْصَادِ) اس کے لیے جو اس کی نافرمانی کرتا ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔",
    "backSentences": [
     "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) for the one who disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful."
    ],
-   "backTranslation": "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful.",
+   "backTranslation": "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) for the one who disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -31325,18 +31469,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔",
-    "اے رسول، بے شک آپ کا رب اپنی نافرمانی کرنے والے کی گھات میں ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔"
+    "(إِنَّ رَبَّكَ) – اے رسول – (لَبِالْمِرْصَادِ) اس کے لیے جو اس کی نافرمانی کرتا ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔"
    ],
-   "text": "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔ اے رسول، بے شک آپ کا رب اپنی نافرمانی کرنے والے کی گھات میں ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔",
+   "text": "یہ وہ لوگ ہیں جنہوں نے من مانی کی اور اللہ کے شہروں میں ظلم کیا، تو اپنے ظلم سے ان میں بہت فساد پھیلایا، پس آپ کے رب نے ان پر سخت عذاب برسایا۔ (إِنَّ رَبَّكَ) – اے رسول – (لَبِالْمِرْصَادِ) اس کے لیے جو اس کی نافرمانی کرتا ہے، اسے تھوڑی مہلت دیتا ہے پھر اسے ایک غالب، قدرت والے کی پکڑ کی طرح پکڑ لیتا ہے۔",
    "backSentences": [
     "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) for the one who disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful."
    ],
-   "backTranslation": "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, lies in wait for whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful.",
+   "backTranslation": "These are the ones who acted tyrannically and did wrong in the lands of Allah, spreading much corruption in them through their wrongdoing, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) for the one who disobeys Him; He gives him a little respite, then seizes him with the seizing of One Mighty and All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
