@@ -258,6 +258,311 @@
    "reviewer": null
   },
   {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Саҳобалардан бир киши видолашув ҳажида эҳромда ўз миниб юрган улови устида Арафотда турган эди, ундан йиқилди, бўйни синди ва вафот этди;",
+    "шунда Набий ﷺ уларга уни бошқа барча ўликлар каби сув ва сидр дарахти япроғи (сидр) билан ювишни, ва эҳром қилган изори ва ридосига кафанлашни буюрди.",
+    "У ҳаж учун эҳромда эканлиги ва ибодат асарлари унда қолгани сабабли, Набий ﷺ уларни уни хушбўйлаштиришдан ва бошини ёпишдан қайтарди,",
+    "ва уларга бунинг ҳикматини зикр қилди;",
+    "у шуки, Аллоҳ уни ўлган ҳолатида тирилтиради, бу эса «лаббайка» деб айтиш (талбия) бўлиб, ҳаж шиоридир."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Саҳобалардан бир киши видолашув ҳажида эҳромда ўз миниб юрган улови устида Арафотда турган эди, ундан йиқилди, бўйни синди ва вафот этди; шунда Набий ﷺ уларга уни бошқа барча ўликлар каби сув ва сидр дарахти япроғи (сидр) билан ювишни, ва эҳром қилган изори ва ридосига кафанлашни буюрди.\n\nУ ҳаж учун эҳромда эканлиги ва ибодат асарлари унда қолгани сабабли, Набий ﷺ уларни уни хушбўйлаштиришдан ва бошини ёпишдан қайтарди,\n\nва уларга бунинг ҳикматини зикр қилди; у шуки, Аллоҳ уни ўлган ҳолатида тирилтиради, бу эса «лаббайка» деб айтиш (талбия) бўлиб, ҳаж шиоридир.",
+   "backSentences": [
+    "A man from the companions was standing at Arafat on his mount during the Farewell Pilgrimage in the state of ihram, he fell off it, his neck was broken and he died;",
+    "so the Prophet ﷺ ordered them to wash him like all other dead, with water and lote-tree leaves (sidr), and to shroud him in his waist-wrapper and his cloak in which he had entered ihram.",
+    "Since he was in ihram for the pilgrimage and the traces of worship remained upon him, the Prophet ﷺ forbade them to perfume him and to cover his head,",
+    "and mentioned to them the wisdom in that;",
+    "it is that Allah will raise him in the state in which he died, which is saying «labbayka» (talbiya), which is the emblem of the pilgrimage."
+   ],
+   "backTranslation": "A man from the companions was standing at Arafat on his mount during the Farewell Pilgrimage in the state of ihram, he fell off it, his neck was broken and he died; so the Prophet ﷺ ordered them to wash him like all other dead, with water and lote-tree leaves (sidr), and to shroud him in his waist-wrapper and his cloak in which he had entered ihram. Since he was in ihram for the pilgrimage and the traces of worship remained upon him, the Prophet ﷺ forbade them to perfume him and to cover his head, and mentioned to them the wisdom in that; it is that Allah will raise him in the state in which he died, which is saying «labbayka» (talbiya), which is the emblem of the pilgrimage.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "Ўликни ювиш вожиблиги ва бу жамоа зиммасидаги фарз (фарзи кифоя) эканлиги.",
+    "Эҳромдаги кишининг ювинишининг жоизлиги, бу Абу Айюбнинг ҳадисида ҳам собитдир.",
+    "Ўликнинг покизалигига ва тозаланишига эътибор бериш, чунки улар сув билан бирга сидр қўйишни буюрди.",
+    "Сув покловчи нарсалар билан ўзгарса ҳам, у бошқани покловчи бўлишдан чиқмайди.",
+    "Ўликни кафанлаш вожиблиги, ва кафан қарздор, васий ва ворис ҳақидан олдин туради.",
+    "Эҳромдаги кишини эҳромининг икки матоси билан кафанлашнинг машруълиги.",
+    "Кафанда изор ва ридо билан кифояланиш жоизлиги, шундан билинадики, ўлик учун бир ўрам кифоя қилади.",
+    "Эҳромдаги кишига хушбўйлик ҳаромлиги: тирик ёки ўлик, эркак ёки аёл.",
+    "Эҳромда бўлмаган ўликни хушбўйлаштиришнинг машруълиги.",
+    "Эҳромдаги киши хушбўйлиги бўлмаган нарсаларга тегишдан манъ қилинмайди: сидр, ушнон, хушбўйсиз совун ва шунга ўхшашлар каби.",
+    "Эҳромдаги ўликнинг бошини ёпиш ҳаромлиги, ва аёл учун юзини ёпиш, мабодо у ўзига ёт эркаклар ҳузурида бўлмаса.",
+    "Эҳромда вафот этганнинг фазли, ва унинг амали қиёмат кунига қадар узилмайди, шунда у шу ҳолда қайта тирилади.",
+    "Ким яхши амалга киришса — илм талаби ёки жиҳод ёки бошқасига — ва уни тугатиш ниятида бўлса, бундан олдин ўлса, унинг гўзал нияти ерига етади ва унинг самараси қиёмат кунига қадар унга давом этади.",
+    "Эҳромдаги киши вафот этса, унинг номидан қолган ҳаж амаллари (маносик) тугатилмайди, гарчи фарз бўлса ҳам.",
+    "Набий ﷺ таълимининг гўзаллиги: у ҳукмни унинг иллати билан қўшиб айтади;",
+    "унга хотиржамлик ортсин ва у билан шариатнинг юксаклиги ва унинг ҳикматга мувофиқлиги англансин."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "Ўликни ювиш вожиблиги ва бу жамоа зиммасидаги фарз (фарзи кифоя) эканлиги.",
+    "Эҳромдаги кишининг ювинишининг жоизлиги, бу Абу Айюбнинг ҳадисида ҳам собитдир.",
+    "Ўликнинг покизалигига ва тозаланишига эътибор бериш, чунки улар сув билан бирга сидр қўйишни буюрди.",
+    "Сув покловчи нарсалар билан ўзгарса ҳам, у бошқани покловчи бўлишдан чиқмайди.",
+    "Ўликни кафанлаш вожиблиги, ва кафан қарздор, васий ва ворис ҳақидан олдин туради.",
+    "Эҳромдаги кишини эҳромининг икки матоси билан кафанлашнинг машруълиги.",
+    "Кафанда изор ва ридо билан кифояланиш жоизлиги, шундан билинадики, ўлик учун бир ўрам кифоя қилади.",
+    "Эҳромдаги кишига хушбўйлик ҳаромлиги: тирик ёки ўлик, эркак ёки аёл.",
+    "Эҳромда бўлмаган ўликни хушбўйлаштиришнинг машруълиги.",
+    "Эҳромдаги киши хушбўйлиги бўлмаган нарсаларга тегишдан манъ қилинмайди: сидр, ушнон, хушбўйсиз совун ва шунга ўхшашлар каби.",
+    "Эҳромдаги ўликнинг бошини ёпиш ҳаромлиги, ва аёл учун юзини ёпиш, мабодо у ўзига ёт эркаклар ҳузурида бўлмаса.",
+    "Эҳромда вафот этганнинг фазли, ва унинг амали қиёмат кунига қадар узилмайди, шунда у шу ҳолда қайта тирилади.",
+    "Ким яхши амалга киришса — илм талаби ёки жиҳод ёки бошқасига — ва уни тугатиш ниятида бўлса, бундан олдин ўлса, унинг гўзал нияти ерига етади ва унинг самараси қиёмат кунига қадар унга давом этади.",
+    "Эҳромдаги киши вафот этса, унинг номидан қолган ҳаж амаллари (маносик) тугатилмайди, гарчи фарз бўлса ҳам.",
+    "Набий ﷺ таълимининг гўзаллиги: у ҳукмни унинг иллати билан қўшиб айтади; унга хотиржамлик ортсин ва у билан шариатнинг юксаклиги ва унинг ҳикматга мувофиқлиги англансин."
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is an obligation on the community (a collective obligation).",
+    "The permissibility of washing for one in ihram, as that is also established in the hadith of Abu Ayyub.",
+    "Taking care of the cleanliness of the dead and purifying him, since he ordered them to put lote-tree leaves with the water.",
+    "That the water changing through pure things does not take it out of being purifying for others.",
+    "The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir.",
+    "The legitimacy of shrouding one in ihram in the two cloths of his ihram.",
+    "The permissibility of limiting the shroud to the waist-wrapper and the cloak, and from this it is known that a single wrapping suffices for the dead.",
+    "The prohibition of perfume for one in ihram: living or dead, male or female.",
+    "The legitimacy of perfuming a dead person not in ihram.",
+    "One in ihram is not forbidden to touch things that have no perfume: such as lote-tree leaves, soapwort, unperfumed soap and the like.",
+    "The prohibition of covering the head of the dead person in ihram, and of covering the face for a woman, as long as she is not in the presence of men unrelated to her.",
+    "The virtue of one who died in ihram, and that his deed does not cease until the Day of Resurrection, when he is raised in it.",
+    "Whoever begins a righteous deed — seeking knowledge or fighting or other — intending to complete it, and dies before that, his good intention reaches its place and its fruit continues for him until the Day of Resurrection.",
+    "If one in ihram dies, the rest of his pilgrimage rites (manasik) are not completed on his behalf, even if obligatory.",
+    "The excellence of the Prophet's ﷺ teaching: he joins the ruling with its reason;",
+    "so that reassurance in it increases and by it the loftiness of the law and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is an obligation on the community (a collective obligation). The permissibility of washing for one in ihram, as that is also established in the hadith of Abu Ayyub. Taking care of the cleanliness of the dead and purifying him, since he ordered them to put lote-tree leaves with the water. That the water changing through pure things does not take it out of being purifying for others. The obligation of shrouding the dead, and that the shroud comes before the right of the creditor, the executor and the heir. The legitimacy of shrouding one in ihram in the two cloths of his ihram. The permissibility of limiting the shroud to the waist-wrapper and the cloak, and from this it is known that a single wrapping suffices for the dead. The prohibition of perfume for one in ihram: living or dead, male or female. The legitimacy of perfuming a dead person not in ihram. One in ihram is not forbidden to touch things that have no perfume: such as lote-tree leaves, soapwort, unperfumed soap and the like. The prohibition of covering the head of the dead person in ihram, and of covering the face for a woman, as long as she is not in the presence of men unrelated to her. The virtue of one who died in ihram, and that his deed does not cease until the Day of Resurrection, when he is raised in it. Whoever begins a righteous deed — seeking knowledge or fighting or other — intending to complete it, and dies before that, his good intention reaches its place and its fruit continues for him until the Day of Resurrection. If one in ihram dies, the rest of his pilgrimage rites (manasik) are not completed on his behalf, even if obligatory. The excellence of the Prophet's ﷺ teaching: he joins the ruling with its reason; so that reassurance in it increases and by it the loftiness of the law and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:sharh",
+   "hadith": "3185",
+   "field": "sharh",
+   "ar": "دخل النبي صلى الله عليه وسلم المسجد، فدخل بعده رجل فصلى ركعتين مسرعًا، ولم يطمئن في قيامه وركوعه وسجوده، وكان النبي صلى الله عليه وسلم يَرْمُقُه في صلاته، فجاء إلى النبي صلى الله عليه وسلم وهو جالس في ناحية المسجد فسلم عليه، فردَّ عليه السلام، وقال له: \n\nارجع فأعد صلاتك؛ فإنك لم تصل. \n\nفرجع يصلي مسرعًا كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال له: \n\nارجع فصل؛ فإنك لم تصل، فَعَل ذلك ثلاثًا. \n\nفقال الرجل: والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني، فقال له صلى الله عليه وسلم: \n\nإذا قُمتَ إلى الصلاة فكبّر تكبيرة الإحرام، ثم اقرأ بأم القرآن وبما شاء الله أن تقرأ، ثم اركع حتى تطمئن راكعًا بأن تجعل راحتيك على ركبتيك وامدد ظهرك وتمكَّن لركوعك، ثم ارفع وأقم صلبك حتى ترجع العظام إلى مفاصلها وتستوي قائمًا، ثم اسجد حتى تطمئن ساجدًا بأن تمكِّن الجبهة مع الأنف، واليدين والركبتين وأطراف أصابع القدمين على الأرض، ثم ارفع حتى تطمئن جالسًا بين السجدتين، ثم افعل ذلك في كل ركعة من صلاتك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Набий ﷺ масжидга кирди, ундан кейин бир киши кириб, шошилганча икки ракат намоз ўқиди, туришида, рукусида ва саждасида хотиржам бўлмади, Набий ﷺ эса унинг намозида унга қараб турган эди; у масжиднинг бир четида ўтирган Набий ﷺ ҳузурига келиб унга салом берди, у саломига жавоб қайтарди ва унга деди:",
+    "Қайт ва намозингни қайтадан ўқи;",
+    "«فإنك لم تصل».",
+    "У қайтиб, шошилиб намоз ўқиди, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» унга:",
+    "Қайт ва намоз ўқи;",
+    "«فإنك لم تصل». У буни уч марта қилди.",
+    "Шунда киши деди: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Шунда у зот ﷺ унга деди:",
+    "«إذا قُمتَ إلى الصلاة فكبّر» эҳром такбирини айт, сўнг Қуръоннинг онаси (Фотиҳа)ни ва Аллоҳ сенга ўқишни хоҳлаган нарсани ўқи, сўнг «ثم اركع حتى تطمئن راكعًا» кафтларингни тиззаларингга қўйиб, белингни чўзиб ва рукунгда мустаҳкам бўлиб, сўнг кўтарил ва умуртқангни тикла, то суяклар бўғимларига қайтгунича ва тик турганингча, «قائمًا، ثم اسجد حتى تطمئن ساجدًا» пешона билан буруннинг, икки қўлнинг, икки тизза ва икки оёқ бармоқлари учларининг ерга мустаҳкам тегишини таъминлаб, сўнг «ثم ارفع حتى تطمئن جالسًا» икки сажда орасида, сўнг буни намозингнинг ҳар ракатида қил."
+   ],
+   "breaks": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "Набий ﷺ масжидга кирди, ундан кейин бир киши кириб, шошилганча икки ракат намоз ўқиди, туришида, рукусида ва саждасида хотиржам бўлмади, Набий ﷺ эса унинг намозида унга қараб турган эди; у масжиднинг бир четида ўтирган Набий ﷺ ҳузурига келиб унга салом берди, у саломига жавоб қайтарди ва унга деди:\n\nҚайт ва намозингни қайтадан ўқи; «فإنك لم تصل».\n\nУ қайтиб, шошилиб намоз ўқиди, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» унга:\n\nҚайт ва намоз ўқи; «فإنك لم تصل». У буни уч марта қилди.\n\nШунда киши деди: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Шунда у зот ﷺ унга деди:\n\n«إذا قُمتَ إلى الصلاة فكبّر» эҳром такбирини айт, сўнг Қуръоннинг онаси (Фотиҳа)ни ва Аллоҳ сенга ўқишни хоҳлаган нарсани ўқи, сўнг «ثم اركع حتى تطمئن راكعًا» кафтларингни тиззаларингга қўйиб, белингни чўзиб ва рукунгда мустаҳкам бўлиб, сўнг кўтарил ва умуртқангни тикла, то суяклар бўғимларига қайтгунича ва тик турганингча, «قائمًا، ثم اسجد حتى تطمئن ساجدًا» пешона билан буруннинг, икки қўлнинг, икки тизза ва икки оёқ бармоқлари учларининг ерга мустаҳкам тегишини таъминлаб, сўнг «ثم ارفع حتى تطمئن جالسًا» икки сажда орасида, сўнг буни намозингнинг ҳар ракатида қил.",
+   "backSentences": [
+    "The Prophet ﷺ entered the mosque, after him a man entered and prayed two units in haste, not coming to rest in his standing, his bowing and his prostration, while the Prophet ﷺ was watching him in his prayer; he came to the Prophet ﷺ who was sitting at one side of the mosque and greeted him, he returned his greeting and said to him:",
+    "Go back and pray your prayer again;",
+    "«فإنك لم تصل».",
+    "He went back and prayed in haste, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» to him:",
+    "Go back and pray;",
+    "«فإنك لم تصل». He did that three times.",
+    "Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Then he ﷺ said to him:",
+    "«إذا قُمتَ إلى الصلاة فكبّر» say the takbir of ihram, then recite the Mother of the Quran (al-Fatiha) and what Allah wills you to recite, then «ثم اركع حتى تطمئن راكعًا» putting your palms on your knees, stretching your back and being firm in your bowing, then rise and straighten your spine until the bones return to their joints and you stand upright, «قائمًا، ثم اسجد حتى تطمئن ساجدًا» making the forehead with the nose, the two hands, the two knees and the tips of the toes of the two feet firmly touch the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every unit of your prayer."
+   ],
+   "backTranslation": "The Prophet ﷺ entered the mosque, after him a man entered and prayed two units in haste, not coming to rest in his standing, his bowing and his prostration, while the Prophet ﷺ was watching him in his prayer; he came to the Prophet ﷺ who was sitting at one side of the mosque and greeted him, he returned his greeting and said to him: Go back and pray your prayer again; «فإنك لم تصل». He went back and prayed in haste, «كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال» to him: Go back and pray; «فإنك لم تصل». He did that three times. Then the man said: «والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني». Then he ﷺ said to him: «إذا قُمتَ إلى الصلاة فكبّر» say the takbir of ihram, then recite the Mother of the Quran (al-Fatiha) and what Allah wills you to recite, then «ثم اركع حتى تطمئن راكعًا» putting your palms on your knees, stretching your back and being firm in your bowing, then rise and straighten your spine until the bones return to their joints and you stand upright, «قائمًا، ثم اسجد حتى تطمئن ساجدًا» making the forehead with the nose, the two hands, the two knees and the tips of the toes of the two feet firmly touch the ground, then «ثم ارفع حتى تطمئن جالسًا» between the two prostrations, then do that in every unit of your prayer.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فإنك لم تصل",
+    "كما صلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، فقال",
+    "فإنك لم تصل",
+    "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+    "إذا قُمتَ إلى الصلاة فكبّر",
+    "ثم اركع حتى تطمئن راكعًا",
+    "قائمًا، ثم اسجد حتى تطمئن ساجدًا",
+    "ثم ارفع حتى تطمئن جالسًا"
+   ],
+   "keptMore": [
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنك لم تصل",
+     "why": "speech"
+    },
+    {
+     "ar": "والذي بَعثك بالحق، ما أحسن غير هذا فعلّمني",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا قُمتَ إلى الصلاة فكبّر",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم اركع حتى تطمئن راكعًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ثم ارفع حتى تطمئن جالسًا",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.as": "«عليه السلام» in «فردَّ عليه السلام» is the greeting returned (the words of the salutation), not the formula of blessing"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3185:benefits",
+   "hadith": "3185",
+   "field": "benefits",
+   "ar": [
+    "هذه الأركان للصلاة، لا تسقط لا سهوًا ولا جهلًا، بدليل أمر المصلي بالإعادة، ولم يَكتفِ النبي عليه الصلاة والسلام بتعليمه.",
+    "الطمأنينة ركن من أركان الصلاة.",
+    "قال النووي: وفيه أن من أخلَّ ببعض واجبات الصلاة لا تصح صلاته.",
+    "قال النووي: وفيه الرفق بالمتعلم والجاهل وملاطفته، وإيضاح المسألة له وتلخيص المقاصد، والاقتصار في حقه على المهم دون المكملات التي لا يحتمل حاله حفظها والقيام بها.",
+    "قال النووي: وفيه أن المفتي إذا سئل عن شيء وكان هناك شيء آخر يحتاج إليه السائل ولم يسأله عنه يستحب له أن يذكره له، ويكون هذا من النصيحة لا من الكلام فيما لا يعني.",
+    "فضيلة الاعتراف بالتقصير لقوله: \"لا أحسن غيره فعلمني\".",
+    "قال ابن حجر: وفيه الأمر بالمعروف والنهي عن المنكر، وطلب المتعلم من العالم أن يعلمه.",
+    "استحباب السلام عند اللقاء، ووجوب رده، وأنه يستحب تكراره إذا تكرر اللقاء وإنْ قرُب العهد، وأنه يجب رده في كل مرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3185",
+   "sentences": [
+    "Булар намознинг рукнларидир, улар на унутиш билан, на билмаслик билан соқит бўлмайди, бунинг далили намоз ўқувчига қайтаришни буюрилгани, ва Набий ﷺ уни ўргатиш билан кифояланмади.",
+    "Хотиржамлик намоз рукнларидан биридир.",
+    "Нававий деди: Унда намоз вожиблари баъзисини бузган кишининг намози тўғри бўлмаслиги бор.",
+    "Нававий деди: Унда ўрганувчи ва жоҳилга мулойимлик ва юмшоқлик, унга масалани равшан қилиш ва мақсадларни қисқартириш, ва унинг ҳақида ҳоли кўтара олмайдиган, ёд олиб бажара олмайдиган мукаммалликларни қолдириб, муҳим нарса билан кифояланиш бор.",
+    "Нававий деди: Унда муфтий бирор нарса ҳақида сўралса ва у ерда сўровчи эҳтиёж сезадиган, лекин ундан сўрамаган бошқа нарса бўлса, уни унга зикр қилиши мустаҳаб бўлиши бор, ва бу насиҳатдандир, ўзига алоқасиз нарсани гапиришдан эмас.",
+    "Камчиликни тан олишнинг фазилати, унинг «لا أحسن غيره فعلمني» сўзига кўра.",
+    "Ибн Ҳажар деди: Унда яхшиликка буюриш ва ёмонликдан қайтариш, ва ўрганувчининг олимдан уни ўргатишини сўраши бор.",
+    "Учрашганда салом бериш мустаҳаблиги, ва унга жавоб бериш вожиблиги, ва учрашув такрорланса, гарчи орадаги вақт яқин бўлса ҳам, уни такрорлаш мустаҳаблиги, ва ҳар сафар унга жавоб бериш вожиблиги."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Булар намознинг рукнларидир, улар на унутиш билан, на билмаслик билан соқит бўлмайди, бунинг далили намоз ўқувчига қайтаришни буюрилгани, ва Набий ﷺ уни ўргатиш билан кифояланмади.",
+    "Хотиржамлик намоз рукнларидан биридир.",
+    "Нававий деди: Унда намоз вожиблари баъзисини бузган кишининг намози тўғри бўлмаслиги бор.",
+    "Нававий деди: Унда ўрганувчи ва жоҳилга мулойимлик ва юмшоқлик, унга масалани равшан қилиш ва мақсадларни қисқартириш, ва унинг ҳақида ҳоли кўтара олмайдиган, ёд олиб бажара олмайдиган мукаммалликларни қолдириб, муҳим нарса билан кифояланиш бор.",
+    "Нававий деди: Унда муфтий бирор нарса ҳақида сўралса ва у ерда сўровчи эҳтиёж сезадиган, лекин ундан сўрамаган бошқа нарса бўлса, уни унга зикр қилиши мустаҳаб бўлиши бор, ва бу насиҳатдандир, ўзига алоқасиз нарсани гапиришдан эмас.",
+    "Камчиликни тан олишнинг фазилати, унинг «لا أحسن غيره فعلمني» сўзига кўра.",
+    "Ибн Ҳажар деди: Унда яхшиликка буюриш ва ёмонликдан қайтариш, ва ўрганувчининг олимдан уни ўргатишини сўраши бор.",
+    "Учрашганда салом бериш мустаҳаблиги, ва унга жавоб бериш вожиблиги, ва учрашув такрорланса, гарчи орадаги вақт яқин бўлса ҳам, уни такрорлаш мустаҳаблиги, ва ҳар сафар унга жавоб бериш вожиблиги."
+   ],
+   "backSentences": [
+    "These are the pillars of prayer, they do not lapse through forgetfulness or ignorance, the proof being that the one praying was ordered to repeat, and the Prophet ﷺ did not content himself with teaching him.",
+    "Calm is one of the pillars of prayer.",
+    "Nawawi said: In it is that one who neglects some of the obligations of prayer, his prayer is not valid.",
+    "Nawawi said: In it is gentleness and softness towards the learner and the ignorant, making the matter clear to him and summarizing the aims, and confining to what is important for him, leaving the perfecting elements which his state cannot bear to memorize and carry out.",
+    "Nawawi said: In it is that when the mufti is asked about something and there is another thing there that the questioner needs but did not ask about, it is recommended for him to mention it to him, and this is of sincere advice, not of speaking about what does not concern him.",
+    "The virtue of admitting a shortcoming, because of his saying: «لا أحسن غيره فعلمني».",
+    "Ibn Hajar said: In it is enjoining good and forbidding evil, and the learner's asking the scholar to teach him.",
+    "The recommendation of giving greetings of peace at meeting, and the obligation of returning it, and the recommendation of repeating it if the meeting is repeated even if the time is near, and the obligation of returning it each time."
+   ],
+   "backTranslation": "These are the pillars of prayer, they do not lapse through forgetfulness or ignorance, the proof being that the one praying was ordered to repeat, and the Prophet ﷺ did not content himself with teaching him. Calm is one of the pillars of prayer. Nawawi said: In it is that one who neglects some of the obligations of prayer, his prayer is not valid. Nawawi said: In it is gentleness and softness towards the learner and the ignorant, making the matter clear to him and summarizing the aims, and confining to what is important for him, leaving the perfecting elements which his state cannot bear to memorize and carry out. Nawawi said: In it is that when the mufti is asked about something and there is another thing there that the questioner needs but did not ask about, it is recommended for him to mention it to him, and this is of sincere advice, not of speaking about what does not concern him. The virtue of admitting a shortcoming, because of his saying: «لا أحسن غيره فعلمني». Ibn Hajar said: In it is enjoining good and forbidding evil, and the learner's asking the scholar to teach him. The recommendation of giving greetings of peace at meeting, and the obligation of returning it, and the recommendation of repeating it if the meeting is repeated even if the time is near, and the obligation of returning it each time.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لا أحسن غيره فعلمني"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3449:sharh",
    "hadith": "3449",
    "field": "sharh",
