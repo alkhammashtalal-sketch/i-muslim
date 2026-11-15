@@ -563,7 +563,8 @@ const noRefs = (s) => s.replace(/https?:\/\/\S+/g, ' ').replace(/HadeethEnc \d+/
 
 // --- the row -------------------------------------------------------------------------------------------------------
 /** The errors and warnings of one row. ctx: { gl, ar(hadith) → Arabic row, scope: Map(hadith → fields) | null,
- *  meaning?(lang, q) → the human translation of an ayah in our data }. */
+ *  meaning?(lang, q) → the human translation of an ayah in our data, twinHuman?: Map('<hadith>:<field>' → the twin
+ *  whose human field leaves it out of scope) }. */
 export async function checkSharhRow(row, lang, ctx) {
   const errors = []
   const warnings = []
@@ -577,7 +578,14 @@ export async function checkSharhRow(row, lang, ctx) {
   const src = arabicOf(a, field)
   if (!src) err(`no ${field} for this hadith in data/processed/hadith.jsonl`)
   else if (JSON.stringify(row.ar) !== JSON.stringify(src)) err('the Arabic is not the HadeethEnc row of data/processed/hadith.jsonl byte for byte')
-  if (ctx.scope && !ctx.scope.get(hadith)?.includes(field)) err('not in the scope for this language (scripts/translate/sharh-scope.mjs): a human explanation, a weak hadith, or not shown by the app')
+  if (ctx.scope && !ctx.scope.get(hadith)?.includes(field)) {
+    const twin = ctx.twinHuman?.get(`${hadith}:${field}`)
+    err(
+      twin
+        ? `not in the scope for this language (scripts/translate/sharh-scope.mjs): HadeethEnc ${twin}, a twin with the same Arabic ${field} byte for byte, has a human one in this language, which the hadith page shows (decisions-1.3 #116)`
+        : 'not in the scope for this language (scripts/translate/sharh-scope.mjs): a human explanation, a weak hadith, or not shown by the app',
+    )
+  }
   if (a && (row.version !== a.version || row.url !== hadeethencUrl(hadith))) err(`version and url: HadeethEnc ${a.version}, ${hadeethencUrl(hadith)}`)
   const list = row.sentences
   if (!Array.isArray(list) || !list.every((s) => typeof s === 'string')) return { errors: [...errors, `${where}: no sentences`], warnings }
@@ -720,7 +728,7 @@ export async function checkSharhRow(row, lang, ctx) {
 export async function sharhContext(lang) {
   const { ar } = await hadithRows()
   const s = await scopeOf(lang)
-  return { gl: glossaryOf(lang), ar: (id) => ar.get(String(id)) ?? null, scope: new Map(s.items.map((it) => [it.id, it.fields])), items: s.items }
+  return { gl: glossaryOf(lang), ar: (id) => ar.get(String(id)) ?? null, scope: new Map(s.items.map((it) => [it.id, it.fields])), items: s.items, twinHuman: new Map(s.twinHuman.map((x) => [`${x.id}:${x.field}`, x.twin])) }
 }
 
 /** Check data/method2/sharh/<lang>.json for each language that has one. */

@@ -26,10 +26,15 @@
 // for «إسناده صحيح/حسن», which §3.10 names); never weak, mawdu or mixed (hadith_weak.jsonl is not read), and never a
 // mawquf (a Companion's saying: listed apart, for Talal). Fields: `sharh` when the Arabic row has an explanation,
 // `benefits` when it has hints.
+// Twins (decisions-1.3 #116): a field is out of scope too when a twin of the hadith (another HadeethEnc id whose Arabic
+// field is the same byte for byte, data/hadith-twins.json, scripts/ingest/hadith-twins-build.mjs) has a human row for
+// that field in the language: the hadith page shows the twin's human field (web/src/v2/hadith/twins.ts), so ours is
+// never needed. A human sharh: the twin's row has the text and an explanation; human benefits: the text and benefits.
 import fs from 'node:fs'
 import path from 'node:path'
 import readline from 'node:readline'
 import { pathToFileURL } from 'node:url'
+import { readTwins, twinIndex, twinsOf } from '../ingest/hadith-twins-build.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 const P = (...x) => path.join(ROOT, ...x)
@@ -68,6 +73,19 @@ export async function hadithRows() {
   }
   rowsCache = { ar, tr }
   return rowsCache
+}
+
+/** The twins of data/hadith-twins.json: id → field → the other ids (decisions-1.3 #116). Cached. */
+let twinsCache = null
+export const twins = () => (twinsCache ??= twinIndex(readTwins()))
+
+/** Whether a language row holds a human field: the sharh with the text and an explanation (the audit's rule), the
+ *  benefits with the text and benefits. */
+export const humanField = (t, field) => !!t?.text && (field === 'sharh' ? !!t.explanation : field === 'benefits' ? !!t.hints : false)
+
+/** The first twin of a hadith with a human row for a field in a language (its id), or null. */
+export function humanTwin(rows, id, field, idx = twins()) {
+  return twinsOf(idx, id, field).find((x) => humanField(rows.get(x), field)) ?? null
 }
 
 const list = (v) => (Array.isArray(v) ? v : typeof v === 'string' && v.startsWith('[') ? JSON.parse(v) : [])
@@ -139,13 +157,15 @@ export async function scopeIds() {
 /** The Arabic words of a text (marks and punctuation aside). */
 export const arabicWords = (s) => (String(s ?? '').match(/[ء-يٮ-ۓۺ-ۿًٰ-ٟ]+/g) ?? []).filter((w) => /[ء-ي]/.test(w)).length
 
-/** The scope of one language: per hadith the fields to translate; and the hadiths of the sets with a human row. */
+/** The scope of one language: per hadith the fields to translate; the hadiths of the sets with a human row; and the
+ *  fields a human twin covers ({ id, field, twin }, decisions-1.3 #116), out of scope. */
 export async function scopeOf(lang) {
   const { ar, tr } = await hadithRows()
   const { ids } = await scopeIds()
   const rows = tr.get(lang) ?? new Map()
   const items = []
   const human = []
+  const twinHuman = []
   for (const id of ids) {
     const t = rows.get(id)
     if (t?.text && t.explanation) {
@@ -153,10 +173,15 @@ export async function scopeOf(lang) {
       continue
     }
     const a = ar.get(id)
-    const fields = [...(nonEmpty(a.explanation) ? ['sharh'] : []), ...(nonEmptyList(a.hints) ? ['benefits'] : [])]
-    items.push({ id, fields, textShown: !!t?.text })
+    const fields = []
+    for (const field of [...(nonEmpty(a.explanation) ? ['sharh'] : []), ...(nonEmptyList(a.hints) ? ['benefits'] : [])]) {
+      const twin = humanTwin(rows, id, field)
+      if (twin) twinHuman.push({ id, field, twin })
+      else fields.push(field)
+    }
+    if (fields.length) items.push({ id, fields, textShown: !!t?.text })
   }
-  return { lang, items, human }
+  return { lang, items, human, twinHuman }
 }
 
 /** The Arabic of a field as data/processed holds it: the explanation (a string) or the hints (a list of strings). */
@@ -191,7 +216,7 @@ export async function table() {
       if (!it.textShown && it.fields.includes('sharh')) textArabicOnly++
       if (inSets.get(it.id).some((k) => k !== 'daily')) (shown++, (shownWords += w))
     }
-    out.push({ lang, hadiths: s.items.length, sharh, benefits, words, human: s.human.length, outsideDaily: { hadiths: shown, words: shownWords }, closes: { sharh, benefits, textViaSharh: textArabicOnly } })
+    out.push({ lang, hadiths: s.items.length, sharh, benefits, words, human: s.human.length, twinHuman: s.twinHuman.length, outsideDaily: { hadiths: shown, words: shownWords }, closes: { sharh, benefits, textViaSharh: textArabicOnly } })
   }
   return out
 }
@@ -203,10 +228,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   else {
     for (const k of SETS) console.log(`${k}: ${sets[k].ids.length} (${sets[k].from})`)
     console.log(`the sets: ${ids.length} accepted hadiths with an explanation or benefits; left out: ${out.mawquf.length} mawquf (${out.mawquf.join(' ')}), ${out.notAccepted.length} not sahih/hasan, ${out.noExplanation.length} with neither, ${out.notInData.length} not in ${HADITH_FILE} (${out.notInData.join(' ')})`)
-    console.log('| lang | in scope | sharh | benefits | Arabic words | outside the day\'s pool (hadiths / words) | human (not in scope) | text with no row (closed via sharh) |')
-    console.log('| --- | --- | --- | --- | --- | --- | --- | --- |')
-    for (const r of t) console.log(`| ${r.lang} | ${r.hadiths} | ${r.sharh} | ${r.benefits} | ${r.words.toLocaleString('en')} | ${r.outsideDaily.hadiths} / ${r.outsideDaily.words.toLocaleString('en')} | ${r.human} | ${r.closes.textViaSharh} |`)
+    console.log('| lang | in scope | sharh | benefits | Arabic words | outside the day\'s pool (hadiths / words) | human (not in scope) | human twin fields (not in scope) | text with no row (closed via sharh) |')
+    console.log('| --- | --- | --- | --- | --- | --- | --- | --- | --- |')
+    for (const r of t) console.log(`| ${r.lang} | ${r.hadiths} | ${r.sharh} | ${r.benefits} | ${r.words.toLocaleString('en')} | ${r.outsideDaily.hadiths} / ${r.outsideDaily.words.toLocaleString('en')} | ${r.human} | ${r.twinHuman} | ${r.closes.textViaSharh} |`)
     const sum = (f) => t.reduce((n, r) => n + f(r), 0)
-    console.log(`| all | ${sum((r) => r.hadiths)} | ${sum((r) => r.sharh)} | ${sum((r) => r.benefits)} | ${sum((r) => r.words).toLocaleString('en')} | ${sum((r) => r.outsideDaily.hadiths)} / ${sum((r) => r.outsideDaily.words).toLocaleString('en')} | ${sum((r) => r.human)} | ${sum((r) => r.closes.textViaSharh)} |`)
+    console.log(`| all | ${sum((r) => r.hadiths)} | ${sum((r) => r.sharh)} | ${sum((r) => r.benefits)} | ${sum((r) => r.words).toLocaleString('en')} | ${sum((r) => r.outsideDaily.hadiths)} / ${sum((r) => r.outsideDaily.words).toLocaleString('en')} | ${sum((r) => r.human)} | ${sum((r) => r.twinHuman)} | ${sum((r) => r.closes.textViaSharh)} |`)
   }
 }
