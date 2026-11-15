@@ -219,11 +219,70 @@ type Span = [number, number]
 const WAQF_STOP = /[\u06D7\u06D8\u06DA](?=\s)/g
 const WAQF_SALA = /\u06D6(?=\s)/g
 
+// MARK: - A cut between words that reads (decision 75)
+
+/** The words a card cut between words never ends on (decision 75: HadeethEnc 2758's card ended «يقول: «مَنْ», and the
+ *  next, «حَجَّ لِلهِ فَلَمْ يَرْفُثْ…», read as a statement, not a condition): a word that opens a clause and needs what
+ *  follows. A conditional or interrogative particle, a relative pronoun, a preposition, and the particles, conjunctions
+ *  and adverbs that take what follows them («لم» «أن» «ثم» «عند»…). Arabic without its marks, its alif's hamza and a
+ *  joined و or ف (as `bare` reads a word); the like in English and Urdu, the other languages of the cards' checks. */
+const OPENERS = new Set(
+  [
+    // Arabic: conditional and interrogative particles, relative pronouns
+    'من ما مهما متى ايان اين اينما انى حيثما كيفما اذ اذا اذما ان لو لولا لوما كلما لما هل ماذا لماذا كيف كم اي ايها ايتها يا الذي التي الذين اللذان اللذين اللتان اللتين اللاتي اللائي اللواتي',
+    // Arabic: prepositions, and the adverbs and nouns that take a genitive
+    'في على الى عن حتى منذ مذ رب خلا عدا حاشا لدى لدن عند بين قبل بعد مع تحت فوق دون نحو خلف امام وراء حول سوى غير كل بعض مثل ذو ذات ذوي اولو اولي',
+    // Arabic: particles and conjunctions that take what follows
+    'لم لن كي لكي قد سوف لكن ليت لعل الا اما ثم او ام بل لا',
+    // English
+    'a an the and or but nor if whoever whomever whatever whichever wherever whenever who whom whose which that what when where whether while because although though unless until till since as than not of in on at to for from with by about into onto upon over under between among through during before after without within against toward towards like his her its their our your my',
+    // Urdu
+    'اگر جو جس جن جنہوں جنہیں جسے جب جہاں جیسے کیا کون کیوں کیسے کہاں کب کہ اور یا لیکن مگر بلکہ تاکہ چونکہ کیونکہ کا کی کے اے',
+  ].flatMap((x) => x.split(' ').map((w) => bare(w))),
+)
+/** A word as OPENERS lists it: no quoting mark before it, no Arabic mark, its alif's hamza and its yā's dots as one. */
+function bare(w: string): string {
+  return w
+    .replace(/^[«“"'([{﴿]+/, '')
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .toLowerCase()
+}
+/** Whether a word opens a clause (OPENERS), also with a joined «و» or «ف» («فَلَمْ», «وَإِذَا», «أَفَمَنْ»). */
+const opens = (w: string) => {
+  const b = bare(w)
+  return OPENERS.has(b) || (/^[وف]/.test(b) && OPENERS.has(b.slice(1))) || (/^ا[وف]/.test(b) && OPENERS.has(b.slice(2)))
+}
+/** The quotation marks a cut is made before, not after a word or two of what they open (decision 75). */
+const QUOTES: [string, string][] = [
+  ['«', '»'],
+  ['“', '”'],
+]
+
+/** Whether a card may end at position `p` of a text cut between words (decision 75): after a stop, a clause or a pause
+ *  always; after a word, not when the word opens a clause and needs what follows (OPENERS), and not inside a quotation
+ *  that opened in the card's last two words (the cut is made before its «). */
+export function soundCut(t: string, p: number): boolean {
+  const before = t.slice(0, p).trimEnd()
+  const at = before.search(/\S+$/)
+  if (at < 0) return true
+  const word = before.slice(at)
+  if (/[.!?؟۔।…،؛:,;»”"')\]}﴾]$/.test(word)) return true
+  for (const [o, c] of QUOTES) {
+    const q = before.lastIndexOf(o)
+    if (q >= 0 && before.indexOf(c, q) < 0 && before.slice(q + 1).trim().split(/\s+/).filter(Boolean).length <= 2) return false
+  }
+  return !opens(word)
+}
+
 /** The units of a block, from the largest cut to the smallest, only as small as a card needs: an ayah whole (or, when
  *  `splitAyah` and it is longer than a card, by its waqf marks); any other text by its sentences; a sentence longer than
  *  a card by its joined clauses; one still longer by its pauses («،» «؛» «:»). Never inside «…», {…}, ﴿…﴾, (…) or […],
- *  which are guarded over the whole text. */
-export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false, speech = false, words = false): Span[] {
+ *  which are guarded over the whole text. `sound` (decision 75, layoutSectionX asks it only where a card of the cut
+ *  without it ends badly): a cut between words only where soundCut allows it, and a hadith's isnad may end its card
+ *  right before its matn's «, the matn then whole from the next card. */
+export function spansOf(block: Block, fits: (text: string, first: boolean) => boolean, splitAyah = false, speech = false, words = false, sound = false): Span[] {
   const t = block.text
   if (block.kind === 'ayah') {
     if (!splitAyah || fits(t, true)) return [[0, t.length]]
@@ -233,11 +292,16 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     return spans.filter(([a, b]) => b > a)
   }
   // A hadith (a quote in the large face): its isnad never stands alone on a card, the matn starts on the same card
-  // (no cut before the matn), and a long matn may be cut inside its own «…» like any text (add-on 0072-add111 §1).
+  // (no cut before the matn), and a long matn may be cut inside its own «…» like any text (add-on 0072-add111 §1); but
+  // where the first card would end on the matn's first word or two, it ends where the matn starts, before its «, instead
+  // (decision 75, `sound`), the matn whole from the next card.
   const hadith = block.kind === 'quote' && !!block.big
   const lock = hadith ? isnadEnd(t) : 0
   const inside = guarded(hadith ? openMatn(t) : t)
   const after = (cs: number[]) => cs.filter((c) => c > lock)
+  // a cut between words (decision 75): only where it reads; and a hadith's isnad may end its card where its matn starts
+  // (before its «), rather than with the matn's first word or two
+  const between = (cs: number[]) => (sound ? cs.filter((c) => (c > lock || (c === lock && hadith)) && soundCut(t, c)) : after(cs))
   let spans = splitAt(0, t.length, after(cutsOf(t, inside, END)))
   for (const re of hadith ? [CLAUSE, PAUSE, REF] : [CLAUSE, PAUSE])
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, inside, re, a, b)))))
@@ -254,7 +318,7 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
       spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, loose, re, a, b)))))
     // and an isnad so long that it and the matn's first clause fill more than a card (al-Hudaybiya in «تشجير»): its
     // first piece cut between the matn's words, the isnad still with the matn's first word on its card
-    spans = spans.flatMap(([a, b]) => (a > 0 || fits(t.slice(a, b), true) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, loose, /\s+/g, a, b)))))
+    spans = spans.flatMap(([a, b]) => (a > 0 || fits(t.slice(a, b), true) ? [[a, b] as Span] : splitAt(a, b, between(cutsOf(t, loose, /\s+/g, a, b)))))
   }
   // A hadith's translation that a card cannot hold even drawn smaller (layoutSectionX asks): its quoted speech ("…",
   // “…”, «…») cut at its sentences, then its clauses, then its pauses, as the hadith's own; an ayah quoted in it ({…},
@@ -287,7 +351,7 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   if (speech && words) {
     const own = hadith || (block.kind === 'quote' && block.speech)
     const g = own ? guarded(t.replace(/[«»"“”()[\]]/g, ' ')) : guarded(t)
-    spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, g, /\s+/g, a, b)))))
+    spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, between(cutsOf(t, g, /\s+/g, a, b)))))
   }
   return spans.filter(([a, b]) => b > a)
 }
@@ -403,7 +467,9 @@ export function layoutSectionX(section: Section, m: Measure): { cards: Piece[][]
   return got
 }
 
-function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boolean } {
+/** A section's layout, not kept (layoutSectionX keeps it); `sound` false lays it out as before decision 75, for the
+ *  tests that compare the two. */
+export function layoutOf(section: Section, m: Measure, sound = true): { cards: Piece[][]; fits: boolean } {
   const cards: Piece[][] = []
   let cur: Piece[] = []
   let used = 0
@@ -424,17 +490,19 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
       : [b],
   )
   for (const block of blocks) {
-    const cut = (speech: boolean, words = false) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech, words).map(([a, b]) => block.text.slice(a, b))
+    const cut = (speech: boolean, words = false, sound = false) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech, words, sound).map(([a, b]) => block.text.slice(a, b))
     /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
      *  tried at every smaller size (add-on 0072-add134). */
     const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
     let units = cut(false)
+    let speech = false
     let byWords = false
     // A unit that a card cannot hold even drawn smaller: the section does not go on cards (never a text off its card);
     // a hadith's translation is cut inside its quoted speech first (Block speech), a hadith inside its matn's "…", and
     // any text at the pauses of another script (spansOf `speech`, add-on 0072-add158 §2.3).
     if (fits && !held(units)) {
       units = cut(true)
+      speech = true
       if (!held(units) && m.words) {
         // a window design (decision 72): where not even a card of its least words holds, the section is not held, and
         // no cut between words is measured (on a long tafsir it is thousands of measures)
@@ -445,50 +513,67 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
       }
       if (!held(units)) fits = false
     }
-    const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
-    /** Runs of units from `from`, each as many as `cap` holds (one at least). */
-    const greedy = (from: number, cap: number) => {
-      const out: [number, number][] = []
-      for (let i = from; i < units.length; ) {
-        let n = 0
-        while (i + n < units.length && h(i, n + 1) <= cap) n++
-        n = Math.max(1, n)
-        out.push([i, n])
-        i += n
+    /** The runs of units over the cards (`fresh`: the card that holds a text already is closed first). */
+    const pack = (units: string[]) => {
+      const h = (from: number, n: number) => m.piece(block, units.slice(from, from + n).join(''), from === 0, section)
+      /** Runs of units from `from`, each as many as `cap` holds (one at least). */
+      const greedy = (from: number, cap: number) => {
+        const out: [number, number][] = []
+        for (let i = from; i < units.length; ) {
+          let n = 0
+          while (i + n < units.length && h(i, n + 1) <= cap) n++
+          n = Math.max(1, n)
+          out.push([i, n])
+          i += n
+        }
+        return out
       }
-      return out
-    }
-    const runs: [number, number][] = []
-    let i = 0
-    // On a card that already holds a text: as much as its room left holds, the rest on fresh cards.
-    if (cur.length) {
-      let n = 0
-      while (n < units.length && used + m.gap + h(0, n + 1) <= m.room) n++
-      if (n) runs.push([0, n])
-      else close()
-      i = n
-    }
-    // On fresh cards: as few as the greedy fill needs, the units spread evenly over them (no full card and a near-empty
-    // one after it).
-    if (i < units.length) {
-      const fill = greedy(i, m.room)
-      let best = fill
-      // spread evenly over the cards, but not a window design's cut between words (its cards hold their least words)
-      if (fill.length > 1 && !(byWords && m.minWords)) {
-        const total = h(i, units.length - i)
-        for (let cap = Math.ceil(total / fill.length); cap < m.room; cap += Math.max(8, Math.round(m.room * 0.02))) {
-          const g = greedy(i, cap)
-          if (g.length <= fill.length) {
-            best = g
-            break
+      const runs: [number, number][] = []
+      let i = 0
+      let fresh = false
+      // On a card that already holds a text: as much as its room left holds, the rest on fresh cards.
+      if (cur.length) {
+        let n = 0
+        while (n < units.length && used + m.gap + h(0, n + 1) <= m.room) n++
+        if (n) runs.push([0, n])
+        else fresh = true
+        i = n
+      }
+      // On fresh cards: as few as the greedy fill needs, the units spread evenly over them (no full card and a near-empty
+      // one after it).
+      if (i < units.length) {
+        const fill = greedy(i, m.room)
+        let best = fill
+        // spread evenly over the cards, but not a window design's cut between words (its cards hold their least words)
+        if (fill.length > 1 && !(byWords && m.minWords)) {
+          const total = h(i, units.length - i)
+          for (let cap = Math.ceil(total / fill.length); cap < m.room; cap += Math.max(8, Math.round(m.room * 0.02))) {
+            const g = greedy(i, cap)
+            if (g.length <= fill.length) {
+              best = g
+              break
+            }
           }
         }
+        // An ayah cut at its waqf marks (the illuminated designs): the fewest cards, the parts as even as the marks allow
+        // (r3: Ayat al-Kursi in two, after «بِإِذْنِهِ ۚ»), not full cards and a short last one.
+        if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, m.room) ?? best
+        runs.push(...best)
       }
-      // An ayah cut at its waqf marks (the illuminated designs): the fewest cards, the parts as even as the marks allow
-      // (r3: Ayat al-Kursi in two, after «بِإِذْنِهِ ۚ»), not full cards and a short last one.
-      if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, m.room) ?? best
-      runs.push(...best)
+      return { runs, fresh, h }
     }
+    let { runs, fresh, h } = pack(units)
+    // A card cut between words that ends on a word opening a clause, or a word or two into a quotation (decision 75):
+    // the text cut again only where a card may end (spansOf `sound`), if a card holds each of its units. Where every
+    // card of the first cut ends well, it is kept as it was: no set gets a card more for this.
+    if (sound && block.kind !== 'ayah' && runs.slice(0, -1).some(([from, n]) => !soundCut(block.text, units.slice(0, from + n).join('').length))) {
+      const again = cut(speech, byWords, true)
+      if (held(again)) {
+        units = again
+        ;({ runs, fresh, h } = pack(units))
+      }
+    }
+    if (fresh) close()
     if (byWords && m.minWords && runs.slice(0, -1).some(([from, n]) => units.slice(from, from + n).join('').trim().split(/\s+/).length < m.minWords!)) fits = false
     runs.forEach(([from, n], k) => {
       if (k > 0) close()

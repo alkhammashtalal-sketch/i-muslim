@@ -12,7 +12,7 @@ import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { isnadEnd, layoutSectionX, MIN_SCALE, spansOf, STYLES, type Block, type Measure, type Section } from '../../web/src/v2/cards/model'
+import { isnadEnd, layoutOf, layoutSectionX, MIN_SCALE, soundCut, spansOf, STYLES, type Block, type Measure, type Section } from '../../web/src/v2/cards/model'
 import { ART, illShape, illSizes, isIlluminated, katibehFor, type IllStyle } from '../../web/src/v2/cards/illuminated'
 import { R7_STYLES } from '../../web/src/v2/cards/designs-r7'
 import { CARDS } from '../../web/src/v2/cards/strings'
@@ -341,7 +341,15 @@ describe('Katibeh for the lines of Arabic script, the interface’s face for ano
   })
 })
 
-describe('a hadith: its isnad never alone on a card, the matn from the same card (add-on 0072-add111 §1)', () => {
+// Decision 75 §1 (the review of add-on 0072-add171): where the first card would end on the matn's first word or two (or
+// on a word that opens a clause), it ends where the matn starts instead, before its «, and the matn begins the next card
+// (../../web/src/v2/cards/model.ts soundCut); a first card that ended well is as it was.
+/** The isnad alone on the first card only as decision 75 allows it: the cut before it ended badly, and the next card
+ *  begins with the matn. */
+function isnadAlone(text: string, pieces: { text: string }[], old: { text: string }[]): boolean {
+  return pieces[0].text.length === isnadEnd(text) && !soundCut(text, old[0].text.length) && pieces.length > 1
+}
+describe('a hadith: its isnad never alone on a card, the matn from the same card (add-on 0072-add111 §1; decision 75)', () => {
   const ARKAN =
     'عَنْ عَبْدِ اللهِ بنِ عُمَر رضي الله عنهما قال: قال رسولُ الله صلى الله عليه وسلم: «بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ».'
   const hadith = (text: string): Block => ({ kind: 'quote', text, lang: 'ar', dir: 'rtl', by: 'صحيح ✦ متفق عليه', source: 'موسوعة الأحاديث النبوية', big: true })
@@ -362,20 +370,28 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
     it(`${style}: the first card holds the isnad and the matn's first words; a long matn goes on over cards`, () => {
       // a frame small enough that the whole hadith needs two cards
       const m = illMeasure(style)
-      const x = layoutSectionX(sec([hadith(ARKAN)]), { ...m, room: m.room * 0.55 })
+      const small = { ...m, room: m.room * 0.55 }
+      const s1 = sec([hadith(ARKAN)])
+      const x = layoutSectionX(s1, small)
       const pieces = x.cards.flat()
       expect(pieces.map((p) => p.text).join('')).toBe(ARKAN)
-      expect(pieces[0].text.length).toBeGreaterThan(isnadEnd(ARKAN) + 4)
+      // the first card held «بُنِيَ الْإِسْلَامُ», the matn's first two words: it ends before its « now (decision 75)
+      const old = layoutOf(s1, small, false).cards.flat()
+      expect(old[0].text.length).toBeGreaterThan(isnadEnd(ARKAN) + 4)
+      expect(isnadAlone(ARKAN, pieces, old) || pieces[0].text.length > isnadEnd(ARKAN) + 4).toBe(true)
+      if (pieces[0].text.length === isnadEnd(ARKAN)) expect(pieces[1].text.startsWith('«بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ:')).toBe(true)
     })
-  it.skipIf(!fs.existsSync(HADITH))('every Arabic hadith of HadeethEnc: no card with the isnad alone, the text joined back letter for letter', () => {
+  it.skipIf(!fs.existsSync(HADITH))('every Arabic hadith of HadeethEnc: no card with the isnad alone but as decision 75 allows it, the text joined back letter for letter', () => {
     let n = 0
     let out = 0
+    let alone = 0
     for (const line of hadithLines('ar')) {
       if (!line.trim()) continue
       const h = JSON.parse(line) as { lang: string; hadeeth?: string }
       if (h.lang !== 'ar' || !h.hadeeth) continue
       n++
-      const x = layoutSectionX(sec([hadith(h.hadeeth)]), illMeasure('tadhhib'))
+      const s1 = sec([hadith(h.hadeeth)])
+      const x = layoutSectionX(s1, illMeasure('tadhhib'))
       if (!x.fits) {
         out++
         continue
@@ -383,9 +399,14 @@ describe('a hadith: its isnad never alone on a card, the matn from the same card
       const pieces = x.cards.flat()
       expect(pieces.map((p) => p.text).join('')).toBe(h.hadeeth)
       const lock = isnadEnd(h.hadeeth)
-      if (lock) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
+      if (lock && pieces[0].text.length <= lock) {
+        expect(isnadAlone(h.hadeeth, pieces, layoutOf(s1, illMeasure('tadhhib'), false).cards.flat()), h.hadeeth.slice(0, 80)).toBe(true)
+        alone++
+      } else if (lock) expect(pieces[0].text.length, h.hadeeth.slice(0, 80)).toBeGreaterThan(lock)
     }
     expect(n).toBeGreaterThan(1000)
+    // decision 75: a few, each where the cut before it ended on the matn's first words
+    expect(alone).toBeLessThan(n * 0.05)
     // a hadith no card holds is left out of its set, never cut off: under 2% here
     expect(out / n).toBeLessThan(0.02)
   })
