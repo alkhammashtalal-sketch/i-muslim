@@ -1127,6 +1127,214 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:53",
+   "ar": "قالت امرأة العزيز: وما أزكي نفسي ولا أبرئها، إن النفس لكثيرة الأمر لصاحبها بعمل المعاصي طلبا لملذاتها، إلا مَن عصمه الله. إن الله غفور لذنوب مَن تاب مِن عباده، رحيم بهم.",
+   "sentences": [
+    "Isteri al-Aziz berkata: Dan aku tidak menyucikan diriku dan tidak membebaskannya, sesungguhnya jiwa itu benar-benar banyak menyuruh pemiliknya melakukan maksiat kerana mencari kelazatannya, kecuali orang yang Allah lindungi.",
+    "Sesungguhnya Allah Maha Pengampun terhadap dosa-dosa sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Penyayang kepada mereka."
+   ],
+   "backSentences": [
+    "The wife of al-Aziz said: And I do not declare myself innocent nor free of blame, indeed the soul very much commands its owner to commit acts of disobedience in pursuit of its pleasures, except the one whom Allah protects.",
+    "Indeed Allah is Forgiving of the sins of whoever repents of His servants, Merciful to them."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Isteri al-Aziz berkata: Dan aku tidak menyucikan diriku dan tidak membebaskannya, sesungguhnya jiwa itu benar-benar banyak menyuruh pemiliknya melakukan maksiat kerana mencari kelazatannya, kecuali orang yang Allah lindungi. Sesungguhnya Allah Maha Pengampun terhadap dosa-dosa sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Penyayang kepada mereka.",
+   "backTranslation": "The wife of al-Aziz said: And I do not declare myself innocent nor free of blame, indeed the soul very much commands its owner to commit acts of disobedience in pursuit of its pleasures, except the one whom Allah protects. Indeed Allah is Forgiving of the sins of whoever repents of His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:54",
+   "ar": "وقال الملك الحاكم لـ \"مصر\" حين بلغته براءة يوسف: جيئوني به أجعله من خلصائي وأهل مشورتي، فلما جاء يوسف وكلَّمه الملك، وعرف براءته، وعظيم أمانته، وحسن خلقه، قال له: إنك اليوم عندنا عظيم المكانة، ومؤتمن على كل شيء.",
+   "sentences": [
+    "Dan raja yang memerintah Mesir berkata ketika sampai kepadanya kebersihan Yusuf: Bawalah dia kepadaku, aku akan menjadikannya antara orang-orang yang rapat denganku dan ahli musyawarahku; maka apabila Yusuf datang dan raja berbicara dengannya, dan mengetahui kebersihannya, dan besarnya amanahnya, dan baiknya akhlaknya, dia berkata kepadanya: Sesungguhnya engkau hari ini di sisi kami mempunyai kedudukan yang besar, dan dipercayai atas segala sesuatu."
+   ],
+   "backSentences": [
+    "And the king who ruled Egypt said when Yusuf's innocence reached him: Bring him to me, I will make him among my close ones and my advisers; so when Yusuf came and the king spoke with him, and knew his innocence, the greatness of his trustworthiness and the goodness of his character, he said to him: Indeed you today are of great standing with us, and trusted over everything."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan raja yang memerintah Mesir berkata ketika sampai kepadanya kebersihan Yusuf: Bawalah dia kepadaku, aku akan menjadikannya antara orang-orang yang rapat denganku dan ahli musyawarahku; maka apabila Yusuf datang dan raja berbicara dengannya, dan mengetahui kebersihannya, dan besarnya amanahnya, dan baiknya akhlaknya, dia berkata kepadanya: Sesungguhnya engkau hari ini di sisi kami mempunyai kedudukan yang besar, dan dipercayai atas segala sesuatu.",
+   "backTranslation": "And the king who ruled Egypt said when Yusuf's innocence reached him: Bring him to me, I will make him among my close ones and my advisers; so when Yusuf came and the king spoke with him, and knew his innocence, the greatness of his trustworthiness and the goodness of his character, he said to him: Indeed you today are of great standing with us, and trusted over everything.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:55",
+   "ar": "وأراد يوسف أن ينفع العباد، ويقيم العدل بينهم، فقال للملك: اجعلني واليًا على خزائن \"مصر\"، فإني خازن أمين، ذو علم وبصيرة بما أتولاه.",
+   "sentences": [
+    "Dan Yusuf hendak memberi manfaat kepada hamba-hamba dan menegakkan keadilan antara mereka, lalu dia berkata kepada raja: Jadikanlah aku pemerintah atas perbendaharaan Mesir, kerana aku penjaga yang amanah, yang berilmu dan berpandangan tentang apa yang aku uruskan."
+   ],
+   "backSentences": [
+    "And Yusuf wanted to benefit the servants and establish justice among them, so he said to the king: Make me governor over the treasuries of Egypt, for I am a trustworthy keeper, with knowledge and insight into what I take charge of."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan Yusuf hendak memberi manfaat kepada hamba-hamba dan menegakkan keadilan antara mereka, lalu dia berkata kepada raja: Jadikanlah aku pemerintah atas perbendaharaan Mesir, kerana aku penjaga yang amanah, yang berilmu dan berpandangan tentang apa yang aku uruskan.",
+   "backTranslation": "And Yusuf wanted to benefit the servants and establish justice among them, so he said to the king: Make me governor over the treasuries of Egypt, for I am a trustworthy keeper, with knowledge and insight into what I take charge of.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:56",
+   "ar": "وكما أنعم الله على يوسف بالخلاص من السجن مكَّن له في أرض \"مصر\" ينزل منها أي منزل شاءه. يصيب الله برحمته من يشاء من عباده المتقين، ولا يضيع أجر مَن أحسن شيئًا مِن العمل الصالح.",
+   "sentences": [
+    "Dan sebagaimana Allah memberi nikmat kepada Yusuf dengan terlepas daripada penjara, Dia mengukuhkan kedudukannya di bumi Mesir, dia tinggal di mana-mana tempat yang dikehendakinya.",
+    "Allah menimpakan rahmat-Nya kepada sesiapa yang Dia kehendaki daripada hamba-hamba-Nya yang bertakwa, dan tidak menyia-nyiakan pahala sesiapa yang melakukan sesuatu amal soleh dengan baik."
+   ],
+   "backSentences": [
+    "And as Allah favoured Yusuf by release from prison, He established him in the land of Egypt, settling wherever he wished in it.",
+    "Allah gives His mercy to whom He wills of His God-fearing servants, and does not let the reward of whoever does any righteous deed well go to waste."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan sebagaimana Allah memberi nikmat kepada Yusuf dengan terlepas daripada penjara, Dia mengukuhkan kedudukannya di bumi Mesir, dia tinggal di mana-mana tempat yang dikehendakinya. Allah menimpakan rahmat-Nya kepada sesiapa yang Dia kehendaki daripada hamba-hamba-Nya yang bertakwa, dan tidak menyia-nyiakan pahala sesiapa yang melakukan sesuatu amal soleh dengan baik.",
+   "backTranslation": "And as Allah favoured Yusuf by release from prison, He established him in the land of Egypt, settling wherever he wished in it. Allah gives His mercy to whom He wills of His God-fearing servants, and does not let the reward of whoever does any righteous deed well go to waste.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ]
+  },
+  {
+   "id": "quran:12:57",
+   "ar": "ولَثواب الآخرة عند الله أعظم من ثواب الدنيا لأهل الإيمان والتقوى الذين يخافون عقاب الله، ويطيعونه في أمره ونهيه.",
+   "sentences": [
+    "Dan pahala akhirat di sisi Allah lebih besar daripada pahala dunia bagi orang-orang beriman dan bertakwa yang takut akan azab Allah dan mentaati-Nya dalam perintah dan larangan-Nya."
+   ],
+   "backSentences": [
+    "And the reward of the Hereafter with Allah is greater than the reward of this world for the people of faith and God-fearingness who fear Allah's punishment and obey Him in His command and prohibition."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan pahala akhirat di sisi Allah lebih besar daripada pahala dunia bagi orang-orang beriman dan bertakwa yang takut akan azab Allah dan mentaati-Nya dalam perintah dan larangan-Nya.",
+   "backTranslation": "And the reward of the Hereafter with Allah is greater than the reward of this world for the people of faith and God-fearingness who fear Allah's punishment and obey Him in His command and prohibition.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.taqwa"
+   ]
+  },
+  {
+   "id": "quran:12:58",
+   "ar": "وقدِمَ إخوة يوسف إلى \"مصر\" -بعد أن حلَّ بهم الجدب في أرضهم-؛ ليجلبوا منها الطعام، فدخلوا عليه فعرفهم، ولم يعرفوه لطول المدة وتغيُّر هيئته.",
+   "sentences": [
+    "Dan saudara-saudara Yusuf datang ke Mesir, selepas kemarau menimpa mereka di negeri mereka;",
+    "untuk membawa makanan daripadanya, lalu mereka masuk menemuinya, maka dia mengenali mereka, dan mereka tidak mengenalinya kerana lamanya tempoh dan berubahnya rupanya."
+   ],
+   "backSentences": [
+    "And Yusuf's brothers came to Egypt, after drought had befallen them in their land;",
+    "to bring food from it, so they entered upon him, and he recognised them, and they did not recognise him because of the long time and the change in his appearance."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan saudara-saudara Yusuf datang ke Mesir, selepas kemarau menimpa mereka di negeri mereka; untuk membawa makanan daripadanya, lalu mereka masuk menemuinya, maka dia mengenali mereka, dan mereka tidak mengenalinya kerana lamanya tempoh dan berubahnya rupanya.",
+   "backTranslation": "And Yusuf's brothers came to Egypt, after drought had befallen them in their land; to bring food from it, so they entered upon him, and he recognised them, and they did not recognise him because of the long time and the change in his appearance.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:59",
+   "ar": "وقد أمر يوسف بإكرامهم وحسن ضيافتهم، ثم أعطاهم من الطعام ما طلبوا، وكانوا قد أخبروه أن لهم أخًا من أبيهم لم يُحضروه معهم -يريدون شقيقه- فقال: ائتوني بأخيكم من أبيكم، ألم تروا أني أوفيتُ لكم الكيل وأكرمتكم في الضيافة، وأنا خير المضيفين لكم؟",
+   "sentences": [
+    "Dan Yusuf telah memerintahkan agar mereka dimuliakan dan dijamu dengan baik, kemudian dia memberi mereka makanan yang mereka minta, dan mereka telah memberitahunya bahawa mereka mempunyai seorang saudara daripada bapa mereka yang tidak mereka bawa bersama mereka, mereka maksudkan saudara kandungnya, lalu dia berkata: Bawalah kepadaku saudara kamu daripada bapa kamu, tidakkah kamu melihat bahawa aku telah menyempurnakan sukatan untuk kamu dan memuliakan kamu dalam jamuan, dan aku sebaik-baik tuan rumah bagi kamu?"
+   ],
+   "backSentences": [
+    "And Yusuf had commanded that they be honoured and well hosted, then he gave them the food they asked for, and they had told him that they had a brother from their father whom they had not brought with them, meaning his full brother, so he said: Bring me your brother from your father, do you not see that I gave you full measure and honoured you in hospitality, and I am the best of hosts for you?"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan Yusuf telah memerintahkan agar mereka dimuliakan dan dijamu dengan baik, kemudian dia memberi mereka makanan yang mereka minta, dan mereka telah memberitahunya bahawa mereka mempunyai seorang saudara daripada bapa mereka yang tidak mereka bawa bersama mereka, mereka maksudkan saudara kandungnya, lalu dia berkata: Bawalah kepadaku saudara kamu daripada bapa kamu, tidakkah kamu melihat bahawa aku telah menyempurnakan sukatan untuk kamu dan memuliakan kamu dalam jamuan, dan aku sebaik-baik tuan rumah bagi kamu?",
+   "backTranslation": "And Yusuf had commanded that they be honoured and well hosted, then he gave them the food they asked for, and they had told him that they had a brother from their father whom they had not brought with them, meaning his full brother, so he said: Bring me your brother from your father, do you not see that I gave you full measure and honoured you in hospitality, and I am the best of hosts for you?",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:60",
+   "ar": "فإن لم تأتوني به فليس لكم عندي طعام أكيله لكم، ولا تأتوا إليَّ.",
+   "sentences": [
+    "Maka jika kamu tidak membawanya kepadaku, maka kamu tidak akan mendapat makanan di sisiku yang aku sukat untuk kamu, dan janganlah kamu datang kepadaku."
+   ],
+   "backSentences": [
+    "So if you do not bring him to me, you will have no food with me that I measure out for you, and do not come to me."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka jika kamu tidak membawanya kepadaku, maka kamu tidak akan mendapat makanan di sisiku yang aku sukat untuk kamu, dan janganlah kamu datang kepadaku.",
+   "backTranslation": "So if you do not bring him to me, you will have no food with me that I measure out for you, and do not come to me.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:61",
+   "ar": "قالوا: سنبذل جهدنا لإقناع أبيه أن يرسله معنا، ولن نقصِّر في ذلك.",
+   "sentences": [
+    "Mereka berkata: Kami akan mencurahkan usaha kami untuk meyakinkan bapanya supaya menghantarnya bersama kami, dan kami tidak akan cuai dalam hal itu."
+   ],
+   "backSentences": [
+    "They said: We will exert our effort to convince his father to send him with us, and we will not fall short in that."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Mereka berkata: Kami akan mencurahkan usaha kami untuk meyakinkan bapanya supaya menghantarnya bersama kami, dan kami tidak akan cuai dalam hal itu.",
+   "backTranslation": "They said: We will exert our effort to convince his father to send him with us, and we will not fall short in that.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:62",
+   "ar": "وقال يوسف لغلمانه: اجعلوا ثمن ما أخذوه في أمتعتهم سرًا؛ رجاء أن يعرفوه إذا رجعوا إلى أهلهم، ويقدِّروا إكرامنا لهم؛ ليرجعوا طمعًا في عطائنا.",
+   "sentences": [
+    "Dan Yusuf berkata kepada hamba-hamba lelakinya: Letakkanlah harga apa yang mereka ambil dalam barang-barang mereka secara rahsia;",
+    "dengan harapan mereka mengenalinya apabila mereka kembali kepada keluarga mereka, dan menghargai kemuliaan kami kepada mereka;",
+    "supaya mereka kembali kerana mengharapkan pemberian kami."
+   ],
+   "backSentences": [
+    "And Yusuf said to his servants: Put the price of what they took into their baggage secretly;",
+    "hoping that they will recognise it when they return to their families, and appreciate our honouring of them;",
+    "so that they return hoping for our giving."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan Yusuf berkata kepada hamba-hamba lelakinya: Letakkanlah harga apa yang mereka ambil dalam barang-barang mereka secara rahsia; dengan harapan mereka mengenalinya apabila mereka kembali kepada keluarga mereka, dan menghargai kemuliaan kami kepada mereka; supaya mereka kembali kerana mengharapkan pemberian kami.",
+   "backTranslation": "And Yusuf said to his servants: Put the price of what they took into their baggage secretly; hoping that they will recognise it when they return to their families, and appreciate our honouring of them; so that they return hoping for our giving.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:63",
+   "ar": "فلما رجعوا إلى أبيهم قصُّوا عليه ما كان من إكرام العزيز لهم، وقالوا: إنه لن يعطينا مستقبَلا إلا إذا كان معنا أخونا الذي أخبرناه به، فأرسلْه معنا نحضر الطعام وافيًا، ونتعهد لك بحفظه.",
+   "sentences": [
+    "Maka apabila mereka kembali kepada bapa mereka, mereka menceritakan kepadanya apa yang berlaku daripada kemuliaan al-Aziz kepada mereka, dan berkata: Sesungguhnya dia tidak akan memberi kami pada masa hadapan melainkan jika saudara kami yang kami khabarkan kepadanya bersama kami, maka hantarlah dia bersama kami supaya kami membawa makanan dengan sempurna, dan kami berjanji kepadamu untuk menjaganya."
+   ],
+   "backSentences": [
+    "So when they returned to their father, they told him of what happened of al-Aziz's honouring of them, and said: He will not give us in future except if our brother whom we told him about is with us, so send him with us that we bring food in full, and we pledge to you to keep him safe."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka apabila mereka kembali kepada bapa mereka, mereka menceritakan kepadanya apa yang berlaku daripada kemuliaan al-Aziz kepada mereka, dan berkata: Sesungguhnya dia tidak akan memberi kami pada masa hadapan melainkan jika saudara kami yang kami khabarkan kepadanya bersama kami, maka hantarlah dia bersama kami supaya kami membawa makanan dengan sempurna, dan kami berjanji kepadamu untuk menjaganya.",
+   "backTranslation": "So when they returned to their father, they told him of what happened of al-Aziz's honouring of them, and said: He will not give us in future except if our brother whom we told him about is with us, so send him with us that we bring food in full, and we pledge to you to keep him safe.",
+   "glossaryTerms": []
+  },
+  {
    "id": "quran:12:64",
    "ar": "قال لهم أبوهم: كيف آمنكم على \"بنيامين\" وقد أمنتكم على أخيه يوسف من قبل، والتزمتم بحفظه فلم تفوا بذلك؟ فلا أثق بالتزامكم وحفظكم، ولكني أثق بحفظ الله، خير الحافظين وأرحم الراحمين، أرجو أن يرحمني فيحفظه ويرده عليَّ.",
    "sentences": [
@@ -1146,6 +1354,569 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "quran:12:65",
+   "ar": "ولما فتحوا أوعيتهم وجدوا ثمن بضاعتهم الذي دفعوه قد رُدَّ إليهم قالوا: يا أبانا ماذا نطلب أكثر من هذا؟ هذا ثمن بضاعتنا ردَّه العزيز إلينا، فكن مطمئنًا على أخينا، وأرسله معنا؛ لنجلب طعامًا وفيرًا لأهلنا، ونحفظ أخانا، ونزداد حِمْلَ بعير له؛ فإن العزيز يكيل لكل واحد حِمْلَ بعير، وذلك كيل يسير عليه.",
+   "sentences": [
+    "Dan apabila mereka membuka bekas-bekas mereka, mereka mendapati harga barang mereka yang telah mereka bayar dikembalikan kepada mereka, mereka berkata: Wahai bapa kami, apa lagi yang kami minta lebih daripada ini?",
+    "Inilah harga barang kami yang dikembalikan oleh al-Aziz kepada kami, maka tenanglah tentang saudara kami, dan hantarlah dia bersama kami;",
+    "supaya kami membawa makanan yang banyak untuk keluarga kami, dan kami menjaga saudara kami, dan kami mendapat tambahan muatan seekor unta untuknya;",
+    "kerana al-Aziz menyukat bagi setiap orang muatan seekor unta, dan itu sukatan yang mudah baginya."
+   ],
+   "backSentences": [
+    "And when they opened their containers they found the price of their goods, which they had paid, returned to them, they said: O our father, what more do we ask than this?",
+    "This is the price of our goods which al-Aziz returned to us, so be at ease about our brother, and send him with us;",
+    "so that we bring plentiful food for our family, and keep our brother safe, and gain an extra camel-load for him;",
+    "for al-Aziz measures out a camel-load for each one, and that is an easy measure for him."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan apabila mereka membuka bekas-bekas mereka, mereka mendapati harga barang mereka yang telah mereka bayar dikembalikan kepada mereka, mereka berkata: Wahai bapa kami, apa lagi yang kami minta lebih daripada ini? Inilah harga barang kami yang dikembalikan oleh al-Aziz kepada kami, maka tenanglah tentang saudara kami, dan hantarlah dia bersama kami; supaya kami membawa makanan yang banyak untuk keluarga kami, dan kami menjaga saudara kami, dan kami mendapat tambahan muatan seekor unta untuknya; kerana al-Aziz menyukat bagi setiap orang muatan seekor unta, dan itu sukatan yang mudah baginya.",
+   "backTranslation": "And when they opened their containers they found the price of their goods, which they had paid, returned to them, they said: O our father, what more do we ask than this? This is the price of our goods which al-Aziz returned to us, so be at ease about our brother, and send him with us; so that we bring plentiful food for our family, and keep our brother safe, and gain an extra camel-load for him; for al-Aziz measures out a camel-load for each one, and that is an easy measure for him.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:66",
+   "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
+   "sentences": [
+    "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, Yaakub berkata: Allah atas apa yang kita katakan adalah Wakil, iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami."
+   ],
+   "backSentences": [
+    "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, Yaqub said: Allah over what we say is Disposer of affairs, that is, His witness over us and His protection of us suffice us."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Yaakub berkata kepada mereka: Aku tidak akan membiarkannya pergi bersama kamu sehingga kamu berjanji dan bersumpah kepadaku dengan nama Allah bahawa kamu akan mengembalikannya kepadaku, kecuali jika kamu dikalahkan sehingga kamu tidak dapat menyelamatkannya, maka apabila mereka memberinya perjanjian Allah atas apa yang dia minta, Yaakub berkata: Allah atas apa yang kita katakan adalah Wakil, iaitu cukuplah kesaksian-Nya ke atas kami dan penjagaan-Nya untuk kami.",
+   "backTranslation": "Yaqub said to them: I will not let him go with you until you pledge and swear to me by Allah that you will return him to me, unless you are overpowered and cannot rescue him, so when they gave him Allah's covenant on what he asked, Yaqub said: Allah over what we say is Disposer of affairs, that is, His witness over us and His protection of us suffice us.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:67",
+   "ar": "وقال لهم أبوهم: يا أبنائي إذا دخلتم أرض \"مصر\" فلا تدخلوا مِن باب واحد، ولكن ادخلوها من أبواب متفرقة، حتى لا تصيبكم العين، وإني إذ أوصيكم بهذا لا أدفع عنكم شيئًا قضاه الله عليكم، فما الحكم إلا لله وحده، عليه اعتمدت ووثقت، وعليه وحده يعتمد المؤمنون.",
+   "sentences": [
+    "Dan bapa mereka berkata kepada mereka: Wahai anak-anakku, apabila kamu memasuki bumi Mesir maka janganlah kamu masuk daripada satu pintu, tetapi masuklah daripada pintu-pintu yang berbeza, supaya kamu tidak terkena sakit mata kerana pandangan, dan aku dengan berpesan kepada kamu ini tidak menolak daripada kamu sesuatu pun yang telah ditetapkan Allah ke atas kamu, maka tiada hukum melainkan bagi Allah semata-mata, kepada-Nya aku bertawakal dan percaya, dan kepada-Nya sahaja orang-orang beriman bertawakal."
+   ],
+   "backSentences": [
+    "And their father said to them: O my sons, when you enter the land of Egypt do not enter by one gate, but enter by different gates, so that the evil eye does not afflict you, and I, in advising you this, do not ward off from you anything Allah has decreed upon you, for judgement belongs to Allah alone, in Him I put my trust and rely, and in Him alone the believers put their trust."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan bapa mereka berkata kepada mereka: Wahai anak-anakku, apabila kamu memasuki bumi Mesir maka janganlah kamu masuk daripada satu pintu, tetapi masuklah daripada pintu-pintu yang berbeza, supaya kamu tidak terkena sakit mata kerana pandangan, dan aku dengan berpesan kepada kamu ini tidak menolak daripada kamu sesuatu pun yang telah ditetapkan Allah ke atas kamu, maka tiada hukum melainkan bagi Allah semata-mata, kepada-Nya aku bertawakal dan percaya, dan kepada-Nya sahaja orang-orang beriman bertawakal.",
+   "backTranslation": "And their father said to them: O my sons, when you enter the land of Egypt do not enter by one gate, but enter by different gates, so that the evil eye does not afflict you, and I, in advising you this, do not ward off from you anything Allah has decreed upon you, for judgement belongs to Allah alone, in Him I put my trust and rely, and in Him alone the believers put their trust.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ]
+  },
+  {
+   "id": "quran:12:68",
+   "ar": "ولما دخلوا من أبواب متفرقة كما أمرهم أبوهم، ما كان ذلك ليدفع قضاء الله عنهم، ولكن كان شفقة في نفس يعقوب عليهم أن تصيبهم العين، وإن يعقوب لصاحب علمٍ عظيم بأمر دينه علَّمه الله له وحْيًا، ولكن أكثر الناس لا يعلمون عواقب الأمور ودقائق الأشياء، وما يعلمه يعقوب -عليه السلام- مِن أمر دينه.",
+   "sentences": [
+    "Dan apabila mereka masuk daripada pintu-pintu yang berbeza sebagaimana yang diperintahkan oleh bapa mereka, itu tidak akan menolak ketetapan Allah daripada mereka, tetapi ia hanyalah kasih sayang dalam diri Yaakub terhadap mereka supaya mereka tidak terkena sakit mata, dan sesungguhnya Yaakub benar-benar memiliki ilmu yang besar tentang urusan agamanya yang Allah ajarkan kepadanya melalui wahyu, tetapi kebanyakan manusia tidak mengetahui kesudahan sesuatu urusan dan perincian perkara-perkara, dan apa yang diketahui oleh Yaakub alaihissalam tentang urusan agamanya."
+   ],
+   "backSentences": [
+    "And when they entered by different gates as their father had commanded them, that would not ward off Allah's decree from them, but it was a concern in Yaqub's soul for them lest the evil eye afflict them, and indeed Yaqub had great knowledge of the matter of his religion which Allah taught him by revelation, but most people do not know the outcomes of matters and the fine points of things, and what Yaqub, peace be upon him, knows of the matter of his religion."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan apabila mereka masuk daripada pintu-pintu yang berbeza sebagaimana yang diperintahkan oleh bapa mereka, itu tidak akan menolak ketetapan Allah daripada mereka, tetapi ia hanyalah kasih sayang dalam diri Yaakub terhadap mereka supaya mereka tidak terkena sakit mata, dan sesungguhnya Yaakub benar-benar memiliki ilmu yang besar tentang urusan agamanya yang Allah ajarkan kepadanya melalui wahyu, tetapi kebanyakan manusia tidak mengetahui kesudahan sesuatu urusan dan perincian perkara-perkara, dan apa yang diketahui oleh Yaakub alaihissalam tentang urusan agamanya.",
+   "backTranslation": "And when they entered by different gates as their father had commanded them, that would not ward off Allah's decree from them, but it was a concern in Yaqub's soul for them lest the evil eye afflict them, and indeed Yaqub had great knowledge of the matter of his religion which Allah taught him by revelation, but most people do not know the outcomes of matters and the fine points of things, and what Yaqub, peace be upon him, knows of the matter of his religion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ]
+  },
+  {
+   "id": "quran:12:69",
+   "ar": "ولما دخل إخوة يوسف عليه في منزل ضيافته ومعهم شقيقه، ضم يوسف إليه شقيقه، وقال له سرًا: إني أنا أخوك فلا تحزن، ولا تغتمَّ بما صنعوه بي فيما مضى. وأمره بكتمان ذلك عنهم.",
+   "sentences": [
+    "Dan apabila saudara-saudara Yusuf masuk menemuinya di tempat jamuannya bersama saudara kandungnya, Yusuf merangkul saudara kandungnya kepadanya, dan berkata kepadanya secara rahsia: Sesungguhnya akulah saudaramu, maka janganlah bersedih dan janganlah berdukacita dengan apa yang mereka lakukan kepadaku pada masa lalu.",
+    "Dan dia menyuruhnya menyembunyikan hal itu daripada mereka."
+   ],
+   "backSentences": [
+    "And when Yusuf's brothers entered upon him in his place of hospitality with his full brother, Yusuf drew his brother to him, and said to him in secret: Indeed I am your brother, so do not grieve, and do not be distressed by what they did to me in the past.",
+    "And he told him to hide that from them."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan apabila saudara-saudara Yusuf masuk menemuinya di tempat jamuannya bersama saudara kandungnya, Yusuf merangkul saudara kandungnya kepadanya, dan berkata kepadanya secara rahsia: Sesungguhnya akulah saudaramu, maka janganlah bersedih dan janganlah berdukacita dengan apa yang mereka lakukan kepadaku pada masa lalu. Dan dia menyuruhnya menyembunyikan hal itu daripada mereka.",
+   "backTranslation": "And when Yusuf's brothers entered upon him in his place of hospitality with his full brother, Yusuf drew his brother to him, and said to him in secret: Indeed I am your brother, so do not grieve, and do not be distressed by what they did to me in the past. And he told him to hide that from them.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:70",
+   "ar": "فلما جهزَّهم يوسف، وحمَّل إبلهم بالطعام، أمر عماله، فوضعوا الإناء الذي كان يكيل للناس به في متاع أخيه \"بنيامين\" من حيث لا يشعر أحد، ولما ركبوا ليسيروا نادى منادٍ قائلا يا أصحاب هذه العير المحمَّلة بالطعام، إنكم لسارقون.",
+   "sentences": [
+    "Maka apabila Yusuf telah menyiapkan mereka, dan memuatkan unta mereka dengan makanan, dia memerintahkan para pekerjanya, lalu mereka meletakkan bekas yang dahulu digunakan untuk menyukat bagi orang ramai dalam barang saudaranya Bunyamin tanpa disedari oleh sesiapa, dan apabila mereka menaiki untuk bertolak seorang penyeru menyeru dengan berkata: Wahai pemilik kafilah yang dimuatkan makanan ini, sesungguhnya kamu benar-benar pencuri."
+   ],
+   "backSentences": [
+    "So when Yusuf had prepared them, and loaded their camels with food, he commanded his workers, and they put the vessel with which he used to measure for people in the baggage of his brother Benjamin without anyone noticing, and when they mounted to set off a caller called out, saying: O people of this caravan loaded with food, you are indeed thieves."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka apabila Yusuf telah menyiapkan mereka, dan memuatkan unta mereka dengan makanan, dia memerintahkan para pekerjanya, lalu mereka meletakkan bekas yang dahulu digunakan untuk menyukat bagi orang ramai dalam barang saudaranya Bunyamin tanpa disedari oleh sesiapa, dan apabila mereka menaiki untuk bertolak seorang penyeru menyeru dengan berkata: Wahai pemilik kafilah yang dimuatkan makanan ini, sesungguhnya kamu benar-benar pencuri.",
+   "backTranslation": "So when Yusuf had prepared them, and loaded their camels with food, he commanded his workers, and they put the vessel with which he used to measure for people in the baggage of his brother Benjamin without anyone noticing, and when they mounted to set off a caller called out, saying: O people of this caravan loaded with food, you are indeed thieves.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:71",
+   "ar": "قال أولاد يعقوب مقبلين على المنادي: ما الذي تفقدونه؟",
+   "sentences": [
+    "Anak-anak Yaakub berkata sambil menghadap penyeru: Apakah yang kamu kehilangan?"
+   ],
+   "backSentences": [
+    "The sons of Yaqub said, turning toward the caller: What are you missing?"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Anak-anak Yaakub berkata sambil menghadap penyeru: Apakah yang kamu kehilangan?",
+   "backTranslation": "The sons of Yaqub said, turning toward the caller: What are you missing?",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:72",
+   "ar": "قال المنادي ومَن بحضرته: نفقد المكيال الذي يكيل الملك به، ومكافأة من يحضره مقدار حِمْل بعير من الطعام، وقال المنادي: وأنا بحِمْل البعير من الطعام ضامن وكفيل.",
+   "sentences": [
+    "Penyeru dan orang yang bersamanya berkata: Kami kehilangan penyukat yang digunakan oleh raja untuk menyukat, dan ganjaran bagi sesiapa yang membawanya ialah sebanyak muatan seekor unta makanan, dan penyeru berkata: Dan aku penjamin dan penanggung bagi muatan seekor unta makanan itu."
+   ],
+   "backSentences": [
+    "The caller and those with him said: We are missing the measure with which the king measures, and the reward for whoever brings it is a camel-load of food, and the caller said: And I am guarantor and surety for the camel-load of food."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Penyeru dan orang yang bersamanya berkata: Kami kehilangan penyukat yang digunakan oleh raja untuk menyukat, dan ganjaran bagi sesiapa yang membawanya ialah sebanyak muatan seekor unta makanan, dan penyeru berkata: Dan aku penjamin dan penanggung bagi muatan seekor unta makanan itu.",
+   "backTranslation": "The caller and those with him said: We are missing the measure with which the king measures, and the reward for whoever brings it is a camel-load of food, and the caller said: And I am guarantor and surety for the camel-load of food.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:73",
+   "ar": "قال إخوة يوسف: والله لقد تحققتم مما شاهدتموه منا أننا ما جئنا أرض \"مصر\" من أجل الإفساد فيها، وليس من صفاتنا أن نكون سارقين.",
+   "sentences": [
+    "Saudara-saudara Yusuf berkata: Demi Allah, sesungguhnya kamu telah mengetahui daripada apa yang kamu saksikan daripada kami bahawa kami tidak datang ke bumi Mesir untuk melakukan kerosakan padanya, dan bukan daripada sifat kami menjadi pencuri."
+   ],
+   "backSentences": [
+    "Yusuf's brothers said: By Allah, you have indeed come to know from what you have seen of us that we did not come to the land of Egypt to cause corruption in it, and it is not among our traits to be thieves."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Saudara-saudara Yusuf berkata: Demi Allah, sesungguhnya kamu telah mengetahui daripada apa yang kamu saksikan daripada kami bahawa kami tidak datang ke bumi Mesir untuk melakukan kerosakan padanya, dan bukan daripada sifat kami menjadi pencuri.",
+   "backTranslation": "Yusuf's brothers said: By Allah, you have indeed come to know from what you have seen of us that we did not come to the land of Egypt to cause corruption in it, and it is not among our traits to be thieves.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:74",
+   "ar": "قال المكلَّفون بالبحث عن المكيال لإخوة يوسف: فما عقوبة السارق عندكم إن كنتم كاذبين في قولكم: لسنا بسارقين؟",
+   "sentences": [
+    "Orang-orang yang ditugaskan mencari penyukat berkata kepada saudara-saudara Yusuf: Maka apakah hukuman pencuri di sisi kamu jika kamu berdusta dalam kata-kata kamu: Kami bukan pencuri?"
+   ],
+   "backSentences": [
+    "Those charged with searching for the measure said to Yusuf's brothers: So what is the penalty of a thief with you if you are lying in your saying: We are not thieves?"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Orang-orang yang ditugaskan mencari penyukat berkata kepada saudara-saudara Yusuf: Maka apakah hukuman pencuri di sisi kamu jika kamu berdusta dalam kata-kata kamu: Kami bukan pencuri?",
+   "backTranslation": "Those charged with searching for the measure said to Yusuf's brothers: So what is the penalty of a thief with you if you are lying in your saying: We are not thieves?",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:75",
+   "ar": "قال إخوة يوسف: جزاء السارق مَن وُجِد المسروق في رحله فهو جزاؤه. أي يسلَّم بسرقته إلى مَن سرق منه حتى يكون عبدًا عنده، مثل هذا الجزاء -وهو الاسترقاق- نجزي الظالمين بالسرقة، وهذا ديننا وسنتنا في أهل السرقة.",
+   "sentences": [
+    "Saudara-saudara Yusuf berkata: Balasan pencuri ialah sesiapa yang barang curian ditemui dalam muatannya, maka dialah balasannya.",
+    "Iaitu dia diserahkan kerana kecurian itu kepada orang yang dicuri daripadanya sehingga menjadi hamba di sisinya, dengan balasan seperti ini, iaitu perhambaan, kami membalas orang-orang yang zalim dengan kecurian, dan ini agama kami dan sunnah kami terhadap pelaku kecurian."
+   ],
+   "backSentences": [
+    "Yusuf's brothers said: The penalty of the thief is whoever the stolen item is found in his baggage, he himself is its penalty.",
+    "That is, he is handed over for his theft to the one he stole from until he is a slave with him, with a penalty like this, which is enslavement, we recompense the wrongdoers for theft, and this is our religion and our way regarding the people of theft."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Saudara-saudara Yusuf berkata: Balasan pencuri ialah sesiapa yang barang curian ditemui dalam muatannya, maka dialah balasannya. Iaitu dia diserahkan kerana kecurian itu kepada orang yang dicuri daripadanya sehingga menjadi hamba di sisinya, dengan balasan seperti ini, iaitu perhambaan, kami membalas orang-orang yang zalim dengan kecurian, dan ini agama kami dan sunnah kami terhadap pelaku kecurian.",
+   "backTranslation": "Yusuf's brothers said: The penalty of the thief is whoever the stolen item is found in his baggage, he himself is its penalty. That is, he is handed over for his theft to the one he stole from until he is a slave with him, with a penalty like this, which is enslavement, we recompense the wrongdoers for theft, and this is our religion and our way regarding the people of theft.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:76",
+   "ar": "ورجعوا بإخوة يوسف إليه، فقام بنفسه يفتش أمتعتهم، فبدأ بأمتعتهم قبل متاع شقيقه؛ إحكامًا لما دبَّره لاستبقاء أخيه معه، ثم انتهى بوعاء أخيه، فاستخرج الإناء منه، كذلك يسَّرنا ليوسف هذا التدبير الذي توصَّل به لأخذ أخيه، وما كان له أن يأخذ أخاه في حكم مَلِك \"مصر\"؛ لأنه ليس من دينه أن يتملك السارق، إلا أن مشيئة الله اقتضت هذا التدبير والاحتكام إلى شريعة إخوة يوسف القاضية برِقِّ السارق. نرفع منازل مَن نشاء في الدنيا على غيره كما رفعنا منزلة يوسف. وفوق كل ذي علمٍ من هو أعلم منه، حتى ينتهي العلم إلى الله تعالى عالم الغيب والشهادة.",
+   "sentences": [
+    "Dan mereka membawa kembali saudara-saudara Yusuf kepadanya, lalu dia sendiri bangkit memeriksa barang-barang mereka, maka dia memulakan dengan barang-barang mereka sebelum barang saudara kandungnya;",
+    "untuk memantapkan apa yang dirancangnya demi menahan saudaranya bersamanya, kemudian dia menamatkan dengan bekas saudaranya, lalu mengeluarkan bekas itu daripadanya, demikianlah Kami permudahkan bagi Yusuf rancangan ini yang dengannya dia dapat mengambil saudaranya, dan dia tidak berhak mengambil saudaranya menurut hukum raja Mesir;",
+    "kerana bukan daripada agamanya memiliki pencuri, tetapi kehendak Allah menghendaki rancangan ini dan merujuk kepada syariat saudara-saudara Yusuf yang memutuskan perhambaan pencuri.",
+    "Kami meninggikan kedudukan sesiapa yang Kami kehendaki di dunia atas yang lain sebagaimana Kami meninggikan kedudukan Yusuf.",
+    "Dan di atas setiap orang yang berilmu ada yang lebih berilmu daripadanya, sehingga ilmu itu berakhir kepada Allah Taala yang mengetahui yang ghaib dan yang nyata."
+   ],
+   "backSentences": [
+    "And they brought Yusuf's brothers back to him, so he himself got up to search their baggage, and began with their baggage before the baggage of his full brother;",
+    "to make firm what he had planned to keep his brother with him, then ended with his brother's container, and took the vessel out of it, thus We made easy for Yusuf this plan by which he was able to take his brother, and he had no right to take his brother under the law of the king of Egypt;",
+    "because it is not part of his religion to take a thief as property, but Allah's will required this plan and recourse to the law of Yusuf's brothers which judges the enslavement of the thief.",
+    "We raise in rank whom We will in this world over others as We raised Yusuf in rank.",
+    "And above everyone of knowledge is one more knowing than he, until knowledge ends with Allah the Exalted, Knower of the unseen and the seen."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan mereka membawa kembali saudara-saudara Yusuf kepadanya, lalu dia sendiri bangkit memeriksa barang-barang mereka, maka dia memulakan dengan barang-barang mereka sebelum barang saudara kandungnya; untuk memantapkan apa yang dirancangnya demi menahan saudaranya bersamanya, kemudian dia menamatkan dengan bekas saudaranya, lalu mengeluarkan bekas itu daripadanya, demikianlah Kami permudahkan bagi Yusuf rancangan ini yang dengannya dia dapat mengambil saudaranya, dan dia tidak berhak mengambil saudaranya menurut hukum raja Mesir; kerana bukan daripada agamanya memiliki pencuri, tetapi kehendak Allah menghendaki rancangan ini dan merujuk kepada syariat saudara-saudara Yusuf yang memutuskan perhambaan pencuri. Kami meninggikan kedudukan sesiapa yang Kami kehendaki di dunia atas yang lain sebagaimana Kami meninggikan kedudukan Yusuf. Dan di atas setiap orang yang berilmu ada yang lebih berilmu daripadanya, sehingga ilmu itu berakhir kepada Allah Taala yang mengetahui yang ghaib dan yang nyata.",
+   "backTranslation": "And they brought Yusuf's brothers back to him, so he himself got up to search their baggage, and began with their baggage before the baggage of his full brother; to make firm what he had planned to keep his brother with him, then ended with his brother's container, and took the vessel out of it, thus We made easy for Yusuf this plan by which he was able to take his brother, and he had no right to take his brother under the law of the king of Egypt; because it is not part of his religion to take a thief as property, but Allah's will required this plan and recourse to the law of Yusuf's brothers which judges the enslavement of the thief. We raise in rank whom We will in this world over others as We raised Yusuf in rank. And above everyone of knowledge is one more knowing than he, until knowledge ends with Allah the Exalted, Knower of the unseen and the seen.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ]
+  },
+  {
+   "id": "quran:12:77",
+   "ar": "قال إخوة يوسف: إنْ سرق هذا فقد سرق أخ شقيق له من قبل (يقصدون يوسف عليه السلام) فأخفى يوسف في نفسه ما سمعه، وحدَّث نفسه قائلا أنتم أسوأ منزلة ممن ذكرتم، حيث دبَّرتم لي ما كان منكم، والله أعلم بما تصفون من الكذب والافتراء.",
+   "sentences": [
+    "Saudara-saudara Yusuf berkata: Jika dia ini mencuri maka sesungguhnya saudara kandungnya telah mencuri sebelum ini, mereka maksudkan Yusuf alaihissalam, lalu Yusuf menyembunyikan dalam dirinya apa yang didengarnya, dan berkata kepada dirinya: Kamu lebih buruk kedudukannya daripada orang yang kamu sebutkan, kerana kamu telah merancang terhadapku apa yang kamu lakukan, dan Allah lebih mengetahui apa yang kamu gambarkan daripada dusta dan rekaan."
+   ],
+   "backSentences": [
+    "Yusuf's brothers said: If this one steals, then a full brother of his stole before, meaning Yusuf, peace be upon him, so Yusuf hid in himself what he heard, and said to himself: You are in a worse position than the one you mention, since you plotted against me what you did, and Allah knows best what you describe of lies and fabrication."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Saudara-saudara Yusuf berkata: Jika dia ini mencuri maka sesungguhnya saudara kandungnya telah mencuri sebelum ini, mereka maksudkan Yusuf alaihissalam, lalu Yusuf menyembunyikan dalam dirinya apa yang didengarnya, dan berkata kepada dirinya: Kamu lebih buruk kedudukannya daripada orang yang kamu sebutkan, kerana kamu telah merancang terhadapku apa yang kamu lakukan, dan Allah lebih mengetahui apa yang kamu gambarkan daripada dusta dan rekaan.",
+   "backTranslation": "Yusuf's brothers said: If this one steals, then a full brother of his stole before, meaning Yusuf, peace be upon him, so Yusuf hid in himself what he heard, and said to himself: You are in a worse position than the one you mention, since you plotted against me what you did, and Allah knows best what you describe of lies and fabrication.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ]
+  },
+  {
+   "id": "quran:12:78",
+   "ar": "قالوا مستعطفين ليوفوا بعهد أبيهم: يا أيها العزيز إن له والدًا كبيرًا في السن يحبه ولا يطيق بُعده، فخُذْ أحدنا بدلا من \"بنيامين\"، إنا نراك من المحسنين في معاملتك لنا ولغيرنا.",
+   "sentences": [
+    "Mereka berkata sambil memohon belas kasihan supaya dapat menunaikan janji bapa mereka: Wahai al-Aziz, sesungguhnya dia mempunyai seorang bapa yang sangat tua yang menyayanginya dan tidak tahan berjauhan dengannya, maka ambillah salah seorang daripada kami sebagai ganti Bunyamin, sesungguhnya kami melihat engkau daripada orang-orang yang berbuat baik dalam layananmu kepada kami dan kepada orang lain."
+   ],
+   "backSentences": [
+    "They said, appealing for mercy so they could fulfil their father's covenant: O al-Aziz, he has a father very old in age who loves him and cannot bear being apart from him, so take one of us in place of Benjamin, we see you to be among those who do good in your treatment of us and of others."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Mereka berkata sambil memohon belas kasihan supaya dapat menunaikan janji bapa mereka: Wahai al-Aziz, sesungguhnya dia mempunyai seorang bapa yang sangat tua yang menyayanginya dan tidak tahan berjauhan dengannya, maka ambillah salah seorang daripada kami sebagai ganti Bunyamin, sesungguhnya kami melihat engkau daripada orang-orang yang berbuat baik dalam layananmu kepada kami dan kepada orang lain.",
+   "backTranslation": "They said, appealing for mercy so they could fulfil their father's covenant: O al-Aziz, he has a father very old in age who loves him and cannot bear being apart from him, so take one of us in place of Benjamin, we see you to be among those who do good in your treatment of us and of others.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:79",
+   "ar": "قال يوسف: نعتصم بالله ونستجير به أن نأخذ أحدًا غير الذي وجدنا المكيال عنده -كما حكمتم أنتم-، فإننا إن فعلنا ما تطلبون نكون في عداد الظالمين.",
+   "sentences": [
+    "Yusuf berkata: Kami berlindung kepada Allah dan memohon perlindungan-Nya daripada mengambil sesiapa selain orang yang kami dapati penyukat itu padanya, sebagaimana kamu sendiri telah menghukum, kerana sesungguhnya jika kami melakukan apa yang kamu minta, kami termasuk dalam golongan orang-orang yang zalim."
+   ],
+   "backSentences": [
+    "Yusuf said: We seek refuge in Allah and seek His protection from taking anyone other than the one in whose possession we found the measure, as you yourselves judged, for if we did what you ask, we would be among the wrongdoers."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Yusuf berkata: Kami berlindung kepada Allah dan memohon perlindungan-Nya daripada mengambil sesiapa selain orang yang kami dapati penyukat itu padanya, sebagaimana kamu sendiri telah menghukum, kerana sesungguhnya jika kami melakukan apa yang kamu minta, kami termasuk dalam golongan orang-orang yang zalim.",
+   "backTranslation": "Yusuf said: We seek refuge in Allah and seek His protection from taking anyone other than the one in whose possession we found the measure, as you yourselves judged, for if we did what you ask, we would be among the wrongdoers.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:80",
+   "ar": "فلما يئسوا من إجابته إياهم لِمَا طلبوه انفردوا عن الناس، وأخذوا يتشاورون فيما بينهم، قال كبيرهم في السن: ألم تعلموا أن أباكم قد أخذ عليكم العهد المؤكد لتردُّنَّ أخاكم إلا أن تُغلبوا، ومن قبل هذا كان تقصيركم في يوسف وغدركم به؛ لذلك لن أفارق أرض \"مصر\" حتى يأذن لي أبي في مفارقتها، أو يقضي لي ربي بالخروج منها، وأتمكن مِن أَخْذِ أخي، والله خيرُ مَن حَكَمَ، وأعدل مَن فَصَلَ بين الناس.",
+   "sentences": [
+    "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: (alam ta'lamu anna abakum qad akhadha 'alaykum) perjanjian yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya;",
+    "oleh sebab itu aku tidak akan meninggalkan bumi Mesir sehingga bapaku mengizinkan aku meninggalkannya, atau Tuhanku memutuskan bagiku untuk keluar daripadanya, dan aku dapat mengambil saudaraku, dan Allah sebaik-baik hakim dan seadil-adil yang memutuskan antara manusia."
+   ],
+   "backSentences": [
+    "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: (alam ta'lamu anna abakum qad akhadha 'alaykum) the firm covenant that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him;",
+    "therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I leave it, and I am able to take my brother, and Allah is the best of judges and the most just in deciding between people."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka apabila mereka berputus asa daripada permintaan mereka diperkenankan, mereka memisahkan diri daripada orang ramai, dan mula berbincang sesama mereka, yang tertua antara mereka dari segi umur berkata: (alam ta'lamu anna abakum qad akhadha 'alaykum) perjanjian yang teguh bahawa kamu pasti akan mengembalikan saudara kamu kecuali jika kamu dikalahkan, dan sebelum ini ialah kecuaian kamu terhadap Yusuf dan pengkhianatan kamu terhadapnya; oleh sebab itu aku tidak akan meninggalkan bumi Mesir sehingga bapaku mengizinkan aku meninggalkannya, atau Tuhanku memutuskan bagiku untuk keluar daripadanya, dan aku dapat mengambil saudaraku, dan Allah sebaik-baik hakim dan seadil-adil yang memutuskan antara manusia.",
+   "backTranslation": "So when they despaired of his granting them what they asked for, they separated from the people, and began consulting among themselves, the eldest of them in age said: (alam ta'lamu anna abakum qad akhadha 'alaykum) the firm covenant that you would surely return your brother unless you were overpowered, and before this was your shortcoming regarding Yusuf and your treachery toward him; therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I leave it, and I am able to take my brother, and Allah is the best of judges and the most just in deciding between people.",
+   "partialQuotes": [
+    {
+     "ref": "12:80",
+     "ar": "ألم تعلموا أن أباكم قد أخذ عليكم"
+    }
+   ],
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ]
+  },
+  {
+   "id": "quran:12:81",
+   "ar": "ارجعوا أنتم إلى أبيكم، وأخبروه بما جرى، وقولوا له: إن ابنك \"بنيامين\" قد سرق، وما شهدنا بذلك إلا بعد أن تَيَقَّنَّا، فقد رأينا المكيال في رحله، وما كان عندنا علم الغيب أنه سيسرق حين عاهدناك على ردِّه.",
+   "sentences": [
+    "Kembalilah kamu kepada bapa kamu, dan beritahu dia apa yang berlaku, dan katakan kepadanya: Sesungguhnya anakmu Bunyamin telah mencuri, dan kami tidak menyaksikan demikian melainkan setelah kami yakin, kerana kami telah melihat penyukat itu dalam muatannya, dan kami tidak mempunyai ilmu ghaib bahawa dia akan mencuri ketika kami berjanji kepadamu untuk mengembalikannya."
+   ],
+   "backSentences": [
+    "Return to your father, and tell him what happened, and say to him: Indeed your son Benjamin has stolen, and we did not testify to this except after we were certain, for we saw the measure in his baggage, and we had no knowledge of the unseen that he would steal when we pledged to you to return him."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Kembalilah kamu kepada bapa kamu, dan beritahu dia apa yang berlaku, dan katakan kepadanya: Sesungguhnya anakmu Bunyamin telah mencuri, dan kami tidak menyaksikan demikian melainkan setelah kami yakin, kerana kami telah melihat penyukat itu dalam muatannya, dan kami tidak mempunyai ilmu ghaib bahawa dia akan mencuri ketika kami berjanji kepadamu untuk mengembalikannya.",
+   "backTranslation": "Return to your father, and tell him what happened, and say to him: Indeed your son Benjamin has stolen, and we did not testify to this except after we were certain, for we saw the measure in his baggage, and we had no knowledge of the unseen that he would steal when we pledged to you to return him.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:82",
+   "ar": "واسأل -يا أبانا- أهل \"مصر\"، ومَن كان معنا في القافلة التي كنا فيها، وإننا صادقون فيما أخبرناك به.",
+   "sentences": [
+    "Dan tanyalah, wahai bapa kami, penduduk Mesir, dan orang yang bersama kami dalam kafilah yang kami berada di dalamnya, dan sesungguhnya kami benar dalam apa yang kami khabarkan kepadamu."
+   ],
+   "backSentences": [
+    "And ask, O our father, the people of Egypt, and those who were with us in the caravan we were in, and indeed we are truthful in what we have told you."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan tanyalah, wahai bapa kami, penduduk Mesir, dan orang yang bersama kami dalam kafilah yang kami berada di dalamnya, dan sesungguhnya kami benar dalam apa yang kami khabarkan kepadamu.",
+   "backTranslation": "And ask, O our father, the people of Egypt, and those who were with us in the caravan we were in, and indeed we are truthful in what we have told you.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:83",
+   "ar": "ولما رجعوا وأخبروا أباهم قال لهم: بل زَيَّنَت لكم أنفسكم الأمَّارة بالسوء مكيدة دبَّرتموها كما فعلتم مِن قبل مع يوسف، فصبري صبر جميل لا جزع فيه ولا شكوى معه، عسى الله أن يردَّ إليَّ أبنائي الثلاثة -وهم يوسف وشقيقه وأخوهم الكبير المتخلف من أجل أخيه- إنه هو العليم بحالي، الحكيم في تدبيره.",
+   "sentences": [
+    "Dan apabila mereka kembali dan memberitahu bapa mereka, dia berkata kepada mereka: Bahkan diri kamu yang sentiasa menyuruh kepada kejahatan telah memperelokkan bagi kamu satu tipu daya yang kamu rancang sebagaimana kamu lakukan sebelum ini terhadap Yusuf, maka kesabaranku ialah kesabaran yang indah yang tiada kegelisahan padanya dan tiada keluhan bersamanya, mudah-mudahan Allah mengembalikan kepadaku ketiga-tiga anakku, iaitu Yusuf, saudara kandungnya dan saudara mereka yang sulung yang tertinggal kerana saudaranya, sesungguhnya Dialah Yang Maha Mengetahui keadaanku, Maha Bijaksana dalam pengaturan-Nya."
+   ],
+   "backSentences": [
+    "And when they returned and told their father, he said to them: Rather your souls, ever commanding evil, made attractive to you a scheme you devised as you did before with Yusuf, so my patience is beautiful patience in which there is no panic and with which there is no complaint, perhaps Allah will return to me my three sons, who are Yusuf, his full brother and their eldest brother who stayed behind for his brother's sake, indeed He is the All-Knowing of my state, the Wise in His management."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan apabila mereka kembali dan memberitahu bapa mereka, dia berkata kepada mereka: Bahkan diri kamu yang sentiasa menyuruh kepada kejahatan telah memperelokkan bagi kamu satu tipu daya yang kamu rancang sebagaimana kamu lakukan sebelum ini terhadap Yusuf, maka kesabaranku ialah kesabaran yang indah yang tiada kegelisahan padanya dan tiada keluhan bersamanya, mudah-mudahan Allah mengembalikan kepadaku ketiga-tiga anakku, iaitu Yusuf, saudara kandungnya dan saudara mereka yang sulung yang tertinggal kerana saudaranya, sesungguhnya Dialah Yang Maha Mengetahui keadaanku, Maha Bijaksana dalam pengaturan-Nya.",
+   "backTranslation": "And when they returned and told their father, he said to them: Rather your souls, ever commanding evil, made attractive to you a scheme you devised as you did before with Yusuf, so my patience is beautiful patience in which there is no panic and with which there is no complaint, perhaps Allah will return to me my three sons, who are Yusuf, his full brother and their eldest brother who stayed behind for his brother's sake, indeed He is the All-Knowing of my state, the Wise in His management.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:84",
+   "ar": "وأعرض يعقوب عنهم، وقد ضاق صدره بما قالوه، وقال: يا حسرتا على يوسف وابيضَّتْ عيناه، بذهاب سوادهما مِن شدة الحزن فهو ممتلئ القلب حزنًا، ولكنه شديد الكتمان له.",
+   "sentences": [
+    "Dan Yaakub berpaling daripada mereka, dan dadanya sempit dengan apa yang mereka katakan, dan dia berkata: Alangkah dukacitanya aku atas Yusuf, dan putihlah kedua matanya, kerana hilangnya hitamnya akibat kerasnya kesedihan, maka dia dipenuhi hati dengan dukacita, tetapi dia sangat menyembunyikannya."
+   ],
+   "backSentences": [
+    "And Yaqub turned away from them, his chest tight at what they said, and said: Oh, my grief over Yusuf, and his eyes turned white, by the loss of their blackness from the intensity of sorrow, so he is full of grief in his heart, but very much concealing it."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan Yaakub berpaling daripada mereka, dan dadanya sempit dengan apa yang mereka katakan, dan dia berkata: Alangkah dukacitanya aku atas Yusuf, dan putihlah kedua matanya, kerana hilangnya hitamnya akibat kerasnya kesedihan, maka dia dipenuhi hati dengan dukacita, tetapi dia sangat menyembunyikannya.",
+   "backTranslation": "And Yaqub turned away from them, his chest tight at what they said, and said: Oh, my grief over Yusuf, and his eyes turned white, by the loss of their blackness from the intensity of sorrow, so he is full of grief in his heart, but very much concealing it.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:85",
+   "ar": "قال بنوه: تالله ما تزال تتذكر يوسف، ويشتدُّ حزنك عليه حتى تُشْرِف على الهلاك أو تهلك فعلا فخفف عن نفسك.",
+   "sentences": [
+    "Anak-anaknya berkata: Demi Allah, engkau sentiasa mengingati Yusuf, dan kesedihanmu atasnya bertambah keras sehingga engkau hampir binasa atau benar-benar binasa, maka ringankanlah atas dirimu."
+   ],
+   "backSentences": [
+    "His sons said: By Allah, you keep remembering Yusuf, and your grief for him intensifies until you are on the verge of perishing or actually perish, so ease it upon yourself."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Anak-anaknya berkata: Demi Allah, engkau sentiasa mengingati Yusuf, dan kesedihanmu atasnya bertambah keras sehingga engkau hampir binasa atau benar-benar binasa, maka ringankanlah atas dirimu.",
+   "backTranslation": "His sons said: By Allah, you keep remembering Yusuf, and your grief for him intensifies until you are on the verge of perishing or actually perish, so ease it upon yourself.",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:86",
+   "ar": "قال يعقوب مجيبًا لهم: لا أظهر همِّي وحزني إلا لله وحده، فهو كاشف الضرِّ والبلاء، وأعلم من رحمة الله وفرجه ما لا تعلمونه.",
+   "sentences": [
+    "Yaakub berkata menjawab mereka: Aku tidak menzahirkan kegelisahan dan kesedihanku melainkan kepada Allah semata-mata, kerana Dialah yang menghilangkan mudarat dan bala, dan aku mengetahui daripada rahmat Allah dan kelapangan-Nya apa yang kamu tidak ketahui."
+   ],
+   "backSentences": [
+    "Yaqub said in reply to them: I do not show my anxiety and sorrow except to Allah alone, for He is the Remover of harm and affliction, and I know of Allah's mercy and relief what you do not know."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Yaakub berkata menjawab mereka: Aku tidak menzahirkan kegelisahan dan kesedihanku melainkan kepada Allah semata-mata, kerana Dialah yang menghilangkan mudarat dan bala, dan aku mengetahui daripada rahmat Allah dan kelapangan-Nya apa yang kamu tidak ketahui.",
+   "backTranslation": "Yaqub said in reply to them: I do not show my anxiety and sorrow except to Allah alone, for He is the Remover of harm and affliction, and I know of Allah's mercy and relief what you do not know.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:87",
+   "ar": "قال يعقوب: يا أبنائي عودوا إلى \"مصر\" فاستقصوا أخبار يوسف وأخيه، ولا تقطعوا رجاءكم من رحمة الله، إنه لا يقطع الرجاء من رحمة الله إلا الجاحدون لقدرته، الكافرون به.",
+   "sentences": [
+    "Yaakub berkata: Wahai anak-anakku, kembalilah ke Mesir lalu selidikilah khabar Yusuf dan saudaranya, dan janganlah kamu putus harapan daripada rahmat Allah, sesungguhnya tiada yang memutuskan harapan daripada rahmat Allah melainkan orang-orang yang mengingkari kekuasaan-Nya, yang kafir kepada-Nya."
+   ],
+   "backSentences": [
+    "Yaqub said: O my sons, go back to Egypt and investigate news of Yusuf and his brother, and do not cut off your hope of Allah's mercy, for none cuts off hope of Allah's mercy except those who deny His power, who disbelieve in Him."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Yaakub berkata: Wahai anak-anakku, kembalilah ke Mesir lalu selidikilah khabar Yusuf dan saudaranya, dan janganlah kamu putus harapan daripada rahmat Allah, sesungguhnya tiada yang memutuskan harapan daripada rahmat Allah melainkan orang-orang yang mengingkari kekuasaan-Nya, yang kafir kepada-Nya.",
+   "backTranslation": "Yaqub said: O my sons, go back to Egypt and investigate news of Yusuf and his brother, and do not cut off your hope of Allah's mercy, for none cuts off hope of Allah's mercy except those who deny His power, who disbelieve in Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ]
+  },
+  {
+   "id": "quran:12:88",
+   "ar": "فذهبوا إلى \"مصر\"، فلما دخلوا على يوسف قالوا: يا أيها العزيز أصابنا وأهلنا القحط والجدب، وجئناك بثمن رديء قليل، فأعطنا به ما كنت تعطينا من قبل بالثمن الجيد، وتصدَّقْ علينا بقبض هذه الدراهم المزجاة وتجوَّز فيها، إن الله تعالى يثيب المتفضِّلين على أهل الحاجة بأموالهم.",
+   "sentences": [
+    "Maka mereka pergi ke Mesir, lalu apabila mereka masuk menemui Yusuf mereka berkata: Wahai al-Aziz, kami dan keluarga kami ditimpa kemarau dan kekeringan, dan kami datang kepadamu dengan harga yang buruk lagi sedikit, maka berilah kami dengannya apa yang engkau berikan kepada kami dahulu dengan harga yang baik, dan bersedekahlah kepada kami dengan menerima wang-wang yang tidak berharga ini dan bertolak ansurlah padanya, sesungguhnya Allah Taala memberi pahala kepada orang-orang yang bermurah hati kepada orang yang memerlukan dengan harta mereka."
+   ],
+   "backSentences": [
+    "So they went to Egypt, and when they entered upon Yusuf they said: O al-Aziz, drought and dearth have afflicted us and our families, and we have come to you with a poor, small price, so give us for it what you used to give us before for the good price, and be charitable to us by accepting these poor coins and being lenient in them, indeed Allah the Exalted rewards those who are generous to the needy with their wealth."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka mereka pergi ke Mesir, lalu apabila mereka masuk menemui Yusuf mereka berkata: Wahai al-Aziz, kami dan keluarga kami ditimpa kemarau dan kekeringan, dan kami datang kepadamu dengan harga yang buruk lagi sedikit, maka berilah kami dengannya apa yang engkau berikan kepada kami dahulu dengan harga yang baik, dan bersedekahlah kepada kami dengan menerima wang-wang yang tidak berharga ini dan bertolak ansurlah padanya, sesungguhnya Allah Taala memberi pahala kepada orang-orang yang bermurah hati kepada orang yang memerlukan dengan harta mereka.",
+   "backTranslation": "So they went to Egypt, and when they entered upon Yusuf they said: O al-Aziz, drought and dearth have afflicted us and our families, and we have come to you with a poor, small price, so give us for it what you used to give us before for the good price, and be charitable to us by accepting these poor coins and being lenient in them, indeed Allah the Exalted rewards those who are generous to the needy with their wealth.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:89",
+   "ar": "فلما سمع مقالتهم رقَّ لهم، وعرَّفهم بنفسه وقال: هل تذكرون الذي فعلتموه بيوسف وأخيه من الأذى في حال جَهْلكم بعاقبة ما تفعلون؟",
+   "sentences": [
+    "Maka apabila dia mendengar kata-kata mereka dia menjadi lembut hati kepada mereka, dan memperkenalkan dirinya kepada mereka dan berkata: Adakah kamu ingat apa yang kamu lakukan kepada Yusuf dan saudaranya berupa gangguan, dalam keadaan kejahilan kamu tentang kesudahan apa yang kamu lakukan?"
+   ],
+   "backSentences": [
+    "So when he heard their words he softened toward them, and made himself known to them and said: Do you remember what you did to Yusuf and his brother of harm, in your ignorance of the outcome of what you were doing?"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Maka apabila dia mendengar kata-kata mereka dia menjadi lembut hati kepada mereka, dan memperkenalkan dirinya kepada mereka dan berkata: Adakah kamu ingat apa yang kamu lakukan kepada Yusuf dan saudaranya berupa gangguan, dalam keadaan kejahilan kamu tentang kesudahan apa yang kamu lakukan?",
+   "backTranslation": "So when he heard their words he softened toward them, and made himself known to them and said: Do you remember what you did to Yusuf and his brother of harm, in your ignorance of the outcome of what you were doing?",
+   "glossaryTerms": []
+  },
+  {
+   "id": "quran:12:90",
+   "ar": "قالوا: أإنَّك لأنت يوسف؟ قال: نعم أنا يوسف، وهذا شقيقي، قد تفضَّل الله علينا، فجمع بيننا بعد الفرقة، إنه من يتق الله، ويصبر على المحن، فإن الله لا يذهب ثواب إحسانه، وإنما يجزيه أحسن الجزاء.",
+   "sentences": [
+    "Mereka berkata: Adakah engkau benar-benar Yusuf?",
+    "Dia berkata: Ya, akulah Yusuf, dan ini saudara kandungku, Allah telah mengurniakan kepada kami, lalu menghimpunkan antara kami selepas perpisahan, sesungguhnya sesiapa yang bertakwa kepada Allah dan bersabar atas ujian, maka Allah tidak menghilangkan pahala kebaikannya, bahkan Dia membalasnya dengan sebaik-baik balasan."
+   ],
+   "backSentences": [
+    "They said: Are you really Yusuf?",
+    "He said: Yes, I am Yusuf, and this is my full brother, Allah has been gracious to us, and brought us together after separation, indeed whoever fears Allah and is patient through trials, Allah does not let the reward of his good conduct go to waste, but recompenses him with the best recompense."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Mereka berkata: Adakah engkau benar-benar Yusuf? Dia berkata: Ya, akulah Yusuf, dan ini saudara kandungku, Allah telah mengurniakan kepada kami, lalu menghimpunkan antara kami selepas perpisahan, sesungguhnya sesiapa yang bertakwa kepada Allah dan bersabar atas ujian, maka Allah tidak menghilangkan pahala kebaikannya, bahkan Dia membalasnya dengan sebaik-baik balasan.",
+   "backTranslation": "They said: Are you really Yusuf? He said: Yes, I am Yusuf, and this is my full brother, Allah has been gracious to us, and brought us together after separation, indeed whoever fears Allah and is patient through trials, Allah does not let the reward of his good conduct go to waste, but recompenses him with the best recompense.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:91",
+   "ar": "قالوا: تالله لقد فَضَّلك الله علينا وأعزَّك بالعلم والحلم والفضل، وإن كنا لخاطئين بما فعلناه عمدًا بك وبأخيك.",
+   "sentences": [
+    "Mereka berkata: Demi Allah, sesungguhnya Allah telah melebihkan engkau atas kami dan memuliakan engkau dengan ilmu, kesabaran dan kelebihan, dan sesungguhnya kami benar-benar berdosa dengan apa yang kami lakukan dengan sengaja terhadapmu dan terhadap saudaramu."
+   ],
+   "backSentences": [
+    "They said: By Allah, Allah has preferred you over us and honoured you with knowledge, forbearance and excellence, and indeed we were sinners in what we deliberately did to you and to your brother."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Mereka berkata: Demi Allah, sesungguhnya Allah telah melebihkan engkau atas kami dan memuliakan engkau dengan ilmu, kesabaran dan kelebihan, dan sesungguhnya kami benar-benar berdosa dengan apa yang kami lakukan dengan sengaja terhadapmu dan terhadap saudaramu.",
+   "backTranslation": "They said: By Allah, Allah has preferred you over us and honoured you with knowledge, forbearance and excellence, and indeed we were sinners in what we deliberately did to you and to your brother.",
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:92",
+   "ar": "قال لهم يوسف: لا تأنيب عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين لمن تاب من ذنبه وأناب إلى طاعته.",
+   "sentences": [
+    "Yusuf berkata kepada mereka: Tiada celaan (alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina) kepada orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya."
+   ],
+   "backSentences": [
+    "Yusuf said to them: There is no reproach (alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina) to the one who repents of his sin and returns to obedience to Him."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Yusuf berkata kepada mereka: Tiada celaan (alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina) kepada orang yang bertaubat daripada dosanya dan kembali kepada ketaatan-Nya.",
+   "backTranslation": "Yusuf said to them: There is no reproach (alaykumu l-yawma yaghfiru Allahu lakum wahuwa arhamu r-rahimina) to the one who repents of his sin and returns to obedience to Him.",
+   "partialQuotes": [
+    {
+     "ref": "12:92",
+     "ar": "عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين"
+    }
+   ],
+   "glossaryTerms": [
+    "m.allah"
+   ]
+  },
+  {
+   "id": "quran:12:93",
+   "ar": "ولما سألهم عن أبيه أخبروه بذهاب بصره من البكاء عليه، فقال لهم: عودوا إلى أبيكم ومعكم قميصي هذا فاطرحوه على وجه أبي يَعُدْ إليه بصره، ثم أحضروا إليَّ جميع أهلكم.",
+   "sentences": [
+    "Dan apabila dia bertanya kepada mereka tentang bapanya, mereka memberitahunya tentang hilangnya penglihatan bapanya kerana menangis atasnya, lalu dia berkata kepada mereka: Kembalilah kepada bapa kamu dan bawalah bersama kamu bajuku ini lalu letakkan ia ke atas wajah bapaku, nescaya penglihatannya kembali kepadanya, kemudian bawalah kepadaku seluruh keluarga kamu."
+   ],
+   "backSentences": [
+    "And when he asked them about his father, they told him of the loss of his sight from weeping for him, so he said to them: Go back to your father and take with you this shirt of mine and lay it upon my father's face, his sight will return to him, then bring to me all your family."
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "text": "Dan apabila dia bertanya kepada mereka tentang bapanya, mereka memberitahunya tentang hilangnya penglihatan bapanya kerana menangis atasnya, lalu dia berkata kepada mereka: Kembalilah kepada bapa kamu dan bawalah bersama kamu bajuku ini lalu letakkan ia ke atas wajah bapaku, nescaya penglihatannya kembali kepadanya, kemudian bawalah kepadaku seluruh keluarga kamu.",
+   "backTranslation": "And when he asked them about his father, they told him of the loss of his sight from weeping for him, so he said to them: Go back to your father and take with you this shirt of mine and lay it upon my father's face, his sight will return to him, then bring to me all your family.",
+   "glossaryTerms": []
   },
   {
    "id": "quran:13:9",
