@@ -1337,6 +1337,1349 @@
    "reviewer": null
   },
   {
+   "id": "quran:15:2",
+   "ar": "سيتمنى الكفار حين يرون خروج عصاة المؤمنين من النار أن لو كانوا موحدين؛ ليخرجوا كما خرجوا.",
+   "sentences": [
+    "Die Ungläubigen werden sich wünschen, wenn sie sehen, wie die ungehorsamen Gläubigen aus dem Feuer herauskommen, dass sie Bekenner der Einheit gewesen wären;",
+    "damit sie herauskommen, wie jene herauskamen."
+   ],
+   "text": "Die Ungläubigen werden sich wünschen, wenn sie sehen, wie die ungehorsamen Gläubigen aus dem Feuer herauskommen, dass sie Bekenner der Einheit gewesen wären; damit sie herauskommen, wie jene herauskamen.",
+   "backSentences": [
+    "The unbelievers will wish, when they see the disobedient believers coming out of the Fire, that they had been professors of the oneness;",
+    "so that they come out, as those came out."
+   ],
+   "backTranslation": "The unbelievers will wish, when they see the disobedient believers coming out of the Fire, that they had been professors of the oneness; so that they come out, as those came out.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:3",
+   "ar": "اترك -أيها الرسول- الكفار يأكلوا، ويستمتعوا بدنياهم، ويشغلهم الطمع فيها عن طاعة الله، فسوف يعلمون عاقبة أمرهم الخاسرة في الدنيا والآخرة.",
+   "sentences": [
+    "Lass die Ungläubigen, o Gesandter, essen und sich an ihrem Diesseits erfreuen, und die Gier danach beschäftigt sie, sodass sie Allah nicht gehorchen; bald werden sie die verlustreiche Folge ihres Tuns im Diesseits und im Jenseits erfahren."
+   ],
+   "text": "Lass die Ungläubigen, o Gesandter, essen und sich an ihrem Diesseits erfreuen, und die Gier danach beschäftigt sie, sodass sie Allah nicht gehorchen; bald werden sie die verlustreiche Folge ihres Tuns im Diesseits und im Jenseits erfahren.",
+   "backSentences": [
+    "Let the unbelievers, O Messenger, eat and enjoy their this-world, and the greed for it occupies them so that they do not obey Allah; soon they will learn the losing consequence of their doing in this world and in the hereafter."
+   ],
+   "backTranslation": "Let the unbelievers, O Messenger, eat and enjoy their this-world, and the greed for it occupies them so that they do not obey Allah; soon they will learn the losing consequence of their doing in this world and in the hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:4",
+   "ar": "وإذا طلبوا نزول العذاب بهم تكذيبًا لك -أيها الرسول- فإنا لا نُهْلك قرية إلا ولإهلاكها أجل مقدَّر، لا نُهْلكهم حتى يبلغوه، مثل مَن سبقهم.",
+   "sentences": [
+    "Und wenn sie verlangen, dass die Strafe über sie kommt, um dich, o Gesandter, der Lüge zu bezichtigen: Wir vernichten keine Ortschaft, ohne dass es für ihre Vernichtung eine bestimmte Frist gibt; Wir vernichten sie nicht, bis sie diese erreicht hat, wie jene, die vor ihnen waren."
+   ],
+   "text": "Und wenn sie verlangen, dass die Strafe über sie kommt, um dich, o Gesandter, der Lüge zu bezichtigen: Wir vernichten keine Ortschaft, ohne dass es für ihre Vernichtung eine bestimmte Frist gibt; Wir vernichten sie nicht, bis sie diese erreicht hat, wie jene, die vor ihnen waren.",
+   "backSentences": [
+    "And if they demand that the punishment come upon them, in order to accuse you, O Messenger, of lying: We destroy no town without there being a fixed term for its destruction; We do not destroy them until they have reached it, like those who were before them."
+   ],
+   "backTranslation": "And if they demand that the punishment come upon them, in order to accuse you, O Messenger, of lying: We destroy no town without there being a fixed term for its destruction; We do not destroy them until they have reached it, like those who were before them.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:5",
+   "ar": "لا تتجاوز أمة أجلها فتزيد عليه، ولا تتقدم عليه، فتنقص منه.",
+   "sentences": [
+    "Keine Gemeinschaft überschreitet ihre Frist, sodass sie noch etwas zu ihr hinzufügte, und keine kommt ihr zuvor, sodass sie davon etwas verminderte."
+   ],
+   "text": "Keine Gemeinschaft überschreitet ihre Frist, sodass sie noch etwas zu ihr hinzufügte, und keine kommt ihr zuvor, sodass sie davon etwas verminderte.",
+   "backSentences": [
+    "No community exceeds its term so that it would add something to it, and none comes before it so that it would reduce something of it."
+   ],
+   "backTranslation": "No community exceeds its term so that it would add something to it, and none comes before it so that it would reduce something of it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:6",
+   "ar": "وقال المكذبون لمحمد صلى الله عليه وسلم استهزاءً: يا أيها الذي نُزِّل عليه القرآن إنك لذاهب العقل، هلا تأتينا بالملائكة -إن كنت صادقًا-؛ لتشهد أن الله أرسلك.",
+   "sentences": [
+    "Und die, die Muhammad ﷺ der Lüge bezichtigten, sagten spöttisch: O du, auf den der Koran herabgesandt wurde, du bist wahrlich von Sinnen – warum bringst du uns nicht die Engel, wenn du wahrhaftig bist,",
+    "damit sie bezeugen, dass Allah dich gesandt hat."
+   ],
+   "text": "Und die, die Muhammad ﷺ der Lüge bezichtigten, sagten spöttisch: O du, auf den der Koran herabgesandt wurde, du bist wahrlich von Sinnen – warum bringst du uns nicht die Engel, wenn du wahrhaftig bist, damit sie bezeugen, dass Allah dich gesandt hat.",
+   "backSentences": [
+    "And those who accused Muhammad ﷺ of lying said mockingly: O you on whom the Quran was sent down, you are truly out of your mind – why do you not bring us the angels, if you are truthful,",
+    "so that they testify that Allah has sent you."
+   ],
+   "backTranslation": "And those who accused Muhammad ﷺ of lying said mockingly: O you on whom the Quran was sent down, you are truly out of your mind – why do you not bring us the angels, if you are truthful, so that they testify that Allah has sent you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:7",
+   "ar": "وقال المكذبون لمحمد صلى الله عليه وسلم استهزاءً: يا أيها الذي نُزِّل عليه القرآن إنك لذاهب العقل، هلا تأتينا بالملائكة -إن كنت صادقًا-؛ لتشهد أن الله أرسلك.",
+   "sentences": [
+    "Und die, die Muhammad ﷺ der Lüge bezichtigten, sagten spöttisch: O du, auf den der Koran herabgesandt wurde, du bist wahrlich von Sinnen – warum bringst du uns nicht die Engel, wenn du wahrhaftig bist,",
+    "damit sie bezeugen, dass Allah dich gesandt hat."
+   ],
+   "text": "Und die, die Muhammad ﷺ der Lüge bezichtigten, sagten spöttisch: O du, auf den der Koran herabgesandt wurde, du bist wahrlich von Sinnen – warum bringst du uns nicht die Engel, wenn du wahrhaftig bist, damit sie bezeugen, dass Allah dich gesandt hat.",
+   "backSentences": [
+    "And those who accused Muhammad ﷺ of lying said mockingly: O you on whom the Quran was sent down, you are truly out of your mind – why do you not bring us the angels, if you are truthful,",
+    "so that they testify that Allah has sent you."
+   ],
+   "backTranslation": "And those who accused Muhammad ﷺ of lying said mockingly: O you on whom the Quran was sent down, you are truly out of your mind – why do you not bring us the angels, if you are truthful, so that they testify that Allah has sent you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:8",
+   "ar": "وردَّ الله عليهم: إننا لا ننزل الملائكة إلا بالعذاب الذي لا إمهال فيه لمن لم يؤمن، وما كانوا حين تنزل الملائكة بالعذاب بِمُمْهلين.",
+   "sentences": [
+    "Und Allah erwiderte ihnen: Wir senden die Engel nur mit der Strafe herab, bei der es keinen Aufschub gibt für den, der nicht glaubt, und sie werden nicht aufgeschoben, wenn die Engel mit der Strafe herabkommen."
+   ],
+   "text": "Und Allah erwiderte ihnen: Wir senden die Engel nur mit der Strafe herab, bei der es keinen Aufschub gibt für den, der nicht glaubt, und sie werden nicht aufgeschoben, wenn die Engel mit der Strafe herabkommen.",
+   "backSentences": [
+    "And Allah replied to them: We send the angels down only with the punishment in which there is no postponement for the one who does not believe, and they will not be postponed when the angels come down with the punishment."
+   ],
+   "backTranslation": "And Allah replied to them: We send the angels down only with the punishment in which there is no postponement for the one who does not believe, and they will not be postponed when the angels come down with the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:9",
+   "ar": "إنَّا نحن نزَّلنا القرآن على النبي محمد صلى الله عليه وسلم، وإنَّا نتعهد بحفظه مِن أن يُزاد فيه أو يُنْقَص منه، أو يضيع منه شيء.",
+   "sentences": [
+    "Wir sind es, die den Koran auf den Propheten Muhammad ﷺ herabgesandt haben, und Wir verpflichten Uns, ihn zu bewahren, sodass nichts zu ihm hinzugefügt oder von ihm weggenommen wird und nichts von ihm verloren geht."
+   ],
+   "text": "Wir sind es, die den Koran auf den Propheten Muhammad ﷺ herabgesandt haben, und Wir verpflichten Uns, ihn zu bewahren, sodass nichts zu ihm hinzugefügt oder von ihm weggenommen wird und nichts von ihm verloren geht.",
+   "backSentences": [
+    "It is We who have sent the Quran down upon the Prophet Muhammad ﷺ, and We commit Ourselves to preserve it, so that nothing is added to it or taken away from it and nothing of it is lost."
+   ],
+   "backTranslation": "It is We who have sent the Quran down upon the Prophet Muhammad ﷺ, and We commit Ourselves to preserve it, so that nothing is added to it or taken away from it and nothing of it is lost.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:10",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "Und Wir haben vor dir, o Gesandter, Gesandte in den Gruppen der Früheren geschickt; kein Gesandter kam zu ihnen, ohne dass sie ihn verspotteten.",
+    "Darin liegt ein Trost für den Gesandten ﷺ.",
+    "Wie diese Götzendiener mit dir verfahren, so wurde auch mit den Gesandten vor dir verfahren."
+   ],
+   "text": "Und Wir haben vor dir, o Gesandter, Gesandte in den Gruppen der Früheren geschickt; kein Gesandter kam zu ihnen, ohne dass sie ihn verspotteten. Darin liegt ein Trost für den Gesandten ﷺ. Wie diese Götzendiener mit dir verfahren, so wurde auch mit den Gesandten vor dir verfahren.",
+   "backSentences": [
+    "And We sent, before you, O Messenger, messengers among the groups of the earlier ones; no messenger came to them without their mocking him.",
+    "In this lies a consolation for the Messenger ﷺ.",
+    "As these idolaters deal with you, so was it also done with the messengers before you."
+   ],
+   "backTranslation": "And We sent, before you, O Messenger, messengers among the groups of the earlier ones; no messenger came to them without their mocking him. In this lies a consolation for the Messenger ﷺ. As these idolaters deal with you, so was it also done with the messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:11",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "Und Wir haben vor dir, o Gesandter, Gesandte in den Gruppen der Früheren geschickt; kein Gesandter kam zu ihnen, ohne dass sie ihn verspotteten.",
+    "Darin liegt ein Trost für den Gesandten ﷺ.",
+    "Wie diese Götzendiener mit dir verfahren, so wurde auch mit den Gesandten vor dir verfahren."
+   ],
+   "text": "Und Wir haben vor dir, o Gesandter, Gesandte in den Gruppen der Früheren geschickt; kein Gesandter kam zu ihnen, ohne dass sie ihn verspotteten. Darin liegt ein Trost für den Gesandten ﷺ. Wie diese Götzendiener mit dir verfahren, so wurde auch mit den Gesandten vor dir verfahren.",
+   "backSentences": [
+    "And We sent, before you, O Messenger, messengers among the groups of the earlier ones; no messenger came to them without their mocking him.",
+    "In this lies a consolation for the Messenger ﷺ.",
+    "As these idolaters deal with you, so was it also done with the messengers before you."
+   ],
+   "backTranslation": "And We sent, before you, O Messenger, messengers among the groups of the earlier ones; no messenger came to them without their mocking him. In this lies a consolation for the Messenger ﷺ. As these idolaters deal with you, so was it also done with the messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:12",
+   "ar": "كما أدخلنا الكفر في قلوب الأمم السابقة بالاستهزاء بالرسل وتكذيبهم، كذلك نفعل ذلك في قلوب مشركي قومك الذين أجرموا بالكفر بالله وتكذيب رسوله، لا يُصَدِّقون بالذكر الذي أُنزل إليك، وقد مضت سنَّة الأولين بإهلاك الكفار، وهؤلاء مِثْلهم، سَيُهْلك المستمرون منهم على الكفر والتكذيب.",
+   "sentences": [
+    "Wie Wir den Unglauben in die Herzen der früheren Gemeinschaften eingeführt haben, indem sie die Gesandten verspotteten und der Lüge bezichtigten, so tun Wir es in den Herzen der Götzendiener deines Volkes, die sich durch den Unglauben an Allah und die Bezichtigung Seines Gesandten versündigt haben: Sie glauben nicht an die Mahnung, die zu dir herabgesandt wurde; die Weise Allahs mit den Früheren, die Ungläubigen zu vernichten, ist ergangen, und diese sind ihnen gleich: Wer von ihnen im Unglauben und in der Bezichtigung verharrt, wird vernichtet werden."
+   ],
+   "text": "Wie Wir den Unglauben in die Herzen der früheren Gemeinschaften eingeführt haben, indem sie die Gesandten verspotteten und der Lüge bezichtigten, so tun Wir es in den Herzen der Götzendiener deines Volkes, die sich durch den Unglauben an Allah und die Bezichtigung Seines Gesandten versündigt haben: Sie glauben nicht an die Mahnung, die zu dir herabgesandt wurde; die Weise Allahs mit den Früheren, die Ungläubigen zu vernichten, ist ergangen, und diese sind ihnen gleich: Wer von ihnen im Unglauben und in der Bezichtigung verharrt, wird vernichtet werden.",
+   "backSentences": [
+    "As We introduced disbelief into the hearts of the earlier communities, in that they mocked the messengers and accused them of lying, so We do it in the hearts of the idolaters of your people who have sinned through disbelief in Allah and the accusation of His Messenger: They do not believe in the reminder that was sent down to you; the way of Allah with the earlier ones, to destroy the unbelievers, has passed, and these are like them: whoever of them persists in disbelief and in the accusation will be destroyed."
+   ],
+   "backTranslation": "As We introduced disbelief into the hearts of the earlier communities, in that they mocked the messengers and accused them of lying, so We do it in the hearts of the idolaters of your people who have sinned through disbelief in Allah and the accusation of His Messenger: They do not believe in the reminder that was sent down to you; the way of Allah with the earlier ones, to destroy the unbelievers, has passed, and these are like them: whoever of them persists in disbelief and in the accusation will be destroyed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:13",
+   "ar": "كما أدخلنا الكفر في قلوب الأمم السابقة بالاستهزاء بالرسل وتكذيبهم، كذلك نفعل ذلك في قلوب مشركي قومك الذين أجرموا بالكفر بالله وتكذيب رسوله، لا يُصَدِّقون بالذكر الذي أُنزل إليك، وقد مضت سنَّة الأولين بإهلاك الكفار، وهؤلاء مِثْلهم، سَيُهْلك المستمرون منهم على الكفر والتكذيب.",
+   "sentences": [
+    "Wie Wir den Unglauben in die Herzen der früheren Gemeinschaften eingeführt haben, indem sie die Gesandten verspotteten und der Lüge bezichtigten, so tun Wir es in den Herzen der Götzendiener deines Volkes, die sich durch den Unglauben an Allah und die Bezichtigung Seines Gesandten versündigt haben: Sie glauben nicht an die Mahnung, die zu dir herabgesandt wurde; die Weise Allahs mit den Früheren, die Ungläubigen zu vernichten, ist ergangen, und diese sind ihnen gleich: Wer von ihnen im Unglauben und in der Bezichtigung verharrt, wird vernichtet werden."
+   ],
+   "text": "Wie Wir den Unglauben in die Herzen der früheren Gemeinschaften eingeführt haben, indem sie die Gesandten verspotteten und der Lüge bezichtigten, so tun Wir es in den Herzen der Götzendiener deines Volkes, die sich durch den Unglauben an Allah und die Bezichtigung Seines Gesandten versündigt haben: Sie glauben nicht an die Mahnung, die zu dir herabgesandt wurde; die Weise Allahs mit den Früheren, die Ungläubigen zu vernichten, ist ergangen, und diese sind ihnen gleich: Wer von ihnen im Unglauben und in der Bezichtigung verharrt, wird vernichtet werden.",
+   "backSentences": [
+    "As We introduced disbelief into the hearts of the earlier communities, in that they mocked the messengers and accused them of lying, so We do it in the hearts of the idolaters of your people who have sinned through disbelief in Allah and the accusation of His Messenger: They do not believe in the reminder that was sent down to you; the way of Allah with the earlier ones, to destroy the unbelievers, has passed, and these are like them: whoever of them persists in disbelief and in the accusation will be destroyed."
+   ],
+   "backTranslation": "As We introduced disbelief into the hearts of the earlier communities, in that they mocked the messengers and accused them of lying, so We do it in the hearts of the idolaters of your people who have sinned through disbelief in Allah and the accusation of His Messenger: They do not believe in the reminder that was sent down to you; the way of Allah with the earlier ones, to destroy the unbelievers, has passed, and these are like them: whoever of them persists in disbelief and in the accusation will be destroyed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:14",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "Und hätten Wir den Ungläubigen von Mekka ein Tor im Himmel geöffnet und wären sie immer weiter darin hinaufgestiegen, bis sie gesehen hätten, was es im Himmel an Wundern der Herrschaft Allahs gibt, sie hätten dennoch nicht geglaubt und hätten gesagt: Unsere Augen sind verzaubert worden, sodass wir sahen, was wir nicht gesehen hatten, und wir sind nichts als Menschen, deren Verstand von Muhammad verzaubert wurde."
+   ],
+   "text": "Und hätten Wir den Ungläubigen von Mekka ein Tor im Himmel geöffnet und wären sie immer weiter darin hinaufgestiegen, bis sie gesehen hätten, was es im Himmel an Wundern der Herrschaft Allahs gibt, sie hätten dennoch nicht geglaubt und hätten gesagt: Unsere Augen sind verzaubert worden, sodass wir sahen, was wir nicht gesehen hatten, und wir sind nichts als Menschen, deren Verstand von Muhammad verzaubert wurde.",
+   "backSentences": [
+    "And had We opened to the unbelievers of Makkah a gate in the sky and had they gone on ascending in it until they had seen what there is in the sky of the wonders of the dominion of Allah, they would still not have believed and would have said: Our eyes have been bewitched, so that we saw what we had not seen, and we are nothing but people whose minds were bewitched by Muhammad."
+   ],
+   "backTranslation": "And had We opened to the unbelievers of Makkah a gate in the sky and had they gone on ascending in it until they had seen what there is in the sky of the wonders of the dominion of Allah, they would still not have believed and would have said: Our eyes have been bewitched, so that we saw what we had not seen, and we are nothing but people whose minds were bewitched by Muhammad.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:15",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "Und hätten Wir den Ungläubigen von Mekka ein Tor im Himmel geöffnet und wären sie immer weiter darin hinaufgestiegen, bis sie gesehen hätten, was es im Himmel an Wundern der Herrschaft Allahs gibt, sie hätten dennoch nicht geglaubt und hätten gesagt: Unsere Augen sind verzaubert worden, sodass wir sahen, was wir nicht gesehen hatten, und wir sind nichts als Menschen, deren Verstand von Muhammad verzaubert wurde."
+   ],
+   "text": "Und hätten Wir den Ungläubigen von Mekka ein Tor im Himmel geöffnet und wären sie immer weiter darin hinaufgestiegen, bis sie gesehen hätten, was es im Himmel an Wundern der Herrschaft Allahs gibt, sie hätten dennoch nicht geglaubt und hätten gesagt: Unsere Augen sind verzaubert worden, sodass wir sahen, was wir nicht gesehen hatten, und wir sind nichts als Menschen, deren Verstand von Muhammad verzaubert wurde.",
+   "backSentences": [
+    "And had We opened to the unbelievers of Makkah a gate in the sky and had they gone on ascending in it until they had seen what there is in the sky of the wonders of the dominion of Allah, they would still not have believed and would have said: Our eyes have been bewitched, so that we saw what we had not seen, and we are nothing but people whose minds were bewitched by Muhammad."
+   ],
+   "backTranslation": "And had We opened to the unbelievers of Makkah a gate in the sky and had they gone on ascending in it until they had seen what there is in the sky of the wonders of the dominion of Allah, they would still not have believed and would have said: Our eyes have been bewitched, so that we saw what we had not seen, and we are nothing but people whose minds were bewitched by Muhammad.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:16",
+   "ar": "ومن أدلة قدرتنا: أنا جعلنا في السماء الدنيا منازل للكواكب تنزل فيها، ويستدل بذلك على الطرقات والأوقات والخِصْب والجَدْب، وزَيَّنَّا هذه السماء بالنجوم لمن ينظرون إليها، ويتأملون فيعتبرون.",
+   "sentences": [
+    "Zu den Beweisen Unserer Macht gehört: Wir haben im untersten Himmel Stationen für die Gestirne gemacht, in denen sie herabsteigen, und daran erkennt man Wege und Zeiten, Fruchtbarkeit und Dürre; und Wir haben diesen Himmel mit den Sternen für die geschmückt, die ihn betrachten und nachdenken und daraus eine Lehre ziehen."
+   ],
+   "text": "Zu den Beweisen Unserer Macht gehört: Wir haben im untersten Himmel Stationen für die Gestirne gemacht, in denen sie herabsteigen, und daran erkennt man Wege und Zeiten, Fruchtbarkeit und Dürre; und Wir haben diesen Himmel mit den Sternen für die geschmückt, die ihn betrachten und nachdenken und daraus eine Lehre ziehen.",
+   "backSentences": [
+    "Among the proofs of Our power: We made in the lowest sky stations for the stars, in which they descend, and by this one recognizes roads and times, fertility and drought; and We adorned this sky with the stars for those who look at it and reflect and take a lesson from it."
+   ],
+   "backTranslation": "Among the proofs of Our power: We made in the lowest sky stations for the stars, in which they descend, and by this one recognizes roads and times, fertility and drought; and We adorned this sky with the stars for those who look at it and reflect and take a lesson from it.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.dunya": "«الدنيا» is the lowest sky (as-sama' ad-dunya), not this world"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:17",
+   "ar": "وحفظنا السماء من كل شيطان مرجوم مطرود من رحمة الله؛ كي لا يصل إليها.",
+   "sentences": [
+    "Und Wir haben den Himmel vor jedem gesteinigten Satan bewahrt, der aus der Barmherzigkeit Allahs vertrieben ist,",
+    "damit er nicht zu ihm gelangt."
+   ],
+   "text": "Und Wir haben den Himmel vor jedem gesteinigten Satan bewahrt, der aus der Barmherzigkeit Allahs vertrieben ist, damit er nicht zu ihm gelangt.",
+   "backSentences": [
+    "And We preserved the sky from every stoned Satan who is driven away from the mercy of Allah,",
+    "so that he does not reach it."
+   ],
+   "backTranslation": "And We preserved the sky from every stoned Satan who is driven away from the mercy of Allah, so that he does not reach it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:18",
+   "ar": "إلا من اختلس السمع مِن كلام أهل الملأ الأعلى في بعض الأوقات، فأدركه ولحقه كوكب مضيء يحرقه. وقد يُلْقي الشيطان إلى وليه بعض ما استرقَه قبل أن يحرقه الشهاب.",
+   "sentences": [
+    "Außer wer in manchen Zeiten etwas vom Gespräch der Hohen Versammlung erlauscht: Dann erreicht und verfolgt ihn ein leuchtender Stern, der ihn verbrennt.",
+    "Und der Satan wirft seinem Verbündeten bisweilen etwas von dem zu, was er erlauscht hat, bevor der Meteor ihn verbrennt."
+   ],
+   "text": "Außer wer in manchen Zeiten etwas vom Gespräch der Hohen Versammlung erlauscht: Dann erreicht und verfolgt ihn ein leuchtender Stern, der ihn verbrennt. Und der Satan wirft seinem Verbündeten bisweilen etwas von dem zu, was er erlauscht hat, bevor der Meteor ihn verbrennt.",
+   "backSentences": [
+    "Except whoever at certain times eavesdrops on something of the talk of the High Assembly: Then a shining star reaches and pursues him, which burns him.",
+    "And Satan sometimes throws to his ally something of what he has eavesdropped on, before the meteor burns him."
+   ],
+   "backTranslation": "Except whoever at certain times eavesdrops on something of the talk of the High Assembly: Then a shining star reaches and pursues him, which burns him. And Satan sometimes throws to his ally something of what he has eavesdropped on, before the meteor burns him.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:19",
+   "ar": "والأرض مددناها متسعة، وألقينا فيها جبالا تثبتها، وأنبتنا فيها من كل أنواع النبات ما هو مقدَّر معلوم مما يحتاج إليه العباد.",
+   "sentences": [
+    "Und die Erde haben Wir ausgebreitet und weit gemacht, und Wir haben Berge in sie gesetzt, die sie festigen, und Wir haben in ihr von allen Arten von Pflanzen wachsen lassen, was bemessen und bekannt ist, von dem, was die Diener brauchen."
+   ],
+   "text": "Und die Erde haben Wir ausgebreitet und weit gemacht, und Wir haben Berge in sie gesetzt, die sie festigen, und Wir haben in ihr von allen Arten von Pflanzen wachsen lassen, was bemessen und bekannt ist, von dem, was die Diener brauchen.",
+   "backSentences": [
+    "And the earth We spread out and made wide, and We set mountains in it that make it firm, and We made grow in it of all kinds of plants what is measured and known, of what the servants need."
+   ],
+   "backTranslation": "And the earth We spread out and made wide, and We set mountains in it that make it firm, and We made grow in it of all kinds of plants what is measured and known, of what the servants need.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:20",
+   "ar": "وجعلنا لكم فيها ما به تعيشون من الحَرْث، ومن الماشية، ومن أنواع المكاسب وغيرها، وخلقنا لكم من الذرية والخدم والدوابِّ ما تنتفعون به، وليس رزقهم عليكم، وإنما هو على الله رب العالمين تفضلا منه وتكرمًا.",
+   "sentences": [
+    "Und Wir haben euch darin gemacht, wovon ihr lebt, an Ackerbau, Vieh und anderen Erwerbsarten, und Wir haben euch Nachkommen, Bedienstete und Tiere erschaffen, von denen ihr Nutzen habt; und ihr Unterhalt liegt nicht bei euch, sondern bei Allah, dem Herrn der Welten, aus Seiner Huld und Großzügigkeit."
+   ],
+   "text": "Und Wir haben euch darin gemacht, wovon ihr lebt, an Ackerbau, Vieh und anderen Erwerbsarten, und Wir haben euch Nachkommen, Bedienstete und Tiere erschaffen, von denen ihr Nutzen habt; und ihr Unterhalt liegt nicht bei euch, sondern bei Allah, dem Herrn der Welten, aus Seiner Huld und Großzügigkeit.",
+   "backSentences": [
+    "And We made for you in it that by which you live, of farming, cattle and other kinds of earnings, and We created for you offspring, servants and animals from which you benefit; and their provision is not on you, but on Allah, the Lord of the worlds, out of His favor and generosity."
+   ],
+   "backTranslation": "And We made for you in it that by which you live, of farming, cattle and other kinds of earnings, and We created for you offspring, servants and animals from which you benefit; and their provision is not on you, but on Allah, the Lord of the worlds, out of His favor and generosity.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:21",
+   "ar": "وما من شيء من منافع العباد إلا عندنا خزائنه من جميع الصنوف، وما ننزله إلا بمقدار محدد كما نشاء وكما نريد، فالخزائن بيد الله يعطي من يشاء ويمنع من يشاء، بحسب رحمته الواسعة، وحكمته البالغة.",
+   "sentences": [
+    "Es gibt nichts von dem, was den Dienern nützt, ohne dass Wir seine Schatzkammern in allen Arten haben, und Wir lassen es nur in einem bestimmten Maß herab, wie Wir wollen und wünschen; die Schatzkammern sind in der Hand Allahs: Er gibt, wem Er will, und hält zurück, wem Er will, gemäß Seiner umfassenden Barmherzigkeit und Seiner vollkommenen Weisheit."
+   ],
+   "text": "Es gibt nichts von dem, was den Dienern nützt, ohne dass Wir seine Schatzkammern in allen Arten haben, und Wir lassen es nur in einem bestimmten Maß herab, wie Wir wollen und wünschen; die Schatzkammern sind in der Hand Allahs: Er gibt, wem Er will, und hält zurück, wem Er will, gemäß Seiner umfassenden Barmherzigkeit und Seiner vollkommenen Weisheit.",
+   "backSentences": [
+    "There is nothing of what benefits the servants without Our having its treasuries in all kinds, and We send it down only in a fixed measure, as We will and wish; the treasuries are in the hand of Allah: He gives whom He wills and withholds from whom He wills, according to His all-embracing mercy and His perfect wisdom."
+   ],
+   "backTranslation": "There is nothing of what benefits the servants without Our having its treasuries in all kinds, and We send it down only in a fixed measure, as We will and wish; the treasuries are in the hand of Allah: He gives whom He wills and withholds from whom He wills, according to His all-embracing mercy and His perfect wisdom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:22",
+   "ar": "وأرسلنا الرياح وسخرناها تُلَقِّح السحاب، وتحمل المطر والخير والنفع، فأنزلنا من السحاب ماء أعددناه لشرابكم وأرضكم ومواشيكم، وما أنتم بقادرين على خزنه وادِّخاره، ولكن نخزنه لكم رحمة بكم، وإحسانًا إليكم.",
+   "sentences": [
+    "Und Wir haben die Winde gesandt und dienstbar gemacht, damit sie die Wolken befruchten und Regen, Gutes und Nutzen tragen; da ließen Wir aus den Wolken Wasser herab, das Wir für euer Trinken, euer Land und euer Vieh bereitet haben; ihr wärt nicht imstande, es zu speichern und aufzubewahren, doch Wir speichern es für euch aus Barmherzigkeit mit euch und aus Wohltat an euch."
+   ],
+   "text": "Und Wir haben die Winde gesandt und dienstbar gemacht, damit sie die Wolken befruchten und Regen, Gutes und Nutzen tragen; da ließen Wir aus den Wolken Wasser herab, das Wir für euer Trinken, euer Land und euer Vieh bereitet haben; ihr wärt nicht imstande, es zu speichern und aufzubewahren, doch Wir speichern es für euch aus Barmherzigkeit mit euch und aus Wohltat an euch.",
+   "backSentences": [
+    "And We sent the winds and made them subservient, so that they fertilize the clouds and carry rain, good and benefit; then We sent down water from the clouds that We prepared for your drinking, your land and your cattle; you would not be able to store and preserve it, but We store it for you out of mercy with you and kindness to you."
+   ],
+   "backTranslation": "And We sent the winds and made them subservient, so that they fertilize the clouds and carry rain, good and benefit; then We sent down water from the clouds that We prepared for your drinking, your land and your cattle; you would not be able to store and preserve it, but We store it for you out of mercy with you and kindness to you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:23",
+   "ar": "وإنَّا لنحن نحيي مَن كان ميتًا بخلقه من العدم، ونميت من كان حيًا بعد انقضاء أجله، ونحن الوارثون الأرض ومَن عليها.",
+   "sentences": [
+    "Wir sind es, die lebendig machen, wer tot war, indem Wir ihn aus dem Nichts erschaffen, und die sterben lassen, wer lebte, nachdem seine Frist abgelaufen ist; und Wir sind die Erben der Erde und dessen, der auf ihr ist."
+   ],
+   "text": "Wir sind es, die lebendig machen, wer tot war, indem Wir ihn aus dem Nichts erschaffen, und die sterben lassen, wer lebte, nachdem seine Frist abgelaufen ist; und Wir sind die Erben der Erde und dessen, der auf ihr ist.",
+   "backSentences": [
+    "It is We who give life to whoever was dead, by creating him out of nothing, and who make die whoever was alive, after his term has run out; and We are the heirs of the earth and of whoever is on it."
+   ],
+   "backTranslation": "It is We who give life to whoever was dead, by creating him out of nothing, and who make die whoever was alive, after his term has run out; and We are the heirs of the earth and of whoever is on it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:24",
+   "ar": "ولقد علمنا مَن هلك منكم مِن لدن آدم، ومَن هو حيٌّ، ومَن سيأتي إلى يوم القيامة.",
+   "sentences": [
+    "Wir haben gewiss gekannt, wer von euch seit Adam gestorben ist, wer lebt und wer bis zum Tag der Auferstehung noch kommen wird."
+   ],
+   "text": "Wir haben gewiss gekannt, wer von euch seit Adam gestorben ist, wer lebt und wer bis zum Tag der Auferstehung noch kommen wird.",
+   "backSentences": [
+    "We have certainly known who of you has died since Adam, who is alive and who will still come until the Day of Resurrection."
+   ],
+   "backTranslation": "We have certainly known who of you has died since Adam, who is alive and who will still come until the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:25",
+   "ar": "وإن ربك هو يحشرهم للحساب والجزاء، إنه حكيم في تدبيره، عليم لا يخفى عليه شيء.",
+   "sentences": [
+    "Und dein Herr, Er versammelt sie zur Abrechnung und zur Vergeltung; Er ist der Weise in Seiner Lenkung, der Wissende, dem nichts verborgen bleibt."
+   ],
+   "text": "Und dein Herr, Er versammelt sie zur Abrechnung und zur Vergeltung; Er ist der Weise in Seiner Lenkung, der Wissende, dem nichts verborgen bleibt.",
+   "backSentences": [
+    "And your Lord, He gathers them for the reckoning and for the recompense; He is the Wise in His management, the Knowing, from whom nothing remains hidden."
+   ],
+   "backTranslation": "And your Lord, He gathers them for the reckoning and for the recompense; He is the Wise in His management, the Knowing, from whom nothing remains hidden.",
+   "glossaryTerms": [
+    "m.hisab",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:26",
+   "ar": "ولقد خلقنا آدم مِن طين يابس إذا نُقِر عليه سُمع له صوت، وهذا الطين اليابس من طين أسود متغيِّر لونه وريحه؛ مِن طول مكثه.",
+   "sentences": [
+    "Und Wir haben Adam aus trockenem Ton erschaffen, der, wenn man auf ihn klopft, einen Klang hören lässt; und dieser trockene Ton stammt aus schwarzem Lehm, dessen Farbe und Geruch sich verändert haben,",
+    "wegen seiner langen Lagerung."
+   ],
+   "text": "Und Wir haben Adam aus trockenem Ton erschaffen, der, wenn man auf ihn klopft, einen Klang hören lässt; und dieser trockene Ton stammt aus schwarzem Lehm, dessen Farbe und Geruch sich verändert haben, wegen seiner langen Lagerung.",
+   "backSentences": [
+    "And We created Adam from dry clay which, when one knocks on it, gives a sound; and this dry clay comes from black mud whose color and smell have changed,",
+    "because of its long storage."
+   ],
+   "backTranslation": "And We created Adam from dry clay which, when one knocks on it, gives a sound; and this dry clay comes from black mud whose color and smell have changed, because of its long storage.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:27",
+   "ar": "وخلقنا أبا الجن، وهو إبليس مِن قَبْل خلق آدم من نار شديدة الحرارة لا دخان لها.",
+   "sentences": [
+    "Und Wir haben den Vater der Dschinn, das ist Iblis, vor der Erschaffung Adams aus einem Feuer von großer Hitze ohne Rauch erschaffen."
+   ],
+   "text": "Und Wir haben den Vater der Dschinn, das ist Iblis, vor der Erschaffung Adams aus einem Feuer von großer Hitze ohne Rauch erschaffen.",
+   "backSentences": [
+    "And We created the father of the jinn, that is Iblis, before the creation of Adam from a fire of great heat without smoke."
+   ],
+   "backTranslation": "And We created the father of the jinn, that is Iblis, before the creation of Adam from a fire of great heat without smoke.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:28",
+   "ar": "واذكر -أيها النبي- حين قال ربك للملائكة: إني خالق إنسانًا من طين يابس، وهذا الطين اليابس من طين أسود متغيِّر اللون.",
+   "sentences": [
+    "Und gedenke, o Prophet, des Augenblicks, als dein Herr zu den Engeln sagte: Ich erschaffe einen Menschen aus trockenem Ton, und dieser trockene Ton stammt aus schwarzem Lehm, dessen Farbe sich verändert hat."
+   ],
+   "text": "Und gedenke, o Prophet, des Augenblicks, als dein Herr zu den Engeln sagte: Ich erschaffe einen Menschen aus trockenem Ton, und dieser trockene Ton stammt aus schwarzem Lehm, dessen Farbe sich verändert hat.",
+   "backSentences": [
+    "And remember, O Prophet, the moment when your Lord said to the angels: I am creating a human being from dry clay, and this dry clay comes from black mud whose color has changed."
+   ],
+   "backTranslation": "And remember, O Prophet, the moment when your Lord said to the angels: I am creating a human being from dry clay, and this dry clay comes from black mud whose color has changed.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:29",
+   "ar": "فإذا سوَّيته وأكملت صورته ونفخت فيه الروح، فخُرُّوا له ساجدين سجود تحية وتكريم، لا سجود عبادة.",
+   "sentences": [
+    "Wenn Ich ihn geformt und seine Gestalt vollendet und ihm den Geist eingehaucht habe, dann fallt vor ihm nieder, in einer Niederwerfung der Begrüßung und Ehrung, nicht der Anbetung."
+   ],
+   "text": "Wenn Ich ihn geformt und seine Gestalt vollendet und ihm den Geist eingehaucht habe, dann fallt vor ihm nieder, in einer Niederwerfung der Begrüßung und Ehrung, nicht der Anbetung.",
+   "backSentences": [
+    "When I have formed him and completed his shape and breathed the spirit into him, then fall down before him, in a prostration of greeting and honoring, not of worship."
+   ],
+   "backTranslation": "When I have formed him and completed his shape and breathed the spirit into him, then fall down before him, in a prostration of greeting and honoring, not of worship.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:30",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "Da warfen sich die Engel allesamt zusammen nieder, [15:30, Rowwad] – wie ihr Herr es ihnen befahl, keiner von ihnen weigerte sich; Iblis aber weigerte sich, mit den sich niederwerfenden Engeln vor Adam niederzufallen."
+   ],
+   "text": "Da warfen sich die Engel allesamt zusammen nieder, [15:30, Rowwad] – wie ihr Herr es ihnen befahl, keiner von ihnen weigerte sich; Iblis aber weigerte sich, mit den sich niederwerfenden Engeln vor Adam niederzufallen.",
+   "backSentences": [
+    "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord commanded them, none of them refused; but Iblis refused to fall down before Adam with the prostrating angels."
+   ],
+   "backTranslation": "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord commanded them, none of them refused; but Iblis refused to fall down before Adam with the prostrating angels.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Da warfen sich die Engel allesamt zusammen nieder,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:31",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "Da warfen sich die Engel allesamt zusammen nieder, [15:30, Rowwad] – wie ihr Herr es ihnen befahl, keiner von ihnen weigerte sich; Iblis aber weigerte sich, mit den sich niederwerfenden Engeln vor Adam niederzufallen."
+   ],
+   "text": "Da warfen sich die Engel allesamt zusammen nieder, [15:30, Rowwad] – wie ihr Herr es ihnen befahl, keiner von ihnen weigerte sich; Iblis aber weigerte sich, mit den sich niederwerfenden Engeln vor Adam niederzufallen.",
+   "backSentences": [
+    "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord commanded them, none of them refused; but Iblis refused to fall down before Adam with the prostrating angels."
+   ],
+   "backTranslation": "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord commanded them, none of them refused; but Iblis refused to fall down before Adam with the prostrating angels.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Da warfen sich die Engel allesamt zusammen nieder,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:32",
+   "ar": "قال الله لإبليس: ما لك ألا تسجد مع الملائكة؟",
+   "sentences": [
+    "Allah sagte zu Iblis: Was ist mit dir, dass du dich nicht mit den Engeln niederwirfst?"
+   ],
+   "text": "Allah sagte zu Iblis: Was ist mit dir, dass du dich nicht mit den Engeln niederwirfst?",
+   "backSentences": [
+    "Allah said to Iblis: What is with you, that you do not prostrate yourself with the angels?"
+   ],
+   "backTranslation": "Allah said to Iblis: What is with you, that you do not prostrate yourself with the angels?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:33",
+   "ar": "قال إبليس مظهرًا كبره وحسده: لا يليق بي أن أسجد لإنسان أَوجدْتَهُ من طين يابس كان طينًا أسود متغيرًا.",
+   "sentences": [
+    "Iblis sagte und zeigte damit seine Überheblichkeit und seinen Neid: Es geziemt mir nicht, mich vor einem Menschen niederzuwerfen, den Du aus trockenem Ton erschaffen hast, der schwarzer, veränderter Lehm war."
+   ],
+   "text": "Iblis sagte und zeigte damit seine Überheblichkeit und seinen Neid: Es geziemt mir nicht, mich vor einem Menschen niederzuwerfen, den Du aus trockenem Ton erschaffen hast, der schwarzer, veränderter Lehm war.",
+   "backSentences": [
+    "Iblis said, showing thereby his arrogance and his envy: It does not befit me to prostrate myself before a human being whom You created from dry clay, which was black, changed mud."
+   ],
+   "backTranslation": "Iblis said, showing thereby his arrogance and his envy: It does not befit me to prostrate myself before a human being whom You created from dry clay, which was black, changed mud.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:34",
+   "ar": "قال الله تعالى له: فاخرج من الجنة، فإنك مطرود من كل خير، وإن عليك اللعنة والبعد من رحمتي إلى يوم يُبْعَث الناس للحساب والجزاء.",
+   "sentences": [
+    "Allah, der Erhabene, sagte zu ihm: So geh aus dem Paradies hinaus, denn du bist von allem Guten vertrieben, und auf dir liegt der Fluch und die Ferne von Meiner Barmherzigkeit bis zu dem Tag, an dem die Menschen zur Abrechnung und Vergeltung auferweckt werden."
+   ],
+   "text": "Allah, der Erhabene, sagte zu ihm: So geh aus dem Paradies hinaus, denn du bist von allem Guten vertrieben, und auf dir liegt der Fluch und die Ferne von Meiner Barmherzigkeit bis zu dem Tag, an dem die Menschen zur Abrechnung und Vergeltung auferweckt werden.",
+   "backSentences": [
+    "Allah, the Exalted, said to him: So go out of Paradise, for you are driven away from everything good, and on you lie the curse and the distance from My mercy until the day on which the people are raised for the reckoning and the recompense."
+   ],
+   "backTranslation": "Allah, the Exalted, said to him: So go out of Paradise, for you are driven away from everything good, and on you lie the curse and the distance from My mercy until the day on which the people are raised for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:35",
+   "ar": "قال الله تعالى له: فاخرج من الجنة، فإنك مطرود من كل خير، وإن عليك اللعنة والبعد من رحمتي إلى يوم يُبْعَث الناس للحساب والجزاء.",
+   "sentences": [
+    "Allah, der Erhabene, sagte zu ihm: So geh aus dem Paradies hinaus, denn du bist von allem Guten vertrieben, und auf dir liegt der Fluch und die Ferne von Meiner Barmherzigkeit bis zu dem Tag, an dem die Menschen zur Abrechnung und Vergeltung auferweckt werden."
+   ],
+   "text": "Allah, der Erhabene, sagte zu ihm: So geh aus dem Paradies hinaus, denn du bist von allem Guten vertrieben, und auf dir liegt der Fluch und die Ferne von Meiner Barmherzigkeit bis zu dem Tag, an dem die Menschen zur Abrechnung und Vergeltung auferweckt werden.",
+   "backSentences": [
+    "Allah, the Exalted, said to him: So go out of Paradise, for you are driven away from everything good, and on you lie the curse and the distance from My mercy until the day on which the people are raised for the reckoning and the recompense."
+   ],
+   "backTranslation": "Allah, the Exalted, said to him: So go out of Paradise, for you are driven away from everything good, and on you lie the curse and the distance from My mercy until the day on which the people are raised for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:36",
+   "ar": "قال إبليس: رب أخِّرني في الدنيا إلى اليوم الذي تَبْعَث فيه عبادك، وهو يوم القيامة.",
+   "sentences": [
+    "Iblis sagte: Mein Herr, gewähre mir Aufschub im Diesseits bis zu dem Tag, an dem Du Deine Diener auferweckst, und das ist der Tag der Auferstehung."
+   ],
+   "text": "Iblis sagte: Mein Herr, gewähre mir Aufschub im Diesseits bis zu dem Tag, an dem Du Deine Diener auferweckst, und das ist der Tag der Auferstehung.",
+   "backSentences": [
+    "Iblis said: My Lord, grant me respite in this world until the day on which You raise Your servants, and that is the Day of Resurrection."
+   ],
+   "backTranslation": "Iblis said: My Lord, grant me respite in this world until the day on which You raise Your servants, and that is the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:37",
+   "ar": "قال الله له: فإنك ممن أخَّرْتُ هلاكهم إلى اليوم الذي يموت فيه كل الخلق بعد النفخة الأولى، لا إلى يوم البعث، وإنما أُجيبَ إلى ذلك استدراجًا له وإمهالا وفتنة للثقلين.",
+   "sentences": [
+    "Allah sagte zu ihm: Du gehörst zu denen, deren Vernichtung Ich aufgeschoben habe bis zu dem Tag, an dem alle Geschöpfe nach dem ersten Posaunenstoß sterben, nicht bis zum Tag der Auferweckung; und es wurde ihm dies nur als allmähliche Hinführung zur Strafe, als Aufschub und als Prüfung für die beiden Wesen, Menschen und Dschinn, gewährt."
+   ],
+   "text": "Allah sagte zu ihm: Du gehörst zu denen, deren Vernichtung Ich aufgeschoben habe bis zu dem Tag, an dem alle Geschöpfe nach dem ersten Posaunenstoß sterben, nicht bis zum Tag der Auferweckung; und es wurde ihm dies nur als allmähliche Hinführung zur Strafe, als Aufschub und als Prüfung für die beiden Wesen, Menschen und Dschinn, gewährt.",
+   "backSentences": [
+    "Allah said to him: You are one of those whose destruction I have postponed until the day on which all creatures die after the first blast of the trumpet, not until the day of the raising; and this was granted to him only as a gradual leading to the punishment, as a respite and as a trial for the two kinds of beings, humans and jinn."
+   ],
+   "backTranslation": "Allah said to him: You are one of those whose destruction I have postponed until the day on which all creatures die after the first blast of the trumpet, not until the day of the raising; and this was granted to him only as a gradual leading to the punishment, as a respite and as a trial for the two kinds of beings, humans and jinn.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:38",
+   "ar": "قال الله له: فإنك ممن أخَّرْتُ هلاكهم إلى اليوم الذي يموت فيه كل الخلق بعد النفخة الأولى، لا إلى يوم البعث، وإنما أُجيبَ إلى ذلك استدراجًا له وإمهالا وفتنة للثقلين.",
+   "sentences": [
+    "Allah sagte zu ihm: Du gehörst zu denen, deren Vernichtung Ich aufgeschoben habe bis zu dem Tag, an dem alle Geschöpfe nach dem ersten Posaunenstoß sterben, nicht bis zum Tag der Auferweckung; und es wurde ihm dies nur als allmähliche Hinführung zur Strafe, als Aufschub und als Prüfung für die beiden Wesen, Menschen und Dschinn, gewährt."
+   ],
+   "text": "Allah sagte zu ihm: Du gehörst zu denen, deren Vernichtung Ich aufgeschoben habe bis zu dem Tag, an dem alle Geschöpfe nach dem ersten Posaunenstoß sterben, nicht bis zum Tag der Auferweckung; und es wurde ihm dies nur als allmähliche Hinführung zur Strafe, als Aufschub und als Prüfung für die beiden Wesen, Menschen und Dschinn, gewährt.",
+   "backSentences": [
+    "Allah said to him: You are one of those whose destruction I have postponed until the day on which all creatures die after the first blast of the trumpet, not until the day of the raising; and this was granted to him only as a gradual leading to the punishment, as a respite and as a trial for the two kinds of beings, humans and jinn."
+   ],
+   "backTranslation": "Allah said to him: You are one of those whose destruction I have postponed until the day on which all creatures die after the first blast of the trumpet, not until the day of the raising; and this was granted to him only as a gradual leading to the punishment, as a respite and as a trial for the two kinds of beings, humans and jinn.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:39",
+   "ar": "قال إبليس: ربِّ بسبب ما أغويتني وأضللتني لأحسِّنَنَّ لذرية آدم معاصيك في الأرض، ولأضلنهم أجمعين عن طريق الهدى، إلا عبادك الذين هديتهم فأخلصوا لك العبادة وحدك دون سائر خلقك.",
+   "sentences": [
+    "Iblis sagte: Mein Herr, weil Du mich verführt und in die Irre geführt hast, werde ich den Nachkommen Adams Deine Ungehorsamkeiten auf der Erde schön erscheinen lassen, und ich werde sie alle vom Weg der Rechtleitung abbringen, außer Deinen Dienern, die Du rechtgeleitet hast und die Dir die Anbetung aufrichtig und allein geweiht haben, ohne die übrige Schöpfung."
+   ],
+   "text": "Iblis sagte: Mein Herr, weil Du mich verführt und in die Irre geführt hast, werde ich den Nachkommen Adams Deine Ungehorsamkeiten auf der Erde schön erscheinen lassen, und ich werde sie alle vom Weg der Rechtleitung abbringen, außer Deinen Dienern, die Du rechtgeleitet hast und die Dir die Anbetung aufrichtig und allein geweiht haben, ohne die übrige Schöpfung.",
+   "backSentences": [
+    "Iblis said: My Lord, because You seduced me and led me astray, I will make Your acts of disobedience appear beautiful to the descendants of Adam on the earth, and I will lead them all away from the path of guidance, except Your servants whom You have guided and who devoted worship to You sincerely and alone, without the rest of creation."
+   ],
+   "backTranslation": "Iblis said: My Lord, because You seduced me and led me astray, I will make Your acts of disobedience appear beautiful to the descendants of Adam on the earth, and I will lead them all away from the path of guidance, except Your servants whom You have guided and who devoted worship to You sincerely and alone, without the rest of creation.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:40",
+   "ar": "قال إبليس: ربِّ بسبب ما أغويتني وأضللتني لأحسِّنَنَّ لذرية آدم معاصيك في الأرض، ولأضلنهم أجمعين عن طريق الهدى، إلا عبادك الذين هديتهم فأخلصوا لك العبادة وحدك دون سائر خلقك.",
+   "sentences": [
+    "Iblis sagte: Mein Herr, weil Du mich verführt und in die Irre geführt hast, werde ich den Nachkommen Adams Deine Ungehorsamkeiten auf der Erde schön erscheinen lassen, und ich werde sie alle vom Weg der Rechtleitung abbringen, außer Deinen Dienern, die Du rechtgeleitet hast und die Dir die Anbetung aufrichtig und allein geweiht haben, ohne die übrige Schöpfung."
+   ],
+   "text": "Iblis sagte: Mein Herr, weil Du mich verführt und in die Irre geführt hast, werde ich den Nachkommen Adams Deine Ungehorsamkeiten auf der Erde schön erscheinen lassen, und ich werde sie alle vom Weg der Rechtleitung abbringen, außer Deinen Dienern, die Du rechtgeleitet hast und die Dir die Anbetung aufrichtig und allein geweiht haben, ohne die übrige Schöpfung.",
+   "backSentences": [
+    "Iblis said: My Lord, because You seduced me and led me astray, I will make Your acts of disobedience appear beautiful to the descendants of Adam on the earth, and I will lead them all away from the path of guidance, except Your servants whom You have guided and who devoted worship to You sincerely and alone, without the rest of creation."
+   ],
+   "backTranslation": "Iblis said: My Lord, because You seduced me and led me astray, I will make Your acts of disobedience appear beautiful to the descendants of Adam on the earth, and I will lead them all away from the path of guidance, except Your servants whom You have guided and who devoted worship to You sincerely and alone, without the rest of creation.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:41",
+   "ar": "قال الله: هذا طريق مستقيم معتدل موصل إليَّ وإلى دار كرامتي. إن عبادي الذين أخلصوا لي لا أجعل لك سلطانًا على قلوبهم تضلُّهم به عن الصراط المستقيم، لكن سلطانك على مَنِ اتبعك مِنَ الضالين المشركين الذين رضوا بولايتك وطاعتك بدلا من طاعتي.",
+   "sentences": [
+    "Allah sagte: Dies ist ein gerader, ausgewogener Weg, der zu Mir und zur Wohnstätte Meiner Ehre führt.",
+    "Über Meine Diener, die Mir aufrichtig sind, gebe Ich dir keine Macht über ihre Herzen, mit der du sie vom geraden Weg abbringen könntest; doch deine Macht gilt denen, die dir folgen von den Irregehenden, den Götzendienern, die mit deiner Schutzherrschaft und deinem Gehorsam zufrieden waren statt mit dem Gehorsam gegen Mich."
+   ],
+   "text": "Allah sagte: Dies ist ein gerader, ausgewogener Weg, der zu Mir und zur Wohnstätte Meiner Ehre führt. Über Meine Diener, die Mir aufrichtig sind, gebe Ich dir keine Macht über ihre Herzen, mit der du sie vom geraden Weg abbringen könntest; doch deine Macht gilt denen, die dir folgen von den Irregehenden, den Götzendienern, die mit deiner Schutzherrschaft und deinem Gehorsam zufrieden waren statt mit dem Gehorsam gegen Mich.",
+   "backSentences": [
+    "Allah said: This is a straight, balanced path that leads to Me and to the abode of My honor.",
+    "Over My servants who are sincere to Me, I give you no power over their hearts with which you could lead them away from the straight path; but your power applies to those who follow you from among the astray, the idolaters, who were content with your guardianship and your obedience instead of obedience to Me."
+   ],
+   "backTranslation": "Allah said: This is a straight, balanced path that leads to Me and to the abode of My honor. Over My servants who are sincere to Me, I give you no power over their hearts with which you could lead them away from the straight path; but your power applies to those who follow you from among the astray, the idolaters, who were content with your guardianship and your obedience instead of obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:42",
+   "ar": "قال الله: هذا طريق مستقيم معتدل موصل إليَّ وإلى دار كرامتي. إن عبادي الذين أخلصوا لي لا أجعل لك سلطانًا على قلوبهم تضلُّهم به عن الصراط المستقيم، لكن سلطانك على مَنِ اتبعك مِنَ الضالين المشركين الذين رضوا بولايتك وطاعتك بدلا من طاعتي.",
+   "sentences": [
+    "Allah sagte: Dies ist ein gerader, ausgewogener Weg, der zu Mir und zur Wohnstätte Meiner Ehre führt.",
+    "Über Meine Diener, die Mir aufrichtig sind, gebe Ich dir keine Macht über ihre Herzen, mit der du sie vom geraden Weg abbringen könntest; doch deine Macht gilt denen, die dir folgen von den Irregehenden, den Götzendienern, die mit deiner Schutzherrschaft und deinem Gehorsam zufrieden waren statt mit dem Gehorsam gegen Mich."
+   ],
+   "text": "Allah sagte: Dies ist ein gerader, ausgewogener Weg, der zu Mir und zur Wohnstätte Meiner Ehre führt. Über Meine Diener, die Mir aufrichtig sind, gebe Ich dir keine Macht über ihre Herzen, mit der du sie vom geraden Weg abbringen könntest; doch deine Macht gilt denen, die dir folgen von den Irregehenden, den Götzendienern, die mit deiner Schutzherrschaft und deinem Gehorsam zufrieden waren statt mit dem Gehorsam gegen Mich.",
+   "backSentences": [
+    "Allah said: This is a straight, balanced path that leads to Me and to the abode of My honor.",
+    "Over My servants who are sincere to Me, I give you no power over their hearts with which you could lead them away from the straight path; but your power applies to those who follow you from among the astray, the idolaters, who were content with your guardianship and your obedience instead of obedience to Me."
+   ],
+   "backTranslation": "Allah said: This is a straight, balanced path that leads to Me and to the abode of My honor. Over My servants who are sincere to Me, I give you no power over their hearts with which you could lead them away from the straight path; but your power applies to those who follow you from among the astray, the idolaters, who were content with your guardianship and your obedience instead of obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:43",
+   "ar": "وإن النار الشديدة لَموعدُ إبليس وأتباعه أجمعين، لها سبعة أبواب كل باب أسفل من الآخر، لكل بابٍ مِن أتباع إبليس قسم ونصيب بحسب أعمالهم.",
+   "sentences": [
+    "Und das heftige Feuer ist der Treffpunkt Iblis' und aller seiner Anhänger; es hat sieben Tore, jedes tiefer als das andere, und jedes Tor hat einen Teil und Anteil von den Anhängern Iblis' entsprechend ihren Taten."
+   ],
+   "text": "Und das heftige Feuer ist der Treffpunkt Iblis' und aller seiner Anhänger; es hat sieben Tore, jedes tiefer als das andere, und jedes Tor hat einen Teil und Anteil von den Anhängern Iblis' entsprechend ihren Taten.",
+   "backSentences": [
+    "And the fierce Fire is the meeting place of Iblis and all his followers; it has seven gates, each lower than the other, and each gate has a part and share of the followers of Iblis according to their deeds."
+   ],
+   "backTranslation": "And the fierce Fire is the meeting place of Iblis and all his followers; it has seven gates, each lower than the other, and each gate has a part and share of the followers of Iblis according to their deeds.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:44",
+   "ar": "وإن النار الشديدة لَموعدُ إبليس وأتباعه أجمعين، لها سبعة أبواب كل باب أسفل من الآخر، لكل بابٍ مِن أتباع إبليس قسم ونصيب بحسب أعمالهم.",
+   "sentences": [
+    "Und das heftige Feuer ist der Treffpunkt Iblis' und aller seiner Anhänger; es hat sieben Tore, jedes tiefer als das andere, und jedes Tor hat einen Teil und Anteil von den Anhängern Iblis' entsprechend ihren Taten."
+   ],
+   "text": "Und das heftige Feuer ist der Treffpunkt Iblis' und aller seiner Anhänger; es hat sieben Tore, jedes tiefer als das andere, und jedes Tor hat einen Teil und Anteil von den Anhängern Iblis' entsprechend ihren Taten.",
+   "backSentences": [
+    "And the fierce Fire is the meeting place of Iblis and all his followers; it has seven gates, each lower than the other, and each gate has a part and share of the followers of Iblis according to their deeds."
+   ],
+   "backTranslation": "And the fierce Fire is the meeting place of Iblis and all his followers; it has seven gates, each lower than the other, and each gate has a part and share of the followers of Iblis according to their deeds.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:45",
+   "ar": "إن الذين اتقوا الله بامتثال ما أمر واجتناب ما نهى في بساتين وأنهار جارية يقال لهم: ادخلوا هذه الجنات سالمين من كل سوء آمنين من كل عذاب. ونزعنا ما في قلوبهم من حقد وعداوة، يعيشون في الجنة إخوانًا متحابين، يجلسون على أسرَّة عظيمة، تتقابل وجوههم تواصلا وتحاببًا، لا يصيبهم فيها تعب ولا إعياء، وهم باقون فيها أبدًا.",
+   "sentences": [
+    "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe.",
+    "Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer."
+   ],
+   "text": "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe. Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer.",
+   "backSentences": [
+    "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment.",
+    "And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever."
+   ],
+   "backTranslation": "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment. And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:46",
+   "ar": "إن الذين اتقوا الله بامتثال ما أمر واجتناب ما نهى في بساتين وأنهار جارية يقال لهم: ادخلوا هذه الجنات سالمين من كل سوء آمنين من كل عذاب. ونزعنا ما في قلوبهم من حقد وعداوة، يعيشون في الجنة إخوانًا متحابين، يجلسون على أسرَّة عظيمة، تتقابل وجوههم تواصلا وتحاببًا، لا يصيبهم فيها تعب ولا إعياء، وهم باقون فيها أبدًا.",
+   "sentences": [
+    "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe.",
+    "Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer."
+   ],
+   "text": "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe. Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer.",
+   "backSentences": [
+    "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment.",
+    "And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever."
+   ],
+   "backTranslation": "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment. And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:47",
+   "ar": "إن الذين اتقوا الله بامتثال ما أمر واجتناب ما نهى في بساتين وأنهار جارية يقال لهم: ادخلوا هذه الجنات سالمين من كل سوء آمنين من كل عذاب. ونزعنا ما في قلوبهم من حقد وعداوة، يعيشون في الجنة إخوانًا متحابين، يجلسون على أسرَّة عظيمة، تتقابل وجوههم تواصلا وتحاببًا، لا يصيبهم فيها تعب ولا إعياء، وهم باقون فيها أبدًا.",
+   "sentences": [
+    "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe.",
+    "Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer."
+   ],
+   "text": "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe. Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer.",
+   "backSentences": [
+    "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment.",
+    "And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever."
+   ],
+   "backTranslation": "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment. And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:48",
+   "ar": "إن الذين اتقوا الله بامتثال ما أمر واجتناب ما نهى في بساتين وأنهار جارية يقال لهم: ادخلوا هذه الجنات سالمين من كل سوء آمنين من كل عذاب. ونزعنا ما في قلوبهم من حقد وعداوة، يعيشون في الجنة إخوانًا متحابين، يجلسون على أسرَّة عظيمة، تتقابل وجوههم تواصلا وتحاببًا، لا يصيبهم فيها تعب ولا إعياء، وهم باقون فيها أبدًا.",
+   "sentences": [
+    "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe.",
+    "Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer."
+   ],
+   "text": "Diejenigen, die Allah fürchteten, indem sie befolgten, was Er befahl, und mieden, was Er verbot, werden in Gärten und an fließenden Bächen sein; zu ihnen wird gesagt: Tretet in diese Gärten ein, in Frieden vor jedem Übel, sicher vor jeder Strafe. Und Wir haben aus ihren Herzen entfernt, was an Groll und Feindschaft war; sie leben im Paradies als Brüder, die einander lieben, sitzen auf prächtigen Liegen, ihre Gesichter einander zugewandt in Verbundenheit und Liebe; weder Mühsal noch Erschöpfung trifft sie darin, und sie bleiben darin für immer.",
+   "backSentences": [
+    "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment.",
+    "And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever."
+   ],
+   "backTranslation": "Those who feared Allah, by following what He commanded and avoiding what He forbade, will be in gardens and by flowing streams; to them it will be said: Enter these gardens, in peace from every evil, secure from every punishment. And We have removed from their hearts whatever there was of grudge and enmity; they live in Paradise as brothers who love one another, sit on magnificent couches, their faces turned toward one another in connection and love; neither toil nor exhaustion touches them in it, and they remain in it forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:49",
+   "ar": "أخبر -أيها الرسول- عبادي أني أنا الغفور للمؤمنين التائبين، الرحيم بهم، وأن عذابي هو العذاب المؤلم الموجع لغير التائبين. وأخبرهم -أيها الرسول- عن ضيوف إبراهيم من الملائكة الذين بشَّروه بالولد، وبهلاك قوم لوط.",
+   "sentences": [
+    "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen.",
+    "Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten."
+   ],
+   "text": "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen. Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten.",
+   "backSentences": [
+    "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent.",
+    "And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut."
+   ],
+   "backTranslation": "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent. And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:50",
+   "ar": "أخبر -أيها الرسول- عبادي أني أنا الغفور للمؤمنين التائبين، الرحيم بهم، وأن عذابي هو العذاب المؤلم الموجع لغير التائبين. وأخبرهم -أيها الرسول- عن ضيوف إبراهيم من الملائكة الذين بشَّروه بالولد، وبهلاك قوم لوط.",
+   "sentences": [
+    "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen.",
+    "Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten."
+   ],
+   "text": "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen. Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten.",
+   "backSentences": [
+    "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent.",
+    "And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut."
+   ],
+   "backTranslation": "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent. And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:51",
+   "ar": "أخبر -أيها الرسول- عبادي أني أنا الغفور للمؤمنين التائبين، الرحيم بهم، وأن عذابي هو العذاب المؤلم الموجع لغير التائبين. وأخبرهم -أيها الرسول- عن ضيوف إبراهيم من الملائكة الذين بشَّروه بالولد، وبهلاك قوم لوط.",
+   "sentences": [
+    "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen.",
+    "Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten."
+   ],
+   "text": "Verkünde, o Gesandter, Meinen Dienern, dass Ich der Vergebende bin für die reuigen Gläubigen, der Barmherzige mit ihnen, und dass Meine Strafe die schmerzhafte, qualvolle Strafe für die ist, die nicht bereuen. Und berichte ihnen, o Gesandter, von den Gästen Ibrahims unter den Engeln, die ihm einen Sohn und die Vernichtung des Volkes Luts verkündeten.",
+   "backSentences": [
+    "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent.",
+    "And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut."
+   ],
+   "backTranslation": "Announce, O Messenger, to My servants that I am the Forgiving for the repentant believers, the Merciful to them, and that My punishment is the painful, agonizing punishment for those who do not repent. And report to them, O Messenger, about the guests of Ibrahim among the angels, who announced to him a son and the destruction of the people of Lut.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.malaikah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:52",
+   "ar": "حين دخلوا عليه فقالوا: سلامًا؛ فرد عليهم السلام، ثم قدَّم لهم الطعام فلم يأكلوا، قال: إنا منكم فزعون.",
+   "sentences": [
+    "Als sie bei ihm eintraten und sagten: Frieden;",
+    "er erwiderte ihnen den Gruß, dann setzte er ihnen Speise vor, doch sie aßen nicht; er sagte: Wir fürchten uns vor euch."
+   ],
+   "text": "Als sie bei ihm eintraten und sagten: Frieden; er erwiderte ihnen den Gruß, dann setzte er ihnen Speise vor, doch sie aßen nicht; er sagte: Wir fürchten uns vor euch.",
+   "backSentences": [
+    "When they entered upon him and said: Peace;",
+    "he returned the greeting to them, then he set food before them, but they did not eat; he said: We are afraid of you."
+   ],
+   "backTranslation": "When they entered upon him and said: Peace; he returned the greeting to them, then he set food before them, but they did not eat; he said: We are afraid of you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:53",
+   "ar": "قالت الملائكة له: لا تفزع إنَّا جئنا نبشرك بولد كثير العلم بالدين، هو إسحاق.",
+   "sentences": [
+    "Die Engel sagten zu ihm: Fürchte dich nicht, wir sind gekommen, um dir einen Sohn mit viel Wissen in der Religion zu verkünden, das ist Ishaq."
+   ],
+   "text": "Die Engel sagten zu ihm: Fürchte dich nicht, wir sind gekommen, um dir einen Sohn mit viel Wissen in der Religion zu verkünden, das ist Ishaq.",
+   "backSentences": [
+    "The angels said to him: Do not be afraid, we have come to announce to you a son with much knowledge in the religion, that is Ishaq."
+   ],
+   "backTranslation": "The angels said to him: Do not be afraid, we have come to announce to you a son with much knowledge in the religion, that is Ishaq.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:54",
+   "ar": "قال إبراهيم متعجبًا: أبشَّرتموني بالولد، وأنا كبير وزوجتي كذلك، فبأي أعجوبة تبشِّرونني؟",
+   "sentences": [
+    "Ibrahim sagte erstaunt: Verkündet ihr mir einen Sohn, wo ich alt bin und meine Frau ebenso? Mit welchem Wunder verkündet ihr mir das?"
+   ],
+   "text": "Ibrahim sagte erstaunt: Verkündet ihr mir einen Sohn, wo ich alt bin und meine Frau ebenso? Mit welchem Wunder verkündet ihr mir das?",
+   "backSentences": [
+    "Ibrahim said in astonishment: Do you announce a son to me, when I am old and my wife likewise? With what wonder do you announce this to me?"
+   ],
+   "backTranslation": "Ibrahim said in astonishment: Do you announce a son to me, when I am old and my wife likewise? With what wonder do you announce this to me?",
+   "glossaryTerms": [
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:55",
+   "ar": "قالوا: بشَّرناك بالحق الذي أعلمَنا به الله، فلا تكن من اليائسين أن يولد لك.",
+   "sentences": [
+    "Sie sagten: Wir haben dir die Wahrheit verkündet, die Allah uns wissen ließ; sei also nicht von denen, die verzweifeln, dass dir ein Sohn geboren wird."
+   ],
+   "text": "Sie sagten: Wir haben dir die Wahrheit verkündet, die Allah uns wissen ließ; sei also nicht von denen, die verzweifeln, dass dir ein Sohn geboren wird.",
+   "backSentences": [
+    "They said: We have announced to you the truth that Allah made us know; so do not be of those who despair that a son will be born to you."
+   ],
+   "backTranslation": "They said: We have announced to you the truth that Allah made us know; so do not be of those who despair that a son will be born to you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:56",
+   "ar": "قال: لا ييئس من رحمة ربه إلا الخاطئون المنصرفون عن طريق الحق. قال: فما الأمر الخطير الذي جئتم من أجله -أيها المرسلون- من عند الله؟",
+   "sentences": [
+    "Er sagte: An der Barmherzigkeit seines Herrn verzweifeln nur die Irrenden, die sich vom Weg der Wahrheit abwenden.",
+    "Er sagte: Was ist denn die gewichtige Sache, derentwegen ihr gekommen seid, o ihr Gesandten, von Allah?"
+   ],
+   "text": "Er sagte: An der Barmherzigkeit seines Herrn verzweifeln nur die Irrenden, die sich vom Weg der Wahrheit abwenden. Er sagte: Was ist denn die gewichtige Sache, derentwegen ihr gekommen seid, o ihr Gesandten, von Allah?",
+   "backSentences": [
+    "He said: Only the erring, who turn away from the path of truth, despair of the mercy of their Lord.",
+    "He said: What then is the weighty matter for which you have come, O you messengers, from Allah?"
+   ],
+   "backTranslation": "He said: Only the erring, who turn away from the path of truth, despair of the mercy of their Lord. He said: What then is the weighty matter for which you have come, O you messengers, from Allah?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:57",
+   "ar": "قال: لا ييئس من رحمة ربه إلا الخاطئون المنصرفون عن طريق الحق. قال: فما الأمر الخطير الذي جئتم من أجله -أيها المرسلون- من عند الله؟",
+   "sentences": [
+    "Er sagte: An der Barmherzigkeit seines Herrn verzweifeln nur die Irrenden, die sich vom Weg der Wahrheit abwenden.",
+    "Er sagte: Was ist denn die gewichtige Sache, derentwegen ihr gekommen seid, o ihr Gesandten, von Allah?"
+   ],
+   "text": "Er sagte: An der Barmherzigkeit seines Herrn verzweifeln nur die Irrenden, die sich vom Weg der Wahrheit abwenden. Er sagte: Was ist denn die gewichtige Sache, derentwegen ihr gekommen seid, o ihr Gesandten, von Allah?",
+   "backSentences": [
+    "He said: Only the erring, who turn away from the path of truth, despair of the mercy of their Lord.",
+    "He said: What then is the weighty matter for which you have come, O you messengers, from Allah?"
+   ],
+   "backTranslation": "He said: Only the erring, who turn away from the path of truth, despair of the mercy of their Lord. He said: What then is the weighty matter for which you have come, O you messengers, from Allah?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:58",
+   "ar": "قالوا: إن الله أرسلنا لإهلاك قوم لوط المشركين الضالين إلا لوطًا وأهله المؤمنين به، فلن نهلكهم وسننجيهم أجمعين، لكن زوجته الكافرة قضينا بأمر الله بإهلاكها مع الباقين في العذاب.",
+   "sentences": [
+    "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird."
+   ],
+   "text": "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird.",
+   "backSentences": [
+    "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment."
+   ],
+   "backTranslation": "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:59",
+   "ar": "قالوا: إن الله أرسلنا لإهلاك قوم لوط المشركين الضالين إلا لوطًا وأهله المؤمنين به، فلن نهلكهم وسننجيهم أجمعين، لكن زوجته الكافرة قضينا بأمر الله بإهلاكها مع الباقين في العذاب.",
+   "sentences": [
+    "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird."
+   ],
+   "text": "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird.",
+   "backSentences": [
+    "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment."
+   ],
+   "backTranslation": "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:60",
+   "ar": "قالوا: إن الله أرسلنا لإهلاك قوم لوط المشركين الضالين إلا لوطًا وأهله المؤمنين به، فلن نهلكهم وسننجيهم أجمعين، لكن زوجته الكافرة قضينا بأمر الله بإهلاكها مع الباقين في العذاب.",
+   "sentences": [
+    "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird."
+   ],
+   "text": "Sie sagten: Allah hat uns gesandt, um das Volk Luts zu vernichten, die Götzendiener, die Irregehenden, außer Lut und seiner Familie, den Gläubigen, die an ihn glauben: Sie werden wir nicht vernichten, und wir werden sie alle retten; doch seine ungläubige Frau – über sie haben wir auf Befehl Allahs beschlossen, dass sie zusammen mit den Übrigen in der Strafe vernichtet wird.",
+   "backSentences": [
+    "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment."
+   ],
+   "backTranslation": "They said: Allah has sent us to destroy the people of Lut, the idolaters, the astray, except Lut and his family, the believers who believe in him: Them we will not destroy, and we will save them all; but his unbelieving wife – about her we have decided by the command of Allah that she will be destroyed together with the rest in the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:61",
+   "ar": "فلما وصل الملائكة المرسلون إلى لوط، قال لهم: إنكم قوم غير معروفين لي.",
+   "sentences": [
+    "Als die gesandten Engel zu Lut kamen, sagte er zu ihnen: Ihr seid Leute, die ich nicht kenne."
+   ],
+   "text": "Als die gesandten Engel zu Lut kamen, sagte er zu ihnen: Ihr seid Leute, die ich nicht kenne.",
+   "backSentences": [
+    "When the sent angels came to Lut, he said to them: You are people whom I do not know."
+   ],
+   "backTranslation": "When the sent angels came to Lut, he said to them: You are people whom I do not know.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:62",
+   "ar": "فلما وصل الملائكة المرسلون إلى لوط، قال لهم: إنكم قوم غير معروفين لي.",
+   "sentences": [
+    "Als die gesandten Engel zu Lut kamen, sagte er zu ihnen: Ihr seid Leute, die ich nicht kenne."
+   ],
+   "text": "Als die gesandten Engel zu Lut kamen, sagte er zu ihnen: Ihr seid Leute, die ich nicht kenne.",
+   "backSentences": [
+    "When the sent angels came to Lut, he said to them: You are people whom I do not know."
+   ],
+   "backTranslation": "When the sent angels came to Lut, he said to them: You are people whom I do not know.",
+   "glossaryTerms": [
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:63",
+   "ar": "قالوا: لا تَخَفْ، فإنَّا جئنا بالعذاب الذي كان يشك فيه قومك ولا يُصَدِّقون، وجئناك بالحق من عند الله، وإنا لصادقون، فاخرج مِن بينهم ومعك أهلك المؤمنون، بعد مرور جزء من الليل، وسر أنت وراءهم؛ لئلا يتخلف منهم أحد فيناله العذاب، واحذروا أن يلتفت منكم أحد، وأسرعوا إلى حيث أمركم الله؛ لتكونوا في مكان أمين.",
+   "sentences": [
+    "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her;",
+    "damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat;",
+    "damit ihr an einem sicheren Ort seid."
+   ],
+   "text": "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her; damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat; damit ihr an einem sicheren Ort seid.",
+   "backSentences": [
+    "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them;",
+    "so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you;",
+    "so that you are in a safe place."
+   ],
+   "backTranslation": "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them; so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you; so that you are in a safe place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:64",
+   "ar": "قالوا: لا تَخَفْ، فإنَّا جئنا بالعذاب الذي كان يشك فيه قومك ولا يُصَدِّقون، وجئناك بالحق من عند الله، وإنا لصادقون، فاخرج مِن بينهم ومعك أهلك المؤمنون، بعد مرور جزء من الليل، وسر أنت وراءهم؛ لئلا يتخلف منهم أحد فيناله العذاب، واحذروا أن يلتفت منكم أحد، وأسرعوا إلى حيث أمركم الله؛ لتكونوا في مكان أمين.",
+   "sentences": [
+    "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her;",
+    "damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat;",
+    "damit ihr an einem sicheren Ort seid."
+   ],
+   "text": "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her; damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat; damit ihr an einem sicheren Ort seid.",
+   "backSentences": [
+    "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them;",
+    "so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you;",
+    "so that you are in a safe place."
+   ],
+   "backTranslation": "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them; so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you; so that you are in a safe place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:65",
+   "ar": "قالوا: لا تَخَفْ، فإنَّا جئنا بالعذاب الذي كان يشك فيه قومك ولا يُصَدِّقون، وجئناك بالحق من عند الله، وإنا لصادقون، فاخرج مِن بينهم ومعك أهلك المؤمنون، بعد مرور جزء من الليل، وسر أنت وراءهم؛ لئلا يتخلف منهم أحد فيناله العذاب، واحذروا أن يلتفت منكم أحد، وأسرعوا إلى حيث أمركم الله؛ لتكونوا في مكان أمين.",
+   "sentences": [
+    "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her;",
+    "damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat;",
+    "damit ihr an einem sicheren Ort seid."
+   ],
+   "text": "Sie sagten: Fürchte dich nicht, wir sind mit der Strafe gekommen, an der dein Volk zweifelte und die sie nicht für wahr hielten, und wir sind mit der Wahrheit von Allah zu dir gekommen, und wir sprechen wahrlich die Wahrheit; geh also unter ihnen hinaus mit deiner gläubigen Familie, nachdem ein Teil der Nacht vergangen ist, und geh du hinter ihnen her; damit keiner von ihnen zurückbleibt und die Strafe ihn trifft; und hütet euch, dass einer von euch sich umdreht, und eilt dorthin, wohin Allah euch geheißen hat; damit ihr an einem sicheren Ort seid.",
+   "backSentences": [
+    "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them;",
+    "so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you;",
+    "so that you are in a safe place."
+   ],
+   "backTranslation": "They said: Do not be afraid, we have come with the punishment about which your people doubted and which they did not hold to be true, and we have come to you with the truth from Allah, and we speak the truth indeed; so go out from among them with your believing family, after a part of the night has passed, and walk behind them; so that none of them stays behind and the punishment strikes him; and beware that any one of you turns around, and hurry to where Allah has commanded you; so that you are in a safe place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:15:86",
    "ar": "إنَّ ربك هو الخلاَّق لكل شيء، العليم به، فلا يعجزه شيء في الأرض ولا في السماء، ولا يخفى عليه.",
    "sentences": [
