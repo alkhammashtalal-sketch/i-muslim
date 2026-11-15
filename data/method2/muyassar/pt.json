@@ -1078,13 +1078,13 @@
    "id": "quran:11:26",
    "ar": "آمركم ألا تعبدوا إلا الله، إني أخاف عليكم -إن لم تفردوا الله وحده بالعبادة- عذاب يوم موجع.",
    "sentences": [
-    "Ordeno-vos que não (ta'budu illa llaha inni akhafu 'alaykum), isto é, receio que vos atinja o castigo de um dia doloroso, se não singularizardes só Allah na adoração."
+    "Ordeno-vos (alla ta'budu illa llaha inni akhafu 'alaykum) – se não singularizardes só Allah na adoração – ('adhaba yawmin) doloroso."
    ],
-   "text": "Ordeno-vos que não (ta'budu illa llaha inni akhafu 'alaykum), isto é, receio que vos atinja o castigo de um dia doloroso, se não singularizardes só Allah na adoração.",
+   "text": "Ordeno-vos (alla ta'budu illa llaha inni akhafu 'alaykum) – se não singularizardes só Allah na adoração – ('adhaba yawmin) doloroso.",
    "backSentences": [
-    "I command you that you not (ta'budu illa llaha inni akhafu 'alaykum), that is, I fear that the punishment of a painful day will strike you, if you do not single out Allah alone in worship."
+    "I order you (alla ta'budu illa llaha inni akhafu 'alaykum) – if you do not single out only Allah in worship – ('adhaba yawmin) painful."
    ],
-   "backTranslation": "I command you that you not (ta'budu illa llaha inni akhafu 'alaykum), that is, I fear that the punishment of a painful day will strike you, if you do not single out Allah alone in worship.",
+   "backTranslation": "I order you (alla ta'budu illa llaha inni akhafu 'alaykum) – if you do not single out only Allah in worship – ('adhaba yawmin) painful.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -1092,7 +1092,11 @@
    "partialQuotes": [
     {
      "ref": "11:26",
-     "ar": "تعبدوا إلا الله، إني أخاف عليكم"
+     "ar": "ألا تعبدوا إلا الله، إني أخاف عليكم"
+    },
+    {
+     "ref": "11:26",
+     "ar": "عذاب يوم"
     }
    ],
    "mark": "machine",
@@ -12065,17 +12069,25 @@
    "id": "quran:19:24",
    "ar": "فناداها جبريل أو عيسى: أن لا تَحزني، قد جعل ربك تحتك جَدْول ماء.",
    "sentences": [
-    "Então Gabriel ou Jesus chamou-a: Não te entristeças, o teu Senhor pôs debaixo de ti um regato de água."
+    "Então Gabriel ou Jesus chamou-a: (alla tahzani qad ja'ala rabbuki tahtaki) um regato de água."
    ],
-   "text": "Então Gabriel ou Jesus chamou-a: Não te entristeças, o teu Senhor pôs debaixo de ti um regato de água.",
+   "text": "Então Gabriel ou Jesus chamou-a: (alla tahzani qad ja'ala rabbuki tahtaki) um regato de água.",
    "backSentences": [
-    "Then Gabriel or Isa called out to her: Do not be sad, your Lord has made a stream of water beneath you."
+    "Then Gabriel or Jesus called her: (alla tahzani qad ja'ala rabbuki tahtaki) a stream of water."
    ],
-   "backTranslation": "Then Gabriel or Isa called out to her: Do not be sad, your Lord has made a stream of water beneath you.",
+   "backTranslation": "Then Gabriel or Jesus called her: (alla tahzani qad ja'ala rabbuki tahtaki) a stream of water.",
    "glossaryTerms": [
     "m.isa",
-    "m.jibril",
-    "m.rabb"
+    "m.jibril"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "19:24",
+     "ar": "أن لا تَحزني، قد جعل ربك تحتك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -17701,32 +17713,36 @@
    "id": "quran:22:52",
    "ar": "وما أرسلنا من قبلك- أيها الرسول - من رسول ولا نبي إلا إذا قرأ كتاب الله ألقى الشيطان في قراءته الوساوس والشبهات؛ ليصدَّ الناس عن اتباع ما يقرؤه ويتلوه، لكن الله يبطل كيد الشيطان، فيزيل وساوسه، ويثبت آياته الواضحات. والله عليم بما كان ويكون، لا تخفى عليه خافية، حكيم في تقديره وأمره.",
    "sentences": [
-    "E não enviámos antes de ti, ó Mensageiro, (min rasulin wa-la nabiyyin illa idha) – a não ser quando – recitava o Livro de Allah, Satã lançava na sua recitação sussurros e dúvidas;",
+    "(wa-ma arsalna min qablika) – ó Mensageiro – (min rasulin wa-la nabiyyin illa idha) recitava o Livro de Allah, Satã lançava na sua recitação sussurros e dúvidas;",
     "para desviar as pessoas de seguirem o que ele lê e recita, mas Allah anula o ardil de Satã, remove os seus sussurros e fixa os Seus versículos claros.",
     "E Allah é conhecedor do que foi e do que será, nada oculto Lhe fica oculto, sábio no Seu decreto e na Sua ordem."
    ],
-   "text": "E não enviámos antes de ti, ó Mensageiro, (min rasulin wa-la nabiyyin illa idha) – a não ser quando – recitava o Livro de Allah, Satã lançava na sua recitação sussurros e dúvidas; para desviar as pessoas de seguirem o que ele lê e recita, mas Allah anula o ardil de Satã, remove os seus sussurros e fixa os Seus versículos claros. E Allah é conhecedor do que foi e do que será, nada oculto Lhe fica oculto, sábio no Seu decreto e na Sua ordem.",
+   "text": "(wa-ma arsalna min qablika) – ó Mensageiro – (min rasulin wa-la nabiyyin illa idha) recitava o Livro de Allah, Satã lançava na sua recitação sussurros e dúvidas; para desviar as pessoas de seguirem o que ele lê e recita, mas Allah anula o ardil de Satã, remove os seus sussurros e fixa os Seus versículos claros. E Allah é conhecedor do que foi e do que será, nada oculto Lhe fica oculto, sábio no Seu decreto e na Sua ordem.",
    "backSentences": [
-    "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whispers and doubts;",
+    "(wa-ma arsalna min qablika) – o messenger – (min rasulin wa-la nabiyyin illa idha) he was reciting the Book of Allah, Satan was casting into his recitation whispers and doubts;",
     "to turn people away from following what he reads and recites, but Allah nullifies Satan's scheme, removes his whispers and fixes His clear verses.",
     "And Allah is aware of what was and what will be, nothing hidden is hidden from Him, wise in His decree and His order."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whispers and doubts; to turn people away from following what he reads and recites, but Allah nullifies Satan's scheme, removes his whispers and fixes His clear verses. And Allah is aware of what was and what will be, nothing hidden is hidden from Him, wise in His decree and His order.",
+   "backTranslation": "(wa-ma arsalna min qablika) – o messenger – (min rasulin wa-la nabiyyin illa idha) he was reciting the Book of Allah, Satan was casting into his recitation whispers and doubts; to turn people away from following what he reads and recites, but Allah nullifies Satan's scheme, removes his whispers and fixes His clear verses. And Allah is aware of what was and what will be, nothing hidden is hidden from Him, wise in His decree and His order.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.shaytan"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "22:52",
+     "ar": "وما أرسلنا من قبلك"
+    },
     {
      "ref": "22:52",
      "ar": "من رسول ولا نبي إلا إذا"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:22:53",
@@ -17894,18 +17910,28 @@
    "id": "quran:22:63",
    "ar": "ألم ترَ- أيها النبي- أن الله أنزل من السماء مطرًا، فتصبح الأرض مخضرة بما ينبت فيها من النبات؟ إن الله لطيف بعباده باستخراج النبات من الأرض بذلك الماء، خبير بمصالحهم.",
    "sentences": [
-    "Não viste, ó Profeta, que Allah fez descer chuva do céu, de modo que a terra se torna verde pelas plantas que nela brotam?",
+    "(alam tara) – ó Profeta – (anna llaha anzala mina s-sama'i) – chuva, de modo que a terra se torna verde pelas plantas que nela brotam?",
     "Certamente, Allah é bondoso para com os Seus servos, ao fazer sair as plantas da terra com essa água, conhecedor dos seus interesses."
    ],
-   "text": "Não viste, ó Profeta, que Allah fez descer chuva do céu, de modo que a terra se torna verde pelas plantas que nela brotam? Certamente, Allah é bondoso para com os Seus servos, ao fazer sair as plantas da terra com essa água, conhecedor dos seus interesses.",
+   "text": "(alam tara) – ó Profeta – (anna llaha anzala mina s-sama'i) – chuva, de modo que a terra se torna verde pelas plantas que nela brotam? Certamente, Allah é bondoso para com os Seus servos, ao fazer sair as plantas da terra com essa água, conhecedor dos seus interesses.",
    "backSentences": [
-    "Did you not see, O Prophet, that Allah made rain come down from the sky, so that the earth becomes green through the plants that sprout in it?",
+    "(alam tara) – o prophet – (anna llaha anzala mina s-sama'i) – rain, so that the earth becomes green through the plants that sprout in it?",
     "Certainly, Allah is kind to His servants, by making the plants come out of the earth with that water, aware of their interests."
    ],
-   "backTranslation": "Did you not see, O Prophet, that Allah made rain come down from the sky, so that the earth becomes green through the plants that sprout in it? Certainly, Allah is kind to His servants, by making the plants come out of the earth with that water, aware of their interests.",
+   "backTranslation": "(alam tara) – o prophet – (anna llaha anzala mina s-sama'i) – rain, so that the earth becomes green through the plants that sprout in it? Certainly, Allah is kind to His servants, by making the plants come out of the earth with that water, aware of their interests.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "22:63",
+     "ar": "ألم ترَ"
+    },
+    {
+     "ref": "22:63",
+     "ar": "أن الله أنزل من السماء"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -30849,15 +30875,15 @@
    "id": "quran:29:31",
    "ar": "ولما جاءت الملائكة إبراهيم بالخبر السارِّ من الله بإسحاق، ومن وراء إسحاق ولده يعقوب، قالت الملائكة لإبراهيم: إنا مهلكو أهل قرية قوم لوط، وهي \"سدوم\"؛ إنَّ أهلها كانوا ظالمي أنفسهم بمعصيتهم لله.",
    "sentences": [
-    "E quando os anjos vieram a Abraão com a boa nova de Allah sobre Isaque e, depois de Isaque, sobre o seu filho Jacob, disseram os anjos a Abraão: Vamos aniquilar a gente da povoação do povo de Lot, que é Sodoma;",
+    "E quando os anjos vieram a Abraão com a boa nova de Allah sobre Isaque e, depois de Isaque, sobre o seu filho Jacó, disseram os anjos a Abraão: Vamos aniquilar a gente da povoação do povo de Lot, que é Sodoma;",
     "pois os seus habitantes eram injustos consigo mesmos pela sua desobediência a Allah."
    ],
-   "text": "E quando os anjos vieram a Abraão com a boa nova de Allah sobre Isaque e, depois de Isaque, sobre o seu filho Jacob, disseram os anjos a Abraão: Vamos aniquilar a gente da povoação do povo de Lot, que é Sodoma; pois os seus habitantes eram injustos consigo mesmos pela sua desobediência a Allah.",
+   "text": "E quando os anjos vieram a Abraão com a boa nova de Allah sobre Isaque e, depois de Isaque, sobre o seu filho Jacó, disseram os anjos a Abraão: Vamos aniquilar a gente da povoação do povo de Lot, que é Sodoma; pois os seus habitantes eram injustos consigo mesmos pela sua desobediência a Allah.",
    "backSentences": [
-    "And when the angels came to Ibrahim with the glad tidings from Allah of Ishaq and after Ishaq of his son Yaqub, the angels said to Ibrahim: We are going to destroy the people of the town of the people of Lut, which is Sadum;",
+    "And when the angels came to Ibrahim with the glad tidings from Allah of Ishaq and after Ishaq of his son Jacob, the angels said to Ibrahim: We are going to destroy the people of the town of the people of Lut, which is Sadum;",
     "for its inhabitants were wronging themselves by their disobedience to Allah."
    ],
-   "backTranslation": "And when the angels came to Ibrahim with the glad tidings from Allah of Ishaq and after Ishaq of his son Yaqub, the angels said to Ibrahim: We are going to destroy the people of the town of the people of Lut, which is Sadum; for its inhabitants were wronging themselves by their disobedience to Allah.",
+   "backTranslation": "And when the angels came to Ibrahim with the glad tidings from Allah of Ishaq and after Ishaq of his son Jacob, the angels said to Ibrahim: We are going to destroy the people of the town of the people of Lut, which is Sadum; for its inhabitants were wronging themselves by their disobedience to Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.ibrahim",
@@ -33574,13 +33600,13 @@
    "id": "quran:33:7",
    "ar": "واذكر -أيها النبي- حين أخذنا من النبيين العهد المؤكد بتبليغ الرسالة، وأخذنا الميثاق منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم (وهم أولو العزم من الرسل على المشهور)، وأخذنا منهم عهدًا مؤكدًا بتبليغ الرسالة وأداء الأمانة، وأن يُصَدِّق بعضهم بعضًا.",
    "sentences": [
-    "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso de ti (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), e tomámos deles um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros."
+    "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso de ti (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), (wa-akhadhna minhum) um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros."
    ],
-   "text": "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso de ti (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), e tomámos deles um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros.",
+   "text": "E recorda, ó Profeta, quando tomámos dos profetas o pacto firme de transmitir a mensagem, e tomámos o compromisso de ti (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (e são, segundo a opinião conhecida, os Mensageiros de firme determinação), (wa-akhadhna minhum) um pacto firme de transmitir a mensagem e cumprir a confiança e de se confirmarem uns aos outros.",
    "backSentences": [
-    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), and We took from them a confirmed covenant to convey the message and fulfill the trust and to confirm one another."
+    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) a firm pact to convey the message and fulfill the trust and to confirm one another."
    ],
-   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), and We took from them a confirmed covenant to convey the message and fulfill the trust and to confirm one another.",
+   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) a firm pact to convey the message and fulfill the trust and to confirm one another.",
    "glossaryTerms": [
     "m.nabi",
     "m.rasul"
@@ -33594,6 +33620,10 @@
     {
      "ref": "33:7",
      "ar": "ومن نوح وإبراهيم وموسى وعيسى ابن مريم"
+    },
+    {
+     "ref": "33:7",
+     "ar": "وأخذنا منهم"
     }
    ],
    "mark": "machine",
@@ -45453,18 +45483,22 @@
    "ar": "ومِن حجج الله على خلقه، ودلائله على وحدانيته وكمال قدرته اختلاف الليل والنهار، وتعاقبهما، واختلاف الشمس والقمر وتعاقبهما، كل ذلك تحت تسخيره وقهره. لا تسجدوا للشمس ولا للقمر- فإنهما مدَبَّران مخلوقان- واسجدوا لله الذي خلقهن، إن كنتم حقًّا منقادين لأمره سامعين مطيعين له، تعبدونه وحده لا شريك له.",
    "sentences": [
     "E das provas de Allah contra as Suas criaturas e das Suas evidências da Sua unicidade e da perfeição do Seu poder fazem parte a alternância da noite e do dia e a sua sucessão e a alternância do sol e da lua e a sua sucessão, tudo isso sob a Sua sujeição e o Seu domínio.",
-    "Não vos prostreis ao sol nem à lua, pois são criaturas administradas, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) verdadeiramente submissos à Sua ordem, ouvintes e obedientes a Ele, adorando-O só a Ele, sem associado."
+    "(la tasjudu li-sh-shamsi wa-la li-l-qamari) – pois são criaturas administradas – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) verdadeiramente submissos à Sua ordem, ouvintes e obedientes a Ele, adorando-O só a Ele, sem associado."
    ],
-   "text": "E das provas de Allah contra as Suas criaturas e das Suas evidências da Sua unicidade e da perfeição do Seu poder fazem parte a alternância da noite e do dia e a sua sucessão e a alternância do sol e da lua e a sua sucessão, tudo isso sob a Sua sujeição e o Seu domínio. Não vos prostreis ao sol nem à lua, pois são criaturas administradas, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) verdadeiramente submissos à Sua ordem, ouvintes e obedientes a Ele, adorando-O só a Ele, sem associado.",
+   "text": "E das provas de Allah contra as Suas criaturas e das Suas evidências da Sua unicidade e da perfeição do Seu poder fazem parte a alternância da noite e do dia e a sua sucessão e a alternância do sol e da lua e a sua sucessão, tudo isso sob a Sua sujeição e o Seu domínio. (la tasjudu li-sh-shamsi wa-la li-l-qamari) – pois são criaturas administradas – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) verdadeiramente submissos à Sua ordem, ouvintes e obedientes a Ele, adorando-O só a Ele, sem associado.",
    "backSentences": [
     "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering.",
-    "Do not prostrate to the sun nor to the moon, for they are managed creatures, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner."
+    "(la tasjudu li-sh-shamsi wa-la li-l-qamari) – for they are administered creatures – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner."
    ],
-   "backTranslation": "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering. Do not prostrate to the sun nor to the moon, for they are managed creatures, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner.",
+   "backTranslation": "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering. (la tasjudu li-sh-shamsi wa-la li-l-qamari) – for they are administered creatures – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
+    {
+     "ref": "41:37",
+     "ar": "لا تسجدوا للشمس ولا للقمر"
+    },
     {
      "ref": "41:37",
      "ar": "واسجدوا لله الذي خلقهن، إن كنتم"
@@ -48362,16 +48396,30 @@
    "id": "quran:44:23",
    "ar": "فأَسْر- يا موسى- بعبادي- الذين صَدَّقوك، وآمنوا بك، واتبعوك، دون الذين كذبوك منهم- ليلا إنكم متبعون من فرعون وجنوده فتنجون، ويغرق فرعون وجنوده.",
    "sentences": [
-    "Parte, ó Moisés, com os Meus servos, os que te deram crédito, creram em ti e te seguiram, e não os que dentre eles te desmentiram, de noite; sereis perseguidos pelo Faraó e pelos seus exércitos, sereis salvos, e o Faraó e os seus exércitos serão afogados."
+    "(fa-asri) – ó Moisés – (bi-'ibadi) – os que te deram crédito, creram em ti e te seguiram, e não os que dentre eles te desmentiram – (laylan innakum muttaba'un) – perseguidos pelo Faraó e pelos seus exércitos; sereis salvos, e o Faraó e os seus exércitos serão afogados."
    ],
-   "text": "Parte, ó Moisés, com os Meus servos, os que te deram crédito, creram em ti e te seguiram, e não os que dentre eles te desmentiram, de noite; sereis perseguidos pelo Faraó e pelos seus exércitos, sereis salvos, e o Faraó e os seus exércitos serão afogados.",
+   "text": "(fa-asri) – ó Moisés – (bi-'ibadi) – os que te deram crédito, creram em ti e te seguiram, e não os que dentre eles te desmentiram – (laylan innakum muttaba'un) – perseguidos pelo Faraó e pelos seus exércitos; sereis salvos, e o Faraó e os seus exércitos serão afogados.",
    "backSentences": [
-    "So set out, O Musa, with My servants, those who believed you, believed in you and followed you, not those of them who called you a liar, by night; you will be pursued by Pharaoh and his armies, you will be saved, and Pharaoh and his armies will drown."
+    "(fa-asri) – o Moses – (bi-'ibadi) – those who gave you credit, believed in you and followed you, and not those among them who called you a liar – (laylan innakum muttaba'un) – pursued by Pharaoh and by his armies; you will be saved, and Pharaoh and his armies will be drowned."
    ],
-   "backTranslation": "So set out, O Musa, with My servants, those who believed you, believed in you and followed you, not those of them who called you a liar, by night; you will be pursued by Pharaoh and his armies, you will be saved, and Pharaoh and his armies will drown.",
+   "backTranslation": "(fa-asri) – o Moses – (bi-'ibadi) – those who gave you credit, believed in you and followed you, and not those among them who called you a liar – (laylan innakum muttaba'un) – pursued by Pharaoh and by his armies; you will be saved, and Pharaoh and his armies will be drowned.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "44:23",
+     "ar": "فأَسْر"
+    },
+    {
+     "ref": "44:23",
+     "ar": "بعبادي"
+    },
+    {
+     "ref": "44:23",
+     "ar": "ليلا إنكم متبعون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -59528,13 +59576,13 @@
    "id": "quran:60:7",
    "ar": "عسى الله أن يجعل بينكم- أيها المؤمنون- وبين الذين عاديتموهم من أقاربكم من المشركين محبة بعد البغضاء، وألفة بعد الشحناء بانشراح صدورهم للإسلام، والله قدير على كل شيء، والله غفور لعباده، رحيم بهم.",
    "sentences": [
-    "Talvez Allah ponha entre vós, ó crentes, e aqueles dos vossos parentes idólatras com quem tendes inimizade, afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
+    "(asa llahu an yaj'ala baynakum) – ó crentes – (wa-bayna lladhina) tomastes por inimigos entre os vossos parentes, os idólatras, afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles."
    ],
-   "text": "Talvez Allah ponha entre vós, ó crentes, e aqueles dos vossos parentes idólatras com quem tendes inimizade, afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
+   "text": "(asa llahu an yaj'ala baynakum) – ó crentes – (wa-bayna lladhina) tomastes por inimigos entre os vossos parentes, os idólatras, afeição depois do ódio e harmonia depois do rancor, pela abertura dos seus peitos ao Islam; e Allah tem poder sobre todas as coisas, e Allah é Perdoador para com os Seus servos, Misericordiador para com eles.",
    "backSentences": [
-    "Perhaps Allah will put between you, O believers, and those of your idolater relatives with whom you have been hostile, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them."
+    "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) you took as enemies among your relatives, the idolaters, affection after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them."
    ],
-   "backTranslation": "Perhaps Allah will put between you, O believers, and those of your idolater relatives with whom you have been hostile, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them.",
+   "backTranslation": "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) you took as enemies among your relatives, the idolaters, affection after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiver to His servants, Mercy-Giver to them.",
    "glossaryTerms": [
     "m.allah",
     "m.ghafur",
@@ -59542,6 +59590,16 @@
     "m.muminun",
     "m.mushrikun",
     "m.rahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "60:7",
+     "ar": "عسى الله أن يجعل بينكم"
+    },
+    {
+     "ref": "60:7",
+     "ar": "وبين الذين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -60713,25 +60771,29 @@
    "ar": "الله وحده هو الذي خلق سبع سموات، وخلق سبعًا من الأرَضين، وأنزل الأمر مما أوحاه الله إلى رسله وما يدبِّر به خلقه بين السموات والأرض؛ لتعلموا- أيها الناس- أن الله على كل شيء قدير لا يعجزه شيء، وأن الله قد أحاط بكل شيء علمًا، فلا يخرج شيء عن علمه وقدرته.",
    "sentences": [
     "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra;",
-    "para que saibais, ó gente, (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder."
+    "(li-ta'lamu) – ó gente – (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder."
    ],
-   "text": "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra; para que saibais, ó gente, (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder.",
+   "text": "Somente Allah é Quem criou sete céus, e criou das terras sete, e faz descer a ordem, do que Allah revela aos Seus mensageiros e daquilo com que gere a Sua criação, entre os céus e a terra; (li-ta'lamu) – ó gente – (anna llaha 'ala kulli shay'in qadirun), nada O torna incapaz, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), e nada sai do Seu conhecimento e do Seu poder.",
    "backSentences": [
     "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth;",
-    "so that you know, O people, (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power."
+    "(li-ta'lamu) – o people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power."
    ],
-   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; so that you know, O people, (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power.",
+   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; (li-ta'lamu) – o people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
     {
      "ref": "65:12",
-     "ar": "وأن الله قد أحاط بكل شيء علمًا"
+     "ar": "لتعلموا"
     },
     {
      "ref": "65:12",
      "ar": "أن الله على كل شيء قدير"
+    },
+    {
+     "ref": "65:12",
+     "ar": "وأن الله قد أحاط بكل شيء علمًا"
     }
    ],
    "mark": "machine",
