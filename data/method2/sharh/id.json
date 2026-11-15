@@ -1,0 +1,1360 @@
+{
+ "lang": "id",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Indonesian by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Indonesian has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 405,
+  "rows": 810
+ },
+ "rows": [
+  {
+   "id": "10622:sharh",
+   "hadith": "10622",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف كيفية حج النبي صلى الله عليه وسلم ، وأن حجته كانت في السنة العاشرة للهجرة، وأنه كان قارناً الحج والعمرة وساق معه الهدي، ولم يحرم بمثل ما أحرم به إلا قلة من الصحابة ممن ساقوا الهدي، منهم علي بن أبي طالب رضي الله عنه ، قال الإمام النووي في شرحه على مسلم: \"حديث جابر حديث عظيم مشتمل على جُمل من الفوائد، ونفائس من مهمات القواعد، وهو من أفراد مسلم، لم يروه البخاري في صحيحه، ورواه أبو داود كرواية مسلم، قال القاضي: وقد تكلَّم الناس على ما فيه من الفقه وأكثروا، وصنَّف فيه ابن المنذر جزءًا كبيرًا، وخرَّج من الفقه مائة ونيفًا وخمسين نوعًا، ولو تقصى لزيد على هذا القدر قريب منه\" اهـ",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10622",
+   "sentences": [
+    "Hadis yang mulia ini menjelaskan tata cara haji Nabi ﷺ, bahwa hajinya terjadi pada tahun kesepuluh Hijriah, bahwa beliau berhaji qiran, menggabungkan haji dan umrah, dan membawa hadyu, dan tidak berihram seperti ihram beliau kecuali sedikit dari para sahabat yang membawa hadyu, di antara mereka Ali bin Abi Thalib radhiyallahu 'anhu, Imam an-Nawawi berkata dalam syarahnya atas Shahih Muslim: \"Hadis Jabir adalah hadis yang agung, mencakup berbagai faedah dan kaidah penting yang berharga, dan ia termasuk riwayat tunggal Muslim, al-Bukhari tidak meriwayatkannya dalam Shahih-nya, dan Abu Dawud meriwayatkannya seperti riwayat Muslim, al-Qadhi berkata: orang-orang telah banyak membahas fikih yang terkandung di dalamnya, dan Ibnul Mundzir menulis satu juz besar tentangnya, dan ia mengeluarkan seratus lima puluh lebih macam fikih darinya, dan seandainya ia menelusuri tuntas niscaya ditambahkan hampir sebanyak itu\" selesai"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadis yang mulia ini menjelaskan tata cara haji Nabi ﷺ, bahwa hajinya terjadi pada tahun kesepuluh Hijriah, bahwa beliau berhaji qiran, menggabungkan haji dan umrah, dan membawa hadyu, dan tidak berihram seperti ihram beliau kecuali sedikit dari para sahabat yang membawa hadyu, di antara mereka Ali bin Abi Thalib radhiyallahu 'anhu, Imam an-Nawawi berkata dalam syarahnya atas Shahih Muslim: \"Hadis Jabir adalah hadis yang agung, mencakup berbagai faedah dan kaidah penting yang berharga, dan ia termasuk riwayat tunggal Muslim, al-Bukhari tidak meriwayatkannya dalam Shahih-nya, dan Abu Dawud meriwayatkannya seperti riwayat Muslim, al-Qadhi berkata: orang-orang telah banyak membahas fikih yang terkandung di dalamnya, dan Ibnul Mundzir menulis satu juz besar tentangnya, dan ia mengeluarkan seratus lima puluh lebih macam fikih darinya, dan seandainya ia menelusuri tuntas niscaya ditambahkan hampir sebanyak itu\" selesai",
+   "backSentences": [
+    "This noble hadith explains how the Prophet ﷺ performed Hajj, that his Hajj took place in the tenth year of the Hijrah, that he performed Hajj qirān, combining Hajj and ʿUmrah, and brought the hady, and none assumed ihram like his ihram except a few of the Companions who brought the hady, among them ʿAlī ibn Abī Ṭālib, may Allah be pleased with him, Imam al-Nawawī said in his commentary on Ṣaḥīḥ Muslim: \"The hadith of Jābir is a great hadith, containing various benefits and important precious principles, and it is among the unique narrations of Muslim, al-Bukhārī did not narrate it in his Ṣaḥīḥ, and Abū Dāwūd narrated it like the narration of Muslim, al-Qāḍī said: people have discussed the jurisprudence contained in it a great deal, and Ibn al-Mundhir wrote a large part on it, and he drew out more than a hundred and fifty kinds of jurisprudence from it, and had he investigated exhaustively, nearly as much would have been added\" end"
+   ],
+   "backTranslation": "This noble hadith explains how the Prophet ﷺ performed Hajj, that his Hajj took place in the tenth year of the Hijrah, that he performed Hajj qirān, combining Hajj and ʿUmrah, and brought the hady, and none assumed ihram like his ihram except a few of the Companions who brought the hady, among them ʿAlī ibn Abī Ṭālib, may Allah be pleased with him, Imam al-Nawawī said in his commentary on Ṣaḥīḥ Muslim: \"The hadith of Jābir is a great hadith, containing various benefits and important precious principles, and it is among the unique narrations of Muslim, al-Bukhārī did not narrate it in his Ṣaḥīḥ, and Abū Dāwūd narrated it like the narration of Muslim, al-Qāḍī said: people have discussed the jurisprudence contained in it a great deal, and Ibn al-Mundhir wrote a large part on it, and he drew out more than a hundred and fifty kinds of jurisprudence from it, and had he investigated exhaustively, nearly as much would have been added\" end",
+   "glossaryTerms": [
+    "s.hajj",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.umrah"
+   ],
+   "keptArabic": [],
+   "otherQuotes": [
+    {
+     "ar": "حديث جابر حديث عظيم مشتمل على جُمل من الفوائد، ونفائس من مهمات القواعد، وهو من أفراد مسلم، لم يروه البخاري في صحيحه، ورواه أبو داود كرواية مسلم، قال القاضي: وقد تكلَّم الناس على ما فيه من الفقه وأكثروا، وصنَّف فيه ابن المنذر جزءًا كبيرًا، وخرَّج من الفقه مائة ونيفًا وخمسين نوعًا، ولو تقصى لزيد على هذا القدر قريب منه",
+     "kind": "scholar",
+     "why": "قول الإمام النووي في شرح صحيح مسلم (وفيه نقله عن القاضي عياض)، وهو كلام عالم لا حديث"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة العاشرة للهجرة» هي السنة بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10622:benefits",
+   "hadith": "10622",
+   "field": "benefits",
+   "ar": [
+    "أنَّ الحُليفة هي ميقات أهل المدينة، ومن أتى عليها من غير أهلها.",
+    "استحباب اغتسال الحائض والنفساء للإحرام، فغيرهما يكون أولى بذلك.",
+    "استحباب استثفار الحائض والنفساء في حالة الإحرام، ويقوم مقامها الحفائظ المستعملة الآن.",
+    "صحة إحرام الحائض والنفساء، فإذا طرأ الحيض والنفاس بعد الإحرام، فجواز المضي فيه من باب أولى.",
+    "إذا كان الإحرام وقت فريضة أو بعد نافلة لها سبب، كسنة الوضوء، استحب أن يكون الإحرام بعد تلك الصلاة، وإن لم يكن شيء من ذلك، فلا يصلي لأجل الإحرام صلاة خاصة؛ لأنَّه لا دليل عليه، والعبادات توقيفية، وهذا اختيار شيخ الإسلام ابن تيمية، وهو أولى.",
+    "الإهلال بالتلبية حينما يستقل المحرم مركوبه، وتقدَّم أنَّ النَّبيَّ -صلى الله عليه وسلم- أَهلَّ بالإحرام بالمسجد بعد انصرافه من الصلاة، ولعلَّ جابرًا من الذين لم يسمعوا إهلاله إلاَّ بعد استوائه على ناقته فحدَّث بما سمع ورأى.",
+    "تسمية التلبية توحيدًا لاشتمالها عليه، ففيها أنواع التوحيد الثلاثة، فتوحيد الإلهية في \"لبيك لا شريك لك لبيك\" فهو الاستقامة على عبوديته وحده، وتوحيد الربوبية في إثبات \"أنَّ النعمة لك والملك لا شريك لك\" وتوحيد الأسماء والصفات في إثبات \"الحمد\" المتضمن إثبات صفاته تعالى الكاملة.",
+    "الإشارة إلى إهلاله -صلى الله عليه وسلم- بالتوحيد مخالفة لتلبية المشركين الشركية.",
+    "أنَّ تحيَّة المسجد البدء بالطواف في البيت، فأول شيء بدأ به -صلى الله عليه وسلم- الطواف.",
+    "شرط الطواف البدء من الركن الذي فيه الحجر الأسود.",
+    "استحباب الرمل في الأشواط الثلاث الأُول، والمشي في الأربعة الباقية، والرمل خاص في طواف القدوم.",
+    "استحباب صلاة ركعتي الطواف خلف مقام إبراهيم، وقد تلا عليه الصلاة والسلام قوله تعالى: {مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى} [البقرة: 125[فيكون فعله تفسيرًا للصلاة المذكورة في الآية، وتعيين مقام إبراهيم في هذا الحجر المعروف.",
+    "استحباب استلام الحجر بعد صلاة ركعتي الطواف وقبل السعي، وليس بواجب بإجماع العلماء.",
+    "كل طواف بعده سعي، يسن أن يعود المُحرم إِلى الحجر فليستلمه قبل السعي إن أمكن، بخلاف ما إذا لم يكن بعده سعي، فلا يستلم بعد الركعتين.",
+    "أنَّ السَّعي يكون بعد طواف النسك ولا يتقدمه،  وإن سعى قبل أن يطوف لم يجزئه السعي.",
+    "استحباب الموالاة بين الطواف والسعي.",
+    "البداءة بالسعي من الصفا، فلو بدأ بالمروة لم يعتد بالشوط الأول، والبدء بالصفا هو تفسير لقوله تعالى: {إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ} [البقرة: 158]، فقد بدأ بما قدَّم الله ذكره.",
+    "استحباب رقي الصفا واستقبال القبلة حينما يطلع عليه، وهو سنة، فيوحد الله، ويكبره، ويحمده بما ورد، ولو ترك صعوده فلا شيء عليه.",
+    "الذكر المشروع على الصفا والمروة مناسب للمقام؛ لأنَّه في حجة الوداع التي تجلت فيها قوة الإسلام بعد ضعفه، وظهور الدين بعد خفائه، والجهر بعبادة الله تعالى بعد إسرارها في مكة، والقيام بركنية الحج ذلك العام خالصًا لله تعالى، بعد أن كان الحج لا يؤدى إلاَّ من المشركين وحدهم، فمن يقول يستشعر ويتذكر هذ المعاني.",
+    "الذكر المشروع يكرره على الصفا ثلاث مرات يتخللهن الدعاء؛ لأنَّ هذا المشعر العظيم من مواطن الإجابة.",
+    "بعد الذكر والدعاء يتجه إلى المروة، فما بين الصفا والمروة هو المسعى.",
+    "لا تشترط الطهارة للسعي، بل تسن؛ لأنَّه -صلى الله عليه وسلم- لم يأمر بالطهارة فيه.",
+    "إذا حاذى الحاج العَلَم الأخضر هرول حتى العلم الثاني لأنَّ ما بينهما كان هو بطن الوادي، والهرولة خاصة للرجال، وبعد مجاوزة العَلَم الثاني يمشي حتى يصل المروة.",
+    "يرقى الحاج على المروة ويقول ويفعل عليها مثل ما قاله وفعله على الصفا، من قراءة الآية المذكورة، واستقبال القبلة، والذكر، والدعاء، وبعد تمام السعي يحل من عمرته إن كان متمتعًا، وإن كان يشرع له البقاء في إحرامه بقي محرمًا حتى يتحلل من حجه.",
+    "يقصر الحاج من شعره ويحلَّ بعد الطواف والسعي إن أراد التمتع، ما لم يكن ساق الهدي.",
+    "استحباب التوجه إلى منى للحج يوم التروية، وهو الثامن من ذي الحجة، وصلاة الظهر، والعصر، والمغرب، والعشاء، وفجر يوم التاسع فيها، ثم البقاء فيها حتى تطلع الشمس، واستحبابه إجماع العلماء.",
+    "إذا طلعت الشمس توجه الحاج إِلى نمرة، وأقام فيها حتى تزول الشمس.",
+    "قوله: \"ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة\" هذا الكلام يشعر بأنَّ نمرة في عرفة، وهي ليست بعرفة وإنما \"نمرة\" شعب بين جبلين\"، هما نهاية حد الحرم من الشرق الجنوبي، وبجانبها أنصاب الحرم المنصوبة على طريق المأزمين، وبين عرفات والحرم \"وادي عرنة\" الذي ليس من الحرم وليس من عرفات.",
+    "استحباب البقاء بنمرة إلى ما بعد الزوال، وصلاة الظهر والعصر فيها جمعًا، وهذا الجمع متَّفق على مشروعيته.",
+    "استحباب الخطبة للإمام؛ ليعلم الناس صفة الوقوف، ويذكرهم بعِظم هذا اليوم، ويحثهم على الاجتهاد فيه بالدعاء والذكر.",
+    "بعد الزوال يذهب إلى مسجد نمرة، فيصلي بها مع الإمام الظهر والعصر جمعًا وقصرًا، واستحب جمع التقديم هنا ليتسع وقت الوقوف، ولا يصلي بينهما، ولا بعدهما سنة.",
+    "استقبال القبلة حين الدعاء والذكر، أفضل من استقبال الجبل لمن لم يسهل عليه استقبالها معًا.",
+    "من وقف بعرفة نهارًا فيجب عليه الاستمرار فيها حتى غروب الشمس.",
+    "الدفع من عرفة إلى مزدلفة يكون بعد الغروب، وقبل الصلاة.",
+    "استحباب الدفع بسكينةٍ ووقارٍ وخضوعٍ، وخشوعٍ وتكبيرٍ، وتلبيةٍ، فإن وجد سائق السيارة طريقًا مشى، وإلاَّ انتظر حتى يمشي الذي أمامه، ولا يتجاوز السيارات، بل عليه بالنظام، ومراعاة خُطَّة السير، فهو آمن له، وأسهل لمن معه ولغيرهم من الحجاج.",
+    "لم يعين النبي -صلى الله عليه وسلم- لعرفة دعاءً خاصًا، ولا ذِكْرًا خاصًا، بل يدعو الحاج بما شاء من الأدعية الشرعية، ويكبر، ويهلل، ويذكر الله تعالى حتى تغرب الشمس.",
+    "الإكثار من الاستغفار والتضرع، والخشوع، وإظهار الضعف، والافتقار، ويُلحَّ في الدعاء، فإنَّه موقف عظيم، تسكب فيه العبرات، وتُقال فيه العثرات، وهو أعظم مجامع الدنيا.فإنَّ تلك أسباب نصبها الله مقتضية لحصول الخير، ونزول الرحمة، فإن لم يقدر على البكاء فليتباك.",
+    "استحباب جمع صلاتي المغرب والعشاء بمزدلفة تأخيرًا.",
+    "استحباب البقاء بمزدلفة حتى طلوع الفجر، والصلاة، والبقاء إلى قرب طلوع الشمس.",
+    "البداءة برمي جمرة العقبة يوم النحر، ويكون ذلك بعد طلوع الشمس، ولا يرمي غيرها هذا اليوم",
+    "أن يكون الحصى بقدر الباقلاء أو الفول.",
+    "وجوب النحر على الآفاقي: القارن والمتمتع.",
+    "قوله: \"ثم ركب ... فأفاض إلى البيت\" يعني طاف طواف الإفاضة، وهو ركن لا يتم الحج إلاَّ به، فمن لم يطف لم يحل له أن ينفر حتى يطوف، وأول وقته بعد نصف ليلة النحر لمن وقف قبل ذلك بعرفات، ويسن فعله يوم النحر بعد الرمي، والنحر، والحلق، وإن أخَّره عن أيام منى جاز، بلا نزاع بين العلماء.",
+    "جواز السجع إذا كان غير متكلف: نصر عبده هزم الأحزاب وحده..."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10622",
+   "sentences": [
+    "Dzul Hulaifah adalah miqat penduduk Madinah, dan orang yang melewatinya selain penduduknya.",
+    "Disunahkan mandi untuk ihram bagi wanita haid dan nifas, maka selain mereka lebih utama.",
+    "Disunahkan wanita haid dan nifas melakukan istitsfar dalam keadaan ihram, dan pembalut yang dipakai sekarang menggantikannya.",
+    "Sahnya ihram wanita haid dan nifas, maka jika haid dan nifas datang setelah ihram, melanjutkannya lebih layak dibolehkan.",
+    "Apabila ihram dilakukan pada waktu salat fardu atau setelah salat sunah yang memiliki sebab, seperti sunah wudu, disunahkan ihram setelah salat itu, dan jika tidak ada satu pun dari itu, maka ia tidak salat khusus untuk ihram;",
+    "karena tidak ada dalil atasnya, dan ibadah itu bersifat tauqifi, dan ini pilihan Syaikhul Islam Ibnu Taimiyah, dan itulah yang lebih utama.",
+    "Mengucapkan talbiyah dengan suara keras ketika orang yang berihram telah duduk tegak di atas tunggangannya, dan telah disebutkan bahwa Nabi ﷺ berihram di masjid setelah selesai dari salat, dan mungkin Jabir termasuk orang yang tidak mendengar talbiyah beliau kecuali setelah beliau tegak di atas untanya, maka ia menceritakan apa yang ia dengar dan lihat.",
+    "Penamaan talbiyah sebagai tauhid karena mencakupnya, maka di dalamnya terdapat tiga macam tauhid, tauhid uluhiyah ada pada «لبيك لا شريك لك لبيك» yaitu istikamah dalam peribadatan kepada-Nya semata, dan tauhid rububiyah ada pada penetapan «أنَّ النعمة لك والملك لا شريك لك» dan tauhid asma dan sifat ada pada penetapan «الحمد» yang mengandung penetapan sifat-sifat-Nya Ta'ala yang sempurna.",
+    "Isyarat pada ihlal beliau ﷺ dengan tauhid, bertentangan dengan talbiyah syirik kaum musyrik.",
+    "Tahiyatul masjid di Baitullah adalah memulai dengan tawaf, maka hal pertama yang beliau ﷺ mulai adalah tawaf.",
+    "Syarat tawaf adalah memulai dari sudut yang di dalamnya terdapat Hajar Aswad.",
+    "Disunahkan raml pada tiga putaran pertama, dan berjalan biasa pada empat putaran yang tersisa, dan raml khusus pada tawaf qudum.",
+    "Disunahkan salat dua rakaat tawaf di belakang Maqam Ibrahim, dan beliau ﷺ telah membaca firman Allah Ta'ala: (min maqāmi Ibrāhīma muṣallā) (2:125), maka perbuatan beliau adalah tafsir bagi salat yang disebut dalam ayat itu, dan penentuan Maqam Ibrahim pada batu yang dikenal ini.",
+    "Disunahkan mengusap Hajar setelah salat dua rakaat tawaf dan sebelum sai, dan itu tidak wajib menurut ijmak ulama.",
+    "Setiap tawaf yang setelahnya ada sai, disunahkan orang yang berihram kembali ke Hajar lalu mengusapnya sebelum sai jika memungkinkan, berbeda bila tidak ada sai setelahnya, maka ia tidak mengusap setelah dua rakaat.",
+    "Bahwa sai dilakukan setelah tawaf nusuk dan tidak mendahuluinya, dan jika ia bersai sebelum bertawaf, sainya tidak sah.",
+    "Disunahkan muwalah (berurutan tanpa jeda) antara tawaf dan sai.",
+    "Memulai sai dari Safa, maka jika ia mulai dari Marwah putaran pertama tidak dihitung, dan memulai dari Safa adalah tafsir bagi firman Allah Ta'ala: (inna aṣ-ṣafā wal-marwata min sya'ā'irillāh) (2:158), maka beliau memulai dengan yang Allah dahulukan penyebutannya.",
+    "Disunahkan naik ke Safa dan menghadap kiblat ketika sampai di atasnya, dan itu sunah, maka ia mentauhidkan Allah, mengagungkan-Nya, dan memuji-Nya dengan lafaz yang warid, dan jika ia meninggalkan naiknya maka tidak ada kewajiban atasnya.",
+    "Zikir yang disyariatkan di Safa dan Marwah sesuai dengan kedudukannya;",
+    "karena itu pada haji Wada' yang tampak padanya kekuatan Islam setelah kelemahannya, dan tampaknya agama setelah tersembunyi, dan terang-terangan beribadah kepada Allah Ta'ala setelah disembunyikan di Mekah, dan menunaikan rukun haji pada tahun itu murni untuk Allah Ta'ala, setelah haji sebelumnya tidak ditunaikan kecuali oleh kaum musyrik saja, maka orang yang mengucapkannya meresapi dan mengingat makna-makna ini.",
+    "Zikir yang disyariatkan itu diulang di Safa tiga kali diselingi doa;",
+    "karena tempat yang agung ini termasuk tempat dikabulkannya doa.",
+    "Setelah zikir dan doa ia menuju Marwah, dan antara Safa dan Marwah adalah tempat sai.",
+    "Tidak disyaratkan bersuci untuk sai, tetapi disunahkan;",
+    "karena beliau ﷺ tidak memerintahkan bersuci dalam sai.",
+    "Apabila jemaah haji sejajar dengan tanda hijau ia berlari-lari kecil sampai tanda kedua karena di antara keduanya dahulu adalah dasar lembah, dan berlari-lari kecil khusus bagi laki-laki, dan setelah melewati tanda kedua ia berjalan hingga sampai ke Marwah.",
+    "Jemaah haji naik ke Marwah dan mengucapkan serta melakukan di atasnya seperti yang ia ucapkan dan lakukan di Safa, yaitu membaca ayat yang disebutkan, menghadap kiblat, zikir, dan doa, dan setelah selesai sai ia bertahalul dari umrahnya jika ia melakukan tamattu', dan jika disyariatkan baginya tetap dalam ihramnya maka ia tetap berihram sampai bertahalul dari hajinya.",
+    "Jemaah haji memotong rambutnya dan bertahalul setelah tawaf dan sai jika ia ingin tamattu', selama tidak membawa hadyu.",
+    "Disunahkan berangkat ke Mina untuk berhaji pada hari Tarwiyah, yaitu hari kedelapan Dzulhijah, dan salat Zuhur, Asar, Magrib, Isya, dan Subuh hari kesembilan di sana, kemudian tinggal di sana sampai matahari terbit, dan kesunahannya adalah ijmak ulama.",
+    "Apabila matahari terbit, jemaah haji berangkat ke Namirah, dan tinggal di sana sampai matahari tergelincir.",
+    "Ucapannya: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» perkataan ini memberi kesan bahwa Namirah berada di Arafah, padahal ia bukan di Arafah, tetapi \"Namirah\" adalah lembah di antara dua gunung, keduanya adalah ujung batas Tanah Haram dari arah tenggara, dan di sampingnya terdapat tanda-tanda batas Tanah Haram yang dipancang di jalan al-Ma'zamain, dan antara Arafah dan Tanah Haram terdapat \"Lembah Uranah\" yang bukan bagian dari Tanah Haram dan bukan dari Arafah.",
+    "Disunahkan tinggal di Namirah sampai setelah tergelincir matahari, dan salat Zuhur dan Asar di sana dengan jamak, dan jamak ini disepakati disyariatkan.",
+    "Disunahkan khotbah bagi imam;",
+    "agar orang-orang mengetahui tata cara wukuf, dan agar ia mengingatkan mereka akan agungnya hari ini, dan mendorong mereka bersungguh-sungguh di dalamnya dengan doa dan zikir.",
+    "Setelah tergelincir ia pergi ke Masjid Namirah, lalu salat di sana bersama imam Zuhur dan Asar secara jamak dan qasar, dan jamak taqdim di sini disunahkan agar waktu wukuf luas, dan ia tidak salat sunah di antara keduanya maupun setelah keduanya.",
+    "Menghadap kiblat ketika berdoa dan berzikir lebih utama daripada menghadap gunung bagi orang yang sulit menghadap keduanya sekaligus.",
+    "Orang yang wukuf di Arafah pada siang hari wajib terus berada di sana sampai matahari terbenam.",
+    "Bertolak dari Arafah ke Muzdalifah dilakukan setelah terbenam matahari dan sebelum salat.",
+    "Disunahkan bertolak dengan tenang dan berwibawa, tunduk dan khusyuk, bertakbir dan bertalbiyah, maka jika pengemudi kendaraan mendapati jalan ia berjalan, jika tidak ia menunggu sampai yang di depannya berjalan, dan tidak menyalip kendaraan-kendaraan, bahkan wajib baginya menaati aturan dan memperhatikan rencana perjalanan, karena itu lebih aman baginya, dan lebih mudah bagi orang yang bersamanya dan bagi jemaah lainnya.",
+    "Nabi ﷺ tidak menentukan doa khusus maupun zikir khusus untuk Arafah, tetapi jemaah haji berdoa dengan doa-doa syar'i yang ia kehendaki, dan bertakbir, bertahlil, dan berzikir kepada Allah Ta'ala sampai matahari terbenam.",
+    "Memperbanyak istigfar, merendahkan diri, khusyuk, menampakkan kelemahan dan kebutuhan, dan bersungguh-sungguh dalam doa, karena itu adalah tempat wukuf yang agung, tempat air mata dicurahkan dan kesalahan dimaafkan, dan ia adalah perkumpulan terbesar di dunia. Sebab itu semua adalah sebab-sebab yang Allah tetapkan yang mengharuskan datangnya kebaikan dan turunnya rahmat, maka jika ia tidak mampu menangis hendaklah ia berpura-pura menangis.",
+    "Disunahkan menjamak salat Magrib dan Isya di Muzdalifah dengan jamak takhir.",
+    "Disunahkan tinggal di Muzdalifah sampai terbit fajar, dan salat, dan tinggal hingga mendekati terbitnya matahari.",
+    "Memulai dengan melempar Jumrah Aqabah pada hari Nahr, dan itu dilakukan setelah matahari terbit, dan ia tidak melempar jumrah lain pada hari ini.",
+    "Hendaknya kerikil sebesar kacang bakla atau kacang fava.",
+    "Wajibnya menyembelih atas orang luar Mekah: yang berqiran dan yang bertamattu'.",
+    "Ucapannya: \"«ثم ركب» ...",
+    "«فأفاض إلى البيت» maksudnya ia melakukan tawaf ifadhah, dan ia adalah rukun yang haji tidak sempurna tanpanya, maka siapa yang belum bertawaf tidak halal baginya berangkat meninggalkan Mekah sampai ia bertawaf, dan awal waktunya setelah tengah malam malam Nahr bagi orang yang telah wukuf di Arafah sebelumnya, dan disunahkan melakukannya pada hari Nahr setelah melempar, menyembelih, dan bercukur, dan jika ia menundanya melewati hari-hari Mina maka boleh, tanpa perselisihan di antara ulama.",
+    "Bolehnya sajak jika tidak dibuat-buat: Dia menolong hamba-Nya, Dia mengalahkan pasukan sekutu seorang diri..."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49
+   ],
+   "text": [
+    "Dzul Hulaifah adalah miqat penduduk Madinah, dan orang yang melewatinya selain penduduknya.",
+    "Disunahkan mandi untuk ihram bagi wanita haid dan nifas, maka selain mereka lebih utama.",
+    "Disunahkan wanita haid dan nifas melakukan istitsfar dalam keadaan ihram, dan pembalut yang dipakai sekarang menggantikannya.",
+    "Sahnya ihram wanita haid dan nifas, maka jika haid dan nifas datang setelah ihram, melanjutkannya lebih layak dibolehkan.",
+    "Apabila ihram dilakukan pada waktu salat fardu atau setelah salat sunah yang memiliki sebab, seperti sunah wudu, disunahkan ihram setelah salat itu, dan jika tidak ada satu pun dari itu, maka ia tidak salat khusus untuk ihram; karena tidak ada dalil atasnya, dan ibadah itu bersifat tauqifi, dan ini pilihan Syaikhul Islam Ibnu Taimiyah, dan itulah yang lebih utama.",
+    "Mengucapkan talbiyah dengan suara keras ketika orang yang berihram telah duduk tegak di atas tunggangannya, dan telah disebutkan bahwa Nabi ﷺ berihram di masjid setelah selesai dari salat, dan mungkin Jabir termasuk orang yang tidak mendengar talbiyah beliau kecuali setelah beliau tegak di atas untanya, maka ia menceritakan apa yang ia dengar dan lihat.",
+    "Penamaan talbiyah sebagai tauhid karena mencakupnya, maka di dalamnya terdapat tiga macam tauhid, tauhid uluhiyah ada pada «لبيك لا شريك لك لبيك» yaitu istikamah dalam peribadatan kepada-Nya semata, dan tauhid rububiyah ada pada penetapan «أنَّ النعمة لك والملك لا شريك لك» dan tauhid asma dan sifat ada pada penetapan «الحمد» yang mengandung penetapan sifat-sifat-Nya Ta'ala yang sempurna.",
+    "Isyarat pada ihlal beliau ﷺ dengan tauhid, bertentangan dengan talbiyah syirik kaum musyrik.",
+    "Tahiyatul masjid di Baitullah adalah memulai dengan tawaf, maka hal pertama yang beliau ﷺ mulai adalah tawaf.",
+    "Syarat tawaf adalah memulai dari sudut yang di dalamnya terdapat Hajar Aswad.",
+    "Disunahkan raml pada tiga putaran pertama, dan berjalan biasa pada empat putaran yang tersisa, dan raml khusus pada tawaf qudum.",
+    "Disunahkan salat dua rakaat tawaf di belakang Maqam Ibrahim, dan beliau ﷺ telah membaca firman Allah Ta'ala: (min maqāmi Ibrāhīma muṣallā) (2:125), maka perbuatan beliau adalah tafsir bagi salat yang disebut dalam ayat itu, dan penentuan Maqam Ibrahim pada batu yang dikenal ini.",
+    "Disunahkan mengusap Hajar setelah salat dua rakaat tawaf dan sebelum sai, dan itu tidak wajib menurut ijmak ulama.",
+    "Setiap tawaf yang setelahnya ada sai, disunahkan orang yang berihram kembali ke Hajar lalu mengusapnya sebelum sai jika memungkinkan, berbeda bila tidak ada sai setelahnya, maka ia tidak mengusap setelah dua rakaat.",
+    "Bahwa sai dilakukan setelah tawaf nusuk dan tidak mendahuluinya, dan jika ia bersai sebelum bertawaf, sainya tidak sah.",
+    "Disunahkan muwalah (berurutan tanpa jeda) antara tawaf dan sai.",
+    "Memulai sai dari Safa, maka jika ia mulai dari Marwah putaran pertama tidak dihitung, dan memulai dari Safa adalah tafsir bagi firman Allah Ta'ala: (inna aṣ-ṣafā wal-marwata min sya'ā'irillāh) (2:158), maka beliau memulai dengan yang Allah dahulukan penyebutannya.",
+    "Disunahkan naik ke Safa dan menghadap kiblat ketika sampai di atasnya, dan itu sunah, maka ia mentauhidkan Allah, mengagungkan-Nya, dan memuji-Nya dengan lafaz yang warid, dan jika ia meninggalkan naiknya maka tidak ada kewajiban atasnya.",
+    "Zikir yang disyariatkan di Safa dan Marwah sesuai dengan kedudukannya; karena itu pada haji Wada' yang tampak padanya kekuatan Islam setelah kelemahannya, dan tampaknya agama setelah tersembunyi, dan terang-terangan beribadah kepada Allah Ta'ala setelah disembunyikan di Mekah, dan menunaikan rukun haji pada tahun itu murni untuk Allah Ta'ala, setelah haji sebelumnya tidak ditunaikan kecuali oleh kaum musyrik saja, maka orang yang mengucapkannya meresapi dan mengingat makna-makna ini.",
+    "Zikir yang disyariatkan itu diulang di Safa tiga kali diselingi doa; karena tempat yang agung ini termasuk tempat dikabulkannya doa.",
+    "Setelah zikir dan doa ia menuju Marwah, dan antara Safa dan Marwah adalah tempat sai.",
+    "Tidak disyaratkan bersuci untuk sai, tetapi disunahkan; karena beliau ﷺ tidak memerintahkan bersuci dalam sai.",
+    "Apabila jemaah haji sejajar dengan tanda hijau ia berlari-lari kecil sampai tanda kedua karena di antara keduanya dahulu adalah dasar lembah, dan berlari-lari kecil khusus bagi laki-laki, dan setelah melewati tanda kedua ia berjalan hingga sampai ke Marwah.",
+    "Jemaah haji naik ke Marwah dan mengucapkan serta melakukan di atasnya seperti yang ia ucapkan dan lakukan di Safa, yaitu membaca ayat yang disebutkan, menghadap kiblat, zikir, dan doa, dan setelah selesai sai ia bertahalul dari umrahnya jika ia melakukan tamattu', dan jika disyariatkan baginya tetap dalam ihramnya maka ia tetap berihram sampai bertahalul dari hajinya.",
+    "Jemaah haji memotong rambutnya dan bertahalul setelah tawaf dan sai jika ia ingin tamattu', selama tidak membawa hadyu.",
+    "Disunahkan berangkat ke Mina untuk berhaji pada hari Tarwiyah, yaitu hari kedelapan Dzulhijah, dan salat Zuhur, Asar, Magrib, Isya, dan Subuh hari kesembilan di sana, kemudian tinggal di sana sampai matahari terbit, dan kesunahannya adalah ijmak ulama.",
+    "Apabila matahari terbit, jemaah haji berangkat ke Namirah, dan tinggal di sana sampai matahari tergelincir.",
+    "Ucapannya: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» perkataan ini memberi kesan bahwa Namirah berada di Arafah, padahal ia bukan di Arafah, tetapi \"Namirah\" adalah lembah di antara dua gunung, keduanya adalah ujung batas Tanah Haram dari arah tenggara, dan di sampingnya terdapat tanda-tanda batas Tanah Haram yang dipancang di jalan al-Ma'zamain, dan antara Arafah dan Tanah Haram terdapat \"Lembah Uranah\" yang bukan bagian dari Tanah Haram dan bukan dari Arafah.",
+    "Disunahkan tinggal di Namirah sampai setelah tergelincir matahari, dan salat Zuhur dan Asar di sana dengan jamak, dan jamak ini disepakati disyariatkan.",
+    "Disunahkan khotbah bagi imam; agar orang-orang mengetahui tata cara wukuf, dan agar ia mengingatkan mereka akan agungnya hari ini, dan mendorong mereka bersungguh-sungguh di dalamnya dengan doa dan zikir.",
+    "Setelah tergelincir ia pergi ke Masjid Namirah, lalu salat di sana bersama imam Zuhur dan Asar secara jamak dan qasar, dan jamak taqdim di sini disunahkan agar waktu wukuf luas, dan ia tidak salat sunah di antara keduanya maupun setelah keduanya.",
+    "Menghadap kiblat ketika berdoa dan berzikir lebih utama daripada menghadap gunung bagi orang yang sulit menghadap keduanya sekaligus.",
+    "Orang yang wukuf di Arafah pada siang hari wajib terus berada di sana sampai matahari terbenam.",
+    "Bertolak dari Arafah ke Muzdalifah dilakukan setelah terbenam matahari dan sebelum salat.",
+    "Disunahkan bertolak dengan tenang dan berwibawa, tunduk dan khusyuk, bertakbir dan bertalbiyah, maka jika pengemudi kendaraan mendapati jalan ia berjalan, jika tidak ia menunggu sampai yang di depannya berjalan, dan tidak menyalip kendaraan-kendaraan, bahkan wajib baginya menaati aturan dan memperhatikan rencana perjalanan, karena itu lebih aman baginya, dan lebih mudah bagi orang yang bersamanya dan bagi jemaah lainnya.",
+    "Nabi ﷺ tidak menentukan doa khusus maupun zikir khusus untuk Arafah, tetapi jemaah haji berdoa dengan doa-doa syar'i yang ia kehendaki, dan bertakbir, bertahlil, dan berzikir kepada Allah Ta'ala sampai matahari terbenam.",
+    "Memperbanyak istigfar, merendahkan diri, khusyuk, menampakkan kelemahan dan kebutuhan, dan bersungguh-sungguh dalam doa, karena itu adalah tempat wukuf yang agung, tempat air mata dicurahkan dan kesalahan dimaafkan, dan ia adalah perkumpulan terbesar di dunia. Sebab itu semua adalah sebab-sebab yang Allah tetapkan yang mengharuskan datangnya kebaikan dan turunnya rahmat, maka jika ia tidak mampu menangis hendaklah ia berpura-pura menangis.",
+    "Disunahkan menjamak salat Magrib dan Isya di Muzdalifah dengan jamak takhir.",
+    "Disunahkan tinggal di Muzdalifah sampai terbit fajar, dan salat, dan tinggal hingga mendekati terbitnya matahari.",
+    "Memulai dengan melempar Jumrah Aqabah pada hari Nahr, dan itu dilakukan setelah matahari terbit, dan ia tidak melempar jumrah lain pada hari ini.",
+    "Hendaknya kerikil sebesar kacang bakla atau kacang fava.",
+    "Wajibnya menyembelih atas orang luar Mekah: yang berqiran dan yang bertamattu'.",
+    "Ucapannya: \"«ثم ركب» ... «فأفاض إلى البيت» maksudnya ia melakukan tawaf ifadhah, dan ia adalah rukun yang haji tidak sempurna tanpanya, maka siapa yang belum bertawaf tidak halal baginya berangkat meninggalkan Mekah sampai ia bertawaf, dan awal waktunya setelah tengah malam malam Nahr bagi orang yang telah wukuf di Arafah sebelumnya, dan disunahkan melakukannya pada hari Nahr setelah melempar, menyembelih, dan bercukur, dan jika ia menundanya melewati hari-hari Mina maka boleh, tanpa perselisihan di antara ulama.",
+    "Bolehnya sajak jika tidak dibuat-buat: Dia menolong hamba-Nya, Dia mengalahkan pasukan sekutu seorang diri..."
+   ],
+   "backSentences": [
+    "Dhū al-Ḥulayfah is the mīqāt of the people of Medina, and of those who pass by it other than its people.",
+    "Bathing for ihram is recommended for the menstruating woman and the woman in postnatal bleeding, so for others it is more fitting.",
+    "It is recommended for the menstruating woman and the woman in postnatal bleeding to do istithfār in the state of ihram, and the pads used nowadays take its place.",
+    "The validity of the ihram of the menstruating woman and the woman in postnatal bleeding, so if menses and postnatal bleeding come after ihram, continuing in it is more fitting to be permitted.",
+    "If ihram is at the time of an obligatory prayer or after a voluntary prayer that has a cause, such as the sunnah of wudu, ihram is recommended after that prayer, and if there is none of that, he does not pray a special prayer for ihram;",
+    "because there is no evidence for it, and acts of worship are tawqīfī, and this is the choice of Shaykh al-Islām Ibn Taymiyyah, and it is the more fitting.",
+    "Raising the voice with the talbiyah when the one in ihram has sat upright on his mount, and it has been mentioned that the Prophet ﷺ entered ihram in the mosque after finishing the prayer, and perhaps Jābir is among those who did not hear his talbiyah except after he was upright on his camel, so he narrated what he heard and saw.",
+    "Naming the talbiyah tawḥīd is because it contains it, so in it are three kinds of tawḥīd, the tawḥīd of divinity is in «لبيك لا شريك لك لبيك» which is steadfastness in worshipping Him alone, and the tawḥīd of lordship is in the affirmation of «أنَّ النعمة لك والملك لا شريك لك» and the tawḥīd of names and attributes is in the affirmation of «الحمد» which includes the affirmation of His perfect attributes, the Exalted.",
+    "A pointer to his ﷺ ihlāl with tawḥīd, contrary to the polytheistic talbiyah of the polytheists.",
+    "The greeting of the mosque at the House of Allah is to begin with tawāf, so the first thing he ﷺ began with was tawāf.",
+    "The condition of tawāf is to begin from the corner in which the Black Stone is.",
+    "Ramal is recommended in the first three circuits, and ordinary walking in the remaining four, and ramal is specific to the tawāf of arrival.",
+    "It is recommended to pray the two rakʿahs of tawāf behind the Station of Ibrāhīm, and he ﷺ recited the words of Allah the Exalted: (min maqāmi Ibrāhīma muṣallā) (2:125), so his action is an explanation of the prayer mentioned in the verse, and the identification of the Station of Ibrāhīm with this well-known stone.",
+    "Touching the Stone is recommended after the two rakʿahs of tawāf and before saʿy, and it is not obligatory by the consensus of the scholars.",
+    "For every tawāf after which there is saʿy, it is recommended that the one in ihram return to the Stone and touch it before saʿy if possible, unlike when there is no saʿy after it, then he does not touch it after the two rakʿahs.",
+    "That saʿy is performed after the tawāf of the rite and does not precede it, and if he performs saʿy before performing tawāf, his saʿy is not valid.",
+    "Muwālāh (succession without a gap) between tawāf and saʿy is recommended.",
+    "Beginning saʿy from al-Ṣafā, so if he begins from al-Marwah the first circuit is not counted, and beginning from al-Ṣafā is an explanation of the words of Allah the Exalted: (inna aṣ-ṣafā wal-marwata min sya'ā'irillāh) (2:158), so he began with what Allah put first in mention.",
+    "It is recommended to climb al-Ṣafā and face the qiblah when he reaches the top of it, and it is sunnah, so he declares the oneness of Allah, magnifies Him, and praises Him with the transmitted wording, and if he leaves the climbing nothing is required of him.",
+    "The dhikr prescribed at al-Ṣafā and al-Marwah suits its status;",
+    "because it was in the Farewell Hajj in which the strength of Islam appeared after its weakness, and the religion appeared after being hidden, and worship of Allah the Exalted openly after being concealed in Mecca, and performing the pillar of Hajj that year purely for Allah the Exalted, after Hajj had not been performed except by the polytheists alone, so the one who says it feels and remembers these meanings.",
+    "The prescribed dhikr is repeated at al-Ṣafā three times with supplication in between;",
+    "because this great place is among the places where supplication is answered.",
+    "After dhikr and supplication he heads for al-Marwah, and between al-Ṣafā and al-Marwah is the place of saʿy.",
+    "Purity is not a condition for saʿy, but it is recommended;",
+    "because he ﷺ did not command purity in saʿy.",
+    "When the pilgrim is level with the green marker he jogs until the second marker because between them was the bed of the valley, and jogging is specific to men, and after passing the second marker he walks until he reaches al-Marwah.",
+    "The pilgrim climbs al-Marwah and says and does on it what he said and did at al-Ṣafā, namely reciting the mentioned verse, facing the qiblah, dhikr and supplication, and after completing saʿy he comes out of ihram from his ʿumrah if he is performing tamattuʿ, and if it is prescribed for him to stay in his ihram he remains in ihram until he comes out of it from his Hajj.",
+    "The pilgrim shortens his hair and comes out of ihram after tawāf and saʿy if he wants tamattuʿ, as long as he has not brought the hady.",
+    "It is recommended to head to Minā for Hajj on the day of Tarwiyah, which is the eighth of Dhū al-Ḥijjah, and to pray Ẓuhr, ʿAṣr, Maghrib, ʿIshā' and the Fajr of the ninth there, then to stay there until the sun rises, and its being recommended is by the consensus of the scholars.",
+    "When the sun rises the pilgrim heads to Namirah, and stays there until the sun passes the zenith.",
+    "His words: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» this statement gives the impression that Namirah is in ʿArafah, whereas it is not in ʿArafah, but \"Namirah\" is a valley between two mountains, the two being the end of the limit of the Sanctuary from the south-east, and beside it are the markers of the Sanctuary set up on the road of al-Maʾzamayn, and between ʿArafah and the Sanctuary is \"Wādī ʿUranah\" which is not part of the Sanctuary and not of ʿArafah.",
+    "It is recommended to stay at Namirah until after the sun passes the zenith, and to pray Ẓuhr and ʿAṣr there combined, and this combining is agreed to be prescribed.",
+    "A khuṭbah is recommended for the imam;",
+    "so that people know the manner of standing, and so that he reminds them of the greatness of this day, and urges them to strive in it with supplication and dhikr.",
+    "After the zenith he goes to the mosque of Namirah and prays there with the imam Ẓuhr and ʿAṣr combined and shortened, and combining at the earlier time is recommended here so that the time of standing is wide, and he does not pray a sunnah between them or after them.",
+    "Facing the qiblah while supplicating and engaging in dhikr is better than facing the mountain for one who finds it difficult to face both together.",
+    "One who stands at ʿArafah by day must remain there until sunset.",
+    "Departure from ʿArafah to Muzdalifah takes place after sunset and before the prayer.",
+    "It is recommended to depart with calm and dignity, humility and reverence, takbīr and talbiyah, so if the driver of the vehicle finds a way he moves, if not he waits until the one in front moves, and does not overtake the vehicles, rather it is obligatory for him to observe order and pay attention to the travel plan, because that is safer for him, and easier for those with him and for the other pilgrims.",
+    "The Prophet ﷺ did not specify a particular supplication or a particular dhikr for ʿArafah, but the pilgrim supplicates with whichever lawful supplications he wishes, and says takbīr, tahlīl, and remembers Allah the Exalted until the sun sets.",
+    "Increasing seeking of forgiveness, humbling oneself, reverence, showing weakness and need, and persisting in supplication, for it is a great standing place, where tears are shed and slips are forgiven, and it is the greatest gathering of this world. For all of that are causes that Allah has set up requiring the arrival of good and the descent of mercy, so if he is unable to weep let him pretend to weep.",
+    "It is recommended to combine the Maghrib and ʿIshā' prayers at Muzdalifah delayed.",
+    "It is recommended to stay at Muzdalifah until the dawn rises, and to pray, and to stay until close to sunrise.",
+    "Beginning with the stoning of Jamrat al-ʿAqabah on the day of Naḥr, and that is after sunrise, and he does not stone any other jamrah on this day.",
+    "That the pebbles be the size of a broad bean or fava bean.",
+    "The obligation of sacrifice on the one from outside Mecca: the one performing qirān and the one performing tamattuʿ.",
+    "His words: \"«ثم ركب» ...",
+    "«فأفاض إلى البيت» means he performed the tawāf of ifāḍah, and it is a pillar without which Hajj is not complete, so whoever has not performed tawāf is not permitted to depart from Mecca until he performs tawāf, and its first time is after the middle of the night of Naḥr for one who stood at ʿArafah before that, and it is recommended to do it on the day of Naḥr after stoning, sacrificing and shaving, and if he delays it beyond the days of Minā it is permitted, without dispute among the scholars.",
+    "The permissibility of rhymed prose if it is not forced: He helped His servant, He defeated the confederates alone..."
+   ],
+   "backTranslation": "Dhū al-Ḥulayfah is the mīqāt of the people of Medina, and of those who pass by it other than its people. Bathing for ihram is recommended for the menstruating woman and the woman in postnatal bleeding, so for others it is more fitting. It is recommended for the menstruating woman and the woman in postnatal bleeding to do istithfār in the state of ihram, and the pads used nowadays take its place. The validity of the ihram of the menstruating woman and the woman in postnatal bleeding, so if menses and postnatal bleeding come after ihram, continuing in it is more fitting to be permitted. If ihram is at the time of an obligatory prayer or after a voluntary prayer that has a cause, such as the sunnah of wudu, ihram is recommended after that prayer, and if there is none of that, he does not pray a special prayer for ihram; because there is no evidence for it, and acts of worship are tawqīfī, and this is the choice of Shaykh al-Islām Ibn Taymiyyah, and it is the more fitting. Raising the voice with the talbiyah when the one in ihram has sat upright on his mount, and it has been mentioned that the Prophet ﷺ entered ihram in the mosque after finishing the prayer, and perhaps Jābir is among those who did not hear his talbiyah except after he was upright on his camel, so he narrated what he heard and saw. Naming the talbiyah tawḥīd is because it contains it, so in it are three kinds of tawḥīd, the tawḥīd of divinity is in «لبيك لا شريك لك لبيك» which is steadfastness in worshipping Him alone, and the tawḥīd of lordship is in the affirmation of «أنَّ النعمة لك والملك لا شريك لك» and the tawḥīd of names and attributes is in the affirmation of «الحمد» which includes the affirmation of His perfect attributes, the Exalted. A pointer to his ﷺ ihlāl with tawḥīd, contrary to the polytheistic talbiyah of the polytheists. The greeting of the mosque at the House of Allah is to begin with tawāf, so the first thing he ﷺ began with was tawāf. The condition of tawāf is to begin from the corner in which the Black Stone is. Ramal is recommended in the first three circuits, and ordinary walking in the remaining four, and ramal is specific to the tawāf of arrival. It is recommended to pray the two rakʿahs of tawāf behind the Station of Ibrāhīm, and he ﷺ recited the words of Allah the Exalted: (min maqāmi Ibrāhīma muṣallā) (2:125), so his action is an explanation of the prayer mentioned in the verse, and the identification of the Station of Ibrāhīm with this well-known stone. Touching the Stone is recommended after the two rakʿahs of tawāf and before saʿy, and it is not obligatory by the consensus of the scholars. For every tawāf after which there is saʿy, it is recommended that the one in ihram return to the Stone and touch it before saʿy if possible, unlike when there is no saʿy after it, then he does not touch it after the two rakʿahs. That saʿy is performed after the tawāf of the rite and does not precede it, and if he performs saʿy before performing tawāf, his saʿy is not valid. Muwālāh (succession without a gap) between tawāf and saʿy is recommended. Beginning saʿy from al-Ṣafā, so if he begins from al-Marwah the first circuit is not counted, and beginning from al-Ṣafā is an explanation of the words of Allah the Exalted: (inna aṣ-ṣafā wal-marwata min sya'ā'irillāh) (2:158), so he began with what Allah put first in mention. It is recommended to climb al-Ṣafā and face the qiblah when he reaches the top of it, and it is sunnah, so he declares the oneness of Allah, magnifies Him, and praises Him with the transmitted wording, and if he leaves the climbing nothing is required of him. The dhikr prescribed at al-Ṣafā and al-Marwah suits its status; because it was in the Farewell Hajj in which the strength of Islam appeared after its weakness, and the religion appeared after being hidden, and worship of Allah the Exalted openly after being concealed in Mecca, and performing the pillar of Hajj that year purely for Allah the Exalted, after Hajj had not been performed except by the polytheists alone, so the one who says it feels and remembers these meanings. The prescribed dhikr is repeated at al-Ṣafā three times with supplication in between; because this great place is among the places where supplication is answered. After dhikr and supplication he heads for al-Marwah, and between al-Ṣafā and al-Marwah is the place of saʿy. Purity is not a condition for saʿy, but it is recommended; because he ﷺ did not command purity in saʿy. When the pilgrim is level with the green marker he jogs until the second marker because between them was the bed of the valley, and jogging is specific to men, and after passing the second marker he walks until he reaches al-Marwah. The pilgrim climbs al-Marwah and says and does on it what he said and did at al-Ṣafā, namely reciting the mentioned verse, facing the qiblah, dhikr and supplication, and after completing saʿy he comes out of ihram from his ʿumrah if he is performing tamattuʿ, and if it is prescribed for him to stay in his ihram he remains in ihram until he comes out of it from his Hajj. The pilgrim shortens his hair and comes out of ihram after tawāf and saʿy if he wants tamattuʿ, as long as he has not brought the hady. It is recommended to head to Minā for Hajj on the day of Tarwiyah, which is the eighth of Dhū al-Ḥijjah, and to pray Ẓuhr, ʿAṣr, Maghrib, ʿIshā' and the Fajr of the ninth there, then to stay there until the sun rises, and its being recommended is by the consensus of the scholars. When the sun rises the pilgrim heads to Namirah, and stays there until the sun passes the zenith. His words: «ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة» this statement gives the impression that Namirah is in ʿArafah, whereas it is not in ʿArafah, but \"Namirah\" is a valley between two mountains, the two being the end of the limit of the Sanctuary from the south-east, and beside it are the markers of the Sanctuary set up on the road of al-Maʾzamayn, and between ʿArafah and the Sanctuary is \"Wādī ʿUranah\" which is not part of the Sanctuary and not of ʿArafah. It is recommended to stay at Namirah until after the sun passes the zenith, and to pray Ẓuhr and ʿAṣr there combined, and this combining is agreed to be prescribed. A khuṭbah is recommended for the imam; so that people know the manner of standing, and so that he reminds them of the greatness of this day, and urges them to strive in it with supplication and dhikr. After the zenith he goes to the mosque of Namirah and prays there with the imam Ẓuhr and ʿAṣr combined and shortened, and combining at the earlier time is recommended here so that the time of standing is wide, and he does not pray a sunnah between them or after them. Facing the qiblah while supplicating and engaging in dhikr is better than facing the mountain for one who finds it difficult to face both together. One who stands at ʿArafah by day must remain there until sunset. Departure from ʿArafah to Muzdalifah takes place after sunset and before the prayer. It is recommended to depart with calm and dignity, humility and reverence, takbīr and talbiyah, so if the driver of the vehicle finds a way he moves, if not he waits until the one in front moves, and does not overtake the vehicles, rather it is obligatory for him to observe order and pay attention to the travel plan, because that is safer for him, and easier for those with him and for the other pilgrims. The Prophet ﷺ did not specify a particular supplication or a particular dhikr for ʿArafah, but the pilgrim supplicates with whichever lawful supplications he wishes, and says takbīr, tahlīl, and remembers Allah the Exalted until the sun sets. Increasing seeking of forgiveness, humbling oneself, reverence, showing weakness and need, and persisting in supplication, for it is a great standing place, where tears are shed and slips are forgiven, and it is the greatest gathering of this world. For all of that are causes that Allah has set up requiring the arrival of good and the descent of mercy, so if he is unable to weep let him pretend to weep. It is recommended to combine the Maghrib and ʿIshā' prayers at Muzdalifah delayed. It is recommended to stay at Muzdalifah until the dawn rises, and to pray, and to stay until close to sunrise. Beginning with the stoning of Jamrat al-ʿAqabah on the day of Naḥr, and that is after sunrise, and he does not stone any other jamrah on this day. That the pebbles be the size of a broad bean or fava bean. The obligation of sacrifice on the one from outside Mecca: the one performing qirān and the one performing tamattuʿ. His words: \"«ثم ركب» ... «فأفاض إلى البيت» means he performed the tawāf of ifāḍah, and it is a pillar without which Hajj is not complete, so whoever has not performed tawāf is not permitted to depart from Mecca until he performs tawāf, and its first time is after the middle of the night of Naḥr for one who stood at ʿArafah before that, and it is recommended to do it on the day of Naḥr after stoning, sacrificing and shaving, and if he delays it beyond the days of Minā it is permitted, without dispute among the scholars. The permissibility of rhymed prose if it is not forced: He helped His servant, He defeated the confederates alone...",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.dunya",
+    "s.hajj",
+    "s.ibadah",
+    "s.islam",
+    "s.masjid",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.tawhid",
+    "s.wudu"
+   ],
+   "keptArabic": [
+    "لبيك لا شريك لك لبيك",
+    "أنَّ النعمة لك والملك لا شريك لك",
+    "الحمد",
+    "ثم أتى عرفة، فوجد القبة قد ضُربت له بنمرة",
+    "ثم ركب",
+    "فأفاض إلى البيت"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى",
+     "sura": 2,
+     "aya": 125,
+     "whole": false,
+     "translit": "min maqāmi Ibrāhīma muṣallā"
+    },
+    {
+     "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+     "sura": 2,
+     "aya": 158,
+     "whole": false,
+     "translit": "inna aṣ-ṣafā wal-marwata min sya'ā'irillāh"
+    }
+   ],
+   "otherQuotes": [
+    {
+     "ar": "هما نهاية حد الحرم من الشرق الجنوبي، وبجانبها أنصاب الحرم المنصوبة على طريق المأزمين، وبين عرفات والحرم",
+     "kind": "phrase",
+     "why": "وصف الشارح لحدّ نمرة وموضعها، وهو كلامه لا حديث ولا أثر"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Al-Muhajir bin Qunfudz datang kepada Nabi ﷺ ketika beliau sedang buang air kecil, lalu al-Muhajir mengucapkan salam kepada beliau, tetapi Nabi ﷺ tidak menjawab salam orang itu, kemudian setelah Nabi ﷺ selesai, beliau berwudu dan meminta maaf karena tidak menjawab, lalu bersabda «فقال: إني كرهت أن أذكر الله عز وجل إلا» aku dalam keadaan suci atau dalam keadaan bersih, maka Nabi ﷺ menunda jawaban sampai beliau bersuci;",
+    "demi mengagungkan nama Allah Ta'ala; dan ini menunjukkan agar Allah tidak disebut ketika buang hajat, sekalipun itu wajib seperti menjawab salam, dan orang yang memberi salam dalam keadaan itu tidak berhak mendapat jawaban, dan di dalamnya ada petunjuk bahwa orang yang diberi salam dalam keadaan itu hendaknya menunda jawaban sampai ia berwudu atau bertayamum lalu menjawab, dan mungkin larangan ini berlaku walaupun ia khawatir kehilangan orang yang memberi salam."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Muhajir bin Qunfudz datang kepada Nabi ﷺ ketika beliau sedang buang air kecil, lalu al-Muhajir mengucapkan salam kepada beliau, tetapi Nabi ﷺ tidak menjawab salam orang itu, kemudian setelah Nabi ﷺ selesai, beliau berwudu dan meminta maaf karena tidak menjawab, lalu bersabda «فقال: إني كرهت أن أذكر الله عز وجل إلا» aku dalam keadaan suci atau dalam keadaan bersih, maka Nabi ﷺ menunda jawaban sampai beliau bersuci; demi mengagungkan nama Allah Ta'ala; dan ini menunjukkan agar Allah tidak disebut ketika buang hajat, sekalipun itu wajib seperti menjawab salam, dan orang yang memberi salam dalam keadaan itu tidak berhak mendapat jawaban, dan di dalamnya ada petunjuk bahwa orang yang diberi salam dalam keadaan itu hendaknya menunda jawaban sampai ia berwudu atau bertayamum lalu menjawab, dan mungkin larangan ini berlaku walaupun ia khawatir kehilangan orang yang memberi salam.",
+   "backSentences": [
+    "Al-Muhājir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and al-Muhājir greeted him, but the Prophet ﷺ did not answer the man's greeting, then after the Prophet ﷺ finished, he performed wudu and apologised for not answering, and said «فقال: إني كرهت أن أذكر الله عز وجل إلا» I am in a state of purity or in a state of cleanliness, so the Prophet ﷺ delayed the reply until he purified himself;",
+    "out of reverence for the name of Allah the Exalted; and this indicates that Allah should not be mentioned while relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not entitled to an answer, and in it is guidance that one who is greeted in that state should delay the answer until he performs wudu or tayammum and then answers, and it is possible that this prohibition applies even if he fears losing the one who greeted."
+   ],
+   "backTranslation": "Al-Muhājir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and al-Muhājir greeted him, but the Prophet ﷺ did not answer the man's greeting, then after the Prophet ﷺ finished, he performed wudu and apologised for not answering, and said «فقال: إني كرهت أن أذكر الله عز وجل إلا» I am in a state of purity or in a state of cleanliness, so the Prophet ﷺ delayed the reply until he purified himself; out of reverence for the name of Allah the Exalted; and this indicates that Allah should not be mentioned while relieving oneself, even if it is obligatory like answering a greeting, and the one who greets in that state is not entitled to an answer, and in it is guidance that one who is greeted in that state should delay the answer until he performs wudu or tayammum and then answers, and it is possible that this prohibition applies even if he fears losing the one who greeted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا"
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» هنا من يلقي السلام لا المسلم بوصفه ديناً"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Tidak menyebut Allah ketika buang hajat, sekalipun itu wajib seperti menjawab salam, dan orang yang memberi salam kepada seseorang dalam keadaan itu tidak berhak mendapat jawaban.",
+    "Baik dan luhurnya akhlak beliau ﷺ, karena beliau meminta maaf kepada sahabat itu setelah berwudu dan menjelaskan kepadanya sebab tidak menjawab.",
+    "Orang yang diberi salam dalam keadaan itu hendaknya menunda jawaban sampai ia berwudu atau bertayamum, lalu menjawab."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Tidak menyebut Allah ketika buang hajat, sekalipun itu wajib seperti menjawab salam, dan orang yang memberi salam kepada seseorang dalam keadaan itu tidak berhak mendapat jawaban.",
+    "Baik dan luhurnya akhlak beliau ﷺ, karena beliau meminta maaf kepada sahabat itu setelah berwudu dan menjelaskan kepadanya sebab tidak menjawab.",
+    "Orang yang diberi salam dalam keadaan itu hendaknya menunda jawaban sampai ia berwudu atau bertayamum, lalu menjawab."
+   ],
+   "backSentences": [
+    "Not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and the one who greets someone in that state is not entitled to an answer.",
+    "The goodness and loftiness of his ﷺ character, for he apologised to the Companion after performing wudu and explained to him the reason for not answering.",
+    "One who is greeted in that state should delay the answer until he performs wudu or tayammum, then answers."
+   ],
+   "backTranslation": "Not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and the one who greets someone in that state is not entitled to an answer. The goodness and loftiness of his ﷺ character, for he apologised to the Companion after performing wudu and explained to him the reason for not answering. One who is greeted in that state should delay the answer until he performs wudu or tayammum, then answers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Abu Hurairah radhiyallahu 'anhu berkata: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dengan keraguan dari salah seorang perawi tentang apa yang dikatakan Abu Hurairah: berniatlah berpuasa dan niatkanlah pada malam hari, atau berpuasalah ketika masuk waktu puasa, yaitu dari fajar esok hari, apabila kalian melihat hilal Ramadan, dan berbukalah apabila kalian melihat hilal Syawal, maka jika terhalang bagi kalian melihat hilal karena mendung atau semacamnya, sempurnakanlah bulan Syakban tiga puluh hari, maka hari syak, yaitu tanggal tiga puluh Syakban, tidak menjadi bagian Ramadan kecuali dengan melihat hilal.",
+    "Dan tidak dimaksudkan bahwa setiap orang wajib melihatnya sendiri, tetapi mencari hilal adalah fardu kifayah, maka apabila telah tetap kabar bahwa hilal terlihat, ia telah masuk dalam hukum hadis ini, sebagaimana datang dalam hadis-hadis lain."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Hurairah radhiyallahu 'anhu berkata: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, dengan keraguan dari salah seorang perawi tentang apa yang dikatakan Abu Hurairah: berniatlah berpuasa dan niatkanlah pada malam hari, atau berpuasalah ketika masuk waktu puasa, yaitu dari fajar esok hari, apabila kalian melihat hilal Ramadan, dan berbukalah apabila kalian melihat hilal Syawal, maka jika terhalang bagi kalian melihat hilal karena mendung atau semacamnya, sempurnakanlah bulan Syakban tiga puluh hari, maka hari syak, yaitu tanggal tiga puluh Syakban, tidak menjadi bagian Ramadan kecuali dengan melihat hilal.\n\nDan tidak dimaksudkan bahwa setiap orang wajib melihatnya sendiri, tetapi mencari hilal adalah fardu kifayah, maka apabila telah tetap kabar bahwa hilal terlihat, ia telah masuk dalam hukum hadis ini, sebagaimana datang dalam hadis-hadis lain.",
+   "backSentences": [
+    "Abū Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt from one of the narrators about what Abū Hurayrah said: intend to fast and make the intention at night, or fast when the time of fasting enters, which is from the dawn of tomorrow, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwāl, then if seeing the new moon is hidden from you because of clouds or the like, complete the month of Shaʿbān as thirty days, so the day of doubt, which is the thirtieth of Shaʿbān, does not become part of Ramadan except by seeing the new moon.",
+    "And it is not meant that everyone must see it himself, but looking for the new moon is a communal obligation, so when the report is established that the new moon was seen, it has entered into the ruling of this hadith, as has come in other hadiths."
+   ],
+   "backTranslation": "Abū Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt from one of the narrators about what Abū Hurayrah said: intend to fast and make the intention at night, or fast when the time of fasting enters, which is from the dawn of tomorrow, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwāl, then if seeing the new moon is hidden from you because of clouds or the like, complete the month of Shaʿbān as thirty days, so the day of doubt, which is the thirtieth of Shaʿbān, does not become part of Ramadan except by seeing the new moon. And it is not meant that everyone must see it himself, but looking for the new moon is a communal obligation, so when the report is established that the new moon was seen, it has entered into the ruling of this hadith, as has come in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Masuk dan keluarnya bulan terkait dengan melihat hilal, maka jika tidak terlihat, bulan disempurnakan.",
+    "Puasa tidak wajib, dan suatu hari tidak tetap sebagai bagian Ramadan tanpa melihat hilal;",
+    "tidak pula dengan memperkirakan hilal di balik awan saat mendung, dan tidak pula dengan kembali kepada hisab astronomi.",
+    "Ketelitian para perawi hadis."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "Masuk dan keluarnya bulan terkait dengan melihat hilal, maka jika tidak terlihat, bulan disempurnakan.",
+    "Puasa tidak wajib, dan suatu hari tidak tetap sebagai bagian Ramadan tanpa melihat hilal; tidak pula dengan memperkirakan hilal di balik awan saat mendung, dan tidak pula dengan kembali kepada hisab astronomi.",
+    "Ketelitian para perawi hadis."
+   ],
+   "backSentences": [
+    "The entering and leaving of the month are tied to seeing the new moon, so if it is not seen, the month is completed.",
+    "Fasting is not obligatory, and a day is not established as part of Ramadan without seeing the new moon;",
+    "nor by estimating the new moon behind the clouds in overcast weather, nor by returning to astronomical calculation.",
+    "The accuracy of the narrators of the hadith."
+   ],
+   "backTranslation": "The entering and leaving of the month are tied to seeing the new moon, so if it is not seen, the month is completed. Fasting is not obligatory, and a day is not established as part of Ramadan without seeing the new moon; nor by estimating the new moon behind the clouds in overcast weather, nor by returning to astronomical calculation. The accuracy of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Shilah bin Zufar, seorang tabiin rahimahullah, meriwayatkan bahwa mereka berada di sisi Ammar bin Yasir radhiyallahu 'anhu pada hari ketiga puluh Syakban, yaitu hari yang mungkin termasuk Ramadan dan mungkin termasuk Syakban, dan hilal belum terlihat sehingga ia termasuk Syakban, lalu dibawakan daging kambing, maka sebagian orang yang hadir menjauh dan tidak makan karena mereka berpuasa hari itu, lalu «فقال عمار: من صام هذا اليوم فقد عصى» Nabi ﷺ;",
+    "karena beliau ﷺ melarang berpuasa pada hari ini, maka hari ini apabila hilal tidak terlihat termasuk Syakban;",
+    "berdasarkan sabda Rasulullah ﷺ tentang menyempurnakan bilangan, maka inilah hukumnya, baik langit cerah dan mereka tidak melihat hilal, maupun mendung dan tidak ada jalan untuk melihat hilal, mereka menyempurnakan bilangan, dan barang siapa berpuasa pada hari itu sebagai kehati-hatian untuk Ramadan maka ia telah mendurhakai Abu al-Qasim ﷺ.",
+    "Adapun jika ia berpuasa karena kebiasaan yang telah ia biasakan, seperti orang yang terbiasa berpuasa Senin dan Kamis lalu salah satunya bertepatan, atau berpuasa sehari dan berbuka sehari lalu bertepatan dengan hari puasanya, maka ia tidak termasuk dalam hal itu, karena orang yang punya kebiasaan dikecualikan darinya, dan itu tidak memengaruhi puasa kebiasaan, yang terlarang hanyalah berpuasa sebagai kehati-hatian untuk Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Shilah bin Zufar, seorang tabiin rahimahullah, meriwayatkan bahwa mereka berada di sisi Ammar bin Yasir radhiyallahu 'anhu pada hari ketiga puluh Syakban, yaitu hari yang mungkin termasuk Ramadan dan mungkin termasuk Syakban, dan hilal belum terlihat sehingga ia termasuk Syakban, lalu dibawakan daging kambing, maka sebagian orang yang hadir menjauh dan tidak makan karena mereka berpuasa hari itu, lalu «فقال عمار: من صام هذا اليوم فقد عصى» Nabi ﷺ; karena beliau ﷺ melarang berpuasa pada hari ini, maka hari ini apabila hilal tidak terlihat termasuk Syakban; berdasarkan sabda Rasulullah ﷺ tentang menyempurnakan bilangan, maka inilah hukumnya, baik langit cerah dan mereka tidak melihat hilal, maupun mendung dan tidak ada jalan untuk melihat hilal, mereka menyempurnakan bilangan, dan barang siapa berpuasa pada hari itu sebagai kehati-hatian untuk Ramadan maka ia telah mendurhakai Abu al-Qasim ﷺ.\n\nAdapun jika ia berpuasa karena kebiasaan yang telah ia biasakan, seperti orang yang terbiasa berpuasa Senin dan Kamis lalu salah satunya bertepatan, atau berpuasa sehari dan berbuka sehari lalu bertepatan dengan hari puasanya, maka ia tidak termasuk dalam hal itu, karena orang yang punya kebiasaan dikecualikan darinya, dan itu tidak memengaruhi puasa kebiasaan, yang terlarang hanyalah berpuasa sebagai kehati-hatian untuk Ramadan.",
+   "backSentences": [
+    "Ṣilah ibn Zufar, a Successor, may Allah have mercy on him, narrated that they were with ʿAmmār ibn Yāsir, may Allah be pleased with him, on the thirtieth day of Shaʿbān, which is a day that may be part of Ramadan and may be part of Shaʿbān, and the new moon had not been seen so it was part of Shaʿbān, then the meat of a sheep was brought, so some of those present kept away and did not eat because they were fasting that day, then «فقال عمار: من صام هذا اليوم فقد عصى» the Prophet ﷺ;",
+    "because he ﷺ forbade fasting on this day, so this day, if the new moon is not seen, is part of Shaʿbān;",
+    "based on the words of the Messenger of Allah ﷺ about completing the count, so this is the ruling, whether the sky is clear and they did not see the new moon, or it is overcast and there is no way to see the new moon, they complete the count, and whoever fasts that day as a precaution for Ramadan has disobeyed Abū al-Qāsim ﷺ.",
+    "As for if he fasts because of a habit he has formed, like one who is used to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking the fast a day and it coincides with his fasting day, then he is not included in that, because one who has a habit is excepted from it, and that does not affect the fast of habit, what is forbidden is only fasting as a precaution for Ramadan."
+   ],
+   "backTranslation": "Ṣilah ibn Zufar, a Successor, may Allah have mercy on him, narrated that they were with ʿAmmār ibn Yāsir, may Allah be pleased with him, on the thirtieth day of Shaʿbān, which is a day that may be part of Ramadan and may be part of Shaʿbān, and the new moon had not been seen so it was part of Shaʿbān, then the meat of a sheep was brought, so some of those present kept away and did not eat because they were fasting that day, then «فقال عمار: من صام هذا اليوم فقد عصى» the Prophet ﷺ; because he ﷺ forbade fasting on this day, so this day, if the new moon is not seen, is part of Shaʿbān; based on the words of the Messenger of Allah ﷺ about completing the count, so this is the ruling, whether the sky is clear and they did not see the new moon, or it is overcast and there is no way to see the new moon, they complete the count, and whoever fasts that day as a precaution for Ramadan has disobeyed Abū al-Qāsim ﷺ. As for if he fasts because of a habit he has formed, like one who is used to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking the fast a day and it coincides with his fasting day, then he is not included in that, because one who has a habit is excepted from it, and that does not affect the fast of habit, what is forbidden is only fasting as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى"
+   ],
+   "termExceptions": {
+    "s.salah": "الصلاة هنا جزء من صيغة «عليه الصلاة والسلام» (ﷺ)، لا العبادة"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Haramnya puasa hari syak.",
+    "Bolehnya puasa hari syak bagi orang yang puasanya bertepatan dengan kebiasaannya dan bukan sebagai kehati-hatian untuk Ramadan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Haramnya puasa hari syak.",
+    "Bolehnya puasa hari syak bagi orang yang puasanya bertepatan dengan kebiasaannya dan bukan sebagai kehati-hatian untuk Ramadan."
+   ],
+   "backSentences": [
+    "The prohibition of fasting on the day of doubt.",
+    "The permissibility of fasting on the day of doubt for one whose fast coincides with his habit and is not as a precaution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting on the day of doubt. The permissibility of fasting on the day of doubt for one whose fast coincides with his habit and is not as a precaution for Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Rasulullah ﷺ menjelaskan haramnya berpuasa pada hari-hari tasyrik, yaitu tiga hari setelah hari kurban, dan dinamakan hari-hari tasyrik;",
+    "karena daging-daging kurban dahulu dijemur di bawah matahari pada hari-hari ini, atau karena hadyu tidak disembelih sebelum matahari terbit, maka itu adalah hari-hari makan dan minum sehingga tidak disyariatkan berpuasa padanya, kecuali bagi orang yang tidak berpuasa tiga hari ketika haji tamattu';",
+    "karena adanya pengecualian itu dalam hadis sahih yang lain."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Rasulullah ﷺ menjelaskan haramnya berpuasa pada hari-hari tasyrik, yaitu tiga hari setelah hari kurban, dan dinamakan hari-hari tasyrik; karena daging-daging kurban dahulu dijemur di bawah matahari pada hari-hari ini, atau karena hadyu tidak disembelih sebelum matahari terbit, maka itu adalah hari-hari makan dan minum sehingga tidak disyariatkan berpuasa padanya, kecuali bagi orang yang tidak berpuasa tiga hari ketika haji tamattu'; karena adanya pengecualian itu dalam hadis sahih yang lain.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ explained the prohibition of fasting on the days of tashrīq, which are the three days after the day of sacrifice, and they are named the days of tashrīq;",
+    "because the meat of the sacrificial animals used to be dried in the sun on these days, or because the hady is not slaughtered before the sun rises, so these are days of eating and drinking and fasting on them is not prescribed, except for one who did not fast the three days during the tamattuʿ Hajj;",
+    "because that exception is found in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ explained the prohibition of fasting on the days of tashrīq, which are the three days after the day of sacrifice, and they are named the days of tashrīq; because the meat of the sacrificial animals used to be dried in the sun on these days, or because the hady is not slaughtered before the sun rises, so these are days of eating and drinking and fasting on them is not prescribed, except for one who did not fast the three days during the tamattuʿ Hajj; because that exception is found in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Penjelasan haramnya puasa hari-hari tasyrik secara mutlak kecuali yang dikecualikan, yaitu puasa orang yang berihram dan berhaji tamattu' yang terlewat darinya tiga hari itu.",
+    "Disunahkan berzikir kepada Allah 'azza wa jalla pada hari-hari ini."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Penjelasan haramnya puasa hari-hari tasyrik secara mutlak kecuali yang dikecualikan, yaitu puasa orang yang berihram dan berhaji tamattu' yang terlewat darinya tiga hari itu.",
+    "Disunahkan berzikir kepada Allah 'azza wa jalla pada hari-hari ini."
+   ],
+   "backSentences": [
+    "An explanation of the prohibition of fasting on the days of tashrīq absolutely except what is excepted, namely the fast of the one in ihram performing tamattuʿ Hajj who missed those three days.",
+    "It is recommended to engage in dhikr of Allah, mighty and majestic, on these days."
+   ],
+   "backTranslation": "An explanation of the prohibition of fasting on the days of tashrīq absolutely except what is excepted, namely the fast of the one in ihram performing tamattuʿ Hajj who missed those three days. It is recommended to engage in dhikr of Allah, mighty and majestic, on these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "Disunahkan berpuasa enam hari di bulan Syawal.",
+    "Keutamaan puasa enam hari Syawal.",
+    "Wajib menyempurnakan Ramadan bagi orang yang masih punya utang puasa, kemudian berpuasa enam hari Syawal setelahnya, karena sabda beliau: \"mengikutkannya\".",
+    "Pahala puasa enam hari Syawal didapat oleh orang yang berpuasa, baik dilakukan berurutan maupun terpisah."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Disunahkan berpuasa enam hari di bulan Syawal.",
+    "Keutamaan puasa enam hari Syawal.",
+    "Wajib menyempurnakan Ramadan bagi orang yang masih punya utang puasa, kemudian berpuasa enam hari Syawal setelahnya, karena sabda beliau: \"mengikutkannya\".",
+    "Pahala puasa enam hari Syawal didapat oleh orang yang berpuasa, baik dilakukan berurutan maupun terpisah."
+   ],
+   "backSentences": [
+    "It is recommended to fast six days in the month of Shawwāl.",
+    "The virtue of fasting six days of Shawwāl.",
+    "It is obligatory to complete Ramadan for one who still owes fasts, then to fast six days of Shawwāl after it, because of his words: \"follows it up\".",
+    "The reward of fasting six days of Shawwāl is obtained by the one who fasts, whether done consecutively or separately."
+   ],
+   "backTranslation": "It is recommended to fast six days in the month of Shawwāl. The virtue of fasting six days of Shawwāl. It is obligatory to complete Ramadan for one who still owes fasts, then to fast six days of Shawwāl after it, because of his words: \"follows it up\". The reward of fasting six days of Shawwāl is obtained by the one who fasts, whether done consecutively or separately.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat ketika mewajibkannya dua rakaat dua rakaat, dan beliau mengulang kata \"dua rakaat\" untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, baik ketika mukim maupun dalam perjalanan,",
+    "maka salat safar tetap seperti semula, dan jumlah rakaat ditambah pada salat saat mukim ketika beliau ﷺ tiba di Madinah, dan salat Subuh dibiarkan karena panjangnya bacaan di dalamnya, dan dalam sebagian riwayat salat Magrib dikecualikan, karena ia diwajibkan sejak awal tiga rakaat;",
+    "karena ia adalah witirnya siang hari."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aisyah radhiyallahu 'anha berkata: Allah Ta'ala memerintahkan salat ketika mewajibkannya dua rakaat dua rakaat, dan beliau mengulang kata \"dua rakaat\" untuk menunjukkan keumuman pasangan dua itu bagi setiap salat, baik ketika mukim maupun dalam perjalanan,\n\nmaka salat safar tetap seperti semula, dan jumlah rakaat ditambah pada salat saat mukim ketika beliau ﷺ tiba di Madinah, dan salat Subuh dibiarkan karena panjangnya bacaan di dalamnya, dan dalam sebagian riwayat salat Magrib dikecualikan, karena ia diwajibkan sejak awal tiga rakaat; karena ia adalah witirnya siang hari.",
+   "backSentences": [
+    "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers when He made them obligatory as two rakʿahs, two rakʿahs, and she repeated the words \"two rakʿahs\" to show the generality of that pairing for every prayer, whether at home or on a journey,",
+    "so the travel prayer remained as it was, and the number of rakʿahs was increased in the prayer while resident when he ﷺ arrived in Medina, and the dawn prayer was left because of the length of recitation in it, and in some narrations the sunset prayer is excepted, because it was made obligatory from the beginning as three rakʿahs;",
+    "because it is the witr of the daytime."
+   ],
+   "backTranslation": "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers when He made them obligatory as two rakʿahs, two rakʿahs, and she repeated the words \"two rakʿahs\" to show the generality of that pairing for every prayer, whether at home or on a journey, so the travel prayer remained as it was, and the number of rakʿahs was increased in the prayer while resident when he ﷺ arrived in Medina, and the dawn prayer was left because of the length of recitation in it, and in some narrations the sunset prayer is excepted, because it was made obligatory from the beginning as three rakʿahs; because it is the witr of the daytime.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Penjelasan keadaan awal jumlah salat.",
+    "Qasar dalam salat safar."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Penjelasan keadaan awal jumlah salat.",
+    "Qasar dalam salat safar."
+   ],
+   "backSentences": [
+    "An explanation of the initial state of the number of prayers.",
+    "Shortening in the travel prayer."
+   ],
+   "backTranslation": "An explanation of the initial state of the number of prayers. Shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Dahulu orang Arab, apabila terjadi permusuhan antara dua kabilah dan timbul korban jiwa di kedua pihak, salah seorang dari mereka berdiri dan secara sukarela menanggung diat kedua pihak agar permusuhan itu reda, dan itu disebut hamalah, dan tidak diragukan bahwa ini termasuk akhlak mulia, dan hal seperti itu hanya dilakukan oleh para pemuka dan orang-orang terbaik di antara manusia, dan orang Arab karena kedermawanan mereka, bila mengetahui ada orang yang menanggung suatu hamalah, segera membantunya dan memberinya hingga ia terbebas dari apa yang ia tanggung demi perdamaian, dan seandainya orang yang menanggung itu meminta bantuan untuk hamalahnya, hal itu tidak dianggap kekurangan, bahkan kemuliaan dan kebanggaan, karena itulah sahabat ini radhiyallahu 'anhu meminta kepada Rasulullah ﷺ untuk hamalahnya yang ia tanggung menurut kebiasaan mereka, maka beliau ﷺ memenuhinya atas dasar membantu perbuatan mulia, dan Nabi ﷺ menjanjikan kepadanya harta dari sedekah;",
+    "karena ia termasuk orang yang berutang, yaitu salah satu orang yang berutang yang disebut dalam ayat sedekah.",
+    "Kemudian Nabi ﷺ menjelaskan kepada mereka bahwa meminta-minta tidak halal kecuali bagi tiga golongan:",
+    "Pertama: seseorang yang menanggung hamalah, maka ia boleh meminta kepada orang-orang sampai memperoleh harta yang cukup untuk melunasi hamalah itu, lalu ia berhenti meminta kepada orang-orang;",
+    "karena sebab dibolehkannya meminta kepada mereka telah berakhir, yaitu tanggungannya atas hamalah, maka ketika ia telah memperoleh kebutuhannya, kebolehan itu hilang, sehingga ia wajib menahan diri darinya.",
+    "Kedua: seseorang yang ditimpa bencana yang menghabiskan hartanya dan membinasakannya secara nyata, seperti banjir, hujan, kebakaran, pencurian, dikalahkan musuh, dan selain itu dari hal-hal yang kebinasaan harta karenanya tampak jelas, maka ia dibolehkan meminta sampai mendapatkan apa yang menegakkan kehidupannya.",
+    "Ketiga: seseorang yang ditimpa kefakiran, lalu tiga orang berakal dari kaumnya berdiri dan berkata: sungguh si fulan telah ditimpa kefakiran, dan mungkin beliau mengungkapkannya demikian untuk menunjuk pada apa yang disyaratkan bagi orang yang memberi kabar dan saksi, yaitu hal-hal yang menimbulkan kepercayaan pada ucapan mereka, dan yang disifati dengan itu adalah orang yang adil dan diridai.",
+    "Dan sabda beliau: \"dari kaumnya\";",
+    "karena mereka lebih mengetahui hakikat keadaannya, dan hal seperti ini tidak diperlukan pada orang yang ditimpa bencana;",
+    "sebab keadaan bencana itu nyata, adapun kefakiran tersembunyi.",
+    "Selain ketiga golongan ini, meminta-minta itu haram; orang yang memakannya memakan sesuatu yang haram baginya."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Dahulu orang Arab, apabila terjadi permusuhan antara dua kabilah dan timbul korban jiwa di kedua pihak, salah seorang dari mereka berdiri dan secara sukarela menanggung diat kedua pihak agar permusuhan itu reda, dan itu disebut hamalah, dan tidak diragukan bahwa ini termasuk akhlak mulia, dan hal seperti itu hanya dilakukan oleh para pemuka dan orang-orang terbaik di antara manusia, dan orang Arab karena kedermawanan mereka, bila mengetahui ada orang yang menanggung suatu hamalah, segera membantunya dan memberinya hingga ia terbebas dari apa yang ia tanggung demi perdamaian, dan seandainya orang yang menanggung itu meminta bantuan untuk hamalahnya, hal itu tidak dianggap kekurangan, bahkan kemuliaan dan kebanggaan, karena itulah sahabat ini radhiyallahu 'anhu meminta kepada Rasulullah ﷺ untuk hamalahnya yang ia tanggung menurut kebiasaan mereka, maka beliau ﷺ memenuhinya atas dasar membantu perbuatan mulia, dan Nabi ﷺ menjanjikan kepadanya harta dari sedekah; karena ia termasuk orang yang berutang, yaitu salah satu orang yang berutang yang disebut dalam ayat sedekah.\n\nKemudian Nabi ﷺ menjelaskan kepada mereka bahwa meminta-minta tidak halal kecuali bagi tiga golongan:\n\nPertama: seseorang yang menanggung hamalah, maka ia boleh meminta kepada orang-orang sampai memperoleh harta yang cukup untuk melunasi hamalah itu, lalu ia berhenti meminta kepada orang-orang; karena sebab dibolehkannya meminta kepada mereka telah berakhir, yaitu tanggungannya atas hamalah, maka ketika ia telah memperoleh kebutuhannya, kebolehan itu hilang, sehingga ia wajib menahan diri darinya.\n\nKedua: seseorang yang ditimpa bencana yang menghabiskan hartanya dan membinasakannya secara nyata, seperti banjir, hujan, kebakaran, pencurian, dikalahkan musuh, dan selain itu dari hal-hal yang kebinasaan harta karenanya tampak jelas, maka ia dibolehkan meminta sampai mendapatkan apa yang menegakkan kehidupannya.\n\nKetiga: seseorang yang ditimpa kefakiran, lalu tiga orang berakal dari kaumnya berdiri dan berkata: sungguh si fulan telah ditimpa kefakiran, dan mungkin beliau mengungkapkannya demikian untuk menunjuk pada apa yang disyaratkan bagi orang yang memberi kabar dan saksi, yaitu hal-hal yang menimbulkan kepercayaan pada ucapan mereka, dan yang disifati dengan itu adalah orang yang adil dan diridai.\n\nDan sabda beliau: \"dari kaumnya\"; karena mereka lebih mengetahui hakikat keadaannya, dan hal seperti ini tidak diperlukan pada orang yang ditimpa bencana; sebab keadaan bencana itu nyata, adapun kefakiran tersembunyi.\n\nSelain ketiga golongan ini, meminta-minta itu haram; orang yang memakannya memakan sesuatu yang haram baginya.",
+   "backSentences": [
+    "In the past, when a feud arose between two tribes among the Arabs and there were casualties on both sides, one of them stood up and volunteered to bear the blood-money of both sides so that the feud would subside, and this is called ḥamālah, and there is no doubt that this is among noble character, and such a thing is done only by the leaders and best of people, and the Arabs, because of their generosity, when they learned that someone had taken on a ḥamālah, hurried to help him and gave him until he was freed of what he had undertaken for the sake of peace, and if the one who had undertaken it asked for help for his ḥamālah, it was not considered a deficiency, but honour and pride; for that reason this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for his ḥamālah which he had undertaken according to their custom, and he ﷺ granted it on the basis of helping a noble deed, and the Prophet ﷺ promised him money from charity;",
+    "because he is one of those in debt, one of the debtors mentioned in the verse on charity.",
+    "Then the Prophet ﷺ explained to them that begging is not lawful except for three groups:",
+    "First: a person who has undertaken a ḥamālah, so he may ask people until he obtains enough money to settle that ḥamālah, then he stops asking people;",
+    "because the reason for permission to ask them has ended, namely his bearing the ḥamālah, so when he has obtained his need, the permission is lifted, so he must refrain from it.",
+    "Second: a person struck by a calamity that consumes his wealth and destroys it plainly, such as flood, rain, fire, theft, being overpowered by an enemy, and other things whose destruction of wealth is evident, so he is permitted to ask until he gets what sustains his livelihood.",
+    "Third: a person struck by poverty, so three sensible men of his people stand and say: so-and-so has truly been struck by poverty, and perhaps he expressed it this way to point to what is required of the one who gives news and the witness, namely the matters that give rise to trust in their words, and the one described by that is a just and approved person.",
+    "And his saying: \"from his people\";",
+    "because they know best the reality of his situation, and the like of this was not needed in the case of one struck by a calamity;",
+    "because the matter of calamity is evident, whereas poverty is hidden.",
+    "Apart from these three groups, begging is forbidden; the one who eats it eats something forbidden to him."
+   ],
+   "backTranslation": "In the past, when a feud arose between two tribes among the Arabs and there were casualties on both sides, one of them stood up and volunteered to bear the blood-money of both sides so that the feud would subside, and this is called ḥamālah, and there is no doubt that this is among noble character, and such a thing is done only by the leaders and best of people, and the Arabs, because of their generosity, when they learned that someone had taken on a ḥamālah, hurried to help him and gave him until he was freed of what he had undertaken for the sake of peace, and if the one who had undertaken it asked for help for his ḥamālah, it was not considered a deficiency, but honour and pride; for that reason this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for his ḥamālah which he had undertaken according to their custom, and he ﷺ granted it on the basis of helping a noble deed, and the Prophet ﷺ promised him money from charity; because he is one of those in debt, one of the debtors mentioned in the verse on charity. Then the Prophet ﷺ explained to them that begging is not lawful except for three groups: First: a person who has undertaken a ḥamālah, so he may ask people until he obtains enough money to settle that ḥamālah, then he stops asking people; because the reason for permission to ask them has ended, namely his bearing the ḥamālah, so when he has obtained his need, the permission is lifted, so he must refrain from it. Second: a person struck by a calamity that consumes his wealth and destroys it plainly, such as flood, rain, fire, theft, being overpowered by an enemy, and other things whose destruction of wealth is evident, so he is permitted to ask until he gets what sustains his livelihood. Third: a person struck by poverty, so three sensible men of his people stand and say: so-and-so has truly been struck by poverty, and perhaps he expressed it this way to point to what is required of the one who gives news and the witness, namely the matters that give rise to trust in their words, and the one described by that is a just and approved person. And his saying: \"from his people\"; because they know best the reality of his situation, and the like of this was not needed in the case of one struck by a calamity; because the matter of calamity is evident, whereas poverty is hidden. Apart from these three groups, begging is forbidden; the one who eats it eats something forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Batas kebolehan meminta adalah hilangnya sebabnya, lalu kembali kepada hukum asal yang terlarang.",
+    "Penjelasan haramnya meminta-minta kepada orang-orang bagi selain mereka yang disebutkan dalam hadis ini.",
+    "Penjelasan sebagian akhlak mulia pada masa jahiliah.",
+    "Penjelasan bahwa orang yang menanggung hamalah berhak mendapat sedekah, dan itulah makna orang yang berutang yang disebut dalam ayat sedekah.",
+    "Bolehnya memindahkan harta sedekah dari satu negeri ke negeri lain, dengan adanya perbedaan pendapat dalam hal itu.",
+    "Batas akhir pemberian dari sedekah adalah kecukupan yang dengannya kehidupan tegak dan kebutuhan terpenuhi, dan itu dipertimbangkan pada setiap orang sesuai keadaan dan kehidupannya, dan tidak ada batas tertentu yang dibebankan kepada semua orang dengan perbedaan keadaan mereka.",
+    "Orang yang tidak mampu mencari nafkah boleh meminta sekadar kebutuhan makannya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Batas kebolehan meminta adalah hilangnya sebabnya, lalu kembali kepada hukum asal yang terlarang.",
+    "Penjelasan haramnya meminta-minta kepada orang-orang bagi selain mereka yang disebutkan dalam hadis ini.",
+    "Penjelasan sebagian akhlak mulia pada masa jahiliah.",
+    "Penjelasan bahwa orang yang menanggung hamalah berhak mendapat sedekah, dan itulah makna orang yang berutang yang disebut dalam ayat sedekah.",
+    "Bolehnya memindahkan harta sedekah dari satu negeri ke negeri lain, dengan adanya perbedaan pendapat dalam hal itu.",
+    "Batas akhir pemberian dari sedekah adalah kecukupan yang dengannya kehidupan tegak dan kebutuhan terpenuhi, dan itu dipertimbangkan pada setiap orang sesuai keadaan dan kehidupannya, dan tidak ada batas tertentu yang dibebankan kepada semua orang dengan perbedaan keadaan mereka.",
+    "Orang yang tidak mampu mencari nafkah boleh meminta sekadar kebutuhan makannya."
+   ],
+   "backSentences": [
+    "The limit of the permissibility of asking is the disappearance of its cause, then it returns to the original forbidden ruling.",
+    "An explanation of the prohibition of begging from people for anyone other than those mentioned in this hadith.",
+    "An explanation of some noble character in the time of jahiliyyah.",
+    "An explanation that one who has undertaken a ḥamālah deserves charity, and that is the meaning of the debtor mentioned in the verse on charity.",
+    "The permissibility of moving charity money from one town to another, with disagreement on that.",
+    "The final limit of giving from charity is the sufficiency by which livelihood stands and need is met, and that is considered for each person according to his condition and living, and there is no fixed limit imposed on all people despite the differences in their circumstances.",
+    "One who is unable to earn may ask as much as his food requires."
+   ],
+   "backTranslation": "The limit of the permissibility of asking is the disappearance of its cause, then it returns to the original forbidden ruling. An explanation of the prohibition of begging from people for anyone other than those mentioned in this hadith. An explanation of some noble character in the time of jahiliyyah. An explanation that one who has undertaken a ḥamālah deserves charity, and that is the meaning of the debtor mentioned in the verse on charity. The permissibility of moving charity money from one town to another, with disagreement on that. The final limit of giving from charity is the sufficiency by which livelihood stands and need is met, and that is considered for each person according to his condition and living, and there is no fixed limit imposed on all people despite the differences in their circumstances. One who is unable to earn may ask as much as his food requires.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Seorang wanita datang «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», apakah sah bagiku menjadi wakil ibuku lalu berhaji untuknya?",
+    "Maka jawaban Nabi ﷺ: ya, berhajilah untuknya, beri tahu aku, seandainya ibumu memiliki utang kepada makhluk, apakah engkau akan melunasinya untuknya?",
+    "Ia berkata: ya, beliau bersabda: maka lunasilah, wahai kaum muslim, hak Allah subḥānahu wa ta'ālā, dan wanita itu termasuk dalam khitab ini dengan maksud pertama, sebab Allah Ta'ala lebih berhak untuk ditunaikan hak-Nya dibanding yang lain."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Seorang wanita datang «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», apakah sah bagiku menjadi wakil ibuku lalu berhaji untuknya? Maka jawaban Nabi ﷺ: ya, berhajilah untuknya, beri tahu aku, seandainya ibumu memiliki utang kepada makhluk, apakah engkau akan melunasinya untuknya? Ia berkata: ya, beliau bersabda: maka lunasilah, wahai kaum muslim, hak Allah subḥānahu wa ta'ālā, dan wanita itu termasuk dalam khitab ini dengan maksud pertama, sebab Allah Ta'ala lebih berhak untuk ditunaikan hak-Nya dibanding yang lain.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it valid for me to be a deputy for my mother and perform Hajj for her?",
+    "So the answer of the Prophet ﷺ was: yes, perform Hajj for her, tell me, if your mother had a debt to a creature, would you settle it for her?",
+    "She said: yes, he said: so settle, O Muslims, the right of Allah the Glorified and Exalted, and the woman was included in this address by primary intention, because Allah the Exalted is more entitled to have His right fulfilled than others."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it valid for me to be a deputy for my mother and perform Hajj for her? So the answer of the Prophet ﷺ was: yes, perform Hajj for her, tell me, if your mother had a debt to a creature, would you settle it for her? She said: yes, he said: so settle, O Muslims, the right of Allah the Glorified and Exalted, and the woman was included in this address by primary intention, because Allah the Exalted is more entitled to have His right fulfilled than others.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Dalil bahwa qiyas terjadi dari beliau ﷺ.",
+    "Sahnya qiyas.",
+    "Wanita termasuk dalam khitab kepada laki-laki, terutama bila ada indikasi yang memasukkan mereka."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Dalil bahwa qiyas terjadi dari beliau ﷺ.",
+    "Sahnya qiyas.",
+    "Wanita termasuk dalam khitab kepada laki-laki, terutama bila ada indikasi yang memasukkan mereka."
+   ],
+   "backSentences": [
+    "Evidence that analogy occurred from him ﷺ.",
+    "The soundness of analogy.",
+    "Women are included in the address to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "Evidence that analogy occurred from him ﷺ. The soundness of analogy. Women are included in the address to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Seorang laki-laki datang kepada Nabi ﷺ lalu bertanya kepadanya: bagaimana engkau berpuasa?",
+    "Maka beliau ﷺ marah karena ucapannya, dan tidak suka menjawabnya karena khawatir ia tidak mampu melakukan yang serupa, atau diwajibkan atas umatnya karena pertanyaannya; ketika Umar radhiyallahu 'anhu melihat kemarahan Nabi ﷺ kepada penanya itu, ia takut Allah 'azza wa jalla murka karena murka Nabi-Nya, lalu ia berkata sebagai permintaan maaf dan memohon keridaan beliau: kami rida Allah sebagai Tuhan kami, Islam sebagai agama kami, dan Muhammad sebagai nabi kami; «نعوذ بالله من غضب الله وغضب رسوله» ﷺ; dan Umar terus mengulang-ulang ucapan ini sampai kemarahan Nabi ﷺ mereda, lalu Umar berkata: wahai Rasulullah, orang yang berpuasa setahun penuh, apakah puasanya tercela atau terpuji?",
+    "Beliau ﷺ bersabda: ia tidak berpuasa dengan puasa yang sempurna keutamaannya, dan tidak pula berbuka dengan buka yang mencegah lapar dan hausnya, dan ini menunjukkan bahwa puasanya tercela, Umar berkata: dan orang yang berpuasa dua hari dan berbuka satu hari, apakah puasanya tercela atau terpuji?",
+    "Beliau ﷺ bersabda: dan adakah seseorang yang mampu melakukan itu?",
+    "Umar berkata: dan orang yang berpuasa sehari dan berbuka sehari, apakah puasanya tercela atau terpuji?",
+    "Beliau ﷺ bersabda: itu seperti puasa Dawud 'alaihissalām, dan itu puncak keseimbangan serta pemeliharaan kedua sisi, ibadah dan hak diri, dalam keadaan terbaik, Umar berkata: dan orang yang berpuasa sehari dan berbuka dua hari, bagaimana puasanya?",
+    "Beliau ﷺ bersabda: aku ingin Allah menjadikanku mampu melakukan puasa ini, dan hak-hak tidak menyibukkanku darinya, kemudian Nabi ﷺ bersabda: puasa tiga hari setiap bulan, dan puasa bulan Ramadan setiap tahun, itu seperti puasa setahun penuh, dan puasa hari Arafah, aku berharap kepada Allah agar Dia menghapus dosa «السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء», aku berharap kepada Allah agar Dia menghapus dosa tahun sebelumnya; yang dimaksud adalah penghapusan dosa-dosa kecil, bukan dosa-dosa besar."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Seorang laki-laki datang kepada Nabi ﷺ lalu bertanya kepadanya: bagaimana engkau berpuasa? Maka beliau ﷺ marah karena ucapannya, dan tidak suka menjawabnya karena khawatir ia tidak mampu melakukan yang serupa, atau diwajibkan atas umatnya karena pertanyaannya; ketika Umar radhiyallahu 'anhu melihat kemarahan Nabi ﷺ kepada penanya itu, ia takut Allah 'azza wa jalla murka karena murka Nabi-Nya, lalu ia berkata sebagai permintaan maaf dan memohon keridaan beliau: kami rida Allah sebagai Tuhan kami, Islam sebagai agama kami, dan Muhammad sebagai nabi kami; «نعوذ بالله من غضب الله وغضب رسوله» ﷺ; dan Umar terus mengulang-ulang ucapan ini sampai kemarahan Nabi ﷺ mereda, lalu Umar berkata: wahai Rasulullah, orang yang berpuasa setahun penuh, apakah puasanya tercela atau terpuji? Beliau ﷺ bersabda: ia tidak berpuasa dengan puasa yang sempurna keutamaannya, dan tidak pula berbuka dengan buka yang mencegah lapar dan hausnya, dan ini menunjukkan bahwa puasanya tercela, Umar berkata: dan orang yang berpuasa dua hari dan berbuka satu hari, apakah puasanya tercela atau terpuji? Beliau ﷺ bersabda: dan adakah seseorang yang mampu melakukan itu? Umar berkata: dan orang yang berpuasa sehari dan berbuka sehari, apakah puasanya tercela atau terpuji? Beliau ﷺ bersabda: itu seperti puasa Dawud 'alaihissalām, dan itu puncak keseimbangan serta pemeliharaan kedua sisi, ibadah dan hak diri, dalam keadaan terbaik, Umar berkata: dan orang yang berpuasa sehari dan berbuka dua hari, bagaimana puasanya? Beliau ﷺ bersabda: aku ingin Allah menjadikanku mampu melakukan puasa ini, dan hak-hak tidak menyibukkanku darinya, kemudian Nabi ﷺ bersabda: puasa tiga hari setiap bulan, dan puasa bulan Ramadan setiap tahun, itu seperti puasa setahun penuh, dan puasa hari Arafah, aku berharap kepada Allah agar Dia menghapus dosa «السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء», aku berharap kepada Allah agar Dia menghapus dosa tahun sebelumnya; yang dimaksud adalah penghapusan dosa-dosa kecil, bukan dosa-dosa besar.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: how do you fast?",
+    "So he ﷺ became angry at his words, and disliked answering him for fear that he would be unable to do the like, or that it would be made obligatory on his ummah because of his question; when ʿUmar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, mighty and majestic, would be angry because of the anger of His Prophet, so he said by way of apology and seeking his pleasure: we are pleased with Allah as our Lord, Islam as our religion, and Muhammad as our prophet; «نعوذ بالله من غضب الله وغضب رسوله» ﷺ; and ʿUmar kept repeating these words until the anger of the Prophet ﷺ subsided, then ʿUmar said: O Messenger of Allah, one who fasts the whole year, is his fast blameworthy or praiseworthy?",
+    "He ﷺ said: he did not fast with a fast of perfect virtue, nor did he break the fast with a breaking that prevents his hunger and thirst, and this shows that his fast is blameworthy, ʿUmar said: and one who fasts two days and breaks the fast one day, is his fast blameworthy or praiseworthy?",
+    "He ﷺ said: and is there anyone who is able to do that?",
+    "ʿUmar said: and one who fasts a day and breaks the fast a day, is his fast blameworthy or praiseworthy?",
+    "He ﷺ said: that is like the fast of Dāwūd, peace be upon him, and it is the peak of balance and care for both sides, worship and the right of the self, in the best state, ʿUmar said: and one who fasts one day and breaks the fast two days, how is his fast?",
+    "He ﷺ said: I wished that Allah would make me able to do this fast, and that duties would not occupy me from it, then the Prophet ﷺ said: fasting three days of every month, and fasting the month of Ramadan every year, that is like fasting the whole year, and fasting the day of ʿArafah, I hope from Allah that He will erase the sins of «السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء», I hope from Allah that He will erase the sins of the year before; what is meant is the erasure of minor sins, not major sins."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: how do you fast? So he ﷺ became angry at his words, and disliked answering him for fear that he would be unable to do the like, or that it would be made obligatory on his ummah because of his question; when ʿUmar, may Allah be pleased with him, saw the anger of the Prophet ﷺ at the questioner, he feared that Allah, mighty and majestic, would be angry because of the anger of His Prophet, so he said by way of apology and seeking his pleasure: we are pleased with Allah as our Lord, Islam as our religion, and Muhammad as our prophet; «نعوذ بالله من غضب الله وغضب رسوله» ﷺ; and ʿUmar kept repeating these words until the anger of the Prophet ﷺ subsided, then ʿUmar said: O Messenger of Allah, one who fasts the whole year, is his fast blameworthy or praiseworthy? He ﷺ said: he did not fast with a fast of perfect virtue, nor did he break the fast with a breaking that prevents his hunger and thirst, and this shows that his fast is blameworthy, ʿUmar said: and one who fasts two days and breaks the fast one day, is his fast blameworthy or praiseworthy? He ﷺ said: and is there anyone who is able to do that? ʿUmar said: and one who fasts a day and breaks the fast a day, is his fast blameworthy or praiseworthy? He ﷺ said: that is like the fast of Dāwūd, peace be upon him, and it is the peak of balance and care for both sides, worship and the right of the self, in the best state, ʿUmar said: and one who fasts one day and breaks the fast two days, how is his fast? He ﷺ said: I wished that Allah would make me able to do this fast, and that duties would not occupy me from it, then the Prophet ﷺ said: fasting three days of every month, and fasting the month of Ramadan every year, that is like fasting the whole year, and fasting the day of ʿArafah, I hope from Allah that He will erase the sins of «السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء», I hope from Allah that He will erase the sins of the year before; what is meant is the erasure of minor sins, not major sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "نعوذ بالله من غضب الله وغضب رسوله",
+    "السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء"
+   ],
+   "termExceptions": {
+    "s.salah": "الصلاة هنا جزء من صيغة «عليه الصلاة والسلام» (ﷺ)، لا العبادة",
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Bolehnya imam atau mufti marah apabila penanya buruk caranya bertanya.",
+    "Penjelasan disunahkannya puasa tiga hari setiap bulan, dan bahwa pahalanya seperti puasa sepanjang masa.",
+    "Penjelasan sikap Umar dalam mengagungkan Nabi ﷺ, dan besarnya rasa takutnya akan kemarahan beliau, lalu Allah 'azza wa jalla murka karena kemurkaannya.",
+    "Larangan puasa sepanjang masa.",
+    "Penjelasan keutamaan puasa Arafah, dan bahwa ia menghapus dosa tahun lalu dan tahun yang akan datang; ini bagi selain jemaah haji, adapun jemaah haji maka dimakruhkan baginya berpuasa pada hari itu.",
+    "Penjelasan keutamaan puasa Asyura, dan bahwa ia menghapus dosa tahun lalu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Bolehnya imam atau mufti marah apabila penanya buruk caranya bertanya.",
+    "Penjelasan disunahkannya puasa tiga hari setiap bulan, dan bahwa pahalanya seperti puasa sepanjang masa.",
+    "Penjelasan sikap Umar dalam mengagungkan Nabi ﷺ, dan besarnya rasa takutnya akan kemarahan beliau, lalu Allah 'azza wa jalla murka karena kemurkaannya.",
+    "Larangan puasa sepanjang masa.",
+    "Penjelasan keutamaan puasa Arafah, dan bahwa ia menghapus dosa tahun lalu dan tahun yang akan datang; ini bagi selain jemaah haji, adapun jemaah haji maka dimakruhkan baginya berpuasa pada hari itu.",
+    "Penjelasan keutamaan puasa Asyura, dan bahwa ia menghapus dosa tahun lalu."
+   ],
+   "backSentences": [
+    "It is permissible for the imam or mufti to be angry if the questioner is bad in the way he asks.",
+    "An explanation that fasting three days every month is recommended, and that its reward is like fasting for all time.",
+    "An explanation of ʿUmar's attitude in glorifying the Prophet ﷺ, and the greatness of his fear of his anger, so that Allah, mighty and majestic, would be angry because of his anger.",
+    "The prohibition of fasting for all time.",
+    "An explanation of the virtue of fasting on ʿArafah, and that it erases the sins of the past year and the coming year; this is for other than the pilgrim, as for the pilgrim, it is disliked for him to fast that day.",
+    "An explanation of the virtue of fasting on ʿĀshūrā', and that it erases the sins of the past year."
+   ],
+   "backTranslation": "It is permissible for the imam or mufti to be angry if the questioner is bad in the way he asks. An explanation that fasting three days every month is recommended, and that its reward is like fasting for all time. An explanation of ʿUmar's attitude in glorifying the Prophet ﷺ, and the greatness of his fear of his anger, so that Allah, mighty and majestic, would be angry because of his anger. The prohibition of fasting for all time. An explanation of the virtue of fasting on ʿArafah, and that it erases the sins of the past year and the coming year; this is for other than the pilgrim, as for the pilgrim, it is disliked for him to fast that day. An explanation of the virtue of fasting on ʿĀshūrā', and that it erases the sins of the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Nabi ﷺ ditanya: amalan apakah yang paling dicintai Allah?",
+    "Beliau bersabda: amalan yang pelakunya paling terus-menerus dan teguh melakukannya, meskipun amalan itu sedikit; sebab menjaga kesinambungan pada suatu amalan kebajikan, meskipun kurang utama, lebih dicintai Allah daripada amalan yang lebih besar pahalanya tetapi tidak dilakukan secara berkesinambungan, dan beliau ﷺ bersabda: bebanilah dirimu dan biasakanlah amalan sunah yang kamu sanggup;",
+    "agar kamu dapat terus melakukannya di masa depan tanpa terhenti."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ ditanya: amalan apakah yang paling dicintai Allah? Beliau bersabda: amalan yang pelakunya paling terus-menerus dan teguh melakukannya, meskipun amalan itu sedikit; sebab menjaga kesinambungan pada suatu amalan kebajikan, meskipun kurang utama, lebih dicintai Allah daripada amalan yang lebih besar pahalanya tetapi tidak dilakukan secara berkesinambungan, dan beliau ﷺ bersabda: bebanilah dirimu dan biasakanlah amalan sunah yang kamu sanggup; agar kamu dapat terus melakukannya di masa depan tanpa terhenti.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: which deed is most beloved to Allah?",
+    "He said: the deed whose doer is most continuous and firm in doing it, even if the deed is little; for maintaining continuity in some righteous deed, even if less virtuous, is more beloved to Allah than a deed greater in reward but not done continuously, and he ﷺ said: burden yourselves with and accustom yourselves to the recommended deed that you are able to do;",
+    "so that you can keep on doing it in the future without stopping."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: which deed is most beloved to Allah? He said: the deed whose doer is most continuous and firm in doing it, even if the deed is little; for maintaining continuity in some righteous deed, even if less virtuous, is more beloved to Allah than a deed greater in reward but not done continuously, and he ﷺ said: burden yourselves with and accustom yourselves to the recommended deed that you are able to do; so that you can keep on doing it in the future without stopping.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.salah": "الصلاة هنا جزء من صيغة «عليه الصلاة والسلام» (ﷺ)، لا العبادة"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Dorongan untuk terus-menerus beramal, dan bahwa yang sedikit tetapi berkesinambungan lebih baik daripada yang banyak tetapi terputus; yang sedikit tetapi berkesinambungan lebih baik daripada yang banyak tetapi terputus itu;",
+    "karena dengan berkesinambungannya yang sedikit, ketaatan, zikir, dan muraqabah tetap berlangsung.",
+    "Larangan membebani diri dengan amalan yang tidak sanggup dilakukannya.",
+    "Yang dimaksud hadis ini adalah amalan sukarela dan sunah."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Dorongan untuk terus-menerus beramal, dan bahwa yang sedikit tetapi berkesinambungan lebih baik daripada yang banyak tetapi terputus; yang sedikit tetapi berkesinambungan lebih baik daripada yang banyak tetapi terputus itu; karena dengan berkesinambungannya yang sedikit, ketaatan, zikir, dan muraqabah tetap berlangsung.",
+    "Larangan membebani diri dengan amalan yang tidak sanggup dilakukannya.",
+    "Yang dimaksud hadis ini adalah amalan sukarela dan sunah."
+   ],
+   "backSentences": [
+    "Encouragement to keep on doing deeds continually, and that the little that is continuous is better than the much that is cut off; the little that is continuous is better than that much that is cut off;",
+    "because through the continuity of the little, obedience, dhikr and murāqabah continue.",
+    "The prohibition of burdening oneself with deeds that it cannot do.",
+    "What is meant by this hadith is voluntary and recommended deeds."
+   ],
+   "backTranslation": "Encouragement to keep on doing deeds continually, and that the little that is continuous is better than the much that is cut off; the little that is continuous is better than that much that is cut off; because through the continuity of the little, obedience, dhikr and murāqabah continue. The prohibition of burdening oneself with deeds that it cannot do. What is meant by this hadith is voluntary and recommended deeds.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66313:sharh",
+   "hadith": "66313",
+   "field": "sharh",
+   "ar": "أخبر أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن النبي صلى الله عليه وسلم أخبرهم عن الليلة التي أسري فيها فقال: بينما أنا في الحَطِيم، وربما قال: في الحِجْر بدل الحطيم، أي في البيت راقدًا، إذ جاءني جبريل عليه السلام، قال قتادة: وسمعت أنس يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود بن سبرة البصري التابعي صاحب أنس رضي الله عنه وهو بجانبي: ماذا يعني أنس بقوله ما بين هذه إلى هذه؟ قال: يعني به من الموضع المنخفض بين الترقوتين إلى عانته أو منبت شعرها، قال قتادة: وسمعت أنسًا رضي الله عنه يقول أيضًا: شق من رأس صدره إلى عانته، فأخرج قلبي وجيء بقِدْرٍ من ذَهَبٍ، وكان القدر مملوءً بالإيمان ملأً حقيقيًّا، فغسل جبريل قلبي ثم ملأه إيمانًا وحكمةً، ثم أرجعه مكانه، ثم جيء لي بدابة أصغر من البغل وأكبر من الحمار، بيضاء اللون، فقال الجارود بن أبي سبرة لأنس: هذا هو البراق يا أبا حمزة؟ قال أنس: نعم هو، يضع رجله عند منتهى ما يرى بصره، فركبت عليه،  قال عليه الصلاة والسلام: فطلب جبريل فتح السماء الدنيا فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبا به، فنعم المجيء الذي جاء، ونعم كلمة ثناء ومدح، ففتح الباب، فلما وصلت السماء الأولى وجدت فيها آدم، فقال لي جبريل: هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ عليَّ السلام، ثم قال لي آدم: مرحبًا بالابن الصالح والنبي الصالح، ثم صعد جبريل حتى جاء إلى السماء الثانية فطلب جبريل فَتْحَ بابِها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به، فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها يحيى بن زكريا وعيسى ابن مريم وهما ابنا الخالة، قال جبريل عليه السلام لي: هذا يحيى وعيسى فسلم عليهما، فسلمت عليهما فردا علي السلام، ثم قالا لي: مرحبا بالأخ الصالح والنبي الصالح، ثم صعد جبريل إلى السماء الثالثة، فطلب جبريل فتح بابها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها يوسف، قال لي جبريل: هذا يوسف فسلم عليه، فسلمت عليه فردَّ عليَّ السلام، ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي جبريل حتى جاء إلى السماء الرابعة، فطلب جبريل فتح بابها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به، فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها إدريس، قال لي جبريل: هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ عليَّ السلام ثم قال لي: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد جبريل بي حتى أتى السماء الخامسة، فطلب جبريل فتح بابها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به، فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها هارون، قال لي جبريل: هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ السلام عليَّ، ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي جبريل حتى أتى السماء السادسة، فطلب جبريل فتح بابها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها موسى، قال لي جبريل: هذا موسى فسلم عليه، فسلمت عليه فردَّ عليَّ السلام، ثم قال لي: مرحبًا بالأخ الصالح والنبي الصالح، فلما تركتُ موسى وصعدت بكى، قيل له: لماذا تبكي؟ قال: أبكي لأن غلامًا بعثه الله بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي بني إسرائيل، وليس بكاؤه حسدًا حاشاه الله، بل أسفًا وحزنًا على ما فاته من الأجر المترتب عليه رفع درجته، وقوله: غلام مراده به أنه صغير السن بالنسبة إليه، وقد أنعم الله عليه بما لم ينعم به عليه مع طول عمره، قال عليه الصلاة والسلام: ثم صعد بي جبريل إلى السماء السابعة، فطلب جبريل فتح بابها، فسأله خازنها: من هذا؟ قال: جبريل، قيل: ومن معك؟ قال: محمد، قيل: وهل أرسل إليه للعروج به؟ قال: نعم أرسل إليه، قيل: مرحبًا به، فنعم المجيء الذي جاء، ففتح الباب، فلما وصلت وجدت فيها إبراهيم، قال لي جبريل: هذا أبوك إبراهيم فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم كُشفت لي سِدْرة المُنْتهى، أي التي ينتهي إليها ما يَعرج من الأرض فيقبض منها، فإذا ثمرها في الكِبَر، كالجِرَار التي تصنع في بلدة هَجْر، وكانت معروفة عند المخاطبين، فلذا وقع التمثيل بها، وورق السدرة في كبرها مثل آذان الفيلة، قال لي جبريل: هذه سدرة المنتهى، ورأيت أربعة أنهار تخرج من أصلها، نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل؟ قال: أما الباطنان فنهران يجريان في الجنة، وأما الظاهران فهما النيل نهر مصر، والفرات نهر بغداد، ثم كُشف لي البيت المعمور فرأيته، ثم جيء لي  بإناء من خمر وإناء من لبن وإناء من عسل، فاخترت اللبن فشربت منه، فقال لي جبريل: هذه هي الفطرة التي أنت عليها وأمتك، ثم كُتبت علي الصلوات خمسون صلاة كل يوم، فرجعت فمررت على موسى، فقال: بماذا أُمرت؟ قلت له: أمرت بخمسين صلاة كل يوم وليلة، قال موسى عليه السلام: إن أمتك لن تستطيع أن تصلي خمسين صلاة كل يوم وليلة، وإني والله قد جربت الناس قبلك، وجادلت بني إسرائيل أشد المجادلة، ليمتثلوا الأوامر الشرعية، ولقيتُ منهم الشدة فيما أردت منهم من الطاعة، فارجع إلى ربك فاطلب منه التخفيف لأمتك، فقال عليه الصلاة والسلام: فرجعت إلى ربي فخفف عني عشرًا من الخمسين، فرجعت إلى موسى فأخبرته، فقال مثل ما قال، فرجعت فخفف عني عشرًا من الأربعين، فرجعت إلى موسى فأخبرته فقال مثل ما قال، فرجعت فخفف عني عشرًا من الثلاثين، فرجعت إلى موسى فأخبرته، فقال مثل قوله، فرجعت فأُمرت بعشر صلوات كل يوم وليلة، فرجعت إلى موسى فأخبرته، فقال مثل قوله، فرجعت فأُمرت بخمس صلوات كل يوم وليلة، فرجعت إلى موسى فقال: بماذا أُمرت؟ قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك، وجادلت بني إسرائيل أشد المجادلة، فارجع إلى ربك فاطلب منه أن يخفف عن أمتك من هذه الخمس، قال عليه الصلاة والسلام: فقلت له: سألت ربي حتى استحييت منه، ولكني أرضى بما كتبه ربي وأسلم، فلما مررت جاء النداء من الله تعالى: أنفذت فريضتي بخمس صلوات وخففت عن عبادي من خمسين إلى خمس صلوات.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "«أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن» bahwa Nabi ﷺ menceritakan kepada mereka tentang malam ketika beliau diisrakan, lalu bersabda: «بينما أنا في الحَطِيم، وربما قال: في الحِجْر» sebagai ganti al-Hathim, yakni di dalam Baitullah, dalam keadaan berbaring, tiba-tiba Jibril 'alaihissalām datang kepadaku. Qatadah berkata: dan aku mendengar Anas «يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود» bin Sabrah al-Bashri, seorang tabiin, sahabat Anas radhiyallahu 'anhu, yang berada di sampingku: apa yang dimaksud Anas dengan ucapannya \"dari ini sampai ini\"?",
+    "Ia berkata: maksudnya dari tempat yang rendah di antara dua tulang selangka sampai bagian bawah perut atau tempat tumbuhnya rambut kemaluan. Qatadah berkata: dan aku juga mendengar Anas radhiyallahu 'anhu berkata: dibelah dari atas dadanya sampai bagian bawah perut, lalu hatiku dikeluarkan dan dibawakan sebuah bejana dari emas, dan bejana itu benar-benar penuh dengan iman; Jibril mencuci hatiku, lalu memenuhinya dengan iman dan hikmah, kemudian mengembalikannya ke tempatnya, lalu dibawakan kepadaku seekor tunggangan yang lebih kecil dari bagal dan lebih besar dari keledai, berwarna putih, lalu al-Jarud bin Abi Sabrah berkata kepada Anas: inikah Buraq, wahai Abu Hamzah?",
+    "Anas berkata: ya, itulah dia, ia meletakkan telapaknya di ujung pandangannya, lalu aku menaikinya. Beliau ﷺ bersabda: lalu Jibril meminta dibukakan langit dunia, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, dan kata \"sebaik-baik\" adalah kata pujian dan sanjungan, lalu pintu dibuka, maka ketika aku sampai di langit pertama aku mendapati Adam di sana, dan Jibril berkata kepadaku: «هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ» dan Adam berkata kepadaku: «مرحبًا بالابن الصالح والنبي الصالح، ثم صعد» Jibril sampai ke langit kedua, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Yahya bin Zakaria dan Isa bin Maryam, keduanya anak dari dua saudari ibu; Jibril 'alaihissalām berkata kepadaku: «هذا يحيى وعيسى فسلم عليهما، فسلمت» atas keduanya, lalu keduanya menjawab salamku, kemudian berkata kepadaku: «مرحبا بالأخ الصالح والنبي الصالح، ثم صعد» Jibril ke langit ketiga, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Yusuf; Jibril berkata kepadaku: «هذا يوسف فسلم عليه، فسلمت عليه فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibril bersamaku sampai tiba di langit keempat, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Idris; Jibril berkata kepadaku: «هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata kepadaku: «مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد» Jibril bersamaku sampai tiba di langit kelima, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Harun; Jibril berkata kepadaku: «هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ» atasnya, lalu ia menjawab salam kepadaku, kemudian berkata: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibril bersamaku sampai tiba di langit keenam, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Musa; Jibril berkata kepadaku: «هذا موسى فسلم عليه، فسلمت عليه فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata kepadaku: «مرحبًا بالأخ الصالح والنبي الصالح، فلما» ketika aku meninggalkan Musa dan naik, ia menangis, dikatakan kepadanya: mengapa engkau menangis?",
+    "Dia berkata: aku menangis karena seorang pemuda yang diutus Allah «بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي», yakni Bani Israil; tangisnya bukan karena dengki, Allah menjauhkannya dari itu, melainkan karena menyesal dan sedih atas pahala yang terlewat darinya, yang menjadi akibat dari ditinggikannya derajatnya, dan maksud ucapannya \"pemuda\" ialah ia masih muda usianya dibandingkan dengannya, dan Allah telah menganugerahinya sesuatu yang tidak Dia anugerahkan kepadanya meskipun umurnya panjang. Beliau ﷺ bersabda: kemudian Jibril naik bersamaku ke langit ketujuh, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini?",
+    "Dia berkata: Jibril; dikatakan: siapa yang bersamamu?",
+    "Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan?",
+    "Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Ibrahim; Jibril berkata kepadaku: ini ayahmu Ibrahim, «فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم» Sidratul Muntaha disingkapkan untukku, yakni tempat berakhirnya apa yang naik dari bumi, lalu diambil dari sana, dan buahnya dalam besarnya seperti kendi-kendi yang dibuat di negeri Hajar, dan itu dikenal di kalangan yang diajak bicara, karena itu perumpamaan dibuat dengannya, dan daun sidrah dalam besarnya seperti telinga gajah, Jibril berkata kepadaku: ini Sidratul Muntaha, dan aku melihat empat sungai keluar dari pangkalnya, «نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل»",
+    "Dia berkata: adapun dua yang tersembunyi maka itu dua sungai yang mengalir di surga, dan dua yang tampak adalah Nil, sungai Mesir, dan Efrat, sungai Baghdad, kemudian Baitul Ma'mur disingkapkan untukku lalu aku melihatnya, kemudian dibawakan kepadaku «بإناء من خمر وإناء من لبن وإناء من عسل», lalu aku memilih susu dan minum darinya, lalu Jibril berkata kepadaku: ini «هي الفطرة التي أنت عليها وأمتك، ثم» salat-salat diwajibkan atasku, lima puluh salat «صلاة كل يوم، فرجعت فمررت على موسى، فقال» apa yang diperintahkan kepadamu?",
+    "Aku berkata kepadanya: aku diperintahkan lima puluh salat setiap hari dan malam, Musa 'alaihissalām berkata: umatmu tidak akan sanggup mengerjakan lima puluh salat setiap hari dan malam, «وإني والله قد جربت الناس قبلك», dan aku telah berdebat dengan Bani Israil dengan sangat keras agar mereka melaksanakan perintah-perintah syariat, dan aku mendapat kesulitan dari mereka dalam ketaatan yang aku inginkan dari mereka, maka kembalilah kepada Tuhanmu dan mintalah keringanan untuk umatmu. Beliau ﷺ bersabda: lalu aku kembali kepada Tuhanku dan Dia meringankan sepuluh dari lima puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti yang tadi ia katakan, lalu aku kembali dan Dia meringankan sepuluh dari empat puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya lalu ia mengatakan seperti yang tadi ia katakan, lalu aku kembali dan Dia meringankan sepuluh dari tiga puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti ucapannya itu, «فرجعت فأُمرت بعشر صلوات كل يوم» dan malam, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti ucapannya itu, «فرجعت فأُمرت بخمس صلوات كل يوم» dan malam, kemudian aku kembali kepada Musa lalu ia berkata: apa yang diperintahkan kepadamu?",
+    "«قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك», dan aku telah berdebat dengan Bani Israil dengan sangat keras, maka kembalilah kepada Tuhanmu dan mintalah kepada-Nya agar meringankan untuk umatmu dari lima ini. Beliau ﷺ bersabda: lalu aku berkata kepadanya: aku telah meminta kepada Tuhanku sampai aku malu kepada-Nya, tetapi aku rida dengan apa yang telah ditetapkan Tuhanku dan aku berserah diri, maka ketika aku berlalu datanglah seruan dari Allah Ta'ala: Aku telah melaksanakan kewajiban-Ku dengan lima salat dan Aku meringankan bagi hamba-hamba-Ku dari lima puluh menjadi lima salat."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن» bahwa Nabi ﷺ menceritakan kepada mereka tentang malam ketika beliau diisrakan, lalu bersabda: «بينما أنا في الحَطِيم، وربما قال: في الحِجْر» sebagai ganti al-Hathim, yakni di dalam Baitullah, dalam keadaan berbaring, tiba-tiba Jibril 'alaihissalām datang kepadaku. Qatadah berkata: dan aku mendengar Anas «يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود» bin Sabrah al-Bashri, seorang tabiin, sahabat Anas radhiyallahu 'anhu, yang berada di sampingku: apa yang dimaksud Anas dengan ucapannya \"dari ini sampai ini\"? Ia berkata: maksudnya dari tempat yang rendah di antara dua tulang selangka sampai bagian bawah perut atau tempat tumbuhnya rambut kemaluan. Qatadah berkata: dan aku juga mendengar Anas radhiyallahu 'anhu berkata: dibelah dari atas dadanya sampai bagian bawah perut, lalu hatiku dikeluarkan dan dibawakan sebuah bejana dari emas, dan bejana itu benar-benar penuh dengan iman; Jibril mencuci hatiku, lalu memenuhinya dengan iman dan hikmah, kemudian mengembalikannya ke tempatnya, lalu dibawakan kepadaku seekor tunggangan yang lebih kecil dari bagal dan lebih besar dari keledai, berwarna putih, lalu al-Jarud bin Abi Sabrah berkata kepada Anas: inikah Buraq, wahai Abu Hamzah? Anas berkata: ya, itulah dia, ia meletakkan telapaknya di ujung pandangannya, lalu aku menaikinya. Beliau ﷺ bersabda: lalu Jibril meminta dibukakan langit dunia, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, dan kata \"sebaik-baik\" adalah kata pujian dan sanjungan, lalu pintu dibuka, maka ketika aku sampai di langit pertama aku mendapati Adam di sana, dan Jibril berkata kepadaku: «هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ» dan Adam berkata kepadaku: «مرحبًا بالابن الصالح والنبي الصالح، ثم صعد» Jibril sampai ke langit kedua, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Yahya bin Zakaria dan Isa bin Maryam, keduanya anak dari dua saudari ibu; Jibril 'alaihissalām berkata kepadaku: «هذا يحيى وعيسى فسلم عليهما، فسلمت» atas keduanya, lalu keduanya menjawab salamku, kemudian berkata kepadaku: «مرحبا بالأخ الصالح والنبي الصالح، ثم صعد» Jibril ke langit ketiga, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Yusuf; Jibril berkata kepadaku: «هذا يوسف فسلم عليه، فسلمت عليه فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibril bersamaku sampai tiba di langit keempat, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Idris; Jibril berkata kepadaku: «هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata kepadaku: «مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد» Jibril bersamaku sampai tiba di langit kelima, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Harun; Jibril berkata kepadaku: «هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ» atasnya, lalu ia menjawab salam kepadaku, kemudian berkata: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibril bersamaku sampai tiba di langit keenam, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Musa; Jibril berkata kepadaku: «هذا موسى فسلم عليه، فسلمت عليه فردَّ» atasnya, lalu ia menjawab salam, kemudian berkata kepadaku: «مرحبًا بالأخ الصالح والنبي الصالح، فلما» ketika aku meninggalkan Musa dan naik, ia menangis, dikatakan kepadanya: mengapa engkau menangis? Dia berkata: aku menangis karena seorang pemuda yang diutus Allah «بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي», yakni Bani Israil; tangisnya bukan karena dengki, Allah menjauhkannya dari itu, melainkan karena menyesal dan sedih atas pahala yang terlewat darinya, yang menjadi akibat dari ditinggikannya derajatnya, dan maksud ucapannya \"pemuda\" ialah ia masih muda usianya dibandingkan dengannya, dan Allah telah menganugerahinya sesuatu yang tidak Dia anugerahkan kepadanya meskipun umurnya panjang. Beliau ﷺ bersabda: kemudian Jibril naik bersamaku ke langit ketujuh, lalu Jibril meminta dibukakan pintunya, maka penjaganya bertanya kepadanya: siapa ini? Dia berkata: Jibril; dikatakan: siapa yang bersamamu? Dia berkata: Muhammad; dikatakan: apakah ia telah dipanggil untuk dinaikkan? Dia berkata: ya, ia telah dipanggil; dikatakan: selamat datang, sebaik-baik kedatangan adalah kedatangan orang yang datang, lalu pintu dibuka, maka ketika aku sampai aku mendapati di dalamnya Ibrahim; Jibril berkata kepadaku: ini ayahmu Ibrahim, «فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم» Sidratul Muntaha disingkapkan untukku, yakni tempat berakhirnya apa yang naik dari bumi, lalu diambil dari sana, dan buahnya dalam besarnya seperti kendi-kendi yang dibuat di negeri Hajar, dan itu dikenal di kalangan yang diajak bicara, karena itu perumpamaan dibuat dengannya, dan daun sidrah dalam besarnya seperti telinga gajah, Jibril berkata kepadaku: ini Sidratul Muntaha, dan aku melihat empat sungai keluar dari pangkalnya, «نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل» Dia berkata: adapun dua yang tersembunyi maka itu dua sungai yang mengalir di surga, dan dua yang tampak adalah Nil, sungai Mesir, dan Efrat, sungai Baghdad, kemudian Baitul Ma'mur disingkapkan untukku lalu aku melihatnya, kemudian dibawakan kepadaku «بإناء من خمر وإناء من لبن وإناء من عسل», lalu aku memilih susu dan minum darinya, lalu Jibril berkata kepadaku: ini «هي الفطرة التي أنت عليها وأمتك، ثم» salat-salat diwajibkan atasku, lima puluh salat «صلاة كل يوم، فرجعت فمررت على موسى، فقال» apa yang diperintahkan kepadamu? Aku berkata kepadanya: aku diperintahkan lima puluh salat setiap hari dan malam, Musa 'alaihissalām berkata: umatmu tidak akan sanggup mengerjakan lima puluh salat setiap hari dan malam, «وإني والله قد جربت الناس قبلك», dan aku telah berdebat dengan Bani Israil dengan sangat keras agar mereka melaksanakan perintah-perintah syariat, dan aku mendapat kesulitan dari mereka dalam ketaatan yang aku inginkan dari mereka, maka kembalilah kepada Tuhanmu dan mintalah keringanan untuk umatmu. Beliau ﷺ bersabda: lalu aku kembali kepada Tuhanku dan Dia meringankan sepuluh dari lima puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti yang tadi ia katakan, lalu aku kembali dan Dia meringankan sepuluh dari empat puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya lalu ia mengatakan seperti yang tadi ia katakan, lalu aku kembali dan Dia meringankan sepuluh dari tiga puluh untukku, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti ucapannya itu, «فرجعت فأُمرت بعشر صلوات كل يوم» dan malam, kemudian aku kembali kepada Musa dan memberitahunya, lalu ia mengatakan seperti ucapannya itu, «فرجعت فأُمرت بخمس صلوات كل يوم» dan malam, kemudian aku kembali kepada Musa lalu ia berkata: apa yang diperintahkan kepadamu? «قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك», dan aku telah berdebat dengan Bani Israil dengan sangat keras, maka kembalilah kepada Tuhanmu dan mintalah kepada-Nya agar meringankan untuk umatmu dari lima ini. Beliau ﷺ bersabda: lalu aku berkata kepadanya: aku telah meminta kepada Tuhanku sampai aku malu kepada-Nya, tetapi aku rida dengan apa yang telah ditetapkan Tuhanku dan aku berserah diri, maka ketika aku berlalu datanglah seruan dari Allah Ta'ala: Aku telah melaksanakan kewajiban-Ku dengan lima salat dan Aku meringankan bagi hamba-hamba-Ku dari lima puluh menjadi lima salat.",
+   "backSentences": [
+    "«أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن» that the Prophet ﷺ told them about the night on which he was taken on the night journey, and said: «بينما أنا في الحَطِيم، وربما قال: في الحِجْر» in place of al-Ḥaṭīm, that is, inside the House, lying down, when Jibrīl, peace be upon him, came to me. Qatādah said: and I heard Anas «يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود» ibn Sabrah al-Baṣrī, a Successor, a companion of Anas, may Allah be pleased with him, who was beside me: what does Anas mean by his words \"from this to this\"?",
+    "He said: what is meant is from the low place between the two collarbones to the lower abdomen or the place where the pubic hair grows. Qatādah said: and I also heard Anas, may Allah be pleased with him, say: he was split open from the top of his chest to the lower abdomen, then my heart was taken out and a vessel of gold was brought, and that vessel was truly full of faith; Jibrīl washed my heart, then filled it with faith and wisdom, then returned it to its place, then there was brought to me a mount smaller than a mule and larger than a donkey, white in colour, and al-Jārūd ibn Abī Sabrah said to Anas: is this the Burāq, O Abū Ḥamzah?",
+    "Anas said: yes, that is it, it places its hoof at the end of its sight, so I rode it. He ﷺ said: then Jibrīl asked for the lowest heaven to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, and \"how excellent\" is a word of praise and commendation, then the door was opened, so when I reached the first heaven I found Adam there, and Jibrīl said to me: «هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ» and Adam said to me: «مرحبًا بالابن الصالح والنبي الصالح، ثم صعد» Jibrīl until he reached the second heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found in it Yaḥyā ibn Zakariyyā and ʿĪsā ibn Maryam, the two being sons of maternal aunts; Jibrīl, peace be upon him, said to me: «هذا يحيى وعيسى فسلم عليهما، فسلمت» upon the two of them, and they returned my greeting, then said to me: «مرحبا بالأخ الصالح والنبي الصالح، ثم صعد» Jibrīl to the third heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Yūsuf in it; Jibrīl said to me: «هذا يوسف فسلم عليه، فسلمت عليه فردَّ» upon him, and he returned the greeting, then said: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibrīl with me until he came to the fourth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Idrīs in it; Jibrīl said to me: «هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ» upon him, and he returned the greeting, then said to me: «مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد» Jibrīl with me until he came to the fifth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Hārūn in it; Jibrīl said to me: «هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ» upon him, and he returned the greeting to me, then said: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibrīl with me until he came to the sixth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Mūsā in it; Jibrīl said to me: «هذا موسى فسلم عليه، فسلمت عليه فردَّ» upon him, and he returned the greeting, then said to me: «مرحبًا بالأخ الصالح والنبي الصالح، فلما» when I left Mūsā and went up, he wept, it was said to him: why do you weep?",
+    "He said: I weep because a youth whom Allah sent «بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي», that is, the Children of Israel; his weeping was not out of envy, Allah keep him far from that, but out of regret and sorrow over the reward that passed him by, which follows from the raising of his rank, and what is meant by his word \"youth\" is that he is young in age compared with him, and Allah has bestowed on him something He did not bestow on him despite his long life. He ﷺ said: then Jibrīl went up with me to the seventh heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this?",
+    "He said: Jibrīl; it was said: who is with you?",
+    "He said: Muhammad; it was said: has he been called to be taken up?",
+    "He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Ibrāhīm in it; Jibrīl said to me: this is your father Ibrāhīm, «فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم» the Sidrat al-Muntahā was unveiled to me, that is, the place where what ascends from the earth ends and is taken from there, and its fruit in size was like the jars made in the land of Hajar, and that was known among those addressed, therefore the comparison was made with it, and the leaf of the sidrah in size was like the ears of elephants, Jibrīl said to me: this is the Sidrat al-Muntahā, and I saw four rivers coming out from its base, «نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل»",
+    "He said: as for the two hidden ones, they are two rivers flowing in Paradise, and the two visible ones are the Nile, the river of Egypt, and the Euphrates, the river of Baghdad, then al-Bayt al-Maʿmūr was unveiled to me and I saw it, then there was brought to me «بإناء من خمر وإناء من لبن وإناء من عسل», and I chose the milk and drank from it, and Jibrīl said to me: this «هي الفطرة التي أنت عليها وأمتك، ثم» the prayers were made obligatory on me, fifty prayers «صلاة كل يوم، فرجعت فمررت على موسى، فقال» with what were you commanded?",
+    "I said to him: I was commanded fifty prayers every day and night, Mūsā, peace be upon him, said: your people will not be able to perform fifty prayers every day and night, «وإني والله قد جربت الناس قبلك», and I disputed with the Children of Israel very harshly so that they would carry out the commands of the law, and I met difficulty from them in the obedience that I wanted from them, so return to your Lord and ask for a lightening for your people. He ﷺ said: then I returned to my Lord and He lightened ten of the fifty for me, then I returned to Mūsā and told him, and he said what he had said before, then I returned and He lightened ten of the forty for me, then I returned to Mūsā and told him and he said what he had said before, then I returned and He lightened ten of the thirty for me, then I returned to Mūsā and told him, and he said the like of his words, «فرجعت فأُمرت بعشر صلوات كل يوم» and night, then I returned to Mūsā and told him, and he said the like of his words, «فرجعت فأُمرت بخمس صلوات كل يوم» and night, then I returned to Mūsā and he said: with what were you commanded?",
+    "«قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك», and I disputed with the Children of Israel very harshly, so return to your Lord and ask Him to lighten for your people from these five. He ﷺ said: then I said to him: I have asked my Lord until I felt shy before Him, but I am content with what my Lord has decreed and I submit, so when I passed on, a call came from Allah the Exalted: I have carried out My obligation with five prayers and have lightened for My servants from fifty to five prayers."
+   ],
+   "backTranslation": "«أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن» that the Prophet ﷺ told them about the night on which he was taken on the night journey, and said: «بينما أنا في الحَطِيم، وربما قال: في الحِجْر» in place of al-Ḥaṭīm, that is, inside the House, lying down, when Jibrīl, peace be upon him, came to me. Qatādah said: and I heard Anas «يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود» ibn Sabrah al-Baṣrī, a Successor, a companion of Anas, may Allah be pleased with him, who was beside me: what does Anas mean by his words \"from this to this\"? He said: what is meant is from the low place between the two collarbones to the lower abdomen or the place where the pubic hair grows. Qatādah said: and I also heard Anas, may Allah be pleased with him, say: he was split open from the top of his chest to the lower abdomen, then my heart was taken out and a vessel of gold was brought, and that vessel was truly full of faith; Jibrīl washed my heart, then filled it with faith and wisdom, then returned it to its place, then there was brought to me a mount smaller than a mule and larger than a donkey, white in colour, and al-Jārūd ibn Abī Sabrah said to Anas: is this the Burāq, O Abū Ḥamzah? Anas said: yes, that is it, it places its hoof at the end of its sight, so I rode it. He ﷺ said: then Jibrīl asked for the lowest heaven to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, and \"how excellent\" is a word of praise and commendation, then the door was opened, so when I reached the first heaven I found Adam there, and Jibrīl said to me: «هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ» and Adam said to me: «مرحبًا بالابن الصالح والنبي الصالح، ثم صعد» Jibrīl until he reached the second heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found in it Yaḥyā ibn Zakariyyā and ʿĪsā ibn Maryam, the two being sons of maternal aunts; Jibrīl, peace be upon him, said to me: «هذا يحيى وعيسى فسلم عليهما، فسلمت» upon the two of them, and they returned my greeting, then said to me: «مرحبا بالأخ الصالح والنبي الصالح، ثم صعد» Jibrīl to the third heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Yūsuf in it; Jibrīl said to me: «هذا يوسف فسلم عليه، فسلمت عليه فردَّ» upon him, and he returned the greeting, then said: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibrīl with me until he came to the fourth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Idrīs in it; Jibrīl said to me: «هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ» upon him, and he returned the greeting, then said to me: «مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد» Jibrīl with me until he came to the fifth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Hārūn in it; Jibrīl said to me: «هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ» upon him, and he returned the greeting to me, then said: «ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي» Jibrīl with me until he came to the sixth heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Mūsā in it; Jibrīl said to me: «هذا موسى فسلم عليه، فسلمت عليه فردَّ» upon him, and he returned the greeting, then said to me: «مرحبًا بالأخ الصالح والنبي الصالح، فلما» when I left Mūsā and went up, he wept, it was said to him: why do you weep? He said: I weep because a youth whom Allah sent «بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي», that is, the Children of Israel; his weeping was not out of envy, Allah keep him far from that, but out of regret and sorrow over the reward that passed him by, which follows from the raising of his rank, and what is meant by his word \"youth\" is that he is young in age compared with him, and Allah has bestowed on him something He did not bestow on him despite his long life. He ﷺ said: then Jibrīl went up with me to the seventh heaven, and Jibrīl asked for its door to be opened, and its keeper asked him: who is this? He said: Jibrīl; it was said: who is with you? He said: Muhammad; it was said: has he been called to be taken up? He said: yes, he has been called; it was said: welcome, how excellent is the arrival of the one who has come, then the door was opened, so when I arrived I found Ibrāhīm in it; Jibrīl said to me: this is your father Ibrāhīm, «فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم» the Sidrat al-Muntahā was unveiled to me, that is, the place where what ascends from the earth ends and is taken from there, and its fruit in size was like the jars made in the land of Hajar, and that was known among those addressed, therefore the comparison was made with it, and the leaf of the sidrah in size was like the ears of elephants, Jibrīl said to me: this is the Sidrat al-Muntahā, and I saw four rivers coming out from its base, «نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل» He said: as for the two hidden ones, they are two rivers flowing in Paradise, and the two visible ones are the Nile, the river of Egypt, and the Euphrates, the river of Baghdad, then al-Bayt al-Maʿmūr was unveiled to me and I saw it, then there was brought to me «بإناء من خمر وإناء من لبن وإناء من عسل», and I chose the milk and drank from it, and Jibrīl said to me: this «هي الفطرة التي أنت عليها وأمتك، ثم» the prayers were made obligatory on me, fifty prayers «صلاة كل يوم، فرجعت فمررت على موسى، فقال» with what were you commanded? I said to him: I was commanded fifty prayers every day and night, Mūsā, peace be upon him, said: your people will not be able to perform fifty prayers every day and night, «وإني والله قد جربت الناس قبلك», and I disputed with the Children of Israel very harshly so that they would carry out the commands of the law, and I met difficulty from them in the obedience that I wanted from them, so return to your Lord and ask for a lightening for your people. He ﷺ said: then I returned to my Lord and He lightened ten of the fifty for me, then I returned to Mūsā and told him, and he said what he had said before, then I returned and He lightened ten of the forty for me, then I returned to Mūsā and told him and he said what he had said before, then I returned and He lightened ten of the thirty for me, then I returned to Mūsā and told him, and he said the like of his words, «فرجعت فأُمرت بعشر صلوات كل يوم» and night, then I returned to Mūsā and told him, and he said the like of his words, «فرجعت فأُمرت بخمس صلوات كل يوم» and night, then I returned to Mūsā and he said: with what were you commanded? «قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك», and I disputed with the Children of Israel very harshly, so return to your Lord and ask Him to lighten for your people from these five. He ﷺ said: then I said to him: I have asked my Lord until I felt shy before Him, but I am content with what my Lord has decreed and I submit, so when I passed on, a call came from Allah the Exalted: I have carried out My obligation with five prayers and have lightened for My servants from fifty to five prayers.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.as",
+    "s.dunya",
+    "s.iman",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "أنس بن مالك عن مالك بن صعصعة رضي الله عنهما أن",
+    "بينما أنا في الحَطِيم، وربما قال: في الحِجْر",
+    "يقول: فشقَّ ما بين هذه إلى هذه، فقلت للجارود",
+    "هذا أبوك آدم فسلم عليه، فسلمت عليه فردَّ",
+    "مرحبًا بالابن الصالح والنبي الصالح، ثم صعد",
+    "هذا يحيى وعيسى فسلم عليهما، فسلمت",
+    "مرحبا بالأخ الصالح والنبي الصالح، ثم صعد",
+    "هذا يوسف فسلم عليه، فسلمت عليه فردَّ",
+    "ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي",
+    "هذا إدريس فسلِّم عليه، فسلَّمتُ عليه، فردَّ",
+    "مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد",
+    "هذا هارون، فسلِّم عليه، فسلَّمتُ عليه، فردَّ",
+    "ثم قال: مرحبًا بالأخ الصالح والنبي الصالح، ثم صعد بي",
+    "هذا موسى فسلم عليه، فسلمت عليه فردَّ",
+    "مرحبًا بالأخ الصالح والنبي الصالح، فلما",
+    "بعدي يدخل الجنة من أمته أكثر ممن يدخلها من أمتي",
+    "فسلم عليه، فسلمت عليه فرد السلام، ثم قال: مرحبًا بالابن الصالح والنبي الصالح، ثم",
+    "نهران باطنان ونهران ظاهران، فقلت: ما هذان يا جبريل",
+    "بإناء من خمر وإناء من لبن وإناء من عسل",
+    "هي الفطرة التي أنت عليها وأمتك، ثم",
+    "صلاة كل يوم، فرجعت فمررت على موسى، فقال",
+    "وإني والله قد جربت الناس قبلك",
+    "فرجعت فأُمرت بعشر صلوات كل يوم",
+    "فرجعت فأُمرت بخمس صلوات كل يوم",
+    "قلت: أمرت بخمس صلوات كل يوم، قال: إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Hikmah dibelahnya hati Nabi ﷺ, padahal ada kemampuan untuk memenuhi hati beliau dengan iman dan hikmah tanpa dibelah, adalah menambah kekuatan keyakinan;",
+    "sebab dengan melihat perutnya dibelah dan tidak terpengaruh olehnya, beliau diberi sesuatu yang membuatnya aman dari segala ketakutan yang biasa.",
+    "Asal sungai Nil dan Efrat adalah dari surga, dan tidak harus dari itu bahwa airnya yang ada sekarang berasal dari surga.",
+    "Hikmah dikhususkannya Musa 'alaihissalām untuk bolak-balik menemui Nabi ﷺ dalam urusan salat, mungkin karena umat Musa dibebani salat yang tidak dibebankan kepada umat lain, sehingga terasa berat bagi mereka, maka Musa merasa iba kepada umat Muhammad ﷺ dari hal serupa itu.",
+    "Dikhususkannya kewajiban salat pada malam Isra adalah isyarat akan besarnya kedudukannya, karena itu kewajibannya dikhususkan dengan terjadi tanpa perantara.",
+    "Bahwa Allah subḥānahu wa ta'ālā berbicara kepada Nabi-Nya Muhammad ﷺ pada malam Isra tanpa perantara.",
+    "Pengalaman lebih kuat daripada banyaknya pengetahuan dalam meraih yang dicari, hal itu diambil dari ucapan Musa 'alaihissalām kepada Nabi ﷺ bahwa ia telah menangani manusia sebelum beliau dan mencoba mereka."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Hikmah dibelahnya hati Nabi ﷺ, padahal ada kemampuan untuk memenuhi hati beliau dengan iman dan hikmah tanpa dibelah, adalah menambah kekuatan keyakinan; sebab dengan melihat perutnya dibelah dan tidak terpengaruh olehnya, beliau diberi sesuatu yang membuatnya aman dari segala ketakutan yang biasa.",
+    "Asal sungai Nil dan Efrat adalah dari surga, dan tidak harus dari itu bahwa airnya yang ada sekarang berasal dari surga.",
+    "Hikmah dikhususkannya Musa 'alaihissalām untuk bolak-balik menemui Nabi ﷺ dalam urusan salat, mungkin karena umat Musa dibebani salat yang tidak dibebankan kepada umat lain, sehingga terasa berat bagi mereka, maka Musa merasa iba kepada umat Muhammad ﷺ dari hal serupa itu.",
+    "Dikhususkannya kewajiban salat pada malam Isra adalah isyarat akan besarnya kedudukannya, karena itu kewajibannya dikhususkan dengan terjadi tanpa perantara.",
+    "Bahwa Allah subḥānahu wa ta'ālā berbicara kepada Nabi-Nya Muhammad ﷺ pada malam Isra tanpa perantara.",
+    "Pengalaman lebih kuat daripada banyaknya pengetahuan dalam meraih yang dicari, hal itu diambil dari ucapan Musa 'alaihissalām kepada Nabi ﷺ bahwa ia telah menangani manusia sebelum beliau dan mencoba mereka."
+   ],
+   "backSentences": [
+    "The wisdom in splitting open the heart of the Prophet ﷺ, although it was possible for his heart to be filled with faith and wisdom without splitting, was to increase the strength of certainty;",
+    "because by seeing his belly split open and not being affected by it, he was given something that made him secure from all ordinary fears.",
+    "The origin of the Nile and the Euphrates is from Paradise, and it does not necessarily follow that their water as it exists now comes from Paradise.",
+    "The wisdom in singling out Mūsā, peace be upon him, to go back and forth to the Prophet ﷺ in the matter of prayer is perhaps that the people of Mūsā were burdened with prayers that were not placed on other peoples, so it was heavy on them, and Mūsā felt compassion for the people of Muhammad ﷺ regarding the like of that.",
+    "The specification of the obligation of prayer to the night of the Isrāʾ is an indication of its great importance, and for that reason its obligation was specified as being without an intermediary.",
+    "That Allah, subḥānahu wa ta'ālā, spoke to His Prophet Muhammad ﷺ on the night of the Isrāʾ without an intermediary.",
+    "Experience is stronger than much knowledge in attaining what is sought, this is taken from the words of Mūsā, peace be upon him, to the Prophet ﷺ that he had dealt with people before him and tried them."
+   ],
+   "backTranslation": "The wisdom in splitting open the heart of the Prophet ﷺ, although it was possible for his heart to be filled with faith and wisdom without splitting, was to increase the strength of certainty; because by seeing his belly split open and not being affected by it, he was given something that made him secure from all ordinary fears. The origin of the Nile and the Euphrates is from Paradise, and it does not necessarily follow that their water as it exists now comes from Paradise. The wisdom in singling out Mūsā, peace be upon him, to go back and forth to the Prophet ﷺ in the matter of prayer is perhaps that the people of Mūsā were burdened with prayers that were not placed on other peoples, so it was heavy on them, and Mūsā felt compassion for the people of Muhammad ﷺ regarding the like of that. The specification of the obligation of prayer to the night of the Isrāʾ is an indication of its great importance, and for that reason its obligation was specified as being without an intermediary. That Allah, subḥānahu wa ta'ālā, spoke to His Prophet Muhammad ﷺ on the night of the Isrāʾ without an intermediary. Experience is stronger than much knowledge in attaining what is sought, this is taken from the words of Mūsā, peace be upon him, to the Prophet ﷺ that he had dealt with people before him and tried them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
+}
