@@ -663,6 +663,91 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:53",
+   "ar": "قالت امرأة العزيز: وما أزكي نفسي ولا أبرئها، إن النفس لكثيرة الأمر لصاحبها بعمل المعاصي طلبا لملذاتها، إلا مَن عصمه الله. إن الله غفور لذنوب مَن تاب مِن عباده، رحيم بهم.",
+   "sentences": [
+    "A mulher do governador disse: Eu não purifico a minha alma nem a declaro inocente, pois a alma ordena muito a quem a possui a prática das desobediências, em busca dos seus prazeres, exceto aquele a quem Allah protegeu.",
+    "Allah é Perdoador para os pecados de quem se arrepende dos Seus servos, Misericordiador para com eles."
+   ],
+   "text": "A mulher do governador disse: Eu não purifico a minha alma nem a declaro inocente, pois a alma ordena muito a quem a possui a prática das desobediências, em busca dos seus prazeres, exceto aquele a quem Allah protegeu. Allah é Perdoador para os pecados de quem se arrepende dos Seus servos, Misericordiador para com eles.",
+   "backSentences": [
+    "The wife of the governor said: I do not purify my soul nor declare it innocent, for the soul orders its possessor much to commit disobediences, in search of its pleasures, except the one whom Allah protected.",
+    "Allah is Forgiver for the sins of whoever repents of His servants, Mercy-Giver to them."
+   ],
+   "backTranslation": "The wife of the governor said: I do not purify my soul nor declare it innocent, for the soul orders its possessor much to commit disobediences, in search of its pleasures, except the one whom Allah protected. Allah is Forgiver for the sins of whoever repents of His servants, Mercy-Giver to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ghafur",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:56",
+   "ar": "وكما أنعم الله على يوسف بالخلاص من السجن مكَّن له في أرض \"مصر\" ينزل منها أي منزل شاءه. يصيب الله برحمته من يشاء من عباده المتقين، ولا يضيع أجر مَن أحسن شيئًا مِن العمل الصالح.",
+   "sentences": [
+    "E como Allah favoreceu José com a libertação da prisão, deu-lhe poder na terra do Egito, onde se instalava em qualquer morada que quisesse.",
+    "Allah atinge com a Sua misericórdia quem quer dos Seus servos, os tementes, e não faz perder a recompensa de quem faz bem alguma boa obra."
+   ],
+   "text": "E como Allah favoreceu José com a libertação da prisão, deu-lhe poder na terra do Egito, onde se instalava em qualquer morada que quisesse. Allah atinge com a Sua misericórdia quem quer dos Seus servos, os tementes, e não faz perder a recompensa de quem faz bem alguma boa obra.",
+   "backSentences": [
+    "And as Allah favored Joseph with deliverance from the prison, He gave him power in the land of Egypt, where he settled in whatever dwelling he wished.",
+    "Allah reaches with His mercy whom He wills of His servants, the God-fearing, and does not let the reward of whoever does well any good deed be lost."
+   ],
+   "backTranslation": "And as Allah favored Joseph with deliverance from the prison, He gave him power in the land of Egypt, where he settled in whatever dwelling he wished. Allah reaches with His mercy whom He wills of His servants, the God-fearing, and does not let the reward of whoever does well any good deed be lost.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:57",
+   "ar": "ولَثواب الآخرة عند الله أعظم من ثواب الدنيا لأهل الإيمان والتقوى الذين يخافون عقاب الله، ويطيعونه في أمره ونهيه.",
+   "sentences": [
+    "E a recompensa da Outra Vida junto de Allah é maior do que a recompensa do mundo para a gente da fé e do temor a Allah, que temem o castigo de Allah e Lhe obedecem na Sua ordem e na Sua proibição."
+   ],
+   "text": "E a recompensa da Outra Vida junto de Allah é maior do que a recompensa do mundo para a gente da fé e do temor a Allah, que temem o castigo de Allah e Lhe obedecem na Sua ordem e na Sua proibição.",
+   "backSentences": [
+    "And the reward of the Other Life with Allah is greater than the reward of the world for the people of faith and of fear of Allah, who fear the punishment of Allah and obey Him in His order and His prohibition."
+   ],
+   "backTranslation": "And the reward of the Other Life with Allah is greater than the reward of the world for the people of faith and of fear of Allah, who fear the punishment of Allah and obey Him in His order and His prohibition.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:61",
+   "ar": "قالوا: سنبذل جهدنا لإقناع أبيه أن يرسله معنا، ولن نقصِّر في ذلك.",
+   "sentences": [
+    "Disseram: Empenhar-nos-emos para convencer o pai dele a enviá-lo connosco, e não seremos negligentes nisso."
+   ],
+   "text": "Disseram: Empenhar-nos-emos para convencer o pai dele a enviá-lo connosco, e não seremos negligentes nisso.",
+   "backSentences": [
+    "They said: We will strive to convince his father to send him with us, and we will not be negligent in that."
+   ],
+   "backTranslation": "They said: We will strive to convince his father to send him with us, and we will not be negligent in that.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:64",
    "ar": "قال لهم أبوهم: كيف آمنكم على \"بنيامين\" وقد أمنتكم على أخيه يوسف من قبل، والتزمتم بحفظه فلم تفوا بذلك؟ فلا أثق بالتزامكم وحفظكم، ولكني أثق بحفظ الله، خير الحافظين وأرحم الراحمين، أرجو أن يرحمني فيحفظه ويرده عليَّ.",
    "sentences": [
@@ -684,6 +769,616 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:66",
+   "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
+   "sentences": [
+    "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, Jacó disse: Allah é fiador do que dizemos, isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós."
+   ],
+   "text": "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, Jacó disse: Allah é fiador do que dizemos, isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós.",
+   "backSentences": [
+    "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, Jacob said: Allah is guarantor of what we say, that is, His testimony against us and His guarding of us suffice for us."
+   ],
+   "backTranslation": "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, Jacob said: Allah is guarantor of what we say, that is, His testimony against us and His guarding of us suffice for us.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:68",
+   "ar": "ولما دخلوا من أبواب متفرقة كما أمرهم أبوهم، ما كان ذلك ليدفع قضاء الله عنهم، ولكن كان شفقة في نفس يعقوب عليهم أن تصيبهم العين، وإن يعقوب لصاحب علمٍ عظيم بأمر دينه علَّمه الله له وحْيًا، ولكن أكثر الناس لا يعلمون عواقب الأمور ودقائق الأشياء، وما يعلمه يعقوب -عليه السلام- مِن أمر دينه.",
+   "sentences": [
+    "E quando entraram por portas separadas, como o pai lhes ordenara, isso não afastaria deles o decreto de Allah, mas era uma preocupação na alma de Jacó por eles, de que o mau-olhado os atingisse; e Jacó era, por certo, possuidor de grande conhecimento sobre o assunto da sua religião, que Allah lhe ensinou por revelação; mas a maioria das pessoas não conhece as consequências das coisas e as minúcias das coisas, nem o que Jacó, que a paz esteja com ele, sabe do assunto da sua religião."
+   ],
+   "text": "E quando entraram por portas separadas, como o pai lhes ordenara, isso não afastaria deles o decreto de Allah, mas era uma preocupação na alma de Jacó por eles, de que o mau-olhado os atingisse; e Jacó era, por certo, possuidor de grande conhecimento sobre o assunto da sua religião, que Allah lhe ensinou por revelação; mas a maioria das pessoas não conhece as consequências das coisas e as minúcias das coisas, nem o que Jacó, que a paz esteja com ele, sabe do assunto da sua religião.",
+   "backSentences": [
+    "And when they entered by separate gates, as their father had ordered them, that would not have averted the decree of Allah from them, but it was a concern in the soul of Jacob for them, that the evil eye might strike them; and Jacob was, surely, possessor of great knowledge about the matter of his religion, which Allah taught him by revelation; but most people do not know the consequences of things and the fine points of things, nor what Jacob, may peace be upon him, knows of the matter of his religion."
+   ],
+   "backTranslation": "And when they entered by separate gates, as their father had ordered them, that would not have averted the decree of Allah from them, but it was a concern in the soul of Jacob for them, that the evil eye might strike them; and Jacob was, surely, possessor of great knowledge about the matter of his religion, which Allah taught him by revelation; but most people do not know the consequences of things and the fine points of things, nor what Jacob, may peace be upon him, knows of the matter of his religion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:69",
+   "ar": "ولما دخل إخوة يوسف عليه في منزل ضيافته ومعهم شقيقه، ضم يوسف إليه شقيقه، وقال له سرًا: إني أنا أخوك فلا تحزن، ولا تغتمَّ بما صنعوه بي فيما مضى. وأمره بكتمان ذلك عنهم.",
+   "sentences": [
+    "E quando os irmãos de José entraram onde ele os hospedava, com o seu irmão germano, José trouxe o irmão para junto de si e disse-lhe em segredo: Eu sou teu irmão, não te entristeças nem te aflijas pelo que fizeram comigo no passado.",
+    "E ordenou-lhe que o ocultasse deles."
+   ],
+   "text": "E quando os irmãos de José entraram onde ele os hospedava, com o seu irmão germano, José trouxe o irmão para junto de si e disse-lhe em segredo: Eu sou teu irmão, não te entristeças nem te aflijas pelo que fizeram comigo no passado. E ordenou-lhe que o ocultasse deles.",
+   "backSentences": [
+    "And when the brothers of Joseph entered where he lodged them, with his full brother, Joseph brought his brother to himself and said to him in secret: I am your brother, do not be sad nor distressed about what they did to me in the past.",
+    "And he ordered him to conceal that from them."
+   ],
+   "backTranslation": "And when the brothers of Joseph entered where he lodged them, with his full brother, Joseph brought his brother to himself and said to him in secret: I am your brother, do not be sad nor distressed about what they did to me in the past. And he ordered him to conceal that from them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:70",
+   "ar": "فلما جهزَّهم يوسف، وحمَّل إبلهم بالطعام، أمر عماله، فوضعوا الإناء الذي كان يكيل للناس به في متاع أخيه \"بنيامين\" من حيث لا يشعر أحد، ولما ركبوا ليسيروا نادى منادٍ قائلا يا أصحاب هذه العير المحمَّلة بالطعام، إنكم لسارقون.",
+   "sentences": [
+    "E quando José os preparou e carregou os seus camelos com alimento, ordenou aos seus empregados, que puseram a taça com que media para as pessoas na bagagem do seu irmão «Benjamim», sem que ninguém o notasse; e quando montaram para partir, um pregoeiro chamou, dizendo: Ó donos desta caravana carregada de alimento, vós sois ladrões."
+   ],
+   "text": "E quando José os preparou e carregou os seus camelos com alimento, ordenou aos seus empregados, que puseram a taça com que media para as pessoas na bagagem do seu irmão «Benjamim», sem que ninguém o notasse; e quando montaram para partir, um pregoeiro chamou, dizendo: Ó donos desta caravana carregada de alimento, vós sois ladrões.",
+   "backSentences": [
+    "And when Joseph prepared them and loaded their camels with food, he ordered his employees, who put the cup with which he measured for the people in the baggage of his brother «Benjamin», without anyone noticing; and when they mounted to depart, a crier called, saying: O owners of this caravan loaded with food, you are thieves."
+   ],
+   "backTranslation": "And when Joseph prepared them and loaded their camels with food, he ordered his employees, who put the cup with which he measured for the people in the baggage of his brother «Benjamin», without anyone noticing; and when they mounted to depart, a crier called, saying: O owners of this caravan loaded with food, you are thieves.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:73",
+   "ar": "قال إخوة يوسف: والله لقد تحققتم مما شاهدتموه منا أننا ما جئنا أرض \"مصر\" من أجل الإفساد فيها، وليس من صفاتنا أن نكون سارقين.",
+   "sentences": [
+    "Os irmãos de José disseram: Por Allah, certamente verificastes, pelo que vistes de nós, que não viemos à terra do Egito para corromper nela, e não é dos nossos atributos sermos ladrões."
+   ],
+   "text": "Os irmãos de José disseram: Por Allah, certamente verificastes, pelo que vistes de nós, que não viemos à terra do Egito para corromper nela, e não é dos nossos atributos sermos ladrões.",
+   "backSentences": [
+    "The brothers of Joseph said: By Allah, you have certainly verified, from what you saw of us, that we did not come to the land of Egypt to corrupt in it, and it is not among our attributes to be thieves."
+   ],
+   "backTranslation": "The brothers of Joseph said: By Allah, you have certainly verified, from what you saw of us, that we did not come to the land of Egypt to corrupt in it, and it is not among our attributes to be thieves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:78",
+   "ar": "قالوا مستعطفين ليوفوا بعهد أبيهم: يا أيها العزيز إن له والدًا كبيرًا في السن يحبه ولا يطيق بُعده، فخُذْ أحدنا بدلا من \"بنيامين\"، إنا نراك من المحسنين في معاملتك لنا ولغيرنا.",
+   "sentences": [
+    "Disseram, suplicando, para cumprirem o pacto do pai: Ó governador, ele tem um pai muito idoso, que o ama e não suporta a sua ausência; toma um de nós em vez de «Benjamim»; vemos-te como dos que fazem o bem no teu trato connosco e com outros."
+   ],
+   "text": "Disseram, suplicando, para cumprirem o pacto do pai: Ó governador, ele tem um pai muito idoso, que o ama e não suporta a sua ausência; toma um de nós em vez de «Benjamim»; vemos-te como dos que fazem o bem no teu trato connosco e com outros.",
+   "backSentences": [
+    "They said, pleading, so as to fulfill the pact of their father: O governor, he has a very old father, who loves him and cannot bear his absence; take one of us instead of «Benjamin»; we see you as one of those who do good in your dealing with us and with others."
+   ],
+   "backTranslation": "They said, pleading, so as to fulfill the pact of their father: O governor, he has a very old father, who loves him and cannot bear his absence; take one of us instead of «Benjamin»; we see you as one of those who do good in your dealing with us and with others.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:79",
+   "ar": "قال يوسف: نعتصم بالله ونستجير به أن نأخذ أحدًا غير الذي وجدنا المكيال عنده -كما حكمتم أنتم-، فإننا إن فعلنا ما تطلبون نكون في عداد الظالمين.",
+   "sentences": [
+    "José disse: Refugiamo-nos em Allah e a Ele recorremos para não tomarmos outro que não aquele em cujo poder encontrámos a taça – como julgastes vós –, pois, se fizéssemos o que pedis, estaríamos entre os injustos."
+   ],
+   "text": "José disse: Refugiamo-nos em Allah e a Ele recorremos para não tomarmos outro que não aquele em cujo poder encontrámos a taça – como julgastes vós –, pois, se fizéssemos o que pedis, estaríamos entre os injustos.",
+   "backSentences": [
+    "Joseph said: We take refuge in Allah and resort to Him so as not to take anyone other than the one in whose possession we found the cup – as you judged – for, if we did what you ask, we would be among the unjust."
+   ],
+   "backTranslation": "Joseph said: We take refuge in Allah and resort to Him so as not to take anyone other than the one in whose possession we found the cup – as you judged – for, if we did what you ask, we would be among the unjust.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:80",
+   "ar": "فلما يئسوا من إجابته إياهم لِمَا طلبوه انفردوا عن الناس، وأخذوا يتشاورون فيما بينهم، قال كبيرهم في السن: ألم تعلموا أن أباكم قد أخذ عليكم العهد المؤكد لتردُّنَّ أخاكم إلا أن تُغلبوا، ومن قبل هذا كان تقصيركم في يوسف وغدركم به؛ لذلك لن أفارق أرض \"مصر\" حتى يأذن لي أبي في مفارقتها، أو يقضي لي ربي بالخروج منها، وأتمكن مِن أَخْذِ أخي، والله خيرُ مَن حَكَمَ، وأعدل مَن فَصَلَ بين الناس.",
+   "sentences": [
+    "Quando perderam a esperança de que ele lhes desse o que pediram, afastaram-se das pessoas e puseram-se a consultar-se entre si; disse o mais velho deles: (a-lam ta'lamu anna abakum qad akhadha 'alaykum) – o pacto firme de que devolveríeis o vosso irmão, a menos que fôsseis vencidos, e antes disso houve a vossa negligência quanto a José e a vossa traição contra ele;",
+    "por isso não deixarei a terra do Egito até que o meu pai me permita deixá-la, ou o meu Senhor decrete que saia dela e eu possa tomar o meu irmão; e Allah é o melhor dos que julgam, o mais justo dos que decidem entre as pessoas."
+   ],
+   "text": "Quando perderam a esperança de que ele lhes desse o que pediram, afastaram-se das pessoas e puseram-se a consultar-se entre si; disse o mais velho deles: (a-lam ta'lamu anna abakum qad akhadha 'alaykum) – o pacto firme de que devolveríeis o vosso irmão, a menos que fôsseis vencidos, e antes disso houve a vossa negligência quanto a José e a vossa traição contra ele; por isso não deixarei a terra do Egito até que o meu pai me permita deixá-la, ou o meu Senhor decrete que saia dela e eu possa tomar o meu irmão; e Allah é o melhor dos que julgam, o mais justo dos que decidem entre as pessoas.",
+   "backSentences": [
+    "When they lost hope that he would give them what they asked, they withdrew from the people and began to consult among themselves; the eldest of them said: (a-lam ta'lamu anna abakum qad akhadha 'alaykum) – the firm pact that you would return your brother, unless you were overpowered, and before this there was your negligence regarding Joseph and your treachery against him;",
+    "therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I go out of it and I am able to take my brother; and Allah is the best of those who judge, the most just of those who decide between people."
+   ],
+   "backTranslation": "When they lost hope that he would give them what they asked, they withdrew from the people and began to consult among themselves; the eldest of them said: (a-lam ta'lamu anna abakum qad akhadha 'alaykum) – the firm pact that you would return your brother, unless you were overpowered, and before this there was your negligence regarding Joseph and your treachery against him; therefore I will not leave the land of Egypt until my father permits me to leave it, or my Lord decrees that I go out of it and I am able to take my brother; and Allah is the best of those who judge, the most just of those who decide between people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:80",
+     "ar": "ألم تعلموا أن أباكم قد أخذ عليكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:82",
+   "ar": "واسأل -يا أبانا- أهل \"مصر\"، ومَن كان معنا في القافلة التي كنا فيها، وإننا صادقون فيما أخبرناك به.",
+   "sentences": [
+    "E pergunta, ó nosso pai, aos habitantes do Egito e a quem estava connosco na caravana em que estávamos, e nós somos verídicos no que te informámos."
+   ],
+   "text": "E pergunta, ó nosso pai, aos habitantes do Egito e a quem estava connosco na caravana em que estávamos, e nós somos verídicos no que te informámos.",
+   "backSentences": [
+    "And ask, O our father, the inhabitants of Egypt and whoever was with us in the caravan in which we were, and we are truthful in what we informed you."
+   ],
+   "backTranslation": "And ask, O our father, the inhabitants of Egypt and whoever was with us in the caravan in which we were, and we are truthful in what we informed you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:85",
+   "ar": "قال بنوه: تالله ما تزال تتذكر يوسف، ويشتدُّ حزنك عليه حتى تُشْرِف على الهلاك أو تهلك فعلا فخفف عن نفسك.",
+   "sentences": [
+    "Os seus filhos disseram: Por Allah, não cessas de lembrar José, e a tua tristeza por ele aumenta até estares prestes a perecer ou até pereceres de facto; alivia-te, pois."
+   ],
+   "text": "Os seus filhos disseram: Por Allah, não cessas de lembrar José, e a tua tristeza por ele aumenta até estares prestes a perecer ou até pereceres de facto; alivia-te, pois.",
+   "backSentences": [
+    "His sons said: By Allah, you do not cease to remember Joseph, and your sadness for him increases until you are about to perish or actually perish; relieve yourself, then."
+   ],
+   "backTranslation": "His sons said: By Allah, you do not cease to remember Joseph, and your sadness for him increases until you are about to perish or actually perish; relieve yourself, then.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:87",
+   "ar": "قال يعقوب: يا أبنائي عودوا إلى \"مصر\" فاستقصوا أخبار يوسف وأخيه، ولا تقطعوا رجاءكم من رحمة الله، إنه لا يقطع الرجاء من رحمة الله إلا الجاحدون لقدرته، الكافرون به.",
+   "sentences": [
+    "Jacó disse: Ó meus filhos, voltai ao Egito e investigai as notícias de José e do seu irmão, e não percais a esperança na misericórdia de Allah; só perdem a esperança na misericórdia de Allah os que negam o Seu poder, os que são descrentes n'Ele."
+   ],
+   "text": "Jacó disse: Ó meus filhos, voltai ao Egito e investigai as notícias de José e do seu irmão, e não percais a esperança na misericórdia de Allah; só perdem a esperança na misericórdia de Allah os que negam o Seu poder, os que são descrentes n'Ele.",
+   "backSentences": [
+    "Jacob said: O my sons, return to Egypt and investigate the news of Joseph and his brother, and do not lose hope in the mercy of Allah; only those who deny His power, those who are disbelievers in Him, lose hope in the mercy of Allah."
+   ],
+   "backTranslation": "Jacob said: O my sons, return to Egypt and investigate the news of Joseph and his brother, and do not lose hope in the mercy of Allah; only those who deny His power, those who are disbelievers in Him, lose hope in the mercy of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:89",
+   "ar": "فلما سمع مقالتهم رقَّ لهم، وعرَّفهم بنفسه وقال: هل تذكرون الذي فعلتموه بيوسف وأخيه من الأذى في حال جَهْلكم بعاقبة ما تفعلون؟",
+   "sentences": [
+    "Quando ouviu as suas palavras, compadeceu-se deles e deu-se a conhecer e disse: Lembrais-vos do que fizestes a José e ao seu irmão de dano, no estado da vossa ignorância da consequência do que fazíeis?"
+   ],
+   "text": "Quando ouviu as suas palavras, compadeceu-se deles e deu-se a conhecer e disse: Lembrais-vos do que fizestes a José e ao seu irmão de dano, no estado da vossa ignorância da consequência do que fazíeis?",
+   "backSentences": [
+    "When he heard their words, he took pity on them and made himself known and said: Do you remember what you did to Joseph and his brother of harm, in the state of your ignorance of the consequence of what you were doing?"
+   ],
+   "backTranslation": "When he heard their words, he took pity on them and made himself known and said: Do you remember what you did to Joseph and his brother of harm, in the state of your ignorance of the consequence of what you were doing?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:90",
+   "ar": "قالوا: أإنَّك لأنت يوسف؟ قال: نعم أنا يوسف، وهذا شقيقي، قد تفضَّل الله علينا، فجمع بيننا بعد الفرقة، إنه من يتق الله، ويصبر على المحن، فإن الله لا يذهب ثواب إحسانه، وإنما يجزيه أحسن الجزاء.",
+   "sentences": [
+    "Disseram: Tu és mesmo José?",
+    "Disse: Sim, eu sou José, e este é o meu irmão; Allah favoreceu-nos, reunindo-nos depois da separação; quem teme Allah e é paciente nas provações, Allah não faz perder a recompensa do seu bem, antes retribui-o com a melhor retribuição."
+   ],
+   "text": "Disseram: Tu és mesmo José? Disse: Sim, eu sou José, e este é o meu irmão; Allah favoreceu-nos, reunindo-nos depois da separação; quem teme Allah e é paciente nas provações, Allah não faz perder a recompensa do seu bem, antes retribui-o com a melhor retribuição.",
+   "backSentences": [
+    "They said: Are you really Joseph?",
+    "He said: Yes, I am Joseph, and this is my brother; Allah favored us, bringing us together after the separation; whoever fears Allah and is patient in trials, Allah does not let the reward of his good be lost, but repays him with the best repayment."
+   ],
+   "backTranslation": "They said: Are you really Joseph? He said: Yes, I am Joseph, and this is my brother; Allah favored us, bringing us together after the separation; whoever fears Allah and is patient in trials, Allah does not let the reward of his good be lost, but repays him with the best repayment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:91",
+   "ar": "قالوا: تالله لقد فَضَّلك الله علينا وأعزَّك بالعلم والحلم والفضل، وإن كنا لخاطئين بما فعلناه عمدًا بك وبأخيك.",
+   "sentences": [
+    "Disseram: Por Allah, Allah preferiu-te a nós e honrou-te com o conhecimento, a brandura e o favor, e éramos pecadores pelo que fizemos deliberadamente a ti e ao teu irmão."
+   ],
+   "text": "Disseram: Por Allah, Allah preferiu-te a nós e honrou-te com o conhecimento, a brandura e o favor, e éramos pecadores pelo que fizemos deliberadamente a ti e ao teu irmão.",
+   "backSentences": [
+    "They said: By Allah, Allah preferred you to us and honored you with knowledge, gentleness and favor, and we were sinners for what we did deliberately to you and to your brother."
+   ],
+   "backTranslation": "They said: By Allah, Allah preferred you to us and honored you with knowledge, gentleness and favor, and we were sinners for what we did deliberately to you and to your brother.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:92",
+   "ar": "قال لهم يوسف: لا تأنيب عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين لمن تاب من ذنبه وأناب إلى طاعته.",
+   "sentences": [
+    "José disse-lhes: (la tathriba 'alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – Ele é o Mais Misericordioso para quem se arrependeu do seu pecado e voltou à Sua obediência."
+   ],
+   "text": "José disse-lhes: (la tathriba 'alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – Ele é o Mais Misericordioso para quem se arrependeu do seu pecado e voltou à Sua obediência.",
+   "backSentences": [
+    "Joseph said to them: (la tathriba 'alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – He is the Most Merciful to whoever repented of his sin and returned to His obedience."
+   ],
+   "backTranslation": "Joseph said to them: (la tathriba 'alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – He is the Most Merciful to whoever repented of his sin and returned to His obedience.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "12:92",
+     "ar": "عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:93",
+   "ar": "ولما سألهم عن أبيه أخبروه بذهاب بصره من البكاء عليه، فقال لهم: عودوا إلى أبيكم ومعكم قميصي هذا فاطرحوه على وجه أبي يَعُدْ إليه بصره، ثم أحضروا إليَّ جميع أهلكم.",
+   "sentences": [
+    "E quando lhes perguntou pelo pai, informaram-no de que perdera a vista de tanto chorar por ele; então disse-lhes: Voltai ao vosso pai e levai convosco esta minha camisa e lançai-a sobre o rosto do meu pai: a sua vista voltar-lhe-á; depois trazei-me toda a vossa família."
+   ],
+   "text": "E quando lhes perguntou pelo pai, informaram-no de que perdera a vista de tanto chorar por ele; então disse-lhes: Voltai ao vosso pai e levai convosco esta minha camisa e lançai-a sobre o rosto do meu pai: a sua vista voltar-lhe-á; depois trazei-me toda a vossa família.",
+   "backSentences": [
+    "And when he asked them about their father, they informed him that he had lost his sight from weeping for him; then he said to them: Return to your father and take with you this shirt of mine and throw it over the face of my father: his sight will return to him; then bring me all your family."
+   ],
+   "backTranslation": "And when he asked them about their father, they informed him that he had lost his sight from weeping for him; then he said to them: Return to your father and take with you this shirt of mine and throw it over the face of my father: his sight will return to him; then bring me all your family.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:95",
+   "ar": "قال الحاضرون عنده: تالله إنك لا تزال في خطئك القديم مِن حب يوسف، وأنك لا تنساه.",
+   "sentences": [
+    "Disseram os presentes junto dele: Por Allah, tu continuas no teu antigo erro, do amor de José, e não o esqueces."
+   ],
+   "text": "Disseram os presentes junto dele: Por Allah, tu continuas no teu antigo erro, do amor de José, e não o esqueces.",
+   "backSentences": [
+    "Those present with him said: By Allah, you remain in your old error, of the love of Joseph, and you do not forget him."
+   ],
+   "backTranslation": "Those present with him said: By Allah, you remain in your old error, of the love of Joseph, and you do not forget him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:97",
+   "ar": "قال بنوه: يا أبانا سل لنا ربك أن يعفو عنا ويستر علينا ذنوبنا، إنا كنا خاطئين فيما فعلناه بيوسف وشقيقه.",
+   "sentences": [
+    "Os seus filhos disseram: Ó nosso pai, pede por nós ao teu Senhor que nos perdoe e cubra os nossos pecados; fomos pecadores no que fizemos a José e ao seu irmão germano."
+   ],
+   "text": "Os seus filhos disseram: Ó nosso pai, pede por nós ao teu Senhor que nos perdoe e cubra os nossos pecados; fomos pecadores no que fizemos a José e ao seu irmão germano.",
+   "backSentences": [
+    "His sons said: O our father, ask your Lord for us to pardon us and cover our sins; we were sinners in what we did to Joseph and his full brother."
+   ],
+   "backTranslation": "His sons said: O our father, ask your Lord for us to pardon us and cover our sins; we were sinners in what we did to Joseph and his full brother.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:98",
+   "ar": "قال يعقوب: سوف أسأل ربي أن يغفر لكم ذنوبكم، إنه هو الغفور لذنوب عباده التائبين، الرحيم بهم.",
+   "sentences": [
+    "Jacó disse: Pedirei ao meu Senhor que vos perdoe os pecados; Ele é o Perdoador dos pecados dos Seus servos que se arrependem, o Misericordiador para com eles."
+   ],
+   "text": "Jacó disse: Pedirei ao meu Senhor que vos perdoe os pecados; Ele é o Perdoador dos pecados dos Seus servos que se arrependem, o Misericordiador para com eles.",
+   "backSentences": [
+    "Jacob said: I will ask my Lord to forgive you your sins; He is the Forgiver of the sins of His servants who repent, the Mercy-Giver to them."
+   ],
+   "backTranslation": "Jacob said: I will ask my Lord to forgive you your sins; He is the Forgiver of the sins of His servants who repent, the Mercy-Giver to them.",
+   "glossaryTerms": [
+    "m.ghafur",
+    "m.rabb",
+    "m.rahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:99",
+   "ar": "وخرج يعقوب وأهله إلى \"مصر\" قاصدين يوسف، فلما وصلوا إليه ضمَّ يوسف إليه أبويه، وقال لهم: ادخلوا \"مصر\" بمشيئة الله، وأنتم آمنون من الجهد والقحط، ومن كل مكروه.",
+   "sentences": [
+    "E Jacó e a sua família saíram para o Egito, em demanda de José; quando chegaram junto dele, José trouxe os pais para junto de si e disse-lhes: Entrai no Egito, se Allah quiser, a salvo de dificuldade e de seca e de tudo o que é odioso."
+   ],
+   "text": "E Jacó e a sua família saíram para o Egito, em demanda de José; quando chegaram junto dele, José trouxe os pais para junto de si e disse-lhes: Entrai no Egito, se Allah quiser, a salvo de dificuldade e de seca e de tudo o que é odioso.",
+   "backSentences": [
+    "And Jacob and his family went out to Egypt, in search of Joseph; when they reached him, Joseph brought his parents to himself and said to them: Enter Egypt, if Allah wills, safe from hardship and drought and from everything hateful."
+   ],
+   "backTranslation": "And Jacob and his family went out to Egypt, in search of Joseph; when they reached him, Joseph brought his parents to himself and said to them: Enter Egypt, if Allah wills, safe from hardship and drought and from everything hateful.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:101",
+   "ar": "ثم دعا يوسف ربه قائلا ربِّ قد أعطيتني من ملك \"مصر\"، وعلَّمتني من تفسير الرؤى وغير ذلك من العلم، يا خالق السموات والأرض ومبدعهما، أنت متولي جميع شأني في الدنيا والآخرة، توفني إليك مسلمًا، وألحقني بعبادك الصالحين من الأنبياء الأبرار والأصفياء الأخيار.",
+   "sentences": [
+    "Depois José invocou o seu Senhor, dizendo: Senhor meu, deste-me do domínio do Egito e ensinaste-me a interpretação dos sonhos e outros conhecimentos; ó Criador dos céus e da terra e seu Iniciador, Tu és o Responsável por todos os meus assuntos neste mundo e na Outra Vida; faz-me morrer submisso a Ti e junta-me aos Teus servos justos, dos profetas bondosos e dos escolhidos excelentes."
+   ],
+   "text": "Depois José invocou o seu Senhor, dizendo: Senhor meu, deste-me do domínio do Egito e ensinaste-me a interpretação dos sonhos e outros conhecimentos; ó Criador dos céus e da terra e seu Iniciador, Tu és o Responsável por todos os meus assuntos neste mundo e na Outra Vida; faz-me morrer submisso a Ti e junta-me aos Teus servos justos, dos profetas bondosos e dos escolhidos excelentes.",
+   "backSentences": [
+    "Then Joseph called upon his Lord, saying: My Lord, You gave me of the dominion of Egypt and taught me the interpretation of dreams and other knowledge; O Creator of the heavens and the earth and their Originator, You are the one in charge of all my affairs in this world and in the Other Life; make me die submissive to You and join me with Your righteous servants, of the kind prophets and the excellent chosen ones."
+   ],
+   "backTranslation": "Then Joseph called upon his Lord, saying: My Lord, You gave me of the dominion of Egypt and taught me the interpretation of dreams and other knowledge; O Creator of the heavens and the earth and their Originator, You are the one in charge of all my affairs in this world and in the Other Life; make me die submissive to You and join me with Your righteous servants, of the kind prophets and the excellent chosen ones.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:103",
+   "ar": "وما أكثرُ المشركين من قومك -أيها الرسول- بمصدِّقيك ولا متبعيك، ولو حَرَصْتَ على إيمانهم، فلا تحزن على ذلك.",
+   "sentences": [
+    "E a maioria dos idólatras do teu povo, ó Mensageiro, não te dá crédito nem te segue, ainda que te empenhes na sua fé; não te entristeças por isso."
+   ],
+   "text": "E a maioria dos idólatras do teu povo, ó Mensageiro, não te dá crédito nem te segue, ainda que te empenhes na sua fé; não te entristeças por isso.",
+   "backSentences": [
+    "And most of the idolaters of your people, O Messenger, do not give you credit nor follow you, even if you strive for their faith; do not be sad about that."
+   ],
+   "backTranslation": "And most of the idolaters of your people, O Messenger, do not give you credit nor follow you, even if you strive for their faith; do not be sad about that.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:105",
+   "ar": "وكثير من الدلائل الدالة على وحدانية الله وقدرته منتشرة في السموات والأرض، كالشمس والقمر والجبال والأشجار، يشاهدونها وهم عنها معرضون، لا يفكرون فيها ولا يعتبرون.",
+   "sentences": [
+    "E muitas das provas que indicam a unicidade de Allah e o Seu poder estão espalhadas nos céus e na terra, como o sol, a lua, as montanhas e as árvores; eles as veem, mas delas se afastam, sem refletir nelas nem tirar lição."
+   ],
+   "text": "E muitas das provas que indicam a unicidade de Allah e o Seu poder estão espalhadas nos céus e na terra, como o sol, a lua, as montanhas e as árvores; eles as veem, mas delas se afastam, sem refletir nelas nem tirar lição.",
+   "backSentences": [
+    "And many of the proofs that indicate the oneness of Allah and His power are spread throughout the heavens and the earth, like the sun, the moon, the mountains and the trees; they see them, but turn away from them, without reflecting on them or taking a lesson."
+   ],
+   "backTranslation": "And many of the proofs that indicate the oneness of Allah and His power are spread throughout the heavens and the earth, like the sun, the moon, the mountains and the trees; they see them, but turn away from them, without reflecting on them or taking a lesson.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:106",
+   "ar": "وما يُقِرُّ هؤلاء المعرضون عن آيات الله بأن الله خالقهم ورازقهم وخالق كل شيء ومستحق للعبادة وحده إلا وهم مشركون في عبادتهم الأوثان والأصنام. تعالى الله عن ذلك علوًّا كبيرا.",
+   "sentences": [
+    "E estes que se afastam dos sinais de Allah só reconhecem que Allah é o seu Criador, o seu Provedor, o Criador de todas as coisas e o único merecedor da adoração, enquanto são idólatras na sua adoração de ídolos e imagens.",
+    "Exaltado seja Allah acima disso, com grande exaltação."
+   ],
+   "text": "E estes que se afastam dos sinais de Allah só reconhecem que Allah é o seu Criador, o seu Provedor, o Criador de todas as coisas e o único merecedor da adoração, enquanto são idólatras na sua adoração de ídolos e imagens. Exaltado seja Allah acima disso, com grande exaltação.",
+   "backSentences": [
+    "And these who turn away from the signs of Allah acknowledge that Allah is their Creator, their Provider, the Creator of all things and the only one deserving of worship, while they are idolaters in their worship of idols and images.",
+    "Exalted be Allah above that, with great exaltation."
+   ],
+   "backTranslation": "And these who turn away from the signs of Allah acknowledge that Allah is their Creator, their Provider, the Creator of all things and the only one deserving of worship, while they are idolaters in their worship of idols and images. Exalted be Allah above that, with great exaltation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:107",
+   "ar": "فهل عندهم ما يجعلهم آمنين أن ينزل بهم عذاب من الله يعُمُّهم، أو أن تأتيهم القيامة فجأة، وهم لا يشعرون ولا يُحِسُّون بذلك.",
+   "sentences": [
+    "Têm, então, algo que os faça sentir-se a salvo de que desça sobre eles um castigo de Allah que a todos abranja, ou de que lhes venha a Hora de repente, sem que o notem nem o sintam?"
+   ],
+   "text": "Têm, então, algo que os faça sentir-se a salvo de que desça sobre eles um castigo de Allah que a todos abranja, ou de que lhes venha a Hora de repente, sem que o notem nem o sintam?",
+   "backSentences": [
+    "Do they have, then, something that makes them feel safe from a punishment from Allah descending on them that encompasses all, or from the Hour coming upon them suddenly, without their noticing or sensing it?"
+   ],
+   "backTranslation": "Do they have, then, something that makes them feel safe from a punishment from Allah descending on them that encompasses all, or from the Hour coming upon them suddenly, without their noticing or sensing it?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:108",
+   "ar": "قل لهم -أيها الرسول-: هذه طريقتي، أدعو إلى عبادة الله وحده، على حجة من الله ويقين، أنا ومن اقتدى بي، وأنزِّه الله سبحانه وتعالى عن الشركاء، ولستُ من المشركين مع الله غيره.",
+   "sentences": [
+    "Diz-lhes, ó Mensageiro: Este é o meu caminho: convido à adoração só de Allah, com prova de Allah e certeza, eu e quem me imita, e declaro Allah, glorificado e exaltado, livre de associados, e não sou dos idólatras que associam outro a Allah."
+   ],
+   "text": "Diz-lhes, ó Mensageiro: Este é o meu caminho: convido à adoração só de Allah, com prova de Allah e certeza, eu e quem me imita, e declaro Allah, glorificado e exaltado, livre de associados, e não sou dos idólatras que associam outro a Allah.",
+   "backSentences": [
+    "Say to them, O Messenger: This is my way: I call to the worship of Allah alone, with proof from Allah and certainty, I and whoever imitates me, and I declare Allah, glorified and exalted, free of partners, and I am not of the idolaters who associate another with Allah."
+   ],
+   "backTranslation": "Say to them, O Messenger: This is my way: I call to the worship of Allah alone, with proof from Allah and certainty, I and whoever imitates me, and I declare Allah, glorified and exalted, free of partners, and I am not of the idolaters who associate another with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:109",
+   "ar": "وما أرسلنا من قبلك -أيها الرسول- للناس إلا رجالا منهم ننزل عليهم وحينا، وهم من أهل الحاضرة، فهم أقدر على فهم الدعوة والرسالة، يصدقهم المهتدون للحق، ويكذبهم الضالون عنه، أفلم يمشوا في الأرض، فيعاينوا كيف كان مآل المكذبين السابقين وما حلَّ بهم من الهلاك؟ ولَثواب الدار الآخرة أفضل من الدنيا وما فيها للذين آمنوا وخافوا ربهم. أفلا تتفكرون فتعتبروا؟",
+   "sentences": [
+    "E não enviámos antes de ti, ó Mensageiro, senão homens deles, a quem revelávamos, e eram gente das cidades, o que os torna mais capazes de compreender o apelo e a mensagem; dão-lhes crédito os orientados para a verdade e desmentem-nos os desviados dela; acaso não percorreram a terra para observar qual foi o fim dos desmentidores anteriores e a perdição que os atingiu?",
+    "E a recompensa da Outra Vida é melhor do que o mundo e o que nele há, para os que creram e temeram o seu Senhor.",
+    "Acaso não refletis, para tirardes lição?"
+   ],
+   "text": "E não enviámos antes de ti, ó Mensageiro, senão homens deles, a quem revelávamos, e eram gente das cidades, o que os torna mais capazes de compreender o apelo e a mensagem; dão-lhes crédito os orientados para a verdade e desmentem-nos os desviados dela; acaso não percorreram a terra para observar qual foi o fim dos desmentidores anteriores e a perdição que os atingiu? E a recompensa da Outra Vida é melhor do que o mundo e o que nele há, para os que creram e temeram o seu Senhor. Acaso não refletis, para tirardes lição?",
+   "backSentences": [
+    "And We did not send before you, O Messenger, other than men from among them, to whom We revealed, and they were people of the towns, which makes them more able to understand the call and the message; those guided to the truth give them credit and those astray from it deny them; did they not travel through the land to observe what was the end of the earlier deniers and the perdition that struck them?",
+    "And the reward of the Other Life is better than the world and what is in it, for those who believed and feared their Lord.",
+    "Do you not reflect, so that you take a lesson?"
+   ],
+   "backTranslation": "And We did not send before you, O Messenger, other than men from among them, to whom We revealed, and they were people of the towns, which makes them more able to understand the call and the message; those guided to the truth give them credit and those astray from it deny them; did they not travel through the land to observe what was the end of the earlier deniers and the perdition that struck them? And the reward of the Other Life is better than the world and what is in it, for those who believed and feared their Lord. Do you not reflect, so that you take a lesson?",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:110",
+   "ar": "ولا تستعجل -أيها الرسول- النصر على مكذبيك، فإن الرسل قبلك ما كان يأتيهم النصر عاجلا لحكمة نعلمها، حتى إذا يئس الرسل من قومهم، وأيقنوا أن قومهم قد كذبوهم ولا أمل في إيمانهم، جاءهم نصرنا عند شدة الكرب، فننجي من نشاء من الرسل وأتباعهم، ولا يُرَدُّ عذابنا عمَّن أجرم وتجرَّأ على الله. وفي هذا تسلية للنبي صلى الله عليه وسلم.",
+   "sentences": [
+    "E não apresses, ó Mensageiro, a vitória sobre os que te desmentem, pois aos Mensageiros antes de ti a vitória não vinha depressa, por uma sabedoria que conhecemos, até que, quando os Mensageiros perderam a esperança no seu povo e tiveram a certeza de que o seu povo os tinha desmentido e não havia esperança na sua fé, veio-lhes a Nossa vitória no auge da angústia, e salvamos quem queremos dos Mensageiros e dos seus seguidores, e o Nosso castigo não é afastado de quem pecou e ousou contra Allah.",
+    "E nisto há consolo para o Profeta ﷺ."
+   ],
+   "text": "E não apresses, ó Mensageiro, a vitória sobre os que te desmentem, pois aos Mensageiros antes de ti a vitória não vinha depressa, por uma sabedoria que conhecemos, até que, quando os Mensageiros perderam a esperança no seu povo e tiveram a certeza de que o seu povo os tinha desmentido e não havia esperança na sua fé, veio-lhes a Nossa vitória no auge da angústia, e salvamos quem queremos dos Mensageiros e dos seus seguidores, e o Nosso castigo não é afastado de quem pecou e ousou contra Allah. E nisto há consolo para o Profeta ﷺ.",
+   "backSentences": [
+    "And do not hasten, O Messenger, the victory over those who deny you, for to the Messengers before you the victory did not come quickly, by a wisdom that We know, until, when the Messengers lost hope in their people and were certain that their people had denied them and there was no hope in their faith, Our victory came to them at the height of distress, and We save whom We will of the Messengers and their followers, and Our punishment is not turned away from whoever sinned and dared against Allah.",
+    "And in this there is consolation for the Prophet ﷺ."
+   ],
+   "backTranslation": "And do not hasten, O Messenger, the victory over those who deny you, for to the Messengers before you the victory did not come quickly, by a wisdom that We know, until, when the Messengers lost hope in their people and were certain that their people had denied them and there was no hope in their faith, Our victory came to them at the height of distress, and We save whom We will of the Messengers and their followers, and Our punishment is not turned away from whoever sinned and dared against Allah. And in this there is consolation for the Prophet ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:5",
+   "ar": "وإن تعجب -أيها الرسول- من عدم إيمانهم بعد هذه الأدلة فالعجب الأشدُّ من قول الكفار: أإذا متنا وكنا ترابا نُبعث من جديد؟ أولئك هم الجاحدون بربهم الذي أوجدهم من العدم، وأولئك تكون السلاسل من النار في أعناقهم يوم القيامة، وأولئك يدخلون النار، ولا يخرجون منها أبدًا.",
+   "sentences": [
+    "E se te admiras, ó Mensageiro, da sua falta de fé depois destas provas, mais admirável ainda é a palavra dos descrentes: Quando morrermos e formos pó, seremos ressuscitados de novo?",
+    "Esses são os que negam o seu Senhor, que os criou do nada, e esses terão as correntes de Fogo no pescoço no Dia da Ressurreição, e esses entrarão no Fogo e dele não sairão jamais."
+   ],
+   "text": "E se te admiras, ó Mensageiro, da sua falta de fé depois destas provas, mais admirável ainda é a palavra dos descrentes: Quando morrermos e formos pó, seremos ressuscitados de novo? Esses são os que negam o seu Senhor, que os criou do nada, e esses terão as correntes de Fogo no pescoço no Dia da Ressurreição, e esses entrarão no Fogo e dele não sairão jamais.",
+   "backSentences": [
+    "And if you are amazed, O Messenger, at their lack of faith after these proofs, more amazing still is the saying of the disbelievers: When we have died and become dust, will we be resurrected anew?",
+    "Those are the ones who deny their Lord, who created them from nothing, and those will have the chains of Fire on their necks on the Day of Resurrection, and those will enter the Fire and never leave it."
+   ],
+   "backTranslation": "And if you are amazed, O Messenger, at their lack of faith after these proofs, more amazing still is the saying of the disbelievers: When we have died and become dust, will we be resurrected anew? Those are the ones who deny their Lord, who created them from nothing, and those will have the chains of Fire on their necks on the Day of Resurrection, and those will enter the Fire and never leave it.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.nar",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:6",
+   "ar": "ويستعجلك المكذِّبون بالعقوبة التي لم أعاجلهم بها قبل الإيمان الذي يرجى به الأمان والحسنات، وقد مضت عقوبات المكذبين مِن قبلهم، فكيف لا يعتبرون بهم؟ وإن ربك -أيها الرسول- لَذو مغفرة لذنوبِ مَن تاب مِن ذنوبه من الناس على ظلمهم، يفتح لهم باب المغفرة، ويدعوهم إليها، وهم يظلمون أنفسهم بعصيانهم ربهم، وإن ربك لشديد العقاب على مَن أصرَّ على الكفر والضلال ومعصية الله.",
+   "sentences": [
+    "E os que desmentem pedem-te que apresses o castigo que não apressei sobre eles antes da fé, pela qual se esperam a segurança e as boas ações; já passaram os castigos dos que desmentiram antes deles; como é que não tiram lição deles?",
+    "E o teu Senhor, ó Mensageiro, é possuidor de perdão para os pecados de quem se arrepende dos seus pecados entre as pessoas, não obstante a sua injustiça, abre-lhes a porta do perdão e convida-os a ela, enquanto eles são injustos para consigo mesmos pela sua desobediência ao seu Senhor; e o teu Senhor é severo no castigo contra quem persistiu na descrença, no extravio e na desobediência a Allah."
+   ],
+   "text": "E os que desmentem pedem-te que apresses o castigo que não apressei sobre eles antes da fé, pela qual se esperam a segurança e as boas ações; já passaram os castigos dos que desmentiram antes deles; como é que não tiram lição deles? E o teu Senhor, ó Mensageiro, é possuidor de perdão para os pecados de quem se arrepende dos seus pecados entre as pessoas, não obstante a sua injustiça, abre-lhes a porta do perdão e convida-os a ela, enquanto eles são injustos para consigo mesmos pela sua desobediência ao seu Senhor; e o teu Senhor é severo no castigo contra quem persistiu na descrença, no extravio e na desobediência a Allah.",
+   "backSentences": [
+    "And those who deny ask you to hasten the punishment that I did not hasten upon them before the faith, through which security and good deeds are hoped for; the punishments of those who denied before them have passed; how is it that they do not take a lesson from them?",
+    "And your Lord, O Messenger, is possessor of forgiveness for the sins of whoever repents of his sins among the people, despite their injustice, opens for them the door of forgiveness and invites them to it, while they wrong themselves by their disobedience to their Lord; and your Lord is severe in punishment against whoever persisted in disbelief, in going astray and in disobedience to Allah."
+   ],
+   "backTranslation": "And those who deny ask you to hasten the punishment that I did not hasten upon them before the faith, through which security and good deeds are hoped for; the punishments of those who denied before them have passed; how is it that they do not take a lesson from them? And your Lord, O Messenger, is possessor of forgiveness for the sins of whoever repents of his sins among the people, despite their injustice, opens for them the door of forgiveness and invites them to it, while they wrong themselves by their disobedience to their Lord; and your Lord is severe in punishment against whoever persisted in disbelief, in going astray and in disobedience to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:13:9",
    "ar": "الله عالم بما خفي عن الأبصار، وبما هو مشاهَد، الكبير في ذاته وأسمائه وصفاته، المتعال على جميع خلقه بذاته وقدرته وقهره.",
    "sentences": [
@@ -696,6 +1391,68 @@
    "backTranslation": "Allah knows what is hidden from sight and what is seen; the Great in His essence, His names and His attributes, the Most High above all His creation by His essence, His power and His dominance.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:10",
+   "ar": "يستوي في علمه تعالى مَن أخفى القول منكم ومَن جهر به، ويستوي عنده مَن استتر بأعماله في ظلمة الليل، ومن جهر بها في وضح النهار.",
+   "sentences": [
+    "É igual para o Seu conhecimento, o Altíssimo, quem de vós oculta a palavra e quem a diz em voz alta, e é igual diante d'Ele quem se oculta com as suas ações na escuridão da noite e quem as exibe em pleno dia."
+   ],
+   "text": "É igual para o Seu conhecimento, o Altíssimo, quem de vós oculta a palavra e quem a diz em voz alta, e é igual diante d'Ele quem se oculta com as suas ações na escuridão da noite e quem as exibe em pleno dia.",
+   "backSentences": [
+    "It is equal for His knowledge, the Most High, whoever of you hides the word and whoever says it aloud, and it is equal before Him whoever hides with his actions in the darkness of the night and whoever displays them in broad daylight."
+   ],
+   "backTranslation": "It is equal for His knowledge, the Most High, whoever of you hides the word and whoever says it aloud, and it is equal before Him whoever hides with his actions in the darkness of the night and whoever displays them in broad daylight.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:13",
+   "ar": "ويسبِّح الرعد بحمد الله تسبيحًا يدل على خضوعه لربه، وتنزِّه الملائكة ربها مِن خوفها من الله، ويرسل الله الصواعق المهلكة فيهلك بها مَن يشاء من خلقه، والكفار يجادلون في وحدانية الله وقدرته على البعث، وهو شديد الحول والقوة والبطش بمن عصاه.",
+   "sentences": [
+    "E o trovão glorifica o louvor de Allah, com uma glorificação que indica a sua submissão ao seu Senhor, e os anjos declaram o seu Senhor livre de imperfeição por temor a Allah, e Allah envia os raios destruidores, com os quais aniquila quem quer da Sua criação, enquanto os descrentes disputam sobre a unicidade de Allah e o Seu poder sobre a ressurreição; e Ele é severo em força, poder e rigor contra quem Lhe desobedece."
+   ],
+   "text": "E o trovão glorifica o louvor de Allah, com uma glorificação que indica a sua submissão ao seu Senhor, e os anjos declaram o seu Senhor livre de imperfeição por temor a Allah, e Allah envia os raios destruidores, com os quais aniquila quem quer da Sua criação, enquanto os descrentes disputam sobre a unicidade de Allah e o Seu poder sobre a ressurreição; e Ele é severo em força, poder e rigor contra quem Lhe desobedece.",
+   "backSentences": [
+    "And the thunder glorifies the praise of Allah, with a glorification that indicates its submission to its Lord, and the angels declare their Lord free of imperfection out of fear of Allah, and Allah sends the destructive lightning bolts, with which He annihilates whom He wills of His creation, while the disbelievers dispute about the oneness of Allah and His power over the resurrection; and He is severe in strength, power and rigor against whoever disobeys Him."
+   ],
+   "backTranslation": "And the thunder glorifies the praise of Allah, with a glorification that indicates its submission to its Lord, and the angels declare their Lord free of imperfection out of fear of Allah, and Allah sends the destructive lightning bolts, with which He annihilates whom He wills of His creation, while the disbelievers dispute about the oneness of Allah and His power over the resurrection; and He is severe in strength, power and rigor against whoever disobeys Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.kuffar",
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:15",
+   "ar": "ولله وحده يسجد خاضعًا منقادًا كُلُّ مَن في السموات والأرض، فيسجد ويخضع له المؤمنون طوعًا واختيارًا، ويخضع له الكافرون رغمًا عنهم؛ لأنهم يستكبرون عن عبادته، وحالهم وفطرتهم تكذِّبهم في ذلك، وتنقاد لعظمته ظلال المخلوقات، فتتحرك بإرادته أول النهار وآخره.",
+   "sentences": [
+    "E só a Allah se prostra, submisso e obediente, todo aquele que está nos céus e na terra: prostram-se e submetem-se a Ele os crentes de boa vontade e por escolha, e submetem-se a Ele os descrentes contra a sua vontade,",
+    "porque se ensoberbecem diante da Sua adoração, e o seu estado e a sua natureza os desmentem nisso, e as sombras das criaturas se curvam à Sua grandeza, movendo-se pela Sua vontade no início do dia e no seu fim."
+   ],
+   "text": "E só a Allah se prostra, submisso e obediente, todo aquele que está nos céus e na terra: prostram-se e submetem-se a Ele os crentes de boa vontade e por escolha, e submetem-se a Ele os descrentes contra a sua vontade, porque se ensoberbecem diante da Sua adoração, e o seu estado e a sua natureza os desmentem nisso, e as sombras das criaturas se curvam à Sua grandeza, movendo-se pela Sua vontade no início do dia e no seu fim.",
+   "backSentences": [
+    "And only before Allah prostrates, submissive and obedient, everyone who is in the heavens and on the earth: the believers prostrate and submit to Him willingly and by choice, and the disbelievers submit to Him against their will,",
+    "because they are arrogant toward His worship, and their state and their nature give them the lie in that, and the shadows of the creatures bow to His greatness, moving by His will at the beginning of the day and at its end."
+   ],
+   "backTranslation": "And only before Allah prostrates, submissive and obedient, everyone who is in the heavens and on the earth: the believers prostrate and submit to Him willingly and by choice, and the disbelievers submit to Him against their will, because they are arrogant toward His worship, and their state and their nature give them the lie in that, and the shadows of the creatures bow to His greatness, moving by His will at the beginning of the day and at its end.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -728,6 +1485,75 @@
     "m.ibadah",
     "m.iman",
     "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:18",
+   "ar": "للمؤمنين الذين أطاعوا الله ورسوله الجنة، والذين لم يطيعوا وكفروا به لهم النار، ولو كانوا يملكون كل ما في الأرض وضِعْفه معه لبذلوه فداء لأنفسهم من عذاب الله يوم القيامة، ولن يُتَقبل منهم، أولئك يحاسَبون على كل ما أسلفوه من عمل سيِّئ، ومسكنهم ومقامهم جهنم تكون لهم فراشًا، وبئس الفراش الذي مهدوه لأنفسهم.",
+   "sentences": [
+    "Para os crentes que obedeceram a Allah e ao Seu Mensageiro há o Paraíso, e para os que não obedeceram e descreram n'Ele há o Fogo; ainda que possuíssem tudo o que há na terra e o dobro, tudo dariam como resgate de si próprios do castigo de Allah no Dia da Ressurreição, e não lhes será aceite; a esses será pedida conta de todo o mau ato que anteciparam, e a sua morada e o seu lugar é o Inferno, que será para eles leito, e que mau leito é aquele que prepararam para si."
+   ],
+   "text": "Para os crentes que obedeceram a Allah e ao Seu Mensageiro há o Paraíso, e para os que não obedeceram e descreram n'Ele há o Fogo; ainda que possuíssem tudo o que há na terra e o dobro, tudo dariam como resgate de si próprios do castigo de Allah no Dia da Ressurreição, e não lhes será aceite; a esses será pedida conta de todo o mau ato que anteciparam, e a sua morada e o seu lugar é o Inferno, que será para eles leito, e que mau leito é aquele que prepararam para si.",
+   "backSentences": [
+    "For the believers who obeyed Allah and His Messenger there is Paradise, and for those who did not obey and disbelieved in Him there is the Fire; even if they possessed everything on the earth and double it, they would give it all as ransom for themselves from the punishment of Allah on the Day of Resurrection, and it will not be accepted from them; those will be asked to account for every bad deed they sent ahead, and their dwelling and their place is Hell, which will be a bed for them, and what a bad bed is that which they prepared for themselves."
+   ],
+   "backTranslation": "For the believers who obeyed Allah and His Messenger there is Paradise, and for those who did not obey and disbelieved in Him there is the Fire; even if they possessed everything on the earth and double it, they would give it all as ransom for themselves from the punishment of Allah on the Day of Resurrection, and it will not be accepted from them; those will be asked to account for every bad deed they sent ahead, and their dwelling and their place is Hell, which will be a bed for them, and what a bad bed is that which they prepared for themselves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.jannah",
+    "m.muminun",
+    "m.nar",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:19",
+   "ar": "هل الذي يعلم أن ما جاءك -أيها الرسول- من عند الله هو الحق فيؤمن به، كالأعمى عن الحق الذي لم يؤمن؟ إنما يتعظ أصحاب العقول السليمة الذين يوفون بعهد الله الذي أمرهم به، ولا ينكثون العهد المؤكد الذي عاهدوا الله عليه.",
+   "sentences": [
+    "Acaso aquele que sabe que o que te veio, ó Mensageiro, da parte de Allah é a verdade, e nela crê, é como o cego à verdade que não creu?",
+    "Só se advertem os dotados de mentes sãs, que cumprem o pacto de Allah que lhes ordenou, e não quebram o pacto firme que fizeram com Allah."
+   ],
+   "text": "Acaso aquele que sabe que o que te veio, ó Mensageiro, da parte de Allah é a verdade, e nela crê, é como o cego à verdade que não creu? Só se advertem os dotados de mentes sãs, que cumprem o pacto de Allah que lhes ordenou, e não quebram o pacto firme que fizeram com Allah.",
+   "backSentences": [
+    "Is the one who knows that what came to you, O Messenger, from Allah is the truth, and believes in it, like the one blind to the truth who did not believe?",
+    "Only those endowed with sound minds are admonished, who fulfill the pact of Allah that He ordered them, and do not break the firm pact that they made with Allah."
+   ],
+   "backTranslation": "Is the one who knows that what came to you, O Messenger, from Allah is the truth, and believes in it, like the one blind to the truth who did not believe? Only those endowed with sound minds are admonished, who fulfill the pact of Allah that He ordered them, and do not break the firm pact that they made with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:20",
+   "ar": "هل الذي يعلم أن ما جاءك -أيها الرسول- من عند الله هو الحق فيؤمن به، كالأعمى عن الحق الذي لم يؤمن؟ إنما يتعظ أصحاب العقول السليمة الذين يوفون بعهد الله الذي أمرهم به، ولا ينكثون العهد المؤكد الذي عاهدوا الله عليه.",
+   "sentences": [
+    "Acaso aquele que sabe que o que te veio, ó Mensageiro, da parte de Allah é a verdade, e nela crê, é como o cego à verdade que não creu?",
+    "Só se advertem os dotados de mentes sãs, que cumprem o pacto de Allah que lhes ordenou, e não quebram o pacto firme que fizeram com Allah."
+   ],
+   "text": "Acaso aquele que sabe que o que te veio, ó Mensageiro, da parte de Allah é a verdade, e nela crê, é como o cego à verdade que não creu? Só se advertem os dotados de mentes sãs, que cumprem o pacto de Allah que lhes ordenou, e não quebram o pacto firme que fizeram com Allah.",
+   "backSentences": [
+    "Is the one who knows that what came to you, O Messenger, from Allah is the truth, and believes in it, like the one blind to the truth who did not believe?",
+    "Only those endowed with sound minds are admonished, who fulfill the pact of Allah that He ordered them, and do not break the firm pact that they made with Allah."
+   ],
+   "backTranslation": "Is the one who knows that what came to you, O Messenger, from Allah is the truth, and believes in it, like the one blind to the truth who did not believe? Only those endowed with sound minds are admonished, who fulfill the pact of Allah that He ordered them, and do not break the firm pact that they made with Allah.",
+   "glossaryTerms": [
+    "m.allah",
     "m.rasul"
    ],
    "mark": "machine",
