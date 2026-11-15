@@ -3942,6 +3942,381 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:71",
+   "ar": "قال هود لقومه: قد حلَّ بكم عذاب وغضب من ربكم جل وعلا أتجادلونني في هذه الأصنام التي سميتموها آلهة أنتم وآباؤكم؟ ما نزَّل الله بها من حجة ولا برهان؛ لأنها مخلوقة لا تضر ولا تنفع، وإنما المعبود وحده هو الخالق سبحانه، فانتظروا نزول العذاب عليكم فإني منتظر معكم نزوله، وهذا غاية في التهديد والوعيد.",
+   "sentences": [
+    "Hud berkata kepada kaumnya: Telah menimpa kamu azab dan kemurkaan daripada Tuhan kamu, Yang Maha Agung lagi Maha Tinggi, adakah kamu mendebat aku tentang berhala-berhala ini yang kamu namakan sebagai tuhan-tuhan, (antum wa-aba'ukum)?",
+    "(ma nazzala llahu biha min) – tidak diturunkan – sebarang hujah dan bukti;",
+    "kerana ia makhluk yang tidak memberi mudarat dan tidak memberi manfaat, sesungguhnya yang disembah hanyalah Pencipta, Yang Maha Suci, maka tunggulah turunnya azab ke atas kamu kerana aku menunggu turunnya bersama kamu, dan ini kemuncak dalam ancaman dan peringatan."
+   ],
+   "text": "Hud berkata kepada kaumnya: Telah menimpa kamu azab dan kemurkaan daripada Tuhan kamu, Yang Maha Agung lagi Maha Tinggi, adakah kamu mendebat aku tentang berhala-berhala ini yang kamu namakan sebagai tuhan-tuhan, (antum wa-aba'ukum)? (ma nazzala llahu biha min) – tidak diturunkan – sebarang hujah dan bukti; kerana ia makhluk yang tidak memberi mudarat dan tidak memberi manfaat, sesungguhnya yang disembah hanyalah Pencipta, Yang Maha Suci, maka tunggulah turunnya azab ke atas kamu kerana aku menunggu turunnya bersama kamu, dan ini kemuncak dalam ancaman dan peringatan.",
+   "backSentences": [
+    "Hud said to his people: Punishment and wrath from your Lord, the Majestic, the Exalted, have befallen you, do you dispute with me about these idols you named gods, (antum wa-aba'ukum)?",
+    "(ma nazzala llahu biha min) – not sent down – any proof or evidence;",
+    "because it is a creation that neither harms nor benefits, the only one worshipped is the Creator, the Glorified, so wait for the descent of punishment upon you for I wait with you for its descent, and this is the extreme of threat and warning."
+   ],
+   "backTranslation": "Hud said to his people: Punishment and wrath from your Lord, the Majestic, the Exalted, have befallen you, do you dispute with me about these idols you named gods, (antum wa-aba'ukum)? (ma nazzala llahu biha min) – not sent down – any proof or evidence; because it is a creation that neither harms nor benefits, the only one worshipped is the Creator, the Glorified, so wait for the descent of punishment upon you for I wait with you for its descent, and this is the extreme of threat and warning.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:71",
+     "ar": "أنتم وآباؤكم"
+    },
+    {
+     "ref": "7:71",
+     "ar": "ما نزَّل الله بها من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:72",
+   "ar": "فوقع عذاب الله بإرسال الريح الشديدة عليهم، فأنجى الله هودًا والذين آمنوا معه برحمة عظيمة منه تعالى، وأهلك الكفار من قومه جميعا ودمَّرهم عن آخرهم، وما كانوا مؤمنين لجمعهم بين التكذيب بآيات الله وترك العمل الصالح.",
+   "sentences": [
+    "Maka azab Allah pun menimpa dengan dihantarkan angin yang kuat ke atas mereka, lalu Allah menyelamatkan Hud dan orang-orang yang beriman bersamanya dengan rahmat yang besar daripada-Nya Taala, dan membinasakan orang-orang kafir daripada kaumnya semuanya dan menghancurkan mereka sehingga orang yang terakhir, dan mereka bukan orang-orang yang beriman kerana mereka menghimpunkan antara mendustakan ayat-ayat Allah dan meninggalkan amal soleh."
+   ],
+   "text": "Maka azab Allah pun menimpa dengan dihantarkan angin yang kuat ke atas mereka, lalu Allah menyelamatkan Hud dan orang-orang yang beriman bersamanya dengan rahmat yang besar daripada-Nya Taala, dan membinasakan orang-orang kafir daripada kaumnya semuanya dan menghancurkan mereka sehingga orang yang terakhir, dan mereka bukan orang-orang yang beriman kerana mereka menghimpunkan antara mendustakan ayat-ayat Allah dan meninggalkan amal soleh.",
+   "backSentences": [
+    "So Allah's punishment fell by sending a violent wind upon them, so Allah saved Hud and those who believed with him by a great mercy from Him the Exalted, and destroyed the disbelievers of his people all together and annihilated them to the last, and they were not believers because they combined denying Allah's ayat with abandoning righteous deeds."
+   ],
+   "backTranslation": "So Allah's punishment fell by sending a violent wind upon them, so Allah saved Hud and those who believed with him by a great mercy from Him the Exalted, and destroyed the disbelievers of his people all together and annihilated them to the last, and they were not believers because they combined denying Allah's ayat with abandoning righteous deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:73",
+   "ar": "ولقد أرسلنا إلى قبيلة ثمود أخاهم صالحًا لـمَّا عبدوا الأوثان من دون الله تعالى. فقال صالح لهم: يا قوم اعبدوا الله وحده؛ ليس لكم من إله يستحق العبادة غيره جل وعلا، فأخلصوا له العبادة، قد جئتكم بالبرهان على صدق ما أدعوكم إليه، إذ دعوتُ الله أمامكم، فأخرج لكم من الصخرة ناقة عظيمة كما سألتم، فاتركوها تأكل في أرض الله من المراعي، ولا تتعرضوا لها بأي أذى، فيصيبكم بسبب ذلك عذاب موجع.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah mengutus kepada kabilah Thamud saudara mereka Salih ketika mereka menyembah berhala selain Allah Taala.",
+    "Lalu Salih berkata kepada mereka: Wahai kaumku, sembahlah Allah semata-mata;",
+    "tiada bagi kamu tuhan yang berhak disembah selain-Nya, Yang Maha Agung lagi Maha Tinggi, maka ikhlaskanlah ibadah kepada-Nya, sungguh aku telah membawa kepada kamu bukti atas kebenaran apa yang aku seru kamu kepadanya, apabila aku berdoa kepada Allah di hadapan kamu, lalu Dia mengeluarkan bagi kamu daripada batu besar seekor unta betina yang besar sebagaimana yang kamu pinta, maka biarkanlah ia makan di bumi Allah daripada padang ragut, dan janganlah kamu mengganggunya dengan sebarang kemudaratan, kerana kamu akan ditimpa disebabkan itu azab yang pedih."
+   ],
+   "text": "Dan sesungguhnya Kami telah mengutus kepada kabilah Thamud saudara mereka Salih ketika mereka menyembah berhala selain Allah Taala. Lalu Salih berkata kepada mereka: Wahai kaumku, sembahlah Allah semata-mata; tiada bagi kamu tuhan yang berhak disembah selain-Nya, Yang Maha Agung lagi Maha Tinggi, maka ikhlaskanlah ibadah kepada-Nya, sungguh aku telah membawa kepada kamu bukti atas kebenaran apa yang aku seru kamu kepadanya, apabila aku berdoa kepada Allah di hadapan kamu, lalu Dia mengeluarkan bagi kamu daripada batu besar seekor unta betina yang besar sebagaimana yang kamu pinta, maka biarkanlah ia makan di bumi Allah daripada padang ragut, dan janganlah kamu mengganggunya dengan sebarang kemudaratan, kerana kamu akan ditimpa disebabkan itu azab yang pedih.",
+   "backSentences": [
+    "And indeed We sent to the tribe of Thamud their brother Salih when they worshipped idols besides Allah the Exalted.",
+    "So Salih said to them: O my people, worship Allah alone;",
+    "you have no god worthy of worship besides Him, the Majestic, the Exalted, so devote worship to Him, I have brought you proof of the truth of what I call you to, when I supplicated Allah in front of you, and He brought forth for you from the rock a great she-camel as you asked, so leave her to eat in Allah's earth of the pastures, and do not expose her to any harm, for you will be struck because of that by a painful punishment."
+   ],
+   "backTranslation": "And indeed We sent to the tribe of Thamud their brother Salih when they worshipped idols besides Allah the Exalted. So Salih said to them: O my people, worship Allah alone; you have no god worthy of worship besides Him, the Majestic, the Exalted, so devote worship to Him, I have brought you proof of the truth of what I call you to, when I supplicated Allah in front of you, and He brought forth for you from the rock a great she-camel as you asked, so leave her to eat in Allah's earth of the pastures, and do not expose her to any harm, for you will be struck because of that by a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:74",
+   "ar": "واذكروا نعمة الله عليكم، إذ جعلكم تَخْلُفون في الأرض مَن قبلكم، من بعد قبيلة عاد، ومكَّن لكم في الأرض الطيبة تنزلونها، فتبنون في سهولها البيوت العظيمة، وتنحتون من جبالها بيوتًا أخرى، فاذكروا نِعَمَ الله عليكم، ولا تَسْعَوا في الأرض بالإفساد.",
+   "sentences": [
+    "Dan ingatlah nikmat Allah ke atas kamu, apabila Dia menjadikan kamu pengganti orang-orang sebelum kamu di bumi selepas kabilah 'Ad, dan memberi kamu kedudukan di bumi yang baik yang kamu tinggal, lalu kamu membina di dataran-dataran rendahnya rumah-rumah yang besar, dan mengukir daripada gunung-gunungnya rumah-rumah lain, maka ingatlah nikmat-nikmat Allah ke atas kamu, dan janganlah kamu berusaha di bumi dengan membuat kerosakan."
+   ],
+   "text": "Dan ingatlah nikmat Allah ke atas kamu, apabila Dia menjadikan kamu pengganti orang-orang sebelum kamu di bumi selepas kabilah 'Ad, dan memberi kamu kedudukan di bumi yang baik yang kamu tinggal, lalu kamu membina di dataran-dataran rendahnya rumah-rumah yang besar, dan mengukir daripada gunung-gunungnya rumah-rumah lain, maka ingatlah nikmat-nikmat Allah ke atas kamu, dan janganlah kamu berusaha di bumi dengan membuat kerosakan.",
+   "backSentences": [
+    "And remember Allah's blessing upon you, when He made you successors of those before you on the earth after the tribe of 'Ad, and established you in the good land that you settle, so you build in its plains great houses, and carve from its mountains other houses, so remember Allah's blessings upon you, and do not strive on the earth by corrupting."
+   ],
+   "backTranslation": "And remember Allah's blessing upon you, when He made you successors of those before you on the earth after the tribe of 'Ad, and established you in the good land that you settle, so you build in its plains great houses, and carve from its mountains other houses, so remember Allah's blessings upon you, and do not strive on the earth by corrupting.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:75",
+   "ar": "قال السادة والكبراء من الذين استعلَوا -من قوم صالح- للمؤمنين الذين استضعفوهم، واستهانوا بهم: أتعلمون حقيقة أن صالحًا قد أرسله الله إلينا؟ قال الذين آمنوا: إنا مصدقون بما أرسله الله به، متَّبعون لشرعه.",
+   "sentences": [
+    "Berkata para pemimpin dan pembesar daripada orang-orang yang berlagak tinggi – daripada kaum Salih – kepada orang-orang beriman yang mereka anggap lemah dan mereka remehkan: Adakah kamu tahu sebenarnya bahawa Salih telah diutus oleh Allah kepada kami?",
+    "Orang-orang yang beriman berkata: Sesungguhnya kami membenarkan apa yang Allah utus dengannya, mengikuti syariat-Nya."
+   ],
+   "text": "Berkata para pemimpin dan pembesar daripada orang-orang yang berlagak tinggi – daripada kaum Salih – kepada orang-orang beriman yang mereka anggap lemah dan mereka remehkan: Adakah kamu tahu sebenarnya bahawa Salih telah diutus oleh Allah kepada kami? Orang-orang yang beriman berkata: Sesungguhnya kami membenarkan apa yang Allah utus dengannya, mengikuti syariat-Nya.",
+   "backSentences": [
+    "The chiefs and elders of those who acted haughtily – of the people of Salih – said to the believers whom they considered weak and belittled: Do you truly know that Salih was sent to us by Allah?",
+    "Those who believed said: Indeed we believe what Allah sent him with, following His law."
+   ],
+   "backTranslation": "The chiefs and elders of those who acted haughtily – of the people of Salih – said to the believers whom they considered weak and belittled: Do you truly know that Salih was sent to us by Allah? Those who believed said: Indeed we believe what Allah sent him with, following His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:76",
+   "ar": "قال الذين استعلَوْا: إنَّا بالذي صدَّقتم به واتبعتموه من نبوة صالح جاحدون.",
+   "sentences": [
+    "Orang-orang yang berlagak tinggi berkata: Sesungguhnya kami mengingkari apa yang kamu benarkan dan ikuti daripada kenabian Salih."
+   ],
+   "text": "Orang-orang yang berlagak tinggi berkata: Sesungguhnya kami mengingkari apa yang kamu benarkan dan ikuti daripada kenabian Salih.",
+   "backSentences": [
+    "Those who acted haughtily said: Indeed we deny what you believed and followed of the prophethood of Salih."
+   ],
+   "backTranslation": "Those who acted haughtily said: Indeed we deny what you believed and followed of the prophethood of Salih.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:77",
+   "ar": "فنحروا الناقة استخفافا منهم بوعيد صالح، واستكبروا عن امتثال أمر ربهم، وقالوا على سبيل الاستهزاء واستبعاد العذاب: يا صالح ائتنا بما تتوعَّدنا به من العذاب، إن كنت مِن رسل الله.",
+   "sentences": [
+    "Lalu mereka menyembelih unta betina itu kerana memandang ringan ancaman Salih, dan berlaku sombong daripada melaksanakan perintah Tuhan mereka, dan berkata dengan nada mengejek dan menganggap jauh azab itu: Wahai Salih, datangkanlah kepada kami apa yang engkau ancamkan kepada kami daripada azab, jika engkau termasuk rasul-rasul Allah."
+   ],
+   "text": "Lalu mereka menyembelih unta betina itu kerana memandang ringan ancaman Salih, dan berlaku sombong daripada melaksanakan perintah Tuhan mereka, dan berkata dengan nada mengejek dan menganggap jauh azab itu: Wahai Salih, datangkanlah kepada kami apa yang engkau ancamkan kepada kami daripada azab, jika engkau termasuk rasul-rasul Allah.",
+   "backSentences": [
+    "So they slaughtered the she-camel in contempt of Salih's threat, and were arrogant against carrying out their Lord's command, and said mockingly and deeming the punishment remote: O Salih, bring us what you threaten us with of punishment, if you are one of Allah's messengers."
+   ],
+   "backTranslation": "So they slaughtered the she-camel in contempt of Salih's threat, and were arrogant against carrying out their Lord's command, and said mockingly and deeming the punishment remote: O Salih, bring us what you threaten us with of punishment, if you are one of Allah's messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:78",
+   "ar": "فأخذَت الذين كفروا الزلزلةُ الشديدة التي خلعت قلوبهم، فأصبحوا في بلدهم هالكين، لاصقين بالأرض على رُكَبهم ووجوههم، لم يُفْلِت منهم أحد.",
+   "sentences": [
+    "Lalu orang-orang yang kafir ditimpa gempa yang dahsyat yang mencabut hati mereka, maka mereka menjadi binasa di negeri mereka, melekat pada bumi di atas lutut dan muka mereka, tiada seorang pun daripada mereka terlepas."
+   ],
+   "text": "Lalu orang-orang yang kafir ditimpa gempa yang dahsyat yang mencabut hati mereka, maka mereka menjadi binasa di negeri mereka, melekat pada bumi di atas lutut dan muka mereka, tiada seorang pun daripada mereka terlepas.",
+   "backSentences": [
+    "So the disbelievers were seized by the violent quake that uprooted their hearts, so they became destroyed in their land, clinging to the ground on their knees and faces, not one of them escaped."
+   ],
+   "backTranslation": "So the disbelievers were seized by the violent quake that uprooted their hearts, so they became destroyed in their land, clinging to the ground on their knees and faces, not one of them escaped.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:79",
+   "ar": "فأعرض صالح عليه السلام عن قومه -حين عقروا الناقة وحل بهم الهلاك- وقال لهم: يا قوم لقد أبلغتكم ما أمرني ربي بإبلاغه من أمره ونهيه، وبَذَلْت لكم وسعي في الترغيب والترهيب والنصح، ولكنكم لا تحبون الناصحين، فرددتم قولهم، وأطعتم كل شيطان رجيم.",
+   "sentences": [
+    "Maka Salih alaihissalam berpaling daripada kaumnya – ketika mereka menyembelih unta betina itu dan kebinasaan menimpa mereka – dan berkata kepada mereka: Wahai kaumku, sungguh aku telah menyampaikan kepada kamu apa yang Tuhanku perintahkan aku menyampaikannya daripada perintah dan larangan-Nya, dan aku telah mencurahkan kesungguhanku dalam menggalakkan, menakutkan dan menasihati, tetapi kamu tidak menyukai orang-orang yang menasihati, lalu kamu menolak kata-kata mereka dan mentaati setiap syaitan yang direjam."
+   ],
+   "text": "Maka Salih alaihissalam berpaling daripada kaumnya – ketika mereka menyembelih unta betina itu dan kebinasaan menimpa mereka – dan berkata kepada mereka: Wahai kaumku, sungguh aku telah menyampaikan kepada kamu apa yang Tuhanku perintahkan aku menyampaikannya daripada perintah dan larangan-Nya, dan aku telah mencurahkan kesungguhanku dalam menggalakkan, menakutkan dan menasihati, tetapi kamu tidak menyukai orang-orang yang menasihati, lalu kamu menolak kata-kata mereka dan mentaati setiap syaitan yang direjam.",
+   "backSentences": [
+    "So Salih, peace be upon him, turned away from his people – when they hamstrung the she-camel and destruction befell them – and said to them: O my people, I have conveyed to you what my Lord commanded me to convey of His command and prohibition, and exerted my effort in encouraging, warning and advising, but you do not love the advisers, so you rejected their words and obeyed every accursed devil."
+   ],
+   "backTranslation": "So Salih, peace be upon him, turned away from his people – when they hamstrung the she-camel and destruction befell them – and said to them: O my people, I have conveyed to you what my Lord commanded me to convey of His command and prohibition, and exerted my effort in encouraging, warning and advising, but you do not love the advisers, so you rejected their words and obeyed every accursed devil.",
+   "glossaryTerms": [
+    "m.as",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:80",
+   "ar": "واذكر -أيها الرسول- لوطًا عليه السلام حين قال لقومه: أتفعلون الفعلة المنكرة التي بلغت نهاية القبح؟ ما فعلها مِن أحد قبلكم من المخلوقين.",
+   "sentences": [
+    "Dan ingatlah – wahai Rasul – Lut alaihissalam ketika dia berkata kepada kaumnya: Adakah kamu melakukan perbuatan yang mungkar yang telah sampai kemuncak keburukan?",
+    "Tiada seorang pun daripada makhluk sebelum kamu yang melakukannya."
+   ],
+   "text": "Dan ingatlah – wahai Rasul – Lut alaihissalam ketika dia berkata kepada kaumnya: Adakah kamu melakukan perbuatan yang mungkar yang telah sampai kemuncak keburukan? Tiada seorang pun daripada makhluk sebelum kamu yang melakukannya.",
+   "backSentences": [
+    "And mention – O Messenger – Lut, peace be upon him, when he said to his people: Do you commit the abominable act that has reached the extreme of ugliness?",
+    "None of the creatures before you did it."
+   ],
+   "backTranslation": "And mention – O Messenger – Lut, peace be upon him, when he said to his people: Do you commit the abominable act that has reached the extreme of ugliness? None of the creatures before you did it.",
+   "glossaryTerms": [
+    "m.as",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:81",
+   "ar": "إنكم لتأتون الذكور في أدبارهم، شهوة منكم لذلك، غير مبالين بقبحها، تاركين الذي أحلَّه الله لكم من نسائكم، بل أنتم قوم متجاوزون لحدود الله في الإسراف. إن إتيان الذكور دون الإناث من الفواحش التي ابتدعها قوم لوط، ولم يسبقهم بها أحد من الخلق.",
+   "sentences": [
+    "Sesungguhnya kamu mendatangi lelaki pada dubur mereka, kerana syahwat kamu terhadap itu, tanpa menghiraukan keburukannya, meninggalkan apa yang Allah halalkan bagi kamu daripada isteri-isteri kamu, bahkan kamu kaum yang melampaui batas-batas Allah dalam berlebih-lebihan.",
+    "Sesungguhnya mendatangi lelaki tanpa perempuan termasuk perbuatan keji yang diada-adakan oleh kaum Lut, dan tiada seorang pun daripada makhluk mendahului mereka dengannya."
+   ],
+   "text": "Sesungguhnya kamu mendatangi lelaki pada dubur mereka, kerana syahwat kamu terhadap itu, tanpa menghiraukan keburukannya, meninggalkan apa yang Allah halalkan bagi kamu daripada isteri-isteri kamu, bahkan kamu kaum yang melampaui batas-batas Allah dalam berlebih-lebihan. Sesungguhnya mendatangi lelaki tanpa perempuan termasuk perbuatan keji yang diada-adakan oleh kaum Lut, dan tiada seorang pun daripada makhluk mendahului mereka dengannya.",
+   "backSentences": [
+    "Indeed you approach males in their rears, out of your desire for that, not caring about its ugliness, leaving what Allah made lawful for you of your wives, rather you are a people who transgress Allah's limits in excess.",
+    "Indeed approaching males instead of females is among the abominations that the people of Lut invented, and none of creation preceded them in it."
+   ],
+   "backTranslation": "Indeed you approach males in their rears, out of your desire for that, not caring about its ugliness, leaving what Allah made lawful for you of your wives, rather you are a people who transgress Allah's limits in excess. Indeed approaching males instead of females is among the abominations that the people of Lut invented, and none of creation preceded them in it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:82",
+   "ar": "وما كان جواب قوم لوط حين أنكر عليهم فعلهم الشنيع إلا أن قال بعضهم لبعض: أخرجوا لوطًا وأهله من بلادكم، إنه ومن تبعه أناس يتنزهون عن إتيان أدبار الرجال والنساء.",
+   "sentences": [
+    "Dan tiadalah jawapan kaum Lut ketika dia mengingkari perbuatan keji mereka melainkan berkata sebahagian mereka kepada sebahagian yang lain: Keluarkanlah Lut dan keluarganya daripada negeri kamu, sesungguhnya dia dan orang yang mengikutinya ialah orang-orang yang mensucikan diri daripada mendatangi dubur lelaki dan perempuan."
+   ],
+   "text": "Dan tiadalah jawapan kaum Lut ketika dia mengingkari perbuatan keji mereka melainkan berkata sebahagian mereka kepada sebahagian yang lain: Keluarkanlah Lut dan keluarganya daripada negeri kamu, sesungguhnya dia dan orang yang mengikutinya ialah orang-orang yang mensucikan diri daripada mendatangi dubur lelaki dan perempuan.",
+   "backSentences": [
+    "And the answer of the people of Lut, when he denounced their vile deed, was nothing but that some of them said to others: Expel Lut and his family from your land, indeed he and those who follow him are people who keep pure from approaching the rears of men and women."
+   ],
+   "backTranslation": "And the answer of the people of Lut, when he denounced their vile deed, was nothing but that some of them said to others: Expel Lut and his family from your land, indeed he and those who follow him are people who keep pure from approaching the rears of men and women.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:83",
+   "ar": "فأنجى الله لوطًا وأهله من العذاب حيث أمره بمغادرة ذلك البلد، إلا امرأته، فإنها كانت من الهالكين الباقين في عذاب الله.",
+   "sentences": [
+    "Maka Allah menyelamatkan Lut dan keluarganya daripada azab apabila Dia memerintahkannya meninggalkan negeri itu, kecuali isterinya, kerana dia termasuk orang-orang yang binasa yang tinggal dalam azab Allah."
+   ],
+   "text": "Maka Allah menyelamatkan Lut dan keluarganya daripada azab apabila Dia memerintahkannya meninggalkan negeri itu, kecuali isterinya, kerana dia termasuk orang-orang yang binasa yang tinggal dalam azab Allah.",
+   "backSentences": [
+    "So Allah saved Lut and his family from the punishment when He commanded him to leave that land, except his wife, for she was among the destroyed who remained in Allah's punishment."
+   ],
+   "backTranslation": "So Allah saved Lut and his family from the punishment when He commanded him to leave that land, except his wife, for she was among the destroyed who remained in Allah's punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:84",
+   "ar": "وعذَّب الله الكفار من قوم لوط بأن أنزل عليهم مطرًا من الحجارة، وقلب بلادهم، فجعل عاليها سافلها، فانظر -أيها الرسول- كيف صارت عاقبة الذين اجترؤوا على معاصي الله وكذبوا رسله.",
+   "sentences": [
+    "Dan Allah mengazab orang-orang kafir daripada kaum Lut dengan menurunkan ke atas mereka hujan batu, dan menterbalikkan negeri mereka, lalu menjadikan bahagian atasnya di bawah, maka lihatlah – wahai Rasul – bagaimana kesudahan orang-orang yang berani melakukan maksiat terhadap Allah dan mendustakan rasul-rasul-Nya."
+   ],
+   "text": "Dan Allah mengazab orang-orang kafir daripada kaum Lut dengan menurunkan ke atas mereka hujan batu, dan menterbalikkan negeri mereka, lalu menjadikan bahagian atasnya di bawah, maka lihatlah – wahai Rasul – bagaimana kesudahan orang-orang yang berani melakukan maksiat terhadap Allah dan mendustakan rasul-rasul-Nya.",
+   "backSentences": [
+    "And Allah punished the disbelievers of the people of Lut by sending down upon them a rain of stones, and overturned their land, making its top its bottom, so see – O Messenger – how the end was of those who dared to disobey Allah and denied His messengers."
+   ],
+   "backTranslation": "And Allah punished the disbelievers of the people of Lut by sending down upon them a rain of stones, and overturned their land, making its top its bottom, so see – O Messenger – how the end was of those who dared to disobey Allah and denied His messengers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:85",
+   "ar": "ولقد أرسلنا إلى قبيلة \"مدين\" أخاهم شعيبًا عليه السلام، فقال لهم: يا قوم اعبدوا الله وحده لا شريك له؛ ليس لكم مِن إله يستحق العبادة غيره جل وعلا فأخلصوا له العبادة، قد جاءكم برهان من ربكم على صِدْق ما أدعوكم إليه، فأدوا للناس حقوقهم بإيفاء الكيل والميزان، ولا تنقصوهم حقوقهم فتظلموهم، ولا تفسدوا في الأرض -بالكفر والظلم- بعد إصلاحها بشرائع الأنبياء السابقين عليهم السلام. ذلك الذي دعوتكم إليه خير لكم في دنياكم وأخراكم، إن كنتم مصدقيَّ فيما دعوتكم إليه، عاملين بشرع الله.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah mengutus kepada kabilah \"Madyan\" saudara mereka Syuaib alaihissalam, lalu dia berkata kepada mereka: Wahai kaumku, sembahlah Allah semata-mata, tiada sekutu bagi-Nya;",
+    "tiada bagi kamu tuhan yang berhak disembah selain-Nya, Yang Maha Agung lagi Maha Tinggi, maka ikhlaskanlah ibadah kepada-Nya, sungguh telah datang kepada kamu bukti daripada Tuhan kamu atas kebenaran apa yang aku seru kamu kepadanya, maka tunaikanlah kepada manusia hak-hak mereka dengan menyempurnakan sukatan dan timbangan, dan janganlah kamu mengurangkan hak-hak mereka lalu menzalimi mereka, (wa-la tufsidu fi l-ardi) – dengan kekafiran dan kezaliman – (ba'da islahiha) – pembaikannya – dengan syariat-syariat para nabi terdahulu alaihimussalam.",
+    "Itulah yang aku seru kamu kepadanya lebih baik bagi kamu dalam dunia dan akhirat kamu, jika kamu membenarkan aku dalam apa yang aku seru kamu kepadanya, beramal dengan syariat Allah."
+   ],
+   "text": "Dan sesungguhnya Kami telah mengutus kepada kabilah \"Madyan\" saudara mereka Syuaib alaihissalam, lalu dia berkata kepada mereka: Wahai kaumku, sembahlah Allah semata-mata, tiada sekutu bagi-Nya; tiada bagi kamu tuhan yang berhak disembah selain-Nya, Yang Maha Agung lagi Maha Tinggi, maka ikhlaskanlah ibadah kepada-Nya, sungguh telah datang kepada kamu bukti daripada Tuhan kamu atas kebenaran apa yang aku seru kamu kepadanya, maka tunaikanlah kepada manusia hak-hak mereka dengan menyempurnakan sukatan dan timbangan, dan janganlah kamu mengurangkan hak-hak mereka lalu menzalimi mereka, (wa-la tufsidu fi l-ardi) – dengan kekafiran dan kezaliman – (ba'da islahiha) – pembaikannya – dengan syariat-syariat para nabi terdahulu alaihimussalam. Itulah yang aku seru kamu kepadanya lebih baik bagi kamu dalam dunia dan akhirat kamu, jika kamu membenarkan aku dalam apa yang aku seru kamu kepadanya, beramal dengan syariat Allah.",
+   "backSentences": [
+    "And indeed We sent to the tribe of \"Madyan\" their brother Shuaib, peace be upon him, so he said to them: O my people, worship Allah alone, He has no partner;",
+    "you have no god worthy of worship besides Him, the Majestic, the Exalted, so devote worship to Him, a proof has come to you from your Lord of the truth of what I call you to, so render to people their rights by giving full measure and weight, and do not diminish their rights thereby wronging them, (wa-la tufsidu fi l-ardi) – through disbelief and wrongdoing – (ba'da islahiha) – its setting right – by the laws of the earlier prophets, peace be upon them.",
+    "That to which I called you is better for you in your world and your hereafter, if you believe me in what I called you to, acting by Allah's law."
+   ],
+   "backTranslation": "And indeed We sent to the tribe of \"Madyan\" their brother Shuaib, peace be upon him, so he said to them: O my people, worship Allah alone, He has no partner; you have no god worthy of worship besides Him, the Majestic, the Exalted, so devote worship to Him, a proof has come to you from your Lord of the truth of what I call you to, so render to people their rights by giving full measure and weight, and do not diminish their rights thereby wronging them, (wa-la tufsidu fi l-ardi) – through disbelief and wrongdoing – (ba'da islahiha) – its setting right – by the laws of the earlier prophets, peace be upon them. That to which I called you is better for you in your world and your hereafter, if you believe me in what I called you to, acting by Allah's law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibadah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:85",
+     "ar": "ولا تفسدوا في الأرض"
+    },
+    {
+     "ref": "7:85",
+     "ar": "بعد إصلاحها"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:86",
+   "ar": "ولا تقعدوا بكل طريق تتوعدون الناس بالقتل، إن لم يعطوكم أموالهم، وتصدُّون عن سبيل الله القويم من صدَّق به عز وجل، وعمل صالحًا، وتبغون سبيل الله أن تكون معوجة، وتميلونها اتباعًا لأهوائكم، وتنفِّرون الناس عن اتباعها. واذكروا نعمة الله تعالى عليكم إذ كان عددكم قليلا فكثَّركم، فأصبحتم أقوياء عزيزين، وانظروا كيف كان عاقبة المفسدين في الأرض، وما حلَّ بهم من الهلاك والدمار؟",
+   "sentences": [
+    "Dan janganlah kamu duduk di setiap jalan mengancam manusia dengan pembunuhan jika mereka tidak memberikan harta mereka kepada kamu, dan menghalang daripada jalan Allah yang lurus orang yang membenarkan-Nya – Yang Maha Perkasa lagi Maha Agung – dan beramal soleh, dan mahukan jalan Allah itu bengkok, dan kamu mencondongkannya mengikut hawa nafsu kamu, dan menjauhkan manusia daripada mengikutinya.",
+    "Dan ingatlah nikmat Allah Taala ke atas kamu ketika bilangan kamu sedikit lalu Dia memperbanyakkan kamu, maka kamu menjadi kuat lagi mulia, dan lihatlah bagaimana kesudahan orang-orang yang membuat kerosakan di bumi, dan apa yang menimpa mereka daripada kebinasaan dan kehancuran?"
+   ],
+   "text": "Dan janganlah kamu duduk di setiap jalan mengancam manusia dengan pembunuhan jika mereka tidak memberikan harta mereka kepada kamu, dan menghalang daripada jalan Allah yang lurus orang yang membenarkan-Nya – Yang Maha Perkasa lagi Maha Agung – dan beramal soleh, dan mahukan jalan Allah itu bengkok, dan kamu mencondongkannya mengikut hawa nafsu kamu, dan menjauhkan manusia daripada mengikutinya. Dan ingatlah nikmat Allah Taala ke atas kamu ketika bilangan kamu sedikit lalu Dia memperbanyakkan kamu, maka kamu menjadi kuat lagi mulia, dan lihatlah bagaimana kesudahan orang-orang yang membuat kerosakan di bumi, dan apa yang menimpa mereka daripada kebinasaan dan kehancuran?",
+   "backSentences": [
+    "And do not sit on every road threatening people with killing if they do not give you their wealth, and barring from Allah's upright path whoever believed in Him – the Mighty, the Majestic – and did righteous deeds, and seeking that Allah's path be crooked, and you incline it following your desires, and drive people away from following it.",
+    "And remember the blessing of Allah the Exalted upon you when your number was small and He increased you, so you became strong and mighty, and see how the end was of those who corrupt the earth, and what befell them of destruction and ruin?"
+   ],
+   "backTranslation": "And do not sit on every road threatening people with killing if they do not give you their wealth, and barring from Allah's upright path whoever believed in Him – the Mighty, the Majestic – and did righteous deeds, and seeking that Allah's path be crooked, and you incline it following your desires, and drive people away from following it. And remember the blessing of Allah the Exalted upon you when your number was small and He increased you, so you became strong and mighty, and see how the end was of those who corrupt the earth, and what befell them of destruction and ruin?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:87",
+   "ar": "وإن كان جماعة منكم صدَّقوا بالذي أرسلني الله به، وجماعة لم يصدِّقوا بذلك، فانتظروا أيها المكذبون قضاء الله الفاصل بيننا وبينكم حين يحلُّ عليكم عذابه الذي أنذرتكم به. والله -جلَّ وعلا- هو خير الحاكمين بين عباده.",
+   "sentences": [
+    "Dan jika ada sekumpulan daripada kamu yang membenarkan apa yang Allah utuskan aku dengannya, dan sekumpulan yang tidak membenarkan, maka tunggulah – wahai para pendusta – keputusan Allah yang memisahkan antara kami dan kamu apabila azab-Nya yang aku peringatkan kamu dengannya menimpa kamu.",
+    "Dan Allah – Yang Maha Agung lagi Maha Tinggi – Dialah sebaik-baik pemutus hukum antara hamba-hamba-Nya."
+   ],
+   "text": "Dan jika ada sekumpulan daripada kamu yang membenarkan apa yang Allah utuskan aku dengannya, dan sekumpulan yang tidak membenarkan, maka tunggulah – wahai para pendusta – keputusan Allah yang memisahkan antara kami dan kamu apabila azab-Nya yang aku peringatkan kamu dengannya menimpa kamu. Dan Allah – Yang Maha Agung lagi Maha Tinggi – Dialah sebaik-baik pemutus hukum antara hamba-hamba-Nya.",
+   "backSentences": [
+    "And if there is a group of you who believed in what Allah sent me with, and a group who did not believe, then wait – O deniers – for Allah's separating judgement between us and you when His punishment of which I warned you befalls you.",
+    "And Allah – the Majestic, the Exalted – He is the best of judges between His servants."
+   ],
+   "backTranslation": "And if there is a group of you who believed in what Allah sent me with, and a group who did not believe, then wait – O deniers – for Allah's separating judgement between us and you when His punishment of which I warned you befalls you. And Allah – the Majestic, the Exalted – He is the best of judges between His servants.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:88",
    "ar": "قال السادة والكبراء من قوم شعيب الذين تكبروا عن الإيمان بالله واتباع رسوله شعيب عليه السلام: لنخرجنك يا شعيب ومَن معك من المؤمنين من ديارنا، إلا إذا صرتم إلى ديننا، قال شُعيب منكرًا ومتعجبًا من قولهم: أنتابعكم على دينكم ومِلَّتكم الباطلة، ولو كنا كارهين لها لعِلْمِنا ببطلانها؟",
    "sentences": [
