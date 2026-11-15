@@ -2801,6 +2801,741 @@
    "reviewer": null
   },
   {
+   "id": "quran:11:85",
+   "ar": "ويا قوم أتمُّوا المكيال والميزان بالعدل، ولا تُنْقِصوا الناس حقهم في عموم أشيائهم، ولا تسيروا في الأرض تعملون فيها بمعاصي الله ونشر الفساد.",
+   "sentences": [
+    "Dan wahai kaumku, sempurnakanlah sukatan dan timbangan dengan adil, dan janganlah kamu mengurangkan hak manusia pada segala barangan mereka, dan janganlah kamu berjalan di bumi sambil melakukan padanya kemaksiatan terhadap Allah dan menyebarkan kerosakan."
+   ],
+   "text": "Dan wahai kaumku, sempurnakanlah sukatan dan timbangan dengan adil, dan janganlah kamu mengurangkan hak manusia pada segala barangan mereka, dan janganlah kamu berjalan di bumi sambil melakukan padanya kemaksiatan terhadap Allah dan menyebarkan kerosakan.",
+   "backSentences": [
+    "And O my people, complete the measure and the scale with justice, and do not diminish people's due in all their things, and do not go about in the earth doing therein acts of disobedience to Allah and spreading corruption."
+   ],
+   "backTranslation": "And O my people, complete the measure and the scale with justice, and do not diminish people's due in all their things, and do not go about in the earth doing therein acts of disobedience to Allah and spreading corruption.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:86",
+   "ar": "إن ما يبقى لكم بعد إيفاء الكيل والميزان من الربح الحلال خير لكم ممَّا تأخذونه بالتطفيف ونحوه من الكسب الحرام، إن كنتم تؤمنون بالله حقا، فامتثلوا أمره، وما أنا عليكم برقيب أحصي عليكم أعمالكم.",
+   "sentences": [
+    "Sesungguhnya apa yang tinggal bagi kamu selepas menyempurnakan sukatan dan timbangan daripada keuntungan yang halal lebih baik bagi kamu daripada apa yang kamu ambil dengan mengurangkan sukatan dan seumpamanya daripada pendapatan yang haram, jika kamu beriman kepada Allah dengan sebenar-benarnya, maka patuhilah perintah-Nya, dan aku bukanlah pemerhati ke atas kamu yang menghitung amalan kamu."
+   ],
+   "text": "Sesungguhnya apa yang tinggal bagi kamu selepas menyempurnakan sukatan dan timbangan daripada keuntungan yang halal lebih baik bagi kamu daripada apa yang kamu ambil dengan mengurangkan sukatan dan seumpamanya daripada pendapatan yang haram, jika kamu beriman kepada Allah dengan sebenar-benarnya, maka patuhilah perintah-Nya, dan aku bukanlah pemerhati ke atas kamu yang menghitung amalan kamu.",
+   "backSentences": [
+    "Indeed what remains for you after fulfilling the measure and the scale of lawful profit is better for you than what you take by shortchanging and the like of unlawful earnings, if you truly believe in Allah, then comply with His command, and I am not a watcher over you counting your deeds against you."
+   ],
+   "backTranslation": "Indeed what remains for you after fulfilling the measure and the scale of lawful profit is better for you than what you take by shortchanging and the like of unlawful earnings, if you truly believe in Allah, then comply with His command, and I am not a watcher over you counting your deeds against you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:87",
+   "ar": "قالوا: يا شعيب أهذه الصلاة التي تداوم عليها تأمرك بأن نترك ما يعبده آباؤنا من الأصنام والأوثان، أو أن نمتنع عن التصرف في كسب أموالنا بما نستطيع من احتيال ومكر؟ وقالوا -استهزاءً به-: إنك لأنت الحليم الرشيد.",
+   "sentences": [
+    "Mereka berkata: Wahai Syuaib, adakah solatmu yang engkau berterusan melakukannya menyuruhmu supaya kami meninggalkan apa yang disembah oleh bapa-bapa kami daripada berhala dan patung, atau supaya kami menahan diri daripada bertindak dalam pendapatan harta kami dengan apa yang kami mampu daripada tipu daya dan muslihat?",
+    "Dan mereka berkata, sambil mengejeknya: Sesungguhnya engkaulah yang penyantun lagi berakal."
+   ],
+   "text": "Mereka berkata: Wahai Syuaib, adakah solatmu yang engkau berterusan melakukannya menyuruhmu supaya kami meninggalkan apa yang disembah oleh bapa-bapa kami daripada berhala dan patung, atau supaya kami menahan diri daripada bertindak dalam pendapatan harta kami dengan apa yang kami mampu daripada tipu daya dan muslihat? Dan mereka berkata, sambil mengejeknya: Sesungguhnya engkaulah yang penyantun lagi berakal.",
+   "backSentences": [
+    "They said: O Shuayb, does your prayer, which you persist in, command you that we leave what our fathers worship of idols and statues, or that we refrain from dealing with the earning of our wealth by whatever we are able of trickery and scheming?",
+    "And they said, mocking him: Indeed you are the forbearing, the rightly guided."
+   ],
+   "backTranslation": "They said: O Shuayb, does your prayer, which you persist in, command you that we leave what our fathers worship of idols and statues, or that we refrain from dealing with the earning of our wealth by whatever we are able of trickery and scheming? And they said, mocking him: Indeed you are the forbearing, the rightly guided.",
+   "glossaryTerms": [
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:88",
+   "ar": "قال شعيب: يا قوم أرأيتم إن كنت على طريق واضح من ربي فيما أدعوكم إليه من إخلاص العبادة له، وفيما أنهاكم عنه من إفساد المال، ورزقني منه رزقًا واسعًا حلالا طيبًا؟ وما أريد أن أخالفكم فأرتكب أمرًا نهيتكم عنه، وما أريد فيما آمركم به وأنهاكم عنه إلا إصلاحكم قَدْر طاقتي واستطاعتي، وما توفيقي -في إصابة الحق ومحاولة إصلاحكم- إلا بالله، على الله وحده توكلت وإليه أرجع بالتوبة والإنابة.",
+   "sentences": [
+    "Syuaib berkata: (ya qawmi ara'aytum in kuntu 'ala), iaitu jika aku berada di atas jalan yang jelas daripada Tuhanku tentang apa yang aku seru kamu kepadanya daripada memurnikan ibadah kepada-Nya, dan tentang apa yang aku larang kamu daripadanya daripada merosakkan harta, dan Dia mengurniakan aku daripada-Nya rezeki yang luas, halal lagi baik?",
+    "Dan aku tidak bermaksud menyalahi kamu lalu melakukan perkara yang aku larang kamu daripadanya, dan aku tidak bermaksud dalam apa yang aku perintahkan kamu dan larang kamu daripadanya melainkan memperbaiki kamu sekadar kemampuan dan keupayaanku, dan taufikku, dalam mencapai kebenaran dan berusaha memperbaiki kamu, hanyalah dengan Allah, kepada Allah semata-mata aku bertawakal dan kepada-Nya aku kembali dengan taubat dan ketaatan."
+   ],
+   "text": "Syuaib berkata: (ya qawmi ara'aytum in kuntu 'ala), iaitu jika aku berada di atas jalan yang jelas daripada Tuhanku tentang apa yang aku seru kamu kepadanya daripada memurnikan ibadah kepada-Nya, dan tentang apa yang aku larang kamu daripadanya daripada merosakkan harta, dan Dia mengurniakan aku daripada-Nya rezeki yang luas, halal lagi baik? Dan aku tidak bermaksud menyalahi kamu lalu melakukan perkara yang aku larang kamu daripadanya, dan aku tidak bermaksud dalam apa yang aku perintahkan kamu dan larang kamu daripadanya melainkan memperbaiki kamu sekadar kemampuan dan keupayaanku, dan taufikku, dalam mencapai kebenaran dan berusaha memperbaiki kamu, hanyalah dengan Allah, kepada Allah semata-mata aku bertawakal dan kepada-Nya aku kembali dengan taubat dan ketaatan.",
+   "backSentences": [
+    "Shuayb said: (ya qawmi ara'aytum in kuntu 'ala), that is, if I am upon a clear path from my Lord regarding what I call you to of sincere worship of Him, and what I forbid you from of corrupting wealth, and He has provided me from Himself a wide provision, lawful and good?",
+    "And I do not intend to oppose you and so commit something I forbade you from, and I do not intend in what I command you and forbid you from anything except your reform as far as my capacity and ability allow, and my success, in reaching the truth and trying to reform you, is only with Allah, in Allah alone I have put my trust and to Him I return in repentance and obedience."
+   ],
+   "backTranslation": "Shuayb said: (ya qawmi ara'aytum in kuntu 'ala), that is, if I am upon a clear path from my Lord regarding what I call you to of sincere worship of Him, and what I forbid you from of corrupting wealth, and He has provided me from Himself a wide provision, lawful and good? And I do not intend to oppose you and so commit something I forbade you from, and I do not intend in what I command you and forbid you from anything except your reform as far as my capacity and ability allow, and my success, in reaching the truth and trying to reform you, is only with Allah, in Allah alone I have put my trust and to Him I return in repentance and obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:88",
+     "ar": "يا قوم أرأيتم إن كنت على"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:89",
+   "ar": "ويا قوم لا تحملنَّكم عداوتي وبغضي وفراق الدين الذي أنا عليه على العناد والإصرار على ما أنتم عليه من الكفر بالله، فيصيبكم مثلُ ما أصاب قوم نوح أو قوم هود أو قوم صالح من الهلاك، وما قوم لوط وما حلَّ بهم من العذاب ببعيدين عنكم لا في الدار ولا في الزمان.",
+   "sentences": [
+    "Dan wahai kaumku, janganlah permusuhanku, kebencianku dan perpisahanku dengan agama yang aku berada di atasnya mendorong kamu kepada keras kepala dan berkeras atas apa yang kamu berada di atasnya daripada kekufuran kepada Allah, lalu menimpa kamu (mithlu ma asaba qawma nuhin aw qawma hudin aw qawma salihin), iaitu kebinasaan, dan kaum Lut dan azab yang menimpa mereka tidaklah jauh daripada kamu, tidak dari segi tempat dan tidak dari segi masa."
+   ],
+   "text": "Dan wahai kaumku, janganlah permusuhanku, kebencianku dan perpisahanku dengan agama yang aku berada di atasnya mendorong kamu kepada keras kepala dan berkeras atas apa yang kamu berada di atasnya daripada kekufuran kepada Allah, lalu menimpa kamu (mithlu ma asaba qawma nuhin aw qawma hudin aw qawma salihin), iaitu kebinasaan, dan kaum Lut dan azab yang menimpa mereka tidaklah jauh daripada kamu, tidak dari segi tempat dan tidak dari segi masa.",
+   "backSentences": [
+    "And O my people, do not let my enmity, my hatred and my separation from the religion I am on drive you to obstinacy and insisting on what you are on of disbelief in Allah, so that there befall you (mithlu ma asaba qawma nuhin aw qawma hudin aw qawma salihin), that is, destruction, and the people of Lut and the punishment that befell them are not far from you, neither in place nor in time."
+   ],
+   "backTranslation": "And O my people, do not let my enmity, my hatred and my separation from the religion I am on drive you to obstinacy and insisting on what you are on of disbelief in Allah, so that there befall you (mithlu ma asaba qawma nuhin aw qawma hudin aw qawma salihin), that is, destruction, and the people of Lut and the punishment that befell them are not far from you, neither in place nor in time.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:89",
+     "ar": "مثلُ ما أصاب قوم نوح أو قوم هود أو قوم صالح"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:90",
+   "ar": "واطلبوا من ربِّكم المغفرة لذنوبكم، ثم ارجعوا إلى طاعته واستمروا عليها. إن ربِّي رحيم كثير المودة والمحبة لمن تاب إليه وأناب، يرحمه ويقبل توبته. وفي الآية إثبات صفة الرحمة والمودة لله تعالى، كما يليق به سبحانه.",
+   "sentences": [
+    "Dan pohonlah daripada Tuhan kamu keampunan atas dosa-dosa kamu, kemudian kembalilah kepada ketaatan-Nya dan teruskanlah atasnya.",
+    "Sesungguhnya Tuhanku Maha Penyayang, banyak kasih sayang dan cinta kepada sesiapa yang bertaubat kepada-Nya dan kembali, Dia merahmatinya dan menerima taubatnya.",
+    "Dan pada ayat ini terdapat penetapan sifat rahmat dan kasih bagi Allah Taala, sebagaimana yang layak bagi-Nya, Yang Maha Suci."
+   ],
+   "text": "Dan pohonlah daripada Tuhan kamu keampunan atas dosa-dosa kamu, kemudian kembalilah kepada ketaatan-Nya dan teruskanlah atasnya. Sesungguhnya Tuhanku Maha Penyayang, banyak kasih sayang dan cinta kepada sesiapa yang bertaubat kepada-Nya dan kembali, Dia merahmatinya dan menerima taubatnya. Dan pada ayat ini terdapat penetapan sifat rahmat dan kasih bagi Allah Taala, sebagaimana yang layak bagi-Nya, Yang Maha Suci.",
+   "backSentences": [
+    "And ask your Lord for forgiveness of your sins, then return to obedience to Him and continue in it.",
+    "Indeed my Lord is Merciful, abundant in affection and love for whoever repents to Him and returns, He has mercy on him and accepts his repentance.",
+    "And in this ayah is the affirmation of the attribute of mercy and affection for Allah the Exalted, as befits Him, the Glorified."
+   ],
+   "backTranslation": "And ask your Lord for forgiveness of your sins, then return to obedience to Him and continue in it. Indeed my Lord is Merciful, abundant in affection and love for whoever repents to Him and returns, He has mercy on him and accepts his repentance. And in this ayah is the affirmation of the attribute of mercy and affection for Allah the Exalted, as befits Him, the Glorified.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:91",
+   "ar": "قالوا: يا شعيب ما نفقه كثيرًا مما تقول، وإننا لَنراك فينا ضعيفًا لست من الكبراء ولا من الرؤساء، ولولا مراعاة عشيرتك لقتلناك رَجْما بالحجارة -وكان رهطه من أهل ملتهم-، وليس لك قَدْر واحترام في نفوسنا.",
+   "sentences": [
+    "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), dan sesungguhnya kami melihat engkau lemah dalam kalangan kami, bukan daripada orang besar dan bukan daripada para ketua, dan kalaulah tidak kerana menjaga kaum kerabatmu nescaya kami rejam engkau dengan batu, dan kaum kerabatnya itu daripada penganut agama mereka, dan engkau tidak mempunyai kedudukan dan penghormatan dalam jiwa kami."
+   ],
+   "text": "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), dan sesungguhnya kami melihat engkau lemah dalam kalangan kami, bukan daripada orang besar dan bukan daripada para ketua, dan kalaulah tidak kerana menjaga kaum kerabatmu nescaya kami rejam engkau dengan batu, dan kaum kerabatnya itu daripada penganut agama mereka, dan engkau tidak mempunyai kedudukan dan penghormatan dalam jiwa kami.",
+   "backSentences": [
+    "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), and indeed we see you weak among us, not one of the great ones nor of the chiefs, and were it not for regard for your clan we would have killed you by stoning with stones, and his clan were of the people of their religion, and you have no standing or respect in our souls."
+   ],
+   "backTranslation": "(qalu ya shu'aybu ma nafqahu kathiran mimma taqulu), and indeed we see you weak among us, not one of the great ones nor of the chiefs, and were it not for regard for your clan we would have killed you by stoning with stones, and his clan were of the people of their religion, and you have no standing or respect in our souls.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "11:91",
+     "ar": "قالوا: يا شعيب ما نفقه كثيرًا مما تقول"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:92",
+   "ar": "قال: يا قوم أعشيرتي أعزُّ وأكرم عليكم من الله؟ ونبذتم أمر ربكم فجعلتموه خلف ظهوركم، لا تأتمرون به ولا تنتهون بنهيه، إن ربي بما تعملون محيط، لا يخفى عليه من أعمالكم مثقال ذرة، وسيجازيكم عليها عاجلا وآجلا.",
+   "sentences": [
+    "Dia berkata: Wahai kaumku, adakah kaum kerabatku lebih mulia dan lebih dihormati di sisi kamu daripada Allah?",
+    "Dan kamu mencampakkan perintah Tuhan kamu lalu menjadikannya di belakang kamu, kamu tidak mematuhinya dan tidak berhenti dengan larangan-Nya; sesungguhnya Tuhanku meliputi apa yang kamu kerjakan, tidak tersembunyi daripada-Nya sebesar zarah pun daripada amalan kamu, dan Dia akan membalas kamu atasnya segera dan kemudian."
+   ],
+   "text": "Dia berkata: Wahai kaumku, adakah kaum kerabatku lebih mulia dan lebih dihormati di sisi kamu daripada Allah? Dan kamu mencampakkan perintah Tuhan kamu lalu menjadikannya di belakang kamu, kamu tidak mematuhinya dan tidak berhenti dengan larangan-Nya; sesungguhnya Tuhanku meliputi apa yang kamu kerjakan, tidak tersembunyi daripada-Nya sebesar zarah pun daripada amalan kamu, dan Dia akan membalas kamu atasnya segera dan kemudian.",
+   "backSentences": [
+    "He said: O my people, is my clan more honoured and dearer to you than Allah?",
+    "And you cast the command of your Lord behind your backs, you do not obey it and do not stop at His prohibition; indeed my Lord encompasses what you do, nothing of your deeds, even the weight of an atom, is hidden from Him, and He will recompense you for it soon and later."
+   ],
+   "backTranslation": "He said: O my people, is my clan more honoured and dearer to you than Allah? And you cast the command of your Lord behind your backs, you do not obey it and do not stop at His prohibition; indeed my Lord encompasses what you do, nothing of your deeds, even the weight of an atom, is hidden from Him, and He will recompense you for it soon and later.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:93",
+   "ar": "ويا قوم اعملوا كل ما تستطيعون على طريقتكم وحالتكم، إني عامل مثابر على طريقتي وما وهبني ربي مِن دعوتكم إلى التوحيد، سوف تعلمون مَن منا يأتيه عذاب يذلُّه، ومَن منا كاذب في قوله، أنا أم أنتم؟ وانتظروا ما سيحل بكم إني معكم من المنتظرين. وهذا تهديد شديد لهم.",
+   "sentences": [
+    "Dan wahai kaumku, lakukanlah segala yang kamu mampu menurut cara dan keadaan kamu, sesungguhnya aku berbuat dengan gigih menurut caraku dan apa yang Tuhanku kurniakan kepadaku daripada menyeru kamu kepada tauhid, kamu akan mengetahui siapakah antara kami yang akan didatangi azab yang menjadikannya hina, dan siapakah antara kami yang berdusta dalam perkataannya, aku atau kamu?",
+    "Dan tunggulah apa yang akan menimpa kamu, sesungguhnya aku bersama kamu termasuk orang yang menunggu.",
+    "Dan ini ancaman yang keras terhadap mereka."
+   ],
+   "text": "Dan wahai kaumku, lakukanlah segala yang kamu mampu menurut cara dan keadaan kamu, sesungguhnya aku berbuat dengan gigih menurut caraku dan apa yang Tuhanku kurniakan kepadaku daripada menyeru kamu kepada tauhid, kamu akan mengetahui siapakah antara kami yang akan didatangi azab yang menjadikannya hina, dan siapakah antara kami yang berdusta dalam perkataannya, aku atau kamu? Dan tunggulah apa yang akan menimpa kamu, sesungguhnya aku bersama kamu termasuk orang yang menunggu. Dan ini ancaman yang keras terhadap mereka.",
+   "backSentences": [
+    "And O my people, do whatever you are able to according to your way and state, indeed I am a persevering doer according to my way and what my Lord has granted me of calling you to tawhid, you will know who among us will be visited by a punishment that makes him lowly, and who among us is lying in his word, I or you?",
+    "And wait for what will befall you, indeed I am with you among those who wait.",
+    "And this is a severe threat to them."
+   ],
+   "backTranslation": "And O my people, do whatever you are able to according to your way and state, indeed I am a persevering doer according to my way and what my Lord has granted me of calling you to tawhid, you will know who among us will be visited by a punishment that makes him lowly, and who among us is lying in his word, I or you? And wait for what will befall you, indeed I am with you among those who wait. And this is a severe threat to them.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:94",
+   "ar": "ولما جاء أمرنا بإهلاك قوم شعيب نجَّينا رسولنا شعيبًا والذين آمنوا معه برحمة منا، وأخذت الذين ظلموا الصيحة من السماء، فأهلكتهم، فأصبحوا في ديارهم باركين على رُكَبهم ميتين لا حِرَاك بهم.",
+   "sentences": [
+    "Dan apabila datang perintah Kami untuk membinasakan kaum Syuaib, Kami menyelamatkan Rasul Kami (shu'ayban walladhina amanu ma'ahu birahmatin minna wa'akhadhati lladhina zalamu s-sayhatu), iaitu dari langit, lalu ia membinasakan mereka, maka mereka menjadi di tempat tinggal mereka dalam keadaan bertelut di atas lutut mereka, mati tanpa bergerak."
+   ],
+   "text": "Dan apabila datang perintah Kami untuk membinasakan kaum Syuaib, Kami menyelamatkan Rasul Kami (shu'ayban walladhina amanu ma'ahu birahmatin minna wa'akhadhati lladhina zalamu s-sayhatu), iaitu dari langit, lalu ia membinasakan mereka, maka mereka menjadi di tempat tinggal mereka dalam keadaan bertelut di atas lutut mereka, mati tanpa bergerak.",
+   "backSentences": [
+    "And when Our command came to destroy the people of Shuayb, We saved Our Messenger (shu'ayban walladhina amanu ma'ahu birahmatin minna wa'akhadhati lladhina zalamu s-sayhatu), that is, from the sky, so it destroyed them, so they became in their homes kneeling on their knees, dead, without movement."
+   ],
+   "backTranslation": "And when Our command came to destroy the people of Shuayb, We saved Our Messenger (shu'ayban walladhina amanu ma'ahu birahmatin minna wa'akhadhati lladhina zalamu s-sayhatu), that is, from the sky, so it destroyed them, so they became in their homes kneeling on their knees, dead, without movement.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:94",
+     "ar": "شعيبًا والذين آمنوا معه برحمة منا، وأخذت الذين ظلموا الصيحة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:95",
+   "ar": "كأن لم يقيموا في ديارهم وقتًا من الأوقات. ألا بُعدًا لـ \"مدين\" -إذ أهلكها الله وأخزاها- كما بَعِدت ثمود، فقد اشتركت هاتان القبيلتان في البعد والهلاك.",
+   "sentences": [
+    "Seolah-olah mereka tidak pernah tinggal di tempat tinggal mereka pada sesuatu masa pun.",
+    "Ketahuilah, jauhlah Madyan, apabila Allah membinasakannya dan memalukannya, sebagaimana Thamud telah dijauhkan, maka kedua-dua kabilah ini telah bersama dalam kejauhan dan kebinasaan."
+   ],
+   "text": "Seolah-olah mereka tidak pernah tinggal di tempat tinggal mereka pada sesuatu masa pun. Ketahuilah, jauhlah Madyan, apabila Allah membinasakannya dan memalukannya, sebagaimana Thamud telah dijauhkan, maka kedua-dua kabilah ini telah bersama dalam kejauhan dan kebinasaan.",
+   "backSentences": [
+    "As if they had never dwelt in their homes at any time.",
+    "Know that Madyan is far removed, when Allah destroyed it and shamed it, as Thamud was far removed, so these two tribes shared in remoteness and destruction."
+   ],
+   "backTranslation": "As if they had never dwelt in their homes at any time. Know that Madyan is far removed, when Allah destroyed it and shamed it, as Thamud was far removed, so these two tribes shared in remoteness and destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.thamud"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:96",
+   "ar": "ولقد أرسلنا موسى بأدلتنا على توحيدنا وحجة تبين لمن عاينها وتأملها -بقلب صحيح- أنها تدل على وحدانية الله، وكَذِبِ كلِّ من ادَّعى الربوبية دونه سبحانه وتعالى.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah mengutus Musa dengan bukti-bukti Kami tentang tauhid Kami dan hujah yang menjelaskan kepada sesiapa yang melihatnya dan merenunginya dengan hati yang sihat bahawa ia menunjukkan keesaan Allah dan pendustaan setiap orang yang mendakwa ketuhanan selain Dia, Yang Maha Suci lagi Maha Tinggi."
+   ],
+   "text": "Dan sesungguhnya Kami telah mengutus Musa dengan bukti-bukti Kami tentang tauhid Kami dan hujah yang menjelaskan kepada sesiapa yang melihatnya dan merenunginya dengan hati yang sihat bahawa ia menunjukkan keesaan Allah dan pendustaan setiap orang yang mendakwa ketuhanan selain Dia, Yang Maha Suci lagi Maha Tinggi.",
+   "backSentences": [
+    "And We indeed sent Musa with Our proofs of Our tawhid and a proof that makes clear to whoever sees it and contemplates it with a sound heart that it indicates Allah's oneness and the falsehood of everyone who claimed lordship besides Him, the Glorified, the Exalted."
+   ],
+   "backTranslation": "And We indeed sent Musa with Our proofs of Our tawhid and a proof that makes clear to whoever sees it and contemplates it with a sound heart that it indicates Allah's oneness and the falsehood of everyone who claimed lordship besides Him, the Glorified, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:97",
+   "ar": "أرسلنا موسى إلى فرعون وأكابر أتباعه وأشراف قومه، فكفر فرعون وأمر قومه أن يتبعوه، فأطاعوه، وخالفوا أمر موسى، وليس في أمر فرعون رشد ولا هدى، وإنما هو جهل وضلال وكفر وعناد.",
+   "sentences": [
+    "Kami mengutus Musa kepada Firaun dan pembesar pengikutnya serta pemuka kaumnya, lalu Firaun kufur dan menyuruh kaumnya mengikutinya, lalu mereka mentaatinya dan menyalahi perintah Musa, sedangkan perintah Firaun tidak ada padanya kebenaran dan tidak ada petunjuk, sebaliknya ia hanyalah kejahilan, kesesatan, kekufuran dan keangkuhan."
+   ],
+   "text": "Kami mengutus Musa kepada Firaun dan pembesar pengikutnya serta pemuka kaumnya, lalu Firaun kufur dan menyuruh kaumnya mengikutinya, lalu mereka mentaatinya dan menyalahi perintah Musa, sedangkan perintah Firaun tidak ada padanya kebenaran dan tidak ada petunjuk, sebaliknya ia hanyalah kejahilan, kesesatan, kekufuran dan keangkuhan.",
+   "backSentences": [
+    "We sent Musa to Pharaoh and the chiefs of his followers and the nobles of his people, so Pharaoh disbelieved and commanded his people to follow him, so they obeyed him and opposed the command of Musa, and in Pharaoh's command there is no rectitude and no guidance, rather it is ignorance, misguidance, disbelief and obstinacy."
+   ],
+   "backTranslation": "We sent Musa to Pharaoh and the chiefs of his followers and the nobles of his people, so Pharaoh disbelieved and commanded his people to follow him, so they obeyed him and opposed the command of Musa, and in Pharaoh's command there is no rectitude and no guidance, rather it is ignorance, misguidance, disbelief and obstinacy.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:98",
+   "ar": "يَقْدُم فرعون قومه يوم القيامة حتى يدخلهم النار، وقبُح المدخل الذي يدخلونه.",
+   "sentences": [
+    "Firaun akan mendahului kaumnya pada Hari Kiamat sehingga memasukkan mereka ke dalam neraka, dan buruklah tempat masuk yang mereka masuki itu."
+   ],
+   "text": "Firaun akan mendahului kaumnya pada Hari Kiamat sehingga memasukkan mereka ke dalam neraka, dan buruklah tempat masuk yang mereka masuki itu.",
+   "backSentences": [
+    "Pharaoh will go ahead of his people on the Day of Resurrection until he brings them into the Fire, and how bad is the entrance they enter."
+   ],
+   "backTranslation": "Pharaoh will go ahead of his people on the Day of Resurrection until he brings them into the Fire, and how bad is the entrance they enter.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:99",
+   "ar": "وأتبعهم الله في هذه الدنيا مع العذاب الذي عجَّله لهم فيها من الغرق في البحر لعنةً، ويوم القيامة كذلك لعنة أخرى بإدخالهم النار، وبئس ما اجتمع لهم وترادَف عليهم من عذاب الله، ولعنة الدنيا والآخرة.",
+   "sentences": [
+    "Dan Allah mengiringi mereka di dunia ini, bersama azab yang Dia segerakan kepada mereka padanya iaitu tenggelam di laut, dengan laknat, dan pada Hari Kiamat juga laknat yang lain dengan memasukkan mereka ke dalam neraka, dan buruklah apa yang berhimpun bagi mereka dan bertimpa-timpa ke atas mereka daripada azab Allah serta laknat dunia dan akhirat."
+   ],
+   "text": "Dan Allah mengiringi mereka di dunia ini, bersama azab yang Dia segerakan kepada mereka padanya iaitu tenggelam di laut, dengan laknat, dan pada Hari Kiamat juga laknat yang lain dengan memasukkan mereka ke dalam neraka, dan buruklah apa yang berhimpun bagi mereka dan bertimpa-timpa ke atas mereka daripada azab Allah serta laknat dunia dan akhirat.",
+   "backSentences": [
+    "And Allah made a curse follow them in this world, along with the punishment He hastened for them in it of drowning in the sea, and on the Day of Resurrection likewise another curse by admitting them into the Fire, and how bad is what gathered for them and was piled upon them of Allah's punishment and the curse of this world and the Hereafter."
+   ],
+   "backTranslation": "And Allah made a curse follow them in this world, along with the punishment He hastened for them in it of drowning in the sea, and on the Day of Resurrection likewise another curse by admitting them into the Fire, and how bad is what gathered for them and was piled upon them of Allah's punishment and the curse of this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:100",
+   "ar": "ذلك الذي ذكرناه لك -أيها الرسول- من أخبار القرى التي أهلكنا أهلها نخبرك به، ومن تلك القرى ما له آثار باقية، ومنها ما قد مُحِيَتْ آثاره، فلم يَبْق منه شيء.",
+   "sentences": [
+    "Itulah yang telah Kami sebutkan kepadamu, wahai Rasul, daripada berita negeri-negeri yang Kami binasakan penduduknya, Kami khabarkan kepadamu, dan antara negeri-negeri itu ada yang masih ada kesan-kesannya dan antaranya ada yang telah terhapus kesan-kesannya sehingga tidak tinggal sesuatu pun daripadanya."
+   ],
+   "text": "Itulah yang telah Kami sebutkan kepadamu, wahai Rasul, daripada berita negeri-negeri yang Kami binasakan penduduknya, Kami khabarkan kepadamu, dan antara negeri-negeri itu ada yang masih ada kesan-kesannya dan antaranya ada yang telah terhapus kesan-kesannya sehingga tidak tinggal sesuatu pun daripadanya.",
+   "backSentences": [
+    "That is what We have mentioned to you, O Messenger, of the news of the towns whose people We destroyed, We inform you of it, and among those towns are some whose traces remain, and among them some whose traces have been erased so that nothing of it remains."
+   ],
+   "backTranslation": "That is what We have mentioned to you, O Messenger, of the news of the towns whose people We destroyed, We inform you of it, and among those towns are some whose traces remain, and among them some whose traces have been erased so that nothing of it remains.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:101",
+   "ar": "وما كان إهلاكهم بغير سبب وذنب يستحقونه، ولكن ظلموا أنفسهم بشركهم وإفسادهم في الأرض، فما نفعتهم آلهتهم التي كانوا يدعُونها ويطلبون منها أن تدفع عنهم الضر لـمَّا جاء أمر ربك بعذابهم، وما زادتهم آلهتهم غير تدمير وإهلاك وخسران.",
+   "sentences": [
+    "Dan pembinasaan mereka bukanlah tanpa sebab dan dosa yang mereka berhak atasnya, tetapi mereka menzalimi diri mereka dengan syirik mereka dan kerosakan mereka di bumi, maka tuhan-tuhan mereka yang dahulu mereka seru dan mereka minta supaya menolak mudarat daripada mereka tidak memberi manfaat kepada mereka ketika datang perintah Tuhanmu tentang azab mereka, dan tuhan-tuhan mereka tidak menambah kepada mereka selain kemusnahan, kebinasaan dan kerugian."
+   ],
+   "text": "Dan pembinasaan mereka bukanlah tanpa sebab dan dosa yang mereka berhak atasnya, tetapi mereka menzalimi diri mereka dengan syirik mereka dan kerosakan mereka di bumi, maka tuhan-tuhan mereka yang dahulu mereka seru dan mereka minta supaya menolak mudarat daripada mereka tidak memberi manfaat kepada mereka ketika datang perintah Tuhanmu tentang azab mereka, dan tuhan-tuhan mereka tidak menambah kepada mereka selain kemusnahan, kebinasaan dan kerugian.",
+   "backSentences": [
+    "And their destruction was not without a cause and a sin they deserved, but they wronged themselves by their shirk and their corruption in the earth, so their gods whom they used to call on and ask to ward off harm from them did not benefit them when the command of your Lord came about their punishment, and their gods added for them nothing but ruin, destruction and loss."
+   ],
+   "backTranslation": "And their destruction was not without a cause and a sin they deserved, but they wronged themselves by their shirk and their corruption in the earth, so their gods whom they used to call on and ask to ward off harm from them did not benefit them when the command of your Lord came about their punishment, and their gods added for them nothing but ruin, destruction and loss.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:102",
+   "ar": "وكما أخذتُ أهل القرى الظالمة بالعذاب لمخالفتهم أمري وتكذيبهم برسلي، آخذ غيرهم مِن أهل القرى إذا ظلموا أنفسهم بكفرهم بالله ومعصيتهم له وتكذيبهم لرسله. إنَّ أَخْذه بالعقوبة لأليم موجع شديد.",
+   "sentences": [
+    "Dan sebagaimana Aku menimpakan azab ke atas penduduk negeri-negeri yang zalim kerana mereka menyalahi perintah-Ku dan mendustakan rasul-rasul-Ku, Aku menimpakan azab ke atas selain mereka daripada penduduk negeri-negeri apabila mereka menzalimi diri mereka dengan kekufuran mereka kepada Allah, kederhakaan mereka kepada-Nya dan pendustaan mereka terhadap rasul-rasul-Nya.",
+    "Sesungguhnya Dia menimpakan hukuman itu amat pedih, menyakitkan lagi keras."
+   ],
+   "text": "Dan sebagaimana Aku menimpakan azab ke atas penduduk negeri-negeri yang zalim kerana mereka menyalahi perintah-Ku dan mendustakan rasul-rasul-Ku, Aku menimpakan azab ke atas selain mereka daripada penduduk negeri-negeri apabila mereka menzalimi diri mereka dengan kekufuran mereka kepada Allah, kederhakaan mereka kepada-Nya dan pendustaan mereka terhadap rasul-rasul-Nya. Sesungguhnya Dia menimpakan hukuman itu amat pedih, menyakitkan lagi keras.",
+   "backSentences": [
+    "And just as I seized the people of the wrongdoing towns with punishment for opposing My command and denying My messengers, I seize others than them of the people of towns when they wrong themselves by their disbelief in Allah, their disobedience to Him and their denial of His messengers.",
+    "Indeed His seizing with punishment is painful, hurting and severe."
+   ],
+   "backTranslation": "And just as I seized the people of the wrongdoing towns with punishment for opposing My command and denying My messengers, I seize others than them of the people of towns when they wrong themselves by their disbelief in Allah, their disobedience to Him and their denial of His messengers. Indeed His seizing with punishment is painful, hurting and severe.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:103",
+   "ar": "إن في أخذنا لأهل القرى السابقة الظالمة لعبرةً وعظة لمن خاف عقاب الله وعذابه في الآخرة، ذلك اليوم الذي يُجمع له الناس جميعًا للمحاسبة والجزاء، ويشهده الخلائق كلهم.",
+   "sentences": [
+    "Sesungguhnya pada Kami menimpakan azab ke atas penduduk negeri-negeri terdahulu yang zalim itu terdapat iktibar dan pengajaran bagi sesiapa yang takut hukuman Allah dan azab-Nya di akhirat, iaitu hari yang manusia semuanya dihimpunkan untuknya bagi perhitungan dan pembalasan, dan disaksikan oleh seluruh makhluk."
+   ],
+   "text": "Sesungguhnya pada Kami menimpakan azab ke atas penduduk negeri-negeri terdahulu yang zalim itu terdapat iktibar dan pengajaran bagi sesiapa yang takut hukuman Allah dan azab-Nya di akhirat, iaitu hari yang manusia semuanya dihimpunkan untuknya bagi perhitungan dan pembalasan, dan disaksikan oleh seluruh makhluk.",
+   "backSentences": [
+    "Indeed in Our seizing of the earlier wrongdoing towns there is a lesson and admonition for whoever fears Allah's punishment and His torment in the Hereafter, that day for which all people will be gathered for reckoning and recompense, and which all creatures will witness."
+   ],
+   "backTranslation": "Indeed in Our seizing of the earlier wrongdoing towns there is a lesson and admonition for whoever fears Allah's punishment and His torment in the Hereafter, that day for which all people will be gathered for reckoning and recompense, and which all creatures will witness.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:104",
+   "ar": "وما نؤخر يوم القيامة عنكم إلا لانتهاء مدة معدودة في علمنا، لا تزيد ولا تنقص عن تقديرنا لها بحكمتنا.",
+   "sentences": [
+    "Dan Kami tidak menangguhkan Hari Kiamat daripada kamu melainkan sehingga berakhirnya tempoh yang terhitung dalam pengetahuan Kami, tidak bertambah dan tidak berkurang daripada ketetapan Kami terhadapnya dengan hikmah Kami."
+   ],
+   "text": "Dan Kami tidak menangguhkan Hari Kiamat daripada kamu melainkan sehingga berakhirnya tempoh yang terhitung dalam pengetahuan Kami, tidak bertambah dan tidak berkurang daripada ketetapan Kami terhadapnya dengan hikmah Kami.",
+   "backSentences": [
+    "And We do not delay the Day of Resurrection from you except until the end of a counted term in Our knowledge, neither increasing nor decreasing from Our determination of it by Our wisdom."
+   ],
+   "backTranslation": "And We do not delay the Day of Resurrection from you except until the end of a counted term in Our knowledge, neither increasing nor decreasing from Our determination of it by Our wisdom.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:105",
+   "ar": "يوم يأتي يوم القيامة، لا تتكلم نفس إلا بإذن ربها، فمنهم شقي مستحق للعذاب، وسعيد متفضَّل عليه بالنعيم.",
+   "sentences": [
+    "Pada hari datangnya Hari Kiamat, tiada satu jiwa pun yang berkata-kata melainkan dengan izin Tuhannya, maka antara mereka ada yang celaka lagi berhak menerima azab, dan ada yang bahagia lagi dikurniakan nikmat."
+   ],
+   "text": "Pada hari datangnya Hari Kiamat, tiada satu jiwa pun yang berkata-kata melainkan dengan izin Tuhannya, maka antara mereka ada yang celaka lagi berhak menerima azab, dan ada yang bahagia lagi dikurniakan nikmat.",
+   "backSentences": [
+    "On the day the Day of Resurrection comes, no soul will speak except by its Lord's permission, so among them is one wretched, deserving punishment, and one happy, favoured with bliss."
+   ],
+   "backTranslation": "On the day the Day of Resurrection comes, no soul will speak except by its Lord's permission, so among them is one wretched, deserving punishment, and one happy, favoured with bliss.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:106",
+   "ar": "فأما الذين شَقُوا في الدنيا لفساد عقيدتهم وسوء أعمالهم، فالنار مستقرهم، لهم فيها من شدة ما هم فيه من العذاب زفير وشهيق، وهما أشنع الأصوات وأقبحها، ماكثين في النار أبدًا ما دامت السموات والأرض، فلا ينقطع عذابهم ولا ينتهي، بل هو دائم مؤكَّد، إلا ما شاء ربك من إخراج عصاة الموحدين بعد مدَّة من مكثهم في النار. إن ربك -أيها الرسول- فعَّال لما يريد.",
+   "sentences": [
+    "Adapun orang yang celaka di dunia kerana rosaknya akidah mereka dan buruknya amalan mereka, maka nerakalah tempat tinggal mereka, bagi mereka di dalamnya, kerana sangat dahsyatnya azab yang mereka alami, zafir dan syahiq, iaitu bunyi-bunyi yang paling dahsyat dan paling buruk, kekal berada dalam neraka selama-lamanya selagi langit dan bumi masih ada, maka azab mereka tidak terputus dan tidak berakhir, bahkan berterusan lagi pasti, kecuali apa yang dikehendaki oleh Tuhanmu daripada mengeluarkan para penderhaka yang bertauhid selepas tempoh tinggal mereka di dalam neraka.",
+    "Sesungguhnya Tuhanmu, wahai Rasul, melakukan apa yang Dia kehendaki."
+   ],
+   "text": "Adapun orang yang celaka di dunia kerana rosaknya akidah mereka dan buruknya amalan mereka, maka nerakalah tempat tinggal mereka, bagi mereka di dalamnya, kerana sangat dahsyatnya azab yang mereka alami, zafir dan syahiq, iaitu bunyi-bunyi yang paling dahsyat dan paling buruk, kekal berada dalam neraka selama-lamanya selagi langit dan bumi masih ada, maka azab mereka tidak terputus dan tidak berakhir, bahkan berterusan lagi pasti, kecuali apa yang dikehendaki oleh Tuhanmu daripada mengeluarkan para penderhaka yang bertauhid selepas tempoh tinggal mereka di dalam neraka. Sesungguhnya Tuhanmu, wahai Rasul, melakukan apa yang Dia kehendaki.",
+   "backSentences": [
+    "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode, they will have in it, because of the severity of the punishment they are in, zafir and syahiq, which are the most hideous and ugliest of sounds, remaining in the Fire forever as long as the heavens and the earth endure, so their punishment will not be cut off or end, rather it is lasting and certain, except what your Lord wills of bringing out the disobedient monotheists after a period of their stay in the Fire.",
+    "Indeed your Lord, O Messenger, does what He wills."
+   ],
+   "backTranslation": "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode, they will have in it, because of the severity of the punishment they are in, zafir and syahiq, which are the most hideous and ugliest of sounds, remaining in the Fire forever as long as the heavens and the earth endure, so their punishment will not be cut off or end, rather it is lasting and certain, except what your Lord wills of bringing out the disobedient monotheists after a period of their stay in the Fire. Indeed your Lord, O Messenger, does what He wills.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:107",
+   "ar": "فأما الذين شَقُوا في الدنيا لفساد عقيدتهم وسوء أعمالهم، فالنار مستقرهم، لهم فيها من شدة ما هم فيه من العذاب زفير وشهيق، وهما أشنع الأصوات وأقبحها، ماكثين في النار أبدًا ما دامت السموات والأرض، فلا ينقطع عذابهم ولا ينتهي، بل هو دائم مؤكَّد، إلا ما شاء ربك من إخراج عصاة الموحدين بعد مدَّة من مكثهم في النار. إن ربك -أيها الرسول- فعَّال لما يريد.",
+   "sentences": [
+    "Adapun orang yang celaka di dunia kerana rosaknya akidah mereka dan buruknya amalan mereka, maka nerakalah tempat tinggal mereka, bagi mereka di dalamnya, kerana sangat dahsyatnya azab yang mereka alami, zafir dan syahiq, iaitu bunyi-bunyi yang paling dahsyat dan paling buruk, kekal berada dalam neraka selama-lamanya selagi langit dan bumi masih ada, maka azab mereka tidak terputus dan tidak berakhir, bahkan berterusan lagi pasti, kecuali apa yang dikehendaki oleh Tuhanmu daripada mengeluarkan para penderhaka yang bertauhid selepas tempoh tinggal mereka di dalam neraka.",
+    "Sesungguhnya Tuhanmu, wahai Rasul, melakukan apa yang Dia kehendaki."
+   ],
+   "text": "Adapun orang yang celaka di dunia kerana rosaknya akidah mereka dan buruknya amalan mereka, maka nerakalah tempat tinggal mereka, bagi mereka di dalamnya, kerana sangat dahsyatnya azab yang mereka alami, zafir dan syahiq, iaitu bunyi-bunyi yang paling dahsyat dan paling buruk, kekal berada dalam neraka selama-lamanya selagi langit dan bumi masih ada, maka azab mereka tidak terputus dan tidak berakhir, bahkan berterusan lagi pasti, kecuali apa yang dikehendaki oleh Tuhanmu daripada mengeluarkan para penderhaka yang bertauhid selepas tempoh tinggal mereka di dalam neraka. Sesungguhnya Tuhanmu, wahai Rasul, melakukan apa yang Dia kehendaki.",
+   "backSentences": [
+    "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode, they will have in it, because of the severity of the punishment they are in, zafir and syahiq, which are the most hideous and ugliest of sounds, remaining in the Fire forever as long as the heavens and the earth endure, so their punishment will not be cut off or end, rather it is lasting and certain, except what your Lord wills of bringing out the disobedient monotheists after a period of their stay in the Fire.",
+    "Indeed your Lord, O Messenger, does what He wills."
+   ],
+   "backTranslation": "As for those who were wretched in this world because of the corruption of their creed and the evil of their deeds, the Fire is their abode, they will have in it, because of the severity of the punishment they are in, zafir and syahiq, which are the most hideous and ugliest of sounds, remaining in the Fire forever as long as the heavens and the earth endure, so their punishment will not be cut off or end, rather it is lasting and certain, except what your Lord wills of bringing out the disobedient monotheists after a period of their stay in the Fire. Indeed your Lord, O Messenger, does what He wills.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.nar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:108",
+   "ar": "وأما الذين رزقهم الله السعادة فيدخلون الجنة خالدين فيها ما دامت السموات والأرض، إلا الفريق الذي شاء الله تأخيره، وهم عصاة الموحدين، فإنهم يبقون في النار فترة من الزمن، ثم يخرجون منها إلى الجنة بمشيئة الله ورحمته، ويعطي ربك هؤلاء السعداء في الجنة عطاء غير مقطوع عنهم.",
+   "sentences": [
+    "Adapun orang yang Allah kurniakan kebahagiaan, maka mereka memasuki (al-jannati khalidina fiha ma damati s-samawatu wal'ardu illa), iaitu melainkan golongan yang Allah kehendaki penangguhannya, iaitu para penderhaka yang bertauhid, maka mereka kekal berada dalam neraka seketika masa, kemudian mereka dikeluarkan daripadanya ke syurga dengan kehendak Allah dan rahmat-Nya, dan Tuhanmu memberi orang-orang bahagia ini di syurga satu pemberian yang tidak terputus daripada mereka."
+   ],
+   "text": "Adapun orang yang Allah kurniakan kebahagiaan, maka mereka memasuki (al-jannati khalidina fiha ma damati s-samawatu wal'ardu illa), iaitu melainkan golongan yang Allah kehendaki penangguhannya, iaitu para penderhaka yang bertauhid, maka mereka kekal berada dalam neraka seketika masa, kemudian mereka dikeluarkan daripadanya ke syurga dengan kehendak Allah dan rahmat-Nya, dan Tuhanmu memberi orang-orang bahagia ini di syurga satu pemberian yang tidak terputus daripada mereka.",
+   "backSentences": [
+    "As for those whom Allah granted happiness, they enter (al-jannati khalidina fiha ma damati s-samawatu wal'ardu illa), that is, except the group whose delay Allah wills, who are the disobedient monotheists, so they remain in the Fire for a period of time, then they are brought out of it to Paradise by Allah's will and His mercy, and your Lord gives these happy ones in Paradise a gift that is not cut off from them."
+   ],
+   "backTranslation": "As for those whom Allah granted happiness, they enter (al-jannati khalidina fiha ma damati s-samawatu wal'ardu illa), that is, except the group whose delay Allah wills, who are the disobedient monotheists, so they remain in the Fire for a period of time, then they are brought out of it to Paradise by Allah's will and His mercy, and your Lord gives these happy ones in Paradise a gift that is not cut off from them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:108",
+     "ar": "الجنة خالدين فيها ما دامت السموات والأرض، إلا"
+    },
+    {
+     "ref": "11:107",
+     "ar": "خالدين فيها ما دامت السموات والأرض، إلا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:109",
+   "ar": "فلا تكن -أيها الرسول- في شك من بطلان ما يعبد هؤلاء المشركون من قومك، ما يعبدون من الأوثان إلا مثل ما يعبد آباؤهم من قبل، وإنا لموفوهم ما وعدناهم تاما غير منقوص. وهذا توجيه لجميع الأمة، وإن كان لفظه موجهًا إلى الرسول صلى الله عليه وسلَّم.",
+   "sentences": [
+    "Maka janganlah engkau, wahai Rasul, berada dalam keraguan tentang kebatilan apa yang disembah oleh orang-orang musyrik daripada kaummu ini, mereka tidak menyembah berhala melainkan seperti (ya'budu aba'uhum min qablu wa'inna lamuwaffuhum), iaitu Kami menyempurnakan kepada mereka apa yang Kami janjikan kepada mereka dengan sempurna lagi tidak dikurangkan.",
+    "Dan ini bimbingan kepada seluruh umat, walaupun lafaznya ditujukan kepada Rasul ﷺ."
+   ],
+   "text": "Maka janganlah engkau, wahai Rasul, berada dalam keraguan tentang kebatilan apa yang disembah oleh orang-orang musyrik daripada kaummu ini, mereka tidak menyembah berhala melainkan seperti (ya'budu aba'uhum min qablu wa'inna lamuwaffuhum), iaitu Kami menyempurnakan kepada mereka apa yang Kami janjikan kepada mereka dengan sempurna lagi tidak dikurangkan. Dan ini bimbingan kepada seluruh umat, walaupun lafaznya ditujukan kepada Rasul ﷺ.",
+   "backSentences": [
+    "So do not be, O Messenger, in doubt about the falsehood of what these polytheists of your people worship, they worship idols only like (ya'budu aba'uhum min qablu wa'inna lamuwaffuhum), that is, We will give them in full what We promised them, complete and undiminished.",
+    "And this is guidance to the whole nation, even though its wording is addressed to the Messenger ﷺ."
+   ],
+   "backTranslation": "So do not be, O Messenger, in doubt about the falsehood of what these polytheists of your people worship, they worship idols only like (ya'budu aba'uhum min qablu wa'inna lamuwaffuhum), that is, We will give them in full what We promised them, complete and undiminished. And this is guidance to the whole nation, even though its wording is addressed to the Messenger ﷺ.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:109",
+     "ar": "يعبد آباؤهم من قبل، وإنا لموفوهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:110",
+   "ar": "ولقد آتينا موسى الكتاب وهو التوراة، فاختلف فيه قومه، فآمن به جماعة وكفر به آخرون كما فعل قومك بالقرآن. ولولا كلمة سبقت من ربك بأنه لا يعجل لخلقه العذاب، لحلَّ بهم في دنياهم قضاء الله بإهلاك المكذِّبين ونجاة المؤمنين. وإن الكفار من اليهود والمشركين -أيها الرسول- لفي شك -من هذا القرآن- مريب.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah memberikan kepada Musa al-Kitab iaitu Taurat, lalu kaumnya berselisih padanya, maka sebahagian beriman dengannya dan yang lain kufur dengannya sebagaimana yang dilakukan oleh kaummu terhadap al-Quran.",
+    "Dan kalaulah tidak kerana kalimah yang telah terdahulu daripada Tuhanmu bahawa Dia tidak menyegerakan azab bagi makhluk-Nya, nescaya telah menimpa mereka di dunia mereka ketetapan Allah untuk membinasakan para pendusta dan menyelamatkan orang-orang beriman.",
+    "Dan sesungguhnya orang-orang kafir daripada Yahudi dan orang-orang musyrik, wahai Rasul, berada dalam keraguan yang menimbulkan syak terhadap al-Quran ini."
+   ],
+   "text": "Dan sesungguhnya Kami telah memberikan kepada Musa al-Kitab iaitu Taurat, lalu kaumnya berselisih padanya, maka sebahagian beriman dengannya dan yang lain kufur dengannya sebagaimana yang dilakukan oleh kaummu terhadap al-Quran. Dan kalaulah tidak kerana kalimah yang telah terdahulu daripada Tuhanmu bahawa Dia tidak menyegerakan azab bagi makhluk-Nya, nescaya telah menimpa mereka di dunia mereka ketetapan Allah untuk membinasakan para pendusta dan menyelamatkan orang-orang beriman. Dan sesungguhnya orang-orang kafir daripada Yahudi dan orang-orang musyrik, wahai Rasul, berada dalam keraguan yang menimbulkan syak terhadap al-Quran ini.",
+   "backSentences": [
+    "And We indeed gave Musa the Book, which is the Torah, so his people differed about it, so a group believed in it and others disbelieved in it, as your people did with the Quran.",
+    "And were it not for a word that had preceded from your Lord that He does not hasten punishment for His creation, there would have befallen them in their world Allah's decree to destroy the deniers and save the believers.",
+    "And indeed the disbelievers among the Jews and the polytheists, O Messenger, are in a doubt, causing suspicion, about this Quran."
+   ],
+   "backTranslation": "And We indeed gave Musa the Book, which is the Torah, so his people differed about it, so a group believed in it and others disbelieved in it, as your people did with the Quran. And were it not for a word that had preceded from your Lord that He does not hasten punishment for His creation, there would have befallen them in their world Allah's decree to destroy the deniers and save the believers. And indeed the disbelievers among the Jews and the polytheists, O Messenger, are in a doubt, causing suspicion, about this Quran.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.musa",
+    "m.mushrikun",
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:111",
+   "ar": "وإن كل أولئك الأقوام المختلفين الذين ذكرنا لك -أيها الرسول- أخبارهم ليوفينهم ربك جزاء أعمالهم يوم القيامة، إن خيرًا فخير، وإن شرًا فشر، إن ربك بما يعمل هؤلاء المشركون خبير، لا يخفى عليه شيء من عملهم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "Dan sesungguhnya setiap kaum yang berselisih itu yang telah Kami sebutkan kepadamu, wahai Rasul, berita mereka, pasti Tuhanmu akan memberi mereka balasan penuh amalan mereka pada Hari Kiamat: jika baik maka baik, dan jika jahat maka jahat; sesungguhnya Tuhanmu Maha Mengetahui apa yang dilakukan oleh orang-orang musyrik ini, tidak tersembunyi daripada-Nya sesuatu pun daripada perbuatan mereka.",
+    "Dan pada ini terdapat ancaman dan amaran bagi mereka."
+   ],
+   "text": "Dan sesungguhnya setiap kaum yang berselisih itu yang telah Kami sebutkan kepadamu, wahai Rasul, berita mereka, pasti Tuhanmu akan memberi mereka balasan penuh amalan mereka pada Hari Kiamat: jika baik maka baik, dan jika jahat maka jahat; sesungguhnya Tuhanmu Maha Mengetahui apa yang dilakukan oleh orang-orang musyrik ini, tidak tersembunyi daripada-Nya sesuatu pun daripada perbuatan mereka. Dan pada ini terdapat ancaman dan amaran bagi mereka.",
+   "backSentences": [
+    "And indeed every one of those differing peoples whose news We told you, O Messenger, your Lord will surely give them in full the recompense of their deeds on the Day of Resurrection: if good then good, and if evil then evil; indeed your Lord is Aware of what these polytheists do, nothing of their deeds is hidden from Him.",
+    "And in this is a threat and warning for them."
+   ],
+   "backTranslation": "And indeed every one of those differing peoples whose news We told you, O Messenger, your Lord will surely give them in full the recompense of their deeds on the Day of Resurrection: if good then good, and if evil then evil; indeed your Lord is Aware of what these polytheists do, nothing of their deeds is hidden from Him. And in this is a threat and warning for them.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:112",
+   "ar": "فاستقم -أيها النبي- كما أمرك ربك أنت ومن تاب معك، ولا تتجاوزوا ما حدَّه الله لكم، إن ربَّكم بما تعملون من الأعمال كلها بصير، لا يخفى عليه شيء منها، وسيجازيكم عليها.",
+   "sentences": [
+    "Maka istiqamahlah, wahai Nabi, sebagaimana Tuhanmu perintahkan kepadamu, engkau dan orang yang bertaubat bersamamu, dan janganlah kamu melampaui apa yang Allah telah tetapkan bagi kamu; sesungguhnya Tuhan kamu Maha Melihat segala amalan yang kamu lakukan, tidak tersembunyi daripada-Nya sesuatu pun daripadanya, dan Dia akan membalas kamu atasnya."
+   ],
+   "text": "Maka istiqamahlah, wahai Nabi, sebagaimana Tuhanmu perintahkan kepadamu, engkau dan orang yang bertaubat bersamamu, dan janganlah kamu melampaui apa yang Allah telah tetapkan bagi kamu; sesungguhnya Tuhan kamu Maha Melihat segala amalan yang kamu lakukan, tidak tersembunyi daripada-Nya sesuatu pun daripadanya, dan Dia akan membalas kamu atasnya.",
+   "backSentences": [
+    "So remain upright, O Prophet, as your Lord commanded you, you and whoever has repented with you, and do not exceed what Allah has set for you; indeed your Lord sees all the deeds you do, nothing of them is hidden from Him, and He will recompense you for them."
+   ],
+   "backTranslation": "So remain upright, O Prophet, as your Lord commanded you, you and whoever has repented with you, and do not exceed what Allah has set for you; indeed your Lord sees all the deeds you do, nothing of them is hidden from Him, and He will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:113",
+   "ar": "ولا تميلوا إلى هؤلاء الكفار الظلمة، فتصيبكم النار، وما لكم من دون الله من ناصر ينصركم، ويتولى أموركم.",
+   "sentences": [
+    "Dan janganlah kamu cenderung kepada orang-orang kafir yang zalim ini, lalu menimpa kamu (an-naru wama lakum min duni Allahi min), iaitu daripada seorang penolong yang menolong kamu dan mengurus urusan kamu."
+   ],
+   "text": "Dan janganlah kamu cenderung kepada orang-orang kafir yang zalim ini, lalu menimpa kamu (an-naru wama lakum min duni Allahi min), iaitu daripada seorang penolong yang menolong kamu dan mengurus urusan kamu.",
+   "backSentences": [
+    "And do not incline to these wrongdoing disbelievers, so that there befall you (an-naru wama lakum min duni Allahi min), that is, of a helper who helps you and manages your affairs."
+   ],
+   "backTranslation": "And do not incline to these wrongdoing disbelievers, so that there befall you (an-naru wama lakum min duni Allahi min), that is, of a helper who helps you and manages your affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "termExceptions": {
+    "m.nar": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "11:113",
+     "ar": "النار، وما لكم من دون الله من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:114",
+   "ar": "وأدِّ الصلاة -أيها النبي- على أتمِّ وجه طَرَفَي النهار في الصباح والمساء، وفي ساعات من الليل. إنَّ فِعْلَ الخيرات يكفِّر الذنوب السالفة ويمحو آثارها، والأمر بإقامة الصلاة وبيان أن الحسنات يذهبن السيئات، موعظة لمن اتعظ بها وتذكر.",
+   "sentences": [
+    "Dan dirikanlah solat, wahai Nabi, dengan sesempurna-sempurnanya pada dua hujung siang, pada waktu pagi dan petang, dan pada beberapa saat daripada malam.",
+    "Sesungguhnya melakukan kebaikan menghapuskan dosa-dosa yang lalu dan memadamkan kesan-kesannya, dan perintah mendirikan solat serta penjelasan bahawa kebaikan-kebaikan menghilangkan kejahatan-kejahatan itu ialah pengajaran bagi sesiapa yang mengambil pengajaran daripadanya dan mengingatinya."
+   ],
+   "text": "Dan dirikanlah solat, wahai Nabi, dengan sesempurna-sempurnanya pada dua hujung siang, pada waktu pagi dan petang, dan pada beberapa saat daripada malam. Sesungguhnya melakukan kebaikan menghapuskan dosa-dosa yang lalu dan memadamkan kesan-kesannya, dan perintah mendirikan solat serta penjelasan bahawa kebaikan-kebaikan menghilangkan kejahatan-kejahatan itu ialah pengajaran bagi sesiapa yang mengambil pengajaran daripadanya dan mengingatinya.",
+   "backSentences": [
+    "And perform the prayer, O Prophet, in the most complete way at the two ends of the day, in the morning and evening, and during hours of the night.",
+    "Indeed doing good deeds expiates past sins and erases their traces, and the command to establish the prayer and the explanation that good deeds remove evil deeds are an admonition for whoever takes admonition from them and remembers."
+   ],
+   "backTranslation": "And perform the prayer, O Prophet, in the most complete way at the two ends of the day, in the morning and evening, and during hours of the night. Indeed doing good deeds expiates past sins and erases their traces, and the command to establish the prayer and the explanation that good deeds remove evil deeds are an admonition for whoever takes admonition from them and remembers.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:115",
+   "ar": "واصبر -أيها النبي- على الصلاة، وعلى ما تَلْقى من الأذى من مشركي قومك؛ فإن الله لا يضيع ثواب المحسنين في أعمالهم.",
+   "sentences": [
+    "Dan bersabarlah, wahai Nabi, atas solat dan atas gangguan yang engkau temui daripada orang-orang musyrik kaummu;",
+    "kerana sesungguhnya Allah tidak mensia-siakan pahala orang-orang yang berbuat baik dalam amalan mereka."
+   ],
+   "text": "Dan bersabarlah, wahai Nabi, atas solat dan atas gangguan yang engkau temui daripada orang-orang musyrik kaummu; kerana sesungguhnya Allah tidak mensia-siakan pahala orang-orang yang berbuat baik dalam amalan mereka.",
+   "backSentences": [
+    "And be patient, O Prophet, in the prayer and in the harm you meet from the polytheists of your people;",
+    "for indeed Allah does not let go to waste the reward of those who do good in their deeds."
+   ],
+   "backTranslation": "And be patient, O Prophet, in the prayer and in the harm you meet from the polytheists of your people; for indeed Allah does not let go to waste the reward of those who do good in their deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:116",
+   "ar": "فهلاَّ وُجد من القرون الماضية بقايا من أهل الخير والصلاح، ينهون أهل الكفر عن كفرهم، وعن الفساد في الأرض، لم يوجد من أولئك الأقوام إلا قليل ممن آمن، فنجَّاهم الله بسبب ذلك مِن عذابه حين أخذ الظالمين. واتَّبع عامتهم من الذين ظلموا أنفسهم ما مُتِّعوا فيه من لذات الدنيا ونعيمها، وكانوا مجرمين ظالمين باتباعهم ما تنعموا فيه، فحقَّ عليهم العذاب.",
+   "sentences": [
+    "Maka mengapa tidak ada daripada kurun-kurun yang terdahulu sisa-sisa ahli kebaikan dan kesolehan yang melarang ahli kekufuran daripada kekufuran mereka dan daripada kerosakan di bumi, namun tidak ada daripada kaum-kaum itu melainkan sedikit daripada yang beriman, lalu Allah menyelamatkan mereka kerana itu daripada azab-Nya ketika Dia menimpakan azab kepada orang-orang zalim.",
+    "Dan orang ramai daripada mereka yang menzalimi diri mereka mengikuti apa yang mereka dinikmati daripada kelazatan dunia dan kenikmatannya, dan mereka menjadi pendosa lagi zalim kerana mengikuti apa yang mereka bernikmat padanya, maka wajiblah azab ke atas mereka."
+   ],
+   "text": "Maka mengapa tidak ada daripada kurun-kurun yang terdahulu sisa-sisa ahli kebaikan dan kesolehan yang melarang ahli kekufuran daripada kekufuran mereka dan daripada kerosakan di bumi, namun tidak ada daripada kaum-kaum itu melainkan sedikit daripada yang beriman, lalu Allah menyelamatkan mereka kerana itu daripada azab-Nya ketika Dia menimpakan azab kepada orang-orang zalim. Dan orang ramai daripada mereka yang menzalimi diri mereka mengikuti apa yang mereka dinikmati daripada kelazatan dunia dan kenikmatannya, dan mereka menjadi pendosa lagi zalim kerana mengikuti apa yang mereka bernikmat padanya, maka wajiblah azab ke atas mereka.",
+   "backSentences": [
+    "So why were there not among the past generations remnants of people of goodness and righteousness who forbade the people of disbelief from their disbelief and from corruption in the earth, yet there was none of those peoples except a few of those who believed, so Allah saved them because of that from His punishment when He seized the wrongdoers.",
+    "And the mass of those who wronged themselves followed what they were given to enjoy of the pleasures of this world and its bliss, and they were criminal wrongdoers by following what they were luxuriating in, so punishment became due upon them."
+   ],
+   "backTranslation": "So why were there not among the past generations remnants of people of goodness and righteousness who forbade the people of disbelief from their disbelief and from corruption in the earth, yet there was none of those peoples except a few of those who believed, so Allah saved them because of that from His punishment when He seized the wrongdoers. And the mass of those who wronged themselves followed what they were given to enjoy of the pleasures of this world and its bliss, and they were criminal wrongdoers by following what they were luxuriating in, so punishment became due upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:53",
    "ar": "قالت امرأة العزيز: وما أزكي نفسي ولا أبرئها، إن النفس لكثيرة الأمر لصاحبها بعمل المعاصي طلبا لملذاتها، إلا مَن عصمه الله. إن الله غفور لذنوب مَن تاب مِن عباده، رحيم بهم.",
    "sentences": [
