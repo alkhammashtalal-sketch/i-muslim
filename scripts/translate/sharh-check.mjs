@@ -380,12 +380,17 @@ export async function analyse(ar, hadithId, ownText = null) {
   }
   return out
 }
-/** The longest run of the words ws found together in the hadith string HS, counted by weight. */
-function maxRun(ws, wt, HS) {
+/** The longest run of the words ws found together in the hadith string HS, counted by weight. Decision 92 folds the
+ *  conjunction on the first word of the quoted span only (i = 0). Review 5: folded at the start of a run inside the
+ *  quote, three words were enough to pass another narration as the hadith's own words («…بي، فمن رآني في النوم فقد
+ *  رآني» against «من رآني في المنام», 4192; «وفي رواية: …ثم يقومون فيصلون ولا يتوضئون», 8394; «خذ من كل حالم دينارًا»,
+ *  64632). Inside the quote the words match as they are. */
+export function maxRun(ws, wt, HS) {
   let best = 0
   for (let i = 0; i < ws.length; i++) {
     let L = 0
-    while (i + L < ws.length && holdsRun(HS, ws.slice(i, i + L + 1))) L++
+    const holds = (run) => (i === 0 ? holdsRun(HS, run) : HS.includes(padded(run)))
+    while (i + L < ws.length && holds(ws.slice(i, i + L + 1))) L++
     best = Math.max(best, wt.slice(i, i + L).reduce((a, b) => a + b, 0))
   }
   return best

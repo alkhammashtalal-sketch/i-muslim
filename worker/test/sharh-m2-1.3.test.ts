@@ -135,6 +135,20 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     expect(D.flatMap((x: Any) => x.kept)).toEqual([])
   })
 
+  it('folds the conjunction on the first word of a quoted span only, not at a run inside it: another narration is not the hadith (review 5)', { timeout: T }, async () => {
+    // 8394: «وفي رواية» brings another narration; its last three words differ from the hadith's «ثم يصلون ولا يتوضئون» by the ف alone
+    const H = 'كان أصحاب رسول الله ينتظرون العشاء حتى تخفق رءوسهم ثم يصلون ولا يتوضئون'
+    const A = await analyse('وفي رواية: «حتى إني لأسمع لأحدهم غطيطًا، ثم يقومون فيصلون ولا يتوضئون».', ID, H)
+    expect(A.flatMap((x: Any) => x.kept)).toEqual([])
+    expect(A.flatMap((x: Any) => x.other.map((o: Any) => o.ar))).toEqual(['حتى إني لأسمع لأحدهم غطيطًا، ثم يقومون فيصلون ولا يتوضئون'])
+    // 4192: «فمن رآني في» inside the quote against the hadith's «من رآني في المنام»
+    const B = await analyse('وفي لفظ: «إن الشيطان لا يستطيع أن يتشبه بي، فمن رآني في النوم فقد رآني».', ID, 'من رآني في المنام فسيراني في اليقظة لا يتمثل الشيطان بي')
+    expect(B.flatMap((x: Any) => x.kept)).toEqual([])
+    // the same three words opening the quote still fold
+    const C = await analyse('وقوله: «فيصلون ولا يتوضئون» أي: بلا وضوء جديد.', ID, H)
+    expect(C.flatMap((x: Any) => x.kept)).toEqual(['فيصلون ولا يتوضئون'])
+  })
+
   it('refuses an Arabic that is not the data byte for byte, and a hadith out of scope', { timeout: T }, async () => {
     const r = await rowFor('en', 'sharh', EN, BACK, { q: [AYAH_WHOLE] })
     expect(await joined({ ...r, ar: r.ar.replace('عظيم', 'عظيمٌ') }, 'en')).toMatch(/byte for byte/)
