@@ -4941,18 +4941,18 @@
    "id": "quran:20:6",
    "ar": "له ما في السموات وما في الأرض وما بينهما وما تحت الأرض، خَلْقًا ومُلْكًا وتدبيرًا.",
    "sentences": [
-    "A Ele pertence o que há nos céus, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) a terra, em criação, domínio e governo."
+    "(lahu ma fi s-samawati wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta), isto é: debaixo da terra, em criação, domínio e governo."
    ],
-   "text": "A Ele pertence o que há nos céus, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) a terra, em criação, domínio e governo.",
+   "text": "(lahu ma fi s-samawati wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta), isto é: debaixo da terra, em criação, domínio e governo.",
    "backSentences": [
-    "To Him belongs what is in the heavens, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) the earth, in creation, dominion and management."
+    "(lahu ma fi s-samawati wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta), that is: beneath the earth, in creation, dominion and management."
    ],
-   "backTranslation": "To Him belongs what is in the heavens, (wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta) the earth, in creation, dominion and management.",
+   "backTranslation": "(lahu ma fi s-samawati wa-ma fi l-ardi wa-ma baynahuma wa-ma tahta), that is: beneath the earth, in creation, dominion and management.",
    "glossaryTerms": [],
    "partialQuotes": [
     {
      "ref": "20:6",
-     "ar": "وما في الأرض وما بينهما وما تحت"
+     "ar": "له ما في السموات وما في الأرض وما بينهما وما تحت"
     }
    ],
    "mark": "machine",
@@ -11079,16 +11079,22 @@
    "id": "quran:23:71",
    "ar": "ولو شرع الله لهم ما يوافق أهواءهم لفسدت السموات والأرض ومَن فيهن، بل أتيناهم بما فيه عزهم وشرفهم، وهو القرآن، فهم عنه معرضون.",
    "sentences": [
-    "E se Allah lhes tivesse prescrito o que concorda com as suas paixões, os céus e a terra e quem neles está teriam sido corrompidos; antes, trouxemos-lhes aquilo em que estão a sua dignidade e a sua honra, que é o Alcorão, mas eles afastam-se dele."
+    "E se Allah lhes tivesse prescrito o que concorda com (ahwa'ahum lafasadati s-samawatu wa-l-ardu wa-man fihinna bal ataynahum), isto é: trouxemos-lhes aquilo em que estão a sua dignidade e a sua honra, que é o Alcorão, mas eles afastam-se dele."
    ],
-   "text": "E se Allah lhes tivesse prescrito o que concorda com as suas paixões, os céus e a terra e quem neles está teriam sido corrompidos; antes, trouxemos-lhes aquilo em que estão a sua dignidade e a sua honra, que é o Alcorão, mas eles afastam-se dele.",
+   "text": "E se Allah lhes tivesse prescrito o que concorda com (ahwa'ahum lafasadati s-samawatu wa-l-ardu wa-man fihinna bal ataynahum), isto é: trouxemos-lhes aquilo em que estão a sua dignidade e a sua honra, que é o Alcorão, mas eles afastam-se dele.",
    "backSentences": [
-    "And if Allah had prescribed for them what agrees with their passions, the heavens and the earth and whoever is in them would have been corrupted; rather, We brought them that in which their dignity and honour lie, which is the Quran, but they turn away from it."
+    "And if Allah had prescribed for them what agrees with (ahwa'ahum lafasadati s-samawatu wa-l-ardu wa-man fihinna bal ataynahum), that is: We brought them that in which their dignity and honour lie, which is the Quran, but they turn away from it."
    ],
-   "backTranslation": "And if Allah had prescribed for them what agrees with their passions, the heavens and the earth and whoever is in them would have been corrupted; rather, We brought them that in which their dignity and honour lie, which is the Quran, but they turn away from it.",
+   "backTranslation": "And if Allah had prescribed for them what agrees with (ahwa'ahum lafasadati s-samawatu wa-l-ardu wa-man fihinna bal ataynahum), that is: We brought them that in which their dignity and honour lie, which is the Quran, but they turn away from it.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "23:71",
+     "ar": "أهواءهم لفسدت السموات والأرض ومَن فيهن، بل أتيناهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -11360,14 +11366,25 @@
    "id": "quran:23:86",
    "ar": "قل مَن رب السموات السبع ورب العرش العظيم، الذي هو أعظم المخلوقات وأعلاها؟",
    "sentences": [
-    "Diz: Quem é o Senhor dos sete céus e o Senhor do Trono imenso, que é a maior e mais elevada das criaturas?"
+    "Dize: \"Quem é O Senhor dos sete céus e O Senhor do Trono?\" [23:86, tradução do significado, Nasr] – refere-se ao Trono, que é a maior e mais elevada das criaturas."
    ],
-   "text": "Diz: Quem é o Senhor dos sete céus e o Senhor do Trono imenso, que é a maior e mais elevada das criaturas?",
+   "text": "Dize: \"Quem é O Senhor dos sete céus e O Senhor do Trono?\" [23:86, tradução do significado, Nasr] – refere-se ao Trono, que é a maior e mais elevada das criaturas.",
    "backSentences": [
-    "Say: Who is the Lord of the seven heavens and the Lord of the immense Throne, which is the greatest and highest of the creatures?"
+    "Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\" [23:86, in the Sahih International translation] – referring to the Throne, which is the greatest and highest of the creatures."
    ],
-   "backTranslation": "Say: Who is the Lord of the seven heavens and the Lord of the immense Throne, which is the greatest and highest of the creatures?",
+   "backTranslation": "Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\" [23:86, in the Sahih International translation] – referring to the Throne, which is the greatest and highest of the creatures.",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:86",
+     "sura": 23,
+     "aya": 86,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Dize: \"Quem é O Senhor dos sete céus e O Senhor do Trono?\""
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -12519,32 +12536,32 @@
    "id": "quran:24:41",
    "ar": "ألم تعلم - أيها النبي - أن الله يُسَبِّح له مَن في السموات والأرض من المخلوقات، والطير صافات أجنحتها في السماء تسبح ربها؟ كل مخلوق قد أرشده الله كيف يصلي له ويسبحه. وهو سبحانه عليم، مُطَّلِع على ما يفعله كل عابد ومسبِّح، لا يخفى عليه منها شيء، وسيجازيهم بذلك.",
    "sentences": [
-    "Não soubeste, ó Profeta, (anna llaha yusabbihu lahu man fi) os céus e na terra, entre as criaturas, e as aves, de asas estendidas no céu, glorificam o seu Senhor?",
+    "Não soubeste, ó Profeta, (anna llaha yusabbihu lahu man fi s-samawati wa-l-ardi), isto é: entre as criaturas, e as aves, de asas estendidas no céu, glorificam o seu Senhor?",
     "A cada criatura Allah indicou como fazer a oração para Ele e como glorificá-Lo.",
     "E Ele, glorificado seja, é conhecedor, informado do que faz cada adorador e glorificador, nada disso Lhe é oculto, e retribuir-lhes-á por isso."
    ],
-   "text": "Não soubeste, ó Profeta, (anna llaha yusabbihu lahu man fi) os céus e na terra, entre as criaturas, e as aves, de asas estendidas no céu, glorificam o seu Senhor? A cada criatura Allah indicou como fazer a oração para Ele e como glorificá-Lo. E Ele, glorificado seja, é conhecedor, informado do que faz cada adorador e glorificador, nada disso Lhe é oculto, e retribuir-lhes-á por isso.",
+   "text": "Não soubeste, ó Profeta, (anna llaha yusabbihu lahu man fi s-samawati wa-l-ardi), isto é: entre as criaturas, e as aves, de asas estendidas no céu, glorificam o seu Senhor? A cada criatura Allah indicou como fazer a oração para Ele e como glorificá-Lo. E Ele, glorificado seja, é conhecedor, informado do que faz cada adorador e glorificador, nada disso Lhe é oculto, e retribuir-lhes-á por isso.",
    "backSentences": [
-    "Did you not know, O Prophet, (anna llaha yusabbihu lahu man fi) the heavens and on the earth, among the creatures, and the birds, with wings spread in the sky, glorify their Lord?",
+    "Did you not know, O Prophet, (anna llaha yusabbihu lahu man fi s-samawati wa-l-ardi), that is: among the creatures, and the birds, with wings spread in the sky, glorify their Lord?",
     "To every creature Allah has shown how to perform prayer for Him and how to glorify Him.",
     "And He, glorified be He, is aware, informed of what each worshipper and glorifier does, none of it is hidden from Him, and He will repay them for it."
    ],
-   "backTranslation": "Did you not know, O Prophet, (anna llaha yusabbihu lahu man fi) the heavens and on the earth, among the creatures, and the birds, with wings spread in the sky, glorify their Lord? To every creature Allah has shown how to perform prayer for Him and how to glorify Him. And He, glorified be He, is aware, informed of what each worshipper and glorifier does, none of it is hidden from Him, and He will repay them for it.",
+   "backTranslation": "Did you not know, O Prophet, (anna llaha yusabbihu lahu man fi s-samawati wa-l-ardi), that is: among the creatures, and the birds, with wings spread in the sky, glorify their Lord? To every creature Allah has shown how to perform prayer for Him and how to glorify Him. And He, glorified be He, is aware, informed of what each worshipper and glorifier does, none of it is hidden from Him, and He will repay them for it.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
     "m.rabb"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "24:41",
-     "ar": "أن الله يُسَبِّح له مَن في"
+     "ar": "أن الله يُسَبِّح له مَن في السموات والأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:24:42",
@@ -12863,18 +12880,18 @@
    "id": "quran:25:2",
    "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في ملكه، وهو الذي خلق كل شيء، فسوَّاه على ما يناسبه من الخلق وَفْق ما تقتضيه حكمته دون نقص أو خلل.",
    "sentences": [
-    "A Ele pertence o reino dos céus (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) o Seu reino, e Ele é Quem criou tudo e o formou como convém à criação, conforme o que a Sua sabedoria exige, sem deficiência nem falha."
+    "(alladhi lahu mulku s-samawati wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) o Seu reino, e Ele é Quem criou tudo e o formou como convém à criação, conforme o que a Sua sabedoria exige, sem deficiência nem falha."
    ],
-   "text": "A Ele pertence o reino dos céus (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) o Seu reino, e Ele é Quem criou tudo e o formou como convém à criação, conforme o que a Sua sabedoria exige, sem deficiência nem falha.",
+   "text": "(alladhi lahu mulku s-samawati wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) o Seu reino, e Ele é Quem criou tudo e o formou como convém à criação, conforme o que a Sua sabedoria exige, sem deficiência nem falha.",
    "backSentences": [
-    "To Him belongs the kingdom of the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His kingdom, and He is the One who created everything and formed it as befits creation, according to what His wisdom requires, without deficiency or flaw."
+    "(alladhi lahu mulku s-samawati wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His kingdom, and He is the One who created everything and formed it as befits creation, according to what His wisdom requires, without deficiency or flaw."
    ],
-   "backTranslation": "To Him belongs the kingdom of the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His kingdom, and He is the One who created everything and formed it as befits creation, according to what His wisdom requires, without deficiency or flaw.",
+   "backTranslation": "(alladhi lahu mulku s-samawati wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His kingdom, and He is the One who created everything and formed it as befits creation, according to what His wisdom requires, without deficiency or flaw.",
    "glossaryTerms": [],
    "partialQuotes": [
     {
      "ref": "25:2",
-     "ar": "والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في"
+     "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في"
     }
    ],
    "mark": "machine",
@@ -12905,18 +12922,24 @@
    "id": "quran:25:6",
    "ar": "قل - أيها الرسول - لهؤلاء الكفار: إن الذي أنزل القرآن هو الله الذي أحاط علمه بما في السموات والأرض، إنه كان غفورًا لمن تاب من الذنوب والمعاصي، رحيمًا بهم حيث لم يعاجلهم بالعقوبة.",
    "sentences": [
-    "Diz, ó Mensageiro, a estes descrentes: Quem fez descer o Alcorão é Allah, cujo conhecimento abrange o que há nos céus e na terra; certamente Ele foi indulgente para com quem se arrepende dos pecados e desobediências, misericordioso para com eles, pois não os atingiu logo com o castigo."
+    "Diz, ó Mensageiro, a estes descrentes: Quem fez descer o Alcorão é Allah, cujo conhecimento abrange o que (fi s-samawati wa-l-ardi innahu kana ghafuran) – isto é: Ele é indulgente para com quem se arrepende dos pecados e desobediências, misericordioso para com eles, pois não os atingiu logo com o castigo."
    ],
-   "text": "Diz, ó Mensageiro, a estes descrentes: Quem fez descer o Alcorão é Allah, cujo conhecimento abrange o que há nos céus e na terra; certamente Ele foi indulgente para com quem se arrepende dos pecados e desobediências, misericordioso para com eles, pois não os atingiu logo com o castigo.",
+   "text": "Diz, ó Mensageiro, a estes descrentes: Quem fez descer o Alcorão é Allah, cujo conhecimento abrange o que (fi s-samawati wa-l-ardi innahu kana ghafuran) – isto é: Ele é indulgente para com quem se arrepende dos pecados e desobediências, misericordioso para com eles, pois não os atingiu logo com o castigo.",
    "backSentences": [
-    "Say, O Messenger, to these unbelievers: The One who made the Quran come down is Allah, whose knowledge encompasses what is in the heavens and on earth; certainly He was lenient toward whoever repents of sins and disobediences, merciful toward them, for He did not strike them at once with punishment."
+    "Say, O Messenger, to these unbelievers: The One who made the Quran come down is Allah, whose knowledge encompasses what (fi s-samawati wa-l-ardi innahu kana ghafuran) – that is: He is lenient toward whoever repents of sins and disobediences, merciful toward them, for He did not strike them at once with punishment."
    ],
-   "backTranslation": "Say, O Messenger, to these unbelievers: The One who made the Quran come down is Allah, whose knowledge encompasses what is in the heavens and on earth; certainly He was lenient toward whoever repents of sins and disobediences, merciful toward them, for He did not strike them at once with punishment.",
+   "backTranslation": "Say, O Messenger, to these unbelievers: The One who made the Quran come down is Allah, whose knowledge encompasses what (fi s-samawati wa-l-ardi innahu kana ghafuran) – that is: He is lenient toward whoever repents of sins and disobediences, merciful toward them, for He did not strike them at once with punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "25:6",
+     "ar": "في السموات والأرض، إنه كان غفورًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -19862,41 +19885,41 @@
    "id": "quran:27:60",
    "ar": "واسألهم مَن خلق السموات والأرض، وأنزل لكم من السماء ماء، فأنبت به حدائق ذات منظر حسن؟ ما كان لكم أن تنبتوا شجرها، لولا أن الله أنزل عليكم الماء من السماء. إن عبادته سبحانه هي الحق، وعبادة ما سواه هي الباطل. أمعبود مع الله فعل هذه الأفعال حتى يُعبد معه ويُشرك به؟ بل هؤلاء المشركون قوم ينحرفون عن طريق الحق والإيمان، فيسوون بالله غيره في العبادة والتعظيم.",
    "sentences": [
-    "E pergunta-lhes quem criou os céus (wa-l-arda wa-anzala lakum mina s-sama'i ma'an), com a qual fez brotar jardins de belo aspeto?",
+    "E pergunta-lhes quem (khalaqa s-samawati wa-l-arda wa-anzala lakum mina s-sama'i ma'an) – e com ela fez brotar jardins de belo aspeto?",
     "(ma kana lakum an tunbitu shajaraha) – não era possível –, se Allah não vos tivesse feito descer a água do céu.",
     "Certamente a Sua adoração - glorificado seja - é a verdade, e a adoração do que não é Ele é o falso.",
     "Acaso um adorado juntamente com Allah fez estes feitos, para que seja adorado com Ele e Lhe seja associado?",
     "Antes, estes idólatras são gente que se desvia do caminho da verdade e da fé, equiparando a Allah outro na adoração e na veneração."
    ],
-   "text": "E pergunta-lhes quem criou os céus (wa-l-arda wa-anzala lakum mina s-sama'i ma'an), com a qual fez brotar jardins de belo aspeto? (ma kana lakum an tunbitu shajaraha) – não era possível –, se Allah não vos tivesse feito descer a água do céu. Certamente a Sua adoração - glorificado seja - é a verdade, e a adoração do que não é Ele é o falso. Acaso um adorado juntamente com Allah fez estes feitos, para que seja adorado com Ele e Lhe seja associado? Antes, estes idólatras são gente que se desvia do caminho da verdade e da fé, equiparando a Allah outro na adoração e na veneração.",
+   "text": "E pergunta-lhes quem (khalaqa s-samawati wa-l-arda wa-anzala lakum mina s-sama'i ma'an) – e com ela fez brotar jardins de belo aspeto? (ma kana lakum an tunbitu shajaraha) – não era possível –, se Allah não vos tivesse feito descer a água do céu. Certamente a Sua adoração - glorificado seja - é a verdade, e a adoração do que não é Ele é o falso. Acaso um adorado juntamente com Allah fez estes feitos, para que seja adorado com Ele e Lhe seja associado? Antes, estes idólatras são gente que se desvia do caminho da verdade e da fé, equiparando a Allah outro na adoração e na veneração.",
    "backSentences": [
-    "And ask them who created the heavens (wa-l-arda wa-anzala lakum mina s-sama'i ma'an), by which He caused gardens of fine appearance to sprout?",
+    "And ask them who (khalaqa s-samawati wa-l-arda wa-anzala lakum mina s-sama'i ma'an) – and with it caused gardens of fine appearance to sprout?",
     "(ma kana lakum an tunbitu shajaraha) – not possible –, if Allah had not made the water come down for you from the sky.",
     "Certainly the worship of Him - may He be glorified - is the truth, and the worship of whatever is not He is the false.",
     "Did, perhaps, one worshipped together with Allah perform these deeds, so that he be worshipped with Him and be associated with Him?",
     "Rather, these idolaters are people who stray from the path of truth and faith, putting another on a par with Allah in worship and veneration."
    ],
-   "backTranslation": "And ask them who created the heavens (wa-l-arda wa-anzala lakum mina s-sama'i ma'an), by which He caused gardens of fine appearance to sprout? (ma kana lakum an tunbitu shajaraha) – not possible –, if Allah had not made the water come down for you from the sky. Certainly the worship of Him - may He be glorified - is the truth, and the worship of whatever is not He is the false. Did, perhaps, one worshipped together with Allah perform these deeds, so that he be worshipped with Him and be associated with Him? Rather, these idolaters are people who stray from the path of truth and faith, putting another on a par with Allah in worship and veneration.",
+   "backTranslation": "And ask them who (khalaqa s-samawati wa-l-arda wa-anzala lakum mina s-sama'i ma'an) – and with it caused gardens of fine appearance to sprout? (ma kana lakum an tunbitu shajaraha) – not possible –, if Allah had not made the water come down for you from the sky. Certainly the worship of Him - may He be glorified - is the truth, and the worship of whatever is not He is the false. Did, perhaps, one worshipped together with Allah perform these deeds, so that he be worshipped with Him and be associated with Him? Rather, these idolaters are people who stray from the path of truth and faith, putting another on a par with Allah in worship and veneration.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.iman",
     "m.mushrikun"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:60",
-     "ar": "والأرض، وأنزل لكم من السماء ماء"
+     "ar": "خلق السموات والأرض، وأنزل لكم من السماء ماء"
     },
     {
      "ref": "27:60",
      "ar": "ما كان لكم أن تنبتوا شجرها"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:62",
@@ -20323,18 +20346,24 @@
    "id": "quran:27:84",
    "ar": "حتى إذا جاء من كل أمة فوج ممن يكذب بآياتنا فاجتمعوا قال الله: أكذَّبْتم بآياتي التي أنزلتها على رسلي، وبالآيات التي أقمتها دلالة على توحيدي واستحقاقي وحدي للعبادة ولم تحيطوا علمًا ببطلانها، حتى تُعرضوا عنها وتُكَذِّبوا بها، أم أي شيء كنتم تعملون؟ وحقت عليهم كلمة العذاب بسبب ظلمهم وتكذيبهم، فهم لا ينطقون بحجة يدفعون بها عن أنفسهم ما حلَّ بهم من سوء العذاب.",
    "sentences": [
-    "Quando vier de cada comunidade um grupo dos que desmentem os Nossos versículos e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis?",
+    "Quando (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) vier e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis?",
     "E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu."
    ],
-   "text": "Quando vier de cada comunidade um grupo dos que desmentem os Nossos versículos e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis? E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu.",
+   "text": "Quando (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) vier e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis? E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu.",
    "backSentences": [
-    "When from every community a group of those who deny Our verses has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing?",
+    "When (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing?",
     "And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them."
    ],
-   "backTranslation": "When from every community a group of those who deny Our verses has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing? And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them.",
+   "backTranslation": "When (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing? And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:83",
+     "ar": "من كل أمة فوج ممن يكذب بآياتنا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -20345,18 +20374,24 @@
    "id": "quran:27:85",
    "ar": "حتى إذا جاء من كل أمة فوج ممن يكذب بآياتنا فاجتمعوا قال الله: أكذَّبْتم بآياتي التي أنزلتها على رسلي، وبالآيات التي أقمتها دلالة على توحيدي واستحقاقي وحدي للعبادة ولم تحيطوا علمًا ببطلانها، حتى تُعرضوا عنها وتُكَذِّبوا بها، أم أي شيء كنتم تعملون؟ وحقت عليهم كلمة العذاب بسبب ظلمهم وتكذيبهم، فهم لا ينطقون بحجة يدفعون بها عن أنفسهم ما حلَّ بهم من سوء العذاب.",
    "sentences": [
-    "Quando vier de cada comunidade um grupo dos que desmentem os Nossos versículos e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis?",
+    "Quando (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) vier e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis?",
     "E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu."
    ],
-   "text": "Quando vier de cada comunidade um grupo dos que desmentem os Nossos versículos e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis? E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu.",
+   "text": "Quando (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) vier e se reunirem, Allah dirá: Desmentistes os Meus versículos que fiz descer aos Meus Mensageiros e os sinais que estabeleci como indicação do Meu monoteísmo e de que só a Mim cabe a adoração, sem abranger com conhecimento a sua falsidade, até vos afastardes deles e os desmentirdes, ou que outra coisa fazíeis? E a palavra do castigo tornou-se devida sobre eles pela sua injustiça e pelo seu desmentido, pelo que não pronunciam prova alguma com que afastem de si o mau castigo que os atingiu.",
    "backSentences": [
-    "When from every community a group of those who deny Our verses has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing?",
+    "When (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing?",
     "And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them."
    ],
-   "backTranslation": "When from every community a group of those who deny Our verses has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing? And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them.",
+   "backTranslation": "When (min kulli ummatin fawjun mimman yukadhdhibu bi-ayatina) has come and they have gathered, Allah says: Did you call My verses, which I sent down to My messengers, and the signs I set up as an indication of My tawhid and that worship is due to Me alone, a lie, without having encompassed their falsity with knowledge, until you turn away from them and call them a lie, or what else were you doing? And the word of punishment has become due upon them because of their wrongdoing and their denial, so they do not utter a proof by which they would ward off from themselves the evil punishment that has befallen them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:83",
+     "ar": "من كل أمة فوج ممن يكذب بآياتنا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -20367,17 +20402,23 @@
    "id": "quran:27:87",
    "ar": "واذكر -أيها الرسول- يوم يَنفخ الملَك في \"القرن\" ففزع مَن في السموات ومَن في الأرض فزعًا شديدًا مِن هول النفخة، إلا مَنِ استثناه الله ممن أكرمه وحفظه من الفزع، وكل المخلوقات يأتون إلى ربهم صاغرين مطيعين.",
    "sentences": [
-    "E recorda, ó Mensageiro, o dia em que o anjo soprar na trombeta, e se aterrorizarem os que estão nos céus e os que estão na terra, intensamente, com o horror do toque, exceto aqueles que Allah excetuou dos que honrou e protegeu do terror, e todas as criaturas virão ao seu Senhor, humildes e obedientes."
+    "E recorda, ó Mensageiro, o dia em que o anjo soprar na trombeta, (fafazi'a man fi s-samawati wa-man fi l-ardi) – aterrorizam-se intensamente com o horror do toque, exceto aqueles que Allah excetuou dos que honrou e protegeu do terror, e todas as criaturas virão ao seu Senhor, humildes e obedientes."
    ],
-   "text": "E recorda, ó Mensageiro, o dia em que o anjo soprar na trombeta, e se aterrorizarem os que estão nos céus e os que estão na terra, intensamente, com o horror do toque, exceto aqueles que Allah excetuou dos que honrou e protegeu do terror, e todas as criaturas virão ao seu Senhor, humildes e obedientes.",
+   "text": "E recorda, ó Mensageiro, o dia em que o anjo soprar na trombeta, (fafazi'a man fi s-samawati wa-man fi l-ardi) – aterrorizam-se intensamente com o horror do toque, exceto aqueles que Allah excetuou dos que honrou e protegeu do terror, e todas as criaturas virão ao seu Senhor, humildes e obedientes.",
    "backSentences": [
-    "And remember, O Messenger, the day when the angel blows into the horn, so those in the heavens and those on the earth are terrified, intensely, from the terror of the blast, except whom Allah exempted of those He honored and protected from the terror, and all creatures come to their Lord, humbled and obedient."
+    "And remember, O Messenger, the day when the angel blows into the horn, (fafazi'a man fi s-samawati wa-man fi l-ardi) – they are terrified intensely from the terror of the blast, except whom Allah exempted of those He honored and protected from the terror, and all creatures come to their Lord, humbled and obedient."
    ],
-   "backTranslation": "And remember, O Messenger, the day when the angel blows into the horn, so those in the heavens and those on the earth are terrified, intensely, from the terror of the blast, except whom Allah exempted of those He honored and protected from the terror, and all creatures come to their Lord, humbled and obedient.",
+   "backTranslation": "And remember, O Messenger, the day when the angel blows into the horn, (fafazi'a man fi s-samawati wa-man fi l-ardi) – they are terrified intensely from the terror of the blast, except whom Allah exempted of those He honored and protected from the terror, and all creatures come to their Lord, humbled and obedient.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:87",
+     "ar": "ففزع مَن في السموات ومَن في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23219,18 +23260,18 @@
    "ar": "أولم يتفكر هؤلاء المكذِّبون برسل الله ولقائه في خلق الله إياهم، وأنه خلقهم، ولم يكونوا شيئًا. ما خلق الله السموات والأرض وما بينهما إلا لإقامة العدل والثواب والعقاب، والدلالة على توحيده وقدرته، وأجل مسمى تنتهي إليه وهو يوم القيامة؟ وإن كثيرًا من الناس بلقاء ربهم لجاحدون منكرون؛ جهلا منهم بأن معادهم إلى الله بعد فنائهم، وغفلةً منهم عن الآخرة.",
    "sentences": [
     "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada?",
-    "Allah não criou os céus e a terra e o que há entre eles senão para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição?",
+    "(ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – isto é: somente para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição?",
     "(wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) são negadores e rejeitadores;",
     "por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida."
    ],
-   "text": "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada? Allah não criou os céus e a terra e o que há entre eles senão para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) são negadores e rejeitadores; por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida.",
+   "text": "Não refletiram aqueles que desmentem os Mensageiros de Allah e o encontro com Ele sobre a criação deles por Allah, e que Ele os criou quando não eram nada? (ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – isto é: somente para estabelecer a justiça, a recompensa e o castigo, e para indicar a Sua unicidade e o Seu poder, e um termo designado em que terminam, que é o Dia da Ressurreição? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) são negadores e rejeitadores; por ignorância de que o seu retorno, depois da sua extinção, é para Allah, e por desatenção quanto à Outra Vida.",
    "backSentences": [
     "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing.",
-    "Allah did not create the heavens and the earth and what is between them except to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection?",
+    "(ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – that is: only to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection?",
     "(wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) are deniers and rejecters;",
     "out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter."
    ],
-   "backTranslation": "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing. Allah did not create the heavens and the earth and what is between them except to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) are deniers and rejecters; out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter.",
+   "backTranslation": "Have those who deny the messengers of Allah and the meeting with Him not reflected on Allah's creating them, that He created them when they were nothing. (ma khalaqa llahu s-samawati wa-l-arda wa-ma baynahuma illa) – that is: only to establish justice, reward and punishment, and to point to His oneness and power, and an appointed term at which they end, namely the Day of Resurrection? (wa-inna kathiran mina n-nasi bi-liqa'i rabbihim) are deniers and rejecters; out of ignorance that their return after their perishing is to Allah, and out of heedlessness of the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -23240,6 +23281,10 @@
     "m.rabb": "inside the ayah words the Muyassar repeats, kept in transliteration (decision 64)"
    },
    "partialQuotes": [
+    {
+     "ref": "30:8",
+     "ar": "ما خلق الله السموات والأرض وما بينهما إلا"
+    },
     {
      "ref": "30:8",
      "ar": "وإن كثيرًا من الناس بلقاء ربهم"
@@ -24495,19 +24540,29 @@
    "id": "quran:31:25",
    "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين بالله: مَن خلق السموات والأرض؟ ليقولُنَّ الله، فإذا قالوا ذلك فقل لهم: الحمد لله الذي أظهر الاستدلال عليكم من أنفسكم، بل أكثر هؤلاء المشركين لا ينظرون ولا يتدبرون مَن الذي له الحمد والشكر، فلذلك أشركوا معه غيره.",
    "sentences": [
-    "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: Quem criou os céus e a terra?",
-    "Dirão certamente: Allah; e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros."
+    "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: (man khalaqa s-samawati wa-l-arda)?",
+    "(layaqulunna llahu), e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros."
    ],
-   "text": "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: Quem criou os céus e a terra? Dirão certamente: Allah; e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros.",
+   "text": "E se perguntares, ó Mensageiro, a estes que associam outros a Allah: (man khalaqa s-samawati wa-l-arda)? (layaqulunna llahu), e quando disserem isso, diz-lhes: Louvado seja Allah, que tornou evidente contra vós a prova vinda de vós próprios; mas a maioria destes idólatras não olha nem reflete sobre quem merece o louvor e o agradecimento, e por isso associaram a Ele outros.",
    "backSentences": [
-    "And if you ask, O Messenger, these who associate others with Allah: Who created the heavens and the earth?",
-    "They will surely say: Allah; and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him."
+    "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wa-l-arda)?",
+    "(layaqulunna llahu), and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him."
    ],
-   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: Who created the heavens and the earth? They will surely say: Allah; and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him.",
+   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wa-l-arda)? (layaqulunna llahu), and when they say that, say to them: Praise be to Allah, who made the evidence against you evident from yourselves; but most of these polytheists do not look and do not reflect on who deserves praise and thanks, and for that reason they have associated others with Him.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "31:25",
+     "ar": "مَن خلق السموات والأرض"
+    },
+    {
+     "ref": "31:25",
+     "ar": "ليقولُنَّ الله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -34286,18 +34341,24 @@
    "id": "quran:39:44",
    "ar": "قل -أيها الرسول- لهؤلاء المشركين: لله الشفاعة جميعًا، له ملك السموات والأرض وما فيهما، فالأمر كله لله وحده، ولا يشفع أحد عنده إلا بإذنه، فهو الذي يملك السموات والأرض ويتصرف فيهما، فالواجب أن تُطلب الشفاعة ممن يملكها، وأن تُخلص له العبادة، ولا تُطلب من هذه الآلهة التي لا تضر ولا تنفع، ثم إليه تُرجَعون بعد مماتكم للحساب والجزاء.",
    "sentences": [
-    "Diz, ó Mensageiro, a estes idólatras: A Allah pertence a intercessão por inteiro, a Ele pertence o domínio dos céus e da terra e do que há neles; o assunto todo pertence só a Allah, e ninguém intercede junto d'Ele senão com a Sua permissão; Ele é Quem possui os céus e a terra e neles dispõe; assim, é obrigatório pedir a intercessão a quem a possui, e dedicar-Lhe sinceramente a adoração, e não a pedir a estes deuses que nem prejudicam nem beneficiam; depois, a Ele sereis devolvidos, depois da vossa morte, para o ajuste de contas e a retribuição."
+    "Diz, ó Mensageiro, a estes idólatras: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wa-l-ardi) – e o domínio do que há neles; o assunto todo pertence só a Allah, e ninguém intercede junto d'Ele senão com a Sua permissão; Ele é Quem possui os céus e a terra e neles dispõe; assim, é obrigatório pedir a intercessão a quem a possui, e dedicar-Lhe sinceramente a adoração, e não a pedir a estes deuses que nem prejudicam nem beneficiam; depois, a Ele sereis devolvidos, depois da vossa morte, para o ajuste de contas e a retribuição."
    ],
-   "text": "Diz, ó Mensageiro, a estes idólatras: A Allah pertence a intercessão por inteiro, a Ele pertence o domínio dos céus e da terra e do que há neles; o assunto todo pertence só a Allah, e ninguém intercede junto d'Ele senão com a Sua permissão; Ele é Quem possui os céus e a terra e neles dispõe; assim, é obrigatório pedir a intercessão a quem a possui, e dedicar-Lhe sinceramente a adoração, e não a pedir a estes deuses que nem prejudicam nem beneficiam; depois, a Ele sereis devolvidos, depois da vossa morte, para o ajuste de contas e a retribuição.",
+   "text": "Diz, ó Mensageiro, a estes idólatras: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wa-l-ardi) – e o domínio do que há neles; o assunto todo pertence só a Allah, e ninguém intercede junto d'Ele senão com a Sua permissão; Ele é Quem possui os céus e a terra e neles dispõe; assim, é obrigatório pedir a intercessão a quem a possui, e dedicar-Lhe sinceramente a adoração, e não a pedir a estes deuses que nem prejudicam nem beneficiam; depois, a Ele sereis devolvidos, depois da vossa morte, para o ajuste de contas e a retribuição.",
    "backSentences": [
-    "Say, O Messenger, to these polytheists: To Allah belongs intercession altogether, to Him belongs the dominion of the heavens and the earth and what is in them; the whole matter belongs to Allah alone, and no one intercedes with Him except with His permission; He is the one who owns the heavens and the earth and disposes in them; so it is obligatory to ask for intercession from the one who owns it, and to devote worship sincerely to Him, and not to ask it from these gods who neither harm nor benefit; then you will be returned to Him after your death for the reckoning and recompense."
+    "Say, O Messenger, to these polytheists: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wa-l-ardi) – and the dominion over what is in them; the whole matter belongs to Allah alone, and no one intercedes with Him except with His permission; He is the one who owns the heavens and the earth and disposes in them; so it is obligatory to ask for intercession from the one who owns it, and to devote worship sincerely to Him, and not to ask it from these gods who neither harm nor benefit; then you will be returned to Him after your death for the reckoning and recompense."
    ],
-   "backTranslation": "Say, O Messenger, to these polytheists: To Allah belongs intercession altogether, to Him belongs the dominion of the heavens and the earth and what is in them; the whole matter belongs to Allah alone, and no one intercedes with Him except with His permission; He is the one who owns the heavens and the earth and disposes in them; so it is obligatory to ask for intercession from the one who owns it, and to devote worship sincerely to Him, and not to ask it from these gods who neither harm nor benefit; then you will be returned to Him after your death for the reckoning and recompense.",
+   "backTranslation": "Say, O Messenger, to these polytheists: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wa-l-ardi) – and the dominion over what is in them; the whole matter belongs to Allah alone, and no one intercedes with Him except with His permission; He is the one who owns the heavens and the earth and disposes in them; so it is obligatory to ask for intercession from the one who owns it, and to devote worship sincerely to Him, and not to ask it from these gods who neither harm nor benefit; then you will be returned to Him after your death for the reckoning and recompense.",
    "glossaryTerms": [
     "m.hisab",
     "m.ibadah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:44",
+     "ar": "لله الشفاعة جميعًا، له ملك السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -34790,18 +34851,26 @@
    "ar": "وما عظَّم هؤلاء المشركون اللهَ حق تعظيمه؛ إذ عبدوا معه غيره مما لا ينفع ولا يضر، فسوَّوا المخلوق مع عجزه بالخالق العظيم، الذي من عظيم قدرته أن جميع الأرض في قبضته يوم القيامة، والسموات مطويات بيمينه، تنزه وتعاظم سبحانه وتعالى عما يشرك به هؤلاء المشركون، وفي الآية دليل على إثبات القبضة، واليمين، والطيِّ، لله كما يليق بجلاله وعظمته، من غير تكييف ولا تشبيه.",
    "sentences": [
     "Estes idólatras não honraram Allah com a honra que Lhe é devida;",
-    "pois adoraram, a par d'Ele, outros que nem beneficiam nem prejudicam, e assim igualaram a criatura, na sua incapacidade, ao Criador grandioso, cujo grande poder consiste em que toda a terra estará no Seu punho no Dia da Ressurreição e os céus enrolados na Sua direita, exaltado e grandioso seja, glorificado e exaltado seja, acima do que estes idólatras Lhe associam; e no versículo há prova da afirmação do punho, da direita e do enrolar para Allah, como convém à Sua majestade e grandeza, sem descrever o como e sem comparação."
+    "pois adoraram, a par d'Ele, outros que nem beneficiam nem prejudicam, e assim igualaram a criatura, na sua incapacidade, ao Criador grandioso, cujo grande poder consiste em que toda a terra estará em (qabdatuhu yawma l-qiyamati wa-s-samawatu matwiyyatun bi-yaminihi), exaltado e grandioso seja, glorificado e exaltado seja, acima do que estes idólatras Lhe associam; e no versículo há prova da afirmação do punho, da direita e do enrolar para Allah, como convém à Sua majestade e grandeza, sem descrever o como e sem comparação."
    ],
-   "text": "Estes idólatras não honraram Allah com a honra que Lhe é devida; pois adoraram, a par d'Ele, outros que nem beneficiam nem prejudicam, e assim igualaram a criatura, na sua incapacidade, ao Criador grandioso, cujo grande poder consiste em que toda a terra estará no Seu punho no Dia da Ressurreição e os céus enrolados na Sua direita, exaltado e grandioso seja, glorificado e exaltado seja, acima do que estes idólatras Lhe associam; e no versículo há prova da afirmação do punho, da direita e do enrolar para Allah, como convém à Sua majestade e grandeza, sem descrever o como e sem comparação.",
+   "text": "Estes idólatras não honraram Allah com a honra que Lhe é devida; pois adoraram, a par d'Ele, outros que nem beneficiam nem prejudicam, e assim igualaram a criatura, na sua incapacidade, ao Criador grandioso, cujo grande poder consiste em que toda a terra estará em (qabdatuhu yawma l-qiyamati wa-s-samawatu matwiyyatun bi-yaminihi), exaltado e grandioso seja, glorificado e exaltado seja, acima do que estes idólatras Lhe associam; e no versículo há prova da afirmação do punho, da direita e do enrolar para Allah, como convém à Sua majestade e grandeza, sem descrever o como e sem comparação.",
    "backSentences": [
     "These polytheists did not esteem Allah with the esteem due to Him;",
-    "since they worshipped others besides Him that neither benefit nor harm, and so equated the creature with its helplessness with the mighty Creator, whose mighty power is that the entire earth is in His grip on the Day of Resurrection and the heavens are rolled up in His right hand, exalted and mighty is He, glorified and exalted is He, above what these polytheists associate with Him; and in the verse is the proof for affirming the grip, the right hand and the rolling up for Allah, as befits His majesty and greatness, without describing how and without comparison."
+    "since they worshipped others besides Him that neither benefit nor harm, and so equated the creature with its helplessness with the mighty Creator, whose mighty power is that the entire earth will be in (qabdatuhu yawma l-qiyamati wa-s-samawatu matwiyyatun bi-yaminihi), exalted and mighty is He, glorified and exalted is He, above what these polytheists associate with Him; and in the verse is the proof for affirming the grip, the right hand and the rolling up for Allah, as befits His majesty and greatness, without describing how and without comparison."
    ],
-   "backTranslation": "These polytheists did not esteem Allah with the esteem due to Him; since they worshipped others besides Him that neither benefit nor harm, and so equated the creature with its helplessness with the mighty Creator, whose mighty power is that the entire earth is in His grip on the Day of Resurrection and the heavens are rolled up in His right hand, exalted and mighty is He, glorified and exalted is He, above what these polytheists associate with Him; and in the verse is the proof for affirming the grip, the right hand and the rolling up for Allah, as befits His majesty and greatness, without describing how and without comparison.",
+   "backTranslation": "These polytheists did not esteem Allah with the esteem due to Him; since they worshipped others besides Him that neither benefit nor harm, and so equated the creature with its helplessness with the mighty Creator, whose mighty power is that the entire earth will be in (qabdatuhu yawma l-qiyamati wa-s-samawatu matwiyyatun bi-yaminihi), exalted and mighty is He, glorified and exalted is He, above what these polytheists associate with Him; and in the verse is the proof for affirming the grip, the right hand and the rolling up for Allah, as befits His majesty and greatness, without describing how and without comparison.",
    "glossaryTerms": [
     "m.allah",
-    "m.mushrikun",
-    "m.qiyamah"
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.qiyamah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "39:67",
+     "ar": "قبضته يوم القيامة، والسموات مطويات بيمينه"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -34833,20 +34902,26 @@
    "ar": "وسيق الذين كفروا بالله ورسله إلى جهنم جماعات، حتى إذا جاؤوها فتح الخزنة الموكَّلون بها أبوابها السبعة، وزجروهم قائلين: كيف تعصون الله وتجحدون أنه الإله الحق وحده؟ ألم يرسل إليكم رسلا منكم يتلون عليكم آيات ربكم، ويحذِّرونكم أهوال هذا اليوم؟ قالوا مقرين بذنبهم: بلى قد جاءت رسل ربنا بالحق، وحذَّرونا هذا اليوم، ولكن وجبت كلمة الله أن عذابه لأهل الكفر به.",
    "sentences": [
     "E os que descreram em Allah e nos Seus Mensageiros são conduzidos ao Inferno em grupos; quando chegam a ele, os guardiões encarregados dele abrem as suas sete portas e repreendem-nos, dizendo: Como podeis desobedecer a Allah e negar que só Ele é o Deus verdadeiro?",
-    "Não vos enviou Mensageiros de entre vós que vos recitavam os versículos do vosso Senhor e vos advertiam das angústias deste dia?",
+    "Não vos enviou (rusulan minkum yatluna 'alaykum ayati rabbikum), os quais vos advertiam das angústias deste dia?",
     "Dirão, reconhecendo a sua culpa: Sim, os Mensageiros do nosso Senhor vieram com a verdade e advertiram-nos deste dia, mas cumpriu-se a palavra de Allah de que o Seu castigo é para os que O renegam."
    ],
-   "text": "E os que descreram em Allah e nos Seus Mensageiros são conduzidos ao Inferno em grupos; quando chegam a ele, os guardiões encarregados dele abrem as suas sete portas e repreendem-nos, dizendo: Como podeis desobedecer a Allah e negar que só Ele é o Deus verdadeiro? Não vos enviou Mensageiros de entre vós que vos recitavam os versículos do vosso Senhor e vos advertiam das angústias deste dia? Dirão, reconhecendo a sua culpa: Sim, os Mensageiros do nosso Senhor vieram com a verdade e advertiram-nos deste dia, mas cumpriu-se a palavra de Allah de que o Seu castigo é para os que O renegam.",
+   "text": "E os que descreram em Allah e nos Seus Mensageiros são conduzidos ao Inferno em grupos; quando chegam a ele, os guardiões encarregados dele abrem as suas sete portas e repreendem-nos, dizendo: Como podeis desobedecer a Allah e negar que só Ele é o Deus verdadeiro? Não vos enviou (rusulan minkum yatluna 'alaykum ayati rabbikum), os quais vos advertiam das angústias deste dia? Dirão, reconhecendo a sua culpa: Sim, os Mensageiros do nosso Senhor vieram com a verdade e advertiram-nos deste dia, mas cumpriu-se a palavra de Allah de que o Seu castigo é para os que O renegam.",
    "backSentences": [
     "And those who disbelieved in Allah and His messengers are driven to Hell in groups; when they come to it, the guards in charge of it open its seven gates and rebuke them, saying: How can you disobey Allah and deny that He alone is the true God?",
-    "Did He not send to you messengers from among you who recited to you the verses of your Lord and warned you of the terrors of this day?",
+    "Did He not send you (rusulan minkum yatluna 'alaykum ayati rabbikum), who warned you of the terrors of this day?",
     "They say, admitting their guilt: Yes, the messengers of our Lord came with the truth and warned us of this day, but Allah's word has come true that His punishment is for those who deny Him."
    ],
-   "backTranslation": "And those who disbelieved in Allah and His messengers are driven to Hell in groups; when they come to it, the guards in charge of it open its seven gates and rebuke them, saying: How can you disobey Allah and deny that He alone is the true God? Did He not send to you messengers from among you who recited to you the verses of your Lord and warned you of the terrors of this day? They say, admitting their guilt: Yes, the messengers of our Lord came with the truth and warned us of this day, but Allah's word has come true that His punishment is for those who deny Him.",
+   "backTranslation": "And those who disbelieved in Allah and His messengers are driven to Hell in groups; when they come to it, the guards in charge of it open its seven gates and rebuke them, saying: How can you disobey Allah and deny that He alone is the true God? Did He not send you (rusulan minkum yatluna 'alaykum ayati rabbikum), who warned you of the terrors of this day? They say, admitting their guilt: Yes, the messengers of our Lord came with the truth and warned us of this day, but Allah's word has come true that His punishment is for those who deny Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jahannam",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:71",
+     "ar": "رسلا منكم يتلون عليكم آيات ربكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -35724,15 +35799,21 @@
    "id": "quran:40:57",
    "ar": "لَخَلْق الله السموات والأرض أكبر من خَلْق الناس وإعادتهم بعد موتهم، ولكن أكثر الناس لا يعلمون أن خلق جميع ذلك هيِّن على الله.",
    "sentences": [
-    "A criação dos céus e da terra por Allah é maior do que a criação das pessoas e o seu restabelecimento depois da sua morte, mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah."
+    "A criação por Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) e o seu restabelecimento depois da sua morte – mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah."
    ],
-   "text": "A criação dos céus e da terra por Allah é maior do que a criação das pessoas e o seu restabelecimento depois da sua morte, mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah.",
+   "text": "A criação por Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) e o seu restabelecimento depois da sua morte – mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah.",
    "backSentences": [
-    "Allah's creation of the heavens and the earth is greater than the creation of people and their restoration after their death, but most people do not know that the creation of all that is easy for Allah."
+    "Allah's creation (as-samawati wa-l-arda akbaru min khalqi n-nasi) and their restoration after their death – but most people do not know that the creation of all that is easy for Allah."
    ],
-   "backTranslation": "Allah's creation of the heavens and the earth is greater than the creation of people and their restoration after their death, but most people do not know that the creation of all that is easy for Allah.",
+   "backTranslation": "Allah's creation (as-samawati wa-l-arda akbaru min khalqi n-nasi) and their restoration after their death – but most people do not know that the creation of all that is easy for Allah.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "40:57",
+     "ar": "السموات والأرض أكبر من خَلْق الناس"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -37875,17 +37956,17 @@
    "sentences": [
     "E tal como revelámos aos profetas antes de ti, ó Profeta, revelámos-te um Alcorão da Nossa parte; sabias tu, antes dele, o que são os livros anteriores, ou a fé, ou as leis divinas?",
     "Mas fizemos do Alcorão uma luz para as pessoas, (nahdi bihi man nasha'u min 'ibadina) ao caminho reto.",
-    "E tu, ó Mensageiro, indicas e orientas, com a permissão de Allah, para um caminho reto, que é o Islam, o caminho de Allah, a Quem pertence o domínio de tudo o que há nos céus e na terra, sem que tenha nisso sócio algum.",
+    "E tu, ó Mensageiro, indicas e orientas, com a permissão de Allah, para um caminho reto, que é o Islam, o caminho de Allah, a Quem pertence o domínio de tudo (ma fi s-samawati wa-ma fi l-ardi), sem que tenha nisso sócio algum.",
     "Sabei que a Allah, ó gente, regressam todos os vossos assuntos, de bem e de mal, e Ele retribui a cada um pela sua ação: se for bem, bem, e se for mal, mal."
    ],
-   "text": "E tal como revelámos aos profetas antes de ti, ó Profeta, revelámos-te um Alcorão da Nossa parte; sabias tu, antes dele, o que são os livros anteriores, ou a fé, ou as leis divinas? Mas fizemos do Alcorão uma luz para as pessoas, (nahdi bihi man nasha'u min 'ibadina) ao caminho reto. E tu, ó Mensageiro, indicas e orientas, com a permissão de Allah, para um caminho reto, que é o Islam, o caminho de Allah, a Quem pertence o domínio de tudo o que há nos céus e na terra, sem que tenha nisso sócio algum. Sabei que a Allah, ó gente, regressam todos os vossos assuntos, de bem e de mal, e Ele retribui a cada um pela sua ação: se for bem, bem, e se for mal, mal.",
+   "text": "E tal como revelámos aos profetas antes de ti, ó Profeta, revelámos-te um Alcorão da Nossa parte; sabias tu, antes dele, o que são os livros anteriores, ou a fé, ou as leis divinas? Mas fizemos do Alcorão uma luz para as pessoas, (nahdi bihi man nasha'u min 'ibadina) ao caminho reto. E tu, ó Mensageiro, indicas e orientas, com a permissão de Allah, para um caminho reto, que é o Islam, o caminho de Allah, a Quem pertence o domínio de tudo (ma fi s-samawati wa-ma fi l-ardi), sem que tenha nisso sócio algum. Sabei que a Allah, ó gente, regressam todos os vossos assuntos, de bem e de mal, e Ele retribui a cada um pela sua ação: se for bem, bem, e se for mal, mal.",
    "backSentences": [
     "And as We revealed to the prophets before you, O Prophet, so We revealed to you a Quran from Us; did you know before it what the earlier books were, or faith, or the divine laws?",
     "But We made the Quran a light for the people, (nahdi bihi man nasha'u min 'ibadina) to the straight path.",
-    "And you, O Messenger, point and guide, with Allah's permission, to a straight path, which is Islam, the path of Allah, to whom belongs dominion over all that is in the heavens and on the earth, without His having a partner in that.",
+    "And you, O Messenger, point and guide, with Allah's permission, to a straight path, which is Islam, the path of Allah, to whom belongs dominion over all (ma fi s-samawati wa-ma fi l-ardi), without His having a partner in that.",
     "Truly, to Allah, O people, all your affairs, of good and evil, return, and He repays each according to his deed: if good, then good, and if evil, then evil."
    ],
-   "backTranslation": "And as We revealed to the prophets before you, O Prophet, so We revealed to you a Quran from Us; did you know before it what the earlier books were, or faith, or the divine laws? But We made the Quran a light for the people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And you, O Messenger, point and guide, with Allah's permission, to a straight path, which is Islam, the path of Allah, to whom belongs dominion over all that is in the heavens and on the earth, without His having a partner in that. Truly, to Allah, O people, all your affairs, of good and evil, return, and He repays each according to his deed: if good, then good, and if evil, then evil.",
+   "backTranslation": "And as We revealed to the prophets before you, O Prophet, so We revealed to you a Quran from Us; did you know before it what the earlier books were, or faith, or the divine laws? But We made the Quran a light for the people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And you, O Messenger, point and guide, with Allah's permission, to a straight path, which is Islam, the path of Allah, to whom belongs dominion over all (ma fi s-samawati wa-ma fi l-ardi), without His having a partner in that. Truly, to Allah, O people, all your affairs, of good and evil, return, and He repays each according to his deed: if good, then good, and if evil, then evil.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -37898,6 +37979,10 @@
     {
      "ref": "42:52",
      "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
     }
    ],
    "mark": "machine",
@@ -38047,18 +38132,28 @@
    "id": "quran:43:9",
    "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين من قومك مَن خلق السموات والأرض؟ ليقولُنَّ: خلقهنَّ العزيز في سلطانه، العليم بهن وما فيهن من الأشياء، لا يخفى عليه شيء.",
    "sentences": [
-    "E se perguntares, ó Mensageiro, a estes idólatras do teu povo: Quem criou os céus e a terra?",
-    "dirão certamente: Criou-os o Poderoso na Sua soberania, o Onisciente sobre eles e sobre o que neles há de coisas; nada Lhe fica oculto."
+    "E se perguntares, ó Mensageiro, a estes idólatras do teu povo: (man khalaqa s-samawati wa-l-arda)?",
+    "(layaqulunna khalaqahunna l-'azizu) – na Sua soberania, o Onisciente sobre eles e sobre o que neles há de coisas; nada Lhe fica oculto."
    ],
-   "text": "E se perguntares, ó Mensageiro, a estes idólatras do teu povo: Quem criou os céus e a terra? dirão certamente: Criou-os o Poderoso na Sua soberania, o Onisciente sobre eles e sobre o que neles há de coisas; nada Lhe fica oculto.",
+   "text": "E se perguntares, ó Mensageiro, a estes idólatras do teu povo: (man khalaqa s-samawati wa-l-arda)? (layaqulunna khalaqahunna l-'azizu) – na Sua soberania, o Onisciente sobre eles e sobre o que neles há de coisas; nada Lhe fica oculto.",
    "backSentences": [
-    "And if you, O Messenger, ask these polytheists of your people: Who created the heavens and the earth?",
-    "they will surely say: The Mighty in His dominion created them, the All-Knowing about them and about the things in them; nothing is hidden from Him."
+    "And if you, O Messenger, ask these polytheists of your people: (man khalaqa s-samawati wa-l-arda)?",
+    "(layaqulunna khalaqahunna l-'azizu) – in His dominion, the All-Knowing about them and about the things in them; nothing is hidden from Him."
    ],
-   "backTranslation": "And if you, O Messenger, ask these polytheists of your people: Who created the heavens and the earth? they will surely say: The Mighty in His dominion created them, the All-Knowing about them and about the things in them; nothing is hidden from Him.",
+   "backTranslation": "And if you, O Messenger, ask these polytheists of your people: (man khalaqa s-samawati wa-l-arda)? (layaqulunna khalaqahunna l-'azizu) – in His dominion, the All-Knowing about them and about the things in them; nothing is hidden from Him.",
    "glossaryTerms": [
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:9",
+     "ar": "مَن خلق السموات والأرض"
+    },
+    {
+     "ref": "43:9",
+     "ar": "ليقولُنَّ: خلقهنَّ العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -38861,16 +38956,22 @@
    "id": "quran:43:68",
    "ar": "يقال لهؤلاء المتقين: يا عبادي لا خوف عليكم اليوم من عقابي، ولا أنتم تحزنون على ما فاتكم مِن حظوظ الدنيا.",
    "sentences": [
-    "Dir-se-á a estes tementes: Ó Meus servos, não tendes hoje receio do Meu castigo, nem vos entristecereis pelo que vos escapou dos quinhões deste mundo."
+    "Dir-se-á a estes tementes: (ya 'ibadi la khawfun 'alaykumu l-yawma) – isto é: nenhum receio do Meu castigo, e não vos entristecereis pelo que vos escapou dos quinhões deste mundo."
    ],
-   "text": "Dir-se-á a estes tementes: Ó Meus servos, não tendes hoje receio do Meu castigo, nem vos entristecereis pelo que vos escapou dos quinhões deste mundo.",
+   "text": "Dir-se-á a estes tementes: (ya 'ibadi la khawfun 'alaykumu l-yawma) – isto é: nenhum receio do Meu castigo, e não vos entristecereis pelo que vos escapou dos quinhões deste mundo.",
    "backSentences": [
-    "To these God-fearing ones it is said: O My servants, you have no fear today of My punishment, and you will not grieve over what you missed of the shares of this world."
+    "To these God-fearing ones it is said: (ya 'ibadi la khawfun 'alaykumu l-yawma) – that is: no fear of My punishment, and you will not grieve over what you missed of the shares of this world."
    ],
-   "backTranslation": "To these God-fearing ones it is said: O My servants, you have no fear today of My punishment, and you will not grieve over what you missed of the shares of this world.",
+   "backTranslation": "To these God-fearing ones it is said: (ya 'ibadi la khawfun 'alaykumu l-yawma) – that is: no fear of My punishment, and you will not grieve over what you missed of the shares of this world.",
    "glossaryTerms": [
     "m.dunya",
     "m.taqwa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:68",
+     "ar": "يا عبادي لا خوف عليكم اليوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -41041,17 +41142,23 @@
    "id": "quran:46:33",
    "ar": "أغَفَلوا ولم يعلموا أنَّ الله الذي خلق السموات والأرض على غير مثال سبق، ولم يعجز عن خلقهن، قادر على إحياء الموتى الذين خلقهم أوّلا؟ بلى، ذلك أمر يسير على الله تعالى الذي لا يعجزه شيء، إنه على كل شيء قدير.",
    "sentences": [
-    "Acaso estão desatentos e não sabem que Allah, que criou os céus e a terra sem modelo anterior e não Se fatigou com a sua criação, é capaz de dar vida aos mortos que criou da primeira vez?",
+    "Acaso estão desatentos e não sabem (anna llaha lladhi khalaqa s-samawati wa-l-arda) – sem modelo anterior, e Ele não Se fatigou com a sua criação –, que Ele é capaz de dar vida aos mortos que criou da primeira vez?",
     "Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas."
    ],
-   "text": "Acaso estão desatentos e não sabem que Allah, que criou os céus e a terra sem modelo anterior e não Se fatigou com a sua criação, é capaz de dar vida aos mortos que criou da primeira vez? Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas.",
+   "text": "Acaso estão desatentos e não sabem (anna llaha lladhi khalaqa s-samawati wa-l-arda) – sem modelo anterior, e Ele não Se fatigou com a sua criação –, que Ele é capaz de dar vida aos mortos que criou da primeira vez? Sim, isso é algo fácil para Allah, o Altíssimo, a Quem nada torna incapaz; Ele tem poder sobre todas as coisas.",
    "backSentences": [
-    "Are they heedless and do they not know that Allah, who created the heavens and the earth without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time?",
+    "Are they heedless and do they not know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – without any previous model, and He was not wearied by their creation –, that He is able to give life to the dead whom He created the first time?",
     "Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things."
    ],
-   "backTranslation": "Are they heedless and do they not know that Allah, who created the heavens and the earth without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
+   "backTranslation": "Are they heedless and do they not know (anna llaha lladhi khalaqa s-samawati wa-l-arda) – without any previous model, and He was not wearied by their creation –, that He is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "46:33",
+     "ar": "أنَّ الله الذي خلق السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42132,15 +42239,15 @@
    "id": "quran:49:16",
    "ar": "قل -أيها النبي- لهؤلاء الأعراب: أتُخَبِّرون الله بدينكم وبما في ضمائركم، والله يعلم ما في السموات وما في الأرض؟ والله بكل شيء عليم، لا يخفى عليه ما في قلوبكم من الإيمان أو الكفر، والبر أو الفجور.",
    "sentences": [
-    "Dize, ó Profeta, a estes beduínos: Informais a Allah sobre a vossa religião e sobre o que há nas vossas consciências, quando Allah sabe o que há nos céus (wa-ma fi l-ardi)?",
+    "Dize, ó Profeta, a estes beduínos: Informais a Allah sobre a vossa religião e sobre o que há nas vossas consciências, (wa-llahu ya'lamu ma fi s-samawati wa-ma fi l-ardi)?",
     "(wa-llahu bi-kulli shay'in 'alim); não Lhe está oculto o que há nos vossos corações de fé ou descrença, de piedade ou devassidão."
    ],
-   "text": "Dize, ó Profeta, a estes beduínos: Informais a Allah sobre a vossa religião e sobre o que há nas vossas consciências, quando Allah sabe o que há nos céus (wa-ma fi l-ardi)? (wa-llahu bi-kulli shay'in 'alim); não Lhe está oculto o que há nos vossos corações de fé ou descrença, de piedade ou devassidão.",
+   "text": "Dize, ó Profeta, a estes beduínos: Informais a Allah sobre a vossa religião e sobre o que há nas vossas consciências, (wa-llahu ya'lamu ma fi s-samawati wa-ma fi l-ardi)? (wa-llahu bi-kulli shay'in 'alim); não Lhe está oculto o que há nos vossos corações de fé ou descrença, de piedade ou devassidão.",
    "backSentences": [
-    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wa-ma fi l-ardi)?",
+    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, (wa-llahu ya'lamu ma fi s-samawati wa-ma fi l-ardi)?",
     "(wa-llahu bi-kulli shay'in 'alim); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness."
    ],
-   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wa-ma fi l-ardi)? (wa-llahu bi-kulli shay'in 'alim); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
+   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, (wa-llahu ya'lamu ma fi s-samawati wa-ma fi l-ardi)? (wa-llahu bi-kulli shay'in 'alim); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -42149,7 +42256,7 @@
    "partialQuotes": [
     {
      "ref": "49:16",
-     "ar": "وما في الأرض؟ والله بكل شيء عليم"
+     "ar": "والله يعلم ما في السموات وما في الأرض؟ والله بكل شيء عليم"
     }
    ],
    "mark": "machine",
@@ -42185,15 +42292,21 @@
    "id": "quran:49:18",
    "ar": "إن الله يعلم غيب السموات والأرض، لا يخفى عليه شيء من ذلك، والله بصير بأعمالكم وسيجازيكم عليها، إن خيرًا فخير، وإن شرًا فشر.",
    "sentences": [
-    "Por certo, Allah conhece o oculto dos céus e da terra; nada disso Lhe está oculto; e Allah vê as vossas obras e retribuir-vos-á por elas: se boas, com o bem, e se más, com o mal."
+    "(inna llaha ya'lamu ghayba s-samawati wa-l-ardi); nada disso Lhe está oculto; e Allah vê as vossas obras e retribuir-vos-á por elas: se boas, com o bem, e se más, com o mal."
    ],
-   "text": "Por certo, Allah conhece o oculto dos céus e da terra; nada disso Lhe está oculto; e Allah vê as vossas obras e retribuir-vos-á por elas: se boas, com o bem, e se más, com o mal.",
+   "text": "(inna llaha ya'lamu ghayba s-samawati wa-l-ardi); nada disso Lhe está oculto; e Allah vê as vossas obras e retribuir-vos-á por elas: se boas, com o bem, e se más, com o mal.",
    "backSentences": [
-    "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
+    "(inna llaha ya'lamu ghayba s-samawati wa-l-ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
    ],
-   "backTranslation": "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
+   "backTranslation": "(inna llaha ya'lamu ghayba s-samawati wa-l-ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "49:18",
+     "ar": "إن الله يعلم غيب السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -45221,15 +45334,15 @@
    "id": "quran:53:31",
    "ar": "ولله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
-    "E a Allah, glorificado e exaltado seja, pertence a soberania do que há nos céus (wa-ma fi l-ardi);",
+    "E a Allah, glorificado e exaltado seja, pertence a soberania sobre (ma fi s-samawati wa-ma fi l-ardi);",
     "(li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo."
    ],
-   "text": "E a Allah, glorificado e exaltado seja, pertence a soberania do que há nos céus (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo.",
+   "text": "E a Allah, glorificado e exaltado seja, pertence a soberania sobre (ma fi s-samawati wa-ma fi l-ardi); (li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo.",
    "backSentences": [
-    "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wa-ma fi l-ardi);",
+    "And to Allah, glorified and exalted is He, belongs the dominion over (ma fi s-samawati wa-ma fi l-ardi);",
     "(li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion over (ma fi s-samawati wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -45241,7 +45354,7 @@
    "partialQuotes": [
     {
      "ref": "53:31",
-     "ar": "وما في الأرض؛ ليجزي الذين أساءوا"
+     "ar": "ما في السموات وما في الأرض؛ ليجزي الذين أساءوا"
     },
     {
      "ref": "53:32",
@@ -45261,15 +45374,15 @@
    "id": "quran:53:32",
    "ar": "والله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
-    "E Allah, glorificado e exaltado seja, é o Dono do que há nos céus, (wa-ma fi l-ardi);",
+    "E Allah, glorificado e exaltado seja, é o Dono de (ma fi s-samawati wa-ma fi l-ardi);",
     "(li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo."
    ],
-   "text": "E Allah, glorificado e exaltado seja, é o Dono do que há nos céus, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo.",
+   "text": "E Allah, glorificado e exaltado seja, é o Dono de (ma fi s-samawati wa-ma fi l-ardi); (li-yajziya lladhina asa'u) com o castigo pelo mal que fizeram, e retribua os que fizeram o bem com o Paraíso; e estes são os que evitam os pecados graves e as obscenidades, exceto as faltas leves, que são os pecados pequenos em que o seu autor não persiste, ou em que o servo incorre raramente; pois estes, junto com o cumprimento das obrigações e o abandono das proibições, Allah os perdoa e os encobre para eles; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) dos vossos estados, quando criou o vosso pai Adão do pó, e quando (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – não –, louvando-vos e descrevendo-vos como piedosos; Ele conhece melhor quem, dentre os Seus servos, temeu o Seu castigo e evitou desobedecê-Lo.",
    "backSentences": [
-    "And Allah, glorified and exalted is He, is the Owner of what is in the heavens, (wa-ma fi l-ardi);",
+    "And Allah, glorified and exalted is He, is the Owner of (ma fi s-samawati wa-ma fi l-ardi);",
     "(li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of what is in the heavens, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of (ma fi s-samawati wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -45280,16 +45393,16 @@
    },
    "partialQuotes": [
     {
+     "ref": "53:31",
+     "ar": "ما في السموات وما في الأرض؛ ليجزي الذين أساءوا"
+    },
+    {
      "ref": "53:32",
      "ar": "أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم"
     },
     {
      "ref": "53:32",
      "ar": "إن ربك واسع المغفرة، هو أعلم"
-    },
-    {
-     "ref": "53:31",
-     "ar": "وما في الأرض؛ ليجزي الذين أساءوا"
     }
    ],
    "mark": "machine",
@@ -45984,19 +46097,30 @@
    "sentences": [
     "E deixamos a história de Noé com o seu povo como lição e prova do Nosso poder para os que viessem depois de Noé;",
     "para que tirem lição e se exortem com o que sucedeu a esta nação que descreu do seu Senhor; há, pois, quem se deixe exortar?",
-    "Como foi, então, o Meu castigo e a Minha advertência para quem descreu de Mim, desmentiu os Meus mensageiros e não se exortou com o que eles trouxeram?",
+    "Então, como foi Meu castigo e Minhas admoestações? [54:16, tradução do significado, Nasr] – para quem descreu de Mim, desmentiu os Meus mensageiros e não se exortou com o que eles trouxeram?",
     "Foi imenso e doloroso."
    ],
-   "text": "E deixamos a história de Noé com o seu povo como lição e prova do Nosso poder para os que viessem depois de Noé; para que tirem lição e se exortem com o que sucedeu a esta nação que descreu do seu Senhor; há, pois, quem se deixe exortar? Como foi, então, o Meu castigo e a Minha advertência para quem descreu de Mim, desmentiu os Meus mensageiros e não se exortou com o que eles trouxeram? Foi imenso e doloroso.",
+   "text": "E deixamos a história de Noé com o seu povo como lição e prova do Nosso poder para os que viessem depois de Noé; para que tirem lição e se exortem com o que sucedeu a esta nação que descreu do seu Senhor; há, pois, quem se deixe exortar? Então, como foi Meu castigo e Minhas admoestações? [54:16, tradução do significado, Nasr] – para quem descreu de Mim, desmentiu os Meus mensageiros e não se exortou com o que eles trouxeram? Foi imenso e doloroso.",
    "backSentences": [
     "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh;",
     "that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition?",
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
+    "And how [severe] were My punishment and warning. [54:16, in the Sahih International translation] – for the one who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
+   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? And how [severe] were My punishment and warning. [54:16, in the Sahih International translation] – for the one who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:16",
+     "sura": 54,
+     "aya": 16,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, como foi Meu castigo e Minhas admoestações?"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46062,16 +46186,27 @@
    "id": "quran:54:21",
    "ar": "فكيف كان عذابي ونذري لمن كفر بي، وكذَّب رسلي ولم يؤمن بهم؟ إنه كان عظيمًا مؤلمًا.",
    "sentences": [
-    "Como foi, então, o Meu castigo e a Minha advertência para quem descreu de Mim, desmentiu os Meus mensageiros e não creu neles?",
+    "Então, como foi Meu castigo e Minhas admoestações? [54:21, tradução do significado, Nasr] – para quem descreu de Mim, desmentiu os Meus mensageiros e não creu neles?",
     "Foi imenso e doloroso."
    ],
-   "text": "Como foi, então, o Meu castigo e a Minha advertência para quem descreu de Mim, desmentiu os Meus mensageiros e não creu neles? Foi imenso e doloroso.",
+   "text": "Então, como foi Meu castigo e Minhas admoestações? [54:21, tradução do significado, Nasr] – para quem descreu de Mim, desmentiu os Meus mensageiros e não creu neles? Foi imenso e doloroso.",
    "backSentences": [
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them?",
+    "And how [severe] were My punishment and warning. [54:21, in the Sahih International translation] – for the one who disbelieved in Me, denied My messengers and did not believe in them?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
+   "backTranslation": "And how [severe] were My punishment and warning. [54:21, in the Sahih International translation] – for the one who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:21",
+     "sura": 54,
+     "aya": 21,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Então, como foi Meu castigo e Minhas admoestações?"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -49572,16 +49707,24 @@
    "id": "quran:57:5",
    "ar": "له ملك السموات والأرض، وإلى الله مصير أمور الخلائق في الآخرة، وسيجازيهم على أعمالهم.",
    "sentences": [
-    "A Ele pertence a soberania dos céus e da terra, e a Allah é o retorno dos assuntos das criaturas na Outra Vida, e Ele os retribuirá pelas suas obras."
+    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – isto é: a Ele é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras."
    ],
-   "text": "A Ele pertence a soberania dos céus e da terra, e a Allah é o retorno dos assuntos das criaturas na Outra Vida, e Ele os retribuirá pelas suas obras.",
+   "text": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – isto é: a Ele é, na Outra Vida, o retorno dos assuntos das criaturas, e Ele os retribuirá pelas suas obras.",
    "backSentences": [
-    "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds."
+    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – that is: to Him is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds."
    ],
-   "backTranslation": "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds.",
+   "backTranslation": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – that is: to Him is, in the Hereafter, the return of the affairs of the creatures, and He will recompense them for their deeds.",
    "glossaryTerms": [
-    "m.akhirah",
-    "m.allah"
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "57:5",
+     "ar": "له ملك السموات والأرض، وإلى الله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -50325,15 +50468,21 @@
    "id": "quran:59:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في قَدَره وتدبيره وصنعه وتشريعه، يضع الأمور في مواضعها.",
    "sentences": [
-    "Tudo o que há nos céus e tudo o que há na terra declara Allah isento de tudo o que não Lhe convém, e Ele é o Poderoso, que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares."
+    "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares."
    ],
-   "text": "Tudo o que há nos céus e tudo o que há na terra declara Allah isento de tudo o que não Lhe convém, e Ele é o Poderoso, que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares.",
+   "text": "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio no Seu decreto, na Sua gestão, na Sua obra e na Sua legislação, que põe as coisas nos seus devidos lugares.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
+    "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
+   "backTranslation": "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -50633,15 +50782,21 @@
    "id": "quran:59:24",
    "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
    "sentences": [
-    "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo o que há nos céus e na terra, e Ele é o Poderoso, severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação."
+    "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – que é severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação."
    ],
-   "text": "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo o que há nos céus e na terra, e Ele é o Poderoso, severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação.",
+   "text": "Ele é Allah, glorificado e exaltado seja, o Criador que determina a criação, o Iniciador que a produz e a traz à existência conforme a Sua sabedoria, o Formador que dá forma à Sua criação como quer; a Ele, glorificado seja, pertencem os mais belos nomes e os mais elevados atributos; glorifica-O tudo (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – que é severo na retribuição contra os Seus inimigos, o Sábio na administração dos assuntos da Sua criação.",
    "backSentences": [
-    "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything in the heavens and the earth glorifies Him, and He is the Mighty, severe in retribution on His enemies, the Wise in managing the affairs of His creation."
+    "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything glorifies Him (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – who is severe in retribution on His enemies, the Wise in managing the affairs of His creation."
    ],
-   "backTranslation": "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything in the heavens and the earth glorifies Him, and He is the Mighty, severe in retribution on His enemies, the Wise in managing the affairs of His creation.",
+   "backTranslation": "He is Allah, glorified and exalted be He, the Creator who determines creation, the Originator who produces it and brings it into being according to His wisdom, the Fashioner who shapes His creation as He wills; to Him, glorified be He, belong the most beautiful names and the highest attributes; everything glorifies Him (ma fi s-samawati wa-l-ardi wa-huwa l-'azizu) – who is severe in retribution on His enemies, the Wise in managing the affairs of His creation.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -50858,15 +51013,21 @@
    "id": "quran:61:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
-    "Tudo o que há nos céus e tudo o que há na terra declara Allah isento de tudo o que não Lhe convém, e Ele é o Poderoso, que não é vencido, o Sábio nas Suas palavras e ações."
+    "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio nas Suas palavras e ações."
    ],
-   "text": "Tudo o que há nos céus e tudo o que há na terra declara Allah isento de tudo o que não Lhe convém, e Ele é o Poderoso, que não é vencido, o Sábio nas Suas palavras e ações.",
+   "text": "Allah é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – que não é vencido, o Sábio nas Suas palavras e ações.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His words and deeds."
+    "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His words and deeds."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His words and deeds.",
+   "backTranslation": "Allah is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi wa-huwa l-'azizu) – who is not overcome, the Wise in His words and deeds.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "61:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -51083,15 +51244,21 @@
    "id": "quran:62:1",
    "ar": "ينزِّه الله تعالى عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو وحده المالك لكل شيء، المتصرف فيه بلا منازع، المنزَّه عن كل نقص، العزيز الذي لا يغالَب، الحكيم في تدبيره وصنعه.",
    "sentences": [
-    "Tudo o que há nos céus e tudo o que há na terra declara Allah, o Altíssimo, isento de tudo o que não Lhe convém; e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra."
+    "Allah, o Altíssimo, é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi); e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra."
    ],
-   "text": "Tudo o que há nos céus e tudo o que há na terra declara Allah, o Altíssimo, isento de tudo o que não Lhe convém; e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra.",
+   "text": "Allah, o Altíssimo, é declarado isento de tudo o que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi); e somente Ele é o Dono de todas as coisas, que delas dispõe sem rival, isento de toda imperfeição, o Poderoso, que não é vencido, o Sábio na Sua gestão e na Sua obra.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah the Exalted free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
+    "Allah the Exalted is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah the Exalted free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
+   "backTranslation": "Allah the Exalted is declared free of all that does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "62:1",
+     "ar": "ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -51404,15 +51571,21 @@
    "id": "quran:64:1",
    "ar": "ينزِّه الله عما لا يليق به كل ما في السموات وما في الأرض، له سبحانه التصرف المطلق في كل شيء، وله الثناء الحسن الجميل، وهو على كل شيء قدير.",
    "sentences": [
-    "Tudo o que há nos céus e tudo o que há na terra declara Allah isento do que não Lhe convém; a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas."
+    "Allah é declarado isento do que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi lahu) – isto é: a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas."
    ],
-   "text": "Tudo o que há nos céus e tudo o que há na terra declara Allah isento do que não Lhe convém; a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas.",
+   "text": "Allah é declarado isento do que não Lhe convém por tudo (ma fi s-samawati wa-ma fi l-ardi lahu) – isto é: a Ele, glorificado seja, pertence a disposição absoluta de todas as coisas, e a Ele pertence o louvor bom e belo, e Ele tem poder sobre todas as coisas.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
+    "Allah is declared free of what does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi lahu) – that is: to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
+   "backTranslation": "Allah is declared free of what does not befit Him by everything (ma fi s-samawati wa-ma fi l-ardi lahu) – that is: to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "64:1",
+     "ar": "ما في السموات وما في الأرض، له"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -51462,17 +51635,23 @@
    "id": "quran:64:4",
    "ar": "يعلم سبحانه وتعالى كل ما في السموات والأرض، ويعلم ما تخفونه -أيها الناس- فيما بينكم وما تظهرونه. والله عليم بما تضمره الصدور وما تخفيه النفوس.",
    "sentences": [
-    "Ele, glorificado e exaltado seja, sabe tudo o que há nos céus e na terra, e sabe o que ocultais, ó gente, entre vós e o que manifestais.",
+    "Ele, glorificado e exaltado seja, sabe tudo (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – Ele sabe o que ocultais, ó gente, entre vós e o que manifestais.",
     "E Allah conhece o que os peitos encerram e o que as almas escondem."
    ],
-   "text": "Ele, glorificado e exaltado seja, sabe tudo o que há nos céus e na terra, e sabe o que ocultais, ó gente, entre vós e o que manifestais. E Allah conhece o que os peitos encerram e o que as almas escondem.",
+   "text": "Ele, glorificado e exaltado seja, sabe tudo (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – Ele sabe o que ocultais, ó gente, entre vós e o que manifestais. E Allah conhece o que os peitos encerram e o que as almas escondem.",
    "backSentences": [
-    "He, glorified and exalted, knows everything in the heavens and the earth, and knows what you conceal, O people, among yourselves and what you disclose.",
+    "He, glorified and exalted, knows everything (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – He knows what you conceal, O people, among yourselves and what you disclose.",
     "And Allah knows what the breasts hide and what the souls conceal."
    ],
-   "backTranslation": "He, glorified and exalted, knows everything in the heavens and the earth, and knows what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
+   "backTranslation": "He, glorified and exalted, knows everything (ma fi s-samawati wa-l-ardi wa-ya'lamu ma) – He knows what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "64:4",
+     "ar": "ما في السموات والأرض، ويعلم ما"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
