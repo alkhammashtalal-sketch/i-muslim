@@ -68862,24 +68862,38 @@
    "id": "quran:39:9",
    "ar": "أهذا الكافر المتمتع بكفره خير، أم من هو عابد لربه طائع له، يقضي ساعات الليل في القيام والسجود لله، يخاف عذاب الآخرة، ويأمُل رحمة ربه؟ قل -أيها الرسول-: هل يستوي الذين يعلمون ربهم ودينهم الحق والذين لا يعلمون شيئًا من ذلك؟ لا يستوون. إنما يتذكر ويعرف الفرق أصحاب العقول السليمة.",
    "sentences": [
-    "Adakah orang kafir yang bersenang-senang dengan kekufurannya ini lebih baik, atau orang yang beribadah kepada Tuhannya lagi taat kepada-Nya, yang menghabiskan jam-jam malam dalam berdiri dan sujud kepada Allah, takut akan azab akhirat, dan mengharap rahmat Tuhannya?",
-    "Katakanlah, wahai Rasul: Adakah sama orang-orang yang mengetahui Tuhan mereka dan agama mereka yang benar dengan orang-orang yang tidak mengetahui sesuatu pun daripada itu?",
+    "Adakah orang kafir yang bersenang-senang dengan kekufurannya ini lebih baik, atau orang yang beribadah kepada Tuhannya lagi taat kepada-Nya, yang menghabiskan jam-jam malam dalam berdiri dan sujud kepada Allah, takut akan azab akhirat, dan mengharap (rahmata rabbihi)?",
+    "(qul) – wahai Rasul – (hal yastawi lladhina ya'lamuna), iaitu mengetahui Tuhan mereka dan agama mereka yang benar, dan orang-orang yang tidak mengetahui sesuatu pun daripada itu?",
     "Mereka tidak sama.",
     "Hanya orang-orang yang berakal sejahtera yang mengambil peringatan dan mengetahui perbezaan."
    ],
-   "text": "Adakah orang kafir yang bersenang-senang dengan kekufurannya ini lebih baik, atau orang yang beribadah kepada Tuhannya lagi taat kepada-Nya, yang menghabiskan jam-jam malam dalam berdiri dan sujud kepada Allah, takut akan azab akhirat, dan mengharap rahmat Tuhannya? Katakanlah, wahai Rasul: Adakah sama orang-orang yang mengetahui Tuhan mereka dan agama mereka yang benar dengan orang-orang yang tidak mengetahui sesuatu pun daripada itu? Mereka tidak sama. Hanya orang-orang yang berakal sejahtera yang mengambil peringatan dan mengetahui perbezaan.",
+   "text": "Adakah orang kafir yang bersenang-senang dengan kekufurannya ini lebih baik, atau orang yang beribadah kepada Tuhannya lagi taat kepada-Nya, yang menghabiskan jam-jam malam dalam berdiri dan sujud kepada Allah, takut akan azab akhirat, dan mengharap (rahmata rabbihi)? (qul) – wahai Rasul – (hal yastawi lladhina ya'lamuna), iaitu mengetahui Tuhan mereka dan agama mereka yang benar, dan orang-orang yang tidak mengetahui sesuatu pun daripada itu? Mereka tidak sama. Hanya orang-orang yang berakal sejahtera yang mengambil peringatan dan mengetahui perbezaan.",
    "backSentences": [
-    "Is this disbeliever who enjoys his disbelief better, or one who worships his Lord and is obedient to Him, spending the hours of the night in standing and prostration to Allah, fearing the punishment of the Hereafter, and hoping for his Lord's mercy?",
-    "Say, O Messenger: are those who know their Lord and their true religion equal to those who do not know anything of that?",
+    "Is this disbeliever who enjoys his disbelief better, or one who worships his Lord and is obedient to Him, spending the hours of the night in standing and prostration to Allah, fearing the punishment of the Hereafter, and hoping for (rahmata rabbihi)?",
+    "(qul) – O Messenger – (hal yastawi lladhina ya'lamuna), that is, knowing their Lord and their true religion, and those who do not know anything of that?",
     "They are not equal.",
     "Only those of sound minds take heed and know the difference."
    ],
-   "backTranslation": "Is this disbeliever who enjoys his disbelief better, or one who worships his Lord and is obedient to Him, spending the hours of the night in standing and prostration to Allah, fearing the punishment of the Hereafter, and hoping for his Lord's mercy? Say, O Messenger: are those who know their Lord and their true religion equal to those who do not know anything of that? They are not equal. Only those of sound minds take heed and know the difference.",
+   "backTranslation": "Is this disbeliever who enjoys his disbelief better, or one who worships his Lord and is obedient to Him, spending the hours of the night in standing and prostration to Allah, fearing the punishment of the Hereafter, and hoping for (rahmata rabbihi)? (qul) – O Messenger – (hal yastawi lladhina ya'lamuna), that is, knowing their Lord and their true religion, and those who do not know anything of that? They are not equal. Only those of sound minds take heed and know the difference.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:9",
+     "ar": "رحمة ربه"
+    },
+    {
+     "ref": "39:9",
+     "ar": "قل"
+    },
+    {
+     "ref": "39:9",
+     "ar": "هل يستوي الذين يعلمون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -69195,18 +69209,28 @@
    "id": "quran:39:21",
    "ar": "ألم تر -أيها الرسول- أن الله أنزل من السحاب مطرًا فأدخله في الأرض، وجعله عيونًا نابعة ومياهًا جارية، ثم يُخْرج بهذا الماء زرعًا مختلفًا ألوانه وأنواعه، ثم ييبس بعد خضرته ونضارته، فتراه مصفرًا لونه، ثم يجعله حطامًا متكسِّرًا متفتتًا؟ إن في فِعْل الله ذلك لَذكرى وموعظة لأصحاب العقول السليمة.",
    "sentences": [
-    "Tidakkah engkau melihat, wahai Rasul, bahawa Allah menurunkan dari awan hujan lalu memasukkannya ke dalam bumi, dan menjadikannya mata air yang memancar dan air yang mengalir, kemudian Dia mengeluarkan dengan air ini tanaman yang berbeza-beza warna dan jenisnya, kemudian ia kering selepas kehijauan dan kesegarannya, lalu engkau melihatnya berwarna kuning, kemudian Dia menjadikannya serpihan yang pecah-pecah dan hancur?",
+    "(alam tara) – wahai Rasul – (anna llaha anzala mina) awan, iaitu hujan, lalu memasukkannya ke dalam bumi, dan menjadikannya mata air yang memancar dan air yang mengalir, kemudian Dia mengeluarkan dengan air ini tanaman yang berbeza-beza warna dan jenisnya, kemudian ia kering selepas kehijauan dan kesegarannya, lalu engkau melihatnya berwarna kuning, kemudian Dia menjadikannya serpihan yang pecah-pecah dan hancur?",
     "Sesungguhnya pada perbuatan Allah itu benar-benar terdapat peringatan dan nasihat bagi orang-orang yang berakal sejahtera."
    ],
-   "text": "Tidakkah engkau melihat, wahai Rasul, bahawa Allah menurunkan dari awan hujan lalu memasukkannya ke dalam bumi, dan menjadikannya mata air yang memancar dan air yang mengalir, kemudian Dia mengeluarkan dengan air ini tanaman yang berbeza-beza warna dan jenisnya, kemudian ia kering selepas kehijauan dan kesegarannya, lalu engkau melihatnya berwarna kuning, kemudian Dia menjadikannya serpihan yang pecah-pecah dan hancur? Sesungguhnya pada perbuatan Allah itu benar-benar terdapat peringatan dan nasihat bagi orang-orang yang berakal sejahtera.",
+   "text": "(alam tara) – wahai Rasul – (anna llaha anzala mina) awan, iaitu hujan, lalu memasukkannya ke dalam bumi, dan menjadikannya mata air yang memancar dan air yang mengalir, kemudian Dia mengeluarkan dengan air ini tanaman yang berbeza-beza warna dan jenisnya, kemudian ia kering selepas kehijauan dan kesegarannya, lalu engkau melihatnya berwarna kuning, kemudian Dia menjadikannya serpihan yang pecah-pecah dan hancur? Sesungguhnya pada perbuatan Allah itu benar-benar terdapat peringatan dan nasihat bagi orang-orang yang berakal sejahtera.",
    "backSentences": [
-    "Do you not see, O Messenger, that Allah sends down from the cloud rain and makes it enter the earth, and makes it gushing springs and flowing waters, then brings out with this water crops of differing colours and kinds, then it dries after its greenness and freshness, so you see it yellowed in colour, then He makes it broken, crumbled debris?",
+    "(alam tara) – O Messenger – (anna llaha anzala mina) the cloud, that is, rain, and makes it enter the earth, and makes it gushing springs and flowing waters, then brings out with this water crops of differing colours and kinds, then it dries after its greenness and freshness, so you see it yellowed in colour, then He makes it broken, crumbled debris?",
     "Indeed in Allah's doing that there is a reminder and admonition for those of sound minds."
    ],
-   "backTranslation": "Do you not see, O Messenger, that Allah sends down from the cloud rain and makes it enter the earth, and makes it gushing springs and flowing waters, then brings out with this water crops of differing colours and kinds, then it dries after its greenness and freshness, so you see it yellowed in colour, then He makes it broken, crumbled debris? Indeed in Allah's doing that there is a reminder and admonition for those of sound minds.",
+   "backTranslation": "(alam tara) – O Messenger – (anna llaha anzala mina) the cloud, that is, rain, and makes it enter the earth, and makes it gushing springs and flowing waters, then brings out with this water crops of differing colours and kinds, then it dries after its greenness and freshness, so you see it yellowed in colour, then He makes it broken, crumbled debris? Indeed in Allah's doing that there is a reminder and admonition for those of sound minds.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:21",
+     "ar": "ألم تر"
+    },
+    {
+     "ref": "39:21",
+     "ar": "أن الله أنزل من"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -69443,17 +69467,27 @@
    "id": "quran:39:30",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "Sesungguhnya engkau, wahai Rasul, akan mati dan sesungguhnya mereka akan mati, kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
+    "(innaka) – wahai Rasul – (mayyitun wa-innahum mayyitun), kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
    ],
-   "text": "Sesungguhnya engkau, wahai Rasul, akan mati dan sesungguhnya mereka akan mati, kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
+   "text": "(innaka) – wahai Rasul – (mayyitun wa-innahum mayyitun), kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
    "backSentences": [
-    "Indeed you, O Messenger, will die and indeed they will die, then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
    ],
-   "backTranslation": "Indeed you, O Messenger, will die and indeed they will die, then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:30",
+     "ar": "إنك"
+    },
+    {
+     "ref": "39:30",
+     "ar": "ميت وإنهم ميتون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -69464,17 +69498,27 @@
    "id": "quran:39:31",
    "ar": "إنك -أيها الرسول- ميت وإنهم ميتون، ثم إنكم جميعًا- أيها الناس- يوم القيامة عند ربكم تتنازعون، فيحكم بينكم بالعدل والإنصاف.",
    "sentences": [
-    "Sesungguhnya engkau, wahai Rasul, akan mati dan sesungguhnya mereka akan mati, kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
+    "(innaka) – wahai Rasul – (mayyitun wa-innahum mayyitun), kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan."
    ],
-   "text": "Sesungguhnya engkau, wahai Rasul, akan mati dan sesungguhnya mereka akan mati, kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
+   "text": "(innaka) – wahai Rasul – (mayyitun wa-innahum mayyitun), kemudian sesungguhnya kamu semua, wahai manusia, pada Hari Kiamat di sisi Tuhan kamu akan berbantah, maka Dia memutuskan antara kamu dengan keadilan dan kesaksamaan.",
    "backSentences": [
-    "Indeed you, O Messenger, will die and indeed they will die, then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
+    "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness."
    ],
-   "backTranslation": "Indeed you, O Messenger, will die and indeed they will die, then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
+   "backTranslation": "(innaka) – O Messenger – (mayyitun wa-innahum mayyitun), then indeed all of you, O people, on the Day of Resurrection will dispute before your Lord, and He will judge between you with justice and fairness.",
    "glossaryTerms": [
     "m.qiyamah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:30",
+     "ar": "إنك"
+    },
+    {
+     "ref": "39:30",
+     "ar": "ميت وإنهم ميتون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -75573,15 +75617,25 @@
    "id": "quran:43:23",
    "ar": "وكذلك ما أرسلنا من قبلك -أيها الرسول- في قرية مِن نذير ينذرهم عقابنا على كفرهم بنا، فأنذروهم وحذَّروهم سخَطنا وحلول عقوبتنا، إلا قال الذين أبطرتهم النعمة من الرؤساء والكبراء: إنَّا وجدنا آباءنا على ملة ودين، وإنا على منهاجهم وطريقتهم مقتدون.",
    "sentences": [
-    "Dan demikianlah Kami tidak mengutus sebelummu, wahai Rasul, di sesebuah negeri seorang pemberi peringatan yang memberi peringatan kepada mereka tentang hukuman Kami atas kekufuran mereka terhadap Kami, lalu mereka memberi peringatan dan amaran kepada mereka tentang kemurkaan Kami dan turunnya hukuman Kami, melainkan berkatalah orang-orang yang dimabukkan oleh nikmat daripada kalangan pemimpin dan orang besar: Sesungguhnya kami mendapati nenek moyang kami berada di atas satu agama dan mazhab, dan kami mencontohi jalan dan cara mereka."
+    "(wa-kadhalika ma arsalna min qablika) – wahai Rasul – (fi qaryatin min nadhirin), iaitu tiada seorang pemberi peringatan yang memberi peringatan kepada mereka tentang hukuman Kami atas kekufuran mereka terhadap Kami, lalu mereka memberi peringatan dan amaran kepada mereka tentang kemurkaan Kami dan turunnya hukuman Kami, melainkan berkatalah orang-orang yang dimabukkan oleh nikmat daripada kalangan pemimpin dan orang besar: Sesungguhnya kami mendapati nenek moyang kami berada di atas satu agama dan mazhab, dan kami mencontohi jalan dan cara mereka."
    ],
-   "text": "Dan demikianlah Kami tidak mengutus sebelummu, wahai Rasul, di sesebuah negeri seorang pemberi peringatan yang memberi peringatan kepada mereka tentang hukuman Kami atas kekufuran mereka terhadap Kami, lalu mereka memberi peringatan dan amaran kepada mereka tentang kemurkaan Kami dan turunnya hukuman Kami, melainkan berkatalah orang-orang yang dimabukkan oleh nikmat daripada kalangan pemimpin dan orang besar: Sesungguhnya kami mendapati nenek moyang kami berada di atas satu agama dan mazhab, dan kami mencontohi jalan dan cara mereka.",
+   "text": "(wa-kadhalika ma arsalna min qablika) – wahai Rasul – (fi qaryatin min nadhirin), iaitu tiada seorang pemberi peringatan yang memberi peringatan kepada mereka tentang hukuman Kami atas kekufuran mereka terhadap Kami, lalu mereka memberi peringatan dan amaran kepada mereka tentang kemurkaan Kami dan turunnya hukuman Kami, melainkan berkatalah orang-orang yang dimabukkan oleh nikmat daripada kalangan pemimpin dan orang besar: Sesungguhnya kami mendapati nenek moyang kami berada di atas satu agama dan mazhab, dan kami mencontohi jalan dan cara mereka.",
    "backSentences": [
-    "And likewise We did not send before you, O Messenger, to any town a warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our wrath and the descent of Our punishment, but those whom blessing had made arrogant, of the chiefs and the great ones, said: indeed we found our forefathers on a religion and a creed, and we imitate their way and manner."
+    "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin), that is, no warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our wrath and the descent of Our punishment, but those whom blessing had made arrogant, of the chiefs and the great ones, said: indeed we found our forefathers on a religion and a creed, and we imitate their way and manner."
    ],
-   "backTranslation": "And likewise We did not send before you, O Messenger, to any town a warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our wrath and the descent of Our punishment, but those whom blessing had made arrogant, of the chiefs and the great ones, said: indeed we found our forefathers on a religion and a creed, and we imitate their way and manner.",
+   "backTranslation": "(wa-kadhalika ma arsalna min qablika) – O Messenger – (fi qaryatin min nadhirin), that is, no warner who warned them of Our punishment for their disbelief in Us, and they warned them and cautioned them of Our wrath and the descent of Our punishment, but those whom blessing had made arrogant, of the chiefs and the great ones, said: indeed we found our forefathers on a religion and a creed, and we imitate their way and manner.",
    "glossaryTerms": [
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:23",
+     "ar": "وكذلك ما أرسلنا من قبلك"
+    },
+    {
+     "ref": "43:23",
+     "ar": "في قرية مِن نذير"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -77701,16 +77755,30 @@
    "id": "quran:44:23",
    "ar": "فأَسْر- يا موسى- بعبادي- الذين صَدَّقوك، وآمنوا بك، واتبعوك، دون الذين كذبوك منهم- ليلا إنكم متبعون من فرعون وجنوده فتنجون، ويغرق فرعون وجنوده.",
    "sentences": [
-    "Maka berjalanlah pada waktu malam, wahai Musa, dengan hamba-hamba-Ku yang membenarkan engkau, beriman kepadamu dan mengikutimu, bukan mereka yang mendustakanmu daripada mereka, sesungguhnya kamu akan dikejar oleh Firaun dan tenteranya lalu kamu terselamat, dan Firaun serta tenteranya akan tenggelam."
+    "(fa-asri) – wahai Musa – (bi-'ibadi) – iaitu mereka yang membenarkan engkau, beriman kepadamu dan mengikutimu, bukan mereka yang mendustakanmu daripada mereka – (laylan innakum muttaba'una), iaitu dikejar oleh Firaun dan tenteranya, lalu kamu terselamat, dan Firaun serta tenteranya akan tenggelam."
    ],
-   "text": "Maka berjalanlah pada waktu malam, wahai Musa, dengan hamba-hamba-Ku yang membenarkan engkau, beriman kepadamu dan mengikutimu, bukan mereka yang mendustakanmu daripada mereka, sesungguhnya kamu akan dikejar oleh Firaun dan tenteranya lalu kamu terselamat, dan Firaun serta tenteranya akan tenggelam.",
+   "text": "(fa-asri) – wahai Musa – (bi-'ibadi) – iaitu mereka yang membenarkan engkau, beriman kepadamu dan mengikutimu, bukan mereka yang mendustakanmu daripada mereka – (laylan innakum muttaba'una), iaitu dikejar oleh Firaun dan tenteranya, lalu kamu terselamat, dan Firaun serta tenteranya akan tenggelam.",
    "backSentences": [
-    "So travel by night, O Musa, with My servants who affirmed you, believed in you and followed you, not those among them who denied you; indeed you will be pursued by Pharaoh and his soldiers, so you will be saved, and Pharaoh and his soldiers will be drowned."
+    "(fa-asri) – O Musa – (bi-'ibadi) – that is, those who affirmed you, believed in you and followed you, not those of them who denied you – (laylan innakum muttaba'una), that is, pursued by Pharaoh and his soldiers, so you will be saved, and Pharaoh and his soldiers will be drowned."
    ],
-   "backTranslation": "So travel by night, O Musa, with My servants who affirmed you, believed in you and followed you, not those among them who denied you; indeed you will be pursued by Pharaoh and his soldiers, so you will be saved, and Pharaoh and his soldiers will be drowned.",
+   "backTranslation": "(fa-asri) – O Musa – (bi-'ibadi) – that is, those who affirmed you, believed in you and followed you, not those of them who denied you – (laylan innakum muttaba'una), that is, pursued by Pharaoh and his soldiers, so you will be saved, and Pharaoh and his soldiers will be drowned.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "44:23",
+     "ar": "فأَسْر"
+    },
+    {
+     "ref": "44:23",
+     "ar": "بعبادي"
+    },
+    {
+     "ref": "44:23",
+     "ar": "ليلا إنكم متبعون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -78590,27 +78658,31 @@
    "id": "quran:45:6",
    "ar": "هذه الآيات والحجج نتلوها عليك -أيها الرسول- بالحق، فبأي حديث بعد الله وآياته وأدلته على أنه الإله الحق وحده لا شريك له يؤمنون ويصدقون ويعملون؟",
    "sentences": [
-    "Tanda-tanda dan hujah-hujah ini Kami bacakan kepadamu, wahai Rasul, (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) dan dalil-dalil-Nya bahawa Dialah Tuhan yang benar sahaja yang tiada sekutu bagi-Nya, mereka akan beriman, membenarkan dan beramal?"
+    "Tanda-tanda dan hujah-hujah ini (natluha 'alayka) – wahai Rasul – (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) dan dalil-dalil-Nya bahawa Dialah Tuhan yang benar sahaja yang tiada sekutu bagi-Nya, mereka akan beriman, membenarkan dan beramal?"
    ],
-   "text": "Tanda-tanda dan hujah-hujah ini Kami bacakan kepadamu, wahai Rasul, (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) dan dalil-dalil-Nya bahawa Dialah Tuhan yang benar sahaja yang tiada sekutu bagi-Nya, mereka akan beriman, membenarkan dan beramal?",
+   "text": "Tanda-tanda dan hujah-hujah ini (natluha 'alayka) – wahai Rasul – (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) dan dalil-dalil-Nya bahawa Dialah Tuhan yang benar sahaja yang tiada sekutu bagi-Nya, mereka akan beriman, membenarkan dan beramal?",
    "backSentences": [
-    "These signs and arguments We recite to you, O Messenger, (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) and His proofs that He is the one true God, with no partner, will they believe, affirm and act?"
+    "These signs and arguments (natluha 'alayka) – O Messenger – (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) and His proofs that He is the one true God, with no partner, will they believe, affirm and act?"
    ],
-   "backTranslation": "These signs and arguments We recite to you, O Messenger, (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) and His proofs that He is the one true God, with no partner, will they believe, affirm and act?",
+   "backTranslation": "These signs and arguments (natluha 'alayka) – O Messenger – (bilhaqqi fabi'ayyi hadithin ba'da Allahi wa'ayatihi) and His proofs that He is the one true God, with no partner, will they believe, affirm and act?",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "45:6",
      "ar": "بالحق، فبأي حديث بعد الله وآياته"
+    },
+    {
+     "ref": "45:6",
+     "ar": "نتلوها عليك"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:45:7",
@@ -79766,24 +79838,23 @@
    "id": "quran:46:20",
    "ar": "ويوم يعرض الذين كفروا على النار للعذاب، فيقال لهم توبيخًا: لقد أذهبتم طيباتكم في حياتكم الدنيا واستمتعتم بها، فاليوم - أيها الكفار- تُجْزَون عذاب الخزي والهوان في النار؛ بما كنتم تتكبرون في الأرض بغير الحق، وبما كنتم تخرجون عن طاعة الله.",
    "sentences": [
-    "(wayawma yu'radu lladhina kafaru 'ala n-nari) untuk diazab, dikatakan kepada mereka sebagai celaan: Sesungguhnya (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma), wahai orang-orang kafir, kamu dibalas dengan azab kehinaan dan kerendahan di dalam neraka;",
+    "(wayawma yu'radu lladhina kafaru 'ala n-nari) untuk diazab, dikatakan kepada mereka sebagai celaan: Sesungguhnya (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma) – wahai orang-orang kafir – (tujzawna 'adhaba) kehinaan dan kerendahan di dalam neraka;",
     "kerana kamu dahulu menyombongkan diri (fi l-'ardi bighayri l-haqqi wabima kuntum) keluar daripada ketaatan kepada Allah."
    ],
-   "text": "(wayawma yu'radu lladhina kafaru 'ala n-nari) untuk diazab, dikatakan kepada mereka sebagai celaan: Sesungguhnya (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma), wahai orang-orang kafir, kamu dibalas dengan azab kehinaan dan kerendahan di dalam neraka; kerana kamu dahulu menyombongkan diri (fi l-'ardi bighayri l-haqqi wabima kuntum) keluar daripada ketaatan kepada Allah.",
+   "text": "(wayawma yu'radu lladhina kafaru 'ala n-nari) untuk diazab, dikatakan kepada mereka sebagai celaan: Sesungguhnya (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma) – wahai orang-orang kafir – (tujzawna 'adhaba) kehinaan dan kerendahan di dalam neraka; kerana kamu dahulu menyombongkan diri (fi l-'ardi bighayri l-haqqi wabima kuntum) keluar daripada ketaatan kepada Allah.",
    "backSentences": [
-    "(wayawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: Indeed (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma), O disbelievers, you are recompensed with the punishment of disgrace and humiliation in the Fire;",
+    "(wayawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: Indeed (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma) – O disbelievers – (tujzawna 'adhaba) disgrace and humiliation in the Fire;",
     "because you used to be arrogant (fi l-'ardi bighayri l-haqqi wabima kuntum) depart from obedience to Allah."
    ],
-   "backTranslation": "(wayawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: Indeed (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma), O disbelievers, you are recompensed with the punishment of disgrace and humiliation in the Fire; because you used to be arrogant (fi l-'ardi bighayri l-haqqi wabima kuntum) depart from obedience to Allah.",
+   "backTranslation": "(wayawma yu'radu lladhina kafaru 'ala n-nari) for punishment, it is said to them in rebuke: Indeed (adhhabtum tayyibatikum fi hayatikumu d-dunya wastamta'tum biha falyawma) – O disbelievers – (tujzawna 'adhaba) disgrace and humiliation in the Fire; because you used to be arrogant (fi l-'ardi bighayri l-haqqi wabima kuntum) depart from obedience to Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.nar"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.dunya": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "46:20",
@@ -79796,11 +79867,16 @@
     {
      "ref": "46:20",
      "ar": "في الأرض بغير الحق، وبما كنتم"
+    },
+    {
+     "ref": "46:20",
+     "ar": "تُجْزَون عذاب"
     }
    ],
-   "termExceptions": {
-    "m.dunya": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:46:21",
@@ -81045,19 +81121,29 @@
    "id": "quran:48:1",
    "ar": "إنا فتحنا لك -أيها الرسول- فتحًا مبينًا، يظهر الله فيه دينك، وينصرك على عدوك، وهو هدنة \"الحديبية\" التي أمن الناس بسببها بعضهم بعضًا، فاتسعت دائرة الدعوة لدين الله، وتمكن من يريد الوقوف على حقيقة الإسلام مِن معرفته، فدخل الناس تلك المدة في دين الله أفواجًا؛ ولذلك سمَّاه الله فتحًا مبينًا، أي ظاهرًا جليًّا.",
    "sentences": [
-    "Sesungguhnya Kami telah memberikan kepadamu, wahai Rasul, kemenangan yang nyata, yang padanya Allah memenangkan agamamu dan menolongmu menghadapi musuhmu; dan ia ialah gencatan senjata \"al-Hudaibiyah\" yang dengan sebabnya manusia merasa aman antara satu sama lain, lalu meluaslah lingkungan dakwah kepada agama Allah, dan sesiapa yang ingin mengetahui hakikat Islam dapat mengenalinya, maka manusia masuk ke dalam agama Allah berbondong-bondong dalam tempoh itu;",
+    "(inna fatahna laka) – wahai Rasul – (fathan mubinan), iaitu kemenangan yang padanya Allah memenangkan agamamu dan menolongmu menghadapi musuhmu; dan ia ialah gencatan senjata \"al-Hudaibiyah\" yang dengan sebabnya manusia merasa aman antara satu sama lain, lalu meluaslah lingkungan dakwah kepada agama Allah, dan sesiapa yang ingin mengetahui hakikat Islam dapat mengenalinya, maka manusia masuk ke dalam agama Allah berbondong-bondong dalam tempoh itu;",
     "dan kerana itulah Allah menamakannya kemenangan yang nyata, iaitu jelas dan terang."
    ],
-   "text": "Sesungguhnya Kami telah memberikan kepadamu, wahai Rasul, kemenangan yang nyata, yang padanya Allah memenangkan agamamu dan menolongmu menghadapi musuhmu; dan ia ialah gencatan senjata \"al-Hudaibiyah\" yang dengan sebabnya manusia merasa aman antara satu sama lain, lalu meluaslah lingkungan dakwah kepada agama Allah, dan sesiapa yang ingin mengetahui hakikat Islam dapat mengenalinya, maka manusia masuk ke dalam agama Allah berbondong-bondong dalam tempoh itu; dan kerana itulah Allah menamakannya kemenangan yang nyata, iaitu jelas dan terang.",
+   "text": "(inna fatahna laka) – wahai Rasul – (fathan mubinan), iaitu kemenangan yang padanya Allah memenangkan agamamu dan menolongmu menghadapi musuhmu; dan ia ialah gencatan senjata \"al-Hudaibiyah\" yang dengan sebabnya manusia merasa aman antara satu sama lain, lalu meluaslah lingkungan dakwah kepada agama Allah, dan sesiapa yang ingin mengetahui hakikat Islam dapat mengenalinya, maka manusia masuk ke dalam agama Allah berbondong-bondong dalam tempoh itu; dan kerana itulah Allah menamakannya kemenangan yang nyata, iaitu jelas dan terang.",
    "backSentences": [
-    "We have granted you, O Messenger, a clear victory, in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period;",
+    "(inna fatahna laka) – O Messenger – (fathan mubinan), that is, a victory in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period;",
     "and for that reason Allah called it a clear victory, that is, manifest and evident."
    ],
-   "backTranslation": "We have granted you, O Messenger, a clear victory, in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period; and for that reason Allah called it a clear victory, that is, manifest and evident.",
+   "backTranslation": "(inna fatahna laka) – O Messenger – (fathan mubinan), that is, a victory in which Allah makes your religion prevail and supports you against your enemy; and it is the truce of al-Hudaybiyah, through which people became safe from one another, so the circle of the call to the religion of Allah widened, and whoever wanted to learn the reality of Islam was able to know it, so people entered the religion of Allah in crowds during that period; and for that reason Allah called it a clear victory, that is, manifest and evident.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "48:1",
+     "ar": "إنا فتحنا لك"
+    },
+    {
+     "ref": "48:1",
+     "ar": "فتحًا مبينًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
