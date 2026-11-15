@@ -2330,6 +2330,704 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:1",
+   "ar": "سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "Telah dibincangkan tentang huruf-huruf muqatta'ah pada awal surah al-Baqarah."
+   ],
+   "text": "Telah dibincangkan tentang huruf-huruf muqatta'ah pada awal surah al-Baqarah.",
+   "backSentences": [
+    "The discussion of the disjointed letters has preceded at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "The discussion of the disjointed letters has preceded at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:2",
+   "ar": "هذا القرآن كتاب عظيم أنزله الله عليك -أيها الرسول- فلا يكن في صدرك شك منه في أنه أنزل من عند الله، ولا تتحرج في إبلاغه والإنذار به، أنزلناه إليك؛ لتخوف به الكافرين وتذكر المؤمنين.",
+   "sentences": [
+    "Al-Quran ini ialah kitab yang agung yang diturunkan Allah kepada engkau – wahai Rasul – maka janganlah ada dalam dada engkau sebarang keraguan tentangnya bahawa ia diturunkan daripada sisi Allah, dan janganlah engkau berasa berat dalam menyampaikannya dan memberi amaran dengannya, Kami menurunkannya kepada engkau;",
+    "supaya engkau menakutkan orang-orang kafir dengannya dan mengingatkan orang-orang beriman."
+   ],
+   "text": "Al-Quran ini ialah kitab yang agung yang diturunkan Allah kepada engkau – wahai Rasul – maka janganlah ada dalam dada engkau sebarang keraguan tentangnya bahawa ia diturunkan daripada sisi Allah, dan janganlah engkau berasa berat dalam menyampaikannya dan memberi amaran dengannya, Kami menurunkannya kepada engkau; supaya engkau menakutkan orang-orang kafir dengannya dan mengingatkan orang-orang beriman.",
+   "backSentences": [
+    "This Quran is a great book that Allah sent down to you – O Messenger – so let there be no doubt in your chest about it that it was sent down from Allah, and do not feel constrained in conveying it and warning with it, We sent it down to you;",
+    "so that you warn the disbelievers with it and remind the believers."
+   ],
+   "backTranslation": "This Quran is a great book that Allah sent down to you – O Messenger – so let there be no doubt in your chest about it that it was sent down from Allah, and do not feel constrained in conveying it and warning with it, We sent it down to you; so that you warn the disbelievers with it and remind the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:3",
+   "ar": "اتبعوا -أيها الناس- ما أُنزل إليكم من ربكم من الكتاب والسنة بامتثال الأوامر واجتناب النواهي، ولا تتبعوا من دون الله أولياء كالشياطين والأحبار والرهبان. إنكم قليلا ما تتعظون، وتعتبرون، فترجعون إلى الحق.",
+   "sentences": [
+    "(ittabi'u) – wahai manusia – (ma unzila ilaykum min rabbikum) – ikutilah ia – iaitu al-Kitab dan sunnah, dengan melaksanakan perintah dan menjauhi larangan, dan janganlah kamu mengikut selain Allah sebagai pelindung seperti syaitan-syaitan, pendeta-pendeta dan rahib-rahib.",
+    "Sesungguhnya sedikit sahaja kamu mengambil nasihat dan iktibar, lalu kembali kepada kebenaran."
+   ],
+   "text": "(ittabi'u) – wahai manusia – (ma unzila ilaykum min rabbikum) – ikutilah ia – iaitu al-Kitab dan sunnah, dengan melaksanakan perintah dan menjauhi larangan, dan janganlah kamu mengikut selain Allah sebagai pelindung seperti syaitan-syaitan, pendeta-pendeta dan rahib-rahib. Sesungguhnya sedikit sahaja kamu mengambil nasihat dan iktibar, lalu kembali kepada kebenaran.",
+   "backSentences": [
+    "(ittabi'u) – O people – (ma unzila ilaykum min rabbikum) – follow it – that is, the Book and the Sunnah, by carrying out the commands and avoiding the prohibitions, and do not follow protectors other than Allah such as the devils, the rabbis and the monks.",
+    "Indeed little do you take admonition and heed, and so return to the truth."
+   ],
+   "backTranslation": "(ittabi'u) – O people – (ma unzila ilaykum min rabbikum) – follow it – that is, the Book and the Sunnah, by carrying out the commands and avoiding the prohibitions, and do not follow protectors other than Allah such as the devils, the rabbis and the monks. Indeed little do you take admonition and heed, and so return to the truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:3",
+     "ar": "اتبعوا"
+    },
+    {
+     "ref": "7:3",
+     "ar": "ما أُنزل إليكم من ربكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:4",
+   "ar": "وكثير من القرى أهلكنا أهلها بسبب مخالفة رسلنا وتكذيبهم، فأعقبهم ذلك خزي الدنيا موصولا بذلِّ الآخرة، فجاءهم عذابنا مرة وهم نائمون ليلا ومرة وهم نائمون نهارًا. وخَصَّ الله هذين الوقتين؛ لأنهما وقتان للسكون والاستراحة، فمجيء العذاب فيهما أفظع وأشد.",
+   "sentences": [
+    "Dan banyak negeri yang Kami binasakan penduduknya disebabkan penentangan mereka terhadap rasul-rasul Kami dan pendustaan mereka, lalu itu diikuti dengan kehinaan dunia yang bersambung dengan kehinaan akhirat, maka datanglah kepada mereka azab Kami sekali ketika mereka sedang tidur pada waktu malam dan sekali ketika mereka sedang tidur pada waktu siang.",
+    "Dan Allah mengkhususkan kedua-dua waktu ini;",
+    "kerana kedua-duanya waktu ketenangan dan berehat, maka datangnya azab pada kedua-duanya lebih dahsyat dan lebih berat."
+   ],
+   "text": "Dan banyak negeri yang Kami binasakan penduduknya disebabkan penentangan mereka terhadap rasul-rasul Kami dan pendustaan mereka, lalu itu diikuti dengan kehinaan dunia yang bersambung dengan kehinaan akhirat, maka datanglah kepada mereka azab Kami sekali ketika mereka sedang tidur pada waktu malam dan sekali ketika mereka sedang tidur pada waktu siang. Dan Allah mengkhususkan kedua-dua waktu ini; kerana kedua-duanya waktu ketenangan dan berehat, maka datangnya azab pada kedua-duanya lebih dahsyat dan lebih berat.",
+   "backSentences": [
+    "And many a town whose people We destroyed because of their opposition to Our messengers and their denial, so that was followed by disgrace in this world joined to humiliation in the hereafter, so Our punishment came to them once while they were asleep at night and once while they were asleep by day.",
+    "And Allah singled out these two times;",
+    "because they are two times of stillness and rest, so the coming of punishment in them is more dreadful and severe."
+   ],
+   "backTranslation": "And many a town whose people We destroyed because of their opposition to Our messengers and their denial, so that was followed by disgrace in this world joined to humiliation in the hereafter, so Our punishment came to them once while they were asleep at night and once while they were asleep by day. And Allah singled out these two times; because they are two times of stillness and rest, so the coming of punishment in them is more dreadful and severe.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:5",
+   "ar": "فما كان قولهم عند مجيء العذاب إلا الإقرار بالذنوب والإساءة، وأنهم حقيقون بالعذاب الذي نزل بهم.",
+   "sentences": [
+    "Maka tiadalah ucapan mereka ketika datangnya azab melainkan pengakuan terhadap dosa-dosa dan kejahatan, dan bahawa mereka layak menerima azab yang menimpa mereka."
+   ],
+   "text": "Maka tiadalah ucapan mereka ketika datangnya azab melainkan pengakuan terhadap dosa-dosa dan kejahatan, dan bahawa mereka layak menerima azab yang menimpa mereka.",
+   "backSentences": [
+    "So their saying at the coming of the punishment was nothing but acknowledgement of sins and wrongdoing, and that they deserved the punishment that befell them."
+   ],
+   "backTranslation": "So their saying at the coming of the punishment was nothing but acknowledgement of sins and wrongdoing, and that they deserved the punishment that befell them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:6",
+   "ar": "فلنسألن الأمم الذي أرسل إليهم المرسلون: ماذا أجبتم رسلنا إليكم؟ ولنسْألَنَّ المرسلين عن تبليغهم لرسالات ربهم، وعمَّا أجابتهم به أممهم.",
+   "sentences": [
+    "Maka Kami pasti akan bertanya kepada umat-umat yang kepada mereka diutuskan rasul-rasul: Apakah jawapan kamu kepada rasul-rasul Kami yang diutus kepada kamu?",
+    "Dan Kami pasti akan bertanya kepada rasul-rasul tentang penyampaian mereka akan risalah-risalah Tuhan mereka, dan tentang apa yang dijawab oleh umat mereka kepada mereka."
+   ],
+   "text": "Maka Kami pasti akan bertanya kepada umat-umat yang kepada mereka diutuskan rasul-rasul: Apakah jawapan kamu kepada rasul-rasul Kami yang diutus kepada kamu? Dan Kami pasti akan bertanya kepada rasul-rasul tentang penyampaian mereka akan risalah-risalah Tuhan mereka, dan tentang apa yang dijawab oleh umat mereka kepada mereka.",
+   "backSentences": [
+    "So We will surely ask the nations to whom messengers were sent: What did you answer Our messengers sent to you?",
+    "And We will surely ask the messengers about their conveying of the messages of their Lord, and about what their nations answered them."
+   ],
+   "backTranslation": "So We will surely ask the nations to whom messengers were sent: What did you answer Our messengers sent to you? And We will surely ask the messengers about their conveying of the messages of their Lord, and about what their nations answered them.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:7",
+   "ar": "فلَنقُصَّنَّ على الخلق كلهم ما عملوا بعلم منا لأعمالهم في الدنيا فيما أمرناهم به، وما نهيناهم عنه، وما كنا غائبين عنهم في حال من الأحوال.",
+   "sentences": [
+    "Maka Kami pasti akan menceritakan kepada seluruh makhluk apa yang telah mereka lakukan, dengan ilmu daripada Kami tentang amalan mereka di dunia, dalam apa yang Kami perintahkan kepada mereka dan apa yang Kami larang mereka daripadanya, dan Kami tidak pernah ghaib daripada mereka dalam apa jua keadaan."
+   ],
+   "text": "Maka Kami pasti akan menceritakan kepada seluruh makhluk apa yang telah mereka lakukan, dengan ilmu daripada Kami tentang amalan mereka di dunia, dalam apa yang Kami perintahkan kepada mereka dan apa yang Kami larang mereka daripadanya, dan Kami tidak pernah ghaib daripada mereka dalam apa jua keadaan.",
+   "backSentences": [
+    "So We will surely relate to all creation what they did, with knowledge from Us of their deeds in this world, in what We commanded them and what We forbade them, and We were never absent from them in any circumstance."
+   ],
+   "backTranslation": "So We will surely relate to all creation what they did, with knowledge from Us of their deeds in this world, in what We commanded them and what We forbade them, and We were never absent from them in any circumstance.",
+   "glossaryTerms": [
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:8",
+   "ar": "ووزن أعمال الناس يوم القيامة يكون بميزان حقيقي بالعدل والقسط الذي لا ظلم فيه، فمن ثقلت موازين أعماله -لكثرة حسناته- فأولئك هم الفائزون.",
+   "sentences": [
+    "Dan penimbangan amalan manusia pada Hari Kiamat dilakukan dengan neraca yang sebenar, dengan keadilan dan kesaksamaan yang tiada kezaliman padanya, maka sesiapa yang berat timbangan amalannya – kerana banyak kebaikannya – maka mereka itulah orang-orang yang beruntung."
+   ],
+   "text": "Dan penimbangan amalan manusia pada Hari Kiamat dilakukan dengan neraca yang sebenar, dengan keadilan dan kesaksamaan yang tiada kezaliman padanya, maka sesiapa yang berat timbangan amalannya – kerana banyak kebaikannya – maka mereka itulah orang-orang yang beruntung.",
+   "backSentences": [
+    "And the weighing of people's deeds on the Day of Resurrection is with a true scale, with justice and fairness in which there is no injustice, so whoever's scales of deeds are heavy – because of the abundance of his good deeds – those are the successful."
+   ],
+   "backTranslation": "And the weighing of people's deeds on the Day of Resurrection is with a true scale, with justice and fairness in which there is no injustice, so whoever's scales of deeds are heavy – because of the abundance of his good deeds – those are the successful.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:9",
+   "ar": "ومن خَفَّتْ موازين أعماله -لكثرة سيئاته- فأولئك هم الذين أضاعوا حظَّهم من رضوان الله تعالى، بسبب تجاوزهم الحد بجحد آيات الله تعالى وعدم الانقياد لها.",
+   "sentences": [
+    "Dan sesiapa yang ringan timbangan amalannya – kerana banyak kejahatannya – maka mereka itulah orang-orang yang menyia-nyiakan bahagian mereka daripada keredaan Allah Taala, disebabkan melampaui batas mereka dengan mengingkari ayat-ayat Allah Taala dan tidak tunduk kepadanya."
+   ],
+   "text": "Dan sesiapa yang ringan timbangan amalannya – kerana banyak kejahatannya – maka mereka itulah orang-orang yang menyia-nyiakan bahagian mereka daripada keredaan Allah Taala, disebabkan melampaui batas mereka dengan mengingkari ayat-ayat Allah Taala dan tidak tunduk kepadanya.",
+   "backSentences": [
+    "And whoever's scales of deeds are light – because of the abundance of his evil deeds – those are the ones who wasted their share of the pleasure of Allah the Exalted, because of their transgression by denying the ayat of Allah the Exalted and not submitting to them."
+   ],
+   "backTranslation": "And whoever's scales of deeds are light – because of the abundance of his evil deeds – those are the ones who wasted their share of the pleasure of Allah the Exalted, because of their transgression by denying the ayat of Allah the Exalted and not submitting to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:10",
+   "ar": "ولقد مكَّنَّا لكم -أيها الناس- في الأرض، وجعلناها قرارًا لكم، وجعلنا لكم فيها ما تعيشون به من مطاعم ومشارب، ومع ذلك فشكركم لنعم الله قليل.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah memberi kamu kedudukan di bumi – wahai manusia – dan menjadikannya tempat menetap bagi kamu, dan menjadikan bagi kamu di dalamnya apa yang kamu hidup dengannya daripada makanan dan minuman, namun begitu kesyukuran kamu terhadap nikmat-nikmat Allah sedikit sahaja."
+   ],
+   "text": "Dan sesungguhnya Kami telah memberi kamu kedudukan di bumi – wahai manusia – dan menjadikannya tempat menetap bagi kamu, dan menjadikan bagi kamu di dalamnya apa yang kamu hidup dengannya daripada makanan dan minuman, namun begitu kesyukuran kamu terhadap nikmat-nikmat Allah sedikit sahaja.",
+   "backSentences": [
+    "And indeed We established you on the earth – O people – and made it a settled place for you, and made for you in it what you live by of foods and drinks, and despite that your gratitude for Allah's blessings is little."
+   ],
+   "backTranslation": "And indeed We established you on the earth – O people – and made it a settled place for you, and made for you in it what you live by of foods and drinks, and despite that your gratitude for Allah's blessings is little.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:11",
+   "ar": "ولقد أنعمنا عليكم بخلق أصلكم -وهو أبوكم آدم من العدم- ثم صوَّرناه على هيئته المفضلة على كثير من الخلق، ثم أمرنا ملائكتنا عليهم السلام بالسجود له -إكرامًا واحترامًا وإظهارًا لفضل آدم- فسجدوا جميعًا، لكنَّ إبليس الذي كان معهم لم يكن من الساجدين لآدم؛ حسدًا له على هذا التكريم العظيم.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah mengurniakan nikmat kepada kamu dengan menciptakan asal kamu – iaitu bapa kamu Adam daripada tiada – kemudian Kami membentuknya dalam rupa bentuknya yang dilebihkan atas ramai makhluk, kemudian Kami memerintahkan para malaikat Kami alaihimussalam supaya sujud kepadanya – sebagai memuliakan dan menghormati dan menzahirkan kelebihan Adam – lalu mereka semua sujud, tetapi Iblis yang bersama mereka tidak termasuk dalam kalangan yang sujud kepada Adam;",
+    "kerana dengki kepadanya atas kemuliaan yang besar ini."
+   ],
+   "text": "Dan sesungguhnya Kami telah mengurniakan nikmat kepada kamu dengan menciptakan asal kamu – iaitu bapa kamu Adam daripada tiada – kemudian Kami membentuknya dalam rupa bentuknya yang dilebihkan atas ramai makhluk, kemudian Kami memerintahkan para malaikat Kami alaihimussalam supaya sujud kepadanya – sebagai memuliakan dan menghormati dan menzahirkan kelebihan Adam – lalu mereka semua sujud, tetapi Iblis yang bersama mereka tidak termasuk dalam kalangan yang sujud kepada Adam; kerana dengki kepadanya atas kemuliaan yang besar ini.",
+   "backSentences": [
+    "And indeed We bestowed favour upon you by creating your origin – who is your father Adam from nothing – then We formed him in his form preferred over many of creation, then We commanded Our angels, peace be upon them, to prostrate to him – as honour and respect and to show the excellence of Adam – so they all prostrated, but Iblis who was with them was not among those who prostrated to Adam;",
+    "out of envy of him for this great honour."
+   ],
+   "backTranslation": "And indeed We bestowed favour upon you by creating your origin – who is your father Adam from nothing – then We formed him in his form preferred over many of creation, then We commanded Our angels, peace be upon them, to prostrate to him – as honour and respect and to show the excellence of Adam – so they all prostrated, but Iblis who was with them was not among those who prostrated to Adam; out of envy of him for this great honour.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:12",
+   "ar": "قال تعالى منكرًا على إبليس تَرْكَ السجود: ما منعك ألا تسجد إذ أمرتك؟ فقال إبليس: أنا أفضل منه خلقًا؛ لأني مخلوق من نار، وهو مخلوق من طين. فرأى أن النار أشرف من الطين.",
+   "sentences": [
+    "Allah Taala berfirman mengingkari Iblis kerana meninggalkan sujud: (ma mana'aka alla tasjuda idh amartuka)?",
+    "Lalu Iblis berkata: Aku lebih baik daripadanya dari segi penciptaan;",
+    "kerana aku dicipta daripada api, dan dia dicipta daripada tanah liat.",
+    "Maka dia berpendapat bahawa api lebih mulia daripada tanah liat."
+   ],
+   "text": "Allah Taala berfirman mengingkari Iblis kerana meninggalkan sujud: (ma mana'aka alla tasjuda idh amartuka)? Lalu Iblis berkata: Aku lebih baik daripadanya dari segi penciptaan; kerana aku dicipta daripada api, dan dia dicipta daripada tanah liat. Maka dia berpendapat bahawa api lebih mulia daripada tanah liat.",
+   "backSentences": [
+    "Allah the Exalted said, rebuking Iblis for leaving prostration: (ma mana'aka alla tasjuda idh amartuka)?",
+    "So Iblis said: I am better than him in creation;",
+    "because I was created from fire, and he was created from clay.",
+    "So he saw that fire is nobler than clay."
+   ],
+   "backTranslation": "Allah the Exalted said, rebuking Iblis for leaving prostration: (ma mana'aka alla tasjuda idh amartuka)? So Iblis said: I am better than him in creation; because I was created from fire, and he was created from clay. So he saw that fire is nobler than clay.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:12",
+     "ar": "ما منعك ألا تسجد إذ أمرتك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:13",
+   "ar": "قال الله لإبليس: فاهبط من الجنة، فما يصح لك أن تتكبر فيها، فاخرج من الجنة، إنك من الذليلين الحقيرين.",
+   "sentences": [
+    "Allah berfirman kepada Iblis: Turunlah daripada syurga, maka tidak sepatutnya engkau berlaku sombong di dalamnya, maka keluarlah daripada syurga, sesungguhnya engkau termasuk dalam kalangan yang hina lagi rendah."
+   ],
+   "text": "Allah berfirman kepada Iblis: Turunlah daripada syurga, maka tidak sepatutnya engkau berlaku sombong di dalamnya, maka keluarlah daripada syurga, sesungguhnya engkau termasuk dalam kalangan yang hina lagi rendah.",
+   "backSentences": [
+    "Allah said to Iblis: Descend from Paradise, for it is not right for you to be arrogant in it, so leave Paradise, indeed you are of the humiliated, the lowly."
+   ],
+   "backTranslation": "Allah said to Iblis: Descend from Paradise, for it is not right for you to be arrogant in it, so leave Paradise, indeed you are of the humiliated, the lowly.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:14",
+   "ar": "قال إبليس لله -جل وعلا- حينما يئس من رحمته: أمهلني إلى يوم البعث؛ وذلك لأتمكن من إغواء مَن أقدر عليه من بني آدم.",
+   "sentences": [
+    "Iblis berkata kepada Allah – Yang Maha Agung lagi Maha Tinggi – ketika dia berputus asa daripada rahmat-Nya: Tangguhkanlah aku sehingga hari kebangkitan;",
+    "dan yang demikian supaya aku dapat menyesatkan sesiapa yang aku mampu daripada anak-anak Adam."
+   ],
+   "text": "Iblis berkata kepada Allah – Yang Maha Agung lagi Maha Tinggi – ketika dia berputus asa daripada rahmat-Nya: Tangguhkanlah aku sehingga hari kebangkitan; dan yang demikian supaya aku dapat menyesatkan sesiapa yang aku mampu daripada anak-anak Adam.",
+   "backSentences": [
+    "Iblis said to Allah – the Majestic, the Exalted – when he despaired of His mercy: Grant me respite until the day of resurrection;",
+    "and that so that I may be able to lead astray whomever I am able to of the children of Adam."
+   ],
+   "backTranslation": "Iblis said to Allah – the Majestic, the Exalted – when he despaired of His mercy: Grant me respite until the day of resurrection; and that so that I may be able to lead astray whomever I am able to of the children of Adam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:15",
+   "ar": "قال الله تعالى: إنك ممن كتبتُ عليهم تأخير الأجل إلى النفخة الأولى في القرن، إذ يموت الخلق كلهم.",
+   "sentences": [
+    "Allah Taala berfirman: Sesungguhnya engkau termasuk dalam kalangan yang Aku tetapkan ke atas mereka penangguhan ajal sehingga tiupan pertama pada sangkakala, ketika seluruh makhluk mati."
+   ],
+   "text": "Allah Taala berfirman: Sesungguhnya engkau termasuk dalam kalangan yang Aku tetapkan ke atas mereka penangguhan ajal sehingga tiupan pertama pada sangkakala, ketika seluruh makhluk mati.",
+   "backSentences": [
+    "Allah the Exalted said: Indeed you are among those for whom I have decreed the postponement of the appointed time until the first blowing of the trumpet, when all creation dies."
+   ],
+   "backTranslation": "Allah the Exalted said: Indeed you are among those for whom I have decreed the postponement of the appointed time until the first blowing of the trumpet, when all creation dies.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:16",
+   "ar": "قال إبليس لعنه الله: فبسبب ما أضللتني لأجتهدنَّ في إغواء بني آدم عن طريقك القويم، ولأصدَّنَّهم عن الإسلام الذي فطرتهم عليه.",
+   "sentences": [
+    "Iblis, semoga Allah melaknatnya, berkata: Maka disebabkan engkau menyesatkan aku, aku pasti akan bersungguh-sungguh menyesatkan anak-anak Adam daripada jalan-Mu yang lurus, dan aku pasti akan menghalang mereka daripada Islam yang Engkau ciptakan mereka di atasnya."
+   ],
+   "text": "Iblis, semoga Allah melaknatnya, berkata: Maka disebabkan engkau menyesatkan aku, aku pasti akan bersungguh-sungguh menyesatkan anak-anak Adam daripada jalan-Mu yang lurus, dan aku pasti akan menghalang mereka daripada Islam yang Engkau ciptakan mereka di atasnya.",
+   "backSentences": [
+    "Iblis, may Allah curse him, said: So because You led me astray, I will surely strive to lead the children of Adam astray from Your upright path, and I will surely bar them from Islam, upon which You created them."
+   ],
+   "backTranslation": "Iblis, may Allah curse him, said: So because You led me astray, I will surely strive to lead the children of Adam astray from Your upright path, and I will surely bar them from Islam, upon which You created them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:17",
+   "ar": "ثم لآتينَّهم من جميع الجهات والجوانب، فأصدهم عن الحق، وأُحسِّن لهم الباطل، وأرغبهم في الدنيا، وأشككهم في الآخرة، ولا تجد أكثر بني آدم شاكرين لك نعمتك.",
+   "sentences": [
+    "Kemudian aku pasti akan mendatangi mereka dari segala arah dan penjuru, lalu aku menghalang mereka daripada kebenaran, dan memperelokkan kebatilan kepada mereka, dan menggalakkan mereka kepada dunia, dan menimbulkan keraguan mereka tentang akhirat, dan Engkau tidak akan mendapati kebanyakan anak-anak Adam bersyukur kepada-Mu atas nikmat-Mu."
+   ],
+   "text": "Kemudian aku pasti akan mendatangi mereka dari segala arah dan penjuru, lalu aku menghalang mereka daripada kebenaran, dan memperelokkan kebatilan kepada mereka, dan menggalakkan mereka kepada dunia, dan menimbulkan keraguan mereka tentang akhirat, dan Engkau tidak akan mendapati kebanyakan anak-anak Adam bersyukur kepada-Mu atas nikmat-Mu.",
+   "backSentences": [
+    "Then I will surely come to them from all directions and sides, and bar them from the truth, and make falsehood appealing to them, and make them desire this world, and make them doubt the hereafter, and You will not find most of the children of Adam grateful to You for Your blessing."
+   ],
+   "backTranslation": "Then I will surely come to them from all directions and sides, and bar them from the truth, and make falsehood appealing to them, and make them desire this world, and make them doubt the hereafter, and You will not find most of the children of Adam grateful to You for Your blessing.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:18",
+   "ar": "قال الله تعالى لإبليس: اخرج من الجنة ممقوتًا مطرودًا، لأملأنَّ جهنم منك وممن تبعك من بني آدم أجمعين.",
+   "sentences": [
+    "Allah Taala berfirman kepada Iblis: Keluarlah daripada syurga dalam keadaan dibenci lagi dihalau, Aku pasti akan memenuhi Jahanam dengan engkau dan dengan sesiapa yang mengikut engkau daripada anak-anak Adam semuanya."
+   ],
+   "text": "Allah Taala berfirman kepada Iblis: Keluarlah daripada syurga dalam keadaan dibenci lagi dihalau, Aku pasti akan memenuhi Jahanam dengan engkau dan dengan sesiapa yang mengikut engkau daripada anak-anak Adam semuanya.",
+   "backSentences": [
+    "Allah the Exalted said to Iblis: Leave Paradise, despised and driven out, I will surely fill Jahannam with you and with whoever follows you of the children of Adam, all of them."
+   ],
+   "backTranslation": "Allah the Exalted said to Iblis: Leave Paradise, despised and driven out, I will surely fill Jahannam with you and with whoever follows you of the children of Adam, all of them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:19",
+   "ar": "ويا آدم اسكن أنت وزوجك حواء الجنة، فكُلا من ثمارها حيث شئتما، ولا تأكلا من ثمرة شجرة (عَيَّنها لهما)، فإن فعلتما ذلك كنتما من الظالمين المتجاوزين حدود الله.",
+   "sentences": [
+    "Wahai Adam, tinggallah engkau dan isteri engkau Hawa di dalam syurga, maka makanlah daripada buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah."
+   ],
+   "text": "Wahai Adam, tinggallah engkau dan isteri engkau Hawa di dalam syurga, maka makanlah daripada buah-buahnya di mana sahaja kamu berdua suka, dan janganlah kamu berdua makan daripada buah sebatang pokok (yang telah Dia tentukan bagi mereka berdua), maka jika kamu berdua melakukan yang demikian nescaya kamu berdua termasuk dalam kalangan orang-orang yang zalim lagi melampaui had-had Allah.",
+   "backSentences": [
+    "O Adam, dwell, you and your wife Hawwa, in Paradise, and eat of its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits."
+   ],
+   "backTranslation": "O Adam, dwell, you and your wife Hawwa, in Paradise, and eat of its fruits wherever you both wish, and do not eat of the fruit of a tree (which He specified for them both), for if you both do that you will be among the wrongdoers who transgress Allah's limits.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:20",
+   "ar": "فألقى الشيطان لآدم وحواء وسوسة لإيقاعهما في معصية الله تعالى بالأكل من تلك الشجرة التي نهاهما الله عنها؛ لتكون عاقبتهما انكشاف ما سُتر من عوراتهما، وقال لهما في محاولة المكر بهما: إنما نهاكما ربكما عن الأكل مِن ثمر هذه الشجرة مِن أجل أن لا تكونا ملَكين، ومِن أجل أن لا تكونا من الخالدين في الحياة.",
+   "sentences": [
+    "Lalu syaitan membisikkan kepada Adam dan Hawa bisikan untuk menjerumuskan mereka berdua ke dalam kemaksiatan terhadap Allah Taala dengan memakan daripada pokok itu yang dilarang Allah mereka berdua daripadanya;",
+    "agar kesudahan mereka berdua ialah terbukanya apa yang ditutup daripada aurat mereka berdua, dan dia berkata kepada mereka berdua dalam usaha memperdaya mereka berdua: Tuhan kamu berdua hanya melarang kamu berdua daripada makan buah pokok ini supaya kamu berdua tidak menjadi dua malaikat, dan supaya kamu berdua tidak termasuk dalam kalangan yang hidup abadi."
+   ],
+   "text": "Lalu syaitan membisikkan kepada Adam dan Hawa bisikan untuk menjerumuskan mereka berdua ke dalam kemaksiatan terhadap Allah Taala dengan memakan daripada pokok itu yang dilarang Allah mereka berdua daripadanya; agar kesudahan mereka berdua ialah terbukanya apa yang ditutup daripada aurat mereka berdua, dan dia berkata kepada mereka berdua dalam usaha memperdaya mereka berdua: Tuhan kamu berdua hanya melarang kamu berdua daripada makan buah pokok ini supaya kamu berdua tidak menjadi dua malaikat, dan supaya kamu berdua tidak termasuk dalam kalangan yang hidup abadi.",
+   "backSentences": [
+    "So Satan cast into Adam and Hawwa a whisper to bring them both into disobedience of Allah the Exalted by eating from that tree from which Allah had forbidden them;",
+    "so that their end would be the uncovering of what was covered of their private parts, and he said to them in an attempt to deceive them: Your Lord only forbade you both from eating the fruit of this tree so that you do not become two angels, and so that you are not among those who live forever."
+   ],
+   "backTranslation": "So Satan cast into Adam and Hawwa a whisper to bring them both into disobedience of Allah the Exalted by eating from that tree from which Allah had forbidden them; so that their end would be the uncovering of what was covered of their private parts, and he said to them in an attempt to deceive them: Your Lord only forbade you both from eating the fruit of this tree so that you do not become two angels, and so that you are not among those who live forever.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:21",
+   "ar": "وأقسم الشيطان لآدم وحواء بالله إنه ممن ينصح لهما في مشورته عليهما بالأكل من الشجرة، وهو كاذب في ذلك.",
+   "sentences": [
+    "Dan syaitan bersumpah kepada Adam dan Hawa dengan nama Allah bahawa dia termasuk dalam kalangan yang menasihati mereka berdua dalam pandangannya kepada mereka berdua supaya makan daripada pokok itu, sedangkan dia berdusta dalam hal itu."
+   ],
+   "text": "Dan syaitan bersumpah kepada Adam dan Hawa dengan nama Allah bahawa dia termasuk dalam kalangan yang menasihati mereka berdua dalam pandangannya kepada mereka berdua supaya makan daripada pokok itu, sedangkan dia berdusta dalam hal itu.",
+   "backSentences": [
+    "And Satan swore to Adam and Hawwa by Allah that he was among those who advise them in his counsel to them to eat from the tree, while he was lying in that."
+   ],
+   "backTranslation": "And Satan swore to Adam and Hawwa by Allah that he was among those who advise them in his counsel to them to eat from the tree, while he was lying in that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:22",
+   "ar": "فجرَّأهما وغرَّهما، فأكلا من الشجرة التي نهاهما الله عن الاقتراب منها، فلما أكلا منها انكشفت لهما عوراتهما، وزال ما سترهما الله به قبل المخالفة، فأخذا يلزقان بعض ورق الجنة على عوراتهما، وناداهما ربهما جل وعلا ألم أنهكما عن الأكل من تلك الشجرة، وأقل لكما: إن الشيطان لكما عدو ظاهر العداوة؟ وفي هذه الآية دليل على أن كشف العورة من عظائم الأمور، وأنه كان ولم يزل مستهجَنًا في الطباع، مستقبَحًا في العقول.",
+   "sentences": [
+    "Maka dia membuat mereka berdua berani dan memperdaya mereka berdua, lalu mereka berdua makan daripada pokok yang Allah melarang mereka berdua mendekatinya, maka apabila mereka berdua makan daripadanya terbukalah aurat mereka berdua, dan hilanglah apa yang Allah tutupi mereka berdua dengannya sebelum pelanggaran, lalu mereka berdua mula menampal sebahagian daun syurga pada aurat mereka berdua, dan Tuhan mereka berdua, Yang Maha Agung lagi Maha Tinggi, menyeru mereka berdua: Bukankah Aku telah melarang kamu berdua daripada makan daripada pokok itu, (wa-aqul lakuma inna sh-shaytana lakuma 'aduwwun) – musuh yang nyata permusuhannya?",
+    "Dan dalam ayat ini terdapat dalil bahawa membuka aurat termasuk perkara yang besar, dan bahawa ia sentiasa dipandang keji dalam tabiat dan dianggap buruk dalam akal."
+   ],
+   "text": "Maka dia membuat mereka berdua berani dan memperdaya mereka berdua, lalu mereka berdua makan daripada pokok yang Allah melarang mereka berdua mendekatinya, maka apabila mereka berdua makan daripadanya terbukalah aurat mereka berdua, dan hilanglah apa yang Allah tutupi mereka berdua dengannya sebelum pelanggaran, lalu mereka berdua mula menampal sebahagian daun syurga pada aurat mereka berdua, dan Tuhan mereka berdua, Yang Maha Agung lagi Maha Tinggi, menyeru mereka berdua: Bukankah Aku telah melarang kamu berdua daripada makan daripada pokok itu, (wa-aqul lakuma inna sh-shaytana lakuma 'aduwwun) – musuh yang nyata permusuhannya? Dan dalam ayat ini terdapat dalil bahawa membuka aurat termasuk perkara yang besar, dan bahawa ia sentiasa dipandang keji dalam tabiat dan dianggap buruk dalam akal.",
+   "backSentences": [
+    "So he emboldened them both and deceived them both, so they both ate from the tree that Allah had forbidden them to approach, so when they ate from it their private parts became uncovered to them, and what Allah had covered them with before the disobedience vanished, so they both began to stick some of the leaves of Paradise onto their private parts, and their Lord, the Majestic, the Exalted, called to them both: Did I not forbid you both from eating from that tree, (wa-aqul lakuma inna sh-shaytana lakuma 'aduwwun) – an enemy of manifest enmity?",
+    "And in this ayah there is evidence that exposing the private parts is among the grave matters, and that it always was and remains repugnant in natures, regarded as ugly in minds."
+   ],
+   "backTranslation": "So he emboldened them both and deceived them both, so they both ate from the tree that Allah had forbidden them to approach, so when they ate from it their private parts became uncovered to them, and what Allah had covered them with before the disobedience vanished, so they both began to stick some of the leaves of Paradise onto their private parts, and their Lord, the Majestic, the Exalted, called to them both: Did I not forbid you both from eating from that tree, (wa-aqul lakuma inna sh-shaytana lakuma 'aduwwun) – an enemy of manifest enmity? And in this ayah there is evidence that exposing the private parts is among the grave matters, and that it always was and remains repugnant in natures, regarded as ugly in minds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "termExceptions": {
+    "m.shaytan": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:22",
+     "ar": "وأقل لكما: إن الشيطان لكما عدو"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:23",
+   "ar": "قال آدم وحواء: ربنا ظلمنا أنفسنا بالأكل من الشجرة، وإن لم تغفر لنا وترحمنا لنكونن ممن أضاعوا حظَّهم في دنياهم وأخراهم. (وهذه الكلمات هي التي تلقاها آدم من ربه، فدعا بها فتاب الله عليه).",
+   "sentences": [
+    "Adam dan Hawa berkata: Wahai Tuhan kami, kami telah menzalimi diri kami dengan memakan daripada pokok itu, (wa-in lam taghfir lana wa-tarhamna lanakunanna) – termasuk – mereka yang menyia-nyiakan bahagian mereka dalam dunia dan akhirat mereka.",
+    "(Dan kalimah-kalimah ini ialah yang diterima Adam daripada Tuhannya, lalu dia berdoa dengannya maka Allah menerima taubatnya)."
+   ],
+   "text": "Adam dan Hawa berkata: Wahai Tuhan kami, kami telah menzalimi diri kami dengan memakan daripada pokok itu, (wa-in lam taghfir lana wa-tarhamna lanakunanna) – termasuk – mereka yang menyia-nyiakan bahagian mereka dalam dunia dan akhirat mereka. (Dan kalimah-kalimah ini ialah yang diterima Adam daripada Tuhannya, lalu dia berdoa dengannya maka Allah menerima taubatnya).",
+   "backSentences": [
+    "Adam and Hawwa said: Our Lord, we have wronged ourselves by eating from the tree, (wa-in lam taghfir lana wa-tarhamna lanakunanna) – among – those who wasted their share in their world and their hereafter.",
+    "(And these words are what Adam received from his Lord, so he supplicated with them and Allah accepted his repentance)."
+   ],
+   "backTranslation": "Adam and Hawwa said: Our Lord, we have wronged ourselves by eating from the tree, (wa-in lam taghfir lana wa-tarhamna lanakunanna) – among – those who wasted their share in their world and their hereafter. (And these words are what Adam received from his Lord, so he supplicated with them and Allah accepted his repentance).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:23",
+     "ar": "وإن لم تغفر لنا وترحمنا لنكونن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:24",
+   "ar": "قال تعالى مخاطبًا آدم وحواء وإبليس: اهبطوا من السماء إلى الأرض، وسيكون بعضكم لبعض عدوًا، ولكم في الأرض مكان تستقرون فيه، وتتمتعون إلى انقضاء آجالكم.",
+   "sentences": [
+    "Allah Taala berfirman, mengarahkan kata kepada Adam, Hawa dan Iblis: Turunlah daripada langit ke bumi, dan akan terjadi (ba'dukum li-ba'din 'aduwwun wa-lakum fi l-ardi) tempat yang kamu menetap padanya, dan kamu menikmati sehingga berakhirnya ajal kamu."
+   ],
+   "text": "Allah Taala berfirman, mengarahkan kata kepada Adam, Hawa dan Iblis: Turunlah daripada langit ke bumi, dan akan terjadi (ba'dukum li-ba'din 'aduwwun wa-lakum fi l-ardi) tempat yang kamu menetap padanya, dan kamu menikmati sehingga berakhirnya ajal kamu.",
+   "backSentences": [
+    "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Descend from the heaven to the earth, and there will be (ba'dukum li-ba'din 'aduwwun wa-lakum fi l-ardi) a place in which you settle, and you enjoy until the end of your appointed terms."
+   ],
+   "backTranslation": "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Descend from the heaven to the earth, and there will be (ba'dukum li-ba'din 'aduwwun wa-lakum fi l-ardi) a place in which you settle, and you enjoy until the end of your appointed terms.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "7:24",
+     "ar": "بعضكم لبعض عدوًا، ولكم في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:25",
+   "ar": "قال الله تعالى لآدم وحوَّاء وذريتهما: فيها تحيون، أي: في الأرض تقضون أيام حياتكم الدنيا، وفيها تكون وفاتكم، ومنها يخرجكم ربكم، ويحشركم أحياء يوم البعث.",
+   "sentences": [
+    "Allah Taala berfirman kepada Adam dan Hawa dan zuriat mereka berdua: Di dalamnya kamu hidup, iaitu di bumi kamu menghabiskan hari-hari kehidupan dunia kamu, dan di dalamnya wafat kamu, dan daripadanya Tuhan kamu mengeluarkan kamu, dan menghimpunkan kamu dalam keadaan hidup pada hari kebangkitan."
+   ],
+   "text": "Allah Taala berfirman kepada Adam dan Hawa dan zuriat mereka berdua: Di dalamnya kamu hidup, iaitu di bumi kamu menghabiskan hari-hari kehidupan dunia kamu, dan di dalamnya wafat kamu, dan daripadanya Tuhan kamu mengeluarkan kamu, dan menghimpunkan kamu dalam keadaan hidup pada hari kebangkitan.",
+   "backSentences": [
+    "Allah the Exalted said to Adam and Hawwa and their offspring: In it you live, that is, on the earth you spend the days of your worldly life, and in it will be your death, and from it your Lord will bring you out, and gather you alive on the day of resurrection."
+   ],
+   "backTranslation": "Allah the Exalted said to Adam and Hawwa and their offspring: In it you live, that is, on the earth you spend the days of your worldly life, and in it will be your death, and from it your Lord will bring you out, and gather you alive on the day of resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:26",
+   "ar": "يا بني آدم قد جعلنا لكم لباسًا يستر عوراتكم، وهو لباس الضرورة، ولباسًا للزينة والتجمل، وهو من الكمال والتنعم. ولباسُ تقوى الله تعالى بفعل الأوامر واجتناب النواهي هو خير لباس للمؤمن. ذلك الذي مَنَّ الله به عليكم من الدلائل على ربوبية الله تعالى ووحدانيته وفضله ورحمته بعباده؛ لكي تتذكروا هذه النعم، فتشكروا لله عليها. وفي ذلك امتنان من الله تعالى على خَلْقه بهذه النعم.",
+   "sentences": [
+    "Wahai anak-anak Adam, sesungguhnya Kami telah menjadikan bagi kamu pakaian yang menutup aurat kamu, iaitu pakaian keperluan, dan pakaian untuk perhiasan dan keindahan, iaitu sebahagian daripada kesempurnaan dan kemewahan.",
+    "Dan pakaian takwa kepada Allah Taala dengan melaksanakan perintah dan menjauhi larangan ialah pakaian yang terbaik bagi orang yang beriman.",
+    "Itulah yang Allah kurniakan kepada kamu daripada tanda-tanda yang menunjukkan rububiyah Allah Taala dan keesaan-Nya dan kurnia-Nya dan rahmat-Nya kepada hamba-hamba-Nya;",
+    "supaya kamu mengingati nikmat-nikmat ini lalu bersyukur kepada Allah atasnya.",
+    "Dan dalam itu terdapat kurniaan daripada Allah Taala ke atas makhluk-Nya dengan nikmat-nikmat ini."
+   ],
+   "text": "Wahai anak-anak Adam, sesungguhnya Kami telah menjadikan bagi kamu pakaian yang menutup aurat kamu, iaitu pakaian keperluan, dan pakaian untuk perhiasan dan keindahan, iaitu sebahagian daripada kesempurnaan dan kemewahan. Dan pakaian takwa kepada Allah Taala dengan melaksanakan perintah dan menjauhi larangan ialah pakaian yang terbaik bagi orang yang beriman. Itulah yang Allah kurniakan kepada kamu daripada tanda-tanda yang menunjukkan rububiyah Allah Taala dan keesaan-Nya dan kurnia-Nya dan rahmat-Nya kepada hamba-hamba-Nya; supaya kamu mengingati nikmat-nikmat ini lalu bersyukur kepada Allah atasnya. Dan dalam itu terdapat kurniaan daripada Allah Taala ke atas makhluk-Nya dengan nikmat-nikmat ini.",
+   "backSentences": [
+    "O children of Adam, We have made for you clothing that covers your private parts, which is the clothing of necessity, and clothing for adornment and beauty, which is part of perfection and comfort.",
+    "And the clothing of fear of Allah the Exalted by carrying out the commands and avoiding the prohibitions is the best clothing for the believer.",
+    "That is what Allah bestowed on you of the signs showing the lordship of Allah the Exalted and His oneness and His favour and His mercy to His servants;",
+    "so that you remember these blessings and thank Allah for them.",
+    "And in that is a bestowal of favour from Allah the Exalted upon His creation with these blessings."
+   ],
+   "backTranslation": "O children of Adam, We have made for you clothing that covers your private parts, which is the clothing of necessity, and clothing for adornment and beauty, which is part of perfection and comfort. And the clothing of fear of Allah the Exalted by carrying out the commands and avoiding the prohibitions is the best clothing for the believer. That is what Allah bestowed on you of the signs showing the lordship of Allah the Exalted and His oneness and His favour and His mercy to His servants; so that you remember these blessings and thank Allah for them. And in that is a bestowal of favour from Allah the Exalted upon His creation with these blessings.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:27",
+   "ar": "يا بني آدم لا يخدعنَّكم الشيطان، فيزين لكم المعصية، كما زيَّنها لأبويكم آدم وحواء، فأخرجهما بسببها من الجنة، ينزع عنهما لباسهما الذي سترهما الله به؛ لتنكشف لهما عوراتهما. إن الشيطان يراكم هو وذريته وجنسه وأنتم لا ترونهم فاحذروهم. إنَّا جعلنا الشياطين أولياء للكفار الذين لا يوحدون الله، ولا يصدقون رسله، ولا يعملون بهديه.",
+   "sentences": [
+    "Wahai anak-anak Adam, janganlah syaitan memperdaya kamu, lalu dia memperelokkan maksiat kepada kamu sebagaimana dia memperelokkannya kepada dua ibu bapa kamu Adam dan Hawa, lalu dia mengeluarkan mereka berdua dengan sebabnya daripada syurga, dia menanggalkan pakaian mereka berdua yang Allah tutupi mereka berdua dengannya;",
+    "supaya terbuka aurat mereka berdua.",
+    "Sesungguhnya syaitan melihat kamu, dia dan zuriatnya dan jenisnya, sedangkan kamu tidak melihat mereka, maka berwaspadalah terhadap mereka.",
+    "Sesungguhnya Kami menjadikan syaitan-syaitan itu pelindung bagi orang-orang kafir yang tidak mengesakan Allah, tidak membenarkan rasul-rasul-Nya, dan tidak beramal dengan petunjuk-Nya."
+   ],
+   "text": "Wahai anak-anak Adam, janganlah syaitan memperdaya kamu, lalu dia memperelokkan maksiat kepada kamu sebagaimana dia memperelokkannya kepada dua ibu bapa kamu Adam dan Hawa, lalu dia mengeluarkan mereka berdua dengan sebabnya daripada syurga, dia menanggalkan pakaian mereka berdua yang Allah tutupi mereka berdua dengannya; supaya terbuka aurat mereka berdua. Sesungguhnya syaitan melihat kamu, dia dan zuriatnya dan jenisnya, sedangkan kamu tidak melihat mereka, maka berwaspadalah terhadap mereka. Sesungguhnya Kami menjadikan syaitan-syaitan itu pelindung bagi orang-orang kafir yang tidak mengesakan Allah, tidak membenarkan rasul-rasul-Nya, dan tidak beramal dengan petunjuk-Nya.",
+   "backSentences": [
+    "O children of Adam, let not Satan deceive you, so that he makes disobedience appealing to you as he made it appealing to your parents Adam and Hawwa, so that he brought them out because of it from Paradise, stripping from them both their clothing with which Allah had covered them;",
+    "so that their private parts are uncovered to them both.",
+    "Indeed Satan sees you, he and his offspring and his kind, while you do not see them, so beware of them.",
+    "Indeed We made the devils protectors of the disbelievers who do not affirm Allah's oneness, do not believe His messengers, and do not act by His guidance."
+   ],
+   "backTranslation": "O children of Adam, let not Satan deceive you, so that he makes disobedience appealing to you as he made it appealing to your parents Adam and Hawwa, so that he brought them out because of it from Paradise, stripping from them both their clothing with which Allah had covered them; so that their private parts are uncovered to them both. Indeed Satan sees you, he and his offspring and his kind, while you do not see them, so beware of them. Indeed We made the devils protectors of the disbelievers who do not affirm Allah's oneness, do not believe His messengers, and do not act by His guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.kuffar",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:28",
+   "ar": "وإذا أتى الكفار قبيحًا من الفعل اعتذروا عن فعله بأنه مما ورثوه عن آبائهم، وأنه مما أمر الله به. قل لهم -أيها الرسول-: إن الله تعالى لا يأمر عباده بقبائح الأفعال ومساوئها، أتقولون على الله -أيها المشركون- ما لا تعلمون كذبًا وافتراءً؟",
+   "sentences": [
+    "Dan apabila orang-orang kafir melakukan perbuatan yang keji, mereka beralasan atas perbuatannya bahawa ia daripada apa yang mereka warisi daripada nenek moyang mereka, dan bahawa ia daripada apa yang Allah perintahkan.",
+    "Katakanlah kepada mereka – wahai Rasul –: Sesungguhnya Allah Taala tidak memerintahkan hamba-hamba-Nya dengan perbuatan-perbuatan yang keji dan buruk, (a-taquluna 'ala llahi) – wahai orang-orang musyrik – (ma la ta'lamun) – kamu katakan – dengan dusta dan rekaan?"
+   ],
+   "text": "Dan apabila orang-orang kafir melakukan perbuatan yang keji, mereka beralasan atas perbuatannya bahawa ia daripada apa yang mereka warisi daripada nenek moyang mereka, dan bahawa ia daripada apa yang Allah perintahkan. Katakanlah kepada mereka – wahai Rasul –: Sesungguhnya Allah Taala tidak memerintahkan hamba-hamba-Nya dengan perbuatan-perbuatan yang keji dan buruk, (a-taquluna 'ala llahi) – wahai orang-orang musyrik – (ma la ta'lamun) – kamu katakan – dengan dusta dan rekaan?",
+   "backSentences": [
+    "And when the disbelievers commit an ugly act, they excuse its commission by saying it is of what they inherited from their fathers, and that it is of what Allah commanded.",
+    "Say to them – O Messenger –: Indeed Allah the Exalted does not command His servants to ugly and bad deeds, (a-taquluna 'ala llahi) – O polytheists – (ma la ta'lamun) – you say – with lies and fabrication?"
+   ],
+   "backTranslation": "And when the disbelievers commit an ugly act, they excuse its commission by saying it is of what they inherited from their fathers, and that it is of what Allah commanded. Say to them – O Messenger –: Indeed Allah the Exalted does not command His servants to ugly and bad deeds, (a-taquluna 'ala llahi) – O polytheists – (ma la ta'lamun) – you say – with lies and fabrication?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:28",
+     "ar": "أتقولون على الله"
+    },
+    {
+     "ref": "7:28",
+     "ar": "ما لا تعلمون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:29",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أمر ربي بالعدل، وأمركم بأن تخلصوا له العبادة في كل موضع من مواضعها، وبخاصة في المساجد، وأن تدعوه مخلصين له الطاعة والعبادة، وأن تؤمنوا بالبعث بعد الموت. وكما أن الله أوجدكم من العدم فإنه قادر على إعادة الحياة إليكم مرة أخرى.",
+   "sentences": [
+    "Katakanlah – wahai Rasul – kepada orang-orang musyrik ini: Tuhanku memerintahkan keadilan, dan memerintahkan kamu supaya mengikhlaskan ibadah kepada-Nya di setiap tempat ibadah, terutamanya di masjid-masjid, dan supaya kamu berdoa kepada-Nya dengan mengikhlaskan ketaatan dan ibadah kepada-Nya, dan supaya kamu beriman kepada kebangkitan selepas kematian.",
+    "Dan sebagaimana Allah telah mengadakan kamu daripada tiada, maka sesungguhnya Dia berkuasa mengembalikan kehidupan kepada kamu sekali lagi."
+   ],
+   "text": "Katakanlah – wahai Rasul – kepada orang-orang musyrik ini: Tuhanku memerintahkan keadilan, dan memerintahkan kamu supaya mengikhlaskan ibadah kepada-Nya di setiap tempat ibadah, terutamanya di masjid-masjid, dan supaya kamu berdoa kepada-Nya dengan mengikhlaskan ketaatan dan ibadah kepada-Nya, dan supaya kamu beriman kepada kebangkitan selepas kematian. Dan sebagaimana Allah telah mengadakan kamu daripada tiada, maka sesungguhnya Dia berkuasa mengembalikan kehidupan kepada kamu sekali lagi.",
+   "backSentences": [
+    "Say – O Messenger – to these polytheists: My Lord commanded justice, and commanded you to devote worship to Him sincerely in every place of worship, especially in the mosques, and to supplicate Him sincerely devoting obedience and worship to Him, and to believe in the resurrection after death.",
+    "And just as Allah brought you into being from nothing, indeed He is able to restore life to you once again."
+   ],
+   "backTranslation": "Say – O Messenger – to these polytheists: My Lord commanded justice, and commanded you to devote worship to Him sincerely in every place of worship, especially in the mosques, and to supplicate Him sincerely devoting obedience and worship to Him, and to believe in the resurrection after death. And just as Allah brought you into being from nothing, indeed He is able to restore life to you once again.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:30",
+   "ar": "جعل الله عباده فريقين: فريقًا وفَّقهم للهداية إلى الصراط المستقيم، وفريقًا وجبت عليهم الضلالة عن الطريق المستقيم، إنهم اتخذوا الشياطين أولياء من دون الله، فأطاعوهم جهلا منهم وظنًا بأنهم قد سلكوا سبيل الهداية.",
+   "sentences": [
+    "Allah menjadikan hamba-hamba-Nya dua golongan: satu golongan yang Dia beri taufik kepada petunjuk ke jalan yang lurus, dan satu golongan yang wajib atas mereka kesesatan daripada jalan yang lurus, (innahumu ttakhadhu sh-shayatina awliya'a min duni llahi) maka mereka mentaati mereka itu kerana kejahilan mereka dan sangkaan bahawa mereka telah menempuh jalan petunjuk."
+   ],
+   "text": "Allah menjadikan hamba-hamba-Nya dua golongan: satu golongan yang Dia beri taufik kepada petunjuk ke jalan yang lurus, dan satu golongan yang wajib atas mereka kesesatan daripada jalan yang lurus, (innahumu ttakhadhu sh-shayatina awliya'a min duni llahi) maka mereka mentaati mereka itu kerana kejahilan mereka dan sangkaan bahawa mereka telah menempuh jalan petunjuk.",
+   "backSentences": [
+    "Allah made His servants two groups: a group He granted success to guidance to the straight path, and a group upon whom misguidance from the straight path became due, (innahumu ttakhadhu sh-shayatina awliya'a min duni llahi) so they obeyed them out of their ignorance and the belief that they had followed the way of guidance."
+   ],
+   "backTranslation": "Allah made His servants two groups: a group He granted success to guidance to the straight path, and a group upon whom misguidance from the straight path became due, (innahumu ttakhadhu sh-shayatina awliya'a min duni llahi) so they obeyed them out of their ignorance and the belief that they had followed the way of guidance.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.shaytan": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:30",
+     "ar": "إنهم اتخذوا الشياطين أولياء من دون الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:7:88",
    "ar": "قال السادة والكبراء من قوم شعيب الذين تكبروا عن الإيمان بالله واتباع رسوله شعيب عليه السلام: لنخرجنك يا شعيب ومَن معك من المؤمنين من ديارنا، إلا إذا صرتم إلى ديننا، قال شُعيب منكرًا ومتعجبًا من قولهم: أنتابعكم على دينكم ومِلَّتكم الباطلة، ولو كنا كارهين لها لعِلْمِنا ببطلانها؟",
    "sentences": [
