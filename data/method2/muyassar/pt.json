@@ -1934,6 +1934,342 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:90",
+   "ar": "وقطَعْنا ببني إسرائيل البحر حتى جاوزوه، فأتبعهم فرعون وجنوده ظلمًا وعدوانًا، فسلكوا البحر وراءهم، حتى إذا أحاط بفرعون الغرق قال: آمنتُ أنه لا إله إلا الذي آمنتْ به بنو إسرائيل، وأنا من الموحدين المستسلمين بالانقياد والطاعة.",
+   "sentences": [
+    "E atravessámos o mar com os filhos de Israel até o terem ultrapassado, e Faraó e os seus soldados seguiram-nos por injustiça e agressão, e entraram no mar atrás deles; até que, quando Faraó foi cercado (al-gharaqu qala amantu annahu la ilaha illa lladhi amanat bihi banu isra'ila wa-ana mina) os que afirmam a unicidade, submetendo-se pela docilidade e pela obediência."
+   ],
+   "text": "E atravessámos o mar com os filhos de Israel até o terem ultrapassado, e Faraó e os seus soldados seguiram-nos por injustiça e agressão, e entraram no mar atrás deles; até que, quando Faraó foi cercado (al-gharaqu qala amantu annahu la ilaha illa lladhi amanat bihi banu isra'ila wa-ana mina) os que afirmam a unicidade, submetendo-se pela docilidade e pela obediência.",
+   "backSentences": [
+    "And we crossed the sea with the children of Israel until they had passed it, and Pharaoh and his soldiers followed them by injustice and aggression, and entered the sea behind them; until, when Pharaoh was surrounded (al-gharaqu qala amantu annahu la ilaha illa lladhi amanat bihi banu isra'ila wa-ana mina) those who affirm the oneness, submitting themselves by docility and by obedience."
+   ],
+   "backTranslation": "And we crossed the sea with the children of Israel until they had passed it, and Pharaoh and his soldiers followed them by injustice and aggression, and entered the sea behind them; until, when Pharaoh was surrounded (al-gharaqu qala amantu annahu la ilaha illa lladhi amanat bihi banu isra'ila wa-ana mina) those who affirm the oneness, submitting themselves by docility and by obedience.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:90",
+     "ar": "الغرق قال: آمنتُ أنه لا إله إلا الذي آمنتْ به بنو إسرائيل، وأنا من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:91",
+   "ar": "آلآن يا فرعون، وقد نزل بك الموت تقرُّ لله بالعبودية، وقد عصيته قبل نزول عذابه بك، وكنت من المفسدين الصادين عن سبيله!! فلا تنفعك التوبة ساعة الاحتضار ومشاهدة الموت والعذاب.",
+   "sentences": [
+    "Agora, ó Faraó, quando a morte já desceu sobre ti, reconheces a Allah a servidão, e já O desobedeceste antes de a Sua punição descer sobre ti, e eras dos corruptores que afastavam do Seu caminho.",
+    "Por isso não te beneficiará o arrependimento na hora da agonia e da visão da morte e do castigo."
+   ],
+   "text": "Agora, ó Faraó, quando a morte já desceu sobre ti, reconheces a Allah a servidão, e já O desobedeceste antes de a Sua punição descer sobre ti, e eras dos corruptores que afastavam do Seu caminho. Por isso não te beneficiará o arrependimento na hora da agonia e da visão da morte e do castigo.",
+   "backSentences": [
+    "Now, O Pharaoh, when death has already come down upon you, you acknowledge to Allah the servitude, and you had already disobeyed Him before His punishment came down upon you, and you were of the corrupters who turned away from His way.",
+    "Therefore repentance will not benefit you in the hour of agony and of the sight of death and of the punishment."
+   ],
+   "backTranslation": "Now, O Pharaoh, when death has already come down upon you, you acknowledge to Allah the servitude, and you had already disobeyed Him before His punishment came down upon you, and you were of the corrupters who turned away from His way. Therefore repentance will not benefit you in the hour of agony and of the sight of death and of the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:93",
+   "ar": "ولقد أنزلنا بني إسرائيل منزلا صالحًا مختارًا في بلاد \"الشام\" و\"مصر\"، ورزقناهم الرزق الحلال الطيب من خيرات الأرض المباركة، فما اختلفوا في أمر دينهم إلا مِن بعد ما جاءهم العلم الموجب لاجتماعهم وائتلافهم، ومن ذلك ما اشتملت عليه التوراة من الإخبار بنبوة محمد صلى الله عليه وسلم. إن ربك -أيها الرسول- يقضي بينهم يوم القيامة، ويَفْصِل فيما كانوا يختلفون فيه من أمرك، فيدخل المكذبين النار والمؤمنين الجنة.",
+   "sentences": [
+    "E, por certo, instalámos os filhos de Israel num lugar bom e escolhido nas terras de «ash-Sham» e do «Egito», e demo-lhes o sustento lícito e bom das benesses da terra abençoada; e não discreparam quanto ao assunto da sua religião senão depois de lhes ter chegado o conhecimento que exigia a sua união e concórdia, e entre isso o que a Torá contém do anúncio da profecia de Muhammad ﷺ.",
+    "(inna rabbaka) – ó Mensageiro – (yaqdi baynahum yawma l-qiyamati), e decide quanto ao que discordavam a teu respeito, e fará entrar os desmentidores no Fogo e os crentes no Paraíso."
+   ],
+   "text": "E, por certo, instalámos os filhos de Israel num lugar bom e escolhido nas terras de «ash-Sham» e do «Egito», e demo-lhes o sustento lícito e bom das benesses da terra abençoada; e não discreparam quanto ao assunto da sua religião senão depois de lhes ter chegado o conhecimento que exigia a sua união e concórdia, e entre isso o que a Torá contém do anúncio da profecia de Muhammad ﷺ. (inna rabbaka) – ó Mensageiro – (yaqdi baynahum yawma l-qiyamati), e decide quanto ao que discordavam a teu respeito, e fará entrar os desmentidores no Fogo e os crentes no Paraíso.",
+   "backSentences": [
+    "And, indeed, we installed the children of Israel in a good and chosen place in the lands of «ash-Sham» and of «Egypt», and gave them the lawful and good provision from the bounties of the blessed land; and they did not differ regarding the matter of their religion except after the knowledge had come to them which demanded their union and concord, and among that what the Torah contains of the announcement of the prophethood of Muhammad ﷺ.",
+    "(inna rabbaka) – O Messenger – (yaqdi baynahum yawma l-qiyamati), and decides regarding what they used to differ about concerning you, and will make the deniers enter the Fire and the believers the Paradise."
+   ],
+   "backTranslation": "And, indeed, we installed the children of Israel in a good and chosen place in the lands of «ash-Sham» and of «Egypt», and gave them the lawful and good provision from the bounties of the blessed land; and they did not differ regarding the matter of their religion except after the knowledge had come to them which demanded their union and concord, and among that what the Torah contains of the announcement of the prophethood of Muhammad ﷺ. (inna rabbaka) – O Messenger – (yaqdi baynahum yawma l-qiyamati), and decides regarding what they used to differ about concerning you, and will make the deniers enter the Fire and the believers the Paradise.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.muminun",
+    "m.nar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated",
+    "m.qiyamah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:93",
+     "ar": "إن ربك"
+    },
+    {
+     "ref": "10:93",
+     "ar": "يقضي بينهم يوم القيامة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:95",
+   "ar": "ولا تكونن -أيها الرسول- من الذين كذَّبوا بحجج الله وأدلته فتكون من الخاسرين الذين سخِطَ الله عليهم ونالوا عقابه.",
+   "sentences": [
+    "E não sejas – ó Mensageiro – dos que desmentiram as provas de Allah e os Seus argumentos, pois serias dos perdedores, contra os quais Allah se irou e que receberam o Seu castigo."
+   ],
+   "text": "E não sejas – ó Mensageiro – dos que desmentiram as provas de Allah e os Seus argumentos, pois serias dos perdedores, contra os quais Allah se irou e que receberam o Seu castigo.",
+   "backSentences": [
+    "And do not be – O Messenger – of those who denied the proofs of Allah and His arguments, for you would be of the losers, against whom Allah became wrathful and who received His punishment."
+   ],
+   "backTranslation": "And do not be – O Messenger – of those who denied the proofs of Allah and His arguments, for you would be of the losers, against whom Allah became wrathful and who received His punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:96",
+   "ar": "إن الذين حقَّت عليهم كلمة ربك -أيها الرسول- بطردهم من رحمته وعذابه لهم، لا يؤمنون بحجج الله، ولا يقرُّون بوحدانيته، ولا يعملون بشرعه.",
+   "sentences": [
+    "(inna lladhina haqqat 'alayhim kalimatu rabbika) – ó Mensageiro – cumprida com a sua expulsão da Sua misericórdia e o Seu castigo para eles, não creem nas provas de Allah, não reconhecem a Sua unicidade e não agem segundo a Sua lei."
+   ],
+   "text": "(inna lladhina haqqat 'alayhim kalimatu rabbika) – ó Mensageiro – cumprida com a sua expulsão da Sua misericórdia e o Seu castigo para eles, não creem nas provas de Allah, não reconhecem a Sua unicidade e não agem segundo a Sua lei.",
+   "backSentences": [
+    "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – fulfilled by their expulsion from His mercy and His punishment for them, they do not believe in the proofs of Allah, do not acknowledge His oneness and do not act according to His law."
+   ],
+   "backTranslation": "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – fulfilled by their expulsion from His mercy and His punishment for them, they do not believe in the proofs of Allah, do not acknowledge His oneness and do not act according to His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:96",
+     "ar": "إن الذين حقَّت عليهم كلمة ربك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:97",
+   "ar": "ولو جاءتهم كل موعظة وعبرة حتى يعاينوا العذاب الموجع، فحينئذ يؤمنون، ولا ينفعهم إيمانهم.",
+   "sentences": [
+    "E ainda que lhes chegasse toda exortação e lição, até verem com os seus olhos o castigo doloroso, então creem, e a sua fé não os beneficia."
+   ],
+   "text": "E ainda que lhes chegasse toda exortação e lição, até verem com os seus olhos o castigo doloroso, então creem, e a sua fé não os beneficia.",
+   "backSentences": [
+    "And even if every exhortation and lesson were to come to them, until they see with their eyes the painful punishment, then they believe, and their faith does not benefit them."
+   ],
+   "backTranslation": "And even if every exhortation and lesson were to come to them, until they see with their eyes the painful punishment, then they believe, and their faith does not benefit them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:98",
+   "ar": "لم ينفع الإيمان أهل قرية آمنوا عند معاينة العذاب إلا أهل قرية يونس بن مَتَّى، فإنهم لـمَّا أيقنوا أن العذاب نازل بهم تابوا إلى الله تعالى توبة نصوحا، فلمَّا تبيَّن منهم الصدق في توبتهم كشف الله عنهم عذاب الخزي بعد أن اقترب منهم، وتركهم في الدنيا يستمتعون إلى وقت إنهاء آجالهم.",
+   "sentences": [
+    "A fé não beneficiou nenhum povo de uma cidade que creu ao ver o castigo, exceto o povo da cidade de Jonas, filho de Matta, pois quando estes tiveram certeza de que o castigo descia sobre eles, arrependeram-se perante Allah, o Altíssimo, com um arrependimento sincero; e quando ficou clara neles a sinceridade do seu arrependimento, Allah removeu deles o castigo da ignomínia depois de se ter aproximado deles, e deixou-os na vida do mundo a gozar até ao fim dos seus prazos."
+   ],
+   "text": "A fé não beneficiou nenhum povo de uma cidade que creu ao ver o castigo, exceto o povo da cidade de Jonas, filho de Matta, pois quando estes tiveram certeza de que o castigo descia sobre eles, arrependeram-se perante Allah, o Altíssimo, com um arrependimento sincero; e quando ficou clara neles a sinceridade do seu arrependimento, Allah removeu deles o castigo da ignomínia depois de se ter aproximado deles, e deixou-os na vida do mundo a gozar até ao fim dos seus prazos.",
+   "backSentences": [
+    "Faith did not benefit any people of a city who believed upon seeing the punishment, except the people of the city of Jonah, son of Matta, for when these became certain that the punishment was coming down upon them, they repented before Allah, the Most High, with a sincere repentance; and when the sincerity of their repentance became clear in them, Allah removed from them the punishment of disgrace after it had come near them, and left them in the life of the world to enjoy until the end of their terms."
+   ],
+   "backTranslation": "Faith did not benefit any people of a city who believed upon seeing the punishment, except the people of the city of Jonah, son of Matta, for when these became certain that the punishment was coming down upon them, they repented before Allah, the Most High, with a sincere repentance; and when the sincerity of their repentance became clear in them, Allah removed from them the punishment of disgrace after it had come near them, and left them in the life of the world to enjoy until the end of their terms.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:99",
+   "ar": "ولو شاء ربك -أيها الرسول- الإيمان لأهل الأرض كلهم لآمنوا جميعًا بما جئتهم به، ولكن له حكمة في ذلك؛ فإنه يهدي من يشاء ويضل من يشاء وَفْق حكمته، وليس في استطاعتك أن تُكْره الناس على الإيمان.",
+   "sentences": [
+    "E se o teu Senhor – ó Mensageiro – quisesse a fé para todos os habitantes da terra, todos creriam, em conjunto, naquilo com que lhes vieste, mas Ele tem sabedoria nisso;",
+    "pois Ele guia quem quer e descaminha quem quer segundo a Sua sabedoria, e não está na tua capacidade forçar as pessoas à fé."
+   ],
+   "text": "E se o teu Senhor – ó Mensageiro – quisesse a fé para todos os habitantes da terra, todos creriam, em conjunto, naquilo com que lhes vieste, mas Ele tem sabedoria nisso; pois Ele guia quem quer e descaminha quem quer segundo a Sua sabedoria, e não está na tua capacidade forçar as pessoas à fé.",
+   "backSentences": [
+    "And if your Lord – O Messenger – wanted faith for all the inhabitants of the earth, all would believe, together, in that with which you came to them, but He has wisdom in that;",
+    "for He guides whom He wills and leads astray whom He wills according to His wisdom, and it is not within your capacity to force people to faith."
+   ],
+   "backTranslation": "And if your Lord – O Messenger – wanted faith for all the inhabitants of the earth, all would believe, together, in that with which you came to them, but He has wisdom in that; for He guides whom He wills and leads astray whom He wills according to His wisdom, and it is not within your capacity to force people to faith.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:100",
+   "ar": "وما كان لنفس أن تؤمن بالله إلا بإذنه وتوفيقه، فلا تُجهد نفسك في ذلك، فإن أمرهم إلى الله. ويجعل الله العذاب والخزي على الذين لا يعقلون أمره ونهيه.",
+   "sentences": [
+    "E não cabe a nenhuma alma crer em Allah senão com a Sua permissão e o Seu êxito, por isso não te esgotes nisso, pois o assunto deles pertence a Allah.",
+    "E Allah põe o castigo e a ignomínia sobre os que não compreendem a Sua ordem e a Sua proibição."
+   ],
+   "text": "E não cabe a nenhuma alma crer em Allah senão com a Sua permissão e o Seu êxito, por isso não te esgotes nisso, pois o assunto deles pertence a Allah. E Allah põe o castigo e a ignomínia sobre os que não compreendem a Sua ordem e a Sua proibição.",
+   "backSentences": [
+    "And it is not for any soul to believe in Allah except with His permission and His success, so do not exhaust yourself in that, for their matter belongs to Allah.",
+    "And Allah puts the punishment and the disgrace upon those who do not understand His command and His prohibition."
+   ],
+   "backTranslation": "And it is not for any soul to believe in Allah except with His permission and His success, so do not exhaust yourself in that, for their matter belongs to Allah. And Allah puts the punishment and the disgrace upon those who do not understand His command and His prohibition.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:101",
+   "ar": "قل -أيها الرسول- لقومك: تفكروا واعتبروا بما في السموات والأرض من آيات الله البينات، ولكن الآيات والعبر والرسل المنذرة عباد الله عقابه، لا تنفع قومًا لا يؤمنون بشيء من ذلك؛ لإعراضهم وعنادهم.",
+   "sentences": [
+    "Diz – ó Mensageiro – ao teu povo: Refleti e tirai lição do que há nos céus e na terra de sinais claros de Allah; mas os sinais, as lições e os mensageiros que advertem os servos de Allah do Seu castigo não beneficiam um povo que não crê em nada disso;",
+    "pela sua recusa e a sua obstinação."
+   ],
+   "text": "Diz – ó Mensageiro – ao teu povo: Refleti e tirai lição do que há nos céus e na terra de sinais claros de Allah; mas os sinais, as lições e os mensageiros que advertem os servos de Allah do Seu castigo não beneficiam um povo que não crê em nada disso; pela sua recusa e a sua obstinação.",
+   "backSentences": [
+    "Say – O Messenger – to your people: Reflect and draw a lesson from what is in the heavens and on the earth of clear signs of Allah; but the signs, the lessons and the messengers who warn the servants of Allah of His punishment do not benefit a people who do not believe in any of that;",
+    "because of their refusal and their obstinacy."
+   ],
+   "backTranslation": "Say – O Messenger – to your people: Reflect and draw a lesson from what is in the heavens and on the earth of clear signs of Allah; but the signs, the lessons and the messengers who warn the servants of Allah of His punishment do not benefit a people who do not believe in any of that; because of their refusal and their obstinacy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:103",
+   "ar": "ثم ننجِّي رسلنا والذين آمنوا معهم، وكما نجينا أولئك ننجِّيك -أيها الرسول- ومن آمن بك تفضلا منَّا ورحمة.",
+   "sentences": [
+    "Depois salvamos os Nossos mensageiros e os que creram com eles, e assim como salvámos aqueles, salvamos-te – ó Mensageiro – a ti e a quem creu em ti, por favor da Nossa parte e misericórdia."
+   ],
+   "text": "Depois salvamos os Nossos mensageiros e os que creram com eles, e assim como salvámos aqueles, salvamos-te – ó Mensageiro – a ti e a quem creu em ti, por favor da Nossa parte e misericórdia.",
+   "backSentences": [
+    "Then we save Our messengers and those who believed with them, and just as we saved those, we save you – O Messenger – you and whoever believed in you, by favor from Us and mercy."
+   ],
+   "backTranslation": "Then we save Our messengers and those who believed with them, and just as we saved those, we save you – O Messenger – you and whoever believed in you, by favor from Us and mercy.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:104",
+   "ar": "قل -أيها الرسول- لهؤلاء الناس: إن كنتم في شك من صحة ديني الذي دعوتكم إليه، وهو الإسلام ومن ثباتي واستقامتي عليه، وترجون تحويلي عنه، فإني لا أعبد في حال من الأحوال أحدًا من الذين تعبدونهم مما اتخذتم من الأصنام والأوثان، ولكن أعبد الله وحده الذي يميتكم ويقبض أرواحكم، وأُمِرْت أن أكون من المصدِّقين به العاملين بشرعه.",
+   "sentences": [
+    "Diz – ó Mensageiro – a estes (an-nasu in kuntum fi shakkin min) a validade da minha religião, a que vos convidei, que é o Islam, e quanto à minha firmeza e retidão nela, e esperais que eu me desvie dela, então eu não adoro, em estado algum, ninguém daqueles que adorais, dos ídolos e imagens que tomastes, mas adoro Allah, só Ele, que vos faz morrer e toma as vossas almas, e foi-me ordenado ser dos que n'Ele creem e agem segundo a Sua lei."
+   ],
+   "text": "Diz – ó Mensageiro – a estes (an-nasu in kuntum fi shakkin min) a validade da minha religião, a que vos convidei, que é o Islam, e quanto à minha firmeza e retidão nela, e esperais que eu me desvie dela, então eu não adoro, em estado algum, ninguém daqueles que adorais, dos ídolos e imagens que tomastes, mas adoro Allah, só Ele, que vos faz morrer e toma as vossas almas, e foi-me ordenado ser dos que n'Ele creem e agem segundo a Sua lei.",
+   "backSentences": [
+    "Say – O Messenger – to these (an-nasu in kuntum fi shakkin min) the validity of my religion, to which I invited you, which is Islam, and about my firmness and uprightness in it, and you hope that I turn away from it, then I do not worship, in any state, anyone of those whom you worship, of the idols and images that you took, but I worship Allah, only Him, who makes you die and takes your souls, and I was commanded to be of those who believe in Him and act according to His law."
+   ],
+   "backTranslation": "Say – O Messenger – to these (an-nasu in kuntum fi shakkin min) the validity of my religion, to which I invited you, which is Islam, and about my firmness and uprightness in it, and you hope that I turn away from it, then I do not worship, in any state, anyone of those whom you worship, of the idols and images that you took, but I worship Allah, only Him, who makes you die and takes your souls, and I was commanded to be of those who believe in Him and act according to His law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:104",
+     "ar": "الناس: إن كنتم في شك من"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:105",
+   "ar": "وأن أقم -أيها الرسول- نفسك على دين الإسلام مستقيمًا عليه غير مائل عنه إلى يهودية ولا نصرانية ولا عبادة غيره، ولا تكونن ممن يشرك في عبادة ربه الآلهة والأنداد، فتكون من الهالكين. وهذا وإن كان خطابًا للرسول صلى الله عليه وسلَّم فإنه موجَّه لعموم الأمة.",
+   "sentences": [
+    "E que estabeleças – ó Mensageiro – a ti mesmo na religião do Islam, firme nela, sem te desviares dela para o judaísmo, o cristianismo ou a adoração de outro que não Ele, e não sejas dos que atribuem sócios na adoração do seu Senhor: deuses e rivais, pois serias dos que perecem.",
+    "E isto, embora seja um discurso dirigido ao Mensageiro ﷺ, dirige-se à generalidade da comunidade."
+   ],
+   "text": "E que estabeleças – ó Mensageiro – a ti mesmo na religião do Islam, firme nela, sem te desviares dela para o judaísmo, o cristianismo ou a adoração de outro que não Ele, e não sejas dos que atribuem sócios na adoração do seu Senhor: deuses e rivais, pois serias dos que perecem. E isto, embora seja um discurso dirigido ao Mensageiro ﷺ, dirige-se à generalidade da comunidade.",
+   "backSentences": [
+    "And that you establish – O Messenger – yourself in the religion of Islam, firm in it, without turning away from it to Judaism, Christianity or the worship of other than Him, and do not be of those who attribute partners in the worship of their Lord: gods and rivals, for you would be of those who perish.",
+    "And this, although it is an address directed to the Messenger ﷺ, is directed to the generality of the community."
+   ],
+   "backTranslation": "And that you establish – O Messenger – yourself in the religion of Islam, firm in it, without turning away from it to Judaism, Christianity or the worship of other than Him, and do not be of those who attribute partners in the worship of their Lord: gods and rivals, for you would be of those who perish. And this, although it is an address directed to the Messenger ﷺ, is directed to the generality of the community.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:106",
+   "ar": "ولا تَدْعُ -أيها الرسول- من دون الله شيئًا من الأوثان والأصنام؛ لأنها لا تنفع ولا تضرُّ، فإن فعَلْت ذلك ودعوتها من دون الله فإنك إذًا من المشركين بالله، الظالمين لأنفسهم بالشرك والمعصية. وهذا وإن كان خطابًا للرسول صلى الله عليه وسلَّم فإنه موجَّه لعموم الأمة.",
+   "sentences": [
+    "E não invoques – ó Mensageiro – em lugar de Allah nada dos ídolos e imagens;",
+    "porque não beneficiam nem prejudicam, e se fizeres isso e os invocares em lugar de Allah, então serás dos idólatras que associam a Allah, dos injustos para consigo mesmos pela idolatria e pelo pecado.",
+    "E isto, embora seja um discurso dirigido ao Mensageiro ﷺ, dirige-se à generalidade da comunidade."
+   ],
+   "text": "E não invoques – ó Mensageiro – em lugar de Allah nada dos ídolos e imagens; porque não beneficiam nem prejudicam, e se fizeres isso e os invocares em lugar de Allah, então serás dos idólatras que associam a Allah, dos injustos para consigo mesmos pela idolatria e pelo pecado. E isto, embora seja um discurso dirigido ao Mensageiro ﷺ, dirige-se à generalidade da comunidade.",
+   "backSentences": [
+    "And do not invoke – O Messenger – in place of Allah anything of the idols and images;",
+    "because they neither benefit nor harm, and if you do that and invoke them in place of Allah, then you will be of the idolaters who associate with Allah, of those unjust to themselves through idolatry and sin.",
+    "And this, although it is an address directed to the Messenger ﷺ, is directed to the generality of the community."
+   ],
+   "backTranslation": "And do not invoke – O Messenger – in place of Allah anything of the idols and images; because they neither benefit nor harm, and if you do that and invoke them in place of Allah, then you will be of the idolaters who associate with Allah, of those unjust to themselves through idolatry and sin. And this, although it is an address directed to the Messenger ﷺ, is directed to the generality of the community.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
@@ -1955,6 +2291,49 @@
      "ref": "10:107",
      "ar": "من يشاء من عباده، وهو الغفور"
     }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:108",
+   "ar": "قل -أيها الرسول- لهؤلاء الناس: قد جاءكم رسول الله بالقرآن الذي فيه بيان هدايتكم، فمن اهتدى بهدي الله فإنما ثمرة عمله راجعة إليه، ومن انحرف عن الحق وأصرَّ على الضلال فإنما ضلاله وضرره على نفسه، وما أنا موكَّل بكم حتى تكونوا مؤمنين، إنما أنا رسول مبلِّغ أبلِّغكم ما أُرْسِلْت به.",
+   "sentences": [
+    "Diz – ó Mensageiro – a estas pessoas: Chegou-vos o Mensageiro de Allah com o Alcorão, no qual está a explicação da vossa orientação; quem se guia pela orientação de Allah, o fruto da sua obra volta apenas a ele, e quem se desvia da verdade e persiste no desvio, o seu desvio e o seu dano recaem apenas sobre si; e eu não sou encarregado de vós até que sejais crentes, eu sou apenas um mensageiro que transmite, transmito-vos aquilo com que fui enviado."
+   ],
+   "text": "Diz – ó Mensageiro – a estas pessoas: Chegou-vos o Mensageiro de Allah com o Alcorão, no qual está a explicação da vossa orientação; quem se guia pela orientação de Allah, o fruto da sua obra volta apenas a ele, e quem se desvia da verdade e persiste no desvio, o seu desvio e o seu dano recaem apenas sobre si; e eu não sou encarregado de vós até que sejais crentes, eu sou apenas um mensageiro que transmite, transmito-vos aquilo com que fui enviado.",
+   "backSentences": [
+    "Say – O Messenger – to these people: The Messenger of Allah has come to you with the Quran, in which is the explanation of your guidance; whoever is guided by the guidance of Allah, the fruit of his work returns only to him, and whoever deviates from the truth and persists in error, his error and his harm fall only on himself; and I am not put in charge of you until you are believers, I am only a messenger who conveys, I convey to you that with which I was sent."
+   ],
+   "backTranslation": "Say – O Messenger – to these people: The Messenger of Allah has come to you with the Quran, in which is the explanation of your guidance; whoever is guided by the guidance of Allah, the fruit of his work returns only to him, and whoever deviates from the truth and persists in error, his error and his harm fall only on himself; and I am not put in charge of you until you are believers, I am only a messenger who conveys, I convey to you that with which I was sent.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:109",
+   "ar": "واتبع -أيها الرسول- وحي الله الذي يوحيه إليك فاعمل به، واصبر على طاعة الله تعالى، وعن معصيته، وعلى أذى من آذاك في تبليغ رسالته، حتى يقضي الله فيهم وفيك أمره، وهو -عزَّ وجل- خير الحاكمين؛ فإن حكمه مشتمل على العدل التام.",
+   "sentences": [
+    "E segue – ó Mensageiro – a revelação de Allah que Ele te revela e age segundo ela, e sê paciente na obediência a Allah, o Altíssimo, e na abstenção da Sua desobediência, e perante o dano de quem te prejudicar na transmissão da Sua mensagem, até que Allah decida o Seu assunto a respeito deles e de ti, e Ele – o Poderoso e Majestoso – é o melhor dos juízes;",
+    "pois o Seu julgamento contém a justiça perfeita."
+   ],
+   "text": "E segue – ó Mensageiro – a revelação de Allah que Ele te revela e age segundo ela, e sê paciente na obediência a Allah, o Altíssimo, e na abstenção da Sua desobediência, e perante o dano de quem te prejudicar na transmissão da Sua mensagem, até que Allah decida o Seu assunto a respeito deles e de ti, e Ele – o Poderoso e Majestoso – é o melhor dos juízes; pois o Seu julgamento contém a justiça perfeita.",
+   "backSentences": [
+    "And follow – O Messenger – the revelation of Allah which He reveals to you and act according to it, and be patient in obedience to Allah, the Most High, and in abstaining from disobedience to Him, and in the face of the harm of whoever harms you in the conveying of His message, until Allah decides His matter regarding them and you, and He – the Mighty and Majestic – is the best of judges;",
+    "for His judgment contains perfect justice."
+   ],
+   "backTranslation": "And follow – O Messenger – the revelation of Allah which He reveals to you and act according to it, and be patient in obedience to Allah, the Most High, and in abstaining from disobedience to Him, and in the face of the harm of whoever harms you in the conveying of His message, until Allah decides His matter regarding them and you, and He – the Mighty and Majestic – is the best of judges; for His judgment contains perfect justice.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
