@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -24,6 +24,7 @@ import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
 import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
+import { meaningOf } from '../../web/src/v2/cards/decks'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
@@ -217,6 +218,38 @@ describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no ma
     const c = ctxFor('ur', { 'quran:1:1': ar })
     const kept = [`(${AYAH})، یعنی وہ بات جو ہم نے صرف تجربے کے لیے لکھی، کسی اور مقصد کے لیے نہیں۔`]
     expect((await errorsOf(row('ur', 'quran:1:1', ar, kept, b), 'ur', c)).join()).toMatch(/copies_protected_text/)
+  })
+})
+
+describe('A1 batch 9 (decision 74): a human translation with a footnote mark is quoted as the app shows it, the mark off', () => {
+  // a made-up Muyassar-like sentence repeating the made-up AYAH whole, and a made-up human translation of it with a
+  // footnote mark, a translator's parenthesis after it and an exclamation mark (not source texts)
+  const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
+  const raw = 'Texto de prova;[1](comentário do tradutor) Ó leitor![2]'
+  const shown = 'Texto de prova;(comentário do tradutor) Ó leitor!'
+  const c = ctxFor('pt', { 'quran:1:1': ar }, { '1:1': raw })
+  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text })
+  const sent = (text: string) => [`"${text}" [1:1, Nasr], isto é, palavras que escrevemos só para a prova, não para outro fim.`]
+  const b = ['"[the human translation of 1:1]" [1:1, in the Sahih International translation], that is, words we wrote for the test alone, not for any other end.']
+  const mk = (text: string) => row('pt', 'quran:1:1', ar, sent(text), b, { humanQuotes: [q(text)] })
+
+  it('takes the marks off by the app’s own rule (the cards’ meaningOf), the parenthesis kept', () => {
+    expect(shownMeaning(raw)).toBe(shown)
+    for (const t of [raw, 'Mas os[1] que renegam.', 'Não lhe[1] fizemos?', 'چاہے[1] ، اور', 'Sem marca alguma.', 'a [12] b [3], c[4].'])
+      expect(shownMeaning(t), t).toBe(meaningOf({ meaning: { lang: 'pt', text: t, translator: 'x', footnotes: null }, text_en: null }, 'pt')!.text)
+  })
+
+  it('passes the quote equal to the shown form, its exclamation mark exempt (decision 47)', async () => {
+    expect(await errorsOf(mk(shown), 'pt', c)).toEqual([])
+  })
+
+  it('refuses the quote cut before the mark (a prefix), and the quote with the mark left in', async () => {
+    const cut = (await errorsOf(mk('Texto de prova;'), 'pt', c)).join()
+    expect(cut).toMatch(/not the whole of portuguese_nasr 1:1 as the app shows it/)
+    const kept = (await errorsOf(mk(raw), 'pt', c)).join()
+    expect(kept).toMatch(/keeps a footnote mark/)
+    // neither is exempt: the exclamation mark is read as ours
+    expect(kept).toMatch(/exclamation/)
   })
 })
 
