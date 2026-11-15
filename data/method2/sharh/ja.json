@@ -13,6 +13,432 @@
  },
  "rows": [
   {
+   "id": "3005:sharh",
+   "hadith": "3005",
+   "field": "sharh",
+   "ar": "في الحديث أنَّ رسول الله صلى الله عليه وسلم كان جالسا في المسجد، والناس معه، إذ أقبل ثلاثَةُ رجال، فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد؛ فوقفا عند حلقة رسول الله صلى الله عليه وسلم ، فأما أحدهما فرأى مكاناً فارغاً في الْحَلْقَةِ فجلس فيها، والحلقة رجال جالسون على شكل دائرة أمام النبي صلى الله عليه وسلم وأما الآخر فجلس خلفهم، وأما الثالث فرجع وانصرف، فلما فرغ وانتهى رسول الله صلى الله عليه وسلم من حديثه الذي كان فيه، قال للصحابة ألا أُخْبِرُكُم عن الرجال الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه أي جلس في المكان الفارغ يستمع ذكر الله فأكرمه الله بفضيلة ذلك المجلس المبارك، وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه أي امتنع من المزاحمة؛ فجلس خلف الحلقة فلم يُمنع من بركة المجلس، وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه أي ذهب بلا عذر فمُنع بركة المجلس.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "このハディースにおいて、アッラーの使徒（アッラーからの祝福と平安あれ）は座っていた。«في المسجد، والناس معه، إذ أقبل ثلاثَةُ» 男たちが。そして «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد» 。",
+    "二人は使徒（アッラーからの祝福と平安あれ）の輪のところに立った。そして «فأما أحدهما فرأى» 空いている場所を «في الْحَلْقَةِ فجلس فيها» 。輪とは、預言者（アッラーからの祝福と平安あれ）の前に円形に座る男たちのことである。«وأما الآخر فجلس خلفهم، وأما الثالث» 、引き返して去った。使徒（アッラーからの祝福と平安あれ）が、話していた話を終えると、教友たちに言った。«ألا أُخْبِرُكُم عن» 男たちを、«الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» 、すなわち空いている場所に座ってアッラーのズィクルを聞き、アッラーはその祝福された集いの徳によって彼を敬われた。«وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» 、すなわち押し合うことを控えた。",
+    "彼は輪の後ろに座り、集いの祝福から妨げられなかった。«وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» 、すなわち言い訳なく去り、集いの祝福を妨げられた。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "このハディースにおいて、アッラーの使徒（アッラーからの祝福と平安あれ）は座っていた。«في المسجد، والناس معه، إذ أقبل ثلاثَةُ» 男たちが。そして «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد» 。 二人は使徒（アッラーからの祝福と平安あれ）の輪のところに立った。そして «فأما أحدهما فرأى» 空いている場所を «في الْحَلْقَةِ فجلس فيها» 。輪とは、預言者（アッラーからの祝福と平安あれ）の前に円形に座る男たちのことである。«وأما الآخر فجلس خلفهم، وأما الثالث» 、引き返して去った。使徒（アッラーからの祝福と平安あれ）が、話していた話を終えると、教友たちに言った。«ألا أُخْبِرُكُم عن» 男たちを、«الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه» 、すなわち空いている場所に座ってアッラーのズィクルを聞き、アッラーはその祝福された集いの徳によって彼を敬われた。«وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه» 、すなわち押し合うことを控えた。 彼は輪の後ろに座り、集いの祝福から妨げられなかった。«وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه» 、すなわち言い訳なく去り、集いの祝福を妨げられた。",
+   "backSentences": [
+    "In the hadith, the Messenger of Allah (blessings and peace of Allah be upon him) was sitting. «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men. And «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد».",
+    "The two stood at the circle of the Messenger (blessings and peace of Allah be upon him). And «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها». The circle is men sitting in the shape of a circle in front of the Prophet (blessings and peace of Allah be upon him). «وأما الآخر فجلس خلفهم، وأما الثالث», turned back and left. When the Messenger (blessings and peace of Allah be upon him) finished the talk he was in, he said to the companions: «ألا أُخْبِرُكُم عن» the men, «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the dhikr of Allah, and Allah honored him with the merit of that blessed gathering. «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from pushing.",
+    "He sat behind the circle and was not prevented from the blessing of the gathering. «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he left without an excuse and was prevented from the blessing of the gathering."
+   ],
+   "backTranslation": "In the hadith, the Messenger of Allah (blessings and peace of Allah be upon him) was sitting. «في المسجد، والناس معه، إذ أقبل ثلاثَةُ» men. And «فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد». The two stood at the circle of the Messenger (blessings and peace of Allah be upon him). And «فأما أحدهما فرأى» an empty place «في الْحَلْقَةِ فجلس فيها». The circle is men sitting in the shape of a circle in front of the Prophet (blessings and peace of Allah be upon him). «وأما الآخر فجلس خلفهم، وأما الثالث», turned back and left. When the Messenger (blessings and peace of Allah be upon him) finished the talk he was in, he said to the companions: «ألا أُخْبِرُكُم عن» the men, «الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه», that is, he sat in the empty place listening to the dhikr of Allah, and Allah honored him with the merit of that blessed gathering. «وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه», that is, he refrained from pushing. He sat behind the circle and was not prevented from the blessing of the gathering. «وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه», that is, he left without an excuse and was prevented from the blessing of the gathering.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+    "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+    "فأما أحدهما فرأى",
+    "في الْحَلْقَةِ فجلس فيها",
+    "وأما الآخر فجلس خلفهم، وأما الثالث",
+    "ألا أُخْبِرُكُم عن",
+    "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+    "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+    "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه"
+   ],
+   "keptMore": [
+    {
+     "ar": "في المسجد، والناس معه، إذ أقبل ثلاثَةُ",
+     "why": "speech"
+    },
+    {
+     "ar": "فأقبل اثنان إلى رسول الله صلى الله عليه وسلم وذهب واحد",
+     "why": "speech"
+    },
+    {
+     "ar": "فأما أحدهما فرأى",
+     "why": "speech"
+    },
+    {
+     "ar": "في الْحَلْقَةِ فجلس فيها",
+     "why": "speech"
+    },
+    {
+     "ar": "وأما الآخر فجلس خلفهم، وأما الثالث",
+     "why": "speech"
+    },
+    {
+     "ar": "ألا أُخْبِرُكُم عن",
+     "why": "speech"
+    },
+    {
+     "ar": "الثلاثة: أما أحدهم فأَوَى إلى الله فآوَاهُ الله إليه",
+     "why": "speech"
+    },
+    {
+     "ar": "وأما الآخر فاسْتَحْيا فاسْتَحْيَا الله منه",
+     "why": "speech"
+    },
+    {
+     "ar": "وأما الآخر فأعْرَضَ، فأعرضَ اللهُ عنه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3005:benefits",
+   "hadith": "3005",
+   "field": "benefits",
+   "ar": [
+    "استحباب الجلوس في مجالس العلم.",
+    "استحباب الجلوس في المكان الفارغ لسد الخلل.",
+    "استحباب التحلق في مجالس العلم.",
+    "بيان فضيلة الحياء وعدم مضايقة الناس إذا لم يجد مكانًا فارغًا.",
+    "إثبات صفة الحياء لله -تعالى- بما يليق به سبحانه وليست كحياء المخلوقين.",
+    "الإعراض عن مجالس العلم بغير عذر سبب في إعراض الله عن العبد.",
+    "يستحب لطالب العلم أن يجلس حيث ينتهي به المجلس إذا لم يجد فراغاً.",
+    "جواز الإخبار عن أهل المعاصي وأحوالهم للزجر عنها، وأن ذلك لا يعد من الغيبة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3005",
+   "sentences": [
+    "知識の集いに座ることが推奨される。",
+    "隙間を埋めるために、空いている場所に座ることが推奨される。",
+    "知識の集いで輪になることが推奨される。",
+    "恥じらいの徳と、空いている場所が見つからないときに人々を煩わせないことの解説。",
+    "至高なるアッラー（称えあれ）に、彼にふさわしい形で恥じらい（ハヤー）の属性があることの確証。それは被造物の恥じらいのようではない。",
+    "理由なく知識の集いから背を向けることは、アッラーがしもべから背を向ける原因である。",
+    "知識を求める者は、空きが見つからないなら、集いが終わる場所に座ることが推奨される。",
+    "罪を犯す者とその状況について、それを諫めるために知らせることは許され、それは陰口とはみなされない。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "知識の集いに座ることが推奨される。",
+    "隙間を埋めるために、空いている場所に座ることが推奨される。",
+    "知識の集いで輪になることが推奨される。",
+    "恥じらいの徳と、空いている場所が見つからないときに人々を煩わせないことの解説。",
+    "至高なるアッラー（称えあれ）に、彼にふさわしい形で恥じらい（ハヤー）の属性があることの確証。それは被造物の恥じらいのようではない。",
+    "理由なく知識の集いから背を向けることは、アッラーがしもべから背を向ける原因である。",
+    "知識を求める者は、空きが見つからないなら、集いが終わる場所に座ることが推奨される。",
+    "罪を犯す者とその状況について、それを諫めるために知らせることは許され、それは陰口とはみなされない。"
+   ],
+   "backSentences": [
+    "Sitting in gatherings of knowledge is recommended.",
+    "Sitting in the empty place to fill the gap is recommended.",
+    "Forming circles in gatherings of knowledge is recommended.",
+    "An explanation of the merit of modesty and of not troubling people when one does not find an empty place.",
+    "The affirmation of the attribute of modesty (haya) for Allah, the Exalted (glory be to Him), in the way that befits Him, and it is not like the modesty of creatures.",
+    "Turning away from gatherings of knowledge without an excuse is a cause of Allah turning away from the servant.",
+    "It is recommended for the seeker of knowledge, if he finds no empty place, to sit where the gathering ends.",
+    "It is permitted to report about the people of sins and their states in order to deter from it, and that is not counted as backbiting."
+   ],
+   "backTranslation": "Sitting in gatherings of knowledge is recommended. Sitting in the empty place to fill the gap is recommended. Forming circles in gatherings of knowledge is recommended. An explanation of the merit of modesty and of not troubling people when one does not find an empty place. The affirmation of the attribute of modesty (haya) for Allah, the Exalted (glory be to Him), in the way that befits Him, and it is not like the modesty of creatures. Turning away from gatherings of knowledge without an excuse is a cause of Allah turning away from the servant. It is recommended for the seeker of knowledge, if he finds no empty place, to sit where the gathering ends. It is permitted to report about the people of sins and their states in order to deter from it, and that is not counted as backbiting.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3087:sharh",
+   "hadith": "3087",
+   "field": "sharh",
+   "ar": "سَألَ النبيَّ صلى الله عليه وسلم رجلٌ أعرابيٌّ مِمّن يَسكن الصحراء: عن وقت قيام الساعة؟ \n\nفقال له صلى الله عليه وسلم: وما أعددتَ لها من العمل الصالح؟ \n\nفقال السائل: ما أعددتُ لها كبيرَ عملٍ إلا أني أحبُّ اللهَ ورسولَه، ولم يذكر غيرَها من العبادات القلبية والبدنية والمالية؛ لأنها كلُّها فروع للمحبة مترتبة عليها، ولأن المحبة الصادقة باعثة للاجتهاد في العمل الصالح.\n\nفقال له صلى الله عليه وسلم: إنك مع مَن أحببتَ في الجنة. \n\nففرح أصحابُ النبيِّ صلى الله عليه وسلم بهذه البشرى فرحًا شديدًا.\n\nثم أَخبرَ أنسٌ رضي الله عنه أنه يحب النبي صلى الله عليه وسلم وأبا بكر، وعمر، ويرجو أن يكون معهم، وإن كان عملُه ليس مثلَ عملِهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "砂漠に住むアラブ人の男が、預言者（アッラーからの祝福と平安あれ）に、終末の時（アッ＝サーア）が来る時期を尋ねた。",
+    "すると彼（アッラーからの祝福と平安あれ）は彼に言った。そのために、どのような善行を用意したのか。",
+    "尋ねた者は言った。そのために大した行いは用意していません。«إلا أني أحبُّ اللهَ ورسولَه» 。彼は、心の崇拝行為、身体の崇拝行為、財産の崇拝行為のうち、それ以外のものは挙げなかった。",
+    "それらはすべて愛の枝であり、愛に基づくものであり、また真実の愛は、善行に励む動機となるからである。",
+    "すると彼（アッラーからの祝福と平安あれ）は彼に言った。«إنك مع مَن أحببتَ» 、天国において。",
+    "預言者（アッラーからの祝福と平安あれ）の教友たちは、この吉報に大いに喜んだ。",
+    "それからアナス（アッラーのご満悦あれ）は、自分が預言者（アッラーからの祝福と平安あれ）とアブー・バクルとウマルを愛しており、彼らの行いと同じ行いはしていなくても、彼らとともにいることを望んでいると伝えた。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "text": "砂漠に住むアラブ人の男が、預言者（アッラーからの祝福と平安あれ）に、終末の時（アッ＝サーア）が来る時期を尋ねた。\n\nすると彼（アッラーからの祝福と平安あれ）は彼に言った。そのために、どのような善行を用意したのか。\n\n尋ねた者は言った。そのために大した行いは用意していません。«إلا أني أحبُّ اللهَ ورسولَه» 。彼は、心の崇拝行為、身体の崇拝行為、財産の崇拝行為のうち、それ以外のものは挙げなかった。 それらはすべて愛の枝であり、愛に基づくものであり、また真実の愛は、善行に励む動機となるからである。\n\nすると彼（アッラーからの祝福と平安あれ）は彼に言った。«إنك مع مَن أحببتَ» 、天国において。\n\n預言者（アッラーからの祝福と平安あれ）の教友たちは、この吉報に大いに喜んだ。\n\nそれからアナス（アッラーのご満悦あれ）は、自分が預言者（アッラーからの祝福と平安あれ）とアブー・バクルとウマルを愛しており、彼らの行いと同じ行いはしていなくても、彼らとともにいることを望んでいると伝えた。",
+   "backSentences": [
+    "A bedouin man, one of those who live in the desert, asked the Prophet (blessings and peace of Allah be upon him) about the time of the coming of the Hour (al-Saa).",
+    "Then he (blessings and peace of Allah be upon him) said to him: what good deed have you prepared for it?",
+    "The questioner said: I have not prepared for it any great deed, «إلا أني أحبُّ اللهَ ورسولَه». He did not mention others of the acts of worship of the heart, of the body and of wealth.",
+    "Because all of them are branches of love and based on it, and because true love is a motive for striving in good deeds.",
+    "Then he (blessings and peace of Allah be upon him) said to him: «إنك مع مَن أحببتَ», in Paradise.",
+    "The companions of the Prophet (blessings and peace of Allah be upon him) rejoiced greatly at this good news.",
+    "Then Anas (may Allah be pleased with him) reported that he loves the Prophet (blessings and peace of Allah be upon him), Abu Bakr and Umar, and hopes to be with them, even though his deed is not like their deed."
+   ],
+   "backTranslation": "A bedouin man, one of those who live in the desert, asked the Prophet (blessings and peace of Allah be upon him) about the time of the coming of the Hour (al-Saa). Then he (blessings and peace of Allah be upon him) said to him: what good deed have you prepared for it? The questioner said: I have not prepared for it any great deed, «إلا أني أحبُّ اللهَ ورسولَه». He did not mention others of the acts of worship of the heart, of the body and of wealth. Because all of them are branches of love and based on it, and because true love is a motive for striving in good deeds. Then he (blessings and peace of Allah be upon him) said to him: «إنك مع مَن أحببتَ», in Paradise. The companions of the Prophet (blessings and peace of Allah be upon him) rejoiced greatly at this good news. Then Anas (may Allah be pleased with him) reported that he loves the Prophet (blessings and peace of Allah be upon him), Abu Bakr and Umar, and hopes to be with them, even though his deed is not like their deed.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.jannah",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "إلا أني أحبُّ اللهَ ورسولَه",
+    "إنك مع مَن أحببتَ"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا أني أحبُّ اللهَ ورسولَه",
+     "why": "speech"
+    },
+    {
+     "ar": "إنك مع مَن أحببتَ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3087:benefits",
+   "hadith": "3087",
+   "field": "benefits",
+   "ar": [
+    "حكمة رسول الله صلى الله عليه وسلم في إجابة السائل، حيث دلَّه على الذي يهمه وينجيه، وهو: الاستعداد للآخرة بما ينفع والعمل الصالح.",
+    "أخفى اللهُ علمَ الساعة على العباد ليبقى المرء مستعدًّا متجهزًا للقاء الله.",
+    "فضل محبة الله ورسوله والصالحين من المؤمنين، والتحذير من محبة المشركين.",
+    "قوله صلى الله عليه وسلم: أنت مع من أحببت. ليس المراد التساوي في الدرجة والمنزلة، بل المراد كونهم في الجنة بحيث يتمكَّن كل واحد منهم من رؤية الآخر وإن بَعُد المكان.",
+    "توجيه المسلم للانشغال بالأصلح والأنفع له، وترك السؤال عما لا ينفعه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3087",
+   "sentences": [
+    "質問者に答えるにあたっての、アッラーの使徒（アッラーからの祝福と平安あれ）の英知。彼は質問者に、彼にとって大切で彼を救うこと、すなわち有益なものと善行によって来世に備えることを示した。",
+    "アッラーは、人が常に備えを整え、アッラーとの出会いに向けて準備しているように、終末の時の知識をしもべたちから隠された。",
+    "アッラーとその使徒、そして信仰者の中の善き者たちを愛することの徳と、多神教徒を愛することへの警告。",
+    "彼の言葉（アッラーからの祝福と平安あれ）、«أنت مع من أحببت» 。",
+    "意図されているのは、位や階級が同じであることではなく、彼らが天国にいて、場所が遠くても、それぞれが他の者を見ることができるということである。",
+    "ムスリムを、自らにとってより善く、より有益なものに専念するように導き、自らに益とならないことを尋ねるのをやめさせること。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "質問者に答えるにあたっての、アッラーの使徒（アッラーからの祝福と平安あれ）の英知。彼は質問者に、彼にとって大切で彼を救うこと、すなわち有益なものと善行によって来世に備えることを示した。",
+    "アッラーは、人が常に備えを整え、アッラーとの出会いに向けて準備しているように、終末の時の知識をしもべたちから隠された。",
+    "アッラーとその使徒、そして信仰者の中の善き者たちを愛することの徳と、多神教徒を愛することへの警告。",
+    "彼の言葉（アッラーからの祝福と平安あれ）、«أنت مع من أحببت» 。 意図されているのは、位や階級が同じであることではなく、彼らが天国にいて、場所が遠くても、それぞれが他の者を見ることができるということである。",
+    "ムスリムを、自らにとってより善く、より有益なものに専念するように導き、自らに益とならないことを尋ねるのをやめさせること。"
+   ],
+   "backSentences": [
+    "The wisdom of the Messenger of Allah (blessings and peace of Allah be upon him) in answering the questioner, as he guided him to what concerns him and saves him, namely preparing for the Hereafter with what benefits and with good deeds.",
+    "Allah hid the knowledge of the Hour from the servants so that a person remains prepared and equipped for meeting Allah.",
+    "The merit of loving Allah and His Messenger and the righteous among the believers, and the warning against loving the polytheists.",
+    "His saying (blessings and peace of Allah be upon him), «أنت مع من أحببت».",
+    "What is intended is not equality in rank and station, but that they are in Paradise such that each of them is able to see the other even if the place is far.",
+    "Directing the Muslim to occupy himself with what is better and more beneficial for him, and to leave asking about what does not benefit him."
+   ],
+   "backTranslation": "The wisdom of the Messenger of Allah (blessings and peace of Allah be upon him) in answering the questioner, as he guided him to what concerns him and saves him, namely preparing for the Hereafter with what benefits and with good deeds. Allah hid the knowledge of the Hour from the servants so that a person remains prepared and equipped for meeting Allah. The merit of loving Allah and His Messenger and the righteous among the believers, and the warning against loving the polytheists. His saying (blessings and peace of Allah be upon him), «أنت مع من أحببت». What is intended is not equality in rank and station, but that they are in Paradise such that each of them is able to see the other even if the place is far. Directing the Muslim to occupy himself with what is better and more beneficial for him, and to leave asking about what does not benefit him.",
+   "glossaryTerms": [
+    "s.akhirah",
+    "s.allah",
+    "s.jannah",
+    "s.mumin",
+    "s.muslim",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنت مع من أحببت"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنت مع من أحببت",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:sharh",
+   "hadith": "3180",
+   "field": "sharh",
+   "ar": "بينما كان رجل من الصحابة واقفاً في عرفة على راحلته في حجة الوداع محرمًا إذ وقع منها، فانكسرت عنقه فمات؛ فأمرهم النبي صلى الله عليه وسلم أن يغسلوه كغيره من سائر الموتى، بماء، وسدر، ويكفنوه في إزاره وردائه، اللذين أحرم بهما.\nوبما أنه محرم بالحج وآثار العبادة باقية عليه، فقد نهاهم النبي صلى الله عليه وسلم أن يُطيبوه وأن يغطوا رأسه،\nوذكر لهم الحكمة في ذلك؛ وهي أنه يبعثه الله على ما مات عليه، وهو التلبية التي هي شعار الحج.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "別れの巡礼（ハッジ）のとき、教友の一人が、イフラームの状態でアラファに自らの乗り物の上に立っていたところ、そこから落ちて首が折れ、死んだ。",
+    "そこで預言者（アッラーからの祝福と平安あれ）は、彼を他のすべての死者と同じように、水とスィドル（ナツメの葉）で洗い、彼がイフラームのために身につけていた腰布と上衣に彼を包むよう、彼らに命じた。",
+    "彼はハッジのイフラームの状態にあり、崇拝行為の痕跡が彼に残っているため、預言者（アッラーからの祝福と平安あれ）は、彼に香料を塗ることと、頭を覆うことを禁じた。",
+    "そして彼らにその理由を述べた。",
+    "それは、アッラーが彼を、死んだときの状態で復活させるからであり、それはハッジの象徴であるタルビヤである。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "別れの巡礼（ハッジ）のとき、教友の一人が、イフラームの状態でアラファに自らの乗り物の上に立っていたところ、そこから落ちて首が折れ、死んだ。 そこで預言者（アッラーからの祝福と平安あれ）は、彼を他のすべての死者と同じように、水とスィドル（ナツメの葉）で洗い、彼がイフラームのために身につけていた腰布と上衣に彼を包むよう、彼らに命じた。\n\n彼はハッジのイフラームの状態にあり、崇拝行為の痕跡が彼に残っているため、預言者（アッラーからの祝福と平安あれ）は、彼に香料を塗ることと、頭を覆うことを禁じた。\n\nそして彼らにその理由を述べた。 それは、アッラーが彼を、死んだときの状態で復活させるからであり、それはハッジの象徴であるタルビヤである。",
+   "backSentences": [
+    "During the Farewell Pilgrimage (Hajj), a man among the companions was standing at Arafa on his mount in the state of ihram, when he fell from it, and his neck was broken and he died.",
+    "Then the Prophet (blessings and peace of Allah be upon him) commanded them to wash him like all other dead, with water and sidr (lote leaves), and to shroud him in his waist cloth and his upper garment, in which he had entered ihram.",
+    "And since he was in the ihram of Hajj and the traces of the act of worship remained on him, the Prophet (blessings and peace of Allah be upon him) forbade them to perfume him and to cover his head.",
+    "And he mentioned to them the wisdom in that.",
+    "It is that Allah will resurrect him in the state in which he died, which is the talbiya that is the emblem of Hajj."
+   ],
+   "backTranslation": "During the Farewell Pilgrimage (Hajj), a man among the companions was standing at Arafa on his mount in the state of ihram, when he fell from it, and his neck was broken and he died. Then the Prophet (blessings and peace of Allah be upon him) commanded them to wash him like all other dead, with water and sidr (lote leaves), and to shroud him in his waist cloth and his upper garment, in which he had entered ihram. And since he was in the ihram of Hajj and the traces of the act of worship remained on him, the Prophet (blessings and peace of Allah be upon him) forbade them to perfume him and to cover his head. And he mentioned to them the wisdom in that. It is that Allah will resurrect him in the state in which he died, which is the talbiya that is the emblem of Hajj.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.hajj",
+    "s.ibadah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3180:benefits",
+   "hadith": "3180",
+   "field": "benefits",
+   "ar": [
+    "وجوب تغسيل الميت، وأنه فرض كفاية.",
+    "جواز اغتسال المحرم، كما ثبت ذلك في حديث أبي أيوب أيضًا.",
+    "الاعتناء بنظافة الميت وتنقيته، إذ أمرهم أن يجعلوا مع الماء سدراً.",
+    "أن تغير الماء بالطاهرات، لا يخرج الماء عن كونه مطهرا لغيره.",
+    "وجوب تكفين الميت، وأن الكفن مقدم على حق الغريم، والوصيِّ، والوارث.",
+    "مشروعية تكفين المحرم بثوبي إحرامه.",
+    "جواز الاقتصار في الكفن على الإزار والرداء، وبهذا يعلم أنه يكفي للميت لفافة واحدة.",
+    "تحريم الطيب على المحرم: حيًّا أو ميتًا، ذكرا أو أنثى.",
+    "مشروعية تحنيط الميت غير المحرم.",
+    "أن المحرم غير ممنوع من مباشرة الأشياء التي ليس فيها طيب: كالسِّدْرِ، والأشنان، والصابون غير المطيّب، ونحوها.",
+    "تحريم تغطية رأس الميت المحرم، والوجه للأنثى ما لم يكن بحضرة رجال أجانب عنها.",
+    "فضل من مات محرماً، وأن عمله لا ينقطع إلى يوم القيامة، حين يبعث عليه.",
+    "أن من شرع في عمل صالح -من طلب علم أو جهاد، أو غيرهما ومن نيته أن يكمله، فمات قبل ذلك- بلغت نيته الطيبة، وجرى عليه ثمرته إلى يوم القيامة.",
+    "المحرم إذا مات لا يكمل عنه بقية نسكه ولو كان فرضا.",
+    "حسن تعليم النبي -صلى الله عليه وسلم- حيث يقرن الحكم بعلته؛ ليزداد الاطمئنان إليه، ويعرف به سمو الشريعة، وموافقتها للحكمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3180",
+   "sentences": [
+    "死者を洗うことの義務。それは共同体の連帯義務（ファルド・キファーヤ）である。",
+    "イフラーム中の者が体を洗うことの許可。アブー・アイユーブのハディースでも同様に確証されている。",
+    "死者の清潔さと清浄さへの配慮。水とともにスィドルを用いるよう命じたからである。",
+    "水が清浄なものによって変化しても、水が他のものを清めるものであることは失われない。",
+    "死者を経帷子で包む義務。経帷子は、債権者、遺言執行者、相続人の権利より優先される。",
+    "イフラーム中の者を、そのイフラームの二枚の衣で包むことの正当性。",
+    "経帷子を腰布と上衣のみにとどめることの許可。これによって、死者には一枚の布で足りることが分かる。",
+    "イフラーム中の者に香料は禁じられる。生きていても死んでいても、男でも女でも。",
+    "イフラーム中でない死者に防腐香料（ハヌート）を施すことの正当性。",
+    "イフラーム中の者は、香りを含まないもの、たとえばスィドル、アシュナーン（洗浄草）、香りをつけていない石鹸などに触れることを禁じられない。",
+    "イフラーム中の死者の頭を覆うことの禁止。また女性の顔を覆うことの禁止。ただし、彼女にとって他人である男性たちの前にいる場合を除く。",
+    "イフラームの状態で死んだ者の徳。彼がその状態で復活するとき、彼の行いは審判の日まで途切れない。",
+    "善行、たとえば知識の探求やジハードなどを始め、それを完成させるつもりでいた者が、その前に死んだなら、その善い意図は達せられ、その果実は審判の日まで彼に及ぶ。",
+    "イフラーム中の者が死んだなら、たとえ義務であっても、その残りの儀式は彼に代わって完成されない。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。裁定をその理由と結びつけるからである。",
+    "それによって、それへの安心が増し、それによって法の高さと英知への適合が知られる。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": [
+    "死者を洗うことの義務。それは共同体の連帯義務（ファルド・キファーヤ）である。",
+    "イフラーム中の者が体を洗うことの許可。アブー・アイユーブのハディースでも同様に確証されている。",
+    "死者の清潔さと清浄さへの配慮。水とともにスィドルを用いるよう命じたからである。",
+    "水が清浄なものによって変化しても、水が他のものを清めるものであることは失われない。",
+    "死者を経帷子で包む義務。経帷子は、債権者、遺言執行者、相続人の権利より優先される。",
+    "イフラーム中の者を、そのイフラームの二枚の衣で包むことの正当性。",
+    "経帷子を腰布と上衣のみにとどめることの許可。これによって、死者には一枚の布で足りることが分かる。",
+    "イフラーム中の者に香料は禁じられる。生きていても死んでいても、男でも女でも。",
+    "イフラーム中でない死者に防腐香料（ハヌート）を施すことの正当性。",
+    "イフラーム中の者は、香りを含まないもの、たとえばスィドル、アシュナーン（洗浄草）、香りをつけていない石鹸などに触れることを禁じられない。",
+    "イフラーム中の死者の頭を覆うことの禁止。また女性の顔を覆うことの禁止。ただし、彼女にとって他人である男性たちの前にいる場合を除く。",
+    "イフラームの状態で死んだ者の徳。彼がその状態で復活するとき、彼の行いは審判の日まで途切れない。",
+    "善行、たとえば知識の探求やジハードなどを始め、それを完成させるつもりでいた者が、その前に死んだなら、その善い意図は達せられ、その果実は審判の日まで彼に及ぶ。",
+    "イフラーム中の者が死んだなら、たとえ義務であっても、その残りの儀式は彼に代わって完成されない。",
+    "預言者（アッラーからの祝福と平安あれ）の教え方の良さ。裁定をその理由と結びつけるからである。 それによって、それへの安心が増し、それによって法の高さと英知への適合が知られる。"
+   ],
+   "backSentences": [
+    "The obligation of washing the dead, and that it is a communal obligation (fard kifaya).",
+    "The permission for the one in ihram to wash, as that is likewise established in the hadith of Abu Ayyub.",
+    "Care for the cleanliness and purification of the dead, since he commanded them to put sidr with the water.",
+    "The changing of water by pure things does not take the water out of being a purifier of others.",
+    "The obligation of shrouding the dead, and that the shroud takes precedence over the right of the creditor, the executor and the heir.",
+    "The legitimacy of shrouding the one in ihram in the two garments of his ihram.",
+    "The permission to limit the shroud to the waist cloth and the upper garment, and by this it is known that one wrap suffices for the dead.",
+    "The prohibition of perfume for the one in ihram, living or dead, male or female.",
+    "The legitimacy of embalming (hanut) the dead who is not in ihram.",
+    "The one in ihram is not forbidden to handle things in which there is no perfume, such as sidr, ushnan (soapwort), unperfumed soap and the like.",
+    "The prohibition of covering the head of the dead one in ihram, and the face for a female, unless she is in the presence of men who are not related to her.",
+    "The merit of one who died in ihram, and that his deed does not stop until the Day of Judgment, when he is resurrected in it.",
+    "One who began a good deed, such as seeking knowledge or jihad or others, intending to complete it, and died before that, his good intention is fulfilled and its fruit reaches him until the Day of Judgment.",
+    "If the one in ihram dies, the rest of his rites are not completed on his behalf, even if it was an obligation.",
+    "The goodness of the teaching of the Prophet (blessings and peace of Allah be upon him), as he joins the ruling with its reason.",
+    "So that reassurance toward it increases, and by it the loftiness of the law and its agreement with wisdom are known."
+   ],
+   "backTranslation": "The obligation of washing the dead, and that it is a communal obligation (fard kifaya). The permission for the one in ihram to wash, as that is likewise established in the hadith of Abu Ayyub. Care for the cleanliness and purification of the dead, since he commanded them to put sidr with the water. The changing of water by pure things does not take the water out of being a purifier of others. The obligation of shrouding the dead, and that the shroud takes precedence over the right of the creditor, the executor and the heir. The legitimacy of shrouding the one in ihram in the two garments of his ihram. The permission to limit the shroud to the waist cloth and the upper garment, and by this it is known that one wrap suffices for the dead. The prohibition of perfume for the one in ihram, living or dead, male or female. The legitimacy of embalming (hanut) the dead who is not in ihram. The one in ihram is not forbidden to handle things in which there is no perfume, such as sidr, ushnan (soapwort), unperfumed soap and the like. The prohibition of covering the head of the dead one in ihram, and the face for a female, unless she is in the presence of men who are not related to her. The merit of one who died in ihram, and that his deed does not stop until the Day of Judgment, when he is resurrected in it. One who began a good deed, such as seeking knowledge or jihad or others, intending to complete it, and died before that, his good intention is fulfilled and its fruit reaches him until the Day of Judgment. If the one in ihram dies, the rest of his rites are not completed on his behalf, even if it was an obligation. The goodness of the teaching of the Prophet (blessings and peace of Allah be upon him), as he joins the ruling with its reason. So that reassurance toward it increases, and by it the loftiness of the law and its agreement with wisdom are known.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.qiyamah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "3365:sharh",
    "hadith": "3365",
    "field": "sharh",
