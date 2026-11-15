@@ -13,6 +13,70 @@
  },
  "rows": [
   {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Der Prophet ﷺ verbot das Fasten am Freitag, es sei denn, dass mit ihm das Fasten eines Tages davor oder danach verbunden wird oder es in ein gewohntes Fasten fällt."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Der Prophet ﷺ verbot das Fasten am Freitag, es sei denn, dass mit ihm das Fasten eines Tages davor oder danach verbunden wird oder es in ein gewohntes Fasten fällt.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on Friday, unless the fasting of a day before or after it is joined to it or it falls within a habitual fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on Friday, unless the fasting of a day before or after it is joined to it or it falls within a habitual fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Das Verbot des Fastens, «يوم الجمعة إلا أن يصوم يوما قبله أو» einen Tag danach.",
+    "Die Weisheit der Gesetzgebung des Islam, indem zwischen dem Fasten an den beiden Festtagen und dem am Freitag unterschieden wurde."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Das Verbot des Fastens, «يوم الجمعة إلا أن يصوم يوما قبله أو» einen Tag danach.",
+    "Die Weisheit der Gesetzgebung des Islam, indem zwischen dem Fasten an den beiden Festtagen und dem am Freitag unterschieden wurde."
+   ],
+   "backSentences": [
+    "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» one day after it.",
+    "The wisdom of the legislation of Islam, in that a distinction was made between fasting on the two festival days and on Friday."
+   ],
+   "backTranslation": "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» one day after it. The wisdom of the legislation of Islam, in that a distinction was made between fasting on the two festival days and on Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5908:sharh",
    "hadith": "5908",
    "field": "sharh",
@@ -106,6 +170,184 @@
    "reviewer": null
   },
   {
+   "id": "6213:sharh",
+   "hadith": "6213",
+   "field": "sharh",
+   "ar": "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله. وفي رواية: كان يصوم شعبان إلا قليلاً. الثاني تفسير للأول وبيان أن قولها: كله، أي: غالبه، وقيل: كان يصومه كله في وقت، ويصوم بعضه في سنة أخرى، وقيل: كان يصوم تارة من أوله، وتارة من آخره، وتارة بينهما، وما يخلي منه شيئاً بلا صيام لكن في سنين، فلهذا ينبغي للإنسان أن يكثر من الصيام في شهر شعبان أكثر من غيره؛ لأن النبي صلى الله عليه وسلم كان يصومه، والحكمة من ذلك أنه يكون بين يدي رمضان كالرواتب بين يدي الفريضة، وقيل: في تخصيص شعبان بكثرة الصوم لكونه ترفع فيه أعمال العباد، كما دلت عليه السنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "Das Zweite erläutert das Erste und stellt klar, dass ihre Aussage „alles“ bedeutet: den größten Teil davon. Und es wurde gesagt: Er fastete ihn zu einer Zeit ganz und in einem anderen Jahr nur zum Teil, und es wurde gesagt: Er fastete mal von seinem Anfang, mal von seinem Ende und mal dazwischen, und er ließ nichts davon ohne Fasten, wenngleich über mehrere Jahre verteilt. Deshalb sollte der Mensch im Monat Schaban mehr fasten als in anderen;",
+    "denn der Prophet ﷺ pflegte ihn zu fasten, und die Weisheit darin ist, dass er vor dem Ramadan steht wie die regelmäßigen Nachgebete vor dem Pflichtgebet. Und es wurde gesagt: Die Hervorhebung des Schaban durch vieles Fasten liegt darin, dass in ihm die Taten der Diener emporgehoben werden, wie es die Sunna belegt."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» Das Zweite erläutert das Erste und stellt klar, dass ihre Aussage „alles“ bedeutet: den größten Teil davon. Und es wurde gesagt: Er fastete ihn zu einer Zeit ganz und in einem anderen Jahr nur zum Teil, und es wurde gesagt: Er fastete mal von seinem Anfang, mal von seinem Ende und mal dazwischen, und er ließ nichts davon ohne Fasten, wenngleich über mehrere Jahre verteilt. Deshalb sollte der Mensch im Monat Schaban mehr fasten als in anderen; denn der Prophet ﷺ pflegte ihn zu fasten, und die Weisheit darin ist, dass er vor dem Ramadan steht wie die regelmäßigen Nachgebete vor dem Pflichtgebet. Und es wurde gesagt: Die Hervorhebung des Schaban durch vieles Fasten liegt darin, dass in ihm die Taten der Diener emporgehoben werden, wie es die Sunna belegt.",
+   "backSentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "The second explains the first and clarifies that her statement “all” means: the greater part of it. And it was said: He fasted all of it at one time and part of it in another year, and it was said: He fasted sometimes from its beginning, sometimes from its end and sometimes in between, and he left nothing of it without fasting, though over several years. Therefore a person should fast more in the month of Shaban than in others;",
+    "for the Prophet ﷺ used to fast it, and the wisdom in that is that it stands before Ramadan like the regular after-prayers before the obligatory prayer. And it was said: The singling out of Shaban for much fasting is because in it the deeds of the servants are raised up, as the Sunna indicates."
+   ],
+   "backTranslation": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» The second explains the first and clarifies that her statement “all” means: the greater part of it. And it was said: He fasted all of it at one time and part of it in another year, and it was said: He fasted sometimes from its beginning, sometimes from its end and sometimes in between, and he left nothing of it without fasting, though over several years. Therefore a person should fast more in the month of Shaban than in others; for the Prophet ﷺ used to fast it, and the wisdom in that is that it stands before Ramadan like the regular after-prayers before the obligatory prayer. And it was said: The singling out of Shaban for much fasting is because in it the deeds of the servants are raised up, as the Sunna indicates.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله",
+    "وفي رواية: كان يصوم شعبان إلا قليلاً"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:benefits",
+   "hadith": "6213",
+   "field": "benefits",
+   "ar": [
+    "فضل صيام شعبان.",
+    "الحكمة في تفضيله أنه بمثابة الاستعداد لرمضان، وهو شهر ترفع فيه الأعمال إلى الله -تعالى-.",
+    "أنه لا يشرع صومه كله، وإنما الثابت عنه -عليه الصلاة والسلام- صوم أكثره كما هو مقتضى الروايات، وبه تفتي اللجنة الدائمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "Der Vorzug des Fastens im Schaban.",
+    "Die Weisheit seines Vorzugs liegt darin, dass er wie eine Vorbereitung auf den Ramadan ist, und er ist ein Monat, in dem die Taten zu Allah, dem Erhabenen, emporgehoben werden.",
+    "Dass es nicht vorgeschrieben ist, ihn ganz zu fasten; belegt ist von ihm, Segen und Frieden auf ihm, nur das Fasten des größten Teils davon, wie es die Überlieferungen verlangen, und danach urteilt der Ständige Ausschuss."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Der Vorzug des Fastens im Schaban.",
+    "Die Weisheit seines Vorzugs liegt darin, dass er wie eine Vorbereitung auf den Ramadan ist, und er ist ein Monat, in dem die Taten zu Allah, dem Erhabenen, emporgehoben werden.",
+    "Dass es nicht vorgeschrieben ist, ihn ganz zu fasten; belegt ist von ihm, Segen und Frieden auf ihm, nur das Fasten des größten Teils davon, wie es die Überlieferungen verlangen, und danach urteilt der Ständige Ausschuss."
+   ],
+   "backSentences": [
+    "The merit of fasting in Shaban.",
+    "The wisdom of its preference is that it is like a preparation for Ramadan, and it is a month in which the deeds are raised up to Allah, the Exalted.",
+    "That it is not prescribed to fast all of it; what is established from him, blessing and peace upon him, is only the fasting of most of it, as the reports require, and the Permanent Committee gives its ruling accordingly."
+   ],
+   "backTranslation": "The merit of fasting in Shaban. The wisdom of its preference is that it is like a preparation for Ramadan, and it is a month in which the deeds are raised up to Allah, the Exalted. That it is not prescribed to fast all of it; what is established from him, blessing and peace upon him, is only the fasting of most of it, as the reports require, and the Permanent Committee gives its ruling accordingly.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:sharh",
+   "hadith": "6217",
+   "field": "sharh",
+   "ar": "لئن بقيت\"، أي: لئن عشت، \"إلى قابل\"، أي عشت إلى المحرم الآتي، \"لأصومن\"، اليوم \"التاسع\" مع عاشوراء؛ مخالفة لليهود، فلم يأت المحرم القابل حتى مات، فيسن صومه وإن لم يصمه -عليه الصلاة والسلام-؛ لأن ما عزم عليه فهو سنة، والسبب في صوم التاسع مع العاشر أن لا يتشبه باليهود في إفراد العاشر، وقيل: للاحتياط في تحصيل عاشوراء، والأول أولى فقد جاء النص في ذلك، والله أعلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "«لئن بقيت» das heißt: wenn ich lebe, «إلى قابل» das heißt: wenn ich bis zum kommenden Muharram lebe, «لأصومن» den Tag «التاسع» zusammen mit Aschura;",
+    "im Gegensatz zu den Juden. Doch der kommende Muharram kam nicht, bis er starb; so ist das Fasten dieses Tages Sunna, auch wenn er ihn selbst nicht gefastet hat, Segen und Frieden auf ihm;",
+    "denn was er beabsichtigt hat, ist Sunna. Der Grund, den neunten zusammen mit dem zehnten zu fasten, ist, dass man den Juden nicht gleicht, indem man den zehnten allein fastet. Und es wurde gesagt: aus Vorsicht, um Aschura sicher zu erreichen. Das Erste ist vorzuziehen, denn dazu kam ein Text, und Allah weiß es am besten."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«لئن بقيت» das heißt: wenn ich lebe, «إلى قابل» das heißt: wenn ich bis zum kommenden Muharram lebe, «لأصومن» den Tag «التاسع» zusammen mit Aschura; im Gegensatz zu den Juden. Doch der kommende Muharram kam nicht, bis er starb; so ist das Fasten dieses Tages Sunna, auch wenn er ihn selbst nicht gefastet hat, Segen und Frieden auf ihm; denn was er beabsichtigt hat, ist Sunna. Der Grund, den neunten zusammen mit dem zehnten zu fasten, ist, dass man den Juden nicht gleicht, indem man den zehnten allein fastet. Und es wurde gesagt: aus Vorsicht, um Aschura sicher zu erreichen. Das Erste ist vorzuziehen, denn dazu kam ein Text, und Allah weiß es am besten.",
+   "backSentences": [
+    "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura;",
+    "in contrast to the Jews. But the coming Muharram did not come until he died; so fasting on that day is Sunna, even though he himself did not fast it, blessing and peace upon him;",
+    "for what he resolved upon is Sunna. The reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. And it was said: out of caution, to be sure of reaching Ashura. The first is preferable, for a text came concerning it, and Allah knows best."
+   ],
+   "backTranslation": "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura; in contrast to the Jews. But the coming Muharram did not come until he died; so fasting on that day is Sunna, even though he himself did not fast it, blessing and peace upon him; for what he resolved upon is Sunna. The reason for fasting the ninth together with the tenth is not to resemble the Jews by fasting the tenth alone. And it was said: out of caution, to be sure of reaching Ashura. The first is preferable, for a text came concerning it, and Allah knows best.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن بقيت",
+    "إلى قابل",
+    "لأصومن",
+    "التاسع"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "أي عشت إلى المحرم الآتي",
+     "kind": "phrase",
+     "why": "تفسير الشارح لقوله «إلى قابل»، وهو كلامه لا لفظ حديث"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لئن بقيت",
+     "why": "citation"
+    },
+    {
+     "ar": "إلى قابل",
+     "why": "citation"
+    },
+    {
+     "ar": "لأصومن",
+     "why": "citation"
+    },
+    {
+     "ar": "التاسع",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:benefits",
+   "hadith": "6217",
+   "field": "benefits",
+   "ar": [
+    "ندب صيام يوم التاسع والعاشر من شهر المحرم.",
+    "يشرع مخالفة أهل الكتاب من اليهود والنصارى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "Die Empfehlung, am neunten und zehnten Tag des Monats Muharram zu fasten.",
+    "Es ist vorgeschrieben, den Leuten der Schrift, den Juden und Christen, nicht zu gleichen."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Die Empfehlung, am neunten und zehnten Tag des Monats Muharram zu fasten.",
+    "Es ist vorgeschrieben, den Leuten der Schrift, den Juden und Christen, nicht zu gleichen."
+   ],
+   "backSentences": [
+    "The recommendation to fast on the ninth and tenth day of the month of Muharram.",
+    "It is prescribed not to resemble the People of the Book, the Jews and Christians."
+   ],
+   "backTranslation": "The recommendation to fast on the ninth and tenth day of the month of Muharram. It is prescribed not to resemble the People of the Book, the Jews and Christians.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10108:sharh",
    "hadith": "10108",
    "field": "sharh",
@@ -184,6 +426,118 @@
     "s.nabi",
     "s.saw",
     "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:sharh",
+   "hadith": "11261",
+   "field": "sharh",
+   "ar": "أن صوم شهر مُحرم، وهو أول شهور السنة الهجرية أفضل الصيام بعد صوم رمضان؛ لأنه أول السَّنة المستأنفة فافتتاحها بالصوم الذي هو ضياء أفضل الأعمال؛ فينبغي للمسلم أن يحرص عليه ولا يَدعه إلا لعُذر.\nوقوله: \"شَهر الله\" هذا مما يدل على تعظيمه ومَزيته على غيره من الشَّهور. \nوأن صلاة الليل أفضل التَّطوعات بعد الفريضة؛ لأن الخشوع فيه أوفر لاجتماع القلب والخلو بالرَّب قال تعالى:{ إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا}، [ سورة المزمل : 6 ]، ولأن الليل وقت السُّكون والرَّاحة فإذا صُرف إلى العِبادة كانت على النَّفْس أشد وأشق وللبدن أتَعب وأنْصَب فكانت أدخل في معنى التكليف وأفضل عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Dass das Fasten des Monats Muharram, des ersten der Monate des Hidschra-Jahres, das beste Fasten nach dem Fasten des Ramadan ist;",
+    "denn er ist der Beginn des neu anbrechenden Jahres, und seine Eröffnung mit dem Fasten, das Licht ist, ist das beste der Werke;",
+    "so sollte der Muslim darauf bedacht sein und es nur aus einem Entschuldigungsgrund unterlassen.",
+    "Und seine Worte: «شَهر الله» gehört zu dem, was auf seine Hochachtung und seinen Vorzug gegenüber den anderen Monaten hinweist.",
+    "Und dass das Nachtgebet das beste der freiwilligen Gebete nach der Pflicht ist;",
+    "denn die Demut darin ist größer, weil das Herz gesammelt ist und man mit dem Herrn allein ist. Der Erhabene sagt: „Das (stundenlange) Aufstehen in der Nacht hat gewiss stärkeren Einfluss (auf die Seele) und bringt eher aufklärende Worte (während dem Lesen des Qurans).“ [73:6]. Und weil die Nacht die Zeit der Stille und Ruhe ist: Wenn sie der Anbetung gewidmet wird, ist sie für die Seele härter und beschwerlicher und für den Körper ermüdender und anstrengender, und so gehört sie mehr zum Sinn der Verpflichtung und ist vorzüglicher bei Allah."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": "Dass das Fasten des Monats Muharram, des ersten der Monate des Hidschra-Jahres, das beste Fasten nach dem Fasten des Ramadan ist; denn er ist der Beginn des neu anbrechenden Jahres, und seine Eröffnung mit dem Fasten, das Licht ist, ist das beste der Werke; so sollte der Muslim darauf bedacht sein und es nur aus einem Entschuldigungsgrund unterlassen.\n\nUnd seine Worte: «شَهر الله» gehört zu dem, was auf seine Hochachtung und seinen Vorzug gegenüber den anderen Monaten hinweist.\n\nUnd dass das Nachtgebet das beste der freiwilligen Gebete nach der Pflicht ist; denn die Demut darin ist größer, weil das Herz gesammelt ist und man mit dem Herrn allein ist. Der Erhabene sagt: „Das (stundenlange) Aufstehen in der Nacht hat gewiss stärkeren Einfluss (auf die Seele) und bringt eher aufklärende Worte (während dem Lesen des Qurans).“ [73:6]. Und weil die Nacht die Zeit der Stille und Ruhe ist: Wenn sie der Anbetung gewidmet wird, ist sie für die Seele härter und beschwerlicher und für den Körper ermüdender und anstrengender, und so gehört sie mehr zum Sinn der Verpflichtung und ist vorzüglicher bei Allah.",
+   "backSentences": [
+    "That the fasting of the month of Muharram, the first of the months of the Hijri year, is the best fasting after the fasting of Ramadan;",
+    "for it is the beginning of the newly starting year, and opening it with fasting, which is light, is the best of deeds;",
+    "so the Muslim should be careful about it and leave it only because of an excuse.",
+    "And his words: «شَهر الله» belong to what points to its reverence and its distinction over the other months.",
+    "And that the night prayer is the best of the voluntary prayers after the obligation;",
+    "for humility in it is greater, because the heart is gathered and one is alone with the Lord. The Exalted says: “The (hours-long) rising in the night has certainly a stronger effect (on the soul) and brings more enlightening words (during the recitation of the Quran).” [73:6]. And because the night is the time of stillness and rest: when it is devoted to worship, it is harder and more burdensome for the soul and more tiring and strenuous for the body, and so it belongs more to the sense of obligation and is more excellent with Allah."
+   ],
+   "backTranslation": "That the fasting of the month of Muharram, the first of the months of the Hijri year, is the best fasting after the fasting of Ramadan; for it is the beginning of the newly starting year, and opening it with fasting, which is light, is the best of deeds; so the Muslim should be careful about it and leave it only because of an excuse. And his words: «شَهر الله» belong to what points to its reverence and its distinction over the other months. And that the night prayer is the best of the voluntary prayers after the obligation; for humility in it is greater, because the heart is gathered and one is alone with the Lord. The Exalted says: “The (hours-long) rising in the night has certainly a stronger effect (on the soul) and brings more enlightening words (during the recitation of the Quran).” [73:6]. And because the night is the time of stillness and rest: when it is devoted to worship, it is harder and more burdensome for the soul and more tiring and strenuous for the body, and so it belongs more to the sense of obligation and is more excellent with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "شَهر الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+     "sura": 73,
+     "aya": 6,
+     "whole": true,
+     "sourceKey": "german_rwwad",
+     "source": "quranenc german_rwwad",
+     "text": "Das (stundenlange) Aufstehen in der Nacht hat gewiss stärkeren Einfluss (auf die Seele) und bringt eher aufklärende Worte (während dem Lesen des Qurans)."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:benefits",
+   "hadith": "11261",
+   "field": "benefits",
+   "ar": [
+    "التَّرغيب في صيام التطوع.",
+    "التَّرغيب في صلاة التطوع.",
+    "التَّرغيب في قيام الليل.",
+    "أن صلاة الليل أفضل من غيرها من التَّطوعات في النَّهار؛ لظاهر النَّص.",
+    "أن أفضل الصيام المستحب ما كان في محرم كصيام عاشوراء وغيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Die Ermunterung zum freiwilligen Fasten.",
+    "Die Ermunterung zum freiwilligen Gebet.",
+    "Die Ermunterung zum Nachtgebet (Qiyām al-Layl).",
+    "Dass das Nachtgebet besser ist als die anderen freiwilligen Gebete am Tag;",
+    "nach dem Wortlaut.",
+    "Dass das beste empfohlene Fasten dasjenige im Muharram ist, wie das Fasten von Aschura und anderes."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Die Ermunterung zum freiwilligen Fasten.",
+    "Die Ermunterung zum freiwilligen Gebet.",
+    "Die Ermunterung zum Nachtgebet (Qiyām al-Layl).",
+    "Dass das Nachtgebet besser ist als die anderen freiwilligen Gebete am Tag; nach dem Wortlaut.",
+    "Dass das beste empfohlene Fasten dasjenige im Muharram ist, wie das Fasten von Aschura und anderes."
+   ],
+   "backSentences": [
+    "The encouragement to voluntary fasting.",
+    "The encouragement to voluntary prayer.",
+    "The encouragement to the night prayer (qiyam al-layl).",
+    "That the night prayer is better than the other voluntary prayers in the day;",
+    "according to the wording.",
+    "That the best recommended fasting is that in Muharram, such as the fasting of Ashura and others."
+   ],
+   "backTranslation": "The encouragement to voluntary fasting. The encouragement to voluntary prayer. The encouragement to the night prayer (qiyam al-layl). That the night prayer is better than the other voluntary prayers in the day; according to the wording. That the best recommended fasting is that in Muharram, such as the fasting of Ashura and others.",
+   "glossaryTerms": [
+    "s.siyam"
    ],
    "keptArabic": [],
    "mark": "machine",
