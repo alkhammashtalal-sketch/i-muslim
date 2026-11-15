@@ -5565,13 +5565,13 @@
    "id": "quran:11:49",
    "ar": "تلك القصة التي قصصناها عليك -أيها الرسول- عن نوح وقومه هي من أخبار الغيب السالفة، نوحيها إليك، ما كنت تعلمها أنت ولا قومك مِن قبل هذا البيان، فاصبر على تكذيب قومك وإيذائهم لك، كما صبر الأنبياء من قبل، إن العاقبة الطيبة في الدنيا والآخرة للمتقين الذين يخشون الله.",
    "sentences": [
-    "Kisah itu yang Kami ceritakan kepadamu, wahai Rasul, tentang Nuh dan kaumnya ialah antara berita ghaib yang lalu, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka), iaitu tidak engkau ketahui sebelum penjelasan ini, maka bersabarlah atas pendustaan kaummu dan gangguan mereka terhadapmu, sebagaimana para Nabi bersabar sebelumnya, sesungguhnya kesudahan yang baik di dunia dan akhirat adalah bagi orang-orang yang bertakwa yang takut kepada Allah."
+    "Kisah itu yang Kami ceritakan kepadamu, wahai Rasul, tentang Nuh dan kaumnya ialah antara berita ghaib yang lalu, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka min qabli hadha), iaitu engkau dan kaummu tidak mengetahuinya sebelum penjelasan ini, maka bersabarlah atas pendustaan kaummu dan gangguan mereka terhadapmu, sebagaimana para Nabi bersabar sebelumnya, sesungguhnya kesudahan yang baik di dunia dan akhirat adalah bagi orang-orang yang bertakwa yang takut kepada Allah."
    ],
-   "text": "Kisah itu yang Kami ceritakan kepadamu, wahai Rasul, tentang Nuh dan kaumnya ialah antara berita ghaib yang lalu, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka), iaitu tidak engkau ketahui sebelum penjelasan ini, maka bersabarlah atas pendustaan kaummu dan gangguan mereka terhadapmu, sebagaimana para Nabi bersabar sebelumnya, sesungguhnya kesudahan yang baik di dunia dan akhirat adalah bagi orang-orang yang bertakwa yang takut kepada Allah.",
+   "text": "Kisah itu yang Kami ceritakan kepadamu, wahai Rasul, tentang Nuh dan kaumnya ialah antara berita ghaib yang lalu, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka min qabli hadha), iaitu engkau dan kaummu tidak mengetahuinya sebelum penjelasan ini, maka bersabarlah atas pendustaan kaummu dan gangguan mereka terhadapmu, sebagaimana para Nabi bersabar sebelumnya, sesungguhnya kesudahan yang baik di dunia dan akhirat adalah bagi orang-orang yang bertakwa yang takut kepada Allah.",
    "backSentences": [
-    "That story which We related to you, O Messenger, about Nuh and his people is among the news of the unseen of the past, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka), that is, you did not know before this account, so be patient with your people's denial and their harming you, as the Prophets were patient before, indeed the good end in this world and the Hereafter is for the people of taqwa who fear Allah."
+    "That story which We related to you, O Messenger, about Nuh and his people is among the news of the unseen of the past, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka min qabli hadha), that is, you and your people did not know it before this account, so be patient with your people's denial and their harming you, as the Prophets were patient before, indeed the good end in this world and the Hereafter is for the people of taqwa who fear Allah."
    ],
-   "backTranslation": "That story which We related to you, O Messenger, about Nuh and his people is among the news of the unseen of the past, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka), that is, you did not know before this account, so be patient with your people's denial and their harming you, as the Prophets were patient before, indeed the good end in this world and the Hereafter is for the people of taqwa who fear Allah.",
+   "backTranslation": "That story which We related to you, O Messenger, about Nuh and his people is among the news of the unseen of the past, (nuhiha ilayka ma kunta ta'lamuha anta wala qawmuka min qabli hadha), that is, you and your people did not know it before this account, so be patient with your people's denial and their harming you, as the Prophets were patient before, indeed the good end in this world and the Hereafter is for the people of taqwa who fear Allah.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
@@ -5583,7 +5583,7 @@
    "partialQuotes": [
     {
      "ref": "11:49",
-     "ar": "نوحيها إليك، ما كنت تعلمها أنت ولا قومك"
+     "ar": "نوحيها إليك، ما كنت تعلمها أنت ولا قومك مِن قبل هذا"
     }
    ],
    "mark": "machine",
@@ -14853,23 +14853,23 @@
    "id": "quran:16:49",
    "ar": "ولله وحده يسجد كل ما في السموات وما في الأرض مِن دابة، والملائكة يسجدون لله، وهم لا يستكبرون عن عبادته. وخصَّهم بالذكر بعد العموم لفَضْلهم وشرفهم وكثرة عبادتهم.",
    "sentences": [
-    "Dan hanya kepada Allah sahaja bersujud segala yang ada di langit dan (wama fi l-'ardi min dabbatin walmala'ikatu) bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya.",
+    "Dan hanya kepada Allah sahaja bersujud segala (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu) bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya.",
     "Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka."
    ],
    "backSentences": [
-    "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah, while they are not arrogant against worshipping Him.",
+    "And to Allah alone prostrates all (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah, while they are not arrogant against worshipping Him.",
     "And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship."
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null,
-   "text": "Dan hanya kepada Allah sahaja bersujud segala yang ada di langit dan (wama fi l-'ardi min dabbatin walmala'ikatu) bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya. Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka.",
-   "backTranslation": "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah, while they are not arrogant against worshipping Him. And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship.",
+   "text": "Dan hanya kepada Allah sahaja bersujud segala (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu) bersujud kepada Allah, sedangkan mereka tidak menyombongkan diri daripada menyembah-Nya. Dan Dia mengkhususkan mereka dengan sebutan selepas keumuman kerana kelebihan mereka, kemuliaan mereka dan banyaknya ibadah mereka.",
+   "backTranslation": "And to Allah alone prostrates all (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah, while they are not arrogant against worshipping Him. And He singled them out by mention after the general, for their excellence, their honour and the abundance of their worship.",
    "partialQuotes": [
     {
      "ref": "16:49",
-     "ar": "وما في الأرض مِن دابة، والملائكة"
+     "ar": "ما في السموات وما في الأرض مِن دابة، والملائكة"
     }
    ],
    "glossaryTerms": [
@@ -17817,15 +17817,15 @@
    "id": "quran:17:55",
    "ar": "وربك -أيها النبي- أعلم بمَن في السموات والأرض. ولقد فَضَّلْنا بعض النبيين على بعض بالفضائل وكثرة الأتباع وإنزال الكتب، وأعطينا داود الزبور.",
    "sentences": [
-    "Dan Tuhan engkau, wahai Nabi, lebih mengetahui tentang sesiapa yang di langit dan di bumi.",
+    "Dan Tuhan engkau, wahai Nabi, (a'lamu biman fi s-samawati wal'ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din) dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur."
    ],
-   "text": "Dan Tuhan engkau, wahai Nabi, lebih mengetahui tentang sesiapa yang di langit dan di bumi. (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur.",
+   "text": "Dan Tuhan engkau, wahai Nabi, (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur.",
    "backSentences": [
-    "And your Lord, O Prophet, knows best whoever is in the heavens and the earth.",
+    "And your Lord, O Prophet, (a'lamu biman fi s-samawati wal'ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din) with virtues, many followers and the sending down of books, and We gave Dawud the Zabur."
    ],
-   "backTranslation": "And your Lord, O Prophet, knows best whoever is in the heavens and the earth. (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) with virtues, many followers and the sending down of books, and We gave Dawud the Zabur.",
+   "backTranslation": "And your Lord, O Prophet, (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din) with virtues, many followers and the sending down of books, and We gave Dawud the Zabur.",
    "glossaryTerms": [
     "m.nabi",
     "m.rabb"
@@ -17838,6 +17838,10 @@
     {
      "ref": "17:55",
      "ar": "ولقد فَضَّلْنا بعض النبيين على بعض"
+    },
+    {
+     "ref": "17:55",
+     "ar": "أعلم بمَن في السموات والأرض"
     }
    ]
   },
@@ -31388,7 +31392,10 @@
      "ref": "23:28",
      "ar": "فقل: الحمد لله الذي نجَّانا من القوم"
     }
-   ]
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   }
   },
   {
    "id": "quran:23:29",
@@ -37021,13 +37028,13 @@
    "id": "quran:26:24",
    "ar": "قال موسى: هو مالك ومدبر السموات والأرض وما بينهما، إن كنتم موقنين بذلك، فآمِنوا.",
    "sentences": [
-    "Musa berkata: Dialah pemilik dan pengatur langit (wal'ardi wama baynahuma in kuntum muqinina) akan hal itu, maka berimanlah."
+    "Musa berkata: Dialah pemilik dan pengatur (as-samawati wal'ardi wama baynahuma in kuntum muqinina), iaitu jika kamu yakin akan hal itu, maka berimanlah."
    ],
-   "text": "Musa berkata: Dialah pemilik dan pengatur langit (wal'ardi wama baynahuma in kuntum muqinina) akan hal itu, maka berimanlah.",
+   "text": "Musa berkata: Dialah pemilik dan pengatur (as-samawati wal'ardi wama baynahuma in kuntum muqinina), iaitu jika kamu yakin akan hal itu, maka berimanlah.",
    "backSentences": [
-    "Musa said: He is the owner and manager of the heavens (wal'ardi wama baynahuma in kuntum muqinina) of that, believe."
+    "Musa said: He is the owner and manager of (as-samawati wal'ardi wama baynahuma in kuntum muqinina), that is, if you are certain of that, then believe."
    ],
-   "backTranslation": "Musa said: He is the owner and manager of the heavens (wal'ardi wama baynahuma in kuntum muqinina) of that, believe.",
+   "backTranslation": "Musa said: He is the owner and manager of (as-samawati wal'ardi wama baynahuma in kuntum muqinina), that is, if you are certain of that, then believe.",
    "glossaryTerms": [
     "m.musa"
    ],
@@ -37038,7 +37045,7 @@
    "partialQuotes": [
     {
      "ref": "26:24",
-     "ar": "والأرض وما بينهما، إن كنتم موقنين"
+     "ar": "السموات والأرض وما بينهما، إن كنتم موقنين"
     }
    ]
   },
@@ -45322,14 +45329,14 @@
    "ar": "فإن لم يستجيبوا لك بالإتيان بالكتاب، ولم تبق لهم حجة، فاعلم أنما يتبعون أهواءهم، ولا أحد أكثر ضلالا ممن اتبع هواه بغير هدى من الله. إن الله لا يوفِّق لإصابة الحق القوم الظالمين الذين خالفوا أمر الله، وتجاوزوا حدوده.",
    "sentences": [
     "Maka jika mereka tidak menyahut seruanmu dengan membawa kitab itu dan tiada lagi hujah bagi mereka, maka ketahuilah bahawa mereka hanya mengikuti hawa nafsu mereka, dan tiada yang lebih sesat (mimmani ttaba'a hawahu bighayri hudan mina Allahi).",
-    "Sesungguhnya Allah tidak memberi taufik untuk mencapai kebenaran kepada kaum yang zalim yang menyalahi perintah Allah dan melampaui batas-batas-Nya."
+    "(inna Allaha la), iaitu Allah tidak memberi taufik untuk mencapai kebenaran kepada kaum yang zalim yang menyalahi perintah Allah dan melampaui batas-batas-Nya."
    ],
-   "text": "Maka jika mereka tidak menyahut seruanmu dengan membawa kitab itu dan tiada lagi hujah bagi mereka, maka ketahuilah bahawa mereka hanya mengikuti hawa nafsu mereka, dan tiada yang lebih sesat (mimmani ttaba'a hawahu bighayri hudan mina Allahi). Sesungguhnya Allah tidak memberi taufik untuk mencapai kebenaran kepada kaum yang zalim yang menyalahi perintah Allah dan melampaui batas-batas-Nya.",
+   "text": "Maka jika mereka tidak menyahut seruanmu dengan membawa kitab itu dan tiada lagi hujah bagi mereka, maka ketahuilah bahawa mereka hanya mengikuti hawa nafsu mereka, dan tiada yang lebih sesat (mimmani ttaba'a hawahu bighayri hudan mina Allahi). (inna Allaha la), iaitu Allah tidak memberi taufik untuk mencapai kebenaran kepada kaum yang zalim yang menyalahi perintah Allah dan melampaui batas-batas-Nya.",
    "backSentences": [
     "So if they do not respond to you by bringing the book and no argument remains for them, then know that they only follow their desires, and none is more astray (mimmani ttaba'a hawahu bighayri hudan mina Allahi).",
-    "Indeed Allah does not grant success in attaining the truth to the wrongdoing people who opposed Allah's command and transgressed His limits."
+    "(inna Allaha la), that is, Allah does not grant success in attaining the truth to the wrongdoing people who opposed Allah's command and transgressed His limits."
    ],
-   "backTranslation": "So if they do not respond to you by bringing the book and no argument remains for them, then know that they only follow their desires, and none is more astray (mimmani ttaba'a hawahu bighayri hudan mina Allahi). Indeed Allah does not grant success in attaining the truth to the wrongdoing people who opposed Allah's command and transgressed His limits.",
+   "backTranslation": "So if they do not respond to you by bringing the book and no argument remains for them, then know that they only follow their desires, and none is more astray (mimmani ttaba'a hawahu bighayri hudan mina Allahi). (inna Allaha la), that is, Allah does not grant success in attaining the truth to the wrongdoing people who opposed Allah's command and transgressed His limits.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -45341,6 +45348,10 @@
     {
      "ref": "28:50",
      "ar": "ممن اتبع هواه بغير هدى من الله"
+    },
+    {
+     "ref": "28:50",
+     "ar": "إن الله لا"
     }
    ]
   },
@@ -80356,15 +80367,15 @@
    "id": "quran:53:31",
    "ar": "ولله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
-    "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit (wama fi l-'ardi);",
+    "Dan milik Allah Subhanahu wa Ta'ala kerajaan atas (ma fi s-samawati wama fi l-'ardi);",
     "(liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya."
    ],
-   "text": "Dan milik Allah Subhanahu wa Ta'ala kerajaan apa yang ada di langit (wama fi l-'ardi); (liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
+   "text": "Dan milik Allah Subhanahu wa Ta'ala kerajaan atas (ma fi s-samawati wama fi l-'ardi); (liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
    "backSentences": [
-    "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wama fi l-'ardi);",
+    "And to Allah, glorified and exalted is He, belongs the dominion over (ma fi s-samawati wama fi l-'ardi);",
     "(liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wama fi l-'ardi); (liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion over (ma fi s-samawati wama fi l-'ardi); (liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -80378,10 +80389,6 @@
    "partialQuotes": [
     {
      "ref": "53:31",
-     "ar": "وما في الأرض"
-    },
-    {
-     "ref": "53:31",
      "ar": "ليجزي الذين أساءوا"
     },
     {
@@ -80391,6 +80398,10 @@
     {
      "ref": "53:32",
      "ar": "أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم"
+    },
+    {
+     "ref": "53:31",
+     "ar": "ما في السموات وما في الأرض"
     }
    ],
    "termExceptions": {
@@ -80401,15 +80412,15 @@
    "id": "quran:53:32",
    "ar": "والله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
-    "Dan Allah Subhanahu wa Ta'ala memiliki apa yang ada di langit (wama fi l-'ardi);",
+    "Dan Allah Subhanahu wa Ta'ala memiliki kerajaan atas (ma fi s-samawati wama fi l-'ardi);",
     "(liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya."
    ],
-   "text": "Dan Allah Subhanahu wa Ta'ala memiliki apa yang ada di langit (wama fi l-'ardi); (liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
+   "text": "Dan Allah Subhanahu wa Ta'ala memiliki kerajaan atas (ma fi s-samawati wama fi l-'ardi); (liyajziya lladhina asa'u) dengan hukuman atas kejahatan yang mereka lakukan, dan membalas orang-orang yang berbuat baik dengan syurga, iaitu mereka yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji kecuali al-lamam, iaitu dosa-dosa kecil yang pelakunya tidak berterusan melakukannya, atau yang dilakukan oleh seorang hamba sekali-sekala; maka dosa-dosa ini, bersama dengan menunaikan kewajipan dan meninggalkan perkara haram, diampunkan oleh Allah bagi mereka dan ditutupi-Nya untuk mereka; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) tentang keadaan kamu ketika Dia menciptakan bapa kamu Adam daripada tanah, dan ketika (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), iaitu janganlah kamu memuji diri dan menyifatkannya dengan takwa; Dialah yang lebih mengetahui siapa di antara hamba-hamba-Nya yang takut akan hukuman-Nya lalu menjauhi maksiat kepada-Nya.",
    "backSentences": [
-    "And Allah, glorified and exalted is He, is the Owner of what is in the heavens (wama fi l-'ardi);",
+    "And Allah, glorified and exalted is He, is the Owner of the dominion over (ma fi s-samawati wama fi l-'ardi);",
     "(liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of what is in the heavens (wama fi l-'ardi); (liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of the dominion over (ma fi s-samawati wama fi l-'ardi); (liyajziya lladhina asa'u) with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fala tuzakku anfusakum), that is, do not praise yourselves and describe yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -80431,11 +80442,11 @@
     },
     {
      "ref": "53:31",
-     "ar": "وما في الأرض"
+     "ar": "ليجزي الذين أساءوا"
     },
     {
      "ref": "53:31",
-     "ar": "ليجزي الذين أساءوا"
+     "ar": "ما في السموات وما في الأرض"
     }
    ],
    "termExceptions": {
