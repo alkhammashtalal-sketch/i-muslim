@@ -1,0 +1,645 @@
+{
+ "lang": "sw",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Swahili by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Swahili has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 847,
+  "rows": 1694
+ },
+ "rows": [
+  {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Mtume ﷺ alikataza kufunga siku ya Ijumaa, isipokuwa kufunga kwa siku moja kabla yake au baada yake kuunganishwe nayo, au iwe ndani ya funga ya kawaida."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Mtume ﷺ alikataza kufunga siku ya Ijumaa, isipokuwa kufunga kwa siku moja kabla yake au baada yake kuunganishwe nayo, au iwe ndani ya funga ya kawaida.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on the day of Friday, unless the fasting of a day before or after it is joined with it, or it is within a habitual fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on the day of Friday, unless the fasting of a day before or after it is joined with it, or it is within a habitual fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "Kukatazwa kufunga, «يوم الجمعة إلا أن يصوم يوما قبله أو» siku moja baada yake.",
+    "Hekima ya sheria ya Uislamu, kwa kuwa ilitofautishwa kati ya kufunga siku mbili za sikukuu na siku ya Ijumaa."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kukatazwa kufunga, «يوم الجمعة إلا أن يصوم يوما قبله أو» siku moja baada yake.",
+    "Hekima ya sheria ya Uislamu, kwa kuwa ilitofautishwa kati ya kufunga siku mbili za sikukuu na siku ya Ijumaa."
+   ],
+   "backSentences": [
+    "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» one day after it.",
+    "The wisdom of the law of Islam, in that a distinction was made between fasting the two days of festival and the day of Friday."
+   ],
+   "backTranslation": "The prohibition of fasting, «يوم الجمعة إلا أن يصوم يوما قبله أو» one day after it. The wisdom of the law of Islam, in that a distinction was made between fasting the two days of festival and the day of Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:sharh",
+   "hadith": "5908",
+   "field": "sharh",
+   "ar": "\"تعرض الأعمال\" أي: على الله تعالى ، \"يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم\"، أي: طلباً لزيادة رفعة الدرجة، وحصول الأجر.\nواللفظ الآخر: \"تفتح أبواب الجنة في كل يوم اثنين وخميس\" حقيقة؛ لأن الجنة مخلوقة، قوله: \"فيغفر فيهما لكل عبد لا يشرك بالله شيئاً\" أي: تغفر ذنوبه الصغائر، وأما الكبائر فلابد لها من توبة، قوله: \"إلا رجل\" أي: إنسان، \"كان بينه وبين أخيه\" أي: في الإسلام، \"شحناء\" أي عداوة وبغضاء \"فيقال: انظروا\" يعني: يقول الله للملائكة: أخروا وأمهلوا، \"هذين\" أي: الرجلين الذي بينهما عداوة، زجراً لهما أو من ذنب الهجران \"حتى\" ترتفع الشحناء و\"يصطلحا\" أي: يتصالحا ويزول عنهما الشحناء، فدل ذلك على أنه يجب على الإنسان أن يبادر بإزالة الشحناء والعداوة والبغضاء بينه وبين إخوانه، حتى وإن رأى في نفسه غضاضة وثقلاً في طلب إزالة الشحناء فليصبر وليحتسب؛ لأن العاقبة في ذلك حميدة، والإنسان إذا رأى ما في العمل من الخير والأجر والثواب سهل عليه، وكذلك إذا رأى الوعيد على تركه سهل عليه فعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "«تعرض الأعمال» yaani: mbele ya Mwenyezi Mungu Mtukufu, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» yaani: kwa kutafuta kuongezeka kwa daraja na kupata malipo.",
+    "Na tamko jingine: «تفتح أبواب الجنة في كل يوم اثنين وخميس» linachukuliwa kwa uhalisia wake;",
+    "kwa kuwa pepo imeumbwa. Maneno yake: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» yaani: dhambi zake ndogo husamehewa, ama dhambi kubwa ni lazima zipate toba. Maneno yake: «إلا رجل» yaani: mtu, «كان بينه وبين أخيه» yaani: katika Uislamu, «شحناء» yaani: uadui na chuki, «فيقال: انظروا» yaani: Mwenyezi Mungu huwaambia malaika: ahirisheni na wapeni muda, «هذين» yaani: wale watu wawili ambao kati yao kuna uadui, kuwa onyo kwao au kwa sababu ya dhambi ya kutengana, «حتى» kinaondoka kinyongo na «يصطلحا» yaani: wapatane na kinyongo kiwaondoke. Hilo linaonyesha kuwa ni wajibu kwa mtu kuharakisha kuondoa kinyongo, uadui na chuki kati yake na ndugu zake; hata akiona nafsini mwake unyonge na uzito katika kutafuta kuondoa kinyongo, basi na asubiri na atarajie malipo kwa Mwenyezi Mungu;",
+    "kwani mwisho wake katika hilo ni wa kusifiwa, na mtu anapoona kilichomo katika amali ya wema, malipo na thawabu, inakuwa rahisi kwake, na vilevile inakuwa rahisi kwake anapoona kitisho cha kuiacha."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "«تعرض الأعمال» yaani: mbele ya Mwenyezi Mungu Mtukufu, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» yaani: kwa kutafuta kuongezeka kwa daraja na kupata malipo.\n\nNa tamko jingine: «تفتح أبواب الجنة في كل يوم اثنين وخميس» linachukuliwa kwa uhalisia wake; kwa kuwa pepo imeumbwa. Maneno yake: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» yaani: dhambi zake ndogo husamehewa, ama dhambi kubwa ni lazima zipate toba. Maneno yake: «إلا رجل» yaani: mtu, «كان بينه وبين أخيه» yaani: katika Uislamu, «شحناء» yaani: uadui na chuki, «فيقال: انظروا» yaani: Mwenyezi Mungu huwaambia malaika: ahirisheni na wapeni muda, «هذين» yaani: wale watu wawili ambao kati yao kuna uadui, kuwa onyo kwao au kwa sababu ya dhambi ya kutengana, «حتى» kinaondoka kinyongo na «يصطلحا» yaani: wapatane na kinyongo kiwaondoke. Hilo linaonyesha kuwa ni wajibu kwa mtu kuharakisha kuondoa kinyongo, uadui na chuki kati yake na ndugu zake; hata akiona nafsini mwake unyonge na uzito katika kutafuta kuondoa kinyongo, basi na asubiri na atarajie malipo kwa Mwenyezi Mungu; kwani mwisho wake katika hilo ni wa kusifiwa, na mtu anapoona kilichomo katika amali ya wema, malipo na thawabu, inakuwa rahisi kwake, na vilevile inakuwa rahisi kwake anapoona kitisho cha kuiacha.",
+   "backSentences": [
+    "«تعرض الأعمال» that is: before Allah, the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» that is: in seeking the increase of rank and the gaining of reward.",
+    "And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is taken in its literal reality;",
+    "since Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, but as for major sins, they must receive repentance. His words: «إلا رجل» that is: a person, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and hatred, «فيقال: انظروا» that is: Allah says to the angels: postpone and give time, «هذين» that is: those two people between whom there is enmity, as a warning to them or because of the sin of separation, «حتى» the grudge goes away and «يصطلحا» that is: they reconcile and the grudge leaves them. That shows that it is obligatory for a person to hasten to remove grudge, enmity and hatred between himself and his brothers; even if he sees in himself a weakness and heaviness in seeking to remove the grudge, let him be patient and hope for reward from Allah;",
+    "since its end in that is praiseworthy, and when a person sees what is in the good deed of good, reward and recompense, it becomes easy for him, and likewise it becomes easy for him when he sees the threat for leaving it."
+   ],
+   "backTranslation": "«تعرض الأعمال» that is: before Allah, the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» that is: in seeking the increase of rank and the gaining of reward. And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is taken in its literal reality; since Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, but as for major sins, they must receive repentance. His words: «إلا رجل» that is: a person, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and hatred, «فيقال: انظروا» that is: Allah says to the angels: postpone and give time, «هذين» that is: those two people between whom there is enmity, as a warning to them or because of the sin of separation, «حتى» the grudge goes away and «يصطلحا» that is: they reconcile and the grudge leaves them. That shows that it is obligatory for a person to hasten to remove grudge, enmity and hatred between himself and his brothers; even if he sees in himself a weakness and heaviness in seeking to remove the grudge, let him be patient and hope for reward from Allah; since its end in that is praiseworthy, and when a person sees what is in the good deed of good, reward and recompense, it becomes easy for him, and likewise it becomes easy for him when he sees the threat for leaving it.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.jannah",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "تعرض الأعمال",
+    "يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم",
+    "تفتح أبواب الجنة في كل يوم اثنين وخميس",
+    "فيغفر فيهما لكل عبد لا يشرك بالله شيئاً",
+    "إلا رجل",
+    "كان بينه وبين أخيه",
+    "شحناء",
+    "فيقال: انظروا",
+    "هذين",
+    "حتى",
+    "يصطلحا"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا رجل",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:benefits",
+   "hadith": "5908",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم الاثنين والخميس؛ لأن فيهما تعرض الأعمال.",
+    "النهي عن التقاطع لغير سبب يسمح به الشرع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "Kupendekezwa kufunga Jumatatu na Alhamisi;",
+    "kwa kuwa katika siku hizo matendo huwasilishwa.",
+    "Kukatazwa kukata uhusiano bila sababu inayoruhusiwa na sheria."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Kupendekezwa kufunga Jumatatu na Alhamisi; kwa kuwa katika siku hizo matendo huwasilishwa.",
+    "Kukatazwa kukata uhusiano bila sababu inayoruhusiwa na sheria."
+   ],
+   "backSentences": [
+    "The recommendation to fast on Monday and Thursday;",
+    "since on those days deeds are presented.",
+    "The prohibition of cutting off relations without a reason permitted by the law."
+   ],
+   "backTranslation": "The recommendation to fast on Monday and Thursday; since on those days deeds are presented. The prohibition of cutting off relations without a reason permitted by the law.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:sharh",
+   "hadith": "6213",
+   "field": "sharh",
+   "ar": "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله. وفي رواية: كان يصوم شعبان إلا قليلاً. الثاني تفسير للأول وبيان أن قولها: كله، أي: غالبه، وقيل: كان يصومه كله في وقت، ويصوم بعضه في سنة أخرى، وقيل: كان يصوم تارة من أوله، وتارة من آخره، وتارة بينهما، وما يخلي منه شيئاً بلا صيام لكن في سنين، فلهذا ينبغي للإنسان أن يكثر من الصيام في شهر شعبان أكثر من غيره؛ لأن النبي صلى الله عليه وسلم كان يصومه، والحكمة من ذلك أنه يكون بين يدي رمضان كالرواتب بين يدي الفريضة، وقيل: في تخصيص شعبان بكثرة الصوم لكونه ترفع فيه أعمال العباد، كما دلت عليه السنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "Ya pili inafafanua ya kwanza na kubainisha kuwa kauli yake „yote“ ina maana: sehemu kubwa yake. Na ilisemwa: Alikuwa akiufunga wote katika wakati mmoja na sehemu yake tu katika mwaka mwingine, na ilisemwa: Alikuwa akifunga mara kuanzia mwanzo wake, mara kutoka mwisho wake na mara kati yake, wala hakuacha chochote ndani yake bila kufunga ingawa ni katika miaka tofauti. Kwa hiyo inafaa kwa mtu kufunga zaidi katika mwezi wa Shaaban kuliko miezi mingine;",
+    "kwa kuwa Mtume ﷺ alikuwa akiufunga, na hekima katika hilo ni kwamba unakuwa mbele ya Ramadhani kama swala za sunna za kawaida zilivyo mbele ya swala ya faradhi. Na ilisemwa: Kuuteua Shaaban kwa kufunga sana ni kwa kuwa katika mwezi huo matendo ya waja huinuliwa, kama sunna inavyoonyesha."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» Ya pili inafafanua ya kwanza na kubainisha kuwa kauli yake „yote“ ina maana: sehemu kubwa yake. Na ilisemwa: Alikuwa akiufunga wote katika wakati mmoja na sehemu yake tu katika mwaka mwingine, na ilisemwa: Alikuwa akifunga mara kuanzia mwanzo wake, mara kutoka mwisho wake na mara kati yake, wala hakuacha chochote ndani yake bila kufunga ingawa ni katika miaka tofauti. Kwa hiyo inafaa kwa mtu kufunga zaidi katika mwezi wa Shaaban kuliko miezi mingine; kwa kuwa Mtume ﷺ alikuwa akiufunga, na hekima katika hilo ni kwamba unakuwa mbele ya Ramadhani kama swala za sunna za kawaida zilivyo mbele ya swala ya faradhi. Na ilisemwa: Kuuteua Shaaban kwa kufunga sana ni kwa kuwa katika mwezi huo matendo ya waja huinuliwa, kama sunna inavyoonyesha.",
+   "backSentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "The second explains the first and clarifies that her statement “all” means: the greater part of it. And it was said: He used to fast all of it at one time and only part of it in another year, and it was said: He used to fast sometimes from its beginning, sometimes from its end and sometimes in between, and he left nothing in it without fasting though in different years. So it is fitting for a person to fast more in the month of Shaban than in other months;",
+    "since the Prophet ﷺ used to fast it, and the wisdom in that is that it comes before Ramadan like the regular sunna prayers come before the obligatory prayer. And it was said: Singling out Shaban for much fasting is because in that month the deeds of the servants are raised, as the sunna shows."
+   ],
+   "backTranslation": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» The second explains the first and clarifies that her statement “all” means: the greater part of it. And it was said: He used to fast all of it at one time and only part of it in another year, and it was said: He used to fast sometimes from its beginning, sometimes from its end and sometimes in between, and he left nothing in it without fasting though in different years. So it is fitting for a person to fast more in the month of Shaban than in other months; since the Prophet ﷺ used to fast it, and the wisdom in that is that it comes before Ramadan like the regular sunna prayers come before the obligatory prayer. And it was said: Singling out Shaban for much fasting is because in that month the deeds of the servants are raised, as the sunna shows.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله",
+    "وفي رواية: كان يصوم شعبان إلا قليلاً"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:benefits",
+   "hadith": "6213",
+   "field": "benefits",
+   "ar": [
+    "فضل صيام شعبان.",
+    "الحكمة في تفضيله أنه بمثابة الاستعداد لرمضان، وهو شهر ترفع فيه الأعمال إلى الله -تعالى-.",
+    "أنه لا يشرع صومه كله، وإنما الثابت عنه -عليه الصلاة والسلام- صوم أكثره كما هو مقتضى الروايات، وبه تفتي اللجنة الدائمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "Ubora wa kufunga katika Shaaban.",
+    "Hekima ya kupendelea kwake ni kwamba ni kama maandalizi ya Ramadhani, nao ni mwezi ambao matendo huinuliwa kwa Mwenyezi Mungu Mtukufu.",
+    "Kwamba haikuwekwa sheria kuufunga wote; kilichothibiti kwake, rehema na amani ziwe juu yake, ni kufunga sehemu kubwa yake tu kama riwaya zinavyodai, na Kamati ya Kudumu hutoa fatwa kwa hayo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ubora wa kufunga katika Shaaban.",
+    "Hekima ya kupendelea kwake ni kwamba ni kama maandalizi ya Ramadhani, nao ni mwezi ambao matendo huinuliwa kwa Mwenyezi Mungu Mtukufu.",
+    "Kwamba haikuwekwa sheria kuufunga wote; kilichothibiti kwake, rehema na amani ziwe juu yake, ni kufunga sehemu kubwa yake tu kama riwaya zinavyodai, na Kamati ya Kudumu hutoa fatwa kwa hayo."
+   ],
+   "backSentences": [
+    "The excellence of fasting in Shaban.",
+    "The wisdom of its preference is that it is like a preparation for Ramadan, and it is a month in which deeds are raised to Allah the Exalted.",
+    "That fasting all of it is not legislated; what is established from him, mercy and peace be upon him, is only fasting most of it as the reports require, and the Permanent Committee issues its ruling by that."
+   ],
+   "backTranslation": "The excellence of fasting in Shaban. The wisdom of its preference is that it is like a preparation for Ramadan, and it is a month in which deeds are raised to Allah the Exalted. That fasting all of it is not legislated; what is established from him, mercy and peace be upon him, is only fasting most of it as the reports require, and the Permanent Committee issues its ruling by that.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:sharh",
+   "hadith": "6217",
+   "field": "sharh",
+   "ar": "لئن بقيت\"، أي: لئن عشت، \"إلى قابل\"، أي عشت إلى المحرم الآتي، \"لأصومن\"، اليوم \"التاسع\" مع عاشوراء؛ مخالفة لليهود، فلم يأت المحرم القابل حتى مات، فيسن صومه وإن لم يصمه -عليه الصلاة والسلام-؛ لأن ما عزم عليه فهو سنة، والسبب في صوم التاسع مع العاشر أن لا يتشبه باليهود في إفراد العاشر، وقيل: للاحتياط في تحصيل عاشوراء، والأول أولى فقد جاء النص في ذلك، والله أعلم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "«لئن بقيت» yaani: nikiishi, «إلى قابل» yaani: nikiishi hadi Muharram ijayo, «لأصومن» siku ya «التاسع» pamoja na Ashura;",
+    "kinyume na Mayahudi. Lakini Muharram ijayo haikufika hadi alipofariki; hivyo kuufunga ni sunna ingawa yeye mwenyewe hakuufunga, rehema na amani ziwe juu yake;",
+    "kwa kuwa kile alichokusudia ni sunna. Sababu ya kufunga wa tisa pamoja na wa kumi ni ili asifanane na Mayahudi kwa kufunga wa kumi peke yake. Na ilisemwa: ni kwa tahadhari ili kuhakikisha kupata Ashura. La kwanza ni bora zaidi kwa kuwa maandishi yamekuja kuhusu hilo, na Mwenyezi Mungu ndiye ajuaye zaidi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«لئن بقيت» yaani: nikiishi, «إلى قابل» yaani: nikiishi hadi Muharram ijayo, «لأصومن» siku ya «التاسع» pamoja na Ashura; kinyume na Mayahudi. Lakini Muharram ijayo haikufika hadi alipofariki; hivyo kuufunga ni sunna ingawa yeye mwenyewe hakuufunga, rehema na amani ziwe juu yake; kwa kuwa kile alichokusudia ni sunna. Sababu ya kufunga wa tisa pamoja na wa kumi ni ili asifanane na Mayahudi kwa kufunga wa kumi peke yake. Na ilisemwa: ni kwa tahadhari ili kuhakikisha kupata Ashura. La kwanza ni bora zaidi kwa kuwa maandishi yamekuja kuhusu hilo, na Mwenyezi Mungu ndiye ajuaye zaidi.",
+   "backSentences": [
+    "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura;",
+    "contrary to the Jews. But the coming Muharram did not arrive until he died; so fasting it is sunna even though he himself did not fast it, mercy and peace be upon him;",
+    "since what he resolved upon is sunna. The reason for fasting the ninth together with the tenth is so as not to resemble the Jews by fasting the tenth alone. And it was said: it is out of caution to be sure of reaching Ashura. The first is better since a text has come about it, and Allah knows best."
+   ],
+   "backTranslation": "«لئن بقيت» that is: if I live, «إلى قابل» that is: if I live until the coming Muharram, «لأصومن» the day «التاسع» together with Ashura; contrary to the Jews. But the coming Muharram did not arrive until he died; so fasting it is sunna even though he himself did not fast it, mercy and peace be upon him; since what he resolved upon is sunna. The reason for fasting the ninth together with the tenth is so as not to resemble the Jews by fasting the tenth alone. And it was said: it is out of caution to be sure of reaching Ashura. The first is better since a text has come about it, and Allah knows best.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "لئن بقيت",
+    "إلى قابل",
+    "لأصومن",
+    "التاسع"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "أي عشت إلى المحرم الآتي",
+     "kind": "phrase",
+     "why": "تفسير الشارح لقوله «إلى قابل»، وهو كلامه لا لفظ حديث"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "لئن بقيت",
+     "why": "citation"
+    },
+    {
+     "ar": "إلى قابل",
+     "why": "citation"
+    },
+    {
+     "ar": "لأصومن",
+     "why": "citation"
+    },
+    {
+     "ar": "التاسع",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6217:benefits",
+   "hadith": "6217",
+   "field": "benefits",
+   "ar": [
+    "ندب صيام يوم التاسع والعاشر من شهر المحرم.",
+    "يشرع مخالفة أهل الكتاب من اليهود والنصارى."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6217",
+   "sentences": [
+    "Kupendekezwa kufunga siku ya tisa na ya kumi ya mwezi wa Muharram.",
+    "Imewekwa sheria kutofautiana na Watu wa Kitabu, Mayahudi na Wakristo."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kupendekezwa kufunga siku ya tisa na ya kumi ya mwezi wa Muharram.",
+    "Imewekwa sheria kutofautiana na Watu wa Kitabu, Mayahudi na Wakristo."
+   ],
+   "backSentences": [
+    "The recommendation to fast the ninth and tenth day of the month of Muharram.",
+    "It is legislated to differ from the People of the Book, the Jews and Christians."
+   ],
+   "backTranslation": "The recommendation to fast the ninth and tenth day of the month of Muharram. It is legislated to differ from the People of the Book, the Jews and Christians.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:sharh",
+   "hadith": "10108",
+   "field": "sharh",
+   "ar": "عن أبي ذر قال: قال رسول الله –صلى الله عليه وسلم-: \"إذا صمت\"، يا أبا ذر، قوله: \"من الشهر\"، أي: شهر كان، \"ثلاثا\"، أي: أردت صوم ذلك تطوعاً، \"فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة\"، أي: صم الثالث عشر من الشهر واليومين بعده، وسميت هذه الثلاثة الأيام البيض أي أيام الليالي البيض؛ لإضاءتها بالقمر، وصومها من كل شهر مندوب.\nعن ابن عباس قال: \"كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض\"، أي: أيام الليالي البيض، وهي الثالث عشر والرابع عشر والخامس عشر؛ لأنها المقمرات من أوائلها إلى أواخرها، فناسب صيامها شكراً لله تعالى، قوله: \"في حضر ولا سفر\"، أي أنه لازم عليها فيهما، فصيامها سنة مؤكدة، ويترجح صيام أيام البيض بكونها وسط الشهر، ووسط الشيء أعدله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Kutoka kwa Abu Dharr: Mjumbe wa Mwenyezi Mungu ﷺ alisema: «إذا صمت» ewe Abu Dharr. Maneno yake: «من الشهر» yaani: mwezi wowote, «ثلاثا» yaani: ikiwa ulitaka kufunga hilo kwa hiari, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» yaani: funga siku ya kumi na tatu ya mwezi na siku mbili baada yake, na siku hizi tatu ziliitwa siku nyeupe yaani siku za usiku mweupe;",
+    "kwa sababu zinaangazwa na mwezi, na kuzifunga katika kila mwezi kumependekezwa.",
+    "Kutoka kwa Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» yaani: siku za usiku mweupe, nazo ni ya kumi na tatu, ya kumi na nne na ya kumi na tano;",
+    "kwa kuwa ni nyakati zenye mbalamwezi kuanzia mwanzo wake hadi mwisho wake, kwa hiyo inafaa kuzifunga kwa kumshukuru Mwenyezi Mungu Mtukufu. Maneno yake: «في حضر ولا سفر» yaani: kwamba alizidumisha katika yote mawili, hivyo kuzifunga ni sunna iliyosisitizwa, na kufunga siku nyeupe kunapendelewa kwa kuwa ziko katikati ya mwezi, na katikati ya kitu ndiyo sehemu yake iliyo sawa zaidi."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Kutoka kwa Abu Dharr: Mjumbe wa Mwenyezi Mungu ﷺ alisema: «إذا صمت» ewe Abu Dharr. Maneno yake: «من الشهر» yaani: mwezi wowote, «ثلاثا» yaani: ikiwa ulitaka kufunga hilo kwa hiari, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» yaani: funga siku ya kumi na tatu ya mwezi na siku mbili baada yake, na siku hizi tatu ziliitwa siku nyeupe yaani siku za usiku mweupe; kwa sababu zinaangazwa na mwezi, na kuzifunga katika kila mwezi kumependekezwa.\n\nKutoka kwa Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» yaani: siku za usiku mweupe, nazo ni ya kumi na tatu, ya kumi na nne na ya kumi na tano; kwa kuwa ni nyakati zenye mbalamwezi kuanzia mwanzo wake hadi mwisho wake, kwa hiyo inafaa kuzifunga kwa kumshukuru Mwenyezi Mungu Mtukufu. Maneno yake: «في حضر ولا سفر» yaani: kwamba alizidumisha katika yote mawili, hivyo kuzifunga ni sunna iliyosisitizwa, na kufunga siku nyeupe kunapendelewa kwa kuwa ziko katikati ya mwezi, na katikati ya kitu ndiyo sehemu yake iliyo sawa zaidi.",
+   "backSentences": [
+    "From Abu Dharr: The Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» that is: whichever month, «ثلاثا» that is: if you wanted to fast that voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» that is: fast the thirteenth of the month and the two days after it, and these three days were called the white days that is the days of the white nights;",
+    "because they are lit by the moon, and fasting them every month is recommended.",
+    "From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» that is: the days of the white nights, and they are the thirteenth, the fourteenth and the fifteenth;",
+    "since they are moonlit times from their beginning to their end, so it is fitting to fast them to thank Allah the Exalted. His words: «في حضر ولا سفر» that is: that he kept them up in both, so fasting them is an emphasized sunna, and fasting the white days is preferred since they are in the middle of the month, and the middle of a thing is its most balanced part."
+   ],
+   "backTranslation": "From Abu Dharr: The Messenger of Allah ﷺ said: «إذا صمت» O Abu Dharr. His words: «من الشهر» that is: whichever month, «ثلاثا» that is: if you wanted to fast that voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة» that is: fast the thirteenth of the month and the two days after it, and these three days were called the white days that is the days of the white nights; because they are lit by the moon, and fasting them every month is recommended. From Ibn Abbas: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض» that is: the days of the white nights, and they are the thirteenth, the fourteenth and the fifteenth; since they are moonlit times from their beginning to their end, so it is fitting to fast them to thank Allah the Exalted. His words: «في حضر ولا سفر» that is: that he kept them up in both, so fasting them is an emphasized sunna, and fasting the white days is preferred since they are in the middle of the month, and the middle of a thing is its most balanced part.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا صمت",
+    "من الشهر",
+    "ثلاثا",
+    "فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة",
+    "كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض",
+    "في حضر ولا سفر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:benefits",
+   "hadith": "10108",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام هذه الأيام الثلاثة.",
+    "استحباب المداومة على صيام البيض في الحضر والسفر.",
+    "بيان رفق النبي -صلى الله عليه وسلم- بأمته، وإرشاده إياهم إلى ما يصلحهم، وحضهم على ما يطيقون المداومة عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Kupendekezwa kufunga siku hizi tatu.",
+    "Kupendekezwa kudumu katika kufunga siku nyeupe, nyumbani na safarini.",
+    "Kubainisha upole wa Mtume ﷺ kwa umma wake, kuwaongoza kwenye yale yanayowafaa, na kuwahimiza kwenye yale wanayoweza kuyadumisha."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kupendekezwa kufunga siku hizi tatu.",
+    "Kupendekezwa kudumu katika kufunga siku nyeupe, nyumbani na safarini.",
+    "Kubainisha upole wa Mtume ﷺ kwa umma wake, kuwaongoza kwenye yale yanayowafaa, na kuwahimiza kwenye yale wanayoweza kuyadumisha."
+   ],
+   "backSentences": [
+    "The recommendation to fast these three days.",
+    "The recommendation to persist in fasting the white days, at home and on journeys.",
+    "Explaining the gentleness of the Prophet ﷺ toward his community, guiding them to what benefits them, and urging them to what they can keep up."
+   ],
+   "backTranslation": "The recommendation to fast these three days. The recommendation to persist in fasting the white days, at home and on journeys. Explaining the gentleness of the Prophet ﷺ toward his community, guiding them to what benefits them, and urging them to what they can keep up.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:sharh",
+   "hadith": "11261",
+   "field": "sharh",
+   "ar": "أن صوم شهر مُحرم، وهو أول شهور السنة الهجرية أفضل الصيام بعد صوم رمضان؛ لأنه أول السَّنة المستأنفة فافتتاحها بالصوم الذي هو ضياء أفضل الأعمال؛ فينبغي للمسلم أن يحرص عليه ولا يَدعه إلا لعُذر.\nوقوله: \"شَهر الله\" هذا مما يدل على تعظيمه ومَزيته على غيره من الشَّهور. \nوأن صلاة الليل أفضل التَّطوعات بعد الفريضة؛ لأن الخشوع فيه أوفر لاجتماع القلب والخلو بالرَّب قال تعالى:{ إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا}، [ سورة المزمل : 6 ]، ولأن الليل وقت السُّكون والرَّاحة فإذا صُرف إلى العِبادة كانت على النَّفْس أشد وأشق وللبدن أتَعب وأنْصَب فكانت أدخل في معنى التكليف وأفضل عند الله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Kwamba kufunga mwezi wa Muharram, ambao ni wa kwanza wa miezi ya mwaka wa Hijra, ndiko kufunga bora baada ya kufunga Ramadhani;",
+    "kwa kuwa ni mwanzo wa mwaka mpya unaoanza, na kuufungua kwa kufunga, ambako ni nuru, ni bora ya amali;",
+    "hivyo inampasa muislamu ajitahidi kuufunga wala asiuache ila kwa udhuru.",
+    "Na maneno yake: «شَهر الله» ni miongoni mwa yanayoonyesha kuuheshimu kwake na ubora wake juu ya miezi mingine.",
+    "Na kwamba swala ya usiku ndiyo bora ya swala za hiari baada ya faradhi;",
+    "kwa kuwa unyenyekevu ndani yake ni mkubwa zaidi, kwa kuwa moyo unakusanyika na mtu yuko peke yake na Mola wake. Mwenyezi Mungu Mtukufu anasema: „Hakika kuamka usiku kunawafikiana zaidi na moyo, na maneno yake yanatua zaidi.“ [73:6]. Na kwa kuwa usiku ni wakati wa utulivu na kupumzika, ukielekezwa kwenye ibada inakuwa ngumu zaidi na yenye mashaka zaidi kwa nafsi na yenye uchovu zaidi kwa mwili, hivyo inaingia zaidi katika maana ya taklifu na ni bora zaidi kwa Mwenyezi Mungu."
+   ],
+   "breaks": [
+    0,
+    3,
+    4
+   ],
+   "text": "Kwamba kufunga mwezi wa Muharram, ambao ni wa kwanza wa miezi ya mwaka wa Hijra, ndiko kufunga bora baada ya kufunga Ramadhani; kwa kuwa ni mwanzo wa mwaka mpya unaoanza, na kuufungua kwa kufunga, ambako ni nuru, ni bora ya amali; hivyo inampasa muislamu ajitahidi kuufunga wala asiuache ila kwa udhuru.\n\nNa maneno yake: «شَهر الله» ni miongoni mwa yanayoonyesha kuuheshimu kwake na ubora wake juu ya miezi mingine.\n\nNa kwamba swala ya usiku ndiyo bora ya swala za hiari baada ya faradhi; kwa kuwa unyenyekevu ndani yake ni mkubwa zaidi, kwa kuwa moyo unakusanyika na mtu yuko peke yake na Mola wake. Mwenyezi Mungu Mtukufu anasema: „Hakika kuamka usiku kunawafikiana zaidi na moyo, na maneno yake yanatua zaidi.“ [73:6]. Na kwa kuwa usiku ni wakati wa utulivu na kupumzika, ukielekezwa kwenye ibada inakuwa ngumu zaidi na yenye mashaka zaidi kwa nafsi na yenye uchovu zaidi kwa mwili, hivyo inaingia zaidi katika maana ya taklifu na ni bora zaidi kwa Mwenyezi Mungu.",
+   "backSentences": [
+    "That fasting the month of Muharram, which is the first of the months of the Hijri year, is the best fasting after fasting Ramadan;",
+    "since it is the beginning of the new year that begins, and opening it with fasting, which is light, is the best of deeds;",
+    "so it is incumbent on the Muslim to strive to fast it and not leave it except with an excuse.",
+    "And his words: «شَهر الله» are among what shows its reverence and its excellence over the other months.",
+    "And that the night prayer is the best of the voluntary prayers after the obligatory;",
+    "since humility in it is greater, since the heart is gathered and one is alone with his Lord. Allah the Exalted says: “Indeed rising at night is more in accord with the heart, and its words settle more.” [73:6]. And since the night is the time of stillness and rest, when it is directed to worship it is harder and more burdensome for the soul and more tiring for the body, so it enters more into the meaning of obligation and is better with Allah."
+   ],
+   "backTranslation": "That fasting the month of Muharram, which is the first of the months of the Hijri year, is the best fasting after fasting Ramadan; since it is the beginning of the new year that begins, and opening it with fasting, which is light, is the best of deeds; so it is incumbent on the Muslim to strive to fast it and not leave it except with an excuse. And his words: «شَهر الله» are among what shows its reverence and its excellence over the other months. And that the night prayer is the best of the voluntary prayers after the obligatory; since humility in it is greater, since the heart is gathered and one is alone with his Lord. Allah the Exalted says: “Indeed rising at night is more in accord with the heart, and its words settle more.” [73:6]. And since the night is the time of stillness and rest, when it is directed to worship it is harder and more burdensome for the soul and more tiring for the body, so it enters more into the meaning of obligation and is better with Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.muslim",
+    "s.siyam",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "شَهر الله"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+     "sura": 73,
+     "aya": 6,
+     "whole": true,
+     "sourceKey": "swahili_rwwad",
+     "source": "quranenc swahili_rwwad",
+     "text": "Hakika kuamka usiku kunawafikiana zaidi na moyo, na maneno yake yanatua zaidi."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "11261:benefits",
+   "hadith": "11261",
+   "field": "benefits",
+   "ar": [
+    "التَّرغيب في صيام التطوع.",
+    "التَّرغيب في صلاة التطوع.",
+    "التَّرغيب في قيام الليل.",
+    "أن صلاة الليل أفضل من غيرها من التَّطوعات في النَّهار؛ لظاهر النَّص.",
+    "أن أفضل الصيام المستحب ما كان في محرم كصيام عاشوراء وغيره."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/11261",
+   "sentences": [
+    "Kutia moyo kufunga kwa hiari.",
+    "Kutia moyo swala ya hiari.",
+    "Kutia moyo swala ya usiku (qiyam al-layl).",
+    "Kwamba swala ya usiku ni bora kuliko swala nyingine za hiari za mchana;",
+    "kwa dhahiri ya maandishi.",
+    "Kwamba funga bora ya kupendekezwa ni ile ya Muharram, kama funga ya Ashura na nyinginezo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Kutia moyo kufunga kwa hiari.",
+    "Kutia moyo swala ya hiari.",
+    "Kutia moyo swala ya usiku (qiyam al-layl).",
+    "Kwamba swala ya usiku ni bora kuliko swala nyingine za hiari za mchana; kwa dhahiri ya maandishi.",
+    "Kwamba funga bora ya kupendekezwa ni ile ya Muharram, kama funga ya Ashura na nyinginezo."
+   ],
+   "backSentences": [
+    "Encouraging voluntary fasting.",
+    "Encouraging voluntary prayer.",
+    "Encouraging the night prayer (qiyam al-layl).",
+    "That the night prayer is better than the other voluntary prayers of the day;",
+    "by the apparent sense of the text.",
+    "That the best recommended fast is that of Muharram, like the fast of Ashura and others."
+   ],
+   "backTranslation": "Encouraging voluntary fasting. Encouraging voluntary prayer. Encouraging the night prayer (qiyam al-layl). That the night prayer is better than the other voluntary prayers of the day; by the apparent sense of the text. That the best recommended fast is that of Muharram, like the fast of Ashura and others.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Katika hadithi hii kuna ubainisho kwamba kati ya majina mazuri ya Mwenyezi Mungu kuna majina 99, anayeyahifadhi, akayaamini na kutenda kwa maana yake katika yale yasiyokuwa maalumu Kwake Mtukufu, atapata pepo; na inaruhusiwa kuapa kwa lolote kati yake, na kiapo kinathibiti kwa hayo. Kiapo ambacho kafara (kaffara) inapaswa ikiwa mtu atakivunja ni kiapo kwa Mwenyezi Mungu Mtukufu, na kwa Mwingi wa Rehema, Mwenye Kurehemu, au kwa sifa miongoni mwa sifa Zake Mtukufu;",
+    "kama uso wa Mwenyezi Mungu Mtukufu, utukufu Wake, ukuu Wake na nguvu Zake."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Katika hadithi hii kuna ubainisho kwamba kati ya majina mazuri ya Mwenyezi Mungu kuna majina 99, anayeyahifadhi, akayaamini na kutenda kwa maana yake katika yale yasiyokuwa maalumu Kwake Mtukufu, atapata pepo; na inaruhusiwa kuapa kwa lolote kati yake, na kiapo kinathibiti kwa hayo. Kiapo ambacho kafara (kaffara) inapaswa ikiwa mtu atakivunja ni kiapo kwa Mwenyezi Mungu Mtukufu, na kwa Mwingi wa Rehema, Mwenye Kurehemu, au kwa sifa miongoni mwa sifa Zake Mtukufu; kama uso wa Mwenyezi Mungu Mtukufu, utukufu Wake, ukuu Wake na nguvu Zake.",
+   "backSentences": [
+    "In this hadith there is a clarification that among the most beautiful names of Allah there are 99 names, whoever preserves them, believes in them and acts by their meaning in what is not specific to Him the Exalted, will gain Paradise; and it is permitted to swear by any of them, and the oath is valid by them. The oath for which an expiation (kaffara) is due if one breaks it is the oath by Allah the Exalted, and by the All-Merciful, the Merciful, or by an attribute among His attributes the Exalted;",
+    "like the face of Allah the Exalted, His majesty, His greatness and His might."
+   ],
+   "backTranslation": "In this hadith there is a clarification that among the most beautiful names of Allah there are 99 names, whoever preserves them, believes in them and acts by their meaning in what is not specific to Him the Exalted, will gain Paradise; and it is permitted to swear by any of them, and the oath is valid by them. The oath for which an expiation (kaffara) is due if one breaks it is the oath by Allah the Exalted, and by the All-Merciful, the Merciful, or by an attribute among His attributes the Exalted; like the face of Allah the Exalted, His majesty, His greatness and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Kiapo kwa Mwenyezi Mungu Mtukufu kinathibiti kwa majina mazuri ya Mwenyezi Mungu, kama Mwingi wa Rehema, Mwenye Kurehemu na Aliye Hai, na mengineyo, kwa makubaliano.",
+    "Hadithi haina ukomo wa majina Yake Mtukufu kwa makubaliano; kinachokusudiwa ni kwamba kwa majina haya tisini na tisa: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Ndani yake mna ukuu wa Mwenyezi Mungu Mtukufu, kwa kuwa wingi wa majina unaonyesha ukuu wa anayetajwa.",
+    "Ndani yake mna kutia moyo kujitahidi kutafuta majina mazuri;",
+    "kwa kuwa hayakubainishwa.",
+    "Miongoni mwa kuyahifadhi (ihsa) majina mazuri ni kuomba dua kwa majina hayo."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Kiapo kwa Mwenyezi Mungu Mtukufu kinathibiti kwa majina mazuri ya Mwenyezi Mungu, kama Mwingi wa Rehema, Mwenye Kurehemu na Aliye Hai, na mengineyo, kwa makubaliano.",
+    "Hadithi haina ukomo wa majina Yake Mtukufu kwa makubaliano; kinachokusudiwa ni kwamba kwa majina haya tisini na tisa: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Ndani yake mna ukuu wa Mwenyezi Mungu Mtukufu, kwa kuwa wingi wa majina unaonyesha ukuu wa anayetajwa.",
+    "Ndani yake mna kutia moyo kujitahidi kutafuta majina mazuri; kwa kuwa hayakubainishwa.",
+    "Miongoni mwa kuyahifadhi (ihsa) majina mazuri ni kuomba dua kwa majina hayo."
+   ],
+   "backSentences": [
+    "The oath by Allah the Exalted is valid by the beautiful names of Allah, such as the All-Merciful, the Merciful and the Ever-Living, and others, by agreement.",
+    "The hadith has no limiting of His names the Exalted by agreement; what is meant is that for these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In it is the greatness of Allah the Exalted, since the multitude of names shows the greatness of the one named.",
+    "In it is the encouragement to strive in seeking the beautiful names;",
+    "since they were not specified.",
+    "Among preserving (ihsa) the beautiful names is making supplication by them."
+   ],
+   "backTranslation": "The oath by Allah the Exalted is valid by the beautiful names of Allah, such as the All-Merciful, the Merciful and the Ever-Living, and others, by agreement. The hadith has no limiting of His names the Exalted by agreement; what is meant is that for these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة». In it is the greatness of Allah the Exalted, since the multitude of names shows the greatness of the one named. In it is the encouragement to strive in seeking the beautiful names; since they were not specified. Among preserving (ihsa) the beautiful names is making supplication by them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
