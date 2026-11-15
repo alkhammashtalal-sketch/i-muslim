@@ -196,6 +196,78 @@
    "reviewer": null
   },
   {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Бир киши Набий ﷺ ҳузурига келиб, садақанинг энг афзалини сўради, шунда у зот унга деди: Танинг соғ, нафсинг хасис бўлган ҳолингда, умринг узайса қашшоқликдан қўрқиб, бойликка тама қилган ҳолингда садақа қилишинг;",
+    "ва садақани кечиктирма, ўлим келиб, дунёдан кетаётганингни билганингда: фалончига мол-мулкдан бунча садақа ёки васият, фалончига бунча садақа ёки васият, дейишинггача;",
+    "ҳолбуки мол сенга ворис бўладиган бошқа кишиники эди."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Бир киши Набий ﷺ ҳузурига келиб, садақанинг энг афзалини сўради, шунда у зот унга деди: Танинг соғ, нафсинг хасис бўлган ҳолингда, умринг узайса қашшоқликдан қўрқиб, бойликка тама қилган ҳолингда садақа қилишинг; ва садақани кечиктирма, ўлим келиб, дунёдан кетаётганингни билганингда: фалончига мол-мулкдан бунча садақа ёки васият, фалончига бунча садақа ёки васият, дейишинггача; ҳолбуки мол сенга ворис бўладиган бошқа кишиники эди.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ asking about the best charity, and he said to him: that you give charity while you are healthy in body and tight-fisted in soul, fearing poverty if your life is long, and hoping for wealth;",
+    "and do not delay charity until death comes to you and you know that you are leaving the world, and you say: to so-and-so such an amount of money as charity or bequest, and to so-and-so such an amount as charity or bequest;",
+    "whereas the money belonged to someone else, who will inherit from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ asking about the best charity, and he said to him: that you give charity while you are healthy in body and tight-fisted in soul, fearing poverty if your life is long, and hoping for wealth; and do not delay charity until death comes to you and you know that you are leaving the world, and you say: to so-and-so such an amount of money as charity or bequest, and to so-and-so such an amount as charity or bequest; whereas the money belonged to someone else, who will inherit from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Соғлиқ вақтидаги садақа касаллик вақтидаги садақадан афзалдир;",
+    "чунки хасислик инсонга соғлиқ ҳолида ғолиб бўлади, шунда у уни кечиб садақа қилса, бу унинг ниятининг софлигига ва Аллоҳ таолога бўлган муҳаббатининг улуғлигига далолат қилади.",
+    "Хайрларга шошилишга ва инсонга ўлим аломатлари тушишидан олдин садақаларни адо қилишга тарғиб."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Соғлиқ вақтидаги садақа касаллик вақтидаги садақадан афзалдир; чунки хасислик инсонга соғлиқ ҳолида ғолиб бўлади, шунда у уни кечиб садақа қилса, бу унинг ниятининг софлигига ва Аллоҳ таолога бўлган муҳаббатининг улуғлигига далолат қилади.",
+    "Хайрларга шошилишга ва инсонга ўлим аломатлари тушишидан олдин садақаларни адо қилишга тарғиб."
+   ],
+   "backSentences": [
+    "Charity in health is better than charity in sickness;",
+    "because stinginess prevails over a person in the state of health, so when he lets go of it and gives charity, that indicates the sincerity of his intention and the greatness of his love for Allah the Exalted.",
+    "Encouragement to hasten to good deeds and to pay charities before the signs of death come upon a person."
+   ],
+   "backTranslation": "Charity in health is better than charity in sickness; because stinginess prevails over a person in the state of health, so when he lets go of it and gives charity, that indicates the sincerity of his intention and the greatness of his love for Allah the Exalted. Encouragement to hasten to good deeds and to pay charities before the signs of death come upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -261,6 +333,86 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Абу Дардо разияллоҳу анҳу хабар берадики, улар Рамазон ойида сафарга чиқишди, бу қаттиқ иссиқда эди, ҳаттоки иссиқнинг шиддатидан киши қўлини бошига қўяр эди, қўли билан бошини иссиқ шиддатидан сақлаш учун, ва уларда рўзадор Набий ﷺ ва Абдуллоҳ ибн Равоҳа ал-Ансорий разияллоҳу анҳудан бошқа йўқ эди; улар машаққатга чидаб рўза тутишди, бу ҳалокат даражасига етмайдиган машаққат билан сафарда рўза тутиш жоиз эканига далолат қилади."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Абу Дардо разияллоҳу анҳу хабар берадики, улар Рамазон ойида сафарга чиқишди, бу қаттиқ иссиқда эди, ҳаттоки иссиқнинг шиддатидан киши қўлини бошига қўяр эди, қўли билан бошини иссиқ шиддатидан сақлаш учун, ва уларда рўзадор Набий ﷺ ва Абдуллоҳ ибн Равоҳа ал-Ансорий разияллоҳу анҳудан бошқа йўқ эди; улар машаққатга чидаб рўза тутишди, бу ҳалокат даражасига етмайдиган машаққат билан сафарда рўза тутиш жоиз эканига далолат қилади.",
+   "backSentences": [
+    "Abu Darda, may Allah be pleased with him, reports that they went out on a journey in the month of Ramadan, and that was in intense heat, so much that from the intensity of the heat a man would put his hand on his head, to protect his head with his hand from the intensity of the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; they bore the hardship and fasted, which indicates the permissibility of fasting on a journey with a hardship that does not reach the point of destruction."
+   ],
+   "backTranslation": "Abu Darda, may Allah be pleased with him, reports that they went out on a journey in the month of Ramadan, and that was in intense heat, so much that from the intensity of the heat a man would put his hand on his head, to protect his head with his hand from the intensity of the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; they bore the hardship and fasted, which indicates the permissibility of fasting on a journey with a hardship that does not reach the point of destruction.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Rawaha), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Мусофирнинг Рамазонда оғиз очишининг жоизлиги.",
+    "Чидаса бўладиган машаққатда оғиз очиш афзалроқдир.",
+    "Агар сафардаги қаттиқ машаққат сабабли Рамазонда оғиз очиш жоиз бўлса, Рамазондан бошқасида ҳам жоиз бўлади, масалан назр рўзасида, шунда унга оғиз очиш мумкин.",
+    "Зарар сабабларидан сақланиш Аллоҳ таолога таваккулнинг камолига зид эмас."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Мусофирнинг Рамазонда оғиз очишининг жоизлиги.",
+    "Чидаса бўладиган машаққатда оғиз очиш афзалроқдир.",
+    "Агар сафардаги қаттиқ машаққат сабабли Рамазонда оғиз очиш жоиз бўлса, Рамазондан бошқасида ҳам жоиз бўлади, масалан назр рўзасида, шунда унга оғиз очиш мумкин.",
+    "Зарар сабабларидан сақланиш Аллоҳ таолога таваккулнинг камолига зид эмас."
+   ],
+   "backSentences": [
+    "The permissibility of the traveller breaking his fast in Ramadan.",
+    "Breaking the fast is better when the hardship is bearable.",
+    "If breaking the fast in Ramadan is permitted because of intense hardship on a journey, it is permitted outside Ramadan too, such as the fast of a vow, so he may break it.",
+    "Guarding against causes of harm does not contradict the perfection of reliance on Allah the Exalted."
+   ],
+   "backTranslation": "The permissibility of the traveller breaking his fast in Ramadan. Breaking the fast is better when the hardship is bearable. If breaking the fast in Ramadan is permitted because of intense hardship on a journey, it is permitted outside Ramadan too, such as the fast of a vow, so he may break it. Guarding against causes of harm does not contradict the perfection of reliance on Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -530,6 +682,219 @@
    "termExceptions": {
     "s.sunnah": "«السنة» here is the year, not the Sunnah"
    },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Абу Қилоба айтади: Бизга саҳобалардан бири Молик ибн Ҳувайрис разияллоҳу анҳу масжидимизга келди ва деди: Мен сизларга намоз ўқиб бераман, бу билан Набий ﷺ нинг намозини амалий тарзда ўргатишни қасд қилдим;",
+    "то таълим феъл шаклида бўлиб, хаёлларингизда яқинроқ ва мустаҳкамроқ бўлсин,",
+    "Шунда Абу Қилобадан ривоят қилувчи деди: Сизларга Набий ﷺ нинг намозини ўргатган Молик ибн Ҳувайрис қандай намоз ўқир эди?",
+    "«فقال: مثل صلاة شيخنا» Абу Язид Амр ибн Салама ал-Жармий, «وكان يجلس» қисқа муддат «إذا رفع رأسه من السجود» туриш учун, «قبل أن ينهض» тик турган ҳолда."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Абу Қилоба айтади: Бизга саҳобалардан бири Молик ибн Ҳувайрис разияллоҳу анҳу масжидимизга келди ва деди: Мен сизларга намоз ўқиб бераман, бу билан Набий ﷺ нинг намозини амалий тарзда ўргатишни қасд қилдим; то таълим феъл шаклида бўлиб, хаёлларингизда яқинроқ ва мустаҳкамроқ бўлсин,\n\nШунда Абу Қилобадан ривоят қилувчи деди: Сизларга Набий ﷺ нинг намозини ўргатган Молик ибн Ҳувайрис қандай намоз ўқир эди?\n\n«فقال: مثل صلاة شيخنا» Абу Язид Амр ибн Салама ал-Жармий, «وكان يجلس» қисқа муддат «إذا رفع رأسه من السجود» туриш учун, «قبل أن ينهض» тик турган ҳолда.",
+   "backSentences": [
+    "Abu Qilaba says: One of the Companions, Malik ibn al-Huwayrith, may Allah be pleased with him, came to us in our mosque and said: I will lead you in prayer, by which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that the teaching is in the form of action, closer and more lasting in your minds,",
+    "Then the one narrating from Abu Qilaba said: How did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray?",
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» for a short while «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» while standing."
+   ],
+   "backTranslation": "Abu Qilaba says: One of the Companions, Malik ibn al-Huwayrith, may Allah be pleased with him, came to us in our mosque and said: I will lead you in prayer, by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching is in the form of action, closer and more lasting in your minds, Then the one narrating from Abu Qilaba said: How did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray? «فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» for a short while «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» while standing.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فقال: مثل صلاة شيخنا",
+    "وكان يجلس",
+    "إذا رفع رأسه من السجود",
+    "قبل أن ينهض"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: مثل صلاة شيخنا",
+     "why": "speech"
+    },
+    {
+     "ar": "وكان يجلس",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا رفع رأسه من السجود",
+     "why": "speech"
+    },
+    {
+     "ar": "قبل أن ينهض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Ибодатни қилиш жоизлиги;",
+    "таълим учун ибодат ниятида, ва бу амалда шерик қўшишдан эмас, чунки бу намознинг асл боиси таълим ирода қилиш, у эса тоат, худди намоз тоат бўлгани каби.",
+    "Таълимни амал билан бериш жоизлиги;",
+    "ўрганувчининг хотирасида мустаҳкамроқ бўлсин учун.",
+    "Илмни одамларнинг фаҳмига етказишда энг яқин йўллардан фойдаланиш.",
+    "Саҳобаларнинг суннатни ёйишга ҳаризлиги.",
+    "Қисқа дам олиш ўтиришининг (жалсат ал-истироҳа) мустаҳаблиги.",
+    "Дам олиш ўтиришининг ўрни — саждадан қиёмга туриш пайти.",
+    "Ундан мақсад дам олишдир;",
+    "чунки сажда қиёмдан узоқдир;",
+    "шунинг учун унга такбир ҳам, зикр ҳам шариат қилинмаган."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Ибодатни қилиш жоизлиги; таълим учун ибодат ниятида, ва бу амалда шерик қўшишдан эмас, чунки бу намознинг асл боиси таълим ирода қилиш, у эса тоат, худди намоз тоат бўлгани каби.",
+    "Таълимни амал билан бериш жоизлиги; ўрганувчининг хотирасида мустаҳкамроқ бўлсин учун.",
+    "Илмни одамларнинг фаҳмига етказишда энг яқин йўллардан фойдаланиш.",
+    "Саҳобаларнинг суннатни ёйишга ҳаризлиги.",
+    "Қисқа дам олиш ўтиришининг (жалсат ал-истироҳа) мустаҳаблиги.",
+    "Дам олиш ўтиришининг ўрни — саждадан қиёмга туриш пайти.",
+    "Ундан мақсад дам олишдир; чунки сажда қиёмдан узоқдир; шунинг учун унга такбир ҳам, зикр ҳам шариат қилинмаган."
+   ],
+   "backSentences": [
+    "The permissibility of performing an act of worship;",
+    "for the sake of teaching along with the intention of worship, and that this is not of associating partners in the deed, since the original motive for this prayer is the wish to teach, and it is an act of obedience just as the prayer is an act of obedience.",
+    "The permissibility of teaching by action;",
+    "so that it stays more firmly in the learner's memory.",
+    "Using the closest ways in conveying knowledge to people's understanding.",
+    "The Companions' eagerness to spread the Sunnah.",
+    "The recommendation of the short sitting for rest (jalsat al-istirahah).",
+    "The place of the sitting for rest is when rising from prostration to standing.",
+    "That the aim of it is rest;",
+    "because prostration is far from standing;",
+    "therefore neither a takbir nor a remembrance is legislated for it."
+   ],
+   "backTranslation": "The permissibility of performing an act of worship; for the sake of teaching along with the intention of worship, and that this is not of associating partners in the deed, since the original motive for this prayer is the wish to teach, and it is an act of obedience just as the prayer is an act of obedience. The permissibility of teaching by action; so that it stays more firmly in the learner's memory. Using the closest ways in conveying knowledge to people's understanding. The Companions' eagerness to spread the Sunnah. The recommendation of the short sitting for rest (jalsat al-istirahah). The place of the sitting for rest is when rising from prostration to standing. That the aim of it is rest; because prostration is far from standing; therefore neither a takbir nor a remembrance is legislated for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Абу Саид ал-Худрий разияллоҳу анҳу зикр қилдики, улар Набий ﷺ билан сафарда эдилар, шунда бир киши туяда келиб, эҳтиёжини қондирадиган бирор нарса топиш учун ўнгга ва чапга қарай бошлади. Шунда Набий ﷺ деди: Кимда мингани ортиқча бўлса, мингани йўқка садақа қилсин, кимда озиқ-овқат ортиқча бўлса, озиғи йўқка садақа қилсин.",
+    "Ровий айтади: ҳатто биз «أنه لا حق لأحدنا» эҳтиёжидан ортиқ нарсада, деб ўйладик."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Абу Саид ал-Худрий разияллоҳу анҳу зикр қилдики, улар Набий ﷺ билан сафарда эдилар, шунда бир киши туяда келиб, эҳтиёжини қондирадиган бирор нарса топиш учун ўнгга ва чапга қарай бошлади. Шунда Набий ﷺ деди: Кимда мингани ортиқча бўлса, мингани йўқка садақа қилсин, кимда озиқ-овқат ортиқча бўлса, озиғи йўқка садақа қилсин.\n\nРовий айтади: ҳатто биз «أنه لا حق لأحدنا» эҳтиёжидан ортиқ нарсада, деб ўйладик.",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ, then a man came on a she-camel and began to look right and left to find something with which to meet his need. Then the Prophet ﷺ said: Whoever has a surplus of mounts, let him give charity from it to the one who has none, and whoever has a surplus of food, let him give charity from it to the one who has none.",
+    "The narrator says: until we thought «أنه لا حق لأحدنا» in what is beyond his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ, then a man came on a she-camel and began to look right and left to find something with which to meet his need. Then the Prophet ﷺ said: Whoever has a surplus of mounts, let him give charity from it to the one who has none, and whoever has a surplus of food, let him give charity from it to the one who has none. The narrator says: until we thought «أنه لا حق لأحدنا» in what is beyond his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Танглик вақтида ҳамкорлик ва ўзаро кафилликка ундаш.",
+    "Ортиқчасидан ҳамдардлик қилишга буюриш.",
+    "Имом раиятини боқади ва уни ишнинг энг тўғри томонига йўллайди."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Танглик вақтида ҳамкорлик ва ўзаро кафилликка ундаш.",
+    "Ортиқчасидан ҳамдардлик қилишга буюриш.",
+    "Имом раиятини боқади ва уни ишнинг энг тўғри томонига йўллайди."
+   ],
+   "backSentences": [
+    "Urging cooperation and mutual support in times of hardship.",
+    "The command to share sympathetically from what is surplus.",
+    "The leader looks after his flock and guides it to the most rightly guided of its affairs."
+   ],
+   "backTranslation": "Urging cooperation and mutual support in times of hardship. The command to share sympathetically from what is surplus. The leader looks after his flock and guides it to the most rightly guided of its affairs.",
+   "glossaryTerms": [],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -1213,6 +1578,91 @@
    "reviewer": null
   },
   {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "ал-Муҳожир ибн Қунфуз Набий ﷺ ҳузурига у сийиб турган ҳолда келди, ал-Муҳожир унга салом берди, лекин Набий ﷺ у кишининг саломига жавоб бермади, ундан кейин, Набий ﷺ фориғ бўлгач, таҳорат қилди ва унга жавоб бермагани учун узр айтди, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», шундай қилиб Набий ﷺ жавобни покланмагунича кечиктирди;",
+    "Аллоҳ таоло номини улуғлаш учун, ва бу ҳожат равоғи пайтида Аллоҳни зикр қилмасликка далолат қилади, ҳатто у салом жавоби каби вожиб бўлса ҳам, ва салом берувчи бу ҳолатда жавобга лойиқ эмас, ва бунда бу ҳолатда салом берилган киши то таҳорат қилгунича ёки тупроқ билан покланишни (тайаммумни) қилгунича жавобни тарк этиши, кейин жавоб бериши лозимлиги бор, ва бу манъ салом берувчининг ўтиб кетишидан қўрқса ҳам бўлиши эҳтимол бор."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ал-Муҳожир ибн Қунфуз Набий ﷺ ҳузурига у сийиб турган ҳолда келди, ал-Муҳожир унга салом берди, лекин Набий ﷺ у кишининг саломига жавоб бермади, ундан кейин, Набий ﷺ фориғ бўлгач, таҳорат қилди ва унга жавоб бермагани учун узр айтди, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», шундай қилиб Набий ﷺ жавобни покланмагунича кечиктирди; Аллоҳ таоло номини улуғлаш учун, ва бу ҳожат равоғи пайтида Аллоҳни зикр қилмасликка далолат қилади, ҳатто у салом жавоби каби вожиб бўлса ҳам, ва салом берувчи бу ҳолатда жавобга лойиқ эмас, ва бунда бу ҳолатда салом берилган киши то таҳорат қилгунича ёки тупроқ билан покланишни (тайаммумни) қилгунича жавобни тарк этиши, кейин жавоб бериши лозимлиги бор, ва бу манъ салом берувчининг ўтиб кетишидан қўрқса ҳам бўлиши эҳтимол бор.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting, then after the Prophet ﷺ had finished, he made ablution and apologised for not having replied to him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ delayed the reply until he was purified;",
+    "in order to honour the name of Allah the Exalted, and it indicates not mentioning Allah while relieving oneself, even if it is obligatory like returning the greeting, and the one giving greetings does not deserve an answer in that state, and in it is that the one who is greeted in that state should leave the reply until he makes ablution or purifies himself with earth (tayammum), then replies, and it is possible that this prohibition holds even if he fears the one giving the greeting will pass by."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting, then after the Prophet ﷺ had finished, he made ablution and apologised for not having replied to him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ delayed the reply until he was purified; in order to honour the name of Allah the Exalted, and it indicates not mentioning Allah while relieving oneself, even if it is obligatory like returning the greeting, and the one giving greetings does not deserve an answer in that state, and in it is that the one who is greeted in that state should leave the reply until he makes ablution or purifies himself with earth (tayammum), then replies, and it is possible that this prohibition holds even if he fears the one giving the greeting will pass by.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Ҳожат равоғи пайтида Аллоҳни зикр қилмаслик, ҳатто у салом жавоби каби вожиб бўлса ҳам, ва ушбу ҳолатда бўлган кишига салом берган киши жавобга лойиқ бўлмайди.",
+    "У зот ﷺ нинг ахлоқи гўзаллиги ва юксаклиги: таҳорат қилгандан кейин саҳобийга узр айтди ва унга жавоб бермаслик сабабини баён қилди.",
+    "Бу ҳолатда салом берилган киши то таҳорат қилгунича ёки тайаммум қилгунича жавобни тарк этиши, кейин жавоб бериши лозимдир."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ҳожат равоғи пайтида Аллоҳни зикр қилмаслик, ҳатто у салом жавоби каби вожиб бўлса ҳам, ва ушбу ҳолатда бўлган кишига салом берган киши жавобга лойиқ бўлмайди.",
+    "У зот ﷺ нинг ахлоқи гўзаллиги ва юксаклиги: таҳорат қилгандан кейин саҳобийга узр айтди ва унга жавоб бермаслик сабабини баён қилди.",
+    "Бу ҳолатда салом берилган киши то таҳорат қилгунича ёки тайаммум қилгунича жавобни тарк этиши, кейин жавоб бериши лозимдир."
+   ],
+   "backSentences": [
+    "Not mentioning Allah while relieving oneself, even if it is obligatory like returning the greeting, and the one who greets a person in that state does not deserve a reply.",
+    "The beauty and loftiness of his ﷺ character: he apologised to the Companion after making ablution and explained to him the reason for not replying to him.",
+    "The one who is greeted in that state should leave the reply until he makes ablution or tayammum, then reply."
+   ],
+   "backTranslation": "Not mentioning Allah while relieving oneself, even if it is obligatory like returning the greeting, and the one who greets a person in that state does not deserve a reply. The beauty and loftiness of his ﷺ character: he apologised to the Companion after making ablution and explained to him the reason for not replying to him. The one who is greeted in that state should leave the reply until he makes ablution or tayammum, then reply.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65492:sharh",
    "hadith": "65492",
    "field": "sharh",
@@ -1587,6 +2037,100 @@
    "backTranslation": "Explaining what the number of prayers was. Shortening in the travel prayer.",
    "glossaryTerms": [
     "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Бир аёл келди «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», шундай экан, унинг ўрнига вакил бўлиб, унинг номидан ҳаж қилишим менга тўғри бўладими?",
+    "Набий ﷺ нинг жавоби: «نعم حجي عنها», менга айт: «لو كان على أمك دين» бир махлуқнинг, уни унинг номидан адо қилармидинг?",
+    "У деди: Ҳа. У зот деди: Бас, эй мусулмонлар, Ундан пок ва олий бўлган Зотнинг ҳақини адо этинглар, ва аёл бу хитобга биринчи қасд билан кирди, чунки «فإن الله تعالى أحق بالوفاء» бошқадан кўра."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Бир аёл келди «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», шундай экан, унинг ўрнига вакил бўлиб, унинг номидан ҳаж қилишим менга тўғри бўладими? Набий ﷺ нинг жавоби: «نعم حجي عنها», менга айт: «لو كان على أمك دين» бир махлуқнинг, уни унинг номидан адо қилармидинг? У деди: Ҳа. У зот деди: Бас, эй мусулмонлар, Ундан пок ва олий бўлган Зотнинг ҳақини адо этинглар, ва аёл бу хитобга биринчи қасд билан кирди, чунки «فإن الله تعالى أحق بالوفاء» бошқадан кўра.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be a deputy in her place and perform the pilgrimage on her behalf?",
+    "The answer of the Prophet ﷺ: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you have paid it on her behalf?",
+    "She said: Yes. He said: So pay, O Muslims, the right of Him who is pure and exalted, and the woman entered this address by the first intention, because «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be a deputy in her place and perform the pilgrimage on her behalf? The answer of the Prophet ﷺ: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you have paid it on her behalf? She said: Yes. He said: So pay, O Muslims, the right of Him who is pure and exalted, and the woman entered this address by the first intention, because «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Бу у зот ﷺ дан ўхшатиб ҳукм чиқариш (қиёс) содир бўлганига далилдир.",
+    "Қиёснинг саҳиҳлиги.",
+    "Аёлларнинг эркакларга қилинган хитобга кириши, айниқса киритувчи қарина бўлганда."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Бу у зот ﷺ дан ўхшатиб ҳукм чиқариш (қиёс) содир бўлганига далилдир.",
+    "Қиёснинг саҳиҳлиги.",
+    "Аёлларнинг эркакларга қилинган хитобга кириши, айниқса киритувчи қарина бўлганда."
+   ],
+   "backSentences": [
+    "A proof that reasoning by analogy (qiyas) came from him ﷺ.",
+    "The soundness of qiyas.",
+    "Women being included in the address made to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "A proof that reasoning by analogy (qiyas) came from him ﷺ. The soundness of qiyas. Women being included in the address made to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
    ],
    "keptArabic": [],
    "mark": "machine",
