@@ -81,9 +81,12 @@ export function PrayerTimes() {
   const [toAdjust, setToAdjust] = useState(false)
   useEffect(() => {
     if (sheet !== 'method' || !toAdjust) return
-    setToAdjust(false)
-    // after the sheet's own motion (at most 200 ms, CLAUDE.md §11)
-    const id = setTimeout(goAdjust, 220)
+    // after the sheet's own motion (at most 200 ms, CLAUDE.md §11). The flag is cleared inside the timeout: cleared
+    // before it, the effect ran again and its cleanup cancelled the timeout, so the minutes were never reached.
+    const id = setTimeout(() => {
+      setToAdjust(false)
+      goAdjust()
+    }, 220)
     return () => clearTimeout(id)
   }, [sheet, toAdjust])
   const now = useNow()
