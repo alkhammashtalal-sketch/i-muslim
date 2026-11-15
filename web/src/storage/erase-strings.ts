@@ -1,0 +1,259 @@
+// The words of «احذف نشاطي» (add-on 0072-add174 §1, idea #12; EraseSettings.tsx, erase.ts) in the app's settings: the
+// confirmation names what is erased and that it cannot be recovered, and the language and city as a separate choice.
+// The Arabic as written here; English reviewed like the rest; the other eight beside them and the later languages in
+// their packs (web/src/i18n/packs/<code>.json) are our machine translation (method 2), marked «ترجمة آلية» like every
+// interface string. Calm and short, no exclamation, no blame (CLAUDE.md §11). «يومك» as the screen calls it in each
+// language (TODAY.todayTitle). No sacred text here.
+import { withPacks } from '../i18n/pack-core'
+import type { BaseLang } from '../../../shared/langs'
+
+export type EraseText = {
+  /** The section's heading. */
+  title: string
+  /** Under the heading. */
+  hint: string
+  /** The row that opens the confirmation. */
+  button: string
+  /** The confirmation's first line, over the list. */
+  confirmTitle: string
+  /** What is erased, by what the person sees (erase.ts says it by key). */
+  items: string[]
+  /** When iCloud's copy is on (the iPhone signed in to iCloud). */
+  icloud: string
+  /** The separate choice, off. */
+  withLangPlace: string
+  /** While that choice is off. */
+  keptLangPlace: string
+  keptDownloads: string
+  noUndo: string
+  confirmYes: string
+  cancel: string
+  failed: string
+  /** When this launch could not load the app's storage (the button is off until the next launch). */
+  later: string
+}
+
+const ERASE_TEXT_BASE: Record<BaseLang, EraseText> = {
+  ar: {
+    title: "احذف نشاطي",
+    hint: "يمسح ما حفظه التطبيق من نشاطك على هذا الجهاز.",
+    button: "احذف نشاطي",
+    confirmTitle: "يُمسح من هذا الجهاز:",
+    items: [
+      "العلامات والملاحظات وآخر موضع قراءة",
+      "الورد والختمة وخطة الحفظ ومراجعتها",
+      "التقدم في الدروس، والأهداف، والصلوات المعلَّمة، والمسبحة، والأذكار، وأيام القضاء",
+      "ترتيب «يومك» وحالك اليوم",
+      "إعداداتك وتنبيهاتك، فتعود كما كانت أول مرة",
+    ],
+    icloud: "ومن نسختك في آي كلاود، فقد يُمسح من أجهزتك الأخرى التي تستعملها.",
+    withLangPlace: "وامسح اللغة والمدينة أيضًا",
+    keptLangPlace: "وتبقى اللغة والمدينة ما لم تخترهما.",
+    keptDownloads: "ويبقى ما نزّلته من تلاوات ومصاحف.",
+    noUndo: "ولا يمكن استرجاع ما يُمسح، إلا من نسخة احتياطية حفظتها قبل ذلك.",
+    confirmYes: "امسح",
+    cancel: "إلغاء",
+    failed: "تعذّر إكمال المسح الآن، فحاول مرة أخرى.",
+    later: "تعذّر تحميل بياناتك في هذا التشغيل، فالمسح متاح حين تفتح التطبيق مرة أخرى.",
+  },
+  en: {
+    title: "Delete my activity",
+    hint: "Erases what the app has kept of your activity on this device.",
+    button: "Delete my activity",
+    confirmTitle: "This will be erased from this device:",
+    items: [
+      "Bookmarks, notes and your last reading place",
+      "Your daily portion, khatma, memorisation plan and its reviews",
+      "Your progress in the lessons, goals, prayers marked, tasbih, adhkar and fasts to make up",
+      "The arrangement of «Your day» and your state today",
+      "Your settings and alerts, back to how they were at first",
+    ],
+    icloud: "And from your copy in iCloud, so it may also be erased from your other devices that use it.",
+    withLangPlace: "Also erase the language and city",
+    keptLangPlace: "The language and city stay unless you choose them.",
+    keptDownloads: "Downloaded recitations and Mushaf prints stay.",
+    noUndo: "What is erased cannot be recovered, except from a backup you saved before.",
+    confirmYes: "Erase",
+    cancel: "Cancel",
+    failed: "The erase could not be completed now. Please try again.",
+    later: "Your data could not be loaded in this launch, so erasing is available when you open the app again.",
+  },
+  ur: {
+    title: "میری سرگرمی حذف کریں",
+    hint: "ایپ نے اس آلے پر آپ کی سرگرمی میں سے جو محفوظ کیا ہے اسے مٹا دیتا ہے۔",
+    button: "میری سرگرمی حذف کریں",
+    confirmTitle: "اس آلے سے یہ مٹ جائے گا:",
+    items: [
+      "نشانات، نوٹس اور پڑھنے کی آخری جگہ",
+      "روزانہ ورد، ختم، حفظ کا منصوبہ اور اس کی دہرائی",
+      "اسباق میں پیش رفت، اہداف، نشان زدہ نمازیں، تسبیح، اذکار اور قضا روزے",
+      "«آپ کا دن» کی ترتیب اور آج آپ کی حالت",
+      "آپ کی ترتیبات اور اطلاعات، جو پہلی بار جیسی ہو جائیں گی",
+    ],
+    icloud: "اور آپ کی آئی کلاؤڈ کاپی سے بھی، اس لیے یہ آپ کے دوسرے آلات سے بھی مٹ سکتا ہے جو اسے استعمال کرتے ہیں۔",
+    withLangPlace: "زبان اور شہر بھی مٹا دیں",
+    keptLangPlace: "زبان اور شہر باقی رہیں گے جب تک آپ انہیں منتخب نہ کریں۔",
+    keptDownloads: "ڈاؤن لوڈ کی گئی تلاوتیں اور مصاحف باقی رہیں گے۔",
+    noUndo: "جو مٹ جائے وہ واپس نہیں آ سکتا، سوائے اس بیک اپ کے جو آپ نے پہلے محفوظ کیا ہو۔",
+    confirmYes: "مٹا دیں",
+    cancel: "منسوخ",
+    failed: "ابھی مٹانا مکمل نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔",
+    later: "اس بار آپ کا ڈیٹا لوڈ نہیں ہو سکا، اس لیے مٹانا اگلی بار ایپ کھولنے پر دستیاب ہوگا۔",
+  },
+  id: {
+    title: "Hapus aktivitas saya",
+    hint: "Menghapus aktivitas Anda yang disimpan aplikasi di perangkat ini.",
+    button: "Hapus aktivitas saya",
+    confirmTitle: "Yang akan dihapus dari perangkat ini:",
+    items: [
+      "Penanda, catatan, dan tempat baca terakhir",
+      "Wirid harian, khatam, rencana hafalan dan murajaahnya",
+      "Kemajuan dalam pelajaran, target, salat yang ditandai, tasbih, zikir, dan puasa yang harus diqada",
+      "Susunan «Hari Anda» dan keadaan Anda hari ini",
+      "Pengaturan dan pengingat Anda, kembali seperti semula",
+    ],
+    icloud: "Juga dari salinan Anda di iCloud, jadi mungkin terhapus juga dari perangkat Anda yang lain yang memakainya.",
+    withLangPlace: "Hapus juga bahasa dan kota",
+    keptLangPlace: "Bahasa dan kota tetap ada kecuali Anda memilihnya.",
+    keptDownloads: "Tilawah dan mushaf yang diunduh tetap ada.",
+    noUndo: "Yang terhapus tidak dapat dikembalikan, kecuali dari cadangan yang Anda simpan sebelumnya.",
+    confirmYes: "Hapus",
+    cancel: "Batal",
+    failed: "Penghapusan belum dapat diselesaikan sekarang. Silakan coba lagi.",
+    later: "Data Anda tidak dapat dimuat kali ini, jadi penghapusan tersedia saat Anda membuka aplikasi lagi.",
+  },
+  ms: {
+    title: "Padam aktiviti saya",
+    hint: "Memadam aktiviti anda yang disimpan oleh aplikasi pada peranti ini.",
+    button: "Padam aktiviti saya",
+    confirmTitle: "Yang akan dipadam daripada peranti ini:",
+    items: [
+      "Penanda, nota dan tempat bacaan terakhir",
+      "Wirid harian, khatam, pelan hafazan dan ulang kajinya",
+      "Kemajuan dalam pelajaran, matlamat, solat yang ditanda, tasbih, zikir dan puasa qada",
+      "Susunan «Hari anda» dan keadaan anda hari ini",
+      "Tetapan dan peringatan anda, kembali seperti asal",
+    ],
+    icloud: "Juga daripada salinan anda dalam iCloud, jadi ia mungkin turut dipadam daripada peranti anda yang lain yang menggunakannya.",
+    withLangPlace: "Padam juga bahasa dan bandar",
+    keptLangPlace: "Bahasa dan bandar kekal melainkan anda memilihnya.",
+    keptDownloads: "Bacaan dan mushaf yang dimuat turun kekal.",
+    noUndo: "Yang dipadam tidak boleh dipulihkan, kecuali daripada sandaran yang anda simpan sebelum ini.",
+    confirmYes: "Padam",
+    cancel: "Batal",
+    failed: "Pemadaman tidak dapat diselesaikan sekarang. Sila cuba lagi.",
+    later: "Data anda tidak dapat dimuatkan kali ini, jadi pemadaman tersedia apabila anda membuka aplikasi semula.",
+  },
+  tr: {
+    title: "Etkinliğimi sil",
+    hint: "Uygulamanın bu cihazda sakladığı etkinliğinizi siler.",
+    button: "Etkinliğimi sil",
+    confirmTitle: "Bu cihazdan silinecekler:",
+    items: [
+      "Yer imleri, notlar ve son okuma yeri",
+      "Günlük vird, hatim, hafızlık planı ve tekrarları",
+      "Derslerdeki ilerleme, hedefler, işaretlenen namazlar, tesbih, zikirler ve kaza oruçları",
+      "«Gününüz» düzeni ve bugünkü durumunuz",
+      "Ayarlarınız ve bildirimleriniz, ilk hallerine döner",
+    ],
+    icloud: "iCloud’daki kopyanızdan da silinir; bu yüzden onu kullanan diğer cihazlarınızdan da silinebilir.",
+    withLangPlace: "Dili ve şehri de sil",
+    keptLangPlace: "Siz seçmedikçe dil ve şehir kalır.",
+    keptDownloads: "İndirilen tilavetler ve mushaflar kalır.",
+    noUndo: "Silinen geri getirilemez; ancak daha önce kaydettiğiniz bir yedekten geri yüklenebilir.",
+    confirmYes: "Sil",
+    cancel: "Vazgeç",
+    failed: "Silme işlemi şu an tamamlanamadı. Lütfen tekrar deneyin.",
+    later: "Verileriniz bu açılışta yüklenemedi; silme, uygulamayı yeniden açtığınızda kullanılabilir.",
+  },
+  fr: {
+    title: "Supprimer mon activité",
+    hint: "Efface ce que l’application a gardé de votre activité sur cet appareil.",
+    button: "Supprimer mon activité",
+    confirmTitle: "Sera effacé de cet appareil :",
+    items: [
+      "Les signets, les notes et votre dernier endroit de lecture",
+      "Votre portion quotidienne, la khatma, le plan de mémorisation et ses révisions",
+      "Votre progression dans les leçons, les objectifs, les prières cochées, le tasbih, les adhkar et les jours de jeûne à rattraper",
+      "L’ordre de «Votre journée» et votre état aujourd’hui",
+      "Vos réglages et vos alertes, qui reviennent à leur état de départ",
+    ],
+    icloud: "Et de votre copie dans iCloud, donc cela peut aussi être effacé de vos autres appareils qui l’utilisent.",
+    withLangPlace: "Effacer aussi la langue et la ville",
+    keptLangPlace: "La langue et la ville restent, sauf si vous les choisissez.",
+    keptDownloads: "Les récitations et les mushafs téléchargés restent.",
+    noUndo: "Ce qui est effacé ne peut pas être récupéré, sauf depuis une sauvegarde faite auparavant.",
+    confirmYes: "Effacer",
+    cancel: "Annuler",
+    failed: "L’effacement n’a pas pu être terminé maintenant. Veuillez réessayer.",
+    later: "Vos données n’ont pas pu être chargées à ce lancement ; l’effacement sera possible à la prochaine ouverture de l’application.",
+  },
+  es: {
+    title: "Borrar mi actividad",
+    hint: "Borra lo que la aplicación ha guardado de tu actividad en este dispositivo.",
+    button: "Borrar mi actividad",
+    confirmTitle: "Se borrará de este dispositivo:",
+    items: [
+      "Los marcadores, las notas y tu último lugar de lectura",
+      "Tu porción diaria, la jatma, el plan de memorización y sus repasos",
+      "Tu progreso en las lecciones, las metas, las oraciones marcadas, el tasbih, los adhkar y los días de ayuno por recuperar",
+      "El orden de «Tu día» y tu estado de hoy",
+      "Tus ajustes y avisos, que vuelven a como estaban al principio",
+    ],
+    icloud: "Y de tu copia en iCloud, así que también puede borrarse de tus otros dispositivos que la usan.",
+    withLangPlace: "Borrar también el idioma y la ciudad",
+    keptLangPlace: "El idioma y la ciudad se quedan, salvo que los elijas.",
+    keptDownloads: "Las recitaciones y los mushafs descargados se quedan.",
+    noUndo: "Lo que se borra no se puede recuperar, salvo desde una copia de seguridad que hayas guardado antes.",
+    confirmYes: "Borrar",
+    cancel: "Cancelar",
+    failed: "No se pudo completar el borrado ahora. Inténtalo de nuevo.",
+    later: "Tus datos no se pudieron cargar en este inicio, así que el borrado estará disponible cuando vuelvas a abrir la aplicación.",
+  },
+  bn: {
+    title: "আমার কার্যকলাপ মুছুন",
+    hint: "এই ডিভাইসে অ্যাপ আপনার কার্যকলাপের যা রেখেছে তা মুছে দেয়।",
+    button: "আমার কার্যকলাপ মুছুন",
+    confirmTitle: "এই ডিভাইস থেকে মুছে যাবে:",
+    items: [
+      "বুকমার্ক, নোট ও শেষ পড়ার জায়গা",
+      "দৈনিক অংশ, খতম, হিফজের পরিকল্পনা ও তার পুনরাবৃত্তি",
+      "পাঠে অগ্রগতি, লক্ষ্য, চিহ্নিত নামাজ, তাসবিহ, যিকির ও কাজা রোজা",
+      "«আপনার দিন»-এর বিন্যাস ও আজ আপনার অবস্থা",
+      "আপনার সেটিংস ও সতর্কতা, যা শুরুর মতো হয়ে যাবে",
+    ],
+    icloud: "আর আপনার আইক্লাউড কপি থেকেও, তাই যে অন্য ডিভাইসগুলো এটি ব্যবহার করে সেগুলো থেকেও মুছে যেতে পারে।",
+    withLangPlace: "ভাষা ও শহরও মুছুন",
+    keptLangPlace: "আপনি বেছে না নিলে ভাষা ও শহর থেকে যাবে।",
+    keptDownloads: "ডাউনলোড করা তিলাওয়াত ও মুসহাফ থেকে যাবে।",
+    noUndo: "যা মুছে যায় তা ফেরত আনা যায় না, তবে আগে সংরক্ষণ করা ব্যাকআপ থেকে আনা যায়।",
+    confirmYes: "মুছুন",
+    cancel: "বাতিল",
+    failed: "এখন মোছা সম্পূর্ণ করা গেল না। আবার চেষ্টা করুন।",
+    later: "এবার আপনার ডেটা লোড করা যায়নি, তাই আবার অ্যাপ খুললে মোছা যাবে।",
+  },
+  hi: {
+    title: "मेरी गतिविधि मिटाएँ",
+    hint: "इस डिवाइस पर ऐप ने आपकी गतिविधि में से जो रखा है, उसे मिटा देता है।",
+    button: "मेरी गतिविधि मिटाएँ",
+    confirmTitle: "इस डिवाइस से यह मिट जाएगा:",
+    items: [
+      "बुकमार्क, नोट्स और पढ़ने की आख़िरी जगह",
+      "रोज़ का विर्द, ख़त्म, हिफ़्ज़ की योजना और उसका दोहराव",
+      "पाठों में प्रगति, लक्ष्य, चिह्नित नमाज़ें, तस्बीह, अज़कार और क़ज़ा रोज़े",
+      "«आपका दिन» की व्यवस्था और आज आपकी स्थिति",
+      "आपकी सेटिंग्स और सूचनाएँ, जो पहली बार जैसी हो जाएँगी",
+    ],
+    icloud: "और आपकी आईक्लाउड कॉपी से भी, इसलिए यह आपके उन दूसरे डिवाइसों से भी मिट सकता है जो इसे इस्तेमाल करते हैं।",
+    withLangPlace: "भाषा और शहर भी मिटाएँ",
+    keptLangPlace: "जब तक आप इन्हें न चुनें, भाषा और शहर बने रहेंगे।",
+    keptDownloads: "डाउनलोड की गई तिलावतें और मुसहफ़ बने रहेंगे।",
+    noUndo: "जो मिट जाता है वह वापस नहीं आ सकता, सिवाय उस बैकअप के जो आपने पहले सहेजा हो।",
+    confirmYes: "मिटाएँ",
+    cancel: "रद्द करें",
+    failed: "अभी मिटाना पूरा नहीं हो सका। कृपया फिर से कोशिश करें।",
+    later: "इस बार आपका डेटा लोड नहीं हो सका, इसलिए ऐप दोबारा खोलने पर मिटाना उपलब्ध होगा।",
+  },
+}
+
+export const ERASE_TEXT = withPacks<EraseText>('web/src/storage/erase-strings.ts#ERASE_TEXT', ERASE_TEXT_BASE)
