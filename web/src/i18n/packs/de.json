@@ -1610,6 +1610,7 @@
   "postsNote": "Ein Instagram-Beitrag fasst 20 Fotos, deshalb werden die Karten als mehrere Beiträge erstellt, jeder mit eigenem Titel- und Schlussbild. „Alle speichern“ speichert sie alle.",
   "styleTooSmall": "Der Rahmen von „{name}“ fasst einige Abschnitte in dieser Größe nicht in bequem lesbarer Schrift, deshalb werden die Karten in „{other}“ erstellt.",
   "noStyleHolds": "Kein Design fasst einige Abschnitte in dieser Größe in bequem lesbarer Schrift; versuchen Sie eine andere Größe.",
+  "styleNoFit": "Fasst diese Auswahl nicht",
   "continues": "Fortsetzung folgt…",
   "sadu": "Sadu-Webmuster",
   "ruqaa": "Ruqʿa",

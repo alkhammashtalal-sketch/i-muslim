@@ -176,94 +176,9 @@ export function storySafe(x: IllShape, H: number, shape: Shape = 'story'): IllSh
   return { ...x, body, crown, foot, specks: x.specks.filter((k) => k.y0 >= body.top && k.y1 <= body.bottom) }
 }
 
-// MARK: - The larger text frame (add-on 0072-add163 §٤ الوضوح 1)
+// MARK: - The text cards (add-on 0072-add171)
 // The seven drawn from the art had small frames (تذهيب 660 × 296, تشجير 440 × 349): at the comfortable sizes 48 of 54
-// sets were drawn in «المخطوطة» instead, so the person's choice did not show. Each is redrawn with a larger frame
-// keeping its art: the cover and the closing card stay the art's own composition (its cartouche, its shamsa, its arch,
-// the picture whole at its one scale, nothing cropped or stretched), and each card of the text lays a calm panel over
-// the art's middle, in the art's own colours and with its rules and stars, the art showing round it on every side.
-// «كوفي»'s page was the large frame already (it held every set): kept. Drawing in «المخطوطة» is the last resort only.
-
-/** A panel's look: its ground, the ink of its texts and of its short lines, its outer and inner rules, its corner stars. */
-export type Panel = { fill: string; ink: string; srcInk: string; outer: string; inner: string }
-export const PANELS: Partial<Record<IllStyle, Panel>> = {
-  // the gold leaf's light, the work's lapis ink (r3), a lapis rule and a gold one
-  tadhhib: { fill: '#f6e9c8', ink: ILL_INK, srcInk: ILL_INK, outer: '#1b2c66', inner: '#c9a24a' },
-  goldleaf: { fill: '#f3e2b8', ink: ILL_INK, srcInk: ILL_INK, outer: '#0f1a44', inner: '#b88a2e' },
-  // the shamsa's darkened gold, its white ink (r8), the page's black and gold border
-  tashjir: { fill: '#3e2c12', ink: '#ffffff', srcInk: '#ffffff', outer: '#030302', inner: '#b29757' },
-  // the star's burgundy, its pale gold and ivory, the strapwork's dark and gold
-  mamluk: { fill: '#5b2926', ink: '#f6e497', srcInk: '#ebdfc7', outer: '#451a1c', inner: '#ccb062' },
-  // the stucco's light, its dark green ink, the dado's brown and orange
-  zellige: { fill: '#f2f3cd', ink: '#052d11', srcInk: '#052d11', outer: '#523b31', inner: '#d98d12' },
-  // the cobalt field, its white ink and turquoise lines, the tile's black and turquoise rules
-  iznik: { fill: '#0b285c', ink: '#fdfdfb', srcInk: '#88c1c1', outer: '#0e1819', inner: '#44a0ae' },
-}
-
-/** The panel's rectangle at a size: 84–90 px from the sides, the art over and under it (a story's inside its app's
- *  bands). */
-export function panelRect(shape: Shape, H: number): Rect {
-  const band = SAFE[shape]
-  if (isStory(shape)) return { x0: 90, x1: 990, top: band.top + 8, bottom: H - band.bottom - 8 }
-  return shape === 'square' ? { x0: 84, x1: 996, top: 76, bottom: 1004 } : { x0: 90, x1: 990, top: 150, bottom: 1290 }
-}
-
-/** A design's text cards with their panel: the text inside it, the card's number at its top, the app's name at its foot;
- *  the art's own frame (illShape) for the cover and the closing card. A design with no panel (كوفي) as it was. */
-export function panelShape(style: IllStyle, shape: Shape, W: number, H: number): IllShape & { panel?: Panel; panelRect?: Rect } {
-  const art = illShape(style, shape, W, H)
-  const p = PANELS[style]
-  if (!p) return art
-  const r = panelRect(shape, H)
-  const cx = (r.x0 + r.x1) / 2
-  return {
-    ...art,
-    body: { x0: r.x0 + 44, x1: r.x1 - 44, top: r.top + 84, bottom: r.bottom - 84 },
-    crown: { cx, y0: r.top + 24, y1: r.top + 70, w: 480 },
-    foot: { cx, y0: r.bottom - 70, y1: r.bottom - 24, w: 480 },
-    center: true,
-    specks: [],
-    ink: p.ink,
-    srcInk: p.srcInk,
-    shadow: null,
-    panel: p,
-    panelRect: r,
-  }
-}
-
-/** The panel over the art: its ground, a broad outer rule, a fine inner one and a hair, a small eight-pointed star at
- *  each corner (drawn by code in the art's colours). */
-export function drawPanel(ctx: CanvasRenderingContext2D, p: Panel, r: Rect) {
-  const w = r.x1 - r.x0
-  const h = r.bottom - r.top
-  ctx.save()
-  ctx.fillStyle = p.outer
-  ctx.fillRect(r.x0 - 10, r.top - 10, w + 20, h + 20)
-  ctx.fillStyle = p.fill
-  ctx.fillRect(r.x0, r.top, w, h)
-  ctx.strokeStyle = p.inner
-  ctx.lineWidth = 3
-  ctx.strokeRect(r.x0 + 12, r.top + 12, w - 24, h - 24)
-  ctx.lineWidth = 1
-  ctx.strokeRect(r.x0 + 19, r.top + 19, w - 38, h - 38)
-  for (const [x, y] of [
-    [r.x0, r.top],
-    [r.x1, r.top],
-    [r.x0, r.bottom],
-    [r.x1, r.bottom],
-  ]) {
-    ctx.beginPath()
-    for (let k = 0; k < 16; k++) {
-      const a = -Math.PI / 2 + (k * Math.PI) / 8
-      const rr = k % 2 ? 9.2 : 16
-      ctx[k ? 'lineTo' : 'moveTo'](x + rr * Math.cos(a), y + rr * Math.sin(a))
-    }
-    ctx.closePath()
-    ctx.fillStyle = p.inner
-    ctx.fill()
-    ctx.strokeStyle = p.outer
-    ctx.lineWidth = 2
-    ctx.stroke()
-  }
-  ctx.restore()
-}
+// sets were drawn in «المخطوطة» instead (add-on 0072-add163 §٤ الوضوح 1). A calm panel laid over the art's middle gave
+// their text cards room (decision 18), and Talal found it spoiled the art (add-on 0072-add171, decision 58): each text
+// card is now the cover's own shape grown, the ornament a band round it at its own scale (./templates.ts). «كوفي»'s
+// page was the large frame already: its text cards are its cover's page. Drawing in «المخطوطة» is the last resort only.

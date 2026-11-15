@@ -61,11 +61,17 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
   for (const shape of B4 ? (['post'] as const) : (['post', 'story', 'square'] as const)) {
     await sheet.getByRole('tab', { name: shapes[shape], exact: true }).click()
     for (const style of B4 ? (['manuscript'] as const) : STYLES) {
+      // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
+      if (shape === 'square' && (style === 'zellige' || style === 'iznik')) {
+        await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveCount(0)
+        continue
+      }
       await sheet.getByRole('radio', { name: styles[style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveAttribute('aria-checked', 'true')
       // Each design's choice shows its cover.
-      // the twenty designs' covers (add-on 0072-add163 §٤; this spec walks the ten it has always walked)
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(20, { timeout: 90_000 })
+      // the twenty designs' covers (add-on 0072-add163 §٤; this spec walks the ten it has always walked), eighteen in the
+      // square (decision 72)
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(shape === 'square' ? 18 : 20, { timeout: 90_000 })
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
