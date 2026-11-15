@@ -41,6 +41,8 @@ async function open(page: Page, url: string, n = 2) {
   await expect(reader(page)).toBeVisible()
   await expect(sections(page)).toHaveCount(n)
   for (const s of await sections(page).all()) await expect(s.locator('.mw').first()).toBeVisible({ timeout: 30_000 })
+  // The sura names come from a list fetched once; until then the head line reads «سورة ٣».
+  if (!url.includes('lang=')) await expect(page.locator('.mp-head span').first()).not.toHaveText(/^سورة [٠-٩]+$/)
 }
 const shown = (page: Page) => sections(page).evaluateAll((ss) => ss.map((s) => Number(s.getAttribute('data-page'))))
 const tapPaper = (page: Page) => page.locator('.mp-foot').first().click()
@@ -255,6 +257,9 @@ test.describe('the recitation on the iPad spread', () => {
     expect(await shown(page)).toEqual([51, 52])
     await expect(page.locator('section.mp[data-page="52"] .mw.is-word').first()).toBeVisible({ timeout: 10_000 })
     await expect(page.locator('section.mp[data-page="51"] .mw.is-reciting')).toHaveCount(0)
+    // The recitation marks no page: both bookmarks as they were.
+    await expect(page.getByTestId('bookmark-51')).toHaveAttribute('aria-pressed', 'false')
+    await expect(page.getByTestId('bookmark-52')).toHaveAttribute('aria-pressed', 'false')
     if (SHOTS) await page.screenshot({ path: `${SHOTS}/spread-51-52-reciting-ar-1180x820.png` })
     // On past page 52's last ayah: the spread turns to 53–54 by itself.
     await expect.poll(() => shown(page), { timeout: 20_000 }).toEqual([53, 54])
