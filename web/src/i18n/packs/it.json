@@ -1644,6 +1644,7 @@
   "postsNote": "Un post di Instagram contiene 20 foto, quindi le schede sono create come più post, ognuno con la sua copertina e la sua scheda finale. «Salva tutto» le salva tutte.",
   "styleTooSmall": "La cornice di «{name}» non può contenere alcune sezioni con un testo comodo a questa dimensione, quindi le schede sono create in «{other}».",
   "noStyleHolds": "Nessuno stile contiene alcune sezioni con un testo comodo a questa dimensione; prova un’altra dimensione.",
+  "styleNoFit": "Non può contenere questa serie",
   "continues": "Continua…",
   "sadu": "Tessitura sadu",
   "ruqaa": "Ruqʿa",

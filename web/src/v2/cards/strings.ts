@@ -81,6 +81,8 @@ export type CardsStrings = {
    *  {other}; and the line when no design holds it at this size. */
   styleTooSmall: string
   noStyleHolds: string
+  /** On a design's swatch in the picker, before it is chosen, where its frame does not hold the set (decision 72). */
+  styleNoFit: string
   /** Under a part of a text cut between two words, the last resort when it has no stop a card holds (add-on 0072-add162
    *  §2): «يتبع…». */
   continues: string
@@ -159,6 +161,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'المنشور الواحد في إنستغرام يحمل ٢٠ صورة، فقُسمت الكروت على منشورات، لكل منشور غلافه وختامه. و«احفظ الكل» يحفظها كلها.',
     styleTooSmall: 'إطار «{name}» لا يسع بعض الأقسام بخط مريح بهذا المقاس، فصُنعت الكروت في «{other}».',
     noStyleHolds: 'بعض الأقسام لا يسعها أي شكل بهذا المقاس بخط مريح، فجرّب مقاسًا آخر.',
+    styleNoFit: 'لا يسع هذه المجموعة',
     continues: 'يتبع…',
     sadu: 'السدو',
     ruqaa: 'الرقعة',
@@ -228,6 +231,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'An Instagram post holds 20 photos, so the cards are made as several posts, each with its own cover and closing card. “Save all” saves them all.',
     styleTooSmall: 'The frame of “{name}” cannot hold some sections in comfortable text at this size, so the cards are made in “{other}”.',
     noStyleHolds: 'No design holds some sections in comfortable text at this size; try another size.',
+    styleNoFit: 'Can’t hold this set',
     continues: 'Continued…',
     sadu: 'Sadu weave',
     ruqaa: 'Ruqʿa',
@@ -297,6 +301,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'انسٹاگرام کی ایک پوسٹ میں ۲۰ تصاویر آتی ہیں، اس لیے کارڈز کئی پوسٹس میں تقسیم کیے گئے ہیں، ہر پوسٹ کا اپنا سرورق اور اختتامی کارڈ ہے۔ «سب محفوظ کریں» سب کو محفوظ کرتا ہے۔',
     styleTooSmall: '«{name}» کا فریم اس سائز میں کچھ حصوں کو آرام دہ خط میں نہیں سما سکتا، اس لیے کارڈز «{other}» میں بنائے گئے ہیں۔',
     noStyleHolds: 'کچھ حصے اس سائز میں کسی بھی ڈیزائن میں آرام دہ خط میں نہیں سماتے؛ کوئی اور سائز آزمائیں۔',
+    styleNoFit: 'یہ مجموعہ اس میں نہیں سماتا',
     continues: 'جاری ہے…',
     sadu: 'سدو',
     ruqaa: 'رقعہ',
@@ -366,6 +371,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'Satu postingan Instagram memuat 20 foto, jadi kartu dibuat sebagai beberapa postingan, masing-masing dengan sampul dan kartu penutupnya. “Simpan semua” menyimpan semuanya.',
     styleTooSmall: 'Bingkai “{name}” tidak dapat memuat beberapa bagian dengan teks yang nyaman pada ukuran ini, jadi kartu dibuat dengan “{other}”.',
     noStyleHolds: 'Tidak ada desain yang memuat beberapa bagian dengan teks yang nyaman pada ukuran ini; coba ukuran lain.',
+    styleNoFit: 'Tidak dapat memuat set ini',
     continues: 'Bersambung…',
     sadu: 'Tenun Sadu',
     ruqaa: 'Riqʿah',
@@ -435,6 +441,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'Satu hantaran Instagram memuatkan 20 foto, jadi kad dibuat sebagai beberapa hantaran, setiap satu dengan kulit dan kad penutupnya sendiri. “Simpan semua” menyimpan kesemuanya.',
     styleTooSmall: 'Bingkai “{name}” tidak dapat memuatkan beberapa bahagian dengan teks yang selesa pada saiz ini, jadi kad dibuat dalam “{other}”.',
     noStyleHolds: 'Tiada reka bentuk yang memuatkan beberapa bahagian dengan teks yang selesa pada saiz ini; cuba saiz lain.',
+    styleNoFit: 'Tidak dapat memuatkan set ini',
     continues: 'Bersambung…',
     sadu: 'Tenunan Sadu',
     ruqaa: 'Riqʿah',
@@ -504,6 +511,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'Bir Instagram gönderisi 20 fotoğraf alır; bu yüzden kartlar, her biri kendi kapağı ve kapanış kartıyla birkaç gönderi olarak hazırlandı. “Tümünü kaydet” hepsini kaydeder.',
     styleTooSmall: '“{name}” çerçevesi bu boyutta bazı bölümleri rahat okunur yazıyla alamıyor; bu yüzden kartlar “{other}” ile hazırlandı.',
     noStyleHolds: 'Bu boyutta hiçbir tasarım bazı bölümleri rahat okunur yazıyla almıyor; başka bir boyut deneyin.',
+    styleNoFit: 'Bu seti alamıyor',
     continues: 'Devamı var…',
     sadu: 'Sadu dokuması',
     ruqaa: 'Rika',
@@ -573,6 +581,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'Une publication Instagram contient 20 photos : les cartes sont donc réparties en plusieurs publications, chacune avec sa couverture et sa carte de fin. « Tout enregistrer » les enregistre toutes.',
     styleTooSmall: 'Le cadre de « {name} » ne peut pas contenir certaines sections en texte confortable à cette taille : les cartes sont donc faites en « {other} ».',
     noStyleHolds: 'Aucun style ne contient certaines sections en texte confortable à cette taille ; essayez une autre taille.',
+    styleNoFit: 'Ne peut pas contenir cet ensemble',
     continues: 'À suivre…',
     sadu: 'Tissage sadu',
     ruqaa: 'Roqʿa',
@@ -642,6 +651,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'Una publicación de Instagram admite 20 fotos, así que las tarjetas se hacen en varias publicaciones, cada una con su portada y su tarjeta final. «Guardar todo» las guarda todas.',
     styleTooSmall: 'El marco de «{name}» no puede contener algunas secciones con texto cómodo en este tamaño, así que las tarjetas se hacen en «{other}».',
     noStyleHolds: 'Ningún diseño contiene algunas secciones con texto cómodo en este tamaño; prueba otro tamaño.',
+    styleNoFit: 'No puede contener este conjunto',
     continues: 'Continúa…',
     sadu: 'Tejido sadu',
     ruqaa: 'Ruqʿa',
@@ -711,6 +721,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'একটি ইনস্টাগ্রাম পোস্টে ২০টি ছবি ধরে, তাই কার্ডগুলো কয়েকটি পোস্টে ভাগ করা হয়েছে, প্রতিটির নিজস্ব প্রচ্ছদ ও সমাপ্তি কার্ড আছে। “সব সংরক্ষণ করুন” সবগুলো সংরক্ষণ করে।',
     styleTooSmall: '“{name}”-এর ফ্রেমে এই আকারে কিছু অংশ আরামদায়ক লেখায় ধরে না, তাই কার্ডগুলো “{other}”-এ তৈরি হয়েছে।',
     noStyleHolds: 'এই আকারে কোনো নকশায় কিছু অংশ আরামদায়ক লেখায় ধরে না; অন্য আকার চেষ্টা করুন।',
+    styleNoFit: 'এই সেটটি ধরে না',
     continues: 'চলবে…',
     sadu: 'সাদু বুনন',
     ruqaa: 'রুকআ লিপি',
@@ -780,6 +791,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     postsNote: 'इंस्टाग्राम की एक पोस्ट में 20 फ़ोटो आती हैं, इसलिए कार्ड कई पोस्ट में बनाए गए हैं, हर पोस्ट का अपना कवर और समापन कार्ड है। «सब सहेजें» सबको सहेजता है।',
     styleTooSmall: '«{name}» का फ़्रेम इस आकार में कुछ भागों को आरामदायक अक्षरों में नहीं समा सकता, इसलिए कार्ड «{other}» में बनाए गए हैं।',
     noStyleHolds: 'इस आकार में कोई भी शैली कुछ भागों को आरामदायक अक्षरों में नहीं समाती; कोई दूसरा आकार आज़माएँ।',
+    styleNoFit: 'यह सेट इसमें नहीं समाता',
     continues: 'जारी है…',
     sadu: 'सदु बुनाई',
     ruqaa: 'रुक़आ लिपि',
