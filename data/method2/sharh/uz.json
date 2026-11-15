@@ -4467,6 +4467,70 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Набий ﷺ нинг қалбини ёриш ҳикмати — унинг қалби ёришсиз ҳам иймон ва ҳикматга тўлдирилишига қодир бўлишига қарамай — яқин кучининг зиёдасидир;",
+    "чунки унга қорнининг ёрилишини кўриши ва бундан таъсирланмаслиги билан бутун одатий қўрқувлардан омонлик берилди.",
+    "Нил ва Фурот асли жаннатдандир, лекин бундан ҳозир мавжуд сувларининг жаннатдан эканлиги келиб чиқмайди.",
+    "Набий ﷺ га намоз ишида муроожаат қилиш учун Мусо алайҳиссаломни хослашдаги ҳикмат, эҳтимол Мусо уммати бошқа умматларга юкланмаган намозлар билан таклиф қилингани, шунинг учун улар учун оғир бўлгани, шунда Мусо Муҳаммад ﷺ умматига худди шундан шафқат қилганидир.",
+    "Намоз фарзлигининг Исро кечасига хослиги унинг шаънининг улуғлигига ишора, шунинг учун унинг фарзлиги воситасиз бўлиши билан хосланган.",
+    "Аллоҳ таоло Исро кечасида Набийси Муҳаммад ﷺ билан воситасиз сўзлашди.",
+    "Тажриба кўп билимдан кўра талаб қилинганни ҳосил қилишда кучлироқ, бу Мусо алайҳиссаломнинг Набий ﷺ га: у ундан олдин одамларни муолажа қилган ва уларни синаган, деган сўзидан олинади."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Набий ﷺ нинг қалбини ёриш ҳикмати — унинг қалби ёришсиз ҳам иймон ва ҳикматга тўлдирилишига қодир бўлишига қарамай — яқин кучининг зиёдасидир; чунки унга қорнининг ёрилишини кўриши ва бундан таъсирланмаслиги билан бутун одатий қўрқувлардан омонлик берилди.",
+    "Нил ва Фурот асли жаннатдандир, лекин бундан ҳозир мавжуд сувларининг жаннатдан эканлиги келиб чиқмайди.",
+    "Набий ﷺ га намоз ишида муроожаат қилиш учун Мусо алайҳиссаломни хослашдаги ҳикмат, эҳтимол Мусо уммати бошқа умматларга юкланмаган намозлар билан таклиф қилингани, шунинг учун улар учун оғир бўлгани, шунда Мусо Муҳаммад ﷺ умматига худди шундан шафқат қилганидир.",
+    "Намоз фарзлигининг Исро кечасига хослиги унинг шаънининг улуғлигига ишора, шунинг учун унинг фарзлиги воситасиз бўлиши билан хосланган.",
+    "Аллоҳ таоло Исро кечасида Набийси Муҳаммад ﷺ билан воситасиз сўзлашди.",
+    "Тажриба кўп билимдан кўра талаб қилинганни ҳосил қилишда кучлироқ, бу Мусо алайҳиссаломнинг Набий ﷺ га: у ундан олдин одамларни муолажа қилган ва уларни синаган, деган сўзидан олинади."
+   ],
+   "backSentences": [
+    "The wisdom in splitting the heart of the Prophet ﷺ, though it was possible for his heart to be filled with faith and wisdom without splitting, is the increase in the strength of certainty;",
+    "because by seeing his belly split and his not being affected by it he was given security from all ordinary fears.",
+    "The origin of the Nile and the Euphrates is from Paradise, but it does not follow from this that their water that exists now is from Paradise.",
+    "The wisdom in singling out Musa, peace be upon him, to go back to the Prophet ﷺ about the matter of prayer, is perhaps that the community of Musa was charged with prayers with which no other community was charged, so they were heavy for them, and Musa felt compassion for the community of Muhammad ﷺ regarding the same.",
+    "The specialty of the obligation of prayer being on the night of the Night Journey is a pointer to the greatness of its importance, therefore its obligation was specified as being without an intermediary.",
+    "Allah the Exalted spoke with His Prophet Muhammad ﷺ on the night of the Night Journey without an intermediary.",
+    "Experience is stronger in attaining what is wanted than much knowledge, this is taken from the saying of Musa, peace be upon him, to the Prophet ﷺ: that he had treated people before him and had tried them."
+   ],
+   "backTranslation": "The wisdom in splitting the heart of the Prophet ﷺ, though it was possible for his heart to be filled with faith and wisdom without splitting, is the increase in the strength of certainty; because by seeing his belly split and his not being affected by it he was given security from all ordinary fears. The origin of the Nile and the Euphrates is from Paradise, but it does not follow from this that their water that exists now is from Paradise. The wisdom in singling out Musa, peace be upon him, to go back to the Prophet ﷺ about the matter of prayer, is perhaps that the community of Musa was charged with prayers with which no other community was charged, so they were heavy for them, and Musa felt compassion for the community of Muhammad ﷺ regarding the same. The specialty of the obligation of prayer being on the night of the Night Journey is a pointer to the greatness of its importance, therefore its obligation was specified as being without an intermediary. Allah the Exalted spoke with His Prophet Muhammad ﷺ on the night of the Night Journey without an intermediary. Experience is stronger in attaining what is wanted than much knowledge, this is taken from the saying of Musa, peace be upon him, to the Prophet ﷺ: that he had treated people before him and had tried them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -4485,6 +4549,10 @@
   {
    "id": "65523:sharh",
    "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79)"
   }
  ]
 }
