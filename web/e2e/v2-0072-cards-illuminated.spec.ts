@@ -269,7 +269,7 @@ test.describe('the illuminated designs in every set', () => {
       await throughBuilder(page, 'ar')
       await measured(page, name, [[label, 1]])
       // Add-on 0072-add111 §1: in every design at every size, a hadith's first card holds its isnad and its matn's
-      // first words, never the isnad alone (but as decision 75 allows it); the text joined back whole.
+      // first words, never the isnad alone; the text joined back whole.
       const iss = await page.evaluate(async () => {
         const load = new Function('u', 'return import(u)') as (u: string) => Promise<Record<string, any>>
         const draw = await load('/src/v2/cards/draw.ts')
@@ -285,12 +285,7 @@ test.describe('the illuminated designs in every set', () => {
                 const pcs = pages.flatMap((pg: any) => (pg.kind === 'body' ? pg.pieces.filter((x: any) => x.block === b) : []))
                 if (!pcs.length) continue
                 if (pcs.map((x: any) => x.text).join('') !== b.text) out.push(`${style} ${shape} ${sec.id}: not whole`)
-                // decision 75: the isnad alone on its card only where the cut before it ended on the matn's first
-                // word or two (the matn whole from the next card)
-                if (pcs[0].text.length <= model.isnadEnd(b.text)) {
-                  const was = model.layoutOf(sec, draw.measureFor(deck, shape, style), false).cards.flat().filter((x: any) => x.block === b)
-                  if (!(pcs.length > 1 && was.length && !model.soundCut(b.text, was[0].text.length))) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
-                }
+                if (pcs[0].text.length <= model.isnadEnd(b.text)) out.push(`${style} ${shape} ${sec.id}: the isnad alone`)
               }
         return out
       })

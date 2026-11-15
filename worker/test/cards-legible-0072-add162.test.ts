@@ -103,8 +103,10 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // the six whose text cards are their cover's shape grown (add-on 0072-add171, decision 72): each holds what its window
     // holds at 65 px from its edge, a set it does not drawn in «المخطوطة» with the builder's line; their counts as decision
     // 72 records them, so that no change holds fewer (the long takhrij of 10108 in every shape, and the squares); «تشجير»
-    // 26 since decision 75 §4 (its window's tips as near the border as its side lobes, its post's foot over the pendant)
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 22, goldleaf: 22, tashjir: 26, mamluk: 26, zellige: 39, iznik: 37 }
+    // 29 (was 30): decision 75 §4 gave it room (its window's tips as near the border as its side lobes, its post's foot
+    // over the pendant), and decision 81 takes three back, where its cards could end well only with the isnad alone
+    // (10108's story in three languages: «…وسلم: «إِذَا» before; the set drawn in «المخطوطة», decision 72)
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 22, goldleaf: 22, tashjir: 29, mamluk: 26, zellige: 39, iznik: 37 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })
