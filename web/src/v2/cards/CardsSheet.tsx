@@ -5,8 +5,8 @@
 // leaning on either side; it turns by itself every 3.4 s, stops while the finger, the pointer or the focus is on it, a
 // card is open, the files are made or the cards turn over; the finger drags it to a card; «تقليل الحركة» stills it.
 // A tap on a card opens a sheet with what the card holds and two buttons: «افتحه في التطبيق» (its place in the app) and
-// «تابع العرض». Then «احفظ الكل» (Photos) and «شارك» (the system sheet with all the cards at once); «حفظ فيديو» behind
-// its switch until the video is built (add-on 0072-add169 §٢). «اختر تصميمك»: the twenty designs (add-on 0072-add163
+// «تابع العرض». Then «احفظ الكل» (Photos), «حفظ فيديو» (the fan as a vertical video made on the device, add-on 0072-add169
+// §٢: ./video, loaded when pressed) and «شارك» (the system sheet with all the cards at once). «اختر تصميمك»: the twenty designs (add-on 0072-add163
 // §٤), each a small fan of three cards in its colours and frame, a word in its face on the middle one, its name and a
 // short line under it; choosing one turns the large cards over to it one after another. Before saving, the person keeps
 // or leaves out each section and moves it, picks the shape (an Instagram post 3:4, «قصة إنستغرام», «سناب», a square),
@@ -30,6 +30,7 @@ import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfit
 import { drawCards, drawSwatch, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import { fanStrings } from './strings-fan'
+import { clipRanges } from './video/timeline'
 import './cards.css'
 import './cards-fan.css'
 import { numberLocale } from '../../i18n/digits'
@@ -38,8 +39,9 @@ import { numberLocale } from '../../i18n/digits'
  *  images write it (../reading/store-mark.ts). */
 export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeof APP_NAME_ON_IMAGE] ?? APP_NAME_ON_IMAGE.ar
 
-/** «حفظ فيديو» (add-on 0072-add169 §٢): off until the video is built on each platform; the button is not shown. */
-export const SAVE_VIDEO = false
+/** «حفظ فيديو» (add-on 0072-add169 §٢): the fan as a vertical video 1080 × 1920, made on the device (./video/export.ts:
+ *  AVAssetWriter in the iOS app, MediaCodec and MediaMuxer in the Android app, MediaRecorder in a browser). */
+export const SAVE_VIDEO = true
 
 /** The fan (add-on 0072-add169 §١, the approved board): each card 62 px further and 9° more turned than the one before
  *  it, 14 px lower and 7% smaller; gone past 2.4 cards from the middle. It turns every 3.4 s. */
@@ -179,6 +181,10 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // The making's progress (add-on 0072-add90 §2): the share done, and the way to stop it.
   const [made, setMade] = useState(0)
   const stop = useRef<AbortController | null>(null)
+  // «حفظ فيديو» (add-on 0072-add169 §٢): what is being made, the clips made (to share them after), a calm line on failure.
+  const [making, setMaking] = useState<'files' | 'video'>('files')
+  const [video, setVideo] = useState<{ key: string; files: import('./video/export').VideoFile[]; saved: import('./video/export').VideoSaved } | null>(null)
+  const [videoFailed, setVideoFailed] = useState<string | null>(null)
   // No measure before the faces are loaded: a measure in a fallback face lays the cards out wrong.
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
@@ -273,6 +279,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
+  // the video's clips (./video/timeline.ts): over 60 s, several, cut between cards
+  const clips = clipRanges(pages.length).length
   const opts = useMemo(
     () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
     [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
@@ -357,6 +365,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const run = async (what: 'save' | 'share') => {
     if (!opts || busy) return
     setBusy(true)
+    setMaking('files')
     setMade(0)
     const ctl = new AbortController()
     stop.current = ctl
@@ -371,6 +380,34 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       stop.current = null
       setBusy(false)
     }
+  }
+
+  // «حفظ فيديو»: the fan as clips of 60 s at most, saved to Photos (a download in a browser); then «شارك» passes the files.
+  const runVideo = async () => {
+    if (!opts || busy) return
+    setBusy(true)
+    setMaking('video')
+    setMade(0)
+    setVideo(null)
+    setVideoFailed(null)
+    const ctl = new AbortController()
+    stop.current = ctl
+    try {
+      const v = await import('./video/export')
+      const made = await v.makeVideos({ o: opts, still, side: side as 1 | -1, fan: FAN, css: FAN_CARD[shape], base: `${deck!.fileBase}-${shape}-${drawn}-video`, signal: ctl.signal, progress: setMade })
+      const saved = await v.saveVideos(made)
+      setVideo({ key, files: made, saved })
+    } catch (e) {
+      if ((e as Error)?.name !== 'AbortError') setVideoFailed(key)
+    } finally {
+      stop.current = null
+      setBusy(false)
+    }
+  }
+  const shareVideo = async () => {
+    if (!video || busy) return
+    const v = await import('./video/export')
+    await v.shareVideos(video.files, deck!.title)
   }
 
   const move = (id: string, by: number) =>
@@ -614,7 +651,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {s.saveAll}
           </button>
           {SAVE_VIDEO && (
-            <button type="button" className="rd-secondary" disabled data-testid="cards-video">
+            <button type="button" className="rd-secondary" onClick={() => void runVideo()} disabled={!pages.length || busy} data-testid="cards-video">
               <IcVideo />
               {f.saveVideo}
             </button>
@@ -626,16 +663,35 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         </div>
         {busy && (
           <div className="cd-making" data-testid="cards-making">
-            <div className="cd-bar" role="progressbar" aria-label={fill(s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
+            <div className="cd-bar" role="progressbar" aria-label={fill(making === 'video' ? f.makingVideo : s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
               <span className="cd-bar-fill" style={{ transform: `scaleX(${made})` }} />
             </div>
             <span className="rd-status" aria-hidden="true">
-              {fill(s.makingFiles, { p: pct.format(made) })}
+              {fill(making === 'video' ? f.makingVideo : s.makingFiles, { p: pct.format(made) })}
             </span>
             <button type="button" className="rd-secondary" onClick={() => stop.current?.abort()} data-testid="cards-cancel">
               {s.cancel}
             </button>
           </div>
+        )}
+        {SAVE_VIDEO && clips > 1 && (
+          <p className="rd-status" data-testid="cards-video-clips" data-count={clips}>
+            {f.videoClips}
+          </p>
+        )}
+        {video?.key === key && !busy && (
+          <div className="cd-video-done" data-testid="cards-video-done" data-saved={video.saved} data-count={video.files.length} data-type={video.files[0]?.type}>
+            {(video.saved === 'saved' || video.saved === 'downloaded') && <p className="rd-status" role="status">{video.saved === 'saved' ? f.videoSaved : f.videoDownloaded}</p>}
+            <button type="button" className="rd-secondary" onClick={() => void shareVideo()} data-testid="cards-video-share">
+              <IcShare />
+              {s.share}
+            </button>
+          </div>
+        )}
+        {videoFailed === key && !busy && (
+          <p className="rd-status" role="status" data-testid="cards-video-failed">
+            {f.videoFailed}
+          </p>
         )}
         {isNative() && <p className="rd-status">{s.instagram}</p>}
         <div className="cd-pick">

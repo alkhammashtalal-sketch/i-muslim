@@ -441,6 +441,17 @@
 
 /* The making's progress (add-on 0072-add90 §2): a thin gold bar that fills from the reading side, its percent, and
    «إلغاء». The bar grows by transform only (no layout), within the motion limit of CLAUDE.md §11. */
+/* «حفظ فيديو» made (add-on 0072-add169 §٢): the line it was saved, and «شارك» to pass the clips on. */
+.cd-video-done {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+.cd-video-done .rd-status {
+  margin: 0;
+}
 .cd-making {
   display: flex;
   flex-wrap: wrap;
