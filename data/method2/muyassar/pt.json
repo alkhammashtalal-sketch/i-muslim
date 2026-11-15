@@ -1201,6 +1201,254 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:52",
+   "ar": "ثم قيل للذين ظلموا أنفسهم بكفرهم بالله: تجرَّعوا عذاب الله الدائم لكم أبدًا، فهل تُعاقَبون إلا بما كنتم تعملون في حياتكم من معاصي الله؟",
+   "sentences": [
+    "Depois, foi dito àqueles que oprimiram a si mesmos pela sua descrença em Allah: Sorvei o castigo de Allah, perpétuo para vós, para sempre; acaso sois castigados senão pelo que fazíeis na vossa vida de desobediências a Allah?"
+   ],
+   "text": "Depois, foi dito àqueles que oprimiram a si mesmos pela sua descrença em Allah: Sorvei o castigo de Allah, perpétuo para vós, para sempre; acaso sois castigados senão pelo que fazíeis na vossa vida de desobediências a Allah?",
+   "backSentences": [
+    "Then it was said to those who oppressed themselves through their disbelief in Allah: Gulp down the punishment of Allah, perpetual for you, forever; are you perhaps punished other than for what you used to do in your life of disobediences to Allah?"
+   ],
+   "backTranslation": "Then it was said to those who oppressed themselves through their disbelief in Allah: Gulp down the punishment of Allah, perpetual for you, forever; are you perhaps punished other than for what you used to do in your life of disobediences to Allah?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:55",
+   "ar": "ألا إن كل ما في السموات وما في الأرض ملك لله تعالى، لا شيء من ذلك لأحد سواه. ألا إن لقاء الله تعالى وعذابه للمشركين كائن، ولكن أكثرهم لا يعلمون حقيقة ذلك.",
+   "sentences": [
+    "Atenção: tudo o que há nos céus e tudo o que há na terra pertence a Allah, o Exaltado, nenhuma dessas coisas pertence a outro que não Ele.",
+    "Atenção: o encontro com Allah, o Exaltado, e o Seu castigo para os idólatras são certos, mas a maioria deles não conhece a verdade disso."
+   ],
+   "text": "Atenção: tudo o que há nos céus e tudo o que há na terra pertence a Allah, o Exaltado, nenhuma dessas coisas pertence a outro que não Ele. Atenção: o encontro com Allah, o Exaltado, e o Seu castigo para os idólatras são certos, mas a maioria deles não conhece a verdade disso.",
+   "backSentences": [
+    "Attention: everything that is in the heavens and everything that is on the earth belongs to Allah, the Exalted, none of those things belongs to anyone other than Him.",
+    "Attention: the meeting with Allah, the Exalted, and His punishment for the idolaters are certain, but most of them do not know the truth of that."
+   ],
+   "backTranslation": "Attention: everything that is in the heavens and everything that is on the earth belongs to Allah, the Exalted, none of those things belongs to anyone other than Him. Attention: the meeting with Allah, the Exalted, and His punishment for the idolaters are certain, but most of them do not know the truth of that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:56",
+   "ar": "إن الله هو المحيي والمميت لا يتعذَّر عليه إحياء الناس بعد موتهم، كما لا تعجزه إماتتهم إذا أراد ذلك، وهم إليه راجعون بعد موتهم.",
+   "sentences": [
+    "Por certo, Allah é Aquele que dá a vida e Aquele que dá a morte, não Lhe é difícil dar vida aos homens depois da sua morte, tal como não O torna incapaz fazê-los morrer quando quiser, e eles regressam a Ele depois da sua morte."
+   ],
+   "text": "Por certo, Allah é Aquele que dá a vida e Aquele que dá a morte, não Lhe é difícil dar vida aos homens depois da sua morte, tal como não O torna incapaz fazê-los morrer quando quiser, e eles regressam a Ele depois da sua morte.",
+   "backSentences": [
+    "Surely, Allah is the One who gives life and the One who gives death, it is not difficult for Him to give life to people after their death, just as it does not make Him incapable to make them die when He wishes, and they return to Him after their death."
+   ],
+   "backTranslation": "Surely, Allah is the One who gives life and the One who gives death, it is not difficult for Him to give life to people after their death, just as it does not make Him incapable to make them die when He wishes, and they return to Him after their death.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:57",
+   "ar": "يا أيها الناس قد جاءتكم موعظة من ربكم تذكِّركم عقاب الله وتخوفكم وعيده، وهي القرآن وما اشتمل عليه من الآيات والعظات لإصلاح أخلاقكم وأعمالكم، وفيه دواء لما في القلوب من الجهل والشرك وسائر الأمراض، ورشد لمن اتبعه من الخلق فينجيه من الهلاك، جعله سبحانه وتعالى نعمة ورحمة للمؤمنين، وخصَّهم بذلك؛ لأنهم المنتفعون بالإيمان، وأما الكافرون فهو عليهم عَمَى.",
+   "sentences": [
+    "(ya ayyuha n-nasu qad ja'atkum maw'izatun min rabbikum) que vos recorda o castigo de Allah e vos assusta com a Sua ameaça, e é o Alcorão e o que ele contém de versículos e exortações para a reforma dos vossos costumes e ações, e nele há remédio para o que há nos corações de ignorância, idolatria e demais doenças, e retidão para quem o seguiu de entre a criação, de modo que o salva da perdição; fê-lo Ele, glorificado e exaltado, uma graça e misericórdia para os crentes, e destinou-os a isso;",
+    "porque eles são os que tiram proveito da fé, e quanto aos descrentes, para eles é cegueira."
+   ],
+   "text": "(ya ayyuha n-nasu qad ja'atkum maw'izatun min rabbikum) que vos recorda o castigo de Allah e vos assusta com a Sua ameaça, e é o Alcorão e o que ele contém de versículos e exortações para a reforma dos vossos costumes e ações, e nele há remédio para o que há nos corações de ignorância, idolatria e demais doenças, e retidão para quem o seguiu de entre a criação, de modo que o salva da perdição; fê-lo Ele, glorificado e exaltado, uma graça e misericórdia para os crentes, e destinou-os a isso; porque eles são os que tiram proveito da fé, e quanto aos descrentes, para eles é cegueira.",
+   "backSentences": [
+    "(ya ayyuha n-nasu qad ja'atkum maw'izatun min rabbikum) which reminds you of the punishment of Allah and frightens you with His threat, and it is the Quran and what it contains of verses and exhortations for the reform of your habits and deeds, and in it there is a remedy for what is in the hearts of ignorance, idolatry and other diseases, and rectitude for whoever followed it among the creation, so that it saves him from perdition; He made it, glorified and exalted, a favour and a mercy for the believers, and assigned them to that;",
+    "because they are the ones who benefit from faith, and as for the disbelievers, for them it is blindness."
+   ],
+   "backTranslation": "(ya ayyuha n-nasu qad ja'atkum maw'izatun min rabbikum) which reminds you of the punishment of Allah and frightens you with His threat, and it is the Quran and what it contains of verses and exhortations for the reform of your habits and deeds, and in it there is a remedy for what is in the hearts of ignorance, idolatry and other diseases, and rectitude for whoever followed it among the creation, so that it saves him from perdition; He made it, glorified and exalted, a favour and a mercy for the believers, and assigned them to that; because they are the ones who benefit from faith, and as for the disbelievers, for them it is blindness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.muminun",
+    "m.quran",
+    "m.shirk"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:57",
+     "ar": "يا أيها الناس قد جاءتكم موعظة من ربكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:58",
+   "ar": "قل -أيها الرسول- لجميع الناس: بفضل الله وبرحمته، وهو ما جاءهم من الله من الهدى ودين الحق وهو الإسلام، فبذلك فليفرحوا؛ فإن الإسلام الذي دعاهم الله إليه، والقرآن الذي أنزله على محمد صلى الله عليه وسلم، خير مما يجمعون من حطام الدنيا وما فيها من الزهرة الفانية الذاهبة.",
+   "sentences": [
+    "Diz, ó Mensageiro, a toda a gente: Pela graça de Allah e pela Sua misericórdia, e isso é o que lhes veio de Allah de orientação e religião da verdade, que é o Islam, por isso que se alegrem;",
+    "pois o Islam, ao qual Allah os chamou, e o Alcorão que Ele fez descer sobre Muhammad ﷺ, são melhores do que aquilo que acumulam dos despojos do mundo e da flor efémera e passageira que nele há."
+   ],
+   "text": "Diz, ó Mensageiro, a toda a gente: Pela graça de Allah e pela Sua misericórdia, e isso é o que lhes veio de Allah de orientação e religião da verdade, que é o Islam, por isso que se alegrem; pois o Islam, ao qual Allah os chamou, e o Alcorão que Ele fez descer sobre Muhammad ﷺ, são melhores do que aquilo que acumulam dos despojos do mundo e da flor efémera e passageira que nele há.",
+   "backSentences": [
+    "Say, o Messenger, to all people: By the grace of Allah and by His mercy, and that is what came to them from Allah of guidance and the religion of truth, which is Islam, for that let them rejoice;",
+    "for Islam, to which Allah has called them, and the Quran that He sent down upon Muhammad ﷺ, are better than what they accumulate of the spoils of the world and of the transient and passing flower that is in it."
+   ],
+   "backTranslation": "Say, o Messenger, to all people: By the grace of Allah and by His mercy, and that is what came to them from Allah of guidance and the religion of truth, which is Islam, for that let them rejoice; for Islam, to which Allah has called them, and the Quran that He sent down upon Muhammad ﷺ, are better than what they accumulate of the spoils of the world and of the transient and passing flower that is in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.huda",
+    "m.islam",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:60",
+   "ar": "وما ظنُّ هؤلاء الذين يتخرصون على الله الكذب يوم الحساب، فيضيفون إليه تحريم ما لم يحرمه عليهم من الأرزاق والأقوات، أن الله فاعل بهم يوم القيامة بكذبهم وفِرْيَتِهم عليه؟ أيحسبون أنه يصفح عنهم ويغفر لهم؟ إن الله لذو فضل على خلقه؛ بتركه معاجلة مَن افترى عليه الكذب بالعقوبة في الدنيا وإمهاله إياه، ولكن أكثر الناس لا يشكرون الله على تفضله عليهم بذلك.",
+   "sentences": [
+    "E qual é a suposição destes que forjam mentira contra Allah no dia do ajuste de contas, atribuindo-Lhe a proibição do que não lhes proibiu de sustentos e alimentos, quanto ao que Allah fará com eles no Dia da Ressurreição por causa da sua mentira e da sua invenção contra Ele?",
+    "Acaso pensam que Ele os perdoa e lhes concede o perdão?",
+    "Por certo, Allah é Detentor de graça sobre a Sua criação;",
+    "ao deixar de apressar o castigo, neste mundo, de quem forjou mentira contra Ele, e ao conceder-lhe prorrogação, mas a maioria dos homens não agradece a Allah a Sua graça sobre eles nisso."
+   ],
+   "text": "E qual é a suposição destes que forjam mentira contra Allah no dia do ajuste de contas, atribuindo-Lhe a proibição do que não lhes proibiu de sustentos e alimentos, quanto ao que Allah fará com eles no Dia da Ressurreição por causa da sua mentira e da sua invenção contra Ele? Acaso pensam que Ele os perdoa e lhes concede o perdão? Por certo, Allah é Detentor de graça sobre a Sua criação; ao deixar de apressar o castigo, neste mundo, de quem forjou mentira contra Ele, e ao conceder-lhe prorrogação, mas a maioria dos homens não agradece a Allah a Sua graça sobre eles nisso.",
+   "backSentences": [
+    "And what is the supposition of these who conjecture a lie against Allah on the day of the settling of accounts, attributing to Him the prohibition of what He did not prohibit to them of sustenance and foods, as to what Allah will do with them on the Day of Resurrection because of their lie and their invention against Him?",
+    "Do they perhaps think that He pardons them and grants them forgiveness?",
+    "Surely, Allah is the Possessor of grace over His creation;",
+    "by refraining from hastening the punishment, in this world, of the one who forged a lie against Him, and by granting him respite, but most people do not thank Allah for His grace upon them in that."
+   ],
+   "backTranslation": "And what is the supposition of these who conjecture a lie against Allah on the day of the settling of accounts, attributing to Him the prohibition of what He did not prohibit to them of sustenance and foods, as to what Allah will do with them on the Day of Resurrection because of their lie and their invention against Him? Do they perhaps think that He pardons them and grants them forgiveness? Surely, Allah is the Possessor of grace over His creation; by refraining from hastening the punishment, in this world, of the one who forged a lie against Him, and by granting him respite, but most people do not thank Allah for His grace upon them in that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.hisab",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:61",
+   "ar": "وما تكون -أيها الرسول- في أمر مِن أمورك وما تتلو من كتاب الله من آيات، وما يعمل أحد من هذه الأمة عملا من خير أو شر إلا كنا عليكم شهودًا مُطَّلِعين عليه، إذ تأخذون في ذلك، وتعملونه، فنحفظه عليكم ونجزيكم به، وما يغيب عن علم ربك -أيها الرسول- من زنة نملة صغيرة في الأرض ولا في السماء، ولا أصغر الأشياء ولا أكبرها، إلا في كتاب عند الله واضح جلي، أحاط به علمه وجرى به قلمه.",
+   "sentences": [
+    "E não estás, ó Mensageiro, em assunto algum dos teus assuntos, nem recitas versículos do Livro de Allah, nem faz alguém desta comunidade ação alguma de bem ou de mal, senão que somos testemunhas sobre vós, informados dela, quando vos entregais a isso e a fazeis, e então preservamo-la para vós e retribuímo-vos por ela, e nada escapa ao saber do teu Senhor, ó Mensageiro, do peso de uma formiga pequena (fi l-ardi wa-la fi s-sama'i wa-la asghara) das coisas, nem a maior delas, senão num Livro junto de Allah, claro e evidente, que o Seu saber abrangeu e que o Seu cálamo traçou."
+   ],
+   "text": "E não estás, ó Mensageiro, em assunto algum dos teus assuntos, nem recitas versículos do Livro de Allah, nem faz alguém desta comunidade ação alguma de bem ou de mal, senão que somos testemunhas sobre vós, informados dela, quando vos entregais a isso e a fazeis, e então preservamo-la para vós e retribuímo-vos por ela, e nada escapa ao saber do teu Senhor, ó Mensageiro, do peso de uma formiga pequena (fi l-ardi wa-la fi s-sama'i wa-la asghara) das coisas, nem a maior delas, senão num Livro junto de Allah, claro e evidente, que o Seu saber abrangeu e que o Seu cálamo traçou.",
+   "backSentences": [
+    "And you are not, o Messenger, in any matter of your matters, nor do you recite verses of the Book of Allah, nor does anyone of this community do any deed of good or evil, except that We are witnesses over you, informed of it, when you engage in that and do it, and then We preserve it for you and recompense you for it, and nothing escapes the knowledge of your Lord, o Messenger, of the weight of a small ant (fi l-ardi wa-la fi s-sama'i wa-la asghara) of the things, nor the greatest of them, except in a Book with Allah, clear and evident, which His knowledge has encompassed and His pen has traced."
+   ],
+   "backTranslation": "And you are not, o Messenger, in any matter of your matters, nor do you recite verses of the Book of Allah, nor does anyone of this community do any deed of good or evil, except that We are witnesses over you, informed of it, when you engage in that and do it, and then We preserve it for you and recompense you for it, and nothing escapes the knowledge of your Lord, o Messenger, of the weight of a small ant (fi l-ardi wa-la fi s-sama'i wa-la asghara) of the things, nor the greatest of them, except in a Book with Allah, clear and evident, which His knowledge has encompassed and His pen has traced.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:61",
+     "ar": "في الأرض ولا في السماء، ولا أصغر"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:62",
+   "ar": "ألا إن أولياء الله لا خوف عليهم في الآخرة من عقاب الله، ولا هم يحزنون على ما فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "(ala inna awliya'a llahi la khawfun 'alayhim) nenhum receio, na Outra Vida, quanto ao castigo de Allah, e eles não se entristecem pelo que lhes escapou das partes do mundo."
+   ],
+   "text": "(ala inna awliya'a llahi la khawfun 'alayhim) nenhum receio, na Outra Vida, quanto ao castigo de Allah, e eles não se entristecem pelo que lhes escapou das partes do mundo.",
+   "backSentences": [
+    "(ala inna awliya'a llahi la khawfun 'alayhim) no fear, in the Other Life, regarding the punishment of Allah, and they do not grieve over what escaped them of the portions of the world."
+   ],
+   "backTranslation": "(ala inna awliya'a llahi la khawfun 'alayhim) no fear, in the Other Life, regarding the punishment of Allah, and they do not grieve over what escaped them of the portions of the world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:62",
+     "ar": "ألا إن أولياء الله لا خوف عليهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:63",
+   "ar": "وصفات هؤلاء الأولياء، أنهم الذين صدَّقوا الله واتبعوا رسوله وما جاء به من عند الله، وكانوا يتقون الله بامتثال أوامره، واجتناب معاصيه.",
+   "sentences": [
+    "E as qualidades destes aliados são que eles são os que creram em Allah e seguiram o Seu Mensageiro e o que ele trouxe de Allah, e temiam Allah ao cumprir as Suas ordens e evitar as Suas desobediências."
+   ],
+   "text": "E as qualidades destes aliados são que eles são os que creram em Allah e seguiram o Seu Mensageiro e o que ele trouxe de Allah, e temiam Allah ao cumprir as Suas ordens e evitar as Suas desobediências.",
+   "backSentences": [
+    "And the qualities of these allies are that they are the ones who believed in Allah and followed His Messenger and what he brought from Allah, and feared Allah by carrying out His commands and avoiding His disobediences."
+   ],
+   "backTranslation": "And the qualities of these allies are that they are the ones who believed in Allah and followed His Messenger and what he brought from Allah, and feared Allah by carrying out His commands and avoiding His disobediences.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:64",
+   "ar": "لهؤلاء الأولياء البشارة من الله في الحياة الدنيا بما يسرُّهم، وفي الآخرة بالجنة، لا يخلف الله وعده ولا يغيِّره، ذلك هو الفوز العظيم؛ لأنه اشتمل على النجاة مِن كل محذور، والظَّفَر بكل مطلوب محبوب.",
+   "sentences": [
+    "Para estes aliados há as boas-novas de Allah na vida mundana, daquilo que os alegra, e na Outra Vida o Paraíso; Allah não falta à Sua promessa nem a altera, esse é o grande triunfo;",
+    "porque ele abrange a salvação de todo o temor e a obtenção de tudo o que é desejado e amado."
+   ],
+   "text": "Para estes aliados há as boas-novas de Allah na vida mundana, daquilo que os alegra, e na Outra Vida o Paraíso; Allah não falta à Sua promessa nem a altera, esse é o grande triunfo; porque ele abrange a salvação de todo o temor e a obtenção de tudo o que é desejado e amado.",
+   "backSentences": [
+    "For these allies there are the good tidings from Allah in the worldly life, of what makes them glad, and in the Other Life the Paradise; Allah does not fail His promise nor alter it, that is the great triumph;",
+    "because it comprises the salvation from all fear and the attainment of everything that is desired and loved."
+   ],
+   "backTranslation": "For these allies there are the good tidings from Allah in the worldly life, of what makes them glad, and in the Other Life the Paradise; Allah does not fail His promise nor alter it, that is the great triumph; because it comprises the salvation from all fear and the attainment of everything that is desired and loved.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
