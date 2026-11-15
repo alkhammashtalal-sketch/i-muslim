@@ -135,7 +135,7 @@ describe('settings: off by default, minutes among the offered ones', () => {
 describe('ids: eighteen kinds within the 32 slots a day (16 before the alerts before the prayers, add-on 0072-add68 §3)', () => {
   it('unique across kinds and days, under 2^31', () => {
     // Then the iqama reminders (add-on 0072-add163 §٣.7), last so no earlier id moves.
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion'])
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion', 'wird'])
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ y: 2026, m: 10, d: 13 + k }, kind))
@@ -358,10 +358,10 @@ describe('the words: ten languages, our tone', () => {
       expect(Object.keys(REMINDER_TEXT[l]).sort(), l).toEqual([...keys].sort())
       const all = JSON.stringify(REMINDER_TEXT[l])
       expect(all, l).not.toMatch(/[!！¡]/)
-      for (const k of ['fridayWhen', 'fastBidWhen', 'fastMonThuWhen', 'nameDayWhen'] as const) expect(REMINDER_TEXT[l][k], `${l} ${k}`).toContain('{n}')
+      for (const k of ['fridayWhen', 'fastBidWhen', 'fastMonThuWhen', 'nameDayWhen'] as const) expect(REMINDER_TEXT[l][k].replace('{min}', '{n}'), `${l} ${k}`).toContain('{n}')
     }
     const values = (o: object): string[] => Object.values(o).flatMap((v) => (typeof v === 'string' ? [v] : values(v)))
-    for (const v of values(REMINDER_TEXT.ar)) expect(v.replaceAll('{n}', ''), v).not.toMatch(/[A-Za-z]/)
+    for (const v of values(REMINDER_TEXT.ar)) expect(v.replaceAll('{n}', '').replaceAll('{min}', ''), v).not.toMatch(/[A-Za-z]/)
   })
 
   it('every reminder in every language: the Arabic quote always, the grade line last, the page by its kind', () => {

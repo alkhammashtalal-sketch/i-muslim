@@ -1119,6 +1119,27 @@
   "appleDirectionsTo": "Maelekezo ya Ramani za Apple hadi {m}",
   "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Jinsi nyakati zinavyohesabiwa",
+  "intro": "Nyakati zinahesabiwa kwenye simu yako kutokana na mahali ulipo na nafasi ya jua kila siku, kwa njia iliyochaguliwa.",
+  "method": "Njia: {m}",
+  "fajr": "Alfajiri: jua linapokuwa {a} chini ya upeo wa macho",
+  "ishaAngle": "Isha: jua linapokuwa {a} chini ya upeo wa macho",
+  "ishaInterval": "Isha: dakika {n} baada ya Magharibi",
+  "maghribSunset": "Magharibi: jua linapozama",
+  "maghribAngle": "Magharibi: jua linapokuwa {a} chini ya upeo wa macho",
+  "asrOne": "Alasiri, kwa kauli ya wengi: kivuli cha kitu kinapozidi kivuli chake cha adhuhuri kwa urefu wake",
+  "asrTwo": "Alasiri, kwa madhehebu ya Hanafi: kivuli cha kitu kinapozidi kivuli chake cha adhuhuri kwa mara mbili ya urefu wake",
+  "adds": "Njia hii inaongeza dakika za kudumu: {list}",
+  "listSep": ", ",
+  "seasonal": "Njia hii hufanya Alfajiri na Isha kufuata majira ya mwaka",
+  "highLat": "Mbali upande wa kaskazini jua huenda lisifikie pembe hii wakati wa kiangazi, hivyo Alfajiri na Isha hukadiriwa kwa sehemu ya usiku",
+  "whyTitle": "Kwa nini ratiba ya msikiti wako inaweza kutofautiana?",
+  "whyBody": "Msikiti unaweza kufuata njia au pembe nyingine, kuongeza dakika chache kwa tahadhari, au kuandika wakati wa iqama badala ya adhana.",
+  "cityAsk": "Inaonekana uko katika mji mwingine. Nisasishe nyakati?",
+  "cityYes": "Ndiyo, sasisha",
+  "cityNo": "Si sasa"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Swala inayofuata",
   "remaining": "Imebaki",
@@ -2645,6 +2666,13 @@
   "later": "Unaweza kuibadilisha wakati wowote katika Mipangilio",
   "silentNow": "Simu yako iko kwenye kimya au hali ya Umakini, kwa hiyo sauti haitasikika",
   "silentMaybe": "Ikiwa simu yako iko kwenye kimya au hali ya Umakini, huenda sauti isisikike"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ukumbusho wa wirdi ya leo",
+  "when": "Dakika {n} baada ya {p}",
+  "afterWhich": "Baada ya Swala gani",
+  "note": "Ukumbusho mmoja wa utulivu kwa siku; unafungua wirdi yako",
+  "body": "Wirdi ya leo, wakati wowote unapoweza"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraa",

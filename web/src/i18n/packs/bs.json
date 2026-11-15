@@ -1104,6 +1104,27 @@
   "appleDirectionsTo": "Upute do {m} u Apple Kartama",
   "privacyMosquesApple": "Pri pretrazi približna lokacija, s tačnošću od oko kilometra, ide u Apple Karte i ne stiže do nas. Džamije sortiramo po udaljenosti na vašem telefonu, a upute se otvaraju u Google Maps ili Apple Kartama."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Kako se računaju vremena",
+  "intro": "Vremena se računaju na vašem telefonu prema vašoj lokaciji i položaju sunca svakog dana, odabranom metodom.",
+  "method": "Metoda: {m}",
+  "fajr": "Sabah: kada je sunce {a} ispod horizonta",
+  "ishaAngle": "Jacija: kada je sunce {a} ispod horizonta",
+  "ishaInterval": "Jacija: {n} minuta nakon akšama",
+  "maghribSunset": "Akšam: pri zalasku sunca",
+  "maghribAngle": "Akšam: kada je sunce {a} ispod horizonta",
+  "asrOne": "Ikindija, prema većini učenjaka: kada sjena predmeta pređe njegovu podnevnu sjenu za njegovu dužinu",
+  "asrTwo": "Ikindija, prema hanefijskom mezhebu: kada sjena predmeta pređe njegovu podnevnu sjenu za dvostruku njegovu dužinu",
+  "adds": "Metoda dodaje stalne minute: {list}",
+  "listSep": ", ",
+  "seasonal": "Ovom metodom sabah i jacija prate godišnja doba",
+  "highLat": "Daleko na sjeveru sunce ljeti možda ne dosegne ovaj ugao, pa se sabah i jacija procjenjuju prema dijelu noći",
+  "whyTitle": "Zašto se vaktija vaše džamije može razlikovati?",
+  "whyBody": "Džamija može slijediti drugu metodu ili ugao, dodati nekoliko minuta iz opreza ili navesti vrijeme ikameta umjesto ezana.",
+  "cityAsk": "Izgleda da ste u drugom gradu. Da ažuriram vremena?",
+  "cityYes": "Da, ažuriraj",
+  "cityNo": "Ne sada"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Sljedeći namaz",
   "remaining": "Preostalo",
@@ -2638,6 +2659,13 @@
   "silentNow": "Telefon vam je na nečujnom ili u fokusu, pa se zvuk neće čuti",
   "silentMaybe": "Ako vam je telefon na nečujnom ili u fokusu, zvuk se možda neće čuti"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Podsjetnik na današnji vird",
+  "when": "{n} minuta nakon {p}-namaza",
+  "afterWhich": "Nakon kojeg namaza",
+  "note": "Jedan miran podsjetnik dnevno; otvara vaš vird",
+  "body": "Današnji vird, kad vam odgovara"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraeti",
   "title": "Kiraeti i rivajeti",
@@ -2677,7 +2705,7 @@
  "web/src/v2/wird/strings.ts#WIRD": {
   "cardTitle": "Moj današnji vird",
   "withPrayers": "uz vaše namaze",
-  "afterPrayer": "Nakon {prayer}",
+  "afterPrayer": "Nakon namaza: {prayer}",
   "partNew": "Novo učenje napamet",
   "partReview": "Ponavljanje",
   "partKhatma": "Moja hatma",

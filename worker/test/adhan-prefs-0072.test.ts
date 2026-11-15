@@ -235,7 +235,7 @@ describe('the strings', () => {
     const ar = keys(ADHAN_TEXT.ar).sort()
     for (const l of ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']) expect(keys(ADHAN_TEXT[l]).sort()).toEqual(ar)
     const flat = (o: object): string[] => Object.values(o).flatMap((v) => (typeof v === 'string' ? [v] : flat(v)))
-    for (const s of flat(ADHAN_TEXT.ar)) expect(s.replace(/\{[a-z]\}/g, '')).not.toMatch(/[A-Za-z]/)
+    for (const s of flat(ADHAN_TEXT.ar)) expect(s.replace(/\{[a-z]+\}/g, '')).not.toMatch(/[A-Za-z]/)
     for (const s of flat(ADHAN_TEXT.ur)) expect(s.replace(/\{[a-z]\}/g, '')).not.toMatch(/[A-Za-z]/)
     const packs = path.join(ROOT, 'web/src/i18n/packs')
     for (const f of fs.readdirSync(packs)) {

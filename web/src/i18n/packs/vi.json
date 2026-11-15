@@ -1174,6 +1174,27 @@
   "appleDirectionsTo": "Chỉ đường Apple Maps đến {m}",
   "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Cách tính giờ lễ nguyện",
+  "intro": "Giờ lễ nguyện được tính ngay trên điện thoại của bạn, từ vị trí của bạn và vị trí của mặt trời mỗi ngày, theo phương pháp đã chọn.",
+  "method": "Phương pháp: {m}",
+  "fajr": "Fajr: khi mặt trời ở dưới đường chân trời {a}",
+  "ishaAngle": "Isha: khi mặt trời ở dưới đường chân trời {a}",
+  "ishaInterval": "Isha: {n} phút sau Maghrib",
+  "maghribSunset": "Maghrib: lúc mặt trời lặn",
+  "maghribAngle": "Maghrib: khi mặt trời ở dưới đường chân trời {a}",
+  "asrOne": "Asr, theo đa số học giả: khi bóng của một vật dài hơn bóng buổi trưa của nó bằng chính chiều dài vật đó",
+  "asrTwo": "Asr, theo trường phái Hanafi: khi bóng của một vật dài hơn bóng buổi trưa của nó một khoảng bằng hai lần chiều dài vật đó",
+  "adds": "Phương pháp này cộng thêm số phút cố định: {list}",
+  "listSep": ", ",
+  "seasonal": "Theo phương pháp này, Fajr và Isha thay đổi theo các mùa trong năm",
+  "highLat": "Ở vùng rất xa về phía bắc, mặt trời có thể không xuống tới góc này vào mùa hè, nên Fajr và Isha được ước tính từ một phần của đêm",
+  "whyTitle": "Vì sao lịch của Masjid nơi bạn có thể khác?",
+  "whyBody": "Masjid có thể theo phương pháp hoặc góc khác, cộng thêm vài phút để thận trọng, hoặc ghi giờ iqamah thay vì giờ adhan.",
+  "cityAsk": "Có vẻ bạn đang ở một thành phố khác. Cập nhật giờ lễ nguyện nhé?",
+  "cityYes": "Có, cập nhật",
+  "cityNo": "Để sau"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Lễ nguyện Salah tiếp theo",
   "remaining": "Còn lại",
@@ -2693,6 +2714,13 @@
   "later": "Bạn có thể đổi bất cứ lúc nào trong Cài đặt",
   "silentNow": "Điện thoại của bạn đang ở chế độ im lặng hoặc Tập trung, nên sẽ không nghe thấy âm thanh",
   "silentMaybe": "Nếu điện thoại của bạn ở chế độ im lặng hoặc Tập trung, có thể sẽ không nghe thấy âm thanh"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Nhắc phần wird hôm nay",
+  "when": "{n} phút sau {p}",
+  "afterWhich": "Sau lễ nguyện Salah nào",
+  "note": "Một lời nhắc nhẹ nhàng mỗi ngày; mở phần wird của bạn",
+  "body": "Phần wird hôm nay, khi nào bạn tiện"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Các cách đọc",

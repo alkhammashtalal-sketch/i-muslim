@@ -1149,6 +1149,27 @@
   "appleDirectionsTo": "Itọsọna Apple Maps si {m}",
   "privacyMosquesApple": "Ipo isunmọ, to bii kilomita kan, n lọ si Apple Maps nigba ti ẹ ba wa nnkan, ko si ni de ọdọ wa. A n to awọn mọṣalaaṣi ni ibamu pẹlu ijinna lori foonu yin, itọsọna yoo si ṣi ninu Google Maps tabi Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Bí a ṣe ń ṣírò àwọn àkókò",
+  "intro": "A ń ṣírò àwọn àkókò lórí fóònù rẹ láti ibi tí o wà àti ipò oòrùn lójoojúmọ́, pẹ̀lú ọ̀nà tí a yàn.",
+  "method": "Ọ̀nà: {m}",
+  "fajr": "Subhi: nígbà tí oòrùn bá wà ní {a} ní ìsàlẹ̀ ojú ọ̀run",
+  "ishaAngle": "Ishai: nígbà tí oòrùn bá wà ní {a} ní ìsàlẹ̀ ojú ọ̀run",
+  "ishaInterval": "Ishai: ìṣẹ́jú {n} lẹ́yìn Magrib",
+  "maghribSunset": "Magrib: nígbà tí oòrùn bá wọ̀",
+  "maghribAngle": "Magrib: nígbà tí oòrùn bá wà ní {a} ní ìsàlẹ̀ ojú ọ̀run",
+  "asrOne": "Asri, gẹ́gẹ́ bí ọ̀pọ̀ àwọn onímọ̀: nígbà tí òjìji nǹkan bá ju òjìji ọ̀sán rẹ̀ lọ ní ìwọ̀n gígùn rẹ̀",
+  "asrTwo": "Asri, gẹ́gẹ́ bí madhab Hanafi: nígbà tí òjìji nǹkan bá ju òjìji ọ̀sán rẹ̀ lọ ní ìlọ́po méjì gígùn rẹ̀",
+  "adds": "Ọ̀nà yìí ń fi ìṣẹ́jú tí kò yí padà kún un: {list}",
+  "listSep": ", ",
+  "seasonal": "Ọ̀nà yìí ń jẹ́ kí Subhi àti Ishai tẹ̀lé àwọn àsìkò ọdún",
+  "highLat": "Ní ọ̀nà jíjìn ní àríwá, oòrùn lè má dé igun yìí ní ìgbà ẹ̀ẹ̀rùn, nítorí náà a ń ṣe àfojúsùn Subhi àti Ishai láti apá kan òru",
+  "whyTitle": "Kí ló dé tí àkókò mọ́sálásí rẹ fi lè yàtọ̀?",
+  "whyBody": "Mọ́sálásí lè tẹ̀lé ọ̀nà tàbí igun mìíràn, lè fi ìṣẹ́jú díẹ̀ kún un fún ìṣọ́ra, tàbí kí ó kọ àkókò iqāmah dípò àkókò adhān.",
+  "cityAsk": "Ó dàbí pé o wà ní ìlú mìíràn. Ṣé kí n ṣe àtúnṣe àwọn àkókò?",
+  "cityYes": "Bẹ́ẹ̀ ni, ṣe àtúnṣe",
+  "cityNo": "Kì í ṣe báyìí"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Irun to kan",
   "remaining": "Ohun to ku",
@@ -2668,6 +2689,13 @@
   "later": "O le yi i pada nigbakugba ninu Eto",
   "silentNow": "Foonu rẹ wa lori idakẹjẹ tabi ipo ifọkansi, nitori naa a ko ni gbọ ohun naa",
   "silentMaybe": "Ti foonu rẹ ba wa lori idakẹjẹ tabi ipo ifọkansi, a le ma gbọ ohun naa"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ìrántí wiridi ti òní",
+  "when": "Ìṣẹ́jú {n} lẹ́yìn {p}",
+  "afterWhich": "Lẹ́yìn irun wo",
+  "note": "Ìrántí kan tí ó parọ́rọ́ lójoojúmọ́; ó ń ṣí wiridi rẹ",
+  "body": "Wiridi ti òní, nígbàkígbà tí ó bá rọ̀ ọ́"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Àwọn Qira’ah",

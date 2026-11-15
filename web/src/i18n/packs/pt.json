@@ -1220,6 +1220,27 @@
   "appleDirectionsTo": "Rotas do Apple Maps até {m}",
   "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Como os horários são calculados",
+  "intro": "Os horários são calculados no seu telefone a partir da sua localização e da posição do sol em cada dia, pelo método escolhido.",
+  "method": "Método: {m}",
+  "fajr": "Fajr: quando o sol está {a} abaixo do horizonte",
+  "ishaAngle": "Isha: quando o sol está {a} abaixo do horizonte",
+  "ishaInterval": "Isha: {n} minutos depois do Maghrib",
+  "maghribSunset": "Maghrib: ao pôr do sol",
+  "maghribAngle": "Maghrib: quando o sol está {a} abaixo do horizonte",
+  "asrOne": "Asr, segundo a maioria: quando a sombra de um objeto excede a sua sombra do meio-dia no seu próprio comprimento",
+  "asrTwo": "Asr, segundo a escola hanafita: quando a sombra de um objeto excede a sua sombra do meio-dia no dobro do seu comprimento",
+  "adds": "O método acrescenta minutos fixos: {list}",
+  "listSep": ", ",
+  "seasonal": "Neste método, o Fajr e o Isha acompanham as estações do ano",
+  "highLat": "Muito ao norte, o sol pode não chegar a este ângulo no verão; por isso o Fajr e o Isha são estimados a partir de uma parte da noite",
+  "whyTitle": "Por que a tabela da sua mesquita pode ser diferente?",
+  "whyBody": "Uma mesquita pode seguir outro método ou ângulo, acrescentar alguns minutos por precaução, ou indicar a hora da iqama em vez da do adhan.",
+  "cityAsk": "Parece que você está em outra cidade. Atualizar os horários?",
+  "cityYes": "Sim, atualizar",
+  "cityNo": "Agora não"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Próxima oração",
   "remaining": "Restante",
@@ -2753,6 +2774,13 @@
   "later": "Você pode mudar isso quando quiser em Configurações",
   "silentNow": "Seu telefone está no silencioso ou em Foco, então o som não será ouvido",
   "silentMaybe": "Se o seu telefone estiver no silencioso ou em Foco, o som pode não ser ouvido"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Lembrete do wird de hoje",
+  "when": "{n} minutos depois do {p}",
+  "afterWhich": "Depois de qual oração",
+  "note": "Um lembrete tranquilo por dia; abre o seu wird",
+  "body": "O wird de hoje, quando lhe for conveniente"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Leituras",

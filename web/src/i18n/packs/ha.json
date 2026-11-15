@@ -1128,6 +1128,27 @@
   "appleDirectionsTo": "Kwatancen Apple Maps zuwa {m}",
   "privacyMosquesApple": "Wuri na kusa-kusa, kusan kilomita ɗaya, yana zuwa Apple Maps idan ka yi bincike, kuma ba ya isowa gare mu. Muna jera masallatai bisa nisa a wayarka, kuma kwatance yana buɗewa a Google Maps ko Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Yadda ake lissafa lokuta",
+  "intro": "Ana lissafa lokutan a wayarka daga wurin da kake da matsayin rana a kowace rana, da hanyar da aka zaɓa.",
+  "method": "Hanya: {m}",
+  "fajr": "Asuba: lokacin da rana ke ƙasa da sararin sama da {a}",
+  "ishaAngle": "Isha: lokacin da rana ke ƙasa da sararin sama da {a}",
+  "ishaInterval": "Isha: minti {n} bayan Magariba",
+  "maghribSunset": "Magariba: lokacin faɗuwar rana",
+  "maghribAngle": "Magariba: lokacin da rana ke ƙasa da sararin sama da {a}",
+  "asrOne": "La'asar, bisa ra'ayin mafi yawan malamai: lokacin da inuwar abu ta zarce inuwarsa ta tsakar rana da tsawonsa",
+  "asrTwo": "La'asar, bisa mazhabar Hanafi: lokacin da inuwar abu ta zarce inuwarsa ta tsakar rana da ninki biyu na tsawonsa",
+  "adds": "Wannan hanya tana ƙara mintuna tsayayyu: {list}",
+  "listSep": ", ",
+  "seasonal": "Wannan hanya tana sa Asuba da Isha su bi lokutan shekara",
+  "highLat": "A can arewa mai nisa mai yiwuwa rana ba ta kai wannan kusurwa ba a lokacin zafi, don haka ana ƙiyasta Asuba da Isha daga wani yanki na dare",
+  "whyTitle": "Me ya sa jadawalin masallacinka zai iya bambanta?",
+  "whyBody": "Masallaci zai iya bin wata hanya ko kusurwa, ya ƙara mintuna kaɗan don taka-tsantsan, ko ya rubuta lokacin iƙama maimakon na kiran sallah.",
+  "cityAsk": "Da alama kana wani gari. In sabunta lokutan?",
+  "cityYes": "Eh, sabunta",
+  "cityNo": "Ba yanzu ba"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Sallah ta gaba",
   "remaining": "Saura",
@@ -2654,6 +2675,13 @@
   "later": "Kuna iya canza shi a kowane lokaci a Saituna",
   "silentNow": "Wayarku tana kan shiru ko yanayin mai da hankali, don haka ba za a ji sautin ba",
   "silentMaybe": "Idan wayarku tana kan shiru ko yanayin mai da hankali, mai yiwuwa ba za a ji sautin ba"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Tunatarwar wirdin yau",
+  "when": "Minti {n} bayan {p}",
+  "afterWhich": "Bayan wace sallah",
+  "note": "Tunatarwa ɗaya cikin natsuwa a rana; tana buɗe wirdinka",
+  "body": "Wirdin yau, a duk lokacin da ya sauƙaƙa maka"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kira’o’i",

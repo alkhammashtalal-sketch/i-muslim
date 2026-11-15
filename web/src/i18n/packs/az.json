@@ -1089,6 +1089,27 @@
   "appleDirectionsTo": "Apple Maps-də {m} üçün istiqamət",
   "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Vaxtlar necə hesablanır",
+  "intro": "Vaxtlar telefonunuzda, olduğunuz yerə və hər gün günəşin vəziyyətinə görə, seçilmiş üsulla hesablanır.",
+  "method": "Üsul: {m}",
+  "fajr": "Sübh: günəş üfüqdən {a} aşağıda olanda",
+  "ishaAngle": "İşa: günəş üfüqdən {a} aşağıda olanda",
+  "ishaInterval": "İşa: məğribdən {n} dəqiqə sonra",
+  "maghribSunset": "Məğrib: günəş batanda",
+  "maghribAngle": "Məğrib: günəş üfüqdən {a} aşağıda olanda",
+  "asrOne": "Əsr, alimlərin əksəriyyətinə görə: bir əşyanın kölgəsi günortadakı kölgəsindən öz uzunluğu qədər artanda",
+  "asrTwo": "Əsr, Hənəfi məzhəbinə görə: bir əşyanın kölgəsi günortadakı kölgəsindən öz uzunluğunun iki misli qədər artanda",
+  "adds": "Bu üsul sabit dəqiqələr əlavə edir: {list}",
+  "listSep": ", ",
+  "seasonal": "Bu üsulda sübh və işa ilin fəsillərinə uyğun dəyişir",
+  "highLat": "Çox şimalda yayda günəş bu bucağa çatmaya bilər, buna görə sübh və işa gecənin bir hissəsindən təxmin edilir",
+  "whyTitle": "Məscidinizin cədvəli niyə fərqli ola bilər?",
+  "whyBody": "Məscid başqa üsul və ya bucaq götürə, ehtiyat üçün bir neçə dəqiqə əlavə edə, ya da azan yerinə iqamə vaxtını yaza bilər.",
+  "cityAsk": "Deyəsən başqa şəhərdəsiniz. Vaxtları yeniləyim?",
+  "cityYes": "Bəli, yenilə",
+  "cityNo": "İndi yox"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Növbəti namaz",
   "remaining": "Qalan",
@@ -2615,6 +2636,13 @@
   "later": "Bunu istədiyiniz vaxt Ayarlardan dəyişə bilərsiniz",
   "silentNow": "Telefonunuz səssiz və ya Fokus rejimindədir, ona görə də səs eşidilməyəcək",
   "silentMaybe": "Telefonunuz səssiz və ya Fokus rejimindədirsə, səs eşidilməyə bilər"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Bugünkü vird xatırlatması",
+  "when": "{p} namazından {n} dəqiqə sonra",
+  "afterWhich": "Hansı namazdan sonra",
+  "note": "Gündə bir sakit xatırlatma; virdinizi açır",
+  "body": "Bugünkü vird, sizə uyğun olanda"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Qiraətlər",

@@ -1160,6 +1160,27 @@
   "appleDirectionsTo": "Direksiyon sa Apple Maps papunta sa {m}",
   "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Paano kinakalkula ang mga oras",
+  "intro": "Kinakalkula ang mga oras sa iyong telepono mula sa iyong lokasyon at sa posisyon ng araw bawat araw, ayon sa napiling paraan.",
+  "method": "Paraan: {m}",
+  "fajr": "Fajr: kapag ang araw ay {a} sa ilalim ng abot-tanaw",
+  "ishaAngle": "Isha: kapag ang araw ay {a} sa ilalim ng abot-tanaw",
+  "ishaInterval": "Isha: {n} minuto pagkatapos ng Maghrib",
+  "maghribSunset": "Maghrib: paglubog ng araw",
+  "maghribAngle": "Maghrib: kapag ang araw ay {a} sa ilalim ng abot-tanaw",
+  "asrOne": "Asr, ayon sa nakararami: kapag ang anino ng isang bagay ay lumampas sa anino nito sa tanghali nang kasinghaba nito",
+  "asrTwo": "Asr, ayon sa madhhab na Hanafi: kapag ang anino ng isang bagay ay lumampas sa anino nito sa tanghali nang doble ng haba nito",
+  "adds": "Nagdaragdag ang paraang ito ng takdang minuto: {list}",
+  "listSep": ", ",
+  "seasonal": "Sa paraang ito, sumusunod ang Fajr at Isha sa mga panahon ng taon",
+  "highLat": "Sa malayong hilaga, maaaring hindi maabot ng araw ang anggulong ito tuwing tag-init, kaya tinatantiya ang Fajr at Isha mula sa isang bahagi ng gabi",
+  "whyTitle": "Bakit maaaring iba ang iskedyul ng iyong masjid?",
+  "whyBody": "Maaaring sumunod ang masjid sa ibang paraan o anggulo, magdagdag ng ilang minuto bilang pag-iingat, o isulat ang oras ng iqamah sa halip na ng adhan.",
+  "cityAsk": "Mukhang nasa ibang lungsod ka. I-update ang mga oras?",
+  "cityYes": "Oo, i-update",
+  "cityNo": "Hindi muna"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Susunod na ṣalāh",
   "remaining": "Natitira",
@@ -2686,6 +2707,13 @@
   "later": "Mapapalitan mo ito anumang oras sa Mga setting",
   "silentNow": "Naka-silent o naka-Focus ang telepono mo, kaya hindi maririnig ang tunog",
   "silentMaybe": "Kung naka-silent o naka-Focus ang telepono mo, maaaring hindi marinig ang tunog"
+ },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Paalala sa wird ngayong araw",
+  "when": "{n} minuto pagkatapos ng {p}",
+  "afterWhich": "Pagkatapos ng aling ṣalāh",
+  "note": "Isang tahimik na paalala sa isang araw; binubuksan nito ang iyong wird",
+  "body": "Ang wird ngayong araw, kahit kailan ka maluwag"
  },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Mga Qira’ah",

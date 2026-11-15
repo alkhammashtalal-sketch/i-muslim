@@ -2,6 +2,8 @@
 // (add-ons 0072-add18, 0072-add19), in the app's ten languages: Arabic and English reviewed, the other eight machine
 // translation like the rest of the interface. No sacred text here: the dhikr's words in the session come from the
 // hadith's own text (data/tasbih-after-prayer.json), never from this file.
+import { arMinutes, num } from '../v2/daily/format'
+import type { Lang } from '../../../shared/api'
 import { withPacks } from '../i18n/pack-core'
 import type { BaseLang } from '../../../shared/langs'
 export type AlertText = {
@@ -15,10 +17,10 @@ export type AlertText = {
   adhanFailed: string
   morning: string
   evening: string
-  /** «بعد الشروق بـ{n} دقيقة» */
+  /** «بعد الشروق {min}» */
   morningWhen: string
   eveningWhen: string
-  /** The alert before the five prayers (add-on 0072-add68 §3): the switch, and «قبل كل صلاة من الخمس بـ{n} دقيقة». */
+  /** The alert before the five prayers (add-on 0072-add68 §3): the switch, and «قبل كل صلاة من الخمس {min}». */
   pre: string
   preWhen: string
   minutes: string
@@ -69,10 +71,10 @@ const ALERT_TEXT_BASE: Record<BaseLang, AlertText> = {
     adhanFailed: 'لم يكتمل تنزيل الأذان، فيبقى صوت النظام حتى يكتمل',
     morning: 'تذكير أذكار الصباح',
     evening: 'تذكير أذكار المساء',
-    morningWhen: 'بعد الشروق بـ{n} دقيقة',
-    eveningWhen: 'بعد العصر بـ{n} دقيقة',
+    morningWhen: 'بعد الشروق {min}',
+    eveningWhen: 'بعد العصر {min}',
     pre: 'تنبيه قبل الصلاة',
-    preWhen: 'قبل كل صلاة من الخمس بـ{n} دقيقة',
+    preWhen: 'قبل كل صلاة من الخمس {min}',
     minutes: '{n} د',
     denied: 'التنبيهات موقوفة لهذا التطبيق في إعدادات الجهاز',
     noPlace: 'اختر مدينتك أولًا من مواقيت الصلاة',
@@ -474,3 +476,5 @@ export const ALERT_TEXT: Record<string, AlertText> = withPacks<AlertText>('web/s
 
 /** «{n}» filled with the number as the interface writes it. */
 export const withN = (s: string, n: string) => s.replace('{n}', n)
+/** The same for a string that may also carry «{min}», the Arabic phrase for the minutes (arMinutes: the noun agrees with the number). */
+export const withMin = (s: string, n: number, lang: string) => s.replace('{min}', arMinutes(n)).replace('{n}', num(n, lang as Lang))

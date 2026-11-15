@@ -17,6 +17,15 @@ export const timeOf = (d: Date, lang: Lang, timeZone: string) => new Intl.DateTi
 export const num = (n: number, lang: Lang, digits = 0) =>
   new Intl.NumberFormat(loc(lang), { maximumFractionDigits: digits, useGrouping: false }).format(n)
 
+/** Arabic «minutes» after «بـ» or bare: «بدقيقة» (1), «بدقيقتين» (2), «بـ٥ دقائق» (3 to 10), «بـ١٥ دقيقة» (11 and over). The noun
+ *  agrees with the number in Arabic, so the strings take `{min}` and this fills it (add-on decision 105). `by: false` drops the «بـ». */
+export function arMinutes(n: number, by = true): string {
+  const b = by ? 'بـ' : ''
+  if (n === 1) return by ? 'بدقيقة' : 'دقيقة'
+  if (n === 2) return by ? 'بدقيقتين' : 'دقيقتين'
+  return `${b}${num(n, 'ar')} ${n >= 3 && n <= 10 ? 'دقائق' : 'دقيقة'}`
+}
+
 /** The plural form for n. */
 export function plural(p: Plural, n: number, lang: Lang, vars: Record<string, string | number> = {}) {
   const rule = n === 0 && p.zero ? 'zero' : (new Intl.PluralRules(lang).select(n) as keyof Plural)

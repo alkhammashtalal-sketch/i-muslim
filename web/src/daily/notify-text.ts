@@ -7,7 +7,7 @@
 import { numberLocale } from '../i18n/digits'
 
 export const PUSH_TEXT: Record<string, { title: string; prayer: Record<string, string>; now: string; sunrise: string; ward: string; before: string }> = {
-  ar: { title: 'مسلم', prayer: { fajr: 'الفجر', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء' }, now: 'حان وقت صلاة {p}', sunrise: 'وقت الشروق', ward: 'وِردك اليوم: نكمل من حيث وقفت', before: 'صلاة {p} بعد {n} دقيقة' },
+  ar: { title: 'مسلم', prayer: { fajr: 'الفجر', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء' }, now: 'حان وقت صلاة {p}', sunrise: 'وقت الشروق', ward: 'وِردك اليوم: نكمل من حيث وقفت', before: 'صلاة {p} بعد {min}' },
   en: { title: 'Muslim', prayer: { fajr: 'Fajr', dhuhr: 'Dhuhr', asr: 'Asr', maghrib: 'Maghrib', isha: 'Isha' }, now: 'It is time for {p} prayer', sunrise: 'Sunrise', ward: 'Your daily portion: continue where you stopped', before: '{p} prayer in {n} minutes' },
   ur: { title: 'مسلم', prayer: { fajr: 'فجر', dhuhr: 'ظہر', asr: 'عصر', maghrib: 'مغرب', isha: 'عشاء' }, now: '{p} کی نماز کا وقت ہو گیا', sunrise: 'طلوعِ آفتاب', ward: 'آج کا ورد: جہاں رکے تھے وہیں سے جاری رکھیں', before: '{p} کی نماز میں {n} منٹ باقی ہیں' },
   id: { title: 'Muslim', prayer: { fajr: 'Subuh', dhuhr: 'Zuhur', asr: 'Asar', maghrib: 'Magrib', isha: 'Isya' }, now: 'Waktu salat {p} telah tiba', sunrise: 'Matahari terbit', ward: 'Wirid harian Anda: lanjutkan dari bagian terakhir', before: 'Salat {p} {n} menit lagi' },
@@ -56,10 +56,14 @@ export function pushMessage(lang: string, kind: string): { title: string; body: 
  *  copy of this file needs no interface code; worker/test/pre-prayer-0072.test.ts compares them). */
 export const digitsLocale = (lang: string) => numberLocale(lang)
 
+/** «دقيقة» / «دقيقتين» / «٥ دقائق» / «١٥ دقيقة»: the Arabic noun agrees with the number (decision 105; web/src/v2/daily/format.ts arMinutes is
+ *  the same with «بـ»; kept here because this file takes no imports for the Worker). `n` is the number in the digits already. */
+const arabicMinutes = (min: number, n: string) => (min === 1 ? 'دقيقة' : min === 2 ? 'دقيقتين' : `${n} ${min >= 3 && min <= 10 ? 'دقائق' : 'دقيقة'}`)
+
 /** The alert `min` minutes before a prayer (add-on 0072-add68 §3): its name and the minutes, opening the times page. */
 export function preMessage(lang: string, prayer: string, min: number): { title: string; body: string; url: string } {
   const key = PUSH_TEXT[lang] ? lang : 'ar'
   const s = PUSH_TEXT[key]
   const n = new Intl.NumberFormat(digitsLocale(key)).format(min)
-  return { title: s.title, body: s.before.replace('{p}', s.prayer[prayer] ?? prayer).replace('{n}', n), url: '/today/times' }
+  return { title: s.title, body: s.before.replace('{p}', s.prayer[prayer] ?? prayer).replace('{min}', arabicMinutes(min, n)).replace('{n}', n), url: '/today/times' }
 }

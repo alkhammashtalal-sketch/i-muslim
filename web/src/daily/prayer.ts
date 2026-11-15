@@ -51,16 +51,27 @@ export function ymdIn(at: Date, timeZone: string): Ymd {
 /** adhan's own object for one civil day at one place, with the app's settings: the one the home's next-prayer line and
  *  the date card's sky both read (add-on 0071-add16 §4, web/src/v2/daily/day-clock.ts), and the one dayTimes reads. */
 export type DayObject = { pt: PrayerTimes; method: Method; asrSchool: AsrSchool; ramadanIsha: boolean }
+
+/** The method whose Isha is two hours after Maghrib in Ramadan (added here, adhan does not). */
+export const ramadanIshaApplies = (method: Method) => method === 'UmmAlQura'
+
+/** adhan's parameters for a method and an Asr school, at a place (its high-latitude rule): the ones the times are
+ *  computed with, and the ones «كيف تُحسب المواقيت» reads (add-on 0072-add174 §2, method-explain.ts). */
+export function methodParams(method: Method, asrSchool: AsrSchool, at?: LatLng) {
+  const params = CalculationMethod[method]()
+  params.madhab = asrSchool === 'hanafi' ? Madhab.Hanafi : Madhab.Shafi
+  if (at) params.highLatitudeRule = HighLatitudeRule.recommended(new Coordinates(at.lat, at.lng))
+  params.polarCircleResolution = PolarCircleResolution.AqrabYaum
+  return params
+}
+
 export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayObject {
   const method: Method = opts.method ?? 'UmmAlQura'
   const asrSchool: AsrSchool = opts.asr ?? 'shafi'
   const coords = new Coordinates(at.lat, at.lng)
-  const params = CalculationMethod[method]()
-  params.madhab = asrSchool === 'hanafi' ? Madhab.Hanafi : Madhab.Shafi
-  params.highLatitudeRule = HighLatitudeRule.recommended(coords)
-  params.polarCircleResolution = PolarCircleResolution.AqrabYaum
+  const params = methodParams(method, asrSchool, at)
   const inRamadan = opts.ramadan === 'auto' || opts.ramadan === undefined ? isRamadan(day) : opts.ramadan
-  const ramadanIsha = method === 'UmmAlQura' && inRamadan
+  const ramadanIsha = ramadanIshaApplies(method) && inRamadan
   for (const k of ORDER) params.adjustments[k] = opts.adjust?.[k] ?? 0
   if (ramadanIsha) params.adjustments.isha += 30
   const date = new Date(day.y, day.m - 1, day.d)

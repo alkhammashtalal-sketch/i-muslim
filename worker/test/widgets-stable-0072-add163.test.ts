@@ -100,7 +100,7 @@ describe('the place after a flight: read again sooner, in the foreground, with t
     expect(gpsRefreshDue(CITY, null, T0, 'Europe/London')).toBe(false)
   })
 
-  it('after a flight the new place is read and kept; without the permission nothing is asked', async () => {
+  it('after a flight the new place is read, and waits for the person’s «نعم» (add-on 0072-add174 §2); without the permission nothing is asked', async () => {
     const mem = new Map<string, string>()
     const storage = { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v) }
     storage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
@@ -111,7 +111,7 @@ describe('the place after a flight: read again sooner, in the foreground, with t
     expect(denied.result).toBe('not-granted')
     expect(read).not.toHaveBeenCalled()
     const out = await refreshGpsPlace({ storage, now: () => T0, granted: async () => true, read, zone: () => 'Europe/London' })
-    expect(out).toEqual({ result: 'moved', place: london })
+    expect(out).toEqual({ result: 'elsewhere', place: RIYADH, pending: london })
   })
 
   it('startGpsRefresh runs on «muslim:timechange» too; no background location anywhere', () => {

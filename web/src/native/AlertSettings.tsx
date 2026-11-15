@@ -1,18 +1,20 @@
 // «التنبيهات» in the settings of the iOS/Android app (add-on 0072-add18 §1, §2): the prayer alert's sound, and the
 // morning and evening adhkar reminders, and under them the optional reminders of add-on 0072-add30 §5 (Friday, the
 // fasting days, the Name of the day; all off by default, reminders.ts), and last the gentle reminders of the calendar's
-// seasons (add-on 0072-add160 §ب10, occasions.ts: one switch, off by default, and a switch for each season under it). Shown inside the app only (SettingsSheet, behind isNative()); its device code
+// seasons (add-on 0072-add160 §ب10, occasions.ts: one switch, off by default, and a switch for each season under it).
+// After the Name of the day, the gentle reminder of the day's wird (add-on 0072-add174 §4, wird-reminder.ts): off by
+// default, the prayer it follows and the minutes after it once on, the same words every day. Shown inside the app only (SettingsSheet, behind isNative()); its device code
 // is imported when used, so the web bundle never runs it. The permission is asked only from a tap that turns a
 // reminder on (notify.ts applyLocal), as the bells do.
 import { useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { num, timeOf } from '../v2/daily/format'
 import { TODAY } from '../v2/daily/strings-today'
-import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert } from './alert-prefs'
+import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadWirdReminder } from './alert-prefs'
 import { OCCASION_HOUR, OCCASIONS, type OccasionId, type OccasionPrefs } from './occasions'
 import { OCCASION_TEXT } from './occasion-strings'
 import { loadSoundPrefs, loadTimeSensitive, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
-import { ALERT_TEXT, withN } from './alert-strings'
+import { ALERT_TEXT, withMin, withN } from './alert-strings'
 import { ADHKAR_MINUTES, type AdhkarReminders } from './bells'
 import { ENTRY_TEXT } from './android/alert-channels'
 import { isAndroid } from './platform'
@@ -22,6 +24,8 @@ import { PRE_MINUTES, type PreAlert } from './pre-prayer'
 import { AdhanSettings } from './AdhanSettings'
 import { silentLine } from './adhan-sheet'
 import { ADHAN_SHEET_TEXT } from './adhan-sheet-strings'
+import { WIRD_MINUTES, WIRD_PRAYERS, type WirdReminder } from './wird-reminder'
+import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -32,6 +36,8 @@ export function AlertSettings({ lang }: { lang: Lang }) {
   const [ex, setEx] = useState<ExtraReminders>(loadExtraReminders)
   const [pre, setPre] = useState<PreAlert>(loadPreAlert)
   const [occ, setOcc] = useState<OccasionPrefs>(loadOccasions)
+  const [wird, setWird] = useState<WirdReminder>(loadWirdReminder)
+  const wt = WIRD_REMINDER_TEXT[lang] ?? WIRD_REMINDER_TEXT.ar
   const ot = OCCASION_TEXT[lang] ?? OCCASION_TEXT.ar
   const rt = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   const [msg, setMsg] = useState<string | null>(null)
@@ -114,6 +120,16 @@ export function AlertSettings({ lang }: { lang: Lang }) {
       setMsg(null)
     } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
   }
+  // The wird's gentle reminder (add-on 0072-add174 §4): off by default; the prayer and the minutes once on.
+  const applyWird = async (next: WirdReminder) => {
+    const d = await import('./device')
+    const r = await d.applyWirdReminder(next, lang).catch(() => 'error' as const)
+    if (r === 'ok') {
+      setWird(next)
+      setMsg(null)
+    } else setMsg(r === 'denied' ? t.denied : r === 'no_place' ? t.noPlace : t.error)
+  }
+
   const toggleSeason = (id: OccasionId) => applyOcc({ ...occ, off: occ.off.includes(id) ? occ.off.filter((x) => x !== id) : [...occ.off, id] })
 
   // One row per optional reminder: its switch, what it says of its time, and its minutes once on.
@@ -132,7 +148,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={on} aria-labelledby={id} data-testid={id} onClick={() => applyExtra({ ...ex, [k]: !on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(when, num(min, lang))}</p>
+        <p className="v2-set-hint">{withMin(when, min, lang)}</p>
         {on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby={id}>
@@ -162,7 +178,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={on} aria-labelledby={id} data-testid={id} onClick={() => apply({ ...ad, [part]: !on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(part === 'morning' ? t.morningWhen : t.eveningWhen, num(min, lang))}</p>
+        <p className="v2-set-hint">{withMin(part === 'morning' ? t.morningWhen : t.eveningWhen, min, lang)}</p>
         {on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby={id}>
@@ -229,7 +245,7 @@ export function AlertSettings({ lang }: { lang: Lang }) {
             <button type="button" role="switch" className="switch" aria-checked={pre.on} aria-labelledby="alert-pre" data-testid="alert-pre" onClick={() => applyPre({ ...pre, on: !pre.on })} />
           </span>
         </div>
-        <p className="v2-set-hint">{withN(t.preWhen, num(pre.min, lang))}</p>
+        <p className="v2-set-hint">{withMin(t.preWhen, pre.min, lang)}</p>
         {pre.on && (
           <div className="row row-seg-only">
             <div className="segmented" role="radiogroup" aria-labelledby="alert-pre">
@@ -251,6 +267,45 @@ export function AlertSettings({ lang }: { lang: Lang }) {
         {rt.fastNote}
       </p>
       {extra('nameDay')}
+      <div className="v2-set-group" data-testid="alert-wird-group">
+        <div className="row">
+          <span className="row-label" id="alert-wird">
+            {wt.title}
+          </span>
+          <span className="switch-wrap">
+            <button type="button" role="switch" className="switch" aria-checked={wird.on} aria-labelledby="alert-wird" data-testid="alert-wird" onClick={() => applyWird({ ...wird, on: !wird.on })} />
+          </span>
+        </div>
+        <p className="v2-set-hint">{withMin(wt.when, wird.min, lang).replace('{p}', TODAY[lang].prayers[wird.prayer])}</p>
+        {wird.on && (
+          <>
+            <div className="row">
+              <span className="row-label" id="alert-wird-prayer">
+                {wt.afterWhich}
+              </span>
+            </div>
+            <div className="row row-seg-only">
+              <div className="segmented" role="radiogroup" aria-labelledby="alert-wird-prayer">
+                {WIRD_PRAYERS.map((p) => (
+                  <button key={p} type="button" role="radio" aria-checked={wird.prayer === p} data-testid={`alert-wird-${p}`} onClick={() => applyWird({ ...wird, prayer: p })}>
+                    {TODAY[lang].prayers[p]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="row row-seg-only">
+              <div className="segmented" role="radiogroup" aria-labelledby="alert-wird">
+                {WIRD_MINUTES.map((m) => (
+                  <button key={m} type="button" role="radio" aria-checked={wird.min === m} data-testid={`alert-wird-min-${m}`} onClick={() => applyWird({ ...wird, min: m })}>
+                    {withN(t.minutes, num(m, lang))}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <p className="v2-set-hint">{wt.note}</p>
+          </>
+        )}
+      </div>
       {/* The calendar's seasons (add-on 0072-add160 §ب10): the one switch, then each season's own once it is on. */}
       <div className="v2-set-group" data-testid="alert-occasions-group">
         <div className="row">
