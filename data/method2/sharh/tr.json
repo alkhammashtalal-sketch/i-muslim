@@ -842,7 +842,7 @@
    "version": "v1.7.0",
    "url": "https://hadeethenc.com/ar/browse/hadith/65532",
    "sentences": [
-    "Aişe radıyallahu anha şöyle dedi: Allah Teâlâ namazları emretti, «حين فرضها ركعتين ركعتين»; \"iki rekât\" sözünü tekrarlayarak, bu ikili düzenin, «في الحضر والسفر», her namaz için geçerli olduğunu bildirdi,",
+    "Aişe radıyallahu anha şöyle dedi: Allah Teâlâ namazları emretti, «حين فرضها ركعتين ركعتين»; «ركعتين» sözünü tekrarlayarak, bu ikili düzenin, «في الحضر والسفر», her namaz için geçerli olduğunu bildirdi,",
     "böylece yolculuk namazı olduğu gibi kaldı, Peygamber ﷺ Medine'ye geldiğinde ikamet namazında rekât sayısı artırıldı, sabah namazı ise okumasının uzunluğu sebebiyle bırakıldı, bazı rivayetlerde akşam namazı da istisna edilmiştir; çünkü o başlangıçta üç rekât olarak farz kılınmıştı;",
     "çünkü o, gündüzün vitridir."
    ],
@@ -850,13 +850,13 @@
     0,
     1
    ],
-   "text": "Aişe radıyallahu anha şöyle dedi: Allah Teâlâ namazları emretti, «حين فرضها ركعتين ركعتين»; \"iki rekât\" sözünü tekrarlayarak, bu ikili düzenin, «في الحضر والسفر», her namaz için geçerli olduğunu bildirdi,\n\nböylece yolculuk namazı olduğu gibi kaldı, Peygamber ﷺ Medine'ye geldiğinde ikamet namazında rekât sayısı artırıldı, sabah namazı ise okumasının uzunluğu sebebiyle bırakıldı, bazı rivayetlerde akşam namazı da istisna edilmiştir; çünkü o başlangıçta üç rekât olarak farz kılınmıştı; çünkü o, gündüzün vitridir.",
+   "text": "Aişe radıyallahu anha şöyle dedi: Allah Teâlâ namazları emretti, «حين فرضها ركعتين ركعتين»; «ركعتين» sözünü tekrarlayarak, bu ikili düzenin, «في الحضر والسفر», her namaz için geçerli olduğunu bildirdi,\n\nböylece yolculuk namazı olduğu gibi kaldı, Peygamber ﷺ Medine'ye geldiğinde ikamet namazında rekât sayısı artırıldı, sabah namazı ise okumasının uzunluğu sebebiyle bırakıldı, bazı rivayetlerde akşam namazı da istisna edilmiştir; çünkü o başlangıçta üç rekât olarak farz kılınmıştı; çünkü o, gündüzün vitridir.",
    "backSentences": [
-    "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers, «حين فرضها ركعتين ركعتين»; by repeating the words \"two rakʿahs\" she indicated that this pairing, «في الحضر والسفر», applies to every prayer,",
+    "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers, «حين فرضها ركعتين ركعتين»; by repeating the word «ركعتين» she indicated that this pairing, «في الحضر والسفر», applies to every prayer,",
     "so the travel prayer remained as it was, when the Prophet ﷺ came to Medina the number of rakʿahs in the resident prayer was increased, while the morning prayer was left because of the length of its recitation, and in some narrations the evening prayer is also excepted; because it was made obligatory at the beginning as three rakʿahs;",
     "because it is the witr of the daytime."
    ],
-   "backTranslation": "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers, «حين فرضها ركعتين ركعتين»; by repeating the words \"two rakʿahs\" she indicated that this pairing, «في الحضر والسفر», applies to every prayer, so the travel prayer remained as it was, when the Prophet ﷺ came to Medina the number of rakʿahs in the resident prayer was increased, while the morning prayer was left because of the length of its recitation, and in some narrations the evening prayer is also excepted; because it was made obligatory at the beginning as three rakʿahs; because it is the witr of the daytime.",
+   "backTranslation": "ʿĀʾishah, may Allah be pleased with her, said: Allah the Exalted commanded the prayers, «حين فرضها ركعتين ركعتين»; by repeating the word «ركعتين» she indicated that this pairing, «في الحضر والسفر», applies to every prayer, so the travel prayer remained as it was, when the Prophet ﷺ came to Medina the number of rakʿahs in the resident prayer was increased, while the morning prayer was left because of the length of its recitation, and in some narrations the evening prayer is also excepted; because it was made obligatory at the beginning as three rakʿahs; because it is the witr of the daytime.",
    "glossaryTerms": [
     "s.allah",
     "s.ra",
@@ -866,6 +866,7 @@
    ],
    "keptArabic": [
     "حين فرضها ركعتين ركعتين",
+    "ركعتين",
     "في الحضر والسفر"
    ],
    "keptMore": [
@@ -876,6 +877,10 @@
     {
      "ar": "في الحضر والسفر",
      "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
     }
    ],
    "mark": "machine",
