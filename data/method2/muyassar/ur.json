@@ -143,6 +143,639 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:94",
+   "ar": "فمَن كذب على الله من بعد قراءة التوراة ووضوح الحقيقة، فأولئك هم الظالمون القائلون على الله بالباطل.",
+   "sentences": [
+    "تو جس نے تورات کے پڑھے جانے اور حقیقت کے واضح ہو جانے کے بعد اللہ پر جھوٹ باندھا، تو وہی لوگ ظالم ہیں جو اللہ پر باطل بات کہنے والے ہیں۔"
+   ],
+   "text": "تو جس نے تورات کے پڑھے جانے اور حقیقت کے واضح ہو جانے کے بعد اللہ پر جھوٹ باندھا، تو وہی لوگ ظالم ہیں جو اللہ پر باطل بات کہنے والے ہیں۔",
+   "backSentences": [
+    "So whoever fabricated a lie against Allah after the reading of the Torah and the clarity of the truth, those are the wrongdoers who speak falsehood against Allah."
+   ],
+   "backTranslation": "So whoever fabricated a lie against Allah after the reading of the Torah and the clarity of the truth, those are the wrongdoers who speak falsehood against Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:95",
+   "ar": "قل لهم -أيها الرسول- صَدَق الله فيما أخبر به وفيما شرعه. فإن كنتم صادقين في محبتكم وانتسابكم لخليل الله إبراهيم عليه السلام فاتبعوا ملَّته التي شرعها الله على لسان محمد صلى الله عليه وسلم، فإنها الحق الذي لا شك فيه. وما كان إبراهيم عليه السلام من المشركين بالله في توحيده وعبادته أحدًا.",
+   "sentences": [
+    "ان سے کہہ دیجیے، اے رسول: اللہ نے سچ فرمایا اس میں جو اس نے خبر دی اور اس میں جو اس نے مقرر کیا۔",
+    "تو اگر تم اللہ کے خلیل ابراہیم علیہ السلام سے اپنی محبت اور نسبت میں سچے ہو تو ان کی اس ملت کی پیروی کرو جو اللہ نے محمد ﷺ کی زبان پر مقرر کی، کیونکہ وہی حق ہے جس میں کوئی شک نہیں۔",
+    "اور ابراہیم علیہ السلام اللہ کی توحید اور عبادت کے معاملے میں کسی کو اس کا شریک بنانے والے مشرکوں میں سے نہ تھے۔"
+   ],
+   "text": "ان سے کہہ دیجیے، اے رسول: اللہ نے سچ فرمایا اس میں جو اس نے خبر دی اور اس میں جو اس نے مقرر کیا۔ تو اگر تم اللہ کے خلیل ابراہیم علیہ السلام سے اپنی محبت اور نسبت میں سچے ہو تو ان کی اس ملت کی پیروی کرو جو اللہ نے محمد ﷺ کی زبان پر مقرر کی، کیونکہ وہی حق ہے جس میں کوئی شک نہیں۔ اور ابراہیم علیہ السلام اللہ کی توحید اور عبادت کے معاملے میں کسی کو اس کا شریک بنانے والے مشرکوں میں سے نہ تھے۔",
+   "backSentences": [
+    "Say to them, O Messenger: Allah has spoken the truth in what He reported and in what He legislated.",
+    "So if you are truthful in your love and attachment to the Friend of Allah, Ibrahim, peace be upon him, follow his creed which Allah legislated on the tongue of Muhammad ﷺ, for it is the truth about which there is no doubt.",
+    "And Ibrahim, peace be upon him, was not among the polytheists who made anyone a partner with Him in His oneness and worship."
+   ],
+   "backTranslation": "Say to them, O Messenger: Allah has spoken the truth in what He reported and in what He legislated. So if you are truthful in your love and attachment to the Friend of Allah, Ibrahim, peace be upon him, follow his creed which Allah legislated on the tongue of Muhammad ﷺ, for it is the truth about which there is no doubt. And Ibrahim, peace be upon him, was not among the polytheists who made anyone a partner with Him in His oneness and worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:98",
+   "ar": "قل -أيها الرسول- لأهل الكتاب من اليهود والنصارى: لِمَ تجحدون حجج الله التي دلَّتْ على أن دين الله هو الإسلام، وتنكرون ما في كتبهم من دلائل وبراهين على ذلك، وأنتم تعلمون؟ والله شهيد على صنيعكم. وفي ذلك تهديد ووعيد لهم.",
+   "sentences": [
+    "اے رسول، اہل کتاب یعنی یہود و نصاریٰ سے کہہ دیجیے: تم اللہ کی ان دلیلوں کا کیوں انکار کرتے ہو جو اس بات پر دلالت کرتی ہیں کہ اللہ کا دین اسلام ہے، اور ان دلیلوں اور برہانوں کا کیوں انکار کرتے ہو جو تمہاری اپنی کتابوں میں اس پر موجود ہیں، حالانکہ تم جانتے ہو؟",
+    "اور اللہ تمہارے کیے پر گواہ ہے۔",
+    "اور اس میں ان کے لیے دھمکی اور وعید ہے۔"
+   ],
+   "text": "اے رسول، اہل کتاب یعنی یہود و نصاریٰ سے کہہ دیجیے: تم اللہ کی ان دلیلوں کا کیوں انکار کرتے ہو جو اس بات پر دلالت کرتی ہیں کہ اللہ کا دین اسلام ہے، اور ان دلیلوں اور برہانوں کا کیوں انکار کرتے ہو جو تمہاری اپنی کتابوں میں اس پر موجود ہیں، حالانکہ تم جانتے ہو؟ اور اللہ تمہارے کیے پر گواہ ہے۔ اور اس میں ان کے لیے دھمکی اور وعید ہے۔",
+   "backSentences": [
+    "O Messenger, say to the People of the Book, the Jews and the Christians: Why do you deny the proofs of Allah that indicate that Allah's religion is Islam, and why do you deny the proofs and arguments in your own books for that, while you know?",
+    "And Allah is a witness over what you do.",
+    "And in that is a threat and warning for them."
+   ],
+   "backTranslation": "O Messenger, say to the People of the Book, the Jews and the Christians: Why do you deny the proofs of Allah that indicate that Allah's religion is Islam, and why do you deny the proofs and arguments in your own books for that, while you know? And Allah is a witness over what you do. And in that is a threat and warning for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:104",
+   "ar": "ولتكن منكم -أيها المؤمنون- جماعة تدعو إلى الخير وتأمر بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهى عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وأولئك هم الفائزون بجنات النعيم.",
+   "sentences": [
+    "اور تم میں سے، اے مومنو، ایک ایسی جماعت ہونی چاہیے جو بھلائی کی طرف بلائے اور نیکی کا حکم دے، اور وہ جس کی خوبی شریعت اور عقل سے معلوم ہو، اور برائی سے روکے، اور وہ جس کی برائی شریعت اور عقل سے معلوم ہو، اور یہی لوگ نعمتوں کی جنتوں کے ساتھ کامیاب ہونے والے ہیں۔"
+   ],
+   "text": "اور تم میں سے، اے مومنو، ایک ایسی جماعت ہونی چاہیے جو بھلائی کی طرف بلائے اور نیکی کا حکم دے، اور وہ جس کی خوبی شریعت اور عقل سے معلوم ہو، اور برائی سے روکے، اور وہ جس کی برائی شریعت اور عقل سے معلوم ہو، اور یہی لوگ نعمتوں کی جنتوں کے ساتھ کامیاب ہونے والے ہیں۔",
+   "backSentences": [
+    "And let there be among you, O believers, a group that calls to good and enjoins the known good, which is what is known to be good by law and reason, and forbids the wrong, which is what is known to be ugly by law and reason, and those are the successful ones with the gardens of bliss."
+   ],
+   "backTranslation": "And let there be among you, O believers, a group that calls to good and enjoins the known good, which is what is known to be good by law and reason, and forbids the wrong, which is what is known to be ugly by law and reason, and those are the successful ones with the gardens of bliss.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:107",
+   "ar": "وأما الذين ابيضَّتْ وجوهم بنضرة النعيم، وما بُشِّروا به من الخير، فهم في جنة الله ونعيمها، وهم باقون فيها، لا يخرجون منها أبدًا.",
+   "sentences": [
+    "اور جن کے چہرے نعمت کی تازگی اور اس خوشخبری کے سبب سفید ہو گئے جو انہیں خیر کی دی گئی، تو وہ اللہ کی جنت اور اس کی نعمتوں میں ہوں گے، اور اس میں ہمیشہ رہیں گے، اس سے کبھی نہ نکالے جائیں گے۔"
+   ],
+   "text": "اور جن کے چہرے نعمت کی تازگی اور اس خوشخبری کے سبب سفید ہو گئے جو انہیں خیر کی دی گئی، تو وہ اللہ کی جنت اور اس کی نعمتوں میں ہوں گے، اور اس میں ہمیشہ رہیں گے، اس سے کبھی نہ نکالے جائیں گے۔",
+   "backSentences": [
+    "And those whose faces whitened with the freshness of bliss and the good news of good given to them, they will be in Allah's Paradise and its blessings, and they will remain in it, never to be taken out of it."
+   ],
+   "backTranslation": "And those whose faces whitened with the freshness of bliss and the good news of good given to them, they will be in Allah's Paradise and its blessings, and they will remain in it, never to be taken out of it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:108",
+   "ar": "هذه آيات الله وبراهينه الساطعة، نتلوها ونقصُّها عليك -أيها الرسول- بالصدق واليقين. وما الله بظالم أحدًا من خلقه، ولا بمنقص شيئًا من أعمالهم؛ لأنه الحاكم العدل الذي لا يجور.",
+   "sentences": [
+    "یہ اللہ کی آیات اور اس کی روشن دلیلیں ہیں، ہم انہیں آپ پر، اے رسول، سچائی اور یقین کے ساتھ پڑھتے اور بیان کرتے ہیں۔",
+    "اور اللہ اپنی مخلوق میں سے کسی پر ظلم کرنے والا نہیں، اور نہ ان کے اعمال میں سے کچھ کم کرنے والا؛",
+    "کیونکہ وہ عدل والا حاکم ہے جو ظلم نہیں کرتا۔"
+   ],
+   "text": "یہ اللہ کی آیات اور اس کی روشن دلیلیں ہیں، ہم انہیں آپ پر، اے رسول، سچائی اور یقین کے ساتھ پڑھتے اور بیان کرتے ہیں۔ اور اللہ اپنی مخلوق میں سے کسی پر ظلم کرنے والا نہیں، اور نہ ان کے اعمال میں سے کچھ کم کرنے والا؛ کیونکہ وہ عدل والا حاکم ہے جو ظلم نہیں کرتا۔",
+   "backSentences": [
+    "These are Allah's ayat and His shining proofs, We recite them and relate them to you, O Messenger, with truth and certainty.",
+    "And Allah is not one who wrongs any of His creation, nor one who diminishes anything of their deeds;",
+    "for He is the just Ruler who does not oppress."
+   ],
+   "backTranslation": "These are Allah's ayat and His shining proofs, We recite them and relate them to you, O Messenger, with truth and certainty. And Allah is not one who wrongs any of His creation, nor one who diminishes anything of their deeds; for He is the just Ruler who does not oppress.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:109",
+   "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "(وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، یعنی وہ تنہا اسی کی ملکیت ہے، پیدا کرنے اور تدبیر کے اعتبار سے، اور تمام مخلوقات کا ٹھکانا تنہا اسی کی طرف ہے، تو وہ ہر ایک کو اس کے استحقاق کے مطابق بدلہ دے گا۔"
+   ],
+   "text": "(وَلِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، یعنی وہ تنہا اسی کی ملکیت ہے، پیدا کرنے اور تدبیر کے اعتبار سے، اور تمام مخلوقات کا ٹھکانا تنہا اسی کی طرف ہے، تو وہ ہر ایک کو اس کے استحقاق کے مطابق بدلہ دے گا۔",
+   "backSentences": [
+    "(walillahi ma fi s-samawati wama fi l-'ardi), that is, it is His alone, in creation and management, and the return of all creatures is to Him alone, so He will recompense each according to what he deserves."
+   ],
+   "backTranslation": "(walillahi ma fi s-samawati wama fi l-'ardi), that is, it is His alone, in creation and management, and the return of all creatures is to Him alone, so He will recompense each according to what he deserves.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "3:109",
+     "ar": "ولله ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:113",
+   "ar": "ليس أهل الكتاب متساوين: فمنهم جماعة مستقيمة على أمر الله مؤمنة برسوله محمد صلى الله عليه وسلم، يقومون الليل مرتلين آيات القرآن الكريم، مقبلين على مناجاة الله في صلواتهم.",
+   "sentences": [
+    "اہل کتاب برابر نہیں: ان میں ایک جماعت اللہ کے حکم پر قائم ہے، اس کے رسول محمد ﷺ پر ایمان رکھنے والی، وہ رات کو قیام کرتے ہیں، قرآن کریم کی آیات ٹھہر ٹھہر کر پڑھتے ہوئے، اپنی نمازوں میں اللہ سے مناجات کی طرف متوجہ ہوتے ہوئے۔"
+   ],
+   "text": "اہل کتاب برابر نہیں: ان میں ایک جماعت اللہ کے حکم پر قائم ہے، اس کے رسول محمد ﷺ پر ایمان رکھنے والی، وہ رات کو قیام کرتے ہیں، قرآن کریم کی آیات ٹھہر ٹھہر کر پڑھتے ہوئے، اپنی نمازوں میں اللہ سے مناجات کی طرف متوجہ ہوتے ہوئے۔",
+   "backSentences": [
+    "The People of the Book are not equal: among them is a group upright on Allah's command, believing in His Messenger Muhammad ﷺ, who stand at night reciting the ayat of the noble Quran in measured tones, turning to intimate conversation with Allah in their prayers."
+   ],
+   "backTranslation": "The People of the Book are not equal: among them is a group upright on Allah's command, believing in His Messenger Muhammad ﷺ, who stand at night reciting the ayat of the noble Quran in measured tones, turning to intimate conversation with Allah in their prayers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:114",
+   "ar": "يؤمنون بالله واليوم الآخر، ويأمرون بالخير كله، وينهون عن الشر كلِّه، ويبادرون إلى فعل الخيرات، وأولئك مِن عباد الله الصالحين.",
+   "sentences": [
+    "وہ اللہ اور آخرت کے دن پر ایمان رکھتے ہیں، اور ہر بھلائی کا حکم دیتے ہیں، اور ہر برائی سے روکتے ہیں، اور نیکیاں کرنے میں جلدی کرتے ہیں، اور یہی اللہ کے نیک بندوں میں سے ہیں۔"
+   ],
+   "text": "وہ اللہ اور آخرت کے دن پر ایمان رکھتے ہیں، اور ہر بھلائی کا حکم دیتے ہیں، اور ہر برائی سے روکتے ہیں، اور نیکیاں کرنے میں جلدی کرتے ہیں، اور یہی اللہ کے نیک بندوں میں سے ہیں۔",
+   "backSentences": [
+    "They believe in Allah and the Last Day, and enjoin all good, and forbid all evil, and hasten to do good deeds, and those are among Allah's righteous servants."
+   ],
+   "backTranslation": "They believe in Allah and the Last Day, and enjoin all good, and forbid all evil, and hasten to do good deeds, and those are among Allah's righteous servants.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:116",
+   "ar": "إن الذين كفروا بآيات الله، وكذبوا رسله، لن تدفع عنهم أموالهم ولا أولادهم شيئًا من عذاب الله في الدنيا ولا في الآخرة، وأولئك أصحاب النار الملازمون لها، لا يخرجون منها.",
+   "sentences": [
+    "بے شک جنہوں نے اللہ کی آیات کا انکار کیا اور اس کے رسولوں کو جھٹلایا، ان کے مال اور ان کی اولاد ان سے اللہ کے عذاب میں سے کچھ بھی دنیا میں اور آخرت میں دور نہیں کریں گے، اور یہی آگ والے ہیں جو اس کے ساتھ لازم رہنے والے ہیں، اس سے نہیں نکلیں گے۔"
+   ],
+   "text": "بے شک جنہوں نے اللہ کی آیات کا انکار کیا اور اس کے رسولوں کو جھٹلایا، ان کے مال اور ان کی اولاد ان سے اللہ کے عذاب میں سے کچھ بھی دنیا میں اور آخرت میں دور نہیں کریں گے، اور یہی آگ والے ہیں جو اس کے ساتھ لازم رہنے والے ہیں، اس سے نہیں نکلیں گے۔",
+   "backSentences": [
+    "Indeed those who disbelieved in Allah's ayat and denied His messengers, their wealth and their children will not ward off from them anything of Allah's punishment, in this world or in the Hereafter, and those are the companions of the Fire who stay in it, they will not leave it."
+   ],
+   "backTranslation": "Indeed those who disbelieved in Allah's ayat and denied His messengers, their wealth and their children will not ward off from them anything of Allah's punishment, in this world or in the Hereafter, and those are the companions of the Fire who stay in it, they will not leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:124",
+   "ar": "اذكر -أيها الرسول- ما كان من أمر أصحابك في \"بدر\" حين شقَّ عليهم أن يأتي مَدَد للمشركين، فأوحينا إليك أن تقول لهم: ألن تكفيكم معونة ربكم بأن يمدكم بثلاثة آلاف من الملائكة مُنْزَلين من السماء إلى أرض المعركة، يثبتونكم، ويقاتلون معكم؟",
+   "sentences": [
+    "یاد کیجیے، اے رسول، اپنے ساتھیوں کا وہ حال جو \"بدر\" میں ہوا جب ان پر یہ بات گراں گزری کہ مشرکوں کو مدد پہنچے گی، تو ہم نے آپ کی طرف وحی کی کہ آپ ان سے کہیں: کیا تمہارے لیے تمہارے رب کی مدد کافی نہ ہو گی کہ وہ تین ہزار فرشتوں کے ساتھ تمہاری مدد کرے جو آسمان سے میدان جنگ کی زمین کی طرف اتارے جائیں، تمہیں ثابت قدم رکھیں اور تمہارے ساتھ لڑیں؟"
+   ],
+   "text": "یاد کیجیے، اے رسول، اپنے ساتھیوں کا وہ حال جو \"بدر\" میں ہوا جب ان پر یہ بات گراں گزری کہ مشرکوں کو مدد پہنچے گی، تو ہم نے آپ کی طرف وحی کی کہ آپ ان سے کہیں: کیا تمہارے لیے تمہارے رب کی مدد کافی نہ ہو گی کہ وہ تین ہزار فرشتوں کے ساتھ تمہاری مدد کرے جو آسمان سے میدان جنگ کی زمین کی طرف اتارے جائیں، تمہیں ثابت قدم رکھیں اور تمہارے ساتھ لڑیں؟",
+   "backSentences": [
+    "Remember, O Messenger, what happened with your companions at Badr when it weighed on them that reinforcement would come to the polytheists, so We revealed to you that you say to them: Will your Lord's aid not suffice you, that He aid you with three thousand angels sent down from the sky to the land of battle, who make you firm and fight with you?"
+   ],
+   "backTranslation": "Remember, O Messenger, what happened with your companions at Badr when it weighed on them that reinforcement would come to the polytheists, so We revealed to you that you say to them: Will your Lord's aid not suffice you, that He aid you with three thousand angels sent down from the sky to the land of battle, who make you firm and fight with you?",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:126",
+   "ar": "وما جعل الله هذا الإمداد بالملائكة إلا بشرى لكم يبشركم بها ولتطمئن قلوبكم، وتطيب بوعد الله لكم. وما النصر إلا من عند الله العزيز الذي لا يغالَب، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "اور اللہ نے فرشتوں کے ذریعے اس مدد کو نہیں بنایا مگر تمہارے لیے خوشخبری کے طور پر جس سے وہ تمہیں خوشخبری دے، اور تاکہ تمہارے دل مطمئن ہوں اور اللہ کے تم سے کیے ہوئے وعدے سے خوش ہوں۔",
+    "(وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ الْعَزِيزِ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور فعل میں حکمت والا ہے۔"
+   ],
+   "text": "اور اللہ نے فرشتوں کے ذریعے اس مدد کو نہیں بنایا مگر تمہارے لیے خوشخبری کے طور پر جس سے وہ تمہیں خوشخبری دے، اور تاکہ تمہارے دل مطمئن ہوں اور اللہ کے تم سے کیے ہوئے وعدے سے خوش ہوں۔ (وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ الْعَزِيزِ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور فعل میں حکمت والا ہے۔",
+   "backSentences": [
+    "And Allah did not make this reinforcement by the angels except as glad tidings for you, with which He gives you good news, and so that your hearts be at ease and be pleased with Allah's promise to you.",
+    "(wama n-nasru illa min 'indi Allahi l-'azizi), that is, He who cannot be overcome, wise in His management and act."
+   ],
+   "backTranslation": "And Allah did not make this reinforcement by the angels except as glad tidings for you, with which He gives you good news, and so that your hearts be at ease and be pleased with Allah's promise to you. (wama n-nasru illa min 'indi Allahi l-'azizi), that is, He who cannot be overcome, wise in His management and act.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:126",
+     "ar": "وما النصر إلا من عند الله العزيز"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:129",
+   "ar": "ولله وحده ما في السموات وما في الأرض، يغفر لمن يشاء من عباده برحمته، ويعذب من يشاء بعدله. والله غفور لذنوب عباده، رحيم بهم.",
+   "sentences": [
+    "اور اللہ ہی کے لیے تنہا (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَاءُ)، یعنی اپنے بندوں میں سے اپنی رحمت کے ساتھ بخشتا ہے، اور جسے چاہے اپنے عدل کے ساتھ عذاب دیتا ہے۔",
+    "اور اللہ اپنے بندوں کے گناہوں کو بخشنے والا، ان پر رحم کرنے والا ہے۔"
+   ],
+   "text": "اور اللہ ہی کے لیے تنہا (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَاءُ)، یعنی اپنے بندوں میں سے اپنی رحمت کے ساتھ بخشتا ہے، اور جسے چاہے اپنے عدل کے ساتھ عذاب دیتا ہے۔ اور اللہ اپنے بندوں کے گناہوں کو بخشنے والا، ان پر رحم کرنے والا ہے۔",
+   "backSentences": [
+    "And to Allah alone (ma fi s-samawati wama fi l-'ardi yaghfiru liman yasha'u), that is, He forgives from among His servants by His mercy, and punishes whom He wills by His justice.",
+    "And Allah is Forgiving of the sins of His servants, Merciful to them."
+   ],
+   "backTranslation": "And to Allah alone (ma fi s-samawati wama fi l-'ardi yaghfiru liman yasha'u), that is, He forgives from among His servants by His mercy, and punishes whom He wills by His justice. And Allah is Forgiving of the sins of His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:129",
+     "ar": "ما في السموات وما في الأرض، يغفر لمن يشاء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:131",
+   "ar": "اجعلوا لأنفسكم وقاية بينكم وبين النار التي هُيِّئت للكافرين.",
+   "sentences": [
+    "اپنے لیے اپنے اور اس آگ کے درمیان ایک بچاؤ بنا لو جو کافروں کے لیے تیار کی گئی ہے۔"
+   ],
+   "text": "اپنے لیے اپنے اور اس آگ کے درمیان ایک بچاؤ بنا لو جو کافروں کے لیے تیار کی گئی ہے۔",
+   "backSentences": [
+    "Make for yourselves a protection between you and the Fire that has been prepared for the disbelievers."
+   ],
+   "backTranslation": "Make for yourselves a protection between you and the Fire that has been prepared for the disbelievers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:132",
+   "ar": "وأطيعوا الله -أيها المؤمنون- فيما أمركم به من الطاعات وفيما نهاكم عنه من أكل الربا وغيره من الأشياء، وأطيعوا الرسول؛ لترحموا، فلا تعذبوا.",
+   "sentences": [
+    "اور اللہ کی اطاعت کرو، اے مومنو، اس میں جو اس نے تمہیں طاعتوں کا حکم دیا اور اس میں جس سے اس نے تمہیں سود کھانے اور دوسری چیزوں سے روکا، اور رسول کی اطاعت کرو؛",
+    "تاکہ تم پر رحم کیا جائے، پس تمہیں عذاب نہ دیا جائے۔"
+   ],
+   "text": "اور اللہ کی اطاعت کرو، اے مومنو، اس میں جو اس نے تمہیں طاعتوں کا حکم دیا اور اس میں جس سے اس نے تمہیں سود کھانے اور دوسری چیزوں سے روکا، اور رسول کی اطاعت کرو؛ تاکہ تم پر رحم کیا جائے، پس تمہیں عذاب نہ دیا جائے۔",
+   "backSentences": [
+    "And obey Allah, O believers, in what He commanded you of acts of obedience and in what He forbade you of consuming usury and other things, and obey the Messenger;",
+    "so that you be shown mercy and not be punished."
+   ],
+   "backTranslation": "And obey Allah, O believers, in what He commanded you of acts of obedience and in what He forbade you of consuming usury and other things, and obey the Messenger; so that you be shown mercy and not be punished.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:136",
+   "ar": "أولئك الموصوفون بتلك الصفات العظيمة جزاؤهم أن يستر الله ذنوبهم، ولهم جنات تجري من تحت أشجارها وقصورها المياه العذبة، خالدين فيها لا يخرجون منها أبدًا. ونِعْمَ أجر العاملين المغفرة والجنة.",
+   "sentences": [
+    "یہ وہ لوگ ہیں جو ان عظیم صفات سے متصف ہیں، ان کا بدلہ یہ ہے کہ اللہ ان کے گناہوں پر پردہ ڈال دے، اور ان کے لیے ایسی جنتیں ہیں جن کے درختوں اور محلوں کے نیچے میٹھا پانی بہتا ہے، وہ ان میں ہمیشہ رہنے والے ہوں گے، اس سے کبھی نہ نکالے جائیں گے۔",
+    "اور عمل کرنے والوں کا بہترین اجر بخشش اور جنت ہے۔"
+   ],
+   "text": "یہ وہ لوگ ہیں جو ان عظیم صفات سے متصف ہیں، ان کا بدلہ یہ ہے کہ اللہ ان کے گناہوں پر پردہ ڈال دے، اور ان کے لیے ایسی جنتیں ہیں جن کے درختوں اور محلوں کے نیچے میٹھا پانی بہتا ہے، وہ ان میں ہمیشہ رہنے والے ہوں گے، اس سے کبھی نہ نکالے جائیں گے۔ اور عمل کرنے والوں کا بہترین اجر بخشش اور جنت ہے۔",
+   "backSentences": [
+    "Those described by those great attributes, their reward is that Allah covers their sins, and they will have gardens beneath whose trees and palaces sweet waters flow, they will remain in them, never to be taken out of them.",
+    "And excellent is the reward of the doers: forgiveness and Paradise."
+   ],
+   "backTranslation": "Those described by those great attributes, their reward is that Allah covers their sins, and they will have gardens beneath whose trees and palaces sweet waters flow, they will remain in them, never to be taken out of them. And excellent is the reward of the doers: forgiveness and Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:138",
+   "ar": "هذا القرآن بيان وإرشاد إلى طريق الحق، وتذكير تخشع له قلوب المتقين، وهم الذين يخشون الله، وخُصُّوا بذلك؛ لأنهم هم المنتفعون به دون غيرهم.",
+   "sentences": [
+    "یہ قرآن حق کے راستے کا بیان اور رہنمائی ہے، اور ایسی نصیحت ہے جس کے آگے متقیوں کے دل جھک جاتے ہیں، اور یہ وہ ہیں جو اللہ سے ڈرتے ہیں، اور انہی کو اس کے ساتھ خاص کیا گیا؛",
+    "کیونکہ وہی اس سے فائدہ اٹھانے والے ہیں، ان کے سوا دوسرے نہیں۔"
+   ],
+   "text": "یہ قرآن حق کے راستے کا بیان اور رہنمائی ہے، اور ایسی نصیحت ہے جس کے آگے متقیوں کے دل جھک جاتے ہیں، اور یہ وہ ہیں جو اللہ سے ڈرتے ہیں، اور انہی کو اس کے ساتھ خاص کیا گیا؛ کیونکہ وہی اس سے فائدہ اٹھانے والے ہیں، ان کے سوا دوسرے نہیں۔",
+   "backSentences": [
+    "This Quran is an exposition and guidance to the path of truth, and a reminder before which the hearts of the God-fearing humble themselves, and they are those who fear Allah, and they were singled out for it;",
+    "because they are the ones who benefit from it, not others."
+   ],
+   "backTranslation": "This Quran is an exposition and guidance to the path of truth, and a reminder before which the hearts of the God-fearing humble themselves, and they are those who fear Allah, and they were singled out for it; because they are the ones who benefit from it, not others.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:147",
+   "ar": "وما كان قول هؤلاء الصابرين إلا أن قالوا: ربنا اغفر لنا ذنوبنا، وما وقع منا مِن تجاوزٍ في أمر ديننا، وثبِّت أقدامنا حتى لا نفرَّ من قتال عدونا، وانصرنا على مَن جحد وحدانيتك ونبوة أنبيائك.",
+   "sentences": [
+    "ان صبر کرنے والوں کا قول بس یہی تھا (إِلَّا أَن قَالُوا رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا)، یعنی بخش دے وہ زیادتی بھی جو ہم سے ہمارے دین کے معاملے میں ہوئی، اور ہمارے قدم جما دے تاکہ ہم اپنے دشمن سے لڑائی سے بھاگ نہ جائیں، اور جس نے تیری وحدانیت اور تیرے انبیاء کی نبوت کا انکار کیا اس کے مقابلے میں ہماری مدد کر۔"
+   ],
+   "text": "ان صبر کرنے والوں کا قول بس یہی تھا (إِلَّا أَن قَالُوا رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا)، یعنی بخش دے وہ زیادتی بھی جو ہم سے ہمارے دین کے معاملے میں ہوئی، اور ہمارے قدم جما دے تاکہ ہم اپنے دشمن سے لڑائی سے بھاگ نہ جائیں، اور جس نے تیری وحدانیت اور تیرے انبیاء کی نبوت کا انکار کیا اس کے مقابلے میں ہماری مدد کر۔",
+   "backSentences": [
+    "The saying of these patient ones was only (illa an qalu rabbana ghfir lana dhunubana), that is, forgive also the transgression that occurred from us in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and help us against whoever denied Your oneness and the prophethood of Your prophets."
+   ],
+   "backTranslation": "The saying of these patient ones was only (illa an qalu rabbana ghfir lana dhunubana), that is, forgive also the transgression that occurred from us in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and help us against whoever denied Your oneness and the prophethood of Your prophets.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:147",
+     "ar": "إلا أن قالوا: ربنا اغفر لنا ذنوبنا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:148",
+   "ar": "فأعطى الله أولئك الصابرين جزاءهم في الدنيا بالنصر على أعدائهم، وبالتمكين لهم في الأرض، وبالجزاء الحسن العظيم في الآخرة، وهو جنات النعيم. والله يحب كلَّ مَن أحسن عبادته لربه ومعاملته لخلقه.",
+   "sentences": [
+    "تو اللہ نے ان صبر کرنے والوں کو ان کا بدلہ دنیا میں ان کے دشمنوں پر مدد کے ذریعے اور زمین میں انہیں اقتدار دے کر دیا، اور آخرت میں بہترین عظیم بدلہ دیا، اور وہ نعمتوں کی جنتیں ہیں۔",
+    "اور اللہ ہر اس شخص سے محبت کرتا ہے جس نے اپنے رب کی عبادت اور اس کی مخلوق کے ساتھ معاملے کو اچھا کیا۔"
+   ],
+   "text": "تو اللہ نے ان صبر کرنے والوں کو ان کا بدلہ دنیا میں ان کے دشمنوں پر مدد کے ذریعے اور زمین میں انہیں اقتدار دے کر دیا، اور آخرت میں بہترین عظیم بدلہ دیا، اور وہ نعمتوں کی جنتیں ہیں۔ اور اللہ ہر اس شخص سے محبت کرتا ہے جس نے اپنے رب کی عبادت اور اس کی مخلوق کے ساتھ معاملے کو اچھا کیا۔",
+   "backSentences": [
+    "So Allah gave those patient ones their reward in this world by victory over their enemies and by establishing them in the land, and the great good reward in the Hereafter, which is the gardens of bliss.",
+    "And Allah loves everyone who has done well in his worship of his Lord and his dealings with His creation."
+   ],
+   "backTranslation": "So Allah gave those patient ones their reward in this world by victory over their enemies and by establishing them in the land, and the great good reward in the Hereafter, which is the gardens of bliss. And Allah loves everyone who has done well in his worship of his Lord and his dealings with His creation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:149",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن تطيعوا الذين جحدوا ألوهيتي، ولم يؤمنوا برسلي من اليهود والنصارى والمنافقين والمشركين فيما يأمرونكم به وينهونكم عنه، يضلوكم عن طريق الحق، وترتدُّوا عن دينكم، فتعودوا بالخسران المبين والهلاك المحقق.",
+   "sentences": [
+    "اے وہ لوگو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی اور اس کی شریعت پر عمل کیا، اگر تم ان لوگوں کی اطاعت کرو گے جنہوں نے میری الوہیت کا انکار کیا اور میرے رسولوں پر ایمان نہ لائے، یہود و نصاریٰ، منافقوں اور مشرکوں میں سے، اس بات میں جس کا وہ تمہیں حکم دیں اور جس سے تمہیں روکیں، تو وہ تمہیں حق کے راستے سے بھٹکا دیں گے، اور تم اپنے دین سے پھر جاؤ گے، تو تم کھلے خسارے اور یقینی ہلاکت کے ساتھ لوٹو گے۔"
+   ],
+   "text": "اے وہ لوگو جنہوں نے اللہ اور اس کے رسول کی تصدیق کی اور اس کی شریعت پر عمل کیا، اگر تم ان لوگوں کی اطاعت کرو گے جنہوں نے میری الوہیت کا انکار کیا اور میرے رسولوں پر ایمان نہ لائے، یہود و نصاریٰ، منافقوں اور مشرکوں میں سے، اس بات میں جس کا وہ تمہیں حکم دیں اور جس سے تمہیں روکیں، تو وہ تمہیں حق کے راستے سے بھٹکا دیں گے، اور تم اپنے دین سے پھر جاؤ گے، تو تم کھلے خسارے اور یقینی ہلاکت کے ساتھ لوٹو گے۔",
+   "backSentences": [
+    "O you who have believed in Allah and His Messenger and acted by His law, if you obey those who denied My divinity and did not believe in My messengers, of the Jews, Christians, hypocrites and polytheists, in what they command you and forbid you, they will lead you astray from the path of truth, and you will turn back from your religion, and return with manifest loss and certain destruction."
+   ],
+   "backTranslation": "O you who have believed in Allah and His Messenger and acted by His law, if you obey those who denied My divinity and did not believe in My messengers, of the Jews, Christians, hypocrites and polytheists, in what they command you and forbid you, they will lead you astray from the path of truth, and you will turn back from your religion, and return with manifest loss and certain destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:158",
+   "ar": "ولئن انقضت آجالكم في هذه الحياة الدنيا، فمتم على فُرُشكم، أو قتلتم في ساحة القتال، لإلى الله وحده تُحشرون، فيجازيكم بأعمالكم.",
+   "sentences": [
+    "اور اگر اس دنیاوی زندگی میں تمہاری مدتیں پوری ہو جائیں، چنانچہ تم اپنے بستروں پر مرو یا میدان جنگ میں مارے جاؤ، تو تم تنہا اللہ ہی کی طرف جمع کیے جاؤ گے، پھر وہ تمہیں تمہارے اعمال کا بدلہ دے گا۔"
+   ],
+   "text": "اور اگر اس دنیاوی زندگی میں تمہاری مدتیں پوری ہو جائیں، چنانچہ تم اپنے بستروں پر مرو یا میدان جنگ میں مارے جاؤ، تو تم تنہا اللہ ہی کی طرف جمع کیے جاؤ گے، پھر وہ تمہیں تمہارے اعمال کا بدلہ دے گا۔",
+   "backSentences": [
+    "And if your terms end in this worldly life, so you die on your beds or are killed on the battlefield, it is to Allah alone that you will be gathered, and He will recompense you for your deeds."
+   ],
+   "backTranslation": "And if your terms end in this worldly life, so you die on your beds or are killed on the battlefield, it is to Allah alone that you will be gathered, and He will recompense you for your deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:160",
+   "ar": "إن يمددكم الله بنصره ومعونته فلا أحد يستطيع أن يغلبكم، وإن يخذلكم فمن هذا الذي يستطيع أن ينصركم من بعد خذلانه لكم؟ وعلى الله وحده فليتوكل المؤمنون.",
+   "sentences": [
+    "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد تمہاری مدد کر سکے؟",
+    "اور مومنوں کو تنہا اللہ ہی پر بھروسا کرنا چاہیے۔"
+   ],
+   "text": "اگر اللہ اپنی نصرت اور مدد سے تمہیں سہارا دے تو کوئی تم پر غالب نہیں آ سکتا، اور اگر وہ تمہیں بے سہارا چھوڑ دے تو وہ کون ہے جو اس کے تمہیں بے سہارا چھوڑنے کے بعد تمہاری مدد کر سکے؟ اور مومنوں کو تنہا اللہ ہی پر بھروسا کرنا چاہیے۔",
+   "backSentences": [
+    "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it that can help you after His forsaking you?",
+    "And the believers should rely on Allah alone."
+   ],
+   "backTranslation": "If Allah supports you with His victory and help, no one can overcome you, and if He forsakes you, who is it that can help you after His forsaking you? And the believers should rely on Allah alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:162",
+   "ar": "لا يستوي من كان قصده رضوان الله ومن هو مُكِبٌ على المعاصي، مسخط لربه، فاستحق بذلك سكن جهنم، وبئس المصير.",
+   "sentences": [
+    "برابر نہیں وہ جس کا مقصد اللہ کی رضا ہو اور وہ جو گناہوں پر جما ہوا ہو، اپنے رب کو ناراض کرنے والا، تو اس کی وجہ سے وہ جہنم کا ٹھکانا پانے کا مستحق ہوا، اور وہ برا ٹھکانا ہے۔"
+   ],
+   "text": "برابر نہیں وہ جس کا مقصد اللہ کی رضا ہو اور وہ جو گناہوں پر جما ہوا ہو، اپنے رب کو ناراض کرنے والا، تو اس کی وجہ سے وہ جہنم کا ٹھکانا پانے کا مستحق ہوا، اور وہ برا ٹھکانا ہے۔",
+   "backSentences": [
+    "Not equal is one whose aim is Allah's pleasure and one who is bent on sins, angering his Lord, so he thereby deserved the dwelling of Hell, and what a wretched destination."
+   ],
+   "backTranslation": "Not equal is one whose aim is Allah's pleasure and one who is bent on sins, angering his Lord, so he thereby deserved the dwelling of Hell, and what a wretched destination.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:163",
+   "ar": "أصحاب الجنة المتبعون لما يرضي الله متفاوتون في الدرجات، وأصحاب النار المتبعون لما يسخط الله متفاوتون في الدركات، لا يستوون. والله بصير بأعمالهم لا يخفى عليه منها شيء.",
+   "sentences": [
+    "جنت والے جو اس کی پیروی کرتے ہیں جس سے اللہ راضی ہوتا ہے، درجات میں متفاوت ہیں، اور آگ والے جو اس کی پیروی کرتے ہیں جس سے اللہ ناراض ہوتا ہے، دَرکات میں متفاوت ہیں، یہ برابر نہیں ہوتے۔",
+    "اور اللہ ان کے اعمال کو دیکھنے والا ہے، ان میں سے کوئی چیز اس سے چھپی نہیں۔"
+   ],
+   "text": "جنت والے جو اس کی پیروی کرتے ہیں جس سے اللہ راضی ہوتا ہے، درجات میں متفاوت ہیں، اور آگ والے جو اس کی پیروی کرتے ہیں جس سے اللہ ناراض ہوتا ہے، دَرکات میں متفاوت ہیں، یہ برابر نہیں ہوتے۔ اور اللہ ان کے اعمال کو دیکھنے والا ہے، ان میں سے کوئی چیز اس سے چھپی نہیں۔",
+   "backSentences": [
+    "The companions of Paradise who follow what pleases Allah differ in ranks, and the companions of the Fire who follow what angers Allah differ in depths, they are not equal.",
+    "And Allah sees their deeds, none of it is hidden from Him."
+   ],
+   "backTranslation": "The companions of Paradise who follow what pleases Allah differ in ranks, and the companions of the Fire who follow what angers Allah differ in depths, they are not equal. And Allah sees their deeds, none of it is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:166",
+   "ar": "وما وقع بكم مِن جراح أو قتل في غزوة \"أُحد\" يوم التقى جَمْعُ المؤمنين وجمع المشركين فكان النصر للمؤمنين أولا ثم للمشركين ثانيًا، فذلك كله بقضاء الله وقدره، وليظهر ما علمه الله في الأزل؛ ليميز المؤمنين الصادقين منكم.",
+   "sentences": [
+    "اور جو زخم یا قتل غزوہ \"احد\" میں تم پر آیا، جس دن مومنوں اور مشرکوں کی جماعتیں آمنے سامنے ہوئیں، چنانچہ پہلے فتح مومنوں کو ملی پھر دوسری بار مشرکوں کو، تو وہ سب اللہ کے فیصلے اور اس کی تقدیر سے تھا، اور تاکہ وہ ظاہر ہو جائے جو اللہ نے ازل میں جانا؛",
+    "تاکہ وہ تم میں سے سچے مومنوں کو الگ کر دے۔"
+   ],
+   "text": "اور جو زخم یا قتل غزوہ \"احد\" میں تم پر آیا، جس دن مومنوں اور مشرکوں کی جماعتیں آمنے سامنے ہوئیں، چنانچہ پہلے فتح مومنوں کو ملی پھر دوسری بار مشرکوں کو، تو وہ سب اللہ کے فیصلے اور اس کی تقدیر سے تھا، اور تاکہ وہ ظاہر ہو جائے جو اللہ نے ازل میں جانا؛ تاکہ وہ تم میں سے سچے مومنوں کو الگ کر دے۔",
+   "backSentences": [
+    "And what befell you of wounds or killing in the battle of Uhud, the day the gathering of the believers and the gathering of the polytheists met, so victory was for the believers first and then for the polytheists second, all that was by Allah's decree and His determination, and so that what Allah knew in eternity be made manifest;",
+    "so that He distinguish the sincere believers among you."
+   ],
+   "backTranslation": "And what befell you of wounds or killing in the battle of Uhud, the day the gathering of the believers and the gathering of the polytheists met, so victory was for the believers first and then for the polytheists second, all that was by Allah's decree and His determination, and so that what Allah knew in eternity be made manifest; so that He distinguish the sincere believers among you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:177",
+   "ar": "إن الذين استبدلوا الكفر بالإيمان لن يضروا الله شيئًا، بل ضرر فِعْلِهم يعود على أنفسهم، ولهم في الآخرة عذاب موجع.",
+   "sentences": [
+    "بے شک جنہوں نے بدلا (الْكُفْرَ بِالْإِيمَانِ لَن يَضُرُّوا اللَّهَ شَيْئًا)، بلکہ ان کے فعل کا نقصان خود ان پر لوٹتا ہے، اور آخرت میں ان کے لیے دردناک عذاب ہے۔"
+   ],
+   "text": "بے شک جنہوں نے بدلا (الْكُفْرَ بِالْإِيمَانِ لَن يَضُرُّوا اللَّهَ شَيْئًا)، بلکہ ان کے فعل کا نقصان خود ان پر لوٹتا ہے، اور آخرت میں ان کے لیے دردناک عذاب ہے۔",
+   "backSentences": [
+    "Indeed those who exchanged (al-kufra bil'imani lan yadurru Allaha shay'an), rather the harm of their act returns upon themselves, and in the Hereafter they will have a painful punishment."
+   ],
+   "backTranslation": "Indeed those who exchanged (al-kufra bil'imani lan yadurru Allaha shay'an), rather the harm of their act returns upon themselves, and in the Hereafter they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.iman": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated",
+    "m.allah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:177",
+     "ar": "الكفر بالإيمان لن يضروا الله شيئًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:182",
+   "ar": "ذلك العذاب الشديد بسبب ما قدَّمتموه في حياتكم الدنيا من المعاصي القولية والفعلية والاعتقادية، وأن الله ليس بظلام للعببد.",
+   "sentences": [
+    "یہ سخت عذاب اس کی وجہ سے ہے جو تم نے اپنی دنیاوی زندگی میں گناہ آگے بھیجے، قولی بھی اور فعلی بھی اور اعتقادی بھی، اور اس لیے کہ اللہ بندوں پر ذرا بھی ظلم کرنے والا نہیں۔"
+   ],
+   "text": "یہ سخت عذاب اس کی وجہ سے ہے جو تم نے اپنی دنیاوی زندگی میں گناہ آگے بھیجے، قولی بھی اور فعلی بھی اور اعتقادی بھی، اور اس لیے کہ اللہ بندوں پر ذرا بھی ظلم کرنے والا نہیں۔",
+   "backSentences": [
+    "That severe punishment is because of what you sent ahead in your worldly life of sins of speech, of deed and of belief, and because Allah is not at all unjust to His servants."
+   ],
+   "backTranslation": "That severe punishment is because of what you sent ahead in your worldly life of sins of speech, of deed and of belief, and because Allah is not at all unjust to His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:189",
+   "ar": "ولله وحده ملك السموات والأرض وما فيهما، والله على كل شيء قدير.",
+   "sentences": [
+    "اور تنہا اللہ ہی کی بادشاہی ہے آسمانوں اور زمین کی اور ان میں جو کچھ ہے، اور اللہ ہر چیز پر قادر ہے۔"
+   ],
+   "text": "اور تنہا اللہ ہی کی بادشاہی ہے آسمانوں اور زمین کی اور ان میں جو کچھ ہے، اور اللہ ہر چیز پر قادر ہے۔",
+   "backSentences": [
+    "And to Allah alone belongs the dominion of the heavens and the earth and what is in them, and Allah is able to do all things."
+   ],
+   "backTranslation": "And to Allah alone belongs the dominion of the heavens and the earth and what is in them, and Allah is able to do all things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:192",
    "ar": "يا ربنا نجِّنا من النار، فإنك -يا ألله- مَن تُدخِلْه النار بذنوبه فقد فضحته وأهنته، وما للمذنبين الظالمين لأنفسهم من أحد يدفع عنهم عقاب الله يوم القيامة.",
    "sentences": [
@@ -197,6 +830,125 @@
    "backTranslation": "Our Lord, give us what You promised us through Your messengers: help, establishment, success and guidance, and do not disgrace us for our sins on the Day of Resurrection; truly You are Generous and do not break a promise You made to Your servants.",
    "glossaryTerms": [
     "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:4",
+   "ar": "وأعطوا النساء مهورهن، عطية واجبة وفريضة لازمة عن طيب نفس منكم. فإن طابت أنفسهن لكم عن شيء من المهر فوهَبْنه لكم فخذوه، وتصرَّفوا فيه، فهو حلال طيب.",
+   "sentences": [
+    "اور عورتوں کو ان کے مہر دے دو، ایک واجب عطیہ اور لازم فریضہ کے طور پر، اپنی خوشی دلی کے ساتھ۔",
+    "پھر اگر وہ مہر میں سے کچھ تمہیں خوش دلی سے دے دیں تو اسے لے لو اور اس میں تصرف کرو، کیونکہ وہ حلال پاکیزہ ہے۔"
+   ],
+   "text": "اور عورتوں کو ان کے مہر دے دو، ایک واجب عطیہ اور لازم فریضہ کے طور پر، اپنی خوشی دلی کے ساتھ۔ پھر اگر وہ مہر میں سے کچھ تمہیں خوش دلی سے دے دیں تو اسے لے لو اور اس میں تصرف کرو، کیونکہ وہ حلال پاکیزہ ہے۔",
+   "backSentences": [
+    "And give the women their dowers as an obligatory gift and a binding duty, with a good heart from you.",
+    "Then if they of their own accord give you something of the dower, take it and make use of it, for it is lawful and pure."
+   ],
+   "backTranslation": "And give the women their dowers as an obligatory gift and a binding duty, with a good heart from you. Then if they of their own accord give you something of the dower, take it and make use of it, for it is lawful and pure.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:5",
+   "ar": "ولا تؤتوا -أيها الأولياء- من يُبَذِّر من الرجال والنساء والصبيان أموالهم التي تحت أيديكم فيضعوها في غير وجهها، فهذه الأموال هي التي عليها قيام حياة الناس، وأنفقوا عليهم منها واكسوهم، وقولوا لهم قولا معروفًا من الكلام الطيب والخلق الحسن.",
+   "sentences": [
+    "اور اے سرپرستو، ان مردوں، عورتوں اور بچوں کو جو فضول خرچی کرتے ہیں ان کے وہ مال نہ دو جو تمہارے ہاتھوں کے نیچے ہیں کہ وہ انہیں غلط جگہ پر خرچ کر دیں، کیونکہ یہی وہ مال ہیں جن پر لوگوں کی زندگی کا قیام ہے، اور ان پر اس میں سے خرچ کرو اور انہیں پہناؤ، اور ان سے اچھی بات کہو، یعنی اچھی گفتگو اور اچھے اخلاق کے ساتھ۔"
+   ],
+   "text": "اور اے سرپرستو، ان مردوں، عورتوں اور بچوں کو جو فضول خرچی کرتے ہیں ان کے وہ مال نہ دو جو تمہارے ہاتھوں کے نیچے ہیں کہ وہ انہیں غلط جگہ پر خرچ کر دیں، کیونکہ یہی وہ مال ہیں جن پر لوگوں کی زندگی کا قیام ہے، اور ان پر اس میں سے خرچ کرو اور انہیں پہناؤ، اور ان سے اچھی بات کہو، یعنی اچھی گفتگو اور اچھے اخلاق کے ساتھ۔",
+   "backSentences": [
+    "And do not give, O guardians, to those who squander, men, women and children, their wealth that is under your hands so that they put it in the wrong place, for these are the wealth on which the support of people's lives rests, and spend on them from it and clothe them, and say to them a kind word, with good speech and good character."
+   ],
+   "backTranslation": "And do not give, O guardians, to those who squander, men, women and children, their wealth that is under your hands so that they put it in the wrong place, for these are the wealth on which the support of people's lives rests, and spend on them from it and clothe them, and say to them a kind word, with good speech and good character.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:10",
+   "ar": "إن الذين يعْتَدون على أموال اليتامى، فيأخذونها بغير حق، إنما يأكلون نارًا تتأجّج في بطونهم يوم القيامة، وسيدخلون نارا يقاسون حرَّها.",
+   "sentences": [
+    "بے شک جو لوگ یتیموں کے مالوں پر زیادتی کرتے ہیں اور انہیں ناحق لیتے ہیں، وہ تو اپنے پیٹوں میں آگ ہی کھا رہے ہیں جو قیامت کے دن بھڑکے گی، اور وہ عنقریب ایسی آگ میں داخل ہوں گے جس کی تپش وہ سہیں گے۔"
+   ],
+   "text": "بے شک جو لوگ یتیموں کے مالوں پر زیادتی کرتے ہیں اور انہیں ناحق لیتے ہیں، وہ تو اپنے پیٹوں میں آگ ہی کھا رہے ہیں جو قیامت کے دن بھڑکے گی، اور وہ عنقریب ایسی آگ میں داخل ہوں گے جس کی تپش وہ سہیں گے۔",
+   "backSentences": [
+    "Indeed those who transgress against the wealth of orphans and take it without right are only eating fire in their bellies which will blaze on the Day of Resurrection, and they will enter a fire whose heat they will suffer."
+   ],
+   "backTranslation": "Indeed those who transgress against the wealth of orphans and take it without right are only eating fire in their bellies which will blaze on the Day of Resurrection, and they will enter a fire whose heat they will suffer.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:13",
+   "ar": "تلك الأحكام الإلهية التي شرعها الله في اليتامى والنساء والمواريث، شرائعه الدالة على أنها مِن عند الله العليم الحكيم. ومَن يطع الله ورسوله فيما شرع لعباده من هذه الأحكام وغيرها، يدخله جنات كثيرة الأشجار والقصور، تجري من تحتها الأنهار بمياهها العذبة، وهم باقون في هذا النعيم، لا يخرجون منه، وذلك الثواب هو الفلاح العظيم.",
+   "sentences": [
+    "یہ وہ الٰہی احکام ہیں جو اللہ نے یتیموں، عورتوں اور میراثوں کے بارے میں مقرر کیے، اس کی شریعتیں ہیں جو اس بات پر دلالت کرتی ہیں کہ یہ علم و حکمت والے اللہ کی طرف سے ہیں۔",
+    "اور جو اللہ اور اس کے رسول کی اطاعت کرے ان احکام اور دوسرے احکام میں جو اس نے اپنے بندوں کے لیے مقرر کیے، اللہ اسے ایسی جنتوں میں داخل کرے گا جن میں درخت اور محلات بہت ہیں، ان کے نیچے نہریں اپنے میٹھے پانی کے ساتھ بہتی ہیں، وہ اس نعمت میں ہمیشہ رہیں گے، اس سے نہیں نکالے جائیں گے، اور یہ ثواب ہی بڑی کامیابی ہے۔"
+   ],
+   "text": "یہ وہ الٰہی احکام ہیں جو اللہ نے یتیموں، عورتوں اور میراثوں کے بارے میں مقرر کیے، اس کی شریعتیں ہیں جو اس بات پر دلالت کرتی ہیں کہ یہ علم و حکمت والے اللہ کی طرف سے ہیں۔ اور جو اللہ اور اس کے رسول کی اطاعت کرے ان احکام اور دوسرے احکام میں جو اس نے اپنے بندوں کے لیے مقرر کیے، اللہ اسے ایسی جنتوں میں داخل کرے گا جن میں درخت اور محلات بہت ہیں، ان کے نیچے نہریں اپنے میٹھے پانی کے ساتھ بہتی ہیں، وہ اس نعمت میں ہمیشہ رہیں گے، اس سے نہیں نکالے جائیں گے، اور یہ ثواب ہی بڑی کامیابی ہے۔",
+   "backSentences": [
+    "Those are the divine rulings that Allah legislated regarding orphans, women and inheritances, His laws that indicate they are from Allah the All-Knowing, the Wise.",
+    "And whoever obeys Allah and His Messenger in what He legislated for His servants of these rulings and others, He will admit him to gardens abundant in trees and palaces, beneath which rivers flow with their sweet waters, and they remain in this bliss, not leaving it, and that reward is the great success."
+   ],
+   "backTranslation": "Those are the divine rulings that Allah legislated regarding orphans, women and inheritances, His laws that indicate they are from Allah the All-Knowing, the Wise. And whoever obeys Allah and His Messenger in what He legislated for His servants of these rulings and others, He will admit him to gardens abundant in trees and palaces, beneath which rivers flow with their sweet waters, and they remain in this bliss, not leaving it, and that reward is the great success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:14",
+   "ar": "ومَن يَعْصِ الله ورسوله، بإنكاره لأحكام الله، وتجاوزه ما شرعه الله لعباده بتغييرها، أو تعطيل العمل بها، يدخله نارًا ماكثًا فيها، وله عذاب يخزيه ويهينه.",
+   "sentences": [
+    "اور جو اللہ اور اس کے رسول کی نافرمانی کرے، اللہ کے احکام کا انکار کر کے اور جو اللہ نے اپنے بندوں کے لیے مقرر کیا اس سے آگے بڑھ کر، انہیں بدل کر یا ان پر عمل کو معطل کر کے، تو اللہ اسے آگ میں داخل کرے گا جس میں وہ ہمیشہ رہنے والا ہوگا، اور اس کے لیے رسوا اور ذلیل کرنے والا عذاب ہے۔"
+   ],
+   "text": "اور جو اللہ اور اس کے رسول کی نافرمانی کرے، اللہ کے احکام کا انکار کر کے اور جو اللہ نے اپنے بندوں کے لیے مقرر کیا اس سے آگے بڑھ کر، انہیں بدل کر یا ان پر عمل کو معطل کر کے، تو اللہ اسے آگ میں داخل کرے گا جس میں وہ ہمیشہ رہنے والا ہوگا، اور اس کے لیے رسوا اور ذلیل کرنے والا عذاب ہے۔",
+   "backSentences": [
+    "And whoever disobeys Allah and His Messenger, by denying Allah's rulings and exceeding what Allah legislated for His servants by changing it or suspending action upon it, He will admit him to a fire in which he will remain, and he will have a punishment that disgraces and humiliates him."
+   ],
+   "backTranslation": "And whoever disobeys Allah and His Messenger, by denying Allah's rulings and exceeding what Allah legislated for His servants by changing it or suspending action upon it, He will admit him to a fire in which he will remain, and he will have a punishment that disgraces and humiliates him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:17",
+   "ar": "إنَّما يقبل الله التوبة من الذين يرتكبون المعاصي والذنوب بجهل منهم لعاقبتها، وإيجابها لسخط الله -فكل عاص لله مخطئًا أو متعمِّدًا فهو جاهل بهذا الاعتبار، وإن كان عالمًا بالتحريم -ثم يرجعون إلى ربهم بالإنابة والطاعة قبل معاينة الموت، فأولئك يقبل الله توبتهم. وكان الله عليمًا بخلقه، حكيمًا في تدبيره وتقديره.",
+   "sentences": [
+    "اللہ توبہ انہی لوگوں کی قبول کرتا ہے جو گناہ اور نافرمانیاں اس نادانی کے ساتھ کرتے ہیں کہ وہ ان کے انجام اور اللہ کی ناراضی کا سبب بننے کو نہیں جانتے، کیونکہ اللہ کی ہر نافرمانی کرنے والا، خطا سے ہو یا جان بوجھ کر، اس اعتبار سے جاہل ہی ہے، چاہے وہ حرام ہونے کو جانتا ہو، پھر وہ موت کو سامنے دیکھنے سے پہلے اپنے رب کی طرف رجوع اور اطاعت کے ساتھ لوٹ آتے ہیں، تو یہی لوگ ہیں جن کی توبہ اللہ قبول کرتا ہے۔",
+    "اور اللہ ہمیشہ سے اپنی مخلوق کو جاننے والا، اپنی تدبیر اور تقدیر میں حکمت والا ہے۔"
+   ],
+   "text": "اللہ توبہ انہی لوگوں کی قبول کرتا ہے جو گناہ اور نافرمانیاں اس نادانی کے ساتھ کرتے ہیں کہ وہ ان کے انجام اور اللہ کی ناراضی کا سبب بننے کو نہیں جانتے، کیونکہ اللہ کی ہر نافرمانی کرنے والا، خطا سے ہو یا جان بوجھ کر، اس اعتبار سے جاہل ہی ہے، چاہے وہ حرام ہونے کو جانتا ہو، پھر وہ موت کو سامنے دیکھنے سے پہلے اپنے رب کی طرف رجوع اور اطاعت کے ساتھ لوٹ آتے ہیں، تو یہی لوگ ہیں جن کی توبہ اللہ قبول کرتا ہے۔ اور اللہ ہمیشہ سے اپنی مخلوق کو جاننے والا، اپنی تدبیر اور تقدیر میں حکمت والا ہے۔",
+   "backSentences": [
+    "Allah accepts repentance only from those who commit sins and disobedience out of ignorance of their consequence and that it brings Allah's displeasure, for every disobedient one to Allah, by mistake or deliberately, is ignorant in this regard even if he knows it is forbidden, then they return to their Lord with turning back and obedience before seeing death, so those are the ones whose repentance Allah accepts.",
+    "And Allah has always been All-Knowing of His creation, wise in His management and determination."
+   ],
+   "backTranslation": "Allah accepts repentance only from those who commit sins and disobedience out of ignorance of their consequence and that it brings Allah's displeasure, for every disobedient one to Allah, by mistake or deliberately, is ignorant in this regard even if he knows it is forbidden, then they return to their Lord with turning back and obedience before seeing death, so those are the ones whose repentance Allah accepts. And Allah has always been All-Knowing of His creation, wise in His management and determination.",
+   "glossaryTerms": [
+    "m.allah",
     "m.rabb"
    ],
    "mark": "machine",
