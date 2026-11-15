@@ -838,6 +838,113 @@
    "reviewer": null
   },
   {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Anasi, Mwenyezi Mungu amuwiye radhi, anasema:",
+    "«حضرت الصلاة» yaani: Maswahaba walipokuwa na Mtume ﷺ Madina, wakati wa swala ya alasiri ulifika.",
+    "«فقام من كان قريباً من المسجد» yaani: Wale ambao nyumba zao zilikuwa karibu na mahali hapo wakaenda nyumbani ili watawadhe (udhu) huko.",
+    "«وبقي قوم» yaani: Wakabaki wale ambao nyumba zao zilikuwa mbali pamoja na Mtume ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» yaani: Aliletewa Mtume ﷺ chombo kidogo cha jiwe chenye maji kidogo, na katika baadhi ya riwaya kinaelezwa kuwa ni „rahrah“ (pana na kisicho kirefu).",
+    "«فصغر المخضب أن يبسط كفه فيه» yaani: Chombo kile kidogo kikawa finyu kwa kiganja cha Mjumbe wa Mwenyezi Mungu ﷺ alipotaka kukinyoosha katikati yake.",
+    "Anasi alisema: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» yaani: themanini na zaidi."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Anasi, Mwenyezi Mungu amuwiye radhi, anasema:\n\n«حضرت الصلاة» yaani: Maswahaba walipokuwa na Mtume ﷺ Madina, wakati wa swala ya alasiri ulifika.\n\n«فقام من كان قريباً من المسجد» yaani: Wale ambao nyumba zao zilikuwa karibu na mahali hapo wakaenda nyumbani ili watawadhe (udhu) huko.\n\n«وبقي قوم» yaani: Wakabaki wale ambao nyumba zao zilikuwa mbali pamoja na Mtume ﷺ.\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» yaani: Aliletewa Mtume ﷺ chombo kidogo cha jiwe chenye maji kidogo, na katika baadhi ya riwaya kinaelezwa kuwa ni „rahrah“ (pana na kisicho kirefu).\n\n«فصغر المخضب أن يبسط كفه فيه» yaani: Chombo kile kidogo kikawa finyu kwa kiganja cha Mjumbe wa Mwenyezi Mungu ﷺ alipotaka kukinyoosha katikati yake.\n\nAnasi alisema: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» yaani: themanini na zaidi.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, says:",
+    "«حضرت الصلاة» that is: When the Companions were with the Prophet ﷺ in Madinah, the time of the afternoon prayer arrived.",
+    "«فقام من كان قريباً من المسجد» that is: Those whose houses were near that place went home to perform ablution (wudu) there.",
+    "«وبقي قوم» that is: Those whose houses were far remained with the Prophet ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: A small stone vessel with a little water was brought to the Prophet ﷺ, and in some reports it is described as “rahrah” (wide and not deep).",
+    "«فصغر المخضب أن يبسط كفه فيه» that is: That small vessel became too narrow for the palm of the Messenger of Allah ﷺ when he wanted to stretch it out in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» that is: eighty and more."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, says: «حضرت الصلاة» that is: When the Companions were with the Prophet ﷺ in Madinah, the time of the afternoon prayer arrived. «فقام من كان قريباً من المسجد» that is: Those whose houses were near that place went home to perform ablution (wudu) there. «وبقي قوم» that is: Those whose houses were far remained with the Prophet ﷺ. «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: A small stone vessel with a little water was brought to the Prophet ﷺ, and in some reports it is described as “rahrah” (wide and not deep). «فصغر المخضب أن يبسط كفه فيه» that is: That small vessel became too narrow for the palm of the Messenger of Allah ﷺ when he wanted to stretch it out in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» that is: eighty and more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Kuruhusiwa kutumia vyombo vya mawe kwa udhu na kwingineko.",
+    "Muujiza wa Mtume ﷺ kwa kuongezeka maji kwa baraka yake na kububujika kutoka kati ya vidole vyake.",
+    "Udhu haujakadiriwa kwa kiasi maalumu cha maji;",
+    "kwa kuwa maswahaba walichota kutoka kikombe hicho bila kukadiria;",
+    "kwa kuwa kiasi cha maji yanayobubujika hakikuwa kinajulikana kwao, jambo linaloonyesha kutokuwepo kukadiria, lakini kwa sharti la kutopitisha mipaka wala kufuja."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kuruhusiwa kutumia vyombo vya mawe kwa udhu na kwingineko.",
+    "Muujiza wa Mtume ﷺ kwa kuongezeka maji kwa baraka yake na kububujika kutoka kati ya vidole vyake.",
+    "Udhu haujakadiriwa kwa kiasi maalumu cha maji; kwa kuwa maswahaba walichota kutoka kikombe hicho bila kukadiria; kwa kuwa kiasi cha maji yanayobubujika hakikuwa kinajulikana kwao, jambo linaloonyesha kutokuwepo kukadiria, lakini kwa sharti la kutopitisha mipaka wala kufuja."
+   ],
+   "backSentences": [
+    "The permission to use stone vessels for ablution (wudu) and otherwise.",
+    "The miracle of the Prophet ﷺ by the multiplication of water by his blessing and its gushing from between his fingers.",
+    "Ablution (wudu) is not measured by a specific amount of water;",
+    "since the Companions scooped from that cup without measuring;",
+    "since the amount of the gushing water was not known to them, which shows the absence of measuring, but on the condition of not exceeding limits or wasting."
+   ],
+   "backTranslation": "The permission to use stone vessels for ablution (wudu) and otherwise. The miracle of the Prophet ﷺ by the multiplication of water by his blessing and its gushing from between his fingers. Ablution (wudu) is not measured by a specific amount of water; since the Companions scooped from that cup without measuring; since the amount of the gushing water was not known to them, which shows the absence of measuring, but on the condition of not exceeding limits or wasting.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5776:benefits",
    "hadith": "5776",
    "field": "benefits",
@@ -2683,6 +2790,142 @@
    "reviewer": null
   },
   {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Waarabu walipotokea kwao mzozo kati ya makabila mawili na wakauawa watu pande zote mbili, mmoja wao alisimama akajitolea kuchukua diya (fidia ya damu) kwa pande zote mbili, ili mzozo huo uondoke, na hilo huitwa hamala (dhamana ya diya). Hakuna shaka kuwa hili ni miongoni mwa tabia njema, wala mfano wake hautoki ila kwa mabwana wa watu na wateule wao. Waarabu kwa ukarimu wao walipojua kwamba mtu ameshika hamala walikimbilia kumsaidia na kumpa hadi dhima yake itimie kwa aliyoyashika kwa sababu ya suluhu; na hata kama mwenye hamala aliomba katika hamala hiyo haikuhesabiwa kasoro, bali heshima na fahari. Ndiyo maana Sahaba huyu, Mwenyezi Mungu amuwiye radhi, alimwomba Mjumbe wa Mwenyezi Mungu ﷺ msaada kwa hamala yake aliyoichukua kwa desturi zao, naye ﷺ akamkubalia hilo kwa hukumu ya kusaidia tendo tukufu, na Mtume ﷺ akamuahidi mali kutoka katika sadaka;",
+    "kwa kuwa yeye ni mmoja wa wadeni waliotajwa katika aya ya sadaka.",
+    "Kisha Mtume ﷺ akawabainishia kwamba «المسألة لا تحل إلا لثلاثة» aina:",
+    "Ya kwanza: mtu aliyeshika hamala; anaruhusiwa kuwaomba watu hadi apate mali ya kulipa hamala hiyo, kisha anaacha kuwaomba watu;",
+    "kwa kuwa sababu ya kuhalalika kuwaomba imeisha, nayo ni kushika kwake hamala; alipopata haja yake ruhusa iliondoka, na lazima aache.",
+    "Ya pili: mtu aliyepatwa na balaa iliyoangamiza mali yake na kuiharibu wazi, kama gharika, mvua, moto, wizi, kushindwa na adui na mengineyo ambayo uharibifu wake wa mali ni wazi; anaruhusiwa kuomba hadi apate cha kuendeshea maisha.",
+    "Ya tatu: mtu aliyepatwa na umaskini; wakasimama watu watatu wenye akili miongoni mwa watu wake wakasema: «لقد أصابت فلانًا فاقة»; na huenda yeye, ﷺ, alieleza kwa neno hili yanayotakiwa kwa mwenye kuhabarisha na shahidi, katika mambo yanayoleta kuaminiwa kwa maneno yao, na kwamba anayeelezwa nayo ni mwadilifu anayeridhiwa.",
+    "Na maneno yake: «من قومه»;",
+    "kwa kuwa wanajua zaidi hakika ya hali yake, na kwa aliyepatwa na balaa haihitajiki kitu kama hiki;",
+    "kwa kuwa balaa iko wazi, ama umaskini hufichika.",
+    "Kuomba isipokuwa hawa watatu ni haramu; mwombaji hukila kikiwa haramu kwake."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "Waarabu walipotokea kwao mzozo kati ya makabila mawili na wakauawa watu pande zote mbili, mmoja wao alisimama akajitolea kuchukua diya (fidia ya damu) kwa pande zote mbili, ili mzozo huo uondoke, na hilo huitwa hamala (dhamana ya diya). Hakuna shaka kuwa hili ni miongoni mwa tabia njema, wala mfano wake hautoki ila kwa mabwana wa watu na wateule wao. Waarabu kwa ukarimu wao walipojua kwamba mtu ameshika hamala walikimbilia kumsaidia na kumpa hadi dhima yake itimie kwa aliyoyashika kwa sababu ya suluhu; na hata kama mwenye hamala aliomba katika hamala hiyo haikuhesabiwa kasoro, bali heshima na fahari. Ndiyo maana Sahaba huyu, Mwenyezi Mungu amuwiye radhi, alimwomba Mjumbe wa Mwenyezi Mungu ﷺ msaada kwa hamala yake aliyoichukua kwa desturi zao, naye ﷺ akamkubalia hilo kwa hukumu ya kusaidia tendo tukufu, na Mtume ﷺ akamuahidi mali kutoka katika sadaka; kwa kuwa yeye ni mmoja wa wadeni waliotajwa katika aya ya sadaka.\n\nKisha Mtume ﷺ akawabainishia kwamba «المسألة لا تحل إلا لثلاثة» aina:\n\nYa kwanza: mtu aliyeshika hamala; anaruhusiwa kuwaomba watu hadi apate mali ya kulipa hamala hiyo, kisha anaacha kuwaomba watu; kwa kuwa sababu ya kuhalalika kuwaomba imeisha, nayo ni kushika kwake hamala; alipopata haja yake ruhusa iliondoka, na lazima aache.\n\nYa pili: mtu aliyepatwa na balaa iliyoangamiza mali yake na kuiharibu wazi, kama gharika, mvua, moto, wizi, kushindwa na adui na mengineyo ambayo uharibifu wake wa mali ni wazi; anaruhusiwa kuomba hadi apate cha kuendeshea maisha.\n\nYa tatu: mtu aliyepatwa na umaskini; wakasimama watu watatu wenye akili miongoni mwa watu wake wakasema: «لقد أصابت فلانًا فاقة»; na huenda yeye, ﷺ, alieleza kwa neno hili yanayotakiwa kwa mwenye kuhabarisha na shahidi, katika mambo yanayoleta kuaminiwa kwa maneno yao, na kwamba anayeelezwa nayo ni mwadilifu anayeridhiwa.\n\nNa maneno yake: «من قومه»; kwa kuwa wanajua zaidi hakika ya hali yake, na kwa aliyepatwa na balaa haihitajiki kitu kama hiki; kwa kuwa balaa iko wazi, ama umaskini hufichika.\n\nKuomba isipokuwa hawa watatu ni haramu; mwombaji hukila kikiwa haramu kwake.",
+   "backSentences": [
+    "When a conflict arose among the Arabs between two tribes and people were killed on both sides, one of them stood up and volunteered to take on the diya (blood money) for both sides, so that this conflict would go away, and that is called hamala (guarantee of diya). There is no doubt that this is among good character, and the like of it comes only from the masters of the people and their chosen. The Arabs in their generosity, when they knew that someone had taken on a hamala, rushed to help him and give him until his liability was fulfilled of what he had taken on because of reconciliation; and even if the holder of a hamala asked in that hamala it was not counted a defect, but honor and pride. That is why this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for help for his hamala that he had taken on by their customs, and he ﷺ granted him that by the ruling of helping a noble deed, and the Prophet ﷺ promised him money from the charity;",
+    "since he is one of the debtors mentioned in the verse of charity.",
+    "Then the Prophet ﷺ made clear to them that «المسألة لا تحل إلا لثلاثة» kinds:",
+    "The first: a man who took on a hamala; he is permitted to ask people until he gets the money to pay that hamala, then he stops asking people;",
+    "since the reason for the lawfulness of asking them has ended, which is his taking on the hamala; when he got his need the permission went, and he must stop.",
+    "The second: a man afflicted by a calamity that destroyed his property and spoiled it visibly, like flood, rain, fire, theft, being overcome by the enemy and others whose destruction of property is visible; he is permitted to ask until he gets what sustains life.",
+    "The third: a man afflicted by poverty; three intelligent men of his people stood and said: «لقد أصابت فلانًا فاقة»; and perhaps he, ﷺ, expressed by this word what is required of the informant and witness, in matters that bring trust in their words, and that the one described by it is just and approved.",
+    "And his words: «من قومه»;",
+    "since they know more the truth of his condition, and for the one afflicted by calamity something like this is not needed;",
+    "since the calamity is visible, while poverty is hidden.",
+    "Asking other than these three is forbidden; the asker eats it as forbidden to him."
+   ],
+   "backTranslation": "When a conflict arose among the Arabs between two tribes and people were killed on both sides, one of them stood up and volunteered to take on the diya (blood money) for both sides, so that this conflict would go away, and that is called hamala (guarantee of diya). There is no doubt that this is among good character, and the like of it comes only from the masters of the people and their chosen. The Arabs in their generosity, when they knew that someone had taken on a hamala, rushed to help him and give him until his liability was fulfilled of what he had taken on because of reconciliation; and even if the holder of a hamala asked in that hamala it was not counted a defect, but honor and pride. That is why this Companion, may Allah be pleased with him, asked the Messenger of Allah ﷺ for help for his hamala that he had taken on by their customs, and he ﷺ granted him that by the ruling of helping a noble deed, and the Prophet ﷺ promised him money from the charity; since he is one of the debtors mentioned in the verse of charity. Then the Prophet ﷺ made clear to them that «المسألة لا تحل إلا لثلاثة» kinds: The first: a man who took on a hamala; he is permitted to ask people until he gets the money to pay that hamala, then he stops asking people; since the reason for the lawfulness of asking them has ended, which is his taking on the hamala; when he got his need the permission went, and he must stop. The second: a man afflicted by a calamity that destroyed his property and spoiled it visibly, like flood, rain, fire, theft, being overcome by the enemy and others whose destruction of property is visible; he is permitted to ask until he gets what sustains life. The third: a man afflicted by poverty; three intelligent men of his people stood and said: «لقد أصابت فلانًا فاقة»; and perhaps he, ﷺ, expressed by this word what is required of the informant and witness, in matters that bring trust in their words, and that the one described by it is just and approved. And his words: «من قومه»; since they know more the truth of his condition, and for the one afflicted by calamity something like this is not needed; since the calamity is visible, while poverty is hidden. Asking other than these three is forbidden; the asker eats it as forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "Mpaka wa kuruhusiwa kuomba: huisha kwa kuondoka sababu iliyouhitaji, kisha hurudi kwenye asili ya awali iliyokatazwa.",
+    "Kubainisha uharamu wa kuwaomba watu kwa wasiokuwa hawa waliotajwa katika hadithi hii.",
+    "Kubainisha baadhi ya tabia njema za zama za ujinga.",
+    "Kubainisha kwamba aliyeshika hamala anastahili sadaka, nayo ndiyo maana ya mdeni aliyetajwa katika aya ya sadaka.",
+    "Kuruhusiwa kuhamisha sadaka ya mali kutoka mji hadi mwingine, kukiwa na khitilafu katika hilo.",
+    "Mpaka ambao kutoa katika sadaka kunaishia ni utoshelevu ambao kwao maisha yanasimama na uhitaji kuzibwa, na hilo huzingatiwa kwa kila mtu kwa kadiri ya hali yake na maisha yake; hakuna mpaka unaojulikana ambao watu wote hulazimishwa nao licha ya tofauti za hali zao.",
+    "Asiyeweza kutafuta kipato anaruhusiwa kuomba kwa kadiri ya riziki yake."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Mpaka wa kuruhusiwa kuomba: huisha kwa kuondoka sababu iliyouhitaji, kisha hurudi kwenye asili ya awali iliyokatazwa.",
+    "Kubainisha uharamu wa kuwaomba watu kwa wasiokuwa hawa waliotajwa katika hadithi hii.",
+    "Kubainisha baadhi ya tabia njema za zama za ujinga.",
+    "Kubainisha kwamba aliyeshika hamala anastahili sadaka, nayo ndiyo maana ya mdeni aliyetajwa katika aya ya sadaka.",
+    "Kuruhusiwa kuhamisha sadaka ya mali kutoka mji hadi mwingine, kukiwa na khitilafu katika hilo.",
+    "Mpaka ambao kutoa katika sadaka kunaishia ni utoshelevu ambao kwao maisha yanasimama na uhitaji kuzibwa, na hilo huzingatiwa kwa kila mtu kwa kadiri ya hali yake na maisha yake; hakuna mpaka unaojulikana ambao watu wote hulazimishwa nao licha ya tofauti za hali zao.",
+    "Asiyeweza kutafuta kipato anaruhusiwa kuomba kwa kadiri ya riziki yake."
+   ],
+   "backSentences": [
+    "The limit of the permission of asking: it ends by the removal of the reason that required it, then it returns to the original prohibited basis.",
+    "Clarifying the prohibition of asking people for other than these mentioned in this hadith.",
+    "Clarifying some good traits of the time of ignorance.",
+    "Clarifying that one who took on a hamala deserves charity, and that is the meaning of the debtor mentioned in the verse of charity.",
+    "The permission to transfer money charity from one town to another, with a disagreement about it.",
+    "The limit at which giving in charity ends is the sufficiency by which life stands and need is met, and that is considered for each person according to his condition and his life; there is no known limit to which all people are bound despite the differences of their conditions.",
+    "One who cannot seek income is permitted to ask according to the measure of his sustenance."
+   ],
+   "backTranslation": "The limit of the permission of asking: it ends by the removal of the reason that required it, then it returns to the original prohibited basis. Clarifying the prohibition of asking people for other than these mentioned in this hadith. Clarifying some good traits of the time of ignorance. Clarifying that one who took on a hamala deserves charity, and that is the meaning of the debtor mentioned in the verse of charity. The permission to transfer money charity from one town to another, with a disagreement about it. The limit at which giving in charity ends is the sufficiency by which life stands and need is met, and that is considered for each person according to his condition and his life; there is no known limit to which all people are bound despite the differences of their conditions. One who cannot seek income is permitted to ask according to the measure of his sustenance.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65674:sharh",
    "hadith": "65674",
    "field": "sharh",
@@ -2992,6 +3235,70 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Hekima ya kupasuliwa moyo wa Mtume ﷺ ingawa inawezekana moyo wake ujazwe imani na hekima bila kupasuliwa, ni kuongeza nguvu ya yakini;",
+    "kwa kuwa alipewa, kwa kuona kupasuliwa tumbo lake na kutoathirika kwake nako, usalama kutokana na hofu zote za kawaida.",
+    "Asili ya Nile na Furati ni kutoka peponi, na haimaanishi hilo kuwa maji yake yaliyopo sasa ni ya peponi.",
+    "Hekima ya kumchagua Musa, amani iwe juu yake, kumrejeza Mtume ﷺ katika jambo la swala, huenda ni kwa kuwa umma wa Musa ulitwikwa swala ambazo hawakutwikwa umma mwingine, zikawa nzito kwao, naye Musa akaogopea umma wa Muhammad ﷺ mfano wa hilo.",
+    "Kuteuliwa faradhi ya swala kwa usiku wa Isra ni ishara ya ukubwa wa shani yake, na ndiyo maana faradhi yake ilitofautishwa kwa kuwa bila mpatanishi.",
+    "Kwamba Mwenyezi Mungu Mtukufu alizungumza na Mtume Wake Muhammad ﷺ usiku wa Isra bila mpatanishi.",
+    "Uzoefu una nguvu zaidi katika kupata kinachotakiwa kuliko maarifa mengi; hilo linapatikana kutoka kwa kauli ya Musa, amani iwe juu yake, kwa Mtume ﷺ: kwamba aliwatibu watu kabla yake na kuwajaribu."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Hekima ya kupasuliwa moyo wa Mtume ﷺ ingawa inawezekana moyo wake ujazwe imani na hekima bila kupasuliwa, ni kuongeza nguvu ya yakini; kwa kuwa alipewa, kwa kuona kupasuliwa tumbo lake na kutoathirika kwake nako, usalama kutokana na hofu zote za kawaida.",
+    "Asili ya Nile na Furati ni kutoka peponi, na haimaanishi hilo kuwa maji yake yaliyopo sasa ni ya peponi.",
+    "Hekima ya kumchagua Musa, amani iwe juu yake, kumrejeza Mtume ﷺ katika jambo la swala, huenda ni kwa kuwa umma wa Musa ulitwikwa swala ambazo hawakutwikwa umma mwingine, zikawa nzito kwao, naye Musa akaogopea umma wa Muhammad ﷺ mfano wa hilo.",
+    "Kuteuliwa faradhi ya swala kwa usiku wa Isra ni ishara ya ukubwa wa shani yake, na ndiyo maana faradhi yake ilitofautishwa kwa kuwa bila mpatanishi.",
+    "Kwamba Mwenyezi Mungu Mtukufu alizungumza na Mtume Wake Muhammad ﷺ usiku wa Isra bila mpatanishi.",
+    "Uzoefu una nguvu zaidi katika kupata kinachotakiwa kuliko maarifa mengi; hilo linapatikana kutoka kwa kauli ya Musa, amani iwe juu yake, kwa Mtume ﷺ: kwamba aliwatibu watu kabla yake na kuwajaribu."
+   ],
+   "backSentences": [
+    "The wisdom of splitting the heart of the Prophet ﷺ although it was possible that his heart be filled with faith and wisdom without splitting, is increasing the strength of certainty;",
+    "since he was given, by seeing the splitting of his belly and his not being affected by it, safety from all ordinary fears.",
+    "The origin of the Nile and the Euphrates is from Paradise, and that does not mean that their water that exists now is of Paradise.",
+    "The wisdom of choosing Musa, peace be upon him, to send the Prophet ﷺ back in the matter of prayer, perhaps is that the community of Musa was burdened with prayers with which no other community was burdened, so they were heavy on them, and Musa feared for the community of Muhammad ﷺ the like of that.",
+    "The designation of the obligation of prayer for the night of the Isra is a sign of the greatness of its status, and that is why its obligation was distinguished by being without an intermediary.",
+    "That Allah the Exalted spoke to His Prophet Muhammad ﷺ on the night of the Isra without an intermediary.",
+    "Experience is stronger in obtaining what is wanted than much knowledge; that is taken from the saying of Musa, peace be upon him, to the Prophet ﷺ: that he treated people before him and tried them."
+   ],
+   "backTranslation": "The wisdom of splitting the heart of the Prophet ﷺ although it was possible that his heart be filled with faith and wisdom without splitting, is increasing the strength of certainty; since he was given, by seeing the splitting of his belly and his not being affected by it, safety from all ordinary fears. The origin of the Nile and the Euphrates is from Paradise, and that does not mean that their water that exists now is of Paradise. The wisdom of choosing Musa, peace be upon him, to send the Prophet ﷺ back in the matter of prayer, perhaps is that the community of Musa was burdened with prayers with which no other community was burdened, so they were heavy on them, and Musa feared for the community of Muhammad ﷺ the like of that. The designation of the obligation of prayer for the night of the Isra is a sign of the greatness of its status, and that is why its obligation was distinguished by being without an intermediary. That Allah the Exalted spoke to His Prophet Muhammad ﷺ on the night of the Isra without an intermediary. Experience is stronger in obtaining what is wanted than much knowledge; that is taken from the saying of Musa, peace be upon him, to the Prophet ﷺ: that he treated people before him and tried them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
  "left": [
@@ -3010,6 +3317,10 @@
   {
    "id": "65523:sharh",
    "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه"
   }
  ]
 }
