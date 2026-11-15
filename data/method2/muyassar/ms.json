@@ -212,27 +212,21 @@
    "id": "quran:2:37",
    "ar": "فتلقى آدمُ بالقبول كلماتٍ، ألهمه الله إياها توبة واستغفارًا، وهي قوله تعالى: {رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ (7:23)} فتاب الله عليه، وغفر له ذنبه إنه تعالى هو التواب لمن تاب مِن عباده، الرحيم بهم.",
    "sentences": [
-    "Lalu Adam menerima beberapa kalimah yang diilhamkan oleh Allah kepadanya sebagai taubat dan permohonan ampun, iaitu firman-Nya Taala: \"Wahai Tuhan kami, kami telah menganiaya diri kami sendiri, dan kalau Engkau tidak mengampunkan kami dan memberi rahmat kepada kami, nescaya menjadilah kami dari orang-orang yang rugi\" [al-A'raf 7:23, terjemahan makna Basmeih]; maka Allah menerima taubatnya dan mengampunkan dosanya; sesungguhnya Dia Taala Maha Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka."
+    "Lalu Adam menerima beberapa kalimah yang diilhamkan oleh Allah kepadanya sebagai taubat dan permohonan ampun, iaitu firman-Nya Taala: (rabbana zalamna anfusana wa'in lam taghfir lana watarhamna lanakunanna mina l-khasirina) (surah al-A'raf 7:23); maka Allah menerima taubatnya dan mengampunkan dosanya; sesungguhnya Dia Taala Maha Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka."
    ],
-   "text": "Lalu Adam menerima beberapa kalimah yang diilhamkan oleh Allah kepadanya sebagai taubat dan permohonan ampun, iaitu firman-Nya Taala: \"Wahai Tuhan kami, kami telah menganiaya diri kami sendiri, dan kalau Engkau tidak mengampunkan kami dan memberi rahmat kepada kami, nescaya menjadilah kami dari orang-orang yang rugi\" [al-A'raf 7:23, terjemahan makna Basmeih]; maka Allah menerima taubatnya dan mengampunkan dosanya; sesungguhnya Dia Taala Maha Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka.",
+   "text": "Lalu Adam menerima beberapa kalimah yang diilhamkan oleh Allah kepadanya sebagai taubat dan permohonan ampun, iaitu firman-Nya Taala: (rabbana zalamna anfusana wa'in lam taghfir lana watarhamna lanakunanna mina l-khasirina) (surah al-A'raf 7:23); maka Allah menerima taubatnya dan mengampunkan dosanya; sesungguhnya Dia Taala Maha Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Nya, Maha Mengasihani mereka.",
    "backSentences": [
-    "Then Adam received some words which Allah inspired him with as repentance and seeking forgiveness, namely His saying, the Exalted: \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us, we will surely be among the losers\" [al-A'raf 7:23, in the Basmeih translation of the meanings]; so Allah accepted his repentance and forgave his sin; truly He, the Exalted, is the Accepter of repentance for whoever of His servants repents, the Most Merciful to them."
+    "Then Adam received some words which Allah inspired him with as repentance and seeking forgiveness, namely His saying, the Exalted: (rabbana zalamna anfusana wa'in lam taghfir lana watarhamna lanakunanna mina l-khasirina) (Surah al-A'raf 7:23); so Allah accepted his repentance and forgave his sin; truly He, the Exalted, is the Accepter of repentance for whoever of His servants repents, the Most Merciful to them."
    ],
-   "backTranslation": "Then Adam received some words which Allah inspired him with as repentance and seeking forgiveness, namely His saying, the Exalted: \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us, we will surely be among the losers\" [al-A'raf 7:23, in the Basmeih translation of the meanings]; so Allah accepted his repentance and forgave his sin; truly He, the Exalted, is the Accepter of repentance for whoever of His servants repents, the Most Merciful to them.",
+   "backTranslation": "Then Adam received some words which Allah inspired him with as repentance and seeking forgiveness, namely His saying, the Exalted: (rabbana zalamna anfusana wa'in lam taghfir lana watarhamna lanakunanna mina l-khasirina) (Surah al-A'raf 7:23); so Allah accepted his repentance and forgave his sin; truly He, the Exalted, is the Accepter of repentance for whoever of His servants repents, the Most Merciful to them.",
    "glossaryTerms": [
-    "m.allah",
-    "m.rabb"
+    "m.allah"
    ],
-   "humanQuotes": [
-    {
-     "kind": "ayah",
-     "ref": "7:23",
-     "sura": 7,
-     "aya": 23,
-     "sourceKey": "ms_basmeih",
-     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
-     "text": "Wahai Tuhan kami, kami telah menganiaya diri kami sendiri, dan kalau Engkau tidak mengampunkan kami dan memberi rahmat kepada kami, nescaya menjadilah kami dari orang-orang yang rugi"
-    }
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    "7:23"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
