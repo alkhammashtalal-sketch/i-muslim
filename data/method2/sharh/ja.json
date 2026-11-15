@@ -1920,49 +1920,6 @@
    "reviewer": null
   },
   {
-   "id": "66511:benefits",
-   "hadith": "66511",
-   "field": "benefits",
-   "ar": [
-    "الحث على الإخلاص، فإن الله لا يقبل من العمل إلا ما ابتُغي به وجهه.",
-    "الأعمال التي يُتَقَرَّبُ بها إلى الله عز وجل إذا فعلها المكلف على سبيل العادة ليس له ثواب عليها، حتى يقصِدَ بها التقرب إلى الله.",
-    "النية يفرق بها بين العبادات بعضها عن بعض وأيضًا العبادات عن العادات."
-   ],
-   "version": "v1.7.0",
-   "url": "https://hadeethenc.com/ar/browse/hadith/66511",
-   "sentences": [
-    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
-    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
-    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
-   ],
-   "breaks": [
-    0,
-    1,
-    2
-   ],
-   "text": [
-    "ひたむきな誠実さへの奨励。アッラーは、御顔を求めて行われたものでなければ行いを受け入れないからである。",
-    "アッラー（偉大にして荘厳なる）に近づくために行われる行いであっても、責任能力のある者が習慣としてそれを行うなら、アッラーへの近づきを意図するまで、その者に報いはない。",
-    "意図によって、イバーダ（崇拝行為）同士が区別され、またイバーダと習慣も区別される。"
-   ],
-   "backSentences": [
-    "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face.",
-    "Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah.",
-    "By intention, acts of worship are distinguished from one another, and also acts of worship from habits."
-   ],
-   "backTranslation": "Encouragement to wholehearted sincerity. Because Allah accepts of a deed only what is performed seeking His face. Even deeds by which one draws near to Allah (great and majestic), if a person of legal responsibility does them as a habit, he has no reward for them until he intends by them nearness to Allah. By intention, acts of worship are distinguished from one another, and also acts of worship from habits.",
-   "glossaryTerms": [
-    "s.allah",
-    "s.azza",
-    "s.ibadah"
-   ],
-   "keptArabic": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
    "id": "66513:sharh",
    "hadith": "66513",
    "field": "sharh",
@@ -3944,5 +3901,10 @@
    "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "66511:benefits",
+   "reason": "b1 renders the words of another hadith (HadeethEnc 65107, 11 words in order, one clause dropped) without quotation marks, and the checker cannot express an unquoted abridged span; the row is left out in 1.3 and the policy is not built now (decisions 37 and 116)"
+  }
+ ]
 }
