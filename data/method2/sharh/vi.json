@@ -891,6 +891,414 @@
    "reviewer": null
   },
   {
+   "id": "5776:benefits",
+   "hadith": "5776",
+   "field": "benefits",
+   "ar": [
+    "فضل الصدقة والإحسان إلى المساكين وأبناء السبيل.",
+    "الصدقة تنتج بالبركة والمعونة من الله -تعالى-.",
+    "فضل أكل الإنسان من كسبه والإنفاق على العيال.",
+    "من الملائكة من هو موكل بالأرزاق أو السحاب.",
+    "إثبات كرامات الأولياء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5776",
+   "sentences": [
+    "Phẩm hạnh của việc từ thiện và làm điều tốt với người nghèo và người lữ hành.",
+    "Việc từ thiện mang lại phúc lành và sự giúp đỡ từ Allah Tối Cao.",
+    "Phẩm hạnh của việc con người ăn từ thu nhập của mình và chi tiêu cho gia đình.",
+    "Trong số các thiên thần có những vị được giao phụ trách các nguồn cung dưỡng hoặc mây.",
+    "Xác nhận điều kỳ diệu của bạn hữu Allah (karamat al-awliya)."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Phẩm hạnh của việc từ thiện và làm điều tốt với người nghèo và người lữ hành.",
+    "Việc từ thiện mang lại phúc lành và sự giúp đỡ từ Allah Tối Cao.",
+    "Phẩm hạnh của việc con người ăn từ thu nhập của mình và chi tiêu cho gia đình.",
+    "Trong số các thiên thần có những vị được giao phụ trách các nguồn cung dưỡng hoặc mây.",
+    "Xác nhận điều kỳ diệu của bạn hữu Allah (karamat al-awliya)."
+   ],
+   "backSentences": [
+    "The merit of charity and of doing good to the poor and the travelers.",
+    "Charity brings blessing and help from Allah the Most High.",
+    "The merit of a person eating from his own earnings and spending on the family.",
+    "Among the angels are some entrusted with provisions or clouds.",
+    "Affirming the miracles of the friends of Allah (karamat al-awliya)."
+   ],
+   "backTranslation": "The merit of charity and of doing good to the poor and the travelers. Charity brings blessing and help from Allah the Most High. The merit of a person eating from his own earnings and spending on the family. Among the angels are some entrusted with provisions or clouds. Affirming the miracles of the friends of Allah (karamat al-awliya).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.malaikah",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Abu Said al-Khudri, cầu xin Allah hài lòng về ông, kể rằng họ đang trong một chuyến đi cùng Nabi ﷺ, có một người đến trên một con lạc đà cái nhìn sang phải sang trái để tìm thứ gì đó thỏa nhu cầu, Nabi ﷺ liền nói: ai có thừa con vật cưỡi thì hãy từ thiện cho người không có, và ai có thừa lương thực thì hãy từ thiện cho người không có.",
+    "Người thuật nói: cho đến khi chúng tôi tưởng «أنه لا حق لأحدنا» đối với phần dư ngoài nhu cầu của mình."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Said al-Khudri, cầu xin Allah hài lòng về ông, kể rằng họ đang trong một chuyến đi cùng Nabi ﷺ, có một người đến trên một con lạc đà cái nhìn sang phải sang trái để tìm thứ gì đó thỏa nhu cầu, Nabi ﷺ liền nói: ai có thừa con vật cưỡi thì hãy từ thiện cho người không có, và ai có thừa lương thực thì hãy từ thiện cho người không có.\n\nNgười thuật nói: cho đến khi chúng tôi tưởng «أنه لا حق لأحدنا» đối với phần dư ngoài nhu cầu của mình.",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, recounted that they were on a journey with the Prophet ﷺ, and a man came on a she-camel looking right and left to find something to meet his need, so the Prophet ﷺ said: whoever has a surplus of mount should give it in charity to the one who has none, and whoever has a surplus of food should give it in charity to the one who has none.",
+    "The narrator says: until we thought «أنه لا حق لأحدنا» regarding what is surplus beyond his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, recounted that they were on a journey with the Prophet ﷺ, and a man came on a she-camel looking right and left to find something to meet his need, so the Prophet ﷺ said: whoever has a surplus of mount should give it in charity to the one who has none, and whoever has a surplus of food should give it in charity to the one who has none. The narrator says: until we thought «أنه لا حق لأحدنا» regarding what is surplus beyond his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Khuyến khích hợp tác và tương trợ trong lúc khủng hoảng.",
+    "Lệnh giúp đỡ từ người có dư.",
+    "Người đứng đầu chăm lo cho những người mình dẫn dắt và hướng dẫn họ đến điều đúng đắn nhất trong việc của họ."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Khuyến khích hợp tác và tương trợ trong lúc khủng hoảng.",
+    "Lệnh giúp đỡ từ người có dư.",
+    "Người đứng đầu chăm lo cho những người mình dẫn dắt và hướng dẫn họ đến điều đúng đắn nhất trong việc của họ."
+   ],
+   "backSentences": [
+    "Encouraging cooperation and mutual support in times of crisis.",
+    "The command to console from the one who has a surplus.",
+    "The leader looks after those he leads and guides them to the soundest of their affairs."
+   ],
+   "backTranslation": "Encouraging cooperation and mutual support in times of crisis. The command to console from the one who has a surplus. The leader looks after those he leads and guides them to the soundest of their affairs.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:sharh",
+   "hadith": "10552",
+   "field": "sharh",
+   "ar": "كان أُسيد بن حُضير رضي الله عنه في ليلة من الليالي يقرأ القرآن في المكان الذي يخزن فيه التمر، وفرسه مربوطة بجانبه، وولده يحيى نائم بجواره، فلما قرأ تحركت فرسه واضطربت، فلما سكت سكنت، ثم قرأ مرة أخرى فتحركت فرسه واضطربت، وهكذا حدث ثلاث مرات، فخاف أسيد أن تدوس ابنه يحيى، فقطع القراءة وقام إلى فرسه لينظر ما السبب في حركتها واضطرابها، فرأى فوقه مثل السحابة فيها أشياء تشبه المصابيح، وإذا بها تصعد في السماء حتى لم يستطع رؤيتها، فذهب أسيد في الصباح إلى النبي صلى الله عليه وسلم فحكى له ما حدث له فقال له النبي صلى الله عليه وسلم مزيلًا لفزعه ومُعْلِمًا له بعلو مرتبته ومؤكدًا له فيما يزيد في طمأنينته: «اقرأ يا ابن حضير» ثلاث مرات للتأكيد، أي: ردِّد وداوم على القراءة التي سببت هذه الحالة العجيبة إشعارًا بأنه لا يتركها إن وقع له ذلك بعد في المستقبل، بل يستمر عليها لعظيم فضيلتها، ثم أخبره رسول الله صلى الله عليه وسلم أن هذه الملائكة كانت تستمِعُ لقراءة القرآن، ولو أنه قرأ إلى الصباح لأصبحت الملائكة يراها الناسُ ما تستترُ منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Usaid ibn Hudair, cầu xin Allah hài lòng về ông, vào một đêm nọ đang đọc Qur'an ở nơi cất trữ chà là, con ngựa của ông buộc bên cạnh và con trai ông Yahya ngủ gần bên; khi ông đọc thì con ngựa cựa quậy và bồn chồn, khi ông im lặng thì nó yên lại, rồi ông đọc lần nữa thì ngựa lại cựa quậy và bồn chồn, và cứ thế xảy ra ba lần; Usaid sợ nó giẫm lên con trai ông Yahya nên ngừng đọc và đứng dậy đến chỗ con ngựa để xem nguyên nhân khiến nó cựa quậy và bồn chồn, thì thấy phía trên ông như một đám mây có những vật giống những ngọn đèn, và nó bay lên trời cho đến khi ông không nhìn thấy nữa; sáng hôm sau Usaid đến gặp Nabi ﷺ và kể cho Người điều đã xảy ra với mình; Nabi ﷺ nói với ông để xua tan nỗi hoảng sợ của ông, báo cho ông biết địa vị cao của ông và xác nhận cho ông điều làm tăng thêm sự yên tâm: «اقرأ يا ابن حضير» ba lần để nhấn mạnh, nghĩa là: hãy lặp lại và tiếp tục việc đọc đã gây ra trạng thái kỳ diệu này, như một lời ám chỉ rằng nếu điều đó xảy ra với ông về sau thì ông đừng bỏ nó mà hãy tiếp tục vì phẩm hạnh lớn của nó; rồi Thiên Sứ của Allah ﷺ cho ông biết rằng những vị này «الملائكة كانت تستمِعُ» việc đọc Qur'an, và nếu ông đọc đến sáng thì các thiên thần vào buổi sáng sẽ «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Usaid ibn Hudair, cầu xin Allah hài lòng về ông, vào một đêm nọ đang đọc Qur'an ở nơi cất trữ chà là, con ngựa của ông buộc bên cạnh và con trai ông Yahya ngủ gần bên; khi ông đọc thì con ngựa cựa quậy và bồn chồn, khi ông im lặng thì nó yên lại, rồi ông đọc lần nữa thì ngựa lại cựa quậy và bồn chồn, và cứ thế xảy ra ba lần; Usaid sợ nó giẫm lên con trai ông Yahya nên ngừng đọc và đứng dậy đến chỗ con ngựa để xem nguyên nhân khiến nó cựa quậy và bồn chồn, thì thấy phía trên ông như một đám mây có những vật giống những ngọn đèn, và nó bay lên trời cho đến khi ông không nhìn thấy nữa; sáng hôm sau Usaid đến gặp Nabi ﷺ và kể cho Người điều đã xảy ra với mình; Nabi ﷺ nói với ông để xua tan nỗi hoảng sợ của ông, báo cho ông biết địa vị cao của ông và xác nhận cho ông điều làm tăng thêm sự yên tâm: «اقرأ يا ابن حضير» ba lần để nhấn mạnh, nghĩa là: hãy lặp lại và tiếp tục việc đọc đã gây ra trạng thái kỳ diệu này, như một lời ám chỉ rằng nếu điều đó xảy ra với ông về sau thì ông đừng bỏ nó mà hãy tiếp tục vì phẩm hạnh lớn của nó; rồi Thiên Sứ của Allah ﷺ cho ông biết rằng những vị này «الملائكة كانت تستمِعُ» việc đọc Qur'an, và nếu ông đọc đến sáng thì các thiên thần vào buổi sáng sẽ «يراها الناسُ ما تستترُ منهم».",
+   "backSentences": [
+    "Usaid ibn Hudair, may Allah be pleased with him, one night was reciting the Qur'an in the place where dates are stored, his horse tied beside him and his son Yahya sleeping near him; when he recited, the horse stirred and became restless, when he fell silent it settled, then he recited again and the horse stirred and became restless again, and so it happened three times; Usaid feared it would trample his son Yahya so he stopped reciting and got up to the horse to see the cause of its stirring and restlessness, and he saw above him something like a cloud with things like lamps, and it rose into the sky until he could not see it; the next morning Usaid went to the Prophet ﷺ and told him what had happened to him; the Prophet ﷺ said to him, to dispel his fright, inform him of his high station and confirm for him what increases his reassurance: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the recitation that caused this wondrous state, as a hint that if that happens to him later he should not leave it but continue because of its great merit; then the Messenger of Allah ﷺ told him that these «الملائكة كانت تستمِعُ» the recitation of the Qur'an, and that if he had recited until morning the angels in the morning would be «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "backTranslation": "Usaid ibn Hudair, may Allah be pleased with him, one night was reciting the Qur'an in the place where dates are stored, his horse tied beside him and his son Yahya sleeping near him; when he recited, the horse stirred and became restless, when he fell silent it settled, then he recited again and the horse stirred and became restless again, and so it happened three times; Usaid feared it would trample his son Yahya so he stopped reciting and got up to the horse to see the cause of its stirring and restlessness, and he saw above him something like a cloud with things like lamps, and it rose into the sky until he could not see it; the next morning Usaid went to the Prophet ﷺ and told him what had happened to him; the Prophet ﷺ said to him, to dispel his fright, inform him of his high station and confirm for him what increases his reassurance: «اقرأ يا ابن حضير» three times for emphasis, meaning: repeat and continue the recitation that caused this wondrous state, as a hint that if that happens to him later he should not leave it but continue because of its great merit; then the Messenger of Allah ﷺ told him that these «الملائكة كانت تستمِعُ» the recitation of the Qur'an, and that if he had recited until morning the angels in the morning would be «يراها الناسُ ما تستترُ منهم».",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اقرأ يا ابن حضير",
+    "الملائكة كانت تستمِعُ",
+    "يراها الناسُ ما تستترُ منهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "اقرأ يا ابن حضير",
+     "why": "speech"
+    },
+    {
+     "ar": "الملائكة كانت تستمِعُ",
+     "why": "speech"
+    },
+    {
+     "ar": "يراها الناسُ ما تستترُ منهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:benefits",
+   "hadith": "10552",
+   "field": "benefits",
+   "ar": [
+    "جواز رؤية آحاد الأمة للملائكة، ولكن من يدعي بعد عصر النبوة أنه رأى ملكًا في اليقظة فلا يُصدَّق لأنه لا دليل على صدقه، وإنما كان معرفة ذلك ممكنًا في عهده -صلى الله عليه وسلم- عن طريق الوحي.",
+    "فضيلة قراءة القرآن الكريم، وأنها سبب نزول الرحمة وحضور الملائكة.",
+    "فضيلة استماع القرآن.",
+    "فيه فضيلة ظاهرة لأُسيد بن حُضير -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Được phép một số cá nhân trong cộng đồng thấy các thiên thần, nhưng ai sau thời đại tiên tri mà tuyên bố đã thấy một thiên thần khi tỉnh thức thì không được tin vì không có bằng chứng cho sự thật của người ấy; việc biết điều đó chỉ khả dĩ vào thời của Người ﷺ, bằng con đường mặc khải.",
+    "Phẩm hạnh của việc đọc Qur'an cao quý, và đó là nguyên nhân khiến lòng thương xót giáng xuống và các thiên thần hiện diện.",
+    "Phẩm hạnh của việc lắng nghe Qur'an.",
+    "Trong đó có phẩm hạnh rõ ràng dành cho Usaid ibn Hudair, cầu xin Allah hài lòng về ông."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Được phép một số cá nhân trong cộng đồng thấy các thiên thần, nhưng ai sau thời đại tiên tri mà tuyên bố đã thấy một thiên thần khi tỉnh thức thì không được tin vì không có bằng chứng cho sự thật của người ấy; việc biết điều đó chỉ khả dĩ vào thời của Người ﷺ, bằng con đường mặc khải.",
+    "Phẩm hạnh của việc đọc Qur'an cao quý, và đó là nguyên nhân khiến lòng thương xót giáng xuống và các thiên thần hiện diện.",
+    "Phẩm hạnh của việc lắng nghe Qur'an.",
+    "Trong đó có phẩm hạnh rõ ràng dành cho Usaid ibn Hudair, cầu xin Allah hài lòng về ông."
+   ],
+   "backSentences": [
+    "It is permitted for some individuals of the community to see angels, but whoever after the era of prophethood claims that he saw an angel while awake is not believed because there is no evidence of his truthfulness; knowing that was possible only in the time of him ﷺ, by way of revelation.",
+    "The merit of reciting the noble Qur'an, and that it is a cause for mercy to descend and the angels to be present.",
+    "The merit of listening to the Qur'an.",
+    "In it is a clear merit for Usaid ibn Hudair, may Allah be pleased with him."
+   ],
+   "backTranslation": "It is permitted for some individuals of the community to see angels, but whoever after the era of prophethood claims that he saw an angel while awake is not believed because there is no evidence of his truthfulness; knowing that was possible only in the time of him ﷺ, by way of revelation. The merit of reciting the noble Qur'an, and that it is a cause for mercy to descend and the angels to be present. The merit of listening to the Qur'an. In it is a clear merit for Usaid ibn Hudair, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.quran",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:sharh",
+   "hadith": "10656",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف أن النبي صلى الله عليه وسلم كان يصلي بالناس وهو حامل أمامة بنت العاص بنت ابنته زينب رضي الله عنهما حتى إنه حال ركوعه وسجوده يضعها فإذا قام حملها وهكذا، ويدل ذلك على أنه لا حرج في حمل الأطفال حال الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Hadith này nêu rõ rằng Nabi ﷺ đã dẫn lễ nguyện cho mọi người trong khi bế Umamah, con gái của al-As, cháu ngoại của Người, con gái Zaynab của Người, cầu xin Allah hài lòng về hai người, đến nỗi khi cúi (ruku) và lạy Người đặt bé xuống, khi đứng lên lại bế bé, cứ như vậy, và điều đó cho thấy không có gì trở ngại khi bế trẻ con trong lúc dâng lễ nguyện."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Hadith này nêu rõ rằng Nabi ﷺ đã dẫn lễ nguyện cho mọi người trong khi bế Umamah, con gái của al-As, cháu ngoại của Người, con gái Zaynab của Người, cầu xin Allah hài lòng về hai người, đến nỗi khi cúi (ruku) và lạy Người đặt bé xuống, khi đứng lên lại bế bé, cứ như vậy, và điều đó cho thấy không có gì trở ngại khi bế trẻ con trong lúc dâng lễ nguyện.",
+   "backSentences": [
+    "This hadith makes clear that the Prophet ﷺ led the people in prayer while carrying Umamah, daughter of al-As, his granddaughter, the daughter of his daughter Zaynab, may Allah be pleased with them both, so that during his bowing (ruku) and prostration he would put her down, and when he stood up he would carry her again, and so on, and that shows there is no harm in carrying children during the prayer."
+   ],
+   "backTranslation": "This hadith makes clear that the Prophet ﷺ led the people in prayer while carrying Umamah, daughter of al-As, his granddaughter, the daughter of his daughter Zaynab, may Allah be pleased with them both, so that during his bowing (ruku) and prostration he would put her down, and when he stood up he would carry her again, and so on, and that shows there is no harm in carrying children during the prayer.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:benefits",
+   "hadith": "10656",
+   "field": "benefits",
+   "ar": [
+    "تواضع النبي -صلى الله عليه وسلم-، وحسن خلقه، ورحمته بالكبير والصغير، فصلوات الله وسلامه عليه، فهو -صلى الله عليه وسلم- قدوة في حسن الخلق، وفي الرأفة، والرحمة، والحنان، ولا سيَّما على الصغار والضعفاء، كما أنَّ في الحديث بيان سماحة ويسر الشريعة.",
+    "جواز مثل هذه الحركة في الصلاة فرضًا أو نفلًا، من الإمام والمأموم والمنفرد، ولو بلا ضرورة إليها.",
+    "جواز ملامسة وحمل من تُخشى نجاسته، تغليبًا للأصل، وهو الطهارة على غلبة الظن، فاليقين لا يزول بالشك، فاليقين هو أصل طهارة الأشياء، والشك هو مظنة نجاسة ثياب الأطفال وأبدانهم، وأمامة وقت حمله لها بنت ثلاث سنين.",
+    "جواز دخول الأطفال المساجد إذا لم يحصل منهم أذية للمصلين، وإشغال لهم عن صلاتهم، وحُفِظوا من توسيخ المسجد وتنجيسه.",
+    "ترك مستحبات الصلاة عند الحاجة إلى تركها، فالحامل لهذه الطفلة لن يتمكن من وضع اليدين مقبوضتين على الصدر، ولا يتمكن من وضع الراحتين على الركبتين في الركوع، وغير ذلك من فضائل الصلاة.",
+    "في الحديث دليل على يسر الشريعة الإسلامية وسماحتها، حيث إن العمل القليل لا يبطل الصلاة، وكذا الكثير المتفرق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "Sự khiêm nhường của Nabi ﷺ, tính cách tốt đẹp và lòng thương xót của Người đối với người lớn và trẻ nhỏ, cầu xin Allah ban phúc lành và bình an cho Người; Người ﷺ là tấm gương về tính cách tốt, lòng nhân từ, lòng thương xót và sự dịu dàng, đặc biệt đối với trẻ nhỏ và người yếu thế, cũng như Hadith này làm rõ sự khoan dung và dễ dàng của giáo luật.",
+    "Được phép có cử động như thế trong lễ nguyện, dù là bắt buộc hay tự nguyện, đối với người dẫn lễ, người theo sau và người dâng lễ một mình, ngay cả khi không cần thiết.",
+    "Được phép chạm vào và bế người mà người ta sợ có ô uế, ưu tiên nguyên tắc gốc là sự sạch sẽ hơn là suy đoán; vì sự chắc chắn không mất đi bởi nghi ngờ, sự chắc chắn là gốc của sự sạch sẽ của mọi vật, còn nghi ngờ là suy đoán về sự ô uế của quần áo và thân thể trẻ con; và Umamah lúc được bế là bé gái ba tuổi.",
+    "Được phép trẻ em vào masjid nếu chúng không gây phiền cho người dâng lễ, không làm họ xao lãng khỏi lễ nguyện của mình, và được giữ để không làm bẩn masjid và làm nó ô uế.",
+    "Bỏ các điều được khuyến khích của lễ nguyện khi cần bỏ chúng: người bế bé gái này không thể đặt hai tay đan trên ngực, và không thể đặt hai lòng bàn tay lên đầu gối khi cúi (ruku), và những phẩm hạnh khác của lễ nguyện.",
+    "Trong Hadith có bằng chứng về sự dễ dàng và khoan dung của giáo luật Islam, vì việc làm ít không làm hỏng lễ nguyện, và việc làm nhiều rời rạc cũng vậy."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "Sự khiêm nhường của Nabi ﷺ, tính cách tốt đẹp và lòng thương xót của Người đối với người lớn và trẻ nhỏ, cầu xin Allah ban phúc lành và bình an cho Người; Người ﷺ là tấm gương về tính cách tốt, lòng nhân từ, lòng thương xót và sự dịu dàng, đặc biệt đối với trẻ nhỏ và người yếu thế, cũng như Hadith này làm rõ sự khoan dung và dễ dàng của giáo luật.",
+    "Được phép có cử động như thế trong lễ nguyện, dù là bắt buộc hay tự nguyện, đối với người dẫn lễ, người theo sau và người dâng lễ một mình, ngay cả khi không cần thiết.",
+    "Được phép chạm vào và bế người mà người ta sợ có ô uế, ưu tiên nguyên tắc gốc là sự sạch sẽ hơn là suy đoán; vì sự chắc chắn không mất đi bởi nghi ngờ, sự chắc chắn là gốc của sự sạch sẽ của mọi vật, còn nghi ngờ là suy đoán về sự ô uế của quần áo và thân thể trẻ con; và Umamah lúc được bế là bé gái ba tuổi.",
+    "Được phép trẻ em vào masjid nếu chúng không gây phiền cho người dâng lễ, không làm họ xao lãng khỏi lễ nguyện của mình, và được giữ để không làm bẩn masjid và làm nó ô uế.",
+    "Bỏ các điều được khuyến khích của lễ nguyện khi cần bỏ chúng: người bế bé gái này không thể đặt hai tay đan trên ngực, và không thể đặt hai lòng bàn tay lên đầu gối khi cúi (ruku), và những phẩm hạnh khác của lễ nguyện.",
+    "Trong Hadith có bằng chứng về sự dễ dàng và khoan dung của giáo luật Islam, vì việc làm ít không làm hỏng lễ nguyện, và việc làm nhiều rời rạc cũng vậy."
+   ],
+   "backSentences": [
+    "The humility of the Prophet ﷺ, his good character and his mercy toward the old and the young, may Allah grant him blessings and peace; he ﷺ is a model of good character, kindness, mercy and gentleness, especially toward the young and the weak, just as this hadith makes clear the tolerance and ease of the law.",
+    "It is permitted to have such a movement in prayer, whether obligatory or voluntary, for the leader, the follower and the one praying alone, even without need.",
+    "It is permitted to touch and carry one whose impurity is feared, giving priority to the original principle, which is cleanliness, over supposition; for certainty is not removed by doubt, certainty is the origin of the cleanliness of things, while doubt is a supposition of the impurity of children's clothes and bodies; and Umamah at the time of being carried was a girl of three.",
+    "It is permitted for children to enter the masjid if they cause no annoyance to the worshippers, do not distract them from their prayer, and are kept from soiling the masjid and making it impure.",
+    "Leaving the recommended acts of the prayer when there is a need to leave them: the one carrying this little girl cannot place the hands folded on the chest, and cannot place the palms on the knees when bowing (ruku), and other merits of the prayer.",
+    "In the hadith there is evidence of the ease and tolerance of the law of Islam, since a little action does not spoil the prayer, and likewise much that is scattered."
+   ],
+   "backTranslation": "The humility of the Prophet ﷺ, his good character and his mercy toward the old and the young, may Allah grant him blessings and peace; he ﷺ is a model of good character, kindness, mercy and gentleness, especially toward the young and the weak, just as this hadith makes clear the tolerance and ease of the law. It is permitted to have such a movement in prayer, whether obligatory or voluntary, for the leader, the follower and the one praying alone, even without need. It is permitted to touch and carry one whose impurity is feared, giving priority to the original principle, which is cleanliness, over supposition; for certainty is not removed by doubt, certainty is the origin of the cleanliness of things, while doubt is a supposition of the impurity of children's clothes and bodies; and Umamah at the time of being carried was a girl of three. It is permitted for children to enter the masjid if they cause no annoyance to the worshippers, do not distract them from their prayer, and are kept from soiling the masjid and making it impure. Leaving the recommended acts of the prayer when there is a need to leave them: the one carrying this little girl cannot place the hands folded on the chest, and cannot place the palms on the knees when bowing (ruku), and other merits of the prayer. In the hadith there is evidence of the ease and tolerance of the law of Islam, since a little action does not spoil the prayer, and likewise much that is scattered.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Al-Muhajir ibn Qunfudh đến gặp Nabi ﷺ lúc Người đang đi tiểu, và Al-Muhajir chào Người, nhưng Nabi ﷺ không đáp lời chào của người ấy; rồi sau khi Nabi ﷺ xong, Người làm Wudu và xin lỗi vì đã không đáp, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» nên Nabi ﷺ hoãn việc đáp lại cho đến khi Người thanh sạch;",
+    "để tôn kính danh của Allah Tối Cao, và điều này cho thấy không nhắc đến Allah khi đi vệ sinh, dù là điều bắt buộc như đáp lời chào, và người chào trong tình trạng ấy không đáng được đáp lại; và trong đó có việc ai bị chào trong tình trạng ấy thì nên bỏ việc đáp lại cho đến khi làm Wudu hoặc làm sạch bằng đất (tayammum) rồi đáp, và có thể sự cấm này áp dụng ngay cả khi người ấy sợ lỡ mất người chào."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Muhajir ibn Qunfudh đến gặp Nabi ﷺ lúc Người đang đi tiểu, và Al-Muhajir chào Người, nhưng Nabi ﷺ không đáp lời chào của người ấy; rồi sau khi Nabi ﷺ xong, Người làm Wudu và xin lỗi vì đã không đáp, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» nên Nabi ﷺ hoãn việc đáp lại cho đến khi Người thanh sạch; để tôn kính danh của Allah Tối Cao, và điều này cho thấy không nhắc đến Allah khi đi vệ sinh, dù là điều bắt buộc như đáp lời chào, và người chào trong tình trạng ấy không đáng được đáp lại; và trong đó có việc ai bị chào trong tình trạng ấy thì nên bỏ việc đáp lại cho đến khi làm Wudu hoặc làm sạch bằng đất (tayammum) rồi đáp, và có thể sự cấm này áp dụng ngay cả khi người ấy sợ lỡ mất người chào.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting; then after the Prophet ﷺ had finished he performed Wudu and apologized for not having replied, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» so the Prophet ﷺ postponed the reply until he was purified;",
+    "to honor the name of Allah the Most High, and this shows not mentioning Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets in that state does not deserve a reply; and in it is that whoever is greeted in that state should leave the reply until he performs Wudu or cleansing with earth (tayammum) and then replies, and it is possible that this prohibition applies even if he fears missing the one who greeted."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting; then after the Prophet ﷺ had finished he performed Wudu and apologized for not having replied, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة» so the Prophet ﷺ postponed the reply until he was purified; to honor the name of Allah the Most High, and this shows not mentioning Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets in that state does not deserve a reply; and in it is that whoever is greeted in that state should leave the reply until he performs Wudu or cleansing with earth (tayammum) and then replies, and it is possible that this prohibition applies even if he fears missing the one who greeted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Không nhắc đến Allah khi đi vệ sinh, dù là điều bắt buộc như đáp lời chào, và người chào người đang ở trong tình trạng ấy không đáng được đáp lại.",
+    "Phẩm hạnh tốt đẹp và cao cả của Người ﷺ, khi Người xin lỗi vị Sahabah sau khi làm Wudu và nêu rõ cho ông lý do không đáp.",
+    "Ai bị chào trong tình trạng ấy thì nên bỏ việc đáp lại cho đến khi làm Wudu hoặc làm sạch bằng đất (tayammum) rồi đáp."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Không nhắc đến Allah khi đi vệ sinh, dù là điều bắt buộc như đáp lời chào, và người chào người đang ở trong tình trạng ấy không đáng được đáp lại.",
+    "Phẩm hạnh tốt đẹp và cao cả của Người ﷺ, khi Người xin lỗi vị Sahabah sau khi làm Wudu và nêu rõ cho ông lý do không đáp.",
+    "Ai bị chào trong tình trạng ấy thì nên bỏ việc đáp lại cho đến khi làm Wudu hoặc làm sạch bằng đất (tayammum) rồi đáp."
+   ],
+   "backSentences": [
+    "Not mentioning Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets a person in that state does not deserve a reply.",
+    "The good and lofty character of him ﷺ, when he apologized to the Companion after performing Wudu and made clear to him the reason for not replying.",
+    "Whoever is greeted in that state should leave the reply until he performs Wudu or cleansing with earth (tayammum) and then replies."
+   ],
+   "backTranslation": "Not mentioning Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets a person in that state does not deserve a reply. The good and lofty character of him ﷺ, when he apologized to the Companion after performing Wudu and made clear to him the reason for not replying. Whoever is greeted in that state should leave the reply until he performs Wudu or cleansing with earth (tayammum) and then replies.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65532:sharh",
    "hadith": "65532",
    "field": "sharh",
@@ -981,6 +1389,100 @@
    "reviewer": null
   },
   {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Một người phụ nữ đã đến «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»; vậy việc tôi làm người thay mặt bà và hành hương thay bà có hợp lệ không?",
+    "Câu trả lời của Nabi ﷺ là: «نعم حجي عنها», hãy nói cho tôi: «لو كان على أمك دين» nợ một tạo vật, con có trả thay bà không?",
+    "Bà nói: có. Người nói: vậy hãy trả, hỡi các Muslim, quyền thuộc về Ngài, Đấng Toàn Năng và Tối Cao; người phụ nữ được bao gồm trong lời kêu gọi này theo chủ ý đầu tiên, «فإن الله تعالى أحق بالوفاء» hơn bất kỳ ai khác."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Một người phụ nữ đã đến «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»; vậy việc tôi làm người thay mặt bà và hành hương thay bà có hợp lệ không? Câu trả lời của Nabi ﷺ là: «نعم حجي عنها», hãy nói cho tôi: «لو كان على أمك دين» nợ một tạo vật, con có trả thay bà không? Bà nói: có. Người nói: vậy hãy trả, hỡi các Muslim, quyền thuộc về Ngài, Đấng Toàn Năng và Tối Cao; người phụ nữ được bao gồm trong lời kêu gọi này theo chủ ý đầu tiên, «فإن الله تعالى أحق بالوفاء» hơn bất kỳ ai khác.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»; so is it valid for me to be her deputy and make the pilgrimage on her behalf?",
+    "The answer of the Prophet ﷺ was: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf?",
+    "She said: yes. He said: then pay, O Muslims, the right that belongs to Him, the Almighty and Most High; the woman is included in this address by primary intent, «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»; so is it valid for me to be her deputy and make the pilgrimage on her behalf? The answer of the Prophet ﷺ was: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf? She said: yes. He said: then pay, O Muslims, the right that belongs to Him, the Almighty and Most High; the woman is included in this address by primary intent, «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Bằng chứng cho việc suy luận tương tự (qiyas) đã xảy ra nơi Người ﷺ.",
+    "Suy luận tương tự (qiyas) là đúng.",
+    "Phụ nữ được bao gồm trong lời nói với nam giới, nhất là khi có dấu hiệu đưa họ vào."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Bằng chứng cho việc suy luận tương tự (qiyas) đã xảy ra nơi Người ﷺ.",
+    "Suy luận tương tự (qiyas) là đúng.",
+    "Phụ nữ được bao gồm trong lời nói với nam giới, nhất là khi có dấu hiệu đưa họ vào."
+   ],
+   "backSentences": [
+    "Evidence that reasoning by analogy (qiyas) occurred from him ﷺ.",
+    "Reasoning by analogy (qiyas) is valid.",
+    "Women are included in the address to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "Evidence that reasoning by analogy (qiyas) occurred from him ﷺ. Reasoning by analogy (qiyas) is valid. Women are included in the address to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "66227:sharh",
    "hadith": "66227",
    "field": "sharh",
@@ -1055,7 +1557,80 @@
    "label": "ترجمة آلية",
    "status": "draft",
    "reviewer": null
+  },
+  {
+   "id": "66313:benefits",
+   "hadith": "66313",
+   "field": "benefits",
+   "ar": [
+    "الحكمة في شق قلب النبي صلى الله عليه وسلم مع القدرة على أن يمتلئ قلبه إيمانًا وحكمة بغير شق، الزيادة في قوة اليقين؛ لأنه أعطي برؤية شق بطنه، وعدم تأثره بذلك ما أمن معه من جميع المخاوف العادية.",
+    "أصل النيل والفرات من الجنة، ولا يلزم من ذلك أن ماءها الموجود الآن من الجنة.",
+    "الحكمة في تخصيص موسى عليه السلام بمراجعة النبي صلى الله عليه وسلم في أمر الصلاة، لعلها لكون أمة موسى كلفت من الصلوات بما لم يكلف به غيرها من الأمم، فثقلت عليهم، فأشفق موسى على أمة محمد صلى الله عليه وسلم من مثل ذلك.",
+    "اختصاص فرضية الصلاة بليلة الإسراء إشارة إلى عظيم شأنها، ولذلك اختص فرضها بكونه بغير واسطة.",
+    "أن الله سبحانه وتعالى كلم نبيه محمد صلى الله عليه وسلم ليلة الإسراء بغير واسطة.",
+    "التجربة أقوى في تحصيل المطلوب من المعرفة الكثيرة، يستفاد ذلك من قول موسى عليه السلام للنبي صلى الله عليه وسلم: إنه عالج الناس قبله وجربهم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66313",
+   "sentences": [
+    "Hiền triết của việc mổ trái tim Nabi ﷺ dù có khả năng khiến tim Người đầy đức tin và hiền triết mà không cần mổ, là tăng sức mạnh của sự chắc chắn;",
+    "vì nhờ thấy bụng mình bị mổ và không bị tác động bởi điều đó, Người được an toàn khỏi mọi nỗi sợ thông thường.",
+    "Nguồn của sông Nile và sông Euphrates là từ Thiên Đàng, nhưng không nhất thiết nước hiện có của chúng là từ Thiên Đàng.",
+    "Hiền triết của việc chọn Musa, bình an cho ông, để gặp lại Nabi ﷺ về việc lễ nguyện, có lẽ là vì cộng đồng của Musa đã bị giao các lễ nguyện mà không cộng đồng nào khác bị giao, nên chúng nặng nề với họ, và Musa lo lắng cho cộng đồng của Muhammad ﷺ về điều tương tự.",
+    "Việc quy định bắt buộc lễ nguyện vào đêm Isra là dấu hiệu cho tầm quan trọng lớn của nó, và vì thế việc bắt buộc nó được đặc biệt là không qua trung gian.",
+    "Allah Toàn Năng đã nói chuyện với Nabi của Ngài Muhammad ﷺ vào đêm Isra không qua trung gian.",
+    "Kinh nghiệm mạnh hơn trong việc đạt điều mong muốn so với nhiều hiểu biết; điều đó rút ra từ lời Musa, bình an cho ông, nói với Nabi ﷺ: rằng ông đã từng đối đãi với mọi người trước Người và thử họ."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "Hiền triết của việc mổ trái tim Nabi ﷺ dù có khả năng khiến tim Người đầy đức tin và hiền triết mà không cần mổ, là tăng sức mạnh của sự chắc chắn; vì nhờ thấy bụng mình bị mổ và không bị tác động bởi điều đó, Người được an toàn khỏi mọi nỗi sợ thông thường.",
+    "Nguồn của sông Nile và sông Euphrates là từ Thiên Đàng, nhưng không nhất thiết nước hiện có của chúng là từ Thiên Đàng.",
+    "Hiền triết của việc chọn Musa, bình an cho ông, để gặp lại Nabi ﷺ về việc lễ nguyện, có lẽ là vì cộng đồng của Musa đã bị giao các lễ nguyện mà không cộng đồng nào khác bị giao, nên chúng nặng nề với họ, và Musa lo lắng cho cộng đồng của Muhammad ﷺ về điều tương tự.",
+    "Việc quy định bắt buộc lễ nguyện vào đêm Isra là dấu hiệu cho tầm quan trọng lớn của nó, và vì thế việc bắt buộc nó được đặc biệt là không qua trung gian.",
+    "Allah Toàn Năng đã nói chuyện với Nabi của Ngài Muhammad ﷺ vào đêm Isra không qua trung gian.",
+    "Kinh nghiệm mạnh hơn trong việc đạt điều mong muốn so với nhiều hiểu biết; điều đó rút ra từ lời Musa, bình an cho ông, nói với Nabi ﷺ: rằng ông đã từng đối đãi với mọi người trước Người và thử họ."
+   ],
+   "backSentences": [
+    "The wisdom of splitting the heart of the Prophet ﷺ even though it was possible for his heart to be filled with faith and wisdom without splitting, is increasing the strength of certainty;",
+    "because by seeing his belly split and not being affected by it, he was given safety from all ordinary fears.",
+    "The source of the Nile and the Euphrates is from Paradise, but it does not necessarily follow that their water now existing is from Paradise.",
+    "The wisdom of choosing Musa, peace be upon him, to meet again with the Prophet ﷺ about the prayer, is perhaps that the community of Musa was charged with prayers with which no other community was charged, so they were heavy for them, and Musa worried for the community of Muhammad ﷺ about the like of that.",
+    "Prescribing the obligation of the prayer on the night of Isra is a sign of its great importance, and for that reason its obligation was singled out as without an intermediary.",
+    "Allah the Almighty spoke with His Prophet Muhammad ﷺ on the night of Isra without an intermediary.",
+    "Experience is stronger in attaining what is sought than much knowledge; that is drawn from the words of Musa, peace be upon him, to the Prophet ﷺ: that he had dealt with people before him and tested them."
+   ],
+   "backTranslation": "The wisdom of splitting the heart of the Prophet ﷺ even though it was possible for his heart to be filled with faith and wisdom without splitting, is increasing the strength of certainty; because by seeing his belly split and not being affected by it, he was given safety from all ordinary fears. The source of the Nile and the Euphrates is from Paradise, but it does not necessarily follow that their water now existing is from Paradise. The wisdom of choosing Musa, peace be upon him, to meet again with the Prophet ﷺ about the prayer, is perhaps that the community of Musa was charged with prayers with which no other community was charged, so they were heavy for them, and Musa worried for the community of Muhammad ﷺ about the like of that. Prescribing the obligation of the prayer on the night of Isra is a sign of its great importance, and for that reason its obligation was singled out as without an intermediary. Allah the Almighty spoke with His Prophet Muhammad ﷺ on the night of Isra without an intermediary. Experience is stronger in attaining what is sought than much knowledge; that is drawn from the words of Musa, peace be upon him, to the Prophet ﷺ: that he had dealt with people before him and tested them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.jannah",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   }
  ],
- "left": []
+ "left": [
+  {
+   "id": "5776:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتابعات القاعدة (أ)"
+  },
+  {
+   "id": "66313:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79)"
+  }
+ ]
 }
