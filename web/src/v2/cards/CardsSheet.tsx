@@ -700,8 +700,9 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {drawn !== style ? fill(s.styleTooSmall, { name: s[style], other: s[drawn] }) : s.noStyleHolds}
           </p>
         )}
+        {/* one row under the fan, as the approved board (decision 103): «احفظ الكل»، «حفظ فيديو»، «شارك» the filled one */}
         <div className="rd-share-buttons cd-buttons">
-          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
+          <button type="button" className="rd-secondary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
             <IcDownload />
             {s.saveAll}
           </button>
@@ -711,7 +712,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
               {f.saveVideo}
             </button>
           )}
-          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
+          <button type="button" className="rd-primary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
             <IcShare />
             {s.share}
           </button>

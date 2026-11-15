@@ -120,3 +120,43 @@ for (const still of [false, true])
       fs.writeFileSync(path.join(OUT, `web-sample${still ? '-still' : ''}.json`), JSON.stringify({ type, cards: n, width: v.w, height: v.h, seconds: v.s, bytes: bytes.length }, null, 1) + '\n')
     }
   })
+
+// Decision 103: «احفظ الكل»، «حفظ فيديو»، «شارك» in one row under the fan, as the approved board, «شارك» the filled one;
+// the row holds in the longer languages down to 320 px, no label cut or out of its button.
+for (const [w, h] of [
+  [390, 844],
+  [375, 667],
+  [360, 800],
+  [320, 640],
+] as const)
+  test(`the three buttons in one row under the fan at ${w}×${h}`, async ({ page }, info) => {
+    test.skip(info.project.name !== 'mobile', 'the phones’ sizes')
+    test.setTimeout(300_000)
+    await page.setViewportSize({ width: w, height: h })
+    for (const lang of ['ar', 'en', 'ur', 'de', 'ru', 'ta', 'ml', 'fr']) {
+      const fan = await open(page, lang, true)
+      const row = await page.locator('.cd-buttons > button').evaluateAll((bs) =>
+        bs.map((b) => {
+          const r = b.getBoundingClientRect()
+          return { id: b.getAttribute('data-testid'), top: r.top, left: r.left, right: r.right, primary: b.classList.contains('rd-primary'), over: b.scrollWidth > b.clientWidth + 1 || b.scrollHeight > b.clientHeight + 1 }
+        }),
+      )
+      expect(row.map((b) => b.id)).toEqual(['cards-save', 'cards-video', 'cards-share'])
+      for (const b of row) {
+        expect(Math.abs(b.top - row[0].top), `${lang} ${b.id} in the row`).toBeLessThan(1)
+        expect(b.over, `${lang} ${b.id} holds its label`).toBe(false)
+        expect(b.left).toBeGreaterThanOrEqual(0)
+        expect(b.right).toBeLessThanOrEqual(w)
+      }
+      expect(row.map((b) => b.primary)).toEqual([false, false, true])
+      // under the fan
+      const fb = (await fan.boundingBox())!
+      expect(row[0].top).toBeGreaterThan(fb.y)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true)
+      if (OUT && lang === 'ar' && w === 390) {
+        fs.mkdirSync(OUT, { recursive: true })
+        await page.locator('.cd-buttons').scrollIntoViewIfNeeded()
+        await page.screenshot({ path: path.join(OUT, 'row-ar-390.png') })
+      }
+    }
+  })
