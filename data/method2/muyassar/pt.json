@@ -1562,6 +1562,678 @@
    "reviewer": null
   },
   {
+   "id": "quran:13:21",
+   "ar": "وهم الذين يَصِلون ما أمرهم الله بوصله كالأرحام والمحتاجين، ويراقبون ربهم، ويخشون أن يحاسبهم على كل ذنوبهم، ولا يغفر لهم منها شيئًا.",
+   "sentences": [
+    "E são os que unem o que Allah ordenou unir, como os laços de parentesco e os necessitados, e vigiam o seu Senhor, e temem que Ele os peça contas de todos os seus pecados, sem lhes perdoar nenhum."
+   ],
+   "text": "E são os que unem o que Allah ordenou unir, como os laços de parentesco e os necessitados, e vigiam o seu Senhor, e temem que Ele os peça contas de todos os seus pecados, sem lhes perdoar nenhum.",
+   "backSentences": [
+    "And they are those who join what Allah ordered to be joined, like the ties of kinship and the needy, and watch their Lord, and fear that He will call them to account for all their sins, without forgiving them any."
+   ],
+   "backTranslation": "And they are those who join what Allah ordered to be joined, like the ties of kinship and the needy, and watch their Lord, and fear that He will call them to account for all their sins, without forgiving them any.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:22",
+   "ar": "وهم الذين صبروا على الأذى وعلى الطاعة، وعن المعصية طلبًا لرضا ربهم، وأدَّوا الصلاة على أتمِّ وجوهها، وأدَّوا من أموالهم زكاتهم المفروضة، والنفقات المستحبة في الخفاء والعلن، ويدفعون بالحسنة السيئة فتمحوها، أولئك الموصوفون بهذه الصفات لهم العاقبة المحمودة في الآخرة.",
+   "sentences": [
+    "E são os que foram pacientes frente ao dano, na obediência e perante a desobediência, buscando a satisfação do seu Senhor, e cumpriram a oração da forma mais completa, e deram dos seus bens o seu zakat obrigatório e as despesas recomendadas em secreto e em público, e repelem o mal com o bem, que o apaga; esses, descritos com estes atributos, terão o bom fim na Outra Vida."
+   ],
+   "text": "E são os que foram pacientes frente ao dano, na obediência e perante a desobediência, buscando a satisfação do seu Senhor, e cumpriram a oração da forma mais completa, e deram dos seus bens o seu zakat obrigatório e as despesas recomendadas em secreto e em público, e repelem o mal com o bem, que o apaga; esses, descritos com estes atributos, terão o bom fim na Outra Vida.",
+   "backSentences": [
+    "And they are those who were patient in the face of harm, in obedience and against disobedience, seeking the satisfaction of their Lord, and performed the prayer in the most complete manner, and gave from their wealth their obligatory zakat and the recommended expenditures in secret and in public, and repel evil with good, which erases it; those, described with these attributes, will have the good end in the Other Life."
+   ],
+   "backTranslation": "And they are those who were patient in the face of harm, in obedience and against disobedience, seeking the satisfaction of their Lord, and performed the prayer in the most complete manner, and gave from their wealth their obligatory zakat and the recommended expenditures in secret and in public, and repel evil with good, which erases it; those, described with these attributes, will have the good end in the Other Life.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.rabb",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:23",
+   "ar": "تلك العاقبة هي جنات عدن يقيمون فيها لا يزولون عنها، ومعهم الصالحون من الآباء والزوجات والذريات من الذكور والإنات، وتدخل الملائكة عليهم من كل باب؛ لتهنئتهم بدخول الجنة.",
+   "sentences": [
+    "Esse fim são os Jardins do Éden, onde residirão sem deixar, e com eles os justos de entre os pais, as esposas e os descendentes, homens e mulheres, e os anjos entrarão onde eles estão por todas as portas,",
+    "para os felicitar pela entrada no Paraíso."
+   ],
+   "text": "Esse fim são os Jardins do Éden, onde residirão sem deixar, e com eles os justos de entre os pais, as esposas e os descendentes, homens e mulheres, e os anjos entrarão onde eles estão por todas as portas, para os felicitar pela entrada no Paraíso.",
+   "backSentences": [
+    "That end is the Gardens of Eden, where they will reside without leaving, and with them the righteous from among the fathers, the wives and the descendants, men and women, and the angels will enter where they are by all the doors,",
+    "to congratulate them on entering Paradise."
+   ],
+   "backTranslation": "That end is the Gardens of Eden, where they will reside without leaving, and with them the righteous from among the fathers, the wives and the descendants, men and women, and the angels will enter where they are by all the doors, to congratulate them on entering Paradise.",
+   "glossaryTerms": [
+    "m.jannah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:24",
+   "ar": "تقول الملائكة لهم: سَلِمْتم من كل سوء بسبب صبركم على طاعة الله، فنِعْمَ عاقبة الدار الجنة.",
+   "sentences": [
+    "Os anjos dizem-lhes: Ficastes a salvo de todo o mal por causa da vossa paciência na obediência a Allah; e que excelente é o fim da Morada, o Paraíso."
+   ],
+   "text": "Os anjos dizem-lhes: Ficastes a salvo de todo o mal por causa da vossa paciência na obediência a Allah; e que excelente é o fim da Morada, o Paraíso.",
+   "backSentences": [
+    "The angels say to them: You are safe from all evil because of your patience in obedience to Allah; and how excellent is the end of the Abode, Paradise."
+   ],
+   "backTranslation": "The angels say to them: You are safe from all evil because of your patience in obedience to Allah; and how excellent is the end of the Abode, Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:25",
+   "ar": "أما الأشقياء فقد وُصِفوا بضد صفات المؤمنين، فهم الذين لا يوفون بعهد الله بإفراده سبحانه بالعبادة بعد أن أكدوه على أنفسهم، وهم الذين يقطعون ما أمرهم الله بوصله مِن صلة الأرحام وغيرها، ويفسدون في الأرض بعمل المعاصي، أولئك الموصوفون بهذه الصفات القبيحة لهم الطرد من رحمة الله، ولهم ما يسوءهم من العذاب الشديد في الدار الآخرة.",
+   "sentences": [
+    "Quanto aos desgraçados, foram descritos com o contrário dos atributos dos crentes: são os que não cumprem o pacto de Allah, consagrando-Lhe só a adoração, depois de o terem confirmado sobre si, e são os que cortam o que Allah ordenou unir, dos laços de parentesco e outros, e corrompem na terra com a prática de desobediências; esses, descritos com estes atributos feios, terão a expulsão da misericórdia de Allah, e terão o que os aflige do castigo severo na Morada da Outra Vida."
+   ],
+   "text": "Quanto aos desgraçados, foram descritos com o contrário dos atributos dos crentes: são os que não cumprem o pacto de Allah, consagrando-Lhe só a adoração, depois de o terem confirmado sobre si, e são os que cortam o que Allah ordenou unir, dos laços de parentesco e outros, e corrompem na terra com a prática de desobediências; esses, descritos com estes atributos feios, terão a expulsão da misericórdia de Allah, e terão o que os aflige do castigo severo na Morada da Outra Vida.",
+   "backSentences": [
+    "As for the wretched, they were described with the opposite of the attributes of the believers: they are those who do not fulfill the pact of Allah, consecrating to Him alone worship, after having confirmed it on themselves, and they are those who cut what Allah ordered to be joined, of the ties of kinship and others, and corrupt on the earth by committing disobediences; those, described with these ugly attributes, will have expulsion from the mercy of Allah, and will have what afflicts them of the severe punishment in the Abode of the Other Life."
+   ],
+   "backTranslation": "As for the wretched, they were described with the opposite of the attributes of the believers: they are those who do not fulfill the pact of Allah, consecrating to Him alone worship, after having confirmed it on themselves, and they are those who cut what Allah ordered to be joined, of the ties of kinship and others, and corrupt on the earth by committing disobediences; those, described with these ugly attributes, will have expulsion from the mercy of Allah, and will have what afflicts them of the severe punishment in the Abode of the Other Life.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.ibadah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:27",
+   "ar": "ويقول الكفار عنادًا: هلا أُنزل على محمد معجزة محسوسة كمعجزة موسى وعيسى. قل لهم: إن الله يضل مَن يشاء من المعاندين عن الهداية ولا تنفعه المعجزات، ويهدي إلى دينه الحق مَن رجع إليه وطلب رضوانه.",
+   "sentences": [
+    "E os descrentes dizem, por obstinação: Por que não foi feito descer sobre Muhammad um milagre sensível como o milagre de Moisés e de Jesus?",
+    "Diz-lhes: Allah desencaminha quem quer dos obstinados quanto à orientação, e os milagres de nada lhe servem, e orienta para a Sua religião verdadeira quem a Ele volta e procura a Sua satisfação."
+   ],
+   "text": "E os descrentes dizem, por obstinação: Por que não foi feito descer sobre Muhammad um milagre sensível como o milagre de Moisés e de Jesus? Diz-lhes: Allah desencaminha quem quer dos obstinados quanto à orientação, e os milagres de nada lhe servem, e orienta para a Sua religião verdadeira quem a Ele volta e procura a Sua satisfação.",
+   "backSentences": [
+    "And the disbelievers say, out of obstinacy: Why was no perceptible miracle sent down upon Muhammad like the miracle of Moses and of Jesus?",
+    "Say to them: Allah leads astray whom He wills of the obstinate regarding guidance, and miracles are of no benefit to him, and guides to His true religion whoever returns to Him and seeks His satisfaction."
+   ],
+   "backTranslation": "And the disbelievers say, out of obstinacy: Why was no perceptible miracle sent down upon Muhammad like the miracle of Moses and of Jesus? Say to them: Allah leads astray whom He wills of the obstinate regarding guidance, and miracles are of no benefit to him, and guides to His true religion whoever returns to Him and seeks His satisfaction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.kuffar",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:28",
+   "ar": "ويهدي الذين تسكن قلوبهم بتوحيد الله وذكره فتطمئن، ألا بطاعة الله وذكره وثوابه تسكن القلوب وتستأنس.",
+   "sentences": [
+    "E orienta os que têm os corações apaziguados pela unicidade de Allah e pela Sua evocação, e assim se tranquilizam; sim, é pela obediência a Allah, pela Sua evocação e pela Sua recompensa que os corações se apaziguam e se aquietam."
+   ],
+   "text": "E orienta os que têm os corações apaziguados pela unicidade de Allah e pela Sua evocação, e assim se tranquilizam; sim, é pela obediência a Allah, pela Sua evocação e pela Sua recompensa que os corações se apaziguam e se aquietam.",
+   "backSentences": [
+    "And He guides those whose hearts are calmed by the oneness of Allah and by His remembrance, and thus are at ease; yes, it is through obedience to Allah, through His remembrance and through His reward that hearts are calmed and become still."
+   ],
+   "backTranslation": "And He guides those whose hearts are calmed by the oneness of Allah and by His remembrance, and thus are at ease; yes, it is through obedience to Allah, through His remembrance and through His reward that hearts are calmed and become still.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:29",
+   "ar": "الذين صدَّقوا بالله ورسوله، وعملوا الأعمال الصالحات لهم فرح وقرة عين، وحال طيبة، ومرجع حسن إلى جنة الله ورضوانه.",
+   "sentences": [
+    "Os que creram em Allah e no Seu Mensageiro e praticaram as boas ações têm alegria e frescor dos olhos, e bom estado, e um bom retorno ao Paraíso de Allah e à Sua satisfação."
+   ],
+   "text": "Os que creram em Allah e no Seu Mensageiro e praticaram as boas ações têm alegria e frescor dos olhos, e bom estado, e um bom retorno ao Paraíso de Allah e à Sua satisfação.",
+   "backSentences": [
+    "Those who believed in Allah and in His Messenger and did good deeds have joy and coolness of the eyes, and a good state, and a good return to the Paradise of Allah and to His satisfaction."
+   ],
+   "backTranslation": "Those who believed in Allah and in His Messenger and did good deeds have joy and coolness of the eyes, and a good state, and a good return to the Paradise of Allah and to His satisfaction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:30",
+   "ar": "كما أرسلنا المرسلين قبلك أرسلناك -أيها الرسول- في أمة قد مضت مِن قبلها أمم المرسلين؛ لتتلو على هذه الأمة القرآن المنزل عليك، وحال قومك الجحود بوحدانية الرحمن، قل لهم -أيها الرسول-: الرحمن الذي لم تتخذوه إلهًا واحدًا هو ربي وحده لا معبود بحق سواه، عليه اعتمدت ووثقت، وإليه مرجعي وإنابتي.",
+   "sentences": [
+    "Assim como enviámos os Mensageiros antes de ti, enviámos-te, ó Mensageiro, a uma nação diante da qual passaram nações de Mensageiros,",
+    "para que recites a esta nação o Alcorão revelado a ti, e o estado do teu povo é negar a unicidade do Misericordioso; diz-lhes, ó Mensageiro: O Misericordioso, que não tomastes por Deus único, é o meu Senhor, só Ele, não há quem seja adorado com verdade senão Ele; n'Ele me apoiei e confiei, e para Ele é o meu retorno e o meu arrependimento."
+   ],
+   "text": "Assim como enviámos os Mensageiros antes de ti, enviámos-te, ó Mensageiro, a uma nação diante da qual passaram nações de Mensageiros, para que recites a esta nação o Alcorão revelado a ti, e o estado do teu povo é negar a unicidade do Misericordioso; diz-lhes, ó Mensageiro: O Misericordioso, que não tomastes por Deus único, é o meu Senhor, só Ele, não há quem seja adorado com verdade senão Ele; n'Ele me apoiei e confiei, e para Ele é o meu retorno e o meu arrependimento.",
+   "backSentences": [
+    "As We sent the Messengers before you, We sent you, O Messenger, to a nation before which nations of Messengers had passed,",
+    "so that you recite to this nation the Quran revealed to you, and the state of your people is to deny the oneness of the Merciful; say to them, O Messenger: The Merciful, whom you have not taken as the one God, is my Lord, He alone, there is none worshipped in truth but Him; in Him I relied and trusted, and to Him is my return and my repentance."
+   ],
+   "backTranslation": "As We sent the Messengers before you, We sent you, O Messenger, to a nation before which nations of Messengers had passed, so that you recite to this nation the Quran revealed to you, and the state of your people is to deny the oneness of the Merciful; say to them, O Messenger: The Merciful, whom you have not taken as the one God, is my Lord, He alone, there is none worshipped in truth but Him; in Him I relied and trusted, and to Him is my return and my repentance.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rabb",
+    "m.rahman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:32",
+   "ar": "وإذا كانوا قد سخروا من دعوتك -أيها الرسول- فلقد سَخِرَتْ أمم من قبلك برسلهم، فلا تحزن فقد أمهلتُ الذين كفروا، ثم أخذتُهم بعقابي، وكان عقابًا شديدًا.",
+   "sentences": [
+    "E se escarneceram do teu apelo, ó Mensageiro, também nações antes de ti escarneceram dos seus Mensageiros; não te entristeças, pois dei prazo aos que descreram, e depois apanhei-os com o Meu castigo, e foi um castigo severo."
+   ],
+   "text": "E se escarneceram do teu apelo, ó Mensageiro, também nações antes de ti escarneceram dos seus Mensageiros; não te entristeças, pois dei prazo aos que descreram, e depois apanhei-os com o Meu castigo, e foi um castigo severo.",
+   "backSentences": [
+    "And if they mocked your call, O Messenger, nations before you also mocked their Messengers; do not grieve, for I gave respite to those who disbelieved, and then I seized them with My punishment, and it was a severe punishment."
+   ],
+   "backTranslation": "And if they mocked your call, O Messenger, nations before you also mocked their Messengers; do not grieve, for I gave respite to those who disbelieved, and then I seized them with My punishment, and it was a severe punishment.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:33",
+   "ar": "أفمن هو قائم على كل نفس يُحصي عليها ما تعمل، أحق أن يعبد، أم هذه المخلوقات العاجزة؟ وهم -من جهلهم- جعلوا لله شركاء مِن خَلْقه يعبدونهم، قل لهم -أيها الرسول-: اذكروا أسماءهم وصفاتهم، ولن يجدوا من صفاتهم ما يجعلهم أهلا للعبادة، أم تخبرون الله بشركاء في أرضه لا يعلمهم، أم تسمونهم شركاء بظاهر من اللفظ من غير أن يكون لهم حقيقة. بل حسَّن الشيطان للكفار قولهم الباطل وصدَّهم عن سبيل الله. ومَن لم يوفِّقه الله لهدايته فليس له أحد يهديه، ويوفقه إلى الحق والرشاد.",
+   "sentences": [
+    "Acaso (afaman huwa qa'imun 'ala kulli nafsin) – Aquele que lhe conta o que faz é mais digno de ser adorado, ou estas criaturas incapazes?",
+    "E eles – pela sua ignorância – fizeram para Allah parceiros dentre as Suas criaturas, a quem adoram; diz-lhes, ó Mensageiro: Mencionai os seus nomes e atributos; não encontrarão nos seus atributos nada que os torne dignos da adoração; ou informais Allah de parceiros na Sua terra que Ele não conhece, ou chamais-lhes parceiros por uma aparência da palavra, sem que tenham realidade.",
+    "Antes, Satã embelezou aos descrentes a sua palavra falsa e afastou-os do caminho de Allah.",
+    "E aquele a quem Allah não concede a Sua orientação não tem quem o oriente e lhe conceda o acerto na verdade e na retidão."
+   ],
+   "text": "Acaso (afaman huwa qa'imun 'ala kulli nafsin) – Aquele que lhe conta o que faz é mais digno de ser adorado, ou estas criaturas incapazes? E eles – pela sua ignorância – fizeram para Allah parceiros dentre as Suas criaturas, a quem adoram; diz-lhes, ó Mensageiro: Mencionai os seus nomes e atributos; não encontrarão nos seus atributos nada que os torne dignos da adoração; ou informais Allah de parceiros na Sua terra que Ele não conhece, ou chamais-lhes parceiros por uma aparência da palavra, sem que tenham realidade. Antes, Satã embelezou aos descrentes a sua palavra falsa e afastou-os do caminho de Allah. E aquele a quem Allah não concede a Sua orientação não tem quem o oriente e lhe conceda o acerto na verdade e na retidão.",
+   "backSentences": [
+    "Is, then, (afaman huwa qa'imun 'ala kulli nafsin) – the One who counts for it what it does more worthy of being worshipped, or these incapable creatures?",
+    "And they – in their ignorance – made for Allah partners from among His creatures, whom they worship; say to them, O Messenger: Mention their names and attributes; you will not find in their attributes anything that makes them worthy of worship; or do you inform Allah of partners on His earth whom He does not know, or do you call them partners by an appearance of the word, without their having reality.",
+    "Rather, Satan made beautiful to the disbelievers their false saying and turned them away from the way of Allah.",
+    "And the one whom Allah does not grant His guidance has no one to guide him and grant him the right path in truth and rectitude."
+   ],
+   "backTranslation": "Is, then, (afaman huwa qa'imun 'ala kulli nafsin) – the One who counts for it what it does more worthy of being worshipped, or these incapable creatures? And they – in their ignorance – made for Allah partners from among His creatures, whom they worship; say to them, O Messenger: Mention their names and attributes; you will not find in their attributes anything that makes them worthy of worship; or do you inform Allah of partners on His earth whom He does not know, or do you call them partners by an appearance of the word, without their having reality. Rather, Satan made beautiful to the disbelievers their false saying and turned them away from the way of Allah. And the one whom Allah does not grant His guidance has no one to guide him and grant him the right path in truth and rectitude.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.kuffar",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "13:33",
+     "ar": "أفمن هو قائم على كل نفس"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:35",
+   "ar": "صفة الجنة التي وعد الله بها الذين يخشونه أنها تجري من تحت أشجارها وقصورها الأنهار، ثمرها لا ينقطع، وظلها لا يزول ولا ينقص، تلك المثوبة بالجنة عاقبة الذين خافوا الله، فاجتنبوا معاصيه وأدَّوا فرائضه، وعاقبة الكافرين بالله النار.",
+   "sentences": [
+    "A descrição do Paraíso que Allah prometeu aos que O temem é que sob as suas árvores e os seus palácios correm rios, o seu fruto não se interrompe e a sua sombra não desaparece nem diminui; essa recompensa do Paraíso é o fim dos que temeram Allah, evitaram as Suas desobediências e cumpriram as Suas obrigações, e o fim dos descrentes em Allah é o Fogo."
+   ],
+   "text": "A descrição do Paraíso que Allah prometeu aos que O temem é que sob as suas árvores e os seus palácios correm rios, o seu fruto não se interrompe e a sua sombra não desaparece nem diminui; essa recompensa do Paraíso é o fim dos que temeram Allah, evitaram as Suas desobediências e cumpriram as Suas obrigações, e o fim dos descrentes em Allah é o Fogo.",
+   "backSentences": [
+    "The description of the Paradise that Allah promised to those who fear Him is that under its trees and its palaces rivers flow, its fruit does not cease and its shade neither disappears nor diminishes; that reward of Paradise is the end of those who feared Allah, avoided His disobediences and fulfilled His obligations, and the end of the disbelievers in Allah is the Fire."
+   ],
+   "backTranslation": "The description of the Paradise that Allah promised to those who fear Him is that under its trees and its palaces rivers flow, its fruit does not cease and its shade neither disappears nor diminishes; that reward of Paradise is the end of those who feared Allah, avoided His disobediences and fulfilled His obligations, and the end of the disbelievers in Allah is the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.kuffar",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:13:42",
+   "ar": "ولقد دبَّر الذين من قبلهم المكايد لرسلهم، كما فعل هؤلاء معك، فلله المكر جميعًا، فيبطل مكرهم، ويعيده عليهم بالخيبة والندم، يعلم سبحانه ما تكسب كل نفس من خير أو شر فتجازى عليه. وسيعلم الكفار -إذا قدموا على ربهم- لمن تكون العاقبة المحمودة بعد هذه الدنيا؟ إنها لأتباع الرسل. وفي هذا تهديد ووعيد للكافرين.",
+   "sentences": [
+    "E os que vieram antes deles tramaram intrigas contra os seus Mensageiros, como estes fizeram contigo; mas a Allah pertence toda a trama, e Ele anula a sua trama e lha devolve com frustração e arrependimento; Ele, glorificado seja, sabe o que cada alma ganha de bem ou de mal, e é retribuída por isso.",
+    "E os descrentes saberão, quando se apresentarem diante do seu Senhor, para quem será o bom fim depois deste mundo?",
+    "Será para os seguidores dos Mensageiros.",
+    "E nisto há ameaça e advertência para os descrentes."
+   ],
+   "text": "E os que vieram antes deles tramaram intrigas contra os seus Mensageiros, como estes fizeram contigo; mas a Allah pertence toda a trama, e Ele anula a sua trama e lha devolve com frustração e arrependimento; Ele, glorificado seja, sabe o que cada alma ganha de bem ou de mal, e é retribuída por isso. E os descrentes saberão, quando se apresentarem diante do seu Senhor, para quem será o bom fim depois deste mundo? Será para os seguidores dos Mensageiros. E nisto há ameaça e advertência para os descrentes.",
+   "backSentences": [
+    "And those who came before them plotted intrigues against their Messengers, as these did with you; but to Allah belongs all the plotting, and He nullifies their plotting and returns it to them with frustration and regret; He, glorified be He, knows what every soul earns of good or evil, and is repaid for it.",
+    "And the disbelievers will know, when they come before their Lord, for whom the good end will be after this world?",
+    "It will be for the followers of the Messengers.",
+    "And in this there is a threat and warning for the disbelievers."
+   ],
+   "backTranslation": "And those who came before them plotted intrigues against their Messengers, as these did with you; but to Allah belongs all the plotting, and He nullifies their plotting and returns it to them with frustration and regret; He, glorified be He, knows what every soul earns of good or evil, and is repaid for it. And the disbelievers will know, when they come before their Lord, for whom the good end will be after this world? It will be for the followers of the Messengers. And in this there is a threat and warning for the disbelievers.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.kuffar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:2",
+   "ar": "الله الذي له ما في السموات وما في الأرض، خلقًا وملكًا وتصرُّفًا, فهو الذي يجب أن تكون العبادة له وحده. وسوف يصيب الذين لم يؤمنوا بالله ولم يتبعوا رسله يوم القيامة هلاك وعذاب شديد.",
+   "sentences": [
+    "(llahi lladhi lahu ma fi s-samawati wa-ma fi l-ardi) – em criação, domínio e disposição; é Ele a quem deve pertencer a adoração só a Ele.",
+    "E atingirá os que não creram em Allah nem seguiram os Seus Mensageiros, no Dia da Ressurreição, perdição e severo castigo."
+   ],
+   "text": "(llahi lladhi lahu ma fi s-samawati wa-ma fi l-ardi) – em criação, domínio e disposição; é Ele a quem deve pertencer a adoração só a Ele. E atingirá os que não creram em Allah nem seguiram os Seus Mensageiros, no Dia da Ressurreição, perdição e severo castigo.",
+   "backSentences": [
+    "(llahi lladhi lahu ma fi s-samawati wa-ma fi l-ardi) – in creation, dominion and disposition; it is He to whom worship must belong, to Him alone.",
+    "And there will strike those who did not believe in Allah nor follow His Messengers, on the Day of Resurrection, perdition and severe punishment."
+   ],
+   "backTranslation": "(llahi lladhi lahu ma fi s-samawati wa-ma fi l-ardi) – in creation, dominion and disposition; it is He to whom worship must belong, to Him alone. And there will strike those who did not believe in Allah nor follow His Messengers, on the Day of Resurrection, perdition and severe punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.qiyamah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "14:2",
+     "ar": "الله الذي له ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:3",
+   "ar": "وهؤلاء الذين أعرضوا ولم يؤمنوا بالله ويتبعوا رسله هم الذين يختارون الحياة الدنيا الفانية، ويتركون الآخرة الباقية، ويمنعون الناس عن اتباع دين الله، ويريدونه طريقًا معوجًا ليوافق أهواءهم، أولئك الموصوفون بهذه الصفات في ضلال عن الحق بعيد عن كل أسباب الهداية.",
+   "sentences": [
+    "E estes que se afastaram e não creram em Allah nem seguiram os Seus Mensageiros são os que escolhem a vida deste mundo, que é perecível, e abandonam a Outra Vida, que é permanente, e impedem as pessoas de seguir a religião de Allah, e querem-na caminho torto para que concorde com as suas paixões; esses, descritos com estes atributos, estão num extravio da verdade, longe de todas as causas de orientação."
+   ],
+   "text": "E estes que se afastaram e não creram em Allah nem seguiram os Seus Mensageiros são os que escolhem a vida deste mundo, que é perecível, e abandonam a Outra Vida, que é permanente, e impedem as pessoas de seguir a religião de Allah, e querem-na caminho torto para que concorde com as suas paixões; esses, descritos com estes atributos, estão num extravio da verdade, longe de todas as causas de orientação.",
+   "backSentences": [
+    "And these who turned away and did not believe in Allah nor follow His Messengers are those who choose the life of this world, which is perishable, and abandon the Other Life, which is lasting, and prevent people from following the religion of Allah, and want it a crooked way so that it agrees with their desires; those, described with these attributes, are in a going astray from the truth, far from all causes of guidance."
+   ],
+   "backTranslation": "And these who turned away and did not believe in Allah nor follow His Messengers are those who choose the life of this world, which is perishable, and abandon the Other Life, which is lasting, and prevent people from following the religion of Allah, and want it a crooked way so that it agrees with their desires; those, described with these attributes, are in a going astray from the truth, far from all causes of guidance.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:4",
+   "ar": "وما أرسلنا مِن رسولٍ قبلك -أيها النبي- إلا بلُغة قومه؛ ليوضِّح لهم شريعة الله، فيضل الله من يشاء عن الهدى، ويهدي من يشاء إلى الحق، وهو العزيز في ملكه، الحكيم الذي يضع الأمور في مواضعها وَفْق الحكمة.",
+   "sentences": [
+    "E não enviámos nenhum mensageiro antes de ti, ó Profeta, senão com a língua do seu povo,",
+    "para lhes esclarecer a lei de Allah; então Allah desencaminha da orientação quem quer, e orienta para a verdade quem quer, e Ele é o Poderoso no Seu domínio, o Sábio, que põe as coisas nos seus lugares segundo a sabedoria."
+   ],
+   "text": "E não enviámos nenhum mensageiro antes de ti, ó Profeta, senão com a língua do seu povo, para lhes esclarecer a lei de Allah; então Allah desencaminha da orientação quem quer, e orienta para a verdade quem quer, e Ele é o Poderoso no Seu domínio, o Sábio, que põe as coisas nos seus lugares segundo a sabedoria.",
+   "backSentences": [
+    "And We did not send any messenger before you, O Prophet, except with the language of his people,",
+    "to make clear to them the law of Allah; then Allah leads astray from guidance whom He wills, and guides to the truth whom He wills, and He is the Powerful in His dominion, the Wise, who puts things in their places according to wisdom."
+   ],
+   "backTranslation": "And We did not send any messenger before you, O Prophet, except with the language of his people, to make clear to them the law of Allah; then Allah leads astray from guidance whom He wills, and guides to the truth whom He wills, and He is the Powerful in His dominion, the Wise, who puts things in their places according to wisdom.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:6",
+   "ar": "واذكر -أيها الرسول- لقومك قصة موسى حين قال لبني إسرائيل: اذكروا نعمة الله عليكم حين أنجاكم من فرعون وأتباعه يذيقونكم أشد العذاب، ويذبِّحون أبناءكم الذكور، حتى لا يأتي منهم من يستولي على مُلْك فرعون، ويبقون الإناث على قيد الحياة ذليلات، وفي ذلكم البلاء والإنجاء اختبار لكم من ربكم عظيم.",
+   "sentences": [
+    "E menciona, ó Mensageiro, ao teu povo a história de Moisés, quando disse aos filhos de Israel: Lembrai-vos da graça de Allah sobre vós, quando vos salvou de Faraó e dos seus seguidores, que vos faziam provar o pior castigo e degolavam os vossos filhos varões, para que não surgisse deles quem se apoderasse do reino de Faraó, e deixavam as mulheres vivas humilhadas; e nessa provação e nessa salvação há uma grande prova da parte do vosso Senhor."
+   ],
+   "text": "E menciona, ó Mensageiro, ao teu povo a história de Moisés, quando disse aos filhos de Israel: Lembrai-vos da graça de Allah sobre vós, quando vos salvou de Faraó e dos seus seguidores, que vos faziam provar o pior castigo e degolavam os vossos filhos varões, para que não surgisse deles quem se apoderasse do reino de Faraó, e deixavam as mulheres vivas humilhadas; e nessa provação e nessa salvação há uma grande prova da parte do vosso Senhor.",
+   "backSentences": [
+    "And mention, O Messenger, to your people the story of Moses, when he said to the children of Israel: Remember the favor of Allah upon you, when He saved you from Pharaoh and his followers, who made you taste the worst punishment and slaughtered your male sons, so that there would not arise from them one who seized the kingdom of Pharaoh, and left the women alive humiliated; and in that trial and that salvation there is a great test from your Lord."
+   ],
+   "backTranslation": "And mention, O Messenger, to your people the story of Moses, when he said to the children of Israel: Remember the favor of Allah upon you, when He saved you from Pharaoh and his followers, who made you taste the worst punishment and slaughtered your male sons, so that there would not arise from them one who seized the kingdom of Pharaoh, and left the women alive humiliated; and in that trial and that salvation there is a great test from your Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:7",
+   "ar": "وقال لهم موسى: واذكروا حين أعلم ربكم إعلامًا مؤكَّدًا: لئن شكرتموه على نعمه ليزيدنكم من فضله، ولئن جحدتم نعمة الله ليعذبنَّكم عذابًا شديدًا.",
+   "sentences": [
+    "E Moisés disse-lhes: Lembrai-vos de quando o vosso Senhor proclamou de modo firme: Se fordes agradecidos pelas Suas graças, aumentar-vos-á do Seu favor; e se negardes a graça de Allah, castigar-vos-á com severo castigo."
+   ],
+   "text": "E Moisés disse-lhes: Lembrai-vos de quando o vosso Senhor proclamou de modo firme: Se fordes agradecidos pelas Suas graças, aumentar-vos-á do Seu favor; e se negardes a graça de Allah, castigar-vos-á com severo castigo.",
+   "backSentences": [
+    "And Moses said to them: Remember when your Lord proclaimed firmly: If you are grateful for His favors, He will increase you from His bounty; and if you deny the favor of Allah, He will punish you with severe punishment."
+   ],
+   "backTranslation": "And Moses said to them: Remember when your Lord proclaimed firmly: If you are grateful for His favors, He will increase you from His bounty; and if you deny the favor of Allah, He will punish you with severe punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:8",
+   "ar": "وقال لهم: إن تكفروا بالله أنتم وجميع أهل الأرض فلن تضروا الله شيئًا؛ فإن الله لغني عن خلقه، مستحق للحمد والثناء، محمود في كل حال.",
+   "sentences": [
+    "E disse-lhes: Se descrerdes em Allah, vós e todos os habitantes da terra, em nada prejudicareis Allah;",
+    "pois Allah é independente da Sua criação, merecedor de louvor e elogio, louvado em todo o estado."
+   ],
+   "text": "E disse-lhes: Se descrerdes em Allah, vós e todos os habitantes da terra, em nada prejudicareis Allah; pois Allah é independente da Sua criação, merecedor de louvor e elogio, louvado em todo o estado.",
+   "backSentences": [
+    "And he said to them: If you disbelieve in Allah, you and all the inhabitants of the earth, you will not harm Allah in anything;",
+    "for Allah is independent of His creation, deserving of praise and commendation, praised in every state."
+   ],
+   "backTranslation": "And he said to them: If you disbelieve in Allah, you and all the inhabitants of the earth, you will not harm Allah in anything; for Allah is independent of His creation, deserving of praise and commendation, praised in every state.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:11",
+   "ar": "ولما سمع الرسل ما قاله أقوامهم قالوا لهم: حقًا ما نحن إلا بشر مثلكم كما قلتم، ولكن الله يتفضل بإنعامه على مَن يشاء من عباده فيصطفيهم لرسالته، وما طلبتم من البرهان المبين، فلا يمكن لنا ولا نستطيع أن نأتيكم به إلا بإذن الله وتوفيقه، وعلى الله وحده يعتمد المؤمنون في كل أمورهم.",
+   "sentences": [
+    "E quando os Mensageiros ouviram o que os seus povos disseram, disseram-lhes: É verdade que não somos senão seres humanos como vós, como dissestes, mas Allah favorece com a Sua graça quem quer dos Seus servos, escolhendo-os para a Sua mensagem; e a prova clara que pedistes, não nos é possível nem somos capazes de vo-la trazer senão com a permissão de Allah e o Seu acerto; e é só em Allah que os crentes confiam em todos os seus assuntos."
+   ],
+   "text": "E quando os Mensageiros ouviram o que os seus povos disseram, disseram-lhes: É verdade que não somos senão seres humanos como vós, como dissestes, mas Allah favorece com a Sua graça quem quer dos Seus servos, escolhendo-os para a Sua mensagem; e a prova clara que pedistes, não nos é possível nem somos capazes de vo-la trazer senão com a permissão de Allah e o Seu acerto; e é só em Allah que os crentes confiam em todos os seus assuntos.",
+   "backSentences": [
+    "And when the Messengers heard what their peoples said, they said to them: It is true that we are only human beings like you, as you said, but Allah favors with His grace whom He wills of His servants, choosing them for His message; and the clear proof that you asked for, it is not possible for us nor are we able to bring it to you except with the permission of Allah and His right guidance; and it is only in Allah that the believers trust in all their affairs."
+   ],
+   "backTranslation": "And when the Messengers heard what their peoples said, they said to them: It is true that we are only human beings like you, as you said, but Allah favors with His grace whom He wills of His servants, choosing them for His message; and the clear proof that you asked for, it is not possible for us nor are we able to bring it to you except with the permission of Allah and His right guidance; and it is only in Allah that the believers trust in all their affairs.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:12",
+   "ar": "وكيف لا نعتمد على الله، وهو الذي أرشدنا إلى طريق النجاة من عذابه باتباع أحكام دينه؟ ولنصبرنَّ على إيذائكم لنا بالكلام السيئ وغيره، وعلى الله وحده يجب أن يعتمد المؤمنون في نصرهم، وهزيمة أعدائهم.",
+   "sentences": [
+    "E como não confiaríamos em Allah, Ele que nos orientou ao caminho da salvação do Seu castigo, seguindo os preceitos da Sua religião?",
+    "E suportaremos com paciência o vosso dano contra nós, com más palavras e outras coisas; e é só em Allah que os crentes devem confiar para a sua vitória e para a derrota dos seus inimigos."
+   ],
+   "text": "E como não confiaríamos em Allah, Ele que nos orientou ao caminho da salvação do Seu castigo, seguindo os preceitos da Sua religião? E suportaremos com paciência o vosso dano contra nós, com más palavras e outras coisas; e é só em Allah que os crentes devem confiar para a sua vitória e para a derrota dos seus inimigos.",
+   "backSentences": [
+    "And how would we not trust in Allah, He who guided us to the path of salvation from His punishment, by following the rulings of His religion?",
+    "And we will bear with patience your harm against us, with bad words and other things; and it is only in Allah that the believers must trust for their victory and for the defeat of their enemies."
+   ],
+   "backTranslation": "And how would we not trust in Allah, He who guided us to the path of salvation from His punishment, by following the rulings of His religion? And we will bear with patience your harm against us, with bad words and other things; and it is only in Allah that the believers must trust for their victory and for the defeat of their enemies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:17",
+   "ar": "يحاول المتكبر ابتلاع القيح والدم وغير ذلك مما يسيل من أهل النار مرة بعد مرة، فلا يستطيع أن يبتلعه؛ لقذارته وحرارته، ومرارته، ويأتيه العذاب الشديد من كل نوع ومن كل عضو من جسده، وما هو بميت فيستريح، وله من بعد هذا العذاب عذاب آخر مؤلم.",
+   "sentences": [
+    "O soberbo tenta engolir o pus e o sangue e o mais que escorre da gente do Fogo, uma e outra vez, e não consegue engoli-lo,",
+    "pela sua imundície, o seu calor e a sua amargura; e vem-lhe o castigo severo de todo o tipo e de todo o membro do seu corpo, e não está morto para repousar; e depois deste castigo tem outro castigo doloroso."
+   ],
+   "text": "O soberbo tenta engolir o pus e o sangue e o mais que escorre da gente do Fogo, uma e outra vez, e não consegue engoli-lo, pela sua imundície, o seu calor e a sua amargura; e vem-lhe o castigo severo de todo o tipo e de todo o membro do seu corpo, e não está morto para repousar; e depois deste castigo tem outro castigo doloroso.",
+   "backSentences": [
+    "The arrogant one tries to swallow the pus and the blood and what else flows from the people of the Fire, time after time, and cannot swallow it,",
+    "because of its filth, its heat and its bitterness; and the severe punishment comes to him of every kind and from every limb of his body, and he is not dead so as to rest; and after this punishment he has another painful punishment."
+   ],
+   "backTranslation": "The arrogant one tries to swallow the pus and the blood and what else flows from the people of the Fire, time after time, and cannot swallow it, because of its filth, its heat and its bitterness; and the severe punishment comes to him of every kind and from every limb of his body, and he is not dead so as to rest; and after this punishment he has another painful punishment.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:18",
+   "ar": "صفة أعمال الكفار في الدنيا كالبر وصلة الأرحام كصفة رماد اشتدت به الريح في يوم ذي ريح شديدة، فلم تترك له أثرًا، فكذلك أعمالهم لا يجدون منها ما ينفعهم عند الله، فقد أذهبها الكفر كما أذهبت الريح الرماد، ذلك السعي والعمل على غير أساس، هو الضلال البعيد عن الطريق المستقيم.",
+   "sentences": [
+    "A descrição das obras dos descrentes no mundo, como a piedade e a união dos laços de parentesco, é como a descrição de cinzas sobre as quais o vento soprou com força num dia de vento forte, que não lhes deixou vestígio; assim também as suas obras: não encontram delas nada que os beneficie junto de Allah, pois a descrença as fez desaparecer como o vento fez desaparecer as cinzas; esse esforço e essa obra sem fundamento é o extravio distante do caminho reto."
+   ],
+   "text": "A descrição das obras dos descrentes no mundo, como a piedade e a união dos laços de parentesco, é como a descrição de cinzas sobre as quais o vento soprou com força num dia de vento forte, que não lhes deixou vestígio; assim também as suas obras: não encontram delas nada que os beneficie junto de Allah, pois a descrença as fez desaparecer como o vento fez desaparecer as cinzas; esse esforço e essa obra sem fundamento é o extravio distante do caminho reto.",
+   "backSentences": [
+    "The description of the works of the disbelievers in the world, like piety and the joining of the ties of kinship, is like the description of ashes on which the wind blew strongly on a day of strong wind, which left no trace of them; so also their works: they find nothing of them that benefits them with Allah, for disbelief made them disappear as the wind made the ashes disappear; that effort and that work without foundation is the going astray far from the straight path."
+   ],
+   "backTranslation": "The description of the works of the disbelievers in the world, like piety and the joining of the ties of kinship, is like the description of ashes on which the wind blew strongly on a day of strong wind, which left no trace of them; so also their works: they find nothing of them that benefits them with Allah, for disbelief made them disappear as the wind made the ashes disappear; that effort and that work without foundation is the going astray far from the straight path.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:19",
+   "ar": "ألم تعلم أيها المخاطب -والمراد عموم الناس- أن الله أوجد السموات والأرض على الوجه الصحيح الدال على حكمته، وأنه لم يخلقهما عبثًا، بل للاستدلال بهما على وحدانيته، وكمال قدرته، فيعبدوه وحده، ولا يشركوا به شيئًا؟ إن يشأ يذهبكم ويأت بقوم غيركم يطيعون الله.",
+   "sentences": [
+    "Não sabes, ó interlocutor – e o que se quer dizer é as pessoas em geral – que Allah criou os céus e a terra da forma correta, que indica a Sua sabedoria, e que não os criou em vão, mas para que por eles se deduza a Sua unicidade e a perfeição do Seu poder, de modo que O adorem só a Ele e não Lhe associem nada?",
+    "Se Ele quiser, far-vos-á desaparecer e trará um povo diferente de vós que obedeça a Allah."
+   ],
+   "text": "Não sabes, ó interlocutor – e o que se quer dizer é as pessoas em geral – que Allah criou os céus e a terra da forma correta, que indica a Sua sabedoria, e que não os criou em vão, mas para que por eles se deduza a Sua unicidade e a perfeição do Seu poder, de modo que O adorem só a Ele e não Lhe associem nada? Se Ele quiser, far-vos-á desaparecer e trará um povo diferente de vós que obedeça a Allah.",
+   "backSentences": [
+    "Do you not know, O addressee – and what is meant is people in general – that Allah created the heavens and the earth in the correct manner, which indicates His wisdom, and that He did not create them in vain, but so that from them one deduces His oneness and the perfection of His power, so that they worship Him alone and do not associate anything with Him?",
+    "If He wills, He will make you disappear and bring a people different from you who obey Allah."
+   ],
+   "backTranslation": "Do you not know, O addressee – and what is meant is people in general – that Allah created the heavens and the earth in the correct manner, which indicates His wisdom, and that He did not create them in vain, but so that from them one deduces His oneness and the perfection of His power, so that they worship Him alone and do not associate anything with Him? If He wills, He will make you disappear and bring a people different from you who obey Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:20",
+   "ar": "وما إهلاككم والإتيان بغيركم بممتنع على الله، بل هو سهل يسير.",
+   "sentences": [
+    "E a vossa destruição e a vinda de outros que não vós não é impossível para Allah, mas fácil e simples."
+   ],
+   "text": "E a vossa destruição e a vinda de outros que não vós não é impossível para Allah, mas fácil e simples.",
+   "backSentences": [
+    "And your destruction and the coming of others than you is not impossible for Allah, but easy and simple."
+   ],
+   "backTranslation": "And your destruction and the coming of others than you is not impossible for Allah, but easy and simple.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:23",
+   "ar": "وأُدخل الذين صدَّقوا الله ورسوله وعملوا الصالحات جنات تجري من تحت أشجارها وقصورها الأنهار، لا يخرجون منها أبدًا -بإذن ربهم وحوله وقوته- يُحَيَّوْن فيها بسلام من الله وملائكته والمؤمنين.",
+   "sentences": [
+    "E serão feitos entrar os que creram em Allah e no Seu Mensageiro e praticaram o bem em Jardins sob cujas árvores e palácios correm rios, de onde não sairão jamais – com a permissão do seu Senhor, o Seu poder e a Sua força – e neles serão saudados com paz da parte de Allah, dos Seus anjos e dos crentes."
+   ],
+   "text": "E serão feitos entrar os que creram em Allah e no Seu Mensageiro e praticaram o bem em Jardins sob cujas árvores e palácios correm rios, de onde não sairão jamais – com a permissão do seu Senhor, o Seu poder e a Sua força – e neles serão saudados com paz da parte de Allah, dos Seus anjos e dos crentes.",
+   "backSentences": [
+    "And those who believed in Allah and in His Messenger and did good will be made to enter Gardens under whose trees and palaces rivers flow, from which they will never leave – with the permission of their Lord, His power and His strength – and in them they will be greeted with peace from Allah, from His angels and from the believers."
+   ],
+   "backTranslation": "And those who believed in Allah and in His Messenger and did good will be made to enter Gardens under whose trees and palaces rivers flow, from which they will never leave – with the permission of their Lord, His power and His strength – and in them they will be greeted with peace from Allah, from His angels and from the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:24",
+   "ar": "ألم تعلم -أيها الرسول- كيف ضرب الله مثلا لكلمة التوحيد (لا إله إلا الله) بشجرة عظيمة، وهي النخلة، أصلها متمكن في الأرض، وأعلاها مرتفع علوًّا نحو السماء؟",
+   "sentences": [
+    "Não viste, ó Mensageiro, como Allah deu um exemplo da palavra da unicidade (La ilaha illa llah) com uma grande árvore, que é a tamareira, cuja raiz está firme na terra e cuja copa se eleva rumo ao céu?"
+   ],
+   "text": "Não viste, ó Mensageiro, como Allah deu um exemplo da palavra da unicidade (La ilaha illa llah) com uma grande árvore, que é a tamareira, cuja raiz está firme na terra e cuja copa se eleva rumo ao céu?",
+   "backSentences": [
+    "Did you not see, O Messenger, how Allah gave an example of the word of oneness (La ilaha illa llah) with a great tree, which is the date palm, whose root is firm in the earth and whose crown rises toward the sky?"
+   ],
+   "backTranslation": "Did you not see, O Messenger, how Allah gave an example of the word of oneness (La ilaha illa llah) with a great tree, which is the date palm, whose root is firm in the earth and whose crown rises toward the sky?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:25",
+   "ar": "تعطي ثمارها كل وقت بإذن ربها، وكذلك شجرة الإيمان أصلها ثابت في قلب المؤمن علمًا واعتقادًا، وفرعها من الأعمال الصالحة والأخلاق المرضية يُرفع إلى الله وينال ثوابه في كل وقت. ويضرب الله الأمثال للناس؛ ليتذكروا ويتعظوا، فيعتبروا.",
+   "sentences": [
+    "Dá os seus frutos em todo o tempo com a permissão do seu Senhor; assim também a árvore da fé: a sua raiz é firme no coração do crente em conhecimento e convicção, e o seu ramo, de obras justas e de boa conduta, eleva-se até Allah e obtém a Sua recompensa em todo o tempo.",
+    "E Allah dá exemplos às pessoas,",
+    "para que se lembrem e se admoestem e tirem lição."
+   ],
+   "text": "Dá os seus frutos em todo o tempo com a permissão do seu Senhor; assim também a árvore da fé: a sua raiz é firme no coração do crente em conhecimento e convicção, e o seu ramo, de obras justas e de boa conduta, eleva-se até Allah e obtém a Sua recompensa em todo o tempo. E Allah dá exemplos às pessoas, para que se lembrem e se admoestem e tirem lição.",
+   "backSentences": [
+    "It gives its fruits at all times with the permission of its Lord; so also the tree of faith: its root is firm in the heart of the believer in knowledge and conviction, and its branch, of righteous works and good conduct, rises to Allah and obtains His reward at all times.",
+    "And Allah gives examples to people,",
+    "so that they remember and are admonished and take a lesson."
+   ],
+   "backTranslation": "It gives its fruits at all times with the permission of its Lord; so also the tree of faith: its root is firm in the heart of the believer in knowledge and conviction, and its branch, of righteous works and good conduct, rises to Allah and obtains His reward at all times. And Allah gives examples to people, so that they remember and are admonished and take a lesson.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:26",
+   "ar": "ومثل كلمة خبيثة -وهي كلمة الكفر- كشجرة خبيثة المأكل والمطعم، وهي شجرة الحنظل، اقتلعت من أعلى الأرض؛ لأن عروقها قريبة من سطح الأرض ما لها أصل ثابت، ولا فرع صاعد، وكذلك الكافر لا ثبات له ولا خير فيه، ولا يُرْفَع له عمل صالح إلى الله.",
+   "sentences": [
+    "E o exemplo de uma palavra má – que é a palavra da descrença – é como uma árvore má no seu fruto e sabor, que é a colocíntida, arrancada da superfície da terra,",
+    "porque as suas raízes estão perto da superfície da terra, não tem raiz firme nem ramo ascendente; assim também o descrente não tem firmeza nem bem, e não se eleva a Allah nenhuma boa obra dele."
+   ],
+   "text": "E o exemplo de uma palavra má – que é a palavra da descrença – é como uma árvore má no seu fruto e sabor, que é a colocíntida, arrancada da superfície da terra, porque as suas raízes estão perto da superfície da terra, não tem raiz firme nem ramo ascendente; assim também o descrente não tem firmeza nem bem, e não se eleva a Allah nenhuma boa obra dele.",
+   "backSentences": [
+    "And the example of a bad word – which is the word of disbelief – is like a tree bad in its fruit and taste, which is the colocynth, uprooted from the surface of the earth,",
+    "because its roots are near the surface of the earth, it has no firm root nor ascending branch; so also the disbeliever has no firmness nor good, and no good work of his rises to Allah."
+   ],
+   "backTranslation": "And the example of a bad word – which is the word of disbelief – is like a tree bad in its fruit and taste, which is the colocynth, uprooted from the surface of the earth, because its roots are near the surface of the earth, it has no firm root nor ascending branch; so also the disbeliever has no firmness nor good, and no good work of his rises to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:14:27",
+   "ar": "يثبِّت الله الذين آمنوا بالقول الحق الراسخ، وهو شهادة أن لا إله إلا الله وأن محمدًا رسول الله، وما جاء به من الدين الحق يثبتهم الله به في الحياة الدنيا، وعند مماتهم بالخاتمة الحسنة، وفي القبر عند سؤال المَلَكين بهدايتهم إلى الجواب الصحيح، ويضل الله الظالمين عن الصواب في الدنيا والآخرة، ويفعل الله ما يشاء من توفيق أهل الإيمان وخِذْلان أهل الكفر والطغيان.",
+   "sentences": [
+    "Allah firma os que creram com a palavra verdadeira e firme, que é o testemunho de que não há deus senão Allah e de que Muhammad é o Mensageiro de Allah, e a religião verdadeira que ele trouxe; com ela Allah os firma na vida do mundo, e no momento da sua morte com um bom fim, e no túmulo, quando os dois anjos perguntam, orientando-os para a resposta correta; e Allah desencaminha os injustos da verdade no mundo e na Outra Vida, e Allah faz o que quer, de dar acerto à gente da fé e de abandonar a gente da descrença e da tirania."
+   ],
+   "text": "Allah firma os que creram com a palavra verdadeira e firme, que é o testemunho de que não há deus senão Allah e de que Muhammad é o Mensageiro de Allah, e a religião verdadeira que ele trouxe; com ela Allah os firma na vida do mundo, e no momento da sua morte com um bom fim, e no túmulo, quando os dois anjos perguntam, orientando-os para a resposta correta; e Allah desencaminha os injustos da verdade no mundo e na Outra Vida, e Allah faz o que quer, de dar acerto à gente da fé e de abandonar a gente da descrença e da tirania.",
+   "backSentences": [
+    "Allah makes firm those who believed with the true and firm word, which is the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, and the true religion that he brought; with it Allah makes them firm in the life of the world, and at the moment of their death with a good end, and in the grave, when the two angels ask, guiding them to the correct answer; and Allah leads the unjust astray from the truth in the world and in the Other Life, and Allah does what He wills, of giving right guidance to the people of faith and of abandoning the people of disbelief and tyranny."
+   ],
+   "backTranslation": "Allah makes firm those who believed with the true and firm word, which is the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, and the true religion that he brought; with it Allah makes them firm in the life of the world, and at the moment of their death with a good end, and in the grave, when the two angels ask, guiding them to the correct answer; and Allah leads the unjust astray from the truth in the world and in the Other Life, and Allah does what He wills, of giving right guidance to the people of faith and of abandoning the people of disbelief and tyranny.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:14:38",
    "ar": "ربنا إنك تعلم كل ما نخفيه وما نظهره. وما يغيب عن علم الله شيء من الكائنات في الأرض ولا في السماء.",
    "sentences": [
