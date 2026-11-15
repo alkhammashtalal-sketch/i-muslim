@@ -2703,6 +2703,14 @@
   "channel": "{p}: {s}",
   "sources": "Le registrazioni dell’adhan, tutte pubblicate con licenza aperta come indicato nelle loro pagine:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Con quale suono ti avvisiamo all’ora della preghiera?",
+  "downloading": "Download in corso",
+  "done": "Fatto",
+  "later": "Puoi cambiarlo quando vuoi nelle Impostazioni",
+  "silentNow": "Il telefono è in modalità silenziosa o Full immersion, quindi il suono non si sentirà",
+  "silentMaybe": "Se il telefono è in modalità silenziosa o Full immersion, il suono potrebbe non sentirsi"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Letture",
   "title": "Letture e trasmissioni",

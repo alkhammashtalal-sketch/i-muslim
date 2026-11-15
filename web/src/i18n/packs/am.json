@@ -2552,6 +2552,14 @@
   "channel": "{p}: {s}",
   "sources": "የአዛን ቅጂዎች፣ ሁሉም በገጾቻቸው እንደተገለጸው በክፍት ፈቃድ የታተሙ፦"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "የሶላት ወቅት ሲገባ በየትኛው ድምፅ እንዲያሳውቅዎት ይፈልጋሉ?",
+  "downloading": "አሁን እየወረደ ነው",
+  "done": "ተጠናቋል",
+  "later": "በማንኛውም ጊዜ ከቅንብሮች መቀየር ይችላሉ",
+  "silentNow": "ስልክዎ በጸጥታ ወይም በትኩረት ሁነታ ላይ ነው፤ ስለዚህ ድምፁ አይሰማም",
+  "silentMaybe": "ስልክዎ በጸጥታ ወይም በትኩረት ሁነታ ላይ ከሆነ ድምፁ ላይሰማ ይችላል"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "ቂራኣቶች",
   "title": "ቂራኣቶችና ሪዋያዎች",

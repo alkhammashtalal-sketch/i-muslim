@@ -2712,6 +2712,14 @@
   "channel": "{p}: {s}",
   "sources": "As gravações do adhan, todas publicadas com licença aberta como consta nas suas páginas:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Com que som avisamos você na hora da oração?",
+  "downloading": "Baixando agora",
+  "done": "Concluído",
+  "later": "Você pode mudar isso quando quiser em Configurações",
+  "silentNow": "Seu telefone está no silencioso ou em Foco, então o som não será ouvido",
+  "silentMaybe": "Se o seu telefone estiver no silencioso ou em Foco, o som pode não ser ouvido"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Leituras",
   "title": "Leituras e transmissões",

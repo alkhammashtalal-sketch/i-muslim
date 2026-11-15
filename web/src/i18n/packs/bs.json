@@ -2596,6 +2596,14 @@
   "channel": "{p}: {s}",
   "sources": "Snimci ezana, svi objavljeni pod otvorenom licencom kako piše na njihovim stranicama:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Kojim zvukom da vas obavijestimo u vrijeme namaza?",
+  "downloading": "Preuzima se",
+  "done": "Gotovo",
+  "later": "Možete ga promijeniti bilo kada u Postavkama",
+  "silentNow": "Telefon vam je na nečujnom ili u fokusu, pa se zvuk neće čuti",
+  "silentMaybe": "Ako vam je telefon na nečujnom ili u fokusu, zvuk se možda neće čuti"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraeti",
   "title": "Kiraeti i rivajeti",

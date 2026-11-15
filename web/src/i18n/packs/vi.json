@@ -2652,6 +2652,14 @@
   "channel": "{p}: {s}",
   "sources": "Các bản ghi Adhan, tất cả được công bố theo giấy phép mở như ghi trên trang của chúng:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Bạn muốn được báo bằng âm thanh nào khi đến giờ lễ nguyện Salah?",
+  "downloading": "Đang tải xuống",
+  "done": "Xong",
+  "later": "Bạn có thể đổi bất cứ lúc nào trong Cài đặt",
+  "silentNow": "Điện thoại của bạn đang ở chế độ im lặng hoặc Tập trung, nên sẽ không nghe thấy âm thanh",
+  "silentMaybe": "Nếu điện thoại của bạn ở chế độ im lặng hoặc Tập trung, có thể sẽ không nghe thấy âm thanh"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Các cách đọc",
   "title": "Các cách đọc và các bản truyền",

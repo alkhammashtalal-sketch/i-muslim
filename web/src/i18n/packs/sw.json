@@ -2604,6 +2604,14 @@
   "channel": "{p}: {s}",
   "sources": "Rekodi za adhana, zote zimechapishwa kwa leseni huria kama ilivyo kwenye kurasa zake:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Ungependa kuarifiwa kwa sauti gani wakati wa Swala?",
+  "downloading": "Inapakuliwa sasa",
+  "done": "Imekamilika",
+  "later": "Unaweza kuibadilisha wakati wowote katika Mipangilio",
+  "silentNow": "Simu yako iko kwenye kimya au hali ya Umakini, kwa hiyo sauti haitasikika",
+  "silentMaybe": "Ikiwa simu yako iko kwenye kimya au hali ya Umakini, huenda sauti isisikike"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraa",
   "title": "Kiraa na riwaya",

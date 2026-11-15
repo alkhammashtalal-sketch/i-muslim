@@ -59,3 +59,37 @@
   margin: 0 14px;
   padding: 8px 0 10px;
 }
+
+/* «بأي صوت ينبّهك وقت الصلاة؟» (AdhanSoundSheet.tsx, add-on 0072-add172 §٣): the choices as the times page's radio rows
+ * (today.css .dt-choice), «استمع» at the row's end, the line under a choice on its own line (never touching the name
+ * above it: line-height 1.6, no negative margin), and «تم» across the sheet. Colours are the theme's tokens (light and
+ * dark alike); no motion. */
+.adhan-sheet .adhan-sheet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+}
+.adhan-sheet .adhan-sheet-row:last-child {
+  border-bottom: 0;
+}
+.adhan-sheet .adhan-sheet-row .dt-choice {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 6px 0;
+  line-height: 1.6;
+}
+.adhan-sheet .adhan-sheet-row .dt-row-sub {
+  margin-top: 2px;
+  line-height: 1.6;
+}
+.adhan-sheet .adhan-sheet-listen {
+  flex: 0 0 auto;
+  padding-inline: 8px;
+}
+.adhan-sheet .adhan-sheet-later {
+  margin: 4px 0 14px;
+  line-height: 1.6;
+}

@@ -2613,6 +2613,14 @@
   "channel": "{p}: {s}",
   "sources": "Rakodin kiran sallah, duk an wallafa su da lasisi a buɗe kamar yadda yake a shafukansu:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Da wane sauti za a sanar da ku lokacin sallah?",
+  "downloading": "Ana saukewa yanzu",
+  "done": "An gama",
+  "later": "Kuna iya canza shi a kowane lokaci a Saituna",
+  "silentNow": "Wayarku tana kan shiru ko yanayin mai da hankali, don haka ba za a ji sautin ba",
+  "silentMaybe": "Idan wayarku tana kan shiru ko yanayin mai da hankali, mai yiwuwa ba za a ji sautin ba"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kira’o’i",
   "title": "Kira’o’i da riwayoyi",

@@ -298,7 +298,8 @@ describe('6. the content language’s meanings: any network, size and progress, 
       for (const l of LANGS) expect(STRINGS[l][k].trim(), `${l}.${k}`).not.toBe('')
       expect(STRINGS.ar[k], k).not.toMatch(/[A-Za-z!]/)
     }
-    expect(read('web/src/native/NativeDevice.tsx')).toContain('return offline ? <MeaningsStrip offline={offline} content={content} /> : null')
+    // Beside it since add-on 0072-add172 §٣: «بأي صوت ينبّهك وقت الصلاة؟» (AdhanSoundSheet.tsx).
+    expect(read('web/src/native/NativeDevice.tsx')).toContain('{offline && <MeaningsStrip offline={offline} content={content} />}')
     const strip = read('web/src/native/MeaningsStrip.tsx')
     expect(strip).toContain('role="progressbar"')
     expect(strip).toContain('offline.ensureMeanings(st.lang, { approved: true })')

@@ -2645,6 +2645,14 @@
   "channel": "{p}: {s}",
   "sources": "Ang mga rekording ng adhān, lahat ay inilathala sa bukás na lisensiya ayon sa kanilang mga pahina:"
  },
+ "web/src/native/adhan-sheet-strings.ts#ADHAN_SHEET_TEXT": {
+  "title": "Anong tunog ang gusto mong magpaalala sa oras ng ṣalāh?",
+  "downloading": "Dina-download ngayon",
+  "done": "Tapos na",
+  "later": "Mapapalitan mo ito anumang oras sa Mga setting",
+  "silentNow": "Naka-silent o naka-Focus ang telepono mo, kaya hindi maririnig ang tunog",
+  "silentMaybe": "Kung naka-silent o naka-Focus ang telepono mo, maaaring hindi marinig ang tunog"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Mga Qira’ah",
   "title": "Mga qira’ah at riwayah",
