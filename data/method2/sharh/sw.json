@@ -13,6 +13,78 @@
  },
  "rows": [
   {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Mtu mmoja alikuja kwa Mtume ﷺ akamuuliza kuhusu sadaka bora, akamwambia: Kwamba utoe sadaka ukiwa mwenye mwili mzima na bahili wa nafsi, ukiogopa umaskini ikiwa maisha yako yatarefuka, na ukitamani utajiri;",
+    "wala usichelewesha sadaka hadi kifo kinapokujia na ukajua kuwa unaondoka dunia, ukasema: kwa fulani kiasi hiki cha mali ni sadaka au wasia, na kwa fulani kiasi hiki cha mali ni sadaka au wasia;",
+    "na hali mali hiyo ilikuwa tayari ya mwingine anayekurithi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Mtu mmoja alikuja kwa Mtume ﷺ akamuuliza kuhusu sadaka bora, akamwambia: Kwamba utoe sadaka ukiwa mwenye mwili mzima na bahili wa nafsi, ukiogopa umaskini ikiwa maisha yako yatarefuka, na ukitamani utajiri; wala usichelewesha sadaka hadi kifo kinapokujia na ukajua kuwa unaondoka dunia, ukasema: kwa fulani kiasi hiki cha mali ni sadaka au wasia, na kwa fulani kiasi hiki cha mali ni sadaka au wasia; na hali mali hiyo ilikuwa tayari ya mwingine anayekurithi.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him about the best charity, so he said to him: that you give charity while physically sound and stingy of soul, fearing poverty if your life becomes long, and desiring wealth;",
+    "and do not delay the charity until death comes to you and you know that you are leaving this world, and say: for so-and-so this amount of money is charity or bequest, and for so-and-so this amount of money is charity or bequest;",
+    "while that money was already another's, who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him about the best charity, so he said to him: that you give charity while physically sound and stingy of soul, fearing poverty if your life becomes long, and desiring wealth; and do not delay the charity until death comes to you and you know that you are leaving this world, and say: for so-and-so this amount of money is charity or bequest, and for so-and-so this amount of money is charity or bequest; while that money was already another's, who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Sadaka ya wakati wa afya ni bora kuliko sadaka ya wakati wa ugonjwa;",
+    "kwa kuwa ubahili humshinda mtu katika hali ya afya; akikubali kwa moyo mkunjufu na kutoa sadaka, hilo linaonyesha ukweli wa nia yake na mapenzi yake makubwa kwa Mwenyezi Mungu Mtukufu.",
+    "Kuhimiza kuharakisha kwenye mema na kutoa sadaka kabla ya dalili za kifo kumfikia mtu."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Sadaka ya wakati wa afya ni bora kuliko sadaka ya wakati wa ugonjwa; kwa kuwa ubahili humshinda mtu katika hali ya afya; akikubali kwa moyo mkunjufu na kutoa sadaka, hilo linaonyesha ukweli wa nia yake na mapenzi yake makubwa kwa Mwenyezi Mungu Mtukufu.",
+    "Kuhimiza kuharakisha kwenye mema na kutoa sadaka kabla ya dalili za kifo kumfikia mtu."
+   ],
+   "backSentences": [
+    "Charity in the time of health is better than charity in the time of illness;",
+    "since stinginess overcomes a person in the state of health; if he agrees gladly and gives charity, that shows the truth of his intention and his great love for Allah the Exalted.",
+    "Urging to hasten to good deeds and to give charity before the signs of death reach a person."
+   ],
+   "backTranslation": "Charity in the time of health is better than charity in the time of illness; since stinginess overcomes a person in the state of health; if he agrees gladly and gives charity, that shows the truth of his intention and his great love for Allah the Exalted. Urging to hasten to good deeds and to give charity before the signs of death reach a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -71,6 +143,163 @@
    "keptArabic": [
     "يوم الجمعة إلا أن يصوم يوما قبله أو"
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Abu Darda, Mwenyezi Mungu amuwiye radhi, anaeleza kwamba walitoka kwa safari katika mwezi wa Ramadhani, na hilo lilikuwa katika joto kali, hata mtu kwa ukali wa joto huweka mkono wake kichwani kukilinda kichwa chake kwa mkono wake kutokana na ukali wa joto, wala hakuwa miongoni mwao anayefunga ila Mtume ﷺ na Abdullah ibn Rawaha al-Ansari, Mwenyezi Mungu amuwiye radhi; wawili hao walivumilia uzito wakafunga, jambo linaloonyesha kuruhusiwa kufunga safarini pamoja na uzito usiofikia kiwango cha maangamizi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Abu Darda, Mwenyezi Mungu amuwiye radhi, anaeleza kwamba walitoka kwa safari katika mwezi wa Ramadhani, na hilo lilikuwa katika joto kali, hata mtu kwa ukali wa joto huweka mkono wake kichwani kukilinda kichwa chake kwa mkono wake kutokana na ukali wa joto, wala hakuwa miongoni mwao anayefunga ila Mtume ﷺ na Abdullah ibn Rawaha al-Ansari, Mwenyezi Mungu amuwiye radhi; wawili hao walivumilia uzito wakafunga, jambo linaloonyesha kuruhusiwa kufunga safarini pamoja na uzito usiofikia kiwango cha maangamizi.",
+   "backSentences": [
+    "Abu Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and that was in severe heat, so that a man because of the severity of the heat would put his hand on his head to protect his head with his hand from the severity of the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; those two bore the hardship and fasted, which shows the permission to fast while traveling with a hardship that does not reach the level of destruction."
+   ],
+   "backTranslation": "Abu Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and that was in severe heat, so that a man because of the severity of the heat would put his hand on his head to protect his head with his hand from the severity of the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; those two bore the hardship and fasted, which shows the permission to fast while traveling with a hardship that does not reach the level of destruction.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Kuruhusiwa kwa msafiri kula mchana wa Ramadhani.",
+    "Kwamba kula ni bora pamoja na uzito unaovumilika.",
+    "Ikiwa kula mchana wa Ramadhani kunaruhusiwa kwa sababu ya uzito mkubwa wa safari, basi kunaruhusiwa pia nje ya Ramadhani, kama funga ya nadhiri; ana ruhusa ya kula.",
+    "Kwamba kujikinga na sababu za madhara hakupingani na ukamilifu wa kumtegemea (tawakkul) Mwenyezi Mungu Mtukufu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Kuruhusiwa kwa msafiri kula mchana wa Ramadhani.",
+    "Kwamba kula ni bora pamoja na uzito unaovumilika.",
+    "Ikiwa kula mchana wa Ramadhani kunaruhusiwa kwa sababu ya uzito mkubwa wa safari, basi kunaruhusiwa pia nje ya Ramadhani, kama funga ya nadhiri; ana ruhusa ya kula.",
+    "Kwamba kujikinga na sababu za madhara hakupingani na ukamilifu wa kumtegemea (tawakkul) Mwenyezi Mungu Mtukufu."
+   ],
+   "backSentences": [
+    "The permission for the traveler to eat in the day of Ramadan.",
+    "That eating is better with bearable hardship.",
+    "If eating in the day of Ramadan is permitted because of the great hardship of the journey, then it is permitted also outside Ramadan, like a vow fast; he has permission to eat.",
+    "That protecting oneself from causes of harm does not contradict the perfection of relying on (tawakkul) Allah the Exalted."
+   ],
+   "backTranslation": "The permission for the traveler to eat in the day of Ramadan. That eating is better with bearable hardship. If eating in the day of Ramadan is permitted because of the great hardship of the journey, then it is permitted also outside Ramadan, like a vow fast; he has permission to eat. That protecting oneself from causes of harm does not contradict the perfection of relying on (tawakkul) Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Abu Said al-Khudri, Mwenyezi Mungu amuwiye radhi, alitaja kwamba walikuwa safarini pamoja na Mtume ﷺ; akaja mtu juu ya ngamia jike akitazama kulia na kushoto ili apate kitu cha kuondolea haja yake. Mtume ﷺ akasema: Mwenye ziada ya mnyama wa kupanda na amtolee sadaka asiye na mnyama, na mwenye ziada ya chakula na amtolee sadaka asiye na chakula.",
+    "Msimulizi anasema: hadi tukadhani «أنه لا حق لأحدنا» katika kile kilichozidi haja yake."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Said al-Khudri, Mwenyezi Mungu amuwiye radhi, alitaja kwamba walikuwa safarini pamoja na Mtume ﷺ; akaja mtu juu ya ngamia jike akitazama kulia na kushoto ili apate kitu cha kuondolea haja yake. Mtume ﷺ akasema: Mwenye ziada ya mnyama wa kupanda na amtolee sadaka asiye na mnyama, na mwenye ziada ya chakula na amtolee sadaka asiye na chakula.\n\nMsimulizi anasema: hadi tukadhani «أنه لا حق لأحدنا» katika kile kilichozidi haja yake.",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ; a man came on a she-camel looking right and left to find something to ward off his need. The Prophet ﷺ said: Whoever has a surplus of a riding animal, let him give it in charity to one who has no animal, and whoever has a surplus of food, let him give it in charity to one who has no food.",
+    "The narrator says: until we thought «أنه لا حق لأحدنا» in what exceeded his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ; a man came on a she-camel looking right and left to find something to ward off his need. The Prophet ﷺ said: Whoever has a surplus of a riding animal, let him give it in charity to one who has no animal, and whoever has a surplus of food, let him give it in charity to one who has no food. The narrator says: until we thought «أنه لا حق لأحدنا» in what exceeded his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Kuhimiza ushirikiano na kusaidiana wakati wa shida.",
+    "Amri ya kufariji kutoka kwa ziada.",
+    "Imamu huwachunga raia wake na kuwaelekeza kwenye lililo sahihi zaidi katika jambo lao."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kuhimiza ushirikiano na kusaidiana wakati wa shida.",
+    "Amri ya kufariji kutoka kwa ziada.",
+    "Imamu huwachunga raia wake na kuwaelekeza kwenye lililo sahihi zaidi katika jambo lao."
+   ],
+   "backSentences": [
+    "Urging cooperation and mutual help in times of hardship.",
+    "The command to console out of the surplus.",
+    "The imam tends his subjects and guides them to what is most right in their affair."
+   ],
+   "backTranslation": "Urging cooperation and mutual help in times of hardship. The command to console out of the surplus. The imam tends his subjects and guides them to what is most right in their affair.",
+   "glossaryTerms": [],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -975,6 +1204,91 @@
    "reviewer": null
   },
   {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Al-Muhajir ibn Qunfudh alimjia Mtume ﷺ alipokuwa akikojoa, Al-Muhajir akamsalimia, lakini Mtume ﷺ hakumjibu mtu huyo salamu yake. Mtume ﷺ alipomaliza, alitawadha (udhu) na kuomba udhuru kwa kutojibu, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», na hivyo Mtume ﷺ akachelewesha jibu hadi apate kutwaharika;",
+    "kwa kuutukuza jina la Mwenyezi Mungu Mtukufu; na hilo linaonyesha kutomtaja Mwenyezi Mungu wakati wa kukidhi haja, hata kama ni wajibu kama kujibu salamu, na msalimiaji katika hali hiyo hastahili jibu. Na ndani yake kuna kwamba anayesalimiwa katika hali hiyo aache kujibu hadi atawadhe (udhu) au afanye tayammamu (kujitwahirisha kwa mchanga), kisha ajibu; na inawezekana kuwa katazo hili linakuwa hata akihofia kupoteza msalimiaji."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Muhajir ibn Qunfudh alimjia Mtume ﷺ alipokuwa akikojoa, Al-Muhajir akamsalimia, lakini Mtume ﷺ hakumjibu mtu huyo salamu yake. Mtume ﷺ alipomaliza, alitawadha (udhu) na kuomba udhuru kwa kutojibu, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», na hivyo Mtume ﷺ akachelewesha jibu hadi apate kutwaharika; kwa kuutukuza jina la Mwenyezi Mungu Mtukufu; na hilo linaonyesha kutomtaja Mwenyezi Mungu wakati wa kukidhi haja, hata kama ni wajibu kama kujibu salamu, na msalimiaji katika hali hiyo hastahili jibu. Na ndani yake kuna kwamba anayesalimiwa katika hali hiyo aache kujibu hadi atawadhe (udhu) au afanye tayammamu (kujitwahirisha kwa mchanga), kisha ajibu; na inawezekana kuwa katazo hili linakuwa hata akihofia kupoteza msalimiaji.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man his greeting. When the Prophet ﷺ finished, he performed ablution (wudu) and apologized for not answering, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ delayed the answer until he purified himself;",
+    "out of exalting the name of Allah the Exalted; and that shows not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and the greeter in that state does not deserve an answer. And in it is that one who is greeted in that state leaves answering until he performs ablution (wudu) or does tayammum (purifying with earth), then answers; and it is possible that this prohibition is even if he fears losing the greeter."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, Al-Muhajir greeted him, but the Prophet ﷺ did not answer the man his greeting. When the Prophet ﷺ finished, he performed ablution (wudu) and apologized for not answering, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ delayed the answer until he purified himself; out of exalting the name of Allah the Exalted; and that shows not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and the greeter in that state does not deserve an answer. And in it is that one who is greeted in that state leaves answering until he performs ablution (wudu) or does tayammum (purifying with earth), then answers; and it is possible that this prohibition is even if he fears losing the greeter.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Kutomtaja Mwenyezi Mungu wakati wa kukidhi haja, hata kama ni wajibu kama kujibu salamu, na aliyemsalimia mtu katika hali hiyo hastahili jibu.",
+    "Uzuri na ukuu wa tabia yake ﷺ, kwa kuwa aliomba udhuru kwa Sahaba baada ya kutawadha (udhu) na akambainishia sababu ya kutomjibu.",
+    "Anayesalimiwa katika hali hiyo aache kujibu hadi atawadhe (udhu) au afanye tayammamu, kisha ajibu."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Kutomtaja Mwenyezi Mungu wakati wa kukidhi haja, hata kama ni wajibu kama kujibu salamu, na aliyemsalimia mtu katika hali hiyo hastahili jibu.",
+    "Uzuri na ukuu wa tabia yake ﷺ, kwa kuwa aliomba udhuru kwa Sahaba baada ya kutawadha (udhu) na akambainishia sababu ya kutomjibu.",
+    "Anayesalimiwa katika hali hiyo aache kujibu hadi atawadhe (udhu) au afanye tayammamu, kisha ajibu."
+   ],
+   "backSentences": [
+    "Not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and whoever greets someone in that state does not deserve an answer.",
+    "The beauty and loftiness of his character ﷺ, since he apologized to the Companion after performing ablution (wudu) and explained to him the reason for not answering him.",
+    "One who is greeted in that state leaves answering until he performs ablution (wudu) or does tayammum, then answers."
+   ],
+   "backTranslation": "Not mentioning Allah while relieving oneself, even if it is obligatory like answering a greeting, and whoever greets someone in that state does not deserve an answer. The beauty and loftiness of his character ﷺ, since he apologized to the Companion after performing ablution (wudu) and explained to him the reason for not answering him. One who is greeted in that state leaves answering until he performs ablution (wudu) or does tayammum, then answers.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65492:sharh",
    "hadith": "65492",
    "field": "sharh",
@@ -1267,6 +1581,96 @@
    "reviewer": null
   },
   {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aisha, Mwenyezi Mungu amuwiye radhi, alisema: Mwenyezi Mungu Mtukufu aliamuru swala, «حين فرضها ركعتين ركعتين», naye akarudia neno «ركعتين» ili kuonyesha kuenea kwa uwili kwa kila swala, «في الحضر والسفر»,",
+    "Basi swala ya safari ikabaki kama ilivyokuwa, na idadi ya rakaa ikaongezwa katika swala ya kukaa mjini alipofika yeye, ﷺ, Madina; swala ya alfajiri iliachwa kwa sababu ya urefu wa kisomo ndani yake, na katika baadhi ya riwaya swala ya magharibi imetengwa, kwani iliwekwa faradhi tangu mwanzo rakaa tatu;",
+    "kwa kuwa ni witiri ya mchana."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aisha, Mwenyezi Mungu amuwiye radhi, alisema: Mwenyezi Mungu Mtukufu aliamuru swala, «حين فرضها ركعتين ركعتين», naye akarudia neno «ركعتين» ili kuonyesha kuenea kwa uwili kwa kila swala, «في الحضر والسفر»,\n\nBasi swala ya safari ikabaki kama ilivyokuwa, na idadi ya rakaa ikaongezwa katika swala ya kukaa mjini alipofika yeye, ﷺ, Madina; swala ya alfajiri iliachwa kwa sababu ya urefu wa kisomo ndani yake, na katika baadhi ya riwaya swala ya magharibi imetengwa, kwani iliwekwa faradhi tangu mwanzo rakaa tatu; kwa kuwa ni witiri ya mchana.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah the Exalted ordered the prayers, «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to show the generality of the pair for every prayer, «في الحضر والسفر»,",
+    "So the travel prayer stayed as it was, and the number of units was increased in the prayer of staying in town when he, ﷺ, arrived in Madinah; the dawn prayer was left because of the length of recitation in it, and in some reports the sunset prayer is excepted, since it was made obligatory from the beginning as three units;",
+    "since it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Exalted ordered the prayers, «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to show the generality of the pair for every prayer, «في الحضر والسفر», So the travel prayer stayed as it was, and the number of units was increased in the prayer of staying in town when he, ﷺ, arrived in Madinah; the dawn prayer was left because of the length of recitation in it, and in some reports the sunset prayer is excepted, since it was made obligatory from the beginning as three units; since it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Kubainisha jinsi idadi ya swala ilivyokuwa.",
+    "Kufupisha katika swala ya safari."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Kubainisha jinsi idadi ya swala ilivyokuwa.",
+    "Kufupisha katika swala ya safari."
+   ],
+   "backSentences": [
+    "Clarifying how the number of prayers was.",
+    "Shortening in the travel prayer."
+   ],
+   "backTranslation": "Clarifying how the number of prayers was. Shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65874:sharh",
    "hadith": "65874",
    "field": "sharh",
@@ -1402,6 +1806,82 @@
    "termExceptions": {
     "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
    },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Mtume ﷺ aliulizwa: Ni matendo gani yanayopendwa zaidi na Mwenyezi Mungu?",
+    "Alisema: Yale ambayo mtendaji wake anadumu juu yake na kuthibiti zaidi, ingawa tendo ni dogo; kwa kuwa kudumu katika tendo miongoni mwa matendo ya wema, hata likiwa lenye fadhila ndogo, hupendwa zaidi na Mwenyezi Mungu kuliko tendo lenye malipo makubwa lakini hakuna kudumu ndani yake. Na yeye, ﷺ, alisema: Jilazimisheni na tendeni tendo la kupendekezwa mnaloliweza;",
+    "ili mpate kudumu juu yake bila kusimama baadaye."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Mtume ﷺ aliulizwa: Ni matendo gani yanayopendwa zaidi na Mwenyezi Mungu? Alisema: Yale ambayo mtendaji wake anadumu juu yake na kuthibiti zaidi, ingawa tendo ni dogo; kwa kuwa kudumu katika tendo miongoni mwa matendo ya wema, hata likiwa lenye fadhila ndogo, hupendwa zaidi na Mwenyezi Mungu kuliko tendo lenye malipo makubwa lakini hakuna kudumu ndani yake. Na yeye, ﷺ, alisema: Jilazimisheni na tendeni tendo la kupendekezwa mnaloliweza; ili mpate kudumu juu yake bila kusimama baadaye.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which deeds are most loved by Allah?",
+    "He said: Those on which their doer persists and remains firm most, even if the deed is small; since persisting in one of the righteous deeds, even if it is of lesser merit, is more loved by Allah than a deed with greater reward but no persistence in it. And he, ﷺ, said: Burden yourselves with and do the recommended deed that you are able to do;",
+    "so that you may persist in it without stopping later."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which deeds are most loved by Allah? He said: Those on which their doer persists and remains firm most, even if the deed is small; since persisting in one of the righteous deeds, even if it is of lesser merit, is more loved by Allah than a deed with greater reward but no persistence in it. And he, ﷺ, said: Burden yourselves with and do the recommended deed that you are able to do; so that you may persist in it without stopping later.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Kuhimiza kudumu katika tendo, na kwamba kidogo kinachodumu ni bora kuliko kingi kinachokatika; na kidogo kinachodumu ni bora kuliko kingi kinachokatika kwa sababu tu;",
+    "kwa kuwa kwa kudumu kwa kidogo utiifu, kumtaja Mwenyezi Mungu na kujichunga mbele Yake (muraqaba) hudumu.",
+    "Kukatazwa kujitwika nafsi matendo isiyoweza.",
+    "Kinachokusudiwa na hadithi ni tendo la hiari na la nyongeza."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Kuhimiza kudumu katika tendo, na kwamba kidogo kinachodumu ni bora kuliko kingi kinachokatika; na kidogo kinachodumu ni bora kuliko kingi kinachokatika kwa sababu tu; kwa kuwa kwa kudumu kwa kidogo utiifu, kumtaja Mwenyezi Mungu na kujichunga mbele Yake (muraqaba) hudumu.",
+    "Kukatazwa kujitwika nafsi matendo isiyoweza.",
+    "Kinachokusudiwa na hadithi ni tendo la hiari na la nyongeza."
+   ],
+   "backSentences": [
+    "Urging to persist in a deed, and that the little that persists is better than the much that breaks off; and the little that persists is better than the much that breaks off only because;",
+    "since through the persistence of the little, obedience, remembrance of Allah and self-watchfulness before Him (muraqaba) persist.",
+    "The prohibition of burdening the soul with deeds it cannot do.",
+    "What the hadith intends is the voluntary and supererogatory deed."
+   ],
+   "backTranslation": "Urging to persist in a deed, and that the little that persists is better than the much that breaks off; and the little that persists is better than the much that breaks off only because; since through the persistence of the little, obedience, remembrance of Allah and self-watchfulness before Him (muraqaba) persist. The prohibition of burdening the soul with deeds it cannot do. What the hadith intends is the voluntary and supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
