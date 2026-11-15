@@ -1,0 +1,562 @@
+{
+ "lang": "az",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Azerbaijani by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Azerbaijani has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 1047,
+  "rows": 2094
+ },
+ "rows": [
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Muazə əl-Ədəviyyə möminlərin anası Aişədən (Allah ondan razı olsun) soruşub dedi: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Aişə ona dedi: Sən çətinlik çıxarmaq və sərtlik üçün çoxlu sual verən xaricilərdən, haruriyyələrdən birisənmi?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» Peyğəmbərlə ﷺ birlikdə olduğumuz zaman heyz, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "Muazə əl-Ədəviyyə möminlərin anası Aişədən (Allah ondan razı olsun) soruşub dedi: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»\n\nAişə ona dedi: Sən çətinlik çıxarmaq və sərtlik üçün çoxlu sual verən xaricilərdən, haruriyyələrdən birisənmi?\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» Peyğəmbərlə ﷺ birlikdə olduğumuz zaman heyz, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "backSentences": [
+    "Muadha al-Adawiyya asked the mother of the believers Aisha (may Allah be pleased with her) and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة»",
+    "Aisha said to her: Are you one of the Kharijites, the Haruriyya, who ask many questions to cause difficulty and out of harshness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation when we were together with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»."
+   ],
+   "backTranslation": "Muadha al-Adawiyya asked the mother of the believers Aisha (may Allah be pleased with her) and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» Aisha said to her: Are you one of the Kharijites, the Haruriyya, who ask many questions to cause difficulty and out of harshness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation when we were together with the Prophet ﷺ, «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة».",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "Hər cür çətinlik çıxarmaq və mübahisə məqsədilə sual verənin qınanması.",
+    "Haruriyyə Kufə yaxınlığındakı «Harura» adlı qəsəbəyə nisbətdir, xaricilərin bir qrupudur; Aişə sual verəni onlara bənzətdi, çünki onlar öz işlərində sərt idilər, sualları çox idi və onlarla çətinlik çıxarırdılar.",
+    "Müəllimin öyrənmək və doğru yolu tapmaq üçün soruşana izah verməsi.",
+    "Mətnlə cavab vermək daha yaxşıdır;",
+    "çünki Aişə (Allah ondan razı olsun) sual verən qadının soruşduğu mənaya toxunmadı;",
+    "bunun səbəbi odur ki, mətnlə cavab etirazı daha kəskin kəsir.",
+    "Allahın və Onun Rəsulunun ﷺ hökmünə təslim olmaq, bəndə hikməti bilməsə belə.",
+    "Nəvəvi dedi: Aişənin (Allah ondan razı olsun) sözünün mənası odur ki, xaricilərin bir qrupu heyzli qadına heyz vaxtında keçən namazı qəza etməyi vacib sayır, bu müsəlmanların icmasına ziddir; Aişənin verdiyi bu sual inkar sualıdır, yəni: bu haruriyyələrin yoludur, və nə pis yoldur."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "Hər cür çətinlik çıxarmaq və mübahisə məqsədilə sual verənin qınanması.",
+    "Haruriyyə Kufə yaxınlığındakı «Harura» adlı qəsəbəyə nisbətdir, xaricilərin bir qrupudur; Aişə sual verəni onlara bənzətdi, çünki onlar öz işlərində sərt idilər, sualları çox idi və onlarla çətinlik çıxarırdılar.",
+    "Müəllimin öyrənmək və doğru yolu tapmaq üçün soruşana izah verməsi.",
+    "Mətnlə cavab vermək daha yaxşıdır; çünki Aişə (Allah ondan razı olsun) sual verən qadının soruşduğu mənaya toxunmadı; bunun səbəbi odur ki, mətnlə cavab etirazı daha kəskin kəsir.",
+    "Allahın və Onun Rəsulunun ﷺ hökmünə təslim olmaq, bəndə hikməti bilməsə belə.",
+    "Nəvəvi dedi: Aişənin (Allah ondan razı olsun) sözünün mənası odur ki, xaricilərin bir qrupu heyzli qadına heyz vaxtında keçən namazı qəza etməyi vacib sayır, bu müsəlmanların icmasına ziddir; Aişənin verdiyi bu sual inkar sualıdır, yəni: bu haruriyyələrin yoludur, və nə pis yoldur."
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question for the purpose of causing difficulty and disputing.",
+    "Haruriyya is a name derived from a township near Kufa called «Harura», a group of the Kharijites; Aisha likened the questioner to them, because they were harsh in their affairs, their questions were many, and they caused difficulty with them.",
+    "The teacher giving an explanation to the one who asks in order to learn and find the right way.",
+    "Answering with the text is better;",
+    "because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about;",
+    "the reason for that is that answering with the text cuts off objection more sharply.",
+    "Submission to the ruling of Allah and His Messenger ﷺ, even if the servant does not know the wisdom.",
+    "Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a group of the Kharijites make it obligatory for the menstruating woman to make up the prayer that passed during the time of menstruation, which is contrary to the consensus of the Muslims; this question that Aisha asked is a question of denial, that is: this is the way of the Haruriyya, and what a bad way it is."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question for the purpose of causing difficulty and disputing. Haruriyya is a name derived from a township near Kufa called «Harura», a group of the Kharijites; Aisha likened the questioner to them, because they were harsh in their affairs, their questions were many, and they caused difficulty with them. The teacher giving an explanation to the one who asks in order to learn and find the right way. Answering with the text is better; because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about; the reason for that is that answering with the text cuts off objection more sharply. Submission to the ruling of Allah and His Messenger ﷺ, even if the servant does not know the wisdom. Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a group of the Kharijites make it obligatory for the menstruating woman to make up the prayer that passed during the time of menstruation, which is contrary to the consensus of the Muslims; this question that Aisha asked is a question of denial, that is: this is the way of the Haruriyya, and what a bad way it is.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:sharh",
+   "hadith": "5908",
+   "field": "sharh",
+   "ar": "\"تعرض الأعمال\" أي: على الله تعالى ، \"يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم\"، أي: طلباً لزيادة رفعة الدرجة، وحصول الأجر.\nواللفظ الآخر: \"تفتح أبواب الجنة في كل يوم اثنين وخميس\" حقيقة؛ لأن الجنة مخلوقة، قوله: \"فيغفر فيهما لكل عبد لا يشرك بالله شيئاً\" أي: تغفر ذنوبه الصغائر، وأما الكبائر فلابد لها من توبة، قوله: \"إلا رجل\" أي: إنسان، \"كان بينه وبين أخيه\" أي: في الإسلام، \"شحناء\" أي عداوة وبغضاء \"فيقال: انظروا\" يعني: يقول الله للملائكة: أخروا وأمهلوا، \"هذين\" أي: الرجلين الذي بينهما عداوة، زجراً لهما أو من ذنب الهجران \"حتى\" ترتفع الشحناء و\"يصطلحا\" أي: يتصالحا ويزول عنهما الشحناء، فدل ذلك على أنه يجب على الإنسان أن يبادر بإزالة الشحناء والعداوة والبغضاء بينه وبين إخوانه، حتى وإن رأى في نفسه غضاضة وثقلاً في طلب إزالة الشحناء فليصبر وليحتسب؛ لأن العاقبة في ذلك حميدة، والإنسان إذا رأى ما في العمل من الخير والأجر والثواب سهل عليه، وكذلك إذا رأى الوعيد على تركه سهل عليه فعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "«تعرض الأعمال» yəni: Uca Allaha, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم», yəni: dərəcənin yüksəlməsinin artmasını və savab əldə etməyi istəyərək.",
+    "Digər ifadə isə: «تفتح أبواب الجنة في كل يوم اثنين وخميس» həqiqi mənada;",
+    "çünki Cənnət yaradılmışdır; Onun sözü: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» yəni: onun kiçik günahları bağışlanır, böyük günahlar üçün isə tövbə lazımdır; Onun sözü: «إلا رجل» yəni: bir adam, «كان بينه وبين أخيه» yəni: İslamda, «شحناء» yəni ədavət və kin, «فيقال: انظروا» yəni: Allah mələklərə deyir: gecikdirin və möhlət verin, «هذين» yəni: arasında ədavət olan iki nəfəri, onlara xəbərdarlıq üçün və ya tərk etmə günahından, «حتى» ədavət aradan qalxana qədər və «يصطلحا» yəni: barışıb, onlardan ədavət getsin; bu isə insana özü ilə qardaşları arasındakı ədavət və kini aradan qaldırmağa tələsməyin vacib olduğuna dəlalət edir, hətta öz içində ədavəti aradan qaldırmağı istəməkdə utanc və ağırlıq hiss etsə də, səbr etsin və savab ümid etsin;",
+    "çünki bunun nəticəsi təqdirəlayiqdir, insan əməldə olan xeyri, əcri və savabı görəndə ona asan olur, eləcə də onu tərk etməyə görə hədəni görəndə onu etmək ona asan olur."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "«تعرض الأعمال» yəni: Uca Allaha, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم», yəni: dərəcənin yüksəlməsinin artmasını və savab əldə etməyi istəyərək.\n\nDigər ifadə isə: «تفتح أبواب الجنة في كل يوم اثنين وخميس» həqiqi mənada; çünki Cənnət yaradılmışdır; Onun sözü: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» yəni: onun kiçik günahları bağışlanır, böyük günahlar üçün isə tövbə lazımdır; Onun sözü: «إلا رجل» yəni: bir adam, «كان بينه وبين أخيه» yəni: İslamda, «شحناء» yəni ədavət və kin, «فيقال: انظروا» yəni: Allah mələklərə deyir: gecikdirin və möhlət verin, «هذين» yəni: arasında ədavət olan iki nəfəri, onlara xəbərdarlıq üçün və ya tərk etmə günahından, «حتى» ədavət aradan qalxana qədər və «يصطلحا» yəni: barışıb, onlardan ədavət getsin; bu isə insana özü ilə qardaşları arasındakı ədavət və kini aradan qaldırmağa tələsməyin vacib olduğuna dəlalət edir, hətta öz içində ədavəti aradan qaldırmağı istəməkdə utanc və ağırlıq hiss etsə də, səbr etsin və savab ümid etsin; çünki bunun nəticəsi təqdirəlayiqdir, insan əməldə olan xeyri, əcri və savabı görəndə ona asan olur, eləcə də onu tərk etməyə görə hədəni görəndə onu etmək ona asan olur.",
+   "backSentences": [
+    "«تعرض الأعمال» that is: to Allah the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم», that is: seeking an increase in the elevation of rank and the attainment of reward.",
+    "And the other wording is: «تفتح أبواب الجنة في كل يوم اثنين وخميس» in the real sense;",
+    "because Paradise is created; His saying: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, while major sins need repentance; His saying: «إلا رجل» that is: a man, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and spite, «فيقال: انظروا» that is: Allah says to the angels: delay and give respite, «هذين» that is: the two men between whom there is enmity, as a warning to them or because of the sin of forsaking each other, «حتى» until the enmity is lifted and «يصطلحا» that is: they reconcile, so that the enmity leaves them; and this indicates that it is obligatory for a person to hasten to remove the enmity and spite between himself and his brothers, even if he feels shame and heaviness within himself in asking for the removal of the enmity, let him be patient and hope for reward;",
+    "because the outcome of that is praiseworthy, and when a person sees the good, the reward and the recompense in a deed it becomes easy for him, likewise when he sees the threat for abandoning it, doing it becomes easy for him."
+   ],
+   "backTranslation": "«تعرض الأعمال» that is: to Allah the Exalted, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم», that is: seeking an increase in the elevation of rank and the attainment of reward. And the other wording is: «تفتح أبواب الجنة في كل يوم اثنين وخميس» in the real sense; because Paradise is created; His saying: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» that is: his minor sins are forgiven, while major sins need repentance; His saying: «إلا رجل» that is: a man, «كان بينه وبين أخيه» that is: in Islam, «شحناء» that is: enmity and spite, «فيقال: انظروا» that is: Allah says to the angels: delay and give respite, «هذين» that is: the two men between whom there is enmity, as a warning to them or because of the sin of forsaking each other, «حتى» until the enmity is lifted and «يصطلحا» that is: they reconcile, so that the enmity leaves them; and this indicates that it is obligatory for a person to hasten to remove the enmity and spite between himself and his brothers, even if he feels shame and heaviness within himself in asking for the removal of the enmity, let him be patient and hope for reward; because the outcome of that is praiseworthy, and when a person sees the good, the reward and the recompense in a deed it becomes easy for him, likewise when he sees the threat for abandoning it, doing it becomes easy for him.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.jannah",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "تعرض الأعمال",
+    "يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم",
+    "تفتح أبواب الجنة في كل يوم اثنين وخميس",
+    "فيغفر فيهما لكل عبد لا يشرك بالله شيئاً",
+    "إلا رجل",
+    "كان بينه وبين أخيه",
+    "شحناء",
+    "فيقال: انظروا",
+    "هذين",
+    "حتى",
+    "يصطلحا"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا رجل",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:benefits",
+   "hadith": "5908",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم الاثنين والخميس؛ لأن فيهما تعرض الأعمال.",
+    "النهي عن التقاطع لغير سبب يسمح به الشرع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "Bazar ertəsi və cümə axşamı günləri oruc tutmağın müstəhəb olması;",
+    "çünki onlarda əməllər ərz olunur.",
+    "Şəriətin icazə verdiyi səbəb olmadan bir-birindən üz çevirməkdən çəkindirmək."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Bazar ertəsi və cümə axşamı günləri oruc tutmağın müstəhəb olması; çünki onlarda əməllər ərz olunur.",
+    "Şəriətin icazə verdiyi səbəb olmadan bir-birindən üz çevirməkdən çəkindirmək."
+   ],
+   "backSentences": [
+    "The recommendation of fasting on Monday and Thursday;",
+    "because on them the deeds are presented.",
+    "Forbidding turning away from one another without a reason that the Sharia allows."
+   ],
+   "backTranslation": "The recommendation of fasting on Monday and Thursday; because on them the deeds are presented. Forbidding turning away from one another without a reason that the Sharia allows.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:sharh",
+   "hadith": "10108",
+   "field": "sharh",
+   "ar": "عن أبي ذر قال: قال رسول الله –صلى الله عليه وسلم-: \"إذا صمت\"، يا أبا ذر، قوله: \"من الشهر\"، أي: شهر كان، \"ثلاثا\"، أي: أردت صوم ذلك تطوعاً، \"فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة\"، أي: صم الثالث عشر من الشهر واليومين بعده، وسميت هذه الثلاثة الأيام البيض أي أيام الليالي البيض؛ لإضاءتها بالقمر، وصومها من كل شهر مندوب.\nعن ابن عباس قال: \"كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض\"، أي: أيام الليالي البيض، وهي الثالث عشر والرابع عشر والخامس عشر؛ لأنها المقمرات من أوائلها إلى أواخرها، فناسب صيامها شكراً لله تعالى، قوله: \"في حضر ولا سفر\"، أي أنه لازم عليها فيهما، فصيامها سنة مؤكدة، ويترجح صيام أيام البيض بكونها وسط الشهر، ووسط الشيء أعدله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Əbu Zərrdən: Allahın Rəsulu ﷺ dedi: «إذا صمت», ey Əbu Zər, Onun sözü: «من الشهر», yəni: hansı ay olursa olsun, «ثلاثا», yəni: bunu könüllü oruc tutmaq istəsən, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة», yəni: ayın on üçüncü gününü və ondan sonrakı iki günü oruc tut; bu üç gün ağ günlər adlandırıldı, yəni ağ gecələrin günləri;",
+    "çünki onlar ay ilə işıqlanır, və onları hər ay oruc tutmaq məndubdur.",
+    "İbn Abbas dedi: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض», yəni: ağ gecələrin günlərini, onlar ayın on üçüncü, on dördüncü və on beşinci günləridir;",
+    "çünki onlar əvvəlindən sonuna qədər aylı gecələrdir, buna görə də onları Uca Allaha şükür olaraq oruc tutmaq uyğundur, Onun sözü: «في حضر ولا سفر» yəni: o, onları hər ikisində buraxmayıb, ona görə də onları oruc tutmaq möhkəm sünnədir, və ağ günləri oruc tutmaq üstün tutulur, çünki onlar ayın ortasıdır, hər şeyin ortası isə onun ən mötədilidir."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": "Əbu Zərrdən: Allahın Rəsulu ﷺ dedi: «إذا صمت», ey Əbu Zər, Onun sözü: «من الشهر», yəni: hansı ay olursa olsun, «ثلاثا», yəni: bunu könüllü oruc tutmaq istəsən, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة», yəni: ayın on üçüncü gününü və ondan sonrakı iki günü oruc tut; bu üç gün ağ günlər adlandırıldı, yəni ağ gecələrin günləri; çünki onlar ay ilə işıqlanır, və onları hər ay oruc tutmaq məndubdur.\n\nİbn Abbas dedi: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض», yəni: ağ gecələrin günlərini, onlar ayın on üçüncü, on dördüncü və on beşinci günləridir; çünki onlar əvvəlindən sonuna qədər aylı gecələrdir, buna görə də onları Uca Allaha şükür olaraq oruc tutmaq uyğundur, Onun sözü: «في حضر ولا سفر» yəni: o, onları hər ikisində buraxmayıb, ona görə də onları oruc tutmaq möhkəm sünnədir, və ağ günləri oruc tutmaq üstün tutulur, çünki onlar ayın ortasıdır, hər şeyin ortası isə onun ən mötədilidir.",
+   "backSentences": [
+    "From Abu Dharr: the Messenger of Allah ﷺ said: «إذا صمت», O Abu Dharr, His saying: «من الشهر», that is: whichever month it is, «ثلاثا», that is: if you want to fast that voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة», that is: fast the thirteenth day of the month and the two days after it; these three days were called the white days, that is: the days of the white nights;",
+    "because they are lit by the moon, and fasting them every month is recommended.",
+    "Ibn Abbas said: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض», that is: the days of the white nights, which are the thirteenth, the fourteenth and the fifteenth days of the month;",
+    "because they are moonlit nights from their beginning to their end, so it is fitting to fast them in thanks to Allah the Exalted, His saying: «في حضر ولا سفر» that is: he did not abandon them in either of the two, so fasting them is a confirmed sunnah, and fasting the white days is preferred because they are the middle of the month, and the middle of a thing is the most balanced of it."
+   ],
+   "backTranslation": "From Abu Dharr: the Messenger of Allah ﷺ said: «إذا صمت», O Abu Dharr, His saying: «من الشهر», that is: whichever month it is, «ثلاثا», that is: if you want to fast that voluntarily, «فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة», that is: fast the thirteenth day of the month and the two days after it; these three days were called the white days, that is: the days of the white nights; because they are lit by the moon, and fasting them every month is recommended. Ibn Abbas said: «كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض», that is: the days of the white nights, which are the thirteenth, the fourteenth and the fifteenth days of the month; because they are moonlit nights from their beginning to their end, so it is fitting to fast them in thanks to Allah the Exalted, His saying: «في حضر ولا سفر» that is: he did not abandon them in either of the two, so fasting them is a confirmed sunnah, and fasting the white days is preferred because they are the middle of the month, and the middle of a thing is the most balanced of it.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "إذا صمت",
+    "من الشهر",
+    "ثلاثا",
+    "فصم ثلاث عشرة، وأربع عشرة، وخمس عشرة",
+    "كان رسول الله –صلى الله عليه وسلم- لا يفطر أيام البيض",
+    "في حضر ولا سفر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10108:benefits",
+   "hadith": "10108",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام هذه الأيام الثلاثة.",
+    "استحباب المداومة على صيام البيض في الحضر والسفر.",
+    "بيان رفق النبي -صلى الله عليه وسلم- بأمته، وإرشاده إياهم إلى ما يصلحهم، وحضهم على ما يطيقون المداومة عليه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10108",
+   "sentences": [
+    "Bu üç günü oruc tutmağın müstəhəb olması.",
+    "Ağ günlərin orucuna həm yaşayış yerində, həm səfərdə davam etməyin müstəhəb olması.",
+    "Peyğəmbərin ﷺ ümmətinə mülayimliyinin, onları özlərinə faydalı olana yönəltməsinin və davam gətirə biləcəkləri şeyə təşviq etməsinin bəyanı."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Bu üç günü oruc tutmağın müstəhəb olması.",
+    "Ağ günlərin orucuna həm yaşayış yerində, həm səfərdə davam etməyin müstəhəb olması.",
+    "Peyğəmbərin ﷺ ümmətinə mülayimliyinin, onları özlərinə faydalı olana yönəltməsinin və davam gətirə biləcəkləri şeyə təşviq etməsinin bəyanı."
+   ],
+   "backSentences": [
+    "The recommendation of fasting these three days.",
+    "The recommendation of keeping constant to fasting the white days both when resident and when travelling.",
+    "The explanation of the Prophet's ﷺ gentleness with his community, his guiding them to what is good for them, and his urging them to what they are able to keep up constantly."
+   ],
+   "backTranslation": "The recommendation of fasting these three days. The recommendation of keeping constant to fasting the white days both when resident and when travelling. The explanation of the Prophet's ﷺ gentleness with his community, his guiding them to what is good for them, and his urging them to what they are able to keep up constantly.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Bu hədisdə Allahın gözəl adlarının 99 olduğu bəyan edilir: kim onları əzbərləsə, onlara iman gətirsə və Pak və Uca Allaha xas olmayan şeylərdə onların mənasına əməl etsə, ona Cənnət var; və onlardan hər hansı biri ilə and içmək caizdir, onunla and bağlanır; buna görə andını pozanda kəffarə vacib olan and — Uca Allahın adı ilə, ya «Rəhman, Rəhim» adı ilə, ya Onun sifətlərindən biri ilə edilən anddır;",
+    "Uca Allahın üzü, böyüklüyü, əzəməti və izzəti kimi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Bu hədisdə Allahın gözəl adlarının 99 olduğu bəyan edilir: kim onları əzbərləsə, onlara iman gətirsə və Pak və Uca Allaha xas olmayan şeylərdə onların mənasına əməl etsə, ona Cənnət var; və onlardan hər hansı biri ilə and içmək caizdir, onunla and bağlanır; buna görə andını pozanda kəffarə vacib olan and — Uca Allahın adı ilə, ya «Rəhman, Rəhim» adı ilə, ya Onun sifətlərindən biri ilə edilən anddır; Uca Allahın üzü, böyüklüyü, əzəməti və izzəti kimi.",
+   "backSentences": [
+    "This hadith explains that Allah's beautiful names are 99: whoever memorizes them, believes in them and acts by their meaning in what is not particular to the Pure and Exalted Allah, has Paradise; and it is permitted to swear by any one of them, and the oath is binding by it; accordingly the oath for which expiation becomes obligatory when it is broken is the oath by the name of Allah the Exalted, or by the name «Rahman, Rahim», or by one of His attributes;",
+    "such as the face of Allah the Exalted, His greatness, His majesty and His might."
+   ],
+   "backTranslation": "This hadith explains that Allah's beautiful names are 99: whoever memorizes them, believes in them and acts by their meaning in what is not particular to the Pure and Exalted Allah, has Paradise; and it is permitted to swear by any one of them, and the oath is binding by it; accordingly the oath for which expiation becomes obligatory when it is broken is the oath by the name of Allah the Exalted, or by the name «Rahman, Rahim», or by one of His attributes; such as the face of Allah the Exalted, His greatness, His majesty and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "Uca Allah ilə and Onun gözəl adları ilə, məsələn Rəhman, Rəhim və Həyy kimi adlarla, və başqaları ilə də ixtilafsız bağlanır.",
+    "Hədisdə Onun — Uca — adlarının məhdud olduğuna işarə yoxdur, buna razılıq var; məqsəd yalnız budur ki, bu doxsan doqquz ad haqqında: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Bunda Uca Allahın böyüklüyü var, çünki adların çoxluğu adlanmışın böyüklüyünə dəlalət edir.",
+    "Bunda gözəl adları tapmağa cəhd etməyə təşviq var;",
+    "çünki onlar qeyri-müəyyən qoyulub.",
+    "Gözəl adları əzbərləməkdən biri onlarla dua etməkdir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "Uca Allah ilə and Onun gözəl adları ilə, məsələn Rəhman, Rəhim və Həyy kimi adlarla, və başqaları ilə də ixtilafsız bağlanır.",
+    "Hədisdə Onun — Uca — adlarının məhdud olduğuna işarə yoxdur, buna razılıq var; məqsəd yalnız budur ki, bu doxsan doqquz ad haqqında: «مَنْ أَحْصاها دخل الجنَّة».",
+    "Bunda Uca Allahın böyüklüyü var, çünki adların çoxluğu adlanmışın böyüklüyünə dəlalət edir.",
+    "Bunda gözəl adları tapmağa cəhd etməyə təşviq var; çünki onlar qeyri-müəyyən qoyulub.",
+    "Gözəl adları əzbərləməkdən biri onlarla dua etməkdir."
+   ],
+   "backSentences": [
+    "An oath by Allah the Exalted is binding by His beautiful names, such as Rahman, Rahim and Hayy, and by others too without disagreement.",
+    "The hadith has no indication that His names, the Exalted, are limited, on which there is agreement; what is meant is only that, concerning these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة».",
+    "In it is the greatness of Allah the Exalted, because the multiplicity of names indicates the greatness of the one named.",
+    "In it is encouragement to strive in seeking the beautiful names;",
+    "because they were left unspecified.",
+    "One of the ways of memorizing the beautiful names is supplicating by them."
+   ],
+   "backTranslation": "An oath by Allah the Exalted is binding by His beautiful names, such as Rahman, Rahim and Hayy, and by others too without disagreement. The hadith has no indication that His names, the Exalted, are limited, on which there is agreement; what is meant is only that, concerning these ninety-nine names: «مَنْ أَحْصاها دخل الجنَّة». In it is the greatness of Allah the Exalted, because the multiplicity of names indicates the greatness of the one named. In it is encouragement to strive in seeking the beautiful names; because they were left unspecified. One of the ways of memorizing the beautiful names is supplicating by them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Aişə (Allah ondan razı olsun) dedi: Uca Allah namazları «حين فرضها ركعتين ركعتين» əmr etdi, və o «ركعتين» sözünü hər namaza ikiliyin ümumi olduğunu bildirmək üçün təkrarladı, «في الحضر والسفر»,",
+    "beləliklə, səfər namazı olduğu kimi qaldı, yaşayış yerində olanın namazında isə o ﷺ Mədinəyə gələndə rükətlərin sayı artırıldı, sübh namazı isə qiraəti uzun olduğu üçün buraxıldı, bəzi rəvayətlərdə axşam namazı istisna edilir, o əvvəldən üç rükət fərz edilmişdi;",
+    "çünki o gündüzün vitridir."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Aişə (Allah ondan razı olsun) dedi: Uca Allah namazları «حين فرضها ركعتين ركعتين» əmr etdi, və o «ركعتين» sözünü hər namaza ikiliyin ümumi olduğunu bildirmək üçün təkrarladı, «في الحضر والسفر»,\n\nbeləliklə, səfər namazı olduğu kimi qaldı, yaşayış yerində olanın namazında isə o ﷺ Mədinəyə gələndə rükətlərin sayı artırıldı, sübh namazı isə qiraəti uzun olduğu üçün buraxıldı, bəzi rəvayətlərdə axşam namazı istisna edilir, o əvvəldən üç rükət fərz edilmişdi; çünki o gündüzün vitridir.",
+   "backSentences": [
+    "Aisha (may Allah be pleased with her) said: Allah the Exalted ordered the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to convey that the pairing is general for every prayer, «في الحضر والسفر»,",
+    "so the travel prayer stayed as it was, while in the prayer of the resident the number of rak'as was increased when he ﷺ came to Medina, the dawn prayer was left because its recitation is long, in some narrations the sunset prayer is excepted, it was prescribed from the beginning as three rak'as;",
+    "because it is the witr of the day."
+   ],
+   "backTranslation": "Aisha (may Allah be pleased with her) said: Allah the Exalted ordered the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to convey that the pairing is general for every prayer, «في الحضر والسفر», so the travel prayer stayed as it was, while in the prayer of the resident the number of rak'as was increased when he ﷺ came to Medina, the dawn prayer was left because its recitation is long, in some narrations the sunset prayer is excepted, it was prescribed from the beginning as three rak'as; because it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Namazların sayının necə olduğunun bəyanı.",
+    "Səfər namazında qəsr."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Namazların sayının necə olduğunun bəyanı.",
+    "Səfər namazında qəsr."
+   ],
+   "backSentences": [
+    "Explaining what the number of prayers was.",
+    "Shortening in the travel prayer."
+   ],
+   "backTranslation": "Explaining what the number of prayers was. Shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Peyğəmbərdən ﷺ soruşuldu: Allaha ən sevimli əməllər hansılardır?",
+    "Dedi: sahibi onda ən davamlı və möhkəm olan əməl, əməl az olsa belə; çünki xeyir əməllərindən birinə davam etmək, fəziləti az olsa belə, savabı daha böyük, lakin davamı olmayan əməldən Allaha daha sevimlidir; və o ﷺ dedi: gücünüzün çatdığı müstəhəb əməli öz üzərinizə götürün və ona çalışın;",
+    "gələcəkdə dayanmadan ona davamınız hasil olsun deyə."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Peyğəmbərdən ﷺ soruşuldu: Allaha ən sevimli əməllər hansılardır? Dedi: sahibi onda ən davamlı və möhkəm olan əməl, əməl az olsa belə; çünki xeyir əməllərindən birinə davam etmək, fəziləti az olsa belə, savabı daha böyük, lakin davamı olmayan əməldən Allaha daha sevimlidir; və o ﷺ dedi: gücünüzün çatdığı müstəhəb əməli öz üzərinizə götürün və ona çalışın; gələcəkdə dayanmadan ona davamınız hasil olsun deyə.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: Which are the deeds most beloved to Allah?",
+    "He said: the deed whose owner is most constant and steadfast in it, even if the deed is little; for being constant in one of the righteous deeds, even if it is less virtuous, is more beloved to Allah than a deed whose reward is greater but which has no constancy; and he ﷺ said: take upon yourselves the recommended deed that you are able to do, and strive at it;",
+    "so that constancy in it is achieved by you in the future without stopping."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: Which are the deeds most beloved to Allah? He said: the deed whose owner is most constant and steadfast in it, even if the deed is little; for being constant in one of the righteous deeds, even if it is less virtuous, is more beloved to Allah than a deed whose reward is greater but which has no constancy; and he ﷺ said: take upon yourselves the recommended deed that you are able to do, and strive at it; so that constancy in it is achieved by you in the future without stopping.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "Əmələ davam etməyə təşviq, az olsa da davamlı əməl çox olsa da kəsilən əməldən yaxşıdır; az davamlı əməlin çox kəsilən əməldən yaxşı olmasının səbəbi isə:",
+    "az əməlin davamı ilə itaət, zikr və müraqibə davam edir.",
+    "Nəfsi gücünün çatmadığı əməlləri öz üzərinə götürməkdən çəkindirmək.",
+    "Hədisdən məqsəd könüllü və nafilə əməldir."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "Əmələ davam etməyə təşviq, az olsa da davamlı əməl çox olsa da kəsilən əməldən yaxşıdır; az davamlı əməlin çox kəsilən əməldən yaxşı olmasının səbəbi isə: az əməlin davamı ilə itaət, zikr və müraqibə davam edir.",
+    "Nəfsi gücünün çatmadığı əməlləri öz üzərinə götürməkdən çəkindirmək.",
+    "Hədisdən məqsəd könüllü və nafilə əməldir."
+   ],
+   "backSentences": [
+    "Urging constancy in deeds; a little that is constant is better than much that is cut off; and the reason that a little that is constant is better than much that is cut off is:",
+    "that through the constancy of the little, obedience, remembrance and watchfulness continue.",
+    "Forbidding the soul to burden itself with deeds it cannot bear.",
+    "What is meant by the hadith is the voluntary and supererogatory deed."
+   ],
+   "backTranslation": "Urging constancy in deeds; a little that is constant is better than much that is cut off; and the reason that a little that is constant is better than much that is cut off is: that through the constancy of the little, obedience, remembrance and watchfulness continue. Forbidding the soul to burden itself with deeds it cannot bear. What is meant by the hadith is the voluntary and supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
