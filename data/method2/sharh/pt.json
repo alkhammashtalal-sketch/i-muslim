@@ -1,0 +1,621 @@
+{
+ "lang": "pt",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Portuguese by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Portuguese has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 719,
+  "rows": 1438
+ },
+ "rows": [
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "Disse Abu Hurayrah, que Allah esteja satisfeito com ele: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, com dúvida de um dos transmissores no que Abu Hurayrah disse: façam a intenção do jejum e firmem-na durante a noite, ou jejuem quando entrar o tempo do jejum, que é a partir da aurora do dia seguinte, quando virem o novo crescente de Ramadan, e quebrem o jejum quando virem o novo crescente de Shawwal; e se a visão do crescente lhes ficar oculta, por nuvens ou algo semelhante, completem o mês de Sha'ban com trinta dias; e o dia da dúvida, que é o trigésimo de Sha'ban, não é de Ramadan a não ser pela visão.",
+    "E não se pretende que cada pessoa deva vê-lo, mas procurar vê-lo é uma obrigação coletiva (fard kifayah); assim, quando se confirma a notícia de que foi visto, aplica-se a ele o julgamento do hadith, como veio em outros hadiths."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Disse Abu Hurayrah, que Allah esteja satisfeito com ele: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, com dúvida de um dos transmissores no que Abu Hurayrah disse: façam a intenção do jejum e firmem-na durante a noite, ou jejuem quando entrar o tempo do jejum, que é a partir da aurora do dia seguinte, quando virem o novo crescente de Ramadan, e quebrem o jejum quando virem o novo crescente de Shawwal; e se a visão do crescente lhes ficar oculta, por nuvens ou algo semelhante, completem o mês de Sha'ban com trinta dias; e o dia da dúvida, que é o trigésimo de Sha'ban, não é de Ramadan a não ser pela visão.\n\nE não se pretende que cada pessoa deva vê-lo, mas procurar vê-lo é uma obrigação coletiva (fard kifayah); assim, quando se confirma a notícia de que foi visto, aplica-se a ele o julgamento do hadith, como veio em outros hadiths.",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt of one of the transmitters in what Abu Hurayrah said: make the intention of the fast and firm it during the night, or fast when the time of the fast enters, which is from the dawn of the next day, when you see the new crescent of Ramadan, and break the fast when you see the new crescent of Shawwal; and if the sight of the crescent is hidden from you, by clouds or something similar, complete the month of Sha'ban with thirty days; and the day of doubt, which is the thirtieth of Sha'ban, is not of Ramadan except by sight.",
+    "And it is not meant that each person must see it, but seeking to see it is a collective obligation (fard kifayah); thus, when the news is confirmed that it was seen, the judgment of the hadith applies to it, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, with doubt of one of the transmitters in what Abu Hurayrah said: make the intention of the fast and firm it during the night, or fast when the time of the fast enters, which is from the dawn of the next day, when you see the new crescent of Ramadan, and break the fast when you see the new crescent of Shawwal; and if the sight of the crescent is hidden from you, by clouds or something similar, complete the month of Sha'ban with thirty days; and the day of doubt, which is the thirtieth of Sha'ban, is not of Ramadan except by sight. And it is not meant that each person must see it, but seeking to see it is a collective obligation (fard kifayah); thus, when the news is confirmed that it was seen, the judgment of the hadith applies to it, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "A entrada do mês e a sua saída dependem da visão do crescente; se ele não é visto, completa-se o mês.",
+    "O jejum não é obrigatório, e não se estabelece que um dia seja de Ramadan sem visão;",
+    "nem pela estimativa do crescente sob as nuvens quando está nublado, nem pela dependência do cálculo astronômico.",
+    "A exatidão dos transmissores do hadith."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "A entrada do mês e a sua saída dependem da visão do crescente; se ele não é visto, completa-se o mês.",
+    "O jejum não é obrigatório, e não se estabelece que um dia seja de Ramadan sem visão; nem pela estimativa do crescente sob as nuvens quando está nublado, nem pela dependência do cálculo astronômico.",
+    "A exatidão dos transmissores do hadith."
+   ],
+   "backSentences": [
+    "The entry of the month and its exit depend on the sight of the crescent; if it is not seen, the month is completed.",
+    "The fast is not obligatory, and it is not established that a day is of Ramadan without sight;",
+    "neither by the estimation of the crescent under the clouds when it is cloudy, nor by dependence on astronomical calculation.",
+    "The accuracy of the transmitters of the hadith."
+   ],
+   "backTranslation": "The entry of the month and its exit depend on the sight of the crescent; if it is not seen, the month is completed. The fast is not obligatory, and it is not established that a day is of Ramadan without sight; neither by the estimation of the crescent under the clouds when it is cloudy, nor by dependence on astronomical calculation. The accuracy of the transmitters of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "Silah ibn Zufar, o tabi'i, que Allah tenha misericórdia dele, narrou que estavam com Ammar ibn Yasir, que Allah esteja satisfeito com ele, no trigésimo dia de Sha'ban, que é o dia que pode ser de Ramadan e pode ser de Sha'ban, e o crescente não foi visto, de modo que foi de Sha'ban; e foi trazida carne de ovelha, e alguns dos presentes afastaram-se e não comeram por estarem a jejuar naquele dia, então: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "pois ele ﷺ proibiu o jejum deste dia; portanto, este dia, se o crescente não for visto, é de Sha'ban;",
+    "com base no que disse o Mensageiro de Allah ﷺ sobre completar a contagem; esse é o julgamento, quer o céu esteja limpo e não tenham visto o crescente, quer esteja nublado e não haja como ver o crescente, completam a contagem, e «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "Mas se o jejum dele nesse dia for por um hábito que tinha adquirido, como quem tem o hábito de jejuar às segundas e quintas e uma delas coincidiu, ou de jejuar um dia e não jejuar outro e coincidiu com o dia do seu jejum, ele não está incluído nisso, porque quem tem um hábito foi excluído, pois isso não afeta o jejum do hábito; e o proibido é apenas jejuar por precaução em relação a Ramadan."
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "Silah ibn Zufar, o tabi'i, que Allah tenha misericórdia dele, narrou que estavam com Ammar ibn Yasir, que Allah esteja satisfeito com ele, no trigésimo dia de Sha'ban, que é o dia que pode ser de Ramadan e pode ser de Sha'ban, e o crescente não foi visto, de modo que foi de Sha'ban; e foi trazida carne de ovelha, e alguns dos presentes afastaram-se e não comeram por estarem a jejuar naquele dia, então: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; pois ele ﷺ proibiu o jejum deste dia; portanto, este dia, se o crescente não for visto, é de Sha'ban; com base no que disse o Mensageiro de Allah ﷺ sobre completar a contagem; esse é o julgamento, quer o céu esteja limpo e não tenham visto o crescente, quer esteja nublado e não haja como ver o crescente, completam a contagem, e «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.\n\nMas se o jejum dele nesse dia for por um hábito que tinha adquirido, como quem tem o hábito de jejuar às segundas e quintas e uma delas coincidiu, ou de jejuar um dia e não jejuar outro e coincidiu com o dia do seu jejum, ele não está incluído nisso, porque quem tem um hábito foi excluído, pois isso não afeta o jejum do hábito; e o proibido é apenas jejuar por precaução em relação a Ramadan.",
+   "backSentences": [
+    "Silah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Sha'ban, which is the day that may be of Ramadan and may be of Sha'ban, and the crescent was not seen, so that it was of Sha'ban; and mutton was brought, and some of those present moved away and did not eat because they were fasting that day, then: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he ﷺ forbade the fast of this day; therefore, this day, if the crescent is not seen, is of Sha'ban;",
+    "based on what the Messenger of Allah ﷺ said about completing the count; this is the judgment, whether the sky is clear and they did not see the crescent, or it is cloudy and there is no way to see the crescent, they complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "But if his fast on that day is because of a habit he had acquired, like one who has the habit of fasting on Mondays and Thursdays and one of them coincided, or of fasting one day and not fasting another and it coincided with the day of his fast, he is not included in that, because one who has a habit was excluded, since that does not affect the fast of habit; and what is forbidden is only fasting as a precaution regarding Ramadan."
+   ],
+   "backTranslation": "Silah ibn Zufar, the tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth day of Sha'ban, which is the day that may be of Ramadan and may be of Sha'ban, and the crescent was not seen, so that it was of Sha'ban; and mutton was brought, and some of those present moved away and did not eat because they were fasting that day, then: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he ﷺ forbade the fast of this day; therefore, this day, if the crescent is not seen, is of Sha'ban; based on what the Messenger of Allah ﷺ said about completing the count; this is the judgment, whether the sky is clear and they did not see the crescent, or it is cloudy and there is no way to see the crescent, they complete the count, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. But if his fast on that day is because of a habit he had acquired, like one who has the habit of fasting on Mondays and Thursdays and one of them coincided, or of fasting one day and not fasting another and it coincided with the day of his fast, he is not included in that, because one who has a habit was excluded, since that does not affect the fast of habit; and what is forbidden is only fasting as a precaution regarding Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "A proibição do jejum do dia da dúvida.",
+    "A permissão de jejuar no dia da dúvida para quem coincidiu com o seu hábito, e não por precaução em relação a Ramadan."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "A proibição do jejum do dia da dúvida.",
+    "A permissão de jejuar no dia da dúvida para quem coincidiu com o seu hábito, e não por precaução em relação a Ramadan."
+   ],
+   "backSentences": [
+    "The prohibition of the fast of the day of doubt.",
+    "The permission to fast on the day of doubt for one it coincided with his habit, and not as a precaution regarding Ramadan."
+   ],
+   "backTranslation": "The prohibition of the fast of the day of doubt. The permission to fast on the day of doubt for one it coincided with his habit, and not as a precaution regarding Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "O Mensageiro de Allah ﷺ esclareceu a proibição do jejum nos dias de Tashriq, que são os três dias após o dia do sacrifício, e foram chamados dias de Tashriq;",
+    "porque as carnes dos sacrifícios eram estendidas ao sol nesses dias, ou porque o animal do sacrifício não é abatido até que o sol nasça, então «فهي أيام للأكل والشرب», e por isso o jejum neles não é prescrito, exceto para quem não jejuou os três dias no tamattu';",
+    "devido à exceção disso em outro hadith autêntico."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "O Mensageiro de Allah ﷺ esclareceu a proibição do jejum nos dias de Tashriq, que são os três dias após o dia do sacrifício, e foram chamados dias de Tashriq; porque as carnes dos sacrifícios eram estendidas ao sol nesses dias, ou porque o animal do sacrifício não é abatido até que o sol nasça, então «فهي أيام للأكل والشرب», e por isso o jejum neles não é prescrito, exceto para quem não jejuou os três dias no tamattu'; devido à exceção disso em outro hadith autêntico.",
+   "backSentences": [
+    "The Messenger of Allah ﷺ clarified the prohibition of fasting on the days of Tashriq, which are the three days after the day of sacrifice, and they were called days of Tashriq;",
+    "because the meats of the sacrifices were spread in the sun on those days, or because the animal of sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and therefore fasting on them is not prescribed, except for one who did not fast the three days in tamattu';",
+    "due to the exception of that in another authentic hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ clarified the prohibition of fasting on the days of Tashriq, which are the three days after the day of sacrifice, and they were called days of Tashriq; because the meats of the sacrifices were spread in the sun on those days, or because the animal of sacrifice is not slaughtered until the sun rises, so «فهي أيام للأكل والشرب», and therefore fasting on them is not prescribed, except for one who did not fast the three days in tamattu'; due to the exception of that in another authentic hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "Esclarecimento da proibição do jejum nos dias de Tashriq de forma geral, exceto o que foi excetuado, que é o jejum de quem está em ihram realizando o tamattu' e lhe escaparam os três dias.",
+    "A recomendação do dhikr de Allah, o Todo-Poderoso, nesses dias."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Esclarecimento da proibição do jejum nos dias de Tashriq de forma geral, exceto o que foi excetuado, que é o jejum de quem está em ihram realizando o tamattu' e lhe escaparam os três dias.",
+    "A recomendação do dhikr de Allah, o Todo-Poderoso, nesses dias."
+   ],
+   "backSentences": [
+    "Clarification of the prohibition of fasting on the days of Tashriq in general, except what was excepted, which is the fast of one in ihram performing tamattu' from whom the three days escaped.",
+    "The recommendation of the dhikr of Allah, the Almighty, on these days."
+   ],
+   "backTranslation": "Clarification of the prohibition of fasting on the days of Tashriq in general, except what was excepted, which is the fast of one in ihram performing tamattu' from whom the three days escaped. The recommendation of the dhikr of Allah, the Almighty, on these days.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "A recomendação de jejuar os seis dias de Shawwal.",
+    "O mérito de jejuar os seis dias de Shawwal.",
+    "A obrigação de completar Ramadan para quem tem dias a repor, e depois jejuar os seis de Shawwal, por causa do dito: «أتبعه».",
+    "A recompensa de jejuar os seis dias de Shawwal é obtida por quem os jejua, estejam eles juntos ou separados."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "A recomendação de jejuar os seis dias de Shawwal.",
+    "O mérito de jejuar os seis dias de Shawwal.",
+    "A obrigação de completar Ramadan para quem tem dias a repor, e depois jejuar os seis de Shawwal, por causa do dito: «أتبعه».",
+    "A recompensa de jejuar os seis dias de Shawwal é obtida por quem os jejua, estejam eles juntos ou separados."
+   ],
+   "backSentences": [
+    "The recommendation of fasting the six days of Shawwal.",
+    "The merit of fasting the six days of Shawwal.",
+    "The obligation of completing Ramadan for one who has days to make up, and then fasting the six of Shawwal, because of the saying: «أتبعه».",
+    "The reward of fasting the six days of Shawwal is obtained by one who fasts them, whether they are together or separate."
+   ],
+   "backTranslation": "The recommendation of fasting the six days of Shawwal. The merit of fasting the six days of Shawwal. The obligation of completing Ramadan for one who has days to make up, and then fasting the six of Shawwal, because of the saying: «أتبعه». The reward of fasting the six days of Shawwal is obtained by one who fasts them, whether they are together or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Disse Aisha, que Allah esteja satisfeito com ela: Allah, o Altíssimo, ordenou as orações quando as prescreveu «حين فرضها ركعتين ركعتين», e repetiu a palavra «ركعتين» para indicar a generalidade do par em cada oração, «في الحضر والسفر»,",
+    "assim, a oração da viagem permaneceu como era, e aumentou o número de raka'at na oração do residente quando ele ﷺ chegou a Medina, e a oração do Subh foi deixada como estava por causa da extensão da recitação nela, e em algumas narrações a oração do Maghrib é exceção, pois foi prescrita desde o início com três raka'at;",
+    "pois ela é o witr do dia."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Disse Aisha, que Allah esteja satisfeito com ela: Allah, o Altíssimo, ordenou as orações quando as prescreveu «حين فرضها ركعتين ركعتين», e repetiu a palavra «ركعتين» para indicar a generalidade do par em cada oração, «في الحضر والسفر»,\n\nassim, a oração da viagem permaneceu como era, e aumentou o número de raka'at na oração do residente quando ele ﷺ chegou a Medina, e a oração do Subh foi deixada como estava por causa da extensão da recitação nela, e em algumas narrações a oração do Maghrib é exceção, pois foi prescrita desde o início com três raka'at; pois ela é o witr do dia.",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah, the Most High, ordered the prayers when He prescribed them «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to indicate the generality of the pair in each prayer, «في الحضر والسفر»,",
+    "thus, the prayer of the journey remained as it was, and the number of rak'ahs increased in the prayer of the resident when he ﷺ arrived in Medina, and the prayer of Subh was left as it was because of the length of the recitation in it, and in some narrations the prayer of Maghrib is an exception, since it was prescribed from the beginning with three rak'ahs;",
+    "since it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah, the Most High, ordered the prayers when He prescribed them «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» to indicate the generality of the pair in each prayer, «في الحضر والسفر», thus, the prayer of the journey remained as it was, and the number of rak'ahs increased in the prayer of the resident when he ﷺ arrived in Medina, and the prayer of Subh was left as it was because of the length of the recitation in it, and in some narrations the prayer of Maghrib is an exception, since it was prescribed from the beginning with three rak'ahs; since it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "Esclarecimento do estado anterior do número das orações.",
+    "O encurtamento na oração da viagem."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Esclarecimento do estado anterior do número das orações.",
+    "O encurtamento na oração da viagem."
+   ],
+   "backSentences": [
+    "Clarification of the previous state of the number of the prayers.",
+    "The shortening in the prayer of the journey."
+   ],
+   "backTranslation": "Clarification of the previous state of the number of the prayers. The shortening in the prayer of the journey.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Um homem veio ao Profeta ﷺ e perguntou-lhe: como jejuas?",
+    "Ele ﷺ irritou-se com as suas palavras e não quis responder-lhe, por receio de que o perguntador fosse incapaz de fazer algo semelhante, ou de que isso fosse tornado obrigatório para a sua ummah por causa da pergunta; então, quando Umar, que Allah esteja satisfeito com ele, viu a ira do Profeta ﷺ contra o perguntador, temeu que Allah, o Todo-Poderoso, se irasse por causa da ira do Seu Profeta, e disse, desculpando-se e buscando o seu contentamento: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, e Umar continuou a repetir estas palavras até que a ira do Profeta ﷺ se acalmou; então Umar disse: Ó Mensageiro de Allah, quem jejua o ano inteiro, o seu jejum é condenável ou louvável?",
+    "Disse ﷺ: não jejuou um jejum em que haja a perfeição do mérito, nem quebrou o jejum de modo a impedir a sua fome e sede, e isto indica que é condenável; Umar disse: «ومن يصوم يومين ويفطر يومًا», o seu jejum é condenável ou louvável?",
+    "Disse ﷺ: e alguém é capaz de fazer isso?",
+    "Umar disse: «ومن يصوم يومًا ويفطر يومًا», o seu jejum é condenável ou louvável?",
+    "Disse ﷺ: isso é como o jejum de Dawud, que a paz esteja com ele, e está no extremo da moderação, e no cuidado com os dois lados, a adoração e o direito da alma, na melhor das condições; Umar disse: «ومن يصوم يومًا ويفطر يومين», como é o seu jejum?",
+    "Disse ﷺ: gostaria que Allah me tornasse capaz deste jejum e que os direitos não me ocupassem dele; depois o Profeta ﷺ disse: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; e o que se pretende é a expiação dos pecados menores, não dos maiores."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Um homem veio ao Profeta ﷺ e perguntou-lhe: como jejuas? Ele ﷺ irritou-se com as suas palavras e não quis responder-lhe, por receio de que o perguntador fosse incapaz de fazer algo semelhante, ou de que isso fosse tornado obrigatório para a sua ummah por causa da pergunta; então, quando Umar, que Allah esteja satisfeito com ele, viu a ira do Profeta ﷺ contra o perguntador, temeu que Allah, o Todo-Poderoso, se irasse por causa da ira do Seu Profeta, e disse, desculpando-se e buscando o seu contentamento: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, e Umar continuou a repetir estas palavras até que a ira do Profeta ﷺ se acalmou; então Umar disse: Ó Mensageiro de Allah, quem jejua o ano inteiro, o seu jejum é condenável ou louvável? Disse ﷺ: não jejuou um jejum em que haja a perfeição do mérito, nem quebrou o jejum de modo a impedir a sua fome e sede, e isto indica que é condenável; Umar disse: «ومن يصوم يومين ويفطر يومًا», o seu jejum é condenável ou louvável? Disse ﷺ: e alguém é capaz de fazer isso? Umar disse: «ومن يصوم يومًا ويفطر يومًا», o seu jejum é condenável ou louvável? Disse ﷺ: isso é como o jejum de Dawud, que a paz esteja com ele, e está no extremo da moderação, e no cuidado com os dois lados, a adoração e o direito da alma, na melhor das condições; Umar disse: «ومن يصوم يومًا ويفطر يومين», como é o seu jejum? Disse ﷺ: gostaria que Allah me tornasse capaz deste jejum e que os direitos não me ocupassem dele; depois o Profeta ﷺ disse: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; e o que se pretende é a expiação dos pecados menores, não dos maiores.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: how do you fast?",
+    "He ﷺ became irritated with his words and did not want to answer him, for fear that the asker would be unable to do something similar, or that it would be made obligatory for his ummah because of the question; then, when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ against the asker, he feared that Allah, the Almighty, would be angry because of the anger of His Prophet, and said, excusing himself and seeking his contentment: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating these words until the anger of the Prophet ﷺ calmed; then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast condemnable or praiseworthy?",
+    "He ﷺ said: he did not fast a fast in which there is the perfection of merit, nor did he break the fast so as to prevent his hunger and thirst, and this indicates that it is condemnable; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast condemnable or praiseworthy?",
+    "He ﷺ said: and is anyone able to do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast condemnable or praiseworthy?",
+    "He ﷺ said: that is like the fast of Dawud, peace be upon him, and it is at the extreme of moderation, and in care for the two sides, worship and the right of the soul, in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast?",
+    "He ﷺ said: I would like Allah to make me able for this fast and for the rights not to occupy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the expiation of the minor sins, not the major ones."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: how do you fast? He ﷺ became irritated with his words and did not want to answer him, for fear that the asker would be unable to do something similar, or that it would be made obligatory for his ummah because of the question; then, when Umar, may Allah be pleased with him, saw the anger of the Prophet ﷺ against the asker, he feared that Allah, the Almighty, would be angry because of the anger of His Prophet, and said, excusing himself and seeking his contentment: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating these words until the anger of the Prophet ﷺ calmed; then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast condemnable or praiseworthy? He ﷺ said: he did not fast a fast in which there is the perfection of merit, nor did he break the fast so as to prevent his hunger and thirst, and this indicates that it is condemnable; Umar said: «ومن يصوم يومين ويفطر يومًا», is his fast condemnable or praiseworthy? He ﷺ said: and is anyone able to do that? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast condemnable or praiseworthy? He ﷺ said: that is like the fast of Dawud, peace be upon him, and it is at the extreme of moderation, and in care for the two sides, worship and the right of the soul, in the best of conditions; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast? He ﷺ said: I would like Allah to make me able for this fast and for the rights not to occupy me from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the expiation of the minor sins, not the major ones.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "A permissão da ira para o imam ou mufti quando o perguntador formula mal a pergunta.",
+    "Esclarecimento da recomendação de jejuar três dias de cada mês, e isso equivale em recompensa ao jejum perpétuo.",
+    "Esclarecimento de como era Umar na reverência ao Profeta ﷺ, e da intensidade do seu temor de que ele se irasse, e Allah, o Todo-Poderoso, se irasse por causa da ira dele.",
+    "A proibição do jejum perpétuo.",
+    "Esclarecimento do mérito do jejum do Dia de Arafah: ele expia o ano passado e o próximo, e isto é para quem não está em Hajj; quanto a quem está em Hajj, é reprovável (makruh) para ele jejuar.",
+    "Esclarecimento do mérito do jejum de Ashura: ele expia o ano passado."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "A permissão da ira para o imam ou mufti quando o perguntador formula mal a pergunta.",
+    "Esclarecimento da recomendação de jejuar três dias de cada mês, e isso equivale em recompensa ao jejum perpétuo.",
+    "Esclarecimento de como era Umar na reverência ao Profeta ﷺ, e da intensidade do seu temor de que ele se irasse, e Allah, o Todo-Poderoso, se irasse por causa da ira dele.",
+    "A proibição do jejum perpétuo.",
+    "Esclarecimento do mérito do jejum do Dia de Arafah: ele expia o ano passado e o próximo, e isto é para quem não está em Hajj; quanto a quem está em Hajj, é reprovável (makruh) para ele jejuar.",
+    "Esclarecimento do mérito do jejum de Ashura: ele expia o ano passado."
+   ],
+   "backSentences": [
+    "The permission of anger for the imam or mufti when the asker formulates the question badly.",
+    "Clarification of the recommendation of fasting three days of each month, and this equals in reward the perpetual fast.",
+    "Clarification of how Umar was in reverence for the Prophet ﷺ, and of the intensity of his fear that he would be angry, and Allah, the Almighty, would be angry because of his anger.",
+    "The prohibition of the perpetual fast.",
+    "Clarification of the merit of the fast of the Day of Arafah: it expiates the past year and the next, and this is for one who is not in Hajj; as for one who is in Hajj, it is reprehensible (makruh) for him to fast.",
+    "Clarification of the merit of the fast of Ashura: it expiates the past year."
+   ],
+   "backTranslation": "The permission of anger for the imam or mufti when the asker formulates the question badly. Clarification of the recommendation of fasting three days of each month, and this equals in reward the perpetual fast. Clarification of how Umar was in reverence for the Prophet ﷺ, and of the intensity of his fear that he would be angry, and Allah, the Almighty, would be angry because of his anger. The prohibition of the perpetual fast. Clarification of the merit of the fast of the Day of Arafah: it expiates the past year and the next, and this is for one who is not in Hajj; as for one who is in Hajj, it is reprehensible (makruh) for him to fast. Clarification of the merit of the fast of Ashura: it expiates the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "O Profeta ﷺ foi perguntado: quais são as ações mais amadas por Allah?",
+    "Disse: a ação cujo autor é o mais constante e firme nela, ainda que a ação seja pouca; pois a constância numa ação de bondade, ainda que seja menos meritória, é mais amada por Allah do que uma ação de maior recompensa mas sem constância, e disse ﷺ: assumam e se esforcem na ação recomendada que são capazes de fazer;",
+    "para que alcancem a constância nela, sem interrupção, no futuro."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "O Profeta ﷺ foi perguntado: quais são as ações mais amadas por Allah? Disse: a ação cujo autor é o mais constante e firme nela, ainda que a ação seja pouca; pois a constância numa ação de bondade, ainda que seja menos meritória, é mais amada por Allah do que uma ação de maior recompensa mas sem constância, e disse ﷺ: assumam e se esforcem na ação recomendada que são capazes de fazer; para que alcancem a constância nela, sem interrupção, no futuro.",
+   "backSentences": [
+    "The Prophet ﷺ was asked: which are the actions most loved by Allah?",
+    "He said: the action whose doer is the most constant and firm in it, even if the action is little; for constancy in an action of goodness, even if it is less meritorious, is more loved by Allah than an action of greater reward but without constancy, and he said ﷺ: take on and strive in the recommended action that you are able to do;",
+    "so that you may attain constancy in it, without interruption, in the future."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: which are the actions most loved by Allah? He said: the action whose doer is the most constant and firm in it, even if the action is little; for constancy in an action of goodness, even if it is less meritorious, is more loved by Allah than an action of greater reward but without constancy, and he said ﷺ: take on and strive in the recommended action that you are able to do; so that you may attain constancy in it, without interruption, in the future.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "O incentivo à constância na ação, e que o pouco constante é melhor do que o muito interrompido; e o pouco constante é melhor do que o muito interrompido porque,",
+    "com a constância no pouco permanecem a obediência, o dhikr e a vigilância.",
+    "A proibição de se impor ações além do que se suporta.",
+    "O que se pretende no hadith é a ação voluntária e supererrogatória."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "O incentivo à constância na ação, e que o pouco constante é melhor do que o muito interrompido; e o pouco constante é melhor do que o muito interrompido porque, com a constância no pouco permanecem a obediência, o dhikr e a vigilância.",
+    "A proibição de se impor ações além do que se suporta.",
+    "O que se pretende no hadith é a ação voluntária e supererrogatória."
+   ],
+   "backSentences": [
+    "The encouragement to constancy in the action, and that the constant little is better than the interrupted much; and the constant little is better than the interrupted much because,",
+    "with constancy in the little, obedience, dhikr and vigilance remain.",
+    "The prohibition of imposing on oneself actions beyond what one can bear.",
+    "What is meant in the hadith is the voluntary and supererogatory action."
+   ],
+   "backTranslation": "The encouragement to constancy in the action, and that the constant little is better than the interrupted much; and the constant little is better than the interrupted much because, with constancy in the little, obedience, dhikr and vigilance remain. The prohibition of imposing on oneself actions beyond what one can bear. What is meant in the hadith is the voluntary and supererogatory action.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
+}
