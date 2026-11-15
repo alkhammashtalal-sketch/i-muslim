@@ -107,11 +107,19 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
   test('it turns by itself every 3.4 s, and stops while a card is open', async ({ page }) => {
     const fan = await open(page, 'ar')
     await expect(fan).toHaveAttribute('data-turning', 'true')
-    await expect(fan).toHaveAttribute('data-at', '1')
-    // the next card after 3.4 s (no earlier than 3 s)
-    await page.waitForTimeout(3000)
-    await expect(fan).toHaveAttribute('data-at', '1')
-    await expect(fan).toHaveAttribute('data-at', '2', { timeout: 2_000 })
+    // each turn one card on, 3.4 s after the one before (measured in the page: the run's own pace does not count)
+    await fan.evaluate((el) => {
+      const log: [number, string][] = []
+      ;(window as unknown as { __turns: [number, string][] }).__turns = log
+      new MutationObserver(() => log.push([performance.now(), el.getAttribute('data-at') ?? ''])).observe(el, { attributes: true, attributeFilter: ['data-at'] })
+    })
+    await expect.poll(() => page.evaluate(() => (window as unknown as { __turns: unknown[] }).__turns.length), { timeout: 12_000 }).toBeGreaterThanOrEqual(2)
+    const turns = await page.evaluate(() => (window as unknown as { __turns: [number, string][] }).__turns)
+    const n = Number(await fan.getAttribute('data-count'))
+    expect((Number(turns[1][1]) - Number(turns[0][1]) + n) % n).toBe(1)
+    const gap = turns[1][0] - turns[0][0]
+    expect(gap).toBeGreaterThanOrEqual(3350)
+    expect(gap).toBeLessThan(5000)
     // a tap on the card: its sheet, and the fan still
     await fan.locator('.cd-card.is-on').click()
     const sheet = page.getByTestId('cards-card-sheet')
