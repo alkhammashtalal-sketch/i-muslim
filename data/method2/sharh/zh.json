@@ -1227,6 +1227,76 @@
    "reviewer": null
   },
   {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "信士之母阿伊莎（愿主喜悦之）告知，安拉的使者（愿主福安之）曾努力并有意在星期一和星期四封斋；",
+    "因为善功在这两天被呈报给至高的安拉，所以他（愿主福安之）喜欢在封斋时自己的功修被呈报；也因为至高的安拉在这两天饶恕每一个穆斯林，除了互相怨恨者，如其他圣训中所述。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "信士之母阿伊莎（愿主喜悦之）告知，安拉的使者（愿主福安之）曾努力并有意在星期一和星期四封斋； 因为善功在这两天被呈报给至高的安拉，所以他（愿主福安之）喜欢在封斋时自己的功修被呈报；也因为至高的安拉在这两天饶恕每一个穆斯林，除了互相怨恨者，如其他圣训中所述。",
+   "backSentences": [
+    "The Mother of the Believers Aisha (may Allah be pleased with her) reports about the Messenger of Allah (peace and blessings of Allah be upon him) that he used to strive and deliberately fast on Monday and Thursday;",
+    "because the deeds are presented to Allah the Most High on them, so he (peace and blessings of Allah be upon him) loved that his deed be presented while he was fasting; and because He, the Most High, forgives on them every Muslim except those who bear grudges against each other, as is reported in other hadiths."
+   ],
+   "backTranslation": "The Mother of the Believers Aisha (may Allah be pleased with her) reports about the Messenger of Allah (peace and blessings of Allah be upon him) that he used to strive and deliberately fast on Monday and Thursday; because the deeds are presented to Allah the Most High on them, so he (peace and blessings of Allah be upon him) loved that his deed be presented while he was fasting; and because He, the Most High, forgives on them every Muslim except those who bear grudges against each other, as is reported in other hadiths.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "提倡星期一和星期四封斋，因这两天的优越重大。",
+    "提倡寻求祈祷得应与被接受的时间，并以顺从与功修充实它们。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "提倡星期一和星期四封斋，因这两天的优越重大。",
+    "提倡寻求祈祷得应与被接受的时间，并以顺从与功修充实它们。"
+   ],
+   "backSentences": [
+    "It is recommended to fast Monday and Thursday because of the greatness of their merit.",
+    "It is recommended to seek the times of answer and acceptance, and to fill them with obedience and worship."
+   ],
+   "backTranslation": "It is recommended to fast Monday and Thursday because of the greatness of their merit. It is recommended to seek the times of answer and acceptance, and to fill them with obedience and worship.",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "6207:benefits",
    "hadith": "6207",
    "field": "benefits",
@@ -2228,6 +2298,100 @@
    "backTranslation": "The limit of the permissibility of asking is the disappearance of what necessitates it, then it returns to the earlier prohibited original state. Explaining the prohibition of asking people for anyone other than these mentioned in this hadith. Explaining some of the noble character traits in the Age of Ignorance. Explaining that one who took on a hamala deserves charity, and that is the meaning of the debtor mentioned in the verse of charity. The permissibility of transferring the charity of money from one town to another, with a disagreement about that. The limit at which giving in charity ends is the sufficiency by which the sustenance of life is maintained and the need is met, and that is considered for every person according to his condition and livelihood, and there is no known limit in it by which all people are bound despite the difference of their conditions. Whoever is unable to earn, it is permitted for him to ask according to his need.",
    "glossaryTerms": [
     "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "一位妇女来到«إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»，那么我作她的代理而替她朝觐，是否有效？",
+    "先知（愿主福安之）的回答是：«نعم حجي عنها»，告诉我：«لو كان على أمك دين» 欠一个受造物的，你会替她偿还吗？",
+    "她说：会。他说：那么，穆斯林们啊，你们就偿还属于祂——清高的至高者——的权利吧；这位妇女首先就包含在这一号召之内，«فإن الله تعالى أحق بالوفاء» 胜过任何他者。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "一位妇女来到«إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج»，那么我作她的代理而替她朝觐，是否有效？ 先知（愿主福安之）的回答是：«نعم حجي عنها»，告诉我：«لو كان على أمك دين» 欠一个受造物的，你会替她偿还吗？ 她说：会。他说：那么，穆斯林们啊，你们就偿还属于祂——清高的至高者——的权利吧；这位妇女首先就包含在这一号召之内，«فإن الله تعالى أحق بالوفاء» 胜过任何他者。",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be her deputy and perform the pilgrimage on her behalf?",
+    "The answer of the Prophet (peace and blessings of Allah be upon him) was: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf?",
+    "She said: yes. He said: so pay, O Muslims, the right that belongs to Him, the Glorified, the Most High; the woman is included in this address by primary intent, «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be her deputy and perform the pilgrimage on her behalf? The answer of the Prophet (peace and blessings of Allah be upon him) was: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf? She said: yes. He said: so pay, O Muslims, the right that belongs to Him, the Glorified, the Most High; the woman is included in this address by primary intent, «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "证明类比推理（格亚斯）曾出现于他（愿主福安之）。",
+    "类比推理（格亚斯）的有效。",
+    "女性被包含在对男性的号召之内，尤其是在有使之被包含的迹象时。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "证明类比推理（格亚斯）曾出现于他（愿主福安之）。",
+    "类比推理（格亚斯）的有效。",
+    "女性被包含在对男性的号召之内，尤其是在有使之被包含的迹象时。"
+   ],
+   "backSentences": [
+    "Evidence that analogical reasoning (qiyas) occurred from him (peace and blessings of Allah be upon him).",
+    "The validity of analogical reasoning (qiyas).",
+    "Women are included in the address to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "Evidence that analogical reasoning (qiyas) occurred from him (peace and blessings of Allah be upon him). The validity of analogical reasoning (qiyas). Women are included in the address to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
    ],
    "keptArabic": [],
    "mark": "machine",
