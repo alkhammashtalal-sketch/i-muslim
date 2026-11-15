@@ -1,0 +1,681 @@
+{
+ "lang": "bn",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Bengali by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Bengali has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 474,
+  "rows": 948
+ },
+ "rows": [
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "আবু সাঈদ খুদরী রাদিয়াল্লাহু আনহু উল্লেখ করেছেন যে তাঁরা নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সঙ্গে এক সফরে ছিলেন, তখন একজন লোক একটি উটনীর পিঠে এলো, সে ডানে-বামে তাকাচ্ছিল, যাতে এমন কিছু পায় যা দিয়ে সে নিজের প্রয়োজন মেটাতে পারে, তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন: «من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه»।",
+    "বর্ণনাকারী বলেন: «حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته»।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "আবু সাঈদ খুদরী রাদিয়াল্লাহু আনহু উল্লেখ করেছেন যে তাঁরা নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সঙ্গে এক সফরে ছিলেন, তখন একজন লোক একটি উটনীর পিঠে এলো, সে ডানে-বামে তাকাচ্ছিল, যাতে এমন কিছু পায় যা দিয়ে সে নিজের প্রয়োজন মেটাতে পারে, তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন: «من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه»।\n\nবর্ণনাকারী বলেন: «حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته»।",
+   "backSentences": [
+    "Abu Sa'id al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet, may Allah's blessings and peace be upon him, when a man came on a she-camel, looking right and left so as to find something with which he could meet his need, and the Prophet, may Allah's blessings and peace be upon him, said: «من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه».",
+    "The narrator says: «حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته»."
+   ],
+   "backTranslation": "Abu Sa'id al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet, may Allah's blessings and peace be upon him, when a man came on a she-camel, looking right and left so as to find something with which he could meet his need, and the Prophet, may Allah's blessings and peace be upon him, said: «من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه». The narrator says: «حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه",
+    "حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته"
+   ],
+   "keptMore": [
+    {
+     "ar": "من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه",
+     "why": "speech"
+    },
+    {
+     "ar": "حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "সংকটকালে পারস্পরিক সহযোগিতা ও দায়িত্ব-ভাগাভাগিতে উৎসাহ দেওয়া।",
+    "উদ্বৃত্ত সম্পদের অধিকারীর পক্ষ থেকে সহমর্মিতামূলক সহায়তার নির্দেশ।",
+    "ইমাম তাঁর প্রজাদের তত্ত্বাবধান করেন এবং তাদেরকে তাদের সবচেয়ে সঠিক বিষয়ের দিকে পথ দেখান।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "সংকটকালে পারস্পরিক সহযোগিতা ও দায়িত্ব-ভাগাভাগিতে উৎসাহ দেওয়া।",
+    "উদ্বৃত্ত সম্পদের অধিকারীর পক্ষ থেকে সহমর্মিতামূলক সহায়তার নির্দেশ।",
+    "ইমাম তাঁর প্রজাদের তত্ত্বাবধান করেন এবং তাদেরকে তাদের সবচেয়ে সঠিক বিষয়ের দিকে পথ দেখান।"
+   ],
+   "backSentences": [
+    "Encouragement of cooperation and shared responsibility in times of crisis.",
+    "The command of supportive assistance from the one with surplus wealth.",
+    "The imam looks after his subjects and guides them to the most rightly guided of their affairs."
+   ],
+   "backTranslation": "Encouragement of cooperation and shared responsibility in times of crisis. The command of supportive assistance from the one with surplus wealth. The imam looks after his subjects and guides them to the most rightly guided of their affairs.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:sharh",
+   "hadith": "10552",
+   "field": "sharh",
+   "ar": "كان أُسيد بن حُضير رضي الله عنه في ليلة من الليالي يقرأ القرآن في المكان الذي يخزن فيه التمر، وفرسه مربوطة بجانبه، وولده يحيى نائم بجواره، فلما قرأ تحركت فرسه واضطربت، فلما سكت سكنت، ثم قرأ مرة أخرى فتحركت فرسه واضطربت، وهكذا حدث ثلاث مرات، فخاف أسيد أن تدوس ابنه يحيى، فقطع القراءة وقام إلى فرسه لينظر ما السبب في حركتها واضطرابها، فرأى فوقه مثل السحابة فيها أشياء تشبه المصابيح، وإذا بها تصعد في السماء حتى لم يستطع رؤيتها، فذهب أسيد في الصباح إلى النبي صلى الله عليه وسلم فحكى له ما حدث له فقال له النبي صلى الله عليه وسلم مزيلًا لفزعه ومُعْلِمًا له بعلو مرتبته ومؤكدًا له فيما يزيد في طمأنينته: «اقرأ يا ابن حضير» ثلاث مرات للتأكيد، أي: ردِّد وداوم على القراءة التي سببت هذه الحالة العجيبة إشعارًا بأنه لا يتركها إن وقع له ذلك بعد في المستقبل، بل يستمر عليها لعظيم فضيلتها، ثم أخبره رسول الله صلى الله عليه وسلم أن هذه الملائكة كانت تستمِعُ لقراءة القرآن، ولو أنه قرأ إلى الصباح لأصبحت الملائكة يراها الناسُ ما تستترُ منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "উসাইদ ইবনু হুদাইর রাদিয়াল্লাহু আনহু এক রাতে সেই স্থানে কুরআন পড়ছিলেন যেখানে খেজুর জমা রাখা হয়, তাঁর ঘোড়া তাঁর পাশে বাঁধা ছিল আর তাঁর ছেলে ইয়াহইয়া তাঁর পাশেই ঘুমিয়ে ছিল; যখন তিনি পড়লেন তখন তাঁর ঘোড়া নড়ে উঠল ও অস্থির হলো, আর যখন চুপ করলেন তখন শান্ত হলো, তারপর আবার পড়লেন তখন ঘোড়া নড়ে উঠল ও অস্থির হলো, এভাবে তিনবার ঘটল, তখন উসাইদ আশঙ্কা করলেন যে ঘোড়া তাঁর ছেলে ইয়াহইয়াকে মাড়িয়ে দেবে, তাই তিনি তিলাওয়াত থামিয়ে ঘোড়ার দিকে উঠে গেলেন, তার নড়াচড়া ও অস্থিরতার কারণ কী তা দেখতে, তখন তিনি নিজের ওপরে মেঘের মতো কিছু দেখলেন, তাতে বাতির মতো কিছু ছিল, আর তা আকাশে উঠে যাচ্ছিল, এমনকি তিনি আর তা দেখতে পেলেন না; তারপর সকালে উসাইদ নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে গেলেন এবং তাঁর ওপর যা ঘটেছিল তা তাঁকে জানালেন, তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁর ভয় দূর করতে, তাঁর মর্যাদার উচ্চতা জানাতে এবং তাঁর প্রশান্তি বাড়ায় এমন বিষয়ে তাঁকে নিশ্চিত করতে তাঁকে বললেন: «اقرأ يا ابن حضير» তিনবার, জোর দেওয়ার জন্য, অর্থাৎ: যে তিলাওয়াত এই বিস্ময়কর অবস্থা ঘটিয়েছে তা বারবার করো ও অব্যাহত রাখো, এই ইঙ্গিত দিয়ে যে ভবিষ্যতে এমন আবার ঘটলে তিনি তা ছাড়বেন না, বরং তার মহান মর্যাদার কারণে তাতে অবিচল থাকবেন; তারপর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁকে জানালেন যে এই «الملائكة كانت تستمِعُ» কুরআনের তিলাওয়াতের প্রতি, আর তিনি যদি সকাল পর্যন্ত পড়তেন তবে ফেরেশতারা «يراها الناسُ ما تستترُ منهم»।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "উসাইদ ইবনু হুদাইর রাদিয়াল্লাহু আনহু এক রাতে সেই স্থানে কুরআন পড়ছিলেন যেখানে খেজুর জমা রাখা হয়, তাঁর ঘোড়া তাঁর পাশে বাঁধা ছিল আর তাঁর ছেলে ইয়াহইয়া তাঁর পাশেই ঘুমিয়ে ছিল; যখন তিনি পড়লেন তখন তাঁর ঘোড়া নড়ে উঠল ও অস্থির হলো, আর যখন চুপ করলেন তখন শান্ত হলো, তারপর আবার পড়লেন তখন ঘোড়া নড়ে উঠল ও অস্থির হলো, এভাবে তিনবার ঘটল, তখন উসাইদ আশঙ্কা করলেন যে ঘোড়া তাঁর ছেলে ইয়াহইয়াকে মাড়িয়ে দেবে, তাই তিনি তিলাওয়াত থামিয়ে ঘোড়ার দিকে উঠে গেলেন, তার নড়াচড়া ও অস্থিরতার কারণ কী তা দেখতে, তখন তিনি নিজের ওপরে মেঘের মতো কিছু দেখলেন, তাতে বাতির মতো কিছু ছিল, আর তা আকাশে উঠে যাচ্ছিল, এমনকি তিনি আর তা দেখতে পেলেন না; তারপর সকালে উসাইদ নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে গেলেন এবং তাঁর ওপর যা ঘটেছিল তা তাঁকে জানালেন, তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁর ভয় দূর করতে, তাঁর মর্যাদার উচ্চতা জানাতে এবং তাঁর প্রশান্তি বাড়ায় এমন বিষয়ে তাঁকে নিশ্চিত করতে তাঁকে বললেন: «اقرأ يا ابن حضير» তিনবার, জোর দেওয়ার জন্য, অর্থাৎ: যে তিলাওয়াত এই বিস্ময়কর অবস্থা ঘটিয়েছে তা বারবার করো ও অব্যাহত রাখো, এই ইঙ্গিত দিয়ে যে ভবিষ্যতে এমন আবার ঘটলে তিনি তা ছাড়বেন না, বরং তার মহান মর্যাদার কারণে তাতে অবিচল থাকবেন; তারপর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁকে জানালেন যে এই «الملائكة كانت تستمِعُ» কুরআনের তিলাওয়াতের প্রতি, আর তিনি যদি সকাল পর্যন্ত পড়তেন তবে ফেরেশতারা «يراها الناسُ ما تستترُ منهم»।",
+   "backSentences": [
+    "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, his horse tied beside him and his son Yahya asleep beside him; when he read, his horse stirred and became restless, and when he fell silent it calmed down, then he read again and the horse stirred and became restless, and so it happened three times, then Usayd feared that the horse would trample his son Yahya, so he stopped the recitation and got up toward the horse, to see what the cause of its movement and restlessness was, then he saw above him something like a cloud, in it something like lamps, and it was rising into the sky, until he could no longer see it; then in the morning Usayd went to the Prophet, may Allah's blessings and peace be upon him, and told him what had happened to him, then the Prophet, may Allah's blessings and peace be upon him, to remove his fear, to let him know the height of his rank and to reassure him in what increases his tranquility, said to him: «اقرأ يا ابن حضير» three times, for emphasis, that is: keep repeating and continue the recitation that caused this astonishing state, with the hint that if it happens to him again in the future he will not leave it, but will remain steadfast in it because of its great merit; then the Messenger, may Allah's blessings and peace be upon him, informed him that these «الملائكة كانت تستمِعُ» to the recitation of the Qur'an, and that if he had read until morning, the angels «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "backTranslation": "Usayd ibn Hudayr, may Allah be pleased with him, was reading the Qur'an one night in the place where dates are stored, his horse tied beside him and his son Yahya asleep beside him; when he read, his horse stirred and became restless, and when he fell silent it calmed down, then he read again and the horse stirred and became restless, and so it happened three times, then Usayd feared that the horse would trample his son Yahya, so he stopped the recitation and got up toward the horse, to see what the cause of its movement and restlessness was, then he saw above him something like a cloud, in it something like lamps, and it was rising into the sky, until he could no longer see it; then in the morning Usayd went to the Prophet, may Allah's blessings and peace be upon him, and told him what had happened to him, then the Prophet, may Allah's blessings and peace be upon him, to remove his fear, to let him know the height of his rank and to reassure him in what increases his tranquility, said to him: «اقرأ يا ابن حضير» three times, for emphasis, that is: keep repeating and continue the recitation that caused this astonishing state, with the hint that if it happens to him again in the future he will not leave it, but will remain steadfast in it because of its great merit; then the Messenger, may Allah's blessings and peace be upon him, informed him that these «الملائكة كانت تستمِعُ» to the recitation of the Qur'an, and that if he had read until morning, the angels «يراها الناسُ ما تستترُ منهم».",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اقرأ يا ابن حضير",
+    "الملائكة كانت تستمِعُ",
+    "يراها الناسُ ما تستترُ منهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "اقرأ يا ابن حضير",
+     "why": "speech"
+    },
+    {
+     "ar": "الملائكة كانت تستمِعُ",
+     "why": "speech"
+    },
+    {
+     "ar": "يراها الناسُ ما تستترُ منهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:benefits",
+   "hadith": "10552",
+   "field": "benefits",
+   "ar": [
+    "جواز رؤية آحاد الأمة للملائكة، ولكن من يدعي بعد عصر النبوة أنه رأى ملكًا في اليقظة فلا يُصدَّق لأنه لا دليل على صدقه، وإنما كان معرفة ذلك ممكنًا في عهده -صلى الله عليه وسلم- عن طريق الوحي.",
+    "فضيلة قراءة القرآن الكريم، وأنها سبب نزول الرحمة وحضور الملائكة.",
+    "فضيلة استماع القرآن.",
+    "فيه فضيلة ظاهرة لأُسيد بن حُضير -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "উম্মতের সাধারণ ব্যক্তিদের ফেরেশতা দেখতে পাওয়ার সম্ভাব্যতা; তবে নবুওয়াতের যুগের পর যে দাবি করে সে জাগ্রত অবস্থায় কোনো ফেরেশতা দেখেছে, তাকে বিশ্বাস করা হবে না, কারণ তার সত্যতার কোনো প্রমাণ নেই, আর সেটি জানা কেবল তাঁর সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের যুগেই ওহীর মাধ্যমে সম্ভব ছিল।",
+    "কুরআনুল কারীম তিলাওয়াতের ফযীলত, এবং এটি রহমত নাযিল হওয়া ও ফেরেশতাদের উপস্থিতির কারণ।",
+    "কুরআন শোনার ফযীলত।",
+    "এতে উসাইদ ইবনু হুদাইর রাদিয়াল্লাহু আনহুর জন্য সুস্পষ্ট মর্যাদা রয়েছে।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "উম্মতের সাধারণ ব্যক্তিদের ফেরেশতা দেখতে পাওয়ার সম্ভাব্যতা; তবে নবুওয়াতের যুগের পর যে দাবি করে সে জাগ্রত অবস্থায় কোনো ফেরেশতা দেখেছে, তাকে বিশ্বাস করা হবে না, কারণ তার সত্যতার কোনো প্রমাণ নেই, আর সেটি জানা কেবল তাঁর সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের যুগেই ওহীর মাধ্যমে সম্ভব ছিল।",
+    "কুরআনুল কারীম তিলাওয়াতের ফযীলত, এবং এটি রহমত নাযিল হওয়া ও ফেরেশতাদের উপস্থিতির কারণ।",
+    "কুরআন শোনার ফযীলত।",
+    "এতে উসাইদ ইবনু হুদাইর রাদিয়াল্লাহু আনহুর জন্য সুস্পষ্ট মর্যাদা রয়েছে।"
+   ],
+   "backSentences": [
+    "The possibility of ordinary individuals of the ummah seeing angels; but whoever claims after the era of prophethood that he saw an angel while awake is not believed, because there is no proof of his truthfulness, and knowing that was possible only in his era, may Allah's blessings and peace be upon him, through revelation.",
+    "The merit of reciting the Noble Qur'an, and that it is a cause of the descent of mercy and the presence of the angels.",
+    "The merit of listening to the Qur'an.",
+    "In it there is a clear merit for Usayd ibn Hudayr, may Allah be pleased with him."
+   ],
+   "backTranslation": "The possibility of ordinary individuals of the ummah seeing angels; but whoever claims after the era of prophethood that he saw an angel while awake is not believed, because there is no proof of his truthfulness, and knowing that was possible only in his era, may Allah's blessings and peace be upon him, through revelation. The merit of reciting the Noble Qur'an, and that it is a cause of the descent of mercy and the presence of the angels. The merit of listening to the Qur'an. In it there is a clear merit for Usayd ibn Hudayr, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.quran",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "মুহাজির ইবনু কুনফুয নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে এলেন যখন তিনি প্রস্রাব করছিলেন, মুহাজির তাঁকে সালাম দিলেন, কিন্তু নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম লোকটির সালামের জবাব দিলেন না; তারপর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম শেষ করার পর অযু করলেন এবং জবাব না দেওয়ার জন্য ওযর পেশ করলেন: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; ফলে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম পবিত্র হওয়া পর্যন্ত জবাব বিলম্বিত করলেন;",
+    "আল্লাহ তা‘আলার নামের সম্মানের জন্য; আর এটি নির্দেশ করে যে প্রাকৃতিক প্রয়োজন সারার সময় আল্লাহর যিকির করা যায় না, যদিও তা সালামের জবাবের মতো ওয়াজিব হয়, এবং এমন অবস্থায় সালামদাতা জবাবের যোগ্য নয়; আর এতে এটিও আছে যে, যাকে সেই অবস্থায় সালাম দেওয়া হয়েছে তার উচিত অযু বা তায়াম্মুম করা পর্যন্ত জবাব ছেড়ে রাখা, তারপর জবাব দেওয়া; আর সম্ভাবনা আছে যে, সালামদাতা ছুটে যাওয়ার আশঙ্কা থাকলেও এই নিষেধ প্রযোজ্য।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "মুহাজির ইবনু কুনফুয নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে এলেন যখন তিনি প্রস্রাব করছিলেন, মুহাজির তাঁকে সালাম দিলেন, কিন্তু নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম লোকটির সালামের জবাব দিলেন না; তারপর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম শেষ করার পর অযু করলেন এবং জবাব না দেওয়ার জন্য ওযর পেশ করলেন: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; ফলে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম পবিত্র হওয়া পর্যন্ত জবাব বিলম্বিত করলেন; আল্লাহ তা‘আলার নামের সম্মানের জন্য; আর এটি নির্দেশ করে যে প্রাকৃতিক প্রয়োজন সারার সময় আল্লাহর যিকির করা যায় না, যদিও তা সালামের জবাবের মতো ওয়াজিব হয়, এবং এমন অবস্থায় সালামদাতা জবাবের যোগ্য নয়; আর এতে এটিও আছে যে, যাকে সেই অবস্থায় সালাম দেওয়া হয়েছে তার উচিত অযু বা তায়াম্মুম করা পর্যন্ত জবাব ছেড়ে রাখা, তারপর জবাব দেওয়া; আর সম্ভাবনা আছে যে, সালামদাতা ছুটে যাওয়ার আশঙ্কা থাকলেও এই নিষেধ প্রযোজ্য।",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet, may Allah's blessings and peace be upon him, while he was urinating, al-Muhajir greeted him, but the Prophet, may Allah's blessings and peace be upon him, did not return the man's greeting; then after the Prophet, may Allah's blessings and peace be upon him, had finished, he performed ablution and made an excuse for not replying: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; so the Prophet, may Allah's blessings and peace be upon him, delayed the reply until he had purified himself;",
+    "out of respect for the name of Allah the Exalted; and this indicates that Allah is not remembered while relieving oneself, even if it were obligatory like returning the greeting, and that in such a state the one who gives the greeting is not entitled to a reply; and in it there is also that the one who is greeted in that state should leave the reply until he performs ablution or tayammum, then reply; and it is possible that this prohibition applies even if he fears the one who greeted may slip away."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet, may Allah's blessings and peace be upon him, while he was urinating, al-Muhajir greeted him, but the Prophet, may Allah's blessings and peace be upon him, did not return the man's greeting; then after the Prophet, may Allah's blessings and peace be upon him, had finished, he performed ablution and made an excuse for not replying: «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة»; so the Prophet, may Allah's blessings and peace be upon him, delayed the reply until he had purified himself; out of respect for the name of Allah the Exalted; and this indicates that Allah is not remembered while relieving oneself, even if it were obligatory like returning the greeting, and that in such a state the one who gives the greeting is not entitled to a reply; and in it there is also that the one who is greeted in that state should leave the reply until he performs ablution or tayammum, then reply; and it is possible that this prohibition applies even if he fears the one who greeted may slip away.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "প্রাকৃতিক প্রয়োজন সারার সময় আল্লাহর যিকির না করা, যদিও তা সালামের জবাবের মতো ওয়াজিব হয়; আর যে ব্যক্তি এমন অবস্থায় থাকা কাউকে সালাম দেয় সে জবাবের যোগ্য নয়।",
+    "তাঁর সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সুন্দর ও উচ্চ চরিত্র, কেননা তিনি অযু করার পর সাহাবীর কাছে ওযর পেশ করলেন এবং জবাব না দেওয়ার কারণ তাঁকে জানালেন।",
+    "যাকে এমন অবস্থায় সালাম দেওয়া হয়েছে তার উচিত অযু বা তায়াম্মুম করা পর্যন্ত জবাব ছেড়ে রাখা, তারপর জবাব দেওয়া।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "প্রাকৃতিক প্রয়োজন সারার সময় আল্লাহর যিকির না করা, যদিও তা সালামের জবাবের মতো ওয়াজিব হয়; আর যে ব্যক্তি এমন অবস্থায় থাকা কাউকে সালাম দেয় সে জবাবের যোগ্য নয়।",
+    "তাঁর সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের সুন্দর ও উচ্চ চরিত্র, কেননা তিনি অযু করার পর সাহাবীর কাছে ওযর পেশ করলেন এবং জবাব না দেওয়ার কারণ তাঁকে জানালেন।",
+    "যাকে এমন অবস্থায় সালাম দেওয়া হয়েছে তার উচিত অযু বা তায়াম্মুম করা পর্যন্ত জবাব ছেড়ে রাখা, তারপর জবাব দেওয়া।"
+   ],
+   "backSentences": [
+    "Not remembering Allah while relieving oneself, even if it were obligatory like returning the greeting; and the one who greets a person who is in such a state is not entitled to a reply.",
+    "His beautiful and lofty character, may Allah's blessings and peace be upon him, since after performing ablution he made an excuse to the Companion and told him the reason for not replying.",
+    "The one who is greeted in such a state should leave the reply until he performs ablution or tayammum, then reply."
+   ],
+   "backTranslation": "Not remembering Allah while relieving oneself, even if it were obligatory like returning the greeting; and the one who greets a person who is in such a state is not entitled to a reply. His beautiful and lofty character, may Allah's blessings and peace be upon him, since after performing ablution he made an excuse to the Companion and told him the reason for not replying. The one who is greeted in such a state should leave the reply until he performs ablution or tayammum, then reply.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "আয়েশা রাদিয়াল্লাহু আনহা বলেছেন: আল্লাহ তা‘আলা সালাতসমূহের নির্দেশ দিয়েছেন «حين فرضها ركعتين ركعتين»; আর তিনি «ركعتين» শব্দটি পুনরাবৃত্তি করেছেন, যাতে দুই-দুই রাকাআতের বিধান প্রতিটি সালাতের জন্য ব্যাপক হয়, «في الحضر والسفر»,",
+    "ফলে সফরের সালাত আগের অবস্থাতেই বহাল থাকল, আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যখন মদীনায় আগমন করলেন তখন মুকীম অবস্থার সালাতে রাকাআতের সংখ্যা বাড়ানো হলো, আর কিরাআত দীর্ঘ হওয়ার কারণে ফজরকে আগের অবস্থাতেই রাখা হলো, এবং কোনো কোনো বর্ণনায় মাগরিবের সালাত ব্যতিক্রম হিসেবে এসেছে, কারণ তা শুরু থেকেই তিন রাকাআত ফরয হয়েছিল;",
+    "কেননা তা দিনের বিতর।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "আয়েশা রাদিয়াল্লাহু আনহা বলেছেন: আল্লাহ তা‘আলা সালাতসমূহের নির্দেশ দিয়েছেন «حين فرضها ركعتين ركعتين»; আর তিনি «ركعتين» শব্দটি পুনরাবৃত্তি করেছেন, যাতে দুই-দুই রাকাআতের বিধান প্রতিটি সালাতের জন্য ব্যাপক হয়, «في الحضر والسفر»,\n\nফলে সফরের সালাত আগের অবস্থাতেই বহাল থাকল, আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম যখন মদীনায় আগমন করলেন তখন মুকীম অবস্থার সালাতে রাকাআতের সংখ্যা বাড়ানো হলো, আর কিরাআত দীর্ঘ হওয়ার কারণে ফজরকে আগের অবস্থাতেই রাখা হলো, এবং কোনো কোনো বর্ণনায় মাগরিবের সালাত ব্যতিক্রম হিসেবে এসেছে, কারণ তা শুরু থেকেই তিন রাকাআত ফরয হয়েছিল; কেননা তা দিনের বিতর।",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين»; and she repeated the word «ركعتين», so that the ruling of two-two rak'ahs would be general for every prayer, «في الحضر والسفر»,",
+    "so the travel prayer remained in its former state, and when he, may Allah's blessings and peace be upon him, came to Medina, the number of rak'ahs in the prayer of residence was increased, and because the recitation is long the dawn prayer was kept in its former state, and in some narrations the sunset prayer is an exception, because it was made obligatory from the beginning as three rak'ahs;",
+    "because it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: Allah the Exalted commanded the prayers «حين فرضها ركعتين ركعتين»; and she repeated the word «ركعتين», so that the ruling of two-two rak'ahs would be general for every prayer, «في الحضر والسفر», so the travel prayer remained in its former state, and when he, may Allah's blessings and peace be upon him, came to Medina, the number of rak'ahs in the prayer of residence was increased, and because the recitation is long the dawn prayer was kept in its former state, and in some narrations the sunset prayer is an exception, because it was made obligatory from the beginning as three rak'ahs; because it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "সালাতের সংখ্যা যেমন ছিল তার বর্ণনা।",
+    "সফরের সালাতে কসর।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "সালাতের সংখ্যা যেমন ছিল তার বর্ণনা।",
+    "সফরের সালাতে কসর।"
+   ],
+   "backSentences": [
+    "An explanation of what the number of prayers was.",
+    "Shortening in the travel prayer."
+   ],
+   "backTranslation": "An explanation of what the number of prayers was. Shortening in the travel prayer.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:sharh",
+   "hadith": "65619",
+   "field": "sharh",
+   "ar": "كانت العرب إذا وقعت بينهم ثائرة بين قبيلتين وحصل بسببها قتلى في الطرفين قام أحدهم فتبرع بالتزام الديات للطرفين، حتى ترتفع تلك الثائرة، وتسمى الحمالة، ولا شك أن هذا من مكارم الأخلاق، ولا يصدر مثله إلا عن سادات الناس وخيارهم، وكانت العرب لكرمها إذا علمت بأن أحدًا تحمَّل حَمالةً بادروا إلى معونته، وأعطوه حتى تبرأ به ذمته مما التزمه بسبب الصلح، ولو سأل المتحمِّل في تلك الحمالة لم يُعَدَّ ذلك نقصًا، بل شرفا وفخرا، ولذلك سأل هذا الصحابي رضي الله عنه رسولَ الله صلى الله عليه وسلم في حمالته التي تحملها على عاداتهم، فأجابه صلى الله عليه وسلم إلى ذلك بحكم المعونة على المَكرُمة، ووعده النبي صلى الله عليه وسلم بمالٍ من الصدقة؛ لأنه غارم من جملة الغارمين المذكورين في آية الصدقات.\nثم بيَّن لهم النبي صلى الله عليه وسلم أن المسألة لا تحل إلا لثلاثة أنواع:\nالأول: رجل تحمل حمالة، فجاز له سؤال الناس حتى ينال من المال ما يقضي به تلك الحمالة، ثم يترك مسألة الناس؛ لانقضاء سبب حل مسألتهم، وهو تحمله الحمالة، فلما أصاب حاجته ارتفعت الإباحة، فيجب أن يمسك عنها.\nوالثاني: رجل أصابته آفة اجتاحت ماله وأتلفته إتلافًا ظاهرًا، كالسيل والمطر والحرق والسرق وغلبة العدو، وغير ذلك مما يكون إتلافه للمال ظاهرا، فتحل له المسألة حتى يجد ما يقوم به العيش.\nوالثالث: رجل أصابه فقرٌ، فيقوم ثلاثةٌ من عقلاء قومه فيقولون: لقد أصابت فلانًا فاقة، ولعله عبَّر به عما يشترط في المخبر والشاهد من الأمور التي توجب الثقة بأقوالهم، ويكون الموصوف بها عدلًا مرضيًّا.\nوقوله: من قومه؛ لأنهم أعلم بحقيقة أمره، ولم يحتج فيمن أصابته الجائحة إلى مثل هذا؛ لظهور أمر الجائحة، فأما الفاقة فتخفى.\nما سوى هؤلاء الثلاثة من المسألة حرام، يأكلها صاحبها وهي حرامٌ عليه.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "আরবদের মধ্যে যখন দুই গোত্রের মাঝে কোনো বিবাদ বেধে যেত এবং তার কারণে উভয় পক্ষে নিহত হতো, তখন তাদের একজন উঠে স্বেচ্ছায় উভয় পক্ষের দিয়াত বহনের দায়িত্ব নিত, যাতে সেই বিবাদ মিটে যায়, আর একে হামালা বলা হয়; নিঃসন্দেহে এটি উত্তম চরিত্রের অন্তর্ভুক্ত, আর এমন কাজ কেবল মানুষের নেতা ও তাদের শ্রেষ্ঠজনদের থেকেই প্রকাশ পায়; আর আরবরা তাদের উদারতার কারণে যখন জানত যে কেউ হামালা বহন করেছে, তখন তারা তাকে সাহায্য করতে এগিয়ে আসত এবং তাকে এতটা দিত যাতে সন্ধির কারণে সে যে দায় নিজের ওপর নিয়েছে তা থেকে সে দায়মুক্ত হয়, আর হামালা বহনকারী সেই হামালার বিষয়ে চাইলে তা ত্রুটি গণ্য হতো না, বরং সম্মান ও গৌরব গণ্য হতো; তাই এই সাহাবী রাদিয়াল্লাহু আনহু তাদের রীতি অনুযায়ী যে হামালা বহন করেছিলেন সে বিষয়ে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে চাইলেন, আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম মহৎ কাজে সহায়তার বিধান হিসেবে তাঁর সেই আবেদনে সাড়া দিলেন, এবং নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁকে সদকার সম্পদ থেকে দেওয়ার প্রতিশ্রুতি দিলেন;",
+    "কারণ তিনি সদকার আয়াতে উল্লিখিত ঋণগ্রস্তদের মধ্যে একজন ঋণগ্রস্ত।",
+    "তারপর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাদের কাছে স্পষ্ট করলেন যে «المسألة لا تحل إلا لثلاثة» প্রকার:",
+    "প্রথম: যে ব্যক্তি হামালা বহন করেছে; তার জন্য মানুষের কাছে চাওয়া বৈধ, যতক্ষণ না সে এত সম্পদ পায় যা দিয়ে সেই হামালা পরিশোধ করতে পারে, তারপর সে মানুষের কাছে চাওয়া ছেড়ে দেবে;",
+    "কারণ তাদের কাছে চাওয়া বৈধ হওয়ার কারণ শেষ হয়ে গেছে, আর তা হলো হামালা বহন করা; যখন সে তার প্রয়োজন পূরণ করল, তখন বৈধতা উঠে গেল, তাই তাকে অবশ্যই তা থেকে বিরত থাকতে হবে।",
+    "দ্বিতীয়: যে ব্যক্তির ওপর এমন বিপর্যয় এসেছে যা তার সম্পদ নিঃশেষ করে দিয়েছে এবং স্পষ্টভাবে তা নষ্ট করেছে, যেমন বন্যা, বৃষ্টি, আগুন, চুরি ও শত্রুর পরাক্রম, এবং এ ছাড়া আরও যা কিছুতে সম্পদের ধ্বংস স্পষ্ট হয়; তখন তার জন্য চাওয়া বৈধ, যতক্ষণ না সে এমন কিছু পায় যা দিয়ে তার জীবিকা চলে।",
+    "তৃতীয়: যে ব্যক্তি দারিদ্র্যে আক্রান্ত হয়েছে, তখন তার গোত্রের তিনজন বুদ্ধিমান ব্যক্তি দাঁড়িয়ে বলে: «لقد أصابت فلانًا فاقة»; আর সম্ভবত তিনি এটি দ্বারা সেই বিষয়গুলো বুঝিয়েছেন যা সংবাদদাতা ও সাক্ষীর ক্ষেত্রে শর্ত, যেসব বিষয় তাদের কথার প্রতি আস্থা সৃষ্টি করে, আর এ গুণে গুণান্বিত ব্যক্তি যেন ন্যায়পরায়ণ ও সন্তোষজনক হয়।",
+    "আর তাঁর কথা: «من قومه»;",
+    "কারণ তারাই তার অবস্থার প্রকৃত বিষয় সবচেয়ে ভালো জানে, আর যার ওপর বিপর্যয় এসেছে তার ক্ষেত্রে এমন কিছুর প্রয়োজন হয়নি;",
+    "কেননা বিপর্যয়ের বিষয়টি স্পষ্ট, আর দারিদ্র্য তো গোপন থাকে।",
+    "এই তিন শ্রেণি ছাড়া অন্য যে-কোনো চাওয়া হারাম; যে তা খায় সে তা এমন অবস্থায় খায় যে তা তার জন্য হারাম।"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "text": "আরবদের মধ্যে যখন দুই গোত্রের মাঝে কোনো বিবাদ বেধে যেত এবং তার কারণে উভয় পক্ষে নিহত হতো, তখন তাদের একজন উঠে স্বেচ্ছায় উভয় পক্ষের দিয়াত বহনের দায়িত্ব নিত, যাতে সেই বিবাদ মিটে যায়, আর একে হামালা বলা হয়; নিঃসন্দেহে এটি উত্তম চরিত্রের অন্তর্ভুক্ত, আর এমন কাজ কেবল মানুষের নেতা ও তাদের শ্রেষ্ঠজনদের থেকেই প্রকাশ পায়; আর আরবরা তাদের উদারতার কারণে যখন জানত যে কেউ হামালা বহন করেছে, তখন তারা তাকে সাহায্য করতে এগিয়ে আসত এবং তাকে এতটা দিত যাতে সন্ধির কারণে সে যে দায় নিজের ওপর নিয়েছে তা থেকে সে দায়মুক্ত হয়, আর হামালা বহনকারী সেই হামালার বিষয়ে চাইলে তা ত্রুটি গণ্য হতো না, বরং সম্মান ও গৌরব গণ্য হতো; তাই এই সাহাবী রাদিয়াল্লাহু আনহু তাদের রীতি অনুযায়ী যে হামালা বহন করেছিলেন সে বিষয়ে রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের কাছে চাইলেন, আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম মহৎ কাজে সহায়তার বিধান হিসেবে তাঁর সেই আবেদনে সাড়া দিলেন, এবং নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁকে সদকার সম্পদ থেকে দেওয়ার প্রতিশ্রুতি দিলেন; কারণ তিনি সদকার আয়াতে উল্লিখিত ঋণগ্রস্তদের মধ্যে একজন ঋণগ্রস্ত।\n\nতারপর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাদের কাছে স্পষ্ট করলেন যে «المسألة لا تحل إلا لثلاثة» প্রকার:\n\nপ্রথম: যে ব্যক্তি হামালা বহন করেছে; তার জন্য মানুষের কাছে চাওয়া বৈধ, যতক্ষণ না সে এত সম্পদ পায় যা দিয়ে সেই হামালা পরিশোধ করতে পারে, তারপর সে মানুষের কাছে চাওয়া ছেড়ে দেবে; কারণ তাদের কাছে চাওয়া বৈধ হওয়ার কারণ শেষ হয়ে গেছে, আর তা হলো হামালা বহন করা; যখন সে তার প্রয়োজন পূরণ করল, তখন বৈধতা উঠে গেল, তাই তাকে অবশ্যই তা থেকে বিরত থাকতে হবে।\n\nদ্বিতীয়: যে ব্যক্তির ওপর এমন বিপর্যয় এসেছে যা তার সম্পদ নিঃশেষ করে দিয়েছে এবং স্পষ্টভাবে তা নষ্ট করেছে, যেমন বন্যা, বৃষ্টি, আগুন, চুরি ও শত্রুর পরাক্রম, এবং এ ছাড়া আরও যা কিছুতে সম্পদের ধ্বংস স্পষ্ট হয়; তখন তার জন্য চাওয়া বৈধ, যতক্ষণ না সে এমন কিছু পায় যা দিয়ে তার জীবিকা চলে।\n\nতৃতীয়: যে ব্যক্তি দারিদ্র্যে আক্রান্ত হয়েছে, তখন তার গোত্রের তিনজন বুদ্ধিমান ব্যক্তি দাঁড়িয়ে বলে: «لقد أصابت فلانًا فاقة»; আর সম্ভবত তিনি এটি দ্বারা সেই বিষয়গুলো বুঝিয়েছেন যা সংবাদদাতা ও সাক্ষীর ক্ষেত্রে শর্ত, যেসব বিষয় তাদের কথার প্রতি আস্থা সৃষ্টি করে, আর এ গুণে গুণান্বিত ব্যক্তি যেন ন্যায়পরায়ণ ও সন্তোষজনক হয়।\n\nআর তাঁর কথা: «من قومه»; কারণ তারাই তার অবস্থার প্রকৃত বিষয় সবচেয়ে ভালো জানে, আর যার ওপর বিপর্যয় এসেছে তার ক্ষেত্রে এমন কিছুর প্রয়োজন হয়নি; কেননা বিপর্যয়ের বিষয়টি স্পষ্ট, আর দারিদ্র্য তো গোপন থাকে।\n\nএই তিন শ্রেণি ছাড়া অন্য যে-কোনো চাওয়া হারাম; যে তা খায় সে তা এমন অবস্থায় খায় যে তা তার জন্য হারাম।",
+   "backSentences": [
+    "When a turmoil broke out between two tribes among the Arabs and people were killed on both sides because of it, one of them would stand up and voluntarily take on the responsibility of bearing the blood-money of both sides, so that that turmoil would end, and it is called hamalah; without doubt this is among good character, and the like of it comes only from the leaders of people and their best; and the Arabs, because of their generosity, when they knew that someone had borne a hamalah, would come forward to help him and would give him so much that he would be free of the obligation he had taken upon himself because of the settlement, and if the bearer of the hamalah asked concerning that hamalah it was not counted a defect, but honor and pride; so this Companion, may Allah be pleased with him, according to their custom asked the Messenger of Allah, may Allah's blessings and peace be upon him, about the hamalah he had borne, and he, may Allah's blessings and peace be upon him, responded to his request as a ruling of helping in a noble deed, and the Prophet, may Allah's blessings and peace be upon him, promised him something from the wealth of the sadaqah;",
+    "because he is one debtor among the debtors mentioned in the verse of the sadaqah.",
+    "Then the Prophet, may Allah's blessings and peace be upon him, made clear to them that «المسألة لا تحل إلا لثلاثة» kinds:",
+    "First: a man who has borne a hamalah; asking people is lawful for him until he obtains enough wealth with which to repay that hamalah, then he will leave off asking people;",
+    "because the reason for the lawfulness of asking them has ended, and that is bearing the hamalah; when he met his need, the lawfulness was lifted, so he must refrain from it.",
+    "Second: a man on whom a calamity has come that exhausted his wealth and destroyed it visibly, such as flood, rain, fire, theft and the might of the enemy, and anything else in which the destruction of wealth is visible; then asking is lawful for him until he obtains something with which his livelihood is sustained.",
+    "Third: a man who has been struck by poverty, then three intelligent men of his tribe stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he meant by this those matters that are a condition for the informant and the witness, which create trust in their words, and that the one described with this quality be just and acceptable.",
+    "And his words: «من قومه»;",
+    "because they know best the reality of his situation, and in the case of the one on whom a calamity has come, nothing like this was needed;",
+    "because the matter of the calamity is clear, while poverty is hidden.",
+    "Any asking other than these three groups is forbidden; whoever eats it eats it while it is forbidden to him."
+   ],
+   "backTranslation": "When a turmoil broke out between two tribes among the Arabs and people were killed on both sides because of it, one of them would stand up and voluntarily take on the responsibility of bearing the blood-money of both sides, so that that turmoil would end, and it is called hamalah; without doubt this is among good character, and the like of it comes only from the leaders of people and their best; and the Arabs, because of their generosity, when they knew that someone had borne a hamalah, would come forward to help him and would give him so much that he would be free of the obligation he had taken upon himself because of the settlement, and if the bearer of the hamalah asked concerning that hamalah it was not counted a defect, but honor and pride; so this Companion, may Allah be pleased with him, according to their custom asked the Messenger of Allah, may Allah's blessings and peace be upon him, about the hamalah he had borne, and he, may Allah's blessings and peace be upon him, responded to his request as a ruling of helping in a noble deed, and the Prophet, may Allah's blessings and peace be upon him, promised him something from the wealth of the sadaqah; because he is one debtor among the debtors mentioned in the verse of the sadaqah. Then the Prophet, may Allah's blessings and peace be upon him, made clear to them that «المسألة لا تحل إلا لثلاثة» kinds: First: a man who has borne a hamalah; asking people is lawful for him until he obtains enough wealth with which to repay that hamalah, then he will leave off asking people; because the reason for the lawfulness of asking them has ended, and that is bearing the hamalah; when he met his need, the lawfulness was lifted, so he must refrain from it. Second: a man on whom a calamity has come that exhausted his wealth and destroyed it visibly, such as flood, rain, fire, theft and the might of the enemy, and anything else in which the destruction of wealth is visible; then asking is lawful for him until he obtains something with which his livelihood is sustained. Third: a man who has been struck by poverty, then three intelligent men of his tribe stand up and say: «لقد أصابت فلانًا فاقة»; and perhaps he meant by this those matters that are a condition for the informant and the witness, which create trust in their words, and that the one described with this quality be just and acceptable. And his words: «من قومه»; because they know best the reality of his situation, and in the case of the one on whom a calamity has come, nothing like this was needed; because the matter of the calamity is clear, while poverty is hidden. Any asking other than these three groups is forbidden; whoever eats it eats it while it is forbidden to him.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "المسألة لا تحل إلا لثلاثة",
+    "لقد أصابت فلانًا فاقة",
+    "من قومه"
+   ],
+   "keptMore": [
+    {
+     "ar": "المسألة لا تحل إلا لثلاثة",
+     "why": "speech"
+    },
+    {
+     "ar": "لقد أصابت فلانًا فاقة",
+     "why": "speech"
+    },
+    {
+     "ar": "من قومه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65619:benefits",
+   "hadith": "65619",
+   "field": "benefits",
+   "ar": [
+    "حد إباحة المسألة بزوال الموجِب لها، ثم عَوده إلى الأصل السابق الممنوع.",
+    "بيان تحريم مسألة الناس لغير هؤلاء المذكورين في هذا الحديث.",
+    "بيان بعض مكارم الأخلاق في الجاهلية.",
+    "بيان أن من تحمل حمالة يستحق الصدقة، وهو معنى الغارم المذكور في آية الصدقة.",
+    "جواز نقل صدقة المال من بلدة إلى أخرى، على خلاف في ذلك.",
+    "الحد الذي ينتهي إليه العطاء في الصدقة هو الكفاية التي يكون بها قوام العيش، وسداد الخلة، وذلك يعتبر في كل إنسان بقدر حاله ومعيشته، وليس فيه حد معلوم، يحمل عليه الناس كلهم مع اختلاف أحوالهم.",
+    "من لم يقدر على كسبٍ جاز له السؤال بقدر قوته."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65619",
+   "sentences": [
+    "চাওয়ার বৈধতার সীমা হলো তার কারণ দূর হওয়া, তারপর পূর্বের নিষিদ্ধ মূল বিধানে ফিরে যাওয়া।",
+    "এই হাদীসে উল্লিখিত এই ব্যক্তিরা ছাড়া অন্যদের জন্য মানুষের কাছে চাওয়া হারাম হওয়ার বর্ণনা।",
+    "জাহিলী যুগের কিছু উত্তম চরিত্রের বর্ণনা।",
+    "যে ব্যক্তি হামালা বহন করেছে সে সদকা পাওয়ার যোগ্য, আর এটিই সদকার আয়াতে উল্লিখিত ঋণগ্রস্তের অর্থ, এ কথার বর্ণনা।",
+    "সম্পদের সদকা এক শহর থেকে অন্য শহরে স্থানান্তর করা বৈধ, যদিও এ বিষয়ে মতভেদ আছে।",
+    "সদকায় প্রদানের যে সীমায় পৌঁছে থামতে হয় তা হলো সেই পর্যাপ্ততা যার দ্বারা জীবিকার ভিত্তি টিকে থাকে ও অভাব পূরণ হয়; আর তা প্রত্যেক মানুষের ক্ষেত্রে তার অবস্থা ও জীবনযাত্রা অনুযায়ী বিবেচিত হয়, এবং এতে এমন কোনো নির্দিষ্ট সীমা নেই যার ওপর সব মানুষকে তাদের অবস্থার ভিন্নতা সত্ত্বেও চাপানো যায়।",
+    "যে উপার্জনে অক্ষম, তার জন্য নিজের খাদ্যের পরিমাণ অনুযায়ী চাওয়া বৈধ।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": [
+    "চাওয়ার বৈধতার সীমা হলো তার কারণ দূর হওয়া, তারপর পূর্বের নিষিদ্ধ মূল বিধানে ফিরে যাওয়া।",
+    "এই হাদীসে উল্লিখিত এই ব্যক্তিরা ছাড়া অন্যদের জন্য মানুষের কাছে চাওয়া হারাম হওয়ার বর্ণনা।",
+    "জাহিলী যুগের কিছু উত্তম চরিত্রের বর্ণনা।",
+    "যে ব্যক্তি হামালা বহন করেছে সে সদকা পাওয়ার যোগ্য, আর এটিই সদকার আয়াতে উল্লিখিত ঋণগ্রস্তের অর্থ, এ কথার বর্ণনা।",
+    "সম্পদের সদকা এক শহর থেকে অন্য শহরে স্থানান্তর করা বৈধ, যদিও এ বিষয়ে মতভেদ আছে।",
+    "সদকায় প্রদানের যে সীমায় পৌঁছে থামতে হয় তা হলো সেই পর্যাপ্ততা যার দ্বারা জীবিকার ভিত্তি টিকে থাকে ও অভাব পূরণ হয়; আর তা প্রত্যেক মানুষের ক্ষেত্রে তার অবস্থা ও জীবনযাত্রা অনুযায়ী বিবেচিত হয়, এবং এতে এমন কোনো নির্দিষ্ট সীমা নেই যার ওপর সব মানুষকে তাদের অবস্থার ভিন্নতা সত্ত্বেও চাপানো যায়।",
+    "যে উপার্জনে অক্ষম, তার জন্য নিজের খাদ্যের পরিমাণ অনুযায়ী চাওয়া বৈধ।"
+   ],
+   "backSentences": [
+    "The limit of the lawfulness of asking is the removal of its cause, then returning to the earlier forbidden original rule.",
+    "An explanation of the prohibition of asking people for anyone other than these persons mentioned in this hadith.",
+    "An explanation of some of the good character of the pre-Islamic era.",
+    "An explanation that the one who has borne a hamalah is eligible for sadaqah, and this is the meaning of the debtor mentioned in the verse of the sadaqah.",
+    "It is lawful to transfer the sadaqah of wealth from one city to another, although there is disagreement about this.",
+    "The limit at which giving from the sadaqah must stop is that sufficiency by which the basis of livelihood is sustained and need is met; and that is considered for each person according to his situation and way of life, and in it there is no fixed limit onto which all people could be forced despite the difference of their situations.",
+    "For the one who is unable to earn, asking is lawful according to the amount of his food."
+   ],
+   "backTranslation": "The limit of the lawfulness of asking is the removal of its cause, then returning to the earlier forbidden original rule. An explanation of the prohibition of asking people for anyone other than these persons mentioned in this hadith. An explanation of some of the good character of the pre-Islamic era. An explanation that the one who has borne a hamalah is eligible for sadaqah, and this is the meaning of the debtor mentioned in the verse of the sadaqah. It is lawful to transfer the sadaqah of wealth from one city to another, although there is disagreement about this. The limit at which giving from the sadaqah must stop is that sufficiency by which the basis of livelihood is sustained and need is met; and that is considered for each person according to his situation and way of life, and in it there is no fixed limit onto which all people could be forced despite the difference of their situations. For the one who is unable to earn, asking is lawful according to the amount of his food.",
+   "glossaryTerms": [
+    "s.sadaqah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "একজন নারী এলেন «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», তাহলে কি আমার পক্ষে তাঁর প্রতিনিধি হয়ে তাঁর পক্ষ থেকে হজ করা শুদ্ধ হবে?",
+    "তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের উত্তর ছিল: «نعم حجي عنها»; আমাকে বলো, «لو كان على أمك دين» কোনো সৃষ্টির পাওনা, তুমি কি তা তাঁর পক্ষ থেকে পরিশোধ করতে?",
+    "সে বলল: হ্যাঁ, তিনি বললেন: তাহলে হে মুসলিমগণ, তাঁর যে হক আছে তা পরিশোধ করো, সুবহানাহু ওয়া তা‘আলা, আর নারীটি এই সম্বোধনে প্রথম উদ্দেশ্য হিসেবেই অন্তর্ভুক্ত হলেন, «فإن الله تعالى أحق بالوفاء» অন্য যে কারও চেয়ে।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "একজন নারী এলেন «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», তাহলে কি আমার পক্ষে তাঁর প্রতিনিধি হয়ে তাঁর পক্ষ থেকে হজ করা শুদ্ধ হবে? তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের উত্তর ছিল: «نعم حجي عنها»; আমাকে বলো, «لو كان على أمك دين» কোনো সৃষ্টির পাওনা, তুমি কি তা তাঁর পক্ষ থেকে পরিশোধ করতে? সে বলল: হ্যাঁ, তিনি বললেন: তাহলে হে মুসলিমগণ, তাঁর যে হক আছে তা পরিশোধ করো, সুবহানাহু ওয়া তা‘আলা, আর নারীটি এই সম্বোধনে প্রথম উদ্দেশ্য হিসেবেই অন্তর্ভুক্ত হলেন, «فإن الله تعالى أحق بالوفاء» অন্য যে কারও চেয়ে।",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be her deputy and perform the hajj on her behalf?",
+    "Then the answer of the Prophet, may Allah's blessings and peace be upon him, was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» owed to a creature, would you pay it on her behalf?",
+    "She said: Yes, he said: Then, O Muslims, pay the right that is His, glorified and exalted is He, and the woman was included in this address as a first intention, «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it valid for me to be her deputy and perform the hajj on her behalf? Then the answer of the Prophet, may Allah's blessings and peace be upon him, was: «نعم حجي عنها»; tell me, «لو كان على أمك دين» owed to a creature, would you pay it on her behalf? She said: Yes, he said: Then, O Muslims, pay the right that is His, glorified and exalted is He, and the woman was included in this address as a first intention, «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে কিয়াস সংঘটিত হওয়ার প্রমাণ।",
+    "কিয়াসের বৈধতা।",
+    "পুরুষদের প্রতি সম্বোধনে নারীদের অন্তর্ভুক্তি, বিশেষ করে যখন অন্তর্ভুক্ত করার মতো ইঙ্গিত থাকে।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে কিয়াস সংঘটিত হওয়ার প্রমাণ।",
+    "কিয়াসের বৈধতা।",
+    "পুরুষদের প্রতি সম্বোধনে নারীদের অন্তর্ভুক্তি, বিশেষ করে যখন অন্তর্ভুক্ত করার মতো ইঙ্গিত থাকে।"
+   ],
+   "backSentences": [
+    "Evidence that analogy occurred from the Prophet, may Allah's blessings and peace be upon him.",
+    "The validity of analogy.",
+    "The inclusion of women in the address to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "Evidence that analogy occurred from the Prophet, may Allah's blessings and peace be upon him. The validity of analogy. The inclusion of women in the address to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে জিজ্ঞাসা করা হলো: আল্লাহর কাছে সবচেয়ে প্রিয় আমল কোনটি?",
+    "তিনি বললেন: যে আমলে তার কর্তা অধিক নিয়মিত ও অবিচল থাকে, আমল অল্প হলেও; কারণ নেক আমলের কোনো একটিতে নিয়মিত থাকা, তা কম মর্যাদার হলেও, আল্লাহর কাছে সেই আমলের চেয়ে অধিক প্রিয়, যার প্রতিদান বেশি কিন্তু যাতে নিয়মিততা নেই; আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন: তোমরা সেই মুস্তাহাব আমল গ্রহণ করো ও তাতে যত্নবান হও, যা তোমরা করতে সক্ষম;",
+    "যাতে ভবিষ্যতে কোনো বিরতি ছাড়াই তাতে তোমাদের নিয়মিততা অর্জিত হয়।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে জিজ্ঞাসা করা হলো: আল্লাহর কাছে সবচেয়ে প্রিয় আমল কোনটি? তিনি বললেন: যে আমলে তার কর্তা অধিক নিয়মিত ও অবিচল থাকে, আমল অল্প হলেও; কারণ নেক আমলের কোনো একটিতে নিয়মিত থাকা, তা কম মর্যাদার হলেও, আল্লাহর কাছে সেই আমলের চেয়ে অধিক প্রিয়, যার প্রতিদান বেশি কিন্তু যাতে নিয়মিততা নেই; আর তিনি সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বললেন: তোমরা সেই মুস্তাহাব আমল গ্রহণ করো ও তাতে যত্নবান হও, যা তোমরা করতে সক্ষম; যাতে ভবিষ্যতে কোনো বিরতি ছাড়াই তাতে তোমাদের নিয়মিততা অর্জিত হয়।",
+   "backSentences": [
+    "The Prophet, may Allah's blessings and peace be upon him, was asked: Which deed is the most beloved to Allah?",
+    "He said: the deed in which its doer is more regular and steadfast, even if the deed is little; for to be regular in one of the righteous deeds, even if it is of lesser merit, is more beloved to Allah than that deed whose reward is greater but in which there is no regularity; and he, may Allah's blessings and peace be upon him, said: Take on the recommended deed and be diligent in it, which you are able to do;",
+    "so that regularity in it is achieved for you in the future without any interruption."
+   ],
+   "backTranslation": "The Prophet, may Allah's blessings and peace be upon him, was asked: Which deed is the most beloved to Allah? He said: the deed in which its doer is more regular and steadfast, even if the deed is little; for to be regular in one of the righteous deeds, even if it is of lesser merit, is more beloved to Allah than that deed whose reward is greater but in which there is no regularity; and he, may Allah's blessings and peace be upon him, said: Take on the recommended deed and be diligent in it, which you are able to do; so that regularity in it is achieved for you in the future without any interruption.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "আমলে নিয়মিত থাকতে উৎসাহ দেওয়া, আর অল্প অথচ নিয়মিত আমল বেশি অথচ বিচ্ছিন্ন আমলের চেয়ে উত্তম; আর অল্প অথচ নিয়মিত আমল বেশি অথচ বিচ্ছিন্ন আমলের চেয়ে উত্তম হওয়ার কারণ এই যে,",
+    "অল্প আমলে নিয়মিত থাকলে আনুগত্য, যিকির ও মুরাকাবা অব্যাহত থাকে।",
+    "নিজের ওপর সাধ্যের অতিরিক্ত আমলের বোঝা চাপানো থেকে নিষেধ।",
+    "হাদীসে উদ্দেশ্য হলো নফল ও স্বেচ্ছামূলক আমল।"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "আমলে নিয়মিত থাকতে উৎসাহ দেওয়া, আর অল্প অথচ নিয়মিত আমল বেশি অথচ বিচ্ছিন্ন আমলের চেয়ে উত্তম; আর অল্প অথচ নিয়মিত আমল বেশি অথচ বিচ্ছিন্ন আমলের চেয়ে উত্তম হওয়ার কারণ এই যে, অল্প আমলে নিয়মিত থাকলে আনুগত্য, যিকির ও মুরাকাবা অব্যাহত থাকে।",
+    "নিজের ওপর সাধ্যের অতিরিক্ত আমলের বোঝা চাপানো থেকে নিষেধ।",
+    "হাদীসে উদ্দেশ্য হলো নফল ও স্বেচ্ছামূলক আমল।"
+   ],
+   "backSentences": [
+    "Encouragement to be regular in deeds, and that the little yet regular is better than the much yet interrupted; and the reason the little yet regular is better than the much yet interrupted is that,",
+    "with regularity in the little, obedience, remembrance and muraqabah continue.",
+    "Prohibition of burdening oneself with deeds beyond one's capacity.",
+    "What is meant in the hadith is the voluntary and supererogatory deed."
+   ],
+   "backTranslation": "Encouragement to be regular in deeds, and that the little yet regular is better than the much yet interrupted; and the reason the little yet regular is better than the much yet interrupted is that, with regularity in the little, obedience, remembrance and muraqabah continue. Prohibition of burdening oneself with deeds beyond one's capacity. What is meant in the hadith is the voluntary and supererogatory deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
