@@ -2662,6 +2662,13 @@
   "silentNow": "Simu yako iko kwenye kimya au hali ya Umakini, kwa hiyo sauti haitasikika",
   "silentMaybe": "Ikiwa simu yako iko kwenye kimya au hali ya Umakini, huenda sauti isisikike"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ukumbusho wa wirdi ya leo",
+  "when": "Dakika {n} baada ya {p}",
+  "afterWhich": "Baada ya Swala gani",
+  "note": "Ukumbusho mmoja wa utulivu kwa siku; unafungua wirdi yako",
+  "body": "Wirdi ya leo, wakati wowote unapoweza"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraa",
   "title": "Kiraa na riwaya",

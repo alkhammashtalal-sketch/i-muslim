@@ -2654,6 +2654,13 @@
   "silentNow": "Taleefankaagu wuxuu ku jiraa aamus ama habka diiradda, sidaas darteed codka lama maqli doono",
   "silentMaybe": "Haddii taleefankaagu ku jiro aamus ama habka diiradda, waxaa laga yaabaa in codka aan la maqlin"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Xusuusin wirdiga maanta",
+  "when": "{n} daqiiqo ka dib {p}",
+  "afterWhich": "Salaaddee ka dib",
+  "note": "Hal xusuusin oo deggan maalintii; waxay furtaa wirdigaaga",
+  "body": "Wirdiga maanta, goorta kuu fududaata"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Qiraa’ooyinka",
   "title": "Qiraa’ooyinka iyo riwaayadaha",

@@ -2610,6 +2610,13 @@
   "silentNow": "ስልክዎ በጸጥታ ወይም በትኩረት ሁነታ ላይ ነው፤ ስለዚህ ድምፁ አይሰማም",
   "silentMaybe": "ስልክዎ በጸጥታ ወይም በትኩረት ሁነታ ላይ ከሆነ ድምፁ ላይሰማ ይችላል"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "የዛሬው ዊርድ ማስታወሻ",
+  "when": "ከ{p} {n} ደቂቃ በኋላ",
+  "afterWhich": "ከየትኛው ሶላት በኋላ",
+  "note": "በቀን አንድ የተረጋጋ ማስታወሻ፤ ዊርድዎን ይከፍታል",
+  "body": "የዛሬው ዊርድ፣ በሚመችዎ ጊዜ"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "ቂራኣቶች",
   "title": "ቂራኣቶችና ሪዋያዎች",

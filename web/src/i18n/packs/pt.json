@@ -2770,6 +2770,13 @@
   "silentNow": "Seu telefone está no silencioso ou em Foco, então o som não será ouvido",
   "silentMaybe": "Se o seu telefone estiver no silencioso ou em Foco, o som pode não ser ouvido"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Lembrete do wird de hoje",
+  "when": "{n} minutos depois do {p}",
+  "afterWhich": "Depois de qual oração",
+  "note": "Um lembrete tranquilo por dia; abre o seu wird",
+  "body": "O wird de hoje, quando lhe for conveniente"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Leituras",
   "title": "Leituras e transmissões",

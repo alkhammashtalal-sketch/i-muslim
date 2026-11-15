@@ -2685,6 +2685,13 @@
   "silentNow": "Foonu rẹ wa lori idakẹjẹ tabi ipo ifọkansi, nitori naa a ko ni gbọ ohun naa",
   "silentMaybe": "Ti foonu rẹ ba wa lori idakẹjẹ tabi ipo ifọkansi, a le ma gbọ ohun naa"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Ìrántí wiridi ti òní",
+  "when": "Ìṣẹ́jú {n} lẹ́yìn {p}",
+  "afterWhich": "Lẹ́yìn irun wo",
+  "note": "Ìrántí kan tí ó parọ́rọ́ lójoojúmọ́; ó ń ṣí wiridi rẹ",
+  "body": "Wiridi ti òní, nígbàkígbà tí ó bá rọ̀ ọ́"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Àwọn Qira’ah",
   "title": "Àwọn qira’ah àti riwayah",

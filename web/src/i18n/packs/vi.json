@@ -2710,6 +2710,13 @@
   "silentNow": "Điện thoại của bạn đang ở chế độ im lặng hoặc Tập trung, nên sẽ không nghe thấy âm thanh",
   "silentMaybe": "Nếu điện thoại của bạn ở chế độ im lặng hoặc Tập trung, có thể sẽ không nghe thấy âm thanh"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Nhắc phần wird hôm nay",
+  "when": "{n} phút sau {p}",
+  "afterWhich": "Sau lễ nguyện Salah nào",
+  "note": "Một lời nhắc nhẹ nhàng mỗi ngày; mở phần wird của bạn",
+  "body": "Phần wird hôm nay, khi nào bạn tiện"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Các cách đọc",
   "title": "Các cách đọc và các bản truyền",

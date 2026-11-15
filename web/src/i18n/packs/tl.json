@@ -2703,6 +2703,13 @@
   "silentNow": "Naka-silent o naka-Focus ang telepono mo, kaya hindi maririnig ang tunog",
   "silentMaybe": "Kung naka-silent o naka-Focus ang telepono mo, maaaring hindi marinig ang tunog"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Paalala sa wird ngayong araw",
+  "when": "{n} minuto pagkatapos ng {p}",
+  "afterWhich": "Pagkatapos ng aling ṣalāh",
+  "note": "Isang tahimik na paalala sa isang araw; binubuksan nito ang iyong wird",
+  "body": "Ang wird ngayong araw, kahit kailan ka maluwag"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Mga Qira’ah",
   "title": "Mga qira’ah at riwayah",

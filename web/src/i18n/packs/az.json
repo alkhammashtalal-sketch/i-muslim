@@ -2632,6 +2632,13 @@
   "silentNow": "Telefonunuz səssiz və ya Fokus rejimindədir, ona görə də səs eşidilməyəcək",
   "silentMaybe": "Telefonunuz səssiz və ya Fokus rejimindədirsə, səs eşidilməyə bilər"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Bugünkü vird xatırlatması",
+  "when": "{p} namazından {n} dəqiqə sonra",
+  "afterWhich": "Hansı namazdan sonra",
+  "note": "Gündə bir sakit xatırlatma; virdinizi açır",
+  "body": "Bugünkü vird, sizə uyğun olanda"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Qiraətlər",
   "title": "Qiraətlər və rəvayətlər",

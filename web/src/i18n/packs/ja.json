@@ -2595,6 +2595,13 @@
   "silentNow": "スマートフォンが消音または集中モードのため、音は聞こえません",
   "silentMaybe": "スマートフォンが消音または集中モードの場合、音が聞こえないことがあります"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "今日のウィルドのお知らせ",
+  "when": "{p}の{n}分後",
+  "afterWhich": "どの礼拝の後",
+  "note": "一日一回の静かなお知らせ。ウィルドを開きます",
+  "body": "今日のウィルド、ご都合のよいときに"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "読誦",
   "title": "読誦と伝承",

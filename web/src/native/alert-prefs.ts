@@ -6,6 +6,7 @@ import { deviceStorage } from '../storage/device'
 import { readExtra, type ExtraReminders } from './reminders'
 import { readPre, type PreAlert } from './pre-prayer'
 import { readOccasions, type OccasionPrefs } from './occasions'
+import { readWird, type WirdReminder } from './wird-reminder'
 
 const KEY = 'muslim.adhkarReminders.v1'
 
@@ -73,5 +74,23 @@ export function loadOccasions(): OccasionPrefs {
 export function saveOccasions(p: OccasionPrefs) {
   try {
     deviceStorage.setItem(OCCASIONS_KEY, JSON.stringify(p))
+  } catch {}
+}
+
+// The wird's gentle reminder (add-on 0072-add174 §4, wird-reminder.ts), on the device only, off by default: the switch,
+// the prayer it follows and the minutes after it.
+const WIRD_KEY = 'muslim.wirdReminder.v1'
+
+export function loadWirdReminder(): WirdReminder {
+  try {
+    return readWird(JSON.parse(deviceStorage.getItem(WIRD_KEY) ?? '{}') as Partial<WirdReminder>)
+  } catch {
+    return readWird(null)
+  }
+}
+
+export function saveWirdReminder(p: WirdReminder) {
+  try {
+    deviceStorage.setItem(WIRD_KEY, JSON.stringify(p))
   } catch {}
 }

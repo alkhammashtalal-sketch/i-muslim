@@ -2721,6 +2721,13 @@
   "silentNow": "Ihr Telefon ist stumm oder in einem Fokus, daher ist der Ton nicht zu hören",
   "silentMaybe": "Wenn Ihr Telefon stumm oder in einem Fokus ist, ist der Ton vielleicht nicht zu hören"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Erinnerung an den heutigen Wird",
+  "when": "{n} Minuten nach {p}",
+  "afterWhich": "Nach welchem Gebet",
+  "note": "Eine ruhige Erinnerung am Tag; sie öffnet Ihren Wird",
+  "body": "Der Wird für heute, wann immer es Ihnen passt"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Lesarten",
   "title": "Lesarten und Überlieferungen",

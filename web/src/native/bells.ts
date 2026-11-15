@@ -16,6 +16,8 @@ import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type R
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
 import { OCCASION_TEXT } from './occasion-strings'
+import { WIRD_URL, wirdMinutes, type WirdReminder } from './wird-reminder'
+import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
 import { TODAY } from '../v2/daily/strings-today'
 import type { Lang } from '../../../shared/api'
 import { addDays } from './add-days'
@@ -30,15 +32,18 @@ export const IQAMA_PRAYER = { iqFajr: 'fajr', iqDhuhr: 'dhuhr', iqAsr: 'asr', iq
 export const isIqamaKind = (k: unknown): k is IqamaKind => (IQAMA_KINDS as readonly unknown[]).includes(k)
 /** The gentle calendar reminder of a season (add-on 0072-add160 §ب10, occasions.ts): at most one an evening. */
 export type OccasionKind = 'occasion'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind
+/** The gentle reminder of the day's wird after the prayer the person picks (add-on 0072-add174 §4, wird-reminder.ts). */
+export type WirdKind = 'wird'
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
  *  adhkar reminders (add-on 0072-add18 §2), then the optional reminders of add-on 0072-add30 §5 (reminders.ts: Friday,
  *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
  *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), then the calendar's seasons (add-on
- *  0072-add160 §ب10), last so no earlier kind's id moves. 24 kinds, within the id's DAY_SLOTS a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion']
+ *  0072-add160 §ب10), then the wird's reminder (add-on 0072-add174 §4), each last when added so no earlier kind's id
+ *  moves. 25 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion', 'wird']
 /** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
  *  (notify.ts reschedule), so the ids of an older plan never meet these. */
 export const DAY_SLOTS = 32
@@ -73,6 +78,8 @@ export type PlanInput = {
   iqama?: AdhanPrefs['iqama']
   /** The gentle calendar reminders (add-on 0072-add160 §ب10, occasions.ts); none when absent or off. */
   occasions?: OccasionPrefs
+  /** The wird's reminder after the chosen prayer (add-on 0072-add174 §4, wird-reminder.ts); none when absent or off. */
+  wird?: WirdReminder
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid and the seasons. */
   hijriOffset?: number
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
@@ -117,6 +124,7 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   const pre = input.pre?.on ? preMinutes(input.pre.min) : 0
   if (pre) for (const k of PRE_KINDS) on.add(k)
   if (input.iqama?.on) for (const k of IQAMA_KINDS) on.add(k)
+  if (input.wird?.on) on.add('wird')
   const ex = anyExtraOn(input.extra) ? input.extra : undefined
   const occ = anyOccasionOn(input.occasions) ? input.occasions : undefined
   if ((!on.size && !ex && !occ) || !limit) return []
@@ -142,6 +150,15 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
         if (!Number.isFinite(at) || at <= now) continue
         const x = ADHAN_TEXT[input.lang] ?? ADHAN_TEXT.ar
         out.push({ id: alertId(day, kind), at, kind, title: pushMessage(input.lang, prayer).title, body: x.iqamaBody.replace('{p}', prayerName(input.lang, prayer)), url: '/today/times' })
+        continue
+      }
+      if (kind === 'wird') {
+        // the same words every day, the minutes after the chosen prayer (add-on 0072-add174 §4)
+        const w = input.wird!
+        const at = t[w.prayer].getTime() + wirdMinutes(w.min) * 60_000
+        if (!Number.isFinite(at) || at <= now) continue
+        const x = WIRD_REMINDER_TEXT[input.lang] ?? WIRD_REMINDER_TEXT.ar
+        out.push({ id: alertId(day, kind), at, kind, title: pushMessage(input.lang, 'fajr').title, body: x.body, url: WIRD_URL })
         continue
       }
       const at =

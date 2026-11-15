@@ -2582,6 +2582,13 @@
   "silentNow": "你的手机处于静音或专注模式，因此听不到声音",
   "silentMaybe": "如果你的手机处于静音或专注模式，可能听不到声音"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "今日功课提醒",
+  "when": "{p}之后{n}分钟",
+  "afterWhich": "在哪次礼拜之后",
+  "note": "每天一次安静的提醒，打开您的功课",
+  "body": "今日功课，在您方便的时候"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "诵读法",
   "title": "诵读法与传述",

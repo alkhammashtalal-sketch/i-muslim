@@ -2761,6 +2761,13 @@
   "silentNow": "Il telefono è in modalità silenziosa o Full immersion, quindi il suono non si sentirà",
   "silentMaybe": "Se il telefono è in modalità silenziosa o Full immersion, il suono potrebbe non sentirsi"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Promemoria del wird di oggi",
+  "when": "{n} minuti dopo {p}",
+  "afterWhich": "Dopo quale preghiera",
+  "note": "Un promemoria tranquillo al giorno; apre il tuo wird",
+  "body": "Il wird di oggi, quando ti è comodo"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Letture",
   "title": "Letture e trasmissioni",

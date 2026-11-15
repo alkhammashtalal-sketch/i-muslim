@@ -2654,6 +2654,13 @@
   "silentNow": "Telefon vam je na nečujnom ili u fokusu, pa se zvuk neće čuti",
   "silentMaybe": "Ako vam je telefon na nečujnom ili u fokusu, zvuk se možda neće čuti"
  },
+ "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
+  "title": "Podsjetnik na današnji vird",
+  "when": "{n} minuta nakon {p}",
+  "afterWhich": "Nakon kojeg namaza",
+  "note": "Jedan miran podsjetnik dnevno; otvara vaš vird",
+  "body": "Današnji vird, kad vam odgovara"
+ },
  "web/src/quran/qiraat-strings.ts#QIRAAT": {
   "open": "Kiraeti",
   "title": "Kiraeti i rivajeti",
