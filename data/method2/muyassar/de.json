@@ -12484,17 +12484,25 @@
    "id": "quran:19:24",
    "ar": "فناداها جبريل أو عيسى: أن لا تَحزني، قد جعل ربك تحتك جَدْول ماء.",
    "sentences": [
-    "Da rief Gabriel oder Isa ihr zu: Sei nicht traurig, dein Herr hat unter dir einen Wasserlauf gemacht."
+    "Da rief Gabriel oder Isa ihr zu: (alla tahzani qad ja'ala rabbuki tahtaki) einen Wasserlauf."
    ],
-   "text": "Da rief Gabriel oder Isa ihr zu: Sei nicht traurig, dein Herr hat unter dir einen Wasserlauf gemacht.",
+   "text": "Da rief Gabriel oder Isa ihr zu: (alla tahzani qad ja'ala rabbuki tahtaki) einen Wasserlauf.",
    "backSentences": [
-    "Then Gabriel or Isa called out to her: Do not be sad, your Lord has made a stream of water beneath you."
+    "Then Gabriel or Isa called out to her: (alla tahzani qad ja'ala rabbuki tahtaki) a watercourse."
    ],
-   "backTranslation": "Then Gabriel or Isa called out to her: Do not be sad, your Lord has made a stream of water beneath you.",
+   "backTranslation": "Then Gabriel or Isa called out to her: (alla tahzani qad ja'ala rabbuki tahtaki) a watercourse.",
    "glossaryTerms": [
     "m.isa",
-    "m.jibril",
-    "m.rabb"
+    "m.jibril"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "19:24",
+     "ar": "أن لا تَحزني، قد جعل ربك تحتك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -20785,23 +20793,27 @@
    "id": "quran:22:52",
    "ar": "وما أرسلنا من قبلك- أيها الرسول - من رسول ولا نبي إلا إذا قرأ كتاب الله ألقى الشيطان في قراءته الوساوس والشبهات؛ ليصدَّ الناس عن اتباع ما يقرؤه ويتلوه، لكن الله يبطل كيد الشيطان، فيزيل وساوسه، ويثبت آياته الواضحات. والله عليم بما كان ويكون، لا تخفى عليه خافية، حكيم في تقديره وأمره.",
    "sentences": [
-    "Und Wir haben vor dir, o Gesandter, nicht gesandt (min rasulin wa-la nabiyyin illa idha) – außer wenn – er das Buch Allahs rezitierte, warf der Satan in seine Rezitation Einflüsterungen und Zweifel;",
+    "(wa-ma arsalna min qablika) – o Gesandter – (min rasulin wa-la nabiyyin illa idha) er das Buch Allahs rezitierte, warf der Satan in seine Rezitation Einflüsterungen und Zweifel;",
     "um die Menschen davon abzuhalten, dem zu folgen, was er liest und vorträgt, doch Allah macht die List des Satans zunichte und beseitigt seine Einflüsterungen und festigt Seine klaren Verse.",
     "Und Allah ist wissend um das, was war und sein wird, nichts Verborgenes bleibt Ihm verborgen, weise in Seiner Bestimmung und Seinem Befehl."
    ],
-   "text": "Und Wir haben vor dir, o Gesandter, nicht gesandt (min rasulin wa-la nabiyyin illa idha) – außer wenn – er das Buch Allahs rezitierte, warf der Satan in seine Rezitation Einflüsterungen und Zweifel; um die Menschen davon abzuhalten, dem zu folgen, was er liest und vorträgt, doch Allah macht die List des Satans zunichte und beseitigt seine Einflüsterungen und festigt Seine klaren Verse. Und Allah ist wissend um das, was war und sein wird, nichts Verborgenes bleibt Ihm verborgen, weise in Seiner Bestimmung und Seinem Befehl.",
+   "text": "(wa-ma arsalna min qablika) – o Gesandter – (min rasulin wa-la nabiyyin illa idha) er das Buch Allahs rezitierte, warf der Satan in seine Rezitation Einflüsterungen und Zweifel; um die Menschen davon abzuhalten, dem zu folgen, was er liest und vorträgt, doch Allah macht die List des Satans zunichte und beseitigt seine Einflüsterungen und festigt Seine klaren Verse. Und Allah ist wissend um das, was war und sein wird, nichts Verborgenes bleibt Ihm verborgen, weise in Seiner Bestimmung und Seinem Befehl.",
    "backSentences": [
-    "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts;",
+    "(wa-ma arsalna min qablika) – o messenger – (min rasulin wa-la nabiyyin illa idha) he recited the book of Allah, the Satan threw into his recitation whisperings and doubts;",
     "to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses.",
     "And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts; to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses. And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command.",
+   "backTranslation": "(wa-ma arsalna min qablika) – o messenger – (min rasulin wa-la nabiyyin illa idha) he recited the book of Allah, the Satan threw into his recitation whisperings and doubts; to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses. And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.shaytan"
    ],
    "partialQuotes": [
+    {
+     "ref": "22:52",
+     "ar": "وما أرسلنا من قبلك"
+    },
     {
      "ref": "22:52",
      "ar": "من رسول ولا نبي إلا إذا"
@@ -21060,18 +21072,28 @@
    "id": "quran:22:63",
    "ar": "ألم ترَ- أيها النبي- أن الله أنزل من السماء مطرًا، فتصبح الأرض مخضرة بما ينبت فيها من النبات؟ إن الله لطيف بعباده باستخراج النبات من الأرض بذلك الماء، خبير بمصالحهم.",
    "sentences": [
-    "Hast du nicht gesehen, o Prophet, dass Allah Regen vom Himmel herabsandte, sodass die Erde grün wird durch das, was darin an Pflanzen wächst?",
+    "(alam tara) – o Prophet – (anna llaha anzala mina s-sama'i) – Regen, sodass die Erde grün wird durch das, was darin an Pflanzen wächst?",
     "Gewiss ist Allah gütig zu Seinen Dienern, indem Er mit diesem Wasser die Pflanzen aus der Erde hervorbringt, kundig ihrer Interessen."
    ],
-   "text": "Hast du nicht gesehen, o Prophet, dass Allah Regen vom Himmel herabsandte, sodass die Erde grün wird durch das, was darin an Pflanzen wächst? Gewiss ist Allah gütig zu Seinen Dienern, indem Er mit diesem Wasser die Pflanzen aus der Erde hervorbringt, kundig ihrer Interessen.",
+   "text": "(alam tara) – o Prophet – (anna llaha anzala mina s-sama'i) – Regen, sodass die Erde grün wird durch das, was darin an Pflanzen wächst? Gewiss ist Allah gütig zu Seinen Dienern, indem Er mit diesem Wasser die Pflanzen aus der Erde hervorbringt, kundig ihrer Interessen.",
    "backSentences": [
-    "Have you not seen, O Prophet, that Allah sent down rain from the sky, so that the earth becomes green through what grows in it of plants?",
+    "(alam tara) – o prophet – (anna llaha anzala mina s-sama'i) – rain, so that the earth becomes green through what grows in it of plants?",
     "Surely Allah is kind to His servants by bringing the plants out of the earth with this water, aware of their interests."
    ],
-   "backTranslation": "Have you not seen, O Prophet, that Allah sent down rain from the sky, so that the earth becomes green through what grows in it of plants? Surely Allah is kind to His servants by bringing the plants out of the earth with this water, aware of their interests.",
+   "backTranslation": "(alam tara) – o prophet – (anna llaha anzala mina s-sama'i) – rain, so that the earth becomes green through what grows in it of plants? Surely Allah is kind to His servants by bringing the plants out of the earth with this water, aware of their interests.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "22:63",
+     "ar": "ألم ترَ"
+    },
+    {
+     "ref": "22:63",
+     "ar": "أن الله أنزل من السماء"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -21215,29 +21237,33 @@
    "id": "quran:22:70",
    "ar": "ألم تعلم- أيها النبي- أن الله يعلم ما في السماء والأرض علماً كاملا قد أثبته في اللوح المحفوظ؟ إن ذلك العلم أمر سهل على الله، الذي لا يعجزه شيء.",
    "sentences": [
-    "Hast du nicht erkannt, o Prophet, (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), mit vollkommenem Wissen, das Er in der wohlbewahrten Tafel festgehalten hat?",
+    "(alam ta'lam) – o Prophet – (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), mit vollkommenem Wissen, das Er in der wohlbewahrten Tafel festgehalten hat?",
     "Gewiss ist dieses Wissen für Allah eine leichte Sache, den nichts überfordert."
    ],
-   "text": "Hast du nicht erkannt, o Prophet, (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), mit vollkommenem Wissen, das Er in der wohlbewahrten Tafel festgehalten hat? Gewiss ist dieses Wissen für Allah eine leichte Sache, den nichts überfordert.",
+   "text": "(alam ta'lam) – o Prophet – (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), mit vollkommenem Wissen, das Er in der wohlbewahrten Tafel festgehalten hat? Gewiss ist dieses Wissen für Allah eine leichte Sache, den nichts überfordert.",
    "backSentences": [
-    "Have you not realised, O Prophet, (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), with perfect knowledge that He has recorded in the preserved tablet?",
+    "(alam ta'lam) – o prophet – (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), with perfect knowledge, which He has recorded in the well-preserved tablet?",
     "Surely that knowledge is an easy matter for Allah, whom nothing overwhelms."
    ],
-   "backTranslation": "Have you not realised, O Prophet, (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), with perfect knowledge that He has recorded in the preserved tablet? Surely that knowledge is an easy matter for Allah, whom nothing overwhelms.",
+   "backTranslation": "(alam ta'lam) – o prophet – (anna llaha ya'lamu ma fi s-sama'i wa-l-ardi), with perfect knowledge, which He has recorded in the well-preserved tablet? Surely that knowledge is an easy matter for Allah, whom nothing overwhelms.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "22:70",
+     "ar": "ألم تعلم"
+    },
     {
      "ref": "22:70",
      "ar": "أن الله يعلم ما في السماء والأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:22:71",
@@ -39857,13 +39883,13 @@
    "id": "quran:31:6",
    "ar": "ومن الناس مَن يشتري لَهْو الحديث - وهو كل ما يُلهي عن طاعة الله ويصد عن مرضاته- ليضلَّ الناس عن طريق الهدى إلى طريق الهوى، ويتخذ آيات الله سخرية، أولئك لهم عذاب يهينهم ويخزيهم.",
    "sentences": [
-    "(wa-mina n-nasi man yashtari lahwa l-hadithi) - das ist alles, was vom Gehorsam gegen Allah ablenkt und von Seinem Wohlgefallen abhält -, um die Menschen vom Weg der Rechtleitung auf den Weg der Neigung in die Irre zu führen, und der die Verse Allahs zum Spott nimmt; für jene gibt es eine Strafe, die sie erniedrigt und beschämt."
+    "(wa-mina n-nasi man yashtari lahwa l-hadithi) – das ist alles, was vom Gehorsam gegen Allah ablenkt und von Seinem Wohlgefallen abhält – (li-yudilla) die Menschen vom Weg der Rechtleitung hin zum Weg der Neigung, und der die Verse Allahs zum Spott nimmt; für jene gibt es eine Strafe, die sie erniedrigt und beschämt."
    ],
-   "text": "(wa-mina n-nasi man yashtari lahwa l-hadithi) - das ist alles, was vom Gehorsam gegen Allah ablenkt und von Seinem Wohlgefallen abhält -, um die Menschen vom Weg der Rechtleitung auf den Weg der Neigung in die Irre zu führen, und der die Verse Allahs zum Spott nimmt; für jene gibt es eine Strafe, die sie erniedrigt und beschämt.",
+   "text": "(wa-mina n-nasi man yashtari lahwa l-hadithi) – das ist alles, was vom Gehorsam gegen Allah ablenkt und von Seinem Wohlgefallen abhält – (li-yudilla) die Menschen vom Weg der Rechtleitung hin zum Weg der Neigung, und der die Verse Allahs zum Spott nimmt; für jene gibt es eine Strafe, die sie erniedrigt und beschämt.",
    "backSentences": [
-    "(wa-mina n-nasi man yashtari lahwa l-hadithi) - which is everything that distracts from obedience to Allah and keeps from His pleasure - in order to lead people astray from the path of guidance to the path of desire, and who takes Allah's verses in mockery; for those there is a punishment that humiliates and shames them."
+    "(wa-mina n-nasi man yashtari lahwa l-hadithi) – that is everything that distracts from obedience to Allah and holds back from His good pleasure – (li-yudilla) the people from the way of right guidance towards the way of inclination, and who takes the verses of Allah as mockery; for those there is a punishment that humiliates them and shames them."
    ],
-   "backTranslation": "(wa-mina n-nasi man yashtari lahwa l-hadithi) - which is everything that distracts from obedience to Allah and keeps from His pleasure - in order to lead people astray from the path of guidance to the path of desire, and who takes Allah's verses in mockery; for those there is a punishment that humiliates and shames them.",
+   "backTranslation": "(wa-mina n-nasi man yashtari lahwa l-hadithi) – that is everything that distracts from obedience to Allah and holds back from His good pleasure – (li-yudilla) the people from the way of right guidance towards the way of inclination, and who takes the verses of Allah as mockery; for those there is a punishment that humiliates them and shames them.",
    "glossaryTerms": [
     "m.allah",
     "m.huda"
@@ -39872,6 +39898,10 @@
     {
      "ref": "31:6",
      "ar": "ومن الناس مَن يشتري لَهْو الحديث"
+    },
+    {
+     "ref": "31:6",
+     "ar": "ليضلَّ"
     }
    ],
    "mark": "machine",
@@ -41323,13 +41353,13 @@
    "id": "quran:33:7",
    "ar": "واذكر -أيها النبي- حين أخذنا من النبيين العهد المؤكد بتبليغ الرسالة، وأخذنا الميثاق منك ومن نوح وإبراهيم وموسى وعيسى ابن مريم (وهم أولو العزم من الرسل على المشهور)، وأخذنا منهم عهدًا مؤكدًا بتبليغ الرسالة وأداء الأمانة، وأن يُصَدِّق بعضهم بعضًا.",
    "sentences": [
-    "Und gedenke, o Prophet, als Wir von den Propheten den bekräftigten Bund nahmen, die Botschaft zu überbringen, und Wir von dir (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) die Verpflichtung nahmen (und sie sind nach der bekannten Meinung die Gesandten von festem Entschluss), und Wir von ihnen einen bekräftigten Bund nahmen, die Botschaft zu überbringen und das Anvertraute zu erfüllen und einander zu bestätigen."
+    "Und gedenke, o Prophet, als Wir von den Propheten den bekräftigten Bund nahmen, die Botschaft zu überbringen, und Wir die Verpflichtung von dir nahmen (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (und sie sind nach der bekannten Meinung die Gesandten von festem Entschluss), (wa-akhadhna minhum) einen bekräftigten Bund, die Botschaft zu überbringen und das Anvertraute zu erfüllen und einander zu bestätigen."
    ],
-   "text": "Und gedenke, o Prophet, als Wir von den Propheten den bekräftigten Bund nahmen, die Botschaft zu überbringen, und Wir von dir (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) die Verpflichtung nahmen (und sie sind nach der bekannten Meinung die Gesandten von festem Entschluss), und Wir von ihnen einen bekräftigten Bund nahmen, die Botschaft zu überbringen und das Anvertraute zu erfüllen und einander zu bestätigen.",
+   "text": "Und gedenke, o Prophet, als Wir von den Propheten den bekräftigten Bund nahmen, die Botschaft zu überbringen, und Wir die Verpflichtung von dir nahmen (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (und sie sind nach der bekannten Meinung die Gesandten von festem Entschluss), (wa-akhadhna minhum) einen bekräftigten Bund, die Botschaft zu überbringen und das Anvertraute zu erfüllen und einander zu bestätigen.",
    "backSentences": [
-    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), and We took from them a confirmed covenant to convey the message and fulfill the trust and to confirm one another."
+    "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the commitment from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) a confirmed covenant to convey the message and fulfill the trust and to confirm one another."
    ],
-   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the pledge from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), and We took from them a confirmed covenant to convey the message and fulfill the trust and to confirm one another.",
+   "backTranslation": "And remember, O Prophet, when We took from the prophets the confirmed covenant to convey the message, and We took the commitment from you (wa-min nuhin wa-ibrahima wa-musa wa-isa bni maryama) (and they are, according to the well-known view, the messengers of firm resolve), (wa-akhadhna minhum) a confirmed covenant to convey the message and fulfill the trust and to confirm one another.",
    "glossaryTerms": [
     "m.ibrahim",
     "m.isa",
@@ -41341,6 +41371,10 @@
     {
      "ref": "33:7",
      "ar": "ومن نوح وإبراهيم وموسى وعيسى ابن مريم"
+    },
+    {
+     "ref": "33:7",
+     "ar": "وأخذنا منهم"
     }
    ],
    "mark": "machine",
@@ -42960,17 +42994,21 @@
    "id": "quran:33:72",
    "ar": "إنا عرضنا الأمانة -التي ائتمن الله عليها المكلَّفين من امتثال الأوامر واجتناب النواهي- على السموات والأرض والجبال، فأبين أن يحملنها، وخفن أن لا يقمن بأدائها، وحملها الإنسان والتزم بها على ضعفه، إنه كان شديد الظلم والجهل لنفسه.",
    "sentences": [
-    "Wir haben die Treuhand, die Allah den Verpflichteten anvertraut hat, an Befolgung der Gebote und Meiden der Verbote, (ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha) angeboten, und sie fürchteten, sie nicht zu erfüllen, und der Mensch trug sie und verpflichtete sich dazu trotz seiner Schwäche, er war überaus ungerecht und unwissend gegen sich selbst."
+    "(inna 'aradna l-amanata) – die Allah den Verpflichteten anvertraut hat, nämlich die Befolgung der Gebote und das Meiden der Verbote – ('ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha), und sie fürchteten, sie nicht zu erfüllen, und der Mensch trug sie und verpflichtete sich dazu trotz seiner Schwäche, er war überaus ungerecht und unwissend gegen sich selbst."
    ],
-   "text": "Wir haben die Treuhand, die Allah den Verpflichteten anvertraut hat, an Befolgung der Gebote und Meiden der Verbote, (ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha) angeboten, und sie fürchteten, sie nicht zu erfüllen, und der Mensch trug sie und verpflichtete sich dazu trotz seiner Schwäche, er war überaus ungerecht und unwissend gegen sich selbst.",
+   "text": "(inna 'aradna l-amanata) – die Allah den Verpflichteten anvertraut hat, nämlich die Befolgung der Gebote und das Meiden der Verbote – ('ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha), und sie fürchteten, sie nicht zu erfüllen, und der Mensch trug sie und verpflichtete sich dazu trotz seiner Schwäche, er war überaus ungerecht und unwissend gegen sich selbst.",
    "backSentences": [
-    "We offered the trust, with which Allah entrusted the accountable, of carrying out commands and avoiding prohibitions, (ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha) offered, and they feared not fulfilling it, and the human being bore it and committed to it despite his weakness, he was very unjust and ignorant toward himself."
+    "(inna 'aradna l-amanata) – which Allah entrusted to those under obligation, namely the following of the commands and the avoiding of the prohibitions – ('ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha), and they feared not to fulfil it, and the human being carried it and committed himself to it despite his weakness, he was exceedingly unjust and ignorant towards himself."
    ],
-   "backTranslation": "We offered the trust, with which Allah entrusted the accountable, of carrying out commands and avoiding prohibitions, (ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha) offered, and they feared not fulfilling it, and the human being bore it and committed to it despite his weakness, he was very unjust and ignorant toward himself.",
+   "backTranslation": "(inna 'aradna l-amanata) – which Allah entrusted to those under obligation, namely the following of the commands and the avoiding of the prohibitions – ('ala s-samawati wa-l-ardi wa-l-jibali fa-abayna an yahmilnaha), and they feared not to fulfil it, and the human being carried it and committed himself to it despite his weakness, he was exceedingly unjust and ignorant towards himself.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
+    {
+     "ref": "33:72",
+     "ar": "إنا عرضنا الأمانة"
+    },
     {
      "ref": "33:72",
      "ar": "على السموات والأرض والجبال، فأبين أن يحملنها"
@@ -57970,18 +58008,22 @@
    "ar": "ومِن حجج الله على خلقه، ودلائله على وحدانيته وكمال قدرته اختلاف الليل والنهار، وتعاقبهما، واختلاف الشمس والقمر وتعاقبهما، كل ذلك تحت تسخيره وقهره. لا تسجدوا للشمس ولا للقمر- فإنهما مدَبَّران مخلوقان- واسجدوا لله الذي خلقهن، إن كنتم حقًّا منقادين لأمره سامعين مطيعين له، تعبدونه وحده لا شريك له.",
    "sentences": [
     "Und zu den Beweisen Allahs gegen Seine Geschöpfe und Seinen Belegen für Seine Einzigkeit und die Vollkommenheit Seiner Macht gehören der Wechsel von Nacht und Tag und ihr Aufeinanderfolgen und der Wechsel von Sonne und Mond und ihr Aufeinanderfolgen, all das ist unter Seiner Dienstbarmachung und Seiner Überwältigung.",
-    "Werft euch nicht vor der Sonne und nicht vor dem Mond nieder, denn sie sind gelenkte Geschöpfe, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) wahrhaftig Seinem Befehl gefügig, hörend und gehorsam seid und Ihn allein anbetet, ohne Teilhaber."
+    "(la tasjudu li-sh-shamsi wa-la li-l-qamari) – denn sie sind gelenkte Geschöpfe – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) wahrhaftig Seinem Befehl gefügig, hörend und gehorsam seid und Ihn allein anbetet, ohne Teilhaber."
    ],
-   "text": "Und zu den Beweisen Allahs gegen Seine Geschöpfe und Seinen Belegen für Seine Einzigkeit und die Vollkommenheit Seiner Macht gehören der Wechsel von Nacht und Tag und ihr Aufeinanderfolgen und der Wechsel von Sonne und Mond und ihr Aufeinanderfolgen, all das ist unter Seiner Dienstbarmachung und Seiner Überwältigung. Werft euch nicht vor der Sonne und nicht vor dem Mond nieder, denn sie sind gelenkte Geschöpfe, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) wahrhaftig Seinem Befehl gefügig, hörend und gehorsam seid und Ihn allein anbetet, ohne Teilhaber.",
+   "text": "Und zu den Beweisen Allahs gegen Seine Geschöpfe und Seinen Belegen für Seine Einzigkeit und die Vollkommenheit Seiner Macht gehören der Wechsel von Nacht und Tag und ihr Aufeinanderfolgen und der Wechsel von Sonne und Mond und ihr Aufeinanderfolgen, all das ist unter Seiner Dienstbarmachung und Seiner Überwältigung. (la tasjudu li-sh-shamsi wa-la li-l-qamari) – denn sie sind gelenkte Geschöpfe – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) wahrhaftig Seinem Befehl gefügig, hörend und gehorsam seid und Ihn allein anbetet, ohne Teilhaber.",
    "backSentences": [
     "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering.",
-    "Do not prostrate to the sun nor to the moon, for they are managed creatures, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner."
+    "(la tasjudu li-sh-shamsi wa-la li-l-qamari) – for they are steered creatures – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner."
    ],
-   "backTranslation": "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering. Do not prostrate to the sun nor to the moon, for they are managed creatures, (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner.",
+   "backTranslation": "And among Allah's proofs against His creatures and His evidences for His oneness and the perfection of His power are the alternation of night and day and their succession and the alternation of sun and moon and their succession, all of that is under His subjection and His overpowering. (la tasjudu li-sh-shamsi wa-la li-l-qamari) – for they are steered creatures – (wa-sjudu li-llahi lladhi khalaqahunna in kuntum) truly submissive to His command, hearing and obedient to Him, worshipping Him alone, without partner.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
+    {
+     "ref": "41:37",
+     "ar": "لا تسجدوا للشمس ولا للقمر"
+    },
     {
      "ref": "41:37",
      "ar": "واسجدوا لله الذي خلقهن، إن كنتم"
@@ -58647,13 +58689,13 @@
    "id": "quran:42:13",
    "ar": "شرع الله لكم- أيها الناس- من الدِّين الذي أوحيناه إليك -أيها الرسول، وهو الإسلام- ما وصَّى به نوحًا أن يعمله ويبلغه، وما وصينا به إبراهيم وموسى وعيسى (هؤلاء الخمسة هم أولو العزم من الرسل على المشهور) أن أقيموا الدين بالتوحيد وطاعة الله وعبادته دون مَن سواه، ولا تختلفوا في الدين الذي أمرتكم به، عَظُمَ على المشركين ما تدعوهم إليه من توحيد الله وإخلاص العبادة له، الله يصطفي للتوحيد مَن يشاء مِن خلقه، ويوفِّق للعمل بطاعته مَن يرجع إليه.",
    "sentences": [
-    "Allah hat euch, ihr Menschen, von der Religion, die Wir dir, o Gesandter, eingegeben haben, und das ist der Islam, das festgelegt, was Er Nuh anvertraut hat auszuführen und zu übermitteln, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (diese fünf sind nach der bekannten Ansicht die Gesandten mit Entschlossenheit): Haltet die Religion aufrecht durch Tauhid, Gehorsam gegenüber Allah und Seine Anbetung ohne jeden anderen, und spaltet euch nicht in der Religion, die Ich euch befohlen habe; schwer lastet auf den Götzendienern, wozu du sie rufst, die Einheit Allahs und die Aufrichtigkeit der Anbetung für Ihn; Allah erwählt für den Tauhid, wen Er will von Seinen Geschöpfen, und verleiht das Gelingen zum Gehorsam gegen Ihn dem, der sich Ihm zuwendet."
+    "Allah hat euch, ihr Menschen, von der Religion, die Wir dir, o Gesandter, eingegeben haben, und das ist der Islam, das festgelegt, was Er Nuh anvertraut hat auszuführen und zu übermitteln, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (diese fünf sind nach der bekannten Ansicht die Gesandten mit Entschlossenheit) (an aqimu d-dina) durch Tauhid, Gehorsam gegenüber Allah und Seine Anbetung ohne jeden anderen, und spaltet euch nicht in der Religion, die Ich euch befohlen habe; schwer lastet auf den Götzendienern, wozu du sie rufst, die Einheit Allahs und die Aufrichtigkeit der Anbetung für Ihn; Allah erwählt für den Tauhid, wen Er will von Seinen Geschöpfen, und verleiht das Gelingen zum Gehorsam gegen Ihn dem, der sich Ihm zuwendet."
    ],
-   "text": "Allah hat euch, ihr Menschen, von der Religion, die Wir dir, o Gesandter, eingegeben haben, und das ist der Islam, das festgelegt, was Er Nuh anvertraut hat auszuführen und zu übermitteln, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (diese fünf sind nach der bekannten Ansicht die Gesandten mit Entschlossenheit): Haltet die Religion aufrecht durch Tauhid, Gehorsam gegenüber Allah und Seine Anbetung ohne jeden anderen, und spaltet euch nicht in der Religion, die Ich euch befohlen habe; schwer lastet auf den Götzendienern, wozu du sie rufst, die Einheit Allahs und die Aufrichtigkeit der Anbetung für Ihn; Allah erwählt für den Tauhid, wen Er will von Seinen Geschöpfen, und verleiht das Gelingen zum Gehorsam gegen Ihn dem, der sich Ihm zuwendet.",
+   "text": "Allah hat euch, ihr Menschen, von der Religion, die Wir dir, o Gesandter, eingegeben haben, und das ist der Islam, das festgelegt, was Er Nuh anvertraut hat auszuführen und zu übermitteln, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (diese fünf sind nach der bekannten Ansicht die Gesandten mit Entschlossenheit) (an aqimu d-dina) durch Tauhid, Gehorsam gegenüber Allah und Seine Anbetung ohne jeden anderen, und spaltet euch nicht in der Religion, die Ich euch befohlen habe; schwer lastet auf den Götzendienern, wozu du sie rufst, die Einheit Allahs und die Aufrichtigkeit der Anbetung für Ihn; Allah erwählt für den Tauhid, wen Er will von Seinen Geschöpfen, und verleiht das Gelingen zum Gehorsam gegen Ihn dem, der sich Ihm zuwendet.",
    "backSentences": [
-    "Allah has laid down for you, O people, of the religion that We revealed to you, O Messenger, which is Islam, what He charged Nuh to carry out and convey, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (these five are, on the well-known view, the Messengers of resolve): Uphold the religion through tawhid, obedience to Allah and His worship without anyone else, and do not split over the religion I have commanded you; heavy on the polytheists is what you call them to, the oneness of Allah and sincerity of worship for Him; Allah chooses for tawhid whom He wills of His creatures, and grants success in obeying Him to whoever turns to Him."
+    "Allah has laid down for you, O people, of the religion that We revealed to you, O Messenger, which is Islam, what He charged Nuh to carry out and convey, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (these five are, on the well-known view, the Messengers of resolve) (an aqimu d-dina) through tawhid, obedience to Allah and His worship without anyone else, and do not split over the religion I have commanded you; heavy on the polytheists is what you call them to, the oneness of Allah and sincerity of worship for Him; Allah chooses for tawhid whom He wills of His creatures, and grants success in obeying Him to whoever turns to Him."
    ],
-   "backTranslation": "Allah has laid down for you, O people, of the religion that We revealed to you, O Messenger, which is Islam, what He charged Nuh to carry out and convey, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (these five are, on the well-known view, the Messengers of resolve): Uphold the religion through tawhid, obedience to Allah and His worship without anyone else, and do not split over the religion I have commanded you; heavy on the polytheists is what you call them to, the oneness of Allah and sincerity of worship for Him; Allah chooses for tawhid whom He wills of His creatures, and grants success in obeying Him to whoever turns to Him.",
+   "backTranslation": "Allah has laid down for you, O people, of the religion that We revealed to you, O Messenger, which is Islam, what He charged Nuh to carry out and convey, (wa-ma wassayna bihi ibrahima wa-musa wa-isa) (these five are, on the well-known view, the Messengers of resolve) (an aqimu d-dina) through tawhid, obedience to Allah and His worship without anyone else, and do not split over the religion I have commanded you; heavy on the polytheists is what you call them to, the oneness of Allah and sincerity of worship for Him; Allah chooses for tawhid whom He wills of His creatures, and grants success in obeying Him to whoever turns to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -58669,6 +58711,10 @@
     {
      "ref": "42:13",
      "ar": "وما وصينا به إبراهيم وموسى وعيسى"
+    },
+    {
+     "ref": "42:13",
+     "ar": "أن أقيموا الدين"
     }
    ],
    "mark": "machine",
@@ -62301,16 +62347,30 @@
    "id": "quran:44:23",
    "ar": "فأَسْر- يا موسى- بعبادي- الذين صَدَّقوك، وآمنوا بك، واتبعوك، دون الذين كذبوك منهم- ليلا إنكم متبعون من فرعون وجنوده فتنجون، ويغرق فرعون وجنوده.",
    "sentences": [
-    "So zieh, o Musa, mit Meinen Dienern, denen, die dir geglaubt, an dich geglaubt und dir gefolgt sind, nicht denen von ihnen, die dich für einen Lügner erklärt haben, bei Nacht los; ihr werdet von Pharao und seinen Heeren verfolgt werden, ihr werdet gerettet, und Pharao und seine Heere werden ertrinken."
+    "(fa-asri) – o Musa – (bi-'ibadi) – denen, die dir geglaubt, an dich geglaubt und dir gefolgt sind, nicht denen von ihnen, die dich für einen Lügner erklärt haben – (laylan innakum muttaba'un) – verfolgt von Pharao und seinen Heeren; ihr werdet gerettet, und Pharao und seine Heere werden ertrinken."
    ],
-   "text": "So zieh, o Musa, mit Meinen Dienern, denen, die dir geglaubt, an dich geglaubt und dir gefolgt sind, nicht denen von ihnen, die dich für einen Lügner erklärt haben, bei Nacht los; ihr werdet von Pharao und seinen Heeren verfolgt werden, ihr werdet gerettet, und Pharao und seine Heere werden ertrinken.",
+   "text": "(fa-asri) – o Musa – (bi-'ibadi) – denen, die dir geglaubt, an dich geglaubt und dir gefolgt sind, nicht denen von ihnen, die dich für einen Lügner erklärt haben – (laylan innakum muttaba'un) – verfolgt von Pharao und seinen Heeren; ihr werdet gerettet, und Pharao und seine Heere werden ertrinken.",
    "backSentences": [
-    "So set out, O Musa, with My servants, those who believed you, believed in you and followed you, not those of them who called you a liar, by night; you will be pursued by Pharaoh and his armies, you will be saved, and Pharaoh and his armies will drown."
+    "(fa-asri) – o Musa – (bi-'ibadi) – those who believed you, believed in you and followed you, not those of them who declared you a liar – (laylan innakum muttaba'un) – pursued by Pharaoh and his armies; you will be saved, and Pharaoh and his armies will drown."
    ],
-   "backTranslation": "So set out, O Musa, with My servants, those who believed you, believed in you and followed you, not those of them who called you a liar, by night; you will be pursued by Pharaoh and his armies, you will be saved, and Pharaoh and his armies will drown.",
+   "backTranslation": "(fa-asri) – o Musa – (bi-'ibadi) – those who believed you, believed in you and followed you, not those of them who declared you a liar – (laylan innakum muttaba'un) – pursued by Pharaoh and his armies; you will be saved, and Pharaoh and his armies will drown.",
    "glossaryTerms": [
     "m.firawn",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "44:23",
+     "ar": "فأَسْر"
+    },
+    {
+     "ref": "44:23",
+     "ar": "بعبادي"
+    },
+    {
+     "ref": "44:23",
+     "ar": "ليلا إنكم متبعون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -78572,18 +78632,28 @@
    "id": "quran:60:7",
    "ar": "عسى الله أن يجعل بينكم- أيها المؤمنون- وبين الذين عاديتموهم من أقاربكم من المشركين محبة بعد البغضاء، وألفة بعد الشحناء بانشراح صدورهم للإسلام، والله قدير على كل شيء، والله غفور لعباده، رحيم بهم.",
    "sentences": [
-    "Vielleicht wird Allah zwischen euch, o Gläubige, und denen eurer götzendienerischen Verwandten, mit denen ihr verfeindet seid, Liebe nach dem Hass und Vertrautheit nach dem Groll stiften, indem sich ihre Brüste dem Islam öffnen; und Allah hat Macht über alles, und Allah ist vergebend gegenüber Seinen Dienern und barmherzig zu ihnen."
+    "(asa llahu an yaj'ala baynakum) – o Gläubige – (wa-bayna lladhina) ihr unter euren Verwandten, den Götzendienern, als Feinde hattet, Liebe nach dem Hass und Vertrautheit nach dem Groll stiften, indem sich ihre Brüste dem Islam öffnen; und Allah hat Macht über alles, und Allah ist vergebend gegenüber Seinen Dienern und barmherzig zu ihnen."
    ],
-   "text": "Vielleicht wird Allah zwischen euch, o Gläubige, und denen eurer götzendienerischen Verwandten, mit denen ihr verfeindet seid, Liebe nach dem Hass und Vertrautheit nach dem Groll stiften, indem sich ihre Brüste dem Islam öffnen; und Allah hat Macht über alles, und Allah ist vergebend gegenüber Seinen Dienern und barmherzig zu ihnen.",
+   "text": "(asa llahu an yaj'ala baynakum) – o Gläubige – (wa-bayna lladhina) ihr unter euren Verwandten, den Götzendienern, als Feinde hattet, Liebe nach dem Hass und Vertrautheit nach dem Groll stiften, indem sich ihre Brüste dem Islam öffnen; und Allah hat Macht über alles, und Allah ist vergebend gegenüber Seinen Dienern und barmherzig zu ihnen.",
    "backSentences": [
-    "Perhaps Allah will put between you, O believers, and those of your idolater relatives with whom you have been hostile, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiving to His servants, Merciful to them."
+    "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) you had as enemies among your relatives, the idolaters, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiving to His servants, Merciful to them."
    ],
-   "backTranslation": "Perhaps Allah will put between you, O believers, and those of your idolater relatives with whom you have been hostile, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiving to His servants, Merciful to them.",
+   "backTranslation": "(asa llahu an yaj'ala baynakum) – o believers – (wa-bayna lladhina) you had as enemies among your relatives, the idolaters, love after hatred and harmony after enmity, by their breasts opening to Islam; and Allah has power over all things, and Allah is Forgiving to His servants, Merciful to them.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.muminun",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "60:7",
+     "ar": "عسى الله أن يجعل بينكم"
+    },
+    {
+     "ref": "60:7",
+     "ar": "وبين الذين"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -79363,18 +79433,28 @@
    "id": "quran:62:11",
    "ar": "إذا رأى بعض المسلمين تجارة أو شيئًا مِن لهو الدنيا وزينتها تفرَّقوا إليها، وتركوك -أيها النبي- قائمًا على المنبر تخطب، قل لهم-أيها النبي-: ما عند الله من الثواب والنعيم أنفع لكم من اللهو ومن التجارة، والله- وحده- خير مَن رزق وأعطى، فاطلبوا منه، واستعينوا بطاعته على نيل ما عنده من خيري الدنيا والآخرة.",
    "sentences": [
-    "Wenn einige der Muslime einen Handel oder etwas von der Zerstreuung und dem Schmuck des Diesseits sahen, liefen sie dorthin auseinander und ließen dich, o Prophet, auf der Kanzel stehend predigen; sag zu ihnen, o Prophet: Was bei Allah an Lohn und Wonne ist, ist nützlicher für euch als die Zerstreuung und der Handel; und Allah allein ist der Beste, der versorgt und gibt, so erbittet von Ihm und sucht durch den Gehorsam Ihm gegenüber Hilfe, um zu erlangen, was bei Ihm an Gutem des Diesseits und des Jenseits ist."
+    "Wenn einige der Muslime einen Handel oder etwas von der Zerstreuung und dem Schmuck des Diesseits sahen, liefen sie dorthin auseinander und ließen dich, o Prophet, auf der Kanzel stehend predigen; sag zu ihnen, o Prophet: Was bei Allah an Lohn und Wonne ist, ist nützlicher für euch als (mina l-lahwi wa-mina t-tijarati wa-llahu) – allein Er – (khayru) derer, die versorgen und geben, so erbittet von Ihm und sucht durch den Gehorsam Ihm gegenüber Hilfe, um zu erlangen, was bei Ihm an Gutem des Diesseits und des Jenseits ist."
    ],
-   "text": "Wenn einige der Muslime einen Handel oder etwas von der Zerstreuung und dem Schmuck des Diesseits sahen, liefen sie dorthin auseinander und ließen dich, o Prophet, auf der Kanzel stehend predigen; sag zu ihnen, o Prophet: Was bei Allah an Lohn und Wonne ist, ist nützlicher für euch als die Zerstreuung und der Handel; und Allah allein ist der Beste, der versorgt und gibt, so erbittet von Ihm und sucht durch den Gehorsam Ihm gegenüber Hilfe, um zu erlangen, was bei Ihm an Gutem des Diesseits und des Jenseits ist.",
+   "text": "Wenn einige der Muslime einen Handel oder etwas von der Zerstreuung und dem Schmuck des Diesseits sahen, liefen sie dorthin auseinander und ließen dich, o Prophet, auf der Kanzel stehend predigen; sag zu ihnen, o Prophet: Was bei Allah an Lohn und Wonne ist, ist nützlicher für euch als (mina l-lahwi wa-mina t-tijarati wa-llahu) – allein Er – (khayru) derer, die versorgen und geben, so erbittet von Ihm und sucht durch den Gehorsam Ihm gegenüber Hilfe, um zu erlangen, was bei Ihm an Gutem des Diesseits und des Jenseits ist.",
    "backSentences": [
-    "When some of the Muslims saw trade or something of the amusement and adornment of this world, they dispersed to it and left you, O Prophet, standing on the pulpit giving the sermon; say to them, O Prophet: What is with Allah of reward and bliss is more beneficial for you than amusement and trade; and Allah alone is the best of those who provide and give, so seek from Him, and seek help through His obedience in attaining what is with Him of the good of this world and the Hereafter."
+    "When some of the Muslims saw trade or something of the amusement and adornment of this world, they dispersed to it and left you, O Prophet, standing on the pulpit giving the sermon; say to them, O Prophet: What is with Allah of reward and bliss is more useful for you than (mina l-lahwi wa-mina t-tijarati wa-llahu) – He alone – (khayru) of those who provide and give, so seek from Him, and seek help through His obedience in attaining what is with Him of the good of this world and the Hereafter."
    ],
-   "backTranslation": "When some of the Muslims saw trade or something of the amusement and adornment of this world, they dispersed to it and left you, O Prophet, standing on the pulpit giving the sermon; say to them, O Prophet: What is with Allah of reward and bliss is more beneficial for you than amusement and trade; and Allah alone is the best of those who provide and give, so seek from Him, and seek help through His obedience in attaining what is with Him of the good of this world and the Hereafter.",
+   "backTranslation": "When some of the Muslims saw trade or something of the amusement and adornment of this world, they dispersed to it and left you, O Prophet, standing on the pulpit giving the sermon; say to them, O Prophet: What is with Allah of reward and bliss is more useful for you than (mina l-lahwi wa-mina t-tijarati wa-llahu) – He alone – (khayru) of those who provide and give, so seek from Him, and seek help through His obedience in attaining what is with Him of the good of this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.dunya",
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "62:11",
+     "ar": "من اللهو ومن التجارة، والله"
+    },
+    {
+     "ref": "62:11",
+     "ar": "خير"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -80041,20 +80121,30 @@
    "sentences": [
     "O Prophet, wenn ihr, du und die Gläubigen, euch von euren Frauen scheiden wollt, so scheidet euch von ihnen zu Beginn ihrer Wartezeit, das heißt in einer Zeit der Reinheit, in der kein Beischlaf stattgefunden hat, oder bei einer offenkundigen Schwangerschaft, und zählt die Wartezeit genau;",
     "damit ihr die Zeit der Rücknahme kennt, wenn ihr sie zurücknehmen wollt; und fürchtet Allah, euren Herrn; weist die geschiedenen Frauen nicht aus den Häusern, in denen sie wohnen, bis ihre Wartezeit abgelaufen ist, und diese beträgt drei Monatsregeln, außer für das junge Mädchen, für die Frau, die keine Monatsregel mehr erwartet, und für die Schwangere; und es ist ihnen nicht erlaubt, von sich aus daraus fortzugehen, es sei denn, sie begehen eine offenkundige Abscheulichkeit wie die Unzucht; und das sind die Bestimmungen Allahs, die Er Seinen Dienern vorgeschrieben hat, und wer die Bestimmungen Allahs überschreitet, hat sich selbst Unrecht getan und sich ins Verderben geführt.",
-    "Du weißt nicht, o Scheidender: Vielleicht lässt Allah nach dieser Scheidung etwas geschehen, das du nicht erwartest, und du nimmst sie zurück."
+    "(la tadri) – o Scheidender – (la'alla llaha yuhdithu ba'da dhalika), nämlich der Scheidung, etwas, das du nicht erwartest, und du nimmst sie zurück."
    ],
-   "text": "O Prophet, wenn ihr, du und die Gläubigen, euch von euren Frauen scheiden wollt, so scheidet euch von ihnen zu Beginn ihrer Wartezeit, das heißt in einer Zeit der Reinheit, in der kein Beischlaf stattgefunden hat, oder bei einer offenkundigen Schwangerschaft, und zählt die Wartezeit genau; damit ihr die Zeit der Rücknahme kennt, wenn ihr sie zurücknehmen wollt; und fürchtet Allah, euren Herrn; weist die geschiedenen Frauen nicht aus den Häusern, in denen sie wohnen, bis ihre Wartezeit abgelaufen ist, und diese beträgt drei Monatsregeln, außer für das junge Mädchen, für die Frau, die keine Monatsregel mehr erwartet, und für die Schwangere; und es ist ihnen nicht erlaubt, von sich aus daraus fortzugehen, es sei denn, sie begehen eine offenkundige Abscheulichkeit wie die Unzucht; und das sind die Bestimmungen Allahs, die Er Seinen Dienern vorgeschrieben hat, und wer die Bestimmungen Allahs überschreitet, hat sich selbst Unrecht getan und sich ins Verderben geführt. Du weißt nicht, o Scheidender: Vielleicht lässt Allah nach dieser Scheidung etwas geschehen, das du nicht erwartest, und du nimmst sie zurück.",
+   "text": "O Prophet, wenn ihr, du und die Gläubigen, euch von euren Frauen scheiden wollt, so scheidet euch von ihnen zu Beginn ihrer Wartezeit, das heißt in einer Zeit der Reinheit, in der kein Beischlaf stattgefunden hat, oder bei einer offenkundigen Schwangerschaft, und zählt die Wartezeit genau; damit ihr die Zeit der Rücknahme kennt, wenn ihr sie zurücknehmen wollt; und fürchtet Allah, euren Herrn; weist die geschiedenen Frauen nicht aus den Häusern, in denen sie wohnen, bis ihre Wartezeit abgelaufen ist, und diese beträgt drei Monatsregeln, außer für das junge Mädchen, für die Frau, die keine Monatsregel mehr erwartet, und für die Schwangere; und es ist ihnen nicht erlaubt, von sich aus daraus fortzugehen, es sei denn, sie begehen eine offenkundige Abscheulichkeit wie die Unzucht; und das sind die Bestimmungen Allahs, die Er Seinen Dienern vorgeschrieben hat, und wer die Bestimmungen Allahs überschreitet, hat sich selbst Unrecht getan und sich ins Verderben geführt. (la tadri) – o Scheidender – (la'alla llaha yuhdithu ba'da dhalika), nämlich der Scheidung, etwas, das du nicht erwartest, und du nimmst sie zurück.",
    "backSentences": [
     "O Prophet, when you, you and the believers, wish to divorce your wives, divorce them at the start of their waiting period, that is, in a state of purity in which no intercourse took place, or during an evident pregnancy, and keep count of the waiting period;",
     "so that you know the time of taking back if you wish to take them back; and fear Allah your Lord; do not expel the divorced women from the houses in which they live until their waiting period ends, which is three menstrual periods, except for the young girl, the woman who no longer expects menstruation, and the pregnant woman; nor is it permissible for them to leave of their own accord, unless they commit an evident abomination such as adultery; and those are the rulings of Allah which He has legislated for His servants, and whoever transgresses the rulings of Allah has wronged himself and led it to destruction.",
-    "You do not know, O divorcing man: perhaps Allah will bring about after that divorce something you do not expect, and you take her back."
+    "(la tadri) – o divorcing one – (la'alla llaha yuhdithu ba'da dhalika), namely the divorce, something that you do not expect, and you take her back."
    ],
-   "backTranslation": "O Prophet, when you, you and the believers, wish to divorce your wives, divorce them at the start of their waiting period, that is, in a state of purity in which no intercourse took place, or during an evident pregnancy, and keep count of the waiting period; so that you know the time of taking back if you wish to take them back; and fear Allah your Lord; do not expel the divorced women from the houses in which they live until their waiting period ends, which is three menstrual periods, except for the young girl, the woman who no longer expects menstruation, and the pregnant woman; nor is it permissible for them to leave of their own accord, unless they commit an evident abomination such as adultery; and those are the rulings of Allah which He has legislated for His servants, and whoever transgresses the rulings of Allah has wronged himself and led it to destruction. You do not know, O divorcing man: perhaps Allah will bring about after that divorce something you do not expect, and you take her back.",
+   "backTranslation": "O Prophet, when you, you and the believers, wish to divorce your wives, divorce them at the start of their waiting period, that is, in a state of purity in which no intercourse took place, or during an evident pregnancy, and keep count of the waiting period; so that you know the time of taking back if you wish to take them back; and fear Allah your Lord; do not expel the divorced women from the houses in which they live until their waiting period ends, which is three menstrual periods, except for the young girl, the woman who no longer expects menstruation, and the pregnant woman; nor is it permissible for them to leave of their own accord, unless they commit an evident abomination such as adultery; and those are the rulings of Allah which He has legislated for His servants, and whoever transgresses the rulings of Allah has wronged himself and led it to destruction. (la tadri) – o divorcing one – (la'alla llaha yuhdithu ba'da dhalika), namely the divorce, something that you do not expect, and you take her back.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
     "m.nabi",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "65:1",
+     "ar": "لا تدري"
+    },
+    {
+     "ref": "65:1",
+     "ar": "لعل الله يحدث بعد ذلك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -80326,25 +80416,29 @@
    "ar": "الله وحده هو الذي خلق سبع سموات، وخلق سبعًا من الأرَضين، وأنزل الأمر مما أوحاه الله إلى رسله وما يدبِّر به خلقه بين السموات والأرض؛ لتعلموا- أيها الناس- أن الله على كل شيء قدير لا يعجزه شيء، وأن الله قد أحاط بكل شيء علمًا، فلا يخرج شيء عن علمه وقدرته.",
    "sentences": [
     "Allah allein ist es, der sieben Himmel erschaffen hat und von den Erden sieben erschaffen hat und den Befehl herabsendet, von dem, was Allah Seinen Gesandten offenbart, und dem, womit Er Seine Geschöpfe lenkt, zwischen den Himmeln und der Erde;",
-    "damit ihr, o ihr Menschen, wisst (anna llaha 'ala kulli shay'in qadirun), nichts überfordert Ihn, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), sodass nichts aus Seinem Wissen und Seiner Macht heraustritt."
+    "(li-ta'lamu) – o ihr Menschen – (anna llaha 'ala kulli shay'in qadirun), nichts überfordert Ihn, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), sodass nichts aus Seinem Wissen und Seiner Macht heraustritt."
    ],
-   "text": "Allah allein ist es, der sieben Himmel erschaffen hat und von den Erden sieben erschaffen hat und den Befehl herabsendet, von dem, was Allah Seinen Gesandten offenbart, und dem, womit Er Seine Geschöpfe lenkt, zwischen den Himmeln und der Erde; damit ihr, o ihr Menschen, wisst (anna llaha 'ala kulli shay'in qadirun), nichts überfordert Ihn, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), sodass nichts aus Seinem Wissen und Seiner Macht heraustritt.",
+   "text": "Allah allein ist es, der sieben Himmel erschaffen hat und von den Erden sieben erschaffen hat und den Befehl herabsendet, von dem, was Allah Seinen Gesandten offenbart, und dem, womit Er Seine Geschöpfe lenkt, zwischen den Himmeln und der Erde; (li-ta'lamu) – o ihr Menschen – (anna llaha 'ala kulli shay'in qadirun), nichts überfordert Ihn, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), sodass nichts aus Seinem Wissen und Seiner Macht heraustritt.",
    "backSentences": [
     "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth;",
-    "so that you know, O people (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power."
+    "(li-ta'lamu) – o you people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power."
    ],
-   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; so that you know, O people (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power.",
+   "backTranslation": "Allah alone is the One who created seven heavens and created of the earths seven, and sends down the command, of what Allah reveals to His messengers and that by which He manages His creation, between the heavens and the earth; (li-ta'lamu) – o you people – (anna llaha 'ala kulli shay'in qadirun), nothing frustrates Him, (wa-anna llaha qad ahata bi-kulli shay'in 'ilman), so nothing goes beyond His knowledge and power.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
     {
      "ref": "65:12",
-     "ar": "وأن الله قد أحاط بكل شيء علمًا"
+     "ar": "لتعلموا"
     },
     {
      "ref": "65:12",
      "ar": "أن الله على كل شيء قدير"
+    },
+    {
+     "ref": "65:12",
+     "ar": "وأن الله قد أحاط بكل شيء علمًا"
     }
    ],
    "mark": "machine",
@@ -80682,14 +80776,24 @@
    "id": "quran:67:3",
    "ar": "الذي خلق سبع سموات متناسقة، بعضها فوق بعض، ما ترى في خلق الرحمن- أيها الناظر- من اختلاف ولا تباين، فأعد النظر إلى السماء: هل ترى فيها مِن شقوق أو صدوع؟",
    "sentences": [
-    "Er, der sieben Himmel in Ebenmaß erschaffen hat, einen über dem anderen; du siehst in der Schöpfung des Allerbarmers, o Betrachter, keine Ungleichheit und keinen Widerspruch; so richte den Blick noch einmal auf den Himmel: Siehst du an ihm irgendwelche Risse oder Spalten?"
+    "Er, der sieben Himmel in Ebenmaß erschaffen hat, einen über dem anderen; (ma tara fi khalqi r-rahmani) – o Betrachter – (min) – keine Ungleichheit und keinen Widerspruch; so richte den Blick noch einmal auf den Himmel: Siehst du an ihm irgendwelche Risse oder Spalten?"
    ],
-   "text": "Er, der sieben Himmel in Ebenmaß erschaffen hat, einen über dem anderen; du siehst in der Schöpfung des Allerbarmers, o Betrachter, keine Ungleichheit und keinen Widerspruch; so richte den Blick noch einmal auf den Himmel: Siehst du an ihm irgendwelche Risse oder Spalten?",
+   "text": "Er, der sieben Himmel in Ebenmaß erschaffen hat, einen über dem anderen; (ma tara fi khalqi r-rahmani) – o Betrachter – (min) – keine Ungleichheit und keinen Widerspruch; so richte den Blick noch einmal auf den Himmel: Siehst du an ihm irgendwelche Risse oder Spalten?",
    "backSentences": [
-    "He who created seven heavens in harmony, one above another; you do not see in the creation of the Most Merciful, O beholder, any discrepancy or disparity; so look again at the sky: do you see in it any cracks or rifts?"
+    "He who created seven heavens in harmony, one above another; (ma tara fi khalqi r-rahmani) – o beholder – (min) – no inequality and no contradiction; so look again at the sky: do you see in it any cracks or rifts?"
    ],
-   "backTranslation": "He who created seven heavens in harmony, one above another; you do not see in the creation of the Most Merciful, O beholder, any discrepancy or disparity; so look again at the sky: do you see in it any cracks or rifts?",
+   "backTranslation": "He who created seven heavens in harmony, one above another; (ma tara fi khalqi r-rahmani) – o beholder – (min) – no inequality and no contradiction; so look again at the sky: do you see in it any cracks or rifts?",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "67:3",
+     "ar": "ما ترى في خلق الرحمن"
+    },
+    {
+     "ref": "67:3",
+     "ar": "من"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
