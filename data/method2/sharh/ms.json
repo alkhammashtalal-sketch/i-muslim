@@ -1997,6 +1997,412 @@
    "reviewer": null
   },
   {
+   "id": "4968:sharh",
+   "hadith": "4968",
+   "field": "sharh",
+   "ar": "شَبَّهَ النبيُّ صلى الله عليه وسلم الصلواتِ الخمس في كلِّ يومٍ وليلةٍ في إزالتِها وتكفيرِها لصغائر الذنوب والخطايا بِنَهْرٍ على بابِ الإنسان يَغتسلُ منه كلَّ يومٍ خمسَ مرات، فلا يبقى مِن دَرَنِهِ ووَسَخِهِ شيءٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "Nabi ﷺ menyerupakan solat lima waktu pada setiap siang dan malam, dalam penghapusannya dan penebusannya bagi dosa-dosa kecil dan kesalahan, dengan sebatang sungai di pintu seseorang yang dia mandi daripadanya lima kali setiap hari, maka tidak tinggal sedikit pun daripada daki dan kotorannya."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ menyerupakan solat lima waktu pada setiap siang dan malam, dalam penghapusannya dan penebusannya bagi dosa-dosa kecil dan kesalahan, dengan sebatang sungai di pintu seseorang yang dia mandi daripadanya lima kali setiap hari, maka tidak tinggal sedikit pun daripada daki dan kotorannya.",
+   "backSentences": [
+    "The Prophet ﷺ likened the five prayers each day and night, in their removing and expiating of minor sins and wrongs, to a river at a person's door from which he bathes five times every day, so that nothing remains of his grime and dirt."
+   ],
+   "backTranslation": "The Prophet ﷺ likened the five prayers each day and night, in their removing and expiating of minor sins and wrongs, to a river at a person's door from which he bathes five times every day, so that nothing remains of his grime and dirt.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4968:benefits",
+   "hadith": "4968",
+   "field": "benefits",
+   "ar": [
+    "هذا الفضلُ خاصٌّ بتكفير الصغائر، أما الكبائر فلا بُد من التوبة منها.",
+    "فضل أداء الصلوات الخمس والمحافظة عليها بشروطِها وأركانِها وواجباتِها وسننِها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4968",
+   "sentences": [
+    "Keutamaan ini khusus untuk penghapusan dosa-dosa kecil, adapun dosa-dosa besar maka mesti ada taubat daripadanya.",
+    "Keutamaan menunaikan solat lima waktu dan menjaganya dengan syarat-syaratnya, rukun-rukunnya, kewajipan-kewajipannya dan sunat-sunatnya."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Keutamaan ini khusus untuk penghapusan dosa-dosa kecil, adapun dosa-dosa besar maka mesti ada taubat daripadanya.",
+    "Keutamaan menunaikan solat lima waktu dan menjaganya dengan syarat-syaratnya, rukun-rukunnya, kewajipan-kewajipannya dan sunat-sunatnya."
+   ],
+   "backSentences": [
+    "This virtue is particular to the expiation of minor sins, but as for major sins, repentance from them is a must.",
+    "The virtue of performing the five prayers and keeping to them with their conditions, their pillars, their obligations and their recommended acts."
+   ],
+   "backTranslation": "This virtue is particular to the expiation of minor sins, but as for major sins, repentance from them is a must. The virtue of performing the five prayers and keeping to them with their conditions, their pillars, their obligations and their recommended acts.",
+   "glossaryTerms": [
+    "s.salah",
+    "s.tawbah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Abu Qilabah berkata: Malik bin al-Huwairith, semoga Allah meredhainya, salah seorang sahabat, datang kepada kami di masjid kami, lalu berkata: Aku datang kepada kamu untuk mengimamkan solat kamu dengan satu solat yang aku bermaksud dengannya mengajar kamu solat Nabi ﷺ secara praktikal;",
+    "supaya pengajaran dalam bentuk perbuatan lebih dekat dan lebih kekal dalam fikiran kamu,",
+    "Lalu perawi daripada Abu Qilabah berkata: Bagaimanakah Malik bin al-Huwairith yang mengajar kamu solat Nabi ﷺ itu bersolat?",
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr bin Salamah al-Jarmi, «وكان يجلس» dengan duduk sebentar «إذا رفع رأسه من السجود» untuk berdiri, «قبل أن ينهض» dalam keadaan berdiri tegak."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Abu Qilabah berkata: Malik bin al-Huwairith, semoga Allah meredhainya, salah seorang sahabat, datang kepada kami di masjid kami, lalu berkata: Aku datang kepada kamu untuk mengimamkan solat kamu dengan satu solat yang aku bermaksud dengannya mengajar kamu solat Nabi ﷺ secara praktikal; supaya pengajaran dalam bentuk perbuatan lebih dekat dan lebih kekal dalam fikiran kamu,\n\nLalu perawi daripada Abu Qilabah berkata: Bagaimanakah Malik bin al-Huwairith yang mengajar kamu solat Nabi ﷺ itu bersolat?\n\n«فقال: مثل صلاة شيخنا» Abu Yazid Amr bin Salamah al-Jarmi, «وكان يجلس» dengan duduk sebentar «إذا رفع رأسه من السجود» untuk berdiri, «قبل أن ينهض» dalam keadaan berdiri tegak.",
+   "backSentences": [
+    "Abu Qilabah says: Malik ibn al-Huwayrith, may Allah be pleased with him, one of the companions, came to us in our mosque and said: I have come to you to lead you in prayer with a prayer by which I intend to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that the teaching in the form of an action is closer and more lasting in your minds,",
+    "Then the narrator from Abu Qilabah said: How did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray?",
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salamah al-Jarmi, «وكان يجلس» with a short sitting «إذا رفع رأسه من السجود» to stand, «قبل أن ينهض» standing upright."
+   ],
+   "backTranslation": "Abu Qilabah says: Malik ibn al-Huwayrith, may Allah be pleased with him, one of the companions, came to us in our mosque and said: I have come to you to lead you in prayer with a prayer by which I intend to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching in the form of an action is closer and more lasting in your minds, Then the narrator from Abu Qilabah said: How did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray? «فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salamah al-Jarmi, «وكان يجلس» with a short sitting «إذا رفع رأسه من السجود» to stand, «قبل أن ينهض» standing upright.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فقال: مثل صلاة شيخنا",
+    "وكان يجلس",
+    "إذا رفع رأسه من السجود",
+    "قبل أن ينهض"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: مثل صلاة شيخنا",
+     "why": "speech"
+    },
+    {
+     "ar": "وكان يجلس",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا رفع رأسه من السجود",
+     "why": "speech"
+    },
+    {
+     "ar": "قبل أن ينهض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Harus melakukan ibadah;",
+    "untuk tujuan mengajar bersama niat ibadah, dan bahawa itu bukan termasuk mencampurkan dua niat dalam satu amalan, kerana asal pendorong solat ini ialah kehendak mengajar, dan ia satu amalan mendekatkan diri (kepada Allah) sebagaimana solat itu satu amalan mendekatkan diri.",
+    "Harus mengajar dengan perbuatan;",
+    "supaya lebih kekal dalam fikiran orang yang belajar.",
+    "Menggunakan cara yang paling dekat dalam menyampaikan ilmu kepada pemahaman manusia.",
+    "Semangat para sahabat untuk menyebarkan sunnah.",
+    "Disunatkan duduk rehat (jalsah al-istirahah).",
+    "Bahawa tempat duduk rehat itu ketika bangun daripada sujud untuk berdiri.",
+    "Bahawa tujuannya ialah berehat;",
+    "kerana sujud jauh daripada berdiri;",
+    "oleh itu tidak disyariatkan baginya takbir dan zikir."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Harus melakukan ibadah; untuk tujuan mengajar bersama niat ibadah, dan bahawa itu bukan termasuk mencampurkan dua niat dalam satu amalan, kerana asal pendorong solat ini ialah kehendak mengajar, dan ia satu amalan mendekatkan diri (kepada Allah) sebagaimana solat itu satu amalan mendekatkan diri.",
+    "Harus mengajar dengan perbuatan; supaya lebih kekal dalam fikiran orang yang belajar.",
+    "Menggunakan cara yang paling dekat dalam menyampaikan ilmu kepada pemahaman manusia.",
+    "Semangat para sahabat untuk menyebarkan sunnah.",
+    "Disunatkan duduk rehat (jalsah al-istirahah).",
+    "Bahawa tempat duduk rehat itu ketika bangun daripada sujud untuk berdiri.",
+    "Bahawa tujuannya ialah berehat; kerana sujud jauh daripada berdiri; oleh itu tidak disyariatkan baginya takbir dan zikir."
+   ],
+   "backSentences": [
+    "It is permissible to perform an act of worship;",
+    "for the purpose of teaching together with the intention of worship, and that it is not a case of mixing two intentions in one deed, because the original motive of this prayer is the wish to teach, and it is an act of drawing near (to Allah) just as prayer is an act of drawing near.",
+    "It is permissible to teach by action;",
+    "so that it stays more firmly in the mind of the learner.",
+    "Using the nearest ways in conveying knowledge to people's understanding.",
+    "The eagerness of the companions to spread the sunnah.",
+    "The recommendation of the resting sit (jalsah al-istirahah).",
+    "That the place of the resting sit is when rising from prostration to standing.",
+    "That the aim of it is rest;",
+    "because prostration is far from standing;",
+    "therefore no takbir and no remembrance is prescribed for it."
+   ],
+   "backTranslation": "It is permissible to perform an act of worship; for the purpose of teaching together with the intention of worship, and that it is not a case of mixing two intentions in one deed, because the original motive of this prayer is the wish to teach, and it is an act of drawing near (to Allah) just as prayer is an act of drawing near. It is permissible to teach by action; so that it stays more firmly in the mind of the learner. Using the nearest ways in conveying knowledge to people's understanding. The eagerness of the companions to spread the sunnah. The recommendation of the resting sit (jalsah al-istirahah). That the place of the resting sit is when rising from prostration to standing. That the aim of it is rest; because prostration is far from standing; therefore no takbir and no remembrance is prescribed for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Anas, semoga Allah meredhainya, berkata:",
+    "«حضرت الصلاة» iaitu: ketika para sahabat bersama Nabi ﷺ di Madinah, tiba waktu solat Asar.",
+    "«فقام من كان قريباً من المسجد» iaitu: maka orang yang rumahnya dekat dengan tempat itu pergi ke rumah untuk berwuduk di sana.",
+    "«وبقي قوم» iaitu: dan tinggallah orang yang rumahnya jauh bersama Nabi ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» iaitu: dibawa kepada Nabi ﷺ sebuah bekas kecil daripada batu yang ada sedikit air di dalamnya, dan dalam sebahagian riwayat disebut sifatnya sebagai lebar dan cetek (rahrah).",
+    "«فصغر المخضب أن يبسط كفه فيه» iaitu: bekas kecil itu menjadi sempit bagi tapak tangan Rasulullah ﷺ ketika baginda mahu membentangkannya di tengahnya.",
+    "Anas berkata: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» iaitu: lapan puluh orang atau lebih."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Anas, semoga Allah meredhainya, berkata:\n\n«حضرت الصلاة» iaitu: ketika para sahabat bersama Nabi ﷺ di Madinah, tiba waktu solat Asar.\n\n«فقام من كان قريباً من المسجد» iaitu: maka orang yang rumahnya dekat dengan tempat itu pergi ke rumah untuk berwuduk di sana.\n\n«وبقي قوم» iaitu: dan tinggallah orang yang rumahnya jauh bersama Nabi ﷺ.\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» iaitu: dibawa kepada Nabi ﷺ sebuah bekas kecil daripada batu yang ada sedikit air di dalamnya, dan dalam sebahagian riwayat disebut sifatnya sebagai lebar dan cetek (rahrah).\n\n«فصغر المخضب أن يبسط كفه فيه» iaitu: bekas kecil itu menjadi sempit bagi tapak tangan Rasulullah ﷺ ketika baginda mahu membentangkannya di tengahnya.\n\nAnas berkata: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» iaitu: lapan puluh orang atau lebih.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, says:",
+    "«حضرت الصلاة» that is: while the companions were with the Prophet ﷺ in Medina, the time of the afternoon prayer came.",
+    "«فقام من كان قريباً من المسجد» that is: so those whose houses were near that place went to the house to perform ablution there.",
+    "«وبقي قوم» that is: and those whose houses were far stayed with the Prophet ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: a small vessel of stone with a little water in it was brought to the Prophet ﷺ, and in some narrations it is described as wide and shallow (rahrah).",
+    "«فصغر المخضب أن يبسط كفه فيه» that is: that small vessel became too narrow for the palm of the Messenger of Allah ﷺ when he wanted to spread it in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» that is: eighty people or more."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, says: «حضرت الصلاة» that is: while the companions were with the Prophet ﷺ in Medina, the time of the afternoon prayer came. «فقام من كان قريباً من المسجد» that is: so those whose houses were near that place went to the house to perform ablution there. «وبقي قوم» that is: and those whose houses were far stayed with the Prophet ﷺ. «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: a small vessel of stone with a little water in it was brought to the Prophet ﷺ, and in some narrations it is described as wide and shallow (rahrah). «فصغر المخضب أن يبسط كفه فيه» that is: that small vessel became too narrow for the palm of the Messenger of Allah ﷺ when he wanted to spread it in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» that is: eighty people or more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Harus menggunakan bekas batu untuk wuduk dan lain-lain.",
+    "Mukjizat Nabi ﷺ dengan memperbanyakkan air berkat baginda dan memancarnya dari celah jari-jari baginda.",
+    "Wuduk tidak ditentukan dengan kadar air yang tertentu;",
+    "kerana para sahabat menciduk daripada cawan itu tanpa penentuan;",
+    "kerana air yang memancar itu tidak diketahui kadarnya oleh mereka, maka itu menunjukkan ketiadaan penentuan, tetapi dengan syarat tidak berlebih-lebihan dan membazir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Harus menggunakan bekas batu untuk wuduk dan lain-lain.",
+    "Mukjizat Nabi ﷺ dengan memperbanyakkan air berkat baginda dan memancarnya dari celah jari-jari baginda.",
+    "Wuduk tidak ditentukan dengan kadar air yang tertentu; kerana para sahabat menciduk daripada cawan itu tanpa penentuan; kerana air yang memancar itu tidak diketahui kadarnya oleh mereka, maka itu menunjukkan ketiadaan penentuan, tetapi dengan syarat tidak berlebih-lebihan dan membazir."
+   ],
+   "backSentences": [
+    "It is permissible to use stone vessels for ablution and other things.",
+    "The miracle of the Prophet ﷺ in multiplying the water by his blessing and its gushing from between his fingers.",
+    "Ablution is not fixed at a particular amount of water;",
+    "because the companions scooped from that cup without measuring;",
+    "because the gushing water's amount was not known to them, which shows there is no fixed measure, but on condition of no excess and no waste."
+   ],
+   "backTranslation": "It is permissible to use stone vessels for ablution and other things. The miracle of the Prophet ﷺ in multiplying the water by his blessing and its gushing from between his fingers. Ablution is not fixed at a particular amount of water; because the companions scooped from that cup without measuring; because the gushing water's amount was not known to them, which shows there is no fixed measure, but on condition of no excess and no waste.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:sharh",
+   "hadith": "5775",
+   "field": "sharh",
+   "ar": "كان المَلك جبريل عليه السلام قاعدًا عند النبي صلى الله عليه وسلم، فسمع صوتًا من السماء كصوت الباب إذا فُتح، فرفع جبريل رأسه وبصره إلى السماء، ثم أخبر النبي صلى الله عليه وسلم أن هذا باب من السماء فُتح اليوم، ولم يَسبق أنْ فُتح قط إلا هذا اليوم، فنزل منه ملك من الملائكة إلى الأرض، لم ينزل من قبل إلا هذا اليوم، فسلّم الملك على النبي صلى الله عليه وسلم، وقال له: \n\nأبشر بنورين أعطيتهما لم يعطهما نبي قبلك؛ وهما: سورة الفاتحة، وآخر آيتين من سورة البقرة. \n\nثم قال الملك: لن يقرأ أحد بحرف منهما إلا آتاه الله تعالى ما فيهما من الخير والدعاء والطلب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "Malaikat Jibril alaihissalam sedang duduk di sisi Nabi ﷺ, lalu dia mendengar bunyi dari langit seperti bunyi pintu apabila dibuka, maka Jibril mengangkat kepala dan pandangannya ke langit, kemudian memberitahu Nabi ﷺ bahawa «هذا باب من السماء فُتح اليوم» dan tidak pernah dibuka sebelum ini kecuali hari ini, lalu turun daripadanya seorang malaikat ke bumi, yang tidak pernah turun sebelum ini kecuali hari ini, maka malaikat itu memberi salam kepada Nabi ﷺ, dan berkata kepadanya:",
+    "Bergembiralah dengan dua cahaya yang diberikan kepadamu, yang tidak diberikan kepada seorang nabi sebelummu;",
+    "keduanya ialah: surah al-Fatihah, dan dua ayat terakhir daripada surah al-Baqarah.",
+    "Kemudian malaikat itu berkata: Seseorang tidak akan membaca «بحرف منهما إلا» Allah Taala memberinya apa yang ada padanya daripada kebaikan, doa dan permohonan."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "Malaikat Jibril alaihissalam sedang duduk di sisi Nabi ﷺ, lalu dia mendengar bunyi dari langit seperti bunyi pintu apabila dibuka, maka Jibril mengangkat kepala dan pandangannya ke langit, kemudian memberitahu Nabi ﷺ bahawa «هذا باب من السماء فُتح اليوم» dan tidak pernah dibuka sebelum ini kecuali hari ini, lalu turun daripadanya seorang malaikat ke bumi, yang tidak pernah turun sebelum ini kecuali hari ini, maka malaikat itu memberi salam kepada Nabi ﷺ, dan berkata kepadanya:\n\nBergembiralah dengan dua cahaya yang diberikan kepadamu, yang tidak diberikan kepada seorang nabi sebelummu; keduanya ialah: surah al-Fatihah, dan dua ayat terakhir daripada surah al-Baqarah.\n\nKemudian malaikat itu berkata: Seseorang tidak akan membaca «بحرف منهما إلا» Allah Taala memberinya apa yang ada padanya daripada kebaikan, doa dan permohonan.",
+   "backSentences": [
+    "The angel Jibril, peace be upon him, was sitting beside the Prophet ﷺ, and he heard a sound from the sky like the sound of a door when it is opened, so Jibril raised his head and his gaze to the sky, then told the Prophet ﷺ that «هذا باب من السماء فُتح اليوم» and it had never been opened before except today, and an angel came down from it to the earth, who had never come down before except today, so that angel greeted the Prophet ﷺ, and said to him:",
+    "Rejoice in two lights that have been given to you, which were not given to any prophet before you;",
+    "they are: the surah al-Fatihah, and the last two verses of the surah al-Baqarah.",
+    "Then the angel said: A person will not read «بحرف منهما إلا» Allah the Exalted gives him what is in them of good, supplication and request."
+   ],
+   "backTranslation": "The angel Jibril, peace be upon him, was sitting beside the Prophet ﷺ, and he heard a sound from the sky like the sound of a door when it is opened, so Jibril raised his head and his gaze to the sky, then told the Prophet ﷺ that «هذا باب من السماء فُتح اليوم» and it had never been opened before except today, and an angel came down from it to the earth, who had never come down before except today, so that angel greeted the Prophet ﷺ, and said to him: Rejoice in two lights that have been given to you, which were not given to any prophet before you; they are: the surah al-Fatihah, and the last two verses of the surah al-Baqarah. Then the angel said: A person will not read «بحرف منهما إلا» Allah the Exalted gives him what is in them of good, supplication and request.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.dua",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا باب من السماء فُتح اليوم",
+    "بحرف منهما إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بحرف منهما إلا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:benefits",
+   "hadith": "5775",
+   "field": "benefits",
+   "ar": [
+    "فضل سورة الفاتحة وخواتيم سورة البقرة، والحث على قراءتهما والعمل بما فيهما.",
+    "السماء لها أبواب ينزل منها الأمر الإلهي، ولا تفتح إلا بأمر الله تعالى.",
+    "بيان كرامة النبي صلى الله عليه وسلم على ربه، حيث أكرمه بما لم يكرم الأنبياء الذين قبله، فأعطاه هذين النورين.",
+    "من أساليب الدعوة إلى الله البشارة بالخير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "Keutamaan surah al-Fatihah dan akhir surah al-Baqarah, serta galakan membacanya dan beramal dengan apa yang ada padanya.",
+    "Langit mempunyai pintu-pintu yang turun daripadanya perintah Ilahi, dan ia tidak dibuka kecuali dengan perintah Allah Taala.",
+    "Penjelasan kemuliaan Nabi ﷺ di sisi Tuhannya, kerana Dia memuliakannya dengan apa yang tidak dimuliakan para nabi sebelumnya, lalu memberinya dua cahaya ini.",
+    "Antara cara dakwah kepada Allah ialah memberi khabar gembira tentang kebaikan."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Keutamaan surah al-Fatihah dan akhir surah al-Baqarah, serta galakan membacanya dan beramal dengan apa yang ada padanya.",
+    "Langit mempunyai pintu-pintu yang turun daripadanya perintah Ilahi, dan ia tidak dibuka kecuali dengan perintah Allah Taala.",
+    "Penjelasan kemuliaan Nabi ﷺ di sisi Tuhannya, kerana Dia memuliakannya dengan apa yang tidak dimuliakan para nabi sebelumnya, lalu memberinya dua cahaya ini.",
+    "Antara cara dakwah kepada Allah ialah memberi khabar gembira tentang kebaikan."
+   ],
+   "backSentences": [
+    "The virtue of the surah al-Fatihah and the end of the surah al-Baqarah, and the encouragement to read them and act on what is in them.",
+    "The sky has doors from which the divine command comes down, and it is not opened except by the command of Allah the Exalted.",
+    "An explanation of the Prophet's ﷺ honour with his Lord, in that He honoured him with what He did not honour the prophets before him with, and gave him these two lights.",
+    "Among the ways of calling to Allah is giving good news of goodness."
+   ],
+   "backTranslation": "The virtue of the surah al-Fatihah and the end of the surah al-Baqarah, and the encouragement to read them and act on what is in them. The sky has doors from which the divine command comes down, and it is not opened except by the command of Allah the Exalted. An explanation of the Prophet's ﷺ honour with his Lord, in that He honoured him with what He did not honour the prophets before him with, and gave him these two lights. Among the ways of calling to Allah is giving good news of goodness.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "5907:sharh",
    "hadith": "5907",
    "field": "sharh",
