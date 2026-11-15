@@ -2656,7 +2656,7 @@
  },
  "web/src/native/wird-reminder-strings.ts#WIRD_REMINDER_TEXT": {
   "title": "Podsjetnik na današnji vird",
-  "when": "{n} minuta nakon {p}",
+  "when": "{n} minuta nakon {p}-namaza",
   "afterWhich": "Nakon kojeg namaza",
   "note": "Jedan miran podsjetnik dnevno; otvara vaš vird",
   "body": "Današnji vird, kad vam odgovara"

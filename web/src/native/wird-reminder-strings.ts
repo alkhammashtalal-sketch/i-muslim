@@ -58,7 +58,7 @@ const WIRD_REMINDER_TEXT_BASE: Record<BaseLang, WirdReminderText> = {
   },
   tr: {
     title: 'Bugünkü vird hatırlatıcısı',
-    when: '{p} namazından {n} dakika sonra',
+    when: '{p} vaktinden {n} dakika sonra',
     afterWhich: 'Hangi namazdan sonra',
     note: 'Günde bir sakin hatırlatma; virdinizi açar',
     body: 'Bugünkü virdiniz, size uygun olduğunda',
@@ -78,17 +78,17 @@ const WIRD_REMINDER_TEXT_BASE: Record<BaseLang, WirdReminderText> = {
     body: 'El wird de hoy, cuando te venga bien',
   },
   bn: {
-    title: 'আজকের ওয়ির্দের স্মরণিকা',
+    title: 'আজকের ওয়ির্দের অনুস্মারক',
     when: '{p}-এর {n} মিনিট পরে',
     afterWhich: 'কোন নামাজের পরে',
-    note: 'দিনে একটি শান্ত স্মরণিকা, যা আপনার ওয়ির্দ খোলে',
+    note: 'দিনে একটি শান্ত অনুস্মারক, যা আপনার ওয়ির্দ খোলে',
     body: 'আজকের ওয়ির্দ, যখন আপনার সুবিধা হয়',
   },
   hi: {
-    title: 'आज के विर्द की याद',
+    title: 'आज के विर्द का रिमाइंडर',
     when: '{p} के {n} मिनट बाद',
     afterWhich: 'किस नमाज़ के बाद',
-    note: 'दिन में एक शांत याद, जो आपका विर्द खोलती है',
+    note: 'दिन में एक शांत रिमाइंडर, जो आपका विर्द खोलता है',
     body: 'आज का विर्द, जब आपको सुविधा हो',
   },
 }

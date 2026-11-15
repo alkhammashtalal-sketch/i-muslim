@@ -1184,7 +1184,7 @@
   "maghribSunset": "Maghrib: lúc mặt trời lặn",
   "maghribAngle": "Maghrib: khi mặt trời ở dưới đường chân trời {a}",
   "asrOne": "Asr, theo đa số học giả: khi bóng của một vật dài hơn bóng buổi trưa của nó bằng chính chiều dài vật đó",
-  "asrTwo": "Asr, theo trường phái Hanafi: khi bóng của một vật dài hơn bóng buổi trưa của nó gấp đôi chiều dài vật đó",
+  "asrTwo": "Asr, theo trường phái Hanafi: khi bóng của một vật dài hơn bóng buổi trưa của nó một khoảng bằng hai lần chiều dài vật đó",
   "adds": "Phương pháp này cộng thêm số phút cố định: {list}",
   "listSep": ", ",
   "seasonal": "Theo phương pháp này, Fajr và Isha thay đổi theo các mùa trong năm",
