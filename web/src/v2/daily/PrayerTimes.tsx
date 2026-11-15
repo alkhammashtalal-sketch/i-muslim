@@ -8,6 +8,8 @@
 // the server has its VAPID keys and the browser supports notifications; on iOS a line says they need the app on the
 // Home Screen. In the iOS/Android app the bells are always there: local notifications computed on the device
 // (reply 0033 §ب3, web/src/native/notify.ts), planned again when the place or the method changes.
+// «كيف تُحسب المواقيت» under the method's row, and the question after a journey above the times (add-on 0072-add174 §2,
+// TimesExplain.tsx).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { forbiddenNow, forbiddenWindows } from '../../daily/forbidden'
@@ -35,6 +37,8 @@ import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
 import { prayerState, useNow, type Five } from './prayer-state'
+import { CityPrompt, TimesExplainBody } from './TimesExplain'
+import { TIMES_EXPLAIN } from './strings-times-explain'
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -72,7 +76,16 @@ export function PrayerTimes() {
   }
   const signed = (n: number) => (n > 0 ? `+${num(n, lang)}` : n < 0 ? `−${num(-n, lang)}` : num(0, lang))
   const { method } = prefs
-  const [sheet, setSheet] = useState<'place' | 'method' | null>(null)
+  const [sheet, setSheet] = useState<'place' | 'method' | 'explain' | null>(null)
+  // From the explainer's button: the method sheet, then each prayer's minutes once it is open.
+  const [toAdjust, setToAdjust] = useState(false)
+  useEffect(() => {
+    if (sheet !== 'method' || !toAdjust) return
+    setToAdjust(false)
+    // after the sheet's own motion (at most 200 ms, CLAUDE.md §11)
+    const id = setTimeout(goAdjust, 220)
+    return () => clearTimeout(id)
+  }, [sheet, toAdjust])
   const now = useNow()
   // Bells (part E): on the web only when the server answers with a key and this browser can receive push; in the app
   // always (local notifications, reply 0033 §ب3).
@@ -154,6 +167,8 @@ export function PrayerTimes() {
           <bdi>{greg}</bdi>
         </span>
       </div>
+
+      <CityPrompt />
 
       {!place || !state ? (
         <section className="dt-card dt-pad">
@@ -255,6 +270,10 @@ export function PrayerTimes() {
               </span>
               <IcChevron />
             </button>
+            <button type="button" className="dt-linkrow" onClick={() => setSheet('explain')} data-testid="times-explain-open">
+              <span className="dt-row-title">{TIMES_EXPLAIN[lang].title}</span>
+              <IcChevron />
+            </button>
           </section>
         </>
       )}
@@ -268,6 +287,17 @@ export function PrayerTimes() {
           setSheet(null)
         }}
       />
+      <Sheet open={sheet === 'explain'} onClose={() => setSheet(null)} title={TIMES_EXPLAIN[lang].title}>
+        <TimesExplainBody
+          method={method}
+          asr={prefs.asr}
+          at={place}
+          onAdjust={() => {
+            setToAdjust(true)
+            setSheet('method')
+          }}
+        />
+      </Sheet>
       <Sheet open={sheet === 'method'} onClose={() => setSheet(null)} title={s.methodTitle}>
         {hint && (
           <div className="dt-adjust-hint" data-adjust-hint={hint.country}>

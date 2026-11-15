@@ -132,12 +132,12 @@ describe('refreshGpsPlace', () => {
     expect(storage.getItem('muslim.place.gpsAt.v1')).toBe(String(T0))
     expect(previousPlace(storage)).toBeNull()
   })
-  it('moved more than 10 km: the new position is saved as a located place, the previous one kept', async () => {
+  it('moved more than 10 km within the city (at most 25 km, the same zone): saved as a located place, the previous one kept', async () => {
     const storage = setup(RIYADH, T0 - 5 * GPS_REFRESH_EVERY_MS)
-    const jeddah: Place = { lat: 21.4858, lng: 39.1925, timeZone: 'Asia/Riyadh', source: 'gps' }
-    const out = await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: read(jeddah) })
-    expect(out).toEqual({ result: 'moved', place: jeddah })
-    expect(savedPlace(storage)).toEqual(jeddah)
+    const across = near(RIYADH, 0.2) // about 22 km
+    const out = await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: read(across) })
+    expect(out).toEqual({ result: 'moved', place: across })
+    expect(savedPlace(storage)).toEqual(across)
     expect(previousPlace(storage)).toEqual(RIYADH)
     expect(storage.getItem('muslim.place.gpsAt.v1')).toBe(String(T0))
     // and the next open within the hours does nothing
@@ -145,10 +145,12 @@ describe('refreshGpsPlace', () => {
     expect((await refreshGpsPlace({ storage, now: () => T0 + 60_000, granted: granted(true), read: r })).result).toBe('not-due')
     expect(r).not.toHaveBeenCalled()
   })
-  it('a moved place takes the device’s time zone of the new reading', async () => {
+  it('another city (add-on 0072-add174 §2) is never saved by itself: it waits with the device’s time zone of the new reading', async () => {
     const storage = setup(RIYADH)
     const cairo: Place = { lat: 30.0444, lng: 31.2357, timeZone: 'Africa/Cairo', source: 'gps' }
-    expect((await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: read(cairo) })).place).toEqual(cairo)
+    const out = await refreshGpsPlace({ storage, now: () => T0, granted: granted(true), read: read(cairo) })
+    expect(out).toEqual({ result: 'elsewhere', place: RIYADH, pending: cairo })
+    expect(savedPlace(storage)).toEqual(RIYADH)
   })
   it('no fix (timeout, services off): the saved place stays, and the attempt counts so the next open does not retry', async () => {
     const storage = setup(RIYADH)
@@ -285,7 +287,7 @@ describe('startGpsRefresh: after the first screen, on return to the screen, neve
     expect(query).not.toHaveBeenCalled()
     expect(listeners).toEqual({})
   })
-  it('after the delay: a located place that moved far is saved and announced; one reading, no watch', async () => {
+  it('after the delay: a located place in another city waits for the answer and is announced to the times page (add-on 0072-add174 §2); one reading, no watch', async () => {
     const mem = new Mem()
     mem.setItem('muslim.place.v1', JSON.stringify(RIYADH))
     vi.stubGlobal('localStorage', mem)
@@ -299,10 +301,11 @@ describe('startGpsRefresh: after the first screen, on return to the screen, neve
     await vi.advanceTimersByTimeAsync(1999)
     expect(getCurrentPosition).not.toHaveBeenCalled()
     await vi.advanceTimersByTimeAsync(1)
-    await vi.waitFor(() => expect(events).toEqual(['muslim:place']))
+    await vi.waitFor(() => expect(events).toEqual(['muslim:place-pending']))
     expect(getCurrentPosition).toHaveBeenCalledTimes(1)
     expect(watchPosition).not.toHaveBeenCalled()
-    expect(JSON.parse(mem.getItem('muslim.place.v1')!)).toMatchObject({ lat: 21.4858, lng: 39.1925, source: 'gps' })
+    expect(JSON.parse(mem.getItem('muslim.place.v1')!)).toEqual(RIYADH)
+    expect(JSON.parse(mem.getItem('muslim.place.pending.v1')!)).toMatchObject({ lat: 21.4858, lng: 39.1925, source: 'gps' })
     // back to the screen within the hours: throttled, no second reading
     listeners.visibilitychange()
     await vi.advanceTimersByTimeAsync(10)

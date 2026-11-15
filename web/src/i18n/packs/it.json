@@ -1211,6 +1211,27 @@
   "appleDirectionsTo": "Indicazioni di Apple Maps per {m}",
   "privacyMosquesApple": "Quando cerchi, una posizione approssimativa, di circa un chilometro, va ad Apple Maps e non ci arriva. Ordiniamo le moschee per distanza sul tuo telefono, e le indicazioni si aprono in Google Maps o in Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Come vengono calcolati gli orari",
+  "intro": "Gli orari sono calcolati sul tuo telefono in base alla tua posizione e alla posizione del sole ogni giorno, con il metodo scelto.",
+  "method": "Metodo: {m}",
+  "fajr": "Fajr: quando il sole è {a} sotto l’orizzonte",
+  "ishaAngle": "Isha: quando il sole è {a} sotto l’orizzonte",
+  "ishaInterval": "Isha: {n} minuti dopo il Maghrib",
+  "maghribSunset": "Maghrib: al tramonto",
+  "maghribAngle": "Maghrib: quando il sole è {a} sotto l’orizzonte",
+  "asrOne": "Asr, secondo la maggioranza: quando l’ombra di un oggetto supera la sua ombra di mezzogiorno della sua stessa lunghezza",
+  "asrTwo": "Asr, secondo la scuola hanafita: quando l’ombra di un oggetto supera la sua ombra di mezzogiorno del doppio della sua lunghezza",
+  "adds": "Il metodo aggiunge minuti fissi: {list}",
+  "listSep": ", ",
+  "seasonal": "Con questo metodo il Fajr e l’Isha seguono le stagioni dell’anno",
+  "highLat": "Molto a nord, d’estate il sole può non raggiungere questo angolo; perciò il Fajr e l’Isha sono stimati da una parte della notte",
+  "whyTitle": "Perché la tabella della tua moschea può essere diversa?",
+  "whyBody": "Una moschea può seguire un altro metodo o angolo, aggiungere qualche minuto per prudenza, o indicare l’ora dell’iqama invece di quella dell’adhan.",
+  "cityAsk": "Sembra che tu sia in un’altra città. Aggiorno gli orari?",
+  "cityYes": "Sì, aggiorna",
+  "cityNo": "Non ora"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Prossima preghiera",
   "remaining": "Rimanente",

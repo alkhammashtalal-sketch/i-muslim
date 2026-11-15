@@ -8,6 +8,10 @@
 // مع حفظ السابق»; refreshGpsPlace below): only when the permission is already granted, never with a prompt, at most once
 // every GPS_REFRESH_EVERY_MS, one position and no watch, nothing in the background. The saved place changes only when the
 // new one is more than GPS_MOVE_M away, and the one it replaces is kept. A city picked from the list never changes.
+// Another city (add-on 0072-add174 §2, «تنبيه عند تغيّر المدينة بعد سفر»): a new reading farther than CITY_CHANGE_M, or
+// in another time zone, is never saved by itself: it waits as the pending place, and the times page asks «يبدو أنك في
+// مدينة أخرى، أحدّث المواقيت؟». A move within the city (more than GPS_MOVE_M, at most CITY_CHANGE_M, the same zone) is
+// kept as before (the decision of 5 November): the times move by about a minute at the most.
 import { isNative } from '../native/platform'
 import { distanceM } from './mosques'
 import type { LatLng } from './prayer'
@@ -32,6 +36,15 @@ export const TIME_EVENT = 'muslim:timechange'
 export const GPS_REFRESH_EVERY_MS = 3 * 3600_000
 /** And replaced only when the new position is farther than this from it. */
 export const GPS_MOVE_M = 10_000
+/** Farther than this from the saved place, or in another time zone, is another city (add-on 0072-add174 §2): asked, never
+ *  applied by itself. A minute of the sun's time is about 28 km of longitude at the equator and 14 km at 60°, so 25 km
+ *  keeps the prompt for a move that changes the times by a minute or more, and leaves a move across a large city alone. */
+export const CITY_CHANGE_M = 25_000
+/** The reading of another city waiting for the person's answer, and the one they answered «ليس الآن» to. */
+const PENDING_KEY = 'muslim.place.pending.v1'
+const DECLINED_KEY = 'muslim.place.declined.v1'
+/** What the times page listens to for a new pending place. */
+export const PENDING_EVENT = 'muslim:place-pending'
 /** After a flight (add-on 0072-add163 §٥, idea #2): the phone's time zone is no longer the located place's, so the place is
  *  read again at the next open without waiting the hours, at most this often while the two differ. */
 export const GPS_ZONE_RETRY_MS = 15 * 60_000
@@ -120,6 +133,58 @@ export function gpsRefreshDue(place: Place | null, lastAt: number | null, now: n
 /** The new position is far enough from the saved one to replace it. */
 export const movedFar = (from: LatLng, to: LatLng): boolean => distanceM(from, to) > GPS_MOVE_M
 
+/** The new position is in another city (add-on 0072-add174 §2): farther than CITY_CHANGE_M, or in another time zone. */
+export const otherCity = (from: Place, to: Place): boolean => distanceM(from, to) > CITY_CHANGE_M || (!!to.timeZone && !!from.timeZone && to.timeZone !== from.timeZone)
+
+function readPlace(storage: Pick<Storage, 'getItem'> | undefined, key: string): Place | null {
+  try {
+    const p = JSON.parse(storage?.getItem(key) ?? 'null') as Place | null
+    return p && Number.isFinite(p.lat) && Number.isFinite(p.lng) && typeof p.timeZone === 'string' ? p : null
+  } catch {
+    return null
+  }
+}
+type RW = Pick<Storage, 'getItem' | 'setItem'> & Partial<Pick<Storage, 'removeItem'>>
+const drop = (storage: RW | undefined, key: string) => {
+  try {
+    if (storage?.getItem(key) == null) return
+    if (storage.removeItem) storage.removeItem(key)
+    else storage?.setItem(key, 'null')
+  } catch {}
+}
+
+/** The located place of another city waiting for the person's answer, or null. */
+export const pendingPlace = (storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null => readPlace(storage, PENDING_KEY)
+
+/** «نعم، حدّثها»: the pending place becomes the saved one (the one it replaces kept as previousPlace). Returns it, or
+ *  null when nothing was waiting. */
+export function acceptPendingPlace(storage: RW | undefined = deviceStorage, now = Date.now()): Place | null {
+  const next = pendingPlace(storage)
+  if (!next) return null
+  const before = savedPlace(storage)
+  try {
+    if (before) storage?.setItem(PREVIOUS_KEY, JSON.stringify(before))
+  } catch {}
+  savePlace(next, storage, now)
+  clearPendingPlace(storage)
+  return next
+}
+
+/** «ليس الآن»: the times stay; the same city is not asked about again until the person is back or picks a place. */
+export function declinePendingPlace(storage: RW | undefined = deviceStorage) {
+  const p = pendingPlace(storage)
+  try {
+    if (p) storage?.setItem(DECLINED_KEY, JSON.stringify(p))
+  } catch {}
+  drop(storage, PENDING_KEY)
+}
+
+/** A place the person chose (a city, or the tap on «استعمل موقعي»): nothing waits any more. */
+export function clearPendingPlace(storage: RW | undefined = deviceStorage) {
+  drop(storage, PENDING_KEY)
+  drop(storage, DECLINED_KEY)
+}
+
 /** Whether the position may be read with no prompt: the permission is already granted. Asks nothing: on the web the
  *  Permissions API's state (no API, no refresh), in the app Capacitor's checkPermissions (either precise or approximate
  *  location granted). Any error is a no. */
@@ -138,9 +203,10 @@ export async function locationGranted(): Promise<boolean> {
   }
 }
 
-export type GpsRefresh = 'not-gps' | 'not-due' | 'not-granted' | 'failed' | 'same' | 'moved'
+/** `elsewhere`: another city, waiting for the person's answer (pendingPlace); `declined`: the city they said «ليس الآن» to. */
+export type GpsRefresh = 'not-gps' | 'not-due' | 'not-granted' | 'failed' | 'same' | 'moved' | 'elsewhere' | 'declined'
 type RefreshDeps = {
-  storage?: Pick<Storage, 'getItem' | 'setItem'>
+  storage?: RW
   now?: () => number
   granted?: () => Promise<boolean>
   read?: (timeoutMs: number) => Promise<Place>
@@ -150,9 +216,10 @@ type RefreshDeps = {
 }
 
 /** The app's open: read a located place again when it is due and the permission is granted, and keep the new one only
- *  if it moved more than GPS_MOVE_M (the one replaced goes to previousPlace). Never prompts, never waits for anything
- *  the caller needs: call it after the first screen, without awaiting it. `place` is the saved place afterwards. */
-export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result: GpsRefresh; place: Place | null }> {
+ *  if it moved more than GPS_MOVE_M within the city (the one replaced goes to previousPlace); another city waits for the
+ *  person's answer (pendingPlace). Never prompts, never waits for anything the caller needs: call it after the first
+ *  screen, without awaiting it. `place` is the saved place afterwards. */
+export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result: GpsRefresh; place: Place | null; pending?: Place }> {
   const storage = deps.storage ?? deviceStorage
   const now = deps.now ?? Date.now
   const before = savedPlace(storage)
@@ -162,7 +229,10 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
     const raw = storage?.getItem(GPS_AT_KEY)
     lastAt = raw == null ? null : Number(raw)
   } catch {}
-  if (!gpsRefreshDue(before, lastAt, now(), deps.zone?.())) return { result: 'not-due', place: before }
+  // A zone the pending or the declined city already has does not make the reading due sooner (the flight is known).
+  const zone = deps.zone?.()
+  const known = !!zone && [pendingPlace(storage), readPlace(storage, DECLINED_KEY)].some((p) => p?.timeZone === zone)
+  if (!gpsRefreshDue(before, lastAt, now(), known ? null : zone)) return { result: 'not-due', place: before }
   if (!(await (deps.granted ?? locationGranted)())) return { result: 'not-granted', place: before }
   // the attempt counts, so a phone with no fix does not try at every open
   try {
@@ -186,8 +256,23 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
   // the person may have picked a place while the position was read: theirs stays
   const current = savedPlace(storage)
   if (current?.source !== 'gps' || current.lat !== before.lat || current.lng !== before.lng) return { result: 'not-gps', place: current }
-  if (!Number.isFinite(next.lat) || !Number.isFinite(next.lng) || !movedFar(before, next)) return { result: 'same', place: before }
+  if (!Number.isFinite(next.lat) || !Number.isFinite(next.lng)) return { result: 'same', place: before }
+  if (!movedFar(before, next)) {
+    // back where the saved place is: nothing waits, and a city declined before may be asked about again
+    clearPendingPlace(storage)
+    return { result: 'same', place: before }
+  }
   const place: Place = { lat: next.lat, lng: next.lng, timeZone: next.timeZone, source: 'gps' }
+  if (otherCity(before, place)) {
+    const declined = readPlace(storage, DECLINED_KEY)
+    if (declined && !otherCity(declined, place)) return { result: 'declined', place: before }
+    try {
+      storage?.setItem(PENDING_KEY, JSON.stringify(place))
+    } catch {}
+    return { result: 'elsewhere', place: before, pending: place }
+  }
+  // a move within the city: kept as before, and a question about another city no longer stands
+  clearPendingPlace(storage)
   try {
     storage?.setItem(PREVIOUS_KEY, JSON.stringify(before))
   } catch {}
@@ -207,6 +292,7 @@ export function startGpsRefresh(delayMs = 2000): () => void {
     void refreshGpsPlace({ zone: deviceZone })
       .then(({ result }) => {
         if (result === 'moved') window.dispatchEvent(new Event(PLACE_EVENT))
+        if (result === 'elsewhere') window.dispatchEvent(new Event(PENDING_EVENT))
       })
       .catch(() => undefined)
       .finally(() => (busy = false))

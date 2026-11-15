@@ -1178,6 +1178,27 @@
   "appleDirectionsTo": "Route zu {m} in Apple Karten",
   "privacyMosquesApple": "Bei der Suche geht ein ungefährer Standort, auf etwa einen Kilometer genau, an Apple Karten und erreicht uns nicht. Wir sortieren die Moscheen auf Ihrem Handy nach Entfernung, und Routen öffnen sich in Google Maps oder Apple Karten."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Wie die Gebetszeiten berechnet werden",
+  "intro": "Die Zeiten werden auf Ihrem Telefon aus Ihrem Standort und dem Stand der Sonne an jedem Tag berechnet, nach der gewählten Methode.",
+  "method": "Methode: {m}",
+  "fajr": "Fadschr: wenn die Sonne {a} unter dem Horizont steht",
+  "ishaAngle": "Ischa: wenn die Sonne {a} unter dem Horizont steht",
+  "ishaInterval": "Ischa: {n} Minuten nach Maghrib",
+  "maghribSunset": "Maghrib: bei Sonnenuntergang",
+  "maghribAngle": "Maghrib: wenn die Sonne {a} unter dem Horizont steht",
+  "asrOne": "Asr nach der Mehrheit: wenn der Schatten eines Gegenstands seinen Mittagsschatten um seine eigene Länge übersteigt",
+  "asrTwo": "Asr nach der hanafitischen Rechtsschule: wenn der Schatten eines Gegenstands seinen Mittagsschatten um das Doppelte seiner Länge übersteigt",
+  "adds": "Die Methode fügt feste Minuten hinzu: {list}",
+  "listSep": ", ",
+  "seasonal": "Bei dieser Methode folgen Fadschr und Ischa den Jahreszeiten",
+  "highLat": "Weit im Norden erreicht die Sonne diesen Winkel im Sommer womöglich nicht; dann werden Fadschr und Ischa aus einem Teil der Nacht geschätzt",
+  "whyTitle": "Warum kann der Zeitplan Ihrer Moschee abweichen?",
+  "whyBody": "Eine Moschee kann einer anderen Methode oder einem anderen Winkel folgen, vorsichtshalber einige Minuten hinzufügen oder die Zeit der Iqama statt des Adhan angeben.",
+  "cityAsk": "Sie scheinen in einer anderen Stadt zu sein. Sollen die Gebetszeiten aktualisiert werden?",
+  "cityYes": "Ja, aktualisieren",
+  "cityNo": "Nicht jetzt"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Nächstes Gebet",
   "remaining": "Verbleibend",

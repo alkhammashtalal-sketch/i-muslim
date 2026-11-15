@@ -1111,6 +1111,27 @@
   "appleDirectionsTo": "Tilmaamaha jidka Apple Maps ee {m}",
   "privacyMosquesApple": "Goob qiyaas ah, ilaa hal kiiloomitir, ayaa u gudubta Apple Maps marka aad raadiso, nama soo gaarto. Masaajidda waxaan ku kala horreysiinaa masaafada taleefankaaga, tilmaamaha jidkuna waxay ka furmaan Google Maps ama Apple Maps."
  },
+ "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
+  "title": "Sida waqtiyada loo xisaabiyo",
+  "intro": "Waqtiyada waxaa lagu xisaabiyaa taleefankaaga, iyadoo laga eegayo goobta aad joogto iyo meesha qorraxdu joogto maalin kasta, habka la doortay.",
+  "method": "Habka: {m}",
+  "fajr": "Subax: marka qorraxdu ka hooseyso jiifka {a}",
+  "ishaAngle": "Cishe: marka qorraxdu ka hooseyso jiifka {a}",
+  "ishaInterval": "Cishe: {n} daqiiqo kadib Maqrib",
+  "maghribSunset": "Maqrib: marka qorraxdu dhacdo",
+  "maghribAngle": "Maqrib: marka qorraxdu ka hooseyso jiifka {a}",
+  "asrOne": "Casar, sida ay qabaan culimada badankood: marka hadhka shay uu dhaafo hadhkiisa duhurnimada inta dhererkiisa le'eg",
+  "asrTwo": "Casar, sida madhabka Xanafiga: marka hadhka shay uu dhaafo hadhkiisa duhurnimada laba jibbaar dhererkiisa",
+  "adds": "Habkani wuxuu ku daraa daqiiqado go'an: {list}",
+  "listSep": ", ",
+  "seasonal": "Habkani wuxuu Subaxa iyo Cishaha la socodsiiyaa xilliyada sannadka",
+  "highLat": "Waqooyiga fog, xagaaga qorraxdu waxaa laga yaabaa inaysan gaarin xaglahan, sidaas darteed Subaxa iyo Cishaha waxaa lagu qiyaasaa qayb ka mid ah habeenka",
+  "whyTitle": "Maxay jadwalka masjidkaagu u kala duwanaan karaa?",
+  "whyBody": "Masjidku wuxuu raaci karaa hab ama xagal kale, wuxuu ku dari karaa dhowr daqiiqo taxaddar ahaan, ama wuxuu qori karaa waqtiga iqaamada halkii aadaanka.",
+  "cityAsk": "Waxay u egtahay inaad joogto magaalo kale. Ma cusboonaysiiyaa waqtiyada?",
+  "cityYes": "Haa, cusboonaysii",
+  "cityNo": "Hadda maya"
+ },
  "web/src/native/widget-strings.ts#WIDGET_STRINGS": {
   "nextPrayer": "Salaadda xigta",
   "remaining": "Waxa haray",
