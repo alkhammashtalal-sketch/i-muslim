@@ -3102,6 +3102,506 @@
    "reviewer": null
   },
   {
+   "id": "quran:9:55",
+   "ar": "فلا تعجبك -أيها النبي- أموال هؤلاء المنافقين ولا أولادهم، إنما يريد الله أن يعذبهم بها في الحياة الدنيا بالتعب في تحصيلها وبالمصائب التي تقع فيها، حيث لا يحتسبون ذلك عند الله، وتخرج أنفسهم، فيموتوا على كفرهم بالله ورسوله.",
+   "sentences": [
+    "Maka janganlah harta orang-orang munafik ini dan anak-anak mereka menakjubkan engkau, wahai Nabi, sesungguhnya Allah mahu mengazab mereka dengannya dalam kehidupan dunia dengan kepayahan memperolehnya dan dengan musibah yang menimpa padanya, kerana mereka tidak mengharapkan pahala daripada Allah atas itu, dan roh mereka keluar lalu mereka mati dalam kekufuran mereka terhadap Allah dan Rasul-Nya."
+   ],
+   "text": "Maka janganlah harta orang-orang munafik ini dan anak-anak mereka menakjubkan engkau, wahai Nabi, sesungguhnya Allah mahu mengazab mereka dengannya dalam kehidupan dunia dengan kepayahan memperolehnya dan dengan musibah yang menimpa padanya, kerana mereka tidak mengharapkan pahala daripada Allah atas itu, dan roh mereka keluar lalu mereka mati dalam kekufuran mereka terhadap Allah dan Rasul-Nya.",
+   "backSentences": [
+    "So do not let the wealth of these hypocrites and their children impress you, O Prophet, Allah only wishes to punish them with it in worldly life by the toil of acquiring it and by the calamities that befall in it, since they do not hope for reward with Allah for that, and their souls depart and they die in their disbelief in Allah and His Messenger."
+   ],
+   "backTranslation": "So do not let the wealth of these hypocrites and their children impress you, O Prophet, Allah only wishes to punish them with it in worldly life by the toil of acquiring it and by the calamities that befall in it, since they do not hope for reward with Allah for that, and their souls depart and they die in their disbelief in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:56",
+   "ar": "ويحلف هؤلاء المنافقون بالله لكم أيها المؤمنون كذبًا وباطلا إنهم لمنكم، وليسوا منكم، ولكنهم قوم يخافون فيحلفون تَقِيَّة لكم.",
+   "sentences": [
+    "Dan orang-orang munafik ini bersumpah dengan nama Allah kepada kamu, wahai orang-orang beriman, dengan dusta dan kebatilan bahawa mereka daripada kamu, padahal mereka bukan daripada kamu, tetapi mereka kaum yang takut lalu bersumpah untuk memelihara diri daripada kamu."
+   ],
+   "text": "Dan orang-orang munafik ini bersumpah dengan nama Allah kepada kamu, wahai orang-orang beriman, dengan dusta dan kebatilan bahawa mereka daripada kamu, padahal mereka bukan daripada kamu, tetapi mereka kaum yang takut lalu bersumpah untuk memelihara diri daripada kamu.",
+   "backSentences": [
+    "And these hypocrites swear by Allah to you, O believers, falsely and in vain that they are of you, though they are not of you, but they are a people who fear so they swear to protect themselves from you."
+   ],
+   "backTranslation": "And these hypocrites swear by Allah to you, O believers, falsely and in vain that they are of you, though they are not of you, but they are a people who fear so they swear to protect themselves from you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:57",
+   "ar": "لو يجد هؤلاء المنافقون مأمنًا وحصنًا يحفظهم، أو كهفًا في جبل يؤويهم، أو نفقًا في الأرض ينجيهم منكم، لانصرفوا إليه وهم يسرعون.",
+   "sentences": [
+    "Sekiranya orang-orang munafik ini mendapati tempat berlindung yang aman dan kubu yang melindungi mereka, atau gua di gunung yang menaungi mereka, atau terowong di bumi yang menyelamatkan mereka daripada kamu, nescaya mereka beredar kepadanya sambil bergegas."
+   ],
+   "text": "Sekiranya orang-orang munafik ini mendapati tempat berlindung yang aman dan kubu yang melindungi mereka, atau gua di gunung yang menaungi mereka, atau terowong di bumi yang menyelamatkan mereka daripada kamu, nescaya mereka beredar kepadanya sambil bergegas.",
+   "backSentences": [
+    "If these hypocrites found a safe refuge and a fortress that protects them, or a cave in a mountain that shelters them, or a tunnel in the earth that saves them from you, they would turn to it hastening."
+   ],
+   "backTranslation": "If these hypocrites found a safe refuge and a fortress that protects them, or a cave in a mountain that shelters them, or a tunnel in the earth that saves them from you, they would turn to it hastening.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:58",
+   "ar": "ومن المنافقين مَن يعيبك في قسمة الصدقات، فإن نالهم نصيب منها رضوا وسكتوا، وإن لم يصبهم حظ منها سخطوا عليك وعابوك.",
+   "sentences": [
+    "Dan antara orang-orang munafik ada yang mencela engkau dalam pembahagian sedekah, maka jika mereka mendapat bahagian daripadanya mereka reda dan diam, dan jika mereka tidak mendapat habuan daripadanya mereka murka kepadamu dan mencelamu."
+   ],
+   "text": "Dan antara orang-orang munafik ada yang mencela engkau dalam pembahagian sedekah, maka jika mereka mendapat bahagian daripadanya mereka reda dan diam, dan jika mereka tidak mendapat habuan daripadanya mereka murka kepadamu dan mencelamu.",
+   "backSentences": [
+    "And among the hypocrites is one who finds fault with you in the distribution of the charities, so if they receive a share of it they are pleased and keep quiet, and if no portion of it reaches them they are angry at you and find fault with you."
+   ],
+   "backTranslation": "And among the hypocrites is one who finds fault with you in the distribution of the charities, so if they receive a share of it they are pleased and keep quiet, and if no portion of it reaches them they are angry at you and find fault with you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:59",
+   "ar": "ولو أن هؤلاء الذين يعيبونك في قسمة الصدقات رضوا بما قسم الله ورسوله لهم، وقالوا: حسبنا الله، سيؤتينا الله من فضله، ويعطينا رسوله مما آتاه الله، إنا نرغب أن يوسع الله علينا، فيغنينا عن الصدقة وعن صدقات الناس. لو فعلوا ذلك لكان خيرًا لهم وأجدى.",
+   "sentences": [
+    "Dan sekiranya mereka yang mencela engkau dalam pembahagian sedekah reda dengan apa yang Allah dan Rasul-Nya bahagikan untuk mereka, (waqalu hasbuna llahu sayu'tina llahu min fadlihi), iaitu dan mereka berkata: Cukuplah Allah bagi kami, Allah akan memberi kami daripada kurnia-Nya, dan Rasul-Nya akan memberi kami daripada apa yang Allah berikan, sesungguhnya kami berharap agar Allah meluaskan rezeki kepada kami, lalu Dia mencukupkan kami daripada sedekah dan sedekah manusia.",
+    "Sekiranya mereka melakukan itu nescaya lebih baik bagi mereka dan lebih bermanfaat."
+   ],
+   "text": "Dan sekiranya mereka yang mencela engkau dalam pembahagian sedekah reda dengan apa yang Allah dan Rasul-Nya bahagikan untuk mereka, (waqalu hasbuna llahu sayu'tina llahu min fadlihi), iaitu dan mereka berkata: Cukuplah Allah bagi kami, Allah akan memberi kami daripada kurnia-Nya, dan Rasul-Nya akan memberi kami daripada apa yang Allah berikan, sesungguhnya kami berharap agar Allah meluaskan rezeki kepada kami, lalu Dia mencukupkan kami daripada sedekah dan sedekah manusia. Sekiranya mereka melakukan itu nescaya lebih baik bagi mereka dan lebih bermanfaat.",
+   "backSentences": [
+    "And if those who find fault with you in the distribution of the charities had been pleased with what Allah and His Messenger apportioned to them, (waqalu hasbuna llahu sayu'tina llahu min fadlihi), that is, and said: Allah is sufficient for us, Allah will give us from His bounty, and His Messenger will give us from what Allah gave, indeed we hope that Allah will give us ample provision so that He makes us independent of charity and of people's charities.",
+    "Had they done that it would have been better for them and more beneficial."
+   ],
+   "backTranslation": "And if those who find fault with you in the distribution of the charities had been pleased with what Allah and His Messenger apportioned to them, (waqalu hasbuna llahu sayu'tina llahu min fadlihi), that is, and said: Allah is sufficient for us, Allah will give us from His bounty, and His Messenger will give us from what Allah gave, indeed we hope that Allah will give us ample provision so that He makes us independent of charity and of people's charities. Had they done that it would have been better for them and more beneficial.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:59",
+     "ar": "وقالوا: حسبنا الله، سيؤتينا الله من فضله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:60",
+   "ar": "إنما تعطى الزكوات الواجبة للمحتاجين الذين لا يملكون شيئًا، وللمساكين الذين لا يملكون كفايتهم، وللسعاة الذين يجمعونها، وللذين تؤلِّفون قلوبهم بها ممن يُرْجَى إسلامه أو قوة إيمانه أو نفعه للمسلمين، أو تدفعون بها شرَّ أحد عن المسلمين، وتعطى في عتق رقاب الأرقاء والمكاتبين، وتعطى للغارمين لإصلاح ذات البين، ولمن أثقلَتْهم الديون في غير فساد ولا تبذير فأعسروا، وللغزاة في سبيل الله، وللمسافر الذي انقطعت به النفقة، هذه القسمة فريضة فرضها الله وقدَّرها. والله عليم بمصالح عباده، حكيم في تدبيره وشرعه.",
+   "sentences": [
+    "Zakat yang wajib hanya diberikan kepada orang-orang fakir yang tidak memiliki apa-apa, dan orang-orang miskin yang tidak memiliki kecukupan mereka, dan para amil yang mengumpulkannya, dan orang-orang yang kamu lembutkan hati mereka dengannya daripada mereka yang diharapkan keislamannya atau kekuatan imannya atau manfaatnya kepada kaum Muslimin, atau kamu menolak dengannya kejahatan seseorang daripada kaum Muslimin, dan diberikan untuk memerdekakan hamba-hamba dan mukatab, dan diberikan kepada orang-orang yang berhutang untuk mendamaikan perselisihan, dan kepada orang yang dibebani hutang bukan kerana kerosakan dan pembaziran lalu mereka kesempitan, dan kepada para pejuang pada jalan Allah, dan kepada musafir yang bekalannya telah terputus, pembahagian ini kewajipan yang Allah wajibkan dan tetapkan.",
+    "Dan Allah Maha Mengetahui kemaslahatan hamba-hamba-Nya, Maha Bijaksana dalam pentadbiran dan syariat-Nya."
+   ],
+   "text": "Zakat yang wajib hanya diberikan kepada orang-orang fakir yang tidak memiliki apa-apa, dan orang-orang miskin yang tidak memiliki kecukupan mereka, dan para amil yang mengumpulkannya, dan orang-orang yang kamu lembutkan hati mereka dengannya daripada mereka yang diharapkan keislamannya atau kekuatan imannya atau manfaatnya kepada kaum Muslimin, atau kamu menolak dengannya kejahatan seseorang daripada kaum Muslimin, dan diberikan untuk memerdekakan hamba-hamba dan mukatab, dan diberikan kepada orang-orang yang berhutang untuk mendamaikan perselisihan, dan kepada orang yang dibebani hutang bukan kerana kerosakan dan pembaziran lalu mereka kesempitan, dan kepada para pejuang pada jalan Allah, dan kepada musafir yang bekalannya telah terputus, pembahagian ini kewajipan yang Allah wajibkan dan tetapkan. Dan Allah Maha Mengetahui kemaslahatan hamba-hamba-Nya, Maha Bijaksana dalam pentadbiran dan syariat-Nya.",
+   "backSentences": [
+    "The obligatory zakah is only given to the needy who own nothing, and the poor who do not own their sufficiency, and the collectors who gather it, and those whose hearts you reconcile with it, of those whose Islam, or strength of faith, or benefit to the Muslims is hoped for, or you ward off by it the evil of someone from the Muslims, and it is given to free slaves and those with contracts of manumission, and it is given to debtors to settle disputes, and to one burdened by debts not through corruption or wastefulness and then fell into hardship, and to the fighters in the way of Allah, and to the traveller whose provision has been cut off, this division is an obligation that Allah made obligatory and decreed.",
+    "And Allah is All-Knowing of the interests of His servants, Wise in His management and law."
+   ],
+   "backTranslation": "The obligatory zakah is only given to the needy who own nothing, and the poor who do not own their sufficiency, and the collectors who gather it, and those whose hearts you reconcile with it, of those whose Islam, or strength of faith, or benefit to the Muslims is hoped for, or you ward off by it the evil of someone from the Muslims, and it is given to free slaves and those with contracts of manumission, and it is given to debtors to settle disputes, and to one burdened by debts not through corruption or wastefulness and then fell into hardship, and to the fighters in the way of Allah, and to the traveller whose provision has been cut off, this division is an obligation that Allah made obligatory and decreed. And Allah is All-Knowing of the interests of His servants, Wise in His management and law.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:61",
+   "ar": "ومن المنافقين قوم يؤذون رسول الله صلى الله عليه وسلم بالكلام، ويقولون: إنه يستمع لكل ما يقال له فيصدقه، قل لهم -أيها النبي-: إن محمدًا هو أذن تستمع لكل خير، يؤمن بالله ويصدق المؤمنين فيما يخبرونه، وهو رحمة لمن اتبعه واهتدى بهداه. والذين يؤذون رسول الله محمدًا صلى الله عليه وسلم بأي نوع من أنواع الإيذاء، لهم عذاب مؤلم موجع.",
+   "sentences": [
+    "Dan antara orang-orang munafik ada kaum yang menyakiti Rasul Allah ﷺ dengan kata-kata, dan mereka berkata: Dia mendengar segala yang dikatakan kepadanya lalu membenarkannya, katakanlah kepada mereka, wahai Nabi: Sesungguhnya Muhammad ialah telinga yang mendengar segala kebaikan, dia beriman kepada Allah dan membenarkan orang-orang beriman dalam apa yang mereka khabarkan kepadanya, dan dia rahmat bagi sesiapa yang mengikutinya dan mendapat petunjuk dengan petunjuknya.",
+    "Dan orang-orang yang menyakiti Rasul Allah Muhammad ﷺ dengan apa jua jenis gangguan, bagi mereka azab yang menyakitkan lagi pedih."
+   ],
+   "text": "Dan antara orang-orang munafik ada kaum yang menyakiti Rasul Allah ﷺ dengan kata-kata, dan mereka berkata: Dia mendengar segala yang dikatakan kepadanya lalu membenarkannya, katakanlah kepada mereka, wahai Nabi: Sesungguhnya Muhammad ialah telinga yang mendengar segala kebaikan, dia beriman kepada Allah dan membenarkan orang-orang beriman dalam apa yang mereka khabarkan kepadanya, dan dia rahmat bagi sesiapa yang mengikutinya dan mendapat petunjuk dengan petunjuknya. Dan orang-orang yang menyakiti Rasul Allah Muhammad ﷺ dengan apa jua jenis gangguan, bagi mereka azab yang menyakitkan lagi pedih.",
+   "backSentences": [
+    "And among the hypocrites are a people who harm the Messenger of Allah ﷺ with words, and say: He listens to everything that is said to him and believes it, say to them, O Prophet: Indeed Muhammad is an ear that listens to all good, he believes in Allah and trusts the believers in what they tell him, and he is a mercy for whoever follows him and is guided by his guidance.",
+    "And those who harm the Messenger of Allah Muhammad ﷺ with any kind of harm, for them is a painful, afflicting punishment."
+   ],
+   "backTranslation": "And among the hypocrites are a people who harm the Messenger of Allah ﷺ with words, and say: He listens to everything that is said to him and believes it, say to them, O Prophet: Indeed Muhammad is an ear that listens to all good, he believes in Allah and trusts the believers in what they tell him, and he is a mercy for whoever follows him and is guided by his guidance. And those who harm the Messenger of Allah Muhammad ﷺ with any kind of harm, for them is a painful, afflicting punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:62",
+   "ar": "يحلف المنافقون الأيمان الكاذبة، ويقدمون الأعذار الملفقة؛ ليُرضُوا المؤمنين، والله ورسوله أحق وأولى أن يُرضُوهما بالإيمان بهما وطاعتهما، إن كانوا مؤمنين حقًا.",
+   "sentences": [
+    "Orang-orang munafik bersumpah dengan sumpah-sumpah palsu, dan mengemukakan alasan-alasan yang direka;",
+    "supaya mereka meredakan orang-orang beriman, sedangkan Allah dan Rasul-Nya lebih berhak dan lebih utama untuk mereka redakan dengan beriman kepada keduanya dan mentaati keduanya, jika mereka benar-benar beriman."
+   ],
+   "text": "Orang-orang munafik bersumpah dengan sumpah-sumpah palsu, dan mengemukakan alasan-alasan yang direka; supaya mereka meredakan orang-orang beriman, sedangkan Allah dan Rasul-Nya lebih berhak dan lebih utama untuk mereka redakan dengan beriman kepada keduanya dan mentaati keduanya, jika mereka benar-benar beriman.",
+   "backSentences": [
+    "The hypocrites swear false oaths, and present fabricated excuses;",
+    "so that they may please the believers, while Allah and His Messenger have more right and are more deserving to be pleased by believing in them and obeying them, if they are truly believers."
+   ],
+   "backTranslation": "The hypocrites swear false oaths, and present fabricated excuses; so that they may please the believers, while Allah and His Messenger have more right and are more deserving to be pleased by believing in them and obeying them, if they are truly believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:63",
+   "ar": "ألم يعلم هؤلاء المنافقون أن مصير الذين يحاربون الله ورسوله نارُ جهنم لهم العذاب الدائم فيها؟ ذلك المصير هو الهوان والذل العظيم، ومن المحاربة أذِيَّة رسول الله صلى الله عليه وسلم بسبه والقدح فيه، عياذًا بالله من ذلك.",
+   "sentences": [
+    "Tidakkah orang-orang munafik ini mengetahui bahawa tempat kembali orang-orang yang memerangi Allah dan Rasul-Nya ialah api Jahanam, bagi mereka azab yang berterusan padanya?",
+    "Tempat kembali itu ialah kehinaan dan kerendahan yang besar, dan antara memerangi itu menyakiti Rasul Allah ﷺ dengan mencercanya dan mencelanya, kita berlindung dengan Allah daripada itu."
+   ],
+   "text": "Tidakkah orang-orang munafik ini mengetahui bahawa tempat kembali orang-orang yang memerangi Allah dan Rasul-Nya ialah api Jahanam, bagi mereka azab yang berterusan padanya? Tempat kembali itu ialah kehinaan dan kerendahan yang besar, dan antara memerangi itu menyakiti Rasul Allah ﷺ dengan mencercanya dan mencelanya, kita berlindung dengan Allah daripada itu.",
+   "backSentences": [
+    "Do these hypocrites not know that the destination of those who fight Allah and His Messenger is the fire of Jahannam, for them is continuous punishment in it?",
+    "That destination is the humiliation and great abasement, and part of fighting is harming the Messenger of Allah ﷺ by insulting him and discrediting him, we seek refuge with Allah from that."
+   ],
+   "backTranslation": "Do these hypocrites not know that the destination of those who fight Allah and His Messenger is the fire of Jahannam, for them is continuous punishment in it? That destination is the humiliation and great abasement, and part of fighting is harming the Messenger of Allah ﷺ by insulting him and discrediting him, we seek refuge with Allah from that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:64",
+   "ar": "يخاف المنافقون أن تنزل في شأنهم سورة تخبرهم بما يضمرونه في قلوبهم من الكفر، قل لهم -أيها النبي-: استمروا على ما أنتم عليه من الاستهزاء والسخرية، إن الله مخرج حقيقة ما تحذرون.",
+   "sentences": [
+    "Orang-orang munafik takut akan turun berkenaan mereka satu surah yang mengkhabarkan kepada mereka apa yang mereka sembunyikan dalam hati mereka daripada kekufuran, katakanlah kepada mereka, wahai Nabi: Teruskanlah apa yang kamu lakukan daripada mengejek dan mempersenda, sesungguhnya Allah akan mengeluarkan hakikat apa yang kamu takutkan."
+   ],
+   "text": "Orang-orang munafik takut akan turun berkenaan mereka satu surah yang mengkhabarkan kepada mereka apa yang mereka sembunyikan dalam hati mereka daripada kekufuran, katakanlah kepada mereka, wahai Nabi: Teruskanlah apa yang kamu lakukan daripada mengejek dan mempersenda, sesungguhnya Allah akan mengeluarkan hakikat apa yang kamu takutkan.",
+   "backSentences": [
+    "The hypocrites fear that a surah will be sent down about them informing them of what they conceal in their hearts of disbelief, say to them, O Prophet: Continue with what you are doing of mockery and ridicule, indeed Allah will bring out the reality of what you fear."
+   ],
+   "backTranslation": "The hypocrites fear that a surah will be sent down about them informing them of what they conceal in their hearts of disbelief, say to them, O Prophet: Continue with what you are doing of mockery and ridicule, indeed Allah will bring out the reality of what you fear.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:65",
+   "ar": "ولئن سألتهم -أيها النبي- عما قالوا من القَدْح في حقك وحق أصحابك لَيَقولُنَّ: إنما كنا نتحدث بكلام لا قصد لنا به، قل لهم -أيها النبي-: أبالله عز وجل وآياته ورسوله كنتم تستهزئون؟",
+   "sentences": [
+    "Dan sekiranya engkau bertanya kepada mereka, wahai Nabi, tentang apa yang mereka katakan daripada mencela engkau dan sahabat-sahabatmu, nescaya mereka berkata: Kami hanya bercakap dengan kata-kata yang tidak kami maksudkan, katakanlah kepada mereka, wahai Nabi: Adakah dengan Allah Azza wa Jalla dan ayat-ayat-Nya dan Rasul-Nya kamu mengejek?"
+   ],
+   "text": "Dan sekiranya engkau bertanya kepada mereka, wahai Nabi, tentang apa yang mereka katakan daripada mencela engkau dan sahabat-sahabatmu, nescaya mereka berkata: Kami hanya bercakap dengan kata-kata yang tidak kami maksudkan, katakanlah kepada mereka, wahai Nabi: Adakah dengan Allah Azza wa Jalla dan ayat-ayat-Nya dan Rasul-Nya kamu mengejek?",
+   "backSentences": [
+    "And if you ask them, O Prophet, about what they said of finding fault with you and your companions, they will say: We were only talking with words we did not mean, say to them, O Prophet: Was it Allah Azza wa Jalla and His verses and His Messenger that you were mocking?"
+   ],
+   "backTranslation": "And if you ask them, O Prophet, about what they said of finding fault with you and your companions, they will say: We were only talking with words we did not mean, say to them, O Prophet: Was it Allah Azza wa Jalla and His verses and His Messenger that you were mocking?",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:66",
+   "ar": "لا تعتذروا -معشر المنافقين- فلا جدوى مِن اعتذاركم، قد كفرتم بهذا المقال الذي استهزأتم به، إن نعف عن جماعة منكم طلبت العفو وأخلصت في توبتها، نعذب جماعة أخرى بسبب إجرامهم بهذه المقالة الفاجرة الخاطئة.",
+   "sentences": [
+    "Janganlah kamu memberi alasan, wahai orang-orang munafik, kerana tiada manfaat daripada alasan kamu, kamu telah kafir dengan ucapan yang kamu mengejek dengannya, jika Kami memaafkan sekumpulan daripada kamu yang memohon kemaafan dan ikhlas dalam taubatnya, Kami akan mengazab sekumpulan lain kerana jenayah mereka dengan ucapan yang keji lagi salah ini."
+   ],
+   "text": "Janganlah kamu memberi alasan, wahai orang-orang munafik, kerana tiada manfaat daripada alasan kamu, kamu telah kafir dengan ucapan yang kamu mengejek dengannya, jika Kami memaafkan sekumpulan daripada kamu yang memohon kemaafan dan ikhlas dalam taubatnya, Kami akan mengazab sekumpulan lain kerana jenayah mereka dengan ucapan yang keji lagi salah ini.",
+   "backSentences": [
+    "Do not make excuses, O hypocrites, for there is no benefit in your excuse, you have disbelieved by this saying with which you mocked, if We pardon a group of you who sought pardon and were sincere in their repentance, We will punish another group because of their crime with this wicked, erroneous saying."
+   ],
+   "backTranslation": "Do not make excuses, O hypocrites, for there is no benefit in your excuse, you have disbelieved by this saying with which you mocked, if We pardon a group of you who sought pardon and were sincere in their repentance, We will punish another group because of their crime with this wicked, erroneous saying.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:67",
+   "ar": "المنافقون والمنافقات صنف واحد في إعلانهم الإيمان واستبطانهم الكفر، يأمرون بالكفر بالله ومعصية رسوله وينهون عن الإيمان والطاعة، ويمسكون أيديهم عن النفقة في سبيل الله، نسوا الله فلا يذكرونه، فنسيهم من رحمته، فلم يوفقهم إلى خير. إن المنافقين هم الخارجون عن الإيمان بالله ورسوله.",
+   "sentences": [
+    "Orang-orang munafik lelaki dan perempuan ialah satu golongan dalam pengisytiharan iman mereka dan penyembunyian kekufuran mereka, mereka menyuruh kepada kekufuran terhadap Allah dan menderhaka kepada Rasul-Nya dan melarang daripada iman dan ketaatan, dan menahan tangan mereka daripada berbelanja pada jalan Allah, mereka melupakan Allah lalu tidak mengingati-Nya, maka Dia melupakan mereka daripada rahmat-Nya, lalu tidak memberi taufik mereka kepada kebaikan.",
+    "Sesungguhnya orang-orang munafik itulah yang keluar daripada iman kepada Allah dan Rasul-Nya."
+   ],
+   "text": "Orang-orang munafik lelaki dan perempuan ialah satu golongan dalam pengisytiharan iman mereka dan penyembunyian kekufuran mereka, mereka menyuruh kepada kekufuran terhadap Allah dan menderhaka kepada Rasul-Nya dan melarang daripada iman dan ketaatan, dan menahan tangan mereka daripada berbelanja pada jalan Allah, mereka melupakan Allah lalu tidak mengingati-Nya, maka Dia melupakan mereka daripada rahmat-Nya, lalu tidak memberi taufik mereka kepada kebaikan. Sesungguhnya orang-orang munafik itulah yang keluar daripada iman kepada Allah dan Rasul-Nya.",
+   "backSentences": [
+    "The male and female hypocrites are one type in their announcing faith and concealing disbelief, they command disbelief in Allah and disobedience to His Messenger and forbid faith and obedience, and withhold their hands from spending in the way of Allah, they forgot Allah so they do not remember Him, so He forgot them from His mercy, and did not grant them success to any good.",
+    "Indeed the hypocrites are the ones who depart from faith in Allah and His Messenger."
+   ],
+   "backTranslation": "The male and female hypocrites are one type in their announcing faith and concealing disbelief, they command disbelief in Allah and disobedience to His Messenger and forbid faith and obedience, and withhold their hands from spending in the way of Allah, they forgot Allah so they do not remember Him, so He forgot them from His mercy, and did not grant them success to any good. Indeed the hypocrites are the ones who depart from faith in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:68",
+   "ar": "وعد الله المنافقين والمنافقات والكفار بأن مصيرهم إلى نار جهنم خالدين فيها أبدًا، هي كافيتهم؛ عقابًا على كفرهم بالله، وطردهم الله مِن رحمته، ولهم عذاب دائم.",
+   "sentences": [
+    "Allah menjanjikan orang-orang munafik lelaki dan perempuan dan orang-orang kafir bahawa tempat kembali mereka ialah api Jahanam, mereka menetap di dalamnya selama-lamanya, ia mencukupi mereka;",
+    "sebagai hukuman atas kekufuran mereka terhadap Allah, dan Allah menjauhkan mereka daripada rahmat-Nya, dan bagi mereka azab yang berterusan."
+   ],
+   "text": "Allah menjanjikan orang-orang munafik lelaki dan perempuan dan orang-orang kafir bahawa tempat kembali mereka ialah api Jahanam, mereka menetap di dalamnya selama-lamanya, ia mencukupi mereka; sebagai hukuman atas kekufuran mereka terhadap Allah, dan Allah menjauhkan mereka daripada rahmat-Nya, dan bagi mereka azab yang berterusan.",
+   "backSentences": [
+    "Allah has promised the male and female hypocrites and the disbelievers that their destination is the fire of Jahannam, they remain in it forever, it is sufficient for them;",
+    "as punishment for their disbelief in Allah, and Allah drove them away from His mercy, and for them is continuous punishment."
+   ],
+   "backTranslation": "Allah has promised the male and female hypocrites and the disbelievers that their destination is the fire of Jahannam, they remain in it forever, it is sufficient for them; as punishment for their disbelief in Allah, and Allah drove them away from His mercy, and for them is continuous punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:69",
+   "ar": "إن أفعالكم -معشر المنافقين- من الاستهزاء والكفر كأفعال الأمم السابقة التي كانت على جانب من القوة والمال والأولاد أشد منكم، فاطْمَأنوا إلى الحياة الدنيا، وتَمتَّعوا بما فيها من الحظوظ والملذات، فاستمعتم أيها المنافقون بنصيبكم من الشهوات الفانية كاستمتاع الذين من قبلكم بحظوظهم الفانية، وخضتم بالكذب على الله كخوض تلك الأمم قبلكم، أولئك الموصوفون بهذه الأخلاق هم الذين ذهبت حسناتهم في الدنيا والآخرة، وأولئك هم الخاسرون ببيعهم نعيم الآخرة بحظوظهم من الدنيا.",
+   "sentences": [
+    "Sesungguhnya perbuatan kamu, wahai orang-orang munafik, daripada mengejek dan kekufuran adalah seperti perbuatan umat-umat terdahulu yang lebih kuat daripada kamu dari segi kekuatan, harta dan anak-anak, lalu mereka merasa tenteram dengan kehidupan dunia, dan menikmati habuan dan kelazatan padanya, maka kamu, wahai orang-orang munafik, menikmati bahagian kamu daripada syahwat yang fana seperti kenikmatan orang-orang sebelum kamu dengan habuan mereka yang fana, dan kamu terjun dalam dusta terhadap Allah seperti terjunnya umat-umat itu sebelum kamu, mereka yang bersifat dengan akhlak ini merekalah yang hilang kebaikan mereka (fi d-dunya wa l-akhirati wa'ula'ika humu l-khasiruna), iaitu di dunia dan akhirat, dan mereka itulah yang rugi dengan menjual kenikmatan akhirat dengan habuan mereka daripada dunia."
+   ],
+   "text": "Sesungguhnya perbuatan kamu, wahai orang-orang munafik, daripada mengejek dan kekufuran adalah seperti perbuatan umat-umat terdahulu yang lebih kuat daripada kamu dari segi kekuatan, harta dan anak-anak, lalu mereka merasa tenteram dengan kehidupan dunia, dan menikmati habuan dan kelazatan padanya, maka kamu, wahai orang-orang munafik, menikmati bahagian kamu daripada syahwat yang fana seperti kenikmatan orang-orang sebelum kamu dengan habuan mereka yang fana, dan kamu terjun dalam dusta terhadap Allah seperti terjunnya umat-umat itu sebelum kamu, mereka yang bersifat dengan akhlak ini merekalah yang hilang kebaikan mereka (fi d-dunya wa l-akhirati wa'ula'ika humu l-khasiruna), iaitu di dunia dan akhirat, dan mereka itulah yang rugi dengan menjual kenikmatan akhirat dengan habuan mereka daripada dunia.",
+   "backSentences": [
+    "Indeed your deeds, O hypocrites, of mockery and disbelief are like the deeds of the earlier nations who were stronger than you in power, wealth and children, so they settled in the life of this world, and enjoyed its shares and pleasures, so you, O hypocrites, enjoyed your portion of the passing desires like the enjoyment of those before you with their passing shares, and you plunged into lying against Allah like the plunging of those nations before you, those described with these characters are the ones whose good deeds are lost (fi d-dunya wa l-akhirati wa'ula'ika humu l-khasiruna), that is, in this world and the Hereafter, and they are the losers by selling the bliss of the Hereafter for their shares of this world."
+   ],
+   "backTranslation": "Indeed your deeds, O hypocrites, of mockery and disbelief are like the deeds of the earlier nations who were stronger than you in power, wealth and children, so they settled in the life of this world, and enjoyed its shares and pleasures, so you, O hypocrites, enjoyed your portion of the passing desires like the enjoyment of those before you with their passing shares, and you plunged into lying against Allah like the plunging of those nations before you, those described with these characters are the ones whose good deeds are lost (fi d-dunya wa l-akhirati wa'ula'ika humu l-khasiruna), that is, in this world and the Hereafter, and they are the losers by selling the bliss of the Hereafter for their shares of this world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:69",
+     "ar": "في الدنيا والآخرة، وأولئك هم الخاسرون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:70",
+   "ar": "ألم يأت هؤلاء المنافقين خبرُ الذين مضوا مِن قوم نوح وقبيلة عاد وقبيلة ثمود وقوم إبراهيم وأصحاب (مدين) وقوم لوط عندما جاءهم المرسلون بالوحي وبآيات الله فكذَّبوهم؟ فأنزل الله بهؤلاء جميعًا عذابه؛ انتقامًا منهم لسوء عملهم، فما كان الله ليظلمهم، ولكن كانوا هم الظالمين لأنفسهم بالتكذيب والمخالفة.",
+   "sentences": [
+    "Tidakkah telah datang kepada orang-orang munafik ini khabar orang-orang yang terdahulu daripada kaum Nuh dan kabilah Aad dan kabilah Thamud dan kaum Ibrahim dan penduduk (Madyan) dan kaum Lut apabila para rasul datang kepada mereka dengan wahyu dan dengan ayat-ayat Allah lalu mereka mendustakannya?",
+    "Maka Allah menimpakan ke atas mereka semuanya azab-Nya;",
+    "sebagai pembalasan ke atas mereka kerana keburukan amalan mereka, (fama kana llahu liyazlimahum walakin kanu), iaitu Allah tidak menzalimi mereka tetapi merekalah yang menzalimi diri mereka sendiri dengan pendustaan dan penentangan."
+   ],
+   "text": "Tidakkah telah datang kepada orang-orang munafik ini khabar orang-orang yang terdahulu daripada kaum Nuh dan kabilah Aad dan kabilah Thamud dan kaum Ibrahim dan penduduk (Madyan) dan kaum Lut apabila para rasul datang kepada mereka dengan wahyu dan dengan ayat-ayat Allah lalu mereka mendustakannya? Maka Allah menimpakan ke atas mereka semuanya azab-Nya; sebagai pembalasan ke atas mereka kerana keburukan amalan mereka, (fama kana llahu liyazlimahum walakin kanu), iaitu Allah tidak menzalimi mereka tetapi merekalah yang menzalimi diri mereka sendiri dengan pendustaan dan penentangan.",
+   "backSentences": [
+    "Has the news of those who passed not come to these hypocrites, of the people of Nuh and the tribe of 'Ad and the tribe of Thamud and the people of Ibrahim and the people of (Madyan) and the people of Lut, when the messengers came to them with revelation and with the signs of Allah and they denied them?",
+    "So Allah sent down His punishment on all of these;",
+    "as retribution upon them for the evil of their deeds, (fama kana llahu liyazlimahum walakin kanu), that is, Allah did not wrong them but they themselves wronged themselves by denial and opposition."
+   ],
+   "backTranslation": "Has the news of those who passed not come to these hypocrites, of the people of Nuh and the tribe of 'Ad and the tribe of Thamud and the people of Ibrahim and the people of (Madyan) and the people of Lut, when the messengers came to them with revelation and with the signs of Allah and they denied them? So Allah sent down His punishment on all of these; as retribution upon them for the evil of their deeds, (fama kana llahu liyazlimahum walakin kanu), that is, Allah did not wrong them but they themselves wronged themselves by denial and opposition.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:70",
+     "ar": "فما كان الله ليظلمهم، ولكن كانوا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:71",
+   "ar": "والمؤمنون والمؤمنات بالله ورسوله بعضهم أنصار بعض، يأمرون الناس بالإيمان والعمل الصالح، وينهونهم عن الكفر والمعاصي، ويؤدون الصلاة، ويعطون الزكاة، ويطيعون الله ورسوله، وينتهون عما نُهوا عنه، أولئك سيرحمهم الله فينقذهم من عذابه ويدخلهم جنته. إن الله عزيز في ملكه، حكيم في تشريعاته وأحكامه.",
+   "sentences": [
+    "Dan orang-orang beriman lelaki dan perempuan yang beriman kepada Allah dan Rasul-Nya, sebahagian mereka penolong bagi sebahagian yang lain, mereka menyuruh manusia kepada iman dan amal soleh, dan melarang mereka daripada kekufuran dan maksiat, dan mendirikan solat, dan menunaikan zakat, dan mentaati Allah dan Rasul-Nya, dan berhenti daripada apa yang dilarang, mereka itu Allah akan merahmati mereka lalu menyelamatkan mereka daripada azab-Nya dan memasukkan mereka ke dalam syurga-Nya.",
+    "Sesungguhnya Allah Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam syariat-syariat-Nya dan hukum-hukum-Nya."
+   ],
+   "text": "Dan orang-orang beriman lelaki dan perempuan yang beriman kepada Allah dan Rasul-Nya, sebahagian mereka penolong bagi sebahagian yang lain, mereka menyuruh manusia kepada iman dan amal soleh, dan melarang mereka daripada kekufuran dan maksiat, dan mendirikan solat, dan menunaikan zakat, dan mentaati Allah dan Rasul-Nya, dan berhenti daripada apa yang dilarang, mereka itu Allah akan merahmati mereka lalu menyelamatkan mereka daripada azab-Nya dan memasukkan mereka ke dalam syurga-Nya. Sesungguhnya Allah Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam syariat-syariat-Nya dan hukum-hukum-Nya.",
+   "backSentences": [
+    "And the believing men and women who believe in Allah and His Messenger, some of them are allies of others, they command people to faith and righteous work, and forbid them from disbelief and disobedience, and establish the prayer, and give the zakah, and obey Allah and His Messenger, and stop at what they were forbidden, those, Allah will have mercy on them and rescue them from His punishment and admit them to His Paradise.",
+    "Indeed Allah is Almighty in His dominion, Wise in His laws and rulings."
+   ],
+   "backTranslation": "And the believing men and women who believe in Allah and His Messenger, some of them are allies of others, they command people to faith and righteous work, and forbid them from disbelief and disobedience, and establish the prayer, and give the zakah, and obey Allah and His Messenger, and stop at what they were forbidden, those, Allah will have mercy on them and rescue them from His punishment and admit them to His Paradise. Indeed Allah is Almighty in His dominion, Wise in His laws and rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.muminun",
+    "m.rasul",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:72",
+   "ar": "وعد الله المؤمنين والمؤمنات بالله ورسوله جنات تجري من تحتها الأنهار ماكثين فيها أبدًا، لا يزول عنهم نعيمها، ومساكن حسنة البناء طيبة القرار في جنات إقامة، ورضوان من الله أكبر وأعظم مما هم فيه من النعيم. ذلك الوعد بثواب الآخرة هو الفلاح العظيم.",
+   "sentences": [
+    "Allah menjanjikan orang-orang beriman lelaki dan perempuan yang beriman kepada Allah dan Rasul-Nya syurga-syurga yang mengalir di bawahnya sungai-sungai, mereka menetap di dalamnya selama-lamanya, kenikmatannya tidak lenyap daripada mereka, dan tempat-tempat tinggal yang indah binaannya lagi baik tempat menetapnya di syurga-syurga tempat tinggal, dan keredaan daripada Allah yang lebih besar dan lebih agung daripada kenikmatan yang mereka berada di dalamnya.",
+    "Janji dengan pahala akhirat itu ialah kejayaan yang besar."
+   ],
+   "text": "Allah menjanjikan orang-orang beriman lelaki dan perempuan yang beriman kepada Allah dan Rasul-Nya syurga-syurga yang mengalir di bawahnya sungai-sungai, mereka menetap di dalamnya selama-lamanya, kenikmatannya tidak lenyap daripada mereka, dan tempat-tempat tinggal yang indah binaannya lagi baik tempat menetapnya di syurga-syurga tempat tinggal, dan keredaan daripada Allah yang lebih besar dan lebih agung daripada kenikmatan yang mereka berada di dalamnya. Janji dengan pahala akhirat itu ialah kejayaan yang besar.",
+   "backSentences": [
+    "Allah has promised the believing men and women who believe in Allah and His Messenger gardens beneath which rivers flow, they remain in them forever, their bliss does not depart from them, and dwellings well built and good to settle in, in gardens of residence, and a pleasure from Allah that is greater and mightier than the bliss they are in.",
+    "That promise of the reward of the Hereafter is the great success."
+   ],
+   "backTranslation": "Allah has promised the believing men and women who believe in Allah and His Messenger gardens beneath which rivers flow, they remain in them forever, their bliss does not depart from them, and dwellings well built and good to settle in, in gardens of residence, and a pleasure from Allah that is greater and mightier than the bliss they are in. That promise of the reward of the Hereafter is the great success.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:73",
+   "ar": "يا أيها النبي جاهد الكفار بالسيف والمنافقين باللسان والحجة، واشدد على كلا الفريقين، ومقرُّهم جهنم، وبئس المصير مصيرهم.",
+   "sentences": [
+    "Wahai Nabi, jihadlah menentang orang-orang kafir dengan pedang dan orang-orang munafik dengan lidah dan hujah, dan bertegaslah terhadap kedua-dua golongan, dan tempat tinggal mereka ialah Jahanam, dan seburuk-buruk tempat kembali ialah tempat kembali mereka."
+   ],
+   "text": "Wahai Nabi, jihadlah menentang orang-orang kafir dengan pedang dan orang-orang munafik dengan lidah dan hujah, dan bertegaslah terhadap kedua-dua golongan, dan tempat tinggal mereka ialah Jahanam, dan seburuk-buruk tempat kembali ialah tempat kembali mereka.",
+   "backSentences": [
+    "O Prophet, strive against the disbelievers with the sword and the hypocrites with the tongue and argument, and be firm with both groups, and their abode is Jahannam, and evil is their destination."
+   ],
+   "backTranslation": "O Prophet, strive against the disbelievers with the sword and the hypocrites with the tongue and argument, and be firm with both groups, and their abode is Jahannam, and evil is their destination.",
+   "glossaryTerms": [
+    "m.jahannam",
+    "m.kuffar",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:74",
+   "ar": "يحلف المنافقون بالله أنهم ما قالوا شيئًا يسيء إلى الرسول وإلى المسلمين، إنهم لكاذبون؛ فلقد قالوا كلمة الكفر وارتدوا بها عن الإسلام وحاولوا الإضرار برسول الله محمد صلى الله عليه وسلم، فلم يمكنهم الله من ذلك، وما وجد المنافقون شيئًا يعيبونه، وينتقدونه، إلا أن الله -تعالى- تفضل عليهم، فأغناهم بما فتح على نبيه صلى الله عليه وسلم من الخير والبركة، فإن يرجع هؤلاء الكفار إلى الإيمان والتوبة فهو خير لهم، وإن يعرضوا، أو يستمروا على حالهم، يعذبهم الله العذاب الموجع في الدنيا على أيدي المؤمنين، وفي الآخرة بنار جهنم، وليس لهم منقذ ينقذهم ولا ناصر يدفع عنهم سوء العذاب.",
+   "sentences": [
+    "Orang-orang munafik bersumpah dengan nama Allah bahawa mereka tidak mengatakan sesuatu yang menyakiti Rasul dan kaum Muslimin, sesungguhnya mereka pendusta;",
+    "sesungguhnya mereka telah mengucapkan kalimah kekufuran dan murtad dengannya daripada Islam dan berusaha memudaratkan Rasul Allah Muhammad ﷺ, tetapi Allah tidak membolehkan mereka melakukan itu, dan orang-orang munafik tidak mendapati sesuatu untuk dicela dan dikritik melainkan bahawa Allah Taala telah mengurniakan kepada mereka lalu mencukupkan mereka dengan apa yang Dia bukakan kepada Nabi-Nya ﷺ daripada kebaikan dan keberkatan, maka jika orang-orang kafir ini kembali kepada iman dan taubat maka itu lebih baik bagi mereka, dan jika mereka berpaling atau meneruskan keadaan mereka, Allah mengazab mereka dengan azab yang menyakitkan di dunia di tangan orang-orang beriman, dan di akhirat dengan api Jahanam, dan tiada bagi mereka penyelamat yang menyelamatkan mereka dan tiada penolong yang menolak daripada mereka keburukan azab."
+   ],
+   "text": "Orang-orang munafik bersumpah dengan nama Allah bahawa mereka tidak mengatakan sesuatu yang menyakiti Rasul dan kaum Muslimin, sesungguhnya mereka pendusta; sesungguhnya mereka telah mengucapkan kalimah kekufuran dan murtad dengannya daripada Islam dan berusaha memudaratkan Rasul Allah Muhammad ﷺ, tetapi Allah tidak membolehkan mereka melakukan itu, dan orang-orang munafik tidak mendapati sesuatu untuk dicela dan dikritik melainkan bahawa Allah Taala telah mengurniakan kepada mereka lalu mencukupkan mereka dengan apa yang Dia bukakan kepada Nabi-Nya ﷺ daripada kebaikan dan keberkatan, maka jika orang-orang kafir ini kembali kepada iman dan taubat maka itu lebih baik bagi mereka, dan jika mereka berpaling atau meneruskan keadaan mereka, Allah mengazab mereka dengan azab yang menyakitkan di dunia di tangan orang-orang beriman, dan di akhirat dengan api Jahanam, dan tiada bagi mereka penyelamat yang menyelamatkan mereka dan tiada penolong yang menolak daripada mereka keburukan azab.",
+   "backSentences": [
+    "The hypocrites swear by Allah that they said nothing that harms the Messenger and the Muslims, indeed they are liars;",
+    "for they did say the word of disbelief and apostatised by it from Islam and tried to harm the Messenger of Allah Muhammad ﷺ, but Allah did not enable them to do that, and the hypocrites found nothing to fault and criticise except that Allah the Exalted bestowed favour on them and enriched them with what He opened for His Prophet ﷺ of good and blessing, so if these disbelievers return to faith and repentance it is better for them, and if they turn away or continue in their state, Allah punishes them with the painful punishment in this world at the hands of the believers, and in the Hereafter with the fire of Jahannam, and they have no rescuer to rescue them and no helper to ward off from them the evil of the punishment."
+   ],
+   "backTranslation": "The hypocrites swear by Allah that they said nothing that harms the Messenger and the Muslims, indeed they are liars; for they did say the word of disbelief and apostatised by it from Islam and tried to harm the Messenger of Allah Muhammad ﷺ, but Allah did not enable them to do that, and the hypocrites found nothing to fault and criticise except that Allah the Exalted bestowed favour on them and enriched them with what He opened for His Prophet ﷺ of good and blessing, so if these disbelievers return to faith and repentance it is better for them, and if they turn away or continue in their state, Allah punishes them with the painful punishment in this world at the hands of the believers, and in the Hereafter with the fire of Jahannam, and they have no rescuer to rescue them and no helper to ward off from them the evil of the punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.islam",
+    "m.jahannam",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:75",
+   "ar": "ومن فقراء المنافقين مَن يقطع العهد على نفسه: لئن أعطاه الله المال ليصدَّقنَّ منه، وليعمَلنَّ ما يعمل الصالحون في أموالهم، وليسيرَنَّ في طريق الصلاح.",
+   "sentences": [
+    "Dan antara orang-orang miskin daripada kalangan munafik ada yang mengikat janji atas dirinya: Sekiranya Allah memberinya harta nescaya dia akan bersedekah daripadanya, dan nescaya dia akan melakukan apa yang dilakukan oleh orang-orang soleh pada harta mereka, dan nescaya dia akan berjalan di jalan kebaikan."
+   ],
+   "text": "Dan antara orang-orang miskin daripada kalangan munafik ada yang mengikat janji atas dirinya: Sekiranya Allah memberinya harta nescaya dia akan bersedekah daripadanya, dan nescaya dia akan melakukan apa yang dilakukan oleh orang-orang soleh pada harta mereka, dan nescaya dia akan berjalan di jalan kebaikan.",
+   "backSentences": [
+    "And among the poor of the hypocrites is one who makes a pledge upon himself: If Allah gives him wealth he will surely give charity from it, and surely do what the righteous do with their wealth, and surely walk the path of righteousness."
+   ],
+   "backTranslation": "And among the poor of the hypocrites is one who makes a pledge upon himself: If Allah gives him wealth he will surely give charity from it, and surely do what the righteous do with their wealth, and surely walk the path of righteousness.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:76",
+   "ar": "فلما أعطاهم الله من فضله بخلوا بإعطاء الصدقة وبإنفاق المال في الخير، وتولَّوا وهم معرضون عن الإسلام.",
+   "sentences": [
+    "Maka apabila Allah memberi mereka daripada kurnia-Nya mereka bakhil untuk memberi sedekah dan membelanjakan harta pada kebaikan, dan mereka berpaling sedang mereka menjauhi Islam."
+   ],
+   "text": "Maka apabila Allah memberi mereka daripada kurnia-Nya mereka bakhil untuk memberi sedekah dan membelanjakan harta pada kebaikan, dan mereka berpaling sedang mereka menjauhi Islam.",
+   "backSentences": [
+    "So when Allah gave them of His bounty they were miserly in giving charity and spending wealth on good, and they turned away while turning from Islam."
+   ],
+   "backTranslation": "So when Allah gave them of His bounty they were miserly in giving charity and spending wealth on good, and they turned away while turning from Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:93",
    "ar": "إنما الإثم واللوم على الأغنياء الذين جاءوك -أيها الرسول- يطلبون الإذن بالتخلف، وهم المنافقون الأغنياء اختاروا لأنفسهم القعود مع النساء وأهل الأعذار، وختم الله على قلوبهم بالنفاق، فلا يدخلها إيمان، فهم لا يعلمون سوء عاقبتهم بتخلفهم عنك وتركهم الجهاد معك.",
    "sentences": [
