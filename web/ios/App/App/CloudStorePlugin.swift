@@ -3,10 +3,12 @@ import Foundation
 
 // The copy of the person's data in their own iCloud, with no sign-in to us (add-on 0072-add34 §ب2):
 // NSUbiquitousKeyValueStore, the app's single key-value store in the person's iCloud account (the entitlement
-// com.apple.developer.ubiquity-kvstore-identifier in App.entitlements). Strings only, each a small JSON {t, v} written
-// by web/src/storage/cloud.ts, which decides what goes there and how two copies become one. Apple's limits: 1024 keys,
-// 1 MB for all values, 128 characters for a key; a value over 64 KB is refused here. No iCloud on the device: the store
-// keeps the values on the device and nothing is sent; the app says nothing. Registered in AppViewController.
+// com.apple.developer.ubiquity-kvstore-identifier in App.entitlements). Strings only, each a small JSON entry
+// {v, c, t, d, x, a} written by web/src/storage/cloud.ts, which decides what goes there, how two copies become one item
+// by item, and how a large list is cut to fit. Apple's limits: 1024 keys and 1 MB for all keys and values together
+// (UTF-8). Refused here, whatever the page sends: a key over 128 characters, a value over 64 KB, a new key past the
+// 1024th, and a write that would take the store over 1 MB. No iCloud on the device: the store keeps the values on the
+// device and nothing is sent; the app says nothing. Registered in AppViewController.
 @objc(CloudStorePlugin)
 public class CloudStorePlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "CloudStorePlugin"
@@ -19,6 +21,8 @@ public class CloudStorePlugin: CAPPlugin, CAPBridgedPlugin {
     private let store = NSUbiquitousKeyValueStore.default
     private var observer: NSObjectProtocol?
     static let maxValue = 64 * 1024
+    static let maxTotal = 1024 * 1024
+    static let maxKeys = 1024
 
     override public func load() {
         observer = NotificationCenter.default.addObserver(
@@ -59,6 +63,13 @@ public class CloudStorePlugin: CAPPlugin, CAPBridgedPlugin {
     @objc func set(_ call: CAPPluginCall) {
         guard let key = call.getString("key"), let value = call.getString("value"),
               !key.isEmpty, key.utf16.count <= 128, value.utf8.count <= CloudStorePlugin.maxValue else {
+            call.resolve(["ok": false])
+            return
+        }
+        let all = store.dictionaryRepresentation
+        var total = key.utf8.count + value.utf8.count
+        for (k, v) in all where k != key { total += k.utf8.count + ((v as? String)?.utf8.count ?? 0) }
+        if (all[key] == nil && all.count >= CloudStorePlugin.maxKeys) || total > CloudStorePlugin.maxTotal {
             call.resolve(["ok": false])
             return
         }
