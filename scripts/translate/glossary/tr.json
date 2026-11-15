@@ -2389,7 +2389,10 @@
       "2759"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "arForms": [
+     "عليه الصلاة والسلام"
+    ]
    },
    "s.nabi": {
     "ar": "النبي",
@@ -2645,7 +2648,10 @@
       "3546"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "forms": [
+     "oruc"
+    ]
    },
    "s.hajj": {
     "ar": "الحج",
@@ -3236,7 +3242,8 @@
     "render": "sevap",
     "forms": [
      "ecir",
-     "mükâfat"
+     "mükâfat",
+     "sevab"
     ],
     "back": "the reward",
     "hadeethenc": {

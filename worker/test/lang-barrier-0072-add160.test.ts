@@ -12,7 +12,7 @@ import { audit, compare, latinLeft, BASELINE, KINDS, RATCHET } from '../../scrip
 import { LANG_REGISTRY } from '../../shared/langs'
 
 type Cell = { total: number; human: number; machine: number; englishOnly: number; arabicOnly: number; absent: number; latinLeak: number; fields: Record<string, Cell> }
-type Result = { langs: string[]; rows: Record<string, Record<string, Cell>>; skipped: { kind: string; why: string }[]; notes: string[] }
+type Result = { langs: string[]; rows: Record<string, Record<string, Cell>>; via: Record<string, Record<string, number>>; skipped: { kind: string; why: string }[]; notes: string[] }
 type Diff = { lang: string; kind: string; count: string; now: number; baseline: number }
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -69,11 +69,13 @@ describe('the language-barrier audit (add-on 0072-add160)', () => {
     }
   })
 
-  it.skipIf(!DATA)('the hadiths: every language row is HadeethEnc’s, and a hadith with none is Arabic alone (never machine)', () => {
+  it.skipIf(!DATA)('the hadiths: every language row is HadeethEnc’s, and a hadith with none is Arabic alone, or understood from its published «معناه» (decision 82)', () => {
     for (const l of r.langs) {
       const t = r.rows[l].hadith.fields.text
       expect(t.total, l).toBeGreaterThan(3500)
-      expect(t.machine, l).toBe(0)
+      // the text is never translated: machine only where it is understood from its translated explanation, published
+      expect(t.machine, l).toBe(r.via[l]['hadith.text:understood-from-published-sharh'] ?? 0)
+      expect(t.machine, l).toBeLessThanOrEqual(r.rows[l].hadith.fields.sharh?.machine ?? 0)
       expect(t.englishOnly, l).toBe(0)
     }
     // German: HadeethEnc has 622 rows (data/served-langs.json), so most hadiths are Arabic alone there
