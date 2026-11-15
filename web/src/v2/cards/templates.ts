@@ -6,10 +6,11 @@
 //     cover's (as many on the cartouches, the shamsa and the star; more of them along the arch's and the oval's longer
 //     edge): what grows is the straight length between them;
 //   - inside it, the design's own material (the cartouche's gold leaf, the shamsa's darkened gold, the stucco's plaster,
-//     the tile's cobalt), a piece of the art tiled at the cover's scale, crossfaded with itself rolled by half so it
-//     repeats with no seam and no mirror, never stretched;
-//   - round it, the cover's ornament as a band at its own scale: the painting itself (a crop at the cover's one scale,
-//     rows mirrored in beside the window's straight runs where a story is taller than the art), or the cover's own code;
+//     the tile's cobalt), the art at the cover's scale, never stretched: the cartouches' gold quilted from pieces of
+//     their own leaf (./quilt.ts, decision 75), so no speck comes back on a grid; the shamsa's a piece tiled;
+//   - round it, the cover's ornament as a band at its own scale: the painting itself (a crop at the cover's one scale;
+//     where a story is taller than the art, rows of its own lapis let in beside the window's straight runs, quilted
+//     with no seam or mirror, ./quilt.ts), or the cover's own code;
 //   - its border in the cover's colours and at its stroke weights.
 // The text keeps 6% of the card's width (65 px) from the window's edge on every side (§٣); on a story the window grows
 // taller, the band and the corners keep their size, and no text lies in the app's bands (decision 19). A window holds
@@ -18,6 +19,7 @@ import { isStory, type Shape } from './model'
 import { SAFE } from './legible'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illShape, KATIBEH_FACE, type IllShape, type IllStyle, type Rect, type Slot } from './illuminated'
 import { BETA, darkenCanvas, G, I, IZNIK, iznikGround, MP, TASHJIR_TOP, tashjirPage, Z } from './designs-r7'
+import { quiltLeaf, quiltRows } from './quilt'
 
 export type P = [number, number]
 
@@ -268,6 +270,22 @@ function tileOf(art: HTMLImageElement, patch: [number, number, number, number], 
   return c
 }
 
+/** The quilted pieces of the last few sizes drawn (./quilt.ts: each a canvas up to the painting's size), kept so a card's
+ *  preview, its file and its neighbours do not quilt them again. */
+const quilted = new Map<string, HTMLCanvasElement | null>()
+function cached(key: string, make: () => HTMLCanvasElement | null): HTMLCanvasElement | null {
+  if (quilted.has(key)) {
+    const v = quilted.get(key)!
+    quilted.delete(key)
+    quilted.set(key, v)
+    return v
+  }
+  const v = make()
+  quilted.set(key, v)
+  while (quilted.size > 4) quilted.delete(quilted.keys().next().value!)
+  return v
+}
+
 /** A path's fill: the material's base colour (what a card shows where the picture has not loaded, and the colour the
  *  unit checks measure), then the tile over it anchored at (ox, oy). */
 function fillTiled(ctx: CanvasRenderingContext2D, path: () => void, tile: HTMLCanvasElement | null, base: string, ox: number, oy: number) {
@@ -297,10 +315,11 @@ const unpack = (s: string): P[] => s.split(' ').map((q) => q.split(',').map((v) 
  *  cards-1.3-templates171/README.md), and where it grows: `cut` the four points (top left, top right, bottom right,
  *  bottom left) at the outer end of each corner's curl, where a straight run is let in, the top edge with its crest
  *  moved up over them and the bottom edge with its crest moved down, the side lobes in their place; `rows`, the rows of
- *  the crop above and below the side lobes where a taller card (a story) lets in more of the field, its rows mirrored
- *  (all of the window's straight run: under it the cartouche, beside it the lapis); `patch`, the leaf the window is
- *  gilded with (a clean piece of the cartouche's own gold, at the crop's scale, mirrored); the pearl line's three
- *  strokes measured on the crop (a brown hair on the gold, the white line, a slate hair on the lapis). */
+ *  the crop above and below the side lobes where a taller card (a story) lets in more of the field (all of the window's
+ *  straight run: under it the cartouche, beside it the lapis, `strips`, quilted from `lapis`, ./quilt.ts quiltRows);
+ *  the window gilded with the cartouche's own gold (inside `outline`, ./quilt.ts quiltLeaf), at the crop's scale; the
+ *  pearl line's three strokes measured on the crop (a brown hair on the gold, the white line, a slate hair on the
+ *  lapis). */
 type Cartouche = {
   src: string
   scale: number
@@ -313,7 +332,11 @@ type Cartouche = {
   /** the rows of the side lobes' middle, and how far each crest stands over its edge (crop px) */
   waist: number
   crest: [number, number]
-  patch: [number, number, number, number]
+  /** where the lapis let into a story may come from: the field inside its gold fillets and clear of its spandrels (crop
+   *  px); and the bands of columns where it shows, beside the window's straight runs at the card's edges (under the
+   *  window and its pearl line by 16 px) */
+  lapis: P[]
+  strips: [number, number][]
   /** each size: the crop's row at the card's top (a story's the post's: the field let in instead of the outer floral
    *  bands, which lie in its app's bands), and the lapis left between each crest's tip and the field's fillet */
   shapes: Record<Shape, { top: number; lapis: number }>
@@ -338,7 +361,11 @@ const CARTOUCHES: Record<'tadhhib' | 'goldleaf', Cartouche> = {
     field: [395, 1250],
     waist: 828,
     crest: [57, 55],
-    patch: [180, 690, 540, 266],
+    lapis: [[0, 580], [35, 525], [85, 470], [140, 445], [760, 445], [815, 470], [865, 525], [900, 580], [900, 1100], [840, 1150], [780, 1190], [120, 1190], [60, 1150], [0, 1100]],
+    strips: [
+      [0, 128],
+      [760, 900],
+    ],
     shapes: { post: { top: 222, lapis: 24 }, square: { top: 372, lapis: 24 }, story: { top: 222, lapis: 24 }, snap: { top: 222, lapis: 24 } },
     axis: 444.5,
     center: true,
@@ -355,7 +382,8 @@ const CARTOUCHES: Record<'tadhhib' | 'goldleaf', Cartouche> = {
     field: [140, 1000],
     waist: 568,
     crest: [55, 84],
-    patch: [10, 436, 440, 216],
+    lapis: [[0, 175], [440, 175], [520, 190], [590, 240], [643, 320], [643, 830], [590, 900], [520, 950], [440, 965], [0, 965]],
+    strips: [[478, 643]],
     shapes: { post: { top: 154.857, lapis: 24 }, square: { top: 249.571, lapis: 24 }, story: { top: 154.857, lapis: 24 }, snap: { top: 154.857, lapis: 24 } },
     axis: 174.5,
     center: false,
@@ -408,14 +436,14 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
     ...piece(br, bl).map((p) => at(p, iA + iB + down)),
     ...piece(bl, tl).map((p) => at(p, iA)),
   ]
+  const box = { x0: Math.min(...win.map((p) => p[0])), x1: Math.max(...win.map((p) => p[0])), y0: Math.min(...win.map((p) => p[1])), y1: Math.max(...win.map((p) => p[1])) }
   // «تذهيب»: the number and «مسلم» side by side under the text (its cartouche's height on the post holds a hadith so)
   const fit = fitText(win, { cx: a.axis * s, x0: a.x0, crownX: a.crestX * s, footX: a.crestX * s, slotW: a.slotW, band, pair: style === 'tadhhib' })
-  // the rows drawn, top to bottom: [first row, rows, mirrored]
-  const runs: [number, number, boolean][] = [[top, ra - top, false]]
-  if (hA) runs.push([ra - hA, hA, true], [ra - hA, hA, false])
-  runs.push([ra, rb - ra, false])
-  if (hB) runs.push([rb, hB, false], [rb, hB, true])
-  runs.push([rb, a.height - rb, false])
+  // the rows let in before the rows `ra` and `rb` (the window's straight runs beside them)
+  const inserts = [
+    { at: ra, n: 2 * hA },
+    { at: rb, n: 2 * hB },
+  ].filter((x) => x.n > 0)
   const pathOf = (ctx: CanvasRenderingContext2D) => () => {
     ctx.beginPath()
     win.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py)))
@@ -448,24 +476,29 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
         ctx.save()
         ctx.imageSmoothingEnabled = true
         ctx.imageSmoothingQuality = 'high'
-        let at = 0
-        for (const [r0, rows, flip] of runs) {
-          if (at >= H || rows <= 0) continue
-          const h = rows * s
-          // one row more under each run: the next run's first row over it, no hair of the ground between them
-          ctx.save()
-          if (flip) {
-            // the rows upside down: the run's last row at its top, its first at its foot (one row before it under that)
-            const more = Math.min(1, r0)
-            ctx.translate(0, at + h)
-            ctx.scale(1, -1)
-            ctx.drawImage(art, 0, r0 - more, W / s, rows + more, 0, -more * s, W, h + more * s)
-          } else {
-            const more = Math.min(1, a.height - r0 - rows)
-            ctx.drawImage(art, 0, r0, W / s, rows + more, 0, at, W, h + more * s)
+        // the painting from `top` down at its one scale; a story's rows let in quilted from its own lapis (decision 75)
+        const field = inserts.length ? cached(`rows|${art.src}|${style}|${shape}`, () => quiltRows(art, { top, inserts, strips: a.strips, field: a.lapis, avoid: a.outline, key: `${style}|${shape}` })) : null
+        if (field) {
+          // the canvas from the whole row over `top`
+          const dy = top - Math.floor(top)
+          const rows = Math.min(field.height - dy, H / s)
+          ctx.drawImage(field, 0, dy, W / s, rows, 0, 0, W, rows * s)
+        } else {
+          // no pixels to quilt from (a canvas that cannot be read): the rows before each place let in, as they are
+          let at = 0
+          let r = top
+          for (const x of [...inserts, { at: a.height, n: 0 }]) {
+            for (const [r0, rows] of [
+              [r, x.at - r],
+              [x.at - x.n, x.n],
+            ]) {
+              if (rows <= 0 || at >= H) continue
+              const more = Math.min(1, a.height - r0 - rows)
+              ctx.drawImage(art, 0, r0, W / s, rows + more, 0, at, W, (rows + more) * s)
+              at += rows * s
+            }
+            r = x.at
           }
-          ctx.restore()
-          at += h
         }
         ctx.restore()
       }
@@ -484,8 +517,20 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
         ctx.stroke()
       }
       ctx.restore()
-      const cx = (fit.body.x0 + fit.body.x1) / 2
-      fillTiled(ctx, path, art ? tileOf(art, a.patch, s) : null, ILL_GOLD, cx - (a.patch[2] * s) / 2, (fit.body.top + fit.body.bottom) / 2 - (a.patch[3] * s) / 2)
+      // the window's gold: the cartouche's own leaf quilted over its box at the crop's scale (decision 75)
+      path()
+      ctx.fillStyle = ILL_GOLD
+      ctx.fill()
+      const leaf = art ? cached(`leaf|${art.src}|${shape}`, () => quiltLeaf(art, a.outline, Math.ceil((box.x1 - box.x0) / s) + 2, Math.ceil((box.y1 - box.y0) / s) + 2, `${style}|${shape}`)) : null
+      if (leaf) {
+        ctx.save()
+        path()
+        ctx.clip()
+        ctx.imageSmoothingEnabled = true
+        ctx.imageSmoothingQuality = 'high'
+        ctx.drawImage(leaf, box.x0 - s, box.y0 - s, leaf.width * s, leaf.height * s)
+        ctx.restore()
+      }
     },
   }
 }
@@ -497,6 +542,10 @@ function cartoucheShape(style: 'tadhhib' | 'goldleaf', shape: Shape, W: number, 
  *  edge scalloped in `n` lobes a quarter, `d` deep, with a silver line, the bright gold `band` round it; measured on the
  *  art (the leaf flood-filled inside its silver line: x 229–829, y 420–1250, seven lobes from tip to waist). */
 const SHAMSA = { cx: 529, cy: 835, a: 300, b: 415, n: 7, d: 10, band: 28, patch: [360, 640, 340, 420] as [number, number, number, number] }
+/** The gold pendant under the shamsa on the page (CMA 1924.746.1.a; the art's rows of its gold's top and foot, at x 540):
+ *  a window whose band would end on it ends 16 px over it instead, the pendant whole under it, as the cover shows it
+ *  (decision 75 §4: the post's window covered its top half); a window past its foot hides it whole (the snap). */
+const PENDANT = { top: 1516, foot: 1776, gap: 16 }
 /** The darkened leaf's light where no picture has loaded, and the measure of the white text on it: under the tone
  *  curve's cap (./designs-r7.ts TC: white reaches 4.67:1 on any pixel of it). */
 const SHAMSA_DARK = '#857035'
@@ -543,10 +592,14 @@ function tashjirShape(shape: Shape, W: number, H: number): TextShape {
   const edge = 38 + 56 + S.band
   const half = shamsaHalf()
   const wide = W / 2 - edge - S.a
-  // the height: the page's less the band, on a story no lower than its foot needs; never shorter than the cover's
-  let yt = edge + 11
-  let yb = H - edge - 11
+  // the height: the page's less the band, its tips as near the border as its side lobes (they bulge 10 px past the
+  // oval, the tips hollow in), on a story no lower than its foot needs; never shorter than the cover's
+  let yt = edge - 10
+  let yb = H - edge + 10
   if (shape === 'story') yb = Math.min(yb, band.bottom + 210)
+  // the pendant whole under the window (the post)
+  const pendant = PENDANT.top - top
+  if (yb + S.band + S.d + PENDANT.gap > pendant && yb < PENDANT.foot - top) yb = pendant - S.band - S.d - PENDANT.gap
   if (yb - yt < 2 * S.b) {
     const m = (yt + yb) / 2
     yt = m - S.b
