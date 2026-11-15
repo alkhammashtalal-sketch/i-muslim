@@ -118,6 +118,78 @@
    "reviewer": null
   },
   {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Ein Mann kam zum Propheten ﷺ und fragte ihn nach der besten Spende, da sagte er zu ihm: dass du spendest, während du körperlich gesund und geizig bist, aus Furcht vor Armut, falls dein Leben lang wird, und im Verlangen nach Reichtum;",
+    "und du sollst die Spende nicht aufschieben, bis du, wenn der Tod zu dir kommt und du weißt, dass du das Diesseits verlässt, sagst: Für den und den so viel Geld als Spende oder Vermächtnis, und für den und den so viel Geld als Spende oder Vermächtnis;",
+    "dabei gehörte das Geld bereits einem anderen, der dich beerbt."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Ein Mann kam zum Propheten ﷺ und fragte ihn nach der besten Spende, da sagte er zu ihm: dass du spendest, während du körperlich gesund und geizig bist, aus Furcht vor Armut, falls dein Leben lang wird, und im Verlangen nach Reichtum; und du sollst die Spende nicht aufschieben, bis du, wenn der Tod zu dir kommt und du weißt, dass du das Diesseits verlässt, sagst: Für den und den so viel Geld als Spende oder Vermächtnis, und für den und den so viel Geld als Spende oder Vermächtnis; dabei gehörte das Geld bereits einem anderen, der dich beerbt.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him about the best charity, so he said to him: that you give charity while you are physically healthy and stingy, out of fear of poverty if your life becomes long, and in longing for wealth;",
+    "and you shall not delay the charity until, when death comes to you and you know that you are leaving this world, you say: for so-and-so so much money as charity or bequest, and for so-and-so so much money as charity or bequest;",
+    "while the money already belonged to another, who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him about the best charity, so he said to him: that you give charity while you are physically healthy and stingy, out of fear of poverty if your life becomes long, and in longing for wealth; and you shall not delay the charity until, when death comes to you and you know that you are leaving this world, you say: for so-and-so so much money as charity or bequest, and for so-and-so so much money as charity or bequest; while the money already belonged to another, who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Die Spende in gesunden Tagen ist besser als die Spende in Krankheit;",
+    "denn der Geiz überwiegt beim Menschen im Zustand der Gesundheit; wenn er also gern gibt und spendet, zeigt das die Aufrichtigkeit seiner Absicht und seine große Liebe zu Allah, dem Erhabenen.",
+    "Die Ermunterung, sich zu den guten Taten zu beeilen und die Spenden zu entrichten, bevor die ersten Anzeichen des Todes den Menschen befallen."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Die Spende in gesunden Tagen ist besser als die Spende in Krankheit; denn der Geiz überwiegt beim Menschen im Zustand der Gesundheit; wenn er also gern gibt und spendet, zeigt das die Aufrichtigkeit seiner Absicht und seine große Liebe zu Allah, dem Erhabenen.",
+    "Die Ermunterung, sich zu den guten Taten zu beeilen und die Spenden zu entrichten, bevor die ersten Anzeichen des Todes den Menschen befallen."
+   ],
+   "backSentences": [
+    "The charity in healthy days is better than the charity in illness;",
+    "for stinginess prevails in a person in the state of health; so if he gives gladly and spends in charity, that shows the sincerity of his intention and his great love for Allah, the Exalted.",
+    "The encouragement to hasten to good deeds and to pay the charities before the first signs of death befall a person."
+   ],
+   "backTranslation": "The charity in healthy days is better than the charity in illness; for stinginess prevails in a person in the state of health; so if he gives gladly and spends in charity, that shows the sincerity of his intention and his great love for Allah, the Exalted. The encouragement to hasten to good deeds and to pay the charities before the first signs of death befall a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -176,6 +248,163 @@
    "keptArabic": [
     "يوم الجمعة إلا أن يصوم يوما قبله أو"
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Abu ad-Darda, möge Allah mit ihm zufrieden sein, berichtet, dass sie im Monat Ramadan auf eine Reise aufbrachen, und das war bei großer Hitze, sodass ein Mann vor lauter Hitze seine Hand auf den Kopf legte, um den Kopf mit seiner Hand vor der Hitze zu schützen, und unter ihnen fastete niemand außer dem Propheten ﷺ und Abdullah ibn Rawaha al-Ansari, möge Allah mit ihm zufrieden sein; sie ertrugen die Beschwernis und fasteten, was auf die Erlaubnis des Fastens auf Reisen hinweist, mit einer Mühsal, die nicht bis an die Grenze des Verderbens reicht."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Abu ad-Darda, möge Allah mit ihm zufrieden sein, berichtet, dass sie im Monat Ramadan auf eine Reise aufbrachen, und das war bei großer Hitze, sodass ein Mann vor lauter Hitze seine Hand auf den Kopf legte, um den Kopf mit seiner Hand vor der Hitze zu schützen, und unter ihnen fastete niemand außer dem Propheten ﷺ und Abdullah ibn Rawaha al-Ansari, möge Allah mit ihm zufrieden sein; sie ertrugen die Beschwernis und fasteten, was auf die Erlaubnis des Fastens auf Reisen hinweist, mit einer Mühsal, die nicht bis an die Grenze des Verderbens reicht.",
+   "backSentences": [
+    "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and that was in great heat, so that a man, because of the heat, put his hand on his head to protect the head with his hand from the heat, and among them no one was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; they bore the hardship and fasted, which points to the permission of fasting on a journey, with a hardship that does not reach the limit of ruin."
+   ],
+   "backTranslation": "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and that was in great heat, so that a man, because of the heat, put his hand on his head to protect the head with his hand from the heat, and among them no one was fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari, may Allah be pleased with him; they bore the hardship and fasted, which points to the permission of fasting on a journey, with a hardship that does not reach the limit of ruin.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Die Erlaubnis für den Reisenden, im Ramadan das Fasten zu brechen.",
+    "Dass das Fastenbrechen bei erträglicher Mühsal besser ist.",
+    "Wenn das Fastenbrechen im Ramadan wegen schwerer Mühsal auf der Reise erlaubt ist, so ist es auch außerhalb des Ramadan erlaubt, wie beim Gelübde-Fasten; er darf das Fasten brechen.",
+    "Dass das Sichschützen vor den Ursachen des Schadens der Vollkommenheit des Vertrauens (Tawakkul) auf Allah, den Erhabenen, nicht widerspricht."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Die Erlaubnis für den Reisenden, im Ramadan das Fasten zu brechen.",
+    "Dass das Fastenbrechen bei erträglicher Mühsal besser ist.",
+    "Wenn das Fastenbrechen im Ramadan wegen schwerer Mühsal auf der Reise erlaubt ist, so ist es auch außerhalb des Ramadan erlaubt, wie beim Gelübde-Fasten; er darf das Fasten brechen.",
+    "Dass das Sichschützen vor den Ursachen des Schadens der Vollkommenheit des Vertrauens (Tawakkul) auf Allah, den Erhabenen, nicht widerspricht."
+   ],
+   "backSentences": [
+    "The permission for the traveler to break the fast in Ramadan.",
+    "That breaking the fast is better with bearable hardship.",
+    "If breaking the fast in Ramadan is permitted because of severe hardship on the journey, it is also permitted outside Ramadan, as with the vow fast; he may break the fast.",
+    "That protecting oneself from the causes of harm does not contradict the perfection of trust (tawakkul) in Allah, the Exalted."
+   ],
+   "backTranslation": "The permission for the traveler to break the fast in Ramadan. That breaking the fast is better with bearable hardship. If breaking the fast in Ramadan is permitted because of severe hardship on the journey, it is also permitted outside Ramadan, as with the vow fast; he may break the fast. That protecting oneself from the causes of harm does not contradict the perfection of trust (tawakkul) in Allah, the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Abu Saʿid al-Chudri, möge Allah mit ihm zufrieden sein, erwähnte, dass sie mit dem Propheten ﷺ auf einer Reise waren; da kam ein Mann auf einer Kamelstute und schaute nach rechts und links, um etwas zu finden, womit er seine Not abwehren könnte. Da sagte der Prophet ﷺ: Wer ein Mehr an Reittier hat, soll es dem spenden, der keines hat, und wer ein Mehr an Verpflegung hat, soll es dem spenden, der keine hat.",
+    "Der Überlieferer sagt: bis wir meinten, «أنه لا حق لأحدنا» an dem, was über seinen Bedarf hinausgeht."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Abu Saʿid al-Chudri, möge Allah mit ihm zufrieden sein, erwähnte, dass sie mit dem Propheten ﷺ auf einer Reise waren; da kam ein Mann auf einer Kamelstute und schaute nach rechts und links, um etwas zu finden, womit er seine Not abwehren könnte. Da sagte der Prophet ﷺ: Wer ein Mehr an Reittier hat, soll es dem spenden, der keines hat, und wer ein Mehr an Verpflegung hat, soll es dem spenden, der keine hat.\n\nDer Überlieferer sagt: bis wir meinten, «أنه لا حق لأحدنا» an dem, was über seinen Bedarf hinausgeht.",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ; then a man came on a she-camel and looked right and left to find something with which he could ward off his need. Then the Prophet ﷺ said: Whoever has a surplus of riding animal shall give it in charity to the one who has none, and whoever has a surplus of provisions shall give it in charity to the one who has none.",
+    "The narrator says: until we thought, «أنه لا حق لأحدنا» in what exceeds his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, mentioned that they were on a journey with the Prophet ﷺ; then a man came on a she-camel and looked right and left to find something with which he could ward off his need. Then the Prophet ﷺ said: Whoever has a surplus of riding animal shall give it in charity to the one who has none, and whoever has a surplus of provisions shall give it in charity to the one who has none. The narrator says: until we thought, «أنه لا حق لأحدنا» in what exceeds his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Die Aufforderung zu Zusammenarbeit und gegenseitiger Unterstützung in Krisenzeiten.",
+    "Der Befehl, aus dem Überschuss Beistand zu leisten.",
+    "Der Imam sorgt für seine Gemeinde und weist sie auf das Rechtgeleitetste ihrer Angelegenheit hin."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Die Aufforderung zu Zusammenarbeit und gegenseitiger Unterstützung in Krisenzeiten.",
+    "Der Befehl, aus dem Überschuss Beistand zu leisten.",
+    "Der Imam sorgt für seine Gemeinde und weist sie auf das Rechtgeleitetste ihrer Angelegenheit hin."
+   ],
+   "backSentences": [
+    "The urging to cooperation and mutual support in crises.",
+    "The command to give support out of the surplus.",
+    "The imam cares for his community and guides it to the most rightly guided of its affair."
+   ],
+   "backTranslation": "The urging to cooperation and mutual support in crises. The command to give support out of the surplus. The imam cares for his community and guides it to the most rightly guided of its affair.",
+   "glossaryTerms": [],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -873,6 +1102,105 @@
    "reviewer": null
   },
   {
+   "id": "10552:sharh",
+   "hadith": "10552",
+   "field": "sharh",
+   "ar": "كان أُسيد بن حُضير رضي الله عنه في ليلة من الليالي يقرأ القرآن في المكان الذي يخزن فيه التمر، وفرسه مربوطة بجانبه، وولده يحيى نائم بجواره، فلما قرأ تحركت فرسه واضطربت، فلما سكت سكنت، ثم قرأ مرة أخرى فتحركت فرسه واضطربت، وهكذا حدث ثلاث مرات، فخاف أسيد أن تدوس ابنه يحيى، فقطع القراءة وقام إلى فرسه لينظر ما السبب في حركتها واضطرابها، فرأى فوقه مثل السحابة فيها أشياء تشبه المصابيح، وإذا بها تصعد في السماء حتى لم يستطع رؤيتها، فذهب أسيد في الصباح إلى النبي صلى الله عليه وسلم فحكى له ما حدث له فقال له النبي صلى الله عليه وسلم مزيلًا لفزعه ومُعْلِمًا له بعلو مرتبته ومؤكدًا له فيما يزيد في طمأنينته: «اقرأ يا ابن حضير» ثلاث مرات للتأكيد، أي: ردِّد وداوم على القراءة التي سببت هذه الحالة العجيبة إشعارًا بأنه لا يتركها إن وقع له ذلك بعد في المستقبل، بل يستمر عليها لعظيم فضيلتها، ثم أخبره رسول الله صلى الله عليه وسلم أن هذه الملائكة كانت تستمِعُ لقراءة القرآن، ولو أنه قرأ إلى الصباح لأصبحت الملائكة يراها الناسُ ما تستترُ منهم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Usaid ibn Hudair, möge Allah mit ihm zufrieden sein, las in einer der Nächte den Quran an dem Ort, an dem man Datteln lagert, sein Pferd war neben ihm angebunden und sein Sohn Yahya schlief in seiner Nähe. Als er las, bewegte sich sein Pferd und geriet in Unruhe, und als er schwieg, beruhigte es sich; dann las er wieder, und sein Pferd bewegte sich und geriet in Unruhe, und so geschah es dreimal. Da fürchtete Usaid, es könnte auf seinen Sohn Yahya treten, unterbrach die Lesung und stand auf zu seinem Pferd, um zu sehen, was der Grund für dessen Bewegung und Unruhe war. Da sah er über sich etwas wie eine Wolke, in der Dinge waren, die Lampen glichen, und sie stieg in den Himmel auf, bis er sie nicht mehr sehen konnte. Am Morgen ging Usaid zum Propheten ﷺ und erzählte ihm, was ihm geschehen war. Da sagte der Prophet ﷺ zu ihm, um ihm seine Furcht zu nehmen, ihn über seinen hohen Rang zu unterrichten und ihm zu bekräftigen, was seine Beruhigung vermehrt: «اقرأ يا ابن حضير» dreimal zur Bekräftigung, das heißt: Wiederhole und setze die Lesung fort, die diesen wundersamen Zustand verursacht hat, als Hinweis darauf, dass er sie nicht aufgibt, wenn ihm das künftig wieder geschieht, sondern wegen ihres großen Vorzugs dabei bleibt. Dann teilte ihm der Gesandte Allahs ﷺ mit, dass diese «الملائكة كانت تستمِعُ» der Lesung des Qurans, und wenn er bis zum Morgen gelesen hätte, wären die Engel am Morgen «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Usaid ibn Hudair, möge Allah mit ihm zufrieden sein, las in einer der Nächte den Quran an dem Ort, an dem man Datteln lagert, sein Pferd war neben ihm angebunden und sein Sohn Yahya schlief in seiner Nähe. Als er las, bewegte sich sein Pferd und geriet in Unruhe, und als er schwieg, beruhigte es sich; dann las er wieder, und sein Pferd bewegte sich und geriet in Unruhe, und so geschah es dreimal. Da fürchtete Usaid, es könnte auf seinen Sohn Yahya treten, unterbrach die Lesung und stand auf zu seinem Pferd, um zu sehen, was der Grund für dessen Bewegung und Unruhe war. Da sah er über sich etwas wie eine Wolke, in der Dinge waren, die Lampen glichen, und sie stieg in den Himmel auf, bis er sie nicht mehr sehen konnte. Am Morgen ging Usaid zum Propheten ﷺ und erzählte ihm, was ihm geschehen war. Da sagte der Prophet ﷺ zu ihm, um ihm seine Furcht zu nehmen, ihn über seinen hohen Rang zu unterrichten und ihm zu bekräftigen, was seine Beruhigung vermehrt: «اقرأ يا ابن حضير» dreimal zur Bekräftigung, das heißt: Wiederhole und setze die Lesung fort, die diesen wundersamen Zustand verursacht hat, als Hinweis darauf, dass er sie nicht aufgibt, wenn ihm das künftig wieder geschieht, sondern wegen ihres großen Vorzugs dabei bleibt. Dann teilte ihm der Gesandte Allahs ﷺ mit, dass diese «الملائكة كانت تستمِعُ» der Lesung des Qurans, und wenn er bis zum Morgen gelesen hätte, wären die Engel am Morgen «يراها الناسُ ما تستترُ منهم».",
+   "backSentences": [
+    "Usaid ibn Hudair, may Allah be pleased with him, was reciting the Quran one night in the place where dates are stored, his horse tied beside him and his son Yahya asleep near him. When he recited, his horse moved and became agitated, and when he fell silent, it calmed down; then he recited again, and his horse moved and became agitated, and so it happened three times. Then Usaid feared that it might trample his son Yahya, broke off the recitation and stood up to his horse to see what the reason for its movement and agitation was. Then he saw above him something like a cloud in which there were things resembling lamps, and it was rising into the sky until he could no longer see it. In the morning Usaid went to the Prophet ﷺ and told him what had happened to him. Then the Prophet ﷺ said to him, to remove his fear, to inform him of his high rank and to confirm to him what increases his reassurance: «اقرأ يا ابن حضير» three times for emphasis, that is: Repeat and continue the recitation that caused this wondrous state, as an indication that he does not give it up if that happens to him again in the future, but keeps to it because of its great merit. Then the Messenger of Allah ﷺ told him that these «الملائكة كانت تستمِعُ» of the recitation of the Quran, and if he had recited until morning, the angels would have become, in the morning, «يراها الناسُ ما تستترُ منهم»."
+   ],
+   "backTranslation": "Usaid ibn Hudair, may Allah be pleased with him, was reciting the Quran one night in the place where dates are stored, his horse tied beside him and his son Yahya asleep near him. When he recited, his horse moved and became agitated, and when he fell silent, it calmed down; then he recited again, and his horse moved and became agitated, and so it happened three times. Then Usaid feared that it might trample his son Yahya, broke off the recitation and stood up to his horse to see what the reason for its movement and agitation was. Then he saw above him something like a cloud in which there were things resembling lamps, and it was rising into the sky until he could no longer see it. In the morning Usaid went to the Prophet ﷺ and told him what had happened to him. Then the Prophet ﷺ said to him, to remove his fear, to inform him of his high rank and to confirm to him what increases his reassurance: «اقرأ يا ابن حضير» three times for emphasis, that is: Repeat and continue the recitation that caused this wondrous state, as an indication that he does not give it up if that happens to him again in the future, but keeps to it because of its great merit. Then the Messenger of Allah ﷺ told him that these «الملائكة كانت تستمِعُ» of the recitation of the Quran, and if he had recited until morning, the angels would have become, in the morning, «يراها الناسُ ما تستترُ منهم».",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.nabi",
+    "s.quran",
+    "s.ra",
+    "s.rasul",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "اقرأ يا ابن حضير",
+    "الملائكة كانت تستمِعُ",
+    "يراها الناسُ ما تستترُ منهم"
+   ],
+   "keptMore": [
+    {
+     "ar": "اقرأ يا ابن حضير",
+     "why": "speech"
+    },
+    {
+     "ar": "الملائكة كانت تستمِعُ",
+     "why": "speech"
+    },
+    {
+     "ar": "يراها الناسُ ما تستترُ منهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10552:benefits",
+   "hadith": "10552",
+   "field": "benefits",
+   "ar": [
+    "جواز رؤية آحاد الأمة للملائكة، ولكن من يدعي بعد عصر النبوة أنه رأى ملكًا في اليقظة فلا يُصدَّق لأنه لا دليل على صدقه، وإنما كان معرفة ذلك ممكنًا في عهده -صلى الله عليه وسلم- عن طريق الوحي.",
+    "فضيلة قراءة القرآن الكريم، وأنها سبب نزول الرحمة وحضور الملائكة.",
+    "فضيلة استماع القرآن.",
+    "فيه فضيلة ظاهرة لأُسيد بن حُضير -رضي الله عنه-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10552",
+   "sentences": [
+    "Die Möglichkeit, dass einzelne Angehörige der Gemeinschaft Engel sehen, doch wer nach der Zeit des Prophetentums behauptet, im Wachzustand einen Engel gesehen zu haben, dem wird nicht geglaubt, da es keinen Beleg für seine Wahrhaftigkeit gibt; dies zu erkennen war nur zu seiner Zeit ﷺ durch die Offenbarung möglich.",
+    "Der Vorzug der Rezitation des edlen Qurans, und dass sie Grund für das Herabkommen der Barmherzigkeit und die Anwesenheit der Engel ist.",
+    "Der Vorzug des Hörens des Qurans.",
+    "Darin liegt ein offenkundiger Vorzug für Usaid ibn Hudair, möge Allah mit ihm zufrieden sein."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Die Möglichkeit, dass einzelne Angehörige der Gemeinschaft Engel sehen, doch wer nach der Zeit des Prophetentums behauptet, im Wachzustand einen Engel gesehen zu haben, dem wird nicht geglaubt, da es keinen Beleg für seine Wahrhaftigkeit gibt; dies zu erkennen war nur zu seiner Zeit ﷺ durch die Offenbarung möglich.",
+    "Der Vorzug der Rezitation des edlen Qurans, und dass sie Grund für das Herabkommen der Barmherzigkeit und die Anwesenheit der Engel ist.",
+    "Der Vorzug des Hörens des Qurans.",
+    "Darin liegt ein offenkundiger Vorzug für Usaid ibn Hudair, möge Allah mit ihm zufrieden sein."
+   ],
+   "backSentences": [
+    "The possibility that individual members of the community see angels, but whoever claims after the time of prophethood to have seen an angel while awake is not believed, since there is no proof of his truthfulness; knowing this was possible only in his time ﷺ through revelation.",
+    "The merit of reciting the noble Quran, and that it is a cause for the descent of mercy and the presence of the angels.",
+    "The merit of listening to the Quran.",
+    "In it is an obvious merit for Usaid ibn Hudair, may Allah be pleased with him."
+   ],
+   "backTranslation": "The possibility that individual members of the community see angels, but whoever claims after the time of prophethood to have seen an angel while awake is not believed, since there is no proof of his truthfulness; knowing this was possible only in his time ﷺ through revelation. The merit of reciting the noble Quran, and that it is a cause for the descent of mercy and the presence of the angels. The merit of listening to the Quran. In it is an obvious merit for Usaid ibn Hudair, may Allah be pleased with him.",
+   "glossaryTerms": [
+    "s.malaikah",
+    "s.quran",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "11261:sharh",
    "hadith": "11261",
    "field": "sharh",
@@ -1074,6 +1402,91 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Al-Muhadschir ibn Qunfudh kam zum Propheten ﷺ, während er urinierte, und Al-Muhadschir grüßte ihn, doch der Prophet ﷺ erwiderte dem Mann den Gruß nicht. Nachdem der Prophet ﷺ fertig war, vollzog er die Gebetswaschung und entschuldigte sich dafür, dass er nicht geantwortet hatte, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», und so verschob der Prophet ﷺ die Erwiderung, bis er sich gereinigt hatte;",
+    "aus Hochachtung vor dem Namen Allahs, des Erhabenen; und es weist darauf hin, dass Allah im Zustand der Notdurft nicht gedacht wird, auch wenn es verpflichtend wäre wie die Erwiderung des Grußes, und der Grüßende hat in diesem Zustand keine Antwort verdient. Und darin liegt, dass der, der in diesem Zustand gegrüßt wird, die Erwiderung unterlassen soll, bis er die Gebetswaschung vollzieht oder die Ersatzreinigung mit Erde (Tayammum) macht, und dann erwidert; und es ist möglich, dass dieses Verbot gilt, selbst wenn er das Entgehen des Grüßenden befürchtet."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Al-Muhadschir ibn Qunfudh kam zum Propheten ﷺ, während er urinierte, und Al-Muhadschir grüßte ihn, doch der Prophet ﷺ erwiderte dem Mann den Gruß nicht. Nachdem der Prophet ﷺ fertig war, vollzog er die Gebetswaschung und entschuldigte sich dafür, dass er nicht geantwortet hatte, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», und so verschob der Prophet ﷺ die Erwiderung, bis er sich gereinigt hatte; aus Hochachtung vor dem Namen Allahs, des Erhabenen; und es weist darauf hin, dass Allah im Zustand der Notdurft nicht gedacht wird, auch wenn es verpflichtend wäre wie die Erwiderung des Grußes, und der Grüßende hat in diesem Zustand keine Antwort verdient. Und darin liegt, dass der, der in diesem Zustand gegrüßt wird, die Erwiderung unterlassen soll, bis er die Gebetswaschung vollzieht oder die Ersatzreinigung mit Erde (Tayammum) macht, und dann erwidert; und es ist möglich, dass dieses Verbot gilt, selbst wenn er das Entgehen des Grüßenden befürchtet.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting. After the Prophet ﷺ had finished, he performed the ablution and apologized for not having answered, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ postponed the reply until he had purified himself;",
+    "out of reverence for the name of Allah, the Exalted; and it points to the fact that Allah is not remembered in the state of relieving oneself, even if it were obligatory like returning the greeting, and the greeter deserves no answer in that state. And in it lies that the one who is greeted in that state should leave the reply until he performs the ablution or does the substitute purification with earth (tayammum), and then replies; and it is possible that this prohibition applies even if he fears the greeter will be gone."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, and Al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting. After the Prophet ﷺ had finished, he performed the ablution and apologized for not having answered, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», and so the Prophet ﷺ postponed the reply until he had purified himself; out of reverence for the name of Allah, the Exalted; and it points to the fact that Allah is not remembered in the state of relieving oneself, even if it were obligatory like returning the greeting, and the greeter deserves no answer in that state. And in it lies that the one who is greeted in that state should leave the reply until he performs the ablution or does the substitute purification with earth (tayammum), and then replies; and it is possible that this prohibition applies even if he fears the greeter will be gone.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Man gedenkt Allahs nicht im Zustand der Notdurft, auch wenn es verpflichtend wäre wie die Erwiderung des Grußes, und wer jemanden in diesem Zustand grüßt, hat keine Antwort verdient.",
+    "Die Schönheit und Erhabenheit seines Charakters ﷺ, denn er entschuldigte sich beim Gefährten, nachdem er die Gebetswaschung vollzogen hatte, und erklärte ihm den Grund, warum er nicht geantwortet hatte.",
+    "Wer in diesem Zustand gegrüßt wird, soll die Erwiderung unterlassen, bis er die Gebetswaschung vollzieht oder die Ersatzreinigung mit Erde (Tayammum) macht, und dann erwidert."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Man gedenkt Allahs nicht im Zustand der Notdurft, auch wenn es verpflichtend wäre wie die Erwiderung des Grußes, und wer jemanden in diesem Zustand grüßt, hat keine Antwort verdient.",
+    "Die Schönheit und Erhabenheit seines Charakters ﷺ, denn er entschuldigte sich beim Gefährten, nachdem er die Gebetswaschung vollzogen hatte, und erklärte ihm den Grund, warum er nicht geantwortet hatte.",
+    "Wer in diesem Zustand gegrüßt wird, soll die Erwiderung unterlassen, bis er die Gebetswaschung vollzieht oder die Ersatzreinigung mit Erde (Tayammum) macht, und dann erwidert."
+   ],
+   "backSentences": [
+    "Allah is not remembered in the state of relieving oneself, even if it were obligatory like returning the greeting, and whoever greets someone in that state deserves no answer.",
+    "The beauty and loftiness of his character ﷺ, for he apologized to the Companion after he had performed the ablution and explained to him the reason for not having answered.",
+    "Whoever is greeted in that state should leave the reply until he performs the ablution or does the substitute purification with earth (tayammum), and then replies."
+   ],
+   "backTranslation": "Allah is not remembered in the state of relieving oneself, even if it were obligatory like returning the greeting, and whoever greets someone in that state deserves no answer. The beauty and loftiness of his character ﷺ, for he apologized to the Companion after he had performed the ablution and explained to him the reason for not having answered. Whoever is greeted in that state should leave the reply until he performs the ablution or does the substitute purification with earth (tayammum), and then replies.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -1454,6 +1867,100 @@
    "backTranslation": "The explanation of how the number of prayers was. The shortening in the travel prayer.",
    "glossaryTerms": [
     "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Eine Frau kam «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», ist es denn für mich gültig, dass ich ihre Stellvertreterin bin und für sie die Pilgerfahrt vollziehe?",
+    "Die Antwort des Propheten ﷺ war: «نعم حجي عنها», sag mir: «لو كان على أمك دين» bei einem Geschöpf, hättest du es für sie beglichen?",
+    "Sie sagte: Ja. Er sagte: So begleicht, ihr Muslime, das Recht, das Ihm zusteht, gepriesen und erhaben. Die Frau ist in diese Anrede im ersten Sinne eingeschlossen, «فإن الله تعالى أحق بالوفاء» als jeder andere."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Eine Frau kam «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», ist es denn für mich gültig, dass ich ihre Stellvertreterin bin und für sie die Pilgerfahrt vollziehe? Die Antwort des Propheten ﷺ war: «نعم حجي عنها», sag mir: «لو كان على أمك دين» bei einem Geschöpf, hättest du es für sie beglichen? Sie sagte: Ja. Er sagte: So begleicht, ihr Muslime, das Recht, das Ihm zusteht, gepriesen und erhaben. Die Frau ist in diese Anrede im ersten Sinne eingeschlossen, «فإن الله تعالى أحق بالوفاء» als jeder andere.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it then valid for me to be her deputy and to perform the pilgrimage for her?",
+    "The answer of the Prophet ﷺ was: «نعم حجي عنها», tell me: «لو كان على أمك دين» to a creature, would you have settled it for her?",
+    "She said: Yes. He said: So settle, you Muslims, the right that is due to Him, glorified and exalted. The woman is included in this address in the first sense, «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», is it then valid for me to be her deputy and to perform the pilgrimage for her? The answer of the Prophet ﷺ was: «نعم حجي عنها», tell me: «لو كان على أمك دين» to a creature, would you have settled it for her? She said: Yes. He said: So settle, you Muslims, the right that is due to Him, glorified and exalted. The woman is included in this address in the first sense, «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Ein Beleg dafür, dass der Analogieschluss (Qiyās) von ihm ﷺ vorkam.",
+    "Die Gültigkeit des Analogieschlusses (Qiyās).",
+    "Die Einbeziehung der Frauen in die Anrede an die Männer, besonders wenn ein Hinweis sie einschließt."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ein Beleg dafür, dass der Analogieschluss (Qiyās) von ihm ﷺ vorkam.",
+    "Die Gültigkeit des Analogieschlusses (Qiyās).",
+    "Die Einbeziehung der Frauen in die Anrede an die Männer, besonders wenn ein Hinweis sie einschließt."
+   ],
+   "backSentences": [
+    "Evidence that the analogical reasoning (qiyas) occurred from him ﷺ.",
+    "The validity of analogical reasoning (qiyas).",
+    "The inclusion of women in the address to men, especially when an indication includes them."
+   ],
+   "backTranslation": "Evidence that the analogical reasoning (qiyas) occurred from him ﷺ. The validity of analogical reasoning (qiyas). The inclusion of women in the address to men, especially when an indication includes them.",
+   "glossaryTerms": [
+    "s.saw"
    ],
    "keptArabic": [],
    "mark": "machine",
