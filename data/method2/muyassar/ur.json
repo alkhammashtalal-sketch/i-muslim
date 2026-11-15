@@ -461,22 +461,22 @@
    "id": "quran:7:18",
    "ar": "قال الله تعالى لإبليس: اخرج من الجنة ممقوتًا مطرودًا، لأملأنَّ جهنم منك وممن تبعك من بني آدم أجمعين.",
    "sentences": [
-    "اللہ تعالیٰ نے ابلیس سے کہا: جنت سے نفرت زدہ اور دھتکارا ہوا ہو کر نکل جا، میں ضرور جہنم کو تجھ سے اور آدم کی اولاد میں سے ان سب سے بھر دوں گا جنہوں نے تیری پیروی کی۔"
+    "اللہ تعالیٰ نے ابلیس سے کہا: جنت سے قابلِ نفرت اور دھتکارا ہوا ہو کر نکل جا، میں ضرور جہنم کو تجھ سے اور آدم کی اولاد میں سے ان سب سے بھر دوں گا جنہوں نے تیری پیروی کی۔"
    ],
+   "text": "اللہ تعالیٰ نے ابلیس سے کہا: جنت سے قابلِ نفرت اور دھتکارا ہوا ہو کر نکل جا، میں ضرور جہنم کو تجھ سے اور آدم کی اولاد میں سے ان سب سے بھر دوں گا جنہوں نے تیری پیروی کی۔",
    "backSentences": [
     "Allah the Exalted said to Iblis: Get out of Paradise, abhorred and cast out; I will surely fill Hell with you and with all of the children of Adam who followed you."
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "text": "اللہ تعالیٰ نے ابلیس سے کہا: جنت سے نفرت زدہ اور دھتکارا ہوا ہو کر نکل جا، میں ضرور جہنم کو تجھ سے اور آدم کی اولاد میں سے ان سب سے بھر دوں گا جنہوں نے تیری پیروی کی۔",
    "backTranslation": "Allah the Exalted said to Iblis: Get out of Paradise, abhorred and cast out; I will surely fill Hell with you and with all of the children of Adam who followed you.",
    "glossaryTerms": [
     "m.allah",
     "m.jahannam",
     "m.jannah"
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:7:24",
@@ -678,21 +678,21 @@
    "id": "quran:7:62",
    "ar": "أُبلِّغكم ما أُرسلت به من ربي، وأنصح لكم محذرًا لكم من عذاب الله ومبشرًا بثوابه، وأعلم من شريعته ما لا تعلمون.",
    "sentences": [
-    "میں تمہیں وہ پہنچاتا ہوں جو میں اپنے رب کی طرف سے بھیجا گیا ہوں، اور میں تمہیں نصیحت کرتا ہوں، تمہیں اللہ کے عذاب سے ڈراتے اور اس کے ثواب کی خوشخبری دیتے ہوئے، اور میں اس کی شریعت میں سے وہ جانتا ہوں جو تم نہیں جانتے۔"
+    "میں تمہیں وہ پہنچاتا ہوں جس کے ساتھ میں اپنے رب کی طرف سے بھیجا گیا ہوں، اور میں تمہیں نصیحت کرتا ہوں، تمہیں اللہ کے عذاب سے ڈراتے اور اس کے ثواب کی خوشخبری دیتے ہوئے، اور میں اس کی شریعت میں سے وہ جانتا ہوں جو تم نہیں جانتے۔"
    ],
+   "text": "میں تمہیں وہ پہنچاتا ہوں جس کے ساتھ میں اپنے رب کی طرف سے بھیجا گیا ہوں، اور میں تمہیں نصیحت کرتا ہوں، تمہیں اللہ کے عذاب سے ڈراتے اور اس کے ثواب کی خوشخبری دیتے ہوئے، اور میں اس کی شریعت میں سے وہ جانتا ہوں جو تم نہیں جانتے۔",
    "backSentences": [
     "I convey to you what I was sent with from my Lord, and I advise you, warning you of Allah's punishment and giving you good news of His reward, and I know of His law what you do not know."
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
-   "text": "میں تمہیں وہ پہنچاتا ہوں جو میں اپنے رب کی طرف سے بھیجا گیا ہوں، اور میں تمہیں نصیحت کرتا ہوں، تمہیں اللہ کے عذاب سے ڈراتے اور اس کے ثواب کی خوشخبری دیتے ہوئے، اور میں اس کی شریعت میں سے وہ جانتا ہوں جو تم نہیں جانتے۔",
    "backTranslation": "I convey to you what I was sent with from my Lord, and I advise you, warning you of Allah's punishment and giving you good news of His reward, and I know of His law what you do not know.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:7:67",
@@ -12101,28 +12101,28 @@
    "id": "quran:27:21",
    "ar": "وتفقد سليمان حال الطير المسخرة له وحال ما غاب منها، وكان عنده هدهد متميز معروف فلم يجده، فقال: ما لي لا أرى الهدهد الذي أعهده؟ أسَتَره ساتر عني، أم أنه كان من الغائبين عني، فلم أره لغيبته؟ فلما ظهر أنه غائب قال: لأعذبنَّ هذا الهدهد عذابًا شديدًا لغيابه تأديبًا له، أو لأذبحنَّه عقوبة على ما فعل حيث أخلَّ بما سُخِّر له، أو ليأتينِّي بحجة ظاهرة، فيها عذر لغيبته.",
    "sentences": [
-    "سلیمان نے ان پرندوں کا حال جانچا جو ان کے لیے مسخر کیے گئے تھے اور ان میں سے غائب ہونے والوں کا، اور ان کے پاس ایک ممتاز اور معروف ہدہد تھا تو انہوں نے اسے نہ پایا، تو (فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ)، یعنی وہ ہدہد جسے میں جانتا ہوں مجھے کیوں نظر نہیں آتا؟",
+    "سلیمان نے ان پرندوں کا حال جانچا جو ان کے لیے مسخر کیے گئے تھے اور ان میں سے غائب ہونے والوں کا، اور ان کے پاس ایک ممتاز اور معروف ہدہد تھا تو انہوں نے اسے نہ پایا، تو (فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ) جسے میں جانتا ہوں؟",
     "کیا کسی پردہ ڈالنے والے نے اسے مجھ سے چھپا دیا، یا وہ مجھ سے غائب لوگوں میں سے تھا، تو میں نے اس کی غیر حاضری کی وجہ سے اسے نہیں دیکھا؟",
     "پھر جب ظاہر ہو گیا کہ وہ غائب ہے تو کہا: میں اس ہدہد کو اس کی غیر حاضری پر، اس کی تادیب کے لیے، ضرور سخت عذاب دوں گا، یا اس کے کیے پر سزا کے طور پر اسے ضرور ذبح کر دوں گا جبکہ اس نے اس کام میں کوتاہی کی جس کے لیے اسے مسخر کیا گیا تھا، یا وہ میرے پاس کوئی واضح دلیل لے آئے جس میں اس کی غیر حاضری کا عذر ہو۔"
    ],
-   "text": "سلیمان نے ان پرندوں کا حال جانچا جو ان کے لیے مسخر کیے گئے تھے اور ان میں سے غائب ہونے والوں کا، اور ان کے پاس ایک ممتاز اور معروف ہدہد تھا تو انہوں نے اسے نہ پایا، تو (فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ)، یعنی وہ ہدہد جسے میں جانتا ہوں مجھے کیوں نظر نہیں آتا؟ کیا کسی پردہ ڈالنے والے نے اسے مجھ سے چھپا دیا، یا وہ مجھ سے غائب لوگوں میں سے تھا، تو میں نے اس کی غیر حاضری کی وجہ سے اسے نہیں دیکھا؟ پھر جب ظاہر ہو گیا کہ وہ غائب ہے تو کہا: میں اس ہدہد کو اس کی غیر حاضری پر، اس کی تادیب کے لیے، ضرور سخت عذاب دوں گا، یا اس کے کیے پر سزا کے طور پر اسے ضرور ذبح کر دوں گا جبکہ اس نے اس کام میں کوتاہی کی جس کے لیے اسے مسخر کیا گیا تھا، یا وہ میرے پاس کوئی واضح دلیل لے آئے جس میں اس کی غیر حاضری کا عذر ہو۔",
+   "text": "سلیمان نے ان پرندوں کا حال جانچا جو ان کے لیے مسخر کیے گئے تھے اور ان میں سے غائب ہونے والوں کا، اور ان کے پاس ایک ممتاز اور معروف ہدہد تھا تو انہوں نے اسے نہ پایا، تو (فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ) جسے میں جانتا ہوں؟ کیا کسی پردہ ڈالنے والے نے اسے مجھ سے چھپا دیا، یا وہ مجھ سے غائب لوگوں میں سے تھا، تو میں نے اس کی غیر حاضری کی وجہ سے اسے نہیں دیکھا؟ پھر جب ظاہر ہو گیا کہ وہ غائب ہے تو کہا: میں اس ہدہد کو اس کی غیر حاضری پر، اس کی تادیب کے لیے، ضرور سخت عذاب دوں گا، یا اس کے کیے پر سزا کے طور پر اسے ضرور ذبح کر دوں گا جبکہ اس نے اس کام میں کوتاہی کی جس کے لیے اسے مسخر کیا گیا تھا، یا وہ میرے پاس کوئی واضح دلیل لے آئے جس میں اس کی غیر حاضری کا عذر ہو۔",
    "backSentences": [
-    "Sulaiman checked on the birds subjected to him and on those absent among them; he had a distinguished, known hoopoe, and did not find it; so (faqala ma liya la ara l-hudhuda), that is, why do I not see the hoopoe that I know?",
+    "Sulaiman checked on the birds subjected to him and on those absent among them; he had a distinguished, known hoopoe, and did not find it; so (faqala ma liya la ara l-hudhuda) that I know?",
     "Did something cover it from me, or was it among those absent from me, so I did not see it because of its absence?",
     "Then when it became clear that it was absent he said: I will surely punish this hoopoe with a severe punishment for its absence, to discipline it, or I will surely slaughter it as a penalty for what it did, since it failed in what it was subjected for, or it must bring me a clear proof containing an excuse for its absence."
    ],
-   "backTranslation": "Sulaiman checked on the birds subjected to him and on those absent among them; he had a distinguished, known hoopoe, and did not find it; so (faqala ma liya la ara l-hudhuda), that is, why do I not see the hoopoe that I know? Did something cover it from me, or was it among those absent from me, so I did not see it because of its absence? Then when it became clear that it was absent he said: I will surely punish this hoopoe with a severe punishment for its absence, to discipline it, or I will surely slaughter it as a penalty for what it did, since it failed in what it was subjected for, or it must bring me a clear proof containing an excuse for its absence.",
+   "backTranslation": "Sulaiman checked on the birds subjected to him and on those absent among them; he had a distinguished, known hoopoe, and did not find it; so (faqala ma liya la ara l-hudhuda) that I know? Did something cover it from me, or was it among those absent from me, so I did not see it because of its absence? Then when it became clear that it was absent he said: I will surely punish this hoopoe with a severe punishment for its absence, to discipline it, or I will surely slaughter it as a penalty for what it did, since it failed in what it was subjected for, or it must bring me a clear proof containing an excuse for its absence.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:20",
      "ar": "فقال: ما لي لا أرى الهدهد"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:26",
