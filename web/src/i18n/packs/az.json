@@ -2190,9 +2190,7 @@
   "stepByStep": "Addım-addım",
   "lessonSub": "Hər addım öz mətni və istinadı ilə",
   "fastingOpen": "Oruc günləri dəlilləri ilə, təqvimdə",
-  "qiblaDeg": "Şimaldan {deg}",
-  "folded": "Yığılmış",
-  "unfolded": "Açılmış"
+  "qiblaDeg": "Şimaldan {deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Dil",

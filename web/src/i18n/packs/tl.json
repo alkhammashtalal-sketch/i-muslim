@@ -2261,9 +2261,7 @@
   "stepByStep": "Hakbang-hakbang",
   "lessonSub": "Bawat hakbang kasama ang teksto at sanggunian nito",
   "fastingOpen": "Ang mga araw ng pag-aayuno kasama ang mga patunay, sa kalendaryo",
-  "qiblaDeg": "{deg} mula sa hilaga",
-  "folded": "Nakatiklop",
-  "unfolded": "Nakabukas"
+  "qiblaDeg": "{deg} mula sa hilaga"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Wika",

@@ -2220,9 +2220,7 @@
   "stepByStep": "Hatua kwa hatua",
   "lessonSub": "Kila hatua pamoja na maandishi na marejeo yake",
   "fastingOpen": "Siku za kufunga pamoja na dalili zake, kwenye kalenda",
-  "qiblaDeg": "{deg} kutoka kaskazini",
-  "folded": "Imekunjwa",
-  "unfolded": "Imefunguliwa"
+  "qiblaDeg": "{deg} kutoka kaskazini"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lugha",

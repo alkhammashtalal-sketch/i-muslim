@@ -2212,9 +2212,7 @@
   "stepByStep": "Tallaabo tallaabo",
   "lessonSub": "Tallaabo kasta oo leh qoraalkeeda iyo tixraaceeda",
   "fastingOpen": "Maalmaha soonka iyo daliilkooda, jadwalka taariikhda",
-  "qiblaDeg": "{deg} waqooyiga laga bilaabo",
-  "folded": "La duubay",
-  "unfolded": "La furay"
+  "qiblaDeg": "{deg} waqooyiga laga bilaabo"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Luqadda",

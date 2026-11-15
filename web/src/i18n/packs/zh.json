@@ -2142,9 +2142,7 @@
   "stepByStep": "逐步",
   "lessonSub": "每一步都附有原文和出处",
   "fastingOpen": "斋戒日及其依据，见日历",
-  "qiblaDeg": "自北起{deg}",
-  "folded": "已折叠",
-  "unfolded": "已展开"
+  "qiblaDeg": "自北起{deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "语言",

@@ -5,12 +5,12 @@
 //   same page. A compact card is the ivory card of Card.tsx; a tap opens it in place (180 ms, none with reduced
 //   motion), or opens its page for a tool card. A long press on any card opens its small sheet (H6).
 //   Add-on 0072-add177 §0 (Talal, 15 November 20:44): every card compact by default (model.ts); the compact line stays
-//   as the opened card's header (aria-expanded, «مطوي / موسّع»), the card drawn under it, a second tap folds it, and
-//   the focus never leaves the header.
+//   as the opened card's header (aria-expanded, aria-controls on the body), the card drawn under it, a second tap folds
+//   it, and the focus never leaves the header.
 // - YourDayFoot: «+ أضف كرتًا» at the end of the home page, the one thing a reader who never arranges sees added; its
 //   sheet lists the hidden cards, each with its preview, and «رتّب يومك». Also the long press's sheet and the
 //   announcements for screen readers.
-import { lazy, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
+import { lazy, useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { useI18n } from '../../../i18n'
 import { tapLight } from '../../../native/haptics'
@@ -167,14 +167,15 @@ function Frame({ entry }: { entry: Entry & { id: CardId } }) {
   // A compact card opens in place under its own line, which stays as its header (add-on 0072-add177 §0): a tool card
   // opens its page instead (its compact card is a link), so it is never opened here.
   const inPlace = compact && opened && !TOOL_CARDS.includes(id)
-  const head = useMemo<CardView>(() => ({ id, compact, open: () => setOpened((o) => !o), expanded: inPlace }), [id, compact, inPlace])
+  const bodyId = useId()
+  const head = useMemo<CardView>(() => ({ id, compact, open: () => setOpened((o) => !o), expanded: inPlace, controls: bodyId }), [id, compact, inPlace, bodyId])
   const full = useMemo<CardView>(() => ({ id, compact: false, open: () => undefined }), [id])
   const hold = useHold(id)
   return (
     <div className={`yd-frame${compact ? ' is-compact' : ''}${inPlace ? ' yd-opened' : ''}`} data-card={id} data-size={entry.size} data-open={inPlace ? '' : undefined} {...hold}>
       <CardViewCtx.Provider value={head}>{renderCard(id)}</CardViewCtx.Provider>
       {inPlace && (
-        <div className="yd-body" data-testid="yd-body">
+        <div className="yd-body" id={bodyId} data-testid="yd-body">
           <CardViewCtx.Provider value={full}>{renderCard(id)}</CardViewCtx.Provider>
         </div>
       )}

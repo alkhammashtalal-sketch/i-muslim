@@ -44,9 +44,6 @@ const en = {
   lessonSub: 'Each step with its text and reference',
   fastingOpen: 'Fasting days with their evidence, in the calendar',
   qiblaDeg: '{deg} from north',
-  /** The state of a card's header said to screen readers (add-on 0072-add177 §0): «مطوي» / «موسّع». */
-  folded: 'Collapsed',
-  unfolded: 'Expanded',
 }
 export type HomeCardStrings = typeof en
 
@@ -88,8 +85,6 @@ const ar: HomeCardStrings = {
   lessonSub: 'كل خطوة بنصها ومرجعها',
   fastingOpen: 'أيام الصيام بأدلتها في التقويم',
   qiblaDeg: '{deg} من الشمال',
-  folded: 'مطوي',
-  unfolded: 'موسّع',
 }
 
 const ur: HomeCardStrings = {
@@ -130,8 +125,6 @@ const ur: HomeCardStrings = {
   lessonSub: 'ہر قدم اپنے متن اور حوالے کے ساتھ',
   fastingOpen: 'روزوں کے دن ان کے دلائل کے ساتھ، کیلنڈر میں',
   qiblaDeg: 'شمال سے {deg}',
-  folded: 'بند',
-  unfolded: 'کھلا ہوا',
 }
 
 const id: HomeCardStrings = {
@@ -172,8 +165,6 @@ const id: HomeCardStrings = {
   lessonSub: 'Setiap langkah dengan teks dan rujukannya',
   fastingOpen: 'Hari-hari puasa beserta dalilnya, di kalender',
   qiblaDeg: '{deg} dari utara',
-  folded: 'Diciutkan',
-  unfolded: 'Diperluas',
 }
 
 const ms: HomeCardStrings = {
@@ -214,8 +205,6 @@ const ms: HomeCardStrings = {
   lessonSub: 'Setiap langkah dengan teks dan rujukannya',
   fastingOpen: 'Hari-hari puasa berserta dalilnya, dalam kalendar',
   qiblaDeg: '{deg} dari utara',
-  folded: 'Dikuncupkan',
-  unfolded: 'Dikembangkan',
 }
 
 const tr: HomeCardStrings = {
@@ -256,8 +245,6 @@ const tr: HomeCardStrings = {
   lessonSub: 'Her adım metni ve kaynağıyla',
   fastingOpen: 'Oruç günleri delilleriyle, takvimde',
   qiblaDeg: 'Kuzeyden {deg}',
-  folded: 'Daraltılmış',
-  unfolded: 'Genişletilmiş',
 }
 
 const fr: HomeCardStrings = {
@@ -298,8 +285,6 @@ const fr: HomeCardStrings = {
   lessonSub: 'Chaque étape avec son texte et sa référence',
   fastingOpen: 'Les jours de jeûne avec leurs preuves, dans le calendrier',
   qiblaDeg: '{deg} depuis le nord',
-  folded: 'Replié',
-  unfolded: 'Déplié',
 }
 
 const es: HomeCardStrings = {
@@ -340,8 +325,6 @@ const es: HomeCardStrings = {
   lessonSub: 'Cada paso con su texto y su referencia',
   fastingOpen: 'Los días de ayuno con sus pruebas, en el calendario',
   qiblaDeg: '{deg} desde el norte',
-  folded: 'Contraído',
-  unfolded: 'Expandido',
 }
 
 const bn: HomeCardStrings = {
@@ -382,8 +365,6 @@ const bn: HomeCardStrings = {
   lessonSub: 'প্রতিটি ধাপ তার পাঠ ও সূত্রসহ',
   fastingOpen: 'রোজার দিনগুলো তাদের দলিলসহ, ক্যালেন্ডারে',
   qiblaDeg: 'উত্তর থেকে {deg}',
-  folded: 'সংকুচিত',
-  unfolded: 'প্রসারিত',
 }
 
 const hi: HomeCardStrings = {
@@ -424,8 +405,6 @@ const hi: HomeCardStrings = {
   lessonSub: 'हर क़दम अपने पाठ और संदर्भ के साथ',
   fastingOpen: 'रोज़ों के दिन उनके प्रमाणों के साथ, कैलेंडर में',
   qiblaDeg: 'उत्तर से {deg}',
-  folded: 'सिमटा हुआ',
-  unfolded: 'खुला हुआ',
 }
 
 export const HOME_CARDS: Record<Lang, HomeCardStrings> = withPacks<HomeCardStrings>('web/src/v2/home/yourday/strings.ts#HOME_CARDS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

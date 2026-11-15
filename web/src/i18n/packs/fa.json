@@ -2167,9 +2167,7 @@
   "stepByStep": "گام به گام",
   "lessonSub": "هر گام با متن و منبعش",
   "fastingOpen": "روزهای روزه با دلیل‌هایشان، در تقویم",
-  "qiblaDeg": "{deg} از شمال",
-  "folded": "بسته",
-  "unfolded": "باز"
+  "qiblaDeg": "{deg} از شمال"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "زبان",

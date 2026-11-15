@@ -2168,9 +2168,7 @@
   "stepByStep": "ደረጃ በደረጃ",
   "lessonSub": "እያንዳንዱ ደረጃ ከጽሑፉና ከማጣቀሻው ጋር",
   "fastingOpen": "የጾም ቀናት ከማስረጃዎቻቸው ጋር፣ በቀን መቁጠሪያው ውስጥ",
-  "qiblaDeg": "ከሰሜን {deg}",
-  "folded": "የታጠፈ",
-  "unfolded": "የተዘረጋ"
+  "qiblaDeg": "ከሰሜን {deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ቋንቋ",

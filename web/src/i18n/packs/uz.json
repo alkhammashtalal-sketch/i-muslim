@@ -2174,9 +2174,7 @@
   "stepByStep": "Қадам-бақадам",
   "lessonSub": "Ҳар бир қадам матни ва манбаси билан",
   "fastingOpen": "Рўза кунлари далиллари билан, тақвимда",
-  "qiblaDeg": "Шимолдан {deg}",
-  "folded": "Йиғилган",
-  "unfolded": "Очилган"
+  "qiblaDeg": "Шимолдан {deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Тил",

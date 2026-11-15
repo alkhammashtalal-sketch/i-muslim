@@ -2168,9 +2168,7 @@
   "stepByStep": "ګام په ګام",
   "lessonSub": "هر ګام د خپل متن او ماخذ سره",
   "fastingOpen": "د روژې ورځې د خپلو دلیلونو سره، په جنتري کې",
-  "qiblaDeg": "له شماله {deg}",
-  "folded": "تړل شوی",
-  "unfolded": "پرانیستی"
+  "qiblaDeg": "له شماله {deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ژبه",

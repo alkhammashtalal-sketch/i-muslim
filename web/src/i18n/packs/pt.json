@@ -2326,9 +2326,7 @@
   "stepByStep": "Passo a passo",
   "lessonSub": "Cada passo com seu texto e sua referência",
   "fastingOpen": "Os dias de jejum com suas evidências, no calendário",
-  "qiblaDeg": "{deg} a partir do norte",
-  "folded": "Recolhido",
-  "unfolded": "Expandido"
+  "qiblaDeg": "{deg} a partir do norte"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Idioma",

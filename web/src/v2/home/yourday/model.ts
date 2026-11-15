@@ -100,7 +100,10 @@ export function normalizeLayout(raw: unknown): Layout {
     seen.add(id)
   })
   const tilesOff = Array.isArray(o.tilesOff) ? [...new Set(o.tilesOff.filter((t): t is string => typeof t === 'string' && ID.test(t)))] : []
-  return { cards, tilesOff, v: LAYOUT_VERSION }
+  // A later build's version is kept as it is. A device still on 1.2 (its layout synced by iCloud, `newest` wins) writes
+  // the layout back without `v`: the next load here folds every card once more, the reader's «وسّع الكل» included;
+  // that is the price of folding for everyone (add-on 0072-add177 §0), and it ends when that device updates.
+  return { cards, tilesOff, v: Math.max(typeof o.v === 'number' && Number.isFinite(o.v) ? o.v : 0, LAYOUT_VERSION) }
 }
 
 export const sameLayout = (a: Layout, b: Layout) => JSON.stringify(a) === JSON.stringify(b)
@@ -152,7 +155,7 @@ export const setTile = (l: Layout, tile: string, on: boolean): Layout => ({
  *  later build's cards are kept (at the end), so that this build does not erase what that one stored. */
 export function resetLayout(l: Layout): Layout {
   const d = defaultLayout()
-  return { cards: [...d.cards, ...l.cards.filter((c) => !isCardId(c.id))], tilesOff: [], v: LAYOUT_VERSION }
+  return { cards: [...d.cards, ...l.cards.filter((c) => !isCardId(c.id))], tilesOff: [], v: Math.max(l.v ?? 0, LAYOUT_VERSION) }
 }
 
 /** The layout kept on this device; the default when there is none, or storage is missing or refuses. */

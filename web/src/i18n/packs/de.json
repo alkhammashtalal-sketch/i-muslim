@@ -2279,9 +2279,7 @@
   "stepByStep": "Schritt für Schritt",
   "lessonSub": "Jeder Schritt mit seinem Text und seiner Quelle",
   "fastingOpen": "Die Fastentage mit ihren Belegen, im Kalender",
-  "qiblaDeg": "{deg} von Norden",
-  "folded": "Eingeklappt",
-  "unfolded": "Ausgeklappt"
+  "qiblaDeg": "{deg} von Norden"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Sprache",

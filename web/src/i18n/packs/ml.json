@@ -2176,9 +2176,7 @@
   "stepByStep": "ഘട്ടം ഘട്ടമായി",
   "lessonSub": "ഓരോ ഘട്ടവും അതിന്റെ വാചകവും അവലംബവും സഹിതം",
   "fastingOpen": "നോമ്പ് ദിവസങ്ങൾ അവയുടെ തെളിവുകളോടെ, കലണ്ടറിൽ",
-  "qiblaDeg": "വടക്കുനിന്ന് {deg}",
-  "folded": "ചുരുക്കിയത്",
-  "unfolded": "വികസിപ്പിച്ചത്"
+  "qiblaDeg": "വടക്കുനിന്ന് {deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ഭാഷ",

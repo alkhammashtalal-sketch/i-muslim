@@ -2245,9 +2245,7 @@
   "stepByStep": "Igbesẹ kọọkan",
   "lessonSub": "Igbesẹ kọọkan pẹlu ọrọ ati itọkasi rẹ",
   "fastingOpen": "Awọn ọjọ aawẹ pẹlu ẹri wọn, ninu kalẹnda",
-  "qiblaDeg": "{deg} lati ariwa",
-  "folded": "Ti ká",
-  "unfolded": "Ti ṣí"
+  "qiblaDeg": "{deg} lati ariwa"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ede",

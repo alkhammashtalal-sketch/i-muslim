@@ -2229,9 +2229,7 @@
   "stepByStep": "Mataki-mataki",
   "lessonSub": "Kowane mataki da rubutunsa da madogararsa",
   "fastingOpen": "Ranakun azumi tare da dalilansu, a kalanda",
-  "qiblaDeg": "{deg} daga arewa",
-  "folded": "A naɗe",
-  "unfolded": "A buɗe"
+  "qiblaDeg": "{deg} daga arewa"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Harshe",

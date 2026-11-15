@@ -326,8 +326,14 @@ export function HadithOfDay() {
   const m2Row = m2File?.rows.sharh ?? null
   // outside Arabic: nothing until the meaning is known, and nothing at all without one
   if (needM2 && (m2File === undefined || !m2Row)) return null
-  // Folded (add-on 0072-add177 §0): the title and the hadith's first words in Arabic with «…».
-  if (isCompact(view)) return <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={split.body} lineAr />
+  // Folded (add-on 0072-add177 §0): the title and the hadith's first words with «…»: outside Arabic HadeethEnc's own
+  // translation where it has one (the lead's decision on the review), else the Arabic.
+  if (isCompact(view))
+    return tr ? (
+      <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={tr.text} lineLang={tr.lang} />
+    ) : (
+      <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={split.body} lineAr />
+    )
   return (
     <article className="dc-card dc-hadith-card" aria-labelledby={hadithTitle}>
       <h2 className="dc-title" id={hadithTitle}>

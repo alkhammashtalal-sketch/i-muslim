@@ -2270,9 +2270,7 @@
   "stepByStep": "Từng bước một",
   "lessonSub": "Mỗi bước kèm văn bản và nguồn của nó",
   "fastingOpen": "Các ngày nhịn chay cùng bằng chứng, trong lịch",
-  "qiblaDeg": "{deg} từ hướng bắc",
-  "folded": "Đã thu gọn",
-  "unfolded": "Đã mở rộng"
+  "qiblaDeg": "{deg} từ hướng bắc"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ngôn ngữ",

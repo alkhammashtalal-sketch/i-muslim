@@ -2024,7 +2024,7 @@
   "notFound": "典拠にこのハディースは見つかりませんでした。",
   "loading": "ハディースを取得中…",
   "networkError": "接続できませんでした。もう一度お試しください。",
-  "untranslatedFold": "アラビア語原文のハディース（まだあなたの言語に翻訳されていません）（{n}）"
+  "untranslatedFold": "まだあなたの言語に翻訳されていない、アラビア語原文のハディース（{n}）"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "一日の見た目",
@@ -2155,9 +2155,7 @@
   "stepByStep": "一歩ずつ",
   "lessonSub": "各ステップに本文と出典つき",
   "fastingOpen": "断食の日とその根拠、カレンダーで",
-  "qiblaDeg": "北から{deg}",
-  "folded": "折りたたみ中",
-  "unfolded": "展開中"
+  "qiblaDeg": "北から{deg}"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "言語",

@@ -2317,9 +2317,7 @@
   "stepByStep": "Passo dopo passo",
   "lessonSub": "Ogni passo con il suo testo e il suo riferimento",
   "fastingOpen": "I giorni di digiuno con le loro prove, nel calendario",
-  "qiblaDeg": "{deg} da nord",
-  "folded": "Compresso",
-  "unfolded": "Espanso"
+  "qiblaDeg": "{deg} da nord"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lingua",

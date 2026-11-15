@@ -2210,9 +2210,7 @@
   "stepByStep": "Korak po korak",
   "lessonSub": "Svaki korak sa svojim tekstom i izvorom",
   "fastingOpen": "Dani posta sa svojim dokazima, u kalendaru",
-  "qiblaDeg": "{deg} od sjevera",
-  "folded": "Sklopljeno",
-  "unfolded": "Rašireno"
+  "qiblaDeg": "{deg} od sjevera"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Jezik",

@@ -2160,9 +2160,7 @@
   "stepByStep": "ทีละขั้น",
   "lessonSub": "ทุกขั้นพร้อมตัวบทและแหล่งอ้างอิง",
   "fastingOpen": "วันถือศีลอดพร้อมหลักฐาน ในปฏิทิน",
-  "qiblaDeg": "{deg} จากทิศเหนือ",
-  "folded": "ยุบอยู่",
-  "unfolded": "ขยายอยู่"
+  "qiblaDeg": "{deg} จากทิศเหนือ"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ภาษา",
