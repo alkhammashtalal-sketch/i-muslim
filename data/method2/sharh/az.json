@@ -349,6 +349,119 @@
    "reviewer": null
   },
   {
+   "id": "4439:sharh",
+   "hadith": "4439",
+   "field": "sharh",
+   "ar": "كان الصحابة مع النبي صلى الله عليه وسلم في أحد أسفاره، ويحتمل أنها غزوة الفتح، فكان بعضهم مفطرًا، وبعضهم صائمًا، والنبي صلى الله عليه وسلم يُقر كلًّا منهم على حاله.\nفنزلوا في يوم حار ليستريحوا من عناء السفر وحر الهاجرة، فلما نزلوا في هذه الهاجرة، سقط الصائمون من الحر والظمأ، فلم يستطيعوا العمل، وقام المفطرون، فضربوا الأبنية، بنصب الخيام والأخبية، وسقوا الإبل، وخدموا إخوانهم الصائمين، فلما رأى النبي صلى الله عليه وسلم فعلهم وما قاموا به من خدمة الجيش شجعهم، وبين فضلهم وزيادة أجرهم وقال: \"ذهب المفطرون اليوم بالأجر\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Səhabələr Peyğəmbərlə ﷺ səfərlərindən birində idilər, ola bilsin bu Fəth qəzvəsi idi, onlardan bəziləri iftar etmiş, bəziləri oruclu idi, Peyğəmbər ﷺ isə hər birini öz halında təsdiq edərdi.",
+    "Onlar səfərin əziyyətindən və günorta istisindən dincəlmək üçün isti gündə düşdülər, bu günorta istisində düşəndə oruclular istidən və susuzluqdan yıxıldılar, işləyə bilmədilər, iftar edənlər isə qalxıb binaları qurdular — çadırlar və kölgəliklər tikdilər — dəvələri suladılar və oruclu qardaşlarına xidmət etdilər. Peyğəmbər ﷺ onların etdiyini və orduya göstərdikləri xidməti görəndə onları həvəsləndirdi, onların fəzilətini və əcrinin artıqlığını bəyan etdi və dedi: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Səhabələr Peyğəmbərlə ﷺ səfərlərindən birində idilər, ola bilsin bu Fəth qəzvəsi idi, onlardan bəziləri iftar etmiş, bəziləri oruclu idi, Peyğəmbər ﷺ isə hər birini öz halında təsdiq edərdi.\n\nOnlar səfərin əziyyətindən və günorta istisindən dincəlmək üçün isti gündə düşdülər, bu günorta istisində düşəndə oruclular istidən və susuzluqdan yıxıldılar, işləyə bilmədilər, iftar edənlər isə qalxıb binaları qurdular — çadırlar və kölgəliklər tikdilər — dəvələri suladılar və oruclu qardaşlarına xidmət etdilər. Peyğəmbər ﷺ onların etdiyini və orduya göstərdikləri xidməti görəndə onları həvəsləndirdi, onların fəzilətini və əcrinin artıqlığını bəyan etdi və dedi: «ذهب المفطرون اليوم بالأجر».",
+   "backSentences": [
+    "The companions were with the Prophet ﷺ on one of his journeys, perhaps it was the conquest expedition, some of them had broken their fast, some were fasting, and the Prophet ﷺ would confirm each of them in his own state.",
+    "They stopped on a hot day to rest from the hardship of the journey and the heat of midday, and when they stopped in this midday heat, those who were fasting collapsed from the heat and thirst, they could not work, while those who had broken their fast got up and put up the buildings — they set up tents and shelters — watered the camels and served their fasting brothers. When the Prophet ﷺ saw what they did and the service they gave to the army, he encouraged them, explained their virtue and the greater amount of their reward and said: «ذهب المفطرون اليوم بالأجر»."
+   ],
+   "backTranslation": "The companions were with the Prophet ﷺ on one of his journeys, perhaps it was the conquest expedition, some of them had broken their fast, some were fasting, and the Prophet ﷺ would confirm each of them in his own state. They stopped on a hot day to rest from the hardship of the journey and the heat of midday, and when they stopped in this midday heat, those who were fasting collapsed from the heat and thirst, they could not work, while those who had broken their fast got up and put up the buildings — they set up tents and shelters — watered the camels and served their fasting brothers. When the Prophet ﷺ saw what they did and the service they gave to the army, he encouraged them, explained their virtue and the greater amount of their reward and said: «ذهب المفطرون اليوم بالأجر».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ذهب المفطرون اليوم بالأجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4439:benefits",
+   "hadith": "4439",
+   "field": "benefits",
+   "ar": [
+    "جواز الإفطار والصيام في السفر؛ لأن النبي -صلى الله عليه وسلم- أقر كلًّا على ما هو عليه.",
+    "ما كان عليه الصحابة -رضي الله عنهم- من رقة الحال في الدنيا، ومع ذلك لم تمنعهم رقة الحال من ارتكاب الصعاب في الجهاد في سبيل الله -تعالى-.",
+    "فضل خدمة الإخوان والأهل، وأنها من الدين ومن الرجولة التي سبقنا فيها صفوة هذه الأمة، خلافًا لفعل كثير من المترفعين المتكبرين.",
+    "أن الفطر في السفر أفضل لا سيما إذا اقترن بذلك مصلحة من التقوي على الأعداء ونحوه، فإن فائدة الصوم تلزم صاحبها، أما فائدة الإفطار في مثل ذلك اليوم فإنها تتعدى المفطر إلى غيره.",
+    "حث الإسلام على العمل وترك الكسل، فقد جعل للعامل نصيبًا كبيرًا من الأجر، وفضله على المنقطع للعبادة، وأين هذه من الناعقين الذين يرونه دِينا عائقا عن العمل والتقدم والرقي؟",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-.",
+    "أن الثواب على الأعمال بحسب مصالحها.",
+    "مشروعية التشجيع على العمل الصالح والترغيب فيه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4439",
+   "sentences": [
+    "Səfərdə iftar etməyin və oruc tutmağın caiz olması;",
+    "çünki Peyğəmbər ﷺ hər birini öz halında təsdiq etdi.",
+    "Səhabələrin, Allah onlardan razı olsun, dünyada vəziyyətlərinin dar olması, buna baxmayaraq vəziyyətin darlığı onları Uca Allah yolunda cihadda çətinlikləri öz üzərlərinə götürməkdən saxlamadı.",
+    "Qardaşlara və ailəyə xidmət etməyin fəziləti, bu dindəndir və mərdlikdəndir, bu ümmətin seçmələri bizi onda qabaqlayıblar, çoxlu özünü yüksək tutan və təkəbbürlülərin əməlindən fərqli olaraq.",
+    "Səfərdə iftar etmək daha yaxşıdır, xüsusən ona düşmənlərə qarşı güclənmək kimi bir məsləhət qoşularsa; çünki orucun faydası sahibinə aid olur, belə bir gündə iftarın faydası isə iftar edəndən başqasına da keçir.",
+    "İslamın əmələ təşviqi və tənbəlliyi tərk etməyə çağırışı: o, işləyənə əcrdən böyük pay etdi və onu ibadətə özünü həsr edib kəsilənə üstün tutdu; bunu din deyə əməldən, tərəqqidən və yüksəlişdən çəkindirən sayanlar hanı?",
+    "Zərər səbəblərindən qorunmaq Uca Allaha təvəkkülün kamilliyinə zidd deyil.",
+    "Əməllərin savabı onların mənfəətlərinə görədir.",
+    "Saleh əmələ təşviqin və ona çağırışın məşru olması."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Səfərdə iftar etməyin və oruc tutmağın caiz olması; çünki Peyğəmbər ﷺ hər birini öz halında təsdiq etdi.",
+    "Səhabələrin, Allah onlardan razı olsun, dünyada vəziyyətlərinin dar olması, buna baxmayaraq vəziyyətin darlığı onları Uca Allah yolunda cihadda çətinlikləri öz üzərlərinə götürməkdən saxlamadı.",
+    "Qardaşlara və ailəyə xidmət etməyin fəziləti, bu dindəndir və mərdlikdəndir, bu ümmətin seçmələri bizi onda qabaqlayıblar, çoxlu özünü yüksək tutan və təkəbbürlülərin əməlindən fərqli olaraq.",
+    "Səfərdə iftar etmək daha yaxşıdır, xüsusən ona düşmənlərə qarşı güclənmək kimi bir məsləhət qoşularsa; çünki orucun faydası sahibinə aid olur, belə bir gündə iftarın faydası isə iftar edəndən başqasına da keçir.",
+    "İslamın əmələ təşviqi və tənbəlliyi tərk etməyə çağırışı: o, işləyənə əcrdən böyük pay etdi və onu ibadətə özünü həsr edib kəsilənə üstün tutdu; bunu din deyə əməldən, tərəqqidən və yüksəlişdən çəkindirən sayanlar hanı?",
+    "Zərər səbəblərindən qorunmaq Uca Allaha təvəkkülün kamilliyinə zidd deyil.",
+    "Əməllərin savabı onların mənfəətlərinə görədir.",
+    "Saleh əmələ təşviqin və ona çağırışın məşru olması."
+   ],
+   "backSentences": [
+    "It is permissible both to break the fast and to fast on a journey;",
+    "because the Prophet ﷺ confirmed each in his own state.",
+    "The narrowness of circumstances of the companions, may Allah be pleased with them, in this world, yet the narrowness of circumstances did not keep them from taking hardships upon themselves in fighting in the way of the Exalted Allah.",
+    "The virtue of serving brothers and family, it is part of religion and manliness, in which the choice ones of this community have preceded us, unlike the conduct of many who hold themselves high and the arrogant.",
+    "Breaking the fast on a journey is better, especially if a benefit is joined to it such as gaining strength against enemies; for the benefit of fasting belongs to its owner, while the benefit of breaking the fast on such a day passes also to others than the one who breaks it.",
+    "Islam's encouragement of work and its call to leave laziness: it gave the worker a large share of the reward and preferred him over the one cut off devoting himself to worship; where are those who regard this as a religion that hinders work, progress and advancement?",
+    "Protecting oneself from causes of harm does not contradict the perfection of trust in the Exalted Allah.",
+    "The reward of deeds is according to their benefits.",
+    "The lawfulness of encouraging righteous deeds and calling to them."
+   ],
+   "backTranslation": "It is permissible both to break the fast and to fast on a journey; because the Prophet ﷺ confirmed each in his own state. The narrowness of circumstances of the companions, may Allah be pleased with them, in this world, yet the narrowness of circumstances did not keep them from taking hardships upon themselves in fighting in the way of the Exalted Allah. The virtue of serving brothers and family, it is part of religion and manliness, in which the choice ones of this community have preceded us, unlike the conduct of many who hold themselves high and the arrogant. Breaking the fast on a journey is better, especially if a benefit is joined to it such as gaining strength against enemies; for the benefit of fasting belongs to its owner, while the benefit of breaking the fast on such a day passes also to others than the one who breaks it. Islam's encouragement of work and its call to leave laziness: it gave the worker a large share of the reward and preferred him over the one cut off devoting himself to worship; where are those who regard this as a religion that hinders work, progress and advancement? Protecting oneself from causes of harm does not contradict the perfection of trust in the Exalted Allah. The reward of deeds is according to their benefits. The lawfulness of encouraging righteous deeds and calling to them.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.dunya",
+    "s.ibadah",
+    "s.islam",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -655,6 +768,135 @@
    "backTranslation": "The prohibition of fasting on the two days of the Ramadan festival and the Sacrifice festival and on the days of Tashriq; because they follow the day of the Sacrifice festival, except for one who cannot find a pilgrimage sacrifice (hady), for whom fasting the days of Tashriq is permitted. Ibn Hajar said: it has been said: the benefit of describing the two days is a pointer to the reason for the obligation of breaking the fast on them, which is separation from the worship of fasting and showing its completion alone by breaking the fast the day after it; the other is for the sake of the sacrificial worship, by whose slaughter one draws near to Allah, so that it may be eaten from. It is recommended for the preacher to mention in his sermon the rulings related to its time and to watch for occasions. The lawfulness of eating from the sacrifice.",
    "glossaryTerms": [
     "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Bu hədisdə iki rəvayət gəlib, və mətndən görünür ki, onlar bir hadisə deyil, iki hadisədir.",
+    "Birincisi: bir kişi Peyğəmbərin ﷺ yanına gəlib anasının vəfat etdiyini və onun üzərində bir aylıq oruc olduğunu xəbər verdi, onu onun adından qəza etsinmi.",
+    "İkinci rəvayət: bir qadın onun ﷺ yanına gəlib anasının vəfat etdiyini və onun üzərində nəzir orucu olduğunu xəbər verdi: onun adından oruc tutsunmu?",
+    "O hər ikisinə valideynlərinin üzərindəki orucu qəza etmək barədə fətva verdi, sonra onlara mənanı yaxınlaşdıran və aydınlığı artıran bir məsəl çəkdi.",
+    "O budur: əgər valideynlərinin üzərində insana borc olsaydı, onu onların adından ödəyərdilərmi?",
+    "Onlar: Bəli, dedilər.",
+    "Sonra o onlara xəbər verdi: bu oruc valideynlərinin üzərindəki Allaha borcdur, əgər insan borcu ödənilirsə, «فدَيْنُ الله أحق» ödənilməyə."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Bu hədisdə iki rəvayət gəlib, və mətndən görünür ki, onlar bir hadisə deyil, iki hadisədir.\n\nBirincisi: bir kişi Peyğəmbərin ﷺ yanına gəlib anasının vəfat etdiyini və onun üzərində bir aylıq oruc olduğunu xəbər verdi, onu onun adından qəza etsinmi.\n\nİkinci rəvayət: bir qadın onun ﷺ yanına gəlib anasının vəfat etdiyini və onun üzərində nəzir orucu olduğunu xəbər verdi: onun adından oruc tutsunmu?\n\nO hər ikisinə valideynlərinin üzərindəki orucu qəza etmək barədə fətva verdi, sonra onlara mənanı yaxınlaşdıran və aydınlığı artıran bir məsəl çəkdi.\n\nO budur: əgər valideynlərinin üzərində insana borc olsaydı, onu onların adından ödəyərdilərmi? Onlar: Bəli, dedilər.\n\nSonra o onlara xəbər verdi: bu oruc valideynlərinin üzərindəki Allaha borcdur, əgər insan borcu ödənilirsə, «فدَيْنُ الله أحق» ödənilməyə.",
+   "backSentences": [
+    "Two narrations occur in this hadith, and it is apparent from the text that they are two incidents, not one incident.",
+    "The first: a man came to the Prophet ﷺ and informed him that his mother had died and there was a month of fasting on her, should he make it up on her behalf.",
+    "The second narration: a woman came to him ﷺ and informed him that her mother had died and there was a vowed fast on her: should she fast on her behalf?",
+    "He gave both of them a ruling to make up the fasting owed by their parents, then gave them an example that brings the meaning closer and adds to the clarity.",
+    "It is this: if their parents owed a debt to a person, would they pay it on their behalf?",
+    "They said: Yes.",
+    "Then he informed them: this fast is a debt to Allah owed by their parents, so if a person's debt is paid, «فدَيْنُ الله أحق» to be paid."
+   ],
+   "backTranslation": "Two narrations occur in this hadith, and it is apparent from the text that they are two incidents, not one incident. The first: a man came to the Prophet ﷺ and informed him that his mother had died and there was a month of fasting on her, should he make it up on her behalf. The second narration: a woman came to him ﷺ and informed him that her mother had died and there was a vowed fast on her: should she fast on her behalf? He gave both of them a ruling to make up the fasting owed by their parents, then gave them an example that brings the meaning closer and adds to the clarity. It is this: if their parents owed a debt to a person, would they pay it on their behalf? They said: Yes. Then he informed them: this fast is a debt to Allah owed by their parents, so if a person's debt is paid, «فدَيْنُ الله أحق» to be paid.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Birinci rəvayətdən götürülür: ölünün adından orucu qəza etmək, istər nəzir olsun, istər şəriətin əsli ilə vacib olsun.",
+    "İkinci rəvayət: ölünün adından nəzir orucunu qəza etməyə dəlalət edir.",
+    "Peyğəmbərin ﷺ təliminin gözəlliyi.",
+    "Təlimin gözəlliyindən — mənanın başa düşüldüyü və hökmlərin aydınlaşdığı hissi məsəllər çəkməkdir.",
+    "Qiyas (analogiya ilə hökm çıxarmaq) şərii dəlildir, onunla hökmlər sabit olur.",
+    "Əgər vəfat etmiş insanın borcunu ödəmək caizdirsə, Uca Allahın borcu ödənilməyə daha layiqdir.",
+    "Ölənin mirasında Allahın haqları ilə insanların haqları toqquşanda zəkatı və Allahın maliyyə haqlarını önə keçirmək.",
+    "Səhabələrin, Allah onlardan razı olsun, elmə həvəsi;",
+    "ki, Allaha bəsirətlə ibadət etsinlər."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Birinci rəvayətdən götürülür: ölünün adından orucu qəza etmək, istər nəzir olsun, istər şəriətin əsli ilə vacib olsun.",
+    "İkinci rəvayət: ölünün adından nəzir orucunu qəza etməyə dəlalət edir.",
+    "Peyğəmbərin ﷺ təliminin gözəlliyi.",
+    "Təlimin gözəlliyindən — mənanın başa düşüldüyü və hökmlərin aydınlaşdığı hissi məsəllər çəkməkdir.",
+    "Qiyas (analogiya ilə hökm çıxarmaq) şərii dəlildir, onunla hökmlər sabit olur.",
+    "Əgər vəfat etmiş insanın borcunu ödəmək caizdirsə, Uca Allahın borcu ödənilməyə daha layiqdir.",
+    "Ölənin mirasında Allahın haqları ilə insanların haqları toqquşanda zəkatı və Allahın maliyyə haqlarını önə keçirmək.",
+    "Səhabələrin, Allah onlardan razı olsun, elmə həvəsi; ki, Allaha bəsirətlə ibadət etsinlər."
+   ],
+   "backSentences": [
+    "It is taken from the first narration: making up the fast on behalf of the dead, whether it is a vow or obligatory by the original rule of the law.",
+    "The second narration: points to making up a vowed fast on behalf of the dead.",
+    "The beauty of the Prophet's ﷺ teaching.",
+    "Part of the beauty of teaching is drawing tangible examples through which the meaning is understood and the rulings become clear.",
+    "Qiyas (ruling by analogy) is a legal proof by which rulings are established.",
+    "If paying the debt of a deceased person is permissible, then the debt of the Exalted Allah is more deserving of being paid.",
+    "Putting zakat and the financial rights of Allah first when His rights and the rights of people conflict in the estate of the deceased.",
+    "The eagerness of the companions, may Allah be pleased with them, for knowledge;",
+    "so that they may worship Allah with insight."
+   ],
+   "backTranslation": "It is taken from the first narration: making up the fast on behalf of the dead, whether it is a vow or obligatory by the original rule of the law. The second narration: points to making up a vowed fast on behalf of the dead. The beauty of the Prophet's ﷺ teaching. Part of the beauty of teaching is drawing tangible examples through which the meaning is understood and the rulings become clear. Qiyas (ruling by analogy) is a legal proof by which rulings are established. If paying the debt of a deceased person is permissible, then the debt of the Exalted Allah is more deserving of being paid. Putting zakat and the financial rights of Allah first when His rights and the rights of people conflict in the estate of the deceased. The eagerness of the companions, may Allah be pleased with them, for knowledge; so that they may worship Allah with insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -1013,6 +1255,212 @@
     "s.salah",
     "s.sujud",
     "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Ənəs (Allah ondan razı olsun) deyir:",
+    "«حضرت الصلاة» yəni: səhabələr Mədinədə Peyğəmbərlə ﷺ birlikdə olarkən əsr namazının vaxtı girdi.",
+    "«فقام من كان قريباً من المسجد» yəni: evləri o yerə yaxın olanlar dəstəmaz almaq üçün evə getdilər.",
+    "«وبقي قوم» yəni: evləri uzaq olanlar Peyğəmbərlə ﷺ qaldılar.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» yəni: Peyğəmbərə ﷺ daşdan kiçik bir qab gətirildi, içində az su var idi, bəzi rəvayətlərdə onun geniş və dayaz (rəhrah) olduğu təsvir edilib.",
+    "«فصغر المخضب أن يبسط كفه فيه» yəni: o kiçik qab Allahın Rəsulunun ﷺ ovcuna dar gəldi, onu onun ortasında açmaq istəyəndə.",
+    "Ənəs dedi: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» yəni: səksən və ondan çox."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Ənəs (Allah ondan razı olsun) deyir:\n\n«حضرت الصلاة» yəni: səhabələr Mədinədə Peyğəmbərlə ﷺ birlikdə olarkən əsr namazının vaxtı girdi.\n\n«فقام من كان قريباً من المسجد» yəni: evləri o yerə yaxın olanlar dəstəmaz almaq üçün evə getdilər.\n\n«وبقي قوم» yəni: evləri uzaq olanlar Peyğəmbərlə ﷺ qaldılar.\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» yəni: Peyğəmbərə ﷺ daşdan kiçik bir qab gətirildi, içində az su var idi, bəzi rəvayətlərdə onun geniş və dayaz (rəhrah) olduğu təsvir edilib.\n\n«فصغر المخضب أن يبسط كفه فيه» yəni: o kiçik qab Allahın Rəsulunun ﷺ ovcuna dar gəldi, onu onun ortasında açmaq istəyəndə.\n\nƏnəs dedi: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» yəni: səksən və ondan çox.",
+   "backSentences": [
+    "Anas (may Allah be pleased with him) says:",
+    "«حضرت الصلاة» that is: while the companions were with the Prophet ﷺ in Medina, the time of the afternoon prayer arrived.",
+    "«فقام من كان قريباً من المسجد» that is: those whose homes were near that place went home to perform ablution.",
+    "«وبقي قوم» that is: those whose homes were far stayed with the Prophet ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: a small stone vessel was brought to the Prophet ﷺ, with a little water in it, and in some narrations its description as wide and shallow (rahrah) came.",
+    "«فصغر المخضب أن يبسط كفه فيه» that is: that small vessel was too narrow for the palm of the Messenger of Allah ﷺ when he wanted to open it in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» that is: eighty and more."
+   ],
+   "backTranslation": "Anas (may Allah be pleased with him) says: «حضرت الصلاة» that is: while the companions were with the Prophet ﷺ in Medina, the time of the afternoon prayer arrived. «فقام من كان قريباً من المسجد» that is: those whose homes were near that place went home to perform ablution. «وبقي قوم» that is: those whose homes were far stayed with the Prophet ﷺ. «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» that is: a small stone vessel was brought to the Prophet ﷺ, with a little water in it, and in some narrations its description as wide and shallow (rahrah) came. «فصغر المخضب أن يبسط كفه فيه» that is: that small vessel was too narrow for the palm of the Messenger of Allah ﷺ when he wanted to open it in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» that is: eighty and more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Dəstəmaz və digər məqsədlər üçün daş qablardan istifadənin caiz olması.",
+    "Peyğəmbərin ﷺ möcüzəsi — suyu onun bərəkəti ilə çoxaltması və barmaqları arasından fışqırması.",
+    "Dəstəmaz müəyyən miqdarda su ilə məhdudlaşmır;",
+    "çünki səhabələr o qədəhdən miqdarsız götürdülər;",
+    "çünki fışqıran suyun miqdarı onlara məlum deyildi, bu məhdudiyyətin olmadığına dəlalət edir, lakin israf və əlindən buraxmamaq şərti ilə."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Dəstəmaz və digər məqsədlər üçün daş qablardan istifadənin caiz olması.",
+    "Peyğəmbərin ﷺ möcüzəsi — suyu onun bərəkəti ilə çoxaltması və barmaqları arasından fışqırması.",
+    "Dəstəmaz müəyyən miqdarda su ilə məhdudlaşmır; çünki səhabələr o qədəhdən miqdarsız götürdülər; çünki fışqıran suyun miqdarı onlara məlum deyildi, bu məhdudiyyətin olmadığına dəlalət edir, lakin israf və əlindən buraxmamaq şərti ilə."
+   ],
+   "backSentences": [
+    "It is permissible to use stone vessels for ablution and other purposes.",
+    "The miracle of the Prophet ﷺ — multiplying the water by his blessing and its gushing from between his fingers.",
+    "Ablution is not limited to a fixed amount of water;",
+    "because the companions scooped from that cup without measuring;",
+    "because the amount of the gushing water was not known to them, which points to there being no limit, but on the condition of no extravagance and wastefulness."
+   ],
+   "backTranslation": "It is permissible to use stone vessels for ablution and other purposes. The miracle of the Prophet ﷺ — multiplying the water by his blessing and its gushing from between his fingers. Ablution is not limited to a fixed amount of water; because the companions scooped from that cup without measuring; because the amount of the gushing water was not known to them, which points to there being no limit, but on the condition of no extravagance and wastefulness.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:sharh",
+   "hadith": "5775",
+   "field": "sharh",
+   "ar": "كان المَلك جبريل عليه السلام قاعدًا عند النبي صلى الله عليه وسلم، فسمع صوتًا من السماء كصوت الباب إذا فُتح، فرفع جبريل رأسه وبصره إلى السماء، ثم أخبر النبي صلى الله عليه وسلم أن هذا باب من السماء فُتح اليوم، ولم يَسبق أنْ فُتح قط إلا هذا اليوم، فنزل منه ملك من الملائكة إلى الأرض، لم ينزل من قبل إلا هذا اليوم، فسلّم الملك على النبي صلى الله عليه وسلم، وقال له: \n\nأبشر بنورين أعطيتهما لم يعطهما نبي قبلك؛ وهما: سورة الفاتحة، وآخر آيتين من سورة البقرة. \n\nثم قال الملك: لن يقرأ أحد بحرف منهما إلا آتاه الله تعالى ما فيهما من الخير والدعاء والطلب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "Mələk Cəbrail əleyhissəlam Peyğəmbərin ﷺ yanında oturmuşdu, göydən açılan qapı səsinə bənzər bir səs eşitdi, Cəbrail başını və baxışını göyə qaldırdı, sonra Peyğəmbərə ﷺ xəbər verdi: «هذا باب من السماء فُتح اليوم» və o bundan əvvəl heç açılmayıb, yalnız bu gün açılıb. Ondan mələklərdən bir mələk yerə endi, o da əvvəl yalnız bu gündən başqa enməmişdi, mələk Peyğəmbərə ﷺ salam verdi və ona dedi:",
+    "İki nur ilə müjdə al, onlar sənə verildi, səndən əvvəl heç bir peyğəmbərə verilməyib;",
+    "onlar: Fatihə surəsi və Bəqərə surəsinin son iki ayəsidir.",
+    "Sonra mələk dedi: Heç kim «بحرف منهما إلا» oxumaz, Uca Allah ona onlarda olan xeyri, duanı və istəyi verməmiş."
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "Mələk Cəbrail əleyhissəlam Peyğəmbərin ﷺ yanında oturmuşdu, göydən açılan qapı səsinə bənzər bir səs eşitdi, Cəbrail başını və baxışını göyə qaldırdı, sonra Peyğəmbərə ﷺ xəbər verdi: «هذا باب من السماء فُتح اليوم» və o bundan əvvəl heç açılmayıb, yalnız bu gün açılıb. Ondan mələklərdən bir mələk yerə endi, o da əvvəl yalnız bu gündən başqa enməmişdi, mələk Peyğəmbərə ﷺ salam verdi və ona dedi:\n\nİki nur ilə müjdə al, onlar sənə verildi, səndən əvvəl heç bir peyğəmbərə verilməyib; onlar: Fatihə surəsi və Bəqərə surəsinin son iki ayəsidir.\n\nSonra mələk dedi: Heç kim «بحرف منهما إلا» oxumaz, Uca Allah ona onlarda olan xeyri, duanı və istəyi verməmiş.",
+   "backSentences": [
+    "The angel Jibril, peace be upon him, was sitting with the Prophet ﷺ, he heard a sound like the sound of a door opening from the sky, Jibril raised his head and his gaze to the sky, then informed the Prophet ﷺ: «هذا باب من السماء فُتح اليوم» and it has never been opened before, only opened today. From it an angel of the angels came down to the earth, who had also never come down before except on this day, the angel greeted the Prophet ﷺ and said to him:",
+    "Receive good news of two lights, they were given to you, and were not given to any prophet before you;",
+    "they are: the surah al-Fatiha and the last two verses of the surah al-Baqara.",
+    "Then the angel said: No one will read «بحرف منهما إلا», without the Exalted Allah giving him what is in them of good, supplication and request."
+   ],
+   "backTranslation": "The angel Jibril, peace be upon him, was sitting with the Prophet ﷺ, he heard a sound like the sound of a door opening from the sky, Jibril raised his head and his gaze to the sky, then informed the Prophet ﷺ: «هذا باب من السماء فُتح اليوم» and it has never been opened before, only opened today. From it an angel of the angels came down to the earth, who had also never come down before except on this day, the angel greeted the Prophet ﷺ and said to him: Receive good news of two lights, they were given to you, and were not given to any prophet before you; they are: the surah al-Fatiha and the last two verses of the surah al-Baqara. Then the angel said: No one will read «بحرف منهما إلا», without the Exalted Allah giving him what is in them of good, supplication and request.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.dua",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا باب من السماء فُتح اليوم",
+    "بحرف منهما إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بحرف منهما إلا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:benefits",
+   "hadith": "5775",
+   "field": "benefits",
+   "ar": [
+    "فضل سورة الفاتحة وخواتيم سورة البقرة، والحث على قراءتهما والعمل بما فيهما.",
+    "السماء لها أبواب ينزل منها الأمر الإلهي، ولا تفتح إلا بأمر الله تعالى.",
+    "بيان كرامة النبي صلى الله عليه وسلم على ربه، حيث أكرمه بما لم يكرم الأنبياء الذين قبله، فأعطاه هذين النورين.",
+    "من أساليب الدعوة إلى الله البشارة بالخير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "Fatihə surəsinin və Bəqərə surəsinin sonunun fəziləti, onları oxumağa və onlardakılarla əməl etməyə təşviq.",
+    "Göyün qapıları var, onlardan ilahi əmr enir, və onlar yalnız Uca Allahın əmri ilə açılır.",
+    "Peyğəmbərin ﷺ Rəbbi yanında kərəməti bəyanı: onu özündən əvvəlki peyğəmbərlərə verilməyən şeylə şərəfləndirdi, bu iki nuru ona verdi.",
+    "Allaha dəvətin üsullarından — xeyir müjdəsi verməkdir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Fatihə surəsinin və Bəqərə surəsinin sonunun fəziləti, onları oxumağa və onlardakılarla əməl etməyə təşviq.",
+    "Göyün qapıları var, onlardan ilahi əmr enir, və onlar yalnız Uca Allahın əmri ilə açılır.",
+    "Peyğəmbərin ﷺ Rəbbi yanında kərəməti bəyanı: onu özündən əvvəlki peyğəmbərlərə verilməyən şeylə şərəfləndirdi, bu iki nuru ona verdi.",
+    "Allaha dəvətin üsullarından — xeyir müjdəsi verməkdir."
+   ],
+   "backSentences": [
+    "The virtue of the surah al-Fatiha and the end of the surah al-Baqara, encouragement to read them and act on what is in them.",
+    "The sky has doors from which the divine command descends, and they are opened only by the command of the Exalted Allah.",
+    "The statement of the Prophet's ﷺ honour with his Lord: He honoured him with what was not given to the prophets before him, He gave him these two lights.",
+    "Among the methods of calling to Allah is giving good news."
+   ],
+   "backTranslation": "The virtue of the surah al-Fatiha and the end of the surah al-Baqara, encouragement to read them and act on what is in them. The sky has doors from which the divine command descends, and they are opened only by the command of the Exalted Allah. The statement of the Prophet's ﷺ honour with his Lord: He honoured him with what was not given to the prophets before him, He gave him these two lights. Among the methods of calling to Allah is giving good news.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
    ],
    "keptArabic": [],
    "mark": "machine",
