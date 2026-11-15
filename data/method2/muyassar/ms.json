@@ -1617,6 +1617,487 @@
    "reviewer": null
   },
   {
+   "id": "quran:8:67",
+   "ar": "لا ينبغي لنبي أن يكون له أسرى مِن أعدائه حتى يبالغ في القتل؛ لإدخال الرعب في قلوبهم ويوطد دعائم الدين، تريدون -يا معشر المسلمين- بأخذكم الفداء من أسرى \"بدر\" متاع الدنيا، والله يريد إظهار دينه الذي به تدرك الآخرة. والله عزيز لا يُقْهر، حكيم في شرعه.",
+   "sentences": [
+    "Tidak sepatutnya bagi seorang nabi memiliki tawanan daripada musuh-musuhnya sehingga dia bersungguh-sungguh dalam pembunuhan;",
+    "untuk memasukkan rasa gentar ke dalam hati mereka dan mengukuhkan tiang-tiang agama, kamu mahu, wahai kaum Muslimin, dengan menerima tebusan daripada tawanan Badar harta benda dunia, sedangkan Allah mahu menzahirkan agama-Nya yang dengannya akhirat diperoleh.",
+    "Dan Allah Maha Perkasa yang tidak dapat dikalahkan, Maha Bijaksana dalam syariat-Nya."
+   ],
+   "text": "Tidak sepatutnya bagi seorang nabi memiliki tawanan daripada musuh-musuhnya sehingga dia bersungguh-sungguh dalam pembunuhan; untuk memasukkan rasa gentar ke dalam hati mereka dan mengukuhkan tiang-tiang agama, kamu mahu, wahai kaum Muslimin, dengan menerima tebusan daripada tawanan Badar harta benda dunia, sedangkan Allah mahu menzahirkan agama-Nya yang dengannya akhirat diperoleh. Dan Allah Maha Perkasa yang tidak dapat dikalahkan, Maha Bijaksana dalam syariat-Nya.",
+   "backSentences": [
+    "It is not fitting for a prophet to have captives from his enemies until he is thorough in killing;",
+    "to put terror into their hearts and to establish the pillars of the religion, you want, O Muslims, by taking ransom from the captives of Badr the goods of this world, while Allah wants to make manifest His religion by which the Hereafter is attained.",
+    "And Allah is Almighty, who cannot be overcome, Wise in His law."
+   ],
+   "backTranslation": "It is not fitting for a prophet to have captives from his enemies until he is thorough in killing; to put terror into their hearts and to establish the pillars of the religion, you want, O Muslims, by taking ransom from the captives of Badr the goods of this world, while Allah wants to make manifest His religion by which the Hereafter is attained. And Allah is Almighty, who cannot be overcome, Wise in His law.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:68",
+   "ar": "لولا كتاب من الله سبق به القضاء والقدر بإباحة الغنيمة وفداء الأسرى لهذه الأمة، لنالكم عذاب عظيم بسبب أخْذكم الغنيمة والفداء قبل أن ينزل بشأنهما تشريع.",
+   "sentences": [
+    "Sekiranya tidak ada ketetapan daripada Allah yang telah terdahulu dalam qada dan qadar-Nya dengan mengharuskan harta rampasan dan tebusan tawanan bagi umat ini, nescaya kamu ditimpa azab yang besar kerana kamu mengambil harta rampasan dan tebusan sebelum turun syariat tentang kedua-duanya."
+   ],
+   "text": "Sekiranya tidak ada ketetapan daripada Allah yang telah terdahulu dalam qada dan qadar-Nya dengan mengharuskan harta rampasan dan tebusan tawanan bagi umat ini, nescaya kamu ditimpa azab yang besar kerana kamu mengambil harta rampasan dan tebusan sebelum turun syariat tentang kedua-duanya.",
+   "backSentences": [
+    "Had it not been for a decree from Allah that had gone before in His decree and destiny, permitting the spoils and the ransom of captives for this nation, a great punishment would have befallen you because you took the spoils and the ransom before a law was sent down about the two of them."
+   ],
+   "backTranslation": "Had it not been for a decree from Allah that had gone before in His decree and destiny, permitting the spoils and the ransom of captives for this nation, a great punishment would have befallen you because you took the spoils and the ransom before a law was sent down about the two of them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:69",
+   "ar": "فكلوا من الغنائم وفداء الأسرى فهو حلال طيب، وحافظوا على أحكام دين الله وتشريعاته. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Maka makanlah daripada harta rampasan dan tebusan tawanan kerana ia halal lagi baik, dan peliharalah hukum-hukum agama Allah dan syariat-syariat-Nya.",
+    "Sesungguhnya Allah Maha Pengampun kepada hamba-hamba-Nya, Maha Penyayang kepada mereka."
+   ],
+   "text": "Maka makanlah daripada harta rampasan dan tebusan tawanan kerana ia halal lagi baik, dan peliharalah hukum-hukum agama Allah dan syariat-syariat-Nya. Sesungguhnya Allah Maha Pengampun kepada hamba-hamba-Nya, Maha Penyayang kepada mereka.",
+   "backSentences": [
+    "So eat from the spoils and the ransom of captives, for it is lawful and good, and keep the rulings of the religion of Allah and its laws.",
+    "Indeed Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "So eat from the spoils and the ransom of captives, for it is lawful and good, and keep the rulings of the religion of Allah and its laws. Indeed Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:70",
+   "ar": "يا أيها النبي قل لمن أسرتموهم في \"بدر\": لا تأسوا على الفداء الذي أخذ منكم، إن يعلم الله تعالى في قلوبكم خيرًا يؤتكم خيرًا مما أُخذ منكم من المال بأن يُيَسِّر لكم من فضله خيرًا كثيرًا -وقد أنجز الله وعده للعباس رضي الله عنه وغيره-، ويغفر لكم ذنوبكم. والله سبحانه غفور لذنوب عباده إذا تابوا، رحيم بهم.",
+   "sentences": [
+    "Wahai Nabi, katakanlah kepada orang yang kamu tawan di Badar: Janganlah kamu bersedih atas tebusan yang telah diambil daripada kamu, jika Allah Taala mengetahui (fi qulubikum khayran yu'tikum khayran mimma ukhidha minkum), iaitu kebaikan dalam hati kamu, Dia akan memberi kamu kebaikan yang lebih daripada apa yang diambil daripada kamu, iaitu daripada harta, dengan memudahkan bagi kamu kebaikan yang banyak daripada kurnia-Nya, dan Allah telah menunaikan janji-Nya kepada Abbas, semoga Allah meredainya, dan lain-lain, dan Dia mengampunkan dosa-dosa kamu.",
+    "Dan Allah Subhanahu Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya apabila mereka bertaubat, Maha Penyayang kepada mereka."
+   ],
+   "text": "Wahai Nabi, katakanlah kepada orang yang kamu tawan di Badar: Janganlah kamu bersedih atas tebusan yang telah diambil daripada kamu, jika Allah Taala mengetahui (fi qulubikum khayran yu'tikum khayran mimma ukhidha minkum), iaitu kebaikan dalam hati kamu, Dia akan memberi kamu kebaikan yang lebih daripada apa yang diambil daripada kamu, iaitu daripada harta, dengan memudahkan bagi kamu kebaikan yang banyak daripada kurnia-Nya, dan Allah telah menunaikan janji-Nya kepada Abbas, semoga Allah meredainya, dan lain-lain, dan Dia mengampunkan dosa-dosa kamu. Dan Allah Subhanahu Maha Pengampun terhadap dosa-dosa hamba-hamba-Nya apabila mereka bertaubat, Maha Penyayang kepada mereka.",
+   "backSentences": [
+    "O Prophet, say to those you captured at Badr: Do not grieve over the ransom that was taken from you, if Allah the Exalted knows (fi qulubikum khayran yu'tikum khayran mimma ukhidha minkum), that is, good in your hearts, He will give you good greater than what was taken from you, that is, of wealth, by making easy for you much good from His bounty, and Allah has fulfilled His promise to al-Abbas, may Allah be pleased with him, and others, and He forgives your sins.",
+    "And Allah, glorified is He, is Forgiving of the sins of His servants when they repent, Merciful to them."
+   ],
+   "backTranslation": "O Prophet, say to those you captured at Badr: Do not grieve over the ransom that was taken from you, if Allah the Exalted knows (fi qulubikum khayran yu'tikum khayran mimma ukhidha minkum), that is, good in your hearts, He will give you good greater than what was taken from you, that is, of wealth, by making easy for you much good from His bounty, and Allah has fulfilled His promise to al-Abbas, may Allah be pleased with him, and others, and He forgives your sins. And Allah, glorified is He, is Forgiving of the sins of His servants when they repent, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "8:70",
+     "ar": "في قلوبكم خيرًا يؤتكم خيرًا مما أُخذ منكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:71",
+   "ar": "وإن يرد الذين أَطْلَقْتَ سراحهم -أيها النبي- من الأسرى الغدر بك مرة أخرى فلا تَيْئسْ، فقد خانوا الله من قبل وحاربوك، فنصرك الله عليهم. والله عليم بما تنطوي عليه الصدور، حكيم في تدبير شؤون عباده.",
+   "sentences": [
+    "Dan jika orang-orang yang engkau bebaskan daripada tawanan itu, wahai Nabi, mahu mengkhianatimu sekali lagi maka janganlah engkau berputus asa, sesungguhnya mereka telah mengkhianati Allah sebelum ini dan memerangimu, lalu Allah memenangkan engkau atas mereka.",
+    "Dan Allah Maha Mengetahui apa yang terkandung dalam dada, Maha Bijaksana dalam mentadbir urusan hamba-hamba-Nya."
+   ],
+   "text": "Dan jika orang-orang yang engkau bebaskan daripada tawanan itu, wahai Nabi, mahu mengkhianatimu sekali lagi maka janganlah engkau berputus asa, sesungguhnya mereka telah mengkhianati Allah sebelum ini dan memerangimu, lalu Allah memenangkan engkau atas mereka. Dan Allah Maha Mengetahui apa yang terkandung dalam dada, Maha Bijaksana dalam mentadbir urusan hamba-hamba-Nya.",
+   "backSentences": [
+    "And if those whom you released from the captives, O Prophet, want to betray you once again then do not despair, for they betrayed Allah before and fought you, so Allah gave you victory over them.",
+    "And Allah is All-Knowing of what the breasts contain, Wise in managing the affairs of His servants."
+   ],
+   "backTranslation": "And if those whom you released from the captives, O Prophet, want to betray you once again then do not despair, for they betrayed Allah before and fought you, so Allah gave you victory over them. And Allah is All-Knowing of what the breasts contain, Wise in managing the affairs of His servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:72",
+   "ar": "إن الذين صدَّقوا الله، ورسوله وعملوا بشرعه، وهاجروا إلى دار الإسلام، أو بلد يتمكنون فيه من عبادة ربهم، وجاهدوا في سبيل الله بالمال والنفس، والذين أنزلوا المهاجرين في دورهم، وواسوهم بأموالهم، ونصروا دين الله، أولئك بعضهم نصراء بعض. أما الذين آمنوا ولم يهاجروا من دار الكفر فلستم مكلفين بحمايتهم ونصرتهم حتى يهاجروا، وإن وقع عليهم ظلم من الكفار فطلبوا نصرتكم فاستجيبوا لهم، إلا على قوم بينكم وبينهم عهد مؤكد لم ينقضوه. والله بصير بأعمالكم، بجزي كلا على قدر نيته وعمله.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang membenarkan Allah dan Rasul-Nya dan beramal dengan syariat-Nya, dan berhijrah ke negeri Islam atau ke negeri yang mereka dapat beribadah kepada Tuhan mereka di dalamnya, dan berjihad pada jalan Allah dengan harta dan diri, dan orang-orang yang menempatkan kaum Muhajirin di rumah mereka, dan membantu mereka dengan harta mereka, dan menolong agama Allah, mereka itu sebahagian mereka adalah penolong bagi sebahagian yang lain.",
+    "Adapun orang-orang yang beriman tetapi tidak berhijrah dari negeri kekufuran maka kamu tidak dipertanggungjawabkan untuk melindungi dan menolong mereka sehingga mereka berhijrah, dan jika kezaliman menimpa mereka daripada orang-orang kafir lalu mereka meminta pertolongan kamu maka sambutlah mereka, kecuali terhadap kaum yang antara kamu dengan mereka ada perjanjian yang kukuh yang tidak mereka langgar.",
+    "Dan Allah Maha Melihat amalan kamu, Dia membalas setiap orang menurut kadar niat dan amalannya."
+   ],
+   "text": "Sesungguhnya orang-orang yang membenarkan Allah dan Rasul-Nya dan beramal dengan syariat-Nya, dan berhijrah ke negeri Islam atau ke negeri yang mereka dapat beribadah kepada Tuhan mereka di dalamnya, dan berjihad pada jalan Allah dengan harta dan diri, dan orang-orang yang menempatkan kaum Muhajirin di rumah mereka, dan membantu mereka dengan harta mereka, dan menolong agama Allah, mereka itu sebahagian mereka adalah penolong bagi sebahagian yang lain. Adapun orang-orang yang beriman tetapi tidak berhijrah dari negeri kekufuran maka kamu tidak dipertanggungjawabkan untuk melindungi dan menolong mereka sehingga mereka berhijrah, dan jika kezaliman menimpa mereka daripada orang-orang kafir lalu mereka meminta pertolongan kamu maka sambutlah mereka, kecuali terhadap kaum yang antara kamu dengan mereka ada perjanjian yang kukuh yang tidak mereka langgar. Dan Allah Maha Melihat amalan kamu, Dia membalas setiap orang menurut kadar niat dan amalannya.",
+   "backSentences": [
+    "Indeed those who affirmed Allah and His Messenger and acted by His law, and migrated to the land of Islam or a land in which they can worship their Lord, and strove in the way of Allah with wealth and self, and those who gave the Muhajirun lodging in their homes, and supported them with their wealth, and helped the religion of Allah, those, some of them are allies of others.",
+    "As for those who believed but did not migrate from the land of disbelief, you are not charged with protecting and helping them until they migrate, and if wrong befalls them from the disbelievers and they ask for your help, then respond to them, except against a people between whom and you there is a firm covenant which they have not broken.",
+    "And Allah is All-Seeing of your deeds, He repays each according to the measure of his intention and deed."
+   ],
+   "backTranslation": "Indeed those who affirmed Allah and His Messenger and acted by His law, and migrated to the land of Islam or a land in which they can worship their Lord, and strove in the way of Allah with wealth and self, and those who gave the Muhajirun lodging in their homes, and supported them with their wealth, and helped the religion of Allah, those, some of them are allies of others. As for those who believed but did not migrate from the land of disbelief, you are not charged with protecting and helping them until they migrate, and if wrong befalls them from the disbelievers and they ask for your help, then respond to them, except against a people between whom and you there is a firm covenant which they have not broken. And Allah is All-Seeing of your deeds, He repays each according to the measure of his intention and deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:73",
+   "ar": "والذين كفروا بعضهم نصراء بعض، وإن لم تكونوا -أيها المؤمنون- نصراء بعض تكن في الأرض فتنة للمؤمنين عن دين الله، وفساد عريض بالصد عن سبيل الله وتقوية دعائم الكفر.",
+   "sentences": [
+    "Dan orang-orang yang kafir sebahagian mereka adalah penolong bagi sebahagian yang lain, dan jika kamu, wahai orang-orang beriman, tidak menjadi penolong bagi sebahagian yang lain nescaya akan berlaku di bumi fitnah terhadap orang-orang beriman daripada agama Allah, dan kerosakan yang luas dengan menghalang daripada jalan Allah dan menguatkan tiang-tiang kekufuran."
+   ],
+   "text": "Dan orang-orang yang kafir sebahagian mereka adalah penolong bagi sebahagian yang lain, dan jika kamu, wahai orang-orang beriman, tidak menjadi penolong bagi sebahagian yang lain nescaya akan berlaku di bumi fitnah terhadap orang-orang beriman daripada agama Allah, dan kerosakan yang luas dengan menghalang daripada jalan Allah dan menguatkan tiang-tiang kekufuran.",
+   "backSentences": [
+    "And those who disbelieved, some of them are allies of others, and if you, O believers, are not allies of one another, there will be on the earth a trial for the believers away from the religion of Allah, and widespread corruption by turning away from the way of Allah and strengthening the pillars of disbelief."
+   ],
+   "backTranslation": "And those who disbelieved, some of them are allies of others, and if you, O believers, are not allies of one another, there will be on the earth a trial for the believers away from the religion of Allah, and widespread corruption by turning away from the way of Allah and strengthening the pillars of disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:74",
+   "ar": "والذين آمنوا بالله ورسوله، وتركوا ديارهم قاصدين دار الإسلام أو بلدًا يتمكنون فيه من عبادة ربهم، وجاهدوا لإعلاء كلمة الله، والذين نصروا إخوانهم المهاجرين وآووهم وواسوهم بالمال والتأييد، أولئك هم المؤمنون الصادقون حقًا، لهم مغفرة لذنوبهم، ورزق كريم واسع في جنات النعيم.",
+   "sentences": [
+    "Dan orang-orang yang beriman kepada Allah dan Rasul-Nya, dan meninggalkan kediaman mereka dengan menuju ke negeri Islam atau negeri yang mereka dapat beribadah kepada Tuhan mereka di dalamnya, dan berjihad untuk meninggikan kalimah Allah, dan orang-orang yang menolong saudara-saudara mereka kaum Muhajirin dan memberi mereka tempat berlindung dan membantu mereka dengan harta dan sokongan, mereka itulah orang-orang beriman yang benar-benar jujur, bagi mereka keampunan atas dosa-dosa mereka, dan rezeki yang mulia lagi luas di syurga-syurga kenikmatan."
+   ],
+   "text": "Dan orang-orang yang beriman kepada Allah dan Rasul-Nya, dan meninggalkan kediaman mereka dengan menuju ke negeri Islam atau negeri yang mereka dapat beribadah kepada Tuhan mereka di dalamnya, dan berjihad untuk meninggikan kalimah Allah, dan orang-orang yang menolong saudara-saudara mereka kaum Muhajirin dan memberi mereka tempat berlindung dan membantu mereka dengan harta dan sokongan, mereka itulah orang-orang beriman yang benar-benar jujur, bagi mereka keampunan atas dosa-dosa mereka, dan rezeki yang mulia lagi luas di syurga-syurga kenikmatan.",
+   "backSentences": [
+    "And those who believed in Allah and His Messenger, and left their homes heading for the land of Islam or a land in which they can worship their Lord, and strove to raise the word of Allah, and those who helped their brothers the Muhajirun and gave them shelter and supported them with wealth and backing, those are the truly sincere believers, for them is forgiveness for their sins, and a noble, ample provision in the gardens of bliss."
+   ],
+   "backTranslation": "And those who believed in Allah and His Messenger, and left their homes heading for the land of Islam or a land in which they can worship their Lord, and strove to raise the word of Allah, and those who helped their brothers the Muhajirun and gave them shelter and supported them with wealth and backing, those are the truly sincere believers, for them is forgiveness for their sins, and a noble, ample provision in the gardens of bliss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:8:75",
+   "ar": "والذين آمنوا مِن بعد هؤلاء المهاجرين والأنصار، وهاجروا وجاهدوا معكم في سبيل الله، فأولئك منكم -أيها المؤمنون- لهم ما لكم وعليهم ما عليكم، وأولو القرابة بعضهم أولى ببعض في التوارث في حكم الله من عامة المسلمين. إن الله بكل شيء عليم يعلم ما يصلح عباده مِن توريث بعضهم من بعض في القرابة والنسب دون التوارث بالحِلْف، وغير ذلك مما كان في أول الإسلام.",
+   "sentences": [
+    "Dan orang-orang yang beriman selepas kaum Muhajirin dan Ansar ini, dan berhijrah dan berjihad bersama kamu pada jalan Allah, maka mereka itu daripada kamu, wahai orang-orang beriman, bagi mereka apa yang menjadi hak kamu dan atas mereka apa yang menjadi kewajipan kamu, dan kaum kerabat sebahagian mereka lebih berhak ke atas sebahagian yang lain dalam pewarisan menurut hukum Allah berbanding kaum Muslimin umumnya.",
+    "Sesungguhnya Allah Maha Mengetahui segala sesuatu, Dia mengetahui apa yang memperbaiki hamba-hamba-Nya daripada pewarisan sebahagian mereka daripada sebahagian yang lain atas dasar kekerabatan dan keturunan, bukan pewarisan atas dasar perikatan, dan lain-lain yang berlaku pada awal Islam."
+   ],
+   "text": "Dan orang-orang yang beriman selepas kaum Muhajirin dan Ansar ini, dan berhijrah dan berjihad bersama kamu pada jalan Allah, maka mereka itu daripada kamu, wahai orang-orang beriman, bagi mereka apa yang menjadi hak kamu dan atas mereka apa yang menjadi kewajipan kamu, dan kaum kerabat sebahagian mereka lebih berhak ke atas sebahagian yang lain dalam pewarisan menurut hukum Allah berbanding kaum Muslimin umumnya. Sesungguhnya Allah Maha Mengetahui segala sesuatu, Dia mengetahui apa yang memperbaiki hamba-hamba-Nya daripada pewarisan sebahagian mereka daripada sebahagian yang lain atas dasar kekerabatan dan keturunan, bukan pewarisan atas dasar perikatan, dan lain-lain yang berlaku pada awal Islam.",
+   "backSentences": [
+    "And those who believed after these Muhajirun and Ansar, and migrated and strove with you in the way of Allah, those are from you, O believers, for them is what is for you and upon them is what is upon you, and relatives, some of them have more right over others in inheritance by the ruling of Allah than the Muslims in general.",
+    "Indeed Allah is All-Knowing of all things, He knows what is good for His servants of some of them inheriting from others on the basis of kinship and lineage, not inheritance on the basis of a pact, and other things that were so at the beginning of Islam."
+   ],
+   "backTranslation": "And those who believed after these Muhajirun and Ansar, and migrated and strove with you in the way of Allah, those are from you, O believers, for them is what is for you and upon them is what is upon you, and relatives, some of them have more right over others in inheritance by the ruling of Allah than the Muslims in general. Indeed Allah is All-Knowing of all things, He knows what is good for His servants of some of them inheriting from others on the basis of kinship and lineage, not inheritance on the basis of a pact, and other things that were so at the beginning of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:1",
+   "ar": "هذه براءة من الله ورسوله، وإعلان بالتخلي عن العهود التي كانت بين المسلمين والمشركين.",
+   "sentences": [
+    "Inilah pelepasan diri daripada Allah dan Rasul-Nya, dan pengisytiharan melepaskan diri daripada perjanjian-perjanjian yang ada antara kaum Muslimin dengan orang-orang musyrik."
+   ],
+   "text": "Inilah pelepasan diri daripada Allah dan Rasul-Nya, dan pengisytiharan melepaskan diri daripada perjanjian-perjanjian yang ada antara kaum Muslimin dengan orang-orang musyrik.",
+   "backSentences": [
+    "This is a disavowal from Allah and His Messenger, and an announcement of release from the covenants that existed between the Muslims and the polytheists."
+   ],
+   "backTranslation": "This is a disavowal from Allah and His Messenger, and an announcement of release from the covenants that existed between the Muslims and the polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:2",
+   "ar": "فسيروا -أيها المشركون- في الأرض مدَّة أربعة أشهر، تذهبون حيث شئتم آمنين من المؤمنين، واعلموا أنكم لن تُفْلِتوا من العقوبة، وأن الله مذل الكافرين ومورثهم العار في الدنيا، والنار في الآخرة. وهذه الآية لذوي العهود المطلقة غير المؤقتة، أو من له عهد دون أربعة أشهر، فيكمَّل له أربعة أشهر، أو مَن كان له عهد فنقضه.",
+   "sentences": [
+    "Maka berjalanlah kamu, wahai orang-orang musyrik, di bumi selama empat bulan, pergilah ke mana kamu mahu dalam keadaan aman daripada orang-orang beriman, dan ketahuilah bahawa kamu tidak akan terlepas daripada hukuman, dan bahawa Allah menghinakan orang-orang kafir dan mewariskan kepada mereka aib di dunia dan neraka di akhirat.",
+    "Dan ayat ini untuk mereka yang memiliki perjanjian mutlak yang tidak bertempoh, atau yang perjanjiannya kurang daripada empat bulan lalu digenapkan baginya empat bulan, atau sesiapa yang ada perjanjian lalu dia melanggarnya."
+   ],
+   "text": "Maka berjalanlah kamu, wahai orang-orang musyrik, di bumi selama empat bulan, pergilah ke mana kamu mahu dalam keadaan aman daripada orang-orang beriman, dan ketahuilah bahawa kamu tidak akan terlepas daripada hukuman, dan bahawa Allah menghinakan orang-orang kafir dan mewariskan kepada mereka aib di dunia dan neraka di akhirat. Dan ayat ini untuk mereka yang memiliki perjanjian mutlak yang tidak bertempoh, atau yang perjanjiannya kurang daripada empat bulan lalu digenapkan baginya empat bulan, atau sesiapa yang ada perjanjian lalu dia melanggarnya.",
+   "backSentences": [
+    "So travel, O polytheists, on the earth for four months, go wherever you wish in safety from the believers, and know that you will not escape punishment, and that Allah humiliates the disbelievers and bequeaths to them disgrace in this world and the Fire in the Hereafter.",
+    "And this verse is for those who have an absolute covenant with no fixed term, or one whose covenant is less than four months so four months are completed for him, or whoever had a covenant and broke it."
+   ],
+   "backTranslation": "So travel, O polytheists, on the earth for four months, go wherever you wish in safety from the believers, and know that you will not escape punishment, and that Allah humiliates the disbelievers and bequeaths to them disgrace in this world and the Fire in the Hereafter. And this verse is for those who have an absolute covenant with no fixed term, or one whose covenant is less than four months so four months are completed for him, or whoever had a covenant and broke it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.mushrikun",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:3",
+   "ar": "وإعلام من الله ورسوله وإنذار إلى الناس يوم النحر أن الله بريء من المشركين، ورسوله بريء منهم كذلك. فإن رجعتم -أيها المشركون- إلى الحق وتركتم شرككم فهو خير لكم، وإن أعرضتم عن قَبول الحق وأبيتم الدخول في دين الله فاعلموا أنكم لن تُفْلِتوا من عذاب الله. وأنذر -أيها الرسول- هؤلاء المعرضين عن الإسلام عذاب الله الموجع.",
+   "sentences": [
+    "Dan pemberitahuan daripada Allah dan Rasul-Nya dan amaran kepada manusia pada hari penyembelihan bahawa (anna llaha bari'un mina l-mushrikina warasuluhu), iaitu Allah berlepas diri daripada orang-orang musyrik, dan Rasul-Nya juga berlepas diri daripada mereka.",
+    "Maka jika kamu kembali kepada kebenaran, wahai orang-orang musyrik, dan meninggalkan syirik kamu maka itu lebih baik bagi kamu, dan jika kamu berpaling daripada menerima kebenaran dan enggan memasuki agama Allah maka ketahuilah bahawa kamu tidak akan terlepas daripada azab Allah.",
+    "Dan berilah amaran, wahai Rasul, kepada mereka yang berpaling daripada Islam ini tentang azab Allah yang menyakitkan."
+   ],
+   "text": "Dan pemberitahuan daripada Allah dan Rasul-Nya dan amaran kepada manusia pada hari penyembelihan bahawa (anna llaha bari'un mina l-mushrikina warasuluhu), iaitu Allah berlepas diri daripada orang-orang musyrik, dan Rasul-Nya juga berlepas diri daripada mereka. Maka jika kamu kembali kepada kebenaran, wahai orang-orang musyrik, dan meninggalkan syirik kamu maka itu lebih baik bagi kamu, dan jika kamu berpaling daripada menerima kebenaran dan enggan memasuki agama Allah maka ketahuilah bahawa kamu tidak akan terlepas daripada azab Allah. Dan berilah amaran, wahai Rasul, kepada mereka yang berpaling daripada Islam ini tentang azab Allah yang menyakitkan.",
+   "backSentences": [
+    "And an announcement from Allah and His Messenger and a warning to the people on the day of slaughter that (anna llaha bari'un mina l-mushrikina warasuluhu), that is, Allah disowns the polytheists, and His Messenger also disowns them.",
+    "So if you return to the truth, O polytheists, and leave your shirk, that is better for you, and if you turn away from accepting the truth and refuse to enter the religion of Allah, then know that you will not escape the punishment of Allah.",
+    "And warn, O Messenger, these who turn away from Islam of the painful punishment of Allah."
+   ],
+   "backTranslation": "And an announcement from Allah and His Messenger and a warning to the people on the day of slaughter that (anna llaha bari'un mina l-mushrikina warasuluhu), that is, Allah disowns the polytheists, and His Messenger also disowns them. So if you return to the truth, O polytheists, and leave your shirk, that is better for you, and if you turn away from accepting the truth and refuse to enter the religion of Allah, then know that you will not escape the punishment of Allah. And warn, O Messenger, these who turn away from Islam of the painful punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:3",
+     "ar": "أن الله بريء من المشركين، ورسوله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:4",
+   "ar": "ويُستثنى من الحكم السابق المشركون الذين دخلوا معكم في عهد محدد بمدة، ولم يخونوا العهد، ولم يعاونوا عليكم أحدا من الأعداء، فأكملوا لهم عهدهم إلى نهايته المحدودة. إن الله يحب المتقين الذين أدَّوا ما أمروا به، واتقوا الشرك والخيانة، وغير ذلك من المعاصي.",
+   "sentences": [
+    "Dan dikecualikan daripada hukum yang terdahulu orang-orang musyrik yang telah mengikat perjanjian dengan kamu untuk tempoh tertentu, dan mereka tidak mengkhianati perjanjian itu dan tidak membantu seorang pun daripada musuh menentang kamu, maka sempurnakanlah bagi mereka perjanjian mereka hingga ke penghujungnya yang ditetapkan.",
+    "Sesungguhnya Allah menyukai orang-orang yang bertakwa yang menunaikan apa yang diperintahkan kepada mereka dan menjauhi syirik dan khianat dan maksiat yang lain."
+   ],
+   "text": "Dan dikecualikan daripada hukum yang terdahulu orang-orang musyrik yang telah mengikat perjanjian dengan kamu untuk tempoh tertentu, dan mereka tidak mengkhianati perjanjian itu dan tidak membantu seorang pun daripada musuh menentang kamu, maka sempurnakanlah bagi mereka perjanjian mereka hingga ke penghujungnya yang ditetapkan. Sesungguhnya Allah menyukai orang-orang yang bertakwa yang menunaikan apa yang diperintahkan kepada mereka dan menjauhi syirik dan khianat dan maksiat yang lain.",
+   "backSentences": [
+    "And excepted from the preceding ruling are the polytheists who entered into a covenant with you for a fixed term, and did not betray the covenant, and did not help anyone of the enemies against you, so complete for them their covenant to its fixed end.",
+    "Indeed Allah loves the people of taqwa who did what they were commanded and avoided shirk and betrayal and other acts of disobedience."
+   ],
+   "backTranslation": "And excepted from the preceding ruling are the polytheists who entered into a covenant with you for a fixed term, and did not betray the covenant, and did not help anyone of the enemies against you, so complete for them their covenant to its fixed end. Indeed Allah loves the people of taqwa who did what they were commanded and avoided shirk and betrayal and other acts of disobedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:5",
+   "ar": "فإذا انقضت الأشهر الأربعة التي أمَّنتم فيها المشركين، فأعلنوا الحرب على أعداء الله حيث كانوا، واقصدوهم بالحصار في معاقلهم، وترصدوا لهم في طرقهم، فإن رجعوا عن كفرهم ودخلوا الإسلام والتزموا شرائعه من إقام الصلاة وإخراج الزكاة، فاتركوهم، فقد أصبحوا إخوانكم في الإسلام، إن الله غفور لمن تاب وأناب، رحيم بهم.",
+   "sentences": [
+    "Maka apabila berlalu empat bulan yang kamu jaminkan keamanan kepada orang-orang musyrik padanya, maka isytiharkanlah peperangan ke atas musuh-musuh Allah di mana sahaja mereka berada, dan tujulah mereka dengan pengepungan di kubu-kubu mereka, dan intailah mereka di jalan-jalan mereka, maka jika mereka kembali daripada kekufuran mereka dan memasuki Islam dan berpegang kepada syariat-syariatnya daripada mendirikan solat dan menunaikan zakat, maka biarkanlah mereka, kerana mereka telah menjadi saudara kamu dalam Islam, sesungguhnya Allah Maha Pengampun bagi sesiapa yang bertaubat dan kembali, Maha Penyayang kepada mereka."
+   ],
+   "text": "Maka apabila berlalu empat bulan yang kamu jaminkan keamanan kepada orang-orang musyrik padanya, maka isytiharkanlah peperangan ke atas musuh-musuh Allah di mana sahaja mereka berada, dan tujulah mereka dengan pengepungan di kubu-kubu mereka, dan intailah mereka di jalan-jalan mereka, maka jika mereka kembali daripada kekufuran mereka dan memasuki Islam dan berpegang kepada syariat-syariatnya daripada mendirikan solat dan menunaikan zakat, maka biarkanlah mereka, kerana mereka telah menjadi saudara kamu dalam Islam, sesungguhnya Allah Maha Pengampun bagi sesiapa yang bertaubat dan kembali, Maha Penyayang kepada mereka.",
+   "backSentences": [
+    "So when the four months in which you gave security to the polytheists have passed, declare war on the enemies of Allah wherever they are, and head for them with siege in their strongholds, and lie in wait for them on their roads, so if they return from their disbelief and enter Islam and hold to its laws of establishing the prayer and giving the zakah, then leave them, for they have become your brothers in Islam, indeed Allah is Forgiving to whoever repents and returns, Merciful to them."
+   ],
+   "backTranslation": "So when the four months in which you gave security to the polytheists have passed, declare war on the enemies of Allah wherever they are, and head for them with siege in their strongholds, and lie in wait for them on their roads, so if they return from their disbelief and enter Islam and hold to its laws of establishing the prayer and giving the zakah, then leave them, for they have become your brothers in Islam, indeed Allah is Forgiving to whoever repents and returns, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.mushrikun",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:6",
+   "ar": "وإذا طلب أحد من المشركين الذين استبيحت دماؤهم وأموالهم الدخول في جوارك -أيها الرسول- ورغب في الأمان، فأجبه إلى طلبه حتى يسمع القرآن الكريم ويطَّلع على هدايته، ثم أَعِدْه من حيث أتى آمنًا؛ وذلك لإقامة الحجة عليه؛ ذلك بسبب أن الكفار قوم جاهلون بحقائق الإسلام، فربما اختاروه إذا زال الجهل عنهم.",
+   "sentences": [
+    "Dan apabila seseorang daripada orang-orang musyrik yang halal darah dan harta mereka meminta untuk memasuki perlindunganmu, wahai Rasul, dan berhasrat untuk mendapat keamanan, maka penuhilah permintaannya sehingga dia mendengar al-Quran yang mulia dan mengetahui petunjuknya, kemudian hantarlah dia kembali ke tempat asalnya dalam keadaan aman;",
+    "dan itu untuk menegakkan hujah ke atasnya;",
+    "itu kerana orang-orang kafir ialah kaum yang jahil tentang hakikat Islam, maka mungkin mereka memilihnya apabila kejahilan itu hilang daripada mereka."
+   ],
+   "text": "Dan apabila seseorang daripada orang-orang musyrik yang halal darah dan harta mereka meminta untuk memasuki perlindunganmu, wahai Rasul, dan berhasrat untuk mendapat keamanan, maka penuhilah permintaannya sehingga dia mendengar al-Quran yang mulia dan mengetahui petunjuknya, kemudian hantarlah dia kembali ke tempat asalnya dalam keadaan aman; dan itu untuk menegakkan hujah ke atasnya; itu kerana orang-orang kafir ialah kaum yang jahil tentang hakikat Islam, maka mungkin mereka memilihnya apabila kejahilan itu hilang daripada mereka.",
+   "backSentences": [
+    "And if anyone of the polytheists whose blood and wealth have been made lawful asks to enter your protection, O Messenger, and desires security, then respond to his request until he hears the noble Quran and learns of its guidance, then return him to where he came from in safety;",
+    "and that is to establish the proof against him;",
+    "that is because the disbelievers are a people ignorant of the realities of Islam, so perhaps they will choose it when the ignorance is removed from them."
+   ],
+   "backTranslation": "And if anyone of the polytheists whose blood and wealth have been made lawful asks to enter your protection, O Messenger, and desires security, then respond to his request until he hears the noble Quran and learns of its guidance, then return him to where he came from in safety; and that is to establish the proof against him; that is because the disbelievers are a people ignorant of the realities of Islam, so perhaps they will choose it when the ignorance is removed from them.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:7",
+   "ar": "لا ينبغي أن يكون للمشركين عهد عند الله وعند رسوله، إلا الذين عاهدتم عند المسجد الحرام في صلح (الحديبية) فما أقاموا على الوفاء بعهدكم فأقيموا لهم على مثل ذلك. إن الله يحب المتقين الموفِّين بعهودهم.",
+   "sentences": [
+    "Tidak sepatutnya (yakunu lilmushrikina 'ahdun 'inda llahi wa'inda rasulihi illa lladhina 'ahadtum 'inda l-masjidi l-harami), iaitu ada bagi orang-orang musyrik perjanjian di sisi Allah dan di sisi Rasul-Nya, kecuali orang-orang yang kamu berjanji dengan mereka di Masjidilharam, dalam perjanjian Hudaibiyah, maka selagi mereka tetap menunaikan perjanjian kamu maka tetaplah kamu bagi mereka seperti itu.",
+    "Sesungguhnya Allah menyukai orang-orang yang bertakwa yang menepati perjanjian mereka."
+   ],
+   "text": "Tidak sepatutnya (yakunu lilmushrikina 'ahdun 'inda llahi wa'inda rasulihi illa lladhina 'ahadtum 'inda l-masjidi l-harami), iaitu ada bagi orang-orang musyrik perjanjian di sisi Allah dan di sisi Rasul-Nya, kecuali orang-orang yang kamu berjanji dengan mereka di Masjidilharam, dalam perjanjian Hudaibiyah, maka selagi mereka tetap menunaikan perjanjian kamu maka tetaplah kamu bagi mereka seperti itu. Sesungguhnya Allah menyukai orang-orang yang bertakwa yang menepati perjanjian mereka.",
+   "backSentences": [
+    "It is not fitting (yakunu lilmushrikina 'ahdun 'inda llahi wa'inda rasulihi illa lladhina 'ahadtum 'inda l-masjidi l-harami), that is, for the polytheists to have a covenant with Allah and with His Messenger, except those with whom you made a covenant at the Sacred Mosque, in the covenant of Hudaybiyah, so as long as they remain faithful to your covenant, remain so toward them.",
+    "Indeed Allah loves the people of taqwa who are faithful to their covenants."
+   ],
+   "backTranslation": "It is not fitting (yakunu lilmushrikina 'ahdun 'inda llahi wa'inda rasulihi illa lladhina 'ahadtum 'inda l-masjidi l-harami), that is, for the polytheists to have a covenant with Allah and with His Messenger, except those with whom you made a covenant at the Sacred Mosque, in the covenant of Hudaybiyah, so as long as they remain faithful to your covenant, remain so toward them. Indeed Allah loves the people of taqwa who are faithful to their covenants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.taqwa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:7",
+     "ar": "يكون للمشركين عهد عند الله وعند رسوله، إلا الذين عاهدتم عند المسجد الحرام"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:8",
+   "ar": "إن شأن المشركين أن يلتزموا بالعهود ما دامت الغلبة لغيرهم، أما إذا شعروا بالقوة على المؤمنين فإنهم لا يراعون القرابة ولا العهد، فلا يغرنكم منهم ما يعاملونكم به وقت الخوف منكم، فإنهم يقولون لكم كلامًا بألسنتهم؛ لترضوا عنهم، ولكن قلوبهم تأبى ذلك، وأكثرهم متمردون على الإسلام ناقضون للعهد.",
+   "sentences": [
+    "Sesungguhnya sifat orang-orang musyrik ialah mereka berpegang kepada perjanjian selagi kemenangan di pihak lain, tetapi apabila mereka merasai kekuatan terhadap orang-orang beriman maka mereka tidak menghormati kekerabatan dan tidak pula perjanjian, maka janganlah kamu tertipu dengan layanan mereka kepada kamu ketika mereka takut kepada kamu, kerana mereka mengatakan kepada kamu kata-kata dengan lidah mereka;",
+    "supaya kamu reda terhadap mereka, tetapi hati mereka enggan akan hal itu, dan kebanyakan mereka menderhaka terhadap Islam lagi melanggar perjanjian."
+   ],
+   "text": "Sesungguhnya sifat orang-orang musyrik ialah mereka berpegang kepada perjanjian selagi kemenangan di pihak lain, tetapi apabila mereka merasai kekuatan terhadap orang-orang beriman maka mereka tidak menghormati kekerabatan dan tidak pula perjanjian, maka janganlah kamu tertipu dengan layanan mereka kepada kamu ketika mereka takut kepada kamu, kerana mereka mengatakan kepada kamu kata-kata dengan lidah mereka; supaya kamu reda terhadap mereka, tetapi hati mereka enggan akan hal itu, dan kebanyakan mereka menderhaka terhadap Islam lagi melanggar perjanjian.",
+   "backSentences": [
+    "Indeed the way of the polytheists is that they keep to covenants as long as the upper hand is with others, but when they feel strong against the believers they do not respect kinship or covenant, so do not be deceived by their treatment of you when they fear you, for they say to you words with their tongues;",
+    "so that you may be pleased with them, but their hearts refuse that, and most of them are rebellious against Islam, breakers of the covenant."
+   ],
+   "backTranslation": "Indeed the way of the polytheists is that they keep to covenants as long as the upper hand is with others, but when they feel strong against the believers they do not respect kinship or covenant, so do not be deceived by their treatment of you when they fear you, for they say to you words with their tongues; so that you may be pleased with them, but their hearts refuse that, and most of them are rebellious against Islam, breakers of the covenant.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:9",
+   "ar": "استبدلوا بآيات الله عرض الدنيا التافه، فأعرضوا عن الحق ومنعوا الراغبين في الإسلام عن الدخول فيه، لقد قَبُح فعلهم، وساء صنيعهم.",
+   "sentences": [
+    "Mereka menukar ayat-ayat Allah dengan kesenangan dunia yang hina, lalu mereka berpaling daripada kebenaran dan menghalang mereka yang berminat kepada Islam daripada memasukinya, sesungguhnya buruklah perbuatan mereka dan jahatlah kelakuan mereka."
+   ],
+   "text": "Mereka menukar ayat-ayat Allah dengan kesenangan dunia yang hina, lalu mereka berpaling daripada kebenaran dan menghalang mereka yang berminat kepada Islam daripada memasukinya, sesungguhnya buruklah perbuatan mereka dan jahatlah kelakuan mereka.",
+   "backSentences": [
+    "They exchanged the signs of Allah for the paltry goods of this world, so they turned away from the truth and prevented those who desired Islam from entering it, their deed was truly ugly and their conduct evil."
+   ],
+   "backTranslation": "They exchanged the signs of Allah for the paltry goods of this world, so they turned away from the truth and prevented those who desired Islam from entering it, their deed was truly ugly and their conduct evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:10",
+   "ar": "إن هؤلاء المشركين حرب على الإيمان وأهله، فلا يقيمون وزنًا لقرابة المؤمن ولا لعهده، وشأنهم العدوان والظلم.",
+   "sentences": [
+    "Sesungguhnya orang-orang musyrik ini memerangi iman dan ahlinya, maka mereka tidak memberi sebarang nilai kepada kekerabatan orang beriman dan tidak pula kepada perjanjiannya, dan sifat mereka ialah permusuhan dan kezaliman."
+   ],
+   "text": "Sesungguhnya orang-orang musyrik ini memerangi iman dan ahlinya, maka mereka tidak memberi sebarang nilai kepada kekerabatan orang beriman dan tidak pula kepada perjanjiannya, dan sifat mereka ialah permusuhan dan kezaliman.",
+   "backSentences": [
+    "Indeed these polytheists are at war with faith and its people, so they give no weight to the kinship of a believer nor to his covenant, and their way is aggression and wrongdoing."
+   ],
+   "backTranslation": "Indeed these polytheists are at war with faith and its people, so they give no weight to the kinship of a believer nor to his covenant, and their way is aggression and wrongdoing.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:9:11",
+   "ar": "فإن أقلعوا عن عبادة غير الله، ونطقوا بكلمة التوحيد، والتزموا شرائع الإسلام من إقام الصلاة وإيتاء الزكاة، فإنهم إخوانكم في الإسلام. ونبين الآيات، ونوضحها لقوم ينتفعون بها.",
+   "sentences": [
+    "Maka jika mereka berhenti daripada menyembah selain Allah, dan mengucapkan kalimah tauhid, dan berpegang kepada syariat-syariat Islam daripada mendirikan solat dan menunaikan zakat, maka mereka itu saudara kamu dalam Islam.",
+    "Dan Kami menjelaskan ayat-ayat dan menerangkannya kepada kaum yang mengambil manfaat daripadanya."
+   ],
+   "text": "Maka jika mereka berhenti daripada menyembah selain Allah, dan mengucapkan kalimah tauhid, dan berpegang kepada syariat-syariat Islam daripada mendirikan solat dan menunaikan zakat, maka mereka itu saudara kamu dalam Islam. Dan Kami menjelaskan ayat-ayat dan menerangkannya kepada kaum yang mengambil manfaat daripadanya.",
+   "backSentences": [
+    "So if they stop worshipping other than Allah, and utter the word of tawhid, and hold to the laws of Islam of establishing the prayer and giving the zakah, then they are your brothers in Islam.",
+    "And We make the verses clear, and explain them, for a people who benefit from them."
+   ],
+   "backTranslation": "So if they stop worshipping other than Allah, and utter the word of tawhid, and hold to the laws of Islam of establishing the prayer and giving the zakah, then they are your brothers in Islam. And We make the verses clear, and explain them, for a people who benefit from them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.salah",
+    "m.tawhid",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:9:93",
    "ar": "إنما الإثم واللوم على الأغنياء الذين جاءوك -أيها الرسول- يطلبون الإذن بالتخلف، وهم المنافقون الأغنياء اختاروا لأنفسهم القعود مع النساء وأهل الأعذار، وختم الله على قلوبهم بالنفاق، فلا يدخلها إيمان، فهم لا يعلمون سوء عاقبتهم بتخلفهم عنك وتركهم الجهاد معك.",
    "sentences": [
