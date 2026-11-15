@@ -33,6 +33,7 @@ import path from 'node:path'
 import readline from 'node:readline'
 import { spawnSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
+import { twinIndex, twinsOf } from '../ingest/hadith-twins-build.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 // PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
@@ -197,20 +198,29 @@ export function latinLeft(text) {
 /**
  * The hadith page's text, explanation and benefits for one hadith in a language other than Arabic
  * (web/src/v2/hadith/HadithPage.tsx): `a` the Arabic row's flags, `tr` the language row or null, `pub` its published
- * «معناه» ({ sharh, benefits }, web/public/sharh) or null. The language row's own explanation wins and ours is not
- * shown; else the Arabic, with ours under it where published (decisions-1.3 #82). The text: the language row's, else
- * understood from the published translated explanation, else Arabic alone.
+ * «معناه» ({ sharh, benefits }, web/public/sharh) or null, `twin` whether a twin of the hadith (data/hadith-twins.json,
+ * decisions-1.3 #116) has a human row for the field in the language ({ text, sharh, benefits }) or null. The language
+ * row's own explanation wins and ours is not shown; else the Arabic, with the twin's human field under it, else ours
+ * where published (decisions-1.3 #82; web/src/v2/hadith/twins.ts twinShown). The text: the language row's, else the
+ * twin's human text, else understood from our published explanation (machine), else Arabic alone. A text whose only
+ * meaning in the language is the twin's human explanation stays Arabic alone here, noted in `via`
+ * (hadith.text:understood-from-twin-human-sharh): the text itself is not translated by people, so it is not counted
+ * human; a coordinator's decision may count it so.
  */
-export function hadithPageClasses(a, tr, pub) {
+export function hadithPageClasses(a, tr, pub, twin = null) {
   const showTr = !!tr?.text
   const exTr = showTr && !!tr.explanation
   const mine = exTr ? null : pub
-  const viaSharh = !showTr && !!a.explanation && !!mine?.sharh
+  const twSharh = !exTr && !!a.explanation && !!twin?.sharh
+  const twBenefits = !!twin?.benefits && (exTr ? !tr.hints : !!a.hints)
+  const twText = !showTr && !!twin?.text
+  const viaTwin = !showTr && !twText && twSharh
+  const viaSharh = !showTr && !twText && !viaTwin && !!a.explanation && !!mine?.sharh
   return {
-    text: showTr ? 'human' : viaSharh ? 'machine' : 'arabicOnly',
-    via: viaSharh ? 'hadith.text:understood-from-published-sharh' : !showTr && a.explanation ? 'hadith.text:arabic-sharh-for-method-2' : null,
-    sharh: a.explanation || exTr ? (exTr ? 'human' : mine?.sharh ? 'machine' : 'arabicOnly') : null,
-    benefits: exTr ? (tr.hints ? 'human' : a.hints ? 'absent' : null) : a.hints ? (mine?.benefits ? 'machine' : 'arabicOnly') : null,
+    text: showTr || twText ? 'human' : viaSharh ? 'machine' : 'arabicOnly',
+    via: viaTwin ? 'hadith.text:understood-from-twin-human-sharh' : viaSharh ? 'hadith.text:understood-from-published-sharh' : !showTr && !twText && a.explanation ? 'hadith.text:arabic-sharh-for-method-2' : null,
+    sharh: a.explanation || exTr ? (exTr || twSharh ? 'human' : mine?.sharh ? 'machine' : 'arabicOnly') : null,
+    benefits: exTr ? (tr.hints || twBenefits ? 'human' : a.hints ? 'absent' : null) : a.hints ? (twBenefits ? 'human' : mine?.benefits ? 'machine' : 'arabicOnly') : null,
   }
 }
 
@@ -452,6 +462,16 @@ export async function audit(opts = {}) {
     }
     return out
   }
+  // Twins (decisions-1.3 #116; data/hadith-twins.json): where the language has no human field of the hadith, a twin's
+  // human field (the same Arabic byte for byte) shows under the Arabic, attributed to the twin: counted human.
+  const TWINS = twinIndex(readJson(P('data/hadith-twins.json')))
+  const twinHumanOf = (l, id) => {
+    const hum = (f, ok) => twinsOf(TWINS, id, f).some((x) => {
+      const t = trOf(l, x)
+      return !!t?.text && ok(t)
+    })
+    return { text: hum('text', () => true), sharh: hum('sharh', (t) => t.explanation), benefits: hum('benefits', (t) => t.hints) }
+  }
   if (!hd) T.skip('hadith', 'data/processed/hadith.jsonl absent')
   else {
     const sharhPub = Object.fromEntries(NON_AR.map((l) => [l, sharhPublished(l)]))
@@ -469,7 +489,7 @@ export async function audit(opts = {}) {
         }
         const tr = trOf(l, id)
         const showTr = !!tr?.text
-        const c = hadithPageClasses(a, tr, sharhPub[l].get(id) ?? null)
+        const c = hadithPageClasses(a, tr, sharhPub[l].get(id) ?? null, twinHumanOf(l, id))
         T.add(l, 'hadith', 'text', c.text)
         if (c.via) T.viaAdd(l, c.via)
         if (c.sharh) T.add(l, 'hadith', 'sharh', c.sharh)
