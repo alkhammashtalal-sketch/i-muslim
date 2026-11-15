@@ -6236,26 +6236,26 @@
    ],
    "text": "Und Wir haben vor dir, o Gesandter, nicht gesandt (min rasulin wa-la nabiyyin illa idha) – außer wenn – er das Buch Allahs rezitierte, warf der Satan in seine Rezitation Einflüsterungen und Zweifel; um die Menschen davon abzuhalten, dem zu folgen, was er liest und vorträgt, doch Allah macht die List des Satans zunichte und beseitigt seine Einflüsterungen und festigt Seine klaren Verse. Und Allah ist wissend um das, was war und sein wird, nichts Verborgenes bleibt Ihm verborgen, weise in Seiner Bestimmung und Seinem Befehl.",
    "backSentences": [
-    "And We did not send before you, O Messenger, not (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts;",
+    "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts;",
     "to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses.",
     "And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, not (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts; to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses. And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command.",
+   "backTranslation": "And We did not send before you, O Messenger, (min rasulin wa-la nabiyyin illa idha) – except when – he recited the Book of Allah, Satan cast into his recitation whisperings and doubts; to bar people from following what he reads and recites, but Allah nullifies the scheming of Satan and removes his whisperings and establishes His clear verses. And Allah is knowing of what was and will be, nothing hidden is hidden from Him, wise in His decree and His command.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.shaytan"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "22:52",
      "ar": "من رسول ولا نبي إلا إذا"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:22:53",
@@ -9464,31 +9464,31 @@
    "id": "quran:24:11",
    "ar": "إن الذين جاؤوا بأشنع الكذب، وهو اتهام أم المؤمنين عائشة رضي الله عنها بالفاحشة، جماعة منتسبون إليكم - معشر المسلمين- لا تحسبوا قولهم شرًّا لكم، بل هو خير لكم، لما تضمن ذلك مِن تبرئة أم المؤمنين ونزاهتها والتنويه بذكرها، ورفع الدرجات، وتكفير السيئات، وتمحيص المؤمنين. لكل فرد تكلم بالإفك جزاء فعله من الذنب، والذي تحمَّل معظمه، وهو عبد الله بن أُبيِّ ابن سلول كبير المنافقين- لعنه الله- له عذاب عظيم في الآخرة، وهو الخلود في الدرك الأسفل من النار.",
    "sentences": [
-    "Gewiss sind die, die mit der abscheulichsten Lüge kamen, nämlich der Beschuldigung der Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, der Schandtat, eine Gruppe, die euch zugerechnet wird, ihr Gemeinschaft der Muslime; haltet ihre Rede nicht (sharran lakum bal huwa khayrun lakum), da sie die Freisprechung der Mutter der Gläubigen, ihre Unschuld, die Hervorhebung ihres Gedenkens, das Erhöhen der Stufen, das Tilgen der Sünden und die Läuterung der Gläubigen enthielt.",
+    "Gewiss sind die, die mit der abscheulichsten Lüge kamen, nämlich der Beschuldigung der Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, der Schandtat, eine Gruppe, die euch zugerechnet wird, ihr Gemeinschaft der Muslime; haltet ihre Rede nicht für (sharran lakum bal huwa khayrun lakum), da sie die Freisprechung der Mutter der Gläubigen, ihre Unschuld, die Hervorhebung ihres Gedenkens, das Erhöhen der Stufen, das Tilgen der Sünden und die Läuterung der Gläubigen enthielt.",
     "Für jeden Einzelnen, der die Verleumdung aussprach, gibt es die Vergeltung seiner Tat an Sünde, und der, der den Großteil davon trug, nämlich Abdullah ibn Ubayy ibn Salul, der Oberste der Heuchler - Allah verfluche ihn -, hat im Jenseits eine gewaltige Strafe, nämlich das Ewigbleiben im tiefsten Abgrund des Feuers."
    ],
-   "text": "Gewiss sind die, die mit der abscheulichsten Lüge kamen, nämlich der Beschuldigung der Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, der Schandtat, eine Gruppe, die euch zugerechnet wird, ihr Gemeinschaft der Muslime; haltet ihre Rede nicht (sharran lakum bal huwa khayrun lakum), da sie die Freisprechung der Mutter der Gläubigen, ihre Unschuld, die Hervorhebung ihres Gedenkens, das Erhöhen der Stufen, das Tilgen der Sünden und die Läuterung der Gläubigen enthielt. Für jeden Einzelnen, der die Verleumdung aussprach, gibt es die Vergeltung seiner Tat an Sünde, und der, der den Großteil davon trug, nämlich Abdullah ibn Ubayy ibn Salul, der Oberste der Heuchler - Allah verfluche ihn -, hat im Jenseits eine gewaltige Strafe, nämlich das Ewigbleiben im tiefsten Abgrund des Feuers.",
+   "text": "Gewiss sind die, die mit der abscheulichsten Lüge kamen, nämlich der Beschuldigung der Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, der Schandtat, eine Gruppe, die euch zugerechnet wird, ihr Gemeinschaft der Muslime; haltet ihre Rede nicht für (sharran lakum bal huwa khayrun lakum), da sie die Freisprechung der Mutter der Gläubigen, ihre Unschuld, die Hervorhebung ihres Gedenkens, das Erhöhen der Stufen, das Tilgen der Sünden und die Läuterung der Gläubigen enthielt. Für jeden Einzelnen, der die Verleumdung aussprach, gibt es die Vergeltung seiner Tat an Sünde, und der, der den Großteil davon trug, nämlich Abdullah ibn Ubayy ibn Salul, der Oberste der Heuchler - Allah verfluche ihn -, hat im Jenseits eine gewaltige Strafe, nämlich das Ewigbleiben im tiefsten Abgrund des Feuers.",
    "backSentences": [
-    "Surely those who came with the most abominable lie, namely the accusation of the Mother of the Believers Aisha, may Allah be pleased with her, of indecency, a group attributed to you, O community of Muslims; do not consider their talk (sharran lakum bal huwa khayrun lakum), since it contained the acquittal of the Mother of the Believers, her innocence, the highlighting of her memory, the raising of ranks, the wiping out of sins and the purification of the believers.",
+    "Surely those who came with the most abominable lie, namely the accusation of the Mother of the Believers Aisha, may Allah be pleased with her, of indecency, a group attributed to you, O community of Muslims; do not regard their talk as (sharran lakum bal huwa khayrun lakum), since it contained the acquittal of the Mother of the Believers, her innocence, the highlighting of her memory, the raising of ranks, the wiping out of sins and the purification of the believers.",
     "For every individual who spoke the slander there is the requital of his deed in sin, and the one who bore the greater part of it, namely Abdullah ibn Ubayy ibn Salul, the chief of the hypocrites - may Allah curse him -, has a mighty punishment in the Hereafter, namely remaining forever in the lowest depth of the Fire."
    ],
-   "backTranslation": "Surely those who came with the most abominable lie, namely the accusation of the Mother of the Believers Aisha, may Allah be pleased with her, of indecency, a group attributed to you, O community of Muslims; do not consider their talk (sharran lakum bal huwa khayrun lakum), since it contained the acquittal of the Mother of the Believers, her innocence, the highlighting of her memory, the raising of ranks, the wiping out of sins and the purification of the believers. For every individual who spoke the slander there is the requital of his deed in sin, and the one who bore the greater part of it, namely Abdullah ibn Ubayy ibn Salul, the chief of the hypocrites - may Allah curse him -, has a mighty punishment in the Hereafter, namely remaining forever in the lowest depth of the Fire.",
+   "backTranslation": "Surely those who came with the most abominable lie, namely the accusation of the Mother of the Believers Aisha, may Allah be pleased with her, of indecency, a group attributed to you, O community of Muslims; do not regard their talk as (sharran lakum bal huwa khayrun lakum), since it contained the acquittal of the Mother of the Believers, her innocence, the highlighting of her memory, the raising of ranks, the wiping out of sins and the purification of the believers. For every individual who spoke the slander there is the requital of his deed in sin, and the one who bore the greater part of it, namely Abdullah ibn Ubayy ibn Salul, the chief of the hypocrites - may Allah curse him -, has a mighty punishment in the Hereafter, namely remaining forever in the lowest depth of the Fire.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.muminun",
     "m.nar"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "24:11",
      "ar": "شرًّا لكم، بل هو خير لكم"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:24:12",
@@ -9861,34 +9861,30 @@
    "id": "quran:24:30",
    "ar": "قل - أيها النبي - للمؤمنين يَغُضُّوا مِن أبصارهم عمَّا لا يحلُّ لهم من النساء والعورات، ويحفظوا فروجهم عمَّا حَرَّم الله من الزنى واللواط، وكشف العورات، ونحو ذلك، ذلك أطهر لهم. إن الله خبير بما يصنعون فيما يأمرهم به وينهاهم عنه.",
    "sentences": [
-    "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner (lahum).",
+    "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner für sie.",
     "(inna llaha khabirun bi-ma yasna'un) in dem, was Er ihnen befiehlt und verbietet."
    ],
-   "text": "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner (lahum). (inna llaha khabirun bi-ma yasna'un) in dem, was Er ihnen befiehlt und verbietet.",
+   "text": "Sprich, o Prophet, zu den Gläubigen, dass sie ihre Blicke senken von dem, was ihnen an Frauen und Blößen nicht erlaubt ist, und ihre Keuschheit bewahren vor dem, was Allah verboten hat, an Unzucht, Männerverkehr, dem Entblößen von Blößen und Ähnlichem; das ist reiner für sie. (inna llaha khabirun bi-ma yasna'un) in dem, was Er ihnen befiehlt und verbietet.",
    "backSentences": [
-    "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer (lahum).",
+    "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer for them.",
     "(inna llaha khabirun bi-ma yasna'un) in what He commands and forbids them."
    ],
-   "backTranslation": "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer (lahum). (inna llaha khabirun bi-ma yasna'un) in what He commands and forbids them.",
+   "backTranslation": "Say, O Prophet, to the believers that they lower their gaze from what is not lawful for them of women and nakedness, and guard their chastity from what Allah has forbidden, of fornication, intercourse between men, exposing of nakedness and the like; that is purer for them. (inna llaha khabirun bi-ma yasna'un) in what He commands and forbids them.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
     "m.nabi"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
-    {
-     "ref": "24:30",
-     "ar": "لهم"
-    },
     {
      "ref": "24:30",
      "ar": "إن الله خبير بما يصنعون"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:24:31",
@@ -10130,32 +10126,32 @@
    "ar": "أو تكون أعمالهم مثل ظلمات في بحر عميق يعلوه موج، من فوق الموج موج آخر، ومِن فوقه سحاب كثيف، ظلمات شديدة بعضها فوق بعض، إذا أخرج الناظر يده لم يقارب رؤيتها من شدة الظلمات، فالكفار تراكمت عليهم ظلمات الشرك والضلال وفساد الأعمال. ومن لم يجعل الله له نورًا من كتابه وسنة نبيه يهتدي به فما له مِن هاد.",
    "sentences": [
     "Oder ihre Taten sind wie Finsternisse in einem tiefen Meer, über dem eine Welle ist, über der Welle eine weitere Welle, und darüber dichte Wolken, schwere Finsternisse, eine über der anderen; wenn der Betrachter seine Hand herausstreckt, kann er sie wegen der Dichte der Finsternisse fast nicht sehen; so häuften sich über den Ungläubigen die Finsternisse des Götzendienstes, des Irrtums und der Verderbtheit der Taten.",
-    "(wa-man lam yaj'ali llahu lahu nuran) – nicht gegeben –, aus Seinem Buch und der Sunna Seines Propheten gibt, durch das er rechtgeleitet wird, der hat keinen Rechtleiter."
+    "(wa-man lam yaj'ali llahu lahu nuran) – nicht – aus Seinem Buch und der Sunna Seines Propheten, durch das er rechtgeleitet wird, der hat keinen Rechtleiter."
    ],
-   "text": "Oder ihre Taten sind wie Finsternisse in einem tiefen Meer, über dem eine Welle ist, über der Welle eine weitere Welle, und darüber dichte Wolken, schwere Finsternisse, eine über der anderen; wenn der Betrachter seine Hand herausstreckt, kann er sie wegen der Dichte der Finsternisse fast nicht sehen; so häuften sich über den Ungläubigen die Finsternisse des Götzendienstes, des Irrtums und der Verderbtheit der Taten. (wa-man lam yaj'ali llahu lahu nuran) – nicht gegeben –, aus Seinem Buch und der Sunna Seines Propheten gibt, durch das er rechtgeleitet wird, der hat keinen Rechtleiter.",
+   "text": "Oder ihre Taten sind wie Finsternisse in einem tiefen Meer, über dem eine Welle ist, über der Welle eine weitere Welle, und darüber dichte Wolken, schwere Finsternisse, eine über der anderen; wenn der Betrachter seine Hand herausstreckt, kann er sie wegen der Dichte der Finsternisse fast nicht sehen; so häuften sich über den Ungläubigen die Finsternisse des Götzendienstes, des Irrtums und der Verderbtheit der Taten. (wa-man lam yaj'ali llahu lahu nuran) – nicht – aus Seinem Buch und der Sunna Seines Propheten, durch das er rechtgeleitet wird, der hat keinen Rechtleiter.",
    "backSentences": [
     "Or their deeds are like darknesses in a deep sea, over which is a wave, over the wave another wave, and above that dense clouds, heavy darknesses, one above another; when the observer stretches out his hand, he can hardly see it because of the density of the darknesses; so there piled upon the disbelievers the darknesses of idolatry, error and the corruption of deeds.",
-    "(wa-man lam yaj'ali llahu lahu nuran) – not given –, from His Book and the Sunnah of His Prophet by which he is guided has no guide."
+    "(wa-man lam yaj'ali llahu lahu nuran) – not – from His Book and the Sunnah of His Prophet, by which he is guided, has no guide."
    ],
-   "backTranslation": "Or their deeds are like darknesses in a deep sea, over which is a wave, over the wave another wave, and above that dense clouds, heavy darknesses, one above another; when the observer stretches out his hand, he can hardly see it because of the density of the darknesses; so there piled upon the disbelievers the darknesses of idolatry, error and the corruption of deeds. (wa-man lam yaj'ali llahu lahu nuran) – not given –, from His Book and the Sunnah of His Prophet by which he is guided has no guide.",
+   "backTranslation": "Or their deeds are like darknesses in a deep sea, over which is a wave, over the wave another wave, and above that dense clouds, heavy darknesses, one above another; when the observer stretches out his hand, he can hardly see it because of the density of the darknesses; so there piled upon the disbelievers the darknesses of idolatry, error and the corruption of deeds. (wa-man lam yaj'ali llahu lahu nuran) – not – from His Book and the Sunnah of His Prophet, by which he is guided, has no guide.",
    "glossaryTerms": [
     "m.kuffar",
     "m.nabi",
     "m.shirk"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "24:40",
      "ar": "ومن لم يجعل الله له نورًا"
     }
    ],
-   "termExceptions": {
-    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:24:41",
@@ -10727,24 +10723,24 @@
    "id": "quran:25:2",
    "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في ملكه، وهو الذي خلق كل شيء، فسوَّاه على ما يناسبه من الخلق وَفْق ما تقتضيه حكمته دون نقص أو خلل.",
    "sentences": [
-    "Ihm gehört die Herrschaft über die Himmel (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) Seiner Herrschaft – kein Kind, kein Teilhaber –, und Er ist es, der alles erschaffen und es so gebildet hat, wie es der Schöpfung angemessen ist, gemäß dem, was Seine Weisheit verlangt, ohne Mangel und Fehler."
+    "Ihm gehört die Herrschaft über die Himmel (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) Seiner Herrschaft, und Er ist es, der alles erschaffen und es so gebildet hat, wie es der Schöpfung angemessen ist, gemäß dem, was Seine Weisheit verlangt, ohne Mangel und Fehler."
    ],
-   "text": "Ihm gehört die Herrschaft über die Himmel (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) Seiner Herrschaft – kein Kind, kein Teilhaber –, und Er ist es, der alles erschaffen und es so gebildet hat, wie es der Schöpfung angemessen ist, gemäß dem, was Seine Weisheit verlangt, ohne Mangel und Fehler.",
+   "text": "Ihm gehört die Herrschaft über die Himmel (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) Seiner Herrschaft, und Er ist es, der alles erschaffen und es so gebildet hat, wie es der Schöpfung angemessen ist, gemäß dem, was Seine Weisheit verlangt, ohne Mangel und Fehler.",
    "backSentences": [
-    "To Him belongs the sovereignty over the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His sovereignty – no child, no partner –, and He is the one who created everything and formed it as befits the creation, according to what His wisdom requires, without deficiency or flaw."
+    "To Him belongs the sovereignty over the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His sovereignty, and He is the one who created everything and formed it as befits the creation, according to what His wisdom requires, without deficiency or flaw."
    ],
-   "backTranslation": "To Him belongs the sovereignty over the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His sovereignty – no child, no partner –, and He is the one who created everything and formed it as befits the creation, according to what His wisdom requires, without deficiency or flaw.",
+   "backTranslation": "To Him belongs the sovereignty over the heavens (wa-l-ardi wa-lam yattakhidh waladan wa-lam yakun lahu sharikun fi) His sovereignty, and He is the one who created everything and formed it as befits the creation, according to what His wisdom requires, without deficiency or flaw.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:2",
      "ar": "والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:3",
@@ -11115,36 +11111,32 @@
    "ar": "وما أرسلنا قبلك - أيها الرسول - أحدًا مِن رسلنا إلا كانوا بشرًا، يأكلون الطعام، ويمشون في الأسواق. وجعلنا بعضكم- أيها الناس- لبعض ابتلاء واختبارًا بالهدى والضلال، والغنى والفقر، والصحة والمرض، هل تصبرون، فتقوموا بما أوجبه الله عليكم، وتشكروا له، فيثيبكم مولاكم، أو لا تصبرون فتستحقوا العقوبة؟ وكان ربك - أيها الرسول - بصيرًا بمن يجزع أو يصبر، وبمن يكفر أو يشكر.",
    "sentences": [
     "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der isst (at-ta'ama wa-yamshuna fi l-aswaqi).",
-    "(wa-ja'alna ba'dakum) – ihr Menschen – für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient?",
+    "Und Wir haben die einen von euch, ihr Menschen, für die anderen zu einer Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient?",
     "Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt."
    ],
-   "text": "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der isst (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – ihr Menschen – für die anderen zur Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient? Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt.",
+   "text": "Und Wir haben vor dir, o Gesandter, keinen von Unseren Gesandten gesandt, der nicht ein Mensch war, der isst (at-ta'ama wa-yamshuna fi l-aswaqi). Und Wir haben die einen von euch, ihr Menschen, für die anderen zu einer Prüfung und Erprobung gemacht, mit Rechtleitung und Irrtum, Reichtum und Armut, Gesundheit und Krankheit: Seid ihr geduldig, sodass ihr erfüllt, was Allah euch zur Pflicht gemacht hat, und Ihm dankt, sodass euer Schutzherr euch belohnt, oder seid ihr nicht geduldig, sodass ihr die Strafe verdient? Und dein Herr, o Gesandter, ist sehend darüber, wer ungeduldig ist oder geduldig, und wer undankbar ist oder dankt.",
    "backSentences": [
     "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats (at-ta'ama wa-yamshuna fi l-aswaqi).",
-    "(wa-ja'alna ba'dakum) – O people – a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment?",
+    "And We have made some of you, O people, a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment?",
     "And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful."
    ],
-   "backTranslation": "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats (at-ta'ama wa-yamshuna fi l-aswaqi). (wa-ja'alna ba'dakum) – O people – a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment? And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful.",
+   "backTranslation": "And We sent before you, O Messenger, none of Our messengers who was not a human being who eats (at-ta'ama wa-yamshuna fi l-aswaqi). And We have made some of you, O people, a trial and test for others, with guidance and error, wealth and poverty, health and illness: Are you patient, so that you fulfil what Allah made obligatory for you and thank Him, so that your Protector rewards you, or are you not patient, so that you deserve the punishment? And your Lord, O Messenger, is seeing of who is impatient or patient, and who is ungrateful or thankful.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
     "m.rabb",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:20",
      "ar": "الطعام، ويمشون في الأسواق"
-    },
-    {
-     "ref": "25:20",
-     "ar": "وجعلنا بعضكم"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:21",
@@ -12699,63 +12691,63 @@
    "id": "quran:26:10",
    "ar": "واذكر - أيها الرسول - لقومك إذ نادى ربك موسى: أن ائت القوم الظالمين، قوم فرعون، وقل لهم: ألا يخافون عقاب الله تعالى، ويتركون ما هم عليه من الكفر والضلال؟",
    "sentences": [
-    "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?"
+    "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani'ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?"
    ],
-   "text": "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?",
+   "text": "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani'ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?",
    "backSentences": [
-    "And remember, O Messenger, to your people, when (nada rabbuka musa ani ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?"
+    "And remember, O Messenger, to your people, when (nada rabbuka musa ani'ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?"
    ],
-   "backTranslation": "And remember, O Messenger, to your people, when (nada rabbuka musa ani ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?",
+   "backTranslation": "And remember, O Messenger, to your people, when (nada rabbuka musa ani'ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
     "m.musa",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "26:10",
      "ar": "نادى ربك موسى: أن ائت القوم الظالمين"
     }
    ],
-   "termExceptions": {
-    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:26:11",
    "ar": "واذكر - أيها الرسول - لقومك إذ نادى ربك موسى: أن ائت القوم الظالمين، قوم فرعون، وقل لهم: ألا يخافون عقاب الله تعالى، ويتركون ما هم عليه من الكفر والضلال؟",
    "sentences": [
-    "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?"
+    "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani'ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?"
    ],
-   "text": "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?",
+   "text": "Und gedenke, o Gesandter, deinem Volk gegenüber, als (nada rabbuka musa ani'ti l-qawma z-zalimina), dem Volk des Pharao, und sprich zu ihnen: Fürchten sie nicht die Strafe Allahs, des Erhabenen, und lassen das, worin sie sind, an Unglauben und Irrtum?",
    "backSentences": [
-    "And remember, O Messenger, to your people, when (nada rabbuka musa ani ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?"
+    "And remember, O Messenger, to your people, when (nada rabbuka musa ani'ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?"
    ],
-   "backTranslation": "And remember, O Messenger, to your people, when (nada rabbuka musa ani ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?",
+   "backTranslation": "And remember, O Messenger, to your people, when (nada rabbuka musa ani'ti l-qawma z-zalimina), the people of Pharaoh, and say to them: Do they not fear the punishment of Allah, the Exalted, and leave what they are in of disbelief and error?",
    "glossaryTerms": [
     "m.allah",
     "m.firawn",
     "m.musa",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "26:10",
      "ar": "نادى ربك موسى: أن ائت القوم الظالمين"
     }
    ],
-   "termExceptions": {
-    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:26:12",
@@ -18467,22 +18459,18 @@
    "id": "quran:27:18",
    "ar": "حتى إذا بلغوا وادي النمل قالت نملة: يا أيها النمل ادخلوا مساكنكم لا يهلكنَّكم سليمان وجنوده، وهم لا يعلمون بذلك. فتبسم ضاحكًا من قول هذه النملة لفهمها واهتدائها إلى تحذير النمل، واستشعر نعمة الله عليه، فتوجَّه إليه داعيًا: ربِّ ألْهِمْني، ووفقني، أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل عملا صالحًا ترضاه مني، وأدخلني برحمتك في نعيم جنتك مع عبادك الصالحين الذين ارتضيت أعمالهم.",
    "sentences": [
-    "Als sie schließlich das Tal (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit nicht – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken.",
+    "Als sie schließlich das Tal erreichten, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken.",
     "Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast."
    ],
-   "text": "Als sie schließlich das Tal (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit nicht – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken. Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast.",
+   "text": "Als sie schließlich das Tal erreichten, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken. Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast.",
    "backSentences": [
-    "When they finally reached the valley (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – lest – Sulaiman and his armies destroy you without noticing.",
+    "When they finally reached the valley, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – so that – Sulaiman and his armies do not destroy you without noticing.",
     "Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted."
    ],
-   "backTranslation": "When they finally reached the valley (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – lest – Sulaiman and his armies destroy you without noticing. Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted.",
+   "backTranslation": "When they finally reached the valley, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – so that – Sulaiman and his armies do not destroy you without noticing. Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted.",
    "glossaryTerms": [
     "m.allah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:18",
@@ -18492,28 +18480,28 @@
      "ref": "27:19",
      "ar": "أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:19",
    "ar": "حتى إذا بلغوا وادي النمل قالت نملة: يا أيها النمل ادخلوا مساكنكم لا يهلكنَّكم سليمان وجنوده، وهم لا يعلمون بذلك. فتبسم ضاحكًا من قول هذه النملة لفهمها واهتدائها إلى تحذير النمل، واستشعر نعمة الله عليه، فتوجَّه إليه داعيًا: ربِّ ألْهِمْني، ووفقني، أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل عملا صالحًا ترضاه مني، وأدخلني برحمتك في نعيم جنتك مع عبادك الصالحين الذين ارتضيت أعمالهم.",
    "sentences": [
-    "Als sie schließlich das Tal (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit nicht – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken.",
+    "Als sie schließlich das Tal erreichten, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken.",
     "Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast."
    ],
-   "text": "Als sie schließlich das Tal (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit nicht – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken. Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast.",
+   "text": "Als sie schließlich das Tal erreichten, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – damit – euch Sulaiman und seine Heere nicht vernichten, ohne es zu merken. Da lächelte er lachend über die Worte dieser Ameise, weil sie verstanden und den Weg gefunden hatte, die Ameisen zu warnen, und spürte die Gnade Allahs an sich, da wandte er sich bittend an Ihn: Mein Herr, inspiriere mich und lass es mir gelingen (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) ein gutes Werk, an dem Du Wohlgefallen hast, und führe mich durch Deine Barmherzigkeit in die Glückseligkeit Deines Paradieses ein, mit Deinen rechtschaffenen Dienern, deren Taten Du angenommen hast.",
    "backSentences": [
-    "When they finally reached the valley (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – lest – Sulaiman and his armies destroy you without noticing.",
+    "When they finally reached the valley, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – so that – Sulaiman and his armies do not destroy you without noticing.",
     "Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted."
    ],
-   "backTranslation": "When they finally reached the valley (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – lest – Sulaiman and his armies destroy you without noticing. Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted.",
+   "backTranslation": "When they finally reached the valley, (an-namli qalat namlatun ya ayyuha n-namlu dkhulu masakinakum la) – so that – Sulaiman and his armies do not destroy you without noticing. Then he smiled, laughing at the words of this ant, because it had understood and found the way to warn the ants, and he felt the favour of Allah upon him, and turned to Him in supplication: My Lord, inspire me and let me succeed (an ashkura ni'mataka llati an'amta 'alayya wa-'ala walidayya wa-an a'mala) a good deed with which You are pleased, and bring me by Your mercy into the bliss of Your Paradise, with Your righteous servants whose deeds You have accepted.",
    "glossaryTerms": [
     "m.allah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:18",
@@ -18523,61 +18511,65 @@
      "ref": "27:19",
      "ar": "أن أشكر نعمتك التي أنعمت عليَّ وعلى والديَّ، وأن أعمل"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:20",
    "ar": "وتفقد سليمان حال الطير المسخرة له وحال ما غاب منها، وكان عنده هدهد متميز معروف فلم يجده، فقال: ما لي لا أرى الهدهد الذي أعهده؟ أسَتَره ساتر عني، أم أنه كان من الغائبين عني، فلم أره لغيبته؟ فلما ظهر أنه غائب قال: لأعذبنَّ هذا الهدهد عذابًا شديدًا لغيابه تأديبًا له، أو لأذبحنَّه عقوبة على ما فعل حيث أخلَّ بما سُخِّر له، أو ليأتينِّي بحجة ظاهرة، فيها عذر لغيبته.",
    "sentences": [
-    "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda) – nicht sehe ich –, den ich kenne?",
+    "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda), den ich kenne?",
     "Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah?",
     "Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält."
    ],
-   "text": "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda) – nicht sehe ich –, den ich kenne? Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah? Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält.",
+   "text": "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda), den ich kenne? Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah? Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält.",
    "backSentences": [
-    "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda) – I do not see –, the one I know?",
+    "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda), the one I know?",
     "Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence?",
     "When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence."
    ],
-   "backTranslation": "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda) – I do not see –, the one I know? Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence? When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence.",
+   "backTranslation": "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda), the one I know? Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence? When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:20",
      "ar": "فقال: ما لي لا أرى الهدهد"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:21",
    "ar": "وتفقد سليمان حال الطير المسخرة له وحال ما غاب منها، وكان عنده هدهد متميز معروف فلم يجده، فقال: ما لي لا أرى الهدهد الذي أعهده؟ أسَتَره ساتر عني، أم أنه كان من الغائبين عني، فلم أره لغيبته؟ فلما ظهر أنه غائب قال: لأعذبنَّ هذا الهدهد عذابًا شديدًا لغيابه تأديبًا له، أو لأذبحنَّه عقوبة على ما فعل حيث أخلَّ بما سُخِّر له، أو ليأتينِّي بحجة ظاهرة، فيها عذر لغيبته.",
    "sentences": [
-    "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda) – nicht sehe ich –, den ich kenne?",
+    "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda), den ich kenne?",
     "Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah?",
     "Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält."
    ],
-   "text": "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda) – nicht sehe ich –, den ich kenne? Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah? Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält.",
+   "text": "Und Sulaiman musterte den Zustand der ihm dienstbar gemachten Vögel und derer, die fehlten, und bei ihm war ein ausgezeichneter, bekannter Wiedehopf, doch er fand ihn nicht, (fa-qala ma liya la ara l-hudhuda), den ich kenne? Hat ihn etwas vor mir verdeckt, oder gehörte er zu denen, die vor mir abwesend waren, sodass ich ihn wegen seiner Abwesenheit nicht sah? Als sich zeigte, dass er abwesend war, sagte er: Ich werde diesen Wiedehopf gewiss hart bestrafen für seine Abwesenheit, zur Züchtigung, oder ihn gewiss schlachten als Strafe für das, was er getan hat, da er versäumt hat, wozu er dienstbar gemacht wurde, oder er bringt mir einen klaren Beweis, der eine Entschuldigung für seine Abwesenheit enthält.",
    "backSentences": [
-    "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda) – I do not see –, the one I know?",
+    "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda), the one I know?",
     "Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence?",
     "When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence."
    ],
-   "backTranslation": "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda) – I do not see –, the one I know? Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence? When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence.",
+   "backTranslation": "And Sulaiman inspected the state of the birds made subject to him and of those that were missing, and with him there was a distinguished, known hoopoe, but he did not find it, (fa-qala ma liya la ara l-hudhuda), the one I know? Has something hidden it from me, or was it among those absent from me, so that I did not see it because of its absence? When it became clear that it was absent, he said: I will surely punish this hoopoe severely for its absence, as discipline, or surely slaughter it as punishment for what it did, since it failed in what it was made subject for, or it brings me a clear proof containing an excuse for its absence.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:20",
      "ar": "فقال: ما لي لا أرى الهدهد"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:22",
@@ -20856,15 +20848,15 @@
    "id": "quran:28:31",
    "ar": "فلما أتى موسى النار ناداه الله من جانب الوادي الأيمن لموسى في البقعة المباركة من جانب الشجرة: أن يا موسى إني أنا الله رب العالين، وأن ألق عصاك، فألقاها موسى، فصارت حية تسعى، فلما رآها موسى تضطرب كأنها جانٌّ من الحيات ولَّى هاربًا منها، ولم يلتفت من الخوف، فناداه ربه: يا موسى أقبل إليَّ ولا تَخَفْ؛ إنك من الآمنين من كل مكروه.",
    "sentences": [
-    "Als Musa zum Feuer kam, rief Allah ihn von der rechten Seite des Tals für Musa in dem gesegneten Landstrich von der Seite des Baumes an: O Musa, Ich bin Allah, der Herr der Welten, und wirf deinen Stab; da warf Musa ihn, und er wurde eine Schlange, die sich regte, und als Musa sie sich winden sah, als wäre sie eine flinke Schlange, wandte er sich fliehend von ihr ab und drehte sich vor Furcht nicht um; da rief sein Herr ihn: O Musa, komm zu Mir und fürchte dich nicht;",
+    "Als Musa zum Feuer kam, rief Allah ihn von der rechten Seite des Tals für Musa in dem gesegneten Landstrich von der Seite (ash-shajarati an ya musa inni ana llahu rabbu) der Welten, und wirf deinen Stab; da warf Musa ihn, und er wurde eine Schlange, die sich regte, und als Musa sie sich winden sah, als wäre sie eine flinke Schlange, wandte er sich fliehend von ihr ab und drehte sich vor Furcht nicht um; da rief sein Herr ihn: O Musa, komm zu Mir und fürchte dich nicht;",
     "du gehörst zu denen, die vor allem Unangenehmen sicher sind."
    ],
-   "text": "Als Musa zum Feuer kam, rief Allah ihn von der rechten Seite des Tals für Musa in dem gesegneten Landstrich von der Seite des Baumes an: O Musa, Ich bin Allah, der Herr der Welten, und wirf deinen Stab; da warf Musa ihn, und er wurde eine Schlange, die sich regte, und als Musa sie sich winden sah, als wäre sie eine flinke Schlange, wandte er sich fliehend von ihr ab und drehte sich vor Furcht nicht um; da rief sein Herr ihn: O Musa, komm zu Mir und fürchte dich nicht; du gehörst zu denen, die vor allem Unangenehmen sicher sind.",
+   "text": "Als Musa zum Feuer kam, rief Allah ihn von der rechten Seite des Tals für Musa in dem gesegneten Landstrich von der Seite (ash-shajarati an ya musa inni ana llahu rabbu) der Welten, und wirf deinen Stab; da warf Musa ihn, und er wurde eine Schlange, die sich regte, und als Musa sie sich winden sah, als wäre sie eine flinke Schlange, wandte er sich fliehend von ihr ab und drehte sich vor Furcht nicht um; da rief sein Herr ihn: O Musa, komm zu Mir und fürchte dich nicht; du gehörst zu denen, die vor allem Unangenehmen sicher sind.",
    "backSentences": [
-    "When Musa came to the fire, Allah called him from the right side of the valley for Musa in the blessed spot from the side of the tree: O Musa, I am Allah, the Lord of the worlds, and throw your staff; so Musa threw it, and it became a snake moving, and when Musa saw it writhing as if it were a nimble snake, he turned away from it fleeing and did not turn around out of fear; so his Lord called him: O Musa, come to Me and do not fear;",
+    "When Musa came to the fire, Allah called him from the right side of the valley for Musa in the blessed spot from the side (ash-shajarati an ya musa inni ana llahu rabbu) of the worlds, and throw your staff; so Musa threw it, and it became a snake moving, and when Musa saw it writhing as if it were a nimble snake, he turned away from it fleeing and did not turn around out of fear; so his Lord called him: O Musa, come to Me and do not fear;",
     "you are among those secure from everything disagreeable."
    ],
-   "backTranslation": "When Musa came to the fire, Allah called him from the right side of the valley for Musa in the blessed spot from the side of the tree: O Musa, I am Allah, the Lord of the worlds, and throw your staff; so Musa threw it, and it became a snake moving, and when Musa saw it writhing as if it were a nimble snake, he turned away from it fleeing and did not turn around out of fear; so his Lord called him: O Musa, come to Me and do not fear; you are among those secure from everything disagreeable.",
+   "backTranslation": "When Musa came to the fire, Allah called him from the right side of the valley for Musa in the blessed spot from the side (ash-shajarati an ya musa inni ana llahu rabbu) of the worlds, and throw your staff; so Musa threw it, and it became a snake moving, and when Musa saw it writhing as if it were a nimble snake, he turned away from it fleeing and did not turn around out of fear; so his Lord called him: O Musa, come to Me and do not fear; you are among those secure from everything disagreeable.",
    "glossaryTerms": [
     "m.allah",
     "m.musa",
@@ -20872,8 +20864,14 @@
     "m.rabb"
    ],
    "termExceptions": {
-    "m.rabb": "«رب العالين» in the Muyassar is a slip for «رب العالمين»; rendered as the Lord of the worlds"
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated; the Muyassar writes «العالين», a slip for «العالمين», rendered as «der Welten»"
    },
+   "partialQuotes": [
+    {
+     "ref": "28:30",
+     "ar": "الشجرة: أن يا موسى إني أنا الله رب"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -21300,27 +21298,27 @@
    "ar": "فإن لم يستجيبوا لك بالإتيان بالكتاب، ولم تبق لهم حجة، فاعلم أنما يتبعون أهواءهم، ولا أحد أكثر ضلالا ممن اتبع هواه بغير هدى من الله. إن الله لا يوفِّق لإصابة الحق القوم الظالمين الذين خالفوا أمر الله، وتجاوزوا حدوده.",
    "sentences": [
     "Wenn sie dir nicht antworten, indem sie das Buch bringen, und ihnen kein Beweis mehr bleibt, so wisse, dass sie nur ihren Neigungen folgen, und niemand ist mehr im Irrtum (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi).",
-    "Gewiss gewährt Allah dem ungerechten Volk, das dem Befehl Allahs zuwidergehandelt und Seine Grenzen überschritten hat, nicht den Erfolg, die Wahrheit zu treffen."
+    "(inna llaha la) – nicht – gewährt Er dem ungerechten Volk, das dem Befehl Allahs zuwidergehandelt und Seine Grenzen überschritten hat, den Erfolg, die Wahrheit zu treffen."
    ],
-   "text": "Wenn sie dir nicht antworten, indem sie das Buch bringen, und ihnen kein Beweis mehr bleibt, so wisse, dass sie nur ihren Neigungen folgen, und niemand ist mehr im Irrtum (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi). Gewiss gewährt Allah dem ungerechten Volk, das dem Befehl Allahs zuwidergehandelt und Seine Grenzen überschritten hat, nicht den Erfolg, die Wahrheit zu treffen.",
+   "text": "Wenn sie dir nicht antworten, indem sie das Buch bringen, und ihnen kein Beweis mehr bleibt, so wisse, dass sie nur ihren Neigungen folgen, und niemand ist mehr im Irrtum (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi). (inna llaha la) – nicht – gewährt Er dem ungerechten Volk, das dem Befehl Allahs zuwidergehandelt und Seine Grenzen überschritten hat, den Erfolg, die Wahrheit zu treffen.",
    "backSentences": [
     "If they do not answer you by bringing the book, and no proof remains for them, then know that they only follow their desires, and no one is more astray (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi).",
-    "Surely Allah does not grant success in hitting upon the truth to the unjust people, who opposed Allah's command and transgressed His limits."
+    "(inna llaha la) – not – does He grant success in hitting upon the truth to the unjust people, who opposed Allah's command and transgressed His limits."
    ],
-   "backTranslation": "If they do not answer you by bringing the book, and no proof remains for them, then know that they only follow their desires, and no one is more astray (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi). Surely Allah does not grant success in hitting upon the truth to the unjust people, who opposed Allah's command and transgressed His limits.",
+   "backTranslation": "If they do not answer you by bringing the book, and no proof remains for them, then know that they only follow their desires, and no one is more astray (mimmani ttaba'a hawahu bi-ghayri hudan mina llahi). (inna llaha la) – not – does He grant success in hitting upon the truth to the unjust people, who opposed Allah's command and transgressed His limits.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:50",
+     "ar": "ممن اتبع هواه بغير هدى من الله. إن الله لا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "partialQuotes": [
-    {
-     "ref": "28:50",
-     "ar": "ممن اتبع هواه بغير هدى من الله"
-    }
-   ]
+   "reviewer": null
   },
   {
    "id": "quran:28:51",
@@ -22008,16 +22006,22 @@
    "id": "quran:28:80",
    "ar": "وقال الذين أوتوا العلم بالله وشرعه وعرفوا حقائق الأمور للذين قالوا: يا ليت لنا مثل ما أوتي قارون: ويلكم اتقوا الله وأطيعوه، ثوابُ الله لمن آمن به وبرسله، وعمل الأعمال الصالحة، خيرٌ مما أوتي قارون، ولا يَتَقَبَّل هذه النصيحة ويوفَّق إليها ويعمل بها إلا مَن يجاهد نفسه، ويصبر على طاعة ربه، ويجتنب معاصيه.",
    "sentences": [
-    "Und diejenigen, denen Wissen über Allah und Sein Gesetz gegeben wurde und die die Wirklichkeit der Dinge erkannten, sagten zu denen, die gesagt hatten: Hätten wir doch das Gleiche wie das, was Qarun gegeben wurde: Wehe euch, fürchtet Allah und gehorcht Ihm, der Lohn Allahs für den, der an Ihn und Seine Gesandten glaubt und gute Werke tut, ist besser als das, was Qarun gegeben wurde, und diesen Rat nimmt nur an, wird nur dazu geführt und befolgt nur, wer gegen seine Seele kämpft, im Gehorsam gegen seinen Herrn geduldig ist und Ungehorsam gegen Ihn meidet."
+    "Und diejenigen, denen Wissen über Allah und Sein Gesetz gegeben wurde und die die Wirklichkeit der Dinge erkannten, sagten zu denen, die gesagt hatten: (ya layta lana mithla ma utiya qarunu): Wehe euch, fürchtet Allah und gehorcht Ihm, der Lohn Allahs für den, der an Ihn und Seine Gesandten glaubt und gute Werke tut, ist besser als das, was Qarun gegeben wurde, und diesen Rat nimmt nur an, wird nur dazu geführt und befolgt nur, wer gegen seine Seele kämpft, im Gehorsam gegen seinen Herrn geduldig ist und Ungehorsam gegen Ihn meidet."
    ],
-   "text": "Und diejenigen, denen Wissen über Allah und Sein Gesetz gegeben wurde und die die Wirklichkeit der Dinge erkannten, sagten zu denen, die gesagt hatten: Hätten wir doch das Gleiche wie das, was Qarun gegeben wurde: Wehe euch, fürchtet Allah und gehorcht Ihm, der Lohn Allahs für den, der an Ihn und Seine Gesandten glaubt und gute Werke tut, ist besser als das, was Qarun gegeben wurde, und diesen Rat nimmt nur an, wird nur dazu geführt und befolgt nur, wer gegen seine Seele kämpft, im Gehorsam gegen seinen Herrn geduldig ist und Ungehorsam gegen Ihn meidet.",
+   "text": "Und diejenigen, denen Wissen über Allah und Sein Gesetz gegeben wurde und die die Wirklichkeit der Dinge erkannten, sagten zu denen, die gesagt hatten: (ya layta lana mithla ma utiya qarunu): Wehe euch, fürchtet Allah und gehorcht Ihm, der Lohn Allahs für den, der an Ihn und Seine Gesandten glaubt und gute Werke tut, ist besser als das, was Qarun gegeben wurde, und diesen Rat nimmt nur an, wird nur dazu geführt und befolgt nur, wer gegen seine Seele kämpft, im Gehorsam gegen seinen Herrn geduldig ist und Ungehorsam gegen Ihn meidet.",
    "backSentences": [
-    "And those who were given knowledge of Allah and His law and knew the realities of things said to those who had said: If only we had the like of what was given to Qarun: Woe to you, fear Allah and obey Him, Allah's reward for one who believes in Him and His messengers and does righteous deeds is better than what was given to Qarun, and this advice is accepted, is led to, and is acted upon only by one who strives against his soul, is patient in obedience to his Lord and avoids disobedience to Him."
+    "And those who were given knowledge of Allah and His law and knew the realities of things said to those who had said: (ya layta lana mithla ma utiya qarunu): Woe to you, fear Allah and obey Him, Allah's reward for one who believes in Him and His messengers and does righteous deeds is better than what was given to Qarun, and this advice is accepted, is led to, and is acted upon only by one who strives against his soul, is patient in obedience to his Lord and avoids disobedience to Him."
    ],
-   "backTranslation": "And those who were given knowledge of Allah and His law and knew the realities of things said to those who had said: If only we had the like of what was given to Qarun: Woe to you, fear Allah and obey Him, Allah's reward for one who believes in Him and His messengers and does righteous deeds is better than what was given to Qarun, and this advice is accepted, is led to, and is acted upon only by one who strives against his soul, is patient in obedience to his Lord and avoids disobedience to Him.",
+   "backTranslation": "And those who were given knowledge of Allah and His law and knew the realities of things said to those who had said: (ya layta lana mithla ma utiya qarunu): Woe to you, fear Allah and obey Him, Allah's reward for one who believes in Him and His messengers and does righteous deeds is better than what was given to Qarun, and this advice is accepted, is led to, and is acted upon only by one who strives against his soul, is patient in obedience to his Lord and avoids disobedience to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:79",
+     "ar": "يا ليت لنا مثل ما أوتي قارون"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -29293,13 +29297,13 @@
    "id": "quran:34:42",
    "ar": "ففي يوم الحشر لا يملك المعبودون للعابدين نفعًا ولا ضرًّا، ونقول للذين ظلموا أنفسهم بالشرك والمعاصي: ذوقوا عذاب النار التي كنتم بها تكذبون.",
    "sentences": [
-    "Am Tag der Versammlung besitzen die Angebeteten für die Anbeter nicht (naf'an wa-la darran wa-naqulu li-lladhina zalamu) sich selbst durch Götzendienst und Sünden: (dhuqu adhaba n-nari llati kuntum biha tukadhdhibun)."
+    "Am Tag der Versammlung besitzen die Angebeteten für die Anbeter nicht (naf'an wa-la darran wa-naqulu li-lladhina zalamu) sich selbst durch Götzendienst und Sünden: (dhuqu 'adhaba n-nari llati kuntum biha tukadhdhibun)."
    ],
-   "text": "Am Tag der Versammlung besitzen die Angebeteten für die Anbeter nicht (naf'an wa-la darran wa-naqulu li-lladhina zalamu) sich selbst durch Götzendienst und Sünden: (dhuqu adhaba n-nari llati kuntum biha tukadhdhibun).",
+   "text": "Am Tag der Versammlung besitzen die Angebeteten für die Anbeter nicht (naf'an wa-la darran wa-naqulu li-lladhina zalamu) sich selbst durch Götzendienst und Sünden: (dhuqu 'adhaba n-nari llati kuntum biha tukadhdhibun).",
    "backSentences": [
-    "On the day of gathering the worshipped do not possess for the worshippers (naf'an wa-la darran wa-naqulu li-lladhina zalamu) themselves through idolatry and sins: (dhuqu adhaba n-nari llati kuntum biha tukadhdhibun)."
+    "On the day of gathering the worshipped do not possess for the worshippers (naf'an wa-la darran wa-naqulu li-lladhina zalamu) themselves through idolatry and sins: (dhuqu 'adhaba n-nari llati kuntum biha tukadhdhibun)."
    ],
-   "backTranslation": "On the day of gathering the worshipped do not possess for the worshippers (naf'an wa-la darran wa-naqulu li-lladhina zalamu) themselves through idolatry and sins: (dhuqu adhaba n-nari llati kuntum biha tukadhdhibun).",
+   "backTranslation": "On the day of gathering the worshipped do not possess for the worshippers (naf'an wa-la darran wa-naqulu li-lladhina zalamu) themselves through idolatry and sins: (dhuqu 'adhaba n-nari llati kuntum biha tukadhdhibun).",
    "glossaryTerms": [
     "m.shirk"
    ],
@@ -29843,18 +29847,18 @@
    "ar": "واللهُ خلق أباكم آدم من تراب، ثم جعل نسله من سلالة من ماء مهين، ثم جعلكم رجالا ونساءً. وما تحمل من أنثى ولا تضع إلا بعلمه، وما يعمَّر من مُعَمَّر، فيطول عمره، ولا يُنْقَص من عمره إلا في كتاب عنده، وهو اللوح المحفوظ، قبل أن تحمل به أمُّه وقبل أن تضعه. قد أحصى الله ذلك كله، وعلمه قبل أن يخلقه، لا يُزاد فيما كتب له ولا يُنْقَص. إن خَلْقكم وعِلْم أحوالكم وكتابتها في اللوح المحفوظ سهل يسير على الله.",
    "sentences": [
     "Und Allah erschuf euren Vater Adam aus Erde, dann machte Er seine Nachkommenschaft aus einem Extrakt von verächtlichem Wasser, dann machte Er euch zu Männern und Frauen.",
-    "(wa-ma tahmilu min untha wa-la tada'u illa bi-ilmihi wa-ma yu'ammaru min mu'ammarin), sodass sein Leben lang wird, (wa-la yunqasu min 'umurihi illa fi kitabin) – nichts wird gekürzt außer in einem Buch – bei Ihm, und das ist die wohlverwahrte Tafel, bevor seine Mutter mit ihm schwanger wird und bevor sie ihn gebiert.",
+    "(wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin), sodass sein Leben lang wird, (wa-la yunqasu min 'umurihi illa fi kitabin) bei Ihm, und das ist die wohlverwahrte Tafel, bevor seine Mutter mit ihm schwanger wird und bevor sie ihn gebiert.",
     "Allah hat all das gezählt und gewusst, bevor Er es erschuf, es wird dem, was für es aufgeschrieben ist, nichts hinzugefügt und nichts abgezogen.",
     "Wahrlich, eure Erschaffung, das Wissen um eure Zustände und ihre Niederschrift in der wohlverwahrten Tafel ist für Allah leicht und einfach."
    ],
-   "text": "Und Allah erschuf euren Vater Adam aus Erde, dann machte Er seine Nachkommenschaft aus einem Extrakt von verächtlichem Wasser, dann machte Er euch zu Männern und Frauen. (wa-ma tahmilu min untha wa-la tada'u illa bi-ilmihi wa-ma yu'ammaru min mu'ammarin), sodass sein Leben lang wird, (wa-la yunqasu min 'umurihi illa fi kitabin) – nichts wird gekürzt außer in einem Buch – bei Ihm, und das ist die wohlverwahrte Tafel, bevor seine Mutter mit ihm schwanger wird und bevor sie ihn gebiert. Allah hat all das gezählt und gewusst, bevor Er es erschuf, es wird dem, was für es aufgeschrieben ist, nichts hinzugefügt und nichts abgezogen. Wahrlich, eure Erschaffung, das Wissen um eure Zustände und ihre Niederschrift in der wohlverwahrten Tafel ist für Allah leicht und einfach.",
+   "text": "Und Allah erschuf euren Vater Adam aus Erde, dann machte Er seine Nachkommenschaft aus einem Extrakt von verächtlichem Wasser, dann machte Er euch zu Männern und Frauen. (wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin), sodass sein Leben lang wird, (wa-la yunqasu min 'umurihi illa fi kitabin) bei Ihm, und das ist die wohlverwahrte Tafel, bevor seine Mutter mit ihm schwanger wird und bevor sie ihn gebiert. Allah hat all das gezählt und gewusst, bevor Er es erschuf, es wird dem, was für es aufgeschrieben ist, nichts hinzugefügt und nichts abgezogen. Wahrlich, eure Erschaffung, das Wissen um eure Zustände und ihre Niederschrift in der wohlverwahrten Tafel ist für Allah leicht und einfach.",
    "backSentences": [
     "And Allah created your father Adam from dust, then made his offspring from an extract of despised water, then made you men and women.",
-    "(wa-ma tahmilu min untha wa-la tada'u illa bi-ilmihi wa-ma yu'ammaru min mu'ammarin), so that his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) – nothing is cut short except in a book – with Him, and that is the preserved tablet, before his mother conceives him and before she gives birth to him.",
+    "(wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin), so that his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) with Him, and that is the preserved tablet, before his mother conceives him and before she gives birth to him.",
     "Allah has counted and known all that before He created it, nothing is added to what is written for it and nothing subtracted.",
     "Truly, your creation, the knowledge of your conditions and their writing in the preserved tablet is easy and simple for Allah."
    ],
-   "backTranslation": "And Allah created your father Adam from dust, then made his offspring from an extract of despised water, then made you men and women. (wa-ma tahmilu min untha wa-la tada'u illa bi-ilmihi wa-ma yu'ammaru min mu'ammarin), so that his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) – nothing is cut short except in a book – with Him, and that is the preserved tablet, before his mother conceives him and before she gives birth to him. Allah has counted and known all that before He created it, nothing is added to what is written for it and nothing subtracted. Truly, your creation, the knowledge of your conditions and their writing in the preserved tablet is easy and simple for Allah.",
+   "backTranslation": "And Allah created your father Adam from dust, then made his offspring from an extract of despised water, then made you men and women. (wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin), so that his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) with Him, and that is the preserved tablet, before his mother conceives him and before she gives birth to him. Allah has counted and known all that before He created it, nothing is added to what is written for it and nothing subtracted. Truly, your creation, the knowledge of your conditions and their writing in the preserved tablet is easy and simple for Allah.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -47907,18 +47911,14 @@
    "id": "quran:44:52",
    "ar": "في جنات وعيون جارية.",
    "sentences": [
-    "„in Gärten und an Quellen.“ [Ad-Duchan 44:52, Rowwad] Die Quellen fließen."
+    "„in Gärten und an Quellen.“ [Ad-Duchan 44:52, Rowwad] – die fließen."
    ],
-   "text": "„in Gärten und an Quellen.“ [Ad-Duchan 44:52, Rowwad] Die Quellen fließen.",
+   "text": "„in Gärten und an Quellen.“ [Ad-Duchan 44:52, Rowwad] – die fließen.",
    "backSentences": [
-    "\"Within gardens and springs,\" [44:52, in the Sahih International translation] The springs flow."
+    "\"Within gardens and springs,\" [44:52, in the Sahih International translation] – which flow."
    ],
-   "backTranslation": "\"Within gardens and springs,\" [44:52, in the Sahih International translation] The springs flow.",
+   "backTranslation": "\"Within gardens and springs,\" [44:52, in the Sahih International translation] – which flow.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -47929,7 +47929,11 @@
      "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
      "text": "in Gärten und an Quellen."
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:44:53",
@@ -51755,17 +51759,17 @@
    "id": "quran:49:14",
    "ar": "قالت الأعراب (وهم البدو): آمنا بالله ورسوله إيمانًا كاملا قل لهم -أيها النبي-: لا تدَّعوا لأنفسكم الإيمان الكامل، ولكن قولوا: أسلمنا، ولم يدخل بعدُ الإيمان في قلوبكم، وإن تطيعوا الله ورسوله لا ينقصكم من ثواب أعمالكم شيئًا. إن الله غفور لمن تاب مِن ذنوبه، رحيم به. وفي الآية زجر لمن يُظهر الإيمان، ومتابعة السنة، وأعماله تشهد بخلاف ذلك.",
    "sentences": [
-    "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), Er schmälert euch nichts vom Lohn eurer Werke.",
+    "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – wenn ihr das tut –, schmälert Er euch nichts vom Lohn eurer Werke.",
     "Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm.",
     "In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen."
    ],
-   "text": "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), Er schmälert euch nichts vom Lohn eurer Werke. Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm. In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen.",
+   "text": "Die Wüstenaraber (das sind die Beduinen) sagten: Wir glauben an Allah und Seinen Gesandten mit vollkommenem Glauben; sag zu ihnen, o Prophet: Beansprucht nicht den vollkommenen Glauben für euch, sondern sagt: Wir haben uns ergeben, denn noch ist nicht eingedrungen (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – wenn ihr das tut –, schmälert Er euch nichts vom Lohn eurer Werke. Wahrlich, Allah ist vergebend für den, der von seinen Sünden umkehrt, barmherzig zu ihm. In dem Vers liegt eine Zurechtweisung für den, der äußerlich Glauben und Befolgung der Sunna zeigt, während seine Taten das Gegenteil bezeugen.",
    "backSentences": [
-    "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), He does not diminish for you anything of the reward of your deeds.",
+    "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – if you do that –, He does not diminish for you anything of the reward of your deeds.",
     "Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him.",
     "In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary."
    ],
-   "backTranslation": "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la), He does not diminish for you anything of the reward of your deeds. Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him. In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary.",
+   "backTranslation": "The Bedouins (and they are the desert Arabs) said: We have believed in Allah and His Messenger with complete faith; say to them, O Prophet: Do not claim complete faith for yourselves, but say: We have submitted, for it has not yet entered (al-imanu fi qulubikum wa-in tuti'u llaha wa-rasulahu la) – if you do that –, He does not diminish for you anything of the reward of your deeds. Indeed Allah is Forgiving to whoever repents of his sins, Merciful to him. In the ayah is a rebuke to whoever shows outwardly faith and following of the Sunnah while his deeds testify to the contrary.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -56037,13 +56041,13 @@
    "id": "quran:53:26",
    "ar": "وكثير من الملائكة في السموات مع علوِّ منزلتهم، لا تنفع شفاعتهم شيئًا إلا من بعد أن يأذن الله لهم بالشفاعة، ويرضى عن المشفوع له.",
    "sentences": [
-    "Und bei vielen der Engel in den Himmeln, trotz der Höhe ihres Ranges, nützt nicht (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – ihnen zur Fürsprache – und wenn Er mit dem zufrieden ist, für den Fürsprache eingelegt wird."
+    "Und bei vielen der Engel in den Himmeln, trotz der Höhe ihres Ranges, nützt nicht (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – außer mit Seiner Erlaubnis – ihnen zur Fürsprache und Seinem Wohlgefallen an dem, für den Fürsprache eingelegt wird."
    ],
-   "text": "Und bei vielen der Engel in den Himmeln, trotz der Höhe ihres Ranges, nützt nicht (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – ihnen zur Fürsprache – und wenn Er mit dem zufrieden ist, für den Fürsprache eingelegt wird.",
+   "text": "Und bei vielen der Engel in den Himmeln, trotz der Höhe ihres Ranges, nützt nicht (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – außer mit Seiner Erlaubnis – ihnen zur Fürsprache und Seinem Wohlgefallen an dem, für den Fürsprache eingelegt wird.",
    "backSentences": [
-    "And among many of the angels in the heavens, despite the loftiness of their rank, there avails not (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – for them to intercede – and if He is pleased with the one interceded for."
+    "And among many of the angels in the heavens, despite the loftiness of their rank, there avails not (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – except with His permission – for them to intercede and His pleasure in the one for whom intercession is made."
    ],
-   "backTranslation": "And among many of the angels in the heavens, despite the loftiness of their rank, there avails not (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – for them to intercede – and if He is pleased with the one interceded for.",
+   "backTranslation": "And among many of the angels in the heavens, despite the loftiness of their rank, there avails not (shafa'atuhum shay'an illa min ba'di an ya'dhana llahu) – except with His permission – for them to intercede and His pleasure in the one for whom intercession is made.",
    "glossaryTerms": [
     "m.malaikah"
    ],
@@ -56182,14 +56186,14 @@
    "ar": "ولله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
    "sentences": [
     "Und Allah, gepriesen und erhaben ist Er, gehört die Herrschaft über das, was in den Himmeln ist, (wa-ma fi l-ardi);",
-    "(li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; wahrlich, dein Herr ist weit im Vergeben; Er kennt eure Lagen am besten, als Er euren Vater Adam aus Erde erschuf und als ihr Embryonen in den Leibern eurer Mütter wart; so erklärt euch nicht selbst für rein, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat."
+    "(li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat."
    ],
-   "text": "Und Allah, gepriesen und erhaben ist Er, gehört die Herrschaft über das, was in den Himmeln ist, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; wahrlich, dein Herr ist weit im Vergeben; Er kennt eure Lagen am besten, als Er euren Vater Adam aus Erde erschuf und als ihr Embryonen in den Leibern eurer Mütter wart; so erklärt euch nicht selbst für rein, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat.",
+   "text": "Und Allah, gepriesen und erhaben ist Er, gehört die Herrschaft über das, was in den Himmeln ist, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat.",
    "backSentences": [
     "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wa-ma fi l-ardi);",
-    "(li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
+    "(li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
    ],
-   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; indeed your Lord is vast in forgiveness; He knows best your states when He created your father Adam from dust, and when you were embryos in the wombs of your mothers; so do not claim purity for yourselves, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "backTranslation": "And to Allah, glorified and exalted is He, belongs the dominion of what is in the heavens (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
@@ -56200,32 +56204,7 @@
     {
      "ref": "53:31",
      "ar": "وما في الأرض؛ ليجزي الذين أساءوا"
-    }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
-   "id": "quran:53:32",
-   "ar": "والله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
-   "sentences": [
-    "Und Allah, gepriesen und erhaben ist Er, ist der Besitzer dessen, was in den Himmeln, und dessen, was auf der Erde ist;",
-    "damit Er diejenigen, die Böses taten, mit Strafe für das Böse vergilt, das sie getan haben, und diejenigen, die Gutes taten, mit dem Paradies vergilt, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat."
-   ],
-   "text": "Und Allah, gepriesen und erhaben ist Er, ist der Besitzer dessen, was in den Himmeln, und dessen, was auf der Erde ist; damit Er diejenigen, die Böses taten, mit Strafe für das Böse vergilt, das sie getan haben, und diejenigen, die Gutes taten, mit dem Paradies vergilt, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat.",
-   "backSentences": [
-    "And Allah, glorified and exalted is He, is the Owner of what is in the heavens and what is in the earth;",
-    "so that He may recompense those who did evil with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
-   ],
-   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of what is in the heavens and what is in the earth; so that He may recompense those who did evil with punishment for the evil they did, and recompense those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
-   "glossaryTerms": [
-    "m.allah",
-    "m.jannah",
-    "m.taqwa"
-   ],
-   "partialQuotes": [
+    },
     {
      "ref": "53:32",
      "ar": "أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم"
@@ -56238,10 +56217,47 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
+   "reviewer": null
+  },
+  {
+   "id": "quran:53:32",
+   "ar": "والله سبحانه وتعالى ملك ما في السموات وما في الأرض؛ ليجزي الذين أساءوا بعقابهم على ما عملوا من السوء، ويجزي الذي أحسنوا بالجنة، وهم الذين يبتعدون عن كبائر الذنوب والفواحش إلا اللمم، وهي الذنوب الصغار التي لا يُصِرُّ صاحبها عليها، أو يلمُّ بها العبد على وجه الندرة، فإن هذه مع الإتيان بالواجبات وترك المحرمات، يغفرها الله لهم ويسترها عليهم، إن ربك واسع المغفرة، هو أعلم بأحوالكم حين خلق أباكم آدم من تراب، وحين أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم فتمدحوها وتَصِفُوها بالتقوى، هو أعلم بمن اتقى عقابه فاجتنب معاصيه من عباده.",
+   "sentences": [
+    "Und Allah, gepriesen und erhaben ist Er, ist der Besitzer dessen, was in den Himmeln ist, (wa-ma fi l-ardi);",
+    "(li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat."
+   ],
+   "text": "Und Allah, gepriesen und erhaben ist Er, ist der Besitzer dessen, was in den Himmeln ist, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) mit Strafe für das Böse, das sie getan haben, und Er vergilt denen, die Gutes taten, mit dem Paradies, und das sind die, die sich von den großen Sünden und den Schändlichkeiten fernhalten, außer den kleinen Verfehlungen, das sind die kleinen Sünden, auf denen der Betreffende nicht beharrt oder in die der Diener selten gerät; denn diese vergibt Allah ihnen zusammen mit der Erfüllung der Pflichten und dem Unterlassen des Verbotenen und deckt sie ihnen zu; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) um eure Lagen, als Er euren Vater Adam aus Erde erschuf und als (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – nicht –, indem ihr euch lobt und euch Gottesfurcht zuschreibt; Er weiß am besten, wer von Seinen Dienern Seine Strafe gefürchtet und daher den Ungehorsam Ihm gegenüber gemieden hat.",
+   "backSentences": [
+    "And Allah, glorified and exalted is He, is the Owner of what is in the heavens, (wa-ma fi l-ardi);",
+    "(li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him."
+   ],
+   "backTranslation": "And Allah, glorified and exalted is He, is the Owner of what is in the heavens, (wa-ma fi l-ardi); (li-yajziya lladhina asa'u) with punishment for the evil they did, and He recompenses those who did good with Paradise, and they are those who keep away from the major sins and the shameful deeds except the small faults, which are the minor sins that the one who commits them does not persist in, or which the servant falls into rarely; for these, together with doing the obligations and leaving the forbidden things, Allah forgives them and covers them for them; (inna rabbaka wasi'u l-maghfirati huwa a'lamu) about your states when He created your father Adam from dust, and when (antum ajinnatun fi butuni ummahatikum fa-la tuzakku anfusakum) – not –, praising yourselves and describing yourselves with piety; He knows best who among His servants feared His punishment and so avoided disobeying Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.taqwa"
+   ],
    "termExceptions": {
     "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   },
+   "partialQuotes": [
+    {
+     "ref": "53:32",
+     "ar": "أنتم أجنَّة في بطون أمهاتكم، فلا تزكُّوا أنفسكم"
+    },
+    {
+     "ref": "53:32",
+     "ar": "إن ربك واسع المغفرة، هو أعلم"
+    },
+    {
+     "ref": "53:31",
+     "ar": "وما في الأرض؛ ليجزي الذين أساءوا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:53:33",
@@ -69905,15 +69921,15 @@
    "id": "quran:71:1",
    "ar": "إنا بعثنا نوحا إلى قومه، وقلنا له: حذِّر قومك من قبل أن يأتيهم عذاب موجع. قال نوح: يا قومي إني نذير لكم بيِّن الإنذار من عذاب الله إن عصيتموه، وإني رسول الله إليكم فاعبدوه وحده، وخافوا عقابه، وأطيعوني فيما آمركم به، وأنهاكم عنه، فإن أطعتموني واستجبتم لي يصفح الله عن ذنوبكم ويغفر لكم، ويُمدد في أعماركم إلى وقت مقدر في علم الله تعالى، إن الموت إذا جاء لا يؤخر أبدًا، لو كنتم تعلمون ذلك لسارعتم إلى الإيمان والطاعة.",
    "sentences": [
-    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter.",
+    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist.",
     "Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen."
    ],
-   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
+   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
    "backSentences": [
-    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one.",
+    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful.",
     "Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience."
    ],
-   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
+   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -69934,15 +69950,15 @@
    "id": "quran:71:2",
    "ar": "إنا بعثنا نوحا إلى قومه، وقلنا له: حذِّر قومك من قبل أن يأتيهم عذاب موجع. قال نوح: يا قومي إني نذير لكم بيِّن الإنذار من عذاب الله إن عصيتموه، وإني رسول الله إليكم فاعبدوه وحده، وخافوا عقابه، وأطيعوني فيما آمركم به، وأنهاكم عنه، فإن أطعتموني واستجبتم لي يصفح الله عن ذنوبكم ويغفر لكم، ويُمدد في أعماركم إلى وقت مقدر في علم الله تعالى، إن الموت إذا جاء لا يؤخر أبدًا، لو كنتم تعلمون ذلك لسارعتم إلى الإيمان والطاعة.",
    "sentences": [
-    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter.",
+    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist.",
     "Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen."
    ],
-   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
+   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
    "backSentences": [
-    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one.",
+    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful.",
     "Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience."
    ],
-   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
+   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -69963,15 +69979,15 @@
    "id": "quran:71:3",
    "ar": "إنا بعثنا نوحا إلى قومه، وقلنا له: حذِّر قومك من قبل أن يأتيهم عذاب موجع. قال نوح: يا قومي إني نذير لكم بيِّن الإنذار من عذاب الله إن عصيتموه، وإني رسول الله إليكم فاعبدوه وحده، وخافوا عقابه، وأطيعوني فيما آمركم به، وأنهاكم عنه، فإن أطعتموني واستجبتم لي يصفح الله عن ذنوبكم ويغفر لكم، ويُمدد في أعماركم إلى وقت مقدر في علم الله تعالى، إن الموت إذا جاء لا يؤخر أبدًا، لو كنتم تعلمون ذلك لسارعتم إلى الإيمان والطاعة.",
    "sentences": [
-    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter.",
+    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist.",
     "Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen."
    ],
-   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
+   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
    "backSentences": [
-    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one.",
+    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful.",
     "Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience."
    ],
-   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
+   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -69992,15 +70008,15 @@
    "id": "quran:71:4",
    "ar": "إنا بعثنا نوحا إلى قومه، وقلنا له: حذِّر قومك من قبل أن يأتيهم عذاب موجع. قال نوح: يا قومي إني نذير لكم بيِّن الإنذار من عذاب الله إن عصيتموه، وإني رسول الله إليكم فاعبدوه وحده، وخافوا عقابه، وأطيعوني فيما آمركم به، وأنهاكم عنه، فإن أطعتموني واستجبتم لي يصفح الله عن ذنوبكم ويغفر لكم، ويُمدد في أعماركم إلى وقت مقدر في علم الله تعالى، إن الموت إذا جاء لا يؤخر أبدًا، لو كنتم تعلمون ذلك لسارعتم إلى الإيمان والطاعة.",
    "sentences": [
-    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter.",
+    "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist.",
     "Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen."
    ],
-   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahumu 'adhabun) – ein schmerzhafter. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
+   "text": "Wir haben Nuh zu seinem Volk gesandt und zu ihm gesagt: Warne (qawmaka min qabli an ya'tiyahum 'adhabun), der schmerzhaft ist. Nuh sagte: O mein Volk, ich bin euch ein deutlicher Warner vor der Strafe Allahs, wenn ihr Ihm ungehorsam seid, und ich bin der Gesandte Allahs an euch; so betet Ihn allein an, fürchtet Seine Strafe und gehorcht mir in dem, was ich euch gebiete und verbiete; wenn ihr mir gehorcht und mir folgt, wird Allah über eure Sünden hinwegsehen und euch vergeben und euer Leben bis zu einer Zeit verlängern, die im Wissen Allahs, des Erhabenen, bestimmt ist; der Tod wird, wenn er kommt, niemals aufgeschoben; wenn ihr das wüsstet, würdet ihr zum Glauben und zum Gehorsam eilen.",
    "backSentences": [
-    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one.",
+    "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful.",
     "Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience."
    ],
-   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahumu 'adhabun) – a painful one. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
+   "backTranslation": "We sent Nuh to his people and said to him: Warn (qawmaka min qabli an ya'tiyahum 'adhabun), which is painful. Nuh said: O my people, I am a clear warner to you of the punishment of Allah if you disobey Him, and I am the Messenger of Allah to you; so worship Him alone, fear His punishment and obey me in what I command you and forbid you; if you obey me and respond to me, Allah will pardon your sins and forgive you, and will extend your lives to a time decreed in the knowledge of Allah the Exalted; death, when it comes, is never delayed; had you known that, you would have hastened to faith and obedience.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -70613,15 +70629,15 @@
    "sentences": [
     "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt.",
     "Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
    ],
-   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
+   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
    "backSentences": [
     "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about.",
     "If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
    ],
-   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
+   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.as",
@@ -70646,15 +70662,15 @@
    "sentences": [
     "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt.",
     "Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
    ],
-   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
+   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
    "backSentences": [
     "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about.",
     "If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
    ],
-   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
+   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.as",
@@ -70679,15 +70695,15 @@
    "sentences": [
     "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt.",
     "Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen."
    ],
-   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
+   "text": "Und Nuh, Friede sei auf ihm, sagte, nachdem er die Hoffnung für sein Volk aufgegeben hatte: Mein Herr, lass von den Ungläubigen an Dich niemanden lebend auf der Erde, der umhergeht und sich regt. Wenn Du sie unvernichtet lässt, werden sie Deine Diener, die an Dich geglaubt haben, vom Weg der Wahrheit abirren lassen, und aus ihren Lenden und Schößen wird nur hervorgehen, wer von der Wahrheit abweicht und heftig im Unglauben an Dich und im Ungehorsam Dir gegenüber ist. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) an Dich, und lass die Ungläubigen nur an Verderben und Verlust im Diesseits und im Jenseits zunehmen.",
    "backSentences": [
     "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about.",
     "If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You.",
-    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
+    "(rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter."
    ],
-   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala bayti mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
+   "backTranslation": "And Nuh, peace be upon him, said after despairing of his people: My Lord, do not leave of those who disbelieve in You anyone alive on the earth, moving about. If You leave them without destroying them, they will lead Your servants who have believed in You astray from the path of truth, and from their loins and wombs will come none but those who deviate from the truth, intense in disbelief in You and disobedience to You. (rabbi ghfir li wa-li-walidayya wa-li-man dakhala baytiya mu'minan wa-li-l-mu'minina wa-l-mu'minat) in You, and do not increase the disbelievers except in destruction and loss in this world and the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.as",
