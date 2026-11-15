@@ -170,6 +170,76 @@
    "reviewer": null
   },
   {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "Die Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, berichtet vom Gesandten Allahs ﷺ, dass er sich bemühte und es gezielt anstrebte, am Montag und Donnerstag zu fasten;",
+    "weil an ihnen die Taten Allah, dem Erhabenen, vorgelegt werden, und er ﷺ es liebte, dass seine Tat vorgelegt wird, während er fastet; und weil Er, der Erhabene, an ihnen jedem Muslim vergibt, außer denen, die einander grollen, wie es in anderen Hadithen kam."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Die Mutter der Gläubigen Aischa, möge Allah mit ihr zufrieden sein, berichtet vom Gesandten Allahs ﷺ, dass er sich bemühte und es gezielt anstrebte, am Montag und Donnerstag zu fasten; weil an ihnen die Taten Allah, dem Erhabenen, vorgelegt werden, und er ﷺ es liebte, dass seine Tat vorgelegt wird, während er fastet; und weil Er, der Erhabene, an ihnen jedem Muslim vergibt, außer denen, die einander grollen, wie es in anderen Hadithen kam.",
+   "backSentences": [
+    "The Mother of the Believers Aisha, may Allah be pleased with her, reports from the Messenger of Allah ﷺ that he strove and aimed deliberately to fast on Monday and Thursday;",
+    "because on them the deeds are presented to Allah, the Exalted, and he ﷺ loved that his deed be presented while he is fasting; and because He, the Exalted, forgives on them every Muslim except those who bear grudges against each other, as came in other hadiths."
+   ],
+   "backTranslation": "The Mother of the Believers Aisha, may Allah be pleased with her, reports from the Messenger of Allah ﷺ that he strove and aimed deliberately to fast on Monday and Thursday; because on them the deeds are presented to Allah, the Exalted, and he ﷺ loved that his deed be presented while he is fasting; and because He, the Exalted, forgives on them every Muslim except those who bear grudges against each other, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "Die Empfehlung, am Montag und Donnerstag zu fasten, wegen der Größe ihres Vorzugs.",
+    "Es ist empfohlen, die Zeiten der Erhörung und der Annahme gezielt aufzusuchen und sie mit Gehorsam und Gottesdienst zu füllen."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Die Empfehlung, am Montag und Donnerstag zu fasten, wegen der Größe ihres Vorzugs.",
+    "Es ist empfohlen, die Zeiten der Erhörung und der Annahme gezielt aufzusuchen und sie mit Gehorsam und Gottesdienst zu füllen."
+   ],
+   "backSentences": [
+    "The recommendation to fast on Monday and Thursday, because of the greatness of their merit.",
+    "It is recommended to seek out the times of answer and acceptance deliberately and to fill them with obedience and worship."
+   ],
+   "backTranslation": "The recommendation to fast on Monday and Thursday, because of the greatness of their merit. It is recommended to seek out the times of answer and acceptance deliberately and to fill them with obedience and worship.",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "6213:sharh",
    "hadith": "6213",
    "field": "sharh",
@@ -348,6 +418,234 @@
    "reviewer": null
   },
   {
+   "id": "10104:sharh",
+   "hadith": "10104",
+   "field": "sharh",
+   "ar": "خطب النبي صلى الله عليه وسلم يوم النحر، وذلك في حجة الوداع، فأخبر أن الزمان صادف في تلك السنة أن النسيء صار موافقًا لما شرعه الله عزّ وجلّ في الأشهر الحرم؛ لأنه كان قد غير وبدل في الجاهلية، حين كانوا يفعلون النسيء فيحلون الشهر الحرام، ويحرمون الشهر الحلال، ولكن لما بيّن عليه الصلاة والسلام أن عدة الشهور اثنا عشر شهرًا هي: المحرم، وصفر، وربيع الأول، وربيع الثاني، وجمادى الأولى، وجمادى الثانية، ورجب، وشعبان، ورمضان، وشوال، وذو القعدة، وذو الحجة، هذه هي الأشهر الاثنا عشر شهرًا، التي جعلها الله أشهرًا لعباده منذ خلق السموات والأرض.\nوبين عليه الصلاة والسلام، أن هذه الاثنا عشر شهرًا منها أربعة حرم ثلاثة متوالية وواحد منفرد، الثلاثة المتوالية هي: ذو القعدة وذو الحجة والمحرم، جعلها الله تعالى أشهرا محرمة، يحرم فيها القتال، ولا يعتدي فيها أحد على أحد، لأن هذه الأشهر هي أشهر سير الناس إلى حج بيت الله الحرام، فجعلها الله عزّ وجلّ محرمة لئلا يقع القتال في هذه الأشهر والناس سائرون إلى بيت الله الحرام، وهذه من حكمة الله عزّ وجلّ.\nثم قال عليه الصلاة والسلام: \"ورجب مضر الذي بين جمادى وشعبان\" وهو الشهر الرابع، وكانوا في الجاهلية يؤدون العمرة فيه فيجعلون شهر رجب للعمرة، والأشهر الثلاثة للحج، فصار هذا الشهر محرمًا يحرم فيه القتال، كما يحرم في ذي القعدة وذي الحجة والمحرم.\nثم سألهم النبي عليه الصلاة والسلام: أي شهر هذا؟ وأي بلد هذا؟ وأي يوم هذا؟ سألهم عن ذلك من أجل استحضار هممهم، وانتباههم؛ لأن الأمر أمرٌ عظيمٌ فسألهم: \"أي شهر هذا؟\" قالوا: الله ورسوله أعلم؛ فإنهم استبعدوا أن يسأل النبي صلى الله عليه وسلم عن الشهر وهو معروف أنه ذو الحجة، ولكن من أدبهم رضي الله عنهم أنهم لم يقولوا: هذا شهر ذي الحجة؛ لأن الأمر معلوم، بل من أدبهم أنهم قالوا: الله ورسوله أعلم.\nثم سكت لأجل أن الإنسان إذا تكلم ثم سكت انتبه الناس، فسكت النبي عليه الصلاة والسلام، يقول أبو بكرة: حتى ظننا أنه سيسميه بغير اسمه، ثم قال: أليس ذا الحجة؟ \" قالوا: بلى، ثم قال عليه الصلاة والسلام: \"أي بلد هذا؟\" قالوا: الله ورسوله أعلم، هم يعلمون أنه مكة، لكن لأدبهم واحترامهم لرسول الله صلى الله عليه وسلم لم يقولوا: هذا شيء معلوم يا رسول الله. كيف تسأل عنه؟ بل قالوا: الله ورسوله أعلم.\nثم سكت حتى ظنوا أنه سيسميه بغير اسمه، فقال: \"أليس البلدة؟\" والبلدة اسم من أسماء مكة. قالوا: بلى. ثم قال: \"أي يوم هذا؟\" قالوا: الله ورسوله أعلم، مثل ما قالوا في الأول، قال: \"أليس يوم النحر؟\" قالوا: بلى يا رسول الله، وهم يعلمون أن مكة حرام، وأن شهر ذي الحجة حرام، وأن يوم النحر حرامٌ، يعني كلها حرم محترمة.\nفقال عليه الصلاة والسلام: \"إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا\" فأكد عليه الصلاة والسلام تحريم هذه الثلاثة: الدماء والأموال والأعراض، فكلها محرمة، والدماء تشمل النفوس وما دونها، والأموال تشمل القليل والكثير، والأعراض تشمل الزنا واللواط والقذف، وربما تشمل الغيبة والسب والشتم. فهذه الأشياء الثلاثة حرامٌ على المسلم أن ينتهكها من أخيه المسلم.\nثم قال: \"ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض\". لأن المسلمين لو صاروا يضرب بعضهم رقاب بعض صاروا كفارًا؛ لأنه لا يستحل دم المسلم إلا الكافر.\nثم أمر عليه الصلاة والسلام أن يبلغ الشاهد الغائب، يعني يبلغ من شهده وسمع خطبته باقي الأمة، وأخبر عليه الصلاة والسلام أنه ربما يكون مبلغ أوعى للحديث من سامع، وهذه الوصية من الرسول عليه الصلاة والسلام، وصية لمن حضر في ذلك اليوم، ووصية لمن سمع حديثه إلى يوم القيامة.\nثم قال عليه الصلاة والسلام: \"ألا هل بلغت؟ ألا هل بلغت؟\". يسأل الصحابة رضي الله عنهم. قالوا: نعم، أي: بلغت.\nفقال عليه الصلاة والسلام: \"اللهم اشهد\".",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10104",
+   "sentences": [
+    "Der Prophet ﷺ hielt am Opfertag eine Predigt, und das war bei der Abschiedspilgerfahrt, und er teilte mit, dass es sich in jenem Jahr fügte, dass die Verschiebung der Monate (Nasīʾ) wieder mit dem übereinstimmte, was Allah, der Mächtige und Majestätische, bezüglich der heiligen Monate festgelegt hat;",
+    "denn er war in der Dschahiliyya verändert und verdreht worden, als sie die Verschiebung (Nasīʾ) ausübten, sodass sie den heiligen Monat erlaubt und den erlaubten Monat verboten machten; als er, ﷺ, jedoch klarstellte, dass die Zahl der Monate zwölf Monate ist, nämlich: Muharram, Safar, Rabīʿ al-awwal, Rabīʿ ath-thānī, Dschumādā al-ūlā, Dschumādā ath-thāniya, Radschab, Schaʿbān, Ramadan, Schawwāl, Dhū l-Qaʿda und Dhū l-Hiddscha, dies sind die zwölf Monate, die Allah Seinen Dienern zu Monaten gemacht hat, seit Er die Himmel und die Erde erschuf.",
+    "Und er, ﷺ, stellte klar, dass unter diesen zwölf Monaten vier heilig sind, drei aufeinanderfolgende und einer allein; die drei aufeinanderfolgenden sind: Dhū l-Qaʿda, Dhū l-Hiddscha und Muharram. Allah, der Erhabene, machte sie zu heiligen Monaten, in denen das Kämpfen verboten ist und niemand einen anderen angreift, denn diese Monate sind die Monate, in denen die Menschen zur Pilgerfahrt zum Heiligen Haus Allahs ziehen. So machte Allah, der Mächtige und Majestätische, sie heilig, damit in diesen Monaten kein Kampf stattfindet, während die Menschen zum Heiligen Haus Allahs unterwegs sind, und das gehört zur Weisheit Allahs, des Mächtigen und Majestätischen.",
+    "Dann sagte er, ﷺ: «ورجب مضر الذي بين جمادى وشعبان» und das ist der vierte Monat. In der Dschahiliyya vollzogen sie in ihm die Umra und machten den Monat Radschab für die Umra und die drei Monate für die Pilgerfahrt, so wurde dieser Monat heilig, in dem das Kämpfen verboten ist, wie es in Dhū l-Qaʿda, Dhū l-Hiddscha und Muharram verboten ist.",
+    "Dann fragte der Prophet, ﷺ, sie: «أي شهر هذا؟»",
+    "Und «أي بلد هذا؟»",
+    "Und «أي يوم هذا؟»",
+    "Er fragte sie danach, um ihre Aufmerksamkeit und Wachheit zu wecken;",
+    "denn die Sache ist gewaltig, und so fragte er sie: «أي شهر هذا؟» Sie sagten: «الله ورسوله أعلم»;",
+    "Sie hielten es für unwahrscheinlich, dass der Prophet ﷺ nach dem Monat fragt, obwohl bekannt ist, dass es Dhū l-Hiddscha ist; doch es gehörte zu ihrem guten Benehmen, möge Allah mit ihnen zufrieden sein, dass sie nicht sagten: Dies ist der Monat Dhū l-Hiddscha;",
+    "denn die Sache ist bekannt; vielmehr gehörte es zu ihrem guten Benehmen, dass sie sagten: «الله ورسوله أعلم».",
+    "Dann schwieg er, weil die Menschen aufmerksam werden, wenn jemand spricht und dann schweigt; so schwieg der Prophet ﷺ. Abu Bakra sagt: «حتى ظننا أنه سيسميه بغير اسمه» dann sagte er: «أليس ذا الحجة؟»",
+    "Sie sagten: Doch, dann sagte er, ﷺ: «أي بلد هذا؟» Sie sagten: «الله ورسوله أعلم»; sie wussten, dass es Mekka ist, aber aus ihrem guten Benehmen und ihrer Achtung vor dem Gesandten Allahs ﷺ sagten sie nicht: Das ist eine bekannte Sache, o Gesandter Allahs.",
+    "Wie kannst du danach fragen?",
+    "Vielmehr sagten sie: «الله ورسوله أعلم».",
+    "Dann schwieg er, bis sie dachten, er, ﷺ, würde es mit einem anderen als seinem Namen benennen, und er sagte: «أليس البلدة؟» Und al-Balda ist einer der Namen von Mekka.",
+    "Sie sagten: Doch.",
+    "Dann sagte er: «أي يوم هذا؟» Sie sagten: «الله ورسوله أعلم», wie sie es beim ersten Mal sagten; er sagte: «أليس يوم النحر؟» Sie sagten: Doch, o Gesandter Allahs, und sie wissen, dass Mekka heilig ist, dass der Monat Dhū l-Hiddscha heilig ist und dass der Tag des Opfers heilig ist, das heißt, alle sind geachtete Heiligtümer.",
+    "Da sagte er, ﷺ: «إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا» Und er, ﷺ, bekräftigte das Verbot dieser drei: Blut, Besitz und Ehre; alle sind verboten. Das Blut umfasst die Seelen und das, was weniger ist als sie, der Besitz umfasst das Wenige und das Viele, und die Ehre umfasst Unzucht, den Geschlechtsverkehr unter Männern (Liwāṭ) und Verleumdung, und möglicherweise umfasst sie üble Nachrede, Schmähung und Beschimpfung.",
+    "Diese drei Dinge sind dem Muslim verboten, dass er sie bei seinem muslimischen Bruder verletzt.",
+    "Dann sagte er: «ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض».",
+    "Denn wenn die Muslime einander die Hälse schlügen, würden sie Ungläubige;",
+    "denn nur der Ungläubige hält das Blut des Muslims für erlaubt.",
+    "Dann befahl er, ﷺ, dass der Anwesende es dem Abwesenden übermittle, das heißt, dass derjenige, der ihn gesehen und seine Predigt gehört hat, es dem Rest der Gemeinschaft übermittle; und er, ﷺ, teilte mit, dass es sein kann, dass der, dem es übermittelt wird, den Hadith besser behält als der Hörer. Diese Mahnung des Gesandten ﷺ gilt dem, der an jenem Tag anwesend war, und dem, der seine Worte bis zum Tag der Auferstehung hört.",
+    "Dann sagte er, ﷺ: «ألا هل بلغت؟»",
+    "«ألا هل بلغت؟»",
+    "Er fragt die Gefährten, möge Allah mit ihnen zufrieden sein.",
+    "Sie sagten: Ja, das heißt: Du hast übermittelt.",
+    "Da sagte er, ﷺ: «اللهم اشهد»."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    11,
+    15,
+    18,
+    20,
+    23,
+    24,
+    28
+   ],
+   "text": "Der Prophet ﷺ hielt am Opfertag eine Predigt, und das war bei der Abschiedspilgerfahrt, und er teilte mit, dass es sich in jenem Jahr fügte, dass die Verschiebung der Monate (Nasīʾ) wieder mit dem übereinstimmte, was Allah, der Mächtige und Majestätische, bezüglich der heiligen Monate festgelegt hat; denn er war in der Dschahiliyya verändert und verdreht worden, als sie die Verschiebung (Nasīʾ) ausübten, sodass sie den heiligen Monat erlaubt und den erlaubten Monat verboten machten; als er, ﷺ, jedoch klarstellte, dass die Zahl der Monate zwölf Monate ist, nämlich: Muharram, Safar, Rabīʿ al-awwal, Rabīʿ ath-thānī, Dschumādā al-ūlā, Dschumādā ath-thāniya, Radschab, Schaʿbān, Ramadan, Schawwāl, Dhū l-Qaʿda und Dhū l-Hiddscha, dies sind die zwölf Monate, die Allah Seinen Dienern zu Monaten gemacht hat, seit Er die Himmel und die Erde erschuf.\n\nUnd er, ﷺ, stellte klar, dass unter diesen zwölf Monaten vier heilig sind, drei aufeinanderfolgende und einer allein; die drei aufeinanderfolgenden sind: Dhū l-Qaʿda, Dhū l-Hiddscha und Muharram. Allah, der Erhabene, machte sie zu heiligen Monaten, in denen das Kämpfen verboten ist und niemand einen anderen angreift, denn diese Monate sind die Monate, in denen die Menschen zur Pilgerfahrt zum Heiligen Haus Allahs ziehen. So machte Allah, der Mächtige und Majestätische, sie heilig, damit in diesen Monaten kein Kampf stattfindet, während die Menschen zum Heiligen Haus Allahs unterwegs sind, und das gehört zur Weisheit Allahs, des Mächtigen und Majestätischen.\n\nDann sagte er, ﷺ: «ورجب مضر الذي بين جمادى وشعبان» und das ist der vierte Monat. In der Dschahiliyya vollzogen sie in ihm die Umra und machten den Monat Radschab für die Umra und die drei Monate für die Pilgerfahrt, so wurde dieser Monat heilig, in dem das Kämpfen verboten ist, wie es in Dhū l-Qaʿda, Dhū l-Hiddscha und Muharram verboten ist.\n\nDann fragte der Prophet, ﷺ, sie: «أي شهر هذا؟» Und «أي بلد هذا؟» Und «أي يوم هذا؟» Er fragte sie danach, um ihre Aufmerksamkeit und Wachheit zu wecken; denn die Sache ist gewaltig, und so fragte er sie: «أي شهر هذا؟» Sie sagten: «الله ورسوله أعلم»; Sie hielten es für unwahrscheinlich, dass der Prophet ﷺ nach dem Monat fragt, obwohl bekannt ist, dass es Dhū l-Hiddscha ist; doch es gehörte zu ihrem guten Benehmen, möge Allah mit ihnen zufrieden sein, dass sie nicht sagten: Dies ist der Monat Dhū l-Hiddscha; denn die Sache ist bekannt; vielmehr gehörte es zu ihrem guten Benehmen, dass sie sagten: «الله ورسوله أعلم».\n\nDann schwieg er, weil die Menschen aufmerksam werden, wenn jemand spricht und dann schweigt; so schwieg der Prophet ﷺ. Abu Bakra sagt: «حتى ظننا أنه سيسميه بغير اسمه» dann sagte er: «أليس ذا الحجة؟» Sie sagten: Doch, dann sagte er, ﷺ: «أي بلد هذا؟» Sie sagten: «الله ورسوله أعلم»; sie wussten, dass es Mekka ist, aber aus ihrem guten Benehmen und ihrer Achtung vor dem Gesandten Allahs ﷺ sagten sie nicht: Das ist eine bekannte Sache, o Gesandter Allahs. Wie kannst du danach fragen? Vielmehr sagten sie: «الله ورسوله أعلم».\n\nDann schwieg er, bis sie dachten, er, ﷺ, würde es mit einem anderen als seinem Namen benennen, und er sagte: «أليس البلدة؟» Und al-Balda ist einer der Namen von Mekka. Sie sagten: Doch. Dann sagte er: «أي يوم هذا؟» Sie sagten: «الله ورسوله أعلم», wie sie es beim ersten Mal sagten; er sagte: «أليس يوم النحر؟» Sie sagten: Doch, o Gesandter Allahs, und sie wissen, dass Mekka heilig ist, dass der Monat Dhū l-Hiddscha heilig ist und dass der Tag des Opfers heilig ist, das heißt, alle sind geachtete Heiligtümer.\n\nDa sagte er, ﷺ: «إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا» Und er, ﷺ, bekräftigte das Verbot dieser drei: Blut, Besitz und Ehre; alle sind verboten. Das Blut umfasst die Seelen und das, was weniger ist als sie, der Besitz umfasst das Wenige und das Viele, und die Ehre umfasst Unzucht, den Geschlechtsverkehr unter Männern (Liwāṭ) und Verleumdung, und möglicherweise umfasst sie üble Nachrede, Schmähung und Beschimpfung. Diese drei Dinge sind dem Muslim verboten, dass er sie bei seinem muslimischen Bruder verletzt.\n\nDann sagte er: «ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض». Denn wenn die Muslime einander die Hälse schlügen, würden sie Ungläubige; denn nur der Ungläubige hält das Blut des Muslims für erlaubt.\n\nDann befahl er, ﷺ, dass der Anwesende es dem Abwesenden übermittle, das heißt, dass derjenige, der ihn gesehen und seine Predigt gehört hat, es dem Rest der Gemeinschaft übermittle; und er, ﷺ, teilte mit, dass es sein kann, dass der, dem es übermittelt wird, den Hadith besser behält als der Hörer. Diese Mahnung des Gesandten ﷺ gilt dem, der an jenem Tag anwesend war, und dem, der seine Worte bis zum Tag der Auferstehung hört.\n\nDann sagte er, ﷺ: «ألا هل بلغت؟» «ألا هل بلغت؟» Er fragt die Gefährten, möge Allah mit ihnen zufrieden sein. Sie sagten: Ja, das heißt: Du hast übermittelt.\n\nDa sagte er, ﷺ: «اللهم اشهد».",
+   "backSentences": [
+    "The Prophet ﷺ gave a sermon on the day of sacrifice, and that was at the Farewell Pilgrimage, and he reported that in that year it happened that the postponement of the months (nasi') again agreed with what Allah, the Mighty and Majestic, had laid down regarding the sacred months;",
+    "for it had been changed and distorted in the Jahiliyya, when they practiced the postponement (nasi'), so that they made the sacred month lawful and the lawful month forbidden; but when he, ﷺ, made clear that the number of months is twelve months, namely: Muharram, Safar, Rabi al-awwal, Rabi ath-thani, Jumada al-ula, Jumada ath-thaniya, Rajab, Shaban, Ramadan, Shawwal, Dhu l-Qada and Dhu l-Hijja, these are the twelve months that Allah has made months for His servants since He created the heavens and the earth.",
+    "And he, ﷺ, made clear that among these twelve months four are sacred, three consecutive and one alone; the three consecutive are: Dhu l-Qada, Dhu l-Hijja and Muharram. Allah, the Exalted, made them sacred months, in which fighting is forbidden and no one attacks another, for these months are the months in which people travel for the pilgrimage to the Sacred House of Allah. So Allah, the Mighty and Majestic, made them sacred so that no fighting takes place in these months while people are on their way to the Sacred House of Allah, and this belongs to the wisdom of Allah, the Mighty and Majestic.",
+    "Then he, ﷺ, said: «ورجب مضر الذي بين جمادى وشعبان» and this is the fourth month. In the Jahiliyya they performed the umra in it and made the month of Rajab for the umra and the three months for the pilgrimage, so this month became sacred, in which fighting is forbidden, as it is forbidden in Dhu l-Qada, Dhu l-Hijja and Muharram.",
+    "Then the Prophet, ﷺ, asked them: «أي شهر هذا؟»",
+    "And «أي بلد هذا؟»",
+    "And «أي يوم هذا؟»",
+    "He asked them about it in order to awaken their attention and alertness;",
+    "for the matter is momentous, so he asked them: «أي شهر هذا؟» They said: «الله ورسوله أعلم»;",
+    "They thought it unlikely that the Prophet ﷺ would ask about the month when it is known that it is Dhu l-Hijja; but it belonged to their good manners, may Allah be pleased with them, that they did not say: This is the month of Dhu l-Hijja;",
+    "for the matter is known; rather it belonged to their good manners that they said: «الله ورسوله أعلم».",
+    "Then he fell silent, because people become attentive when someone speaks and then falls silent; so the Prophet ﷺ fell silent. Abu Bakra says: «حتى ظننا أنه سيسميه بغير اسمه» then he said: «أليس ذا الحجة؟»",
+    "They said: Yes indeed, then he, ﷺ, said: «أي بلد هذا؟» They said: «الله ورسوله أعلم»; they knew that it is Mecca, but out of their good manners and their respect for the Messenger of Allah ﷺ they did not say: That is a known matter, O Messenger of Allah.",
+    "How can you ask about it?",
+    "Rather they said: «الله ورسوله أعلم».",
+    "Then he fell silent, until they thought he, ﷺ, would name it with another than its name, and he said: «أليس البلدة؟» And al-Balda is one of the names of Mecca.",
+    "They said: Yes indeed.",
+    "Then he said: «أي يوم هذا؟» They said: «الله ورسوله أعلم», as they said the first time; he said: «أليس يوم النحر؟» They said: Yes indeed, O Messenger of Allah, and they know that Mecca is sacred, that the month of Dhu l-Hijja is sacred and that the day of sacrifice is sacred, that is, all are honored sanctuaries.",
+    "Then he, ﷺ, said: «إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا» And he, ﷺ, emphasized the prohibition of these three: blood, property and honor; all are forbidden. Blood includes lives and what is less than them, property includes the little and the much, and honor includes fornication, sexual intercourse between men (liwat) and slander, and possibly it includes backbiting, insulting and abusing.",
+    "These three things are forbidden for the Muslim, that he violate them in his Muslim brother.",
+    "Then he said: «ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض».",
+    "For if Muslims came to strike one another's necks, they would become disbelievers;",
+    "for only the disbeliever regards the blood of a Muslim as lawful.",
+    "Then he, ﷺ, commanded that the one present convey it to the one absent, that is, that the one who saw him and heard his sermon convey it to the rest of the community; and he, ﷺ, reported that it may be that the one to whom it is conveyed retains the hadith better than the hearer. This admonition of the Messenger ﷺ is for the one who was present on that day and for the one who hears his words until the Day of Resurrection.",
+    "Then he, ﷺ, said: «ألا هل بلغت؟»",
+    "«ألا هل بلغت؟»",
+    "He is asking the Companions, may Allah be pleased with them.",
+    "They said: Yes, that is: You have conveyed.",
+    "Then he, ﷺ, said: «اللهم اشهد»."
+   ],
+   "backTranslation": "The Prophet ﷺ gave a sermon on the day of sacrifice, and that was at the Farewell Pilgrimage, and he reported that in that year it happened that the postponement of the months (nasi') again agreed with what Allah, the Mighty and Majestic, had laid down regarding the sacred months; for it had been changed and distorted in the Jahiliyya, when they practiced the postponement (nasi'), so that they made the sacred month lawful and the lawful month forbidden; but when he, ﷺ, made clear that the number of months is twelve months, namely: Muharram, Safar, Rabi al-awwal, Rabi ath-thani, Jumada al-ula, Jumada ath-thaniya, Rajab, Shaban, Ramadan, Shawwal, Dhu l-Qada and Dhu l-Hijja, these are the twelve months that Allah has made months for His servants since He created the heavens and the earth. And he, ﷺ, made clear that among these twelve months four are sacred, three consecutive and one alone; the three consecutive are: Dhu l-Qada, Dhu l-Hijja and Muharram. Allah, the Exalted, made them sacred months, in which fighting is forbidden and no one attacks another, for these months are the months in which people travel for the pilgrimage to the Sacred House of Allah. So Allah, the Mighty and Majestic, made them sacred so that no fighting takes place in these months while people are on their way to the Sacred House of Allah, and this belongs to the wisdom of Allah, the Mighty and Majestic. Then he, ﷺ, said: «ورجب مضر الذي بين جمادى وشعبان» and this is the fourth month. In the Jahiliyya they performed the umra in it and made the month of Rajab for the umra and the three months for the pilgrimage, so this month became sacred, in which fighting is forbidden, as it is forbidden in Dhu l-Qada, Dhu l-Hijja and Muharram. Then the Prophet, ﷺ, asked them: «أي شهر هذا؟» And «أي بلد هذا؟» And «أي يوم هذا؟» He asked them about it in order to awaken their attention and alertness; for the matter is momentous, so he asked them: «أي شهر هذا؟» They said: «الله ورسوله أعلم»; They thought it unlikely that the Prophet ﷺ would ask about the month when it is known that it is Dhu l-Hijja; but it belonged to their good manners, may Allah be pleased with them, that they did not say: This is the month of Dhu l-Hijja; for the matter is known; rather it belonged to their good manners that they said: «الله ورسوله أعلم». Then he fell silent, because people become attentive when someone speaks and then falls silent; so the Prophet ﷺ fell silent. Abu Bakra says: «حتى ظننا أنه سيسميه بغير اسمه» then he said: «أليس ذا الحجة؟» They said: Yes indeed, then he, ﷺ, said: «أي بلد هذا؟» They said: «الله ورسوله أعلم»; they knew that it is Mecca, but out of their good manners and their respect for the Messenger of Allah ﷺ they did not say: That is a known matter, O Messenger of Allah. How can you ask about it? Rather they said: «الله ورسوله أعلم». Then he fell silent, until they thought he, ﷺ, would name it with another than its name, and he said: «أليس البلدة؟» And al-Balda is one of the names of Mecca. They said: Yes indeed. Then he said: «أي يوم هذا؟» They said: «الله ورسوله أعلم», as they said the first time; he said: «أليس يوم النحر؟» They said: Yes indeed, O Messenger of Allah, and they know that Mecca is sacred, that the month of Dhu l-Hijja is sacred and that the day of sacrifice is sacred, that is, all are honored sanctuaries. Then he, ﷺ, said: «إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا» And he, ﷺ, emphasized the prohibition of these three: blood, property and honor; all are forbidden. Blood includes lives and what is less than them, property includes the little and the much, and honor includes fornication, sexual intercourse between men (liwat) and slander, and possibly it includes backbiting, insulting and abusing. These three things are forbidden for the Muslim, that he violate them in his Muslim brother. Then he said: «ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض». For if Muslims came to strike one another's necks, they would become disbelievers; for only the disbeliever regards the blood of a Muslim as lawful. Then he, ﷺ, commanded that the one present convey it to the one absent, that is, that the one who saw him and heard his sermon convey it to the rest of the community; and he, ﷺ, reported that it may be that the one to whom it is conveyed retains the hadith better than the hearer. This admonition of the Messenger ﷺ is for the one who was present on that day and for the one who hears his words until the Day of Resurrection. Then he, ﷺ, said: «ألا هل بلغت؟» «ألا هل بلغت؟» He is asking the Companions, may Allah be pleased with them. They said: Yes, that is: You have conveyed. Then he, ﷺ, said: «اللهم اشهد».",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.hajj",
+    "s.muslim",
+    "s.nabi",
+    "s.qiyamah",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw",
+    "s.taala",
+    "s.umrah"
+   ],
+   "keptArabic": [
+    "ورجب مضر الذي بين جمادى وشعبان",
+    "أي بلد هذا؟",
+    "أي يوم هذا؟",
+    "أي شهر هذا؟",
+    "الله ورسوله أعلم",
+    "الله ورسوله أعلم",
+    "حتى ظننا أنه سيسميه بغير اسمه",
+    "أليس ذا الحجة؟",
+    "أي بلد هذا؟",
+    "الله ورسوله أعلم",
+    "الله ورسوله أعلم",
+    "أليس البلدة؟",
+    "أي يوم هذا؟",
+    "الله ورسوله أعلم",
+    "أليس يوم النحر؟",
+    "إن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا",
+    "ألا لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض",
+    "ألا هل بلغت؟",
+    "ألا هل بلغت؟",
+    "اللهم اشهد"
+   ],
+   "otherQuotes": [
+    {
+     "ar": "قالوا: بلى، ثم قال عليه الصلاة والسلام",
+     "kind": "phrase",
+     "why": "سرد الشارح لجواب الصحابة ثم قول النبي ﷺ، وهو كلامه لا حديث بنصه ولا رقم له"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "أي بلد هذا؟",
+     "why": "speech"
+    },
+    {
+     "ar": "أي بلد هذا؟",
+     "why": "speech"
+    },
+    {
+     "ar": "أي يوم هذا؟",
+     "why": "speech"
+    },
+    {
+     "ar": "أي يوم هذا؟",
+     "why": "speech"
+    },
+    {
+     "ar": "أليس ذا الحجة؟",
+     "why": "speech"
+    },
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    },
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    },
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    },
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    },
+    {
+     "ar": "الله ورسوله أعلم",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10104:benefits",
+   "hadith": "10104",
+   "field": "benefits",
+   "ar": [
+    "بطلان النسيء -أي التأخير، والمراد تأخير تحريم شهر من الشهور المحرمة إلى شهر آخر- وهو عادة جاهلية، كانوا إذا احتاجوا إلى الحرب في الأشهر الحرم استحلوها وأخروها إلى الأشهر التي تليها، وأخروا على ذلك الحج.",
+    "التأكيد على حرمة الدماء والأعراض والأموال والحث على صيانتها وعدم الاعتداء عليها.",
+    "وجوب تبليغ العلم ونقله بأمانة وصدق بعد فهمه وحفظه.",
+    "التأكيد على فهم ما يقال من التوجيه والعلم.",
+    "الناس متفاوتون في مراتب الفهم، ولذلك فقد يأتي من يكون أفهم وأفقه ممن تقدمه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10104",
+   "sentences": [
+    "Die Ungültigkeit der Verschiebung (Nasīʾ), das heißt: der Verzögerung, gemeint ist die Verschiebung des Verbots eines der heiligen Monate auf einen anderen Monat, und es ist ein Brauch der Dschahiliyya: Wenn sie in den heiligen Monaten Krieg brauchten, erklärten sie sie für erlaubt und verschoben sie auf die darauffolgenden Monate, und sie verschoben deshalb die Pilgerfahrt.",
+    "Die Bekräftigung der Unantastbarkeit von Blut, Ehre und Besitz und die Aufforderung, sie zu schützen und sie nicht anzugreifen.",
+    "Die Pflicht, das Wissen weiterzugeben und es mit Treue und Wahrhaftigkeit zu überliefern, nachdem man es verstanden und bewahrt hat.",
+    "Die Betonung, das zu verstehen, was an Anleitung und Wissen gesagt wird.",
+    "Die Menschen unterscheiden sich in den Stufen des Verständnisses, und deshalb kann jemand kommen, der verständiger und einsichtiger ist als der, der vor ihm war."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Die Ungültigkeit der Verschiebung (Nasīʾ), das heißt: der Verzögerung, gemeint ist die Verschiebung des Verbots eines der heiligen Monate auf einen anderen Monat, und es ist ein Brauch der Dschahiliyya: Wenn sie in den heiligen Monaten Krieg brauchten, erklärten sie sie für erlaubt und verschoben sie auf die darauffolgenden Monate, und sie verschoben deshalb die Pilgerfahrt.",
+    "Die Bekräftigung der Unantastbarkeit von Blut, Ehre und Besitz und die Aufforderung, sie zu schützen und sie nicht anzugreifen.",
+    "Die Pflicht, das Wissen weiterzugeben und es mit Treue und Wahrhaftigkeit zu überliefern, nachdem man es verstanden und bewahrt hat.",
+    "Die Betonung, das zu verstehen, was an Anleitung und Wissen gesagt wird.",
+    "Die Menschen unterscheiden sich in den Stufen des Verständnisses, und deshalb kann jemand kommen, der verständiger und einsichtiger ist als der, der vor ihm war."
+   ],
+   "backSentences": [
+    "The invalidity of the postponement (nasi'), that is: of the delay, what is meant is the postponement of the prohibition of one of the sacred months to another month, and it is a custom of the Jahiliyya: when they needed war in the sacred months, they declared them lawful and postponed them to the months that followed, and they postponed the pilgrimage because of this.",
+    "The emphasis on the inviolability of blood, honor and property and the urging to protect them and not to attack them.",
+    "The obligation to pass on knowledge and to transmit it with fidelity and truthfulness after having understood and kept it.",
+    "The emphasis on understanding what is said of guidance and knowledge.",
+    "People differ in the levels of understanding, and therefore someone may come who is more understanding and more insightful than the one before him."
+   ],
+   "backTranslation": "The invalidity of the postponement (nasi'), that is: of the delay, what is meant is the postponement of the prohibition of one of the sacred months to another month, and it is a custom of the Jahiliyya: when they needed war in the sacred months, they declared them lawful and postponed them to the months that followed, and they postponed the pilgrimage because of this. The emphasis on the inviolability of blood, honor and property and the urging to protect them and not to attack them. The obligation to pass on knowledge and to transmit it with fidelity and truthfulness after having understood and kept it. The emphasis on understanding what is said of guidance and knowledge. People differ in the levels of understanding, and therefore someone may come who is more understanding and more insightful than the one before him.",
+   "glossaryTerms": [
+    "s.hajj"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10108:sharh",
    "hadith": "10108",
    "field": "sharh",
@@ -426,6 +724,42 @@
     "s.nabi",
     "s.saw",
     "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10121:benefits",
+   "hadith": "10121",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم عاشوراء، وأنه سُنَّةٌ.",
+    "يسن أن يصوم يومًا قبله معه، وأن يكثر من صيام شهر الله المحرم."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10121",
+   "sentences": [
+    "Die Empfehlung, am Tag von Aschura zu fasten, und dass es eine Sunna ist.",
+    "Es ist Sunna, einen Tag davor zusammen mit ihm zu fasten und im Monat Allahs, dem Muharram, viel zu fasten."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Die Empfehlung, am Tag von Aschura zu fasten, und dass es eine Sunna ist.",
+    "Es ist Sunna, einen Tag davor zusammen mit ihm zu fasten und im Monat Allahs, dem Muharram, viel zu fasten."
+   ],
+   "backSentences": [
+    "The recommendation to fast on the day of Ashura, and that it is a Sunna.",
+    "It is Sunna to fast one day before it together with it and to fast much in the month of Allah, Muharram."
+   ],
+   "backTranslation": "The recommendation to fast on the day of Ashura, and that it is a Sunna. It is Sunna to fast one day before it together with it and to fast much in the month of Allah, Muharram.",
+   "glossaryTerms": [
+    "s.allah"
    ],
    "keptArabic": [],
    "mark": "machine",
@@ -1075,6 +1409,10 @@
   }
  ],
  "left": [
+  {
+   "id": "10121:sharh",
+   "reason": "الجملة 1 تقتبس حديث عائشة «من شاء فليصمه ومن شاء أفطر» ولا رقم له في بياناتنا (القرار 37)"
+  },
   {
    "id": "65523:sharh",
    "reason": "الجملة تقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) ولا رقم له في بياناتنا (القرار 37)"
