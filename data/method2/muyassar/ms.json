@@ -1817,6 +1817,609 @@
    "reviewer": null
   },
   {
+   "id": "quran:7:126",
+   "ar": "ولستَ تعيب منا وتنكر -يا فرعون- إلا إيماننا وتصديقنا بحجج ربنا وأدلته التي جاء بها موسى ولا تقدر على مثلها أنت ولا أحد آخر سوى الله الذي له ملك السموات والأرض، ربنا أَفِضْ علينا صبرًا عظيمًا وثباتا عليه، وتوفَّنا منقادين لأمرك متبعين رسولك.",
+   "sentences": [
+    "Dan engkau tidak mencela dan tidak mengingkari kami, wahai Firaun, kecuali keimanan kami dan pembenaran kami terhadap hujah-hujah Tuhan kami dan bukti-bukti-Nya yang dibawa oleh Musa, yang engkau tidak mampu mendatangkan yang seumpamanya, dan tiada seorang pun yang lain selain Allah, yang memiliki kerajaan langit dan bumi, Tuhan kami, limpahkanlah ke atas kami kesabaran yang besar dan keteguhan di atasnya, dan matikanlah kami dalam keadaan tunduk kepada perintah-Mu lagi mengikuti Rasul-Mu."
+   ],
+   "text": "Dan engkau tidak mencela dan tidak mengingkari kami, wahai Firaun, kecuali keimanan kami dan pembenaran kami terhadap hujah-hujah Tuhan kami dan bukti-bukti-Nya yang dibawa oleh Musa, yang engkau tidak mampu mendatangkan yang seumpamanya, dan tiada seorang pun yang lain selain Allah, yang memiliki kerajaan langit dan bumi, Tuhan kami, limpahkanlah ke atas kami kesabaran yang besar dan keteguhan di atasnya, dan matikanlah kami dalam keadaan tunduk kepada perintah-Mu lagi mengikuti Rasul-Mu.",
+   "backSentences": [
+    "And you do not blame and deny us, O Firaun, except our faith and our affirmation of the proofs of our Lord and His evidences that Musa brought, the like of which you cannot bring, nor can anyone else besides Allah, to whom belongs the dominion of the heavens and the earth, our Lord, pour upon us great patience and steadfastness in it, and take us in death while submitting to Your command and following Your Messenger."
+   ],
+   "backTranslation": "And you do not blame and deny us, O Firaun, except our faith and our affirmation of the proofs of our Lord and His evidences that Musa brought, the like of which you cannot bring, nor can anyone else besides Allah, to whom belongs the dominion of the heavens and the earth, our Lord, pour upon us great patience and steadfastness in it, and take us in death while submitting to Your command and following Your Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:127",
+   "ar": "وقال السادة والكبراء من قوم فرعون لفرعون: أَتَدَعُ موسى وقومه من بني إسرائيل ليفسدوا الناس في أرض \"مصر\" بتغيير دينهم بعبادة الله وحده لا شريك له، وترك عبادتك وعبادة آلهتك؟ قال فرعون: سنُقَتِّل أبناء بني إسرائيل ونستبقي نساءهم أحياء للخدمة، وإنَّا عالون عليهم بقهر المُلْكِ والسلطان.",
+   "sentences": [
+    "Para pembesar dan pemimpin daripada kaum Firaun berkata kepada Firaun: Adakah engkau akan membiarkan Musa dan kaumnya daripada Bani Israil supaya mereka merosakkan manusia di bumi Mesir dengan mengubah agama mereka kepada ibadah Allah semata-mata yang tiada sekutu bagi-Nya, dan meninggalkan ibadah kepadamu dan ibadah kepada tuhan-tuhanmu?",
+    "Firaun berkata: kami akan membunuh anak-anak lelaki Bani Israil dan membiarkan wanita mereka hidup untuk berkhidmat, dan sesungguhnya kami berkuasa atas mereka dengan paksaan kerajaan dan kekuasaan."
+   ],
+   "text": "Para pembesar dan pemimpin daripada kaum Firaun berkata kepada Firaun: Adakah engkau akan membiarkan Musa dan kaumnya daripada Bani Israil supaya mereka merosakkan manusia di bumi Mesir dengan mengubah agama mereka kepada ibadah Allah semata-mata yang tiada sekutu bagi-Nya, dan meninggalkan ibadah kepadamu dan ibadah kepada tuhan-tuhanmu? Firaun berkata: kami akan membunuh anak-anak lelaki Bani Israil dan membiarkan wanita mereka hidup untuk berkhidmat, dan sesungguhnya kami berkuasa atas mereka dengan paksaan kerajaan dan kekuasaan.",
+   "backSentences": [
+    "The nobles and leaders of the people of Firaun said to Firaun: Will you leave Musa and his people of the Children of Israel to corrupt the people in the land of Egypt by changing their religion to the worship of Allah alone who has no partner, and abandoning the worship of you and the worship of your gods?",
+    "Firaun said: we will kill the sons of the Children of Israel and keep their women alive for service, and indeed we are dominant over them by the compulsion of kingship and authority."
+   ],
+   "backTranslation": "The nobles and leaders of the people of Firaun said to Firaun: Will you leave Musa and his people of the Children of Israel to corrupt the people in the land of Egypt by changing their religion to the worship of Allah alone who has no partner, and abandoning the worship of you and the worship of your gods? Firaun said: we will kill the sons of the Children of Israel and keep their women alive for service, and indeed we are dominant over them by the compulsion of kingship and authority.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:128",
+   "ar": "قال موسى لقومه -من بني إسرائيل-: استعينوا بالله على فرعون وقومه، واصبروا على ما نالكم من فرعون من المكاره في أنفسكم وأبنائكم. إن الأرض كلها لله يورثها من يشاء من عباده، والعاقبة المحمودة لمن اتقى الله ففعل أوامره واجتنب نواهيه.",
+   "sentences": [
+    "Musa berkata kepada kaumnya, daripada Bani Israil: Mohonlah pertolongan kepada Allah terhadap Firaun dan kaumnya, dan bersabarlah atas apa yang menimpa kamu daripada Firaun berupa kesusahan pada diri kamu dan anak-anak kamu.",
+    "Sesungguhnya seluruh bumi (lillahi yurithuha man yasha'u min 'ibadihi wal-'aqibatu), iaitu kesudahan yang terpuji bagi sesiapa yang bertakwa kepada Allah lalu melaksanakan perintah-Nya dan menjauhi larangan-Nya."
+   ],
+   "text": "Musa berkata kepada kaumnya, daripada Bani Israil: Mohonlah pertolongan kepada Allah terhadap Firaun dan kaumnya, dan bersabarlah atas apa yang menimpa kamu daripada Firaun berupa kesusahan pada diri kamu dan anak-anak kamu. Sesungguhnya seluruh bumi (lillahi yurithuha man yasha'u min 'ibadihi wal-'aqibatu), iaitu kesudahan yang terpuji bagi sesiapa yang bertakwa kepada Allah lalu melaksanakan perintah-Nya dan menjauhi larangan-Nya.",
+   "backSentences": [
+    "Musa said to his people, of the Children of Israel: Seek help from Allah against Firaun and his people, and be patient over what befell you from Firaun of hardships in yourselves and your sons.",
+    "Indeed the whole earth (lillahi yurithuha man yasha'u min 'ibadihi wal-'aqibatu), that is, the praiseworthy outcome for whoever fears Allah, so he does His commands and avoids His prohibitions."
+   ],
+   "backTranslation": "Musa said to his people, of the Children of Israel: Seek help from Allah against Firaun and his people, and be patient over what befell you from Firaun of hardships in yourselves and your sons. Indeed the whole earth (lillahi yurithuha man yasha'u min 'ibadihi wal-'aqibatu), that is, the praiseworthy outcome for whoever fears Allah, so he does His commands and avoids His prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:128",
+     "ar": "لله يورثها من يشاء من عباده، والعاقبة"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:129",
+   "ar": "قال قوم موسى -من بني إسرائيل- لنبيهم موسى: ابتُلينا وأُوذينا بذبح أبنائنا واستحياء نسائنا على يد فرعون وقومه، من قبل أن تأتينا، ومن بعد ما جئتنا، قال موسى لهم: لعل ربكم أن يهلك عدوكم فرعون وقومه، ويستخلفكم في أرضهم بعد هلاكهم، فينظر كيف تعملون، هل تشكرون أو تكفرون؟",
+   "sentences": [
+    "Kaum Musa daripada Bani Israil berkata kepada nabi mereka Musa: Kami telah diuji dan disakiti dengan penyembelihan anak-anak lelaki kami dan membiarkan wanita kami hidup di tangan Firaun dan kaumnya, (min qabli an ta'tiyana wa min ba'di ma ji'tana), Musa berkata kepada mereka: Mudah-mudahan Tuhan kamu membinasakan musuh kamu Firaun dan kaumnya, dan menjadikan kamu pengganti di bumi mereka selepas kebinasaan mereka, lalu Dia melihat bagaimana kamu beramal, adakah kamu bersyukur atau kamu kufur?"
+   ],
+   "text": "Kaum Musa daripada Bani Israil berkata kepada nabi mereka Musa: Kami telah diuji dan disakiti dengan penyembelihan anak-anak lelaki kami dan membiarkan wanita kami hidup di tangan Firaun dan kaumnya, (min qabli an ta'tiyana wa min ba'di ma ji'tana), Musa berkata kepada mereka: Mudah-mudahan Tuhan kamu membinasakan musuh kamu Firaun dan kaumnya, dan menjadikan kamu pengganti di bumi mereka selepas kebinasaan mereka, lalu Dia melihat bagaimana kamu beramal, adakah kamu bersyukur atau kamu kufur?",
+   "backSentences": [
+    "The people of Musa, of the Children of Israel, said to their prophet Musa: We were tried and harmed by the slaughter of our sons and the keeping alive of our women at the hands of Firaun and his people, (min qabli an ta'tiyana wa min ba'di ma ji'tana), Musa said to them: Perhaps your Lord will destroy your enemy Firaun and his people, and make you successors in their land after their destruction, and He will see how you act, whether you are thankful or disbelieve?"
+   ],
+   "backTranslation": "The people of Musa, of the Children of Israel, said to their prophet Musa: We were tried and harmed by the slaughter of our sons and the keeping alive of our women at the hands of Firaun and his people, (min qabli an ta'tiyana wa min ba'di ma ji'tana), Musa said to them: Perhaps your Lord will destroy your enemy Firaun and his people, and make you successors in their land after their destruction, and He will see how you act, whether you are thankful or disbelieve?",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:129",
+     "ar": "من قبل أن تأتينا، ومن بعد ما جئتنا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:130",
+   "ar": "ولقد ابتلينا فرعون وقومه بالقحط والجدب، ونَقْص ثمارهم وغَلاتهم؛ ليتذكروا، وينزجروا عن ضلالاتهم، ويفزعوا إلى ربهم بالتوبة.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah menguji Firaun dan kaumnya dengan kemarau dan kekeringan, dan kekurangan buah-buahan dan hasil tanaman mereka;",
+    "supaya mereka mengambil peringatan, berhenti daripada kesesatan mereka, dan bergegas kepada Tuhan mereka dengan bertaubat."
+   ],
+   "text": "Dan sesungguhnya Kami telah menguji Firaun dan kaumnya dengan kemarau dan kekeringan, dan kekurangan buah-buahan dan hasil tanaman mereka; supaya mereka mengambil peringatan, berhenti daripada kesesatan mereka, dan bergegas kepada Tuhan mereka dengan bertaubat.",
+   "backSentences": [
+    "And indeed We tried Firaun and his people with drought and barrenness, and a shortage of their fruits and crops;",
+    "so that they might take heed, stop their misguidance, and hasten to their Lord with repentance."
+   ],
+   "backTranslation": "And indeed We tried Firaun and his people with drought and barrenness, and a shortage of their fruits and crops; so that they might take heed, stop their misguidance, and hasten to their Lord with repentance.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:131",
+   "ar": "فإذا جاء فرعونَ وقومَه الخِصْبُ والرزقُ قالوا: هذا لنا بما نستحقه، وإن يُصِبْهم جدب وقحط يتشاءموا، ويقولوا: هذا بسبب موسى ومَن معه. ألا إنَّ ما يصيبهم من الجدب والقحط إنما هو بقضاء الله وقدره، وبسبب ذنوبهم وكفرهم، ولكن أكثر قوم فرعون لا يعلمون ذلك؛ لانغمارهم في الجهل والضلال.",
+   "sentences": [
+    "Maka apabila datang kepada Firaun dan kaumnya kesuburan dan rezeki, mereka berkata: Ini milik kami kerana kami berhak mendapatnya, dan jika mereka ditimpa kekeringan dan kemarau mereka menganggapnya sial, dan berkata: Ini disebabkan Musa dan orang-orang yang bersamanya.",
+    "Ketahuilah, sesungguhnya apa yang menimpa mereka daripada kekeringan dan kemarau itu hanyalah dengan qada dan qadar Allah, dan disebabkan dosa dan kekufuran mereka, tetapi kebanyakan kaum Firaun tidak mengetahui perkara itu;",
+    "kerana mereka tenggelam dalam kejahilan dan kesesatan."
+   ],
+   "text": "Maka apabila datang kepada Firaun dan kaumnya kesuburan dan rezeki, mereka berkata: Ini milik kami kerana kami berhak mendapatnya, dan jika mereka ditimpa kekeringan dan kemarau mereka menganggapnya sial, dan berkata: Ini disebabkan Musa dan orang-orang yang bersamanya. Ketahuilah, sesungguhnya apa yang menimpa mereka daripada kekeringan dan kemarau itu hanyalah dengan qada dan qadar Allah, dan disebabkan dosa dan kekufuran mereka, tetapi kebanyakan kaum Firaun tidak mengetahui perkara itu; kerana mereka tenggelam dalam kejahilan dan kesesatan.",
+   "backSentences": [
+    "So when fertility and provision came to Firaun and his people, they said: This is ours because we deserve it, and if drought and barrenness afflicted them they took it as an ill omen, and said: This is because of Musa and those with him.",
+    "Know that what afflicts them of drought and barrenness is only by the decree and destiny of Allah, and because of their sins and disbelief, but most of the people of Firaun do not know that;",
+    "because they are immersed in ignorance and misguidance."
+   ],
+   "backTranslation": "So when fertility and provision came to Firaun and his people, they said: This is ours because we deserve it, and if drought and barrenness afflicted them they took it as an ill omen, and said: This is because of Musa and those with him. Know that what afflicts them of drought and barrenness is only by the decree and destiny of Allah, and because of their sins and disbelief, but most of the people of Firaun do not know that; because they are immersed in ignorance and misguidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:132",
+   "ar": "وقال قوم فرعون لموسى: أي آية تأتِنا بها، ودلالة وحجة أقمتها لتصرفنا عما نحن عليه من دين فرعون، فما نحن لك بمصدِّقين.",
+   "sentences": [
+    "Dan kaum Firaun berkata kepada Musa: Apa sahaja tanda yang engkau bawa kepada kami, dan apa sahaja bukti dan hujah yang engkau dirikan untuk memalingkan kami daripada apa yang kami berada di atasnya daripada agama Firaun, maka kami tidak akan membenarkan engkau."
+   ],
+   "text": "Dan kaum Firaun berkata kepada Musa: Apa sahaja tanda yang engkau bawa kepada kami, dan apa sahaja bukti dan hujah yang engkau dirikan untuk memalingkan kami daripada apa yang kami berada di atasnya daripada agama Firaun, maka kami tidak akan membenarkan engkau.",
+   "backSentences": [
+    "And the people of Firaun said to Musa: Whatever sign you bring us, and whatever proof and argument you establish to turn us away from what we are upon of the religion of Firaun, we will not believe you."
+   ],
+   "backTranslation": "And the people of Firaun said to Musa: Whatever sign you bring us, and whatever proof and argument you establish to turn us away from what we are upon of the religion of Firaun, we will not believe you.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:133",
+   "ar": "فأرسلنا عليهم سيلا جارفًا أغرق الزروع والثمار، وأرسلنا الجراد، فأكل زروعهم وثمارهم وأبوابهم وسقوفهم وثيابهم، وأرسلنا القُمَّل الذي يفسد الثمار ويقضي على الحيوان والنبات، وأرسلنا الضفادع فملأت آنيتهم وأطعمتهم ومضاجعهم، وأرسلنا أيضًا الدم فصارت أنهارهم وآبارهم دمًا، ولم يجدوا ماء صالحًا للشرب، هذه آيات من آيات الله لا يقدر عليها غيره، مفرقات بعضها عن بعض، ومع كل هذا ترفَّع قوم فرعون، فاستكبروا عن الإيمان بالله، وكانوا قومًا يعملون بما ينهى الله عنه من المعاصي والفسق عتوًّا وتمردًا.",
+   "sentences": [
+    "Maka Kami menghantar ke atas mereka banjir yang menyapu bersih yang menenggelamkan tanaman dan buah-buahan, dan Kami menghantar belalang lalu ia memakan tanaman dan buah-buahan mereka dan pintu-pintu mereka dan bumbung-bumbung mereka dan pakaian mereka, dan Kami menghantar kutu yang merosakkan buah-buahan dan membinasakan haiwan dan tumbuhan, dan Kami menghantar katak lalu ia memenuhi bekas-bekas mereka dan makanan mereka dan tempat tidur mereka, dan Kami menghantar juga darah lalu sungai-sungai mereka dan perigi-perigi mereka menjadi darah, dan mereka tidak mendapati air yang sesuai untuk diminum, ini adalah tanda-tanda daripada tanda-tanda Allah yang tiada selain-Nya mampu melakukannya, terpisah antara satu sama lain, dan bersama semua ini kaum Firaun berasa tinggi diri lalu menyombong daripada beriman kepada Allah, dan mereka kaum yang melakukan apa yang Allah larang daripada kemaksiatan dan kefasikan kerana keangkuhan dan pemberontakan."
+   ],
+   "text": "Maka Kami menghantar ke atas mereka banjir yang menyapu bersih yang menenggelamkan tanaman dan buah-buahan, dan Kami menghantar belalang lalu ia memakan tanaman dan buah-buahan mereka dan pintu-pintu mereka dan bumbung-bumbung mereka dan pakaian mereka, dan Kami menghantar kutu yang merosakkan buah-buahan dan membinasakan haiwan dan tumbuhan, dan Kami menghantar katak lalu ia memenuhi bekas-bekas mereka dan makanan mereka dan tempat tidur mereka, dan Kami menghantar juga darah lalu sungai-sungai mereka dan perigi-perigi mereka menjadi darah, dan mereka tidak mendapati air yang sesuai untuk diminum, ini adalah tanda-tanda daripada tanda-tanda Allah yang tiada selain-Nya mampu melakukannya, terpisah antara satu sama lain, dan bersama semua ini kaum Firaun berasa tinggi diri lalu menyombong daripada beriman kepada Allah, dan mereka kaum yang melakukan apa yang Allah larang daripada kemaksiatan dan kefasikan kerana keangkuhan dan pemberontakan.",
+   "backSentences": [
+    "So We sent upon them a sweeping flood that drowned the crops and fruits, and We sent locusts, and they ate their crops and their fruits and their doors and their roofs and their clothes, and We sent lice that spoil fruits and destroy animals and plants, and We sent frogs, and they filled their vessels and their foods and their beds, and We also sent blood, so their rivers and wells became blood, and they found no water fit for drinking, these are signs from the signs of Allah that none other than Him is able to do, separated from one another, and with all this the people of Firaun held themselves high, so they were arrogant against believing in Allah, and they were a people who did what Allah forbids of disobedience and transgression out of insolence and rebellion."
+   ],
+   "backTranslation": "So We sent upon them a sweeping flood that drowned the crops and fruits, and We sent locusts, and they ate their crops and their fruits and their doors and their roofs and their clothes, and We sent lice that spoil fruits and destroy animals and plants, and We sent frogs, and they filled their vessels and their foods and their beds, and We also sent blood, so their rivers and wells became blood, and they found no water fit for drinking, these are signs from the signs of Allah that none other than Him is able to do, separated from one another, and with all this the people of Firaun held themselves high, so they were arrogant against believing in Allah, and they were a people who did what Allah forbids of disobedience and transgression out of insolence and rebellion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:134",
+   "ar": "ولما نزل العذاب على فرعون وقومه فزعوا إلى موسى وقالوا: يا موسى ادع لنا ربك بما أوحى به إليك مِن رَفْع العذاب بالتوبة، لئن رفعت عنا العذاب الذي نحن فيه لنصدِّقنَّ بما جئت به، ونتبع ما دعوت إليه، ولنطلقنَّ معك بني إسرائيل، فلا نمنعهم من أن يذهبوا حيث شاؤوا.",
+   "sentences": [
+    "Dan apabila azab turun ke atas Firaun dan kaumnya, mereka bergegas kepada Musa lalu berkata: (ya musa ud'u lana rabbaka bima), iaitu apa yang diwahyukan kepadamu tentang pengangkatan azab dengan taubat, jika engkau mengangkat daripada kami azab yang kami berada padanya, pasti kami akan membenarkan apa yang engkau bawa, dan mengikuti apa yang engkau seru kepadanya, dan pasti kami akan melepaskan Bani Israil bersamamu, maka kami tidak akan menghalang mereka daripada pergi ke mana sahaja yang mereka mahu."
+   ],
+   "text": "Dan apabila azab turun ke atas Firaun dan kaumnya, mereka bergegas kepada Musa lalu berkata: (ya musa ud'u lana rabbaka bima), iaitu apa yang diwahyukan kepadamu tentang pengangkatan azab dengan taubat, jika engkau mengangkat daripada kami azab yang kami berada padanya, pasti kami akan membenarkan apa yang engkau bawa, dan mengikuti apa yang engkau seru kepadanya, dan pasti kami akan melepaskan Bani Israil bersamamu, maka kami tidak akan menghalang mereka daripada pergi ke mana sahaja yang mereka mahu.",
+   "backSentences": [
+    "And when the punishment came down upon Firaun and his people, they hastened to Musa and said: (ya musa ud'u lana rabbaka bima), that is, what was revealed to you about the lifting of the punishment by repentance, if you lift from us the punishment we are in, we will surely believe what you brought, and follow what you called to, and we will surely release the Children of Israel with you, so we will not prevent them from going wherever they wish."
+   ],
+   "backTranslation": "And when the punishment came down upon Firaun and his people, they hastened to Musa and said: (ya musa ud'u lana rabbaka bima), that is, what was revealed to you about the lifting of the punishment by repentance, if you lift from us the punishment we are in, we will surely believe what you brought, and follow what you called to, and we will surely release the Children of Israel with you, so we will not prevent them from going wherever they wish.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.musa"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:134",
+     "ar": "يا موسى ادع لنا ربك بما"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:135",
+   "ar": "فلما رفع الله عنهم العذاب الذى أنزله بهم إلى أجلٍ هم بالغوه لا محالة فيعذبون فيه، لا ينفعهم ما تقدَّم لهم من الإمهال وكَشْفِ العذاب إلى حلوله، إذا هم ينقضون عهودهم التي عاهدوا عليها ربهم وموسى، ويقيمون على كفرهم وضلالهم.",
+   "sentences": [
+    "Maka apabila Allah mengangkat daripada mereka azab yang Dia turunkan kepada mereka sehingga suatu tempoh yang pasti mereka akan sampai kepadanya lalu mereka diazab padanya, tidak memberi manfaat kepada mereka apa yang telah berlalu bagi mereka daripada penangguhan dan pengangkatan azab sehingga tibanya, tiba-tiba mereka mungkir janji-janji yang telah mereka janjikan kepada Tuhan mereka dan Musa, dan terus berada dalam kekufuran dan kesesatan mereka."
+   ],
+   "text": "Maka apabila Allah mengangkat daripada mereka azab yang Dia turunkan kepada mereka sehingga suatu tempoh yang pasti mereka akan sampai kepadanya lalu mereka diazab padanya, tidak memberi manfaat kepada mereka apa yang telah berlalu bagi mereka daripada penangguhan dan pengangkatan azab sehingga tibanya, tiba-tiba mereka mungkir janji-janji yang telah mereka janjikan kepada Tuhan mereka dan Musa, dan terus berada dalam kekufuran dan kesesatan mereka.",
+   "backSentences": [
+    "So when Allah lifted from them the punishment He had sent down upon them until a term which they would surely reach and be punished in, what had preceded for them of respite and the lifting of the punishment until it came did not benefit them, suddenly they broke their covenants which they had covenanted with their Lord and Musa, and persisted in their disbelief and misguidance."
+   ],
+   "backTranslation": "So when Allah lifted from them the punishment He had sent down upon them until a term which they would surely reach and be punished in, what had preceded for them of respite and the lifting of the punishment until it came did not benefit them, suddenly they broke their covenants which they had covenanted with their Lord and Musa, and persisted in their disbelief and misguidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:136",
+   "ar": "فانتقمنا منهم حين جاء الأجل المحدد لإهلاكهم، وذلك بإحلال نقمتنا عليهم، وهي إغراقهم في البحر؛ بسبب تكذيبهم بالمعجزات التي ظهرت على يد موسى، وكانوا عن هذه المعجزات غافلين، وتلك الغفلة هي سبب التكذيب.",
+   "sentences": [
+    "Maka Kami menimpakan balasan ke atas mereka apabila tiba tempoh yang ditetapkan untuk membinasakan mereka, dan itu dengan menurunkan balasan Kami ke atas mereka, iaitu menenggelamkan mereka di laut;",
+    "disebabkan pendustaan mereka terhadap mukjizat-mukjizat yang zahir di tangan Musa, dan mereka lalai daripada mukjizat-mukjizat ini, dan kelalaian itu ialah sebab pendustaan."
+   ],
+   "text": "Maka Kami menimpakan balasan ke atas mereka apabila tiba tempoh yang ditetapkan untuk membinasakan mereka, dan itu dengan menurunkan balasan Kami ke atas mereka, iaitu menenggelamkan mereka di laut; disebabkan pendustaan mereka terhadap mukjizat-mukjizat yang zahir di tangan Musa, dan mereka lalai daripada mukjizat-mukjizat ini, dan kelalaian itu ialah sebab pendustaan.",
+   "backSentences": [
+    "So We brought retribution upon them when the term set for their destruction came, and that was by bringing Our retribution upon them, which was drowning them in the sea;",
+    "because of their denial of the miracles that appeared at the hands of Musa, and they were heedless of these miracles, and that heedlessness was the cause of the denial."
+   ],
+   "backTranslation": "So We brought retribution upon them when the term set for their destruction came, and that was by bringing Our retribution upon them, which was drowning them in the sea; because of their denial of the miracles that appeared at the hands of Musa, and they were heedless of these miracles, and that heedlessness was the cause of the denial.",
+   "glossaryTerms": [
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:137",
+   "ar": "وأررثنا بني إسرائيل الذين كانوا يُستَذَلُّون للخدمة، مشارق الأرض ومغاربها (وهي بلاد \"الشام\") التي باركنا فيها، بإخراج الزروع والثمار والأنهار، وتمت كلمة ربك -أيها الرسول- الحسنى على بني إسرائيل بالتمكين لهم في الأرض؛ بسبب صبرهم على أذى فرعون وقومه، ودمَّرنا ما كان يصنع فرعون وقومه من العمارات والمزارع، وما كانوا يبنون من الأبنية والقصور وغير ذلك.",
+   "sentences": [
+    "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, dan sempurnalah kalimah Tuhanmu yang baik, wahai Rasul, ke atas Bani Israil dengan memberi mereka kekuasaan di bumi;",
+    "disebabkan kesabaran mereka terhadap gangguan Firaun dan kaumnya, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), iaitu apa yang mereka buat daripada bangunan dan ladang, dan apa yang mereka bina daripada binaan dan istana dan sebagainya."
+   ],
+   "text": "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, dan sempurnalah kalimah Tuhanmu yang baik, wahai Rasul, ke atas Bani Israil dengan memberi mereka kekuasaan di bumi; disebabkan kesabaran mereka terhadap gangguan Firaun dan kaumnya, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), iaitu apa yang mereka buat daripada bangunan dan ladang, dan apa yang mereka bina daripada binaan dan istana dan sebagainya.",
+   "backSentences": [
+    "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, and the good word of your Lord was fulfilled, O Messenger, upon the Children of Israel by giving them dominion in the land;",
+    "because of their patience over the harm of Firaun and his people, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), that is, what they made of buildings and farms, and what they constructed of structures and palaces and so on."
+   ],
+   "backTranslation": "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, and the good word of your Lord was fulfilled, O Messenger, upon the Children of Israel by giving them dominion in the land; because of their patience over the harm of Firaun and his people, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), that is, what they made of buildings and farms, and what they constructed of structures and palaces and so on.",
+   "glossaryTerms": [
+    "m.firawn",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:137",
+     "ar": "ودمَّرنا ما كان يصنع فرعون وقومه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:138",
+   "ar": "وقطعنا ببني إسرائيل البحر، فمرُّوا على قوم يقيمون ويواظبون على عبادة أصنام لهم، قال بنو إسرائيل: اجعل لنا يا موسى صنمًا نعبده ونتخذه إلهًا، كما لهؤلاء القوم أصنام يعبدونها، قال موسى لهم: إنكم أيها القوم تجهلون عظمة الله، ولا تعلمون أن العبادة لا تنبغي إلا لله الواحد القهار.",
+   "sentences": [
+    "Dan Kami menyeberangkan Bani Israil melintasi laut, lalu mereka melalui suatu kaum yang menetap dan tekun menyembah berhala-berhala mereka, Bani Israil berkata: Jadikanlah untuk kami, wahai Musa, sebuah berhala yang kami sembah dan kami jadikan tuhan, sebagaimana kaum ini mempunyai berhala-berhala yang mereka sembah, Musa berkata kepada mereka: Sesungguhnya kamu, wahai kaum, tidak mengetahui kebesaran Allah, dan tidak mengetahui bahawa ibadah tidak layak melainkan kepada Allah Yang Maha Esa lagi Maha Perkasa."
+   ],
+   "text": "Dan Kami menyeberangkan Bani Israil melintasi laut, lalu mereka melalui suatu kaum yang menetap dan tekun menyembah berhala-berhala mereka, Bani Israil berkata: Jadikanlah untuk kami, wahai Musa, sebuah berhala yang kami sembah dan kami jadikan tuhan, sebagaimana kaum ini mempunyai berhala-berhala yang mereka sembah, Musa berkata kepada mereka: Sesungguhnya kamu, wahai kaum, tidak mengetahui kebesaran Allah, dan tidak mengetahui bahawa ibadah tidak layak melainkan kepada Allah Yang Maha Esa lagi Maha Perkasa.",
+   "backSentences": [
+    "And We took the Children of Israel across the sea, so they passed by a people who stayed and persisted in worshipping idols of theirs, the Children of Israel said: Make for us, O Musa, an idol that we worship and take as a god, as these people have idols they worship, Musa said to them: Indeed you, O people, do not know the greatness of Allah, and do not know that worship is not fitting except for Allah, the One, the Subduer."
+   ],
+   "backTranslation": "And We took the Children of Israel across the sea, so they passed by a people who stayed and persisted in worshipping idols of theirs, the Children of Israel said: Make for us, O Musa, an idol that we worship and take as a god, as these people have idols they worship, Musa said to them: Indeed you, O people, do not know the greatness of Allah, and do not know that worship is not fitting except for Allah, the One, the Subduer.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:139",
+   "ar": "إن هؤلاء المقيمين على هذه الأصنام مُهْلَك ما هم فيه من الشرك، ومدمَّر وباطل ما كانوا يعملون من عبادتهم لتلك الأصنام، التي لا تدفع عنهم عذاب الله إذا نزل بهم.",
+   "sentences": [
+    "Sesungguhnya mereka yang menetap atas berhala-berhala ini, apa yang mereka berada padanya daripada syirik akan dibinasakan, dan apa yang mereka lakukan daripada penyembahan mereka kepada berhala-berhala itu akan dihancurkan lagi batil, berhala-berhala yang tidak dapat menolak azab Allah daripada mereka apabila ia menimpa mereka."
+   ],
+   "text": "Sesungguhnya mereka yang menetap atas berhala-berhala ini, apa yang mereka berada padanya daripada syirik akan dibinasakan, dan apa yang mereka lakukan daripada penyembahan mereka kepada berhala-berhala itu akan dihancurkan lagi batil, berhala-berhala yang tidak dapat menolak azab Allah daripada mereka apabila ia menimpa mereka.",
+   "backSentences": [
+    "Indeed those who stay upon these idols, what they are in of polytheism will be destroyed, and what they did of their worship of those idols will be ruined and void, idols that cannot ward off from them the punishment of Allah when it befalls them."
+   ],
+   "backTranslation": "Indeed those who stay upon these idols, what they are in of polytheism will be destroyed, and what they did of their worship of those idols will be ruined and void, idols that cannot ward off from them the punishment of Allah when it befalls them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:140",
+   "ar": "قال موسى لقومه: أغير الله أطلب لكم معبودًا تعبدونه من دونه، والله هو الذي خلقكم، وفضَّلكم على عالمي زمانكم بكثرة الأنبياء فيكم، وإهلاك عدوكم وما خصَّكم به من الآيات؟",
+   "sentences": [
+    "Musa berkata kepada kaumnya: Adakah aku mencari untuk kamu sesembahan selain Allah yang kamu sembah selain-Nya, sedangkan Allah itulah yang menciptakan kamu, dan melebihkan kamu atas penduduk alam pada zaman kamu dengan banyaknya nabi-nabi di kalangan kamu, dan dibinasakannya musuh kamu, dan apa yang Dia khususkan kamu dengannya daripada tanda-tanda?"
+   ],
+   "text": "Musa berkata kepada kaumnya: Adakah aku mencari untuk kamu sesembahan selain Allah yang kamu sembah selain-Nya, sedangkan Allah itulah yang menciptakan kamu, dan melebihkan kamu atas penduduk alam pada zaman kamu dengan banyaknya nabi-nabi di kalangan kamu, dan dibinasakannya musuh kamu, dan apa yang Dia khususkan kamu dengannya daripada tanda-tanda?",
+   "backSentences": [
+    "Musa said to his people: Shall I seek for you a deity other than Allah that you worship besides Him, while Allah is the One who created you, and favoured you over the inhabitants of the worlds of your time by the abundance of prophets among you, and the destruction of your enemy, and what He singled you out with of signs?"
+   ],
+   "backTranslation": "Musa said to his people: Shall I seek for you a deity other than Allah that you worship besides Him, while Allah is the One who created you, and favoured you over the inhabitants of the worlds of your time by the abundance of prophets among you, and the destruction of your enemy, and what He singled you out with of signs?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:141",
+   "ar": "واذكروا - يا بني إسرائيل - نِعَمنا عليكم إذ أنقذناكم من أَسْر فرعون وآله، وما كنتم فيه من الهوان والذلة من تذبيح أبنائكم واستبقاء نسائكم للخدمة، وفي حَمْلِكم على أقبح العذاب وأسوئه، ثم إنجائكم، اختبار من الله لكم ونعمة عظيمة.",
+   "sentences": [
+    "Dan ingatlah, wahai Bani Israil, nikmat-nikmat Kami ke atas kamu ketika Kami menyelamatkan kamu daripada tawanan Firaun dan keluarganya, dan apa yang kamu berada padanya daripada kehinaan dan kerendahan, daripada penyembelihan anak-anak lelaki kamu dan membiarkan wanita kamu hidup untuk berkhidmat, dan dalam pemaksaan kamu kepada azab yang paling buruk dan paling jahat, kemudian penyelamatan kamu, adalah ujian daripada Allah kepada kamu dan nikmat yang besar."
+   ],
+   "text": "Dan ingatlah, wahai Bani Israil, nikmat-nikmat Kami ke atas kamu ketika Kami menyelamatkan kamu daripada tawanan Firaun dan keluarganya, dan apa yang kamu berada padanya daripada kehinaan dan kerendahan, daripada penyembelihan anak-anak lelaki kamu dan membiarkan wanita kamu hidup untuk berkhidmat, dan dalam pemaksaan kamu kepada azab yang paling buruk dan paling jahat, kemudian penyelamatan kamu, adalah ujian daripada Allah kepada kamu dan nikmat yang besar.",
+   "backSentences": [
+    "And remember, O Children of Israel, Our blessings upon you when We rescued you from the captivity of Firaun and his people, and what you were in of abasement and lowliness, of the slaughter of your sons and the keeping alive of your women for service, and in your being subjected to the worst and most evil punishment, then your rescue, is a test from Allah for you and a great blessing."
+   ],
+   "backTranslation": "And remember, O Children of Israel, Our blessings upon you when We rescued you from the captivity of Firaun and his people, and what you were in of abasement and lowliness, of the slaughter of your sons and the keeping alive of your women for service, and in your being subjected to the worst and most evil punishment, then your rescue, is a test from Allah for you and a great blessing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:142",
+   "ar": "وواعد الله سبحانه وتعالى موسى لمناجاة ربه ثلاثين ليلة، ثم زاده في الأجل بعد ذلك عشر ليال، فتمَّ ما وَقَّتَه الله لموسى لتكليمه أربعين ليلة. وقال موسى لأخيه هارون -حين أراد المضيَّ لمناجاة ربه-: كن خليفتي في قومي حتى أرجع، وأحمِلَهم على طاعة الله وعبادته، ولا تسلكْ طريق الذين يفسدون في الأرض.",
+   "sentences": [
+    "Dan Allah, Yang Maha Suci lagi Maha Tinggi, menjanjikan kepada Musa untuk bermunajat kepada Tuhannya selama tiga puluh malam, kemudian Dia menambahkan kepadanya pada tempoh itu sepuluh malam selepas itu, maka sempurnalah apa yang Allah tetapkan masanya untuk Musa bagi berbicara dengannya, empat puluh malam.",
+    "(wa qala musa li-akhihi harun), iaitu dia berkata kepadanya ketika hendak pergi bermunajat kepada Tuhannya: Jadilah penggantiku dalam kaumku sehingga aku kembali, dan aku akan membawa mereka kepada ketaatan kepada Allah dan ibadah kepada-Nya, dan janganlah engkau menempuh jalan orang-orang yang membuat kerosakan di bumi."
+   ],
+   "text": "Dan Allah, Yang Maha Suci lagi Maha Tinggi, menjanjikan kepada Musa untuk bermunajat kepada Tuhannya selama tiga puluh malam, kemudian Dia menambahkan kepadanya pada tempoh itu sepuluh malam selepas itu, maka sempurnalah apa yang Allah tetapkan masanya untuk Musa bagi berbicara dengannya, empat puluh malam. (wa qala musa li-akhihi harun), iaitu dia berkata kepadanya ketika hendak pergi bermunajat kepada Tuhannya: Jadilah penggantiku dalam kaumku sehingga aku kembali, dan aku akan membawa mereka kepada ketaatan kepada Allah dan ibadah kepada-Nya, dan janganlah engkau menempuh jalan orang-orang yang membuat kerosakan di bumi.",
+   "backSentences": [
+    "And Allah, the Glorified, the Exalted, made an appointment with Musa to converse with his Lord for thirty nights, then He added to the term ten nights after that, so what Allah had set the time for Musa to speak with him was completed, forty nights.",
+    "(wa qala musa li-akhihi harun), that is, he said to him when he was about to go to converse with his Lord: Be my successor among my people until I return, and I will bring them to obedience to Allah and worship of Him, and do not follow the way of those who corrupt in the land."
+   ],
+   "backTranslation": "And Allah, the Glorified, the Exalted, made an appointment with Musa to converse with his Lord for thirty nights, then He added to the term ten nights after that, so what Allah had set the time for Musa to speak with him was completed, forty nights. (wa qala musa li-akhihi harun), that is, he said to him when he was about to go to converse with his Lord: Be my successor among my people until I return, and I will bring them to obedience to Allah and worship of Him, and do not follow the way of those who corrupt in the land.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:142",
+     "ar": "وقال موسى لأخيه هارون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:143",
+   "ar": "ولما جاء موسى في الوقت المحدد وهو تمام أربعين ليلة، وكلَّمه ربه بما كلَّمه من وحيه وأمره ونهيه، طمع في رؤية الله فطلب النظر إليه، قال الله له: لن تراني، أي لن تقدر على رؤيتي في الدنيا، ولكن انظر إلى الجبل، فإن استقر مكانه إذا تجلَّيتُ له فسوف تراني، فلما تجلَّى ربه للجبل جعله دكًّا مستويًا بالأرض، وسقط موسى مغشيًّا عليه، فلما أفاق من غشيته قال: تنزيهًا لك يا رب عما لا يليق بجلالك، إني تبت إليك من مسألتي إياك الرؤية في هذه الحياة الدنيا، وأنا أول المؤمنين بك من قومي.",
+   "sentences": [
+    "Dan apabila Musa datang pada waktu yang ditetapkan iaitu genap empat puluh malam, dan Tuhannya berbicara kepadanya dengan apa yang Dia bicarakan daripada wahyu-Nya, perintah-Nya dan larangan-Nya, dia berkeinginan melihat Allah lalu meminta untuk memandang-Nya, Allah berfirman kepadanya: Engkau tidak akan melihat-Ku, iaitu engkau tidak akan mampu melihat-Ku di dunia, (wa lakini unzur ila l-jabali fa'in istaqarra makanahu), iaitu jika ia tetap apabila Aku menzahirkan diri kepadanya, (fa-sawfa tarani fa-lamma tajalla rabbuhu lil-jabali ja'alahu dakkan), iaitu hancur lebur, rata dengan tanah, dan Musa jatuh pengsan, maka apabila dia sedar daripada pengsannya dia berkata: Maha Suci Engkau, wahai Tuhan, daripada apa yang tidak layak dengan keagungan-Mu, sesungguhnya aku bertaubat kepada-Mu daripada permintaanku akan penglihatan itu kepada-Mu dalam kehidupan dunia ini, dan akulah yang pertama daripada orang-orang beriman kepada-Mu daripada kaumku."
+   ],
+   "text": "Dan apabila Musa datang pada waktu yang ditetapkan iaitu genap empat puluh malam, dan Tuhannya berbicara kepadanya dengan apa yang Dia bicarakan daripada wahyu-Nya, perintah-Nya dan larangan-Nya, dia berkeinginan melihat Allah lalu meminta untuk memandang-Nya, Allah berfirman kepadanya: Engkau tidak akan melihat-Ku, iaitu engkau tidak akan mampu melihat-Ku di dunia, (wa lakini unzur ila l-jabali fa'in istaqarra makanahu), iaitu jika ia tetap apabila Aku menzahirkan diri kepadanya, (fa-sawfa tarani fa-lamma tajalla rabbuhu lil-jabali ja'alahu dakkan), iaitu hancur lebur, rata dengan tanah, dan Musa jatuh pengsan, maka apabila dia sedar daripada pengsannya dia berkata: Maha Suci Engkau, wahai Tuhan, daripada apa yang tidak layak dengan keagungan-Mu, sesungguhnya aku bertaubat kepada-Mu daripada permintaanku akan penglihatan itu kepada-Mu dalam kehidupan dunia ini, dan akulah yang pertama daripada orang-orang beriman kepada-Mu daripada kaumku.",
+   "backSentences": [
+    "And when Musa came at the appointed time, which was the completion of forty nights, and his Lord spoke to him with what He spoke of His revelation, His command and His prohibition, he longed to see Allah and so asked to look at Him, Allah said to him: You will not see Me, that is, you will not be able to see Me in this world, (wa lakini unzur ila l-jabali fa'in istaqarra makanahu), that is, if it stays firm when I manifest Myself to it, (fa-sawfa tarani fa-lamma tajalla rabbuhu lil-jabali ja'alahu dakkan), that is, crumbled, levelled with the ground, and Musa fell unconscious, so when he recovered from his swoon he said: Glory be to You, O Lord, above what is not fitting for Your majesty, I repent to You for my asking You for the sight in this worldly life, and I am the first of the believers in You from my people."
+   ],
+   "backTranslation": "And when Musa came at the appointed time, which was the completion of forty nights, and his Lord spoke to him with what He spoke of His revelation, His command and His prohibition, he longed to see Allah and so asked to look at Him, Allah said to him: You will not see Me, that is, you will not be able to see Me in this world, (wa lakini unzur ila l-jabali fa'in istaqarra makanahu), that is, if it stays firm when I manifest Myself to it, (fa-sawfa tarani fa-lamma tajalla rabbuhu lil-jabali ja'alahu dakkan), that is, crumbled, levelled with the ground, and Musa fell unconscious, so when he recovered from his swoon he said: Glory be to You, O Lord, above what is not fitting for Your majesty, I repent to You for my asking You for the sight in this worldly life, and I am the first of the believers in You from my people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.musa",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:143",
+     "ar": "ولكن انظر إلى الجبل، فإن استقر مكانه"
+    },
+    {
+     "ref": "7:143",
+     "ar": "فسوف تراني، فلما تجلَّى ربه للجبل جعله دكًّا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:144",
+   "ar": "قال الله يا موسى: إني اخترتك على الناس برسالاتي إلى خلقي الذين أرسلتك إليهم وبكلامي إياك مِن غير وساطة، فخذ ما أعطيتك مِن أمري ونهيي، وتمسَّك به، واعمل به، وكن من الشاكرين لله تعالى على ما آتاك من رسالته، وخصَّك بكلامه.",
+   "sentences": [
+    "Allah berfirman: Wahai Musa, sesungguhnya Aku telah memilih engkau daripada kalangan manusia dengan risalah-risalah-Ku kepada makhluk-Ku yang kepada mereka Aku mengutus engkau, dan dengan kalam-Ku kepada engkau tanpa perantara, maka ambillah apa yang Aku berikan kepada engkau daripada perintah-Ku dan larangan-Ku, dan berpegang teguhlah padanya, dan beramallah dengannya, dan jadilah daripada orang-orang yang bersyukur kepada Allah Taala atas apa yang Dia berikan kepada engkau daripada risalah-Nya, dan Dia khususkan engkau dengan kalam-Nya."
+   ],
+   "text": "Allah berfirman: Wahai Musa, sesungguhnya Aku telah memilih engkau daripada kalangan manusia dengan risalah-risalah-Ku kepada makhluk-Ku yang kepada mereka Aku mengutus engkau, dan dengan kalam-Ku kepada engkau tanpa perantara, maka ambillah apa yang Aku berikan kepada engkau daripada perintah-Ku dan larangan-Ku, dan berpegang teguhlah padanya, dan beramallah dengannya, dan jadilah daripada orang-orang yang bersyukur kepada Allah Taala atas apa yang Dia berikan kepada engkau daripada risalah-Nya, dan Dia khususkan engkau dengan kalam-Nya.",
+   "backSentences": [
+    "Allah said: O Musa, I have chosen you above the people with My messages to My creation to whom I sent you and with My speech to you without an intermediary, so take what I gave you of My command and prohibition, and hold fast to it, and act by it, and be of those who give thanks to Allah the Exalted for what He gave you of His message, and singled you out with His speech."
+   ],
+   "backTranslation": "Allah said: O Musa, I have chosen you above the people with My messages to My creation to whom I sent you and with My speech to you without an intermediary, so take what I gave you of My command and prohibition, and hold fast to it, and act by it, and be of those who give thanks to Allah the Exalted for what He gave you of His message, and singled you out with His speech.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:145",
+   "ar": "وكتبنا لموسى في التوراة من كل ما يحتاج إليه في دينه من الأحكام، موعظة للازدجار والاعتبار وتفصيلا لتكاليف الحلال والحرام والأمر والنهي والقصص والعقائد والأخبار والمغيبات، قال الله له: فخذها بقوة، أي: خذ التوراة بجد واجتهاد، وأمر قومك يعملوا بما شرع الله فيها؛ فإن مَن أشرك منهم ومِن غيرهم فإني سأريه في الآخرة دار الفاسقين، وهي نار الله التي أعدَّها لأعدائه الخارجين عن طاعته.",
+   "sentences": [
+    "Dan Kami menuliskan untuk Musa dalam Taurat daripada segala yang diperlukannya dalam agamanya daripada hukum-hukum, sebagai nasihat untuk pencegahan dan pengajaran dan penjelasan terperinci bagi kewajipan-kewajipan halal dan haram, perintah dan larangan, kisah-kisah, akidah, khabar-khabar dan perkara-perkara ghaib, Allah berfirman kepadanya: Maka ambillah ia dengan kuat, iaitu ambillah Taurat dengan sungguh-sungguh dan usaha, dan perintahkanlah kaummu supaya mereka mengamalkan apa yang Allah syariatkan di dalamnya;",
+    "maka sesungguhnya sesiapa yang mempersekutukan daripada kalangan mereka dan selain mereka, Aku akan memperlihatkan kepadanya di akhirat tempat tinggal orang-orang fasik, iaitu api Allah yang Dia sediakan untuk musuh-musuh-Nya yang keluar daripada ketaatan kepada-Nya."
+   ],
+   "text": "Dan Kami menuliskan untuk Musa dalam Taurat daripada segala yang diperlukannya dalam agamanya daripada hukum-hukum, sebagai nasihat untuk pencegahan dan pengajaran dan penjelasan terperinci bagi kewajipan-kewajipan halal dan haram, perintah dan larangan, kisah-kisah, akidah, khabar-khabar dan perkara-perkara ghaib, Allah berfirman kepadanya: Maka ambillah ia dengan kuat, iaitu ambillah Taurat dengan sungguh-sungguh dan usaha, dan perintahkanlah kaummu supaya mereka mengamalkan apa yang Allah syariatkan di dalamnya; maka sesungguhnya sesiapa yang mempersekutukan daripada kalangan mereka dan selain mereka, Aku akan memperlihatkan kepadanya di akhirat tempat tinggal orang-orang fasik, iaitu api Allah yang Dia sediakan untuk musuh-musuh-Nya yang keluar daripada ketaatan kepada-Nya.",
+   "backSentences": [
+    "And We wrote for Musa in the Torah of everything he needed in his religion of rulings, as an admonition for deterrence and lesson and a detailed explanation of the obligations of the lawful and the forbidden, command and prohibition, stories, creeds, reports and unseen matters, Allah said to him: So take it with strength, that is, take the Torah with earnestness and effort, and command your people to act by what Allah legislated in it;",
+    "so indeed whoever associates others with Allah among them and others, I will show him in the Hereafter the abode of the transgressors, which is the fire of Allah that He prepared for His enemies who went out from obedience to Him."
+   ],
+   "backTranslation": "And We wrote for Musa in the Torah of everything he needed in his religion of rulings, as an admonition for deterrence and lesson and a detailed explanation of the obligations of the lawful and the forbidden, command and prohibition, stories, creeds, reports and unseen matters, Allah said to him: So take it with strength, that is, take the Torah with earnestness and effort, and command your people to act by what Allah legislated in it; so indeed whoever associates others with Allah among them and others, I will show him in the Hereafter the abode of the transgressors, which is the fire of Allah that He prepared for His enemies who went out from obedience to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:146",
+   "ar": "سأصرف عن فَهْم الحجج والأدلة الدالة على عظمتي وشريعتي وأحكامي قلوب المتكبرين عن طاعتي، والمتكبرين على الناس بغير الحق، فلا يتبعون نبيًا ولا يصغون إليه لتكبرهم، وإنْ يَرَ هؤلاء المتكبرون عن الإيمان كل آية لا يؤمنوا بها لإعراضهم ومحادَّتهم لله ورسوله، وإن يروا طريق الصلاح لا يتخذوه طريقًا، وإن يروا طريق الضلال، أي الكفر يتخذوه طريقًا ودينًا؛ وذلك بسبب تكذيبهم بآيات الله وغفلتهم عن النظر فيها والتفكر في دلالاتها.",
+   "sentences": [
+    "Aku akan memalingkan daripada memahami hujah-hujah dan bukti-bukti yang menunjukkan kepada kebesaran-Ku, syariat-Ku dan hukum-hukum-Ku hati orang-orang yang menyombong daripada mentaati-Ku, dan yang menyombong terhadap manusia tanpa hak, maka mereka tidak mengikuti seorang nabi dan tidak mendengar kepadanya kerana kesombongan mereka, dan jika orang-orang yang menyombong daripada beriman ini melihat setiap tanda, mereka tidak beriman kepadanya kerana berpaling dan menentang Allah dan Rasul-Nya, dan jika mereka melihat jalan kebaikan, mereka tidak menjadikannya jalan, dan jika mereka melihat jalan kesesatan, iaitu kekufuran, mereka menjadikannya jalan dan agama;",
+    "dan itu disebabkan pendustaan mereka terhadap tanda-tanda Allah dan kelalaian mereka daripada memerhatikannya dan memikirkan petunjuk-petunjuknya."
+   ],
+   "text": "Aku akan memalingkan daripada memahami hujah-hujah dan bukti-bukti yang menunjukkan kepada kebesaran-Ku, syariat-Ku dan hukum-hukum-Ku hati orang-orang yang menyombong daripada mentaati-Ku, dan yang menyombong terhadap manusia tanpa hak, maka mereka tidak mengikuti seorang nabi dan tidak mendengar kepadanya kerana kesombongan mereka, dan jika orang-orang yang menyombong daripada beriman ini melihat setiap tanda, mereka tidak beriman kepadanya kerana berpaling dan menentang Allah dan Rasul-Nya, dan jika mereka melihat jalan kebaikan, mereka tidak menjadikannya jalan, dan jika mereka melihat jalan kesesatan, iaitu kekufuran, mereka menjadikannya jalan dan agama; dan itu disebabkan pendustaan mereka terhadap tanda-tanda Allah dan kelalaian mereka daripada memerhatikannya dan memikirkan petunjuk-petunjuknya.",
+   "backSentences": [
+    "I will turn away from understanding the proofs and evidences that indicate My greatness, My law and My rulings the hearts of those who are arrogant against obeying Me, and who are arrogant toward people without right, so they do not follow a prophet and do not listen to him because of their arrogance, and if these who are arrogant against believing see every sign, they do not believe in it because of their turning away and their opposition to Allah and His Messenger, and if they see the way of goodness, they do not take it as a way, and if they see the way of misguidance, which is disbelief, they take it as a way and a religion;",
+    "and that is because of their denial of the signs of Allah and their heedlessness of looking into them and reflecting on their indications."
+   ],
+   "backTranslation": "I will turn away from understanding the proofs and evidences that indicate My greatness, My law and My rulings the hearts of those who are arrogant against obeying Me, and who are arrogant toward people without right, so they do not follow a prophet and do not listen to him because of their arrogance, and if these who are arrogant against believing see every sign, they do not believe in it because of their turning away and their opposition to Allah and His Messenger, and if they see the way of goodness, they do not take it as a way, and if they see the way of misguidance, which is disbelief, they take it as a way and a religion; and that is because of their denial of the signs of Allah and their heedlessness of looking into them and reflecting on their indications.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:147",
+   "ar": "والذين كذَّبوا بآيات الله وحججه وبلقاء الله في الآخرة حبطت أعمالهم؛ بسبب فَقْدِ شرطها، وهو الإيمان بالله والتصديق بجزائه، ما يجزون في الآخرة إلا جزاء ما كانوا يعملونه في الدنيا من الكفر والمعاصي، وهو الخلود في النار.",
+   "sentences": [
+    "Dan orang-orang yang mendustakan tanda-tanda Allah dan hujah-hujah-Nya dan pertemuan dengan Allah di akhirat, gugurlah amalan mereka;",
+    "disebabkan hilangnya syaratnya, iaitu beriman kepada Allah dan membenarkan balasan-Nya, mereka tidak dibalas di akhirat melainkan balasan apa yang mereka lakukan di dunia daripada kekufuran dan kemaksiatan, iaitu menetap selama-lamanya di dalam neraka."
+   ],
+   "text": "Dan orang-orang yang mendustakan tanda-tanda Allah dan hujah-hujah-Nya dan pertemuan dengan Allah di akhirat, gugurlah amalan mereka; disebabkan hilangnya syaratnya, iaitu beriman kepada Allah dan membenarkan balasan-Nya, mereka tidak dibalas di akhirat melainkan balasan apa yang mereka lakukan di dunia daripada kekufuran dan kemaksiatan, iaitu menetap selama-lamanya di dalam neraka.",
+   "backSentences": [
+    "And those who denied the signs of Allah and His proofs and the meeting with Allah in the Hereafter, their deeds are void;",
+    "because of the loss of its condition, which is faith in Allah and belief in His recompense, they are not recompensed in the Hereafter except the recompense of what they did in this world of disbelief and disobedience, which is to remain forever in the Fire."
+   ],
+   "backTranslation": "And those who denied the signs of Allah and His proofs and the meeting with Allah in the Hereafter, their deeds are void; because of the loss of its condition, which is faith in Allah and belief in His recompense, they are not recompensed in the Hereafter except the recompense of what they did in this world of disbelief and disobedience, which is to remain forever in the Fire.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:148",
+   "ar": "واتخذ قوم موسى من بعد ما فارقهم ماضيًا لمناجاة ربه معبودًا مِن ذهبهم عِجلا جسدًا بلا روح، له صوت، ألم يعلموا أنه لا يكلمهم، ولا يرشدهم إلى خير؟ أَقْدَمُوا على ما أقدموا عليه من هذا الأمر الشنيع، وكانوا ظالمين لأنفسهم واضعين الشيء في غير موضعه.",
+   "sentences": [
+    "Dan kaum Musa menjadikan, selepas dia meninggalkan mereka pergi untuk bermunajat kepada Tuhannya, sesembahan daripada emas mereka iaitu seekor anak lembu, jasad tanpa roh, yang mempunyai suara, tidakkah mereka mengetahui bahawa ia tidak berbicara dengan mereka dan tidak menunjukkan mereka kepada sebarang kebaikan?",
+    "Mereka melakukan apa yang mereka lakukan daripada perkara yang keji ini, dan mereka menzalimi diri mereka sendiri dengan meletakkan sesuatu bukan pada tempatnya."
+   ],
+   "text": "Dan kaum Musa menjadikan, selepas dia meninggalkan mereka pergi untuk bermunajat kepada Tuhannya, sesembahan daripada emas mereka iaitu seekor anak lembu, jasad tanpa roh, yang mempunyai suara, tidakkah mereka mengetahui bahawa ia tidak berbicara dengan mereka dan tidak menunjukkan mereka kepada sebarang kebaikan? Mereka melakukan apa yang mereka lakukan daripada perkara yang keji ini, dan mereka menzalimi diri mereka sendiri dengan meletakkan sesuatu bukan pada tempatnya.",
+   "backSentences": [
+    "And the people of Musa took, after he left them going to converse with his Lord, a deity from their gold, a calf, a body without a soul, that had a sound, did they not know that it does not speak to them and does not guide them to any good?",
+    "They undertook what they undertook of this abominable matter, and they were wronging themselves, putting a thing in other than its place."
+   ],
+   "backTranslation": "And the people of Musa took, after he left them going to converse with his Lord, a deity from their gold, a calf, a body without a soul, that had a sound, did they not know that it does not speak to them and does not guide them to any good? They undertook what they undertook of this abominable matter, and they were wronging themselves, putting a thing in other than its place.",
+   "glossaryTerms": [
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:149",
+   "ar": "ولما ندم الذين عبدوا العجل مِن دون الله عند رجوع موسى إليهم، ورأوا أنهم قد ضلُّوا عن قصد السبيل، وذهبوا عن دين الله، أخذوا في الإقرار بالعبودية والاستغفار، فقالوا: لئن لم يرحمنا ربنا بقَبول توبتنا، ويستر بها ذنوبنا، لنكونن من الهالكين الذين ذهبت أعمالهم.",
+   "sentences": [
+    "Dan apabila orang-orang yang menyembah anak lembu selain Allah menyesal ketika Musa kembali kepada mereka, dan mereka melihat bahawa mereka telah sesat daripada jalan yang lurus, dan telah keluar daripada agama Allah, mereka mula mengakui kehambaan dan memohon ampun, lalu berkata: Jika Tuhan kami tidak merahmati kami dengan menerima taubat kami, dan menutup dengannya dosa-dosa kami, pasti kami akan termasuk orang-orang yang binasa yang lenyap amalan mereka."
+   ],
+   "text": "Dan apabila orang-orang yang menyembah anak lembu selain Allah menyesal ketika Musa kembali kepada mereka, dan mereka melihat bahawa mereka telah sesat daripada jalan yang lurus, dan telah keluar daripada agama Allah, mereka mula mengakui kehambaan dan memohon ampun, lalu berkata: Jika Tuhan kami tidak merahmati kami dengan menerima taubat kami, dan menutup dengannya dosa-dosa kami, pasti kami akan termasuk orang-orang yang binasa yang lenyap amalan mereka.",
+   "backSentences": [
+    "And when those who worshipped the calf besides Allah regretted at the return of Musa to them, and saw that they had gone astray from the right way, and gone away from the religion of Allah, they began to acknowledge servitude and seek forgiveness, and said: If our Lord does not have mercy on us by accepting our repentance, and cover our sins by it, we will surely be among the destroyed whose deeds are lost."
+   ],
+   "backTranslation": "And when those who worshipped the calf besides Allah regretted at the return of Musa to them, and saw that they had gone astray from the right way, and gone away from the religion of Allah, they began to acknowledge servitude and seek forgiveness, and said: If our Lord does not have mercy on us by accepting our repentance, and cover our sins by it, we will surely be among the destroyed whose deeds are lost.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:7:150",
+   "ar": "ولما رجع موسى إلى قومه مِن بني إسرائيل غضبان حزينًا؛ لأن الله قد أخبره أنه قد فُتِن قومه، وأن السامريَّ قد أضلَّهم، قال موسى: بئس الخلافة التي خلفتموني مِن بعدي، أعجلتم أَمْر ربكم؟ أي: أستعجلتم مجيئي إليكم وهو مقدَّر من الله تعالى؟ وألقى موسى ألواح التوراة غضبا على قومه الذين عبدوا العجل، وغضبًا على أخيه هارون، وأمسك برأس أخيه يجره إليه، قال هارون مستعطفًا: يا ابن أمي: إن القوم استذلوني وعدُّوني ضعيفًا وقاربوا أن يقتلوني، فلا تَسرَّ الأعداء بما تفعل بي، ولا تجعلني في غضبك مع القوم الذين خالفوا أمرك وعبدوا العجل.",
+   "sentences": [
+    "Dan apabila Musa kembali kepada kaumnya daripada Bani Israil dalam keadaan marah lagi sedih;",
+    "kerana Allah telah memberitahunya bahawa kaumnya telah diuji, dan bahawa as-Samiri telah menyesatkan mereka, Musa berkata: Seburuk-buruk penggantian yang (khalaftumuni min ba'di a'ajiltum amra rabbikum)?",
+    "Iaitu adakah kamu tergesa-gesa dengan kedatanganku kepada kamu sedangkan ia telah ditakdirkan oleh Allah Taala?",
+    "Dan Musa mencampakkan lembaran-lembaran Taurat kerana marah kepada kaumnya yang menyembah anak lembu, dan marah kepada saudaranya Harun, dan dia memegang kepala saudaranya menariknya kepadanya, Harun berkata dengan memohon belas kasihan: Wahai anak ibuku, sesungguhnya kaum itu telah merendahkan aku dan menganggap aku lemah dan hampir membunuhku, maka janganlah engkau menggembirakan musuh-musuh dengan apa yang engkau lakukan kepadaku, dan janganlah engkau menjadikan aku dalam kemarahanmu bersama kaum yang menyalahi perintahmu dan menyembah anak lembu."
+   ],
+   "text": "Dan apabila Musa kembali kepada kaumnya daripada Bani Israil dalam keadaan marah lagi sedih; kerana Allah telah memberitahunya bahawa kaumnya telah diuji, dan bahawa as-Samiri telah menyesatkan mereka, Musa berkata: Seburuk-buruk penggantian yang (khalaftumuni min ba'di a'ajiltum amra rabbikum)? Iaitu adakah kamu tergesa-gesa dengan kedatanganku kepada kamu sedangkan ia telah ditakdirkan oleh Allah Taala? Dan Musa mencampakkan lembaran-lembaran Taurat kerana marah kepada kaumnya yang menyembah anak lembu, dan marah kepada saudaranya Harun, dan dia memegang kepala saudaranya menariknya kepadanya, Harun berkata dengan memohon belas kasihan: Wahai anak ibuku, sesungguhnya kaum itu telah merendahkan aku dan menganggap aku lemah dan hampir membunuhku, maka janganlah engkau menggembirakan musuh-musuh dengan apa yang engkau lakukan kepadaku, dan janganlah engkau menjadikan aku dalam kemarahanmu bersama kaum yang menyalahi perintahmu dan menyembah anak lembu.",
+   "backSentences": [
+    "And when Musa returned to his people of the Children of Israel angry and grieved;",
+    "because Allah had informed him that his people had been tried, and that the Samiri had misled them, Musa said: What an evil succession (khalaftumuni min ba'di a'ajiltum amra rabbikum)?",
+    "That is, did you hasten my coming to you when it was decreed by Allah the Exalted?",
+    "And Musa threw down the tablets of the Torah in anger at his people who worshipped the calf, and in anger at his brother Harun, and he seized his brother's head pulling him toward him, Harun said, appealing for mercy: O son of my mother, indeed the people humiliated me and counted me weak and were about to kill me, so do not make the enemies gloat by what you do to me, and do not place me in your anger with the people who opposed your command and worshipped the calf."
+   ],
+   "backTranslation": "And when Musa returned to his people of the Children of Israel angry and grieved; because Allah had informed him that his people had been tried, and that the Samiri had misled them, Musa said: What an evil succession (khalaftumuni min ba'di a'ajiltum amra rabbikum)? That is, did you hasten my coming to you when it was decreed by Allah the Exalted? And Musa threw down the tablets of the Torah in anger at his people who worshipped the calf, and in anger at his brother Harun, and he seized his brother's head pulling him toward him, Harun said, appealing for mercy: O son of my mother, indeed the people humiliated me and counted me weak and were about to kill me, so do not make the enemies gloat by what you do to me, and do not place me in your anger with the people who opposed your command and worshipped the calf.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "7:150",
+     "ar": "خلفتموني مِن بعدي، أعجلتم أَمْر ربكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:8:40",
    "ar": "وإن أعرض هؤلاء المشركون عمَّا دعوتموهم إليه -أيها المؤمنون- من الإيمان بالله ورسوله وترك قتالكم، وأبَوْا إلا الإصرار على الكفر وقتالكم، فأيقِنوا أن الله معينكم وناصركم عليهم. نِعْمَ المعين والناصر لكم ولأوليائه على أعدائكم.",
    "sentences": [
