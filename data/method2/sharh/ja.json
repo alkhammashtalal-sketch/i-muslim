@@ -1,0 +1,217 @@
+{
+ "lang": "ja",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Japanese by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Japanese has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 1170,
+  "rows": 2340
+ },
+ "rows": [
+  {
+   "id": "3449:sharh",
+   "hadith": "3449",
+   "field": "sharh",
+   "ar": "سألت معاذة العدوية أم المؤمنين عائشة رضي الله عنها، فقالت: ما بال الحائض تقضي الصوم، ولا تقضي الصلاة؟ \n\nفقالت لها: أأنت من الخوارج الحرورية الذين يكثرون الأسئلة للتَّعَنُّت والتشدد؟ \n\nقلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا الحيض مع النبي صلى الله عليه وسلم، فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "アダウィー族のムアーザは、信仰者たちの母アーイシャ（アッラーのご満悦あれ）に尋ね、«ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» と言った。",
+    "するとアーイシャは彼女に言った。あなたは、意地悪さと厳格さのために質問を重ねる、ハワーリジュ派のハルーリー派の者ですか。",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» 月経が、私たちが預言者（アッラーからの祝福と平安あれ）のもとにいた時に、«فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": "アダウィー族のムアーザは、信仰者たちの母アーイシャ（アッラーのご満悦あれ）に尋ね、«ما بال الحائض تقضي الصوم، ولا تقضي الصلاة» と言った。\n\nするとアーイシャは彼女に言った。あなたは、意地悪さと厳格さのために質問を重ねる、ハワーリジュ派のハルーリー派の者ですか。\n\n«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» 月経が、私たちが預言者（アッラーからの祝福と平安あれ）のもとにいた時に、«فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»",
+   "backSentences": [
+    "Muadha of the Adawi tribe asked the Mother of the Believers Aisha (may Allah be pleased with her), and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة».",
+    "Then Aisha said to her: are you one of the Harurites of the Kharijites, who repeat questions out of spitefulness and strictness?",
+    "«قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation, at the time when we were with the Prophet (blessings and peace of Allah be upon him), «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»"
+   ],
+   "backTranslation": "Muadha of the Adawi tribe asked the Mother of the Believers Aisha (may Allah be pleased with her), and said: «ما بال الحائض تقضي الصوم، ولا تقضي الصلاة». Then Aisha said to her: are you one of the Harurites of the Kharijites, who repeat questions out of spitefulness and strictness? «قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا» menstruation, at the time when we were with the Prophet (blessings and peace of Allah be upon him), «فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة»",
+   "glossaryTerms": [
+    "s.mumin",
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ما بال الحائض تقضي الصوم، ولا تقضي الصلاة",
+    "قلت: لست بحرورية، ولكني أسأل، قالت: كان يصيبنا",
+    "فنؤمر بقضاء الصوم، ولا نؤمر بقضاء الصلاة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "3449:benefits",
+   "hadith": "3449",
+   "field": "benefits",
+   "ar": [
+    "الإنكار على كل من سأل سؤال تعنُّت ومجادلة.",
+    "الحرورية نسبة إلى بلدة قرب الكوفة، اسمها \"حروراء\": طائفة من الخوارج، شبهتها بهم لتشددهم في أمرهم وكثرة مسائلهم وتعنتهم بها.",
+    "تبيين المعلم لمن طلبه للتعلم والاسترشاد.",
+    "الإجابة بالنص أولى؛ لأن عائشة رضي الله عنها لم تتعرض للمعنى الذي سألت عنه السائلة؛ وذلك لأن الإجابة بالنص أقطع للمعارضة.",
+    "التسليم لحكم الله ورسوله صلى الله عليه وسلم وإن لم يعرف العبد الحكمة.",
+    "قال النووي: معنى قول عائشة رضي الله عنها أن طائفة من الخوارج يوجبون على الحائض قضاء الصلاة الفائتة في زمن الحيض وهو خلاف إجماع المسلمين، وهذا الاستفهام الذي استفهمته عائشة هو استفهام إنكار أي: هذه طريقة الحرورية وبئست الطريقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/3449",
+   "sentences": [
+    "難癖や論争のための質問をするすべての者を咎めること。",
+    "ハルーリー派とは、クーファ近郊の「ハルーラー」という町にちなむ名で、ハワーリジュ派の一派である。アーイシャが彼女をこの派になぞらえたのは、彼らが自分たちの主張において厳格で、質問が多く、それによって難癖をつけるからである。",
+    "教師は、学ぶため、導きを求めるために尋ねる者に、明らかにして教えること。",
+    "明文によって答えるほうがよい。",
+    "なぜなら、アーイシャ（アッラーのご満悦あれ）は、質問した女性が尋ねた意味には触れなかったからである。",
+    "それは、明文による回答のほうが、反論を断ち切るのにより確実だからである。",
+    "アッラーとその使徒（アッラーからの祝福と平安あれ）の裁定に従うこと。たとえしもべがその英知を知らなくてもである。",
+    "ナワウィーは言った。アーイシャ（アッラーのご満悦あれ）の言葉の意味は、ハワーリジュ派の一派が、月経中の女性に、月経の期間に逃した礼拝の補いを義務づけているということであり、これはムスリムたちの合意に反する。そしてアーイシャが発したこの問いは非難の問いであり、すなわち、これはハルーリー派のやり方であり、なんと悪いやり方か、ということである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "text": [
+    "難癖や論争のための質問をするすべての者を咎めること。",
+    "ハルーリー派とは、クーファ近郊の「ハルーラー」という町にちなむ名で、ハワーリジュ派の一派である。アーイシャが彼女をこの派になぞらえたのは、彼らが自分たちの主張において厳格で、質問が多く、それによって難癖をつけるからである。",
+    "教師は、学ぶため、導きを求めるために尋ねる者に、明らかにして教えること。",
+    "明文によって答えるほうがよい。 なぜなら、アーイシャ（アッラーのご満悦あれ）は、質問した女性が尋ねた意味には触れなかったからである。 それは、明文による回答のほうが、反論を断ち切るのにより確実だからである。",
+    "アッラーとその使徒（アッラーからの祝福と平安あれ）の裁定に従うこと。たとえしもべがその英知を知らなくてもである。",
+    "ナワウィーは言った。アーイシャ（アッラーのご満悦あれ）の言葉の意味は、ハワーリジュ派の一派が、月経中の女性に、月経の期間に逃した礼拝の補いを義務づけているということであり、これはムスリムたちの合意に反する。そしてアーイシャが発したこの問いは非難の問いであり、すなわち、これはハルーリー派のやり方であり、なんと悪いやり方か、ということである。"
+   ],
+   "backSentences": [
+    "Rebuking everyone who asks a question for the sake of picking faults and disputation.",
+    "The Harurites is a name derived from a town near Kufa called «Harura», and is a branch of the Kharijites. Aisha likened her to this sect because they are strict in their claims, have many questions, and pick faults with them.",
+    "The teacher makes clear and teaches the one who asks in order to learn and to seek guidance.",
+    "It is better to answer by the explicit text.",
+    "Because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about.",
+    "That is because an answer by the explicit text is more certain at cutting off objection.",
+    "Submitting to the ruling of Allah and His messenger (blessings and peace of Allah be upon him), even if the servant does not know its wisdom.",
+    "Al-Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a branch of the Kharijites obliges the menstruating woman to make up for the prayers she missed during the period of menstruation, and this goes against the consensus of the Muslims. And this question Aisha put is a question of rebuke, that is, this is the way of the Harurites, and what a bad way it is."
+   ],
+   "backTranslation": "Rebuking everyone who asks a question for the sake of picking faults and disputation. The Harurites is a name derived from a town near Kufa called «Harura», and is a branch of the Kharijites. Aisha likened her to this sect because they are strict in their claims, have many questions, and pick faults with them. The teacher makes clear and teaches the one who asks in order to learn and to seek guidance. It is better to answer by the explicit text. Because Aisha (may Allah be pleased with her) did not touch on the meaning the questioning woman asked about. That is because an answer by the explicit text is more certain at cutting off objection. Submitting to the ruling of Allah and His messenger (blessings and peace of Allah be upon him), even if the servant does not know its wisdom. Al-Nawawi said: the meaning of Aisha's (may Allah be pleased with her) words is that a branch of the Kharijites obliges the menstruating woman to make up for the prayers she missed during the period of menstruation, and this goes against the consensus of the Muslims. And this question Aisha put is a question of rebuke, that is, this is the way of the Harurites, and what a bad way it is.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.ra",
+    "s.rasul",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4216:sharh",
+   "hadith": "4216",
+   "field": "sharh",
+   "ar": "يخبر النبي صلى الله عليه وسلم : أن الله عفا عن أمته في ثلاثة أحوال:\n\nالأولى: الخطأ، وهو ما صدر منهم دون تعمد، وهو أن يقصد المسلم بفعله شيئًا، فيصادف فعله غير ما قصده. \n\nوالثانية: النسيان، وهو أن يكون المسلم متذكرًا لشيء، ولكن ينساه عند الفعل، فلا إثم في ذلك أيضًا. \n\nوالثالثة: الإكراه ، فقد يُكره العبد على فعل شيء لا يريده مع عدم قدرته على دفع الإكراه، وحينئذٍ لا يقع عليه الإثم أو الحرج.\n\nمع ملاحظة أن موضوع الحديث فيما بين العبد وربه في فعل المحظور، فأما ترك المأمور نسيانًا فلا يسقط، وأما لو ترتب على فعله ذلك جناية فلا يسقط حق المخلوق، كما لو قتل خطًأ، فعليه الدية، أو أتلف سيارة خطأ فعليه الضمان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4216",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、アッラーが三つの場合において自らの共同体（ウンマ）を赦したと伝えている。",
+    "一つ目は誤りであり、それは意図なく彼らに生じたこと、すなわちムスリムが行為によって何かを意図したのに、その行為が意図したものとは別のものに行き当たることである。",
+    "二つ目は忘却であり、それはムスリムが何かを覚えていながら、行う時に忘れてしまうことであり、これにもまた罪はない。",
+    "三つ目は強要であり、しもべは、強要を退ける力がないまま、望まないことを行うよう強いられることがある。その場合、彼に罪や咎は生じない。",
+    "ただし、この伝承の主題は、禁じられたことを行うことにおける、しもべとその主との間のことである点に留意すべきである。命じられたことを忘れて怠ることは免除されず、また、その行為が被害をもたらした場合には、被造物の権利は免除されない。たとえば、誤って人を殺した場合、彼には血の代償（ディヤ）が課され、誤って自動車を壊した場合、彼には弁償が課される。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、アッラーが三つの場合において自らの共同体（ウンマ）を赦したと伝えている。\n\n一つ目は誤りであり、それは意図なく彼らに生じたこと、すなわちムスリムが行為によって何かを意図したのに、その行為が意図したものとは別のものに行き当たることである。\n\n二つ目は忘却であり、それはムスリムが何かを覚えていながら、行う時に忘れてしまうことであり、これにもまた罪はない。\n\n三つ目は強要であり、しもべは、強要を退ける力がないまま、望まないことを行うよう強いられることがある。その場合、彼に罪や咎は生じない。\n\nただし、この伝承の主題は、禁じられたことを行うことにおける、しもべとその主との間のことである点に留意すべきである。命じられたことを忘れて怠ることは免除されず、また、その行為が被害をもたらした場合には、被造物の権利は免除されない。たとえば、誤って人を殺した場合、彼には血の代償（ディヤ）が課され、誤って自動車を壊した場合、彼には弁償が課される。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) relays that Allah forgave his community (umma) in three cases.",
+    "The first is error, which is what arose from them without intent, that is, the Muslim intends something by his act, but his act hits something other than what he intended.",
+    "The second is forgetfulness, which is that the Muslim remembers something but forgets it at the time of doing, and in this too there is no sin.",
+    "The third is compulsion: the servant may be forced to do something he does not want while unable to repel the compulsion. In that case no sin or blame falls on him.",
+    "However, it should be noted that the subject of the hadith is what is between the servant and his Lord in doing the forbidden. Neglecting what was commanded through forgetting is not waived, and when his act results in harm, the right of the created is not waived. For example, if he kills by mistake, the blood-money (diya) is due from him, and if he damages a car by mistake, compensation is due from him."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) relays that Allah forgave his community (umma) in three cases. The first is error, which is what arose from them without intent, that is, the Muslim intends something by his act, but his act hits something other than what he intended. The second is forgetfulness, which is that the Muslim remembers something but forgets it at the time of doing, and in this too there is no sin. The third is compulsion: the servant may be forced to do something he does not want while unable to repel the compulsion. In that case no sin or blame falls on him. However, it should be noted that the subject of the hadith is what is between the servant and his Lord in doing the forbidden. Neglecting what was commanded through forgetting is not waived, and when his act results in harm, the right of the created is not waived. For example, if he kills by mistake, the blood-money (diya) is due from him, and if he damages a car by mistake, compensation is due from him.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.ummah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4216:benefits",
+   "hadith": "4216",
+   "field": "benefits",
+   "ar": [
+    "سعة رحمة الله -عزّ وجل- ولطفه بعباده حيث رفع عنهم الإثم إذا صدرت منهم المعصية على هذه الأحوال الثلاثة.",
+    "فضل الله على النبي محمد صلى الله عليه وسلم وأمته.",
+    "رفعُ الإثم لا يعني رفع الحكم أو الضمان، فمثلًا من نسي الوضوء، وصلى ظانًّا أنه متطهر، فلا إثم عليه بذلك، ولكن عليه الوضوء وإعادة الصلاة.",
+    "لا بد في رفع الإثم بالإكراه من توفر الشروط، مثل أن يكون المكِره قادرًا على تنفيذ ما هدد به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4216",
+   "sentences": [
+    "アッラー（偉大にして荘厳なる）の慈悲の広さと、しもべたちへの優しさ。それは、これら三つの場合に彼らから不服従が生じたとき、彼らから罪を取り除いたということである。",
+    "アッラーの預言者ムハンマド（アッラーからの祝福と平安あれ）とその共同体への恩寵。",
+    "罪が取り除かれることは、裁定や弁償が取り除かれることを意味しない。たとえば、礼拝前の清め（ウドゥー）を忘れ、清浄だと思って礼拝した者には、それによる罪はないが、彼にはウドゥーをやり直し、礼拝をやり直す義務がある。",
+    "強要による罪の取り除きには、条件が満たされることが不可欠である。たとえば、強要する者が、脅した内容を実行する力を持っていることである。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "アッラー（偉大にして荘厳なる）の慈悲の広さと、しもべたちへの優しさ。それは、これら三つの場合に彼らから不服従が生じたとき、彼らから罪を取り除いたということである。",
+    "アッラーの預言者ムハンマド（アッラーからの祝福と平安あれ）とその共同体への恩寵。",
+    "罪が取り除かれることは、裁定や弁償が取り除かれることを意味しない。たとえば、礼拝前の清め（ウドゥー）を忘れ、清浄だと思って礼拝した者には、それによる罪はないが、彼にはウドゥーをやり直し、礼拝をやり直す義務がある。",
+    "強要による罪の取り除きには、条件が満たされることが不可欠である。たとえば、強要する者が、脅した内容を実行する力を持っていることである。"
+   ],
+   "backSentences": [
+    "The breadth of the mercy of Allah (great and majestic) and His gentleness toward His servants. That is, in these three cases, when disobedience arose from them, He removed the sin from them.",
+    "The favor of Allah upon the Prophet Muhammad (blessings and peace of Allah be upon him) and his community.",
+    "The removal of sin does not mean the removal of the ruling or of compensation. For example, one who forgot the purification before prayer (wudu) and prayed thinking he was pure has no sin for it, but he has the duty to perform wudu again and repeat the prayer.",
+    "In removing sin by compulsion, conditions must be met. For example, the one who compels must have the power to carry out what he threatened."
+   ],
+   "backTranslation": "The breadth of the mercy of Allah (great and majestic) and His gentleness toward His servants. That is, in these three cases, when disobedience arose from them, He removed the sin from them. The favor of Allah upon the Prophet Muhammad (blessings and peace of Allah be upon him) and his community. The removal of sin does not mean the removal of the ruling or of compensation. For example, one who forgot the purification before prayer (wudu) and prayed thinking he was pure has no sin for it, but he has the duty to perform wudu again and repeat the prayer. In removing sin by compulsion, conditions must be met. For example, the one who compels must have the power to carry out what he threatened.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.salah",
+    "s.saw",
+    "s.ummah",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
