@@ -1019,6 +1019,23 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah."
+   ],
+   "text": "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah.",
+   "backSentences": [
+    "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
@@ -1043,6 +1060,23 @@
      "ar": "من يشاء من عباده، وهو الغفور"
     }
    ]
+  },
+  {
+   "id": "quran:11:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah."
+   ],
+   "text": "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah.",
+   "backSentences": [
+    "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:11:6",
@@ -3530,6 +3564,474 @@
     "m.allah",
     "m.dunya"
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:117",
+   "ar": "وما كان ربك -أيها الرسول- ليهلك قرية من القرى وأهلها مصلحون في الأرض، مجتنبون للفساد والظلم، وإنما يهلكهم بسبب ظلمهم وفسادهم.",
+   "sentences": [
+    "Dan Tuhanmu, wahai Rasul, tidaklah akan membinasakan sesebuah negeri daripada negeri-negeri sedangkan penduduknya orang yang memperbaiki di bumi, menjauhi kerosakan dan kezaliman, tetapi Dia membinasakan mereka disebabkan kezaliman dan kerosakan mereka."
+   ],
+   "text": "Dan Tuhanmu, wahai Rasul, tidaklah akan membinasakan sesebuah negeri daripada negeri-negeri sedangkan penduduknya orang yang memperbaiki di bumi, menjauhi kerosakan dan kezaliman, tetapi Dia membinasakan mereka disebabkan kezaliman dan kerosakan mereka.",
+   "backSentences": [
+    "And your Lord, O Messenger, would not destroy a town of the towns while its people were reformers in the earth, avoiding corruption and wrongdoing, but He destroys them because of their wrongdoing and corruption."
+   ],
+   "backTranslation": "And your Lord, O Messenger, would not destroy a town of the towns while its people were reformers in the earth, avoiding corruption and wrongdoing, but He destroys them because of their wrongdoing and corruption.",
+   "glossaryTerms": [
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:118",
+   "ar": "ولو شاء ربك لجعل الناس كلهم جماعة واحدة على دين واحد وهو دين الإسلام، ولكنه سبحانه لم يشأ ذلك، فلا يزال الناس مختلفين في أديانهم؛ وذلك مقتضى حكمته.",
+   "sentences": [
+    "Dan kalau Tuhanmu menghendaki nescaya Dia menjadikan manusia semuanya satu umat atas satu agama iaitu agama Islam, tetapi Dia, Yang Maha Suci, tidak menghendaki yang demikian, maka manusia sentiasa berselisih dalam agama mereka;",
+    "dan itu adalah tuntutan hikmah-Nya."
+   ],
+   "text": "Dan kalau Tuhanmu menghendaki nescaya Dia menjadikan manusia semuanya satu umat atas satu agama iaitu agama Islam, tetapi Dia, Yang Maha Suci, tidak menghendaki yang demikian, maka manusia sentiasa berselisih dalam agama mereka; dan itu adalah tuntutan hikmah-Nya.",
+   "backSentences": [
+    "And if your Lord had willed He would have made all people one community on one religion, which is the religion of Islam, but He, the Glorified, did not will that, so people continue to differ in their religions;",
+    "and that is what His wisdom requires."
+   ],
+   "backTranslation": "And if your Lord had willed He would have made all people one community on one religion, which is the religion of Islam, but He, the Glorified, did not will that, so people continue to differ in their religions; and that is what His wisdom requires.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:119",
+   "ar": "إلا مَن رحم ربك فآمنوا به واتبعوا رسله، فإنهم لا يختلفون في توحيد الله وما جاءت به الرسل من عند الله، وقد اقتضت حكمته سبحانه وتعالى أنه خَلَقهم مختلفين: فريق شقيٌّ وفريق سعيد، وكل ميسر لما خُلِق له. وبهذا يتحقق وعد ربك في قضائه وقدره: أنه سبحانه سيملأ جهنم من الجن والإنس الذين اتبعوا إبليس وجنده ولم يهتدوا للإيمان.",
+   "sentences": [
+    "Kecuali orang yang Tuhanmu rahmati lalu mereka beriman kepada-Nya dan mengikuti rasul-rasul-Nya, maka mereka tidak berselisih dalam tauhid Allah dan apa yang dibawa oleh para Rasul dari sisi Allah, dan hikmah-Nya, Yang Maha Suci lagi Maha Tinggi, telah menuntut bahawa Dia menciptakan mereka berbeza-beza: satu golongan celaka dan satu golongan bahagia, dan setiap orang dimudahkan bagi apa yang dia diciptakan untuknya.",
+    "Dan dengan ini terlaksanalah janji Tuhanmu dalam qada dan qadar-Nya: bahawa Dia, Yang Maha Suci, akan memenuhi Jahanam dengan golongan jin dan manusia yang mengikuti Iblis dan tenteranya dan tidak mendapat petunjuk kepada iman."
+   ],
+   "text": "Kecuali orang yang Tuhanmu rahmati lalu mereka beriman kepada-Nya dan mengikuti rasul-rasul-Nya, maka mereka tidak berselisih dalam tauhid Allah dan apa yang dibawa oleh para Rasul dari sisi Allah, dan hikmah-Nya, Yang Maha Suci lagi Maha Tinggi, telah menuntut bahawa Dia menciptakan mereka berbeza-beza: satu golongan celaka dan satu golongan bahagia, dan setiap orang dimudahkan bagi apa yang dia diciptakan untuknya. Dan dengan ini terlaksanalah janji Tuhanmu dalam qada dan qadar-Nya: bahawa Dia, Yang Maha Suci, akan memenuhi Jahanam dengan golongan jin dan manusia yang mengikuti Iblis dan tenteranya dan tidak mendapat petunjuk kepada iman.",
+   "backSentences": [
+    "Except those on whom your Lord has had mercy, so they believed in Him and followed His messengers, for they do not differ in the tawhid of Allah and what the Messengers brought from Allah, and His wisdom, the Glorified, the Exalted, required that He created them differing: a wretched group and a happy group, and each is eased toward what he was created for.",
+    "And by this the promise of your Lord is fulfilled in His decree and determination: that He, the Glorified, will fill Jahannam with the jinn and humans who followed Iblis and his soldiers and were not guided to faith."
+   ],
+   "backTranslation": "Except those on whom your Lord has had mercy, so they believed in Him and followed His messengers, for they do not differ in the tawhid of Allah and what the Messengers brought from Allah, and His wisdom, the Glorified, the Exalted, required that He created them differing: a wretched group and a happy group, and each is eased toward what he was created for. And by this the promise of your Lord is fulfilled in His decree and determination: that He, the Glorified, will fill Jahannam with the jinn and humans who followed Iblis and his soldiers and were not guided to faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.jahannam",
+    "m.rabb",
+    "m.rasul",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:120",
+   "ar": "ونقصُّ عليك -أيها النبي- من أخبار الرسل الذين كانوا قبلك، كل ما تحتاج إليه مما يقوِّي قلبك للقيام بأعباء الرسالة، وقد جاءك في هذه السورة وما اشتملت عليه من أخبار، بيان الحق الذي أنت عليه، وجاءك فيها موعظة يرتدع بها الكافرون، وذكرى يتذكر بها المؤمنون بالله ورسله.",
+   "sentences": [
+    "Dan Kami ceritakan kepadamu, wahai Nabi, daripada berita rasul-rasul yang terdahulu sebelummu, segala yang engkau perlukan daripada apa yang menguatkan hatimu untuk memikul beban kerasulan, dan telah datang kepadamu dalam surah ini dan apa yang dikandunginya daripada berita, penjelasan kebenaran yang engkau berada di atasnya, dan telah datang kepadamu padanya pengajaran yang menghalang orang-orang kafir, dan peringatan yang diambil ingatan oleh orang-orang yang beriman kepada Allah dan rasul-rasul-Nya."
+   ],
+   "text": "Dan Kami ceritakan kepadamu, wahai Nabi, daripada berita rasul-rasul yang terdahulu sebelummu, segala yang engkau perlukan daripada apa yang menguatkan hatimu untuk memikul beban kerasulan, dan telah datang kepadamu dalam surah ini dan apa yang dikandunginya daripada berita, penjelasan kebenaran yang engkau berada di atasnya, dan telah datang kepadamu padanya pengajaran yang menghalang orang-orang kafir, dan peringatan yang diambil ingatan oleh orang-orang yang beriman kepada Allah dan rasul-rasul-Nya.",
+   "backSentences": [
+    "And We relate to you, O Prophet, of the news of the messengers who were before you, everything you need of what strengthens your heart to bear the burdens of the message, and there has come to you in this surah and what it contains of news the exposition of the truth you are on, and there has come to you in it an admonition by which the disbelievers are restrained, and a reminder by which those who believe in Allah and His messengers take heed."
+   ],
+   "backTranslation": "And We relate to you, O Prophet, of the news of the messengers who were before you, everything you need of what strengthens your heart to bear the burdens of the message, and there has come to you in this surah and what it contains of news the exposition of the truth you are on, and there has come to you in it an admonition by which the disbelievers are restrained, and a reminder by which those who believe in Allah and His messengers take heed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.nabi",
+    "m.rasul",
+    "m.surah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:121",
+   "ar": "وقل -أيها الرسول- للكافرين الذين لا يقرُّون بوحدانية الله: اعملوا ما أنتم عاملون على حالتكم وطريقتكم في مقاومة الدعوة وإيذاء الرسول والمستجيبين له، فإنَّا عاملون على مكانتنا وطريقتنا من الثبات على ديننا وتنفيذ أمر الله. وانتظروا عاقبة أمرنا، فإنَّا منتظرون عاقبة أمركم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "Dan katakanlah, wahai Rasul, kepada orang-orang kafir yang tidak mengakui keesaan Allah: Lakukanlah apa yang kamu lakukan menurut keadaan dan cara kamu dalam menentang dakwah dan menyakiti Rasul dan orang yang menyambutnya, maka sesungguhnya kami berbuat menurut kedudukan dan cara kami daripada keteguhan atas agama kami dan melaksanakan perintah Allah.",
+    "Dan tunggulah kesudahan urusan kami, sesungguhnya kami menunggu kesudahan urusan kamu.",
+    "Dan pada ini terdapat ancaman dan amaran bagi mereka."
+   ],
+   "text": "Dan katakanlah, wahai Rasul, kepada orang-orang kafir yang tidak mengakui keesaan Allah: Lakukanlah apa yang kamu lakukan menurut keadaan dan cara kamu dalam menentang dakwah dan menyakiti Rasul dan orang yang menyambutnya, maka sesungguhnya kami berbuat menurut kedudukan dan cara kami daripada keteguhan atas agama kami dan melaksanakan perintah Allah. Dan tunggulah kesudahan urusan kami, sesungguhnya kami menunggu kesudahan urusan kamu. Dan pada ini terdapat ancaman dan amaran bagi mereka.",
+   "backSentences": [
+    "And say, O Messenger, to the disbelievers who do not acknowledge Allah's oneness: Do what you are doing according to your state and way in opposing the call and harming the Messenger and those who respond to him, for we are doing according to our position and way of steadfastness in our religion and carrying out Allah's command.",
+    "And wait for the outcome of our affair, indeed we are waiting for the outcome of your affair.",
+    "And in this is a threat and warning for them."
+   ],
+   "backTranslation": "And say, O Messenger, to the disbelievers who do not acknowledge Allah's oneness: Do what you are doing according to your state and way in opposing the call and harming the Messenger and those who respond to him, for we are doing according to our position and way of steadfastness in our religion and carrying out Allah's command. And wait for the outcome of our affair, indeed we are waiting for the outcome of your affair. And in this is a threat and warning for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:122",
+   "ar": "وقل -أيها الرسول- للكافرين الذين لا يقرُّون بوحدانية الله: اعملوا ما أنتم عاملون على حالتكم وطريقتكم في مقاومة الدعوة وإيذاء الرسول والمستجيبين له، فإنَّا عاملون على مكانتنا وطريقتنا من الثبات على ديننا وتنفيذ أمر الله. وانتظروا عاقبة أمرنا، فإنَّا منتظرون عاقبة أمركم. وفي هذا تهديد ووعيد لهم.",
+   "sentences": [
+    "Dan katakanlah, wahai Rasul, kepada orang-orang kafir yang tidak mengakui keesaan Allah: Lakukanlah apa yang kamu lakukan menurut keadaan dan cara kamu dalam menentang dakwah dan menyakiti Rasul dan orang yang menyambutnya, maka sesungguhnya kami berbuat menurut kedudukan dan cara kami daripada keteguhan atas agama kami dan melaksanakan perintah Allah.",
+    "Dan tunggulah kesudahan urusan kami, sesungguhnya kami menunggu kesudahan urusan kamu.",
+    "Dan pada ini terdapat ancaman dan amaran bagi mereka."
+   ],
+   "text": "Dan katakanlah, wahai Rasul, kepada orang-orang kafir yang tidak mengakui keesaan Allah: Lakukanlah apa yang kamu lakukan menurut keadaan dan cara kamu dalam menentang dakwah dan menyakiti Rasul dan orang yang menyambutnya, maka sesungguhnya kami berbuat menurut kedudukan dan cara kami daripada keteguhan atas agama kami dan melaksanakan perintah Allah. Dan tunggulah kesudahan urusan kami, sesungguhnya kami menunggu kesudahan urusan kamu. Dan pada ini terdapat ancaman dan amaran bagi mereka.",
+   "backSentences": [
+    "And say, O Messenger, to the disbelievers who do not acknowledge Allah's oneness: Do what you are doing according to your state and way in opposing the call and harming the Messenger and those who respond to him, for we are doing according to our position and way of steadfastness in our religion and carrying out Allah's command.",
+    "And wait for the outcome of our affair, indeed we are waiting for the outcome of your affair.",
+    "And in this is a threat and warning for them."
+   ],
+   "backTranslation": "And say, O Messenger, to the disbelievers who do not acknowledge Allah's oneness: Do what you are doing according to your state and way in opposing the call and harming the Messenger and those who respond to him, for we are doing according to our position and way of steadfastness in our religion and carrying out Allah's command. And wait for the outcome of our affair, indeed we are waiting for the outcome of your affair. And in this is a threat and warning for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:11:123",
+   "ar": "ولله سبحانه وتعالى علم كل ما غاب في السموات والأرض، وإليه يُرْجَع الأمر كله يوم القيامة، فاعبده -أيها النبي- وفوِّض أمرك إليه، وما ربك بغافل عما تعملون من الخير والشر، وسيجازي كلاًّ بعمله.",
+   "sentences": [
+    "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), iaitu dikembalikan pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya."
+   ],
+   "text": "Dan bagi Allah, Yang Maha Suci lagi Maha Tinggi, ilmu tentang segala yang ghaib dalam (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), iaitu dikembalikan pada Hari Kiamat, maka sembahlah Dia, wahai Nabi, dan serahkanlah urusanmu kepada-Nya, dan Tuhanmu tidaklah lalai daripada apa yang kamu kerjakan daripada kebaikan dan kejahatan, dan Dia akan membalas setiap orang dengan amalannya.",
+   "backSentences": [
+    "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, it is returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds."
+   ],
+   "backTranslation": "And to Allah, the Glorified, the Exalted, belongs knowledge of everything unseen in (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, it is returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him, and your Lord is not unaware of what you do of good and evil, and He will recompense each according to his deeds.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.qiyamah",
+    "m.rabb",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:123",
+     "ar": "السموات والأرض، وإليه يُرْجَع الأمر كله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:1",
+   "ar": "(الر) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah."
+   ],
+   "text": "(Alif, Lam, Ra) Perbincangan tentang huruf-huruf muqatta'ah telah berlalu pada permulaan surah al-Baqarah.",
+   "backSentences": [
+    "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Alif, Lam, Ra) The discussion of the disjointed letters has already passed at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:2",
+   "ar": "إنا أنزلنا هذا القرآن بلغة العرب، لعلكم -أيها العرب- تعقلون معانيه وتفهمونها، وتعملون بهديه.",
+   "sentences": [
+    "Sesungguhnya Kami menurunkan al-Quran ini dalam bahasa Arab, agar kamu, wahai orang Arab, memahami maknanya dan mengertinya serta beramal dengan petunjuknya."
+   ],
+   "text": "Sesungguhnya Kami menurunkan al-Quran ini dalam bahasa Arab, agar kamu, wahai orang Arab, memahami maknanya dan mengertinya serta beramal dengan petunjuknya.",
+   "backSentences": [
+    "Indeed We sent down this Quran in the Arabic language, so that you, O Arabs, understand its meanings and comprehend them and act by its guidance."
+   ],
+   "backTranslation": "Indeed We sent down this Quran in the Arabic language, so that you, O Arabs, understand its meanings and comprehend them and act by its guidance.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:3",
+   "ar": "نحن نقصُّ عليك -أيها الرسول- أحسن القصص بوحينا إليك هذا القرآن، وإن كنت قبل إنزاله عليك لمن الغافلين عن هذه الأخبار، لا تدري عنها شيئًا.",
+   "sentences": [
+    "Kami menceritakan kepadamu, wahai Rasul, kisah-kisah yang paling baik dengan Kami mewahyukan kepadamu al-Quran ini, dan sesungguhnya engkau sebelum diturunkan kepadamu termasuk orang yang lalai tentang berita-berita ini, tidak mengetahui sesuatu pun mengenainya."
+   ],
+   "text": "Kami menceritakan kepadamu, wahai Rasul, kisah-kisah yang paling baik dengan Kami mewahyukan kepadamu al-Quran ini, dan sesungguhnya engkau sebelum diturunkan kepadamu termasuk orang yang lalai tentang berita-berita ini, tidak mengetahui sesuatu pun mengenainya.",
+   "backSentences": [
+    "We relate to you, O Messenger, the best of stories by Our revealing to you this Quran, and indeed you were before its being sent down to you among those unaware of these accounts, knowing nothing of them."
+   ],
+   "backTranslation": "We relate to you, O Messenger, the best of stories by Our revealing to you this Quran, and indeed you were before its being sent down to you among those unaware of these accounts, knowing nothing of them.",
+   "glossaryTerms": [
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:4",
+   "ar": "اذكر -أيها الرسول- لقومك قول يوسف لأبيه: إني رأيت في المنام أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين. فكانت هذه الرؤيا بشرى لِمَا وصل إليه يوسف عليه السلام من علوِّ المنزلة في الدنيا والآخرة.",
+   "sentences": [
+    "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina).",
+    "Maka mimpi ini menjadi khabar gembira tentang apa yang dicapai oleh Yusuf alaihissalam daripada ketinggian kedudukan di dunia dan akhirat."
+   ],
+   "text": "Ingatlah, wahai Rasul, kepada kaummu kata-kata Yusuf kepada bapanya: Sesungguhnya aku melihat dalam mimpi (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina). Maka mimpi ini menjadi khabar gembira tentang apa yang dicapai oleh Yusuf alaihissalam daripada ketinggian kedudukan di dunia dan akhirat.",
+   "backSentences": [
+    "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina).",
+    "So this dream was glad tidings of what Yusuf, peace be upon him, attained of high standing in this world and the Hereafter."
+   ],
+   "backTranslation": "Remember, O Messenger, to your people the words of Yusuf to his father: Indeed I saw in a dream (ahada 'ashara kawkaban washshamsa walqamara ra'aytuhum li sajidina). So this dream was glad tidings of what Yusuf, peace be upon him, attained of high standing in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.as",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:4",
+     "ar": "أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:5",
+   "ar": "قال يعقوب لابنه يوسف: يا بني لا تذكر لإخوتك هذه الرؤيا فيحسدوك، ويعادوك، ويحتالوا في إهلاكك، إن الشيطان للإنسان عدو ظاهر العداوة.",
+   "sentences": [
+    "Yaakub berkata kepada anaknya Yusuf: Wahai anakku, janganlah engkau ceritakan kepada saudara-saudaramu mimpi ini kerana mereka akan dengki kepadamu, memusuhimu dan merancang tipu daya untuk membinasakanmu; sesungguhnya syaitan bagi manusia ialah musuh yang nyata permusuhannya."
+   ],
+   "text": "Yaakub berkata kepada anaknya Yusuf: Wahai anakku, janganlah engkau ceritakan kepada saudara-saudaramu mimpi ini kerana mereka akan dengki kepadamu, memusuhimu dan merancang tipu daya untuk membinasakanmu; sesungguhnya syaitan bagi manusia ialah musuh yang nyata permusuhannya.",
+   "backSentences": [
+    "Yaqub said to his son Yusuf: O my son, do not tell your brothers this dream, for they will envy you, be hostile to you and plot to destroy you; indeed Satan is to man an enemy of manifest enmity."
+   ],
+   "backTranslation": "Yaqub said to his son Yusuf: O my son, do not tell your brothers this dream, for they will envy you, be hostile to you and plot to destroy you; indeed Satan is to man an enemy of manifest enmity.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:6",
+   "ar": "وكما أراك ربك هذه الرؤيا فكذلك يصطفيك ويعلمك تفسير ما يراه الناس في منامهم من الرؤى مما تؤول إليه واقعًا، ويتم نعمته عليك وعلى آل يعقوب بالنبوة والرسالة، كما أتمها من قبل على أبويك إبراهيم وإسحاق بالنبوة والرسالة. إن ربك عليم بمن يصطفيه من عباده، حكيم في تدبير أمور خلقه.",
+   "sentences": [
+    "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, dan (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), iaitu Dia menyempurnakannya dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan.",
+    "Sesungguhnya Tuhanmu Maha Mengetahui siapa yang Dia pilih daripada hamba-hamba-Nya, Maha Bijaksana dalam mentadbir urusan makhluk-Nya."
+   ],
+   "text": "Dan sebagaimana Tuhanmu memperlihatkan kepadamu mimpi ini, demikianlah Dia memilihmu dan mengajarkan kepadamu tafsiran apa yang dilihat oleh manusia dalam tidur mereka daripada mimpi-mimpi, apa yang akhirnya berlaku sebagai kenyataan, dan (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), iaitu Dia menyempurnakannya dengan kenabian dan kerasulan, sebagaimana Dia telah menyempurnakannya sebelum ini ke atas kedua leluhurmu Ibrahim dan Ishak dengan kenabian dan kerasulan. Sesungguhnya Tuhanmu Maha Mengetahui siapa yang Dia pilih daripada hamba-hamba-Nya, Maha Bijaksana dalam mentadbir urusan makhluk-Nya.",
+   "backSentences": [
+    "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, and (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), that is, He completes it with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message.",
+    "Indeed your Lord is All-Knowing of whom He chooses of His servants, Wise in managing the affairs of His creation."
+   ],
+   "backTranslation": "And as your Lord showed you this dream, so likewise He will choose you and teach you the interpretation of what people see in their sleep of dreams, of what they come to be in reality, and (wayutimmu ni'matahu 'alayka wa'ala ali ya'quba), that is, He completes it with prophethood and the message, as He completed it before upon your two forefathers Ibrahim and Ishaq with prophethood and the message. Indeed your Lord is All-Knowing of whom He chooses of His servants, Wise in managing the affairs of His creation.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:6",
+     "ar": "ويتم نعمته عليك وعلى آل يعقوب"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:7",
+   "ar": "لقد كان في قصة يوسف وإخوته عبر وأدلة تدل على قدرة الله وحكمته لمن يسأل عن أخبارهم، ويرغب في معرفتها.",
+   "sentences": [
+    "Sesungguhnya pada kisah Yusuf dan saudara-saudaranya terdapat pengajaran dan bukti-bukti yang menunjukkan kekuasaan Allah dan hikmah-Nya bagi sesiapa yang bertanya tentang berita mereka dan berminat mengetahuinya."
+   ],
+   "text": "Sesungguhnya pada kisah Yusuf dan saudara-saudaranya terdapat pengajaran dan bukti-bukti yang menunjukkan kekuasaan Allah dan hikmah-Nya bagi sesiapa yang bertanya tentang berita mereka dan berminat mengetahuinya.",
+   "backSentences": [
+    "Indeed in the story of Yusuf and his brothers there are lessons and proofs that indicate Allah's power and wisdom for whoever asks about their news and desires to know it."
+   ],
+   "backTranslation": "Indeed in the story of Yusuf and his brothers there are lessons and proofs that indicate Allah's power and wisdom for whoever asks about their news and desires to know it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:8",
+   "ar": "إذ قال إخوة يوسف من أبيه فيما بينهم: إن يوسف وأخاه الشقيق أحب إلى أبينا منا، يفضِّلهما علينا، ونحن جماعة ذوو عدد، إن أبانا لفي خطأ بيِّن حيث فضَّلهما علينا من غير موجب نراه.",
+   "sentences": [
+    "Ketika saudara-saudara Yusuf yang seayah dengannya berkata sesama mereka: Sesungguhnya Yusuf dan saudara kandungnya lebih disayangi oleh bapa kita daripada kita, dia mengutamakan keduanya atas kita, sedangkan kita satu kumpulan yang ramai, sesungguhnya bapa kita benar-benar dalam kesilapan yang nyata kerana mengutamakan keduanya atas kita tanpa sebab yang kita lihat."
+   ],
+   "text": "Ketika saudara-saudara Yusuf yang seayah dengannya berkata sesama mereka: Sesungguhnya Yusuf dan saudara kandungnya lebih disayangi oleh bapa kita daripada kita, dia mengutamakan keduanya atas kita, sedangkan kita satu kumpulan yang ramai, sesungguhnya bapa kita benar-benar dalam kesilapan yang nyata kerana mengutamakan keduanya atas kita tanpa sebab yang kita lihat.",
+   "backSentences": [
+    "When the brothers of Yusuf from his father said among themselves: Indeed Yusuf and his full brother are dearer to our father than we are, he prefers the two over us, while we are a numerous group, indeed our father is in a clear error in that he preferred the two over us without a reason we can see."
+   ],
+   "backTranslation": "When the brothers of Yusuf from his father said among themselves: Indeed Yusuf and his full brother are dearer to our father than we are, he prefers the two over us, while we are a numerous group, indeed our father is in a clear error in that he preferred the two over us without a reason we can see.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:9",
+   "ar": "اقتلوا يوسف أو ألقوا به في أرض مجهولة بعيدة عن العُمران يخلُص لكم حب أبيكم وإقباله عليكم، ولا يلتفت عنكم إلى غيركم، وتكونوا مِنْ بعد قَتْل يوسف أو إبعاده تائبين إلى الله، مستغفرين له من بعد ذنبكم.",
+   "sentences": [
+    "Bunuhlah Yusuf atau campakkan dia ke bumi yang tidak diketahui lagi jauh daripada kawasan didiami, nescaya tertumpu bagi kamu kasih bapa kamu dan menghadapnya kepada kamu, dan dia tidak menoleh daripada kamu kepada selain kamu, dan kamu akan selepas membunuh Yusuf atau menjauhkannya menjadi orang yang bertaubat kepada Allah, memohon ampun kepada-Nya selepas dosa kamu."
+   ],
+   "text": "Bunuhlah Yusuf atau campakkan dia ke bumi yang tidak diketahui lagi jauh daripada kawasan didiami, nescaya tertumpu bagi kamu kasih bapa kamu dan menghadapnya kepada kamu, dan dia tidak menoleh daripada kamu kepada selain kamu, dan kamu akan selepas membunuh Yusuf atau menjauhkannya menjadi orang yang bertaubat kepada Allah, memohon ampun kepada-Nya selepas dosa kamu.",
+   "backSentences": [
+    "Kill Yusuf or cast him into an unknown land far from habitation, so that your father's love and his turning to you become yours alone, and he does not turn away from you to others, and after killing Yusuf or sending him away you can become repentant to Allah, seeking His forgiveness after your sin."
+   ],
+   "backTranslation": "Kill Yusuf or cast him into an unknown land far from habitation, so that your father's love and his turning to you become yours alone, and he does not turn away from you to others, and after killing Yusuf or sending him away you can become repentant to Allah, seeking His forgiveness after your sin.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:10",
+   "ar": "قال قائل من إخوة يوسف: لا تقتلوا يوسف وألقوه في جوف البئر يلتقطه بعض المارَّة من المسافرين فتستريحوا منه، ولا حاجة إلى قتله، إن كنتم عازمين على فعل ما تقولون.",
+   "sentences": [
+    "Seorang daripada saudara-saudara Yusuf berkata: Janganlah kamu bunuh Yusuf dan campakkan dia ke dalam perut perigi supaya dipungut oleh sebahagian pengembara yang lalu lalang, lalu kamu berehat daripadanya, dan tidak perlu membunuhnya, jika kamu berazam melakukan apa yang kamu katakan."
+   ],
+   "text": "Seorang daripada saudara-saudara Yusuf berkata: Janganlah kamu bunuh Yusuf dan campakkan dia ke dalam perut perigi supaya dipungut oleh sebahagian pengembara yang lalu lalang, lalu kamu berehat daripadanya, dan tidak perlu membunuhnya, jika kamu berazam melakukan apa yang kamu katakan.",
+   "backSentences": [
+    "A speaker among the brothers of Yusuf said: Do not kill Yusuf and cast him into the depths of the well so that some passing travellers pick him up, so you get rest from him, and there is no need to kill him, if you are determined to do what you say."
+   ],
+   "backTranslation": "A speaker among the brothers of Yusuf said: Do not kill Yusuf and cast him into the depths of the well so that some passing travellers pick him up, so you get rest from him, and there is no need to kill him, if you are determined to do what you say.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:11",
+   "ar": "قال إخوة يوسف -بعد اتفاقهم على إبعاده-: يا أبانا ما لك لا تجعلنا أمناء على يوسف مع أنه أخونا، ونحن نريد له الخير ونشفق عليه ونرعاه، ونخصه بخالص النصح؟",
+   "sentences": [
+    "Saudara-saudara Yusuf berkata, selepas mereka bersepakat menjauhkannya: Wahai bapa kami, mengapa engkau tidak menjadikan kami orang yang dipercayai atas Yusuf padahal dia saudara kami, dan kami menghendaki kebaikan baginya, kami kasihan kepadanya, menjaganya dan mengkhususkannya dengan nasihat yang ikhlas?"
+   ],
+   "text": "Saudara-saudara Yusuf berkata, selepas mereka bersepakat menjauhkannya: Wahai bapa kami, mengapa engkau tidak menjadikan kami orang yang dipercayai atas Yusuf padahal dia saudara kami, dan kami menghendaki kebaikan baginya, kami kasihan kepadanya, menjaganya dan mengkhususkannya dengan nasihat yang ikhlas?",
+   "backSentences": [
+    "The brothers of Yusuf said, after they agreed to send him away: O our father, why do you not make us trustworthy over Yusuf though he is our brother, and we want good for him, feel compassion for him, look after him and give him sincere advice?"
+   ],
+   "backTranslation": "The brothers of Yusuf said, after they agreed to send him away: O our father, why do you not make us trustworthy over Yusuf though he is our brother, and we want good for him, feel compassion for him, look after him and give him sincere advice?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:12",
+   "ar": "أرسله معنا غدًا عندما نخرج إلى مراعينا يَسْعَ وينشط ويفرح، ويلعب بالاستباق ونحوه من اللعب المباح، وإنا لحافظون له من كل ما تخاف عليه.",
+   "sentences": [
+    "Hantarlah dia bersama kami esok apabila kami keluar ke padang ragut kami supaya dia berlari, bersemangat dan gembira, dan bermain berlumba lari dan seumpamanya daripada permainan yang harus, dan sesungguhnya kami benar-benar menjaganya daripada segala yang engkau bimbangkan ke atasnya."
+   ],
+   "text": "Hantarlah dia bersama kami esok apabila kami keluar ke padang ragut kami supaya dia berlari, bersemangat dan gembira, dan bermain berlumba lari dan seumpamanya daripada permainan yang harus, dan sesungguhnya kami benar-benar menjaganya daripada segala yang engkau bimbangkan ke atasnya.",
+   "backSentences": [
+    "Send him with us tomorrow when we go out to our pastures so that he runs, is lively and happy, and plays racing and the like of permissible play, and indeed we are guardians of him against everything you fear for him."
+   ],
+   "backTranslation": "Send him with us tomorrow when we go out to our pastures so that he runs, is lively and happy, and plays racing and the like of permissible play, and indeed we are guardians of him against everything you fear for him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:13",
+   "ar": "قال يعقوب: إني لَيؤلم نفسي مفارقته لي إذا ذهبتم به إلى المراعي، وأخشى أن يأكله الذئب، وأنتم عنه غافلون منشغلون.",
+   "sentences": [
+    "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), iaitu kamu sibuk."
+   ],
+   "text": "Yaakub berkata: Sesungguhnya perpisahannya denganku benar-benar menyedihkan jiwaku apabila kamu membawanya ke padang ragut, dan aku bimbang (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), iaitu kamu sibuk.",
+   "backSentences": [
+    "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, you are occupied."
+   ],
+   "backTranslation": "Yaqub said: Indeed his separation from me truly grieves my soul when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa'antum 'anhu ghafiluna), that is, you are occupied.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "12:13",
+     "ar": "أن يأكله الذئب، وأنتم عنه غافلون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:14",
+   "ar": "قال إخوة يوسف لوالدهم: لئن أكله الذئب، ونحن جماعة قوية إنا إذًا لخاسرون، لا خير فينا، ولا نفع يُرْجَى منا.",
+   "sentences": [
+    "Saudara-saudara Yusuf berkata kepada bapa mereka: Jika dia dimakan serigala sedangkan kami satu kumpulan yang kuat, sesungguhnya kami ketika itu benar-benar orang yang rugi, tiada kebaikan pada kami dan tiada manfaat yang diharapkan daripada kami."
+   ],
+   "text": "Saudara-saudara Yusuf berkata kepada bapa mereka: Jika dia dimakan serigala sedangkan kami satu kumpulan yang kuat, sesungguhnya kami ketika itu benar-benar orang yang rugi, tiada kebaikan pada kami dan tiada manfaat yang diharapkan daripada kami.",
+   "backSentences": [
+    "The brothers of Yusuf said to their father: If the wolf eats him while we are a strong group, then indeed we would be losers, there is no good in us and no benefit hoped from us."
+   ],
+   "backTranslation": "The brothers of Yusuf said to their father: If the wolf eats him while we are a strong group, then indeed we would be losers, there is no good in us and no benefit hoped from us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:15",
+   "ar": "فأرْسَلَهُ معهم. فلما ذهبوا به وأجمعوا على إلقائه في جوف البئر، وأوحينا إلى يوسف لتخبرنَّ إخوتك مستقبلا بفعلهم هذا الذي فعلوه بك، وهم لا يُحِسُّون بذلك الأمر ولا يشعرون به.",
+   "sentences": [
+    "Maka dia menghantarnya bersama mereka.",
+    "Maka apabila mereka membawanya pergi dan bersepakat mencampakkannya ke dalam perut perigi, Kami wahyukan kepada Yusuf: Engkau pasti akan memberitahu saudara-saudaramu pada masa hadapan tentang perbuatan mereka ini yang mereka lakukan terhadapmu, sedangkan mereka tidak menyedari perkara itu dan tidak merasainya."
+   ],
+   "text": "Maka dia menghantarnya bersama mereka. Maka apabila mereka membawanya pergi dan bersepakat mencampakkannya ke dalam perut perigi, Kami wahyukan kepada Yusuf: Engkau pasti akan memberitahu saudara-saudaramu pada masa hadapan tentang perbuatan mereka ini yang mereka lakukan terhadapmu, sedangkan mereka tidak menyedari perkara itu dan tidak merasainya.",
+   "backSentences": [
+    "So he sent him with them.",
+    "So when they took him away and agreed on casting him into the depths of the well, We revealed to Yusuf: You will surely inform your brothers in the future of this deed of theirs that they did to you, while they do not perceive that matter or sense it."
+   ],
+   "backTranslation": "So he sent him with them. So when they took him away and agreed on casting him into the depths of the well, We revealed to Yusuf: You will surely inform your brothers in the future of this deed of theirs that they did to you, while they do not perceive that matter or sense it.",
+   "glossaryTerms": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
