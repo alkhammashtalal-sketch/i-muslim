@@ -2587,7 +2587,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Dữ liệu của bạn",
-  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn chỉ được lưu trên thiết bị này và không gửi đi đâu cả. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
+  "hint": "Dấu trang, ghi chú, phần đọc hằng ngày và cài đặt của bạn được lưu trên thiết bị này. Trên iPhone, nếu iCloud đang bật, dấu trang, phần đọc hằng ngày và một số cài đặt của bạn được sao chép vào tài khoản iCloud của bạn; ghi chú không được sao chép lên đó. Nếu bạn đã bật sao lưu điện thoại, tất cả cũng có thể nằm trong bản sao lưu mà hệ thống điện thoại của bạn tạo ra. Bạn có thể lưu một bản sao vào tệp, rồi khôi phục trên thiết bị này hoặc thiết bị khác.",
   "backup": "Sao lưu dữ liệu của tôi",
   "restore": "Khôi phục từ bản sao lưu",
   "confirm": "Dữ liệu trong tệp sẽ thay thế dữ liệu tương ứng trên thiết bị này, rồi ứng dụng sẽ mở lại.",
@@ -2962,5 +2962,34 @@
   "line.arafah": "Theo lịch, ngày mai là Ngày Arafah",
   "line.tasua": "Theo lịch, ngày mai là Tasu’a, ngày chín tháng Muharram",
   "line.ashura": "Theo lịch, ngày mai là Ashura, ngày mười tháng Muharram"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Lời hứa của chúng tôi",
+  "ads": "Không quảng cáo.",
+  "tracking": "Không theo dõi: không tài khoản, và không có thư viện phân tích hay theo dõi nào trong ứng dụng.",
+  "paid": "Không có gói trả phí: mọi Qari và mọi Tafsir đều miễn phí, không có mua hàng trong ứng dụng.",
+  "device": "Dấu trang, ghi chú và tiến độ của bạn được giữ trên thiết bị của bạn và không đến máy chủ của chúng tôi.",
+  "limit": "Để giới hạn mức dùng mỗi ngày, máy chủ của chúng tôi tạo từ địa chỉ thiết bị của bạn một mã đổi mỗi ngày và bị xóa sau một tuần; bản thân địa chỉ không được lưu.",
+  "crash": "Ứng dụng không gửi báo cáo sự cố. Hệ thống điện thoại của bạn gửi chúng cho Apple hoặc Google nếu bạn đã cho phép trong phần cài đặt."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Xóa hoạt động của tôi",
+  "hint": "Xóa những gì ứng dụng đã lưu về hoạt động của bạn trên thiết bị này.",
+  "button": "Xóa hoạt động của tôi",
+  "confirmTitle": "Sẽ bị xóa khỏi thiết bị này:",
+  "items.0": "Dấu trang, ghi chú và chỗ đọc gần nhất",
+  "items.1": "Wird hằng ngày, Khatm, kế hoạch học thuộc và các lần ôn",
+  "items.2": "Tiến độ trong các bài học, mục tiêu, các lần Salah đã đánh dấu, số lần tasbih và adhkar, và số ngày nhịn chay cần bù",
+  "items.3": "Cách sắp xếp «Ngày của bạn», tình trạng hôm nay của bạn và các câu hỏi của bạn đang chờ trả lời",
+  "icloud": "Và khỏi bản sao của bạn trong iCloud, nên có thể cũng bị xóa trên các thiết bị khác của bạn dùng nó, và trên đó các Qari yêu thích, lời nhắc phần đọc và các tùy chọn của bộ đếm Tasbih có thể trở về như lúc cài đặt.",
+  "withLangPlace": "Xóa cả ngôn ngữ và thành phố",
+  "keptLangPlace": "Ngôn ngữ và thành phố được giữ lại trừ khi bạn chọn.",
+  "keptDownloads": "Các bài đọc và Mushaf đã tải xuống được giữ lại.",
+  "keptSettings": "Cài đặt và thông báo của bạn trên thiết bị này được giữ nguyên.",
+  "noUndo": "Những gì đã xóa không thể khôi phục, trừ khi từ bản sao lưu bạn đã lưu trước đó.",
+  "confirmYes": "Xóa",
+  "cancel": "Hủy",
+  "failed": "Chưa thể hoàn tất việc xóa lúc này. Vui lòng thử lại.",
+  "later": "Không thể tải dữ liệu của bạn trong lần mở này, nên bạn có thể xóa khi mở lại ứng dụng."
  }
 }

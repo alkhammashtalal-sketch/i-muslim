@@ -2598,7 +2598,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Ihre Daten",
-  "hint": "Ihre Lesezeichen, Notizen, Ihr tägliches Pensum und Ihre Einstellungen bleiben nur auf diesem Gerät und werden nirgendwohin gesendet. Sie können eine Kopie davon in einer Datei speichern und auf diesem oder einem anderen Gerät wiederherstellen.",
+  "hint": "Ihre Lesezeichen, Notizen, Ihr tägliches Pensum und Ihre Einstellungen werden auf diesem Gerät gespeichert. Auf dem iPhone werden Ihre Lesezeichen, Ihr tägliches Pensum und ein Teil Ihrer Einstellungen in Ihr iCloud-Konto kopiert, wenn es eingeschaltet ist; die Notizen werden nicht dorthin kopiert. All das kann auch in der Sicherung enthalten sein, die das System Ihres Telefons anlegt, wenn Sie sie eingeschaltet haben. Sie können eine Kopie davon in einer Datei speichern und auf diesem oder einem anderen Gerät wiederherstellen.",
   "backup": "Meine Daten sichern",
   "restore": "Aus einer Sicherung wiederherstellen",
   "confirm": "Die Daten in der Datei ersetzen die entsprechenden Daten auf diesem Gerät, dann öffnet sich die App neu.",
@@ -2973,5 +2973,34 @@
   "line.arafah": "Morgen ist laut Kalender der Tag von Arafa",
   "line.tasua": "Morgen ist laut Kalender Tasu‘a, der neunte Muharram",
   "line.ashura": "Morgen ist laut Kalender ‘Aschura, der zehnte Muharram"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Unser Versprechen",
+  "ads": "Keine Werbung.",
+  "tracking": "Kein Tracking: kein Konto und keine Analyse- oder Tracking-Bibliothek in der App.",
+  "paid": "Keine kostenpflichtigen Pakete: Jeder Rezitator und jeder Tafsir ist kostenlos, ohne In-App-Käufe.",
+  "device": "Ihre Lesezeichen, Notizen und Fortschritte werden auf Ihrem Gerät gespeichert und erreichen unseren Server nicht.",
+  "limit": "Für das tägliche Nutzungslimit bildet unser Server aus der Adresse Ihres Geräts einen Code, der sich jeden Tag ändert und nach einer Woche gelöscht wird; die Adresse selbst wird nicht gespeichert.",
+  "crash": "Die App sendet keine Absturzberichte. Das System Ihres Telefons sendet sie an Apple oder Google, wenn Sie das in seinen Einstellungen erlaubt haben."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Meine Aktivität löschen",
+  "hint": "Löscht, was die App von Ihrer Aktivität auf diesem Gerät gespeichert hat.",
+  "button": "Meine Aktivität löschen",
+  "confirmTitle": "Von diesem Gerät wird gelöscht:",
+  "items.0": "Lesezeichen, Notizen und Ihre letzte Lesestelle",
+  "items.1": "Ihr täglicher Abschnitt, die Khatma, der Memorierplan und seine Wiederholungen",
+  "items.2": "Ihr Fortschritt in den Lektionen, Ziele, markierte Gebete, die Zählungen von Tasbih und Adhkar und nachzuholende Fastentage",
+  "items.3": "Die Anordnung von «Ihr Tag», Ihr heutiger Zustand und Ihre Fragen, die auf eine Antwort warten",
+  "icloud": "Und aus Ihrer Kopie in iCloud, daher kann es auch auf Ihren anderen Geräten gelöscht werden, die sie nutzen, und dort können Ihre bevorzugten Rezitatoren, die Erinnerung an den Abschnitt und die Optionen des Tasbih-Zählers auf den Stand der Installation zurückgehen.",
+  "withLangPlace": "Auch Sprache und Stadt löschen",
+  "keptLangPlace": "Sprache und Stadt bleiben, außer Sie wählen sie.",
+  "keptDownloads": "Heruntergeladene Rezitationen und Mushafe bleiben.",
+  "keptSettings": "Ihre Einstellungen und Benachrichtigungen bleiben auf diesem Gerät, wie sie sind.",
+  "noUndo": "Was gelöscht ist, lässt sich nicht wiederherstellen, außer aus einer zuvor gespeicherten Sicherung.",
+  "confirmYes": "Löschen",
+  "cancel": "Abbrechen",
+  "failed": "Das Löschen konnte gerade nicht abgeschlossen werden. Bitte versuchen Sie es erneut.",
+  "later": "Ihre Daten konnten bei diesem Start nicht geladen werden; das Löschen ist möglich, wenn Sie die App erneut öffnen."
  }
 }

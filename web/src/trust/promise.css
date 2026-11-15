@@ -1,0 +1,17 @@
+/* «وعدنا» (add-on 0072-add174 §1): one line each, read as a short list; the lines wrap at any text size. */
+.our-promise {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.our-promise > li {
+  padding: 10px 14px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.our-promise > li + li {
+  border-top: 1px solid var(--border);
+}
+.page .our-promise > li {
+  padding-inline: 0;
+}

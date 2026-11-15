@@ -2580,7 +2580,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Ang iyong data",
-  "hint": "Ang iyong mga bookmark, tala, pang-araw-araw na bahagi at mga setting ay nasa device na ito lamang at hindi ipinapadala kahit saan. Maaari mong i-save ang kopya ng mga ito sa isang file, at ibalik ito sa device na ito o sa iba.",
+  "hint": "Ang iyong mga bookmark, tala, pang-araw-araw na bahagi at mga setting ay nakatago sa device na ito. Sa iPhone, kung naka-on ang iCloud, kinokopya sa iyong iCloud account ang iyong mga bookmark, pang-araw-araw na bahagi at ilang setting; hindi kinokopya roon ang mga tala. Kung in-on mo ang backup ng telepono, maaari ring kasama ang lahat ng ito sa backup na ginagawa ng sistema ng iyong telepono. Maaari mong i-save ang kopya ng mga ito sa isang file, at ibalik ito sa device na ito o sa iba.",
   "backup": "I-back up ang aking data",
   "restore": "Ibalik mula sa backup",
   "confirm": "Papalitan ng data sa file ang katugmang data sa device na ito, pagkatapos ay muling magbubukas ang app.",
@@ -2955,5 +2955,34 @@
   "line.arafah": "Bukas ang araw ng ʿArafah, ayon sa kalendaryo",
   "line.tasua": "Bukas ang Tāsūʿā’, ang ikasiyam ng Muḥarram, ayon sa kalendaryo",
   "line.ashura": "Bukas ang ʿĀshūrā’, ang ikasampu ng Muḥarram, ayon sa kalendaryo"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Ang aming pangako",
+  "ads": "Walang patalastas.",
+  "tracking": "Walang pagsubaybay: walang account, at walang library ng analytics o pagsubaybay sa app.",
+  "paid": "Walang bayad na pakete: libre ang bawat mambibigkas at bawat tafsīr, at walang in-app na pagbili.",
+  "device": "Ang iyong mga bookmark, tala at progreso ay nasa iyong device at hindi umaabot sa aming server.",
+  "limit": "Para sa araw-araw na limitasyon ng paggamit, gumagawa ang aming server mula sa address ng iyong device ng code na nagbabago araw-araw at binubura pagkalipas ng isang linggo; hindi itinatago ang address mismo.",
+  "crash": "Hindi nagpapadala ang app ng ulat ng pag-crash. Ang sistema ng iyong telepono ang nagpapadala nito sa Apple o Google kung pinahintulutan mo ito sa mga setting nito."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Burahin ang aking aktibidad",
+  "hint": "Binubura ang itinago ng app mula sa iyong aktibidad sa device na ito.",
+  "button": "Burahin ang aking aktibidad",
+  "confirmTitle": "Mabubura sa device na ito:",
+  "items.0": "Mga bookmark, tala at huling binasang bahagi",
+  "items.1": "Ang araw-araw na wird, khatmah, plano ng pagsasaulo at mga pagbabalik-aral nito",
+  "items.2": "Progreso sa mga aralin, mga layunin, mga minarkahang salah, bilang ng tasbih at adhkar, at mga araw ng pag-aayuno na babayaran",
+  "items.3": "Ang ayos ng «Ang araw mo», ang kalagayan mo ngayon, at ang mga tanong mong naghihintay ng sagot",
+  "icloud": "At sa iyong kopya sa iCloud, kaya maaari ding mabura ito sa iba mo pang device na gumagamit nito, at doon ay maaaring bumalik sa dati noong i-install ang mga paboritong mambibigkas, ang paalala sa wird at ang mga opsiyon ng panbilang ng tasbīḥ.",
+  "withLangPlace": "Burahin din ang wika at lungsod",
+  "keptLangPlace": "Mananatili ang wika at lungsod maliban kung piliin mo ang mga ito.",
+  "keptDownloads": "Mananatili ang mga na-download na pagbigkas at Mushaf.",
+  "keptSettings": "Mananatili sa device na ito ang iyong mga setting at paalala gaya ng dati.",
+  "noUndo": "Hindi na maibabalik ang nabura, maliban mula sa backup na itinago mo noon.",
+  "confirmYes": "Burahin",
+  "cancel": "Kanselahin",
+  "failed": "Hindi natapos ang pagbura ngayon. Pakisubukang muli.",
+  "later": "Hindi ma-load ang iyong data sa pagbukas na ito, kaya magagawa ang pagbura kapag binuksan mong muli ang app."
  }
 }

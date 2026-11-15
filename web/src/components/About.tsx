@@ -10,6 +10,7 @@ import { SITE_LINKS } from '../v2/site/strings'
 import { SOURCES_UI } from '../v2/sources/strings'
 import { showWelcome } from '../v2/welcome/seen'
 import { WELCOME } from '../v2/welcome/strings'
+import { OurPromise } from '../trust/OurPromise'
 import { ABOUT, ABOUT_FEATURES } from './about-strings'
 import './about.css'
 
@@ -93,6 +94,9 @@ export function About() {
           {noMukhtasar && ` ${fmt(a.mukhtasarNotHere, { name: uiName(content, lang) })}`}
         </p>
       </section>
+
+      {/* «وعدنا» (add-on 0072-add174 §1, idea #1), before the privacy paragraph and its policy link. */}
+      <OurPromise lang={lang} place="about" />
 
       <section>
         <h2>{t.privacyTitle}</h2>

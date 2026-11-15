@@ -2562,7 +2562,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Data rẹ",
-  "hint": "Awọn ami-iwe rẹ, awọn akọsilẹ rẹ, ipin ojoojumọ rẹ ati awọn eto rẹ wa lori ẹrọ yii nikan, a ko si fi wọn ranṣẹ si ibikibi. O le fi ẹda wọn pamọ sinu faili kan, ki o si da a pada sori ẹrọ yii tabi omiiran.",
+  "hint": "Awọn ami-iwe rẹ, awọn akọsilẹ rẹ, ipin ojoojumọ rẹ ati awọn eto rẹ wa lori ẹrọ yii. Lori iPhone, ti iCloud ba wa ni titan, a n da awọn ami-iwe rẹ, ipin ojoojumọ rẹ ati diẹ ninu awọn eto rẹ kọ si akanti iCloud rẹ; a ko da awọn akọsilẹ kọ sibẹ. Ti o ba tan afẹyinti foonu rẹ, gbogbo wọn tun le wa ninu afẹyinti ti eto foonu rẹ n ṣe. O le fi ẹda wọn pamọ sinu faili kan, ki o si da a pada sori ẹrọ yii tabi omiiran.",
   "backup": "Ṣe ẹda afẹyinti data mi",
   "restore": "Da pada lati inu afẹyinti",
   "confirm": "Data inu faili naa yoo rọpo data ti o baamu lori ẹrọ yii, lẹyin naa ohun elo naa yoo tun ṣi.",
@@ -2937,5 +2937,34 @@
   "line.arafah": "Ọla ni Ọjọ Arafah, gẹgẹ bi kalẹnda",
   "line.tasua": "Ọla ni Tasu’a, ọjọ kẹsan Muharram, gẹgẹ bi kalẹnda",
   "line.ashura": "Ọla ni Ashura, ọjọ kẹwaa Muharram, gẹgẹ bi kalẹnda"
+ },
+ "web/src/trust/promise-strings.ts#PROMISE": {
+  "title": "Ileri wa",
+  "ads": "Ko si ipolowo.",
+  "tracking": "Ko si itopinpin: ko si akanti, ko si si ile-ikawe itupale tabi itopinpin kankan ninu ohun elo naa.",
+  "paid": "Ko si apo ti a n sanwo fun: gbogbo oluka ati gbogbo tafsiri jẹ ọfẹ, ko si rira ninu ohun elo naa.",
+  "device": "Awọn ami-iwe, akọsilẹ ati ilọsiwaju yin wa lori ẹrọ yin, wọn ko si de ọdọ olupin wa.",
+  "limit": "Fun opin lilo ojoojumọ, olupin wa n ṣe koodu kan lati adirẹsi ẹrọ yin ti o n yipada lojoojumọ ti a si n pa a rẹ lẹyin ọsẹ kan; a ko tọju adirẹsi naa funrararẹ.",
+  "crash": "Ohun elo naa ko fi iroyin jamba ranṣẹ. Eto foonu yin ni o n fi wọn ranṣẹ si Apple tabi Google ti ẹ ba gba laaye ninu awọn eto rẹ."
+ },
+ "web/src/storage/erase-strings.ts#ERASE_TEXT": {
+  "title": "Pa iṣẹ mi rẹ",
+  "hint": "O n pa ohun ti ohun elo naa ti tọju nipa iṣẹ yin lori ẹrọ yii rẹ.",
+  "button": "Pa iṣẹ mi rẹ",
+  "confirmTitle": "Ohun ti a o pa rẹ lori ẹrọ yii:",
+  "items.0": "Awọn ami-iwe, akọsilẹ ati ibi kika to kẹyin",
+  "items.1": "Wiridi ojoojumọ, khatma, eto hifz ati atunyẹwo rẹ",
+  "items.2": "Ilọsiwaju ninu awọn ẹkọ, awọn afojusun, awọn irun ti a samisi, iye tasbihi ati adhkar, ati awọn ọjọ aawẹ lati san pada",
+  "items.3": "Eto «Ọjọ yin», ipo yin loni, ati awọn ibeere yin ti n duro de idahun",
+  "icloud": "Ati lati inu ẹda yin ninu iCloud, nitorinaa o le pa rẹ lori awọn ẹrọ yin miiran ti o n lo o pẹlu, ati nibẹ awọn oluka ayanfẹ, iranti wiridi ati awọn aṣayan ẹrọ kika tasbiih le pada si bi wọn ṣe wa nigba ti a fi ohun elo naa sori ẹrọ.",
+  "withLangPlace": "Pa ede ati ilu rẹ pẹlu",
+  "keptLangPlace": "Ede ati ilu yoo wa titi ayafi ti ẹ ba yan wọn.",
+  "keptDownloads": "Awọn kika ati mushafu ti a gba silẹ yoo wa.",
+  "keptSettings": "Awọn eto ati awọn ikilọ yin yoo wa bi wọn ṣe wa lori ẹrọ yii.",
+  "noUndo": "Ohun ti a pa rẹ ko le pada, ayafi lati inu ẹda afẹyinti ti ẹ ti fi pamọ tẹlẹ.",
+  "confirmYes": "Pa a rẹ",
+  "cancel": "Fagile",
+  "failed": "A ko le pari piparẹ naa bayii. Jọwọ tun gbiyanju.",
+  "later": "A ko le gbe data yin wọle ni ṣiṣi yii, nitorinaa piparẹ yoo ṣee ṣe nigba ti ẹ ba tun ṣi ohun elo naa."
  }
 }

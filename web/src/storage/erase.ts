@@ -1,0 +1,211 @@
+// «احذف نشاطي» (add-on 0072-add174 §1, idea #12; decision 104): erases the person's activity kept on this device, in the
+// iOS/Android app's settings (EraseSettings.tsx). Activity, by key (ACTIVITY_KEYS, the memorisation plan's juz keys, and
+// the activity fields of three keys that also hold preferences, ACTIVITY_FIELDS): the wird, bookmarks and notes, the
+// khatma and the memorisation plan, «يومك» order and state, «صليت», qada, goals, the tasbih's count, the starting path
+// and «المسلم الجديد», the adhkar's counts, the last reading place, the questions in review. Everything else stays:
+//   - the settings and the alert choices (decision 104: preferences, not activity); a key not named here stays too, so
+//     a new key is erased only once it is named (worker/test/promise-erase-0072-add174.test.ts makes every key of the
+//     inventory belong to one group);
+//   - the language and the city, erased only when the person also chooses them: every place key, the previous language
+//     and the languages requested, and the two languages inside the settings key (the other settings stay);
+//   - the recitations and Mushaf prints downloaded (their lists), and the rating prompt's own count.
+// With iCloud's copy on (the iPhone), the same erase is written to it first, through the one list of keys CLOUD_KEYS
+// (./erase-cloud.ts eraseCloud); a key that could not be written there stops everything before the phone is touched. The
+// layer's own stamps for iCloud are replaced (or removed when there is no iCloud), so no erased item's id stays behind.
+// The weather of the place (a cache outside the user keys) goes with the city. No network call: iCloud is the person's
+// own account through the system, and nothing reaches our server.
+import { CLOUD_KEYS, type CloudKey } from './cloud'
+import { eraseCloud } from './erase-cloud'
+import { cacheStorage, deviceStorage, flushStorage, isUserKey, STAMPS_KEY, storageEntries, type KeyValue } from './device'
+import { WEATHER_KEY } from '../v2/home/sky/weather'
+
+/** Activity, erased whole. */
+export const ACTIVITY_KEYS: readonly string[] = [
+  'ask.pending', // the questions still in review
+  'imuslim.hifz.v1', // the memorisation plan's review cards (before the juz keys)
+  'imuslim.newmuslim.v1', // «المسلم الجديد» and its 30 days
+  'imuslim.starter.v1', // the starting path
+  'muslim.adhkar.v1', // today's adhkar counts
+  'muslim.goals.v1',
+  'muslim.home.cards.v1', // «يومك»: the cards' order, shown and hidden, sizes
+  'muslim.prayed.v1', // «صليت»
+  'muslim.qada.v1',
+  'muslim.shortcuts.order.v1', // «يومك»: the buttons' order
+  'muslim.today.state.v1', // «حالي اليوم»
+  'muslim.wird.v1', // the memorisation plan
+  'muslim.wird.cards.v1', // the hadiths' review cards
+]
+/** The memorisation plan's review cards, one key a juz (quran/mushaf/hifz-keys.ts JUZ_KEYS). */
+export const isJuzKey = (k: string) => /^imuslim\.hifz\.j\d{2}\.v1$/.test(k)
+
+type Obj = Record<string, unknown>
+const omit = (o: Obj, fields: readonly string[]) => Object.fromEntries(Object.entries(o).filter(([k]) => !fields.includes(k)))
+/** Keys that hold activity beside preferences: what stays of each after the erase. */
+export const ACTIVITY_FIELDS: Record<string, (o: Obj) => Obj> = {
+  // bookmarks, notes and the khatma go; the favourite reciters and the khatma's reminder switch stay
+  'muslim.reading.v1': (o) => {
+    const ward = o.ward && typeof o.ward === 'object' ? (o.ward as Obj) : null
+    return { ...(Array.isArray(o.favReciters) ? { favReciters: o.favReciters } : {}), ...(typeof ward?.reminder === 'boolean' ? { ward: { reminder: ward.reminder } } : {}) }
+  },
+  // the count goes; the words chosen, the limit, the own words, the vibration and «بعد الصلاة» stay
+  'muslim.tasbih.v1': (o) => omit(o, ['day', 'total', 'n', 'step']),
+  // the last place read goes; the reading mode, the print, the paper and the other choices stay
+  'imuslim.reader.v1': (o) => omit(o, ['last', 'lastPage']),
+}
+
+/** The place: erased only with «اللغة والمدينة». Every key of its prefix, so a place key added later (a new city
+ *  waiting for the person's answer after a journey, add-on 0072-add174 #3) goes with the city too. */
+export const PLACE_KEYS: readonly string[] = ['muslim.place.v1', 'muslim.place.gpsAt.v1', 'muslim.place.previous.v1']
+/** «muslim.place.», taken from the place's key (a literal of its own would read as a key in the storage inventory). */
+export const PLACE_PREFIX = PLACE_KEYS[0].slice(0, -'v1'.length)
+/** The previous language and the languages requested: erased only with «اللغة والمدينة». */
+export const LANG_KEYS: readonly string[] = ['muslim.lang.v1']
+/** The settings stay; with «اللغة والمدينة» their two languages go. */
+export const SETTINGS_KEY = 'imuslim.settings.v1'
+export const SETTINGS_LANG_FIELDS = ['lang', 'content'] as const
+
+/** Kept (decision 104), named so that every key of the inventory has its group (the test checks it). */
+export const SETTINGS_KEYS: readonly string[] = [
+  SETTINGS_KEY,
+  'imuslim.recitation.options.v1',
+  'imuslim.reciter.v1',
+  'imuslim.voiceChat.v1',
+  'muslim.cards.size.v1',
+  'muslim.cards.style.v1',
+  'muslim.cards.urdu.v1',
+  'muslim.hijri.offset.v1',
+  'muslim.prayer.minutes.v1',
+  'muslim.prayer.v1',
+  'muslim.sources.v1',
+  'muslim.welcome.v1',
+]
+export const ALERT_KEYS: readonly string[] = [
+  'muslim.adhan.v1',
+  'muslim.adhkarReminders.v1',
+  'muslim.alertSound.v1',
+  'muslim.extraReminders.v1',
+  'muslim.fajrAlarm.v1',
+  'muslim.occasions.v1',
+  'muslim.preAlert.v1',
+  'muslim.push.v1',
+]
+/** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), and when this device
+ *  last asked for a rating (the system counts per device). */
+export const NOT_ERASED: readonly string[] = ['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1']
+
+export type EraseOptions = { withLangPlace: boolean }
+export type ErasePlan = { remove: string[]; write: Record<string, string>; keep: string[] }
+
+const isLangPlace = (key: string) => key.startsWith(PLACE_PREFIX) || LANG_KEYS.includes(key)
+/** Erased whole. */
+export const erasedKey = (key: string, o: EraseOptions) => ACTIVITY_KEYS.includes(key) || isJuzKey(key) || (o.withLangPlace && isLangPlace(key))
+/** Whether a key stays as it is (neither erased nor rewritten), whatever it holds. */
+export const keptKey = (key: string, o: EraseOptions) => !erasedKey(key, o) && !(key in ACTIVITY_FIELDS) && !(key === SETTINGS_KEY && o.withLangPlace)
+
+/** What stays of a key that keeps a part (null: nothing). */
+export function partKept(key: string, raw: string | null, o: EraseOptions): string | null {
+  try {
+    const v = JSON.parse(raw ?? 'null') as Obj | null
+    if (!v || typeof v !== 'object' || Array.isArray(v)) return null
+    const kept = key === SETTINGS_KEY ? (o.withLangPlace ? omit(v, SETTINGS_LANG_FIELDS) : v) : (ACTIVITY_FIELDS[key]?.(v) ?? v)
+    return Object.keys(kept).length ? JSON.stringify(kept) : null
+  } catch {
+    return null
+  }
+}
+
+/** What the erase does with each of the person's keys on the phone. */
+export function planErase(entries: Map<string, string>, o: EraseOptions): ErasePlan {
+  const plan: ErasePlan = { remove: [], write: {}, keep: [] }
+  for (const [key, value] of [...entries].sort(([a], [b]) => a.localeCompare(b))) {
+    if (!isUserKey(key)) continue
+    if (erasedKey(key, o)) plan.remove.push(key)
+    else if (keptKey(key, o)) plan.keep.push(key)
+    else {
+      const kept = partKept(key, value, o)
+      if (kept === null) plan.remove.push(key)
+      else if (kept === value) plan.keep.push(key)
+      else plan.write[key] = kept
+    }
+  }
+  return plan
+}
+
+/** The value a cloud key has in iCloud after the erase: undefined for a key left as it is; a key rewritten here goes as
+ *  it is now when two copies of it are «the newest wins» (the settings, the reader), but as erased (null) when they are
+ *  merged item by item (the bookmarks' key, the tasbih's count), since a partial value would let another phone's
+ *  activity merge back; a key erased here, or one this phone never held that would be, goes as erased. */
+export const cloudAfter = (plan: ErasePlan, o: EraseOptions) => (key: CloudKey): string | null | undefined => {
+  if (key in plan.write) return CLOUD_KEYS[key] === 'newest' ? plan.write[key] : null
+  if (plan.remove.includes(key)) return null
+  if (plan.keep.includes(key)) return undefined
+  return erasedKey(key, o) || key in ACTIVITY_FIELDS ? null : undefined
+}
+
+export type EraseDeps = {
+  storage: KeyValue
+  entries: () => Map<string, string>
+  flush: () => Promise<void>
+  cache: KeyValue
+  /** iCloud's copy (./erase-cloud.ts eraseCloud): the stamps to keep, or null when there is none. */
+  cloud: (after: (key: CloudKey) => string | null | undefined) => Promise<string | null>
+}
+
+const defaults = (): EraseDeps => ({
+  storage: deviceStorage,
+  entries: storageEntries,
+  flush: flushStorage,
+  cache: cacheStorage,
+  cloud: (after) => eraseCloud({ after }),
+})
+
+/** The erase, once the person has confirmed it. iCloud first (a failure there throws, and nothing on the phone changes),
+ *  then the phone, then waits until the storage has kept it all. The caller opens the app again. */
+export async function eraseActivity(o: EraseOptions, deps: EraseDeps = defaults()): Promise<ErasePlan> {
+  const entries = deps.entries()
+  const plan = planErase(entries, o)
+  const stamps = await deps.cloud(cloudAfter(plan, o))
+  for (const key of plan.remove) deps.storage.removeItem(key)
+  for (const [key, value] of Object.entries(plan.write)) deps.storage.setItem(key, value)
+  if (stamps === null) deps.storage.removeItem(STAMPS_KEY)
+  else deps.storage.setItem(STAMPS_KEY, stamps)
+  if (o.withLangPlace) deps.cache.removeItem(WEATHER_KEY)
+  await deps.flush()
+  return plan
+}
+
+// ---- The confirmation: nothing is erased before the person confirms ------------------------------------------------
+export type EraseState = { step: 'idle' | 'confirm' | 'busy' | 'failed'; withLangPlace: boolean }
+export const ERASE_IDLE: EraseState = { step: 'idle', withLangPlace: false }
+
+/** The steps of the button: a press opens the confirmation (what will be erased, that it cannot be recovered, and the
+ *  separate choice of the language and city, off); only «امسح» there runs the erase. */
+export function createEraseFlow(run: (o: EraseOptions) => Promise<void>, onChange: (s: EraseState) => void = () => undefined) {
+  let state: EraseState = ERASE_IDLE
+  const go = (s: EraseState) => {
+    state = s
+    onChange(s)
+  }
+  return {
+    state: () => state,
+    press() {
+      if (state.step === 'idle' || state.step === 'failed') go({ step: 'confirm', withLangPlace: false })
+    },
+    choose(withLangPlace: boolean) {
+      if (state.step === 'confirm') go({ ...state, withLangPlace })
+    },
+    cancel() {
+      if (state.step !== 'busy') go(ERASE_IDLE)
+    },
+    async confirm() {
+      if (state.step !== 'confirm') return
+      const o = { withLangPlace: state.withLangPlace }
+      go({ ...state, step: 'busy' })
+      try {
+        await run(o)
+      } catch {
+        go({ step: 'failed', withLangPlace: false })
+      }
+    },
+  }
+}

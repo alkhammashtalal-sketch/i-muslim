@@ -551,6 +551,10 @@ export async function mergeOnce(deps: {
   return { adopted, sent, contact }
 }
 
+/** «احذف نشاطي» has written its erase (erase-cloud.ts, silenceCloud): this launch's copy sends and merges nothing more, until the app opens
+ *  again (the erase ends with a reload). */
+let silenced = false
+
 /** After the storage is loaded, before the first render (main-native.tsx): merge, then keep iCloud current. */
 export async function startCloud(opts?: {
   cloud?: CloudApi
@@ -606,7 +610,7 @@ export async function startCloud(opts?: {
   const send = async () => {
     timer = null
     const stamps = readStamps(storage.getItem(STAMPS_KEY))
-    if (!stamps.contact || full) return pending.clear()
+    if (!stamps.contact || full || silenced) return pending.clear()
     for (const key of [...pending]) {
       pending.delete(key)
       const out = forAccount(key, storage.getItem(key), stamps)
@@ -619,7 +623,7 @@ export async function startCloud(opts?: {
   }
   const onWrite = opts?.onWrite ?? onStorageWrite
   onWrite((key) => {
-    if (!isCloudKey(key)) return
+    if (silenced || !isCloudKey(key)) return
     const after = storage.getItem(key)
     const before = seen.get(key) ?? null
     seen.set(key, after)
@@ -653,6 +657,7 @@ export async function startCloud(opts?: {
   void cloud
     .addListener('change', (e) => {
       if (e.reason === 'quota') full = true
+      if (silenced) return
       if (e.reason !== 'initial' && e.reason !== 'account') return
       void mergeOnce({ storage, cloud, setApplying, now, newAccount: e.reason === 'account' })
         .then((r) => {
@@ -666,3 +671,10 @@ export async function startCloud(opts?: {
     .catch(() => undefined)
   return first
 }
+
+// ---- «احذف نشاطي» (add-on 0072-add174 §1, idea #12): its iCloud part is ./erase-cloud.ts, outside the code before
+// the first screen; here only the switch that silences this launch's live copy once the erase is written.
+/** The erase has written iCloud: this launch's copy sends and merges nothing more (the app opens again after it). */
+export const silenceCloud = () => void (silenced = true)
+/** For the tests: the live copy speaks again (a new launch). */
+export const unsilenceForTests = () => void (silenced = false)
