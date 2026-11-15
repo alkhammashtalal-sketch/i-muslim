@@ -1,0 +1,36 @@
+{
+  "_about": "HadeethEnc ids whose Arabic field is the same byte for byte (decisions-1.3 #116): per field (text = hadeeth, sharh = explanation, benefits = hints), the groups of ids. Built by scripts/ingest/hadith-twins-build.mjs from the Arabic rows of data/processed/hadith.jsonl and hadith_weak.jsonl; never typed by hand. A twin's human translation of a field is shown for the other id, attributed to the twin's own HadeethEnc page.",
+  "counts": {"pairs":22,"text":0,"sharh":8,"benefits":19},
+  "text": [],
+  "sharh": [
+    ["3582","4956"],
+    ["4322","66533"],
+    ["4559","66523"],
+    ["4560","66511"],
+    ["4717","66520"],
+    ["4722","66532"],
+    ["4792","66514"],
+    ["65003","66525"]
+  ],
+  "benefits": [
+    ["4303","66530"],
+    ["4309","66516"],
+    ["4319","66521"],
+    ["4322","66533"],
+    ["4559","66523"],
+    ["4564","66519"],
+    ["4568","66527"],
+    ["4716","66541"],
+    ["4717","66520"],
+    ["4721","66538"],
+    ["4722","66532"],
+    ["6337","66534"],
+    ["8359","8360"],
+    ["65000","66512"],
+    ["65003","66525"],
+    ["65004","66526"],
+    ["65018","66524"],
+    ["65057","66529"],
+    ["65124","66537"]
+  ]
+}
