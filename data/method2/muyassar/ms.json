@@ -27482,15 +27482,26 @@
    "id": "quran:19:2",
    "ar": "هذا ذِكْر رحمة ربك عبده زكريا، سنقصه عليك، فإن في ذلك عبرة للمعتبرين.",
    "sentences": [
-    "Ini peringatan tentang rahmat Tuhan engkau kepada hamba-Nya Zakaria, Kami ceritakan kepada engkau, kerana di dalamnya ada pengajaran bagi yang mengambil pengajaran."
+    "“(Ini ialah) perihal limpahan rahmat Tuhanmu (wahai Muhammad), kepada hambaNya Zakaria.” [Maryam 19:2, terjemahan makna Basmeih] – Kami akan menceritakannya kepada engkau, kerana di dalamnya ada pengajaran bagi yang mengambil pengajaran."
    ],
-   "text": "Ini peringatan tentang rahmat Tuhan engkau kepada hamba-Nya Zakaria, Kami ceritakan kepada engkau, kerana di dalamnya ada pengajaran bagi yang mengambil pengajaran.",
+   "text": "“(Ini ialah) perihal limpahan rahmat Tuhanmu (wahai Muhammad), kepada hambaNya Zakaria.” [Maryam 19:2, terjemahan makna Basmeih] – Kami akan menceritakannya kepada engkau, kerana di dalamnya ada pengajaran bagi yang mengambil pengajaran.",
    "backSentences": [
-    "This is a reminder of your Lord's mercy to His servant Zakariyya, We relate it to you, for in it is a lesson for those who take lessons."
+    "“[This is] a mention of the mercy of your Lord to His servant Zechariah” [19:2, in the Sahih International translation] – We will relate it to you, for in it is a lesson for those who take lessons."
    ],
-   "backTranslation": "This is a reminder of your Lord's mercy to His servant Zakariyya, We relate it to you, for in it is a lesson for those who take lessons.",
+   "backTranslation": "“[This is] a mention of the mercy of your Lord to His servant Zechariah” [19:2, in the Sahih International translation] – We will relate it to you, for in it is a lesson for those who take lessons.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:2",
+     "sura": 19,
+     "aya": 2,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(Ini ialah) perihal limpahan rahmat Tuhanmu (wahai Muhammad), kepada hambaNya Zakaria."
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -59776,17 +59787,23 @@
    "id": "quran:35:3",
    "ar": "يا أيها الناس اذكروا نعمة الله عليكم بقلوبكم وألسنتكم وجوارحكم، فلا خالق لكم غير الله يرزقكم من السماء بالمطر، ومن الأرض بالماء والمعادن وغير ذلك. لا إله إلا هو وحده لا شريك له، فكيف تُصْرَفون عن توحيده وعبادته؟",
    "sentences": [
-    "Wahai manusia, ingatlah nikmat Allah ke atas kamu dengan hati, lidah dan anggota kamu, maka tiada pencipta bagi kamu selain Allah yang memberi rezeki kepada kamu dari langit dengan hujan dan dari bumi dengan air, galian dan lain-lain.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – ingatlah nikmat itu dengan hati, lidah dan anggota kamu, maka tiada pencipta bagi kamu selain Allah yang memberi rezeki kepada kamu dari langit dengan hujan dan dari bumi dengan air, galian dan lain-lain.",
     "(La ilaha illa Huwa) Dia sahaja tiada sekutu bagi-Nya, maka bagaimana kamu dipalingkan daripada mentauhidkan-Nya dan beribadah kepada-Nya?"
    ],
-   "text": "Wahai manusia, ingatlah nikmat Allah ke atas kamu dengan hati, lidah dan anggota kamu, maka tiada pencipta bagi kamu selain Allah yang memberi rezeki kepada kamu dari langit dengan hujan dan dari bumi dengan air, galian dan lain-lain. (La ilaha illa Huwa) Dia sahaja tiada sekutu bagi-Nya, maka bagaimana kamu dipalingkan daripada mentauhidkan-Nya dan beribadah kepada-Nya?",
+   "text": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – ingatlah nikmat itu dengan hati, lidah dan anggota kamu, maka tiada pencipta bagi kamu selain Allah yang memberi rezeki kepada kamu dari langit dengan hujan dan dari bumi dengan air, galian dan lain-lain. (La ilaha illa Huwa) Dia sahaja tiada sekutu bagi-Nya, maka bagaimana kamu dipalingkan daripada mentauhidkan-Nya dan beribadah kepada-Nya?",
    "backSentences": [
-    "O people, remember Allah's blessing upon you with your hearts, tongues and limbs, for there is no creator for you besides Allah who provides for you from the sky with rain and from the earth with water, minerals and other things.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember that blessing with your hearts, tongues and limbs, for there is no creator for you besides Allah who provides for you from the sky with rain and from the earth with water, minerals and other things.",
     "(La ilaha illa Huwa) He alone with no partner, so how are you turned away from affirming His oneness and worshipping Him?"
    ],
-   "backTranslation": "O people, remember Allah's blessing upon you with your hearts, tongues and limbs, for there is no creator for you besides Allah who provides for you from the sky with rain and from the earth with water, minerals and other things. (La ilaha illa Huwa) He alone with no partner, so how are you turned away from affirming His oneness and worshipping Him?",
+   "backTranslation": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember that blessing with your hearts, tongues and limbs, for there is no creator for you besides Allah who provides for you from the sky with rain and from the earth with water, minerals and other things. (La ilaha illa Huwa) He alone with no partner, so how are you turned away from affirming His oneness and worshipping Him?",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:3",
+     "ar": "يا أيها الناس اذكروا نعمة الله عليكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -73456,27 +73473,31 @@
    "ar": "ومِن حجج الله على خلقه، ودلائله على وحدانيته وكمال قدرته اختلاف الليل والنهار، وتعاقبهما، واختلاف الشمس والقمر وتعاقبهما، كل ذلك تحت تسخيره وقهره. لا تسجدوا للشمس ولا للقمر- فإنهما مدَبَّران مخلوقان- واسجدوا لله الذي خلقهن، إن كنتم حقًّا منقادين لأمره سامعين مطيعين له، تعبدونه وحده لا شريك له.",
    "sentences": [
     "Dan antara hujah-hujah Allah ke atas makhluk-Nya, dan dalil-dalil-Nya atas keesaan-Nya dan kesempurnaan kekuasaan-Nya ialah pergantian malam dan siang serta silih bergantinya, dan perbezaan matahari dan bulan serta silih bergantinya, semua itu di bawah penundukan dan kekuasaan-Nya.",
-    "Janganlah kamu sujud kepada matahari dan bulan, kerana keduanya diatur lagi diciptakan, (wasjudu lillahi lladhi khalaqahunna in kuntum), iaitu jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, kamu beribadah kepada-Nya sahaja tanpa sekutu bagi-Nya."
+    "(la tasjudu lish-shamsi wa-la lil-qamari) – kerana keduanya diatur lagi diciptakan – (wasjudu lillahi lladhi khalaqahunna in kuntum), iaitu jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, kamu beribadah kepada-Nya sahaja tanpa sekutu bagi-Nya."
    ],
-   "text": "Dan antara hujah-hujah Allah ke atas makhluk-Nya, dan dalil-dalil-Nya atas keesaan-Nya dan kesempurnaan kekuasaan-Nya ialah pergantian malam dan siang serta silih bergantinya, dan perbezaan matahari dan bulan serta silih bergantinya, semua itu di bawah penundukan dan kekuasaan-Nya. Janganlah kamu sujud kepada matahari dan bulan, kerana keduanya diatur lagi diciptakan, (wasjudu lillahi lladhi khalaqahunna in kuntum), iaitu jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, kamu beribadah kepada-Nya sahaja tanpa sekutu bagi-Nya.",
+   "text": "Dan antara hujah-hujah Allah ke atas makhluk-Nya, dan dalil-dalil-Nya atas keesaan-Nya dan kesempurnaan kekuasaan-Nya ialah pergantian malam dan siang serta silih bergantinya, dan perbezaan matahari dan bulan serta silih bergantinya, semua itu di bawah penundukan dan kekuasaan-Nya. (la tasjudu lish-shamsi wa-la lil-qamari) – kerana keduanya diatur lagi diciptakan – (wasjudu lillahi lladhi khalaqahunna in kuntum), iaitu jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, kamu beribadah kepada-Nya sahaja tanpa sekutu bagi-Nya.",
    "backSentences": [
     "And among Allah's proofs against His creation, and His evidences of His oneness and the perfection of His power is the alternation of night and day and their succession, and the difference of the sun and the moon and their succession, all that under His subjection and overpowering.",
-    "Do not prostrate to the sun or the moon, for they are managed, created beings, (wasjudu lillahi lladhi khalaqahunna in kuntum), that is, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner."
+    "(la tasjudu lish-shamsi wa-la lil-qamari) – for they are managed, created beings – (wasjudu lillahi lladhi khalaqahunna in kuntum), that is, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner."
    ],
-   "backTranslation": "And among Allah's proofs against His creation, and His evidences of His oneness and the perfection of His power is the alternation of night and day and their succession, and the difference of the sun and the moon and their succession, all that under His subjection and overpowering. Do not prostrate to the sun or the moon, for they are managed, created beings, (wasjudu lillahi lladhi khalaqahunna in kuntum), that is, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner.",
+   "backTranslation": "And among Allah's proofs against His creation, and His evidences of His oneness and the perfection of His power is the alternation of night and day and their succession, and the difference of the sun and the moon and their succession, all that under His subjection and overpowering. (la tasjudu lish-shamsi wa-la lil-qamari) – for they are managed, created beings – (wasjudu lillahi lladhi khalaqahunna in kuntum), that is, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner.",
    "glossaryTerms": [
     "m.allah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "41:37",
      "ar": "واسجدوا لله الذي خلقهن، إن كنتم"
+    },
+    {
+     "ref": "41:37",
+     "ar": "لا تسجدوا للشمس ولا للقمر"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:41:38",
@@ -78222,16 +78243,27 @@
    "id": "quran:44:43",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "Sesungguhnya pokok zaqqum yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah."
+    "“(Ingatlah), sesungguhnya pokok Zaqqum, -” [ad-Dukhan 44:43, terjemahan makna Basmeih] yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah."
    ],
-   "text": "Sesungguhnya pokok zaqqum yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah.",
+   "text": "“(Ingatlah), sesungguhnya pokok Zaqqum, -” [ad-Dukhan 44:43, terjemahan makna Basmeih] yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah.",
    "backSentences": [
-    "Indeed the tree of Zaqqum that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
+    "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
    ],
-   "backTranslation": "Indeed the tree of Zaqqum that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
+   "backTranslation": "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -78242,16 +78274,27 @@
    "id": "quran:44:44",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "Sesungguhnya pokok zaqqum yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah."
+    "“(Ingatlah), sesungguhnya pokok Zaqqum, -” [ad-Dukhan 44:43, terjemahan makna Basmeih] yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah."
    ],
-   "text": "Sesungguhnya pokok zaqqum yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah.",
+   "text": "“(Ingatlah), sesungguhnya pokok Zaqqum, -” [ad-Dukhan 44:43, terjemahan makna Basmeih] yang keluar di dasar neraka Jahim, buahnya makanan orang yang banyak dosa, dan dosa yang paling besar ialah syirik kepada Allah.",
    "backSentences": [
-    "Indeed the tree of Zaqqum that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
+    "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah."
    ],
-   "backTranslation": "Indeed the tree of Zaqqum that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
+   "backTranslation": "“Indeed, the tree of zaqqum” [44:43, in the Sahih International translation] that grows at the base of the Blazing Fire, its fruit is the food of the one of many sins, and the greatest of sins is associating others with Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(Ingatlah), sesungguhnya pokok Zaqqum, -"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -96776,22 +96819,32 @@
    "sentences": [
     "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah.",
     "Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu.",
-    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran;",
+    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran;",
     "kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya."
    ],
-   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
+   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -96804,22 +96857,32 @@
    "sentences": [
     "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah.",
     "Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu.",
-    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran;",
+    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran;",
     "kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya."
    ],
-   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
+   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -96832,22 +96895,32 @@
    "sentences": [
     "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah.",
     "Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu.",
-    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran;",
+    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran;",
     "kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya."
    ],
-   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
+   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -96860,22 +96933,32 @@
    "sentences": [
     "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah.",
     "Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu.",
-    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran;",
+    "Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran;",
     "kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya."
    ],
-   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; dan sesungguhnya engkau, wahai Rasul, benar-benar berakhlak yang agung, iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
+   "text": "(Nun): telah dibincangkan tentang huruf-huruf yang terputus-putus pada awal surah al-Baqarah. Allah bersumpah dengan pena yang digunakan oleh para malaikat dan manusia untuk menulis, dan dengan apa yang mereka tulis berupa kebaikan, manfaat dan ilmu. Engkau, wahai Rasul, dengan sebab nikmat Allah kepadamu berupa kenabian dan kerasulan, bukanlah seorang yang lemah akal dan bukan pula bodoh pendapatnya; dan sesungguhnya bagimu, atas segala kesukaran yang engkau hadapi dalam menyampaikan risalah, pahala yang besar yang tidak dikurangi dan tidak terputus; (wa-innaka) – wahai Rasul – (la-'ala khuluqin 'azimin), iaitu akhlak mulia yang terkandung dalam al-Quran; kerana mematuhi al-Quran telah menjadi tabiat baginda: baginda melaksanakan perintahnya dan meninggalkan apa yang dilarangnya.",
    "backSentences": [
     "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah.",
     "Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write.",
-    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners;",
+    "You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners;",
     "for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade."
    ],
-   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; and you, O Messenger, are of a great character, which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
+   "backTranslation": "(Nun): the discussion of the disjointed letters has come at the beginning of Surat al-Baqarah. Allah swears by the pen with which the angels and people write, and by the good, benefit and knowledge they write. You are not, O Messenger, because of the favour of Allah upon you of prophethood and the message, weak of mind or foolish of opinion; and for what you meet of hardships in conveying the message you have a great reward, neither diminished nor cut off; (wa-innaka) – O Messenger – (la-'ala khuluqin 'azimin), which is what the Quran contains of noble manners; for following the Quran was his nature: he carried out what it commanded and refrained from what it forbade.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "68:4",
+     "ar": "وإنك"
+    },
+    {
+     "ref": "68:4",
+     "ar": "لعلى خلق عظيم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -105205,18 +105288,30 @@
    "id": "quran:76:23",
    "ar": "إنا نحن نَزَّلْنا عليك -أيها الرسول- القرآن تنزيلا من عندنا؛ لتذكر الناس بما فيه من الوعد والوعيد والثواب والعقاب.",
    "sentences": [
-    "Sesungguhnya Kamilah yang menurunkan kepadamu, wahai Rasul, al-Quran ini dengan penurunan daripada sisi Kami;",
+    "(inna nahnu nazzalna 'alayka) – wahai Rasul – (al-qur'ana tanzilan) daripada sisi Kami;",
     "supaya engkau memberi peringatan kepada manusia dengan janji dan ancaman, pahala dan hukuman yang terkandung di dalamnya."
    ],
-   "text": "Sesungguhnya Kamilah yang menurunkan kepadamu, wahai Rasul, al-Quran ini dengan penurunan daripada sisi Kami; supaya engkau memberi peringatan kepada manusia dengan janji dan ancaman, pahala dan hukuman yang terkandung di dalamnya.",
+   "text": "(inna nahnu nazzalna 'alayka) – wahai Rasul – (al-qur'ana tanzilan) daripada sisi Kami; supaya engkau memberi peringatan kepada manusia dengan janji dan ancaman, pahala dan hukuman yang terkandung di dalamnya.",
    "backSentences": [
-    "We have sent down the Quran to you, O Messenger, a sending down from Us;",
+    "(inna nahnu nazzalna 'alayka) – O Messenger – (al-qur'ana tanzilan) from Us;",
     "so that you may remind people of what is in it of promise and threat, reward and punishment."
    ],
-   "backTranslation": "We have sent down the Quran to you, O Messenger, a sending down from Us; so that you may remind people of what is in it of promise and threat, reward and punishment.",
+   "backTranslation": "(inna nahnu nazzalna 'alayka) – O Messenger – (al-qur'ana tanzilan) from Us; so that you may remind people of what is in it of promise and threat, reward and punishment.",
    "glossaryTerms": [
-    "m.quran",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.quran": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "76:23",
+     "ar": "إنا نحن نَزَّلْنا عليك"
+    },
+    {
+     "ref": "76:23",
+     "ar": "القرآن تنزيلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -115323,18 +115418,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat.",
-    "Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
+    "(inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
    ],
-   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
+   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. (inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
    "backSentences": [
     "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
    ],
-   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
+   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -115346,18 +115451,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat.",
-    "Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
+    "(inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
    ],
-   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
+   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. (inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
    "backSentences": [
     "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
    ],
-   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
+   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -115369,18 +115484,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat.",
-    "Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
+    "(inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
    ],
-   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
+   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. (inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
    "backSentences": [
     "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
    ],
-   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
+   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -115392,18 +115517,28 @@
    "ar": "هؤلاء الذين استبدُّوا، وظلموا في بلاد الله، فأكثروا فيها بظلمهم الفساد، فصب عليهم ربُّك عذابا شديدا. إنَّ ربك -أيها الرسول- لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر.",
    "sentences": [
     "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat.",
-    "Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
+    "(inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa."
    ],
-   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. Sesungguhnya Tuhanmu, wahai Rasul, benar-benar mengawasi sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
+   "text": "Mereka itulah orang-orang yang bermaharajalela dan berbuat zalim di negeri-negeri Allah, lalu dengan kezaliman mereka mereka memperbanyak kerosakan di dalamnya, maka Tuhanmu menimpakan ke atas mereka azab yang berat. (inna rabbaka) – wahai Rasul – (labi-l-mirsadi) terhadap sesiapa yang menderhakai-Nya; Dia memberinya tangguh sedikit, kemudian Dia menyeksanya dengan seksaan Yang Maha Perkasa lagi Maha Berkuasa.",
    "backSentences": [
     "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment.",
-    "Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
+    "(inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful."
    ],
-   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. Truly your Lord, O Messenger, is watching over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
+   "backTranslation": "Those are the ones who acted tyrannically and did wrong in the lands of Allah, and with their wrongdoing increased corruption in them, so your Lord poured upon them a severe punishment. (inna rabbaka) – O Messenger – (labi-l-mirsadi) over whoever disobeys Him; He gives him a little respite, then seizes him with the seizing of One Almighty, All-Powerful.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "89:14",
+     "ar": "إنَّ ربك"
+    },
+    {
+     "ref": "89:14",
+     "ar": "لبالمرصاد"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -118345,15 +118480,25 @@
    "id": "quran:97:2",
    "ar": "وما أدراك -أيها النبي- ما ليلة القدر والشرف؟",
    "sentences": [
-    "Dan apakah yang memberitahumu, wahai Nabi, apakah malam al-Qadar dan kemuliaan itu?"
+    "(wa-ma adraka) – wahai Nabi – (ma laylatu l-qadri) dan kemuliaan itu?"
    ],
-   "text": "Dan apakah yang memberitahumu, wahai Nabi, apakah malam al-Qadar dan kemuliaan itu?",
+   "text": "(wa-ma adraka) – wahai Nabi – (ma laylatu l-qadri) dan kemuliaan itu?",
    "backSentences": [
-    "And what informs you, O Prophet, what the Night of Decree and honour is?"
+    "(wa-ma adraka) – O Prophet – (ma laylatu l-qadri) and honour?"
    ],
-   "backTranslation": "And what informs you, O Prophet, what the Night of Decree and honour is?",
+   "backTranslation": "(wa-ma adraka) – O Prophet – (ma laylatu l-qadri) and honour?",
    "glossaryTerms": [
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "97:2",
+     "ar": "وما أدراك"
+    },
+    {
+     "ref": "97:2",
+     "ar": "ما ليلة القدر"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
