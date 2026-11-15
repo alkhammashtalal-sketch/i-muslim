@@ -147,15 +147,39 @@
   color: var(--text);
 }
 
-/* MARK: the buttons: «احفظ الكل» and «شارك» (and «حفظ فيديو» when its switch is on), side by side */
-.cd-buttons {
-  flex-wrap: wrap;
+/* MARK: the buttons (decision 103, the approved board): «احفظ الكل», «حفظ فيديو» and «شارك» in one row under the fan, three
+   equal buttons, «شارك» the filled one, 16 px corners. Each its icon beside its label, as on the board, while the label
+   fits; where it does not (a longer language, a narrow phone, a large text size) the icon goes over the label and the
+   label takes a second line, so the row holds in all 32 languages down to 320 px (reading.css stacks .rd-share-buttons
+   under 360 px: not this row). */
+.cd-buttons,
+.rd-share-buttons.cd-buttons {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 8px;
   margin-top: 12px;
 }
-/* each label on one line: two buttons share the row while their labels fit, else each takes its own row */
 .cd-buttons > button {
-  flex: 1 1 auto;
-  white-space: nowrap;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 4px 6px;
+  min-height: 52px;
+  padding: 8px 6px;
+  border-radius: 16px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.cd-buttons > button > svg {
+  flex: none;
 }
 
 /* MARK: the card's sheet (a sheet over the builder) */
@@ -441,6 +465,17 @@
 
 /* The making's progress (add-on 0072-add90 §2): a thin gold bar that fills from the reading side, its percent, and
    «إلغاء». The bar grows by transform only (no layout), within the motion limit of CLAUDE.md §11. */
+/* «حفظ فيديو» made (add-on 0072-add169 §٢): the line it was saved, and «شارك» to pass the clips on. */
+.cd-video-done {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+.cd-video-done .rd-status {
+  margin: 0;
+}
 .cd-making {
   display: flex;
   flex-wrap: wrap;
