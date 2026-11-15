@@ -381,14 +381,24 @@ async function normalizer() {
 }
 const words = (s) => s.toLowerCase().replace(/[[\]]/g, '').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
 
+/** A translator's footnote mark in a QuranEnc translation of the meanings: «[1]». */
+export const FOOTNOTE_MARK = /\[\d+\]/
+/** decisions-1.3 #74: a human translation of an ayah as the app shows it with its footnote marks taken off. The rule is
+ *  the app's own, byte for byte (web/src/v2/cards/decks.ts meaningOf, add-on 0072-add115 §3): a mark before a comma or a
+ *  stop goes with the spaces about it («چاہے[1] ،» → «چاہے،»), every other mark with the spaces before it. The footnote
+ *  is not in the text (QuranEnc gives it in a field of its own, folded under the meaning in the reader), and the
+ *  translator's own words in parentheses stay. A text with no mark is returned as it is. */
+export const shownMeaning = (t) => String(t ?? '').replace(/\s*\[\d+\]\s*(?=[،,.۔])/g, '').replace(/\s*\[\d+\]/g, '')
+
 /** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
  *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
- *  sentence-length guards, which are about our own writing. */
+ *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
+ *  footnote marks off (shownMeaning); for a translation with no mark that is the data's text itself. */
 export function exemptQuoteSpans(row, lang, ctx) {
   const meaning = ctx.meaning ?? humanMeaning
   const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
   return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
-    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && meaning(lang, q) === q.text && text.includes(q.text) && text.includes(q.ref),
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && shownMeaning(meaning(lang, q)) === q.text && text.includes(q.text) && text.includes(q.ref),
   )
 }
 
@@ -609,7 +619,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
     if (q.kind !== 'ayah' || !q.text || !q.sourceKey || !(q.sura > 0) || !(q.aya > 0)) err('a humanQuotes entry is { kind: "ayah", sura, aya, ref, sourceKey, source, text }')
     else {
       if (!text.includes(q.text)) err(`the human translation of ${q.ref} is not in the translation verbatim`)
-      if (!meaning(lang, q).includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      // decision 74: compared with the translation as the app shows it (its footnote marks off). A translation that
+      // carries a mark is quoted whole in that form: not with the mark left in, and not cut before it (decision 48)
+      const raw = meaning(lang, q)
+      const shown = shownMeaning(raw)
+      if (FOOTNOTE_MARK.test(q.text)) err(`the human translation of ${q.ref} keeps a footnote mark «[n]»: it is quoted as the app shows it, the mark off (decision 74)`)
+      else if (FOOTNOTE_MARK.test(raw) && q.text !== shown) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
+      else if (!shown.includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
     }
   }
   // 4. the rest
