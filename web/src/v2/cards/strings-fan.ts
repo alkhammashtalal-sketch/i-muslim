@@ -15,8 +15,18 @@ export type CardsFanStrings = {
   resume: string
   /** Over the strip of the twenty designs. */
   chooseDesign: string
-  /** The third button, behind its switch until the video is built (add-on 0072-add169 §٢). */
+  /** The third button: the fan as a vertical video (add-on 0072-add169 §٢). */
   saveVideo: string
+  /** The video's progress, {p} the share done (as makingFiles). */
+  makingVideo: string
+  /** Under the buttons when the set's video passes a minute: made as clips of 60 s at most (Instagram's story). */
+  videoClips: string
+  /** The video saved, in the app (Photos on iOS, the gallery on Android). */
+  videoSaved: string
+  /** The video saved, in a browser (downloaded). */
+  videoDownloaded: string
+  /** A calm line when the video could not be made; the images still can. */
+  videoFailed: string
   /** Under the QR code on the closing card (add-on 0072-add169 §٣): «امسح الرمز، وحمّل ما تريد». Here, with the sheet,
    *  not in ./strings.ts, whose table loads before the first screen. */
   scanHint: string
@@ -30,6 +40,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'تابع العرض',
     chooseDesign: 'اختر تصميمك',
     saveVideo: 'حفظ فيديو',
+    makingVideo: 'يُصنع الفيديو: {p}',
+    videoClips: 'الفيديو أطول من دقيقة، فيُصنع مقاطع، كل مقطع دقيقة على الأكثر.',
+    videoSaved: 'حُفظ الفيديو في الصور',
+    videoDownloaded: 'نُزِّل الفيديو إلى جهازك',
+    videoFailed: 'تعذّر صنع الفيديو هذه المرة، ويمكنك حفظ الكروت صورًا.',
     scanHint: 'امسح الرمز، وحمّل ما تريد',
     about: {
       manuscript: 'إطار ذهبي مزدوج',
@@ -59,6 +74,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Keep viewing',
     chooseDesign: 'Choose your design',
     saveVideo: 'Save video',
+    makingVideo: 'Making the video: {p}',
+    videoClips: 'The video is longer than a minute, so it is made as clips of a minute at most.',
+    videoSaved: 'The video is saved to Photos',
+    videoDownloaded: 'The video is downloaded to your device',
+    videoFailed: 'The video could not be made this time. You can still save the cards as images.',
     scanHint: 'Scan the code, and download what you like',
     about: {
       manuscript: 'A double gold frame',
@@ -88,6 +108,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'دیکھنا جاری رکھیں',
     chooseDesign: 'اپنا ڈیزائن چنیں',
     saveVideo: 'ویڈیو محفوظ کریں',
+    makingVideo: 'ویڈیو بن رہی ہے: {p}',
+    videoClips: 'ویڈیو ایک منٹ سے لمبی ہے، اس لیے یہ کئی حصوں میں بنے گی، ہر حصہ زیادہ سے زیادہ ایک منٹ کا۔',
+    videoSaved: 'ویڈیو تصاویر میں محفوظ ہو گئی',
+    videoDownloaded: 'ویڈیو آپ کے آلے پر ڈاؤن لوڈ ہو گئی',
+    videoFailed: 'اس بار ویڈیو نہیں بن سکی۔ آپ کارڈ تصاویر کے طور پر محفوظ کر سکتے ہیں۔',
     scanHint: 'کوڈ اسکین کریں، اور جو چاہیں ڈاؤن لوڈ کریں',
     about: {
       manuscript: 'دوہرا سنہری فریم',
@@ -117,6 +142,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Lanjutkan melihat',
     chooseDesign: 'Pilih desain Anda',
     saveVideo: 'Simpan video',
+    makingVideo: 'Membuat video: {p}',
+    videoClips: 'Videonya lebih dari satu menit, jadi dibuat dalam beberapa klip, masing-masing paling lama satu menit.',
+    videoSaved: 'Video tersimpan di Foto',
+    videoDownloaded: 'Video telah diunduh ke perangkat Anda',
+    videoFailed: 'Video tidak dapat dibuat kali ini. Anda tetap dapat menyimpan kartu sebagai gambar.',
     scanHint: 'Pindai kodenya, lalu unduh yang Anda inginkan',
     about: {
       manuscript: 'Bingkai emas ganda',
@@ -146,6 +176,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Teruskan melihat',
     chooseDesign: 'Pilih reka bentuk anda',
     saveVideo: 'Simpan video',
+    makingVideo: 'Membuat video: {p}',
+    videoClips: 'Video ini lebih daripada satu minit, jadi ia dibuat dalam beberapa klip, setiap satu paling lama satu minit.',
+    videoSaved: 'Video disimpan dalam Foto',
+    videoDownloaded: 'Video telah dimuat turun ke peranti anda',
+    videoFailed: 'Video tidak dapat dibuat kali ini. Anda masih boleh menyimpan kad sebagai gambar.',
     scanHint: 'Imbas kod, dan muat turun apa yang anda mahu',
     about: {
       manuscript: 'Bingkai emas berganda',
@@ -175,6 +210,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'İzlemeye devam et',
     chooseDesign: 'Tasarımını seç',
     saveVideo: 'Video kaydet',
+    makingVideo: 'Video hazırlanıyor: {p}',
+    videoClips: 'Video bir dakikadan uzun; bu yüzden her biri en fazla bir dakikalık parçalar hâlinde hazırlanır.',
+    videoSaved: 'Video Fotoğraflar’a kaydedildi',
+    videoDownloaded: 'Video cihazınıza indirildi',
+    videoFailed: 'Video bu sefer hazırlanamadı. Kartları yine de resim olarak kaydedebilirsiniz.',
     scanHint: 'Kodu tara, istediğini indir',
     about: {
       manuscript: 'Çift altın çerçeve',
@@ -204,6 +244,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Continuer à regarder',
     chooseDesign: 'Choisissez votre modèle',
     saveVideo: 'Enregistrer la vidéo',
+    makingVideo: 'Création de la vidéo : {p}',
+    videoClips: 'La vidéo dure plus d’une minute : elle est donc créée en plusieurs extraits d’une minute au plus.',
+    videoSaved: 'La vidéo est enregistrée dans Photos',
+    videoDownloaded: 'La vidéo est téléchargée sur votre appareil',
+    videoFailed: 'La vidéo n’a pas pu être créée cette fois. Vous pouvez toujours enregistrer les cartes en images.',
     scanHint: 'Scannez le code, et téléchargez ce que vous voulez',
     about: {
       manuscript: 'Un double cadre doré',
@@ -233,6 +278,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'Seguir viendo',
     chooseDesign: 'Elige tu diseño',
     saveVideo: 'Guardar vídeo',
+    makingVideo: 'Creando el vídeo: {p}',
+    videoClips: 'El vídeo dura más de un minuto, así que se crea en varios clips de un minuto como máximo.',
+    videoSaved: 'El vídeo se guardó en Fotos',
+    videoDownloaded: 'El vídeo se descargó en tu dispositivo',
+    videoFailed: 'No se pudo crear el vídeo esta vez. Puedes guardar las tarjetas como imágenes.',
     scanHint: 'Escanea el código y descarga lo que quieras',
     about: {
       manuscript: 'Un doble marco dorado',
@@ -262,6 +312,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'দেখা চালিয়ে যান',
     chooseDesign: 'আপনার ডিজাইন বেছে নিন',
     saveVideo: 'ভিডিও সংরক্ষণ করুন',
+    makingVideo: 'ভিডিও তৈরি হচ্ছে: {p}',
+    videoClips: 'ভিডিওটি এক মিনিটের বেশি, তাই এটি কয়েকটি ক্লিপে তৈরি হবে, প্রতিটি সর্বোচ্চ এক মিনিট।',
+    videoSaved: 'ভিডিওটি ফটোতে সংরক্ষিত হয়েছে',
+    videoDownloaded: 'ভিডিওটি আপনার ডিভাইসে ডাউনলোড হয়েছে',
+    videoFailed: 'এবার ভিডিওটি তৈরি করা যায়নি। আপনি কার্ডগুলো ছবি হিসেবে সংরক্ষণ করতে পারেন।',
     scanHint: 'কোডটি স্ক্যান করুন, আর যা চান ডাউনলোড করুন',
     about: {
       manuscript: 'দ্বিগুণ সোনালি ফ্রেম',
@@ -291,6 +346,11 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     resume: 'देखना जारी रखें',
     chooseDesign: 'अपना डिज़ाइन चुनें',
     saveVideo: 'वीडियो सहेजें',
+    makingVideo: 'वीडियो बन रहा है: {p}',
+    videoClips: 'वीडियो एक मिनट से लंबा है, इसलिए यह कई क्लिप में बनेगा, हर क्लिप ज़्यादा से ज़्यादा एक मिनट की।',
+    videoSaved: 'वीडियो फ़ोटो में सहेजा गया',
+    videoDownloaded: 'वीडियो आपके डिवाइस पर डाउनलोड हो गया',
+    videoFailed: 'इस बार वीडियो नहीं बन सका। आप कार्ड तस्वीरों के रूप में सहेज सकते हैं।',
     scanHint: 'कोड स्कैन करें, और जो चाहें डाउनलोड करें',
     about: {
       manuscript: 'दोहरा सुनहरा फ़्रेम',
