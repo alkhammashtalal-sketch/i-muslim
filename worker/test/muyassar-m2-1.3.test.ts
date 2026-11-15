@@ -435,6 +435,33 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(((await partialQuotesOf(r3, 'ms', cN)) as { errors: string[] }).errors.join()).toMatch(/in parentheses, in transliteration/)
   })
 
+  it('review 16: `at` names the n-th whole-word occurrence of a repeated span (12:66 «قال» twice), and the sentence read is the one that holds it', async () => {
+    const AYAH_M = 'الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ'
+    // «ترى» first in the first sentence (not the quote), then in the second, where the quote is
+    const arT = 'لا ترى شيئا. ثم قال: هل ترى من فطور.'
+    const c = { ...ctxFor('ms', { 'quran:1:1': arT }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const ms = ['Engkau tidak melihat sesuatu.', 'Kemudian dia berkata: (hal tara min futurin).']
+    const back = ['You do not see anything.', 'Then he said: (hal tara min futurin).']
+    const pq = (extra: Record<string, unknown>) => row('ms', 'quran:1:1', arT, ms, back, { partialQuotes: [{ ref: '67:3', ar: 'ترى', ...extra }, { ref: '67:3', ar: 'هل ترى من فطور' }] })
+    const errs = async (r: Row) => ((await partialQuotesOf(r, 'ms', c)) as { errors: string[] }).errors.join()
+    // the first occurrence stands in the first sentence, which has no transliteration
+    expect(await errs(pq({}))).toMatch(/in parentheses, in transliteration/)
+    expect(await errs(pq({ at: 1 }))).toMatch(/in parentheses, in transliteration/)
+    // the second is the quote
+    expect(await errs(pq({ at: 2 }))).toBe('')
+    // no third occurrence, and a bad index
+    expect(await errs(pq({ at: 3 }))).toMatch(/does not stand 3 times/)
+    expect(await errs(pq({ at: 0 }))).toMatch(/at must be a whole number/)
+    expect(await errs(pq({ at: 1.5 }))).toMatch(/at must be a whole number/)
+    // an occurrence inside another word is not counted (decision 107): «ترى» inside «تراه» is skipped
+    const arU = 'لا تراه. ولا ترى شيئا. ثم قال: هل ترى من فطور.'
+    const cU = { ...c, ...ctxFor('ms', { 'quran:1:1': arU }), ayah: () => ({ ar: AYAH_M, en: null }), ayahText: (ref: string) => (ref === '67:3' ? AYAH_M : null) }
+    const msU = ['Engkau tidak melihatnya.', 'Dan engkau tidak melihat sesuatu.', 'Kemudian dia berkata: (hal tara min futurin).']
+    const backU = ['You do not see it.', 'And you do not see anything.', 'Then he said: (hal tara min futurin).']
+    const rU = row('ms', 'quran:1:1', arU, msU, backU, { partialQuotes: [{ ref: '67:3', ar: 'ترى', at: 2 }] })
+    expect(((await partialQuotesOf(rU, 'ms', cU)) as { errors: string[] }).errors).toEqual([])
+  })
+
   it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {
     for (const lang of ['ms', 'ur', 'de', 'pt']) {
       const g = JSON.parse(fs.readFileSync(path.join(ROOT, `scripts/translate/glossary/${lang}.json`), 'utf8'))
