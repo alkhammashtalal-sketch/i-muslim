@@ -417,7 +417,13 @@ const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).
 export function ayahWordsOf(span, ayah) {
   // decision 71: «ة» and «ه» are one letter here (the Muyassar writes «درجه» for the ayah's «درجة»); decision 76: «سموات» and
   // «سماوات» are one word. These two are folded in the words themselves.
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات')
+  // decision 89: the hamza's seat: «يقرؤون» (on the waw) and the ayah's «يَقْرَءُونَ» (on the line) are one word. The two seats
+  // «ؤ» and «ء» are folded in the words themselves, at matching only; everything else must be identical, and the bytes
+  // returned stay the ayah's. Other seats (أ إ ئ) are not folded.
+  // Review 14: only before the long «و» («ؤو» = «ءو»: يقرؤون/يقرءون، رؤوس/رءوس، جاؤوا/جاءوا), where the two are spellings of
+  // one sound. Before any other letter the seat is the case ending: «أولياؤهم» (nominative) is not «أولياءهم» (accusative),
+  // nor «جزاؤه» «جزاءه», nor «أهواؤهم» «أهواءهم»; those stay two words.
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو')
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
