@@ -560,6 +560,189 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:6",
+   "ar": "إن في تعاقب الليل والنهار وما خلق الله في السموات والأرض من عجائب الخلق وما فيهما من إبداع ونظام، لأدلة وحججًا واضحة لقوم يخشون عقاب الله وسخطه وعذابه.",
+   "sentences": [
+    "Por certo, na sucessão (al-layli wa-n-nahari wa-ma khalaqa llahu fi s-samawati wa-l-ardi) – o que há de maravilhas da criação e o que há nelas de originalidade e ordem, há certamente provas e argumentos claros para um povo que teme o castigo de Allah, a Sua ira e o Seu tormento."
+   ],
+   "text": "Por certo, na sucessão (al-layli wa-n-nahari wa-ma khalaqa llahu fi s-samawati wa-l-ardi) – o que há de maravilhas da criação e o que há nelas de originalidade e ordem, há certamente provas e argumentos claros para um povo que teme o castigo de Allah, a Sua ira e o Seu tormento.",
+   "backSentences": [
+    "Indeed, in the succession (al-layli wa-n-nahari wa-ma khalaqa llahu fi s-samawati wa-l-ardi) – whatever there is of the wonders of creation and what is in them of originality and order, there are certainly proofs and clear arguments for a people who fear the punishment of Allah, His wrath and His torment."
+   ],
+   "backTranslation": "Indeed, in the succession (al-layli wa-n-nahari wa-ma khalaqa llahu fi s-samawati wa-l-ardi) – whatever there is of the wonders of creation and what is in them of originality and order, there are certainly proofs and clear arguments for a people who fear the punishment of Allah, His wrath and His torment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:6",
+     "ar": "الليل والنهار وما خلق الله في السموات والأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:7",
+   "ar": "إن الذين لا يطمعون في لقائنا في الآخرة للحساب، وما يتلوه من الجزاء على الأعمال لإنكارهم البعث، ورضوا بالحياة الدنيا عوضًا عن الآخرة، وركنوا إليها، والذين هم عن آياتنا الكونية والشرعية ساهون.",
+   "sentences": [
+    "Por certo, os que não aspiram ao Nosso encontro na Outra Vida para o ajuste de contas e para a retribuição das ações que se lhe segue, por negarem a ressurreição, e se contentaram com a vida mundana em vez da Outra Vida e nela se apoiaram, e os que estão distraídos dos Nossos sinais, os do universo e os da lei."
+   ],
+   "text": "Por certo, os que não aspiram ao Nosso encontro na Outra Vida para o ajuste de contas e para a retribuição das ações que se lhe segue, por negarem a ressurreição, e se contentaram com a vida mundana em vez da Outra Vida e nela se apoiaram, e os que estão distraídos dos Nossos sinais, os do universo e os da lei.",
+   "backSentences": [
+    "Indeed, those who do not aspire to meet Us in the Hereafter for the reckoning and for the recompense of deeds that follows it, because they deny the resurrection, and were content with the life of this world instead of the Hereafter and relied on it, and those who are heedless of Our signs, those of the universe and those of the law."
+   ],
+   "backTranslation": "Indeed, those who do not aspire to meet Us in the Hereafter for the reckoning and for the recompense of deeds that follows it, because they deny the resurrection, and were content with the life of this world instead of the Hereafter and relied on it, and those who are heedless of Our signs, those of the universe and those of the law.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.bath",
+    "m.dunya",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:8",
+   "ar": "أولئك مقرُّهم نار جهنم في الآخرة؛ جزاء بما كانوا يكسبون في دنياهم من الآثام والخطايا.",
+   "sentences": [
+    "Esses têm por morada o Fogo do Inferno na Outra Vida;",
+    "como retribuição pelo que costumavam cometer, no seu mundo, de pecados e erros."
+   ],
+   "text": "Esses têm por morada o Fogo do Inferno na Outra Vida; como retribuição pelo que costumavam cometer, no seu mundo, de pecados e erros.",
+   "backSentences": [
+    "Those have as their abode the Fire of Hell in the Hereafter;",
+    "as a recompense for what they used to commit, in their world, of sins and errors."
+   ],
+   "backTranslation": "Those have as their abode the Fire of Hell in the Hereafter; as a recompense for what they used to commit, in their world, of sins and errors.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.jahannam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:9",
+   "ar": "إن الذين آمنوا بالله ورسوله وعملوا الصالحات يدلهم ربهم إلى طريق الجنة ويوفقهم إلى العمل الموصل إليه؛ بسبب إيمانهم، ثم يثيبهم بدخول الجنة وإحلال رضوانه عليهم، تجري من تحتهم الأنهار في جنات النعيم.",
+   "sentences": [
+    "Por certo, os que creram em Allah e no Seu Mensageiro e praticaram boas obras, o seu Senhor guia-os para o caminho do Paraíso e concede-lhes êxito na obra que a ele conduz;",
+    "por causa da sua fé; depois recompensa-os com a entrada no Paraíso e fazendo descer sobre eles o Seu agrado, (tajri min tahtihimu l-anharu fi jannati n-na'imi)."
+   ],
+   "text": "Por certo, os que creram em Allah e no Seu Mensageiro e praticaram boas obras, o seu Senhor guia-os para o caminho do Paraíso e concede-lhes êxito na obra que a ele conduz; por causa da sua fé; depois recompensa-os com a entrada no Paraíso e fazendo descer sobre eles o Seu agrado, (tajri min tahtihimu l-anharu fi jannati n-na'imi).",
+   "backSentences": [
+    "Indeed, those who believed in Allah and in His Messenger and did good deeds, their Lord guides them to the path of Paradise and grants them success in the work that leads to it;",
+    "because of their faith; then He rewards them with entry into Paradise and with sending down upon them His good pleasure, (tajri min tahtihimu l-anharu fi jannati n-na'imi)."
+   ],
+   "backTranslation": "Indeed, those who believed in Allah and in His Messenger and did good deeds, their Lord guides them to the path of Paradise and grants them success in the work that leads to it; because of their faith; then He rewards them with entry into Paradise and with sending down upon them His good pleasure, (tajri min tahtihimu l-anharu fi jannati n-na'imi).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:9",
+     "ar": "تجري من تحتهم الأنهار في جنات النعيم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:10",
+   "ar": "دعاؤهم في الجنة التسبيح (سبحانك اللهم)، وتحية الله وملائكته لهم، وتحية بعضهم بعضًا في الجنة (سلام)، وآخر دعائهم قولهم: \"الحمد لله رب العالمين\" أي: الشكر والثناء لله خالق المخلوقات ومربِّيها بنعمه.",
+   "sentences": [
+    "A sua súplica no Paraíso é a glorificação (subhanaka llahumma), e a saudação de Allah e dos Seus anjos para eles, e a saudação de uns aos outros no Paraíso (salamun), e a última das suas súplicas é a sua fala: (al-hamdu li-llahi rabbi l-'alamina), isto é: o agradecimento e o louvor a Allah, Criador das criaturas e Quem as educa com as Suas graças."
+   ],
+   "text": "A sua súplica no Paraíso é a glorificação (subhanaka llahumma), e a saudação de Allah e dos Seus anjos para eles, e a saudação de uns aos outros no Paraíso (salamun), e a última das suas súplicas é a sua fala: (al-hamdu li-llahi rabbi l-'alamina), isto é: o agradecimento e o louvor a Allah, Criador das criaturas e Quem as educa com as Suas graças.",
+   "backSentences": [
+    "Their supplication in Paradise is the glorification (subhanaka llahumma), and the greeting of Allah and His angels to them, and their greeting one to another in Paradise (salamun), and the last of their supplications is their saying: (al-hamdu li-llahi rabbi l-'alamina), that is: the thanks and the praise to Allah, Creator of the creatures and the One who rears them with His graces."
+   ],
+   "backTranslation": "Their supplication in Paradise is the glorification (subhanaka llahumma), and the greeting of Allah and His angels to them, and their greeting one to another in Paradise (salamun), and the last of their supplications is their saying: (al-hamdu li-llahi rabbi l-'alamina), that is: the thanks and the praise to Allah, Creator of the creatures and the One who rears them with His graces.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:10",
+     "ar": "(سبحانك اللهم)"
+    },
+    {
+     "ref": "10:10",
+     "ar": "(سلام)"
+    },
+    {
+     "ref": "10:10",
+     "ar": "\"الحمد لله رب العالمين\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:12",
+   "ar": "وإذا أصاب الإنسانَ الشدةُ استغاث بنا في كشف ذلك عنه مضطجعًا لجنبه أو قاعدًا أو قائمًا، على حسب الحال التي يكون بها عند نزول ذلك الضرِّ به. فلما كشفنا عنه الشدة التي أصابته استمرَّ على طريقته الأولى قبل أن يصيبه الضر، ونسي ما كان فيه من الشدة والبلاء، وترك الشكر لربه الذي فرَّج عنه ما كان قد نزل به من البلاء، كما زُيِّن لهذا الإنسان استمراره على جحوده وعناده بعد كشف الله عنه ما كان فيه من الضر، زُيِّن للذين أسرفوا في الكذب على الله وعلى أنبيائه ما كانوا يعملون من معاصي الله والشرك به.",
+   "sentences": [
+    "E quando a adversidade atinge o ser humano, ele invoca-Nos para afastar isso dele, deitado de lado, ou sentado, ou de pé, conforme o estado em que se encontra quando esse dano o atinge.",
+    "Mas, quando afastamos dele a adversidade que o atingira, ele prosseguiu no seu caminho anterior, antes de o dano o atingir, e esqueceu o que vivia de adversidade e provação, e deixou o agradecimento ao seu Senhor, que dele aliviou a provação que lhe sobreviera; assim como se embelezou a este ser humano o prosseguir na sua ingratidão e obstinação depois de Allah afastar dele o dano em que estava, embelezou-se aos que excederam na mentira contra Allah e contra os Seus profetas o que faziam de desobediências a Allah e de idolatria para com Ele."
+   ],
+   "text": "E quando a adversidade atinge o ser humano, ele invoca-Nos para afastar isso dele, deitado de lado, ou sentado, ou de pé, conforme o estado em que se encontra quando esse dano o atinge. Mas, quando afastamos dele a adversidade que o atingira, ele prosseguiu no seu caminho anterior, antes de o dano o atingir, e esqueceu o que vivia de adversidade e provação, e deixou o agradecimento ao seu Senhor, que dele aliviou a provação que lhe sobreviera; assim como se embelezou a este ser humano o prosseguir na sua ingratidão e obstinação depois de Allah afastar dele o dano em que estava, embelezou-se aos que excederam na mentira contra Allah e contra os Seus profetas o que faziam de desobediências a Allah e de idolatria para com Ele.",
+   "backSentences": [
+    "And when adversity touches the human being, he calls upon Us to remove that from him, lying on his side, or sitting, or standing, according to the state in which he is when that harm touches him.",
+    "But when We removed from him the adversity that had touched him, he went on in his former way, before the harm touched him, and forgot what he lived in of adversity and trial, and left the thanks to his Lord, who relieved him of the trial that had befallen him; just as there was made beautiful to this human being his continuing in his ingratitude and obstinacy after Allah removed from him the harm he was in, there was made beautiful to those who exceeded in lying against Allah and against His prophets what they used to do of disobedience to Allah and of idolatry toward Him."
+   ],
+   "backTranslation": "And when adversity touches the human being, he calls upon Us to remove that from him, lying on his side, or sitting, or standing, according to the state in which he is when that harm touches him. But when We removed from him the adversity that had touched him, he went on in his former way, before the harm touched him, and forgot what he lived in of adversity and trial, and left the thanks to his Lord, who relieved him of the trial that had befallen him; just as there was made beautiful to this human being his continuing in his ingratitude and obstinacy after Allah removed from him the harm he was in, there was made beautiful to those who exceeded in lying against Allah and against His prophets what they used to do of disobedience to Allah and of idolatry toward Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:13",
+   "ar": "ولقد أهلكنا الأمم التي كذَّبت رسل الله من قبلكم -أيها المشركون بربهم- لـمَّا أشركوا، وجاءتهم رسلهم من عند الله بالمعجزات الواضحات والحجج التي تبين صدق مَن جاء بها، فلم تكن هذه الأمم التي أهلكناها لتصدق رسلها وتنقاد لها، فاستحقوا الهلاك، ومثل ذلك الإهلاك نجزي كل مجرم متجاوز حدود الله.",
+   "sentences": [
+    "E, em verdade, aniquilámos as comunidades que desmentiram os Mensageiros de Allah antes de vós – ó idólatras em relação ao seu Senhor –, quando praticaram a idolatria, e os seus Mensageiros vieram-lhes da parte de Allah com milagres claros e provas que mostram a veracidade de quem as trouxe; mas essas comunidades que aniquilámos não eram de molde a dar crédito aos seus Mensageiros e a submeter-se-lhes, por isso mereceram a aniquilação; e como foi essa aniquilação, retribuímos todo criminoso que transgride os limites de Allah."
+   ],
+   "text": "E, em verdade, aniquilámos as comunidades que desmentiram os Mensageiros de Allah antes de vós – ó idólatras em relação ao seu Senhor –, quando praticaram a idolatria, e os seus Mensageiros vieram-lhes da parte de Allah com milagres claros e provas que mostram a veracidade de quem as trouxe; mas essas comunidades que aniquilámos não eram de molde a dar crédito aos seus Mensageiros e a submeter-se-lhes, por isso mereceram a aniquilação; e como foi essa aniquilação, retribuímos todo criminoso que transgride os limites de Allah.",
+   "backSentences": [
+    "And, truly, We annihilated the communities that denied the Messengers of Allah before you – O idolaters with regard to their Lord –, when they practised idolatry, and their Messengers came to them from Allah with clear miracles and proofs that show the truthfulness of whoever brought them; but those communities that We annihilated were not of a kind to give credit to their Messengers and to submit to them, so they deserved annihilation; and like that annihilation, We repay every criminal who transgresses the limits of Allah."
+   ],
+   "backTranslation": "And, truly, We annihilated the communities that denied the Messengers of Allah before you – O idolaters with regard to their Lord –, when they practised idolatry, and their Messengers came to them from Allah with clear miracles and proofs that show the truthfulness of whoever brought them; but those communities that We annihilated were not of a kind to give credit to their Messengers and to submit to them, so they deserved annihilation; and like that annihilation, We repay every criminal who transgresses the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
