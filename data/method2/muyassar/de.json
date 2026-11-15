@@ -11779,15 +11779,26 @@
    "id": "quran:19:2",
    "ar": "هذا ذِكْر رحمة ربك عبده زكريا، سنقصه عليك، فإن في ذلك عبرة للمعتبرين.",
    "sentences": [
-    "Dies ist die Erwähnung der Barmherzigkeit deines Herrn gegenüber Seinem Diener Zakariyya; Wir werden sie dir erzählen, denn darin liegt eine Lehre für die, die Lehre ziehen."
+    "„(Diese Verse sind) zur Erinnerung an die Barmherzigkeit deines Herrn zu Seinem Diener Zakariyya.“ [Maryam 19:2, Rowwad] – Wir werden sie dir erzählen, denn darin liegt eine Lehre für die, die Lehre ziehen."
    ],
-   "text": "Dies ist die Erwähnung der Barmherzigkeit deines Herrn gegenüber Seinem Diener Zakariyya; Wir werden sie dir erzählen, denn darin liegt eine Lehre für die, die Lehre ziehen.",
+   "text": "„(Diese Verse sind) zur Erinnerung an die Barmherzigkeit deines Herrn zu Seinem Diener Zakariyya.“ [Maryam 19:2, Rowwad] – Wir werden sie dir erzählen, denn darin liegt eine Lehre für die, die Lehre ziehen.",
    "backSentences": [
-    "This is the mention of your Lord's mercy toward His servant Zakariyya; We will relate it to you, for in that is a lesson for those who take lessons."
+    "\"[This is] a mention of the mercy of your Lord to His servant Zechariah\" [19:2, in the Sahih International translation] – We will relate it to you, for in that is a lesson for those who take lessons."
    ],
-   "backTranslation": "This is the mention of your Lord's mercy toward His servant Zakariyya; We will relate it to you, for in that is a lesson for those who take lessons.",
+   "backTranslation": "\"[This is] a mention of the mercy of your Lord to His servant Zechariah\" [19:2, in the Sahih International translation] – We will relate it to you, for in that is a lesson for those who take lessons.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:2",
+     "sura": 19,
+     "aya": 2,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "(Diese Verse sind) zur Erinnerung an die Barmherzigkeit deines Herrn zu Seinem Diener Zakariyya."
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -44058,17 +44069,23 @@
    "id": "quran:35:3",
    "ar": "يا أيها الناس اذكروا نعمة الله عليكم بقلوبكم وألسنتكم وجوارحكم، فلا خالق لكم غير الله يرزقكم من السماء بالمطر، ومن الأرض بالماء والمعادن وغير ذلك. لا إله إلا هو وحده لا شريك له، فكيف تُصْرَفون عن توحيده وعبادته؟",
    "sentences": [
-    "O ihr Menschen, gedenkt der Gnade Allahs an euch mit euren Herzen, Zungen und Gliedern, denn es gibt für euch keinen Schöpfer außer Allah, der euch vom Himmel mit Regen versorgt und von der Erde mit Wasser, Mineralien und anderem.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – gedenkt ihrer mit euren Herzen, Zungen und Gliedern, denn es gibt für euch keinen Schöpfer außer Allah, der euch vom Himmel mit Regen versorgt und von der Erde mit Wasser, Mineralien und anderem.",
     "Es gibt keinen Gott außer Ihm allein, ohne Teilhaber, wie könnt ihr euch da von Seiner Einheit und Seiner Anbetung abbringen lassen?"
    ],
-   "text": "O ihr Menschen, gedenkt der Gnade Allahs an euch mit euren Herzen, Zungen und Gliedern, denn es gibt für euch keinen Schöpfer außer Allah, der euch vom Himmel mit Regen versorgt und von der Erde mit Wasser, Mineralien und anderem. Es gibt keinen Gott außer Ihm allein, ohne Teilhaber, wie könnt ihr euch da von Seiner Einheit und Seiner Anbetung abbringen lassen?",
+   "text": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – gedenkt ihrer mit euren Herzen, Zungen und Gliedern, denn es gibt für euch keinen Schöpfer außer Allah, der euch vom Himmel mit Regen versorgt und von der Erde mit Wasser, Mineralien und anderem. Es gibt keinen Gott außer Ihm allein, ohne Teilhaber, wie könnt ihr euch da von Seiner Einheit und Seiner Anbetung abbringen lassen?",
    "backSentences": [
-    "O people, remember Allah's favor to you with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember it with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things.",
     "There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?"
    ],
-   "backTranslation": "O people, remember Allah's favor to you with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things. There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?",
+   "backTranslation": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember it with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things. There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:3",
+     "ar": "يا أيها الناس اذكروا نعمة الله عليكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -62432,16 +62449,27 @@
    "id": "quran:44:43",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "Der Zaqqum-Baum, der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah."
+    "„Wahrlich, der Zaqqum-Baum“ [Ad-Duchan 44:43, Rowwad], der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah."
    ],
-   "text": "Der Zaqqum-Baum, der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah.",
+   "text": "„Wahrlich, der Zaqqum-Baum“ [Ad-Duchan 44:43, Rowwad], der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah.",
    "backSentences": [
-    "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
+    "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
    ],
-   "backTranslation": "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
+   "backTranslation": "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, der Zaqqum-Baum"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -62452,16 +62480,27 @@
    "id": "quran:44:44",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "Der Zaqqum-Baum, der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah."
+    "„Wahrlich, der Zaqqum-Baum“ [Ad-Duchan 44:43, Rowwad], der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah."
    ],
-   "text": "Der Zaqqum-Baum, der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah.",
+   "text": "„Wahrlich, der Zaqqum-Baum“ [Ad-Duchan 44:43, Rowwad], der am Grund der Gluthölle hervorkommt, dessen Frucht ist die Speise dessen, der viele Sünden hat, und die größte der Sünden ist der Götzendienst an Allah.",
    "backSentences": [
-    "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
+    "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
    ],
-   "backTranslation": "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
+   "backTranslation": "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "german_rwwad",
+     "source": "the german_rwwad translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Wahrlich, der Zaqqum-Baum"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",

@@ -11595,15 +11595,26 @@
    "id": "quran:19:2",
    "ar": "هذا ذِكْر رحمة ربك عبده زكريا، سنقصه عليك، فإن في ذلك عبرة للمعتبرين.",
    "sentences": [
-    "Esta é a menção da misericórdia do teu Senhor para com o Seu servo Zacarias; contá-la-emos a ti, pois nisso há uma lição para os que tiram lição."
+    "“Este é o relato da misericórdia de teu Senhor, para com Seu servo Zacarias,” [Maryam 19:2, Nasr] – contá-la-emos a ti, pois nisso há uma lição para os que tiram lição."
    ],
-   "text": "Esta é a menção da misericórdia do teu Senhor para com o Seu servo Zacarias; contá-la-emos a ti, pois nisso há uma lição para os que tiram lição.",
+   "text": "“Este é o relato da misericórdia de teu Senhor, para com Seu servo Zacarias,” [Maryam 19:2, Nasr] – contá-la-emos a ti, pois nisso há uma lição para os que tiram lição.",
    "backSentences": [
-    "This is the mention of your Lord's mercy toward His servant Zechariah; We will relate it to you, for in that there is a lesson for those who take lessons."
+    "\"[This is] a mention of the mercy of your Lord to His servant Zechariah\" [19:2, in the Sahih International translation] – We will relate it to you, for in that there is a lesson for those who take lessons."
    ],
-   "backTranslation": "This is the mention of your Lord's mercy toward His servant Zechariah; We will relate it to you, for in that there is a lesson for those who take lessons.",
+   "backTranslation": "\"[This is] a mention of the mercy of your Lord to His servant Zechariah\" [19:2, in the Sahih International translation] – We will relate it to you, for in that there is a lesson for those who take lessons.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "19:2",
+     "sura": 19,
+     "aya": 2,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Este é o relato da misericórdia de teu Senhor, para com Seu servo Zacarias,"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -35003,17 +35014,23 @@
    "id": "quran:35:3",
    "ar": "يا أيها الناس اذكروا نعمة الله عليكم بقلوبكم وألسنتكم وجوارحكم، فلا خالق لكم غير الله يرزقكم من السماء بالمطر، ومن الأرض بالماء والمعادن وغير ذلك. لا إله إلا هو وحده لا شريك له، فكيف تُصْرَفون عن توحيده وعبادته؟",
    "sentences": [
-    "Ó gente, lembrai-vos da graça de Allah para convosco com os vossos corações, línguas e membros, pois não tendes criador senão Allah, que vos sustenta do céu com a chuva e da terra com a água, os minerais e outras coisas.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – lembrai-vos dela com os vossos corações, línguas e membros, pois não tendes criador senão Allah, que vos sustenta do céu com a chuva e da terra com a água, os minerais e outras coisas.",
     "Não há deus senão Ele só, sem associado, como vos deixais então desviar da Sua unicidade e da Sua adoração?"
    ],
-   "text": "Ó gente, lembrai-vos da graça de Allah para convosco com os vossos corações, línguas e membros, pois não tendes criador senão Allah, que vos sustenta do céu com a chuva e da terra com a água, os minerais e outras coisas. Não há deus senão Ele só, sem associado, como vos deixais então desviar da Sua unicidade e da Sua adoração?",
+   "text": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – lembrai-vos dela com os vossos corações, línguas e membros, pois não tendes criador senão Allah, que vos sustenta do céu com a chuva e da terra com a água, os minerais e outras coisas. Não há deus senão Ele só, sem associado, como vos deixais então desviar da Sua unicidade e da Sua adoração?",
    "backSentences": [
-    "O people, remember Allah's favor to you with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things.",
+    "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember it with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things.",
     "There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?"
    ],
-   "backTranslation": "O people, remember Allah's favor to you with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things. There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?",
+   "backTranslation": "(ya ayyuha n-nasu udhkuru ni'mata llahi 'alaykum) – remember it with your hearts, tongues and limbs, for you have no creator other than Allah, who provides for you from the sky with rain and from the earth with water, minerals and other things. There is no god but Him alone, without partner, how then can you be turned away from His oneness and His worship?",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:3",
+     "ar": "يا أيها الناس اذكروا نعمة الله عليكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -48415,16 +48432,27 @@
    "id": "quran:44:44",
    "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة، وأكبر الآثام الشرك بالله.",
    "sentences": [
-    "A árvore de Zaqqum, que sai do fundo do Inferno ardente, o seu fruto é o alimento de quem tem muitos pecados, e o maior dos pecados é a idolatria para com Allah."
+    "“Por certo, a árvore de Zaqqum” [Ad-Dukhan 44:43, Nasr], que sai do fundo do Inferno ardente, o seu fruto é o alimento de quem tem muitos pecados, e o maior dos pecados é a idolatria para com Allah."
    ],
-   "text": "A árvore de Zaqqum, que sai do fundo do Inferno ardente, o seu fruto é o alimento de quem tem muitos pecados, e o maior dos pecados é a idolatria para com Allah.",
+   "text": "“Por certo, a árvore de Zaqqum” [Ad-Dukhan 44:43, Nasr], que sai do fundo do Inferno ardente, o seu fruto é o alimento de quem tem muitos pecados, e o maior dos pecados é a idolatria para com Allah.",
    "backSentences": [
-    "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
+    "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah."
    ],
-   "backTranslation": "The Zaqqum tree, which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
+   "backTranslation": "\"Indeed, the tree of zaqqum\" [44:43, in the Sahih International translation], which comes out at the bottom of the blazing Hell, its fruit is the food of the one who has many sins, and the greatest of sins is idolatry toward Allah.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "44:43",
+     "sura": 44,
+     "aya": 43,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Por certo, a árvore de Zaqqum"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
