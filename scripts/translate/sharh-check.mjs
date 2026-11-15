@@ -37,9 +37,11 @@
 //      the hadith says; citation: after «قوله/لقوله»; sentence: the hadith's own sentence or its predicate restated).
 //      Accepted only if `ar` stands byte for byte in an Arabic sentence and shares a word with the hadith's text (as
 //      normWord folds) or follows «قوله/لقوله/وقوله»; it then counts as kept Arabic, like the spans the checker finds;
-//      a row more than KEPT_SHARE_MAX Arabic words kept is left out («الشرح يعيد الحديث بلفظه»);
+//      a quote inside it that rule 7 asks to declare is excused only when it is the hadith's own words with one word
+//      added or changed (nearOwn); a row more than KEPT_SHARE_MAX Arabic words kept is left out («الشرح يعيد الحديث بلفظه»);
 //   3b. in a language not written in Latin letters, the letters of a part of an ayah declared in `ayahQuotes` (the
-//      `translit`, decisions 62 and 78) are exempt from the four-word rule when they stand in that ayah's words;
+//      `translit`, decisions 62 and 78) are exempt from the four-word rule when they are the ayah's own: whole words of
+//      it, byte for byte as data/processed/quran.jsonl writes them;
 //   8. no exclamation mark in our words (a verbatim human quote is exempt: decisions-1.3 #47); a back-translation in
 //      English for every sentence (no Arabic in it but the kept Arabic); marked machine «ترجمة آلية», a draft with no
 //      reviewer, or reviewed with one.
@@ -82,8 +84,9 @@ const SCRIPT = {
 export const KEPT_WHY = ['speech', 'citation', 'sentence']
 /** A row with more than this share of its Arabic words kept in Arabic is left out: it restates the hadith by its words. */
 export const KEPT_SHARE_MAX = 0.5
-/** The words after which a span is a citation of the hadith's words, as normWord folds them. */
-const CITE = new Set(['قوله', 'لقوله', 'وقوله', 'فقوله', 'كقوله', 'بقوله'])
+/** The words after which a span is a citation of the hadith's words, as normWord folds them. Not «كقوله» («as in his
+ *  saying»): it brings in another text to compare, an ayah or another hadith, not the explained hadith's words. */
+const CITE = new Set(['قوله', 'لقوله', 'وقوله', 'فقوله', 'بقوله'])
 const ARABIC_SCRIPT_LANGS = new Set(['ur', 'fa'])
 /** Quotation marks (the hadith's words and another hadith are kept inside these), and the brackets a transliteration
  *  may take instead (decision 48). */
@@ -384,11 +387,30 @@ function ayahOf(piece, located) {
   const q = { sura: loc.sura, aya: loc.aya, ...(loc.suraTo !== loc.sura ? { suraTo: loc.suraTo, ayaTo: loc.ayaTo } : loc.ayaTo !== loc.aya ? { ayaTo: loc.ayaTo } : {}) }
   return { ar: piece, located: true, ...q, whole: (ayahWords(q) ?? []).join(' ') === ws.join(' ') }
 }
-/** Do the Arabic letters of a declared part of an ayah (`translit`) stand, word for word, in the ayat its reference names? */
+/** Are the Arabic letters of a declared part of an ayah (`translit`) the ayah's own: whole words of the ayat its reference
+ *  names, byte for byte as data/processed/quran.jsonl writes them, marks included (decision 62, as partialQuotesOf in
+ *  check.mjs reads it for the Muyassar; decision 76: the letters shown are the ayah's own)? */
 function inAyah(q) {
   const range = ayahWords(q)
   const ws = tokens(q.translit).map((t) => t.w)
-  return Boolean(range && ws.length && padded(range).includes(padded(ws)))
+  if (!(range && ws.length && padded(range).includes(padded(ws)))) return false
+  const text = ayahTexts(q)
+  const edge = (i) => i < 0 || i >= text.length || !/[\p{L}\p{M}]/u.test(text[i])
+  for (let at = text.indexOf(q.translit); at >= 0; at = text.indexOf(q.translit, at + 1)) if (edge(at - 1) && edge(at + q.translit.length)) return true
+  return false
+}
+/** The text of the ayat a quote names, as data/processed/quran.jsonl writes it, one space between ayat. */
+function ayahTexts(q) {
+  const { ayat } = quranIndex()
+  const s2 = q.suraTo ?? q.sura
+  const a2 = q.ayaTo ?? q.aya
+  const out = []
+  for (let s = q.sura, a = q.aya, k = 0; k < 400 && (s < s2 || (s === s2 && a <= a2)); k++) {
+    const x = ayat.get(`${s}:${a}`)
+    if (!x) ((s += 1), (a = 1))
+    else (out.push(x.text), (a += 1))
+  }
+  return out.join(' ')
 }
 /** The words of the ayat a quote names, from { sura, aya } to { suraTo, ayaTo } (null when there is none). */
 function ayahWords(q) {
@@ -419,6 +441,7 @@ export function applyKeptMore(A, keptMore, hadithText) {
   if (keptMore == null) return { A, errors }
   if (!Array.isArray(keptMore)) return { A, errors: ['keptMore is a list of { ar, why }'] }
   const own = new Set(tokens(hadithText ?? '').map((t) => t.w))
+  const HS = padded(tokens(hadithText ?? '').map((t) => t.w))
   const add = A.map(() => [])
   for (const e of keptMore) {
     const ar = typeof e?.ar === 'string' ? e.ar : ''
@@ -456,10 +479,25 @@ export function applyKeptMore(A, keptMore, hadithText) {
     const extra = add[i].map((y) => y.ar)
     const auto = x.kept.filter((k) => !extra.some((y) => y.includes(k)))
     const all = [...new Set([...auto, ...extra])]
-    // a quoted span the row declares kept (the hadith's own words with a word added or changed) is no longer an "other" quote
-    return { ...x, kept: all.sort((a, b) => x.ar.indexOf(a) - x.ar.indexOf(b)), other: x.other.filter((o) => !extra.some((y) => y.includes(o.ar))) }
+    // a quoted span the row declares kept is no longer an "other" quote only when it is the hadith's own words with one
+    // word added or changed («اقرأ يا ابن حضير» for «اقرأ ابن حضير»); any other quote (another hadith or report with no
+    // number in our data, decision 37) is still to be named in otherQuotes, or the row left out
+    const other = x.other.filter((o) => !(extra.some((y) => y.includes(o.ar)) && nearOwn(tokens(o.ar).map((t) => t.w), HS)))
+    return { ...x, kept: all.sort((a, b) => x.ar.indexOf(a) - x.ar.indexOf(b)), other }
   })
   return { A: out, errors }
+}
+/** Are the words ws the hadith's own words (HS, padded) with one word added or one word changed? */
+export function nearOwn(ws, HS) {
+  if (ws.length < 3) return false
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  for (let j = 0; j < ws.length; j++) {
+    const L = ws.slice(0, j)
+    const R = ws.slice(j + 1)
+    if (HS.includes(padded([...L, ...R]))) return true
+    if (new RegExp(esc(` ${[...L, ''].join(' ')}`) + '\\S+' + esc(`${['', ...R].join(' ')} `)).test(HS)) return true
+  }
+  return false
 }
 /** The share of a row's Arabic words kept in Arabic (the hadith's words, declared or found, and other hadiths quoted). */
 export function keptShare(A) {
