@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): am, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">የዛሬው የአላህ ስም</string>
+    <string name="widget_name_name">እርሱ አላህ ነው</string>
     <string name="widget_name_small_desc">ስሙ በፀሐይ ጌጥ ውስጥ፣ ከ99ቱ ያለው ቁጥሩም</string>
     <string name="widget_name_medium_desc">ስሙ በፀሐይ ጌጥ ውስጥ፣ ማስረጃውም ከጎኑ</string>
     <string name="widget_name_large_desc">ስሙ፣ ማስረጃው እና ገጾቹ፣ በ«ቀጣይ» ቁልፍ የሚገለጡ</string>

@@ -3,7 +3,7 @@
      the others machine translation like the rest of the interface (CLAUDE.md §4). Written by hand, apart from
      widget_strings.xml, which web/scripts/android-widgets.mjs makes. The saying is Arabic in every language. -->
 <resources>
-    <string name="widget_name_name">Nama Allah Hari Ini</string>
+    <string name="widget_name_name">Dia lah Allah</string>
     <string name="widget_name_small_desc">Nama di dalam syamsah, dan nombornya daripada 99</string>
     <string name="widget_name_medium_desc">Nama di dalam syamsah, dengan dalilnya di sebelah</string>
     <string name="widget_name_large_desc">Nama, dalil dan halamannya, diselak dengan «Seterusnya»</string>

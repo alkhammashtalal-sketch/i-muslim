@@ -222,7 +222,7 @@ describe('ITMS-90626: no «siri» in an App Intents string', () => {
     expect(strings('en', 'Localizable.strings')['shortcut.name.description']).toBe('Tells you the day’s Name of Allah as the app shows it, without opening it.')
     expect(strings('ar', 'Localizable.strings')['shortcut.next.description']).toBe('يخبرك بالصلاة القادمة ووقتها من المواقيت المحفوظة على جهازك، دون فتح التطبيق.')
     expect(strings('ar', 'Localizable.strings')['shortcut.tasbih.description']).toBe('يفتح المسبحة في التطبيق.')
-    expect(strings('ar', 'Localizable.strings')['shortcut.name.description']).toBe('يخبرك باسم الله لليوم كما في التطبيق، دون فتحه.')
+    expect(strings('ar', 'Localizable.strings')['shortcut.name.description']).toBe('يخبرك باسم الله اليوم كما في التطبيق، دون فتحه.')
   })
 })
 
@@ -370,11 +370,11 @@ describe.runIf(canSwift)('§4 the answers, by the app’s Swift', () => {
     expect(run(file('ar2', sample('ar')), BASE + 3 * 24 * H, 'next')).toBe('افتح التطبيق لتحديث المواقيت')
   })
 
-  it('«اسم الله لليوم»: the day’s Name by its own day, else the app’s line; its page or the Names', () => {
+  it('«هو الله»: the day’s Name by its own day, else the app’s line; its page or the Names', () => {
     const ar = file('arn', sample('ar'))
-    expect(run(ar, BASE + 9 * H, 'name')).toBe('اسم الله لليوم: الحفيظ، ٥ من ٩٦')
-    expect(run(ar, BASE + 25 * H, 'name')).toBe('اسم الله لليوم: المقيت، ٦ من ٩٦')
-    expect(run(file('enn', sample('en')), BASE + 9 * H, 'name')).toBe('Name of Allah for today: \u2068الحفيظ\u2069, 5 of 96')
+    expect(run(ar, BASE + 9 * H, 'name')).toBe('هو الله: الحفيظ، ٥ من ٩٦')
+    expect(run(ar, BASE + 25 * H, 'name')).toBe('هو الله: المقيت، ٦ من ٩٦')
+    expect(run(file('enn', sample('en')), BASE + 9 * H, 'name')).toBe('He is Allah: \u2068الحفيظ\u2069, 5 of 96')
     expect(run(ar, BASE + 3 * 24 * H, 'name')).toBe('NO-NAME')
     expect(run(ar, BASE + 9 * H, 'nameurl')).toBe('imuslim://today/name/5')
     expect(run('-', BASE, 'nameurl')).toBe('imuslim://today/names')

@@ -103,7 +103,7 @@ describe('§4.4–§4.5 the marks of the Arabic lines', () => {
   })
   it('the widget’s title line takes «✦» in Arabic (NameViews.swift)', () => {
     expect(SWIFT).toMatch(/data\.lang == "ar" \? "✦" : "·"/)
-    expect(SWIFT).not.toMatch(/"اسم الله لليوم"\) · \\\(day\.of\)/)
+    expect(SWIFT).not.toMatch(/"هو الله"\) · \\\(day\.of\)/)
   })
   it('the name image’s Arabic lines take «✦»', () => {
     const ev = nameEvidence(

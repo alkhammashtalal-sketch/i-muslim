@@ -45,8 +45,8 @@ export type NameDayStrings = {
 }
 
 const ar: NameDayStrings = {
-  title: 'اسم من أسماء الله',
-  cardLabel: 'اسم من أسماء الله: {name}',
+  title: 'هو الله',
+  cardLabel: 'هو الله: {name}',
   evidence: 'الشاهد',
   meaningAyah: 'شاهد للمعنى من القرآن، لا للفظ الاسم',
   duaQuran: 'دعاء من القرآن',
@@ -59,7 +59,7 @@ const ar: NameDayStrings = {
   prev: 'الاسم السابق',
   next: 'الاسم التالي',
   allNames: 'كل الأسماء',
-  orderIntro: 'وتُعرض هنا بترتيب بطاقة «اسم من أسماء الله» اليومية في {n} مادة، تفتح كل مادة صفحتها، وفي آخرها ملحق لا يدخل البطاقة.',
+  orderIntro: 'وتُعرض هنا بترتيب بطاقة «هو الله» اليومية في {n} مادة، تفتح كل مادة صفحتها، وفي آخرها ملحق لا يدخل البطاقة.',
   appendixTitle: 'أسماء مضافة أو مختلف في عدّها',
   appendixNote: 'تنبيه الملحق',
   inBook: 'الاسم في {book}',
@@ -73,8 +73,8 @@ const ar: NameDayStrings = {
 }
 
 const en: NameDayStrings = {
-  title: 'A Name of Allah',
-  cardLabel: 'A Name of Allah: {name}',
+  title: 'He is Allah',
+  cardLabel: 'He is Allah: {name}',
   evidence: 'Evidence',
   meaningAyah: 'Quranic evidence for the meaning, not for the wording of the name',
   duaQuran: 'A supplication from the Quran',
@@ -87,7 +87,7 @@ const en: NameDayStrings = {
   prev: 'Previous name',
   next: 'Next name',
   allNames: 'All the names',
-  orderIntro: 'Here they follow the order of the daily card «A Name of Allah», in {n} entries, each opening its own page; at the end, an appendix that is not in the card.',
+  orderIntro: 'Here they follow the order of the daily card «He is Allah», in {n} entries, each opening its own page; at the end, an appendix that is not in the card.',
   appendixTitle: 'Names in construct form, or whose counting is disputed',
   appendixNote: 'Appendix note',
   inBook: 'This name in {book}',
@@ -101,8 +101,8 @@ const en: NameDayStrings = {
 }
 
 const ur: NameDayStrings = {
-  title: 'اللہ کے ناموں میں سے ایک نام',
-  cardLabel: 'اللہ کے ناموں میں سے ایک نام: {name}',
+  title: 'وہی اللہ ہے',
+  cardLabel: 'وہی اللہ ہے: {name}',
   evidence: 'دلیل',
   meaningAyah: 'معنی کی قرآنی دلیل، نام کے لفظ کی نہیں',
   duaQuran: 'قرآن سے ایک دعا',
@@ -115,7 +115,7 @@ const ur: NameDayStrings = {
   prev: 'پچھلا نام',
   next: 'اگلا نام',
   allNames: 'تمام نام',
-  orderIntro: 'یہاں یہ روزانہ کارڈ «اللہ کے ناموں میں سے ایک نام» کی ترتیب سے {n} اندراجات میں ہیں، ہر اندراج اپنا صفحہ کھولتا ہے؛ آخر میں ایک ضمیمہ ہے جو کارڈ میں شامل نہیں۔',
+  orderIntro: 'یہاں یہ روزانہ کارڈ «وہی اللہ ہے» کی ترتیب سے {n} اندراجات میں ہیں، ہر اندراج اپنا صفحہ کھولتا ہے؛ آخر میں ایک ضمیمہ ہے جو کارڈ میں شامل نہیں۔',
   appendixTitle: 'مضاف نام، یا جن کے شمار میں اختلاف ہے',
   appendixNote: 'ضمیمے کی تنبیہ',
   inBook: 'یہ نام {book} میں',
@@ -129,8 +129,8 @@ const ur: NameDayStrings = {
 }
 
 const id: NameDayStrings = {
-  title: 'Salah Satu Nama Allah',
-  cardLabel: 'Salah satu nama Allah: {name}',
+  title: 'Dialah Allah',
+  cardLabel: 'Dialah Allah: {name}',
   evidence: 'Dalil',
   meaningAyah: 'Dalil Al-Qur’an untuk maknanya, bukan untuk lafaz nama',
   duaQuran: 'Doa dari Al-Qur’an',
@@ -143,7 +143,7 @@ const id: NameDayStrings = {
   prev: 'Nama sebelumnya',
   next: 'Nama berikutnya',
   allNames: 'Semua nama',
-  orderIntro: 'Di sini nama-nama itu mengikuti urutan kartu harian «Salah Satu Nama Allah», dalam {n} entri, masing-masing membuka halamannya; di akhir ada lampiran yang tidak masuk kartu.',
+  orderIntro: 'Di sini nama-nama itu mengikuti urutan kartu harian «Dialah Allah», dalam {n} entri, masing-masing membuka halamannya; di akhir ada lampiran yang tidak masuk kartu.',
   appendixTitle: 'Nama berbentuk idafah, atau yang diperselisihkan penghitungannya',
   appendixNote: 'Catatan lampiran',
   inBook: 'Nama ini dalam {book}',
@@ -157,8 +157,8 @@ const id: NameDayStrings = {
 }
 
 const ms: NameDayStrings = {
-  title: 'Satu Nama daripada Nama-nama Allah',
-  cardLabel: 'Satu nama daripada nama-nama Allah: {name}',
+  title: 'Dia lah Allah',
+  cardLabel: 'Dia lah Allah: {name}',
   evidence: 'Dalil',
   meaningAyah: 'Dalil al-Quran bagi maknanya, bukan bagi lafaz nama',
   duaQuran: 'Doa daripada al-Quran',
@@ -171,7 +171,7 @@ const ms: NameDayStrings = {
   prev: 'Nama sebelumnya',
   next: 'Nama seterusnya',
   allNames: 'Semua nama',
-  orderIntro: 'Di sini nama-nama itu mengikut susunan kad harian «Satu Nama daripada Nama-nama Allah», dalam {n} entri, setiap satu membuka halamannya; di akhir ada lampiran yang tidak termasuk dalam kad.',
+  orderIntro: 'Di sini nama-nama itu mengikut susunan kad harian «Dia lah Allah», dalam {n} entri, setiap satu membuka halamannya; di akhir ada lampiran yang tidak termasuk dalam kad.',
   appendixTitle: 'Nama berbentuk idafah, atau yang diperselisihkan pengiraannya',
   appendixNote: 'Catatan lampiran',
   inBook: 'Nama ini dalam {book}',
@@ -185,8 +185,8 @@ const ms: NameDayStrings = {
 }
 
 const tr: NameDayStrings = {
-  title: 'Allah’ın İsimlerinden Biri',
-  cardLabel: 'Allah’ın isimlerinden biri: {name}',
+  title: 'O Allah’tır',
+  cardLabel: 'O Allah’tır: {name}',
   evidence: 'Delil',
   meaningAyah: 'İsmin lafzına değil, anlamına Kur’an’dan delil',
   duaQuran: 'Kur’an’dan bir dua',
@@ -199,7 +199,7 @@ const tr: NameDayStrings = {
   prev: 'Önceki isim',
   next: 'Sonraki isim',
   allNames: 'Bütün isimler',
-  orderIntro: 'Burada isimler günlük «Allah’ın İsimlerinden Biri» kartının sırasıyla {n} maddede yer alır; her madde kendi sayfasını açar. Sonda karta girmeyen bir ek vardır.',
+  orderIntro: 'Burada isimler günlük «O Allah’tır» kartının sırasıyla {n} maddede yer alır; her madde kendi sayfasını açar. Sonda karta girmeyen bir ek vardır.',
   appendixTitle: 'Tamlama hâlindeki isimler veya sayılmasında ihtilaf edilenler',
   appendixNote: 'Ek notu',
   inBook: '{book} içinde bu isim',
@@ -213,8 +213,8 @@ const tr: NameDayStrings = {
 }
 
 const fr: NameDayStrings = {
-  title: 'Un des noms d’Allah',
-  cardLabel: 'Un des noms d’Allah : {name}',
+  title: 'هو الله (Huwa Allāh)',
+  cardLabel: 'هو الله (Huwa Allāh) : {name}',
   evidence: 'Preuve',
   meaningAyah: 'Preuve coranique du sens, non de la forme du nom',
   duaQuran: 'Une invocation du Coran',
@@ -227,7 +227,7 @@ const fr: NameDayStrings = {
   prev: 'Nom précédent',
   next: 'Nom suivant',
   allNames: 'Tous les noms',
-  orderIntro: 'Ils suivent ici l’ordre de la carte quotidienne «Un des noms d’Allah», en {n} entrées, chacune ouvrant sa page ; à la fin, une annexe qui n’entre pas dans la carte.',
+  orderIntro: 'Ils suivent ici l’ordre de la carte quotidienne «هو الله (Huwa Allāh)», en {n} entrées, chacune ouvrant sa page ; à la fin, une annexe qui n’entre pas dans la carte.',
   appendixTitle: 'Noms en annexion, ou dont le compte est discuté',
   appendixNote: 'Note de l’annexe',
   inBook: 'Ce nom dans {book}',
@@ -241,8 +241,8 @@ const fr: NameDayStrings = {
 }
 
 const es: NameDayStrings = {
-  title: 'Uno de los nombres de Al-lah',
-  cardLabel: 'Uno de los nombres de Al-lah: {name}',
+  title: 'Él es Al-lah',
+  cardLabel: 'Él es Al-lah: {name}',
   evidence: 'Evidencia',
   meaningAyah: 'Evidencia coránica del significado, no de la forma del nombre',
   duaQuran: 'Una súplica del Corán',
@@ -255,7 +255,7 @@ const es: NameDayStrings = {
   prev: 'Nombre anterior',
   next: 'Nombre siguiente',
   allNames: 'Todos los nombres',
-  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Uno de los nombres de Al-lah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
+  orderIntro: 'Aquí siguen el orden de la tarjeta diaria «Él es Al-lah», en {n} entradas, cada una abre su página; al final, un apéndice que no entra en la tarjeta.',
   appendixTitle: 'Nombres en construcción posesiva, o cuya inclusión se discute',
   appendixNote: 'Nota del apéndice',
   inBook: 'Este nombre en {book}',
@@ -269,8 +269,8 @@ const es: NameDayStrings = {
 }
 
 const bn: NameDayStrings = {
-  title: 'আল্লাহর নামসমূহের একটি নাম',
-  cardLabel: 'আল্লাহর নামসমূহের একটি নাম: {name}',
+  title: 'তিনিই আল্লাহ তা’আলা',
+  cardLabel: 'তিনিই আল্লাহ তা’আলা: {name}',
   evidence: 'দলিল',
   meaningAyah: 'অর্থের কুরআনি দলিল, নামের শব্দের নয়',
   duaQuran: 'কুরআন থেকে একটি দোয়া',
@@ -283,7 +283,7 @@ const bn: NameDayStrings = {
   prev: 'আগের নাম',
   next: 'পরের নাম',
   allNames: 'সব নাম',
-  orderIntro: 'এখানে নামগুলো দৈনিক কার্ড «আল্লাহর নামসমূহের একটি নাম»-এর ক্রমে {n}টি অন্তর্ভুক্তিতে আছে, প্রতিটি নিজের পৃষ্ঠা খোলে; শেষে একটি পরিশিষ্ট আছে যা কার্ডে আসে না।',
+  orderIntro: 'এখানে নামগুলো দৈনিক কার্ড «তিনিই আল্লাহ তা’আলা»-এর ক্রমে {n}টি অন্তর্ভুক্তিতে আছে, প্রতিটি নিজের পৃষ্ঠা খোলে; শেষে একটি পরিশিষ্ট আছে যা কার্ডে আসে না।',
   appendixTitle: 'সম্বন্ধযুক্ত নাম, বা যেগুলোর গণনায় মতভেদ আছে',
   appendixNote: 'পরিশিষ্টের টীকা',
   inBook: '{book}-এ এই নাম',
@@ -297,8 +297,8 @@ const bn: NameDayStrings = {
 }
 
 const hi: NameDayStrings = {
-  title: 'अल्लाह के नामों में से एक नाम',
-  cardLabel: 'अल्लाह के नामों में से एक नाम: {name}',
+  title: 'वह अल्लाह ही है',
+  cardLabel: 'वह अल्लाह ही है: {name}',
   evidence: 'दलील',
   meaningAyah: 'अर्थ की क़ुरआनी दलील, नाम के शब्द की नहीं',
   duaQuran: 'क़ुरआन से एक दुआ',
@@ -311,7 +311,7 @@ const hi: NameDayStrings = {
   prev: 'पिछला नाम',
   next: 'अगला नाम',
   allNames: 'सभी नाम',
-  orderIntro: 'यहाँ ये दैनिक कार्ड «अल्लाह के नामों में से एक नाम» के क्रम में {n} प्रविष्टियों में हैं, हर प्रविष्टि अपना पृष्ठ खोलती है; अंत में एक परिशिष्ट है जो कार्ड में नहीं आता।',
+  orderIntro: 'यहाँ ये दैनिक कार्ड «वह अल्लाह ही है» के क्रम में {n} प्रविष्टियों में हैं, हर प्रविष्टि अपना पृष्ठ खोलती है; अंत में एक परिशिष्ट है जो कार्ड में नहीं आता।',
   appendixTitle: 'संबंधवाचक नाम, या जिनकी गिनती में मतभेद है',
   appendixNote: 'परिशिष्ट की टिप्पणी',
   inBook: '{book} में यह नाम',

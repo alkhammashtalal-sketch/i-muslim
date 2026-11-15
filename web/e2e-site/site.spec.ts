@@ -371,13 +371,13 @@ test.describe('the live date card in Riyadh', () => {
   })
 })
 
-test('«اسم الله لليوم»: the app’s card from its server, near the screen; nothing at all when the server fails (add-on 0072-add89 §2)', async ({ page }) => {
+test('«هو الله»: the app’s card from its server, near the screen; nothing at all when the server fails (add-on 0072-add89 §2)', async ({ page }) => {
   await page.goto('/')
   const card = page.locator('.live-name .nc')
   await page.locator('#f-date').scrollIntoViewIfNeeded()
   await expect(card).toBeVisible()
   await expect(card.locator('.nc-name')).toHaveText('الأعلى')
-  await expect(card).toHaveAttribute('aria-label', 'اسم الله لليوم: الأعلى')
+  await expect(card).toHaveAttribute('aria-label', 'هو الله: الأعلى')
   await expect(card.locator('.nc-line')).toContainText('١٢ من ٩٦')
   // Letter for letter as the server sent it.
   await expect(card.locator('[data-sec="evidence"] .nd-ayah')).toHaveText(`﴿${fixture('passage-87-1.json').text}﴾`)

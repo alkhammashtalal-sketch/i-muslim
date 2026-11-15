@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): tl, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">Pangalan ni Allāh ngayong araw</string>
+    <string name="widget_name_name">Siya ay si Allāh</string>
     <string name="widget_name_small_desc">Ang pangalan sa medalyong araw, at ang bilang nito sa 99</string>
     <string name="widget_name_medium_desc">Ang pangalan sa medalyong araw, kasama ang patunay nito sa tabi</string>
     <string name="widget_name_large_desc">Ang pangalan, ang patunay nito at ang mga pahina nito, na inililipat gamit ang “Susunod”</string>

@@ -6,7 +6,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "نام الله برای امروز",
+   "t": "او الله است",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -230,7 +230,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "تنها وقتی به کار می‌رود که بخواهید تصویری را که در برنامه ساخته‌اید (تصویر یک آیه یا «ساخت کارت») ذخیره کنید، تا به عکس‌هایتان افزوده شود.",
+   "t": "تنها وقتی به کار می‌رود که بخواهید تصویری را که در برنامه ساخته‌اید (تصویر یک آیه یا «دانش را به اشتراک بگذارید») ذخیره کنید، تا به عکس‌هایتان افزوده شود.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -414,11 +414,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "نام الله برای امروز",
+   "t": "او الله است",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "نام الله برای امروز",
+   "t": "او الله است",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -482,7 +482,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Имя Аллаха на сегодня",
+   "t": "Он — Аллах",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -706,7 +706,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Используется, только когда вы решаете сохранить изображение, созданное в приложении (изображение аята или «Создать карточки»), чтобы добавить его в «Фото».",
+   "t": "Используется, только когда вы решаете сохранить изображение, созданное в приложении (изображение аята или «Поделитесь знанием»), чтобы добавить его в «Фото».",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -890,11 +890,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Имя Аллаха на сегодня",
+   "t": "Он — Аллах",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Имя Аллаха на сегодня",
+   "t": "Он — Аллах",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -958,7 +958,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "今日的安拉尊名",
+   "t": "他是安拉",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -1182,7 +1182,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "仅在您选择保存在应用中制作的图片（经文图片或“制作卡片”）时使用，以将其添加到您的照片中。",
+   "t": "仅在您选择保存在应用中制作的图片（经文图片或“分享知识”）时使用，以将其添加到您的照片中。",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -1366,11 +1366,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "今日的安拉尊名",
+   "t": "他是安拉",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "今日的安拉尊名",
+   "t": "他是安拉",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -1434,7 +1434,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Jina la Allah la leo",
+   "t": "Yeye ndiye Mwenyezi Mungu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -1658,7 +1658,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya au «Tengeneza kadi»), ili iongezwe kwenye Picha zako.",
+   "t": "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya au «Shiriki elimu»), ili iongezwe kwenye Picha zako.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -1842,11 +1842,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Jina la Allah la leo",
+   "t": "Yeye ndiye Mwenyezi Mungu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Jina la Allah la leo",
+   "t": "Yeye ndiye Mwenyezi Mungu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -1910,7 +1910,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Sunan Allah na yau",
+   "t": "Shi ne Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -2134,7 +2134,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya ko «Yi katuna»), don a ƙara shi cikin Hotunanka.",
+   "t": "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya ko «Raba ilimi»), don a ƙara shi cikin Hotunanka.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -2318,11 +2318,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Sunan Allah na yau",
+   "t": "Shi ne Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Sunan Allah na yau",
+   "t": "Shi ne Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -2386,7 +2386,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Name Allahs für heute",
+   "t": "Er ist Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -2610,7 +2610,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Wird nur verwendet, wenn Sie ein in der App erstelltes Bild sichern möchten (das Bild eines Verses oder „Karten erstellen“), um es Ihren Fotos hinzuzufügen.",
+   "t": "Wird nur verwendet, wenn Sie ein in der App erstelltes Bild sichern möchten (das Bild eines Verses oder „Teilen Sie Wissen“), um es Ihren Fotos hinzuzufügen.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -2794,11 +2794,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Name Allahs für heute",
+   "t": "Er ist Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Name Allahs für heute",
+   "t": "Er ist Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -2862,7 +2862,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "د نن ورځې لپاره د الله نوم",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -3086,7 +3086,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "یوازې هغه وخت کارول کېږي چې تاسې وغواړئ هغه انځور خوندي کړئ چې په اپلیکېشن کې مو جوړ کړی (د یوه آیت انځور یا «کارتونه جوړول»)، ترڅو ستاسو انځورونو ته ورزیات شي.",
+   "t": "یوازې هغه وخت کارول کېږي چې تاسې وغواړئ هغه انځور خوندي کړئ چې په اپلیکېشن کې مو جوړ کړی (د یوه آیت انځور یا «علم شریک کړئ»)، ترڅو ستاسو انځورونو ته ورزیات شي.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -3270,11 +3270,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "د نن ورځې لپاره د الله نوم",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "د نن ورځې لپاره د الله نوم",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -3338,7 +3338,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Бугунги Аллоҳ исми",
+   "t": "هو الله (Ҳува Аллоҳ)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -3562,7 +3562,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Фақат иловада яратган расмингизни (оят расми ёки «Карталар ясаш») сақлашни танлаганингизда, уни Расмларингизга қўшиш учун ишлатилади.",
+   "t": "Фақат иловада яратган расмингизни (оят расми ёки «Илмни улашинг») сақлашни танлаганингизда, уни Расмларингизга қўшиш учун ишлатилади.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -3746,11 +3746,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Бугунги Аллоҳ исми",
+   "t": "هو الله (Ҳува Аллоҳ)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Бугунги Аллоҳ исми",
+   "t": "هو الله (Ҳува Аллоҳ)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -3814,7 +3814,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Allahovo ime za danas",
+   "t": "On je Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -4038,7 +4038,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta ili „Napravi kartice“), da bi se dodala u Vaše Fotografije.",
+   "t": "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta ili „Podijeli znanje“), da bi se dodala u Vaše Fotografije.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -4222,11 +4222,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Allahovo ime za danas",
+   "t": "On je Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Allahovo ime za danas",
+   "t": "On je Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -4290,7 +4290,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Magaca Alle ee maanta",
+   "t": "Waa Allaah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -4514,7 +4514,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Waxaa la isticmaalaa oo keliya marka aad doorato inaad kaydiso sawir aad ku samaysay barnaamijka (sawirka aayad ama «Samee kaarar»), si loogu daro Sawirradaada.",
+   "t": "Waxaa la isticmaalaa oo keliya marka aad doorato inaad kaydiso sawir aad ku samaysay barnaamijka (sawirka aayad ama «La wadaag aqoonta»), si loogu daro Sawirradaada.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -4698,11 +4698,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Magaca Alle ee maanta",
+   "t": "Waa Allaah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Magaca Alle ee maanta",
+   "t": "Waa Allaah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -4766,7 +4766,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "የዛሬው የአላህ ስም",
+   "t": "እርሱ አላህ ነው",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -4990,7 +4990,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "የሚያገለግለው በመተግበሪያው የሠሩትን ምስል (የአንቀጽ ምስል ወይም «ካርዶችን ሥራ») ለማስቀመጥ ሲመርጡ ብቻ ነው፣ ወደ ፎቶዎችዎ እንዲታከል።",
+   "t": "የሚያገለግለው በመተግበሪያው የሠሩትን ምስል (የአንቀጽ ምስል ወይም «እውቀትን አጋራ») ለማስቀመጥ ሲመርጡ ብቻ ነው፣ ወደ ፎቶዎችዎ እንዲታከል።",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -5174,11 +5174,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "የዛሬው የአላህ ስም",
+   "t": "እርሱ አላህ ነው",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "የዛሬው የአላህ ስም",
+   "t": "እርሱ አላህ ነው",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -5242,7 +5242,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Orukọ Allahu ti oni",
+   "t": "Òun ni Allāhu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -5466,7 +5466,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "A n lo o nikan nigba ti ẹ ba yan lati fi aworan ti ẹ ṣe ninu ohun elo naa pamọ (aworan aaya kan tabi “Ṣe awọn kaadi”), ki a le fi kun Photos yin.",
+   "t": "A n lo o nikan nigba ti ẹ ba yan lati fi aworan ti ẹ ṣe ninu ohun elo naa pamọ (aworan aaya kan tabi “Ẹ pín ìmọ̀”), ki a le fi kun Photos yin.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -5650,11 +5650,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Orukọ Allahu ti oni",
+   "t": "Òun ni Allāhu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Orukọ Allahu ti oni",
+   "t": "Òun ni Allāhu",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -5718,7 +5718,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Pangalan ni Allāh ngayong araw",
+   "t": "Siya ay si Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -5942,7 +5942,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Ginagamit lang kapag pinili mong i-save ang larawang ginawa mo sa app (larawan ng isang talata o “Gumawa ng mga kard”), para idagdag ito sa iyong Photos.",
+   "t": "Ginagamit lang kapag pinili mong i-save ang larawang ginawa mo sa app (larawan ng isang talata o “Ibahagi ang kaalaman”), para idagdag ito sa iyong Photos.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -6126,11 +6126,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Pangalan ni Allāh ngayong araw",
+   "t": "Siya ay si Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Pangalan ni Allāh ngayong araw",
+   "t": "Siya ay si Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -6194,7 +6194,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "இன்றைய அல்லாஹ்வின் திருநாமம்",
+   "t": "அவன்தான் அல்லாஹ்",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -6418,7 +6418,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "செயலியில் நீங்கள் உருவாக்கிய படத்தை (ஒரு வசனத்தின் படம் அல்லது «அட்டைகளை உருவாக்கு») சேமிக்கத் தேர்ந்தெடுக்கும்போது மட்டுமே, அதை உங்கள் புகைப்படங்களில் சேர்க்கப் பயன்படுத்தப்படுகிறது.",
+   "t": "செயலியில் நீங்கள் உருவாக்கிய படத்தை (ஒரு வசனத்தின் படம் அல்லது «அறிவைப் பகிர்») சேமிக்கத் தேர்ந்தெடுக்கும்போது மட்டுமே, அதை உங்கள் புகைப்படங்களில் சேர்க்கப் பயன்படுத்தப்படுகிறது.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -6602,11 +6602,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "இன்றைய அல்லாஹ்வின் திருநாமம்",
+   "t": "அவன்தான் அல்லாஹ்",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "இன்றைய அல்லாஹ்வின் திருநாமம்",
+   "t": "அவன்தான் அல்லாஹ்",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -6670,7 +6670,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "ഇന്നത്തെ അല്ലാഹുവിന്റെ നാമം",
+   "t": "അല്ലാഹുവാണവന്‍",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -6894,7 +6894,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "ആപ്പിൽ നിങ്ങൾ ഉണ്ടാക്കിയ ചിത്രം (ഒരു ആയത്തിന്റെ ചിത്രം അല്ലെങ്കിൽ «കാർഡുകൾ ഉണ്ടാക്കുക») സംരക്ഷിക്കാൻ തിരഞ്ഞെടുക്കുമ്പോൾ മാത്രം, അത് നിങ്ങളുടെ ഫോട്ടോകളിലേക്ക് ചേർക്കാൻ ഉപയോഗിക്കുന്നു.",
+   "t": "ആപ്പിൽ നിങ്ങൾ ഉണ്ടാക്കിയ ചിത്രം (ഒരു ആയത്തിന്റെ ചിത്രം അല്ലെങ്കിൽ «അറിവ് പങ്കിടുക») സംരക്ഷിക്കാൻ തിരഞ്ഞെടുക്കുമ്പോൾ മാത്രം, അത് നിങ്ങളുടെ ഫോട്ടോകളിലേക്ക് ചേർക്കാൻ ഉപയോഗിക്കുന്നു.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -7078,11 +7078,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "ഇന്നത്തെ അല്ലാഹുവിന്റെ നാമം",
+   "t": "അല്ലാഹുവാണവന്‍",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "ഇന്നത്തെ അല്ലാഹുവിന്റെ നാമം",
+   "t": "അല്ലാഹുവാണവന്‍",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -7146,7 +7146,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "ناوی خوای ئەمڕۆ",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -7370,7 +7370,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "تەنها کاتێک بەکاردێت کە هەڵدەبژێرن وێنەیەک پاشەکەوت بکەن کە لە ئەپەکەدا دروستتان کردووە (وێنەی ئایەتێک یان «دروستکردنی کارت»)، بۆ ئەوەی بخرێتە سەر وێنەکانتان.",
+   "t": "تەنها کاتێک بەکاردێت کە هەڵدەبژێرن وێنەیەک پاشەکەوت بکەن کە لە ئەپەکەدا دروستتان کردووە (وێنەی ئایەتێک یان «زانست هاوبەش بکە»)، بۆ ئەوەی بخرێتە سەر وێنەکانتان.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -7554,11 +7554,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "ناوی خوای ئەمڕۆ",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "ناوی خوای ئەمڕۆ",
+   "t": "هو الله",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -7622,7 +7622,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "พระนามของอัลลอฮ์ประจำวัน",
+   "t": "พระองค์คืออัลลอฮ์",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -7846,7 +7846,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "ใช้เฉพาะเมื่อคุณเลือกบันทึกภาพที่คุณสร้างในแอป (ภาพอายะฮ์หรือ “สร้างการ์ด”) เพื่อเพิ่มลงในรูปภาพของคุณ",
+   "t": "ใช้เฉพาะเมื่อคุณเลือกบันทึกภาพที่คุณสร้างในแอป (ภาพอายะฮ์หรือ “แบ่งปันความรู้”) เพื่อเพิ่มลงในรูปภาพของคุณ",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -8030,11 +8030,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "พระนามของอัลลอฮ์ประจำวัน",
+   "t": "พระองค์คืออัลลอฮ์",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "พระนามของอัลลอฮ์ประจำวัน",
+   "t": "พระองค์คืออัลลอฮ์",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -8098,7 +8098,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Tên gọi của Allah hôm nay",
+   "t": "Ngài là Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -8322,7 +8322,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Chỉ được dùng khi bạn chọn lưu một hình ảnh bạn tạo trong ứng dụng (hình một câu Kinh hoặc “Tạo thẻ”), để thêm vào Ảnh của bạn.",
+   "t": "Chỉ được dùng khi bạn chọn lưu một hình ảnh bạn tạo trong ứng dụng (hình một câu Kinh hoặc “Chia sẻ kiến thức”), để thêm vào Ảnh của bạn.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -8506,11 +8506,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Tên gọi của Allah hôm nay",
+   "t": "Ngài là Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Tên gọi của Allah hôm nay",
+   "t": "Ngài là Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -8574,7 +8574,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "今日のアッラーの御名",
+   "t": "かれはアッラー",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -8798,7 +8798,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "アプリで作った画像（アーヤの画像または「カードを作る」）を保存することを選んだときだけ、写真に追加するために使われます。",
+   "t": "アプリで作った画像（アーヤの画像または「知識を分かち合う」）を保存することを選んだときだけ、写真に追加するために使われます。",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -8982,11 +8982,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "今日のアッラーの御名",
+   "t": "かれはアッラー",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "今日のアッラーの御名",
+   "t": "かれはアッラー",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -9050,7 +9050,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "O Nome de Allah de hoje",
+   "t": "Ele é Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -9274,7 +9274,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo ou “Criar cartões”), para adicioná-la às suas Fotos.",
+   "t": "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo ou “Compartilhe conhecimento”), para adicioná-la às suas Fotos.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -9458,11 +9458,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "O Nome de Allah de hoje",
+   "t": "Ele é Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "O Nome de Allah de hoje",
+   "t": "Ele é Allah",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -9526,7 +9526,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Il Nome di Allah di oggi",
+   "t": "Lui è Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -9750,7 +9750,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Usato solo quando scegli di salvare un’immagine creata nell’app (l’immagine di un versetto o «Crea schede»), per aggiungerla alle tue Foto.",
+   "t": "Usato solo quando scegli di salvare un’immagine creata nell’app (l’immagine di un versetto o «Condividi la conoscenza»), per aggiungerla alle tue Foto.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -9934,11 +9934,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Il Nome di Allah di oggi",
+   "t": "Lui è Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Il Nome di Allah di oggi",
+   "t": "Lui è Allāh",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {
@@ -10002,7 +10002,7 @@
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.ctlCount.name"
   },
   "android:widget_names_strings.xml#widget_name_name": {
-   "t": "Bu günün Allah adı",
+   "t": "هو الله (Huwa Allāh)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#names.name.name"
   },
   "android:widget_names_strings.xml#widget_name_small_desc": {
@@ -10226,7 +10226,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli və ya “Kart yarat”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.",
+   "t": "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli və ya “Elmi paylaş”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -10410,11 +10410,11 @@
    "from": "machine"
   },
   "ios:Localizable.strings#shortcut.name.title": {
-   "t": "Bu günün Allah adı",
+   "t": "هو الله (Huwa Allāh)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.short": {
-   "t": "Bu günün Allah adı",
+   "t": "هو الله (Huwa Allāh)",
    "from": "web/src/native/widget-strings.ts#WIDGET_STRINGS#nameOfDay"
   },
   "ios:Localizable.strings#shortcut.name.description": {

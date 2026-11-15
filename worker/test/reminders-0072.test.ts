@@ -272,7 +272,7 @@ describe('Monday and Thursday', () => {
   })
 })
 
-describe('«اسم الله لليوم»', () => {
+describe('«هو الله»', () => {
   it('the names file’s rotation, by the Riyadh date: the same list and epoch', () => {
     expect(data.names.epoch).toBe(namesDaily.epoch)
     expect(data.names.list).toEqual(namesDaily.entries.map((e) => e.name))
@@ -289,7 +289,7 @@ describe('«اسم الله لليوم»', () => {
       expect(a.at).toBe(times(ymd(dayOf(a.at))).sunrise.getTime() + 30 * 60_000)
       expect(a.body.split('\n')[0]).toBe(nameOfRiyadhDay(riyadhDay(a.at)))
     }
-    expect(p[0]).toMatchObject({ title: 'اسم الله لليوم', url: '/today/reminder/nameDay' })
+    expect(p[0]).toMatchObject({ title: 'هو الله', url: '/today/reminder/nameDay' })
     expect(p[0].body.split('\n').slice(1)).toEqual([`«${data.hadiths.nameDay.quote.ar}»`, 'صحيح · متفق عليه'])
   })
 })
