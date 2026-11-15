@@ -775,6 +775,632 @@
    "reviewer": null
   },
   {
+   "id": "quran:15:4",
+   "ar": "وإذا طلبوا نزول العذاب بهم تكذيبًا لك -أيها الرسول- فإنا لا نُهْلك قرية إلا ولإهلاكها أجل مقدَّر، لا نُهْلكهم حتى يبلغوه، مثل مَن سبقهم.",
+   "sentences": [
+    "E quando pedem que o castigo desça sobre eles, em desmentido a ti, ó Mensageiro, certamente não destruímos cidade alguma senão com um termo fixado para a sua destruição; não os destruímos até que o alcancem, tal como os que os precederam."
+   ],
+   "text": "E quando pedem que o castigo desça sobre eles, em desmentido a ti, ó Mensageiro, certamente não destruímos cidade alguma senão com um termo fixado para a sua destruição; não os destruímos até que o alcancem, tal como os que os precederam.",
+   "backSentences": [
+    "And when they ask for the punishment to come down upon them, in denial of you, O Messenger, surely We do not destroy any town except with a fixed term for its destruction; We do not destroy them until they reach it, like those who preceded them."
+   ],
+   "backTranslation": "And when they ask for the punishment to come down upon them, in denial of you, O Messenger, surely We do not destroy any town except with a fixed term for its destruction; We do not destroy them until they reach it, like those who preceded them.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:5",
+   "ar": "لا تتجاوز أمة أجلها فتزيد عليه، ولا تتقدم عليه، فتنقص منه.",
+   "sentences": [
+    "Nenhuma comunidade ultrapassa o seu termo, acrescentando-lhe, nem se adianta a ele, diminuindo-o."
+   ],
+   "text": "Nenhuma comunidade ultrapassa o seu termo, acrescentando-lhe, nem se adianta a ele, diminuindo-o.",
+   "backSentences": [
+    "No community exceeds its term, adding to it, nor goes ahead of it, reducing it."
+   ],
+   "backTranslation": "No community exceeds its term, adding to it, nor goes ahead of it, reducing it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:7",
+   "ar": "وقال المكذبون لمحمد صلى الله عليه وسلم استهزاءً: يا أيها الذي نُزِّل عليه القرآن إنك لذاهب العقل، هلا تأتينا بالملائكة -إن كنت صادقًا-؛ لتشهد أن الله أرسلك.",
+   "sentences": [
+    "E disseram, por escárnio, os que desmentem Muhammad ﷺ: Ó tu a quem foi feito descer o Alcorão, tu estás, de facto, sem juízo; porque não nos trazes os anjos, se és verdadeiro;",
+    "para testemunharem que Allah te enviou."
+   ],
+   "text": "E disseram, por escárnio, os que desmentem Muhammad ﷺ: Ó tu a quem foi feito descer o Alcorão, tu estás, de facto, sem juízo; porque não nos trazes os anjos, se és verdadeiro; para testemunharem que Allah te enviou.",
+   "backSentences": [
+    "And those who deny Muhammad ﷺ said, in mockery: O you to whom the Quran was sent down, you are indeed out of your mind; why do you not bring us the angels, if you are truthful;",
+    "to bear witness that Allah sent you."
+   ],
+   "backTranslation": "And those who deny Muhammad ﷺ said, in mockery: O you to whom the Quran was sent down, you are indeed out of your mind; why do you not bring us the angels, if you are truthful; to bear witness that Allah sent you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:9",
+   "ar": "إنَّا نحن نزَّلنا القرآن على النبي محمد صلى الله عليه وسلم، وإنَّا نتعهد بحفظه مِن أن يُزاد فيه أو يُنْقَص منه، أو يضيع منه شيء.",
+   "sentences": [
+    "Somos Nós que fizemos descer o Alcorão sobre o Profeta Muhammad ﷺ, e Nós garantimos a sua preservação contra o acréscimo, a diminuição ou a perda de qualquer parte dele."
+   ],
+   "text": "Somos Nós que fizemos descer o Alcorão sobre o Profeta Muhammad ﷺ, e Nós garantimos a sua preservação contra o acréscimo, a diminuição ou a perda de qualquer parte dele.",
+   "backSentences": [
+    "It is We who sent down the Quran upon the Prophet Muhammad ﷺ, and We guarantee its preservation against addition, reduction or the loss of any part of it."
+   ],
+   "backTranslation": "It is We who sent down the Quran upon the Prophet Muhammad ﷺ, and We guarantee its preservation against addition, reduction or the loss of any part of it.",
+   "glossaryTerms": [
+    "m.nabi",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:10",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "E enviámos, antes de ti, ó Mensageiro, mensageiros entre as seitas dos antigos; e nenhum mensageiro lhes veio sem que dele zombassem.",
+    "E nisto há um consolo para o Mensageiro ﷺ.",
+    "Assim como estes idólatras fizeram contigo, assim foi feito com os mensageiros antes de ti."
+   ],
+   "text": "E enviámos, antes de ti, ó Mensageiro, mensageiros entre as seitas dos antigos; e nenhum mensageiro lhes veio sem que dele zombassem. E nisto há um consolo para o Mensageiro ﷺ. Assim como estes idólatras fizeram contigo, assim foi feito com os mensageiros antes de ti.",
+   "backSentences": [
+    "And We sent, before you, O Messenger, messengers among the sects of the ancients; and no messenger came to them without their mocking him.",
+    "And in this there is a consolation for the Messenger ﷺ.",
+    "As these polytheists have done with you, so it was done with the messengers before you."
+   ],
+   "backTranslation": "And We sent, before you, O Messenger, messengers among the sects of the ancients; and no messenger came to them without their mocking him. And in this there is a consolation for the Messenger ﷺ. As these polytheists have done with you, so it was done with the messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:11",
+   "ar": "ولقد أرسلنا من قبلك -أيها الرسول- رسلا في فِرَق الأولين، فما من رسولٍ جاءهم إلا كانوا منه يسخرون. وفي هذا تسلية للرسول صلى الله عليه وسلم. فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل.",
+   "sentences": [
+    "E enviámos, antes de ti, ó Mensageiro, mensageiros entre as seitas dos antigos; e nenhum mensageiro lhes veio sem que dele zombassem.",
+    "E nisto há um consolo para o Mensageiro ﷺ.",
+    "Assim como estes idólatras fizeram contigo, assim foi feito com os mensageiros antes de ti."
+   ],
+   "text": "E enviámos, antes de ti, ó Mensageiro, mensageiros entre as seitas dos antigos; e nenhum mensageiro lhes veio sem que dele zombassem. E nisto há um consolo para o Mensageiro ﷺ. Assim como estes idólatras fizeram contigo, assim foi feito com os mensageiros antes de ti.",
+   "backSentences": [
+    "And We sent, before you, O Messenger, messengers among the sects of the ancients; and no messenger came to them without their mocking him.",
+    "And in this there is a consolation for the Messenger ﷺ.",
+    "As these polytheists have done with you, so it was done with the messengers before you."
+   ],
+   "backTranslation": "And We sent, before you, O Messenger, messengers among the sects of the ancients; and no messenger came to them without their mocking him. And in this there is a consolation for the Messenger ﷺ. As these polytheists have done with you, so it was done with the messengers before you.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:13",
+   "ar": "كما أدخلنا الكفر في قلوب الأمم السابقة بالاستهزاء بالرسل وتكذيبهم، كذلك نفعل ذلك في قلوب مشركي قومك الذين أجرموا بالكفر بالله وتكذيب رسوله، لا يُصَدِّقون بالذكر الذي أُنزل إليك، وقد مضت سنَّة الأولين بإهلاك الكفار، وهؤلاء مِثْلهم، سَيُهْلك المستمرون منهم على الكفر والتكذيب.",
+   "sentences": [
+    "Tal como introduzimos a descrença nos corações das comunidades anteriores, pelo escárnio e desmentido dos mensageiros, assim o fazemos nos corações dos idólatras do teu povo, que se tornaram criminosos pela descrença em Allah e pelo desmentido do Seu Mensageiro; não acreditam no Lembrete que te foi feito descer, e já passou a norma dos antigos de destruírem os descrentes, e estes são como eles: serão destruídos os que persistem neles na descrença e no desmentido."
+   ],
+   "text": "Tal como introduzimos a descrença nos corações das comunidades anteriores, pelo escárnio e desmentido dos mensageiros, assim o fazemos nos corações dos idólatras do teu povo, que se tornaram criminosos pela descrença em Allah e pelo desmentido do Seu Mensageiro; não acreditam no Lembrete que te foi feito descer, e já passou a norma dos antigos de destruírem os descrentes, e estes são como eles: serão destruídos os que persistem neles na descrença e no desmentido.",
+   "backSentences": [
+    "Just as We introduced disbelief into the hearts of the previous communities, through the mockery and denial of the messengers, so We do it in the hearts of the polytheists of your people, who became criminals through disbelief in Allah and denial of His Messenger; they do not believe in the Reminder that was sent down to you, and the norm of the ancients has already passed of destroying the unbelievers, and these are like them: those among them who persist in disbelief and denial will be destroyed."
+   ],
+   "backTranslation": "Just as We introduced disbelief into the hearts of the previous communities, through the mockery and denial of the messengers, so We do it in the hearts of the polytheists of your people, who became criminals through disbelief in Allah and denial of His Messenger; they do not believe in the Reminder that was sent down to you, and the norm of the ancients has already passed of destroying the unbelievers, and these are like them: those among them who persist in disbelief and denial will be destroyed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:14",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "E se abríssemos aos descrentes de «Makkah» uma porta do céu e eles continuassem a subir por ela até verem as maravilhas do reino de Allah no céu, não acreditariam e diriam: Foram enfeitiçadas as nossas vistas, até vermos o que não víamos, e não somos senão enfeitiçados nas nossas mentes por Muhammad."
+   ],
+   "text": "E se abríssemos aos descrentes de «Makkah» uma porta do céu e eles continuassem a subir por ela até verem as maravilhas do reino de Allah no céu, não acreditariam e diriam: Foram enfeitiçadas as nossas vistas, até vermos o que não víamos, e não somos senão enfeitiçados nas nossas mentes por Muhammad.",
+   "backSentences": [
+    "And if We opened to the unbelievers of «Makkah» a door from the sky and they kept ascending through it until they saw the wonders of Allah's kingdom in the sky, they would not believe and would say: Our sight has been bewitched, until we saw what we had not seen, and we are nothing but bewitched in our minds by Muhammad."
+   ],
+   "backTranslation": "And if We opened to the unbelievers of «Makkah» a door from the sky and they kept ascending through it until they saw the wonders of Allah's kingdom in the sky, they would not believe and would say: Our sight has been bewitched, until we saw what we had not seen, and we are nothing but bewitched in our minds by Muhammad.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:15",
+   "ar": "ولو فتحنا على كفار \"مكة\" بابًا من السماء فاستمروا صاعدين فيه حتى يشاهدوا ما في السماء من عجائب ملكوت الله، لما صدَّقوا، ولقالوا: سُحِرَتْ أبصارنا، حتى رأينا ما لم نرَ، وما نحن إلا مسحورون في عقولنا من محمد.",
+   "sentences": [
+    "E se abríssemos aos descrentes de «Makkah» uma porta do céu e eles continuassem a subir por ela até verem as maravilhas do reino de Allah no céu, não acreditariam e diriam: Foram enfeitiçadas as nossas vistas, até vermos o que não víamos, e não somos senão enfeitiçados nas nossas mentes por Muhammad."
+   ],
+   "text": "E se abríssemos aos descrentes de «Makkah» uma porta do céu e eles continuassem a subir por ela até verem as maravilhas do reino de Allah no céu, não acreditariam e diriam: Foram enfeitiçadas as nossas vistas, até vermos o que não víamos, e não somos senão enfeitiçados nas nossas mentes por Muhammad.",
+   "backSentences": [
+    "And if We opened to the unbelievers of «Makkah» a door from the sky and they kept ascending through it until they saw the wonders of Allah's kingdom in the sky, they would not believe and would say: Our sight has been bewitched, until we saw what we had not seen, and we are nothing but bewitched in our minds by Muhammad."
+   ],
+   "backTranslation": "And if We opened to the unbelievers of «Makkah» a door from the sky and they kept ascending through it until they saw the wonders of Allah's kingdom in the sky, they would not believe and would say: Our sight has been bewitched, until we saw what we had not seen, and we are nothing but bewitched in our minds by Muhammad.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:16",
+   "ar": "ومن أدلة قدرتنا: أنا جعلنا في السماء الدنيا منازل للكواكب تنزل فيها، ويستدل بذلك على الطرقات والأوقات والخِصْب والجَدْب، وزَيَّنَّا هذه السماء بالنجوم لمن ينظرون إليها، ويتأملون فيعتبرون.",
+   "sentences": [
+    "E entre as provas do Nosso poder: que pusemos no céu mais próximo moradas para os astros, onde eles descem, e por isso se orientam nos caminhos e nos tempos, na fertilidade e na seca; e adornámos este céu com as estrelas para os que o observam, e que contemplam e tiram lição."
+   ],
+   "text": "E entre as provas do Nosso poder: que pusemos no céu mais próximo moradas para os astros, onde eles descem, e por isso se orientam nos caminhos e nos tempos, na fertilidade e na seca; e adornámos este céu com as estrelas para os que o observam, e que contemplam e tiram lição.",
+   "backSentences": [
+    "And among the proofs of Our power: that We placed in the nearest sky abodes for the stars, in which they descend, and by this people are guided on the roads and in the times, in fertility and in drought; and We adorned this sky with the stars for those who look at it, and who contemplate and take lesson."
+   ],
+   "backTranslation": "And among the proofs of Our power: that We placed in the nearest sky abodes for the stars, in which they descend, and by this people are guided on the roads and in the times, in fertility and in drought; and We adorned this sky with the stars for those who look at it, and who contemplate and take lesson.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.dunya": "«السماء الدنيا» is the nearest heaven, not this world"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:17",
+   "ar": "وحفظنا السماء من كل شيطان مرجوم مطرود من رحمة الله؛ كي لا يصل إليها.",
+   "sentences": [
+    "E protegemos o céu de todo satã apedrejado, expulso da misericórdia de Allah;",
+    "para que não chegue a ele."
+   ],
+   "text": "E protegemos o céu de todo satã apedrejado, expulso da misericórdia de Allah; para que não chegue a ele.",
+   "backSentences": [
+    "And We protected the sky from every stoned satan, expelled from the mercy of Allah;",
+    "so that he does not reach it."
+   ],
+   "backTranslation": "And We protected the sky from every stoned satan, expelled from the mercy of Allah; so that he does not reach it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:19",
+   "ar": "والأرض مددناها متسعة، وألقينا فيها جبالا تثبتها، وأنبتنا فيها من كل أنواع النبات ما هو مقدَّر معلوم مما يحتاج إليه العباد.",
+   "sentences": [
+    "E a terra, estendemo-la ampla, e lançámos nela montanhas que a firmam, e fizemos brotar nela, de todas as espécies de plantas, o que é medido e conhecido, daquilo de que os servos precisam."
+   ],
+   "text": "E a terra, estendemo-la ampla, e lançámos nela montanhas que a firmam, e fizemos brotar nela, de todas as espécies de plantas, o que é medido e conhecido, daquilo de que os servos precisam.",
+   "backSentences": [
+    "And the earth, We spread it wide, and We cast into it mountains that make it firm, and We made grow in it, of all kinds of plants, what is measured and known, of what the servants need."
+   ],
+   "backTranslation": "And the earth, We spread it wide, and We cast into it mountains that make it firm, and We made grow in it, of all kinds of plants, what is measured and known, of what the servants need.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:21",
+   "ar": "وما من شيء من منافع العباد إلا عندنا خزائنه من جميع الصنوف، وما ننزله إلا بمقدار محدد كما نشاء وكما نريد، فالخزائن بيد الله يعطي من يشاء ويمنع من يشاء، بحسب رحمته الواسعة، وحكمته البالغة.",
+   "sentences": [
+    "E não há coisa alguma dos benefícios dos servos senão que junto de Nós estão os seus tesouros, de todas as espécies, e não a fazemos descer senão numa medida determinada, como queremos e desejamos; os tesouros estão na mão de Allah, que dá a quem quer e retém a quem quer, segundo a Sua ampla misericórdia e a Sua sabedoria perfeita."
+   ],
+   "text": "E não há coisa alguma dos benefícios dos servos senão que junto de Nós estão os seus tesouros, de todas as espécies, e não a fazemos descer senão numa medida determinada, como queremos e desejamos; os tesouros estão na mão de Allah, que dá a quem quer e retém a quem quer, segundo a Sua ampla misericórdia e a Sua sabedoria perfeita.",
+   "backSentences": [
+    "And there is nothing of the benefits of the servants except that with Us are its treasuries, of all kinds, and We do not send it down except in a determined measure, as We will and wish; the treasuries are in the hand of Allah, who gives to whom He wills and withholds from whom He wills, according to His vast mercy and His perfect wisdom."
+   ],
+   "backTranslation": "And there is nothing of the benefits of the servants except that with Us are its treasuries, of all kinds, and We do not send it down except in a determined measure, as We will and wish; the treasuries are in the hand of Allah, who gives to whom He wills and withholds from whom He wills, according to His vast mercy and His perfect wisdom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:22",
+   "ar": "وأرسلنا الرياح وسخرناها تُلَقِّح السحاب، وتحمل المطر والخير والنفع، فأنزلنا من السحاب ماء أعددناه لشرابكم وأرضكم ومواشيكم، وما أنتم بقادرين على خزنه وادِّخاره، ولكن نخزنه لكم رحمة بكم، وإحسانًا إليكم.",
+   "sentences": [
+    "E enviámos os ventos e pusemo-los ao serviço para fecundar as nuvens e levar a chuva, o bem e o benefício; e fizemos descer das nuvens água que preparámos para a vossa bebida, a vossa terra e o vosso gado; e não sois capazes de a armazenar e conservar, mas Nós a armazenamos para vós, por misericórdia para convosco e benevolência para convosco."
+   ],
+   "text": "E enviámos os ventos e pusemo-los ao serviço para fecundar as nuvens e levar a chuva, o bem e o benefício; e fizemos descer das nuvens água que preparámos para a vossa bebida, a vossa terra e o vosso gado; e não sois capazes de a armazenar e conservar, mas Nós a armazenamos para vós, por misericórdia para convosco e benevolência para convosco.",
+   "backSentences": [
+    "And We sent the winds and put them to service to fertilise the clouds and carry the rain, the good and the benefit; and We sent down from the clouds water that We prepared for your drink, your land and your livestock; and you are not able to store and keep it, but We store it for you, out of mercy toward you and kindness toward you."
+   ],
+   "backTranslation": "And We sent the winds and put them to service to fertilise the clouds and carry the rain, the good and the benefit; and We sent down from the clouds water that We prepared for your drink, your land and your livestock; and you are not able to store and keep it, but We store it for you, out of mercy toward you and kindness toward you.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:25",
+   "ar": "وإن ربك هو يحشرهم للحساب والجزاء، إنه حكيم في تدبيره، عليم لا يخفى عليه شيء.",
+   "sentences": [
+    "E o teu Senhor é Quem os reunirá para o ajuste de contas e a retribuição; Ele é sábio na Sua gestão, conhecedor, nada Lhe fica oculto."
+   ],
+   "text": "E o teu Senhor é Quem os reunirá para o ajuste de contas e a retribuição; Ele é sábio na Sua gestão, conhecedor, nada Lhe fica oculto.",
+   "backSentences": [
+    "And your Lord is the One who will gather them for the reckoning and the recompense; He is wise in His management, knowing, nothing is hidden from Him."
+   ],
+   "backTranslation": "And your Lord is the One who will gather them for the reckoning and the recompense; He is wise in His management, knowing, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.hisab",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:28",
+   "ar": "واذكر -أيها النبي- حين قال ربك للملائكة: إني خالق إنسانًا من طين يابس، وهذا الطين اليابس من طين أسود متغيِّر اللون.",
+   "sentences": [
+    "E recorda, ó Profeta, quando o teu Senhor disse aos anjos: Vou criar um ser humano de barro seco, e este barro seco é de barro negro de cor alterada."
+   ],
+   "text": "E recorda, ó Profeta, quando o teu Senhor disse aos anjos: Vou criar um ser humano de barro seco, e este barro seco é de barro negro de cor alterada.",
+   "backSentences": [
+    "And remember, O Prophet, when your Lord said to the angels: I am going to create a human being from dry clay, and this dry clay is from black clay of altered colour."
+   ],
+   "backTranslation": "And remember, O Prophet, when your Lord said to the angels: I am going to create a human being from dry clay, and this dry clay is from black clay of altered colour.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:29",
+   "ar": "فإذا سوَّيته وأكملت صورته ونفخت فيه الروح، فخُرُّوا له ساجدين سجود تحية وتكريم، لا سجود عبادة.",
+   "sentences": [
+    "Quando o tiver formado e completado a sua figura e soprado nele o espírito, caí prostrados diante dele, em prostração de saudação e honra, não de adoração."
+   ],
+   "text": "Quando o tiver formado e completado a sua figura e soprado nele o espírito, caí prostrados diante dele, em prostração de saudação e honra, não de adoração.",
+   "backSentences": [
+    "When I have formed him and completed his form and breathed the spirit into him, fall prostrate before him, in a prostration of greeting and honour, not of worship."
+   ],
+   "backTranslation": "When I have formed him and completed his form and breathed the spirit into him, fall prostrate before him, in a prostration of greeting and honour, not of worship.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:30",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "E todos os anjos prosternaram-se, juntos, [15:30, tradução do significado, Nasr] – como o seu Senhor lhes ordenara, sem que nenhum deles se recusasse; mas Iblis recusou prostrar-se diante de Adão com os anjos prostrados."
+   ],
+   "text": "E todos os anjos prosternaram-se, juntos, [15:30, tradução do significado, Nasr] – como o seu Senhor lhes ordenara, sem que nenhum deles se recusasse; mas Iblis recusou prostrar-se diante de Adão com os anjos prostrados.",
+   "backSentences": [
+    "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord had commanded them, none of them refusing; but Iblis refused to prostrate himself before Adam with the prostrating angels."
+   ],
+   "backTranslation": "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord had commanded them, none of them refusing; but Iblis refused to prostrate himself before Adam with the prostrating angels.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E todos os anjos prosternaram-se, juntos,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:31",
+   "ar": "فسجد الملائكة كلهم أجمعون كما أمرهم ربهم لم يمتنع منهم أحد، لكن إبليس امتنع أن يسجد لآدم مع الملائكة الساجدين.",
+   "sentences": [
+    "E todos os anjos prosternaram-se, juntos, [15:30, tradução do significado, Nasr] – como o seu Senhor lhes ordenara, sem que nenhum deles se recusasse; mas Iblis recusou prostrar-se diante de Adão com os anjos prostrados."
+   ],
+   "text": "E todos os anjos prosternaram-se, juntos, [15:30, tradução do significado, Nasr] – como o seu Senhor lhes ordenara, sem que nenhum deles se recusasse; mas Iblis recusou prostrar-se diante de Adão com os anjos prostrados.",
+   "backSentences": [
+    "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord had commanded them, none of them refusing; but Iblis refused to prostrate himself before Adam with the prostrating angels."
+   ],
+   "backTranslation": "So the angels prostrated - all of them entirely, [15:30, in the Sahih International translation] – as their Lord had commanded them, none of them refusing; but Iblis refused to prostrate himself before Adam with the prostrating angels.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "15:30",
+     "sura": 15,
+     "aya": 30,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "E todos os anjos prosternaram-se, juntos,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:32",
+   "ar": "قال الله لإبليس: ما لك ألا تسجد مع الملائكة؟",
+   "sentences": [
+    "Allah disse a Iblis: Que tens tu para não te prostrares com os anjos?"
+   ],
+   "text": "Allah disse a Iblis: Que tens tu para não te prostrares com os anjos?",
+   "backSentences": [
+    "Allah said to Iblis: What is the matter with you that you do not prostrate with the angels?"
+   ],
+   "backTranslation": "Allah said to Iblis: What is the matter with you that you do not prostrate with the angels?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:33",
+   "ar": "قال إبليس مظهرًا كبره وحسده: لا يليق بي أن أسجد لإنسان أَوجدْتَهُ من طين يابس كان طينًا أسود متغيرًا.",
+   "sentences": [
+    "Iblis disse, mostrando a sua soberba e inveja: Não me convém prostrar-me diante de um ser humano que Tu criaste de barro seco, que era barro negro de cor alterada."
+   ],
+   "text": "Iblis disse, mostrando a sua soberba e inveja: Não me convém prostrar-me diante de um ser humano que Tu criaste de barro seco, que era barro negro de cor alterada.",
+   "backSentences": [
+    "Iblis said, showing his arrogance and envy: It does not befit me to prostrate myself before a human being whom You created from dry clay, which was black clay of altered colour."
+   ],
+   "backTranslation": "Iblis said, showing his arrogance and envy: It does not befit me to prostrate myself before a human being whom You created from dry clay, which was black clay of altered colour.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:35",
+   "ar": "قال الله تعالى له: فاخرج من الجنة، فإنك مطرود من كل خير، وإن عليك اللعنة والبعد من رحمتي إلى يوم يُبْعَث الناس للحساب والجزاء.",
+   "sentences": [
+    "Allah, o Altíssimo, disse-lhe: Sai do Paraíso, pois és expulso de todo o bem, e sobre ti recai a maldição e o afastamento da Minha misericórdia até ao dia em que as pessoas forem ressuscitadas para o ajuste de contas e a retribuição."
+   ],
+   "text": "Allah, o Altíssimo, disse-lhe: Sai do Paraíso, pois és expulso de todo o bem, e sobre ti recai a maldição e o afastamento da Minha misericórdia até ao dia em que as pessoas forem ressuscitadas para o ajuste de contas e a retribuição.",
+   "backSentences": [
+    "Allah, the Most High, said to him: Leave Paradise, for you are expelled from all good, and upon you falls the curse and the distance from My mercy until the day on which people are resurrected for the reckoning and the recompense."
+   ],
+   "backTranslation": "Allah, the Most High, said to him: Leave Paradise, for you are expelled from all good, and upon you falls the curse and the distance from My mercy until the day on which people are resurrected for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:37",
+   "ar": "قال الله له: فإنك ممن أخَّرْتُ هلاكهم إلى اليوم الذي يموت فيه كل الخلق بعد النفخة الأولى، لا إلى يوم البعث، وإنما أُجيبَ إلى ذلك استدراجًا له وإمهالا وفتنة للثقلين.",
+   "sentences": [
+    "Allah disse-lhe: Tu és dos que Eu adiei a destruição até ao dia em que morrerão todas as criaturas, depois do primeiro toque da trombeta, e não até ao dia da ressurreição; e só foi atendido nisso como uma condução gradual para ele, um adiamento e uma prova para os humanos e os djins."
+   ],
+   "text": "Allah disse-lhe: Tu és dos que Eu adiei a destruição até ao dia em que morrerão todas as criaturas, depois do primeiro toque da trombeta, e não até ao dia da ressurreição; e só foi atendido nisso como uma condução gradual para ele, um adiamento e uma prova para os humanos e os djins.",
+   "backSentences": [
+    "Allah said to him: You are among those whose destruction I have postponed until the day on which all creatures will die, after the first blast of the trumpet, and not until the day of the resurrection; and he was only granted that as a gradual leading for him, a postponement and a trial for humans and jinn."
+   ],
+   "backTranslation": "Allah said to him: You are among those whose destruction I have postponed until the day on which all creatures will die, after the first blast of the trumpet, and not until the day of the resurrection; and he was only granted that as a gradual leading for him, a postponement and a trial for humans and jinn.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:38",
+   "ar": "قال الله له: فإنك ممن أخَّرْتُ هلاكهم إلى اليوم الذي يموت فيه كل الخلق بعد النفخة الأولى، لا إلى يوم البعث، وإنما أُجيبَ إلى ذلك استدراجًا له وإمهالا وفتنة للثقلين.",
+   "sentences": [
+    "Allah disse-lhe: Tu és dos que Eu adiei a destruição até ao dia em que morrerão todas as criaturas, depois do primeiro toque da trombeta, e não até ao dia da ressurreição; e só foi atendido nisso como uma condução gradual para ele, um adiamento e uma prova para os humanos e os djins."
+   ],
+   "text": "Allah disse-lhe: Tu és dos que Eu adiei a destruição até ao dia em que morrerão todas as criaturas, depois do primeiro toque da trombeta, e não até ao dia da ressurreição; e só foi atendido nisso como uma condução gradual para ele, um adiamento e uma prova para os humanos e os djins.",
+   "backSentences": [
+    "Allah said to him: You are among those whose destruction I have postponed until the day on which all creatures will die, after the first blast of the trumpet, and not until the day of the resurrection; and he was only granted that as a gradual leading for him, a postponement and a trial for humans and jinn."
+   ],
+   "backTranslation": "Allah said to him: You are among those whose destruction I have postponed until the day on which all creatures will die, after the first blast of the trumpet, and not until the day of the resurrection; and he was only granted that as a gradual leading for him, a postponement and a trial for humans and jinn.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:39",
+   "ar": "قال إبليس: ربِّ بسبب ما أغويتني وأضللتني لأحسِّنَنَّ لذرية آدم معاصيك في الأرض، ولأضلنهم أجمعين عن طريق الهدى، إلا عبادك الذين هديتهم فأخلصوا لك العبادة وحدك دون سائر خلقك.",
+   "sentences": [
+    "Iblis disse: Meu Senhor, por me teres extraviado e desencaminhado, embelezarei para a descendência de Adão a desobediência a Ti na terra, e extraviá-los-ei a todos do caminho da orientação, exceto os Teus servos que guiaste e que Te dedicaram a adoração só a Ti, e não ao resto da Tua criação."
+   ],
+   "text": "Iblis disse: Meu Senhor, por me teres extraviado e desencaminhado, embelezarei para a descendência de Adão a desobediência a Ti na terra, e extraviá-los-ei a todos do caminho da orientação, exceto os Teus servos que guiaste e que Te dedicaram a adoração só a Ti, e não ao resto da Tua criação.",
+   "backSentences": [
+    "Iblis said: My Lord, because You led me astray and misguided me, I will embellish for the descendants of Adam disobedience to You on the earth, and I will lead them all astray from the path of guidance, except Your servants whom You guided and who devoted worship to You alone, and not to the rest of Your creation."
+   ],
+   "backTranslation": "Iblis said: My Lord, because You led me astray and misguided me, I will embellish for the descendants of Adam disobedience to You on the earth, and I will lead them all astray from the path of guidance, except Your servants whom You guided and who devoted worship to You alone, and not to the rest of Your creation.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:40",
+   "ar": "قال إبليس: ربِّ بسبب ما أغويتني وأضللتني لأحسِّنَنَّ لذرية آدم معاصيك في الأرض، ولأضلنهم أجمعين عن طريق الهدى، إلا عبادك الذين هديتهم فأخلصوا لك العبادة وحدك دون سائر خلقك.",
+   "sentences": [
+    "Iblis disse: Meu Senhor, por me teres extraviado e desencaminhado, embelezarei para a descendência de Adão a desobediência a Ti na terra, e extraviá-los-ei a todos do caminho da orientação, exceto os Teus servos que guiaste e que Te dedicaram a adoração só a Ti, e não ao resto da Tua criação."
+   ],
+   "text": "Iblis disse: Meu Senhor, por me teres extraviado e desencaminhado, embelezarei para a descendência de Adão a desobediência a Ti na terra, e extraviá-los-ei a todos do caminho da orientação, exceto os Teus servos que guiaste e que Te dedicaram a adoração só a Ti, e não ao resto da Tua criação.",
+   "backSentences": [
+    "Iblis said: My Lord, because You led me astray and misguided me, I will embellish for the descendants of Adam disobedience to You on the earth, and I will lead them all astray from the path of guidance, except Your servants whom You guided and who devoted worship to You alone, and not to the rest of Your creation."
+   ],
+   "backTranslation": "Iblis said: My Lord, because You led me astray and misguided me, I will embellish for the descendants of Adam disobedience to You on the earth, and I will lead them all astray from the path of guidance, except Your servants whom You guided and who devoted worship to You alone, and not to the rest of Your creation.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:41",
+   "ar": "قال الله: هذا طريق مستقيم معتدل موصل إليَّ وإلى دار كرامتي. إن عبادي الذين أخلصوا لي لا أجعل لك سلطانًا على قلوبهم تضلُّهم به عن الصراط المستقيم، لكن سلطانك على مَنِ اتبعك مِنَ الضالين المشركين الذين رضوا بولايتك وطاعتك بدلا من طاعتي.",
+   "sentences": [
+    "Allah disse: Este é um caminho reto, equilibrado, que conduz a Mim e à morada da Minha generosidade.",
+    "Quanto aos Meus servos que foram sinceros para Comigo, não te dou poder sobre os seus corações com que os desvies do caminho reto, mas o teu poder é sobre quem te segue dos extraviados idólatras que se agradaram da tua tutela e da tua obediência em vez da obediência a Mim."
+   ],
+   "text": "Allah disse: Este é um caminho reto, equilibrado, que conduz a Mim e à morada da Minha generosidade. Quanto aos Meus servos que foram sinceros para Comigo, não te dou poder sobre os seus corações com que os desvies do caminho reto, mas o teu poder é sobre quem te segue dos extraviados idólatras que se agradaram da tua tutela e da tua obediência em vez da obediência a Mim.",
+   "backSentences": [
+    "Allah said: This is a straight, balanced path that leads to Me and to the abode of My generosity.",
+    "As for My servants who were sincere toward Me, I do not give you power over their hearts with which you lead them astray from the straight path, but your power is over whoever follows you of the misguided polytheists who were pleased with your guardianship and your obedience instead of obedience to Me."
+   ],
+   "backTranslation": "Allah said: This is a straight, balanced path that leads to Me and to the abode of My generosity. As for My servants who were sincere toward Me, I do not give you power over their hearts with which you lead them astray from the straight path, but your power is over whoever follows you of the misguided polytheists who were pleased with your guardianship and your obedience instead of obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:42",
+   "ar": "قال الله: هذا طريق مستقيم معتدل موصل إليَّ وإلى دار كرامتي. إن عبادي الذين أخلصوا لي لا أجعل لك سلطانًا على قلوبهم تضلُّهم به عن الصراط المستقيم، لكن سلطانك على مَنِ اتبعك مِنَ الضالين المشركين الذين رضوا بولايتك وطاعتك بدلا من طاعتي.",
+   "sentences": [
+    "Allah disse: Este é um caminho reto, equilibrado, que conduz a Mim e à morada da Minha generosidade.",
+    "Quanto aos Meus servos que foram sinceros para Comigo, não te dou poder sobre os seus corações com que os desvies do caminho reto, mas o teu poder é sobre quem te segue dos extraviados idólatras que se agradaram da tua tutela e da tua obediência em vez da obediência a Mim."
+   ],
+   "text": "Allah disse: Este é um caminho reto, equilibrado, que conduz a Mim e à morada da Minha generosidade. Quanto aos Meus servos que foram sinceros para Comigo, não te dou poder sobre os seus corações com que os desvies do caminho reto, mas o teu poder é sobre quem te segue dos extraviados idólatras que se agradaram da tua tutela e da tua obediência em vez da obediência a Mim.",
+   "backSentences": [
+    "Allah said: This is a straight, balanced path that leads to Me and to the abode of My generosity.",
+    "As for My servants who were sincere toward Me, I do not give you power over their hearts with which you lead them astray from the straight path, but your power is over whoever follows you of the misguided polytheists who were pleased with your guardianship and your obedience instead of obedience to Me."
+   ],
+   "backTranslation": "Allah said: This is a straight, balanced path that leads to Me and to the abode of My generosity. As for My servants who were sincere toward Me, I do not give you power over their hearts with which you lead them astray from the straight path, but your power is over whoever follows you of the misguided polytheists who were pleased with your guardianship and your obedience instead of obedience to Me.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:43",
+   "ar": "وإن النار الشديدة لَموعدُ إبليس وأتباعه أجمعين، لها سبعة أبواب كل باب أسفل من الآخر، لكل بابٍ مِن أتباع إبليس قسم ونصيب بحسب أعمالهم.",
+   "sentences": [
+    "E o Fogo intenso é, de facto, o lugar de encontro de Iblis e de todos os seus seguidores; tem sete portas, cada porta mais abaixo que a outra, e para cada porta há, dos seguidores de Iblis, uma parte e um quinhão segundo as suas obras."
+   ],
+   "text": "E o Fogo intenso é, de facto, o lugar de encontro de Iblis e de todos os seus seguidores; tem sete portas, cada porta mais abaixo que a outra, e para cada porta há, dos seguidores de Iblis, uma parte e um quinhão segundo as suas obras.",
+   "backSentences": [
+    "And the intense Fire is indeed the meeting place of Iblis and all his followers; it has seven gates, each gate lower than the other, and for each gate there is, of the followers of Iblis, a part and a share according to their deeds."
+   ],
+   "backTranslation": "And the intense Fire is indeed the meeting place of Iblis and all his followers; it has seven gates, each gate lower than the other, and for each gate there is, of the followers of Iblis, a part and a share according to their deeds.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:15:44",
+   "ar": "وإن النار الشديدة لَموعدُ إبليس وأتباعه أجمعين، لها سبعة أبواب كل باب أسفل من الآخر، لكل بابٍ مِن أتباع إبليس قسم ونصيب بحسب أعمالهم.",
+   "sentences": [
+    "E o Fogo intenso é, de facto, o lugar de encontro de Iblis e de todos os seus seguidores; tem sete portas, cada porta mais abaixo que a outra, e para cada porta há, dos seguidores de Iblis, uma parte e um quinhão segundo as suas obras."
+   ],
+   "text": "E o Fogo intenso é, de facto, o lugar de encontro de Iblis e de todos os seus seguidores; tem sete portas, cada porta mais abaixo que a outra, e para cada porta há, dos seguidores de Iblis, uma parte e um quinhão segundo as suas obras.",
+   "backSentences": [
+    "And the intense Fire is indeed the meeting place of Iblis and all his followers; it has seven gates, each gate lower than the other, and for each gate there is, of the followers of Iblis, a part and a share according to their deeds."
+   ],
+   "backTranslation": "And the intense Fire is indeed the meeting place of Iblis and all his followers; it has seven gates, each gate lower than the other, and for each gate there is, of the followers of Iblis, a part and a share according to their deeds.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:15:86",
    "ar": "إنَّ ربك هو الخلاَّق لكل شيء، العليم به، فلا يعجزه شيء في الأرض ولا في السماء، ولا يخفى عليه.",
    "sentences": [
