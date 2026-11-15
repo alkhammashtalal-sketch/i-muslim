@@ -1595,6 +1595,147 @@
    "reviewer": null
   },
   {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "Bir adam Peyğəmbərin ﷺ yanına gəlib soruşdu: Sən necə oruc tutursan?",
+    "O ﷺ onun sözündən qəzəbləndi, və ona cavab verməyi xoşlamadı: onun kimisini etməkdən aciz qalmaqdan və ya sualına görə ümmətinə fərz edilməsindən qorxaraq; Ömər (Allah ondan razı olsun) Peyğəmbərin ﷺ sual verənə qəzəbini görəndə, Allahın, Qüdrət və Cəlal sahibinin, Öz Peyğəmbərinin qəzəbinə görə qəzəblənməsindən qorxdu, o zaman ondan üzr istəyərək və onu razı salmaq üçün dedi: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, və Ömər bu sözü təkrarlamağa başladı, Peyğəmbərin ﷺ qəzəbi yatana qədər, sonra Ömər dedi: Ey Allahın Rəsulu, bütün ili oruc tutanın orucu qınanmalıdır, yoxsa tərifə layiqdir?",
+    "O ﷺ dedi: O, fəzilətin kamilliyi olan oruc tutmadı, və aclığını və susuzluğunu aradan qaldıran şəkildə iftar etmədi, bu isə onun qınandığına dəlalət edir; Ömər dedi: «ومن يصوم يومين ويفطر يومًا» onun orucu qınanmalıdır, yoxsa tərifə layiqdir?",
+    "O ﷺ dedi: Kim buna qadir ola bilər?",
+    "Ömər dedi: «ومن يصوم يومًا ويفطر يومًا» onun orucu qınanmalıdır, yoxsa tərifə layiqdir?",
+    "O ﷺ dedi: Bu Davud əleyhissəlamın orucuna bənzəyir, o son dərəcə mötədildir və ibadətin iki tərəfini və nəfsin haqqını ən yaxşı halda gözləyir; Ömər dedi: «ومن يصوم يومًا ويفطر يومين» onun orucu necədir?",
+    "O ﷺ dedi: Allahın məni bu oruca qadir etməsini istərdim, və haqlar məni ondan məşğul etməzdi; sonra Peyğəmbər ﷺ dedi: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», məqsəd kiçik günahların bağışlanmasıdır, böyüklərinin yox."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Bir adam Peyğəmbərin ﷺ yanına gəlib soruşdu: Sən necə oruc tutursan? O ﷺ onun sözündən qəzəbləndi, və ona cavab verməyi xoşlamadı: onun kimisini etməkdən aciz qalmaqdan və ya sualına görə ümmətinə fərz edilməsindən qorxaraq; Ömər (Allah ondan razı olsun) Peyğəmbərin ﷺ sual verənə qəzəbini görəndə, Allahın, Qüdrət və Cəlal sahibinin, Öz Peyğəmbərinin qəzəbinə görə qəzəblənməsindən qorxdu, o zaman ondan üzr istəyərək və onu razı salmaq üçün dedi: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, və Ömər bu sözü təkrarlamağa başladı, Peyğəmbərin ﷺ qəzəbi yatana qədər, sonra Ömər dedi: Ey Allahın Rəsulu, bütün ili oruc tutanın orucu qınanmalıdır, yoxsa tərifə layiqdir? O ﷺ dedi: O, fəzilətin kamilliyi olan oruc tutmadı, və aclığını və susuzluğunu aradan qaldıran şəkildə iftar etmədi, bu isə onun qınandığına dəlalət edir; Ömər dedi: «ومن يصوم يومين ويفطر يومًا» onun orucu qınanmalıdır, yoxsa tərifə layiqdir? O ﷺ dedi: Kim buna qadir ola bilər? Ömər dedi: «ومن يصوم يومًا ويفطر يومًا» onun orucu qınanmalıdır, yoxsa tərifə layiqdir? O ﷺ dedi: Bu Davud əleyhissəlamın orucuna bənzəyir, o son dərəcə mötədildir və ibadətin iki tərəfini və nəfsin haqqını ən yaxşı halda gözləyir; Ömər dedi: «ومن يصوم يومًا ويفطر يومين» onun orucu necədir? O ﷺ dedi: Allahın məni bu oruca qadir etməsini istərdim, və haqlar məni ondan məşğul etməzdi; sonra Peyğəmbər ﷺ dedi: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», məqsəd kiçik günahların bağışlanmasıdır, böyüklərinin yox.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked: How do you fast?",
+    "He ﷺ became angry at his words, and disliked answering him: fearing that he would be unable to do the like of it, or that it would be made obligatory on his community because of his question; when Umar (may Allah be pleased with him) saw the Prophet's ﷺ anger at the questioner, he feared that Allah, Owner of Might and Majesty, would be angered because of the anger of His Prophet, so he said, seeking his forgiveness and to please him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar began to repeat these words until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, should the fast of one who fasts the whole year be blamed, or is it worthy of praise?",
+    "He ﷺ said: He did not fast a fast that has the perfection of virtue, and did not break the fast in a way that removes his hunger and thirst, and this points to his being blamed; Umar said: «ومن يصوم يومين ويفطر يومًا» should his fast be blamed, or is it worthy of praise?",
+    "He ﷺ said: Who can be able to do this?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا» should his fast be blamed, or is it worthy of praise?",
+    "He ﷺ said: This is like the fast of David, peace be upon him, which is at the utmost moderation and watches over both sides of worship and the right of the soul in the best condition; Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fast?",
+    "He ﷺ said: I would like Allah to make me able to do this fast, and rights would not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», the meaning is the forgiveness of minor sins, not major ones."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked: How do you fast? He ﷺ became angry at his words, and disliked answering him: fearing that he would be unable to do the like of it, or that it would be made obligatory on his community because of his question; when Umar (may Allah be pleased with him) saw the Prophet's ﷺ anger at the questioner, he feared that Allah, Owner of Might and Majesty, would be angered because of the anger of His Prophet, so he said, seeking his forgiveness and to please him: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar began to repeat these words until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, should the fast of one who fasts the whole year be blamed, or is it worthy of praise? He ﷺ said: He did not fast a fast that has the perfection of virtue, and did not break the fast in a way that removes his hunger and thirst, and this points to his being blamed; Umar said: «ومن يصوم يومين ويفطر يومًا» should his fast be blamed, or is it worthy of praise? He ﷺ said: Who can be able to do this? Umar said: «ومن يصوم يومًا ويفطر يومًا» should his fast be blamed, or is it worthy of praise? He ﷺ said: This is like the fast of David, peace be upon him, which is at the utmost moderation and watches over both sides of worship and the right of the soul in the best condition; Umar said: «ومن يصوم يومًا ويفطر يومين» how is his fast? He ﷺ said: I would like Allah to make me able to do this fast, and rights would not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله», the meaning is the forgiveness of minor sins, not major ones.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "İmam və ya müftü üçün, sual verən sualı pis şəkildə verəndə, qəzəblənməyin caiz olması.",
+    "Hər aydan üç gün oruc tutmağın müstəhəb olmasının bəyanı, bu savab baxımından bütün ömür oruc tutmaq (dəhr orucu) kimidir.",
+    "Ömərin Peyğəmbəri ﷺ ucaltması və onun qəzəblənməsindən, o zaman Allahın, Qüdrət və Cəlal sahibinin, onun qəzəbinə görə qəzəblənməsindən şiddətli qorxduğunun bəyanı.",
+    "Bütün ömür oruc tutmaqdan (dəhr orucundan) çəkindirmək.",
+    "Ərəfə günü orucunun fəzilətinin və onun keçmiş və gələcək ili kəffarə etdiyinin bəyanı, bu həcc etməyənlər üçündür, həcc edənə isə onun orucunu tutmaq məkruhdur.",
+    "Aşura günü orucunun fəzilətinin və onun keçmiş ili kəffarə etdiyinin bəyanı."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "İmam və ya müftü üçün, sual verən sualı pis şəkildə verəndə, qəzəblənməyin caiz olması.",
+    "Hər aydan üç gün oruc tutmağın müstəhəb olmasının bəyanı, bu savab baxımından bütün ömür oruc tutmaq (dəhr orucu) kimidir.",
+    "Ömərin Peyğəmbəri ﷺ ucaltması və onun qəzəblənməsindən, o zaman Allahın, Qüdrət və Cəlal sahibinin, onun qəzəbinə görə qəzəblənməsindən şiddətli qorxduğunun bəyanı.",
+    "Bütün ömür oruc tutmaqdan (dəhr orucundan) çəkindirmək.",
+    "Ərəfə günü orucunun fəzilətinin və onun keçmiş və gələcək ili kəffarə etdiyinin bəyanı, bu həcc etməyənlər üçündür, həcc edənə isə onun orucunu tutmaq məkruhdur.",
+    "Aşura günü orucunun fəzilətinin və onun keçmiş ili kəffarə etdiyinin bəyanı."
+   ],
+   "backSentences": [
+    "The permissibility of anger for the leader or the mufti when the questioner puts the question badly.",
+    "The statement that fasting three days of every month is recommended, and that in reward it is like fasting one's whole life (the fast of the ages).",
+    "The statement of Umar's exalting the Prophet ﷺ and his intense fear of his becoming angry, so that Allah, Owner of Might and Majesty, would become angry because of his anger.",
+    "Forbidding fasting one's whole life (the fast of the ages).",
+    "The statement of the virtue of fasting on the day of Arafa and that it atones for the past and the coming year, this being for those not performing the pilgrimage, while for one performing the pilgrimage it is disliked to fast it.",
+    "The statement of the virtue of fasting on the day of Ashura and that it atones for the past year."
+   ],
+   "backTranslation": "The permissibility of anger for the leader or the mufti when the questioner puts the question badly. The statement that fasting three days of every month is recommended, and that in reward it is like fasting one's whole life (the fast of the ages). The statement of Umar's exalting the Prophet ﷺ and his intense fear of his becoming angry, so that Allah, Owner of Might and Majesty, would become angry because of his anger. Forbidding fasting one's whole life (the fast of the ages). The statement of the virtue of fasting on the day of Arafa and that it atones for the past and the coming year, this being for those not performing the pilgrimage, while for one performing the pilgrimage it is disliked to fast it. The statement of the virtue of fasting on the day of Ashura and that it atones for the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» هنا بمعنى العام لا السنة النبوية"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "66227:sharh",
    "hadith": "66227",
    "field": "sharh",
