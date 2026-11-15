@@ -663,6 +663,609 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:4",
+   "ar": "اذكر -أيها الرسول- لقومك قول يوسف لأبيه: إني رأيت في المنام أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين. فكانت هذه الرؤيا بشرى لِمَا وصل إليه يوسف عليه السلام من علوِّ المنزلة في الدنيا والآخرة.",
+   "sentences": [
+    "Recorda ao teu povo, ó Mensageiro, a palavra de José ao seu pai: Vi em sonho (ahada 'ashara kawkaban wa-sh-shamsa wa-l-qamara ra'aytuhum li sajidina).",
+    "E este sonho foi uma boa-nova do que José – que a paz esteja com ele – alcançou de elevação de posição no mundo e na Outra Vida."
+   ],
+   "text": "Recorda ao teu povo, ó Mensageiro, a palavra de José ao seu pai: Vi em sonho (ahada 'ashara kawkaban wa-sh-shamsa wa-l-qamara ra'aytuhum li sajidina). E este sonho foi uma boa-nova do que José – que a paz esteja com ele – alcançou de elevação de posição no mundo e na Outra Vida.",
+   "backSentences": [
+    "Remind your people, O Messenger, of the word of Joseph to his father: I saw in a dream (ahada 'ashara kawkaban wa-sh-shamsa wa-l-qamara ra'aytuhum li sajidina).",
+    "And this dream was a glad tiding of what Joseph – may peace be upon him – attained of elevation of rank in the world and in the Other Life."
+   ],
+   "backTranslation": "Remind your people, O Messenger, of the word of Joseph to his father: I saw in a dream (ahada 'ashara kawkaban wa-sh-shamsa wa-l-qamara ra'aytuhum li sajidina). And this dream was a glad tiding of what Joseph – may peace be upon him – attained of elevation of rank in the world and in the Other Life.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.as",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:4",
+     "ar": "أحد عشر كوكبًا، والشمس والقمر رأيتهم لي ساجدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:5",
+   "ar": "قال يعقوب لابنه يوسف: يا بني لا تذكر لإخوتك هذه الرؤيا فيحسدوك، ويعادوك، ويحتالوا في إهلاكك، إن الشيطان للإنسان عدو ظاهر العداوة.",
+   "sentences": [
+    "Jacó disse ao seu filho José: Meu filho, não contes aos teus irmãos este sonho, pois te invejariam e seriam hostis a ti e armariam ardis para te destruir; por certo, Satã é para o ser humano um inimigo de hostilidade manifesta."
+   ],
+   "text": "Jacó disse ao seu filho José: Meu filho, não contes aos teus irmãos este sonho, pois te invejariam e seriam hostis a ti e armariam ardis para te destruir; por certo, Satã é para o ser humano um inimigo de hostilidade manifesta.",
+   "backSentences": [
+    "Jacob said to his son Joseph: My son, do not tell your brothers this dream, for they would envy you and be hostile to you and devise schemes to destroy you; indeed, Satan is for the human being an enemy of manifest hostility."
+   ],
+   "backTranslation": "Jacob said to his son Joseph: My son, do not tell your brothers this dream, for they would envy you and be hostile to you and devise schemes to destroy you; indeed, Satan is for the human being an enemy of manifest hostility.",
+   "glossaryTerms": [
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:7",
+   "ar": "لقد كان في قصة يوسف وإخوته عبر وأدلة تدل على قدرة الله وحكمته لمن يسأل عن أخبارهم، ويرغب في معرفتها.",
+   "sentences": [
+    "Por certo, na história de José e dos seus irmãos há lições e provas que indicam o poder de Allah e a Sua sabedoria, para quem pergunta pelas suas notícias e deseja conhecê-las."
+   ],
+   "text": "Por certo, na história de José e dos seus irmãos há lições e provas que indicam o poder de Allah e a Sua sabedoria, para quem pergunta pelas suas notícias e deseja conhecê-las.",
+   "backSentences": [
+    "Indeed, in the story of Joseph and his brothers there are lessons and proofs that indicate the power of Allah and His wisdom, for whoever asks about their news and desires to know them."
+   ],
+   "backTranslation": "Indeed, in the story of Joseph and his brothers there are lessons and proofs that indicate the power of Allah and His wisdom, for whoever asks about their news and desires to know them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:10",
+   "ar": "قال قائل من إخوة يوسف: لا تقتلوا يوسف وألقوه في جوف البئر يلتقطه بعض المارَّة من المسافرين فتستريحوا منه، ولا حاجة إلى قتله، إن كنتم عازمين على فعل ما تقولون.",
+   "sentences": [
+    "Disse um dos irmãos de José: Não mateis José, mas lançai-o ao fundo do poço, para que algum dos viajantes que passam o apanhe, e assim descansareis dele, e não há necessidade de o matar, se estais decididos a fazer o que dizeis."
+   ],
+   "text": "Disse um dos irmãos de José: Não mateis José, mas lançai-o ao fundo do poço, para que algum dos viajantes que passam o apanhe, e assim descansareis dele, e não há necessidade de o matar, se estais decididos a fazer o que dizeis.",
+   "backSentences": [
+    "One of the brothers of Joseph said: Do not kill Joseph, but throw him into the depth of the well, so that some of the travellers who pass by pick him up, and thus you will be relieved of him, and there is no need to kill him, if you are determined to do what you say."
+   ],
+   "backTranslation": "One of the brothers of Joseph said: Do not kill Joseph, but throw him into the depth of the well, so that some of the travellers who pass by pick him up, and thus you will be relieved of him, and there is no need to kill him, if you are determined to do what you say.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:11",
+   "ar": "قال إخوة يوسف -بعد اتفاقهم على إبعاده-: يا أبانا ما لك لا تجعلنا أمناء على يوسف مع أنه أخونا، ونحن نريد له الخير ونشفق عليه ونرعاه، ونخصه بخالص النصح؟",
+   "sentences": [
+    "Disseram os irmãos de José – depois de acordarem em afastá-lo: Ó nosso pai, que tens tu, que não nos tornas confiáveis quanto a José, embora ele seja nosso irmão, e nós lhe desejamos o bem e temos compaixão por ele e o cuidamos e lhe damos o mais puro conselho?"
+   ],
+   "text": "Disseram os irmãos de José – depois de acordarem em afastá-lo: Ó nosso pai, que tens tu, que não nos tornas confiáveis quanto a José, embora ele seja nosso irmão, e nós lhe desejamos o bem e temos compaixão por ele e o cuidamos e lhe damos o mais puro conselho?",
+   "backSentences": [
+    "The brothers of Joseph said – after agreeing to keep him away: O our father, what is the matter with you, that you do not make us trustworthy regarding Joseph, although he is our brother, and we wish him good and have compassion for him and look after him and give him the purest advice?"
+   ],
+   "backTranslation": "The brothers of Joseph said – after agreeing to keep him away: O our father, what is the matter with you, that you do not make us trustworthy regarding Joseph, although he is our brother, and we wish him good and have compassion for him and look after him and give him the purest advice?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:12",
+   "ar": "أرسله معنا غدًا عندما نخرج إلى مراعينا يَسْعَ وينشط ويفرح، ويلعب بالاستباق ونحوه من اللعب المباح، وإنا لحافظون له من كل ما تخاف عليه.",
+   "sentences": [
+    "Envia-o connosco amanhã, quando sairmos para as nossas pastagens, para que corra e se anime e se alegre e brinque, com corridas e semelhantes brincadeiras permitidas, e por certo seremos guardiões dele de tudo aquilo por que temes por ele."
+   ],
+   "text": "Envia-o connosco amanhã, quando sairmos para as nossas pastagens, para que corra e se anime e se alegre e brinque, com corridas e semelhantes brincadeiras permitidas, e por certo seremos guardiões dele de tudo aquilo por que temes por ele.",
+   "backSentences": [
+    "Send him with us tomorrow, when we go out to our pastures, so that he runs and becomes lively and rejoices and plays, with races and similar permitted games, and we will surely be guardians of him against everything you fear for him."
+   ],
+   "backTranslation": "Send him with us tomorrow, when we go out to our pastures, so that he runs and becomes lively and rejoices and plays, with races and similar permitted games, and we will surely be guardians of him against everything you fear for him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:13",
+   "ar": "قال يعقوب: إني لَيؤلم نفسي مفارقته لي إذا ذهبتم به إلى المراعي، وأخشى أن يأكله الذئب، وأنتم عنه غافلون منشغلون.",
+   "sentences": [
+    "Disse Jacó: Por certo, magoa a minha alma a sua separação de mim quando o levardes às pastagens, e temo (an ya'kulahu dh-dhi'bu wa-antum 'anhu ghafilun) – desatentos, ocupados."
+   ],
+   "text": "Disse Jacó: Por certo, magoa a minha alma a sua separação de mim quando o levardes às pastagens, e temo (an ya'kulahu dh-dhi'bu wa-antum 'anhu ghafilun) – desatentos, ocupados.",
+   "backSentences": [
+    "Jacob said: Indeed, it hurts my soul that he is separated from me when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa-antum 'anhu ghafilun) – heedless, occupied."
+   ],
+   "backTranslation": "Jacob said: Indeed, it hurts my soul that he is separated from me when you take him to the pastures, and I fear (an ya'kulahu dh-dhi'bu wa-antum 'anhu ghafilun) – heedless, occupied.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "12:13",
+     "ar": "أن يأكله الذئب، وأنتم عنه غافلون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:14",
+   "ar": "قال إخوة يوسف لوالدهم: لئن أكله الذئب، ونحن جماعة قوية إنا إذًا لخاسرون، لا خير فينا، ولا نفع يُرْجَى منا.",
+   "sentences": [
+    "Disseram os irmãos de José ao seu pai: Se o lobo o comesse, sendo nós um grupo forte, seríamos então perdedores, não haveria bem em nós, nem proveito esperado de nós."
+   ],
+   "text": "Disseram os irmãos de José ao seu pai: Se o lobo o comesse, sendo nós um grupo forte, seríamos então perdedores, não haveria bem em nós, nem proveito esperado de nós.",
+   "backSentences": [
+    "The brothers of Joseph said to their father: If the wolf were to eat him, we being a strong group, we would then be losers, there would be no good in us, nor any benefit to be expected from us."
+   ],
+   "backTranslation": "The brothers of Joseph said to their father: If the wolf were to eat him, we being a strong group, we would then be losers, there would be no good in us, nor any benefit to be expected from us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:16",
+   "ar": "وجاء إخوة يوسف إلى أبيهم في وقت العِشاء من أول الليل، يبكون ويظهرون الأسف والجزع.",
+   "sentences": [
+    "E os irmãos de José vieram ao seu pai à hora do crepúsculo, no início da noite, chorando e mostrando pesar e aflição."
+   ],
+   "text": "E os irmãos de José vieram ao seu pai à hora do crepúsculo, no início da noite, chorando e mostrando pesar e aflição.",
+   "backSentences": [
+    "And the brothers of Joseph came to their father at the hour of dusk, at the beginning of the night, weeping and showing regret and distress."
+   ],
+   "backTranslation": "And the brothers of Joseph came to their father at the hour of dusk, at the beginning of the night, weeping and showing regret and distress.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:17",
+   "ar": "قالوا: يا أبانا إنا ذهبنا نتسابق في الجَرْي والرمي بالسهام، وتركنا يوسف عند زادنا وثيابنا، فلم نقصِّر في حفظه، بل تركناه في مأمننا، وما فارقناه إلا وقتًا يسيرًا، فأكله الذئب، وما أنت بمصدِّق لنا ولو كنا موصوفين بالصدق؛ لشدة حبك ليوسف.",
+   "sentences": [
+    "Disseram: Ó nosso pai, fomos competir em corrida e em tiro de setas, e deixámos José junto das nossas provisões e das nossas roupas, e não fomos negligentes na sua guarda, pelo contrário, deixámo-lo no nosso lugar seguro, e só nos afastámos dele por um breve momento, e o lobo o comeu, e tu não és quem nos acredite, ainda que fôssemos descritos como verdadeiros;",
+    "pela intensidade do teu amor por José."
+   ],
+   "text": "Disseram: Ó nosso pai, fomos competir em corrida e em tiro de setas, e deixámos José junto das nossas provisões e das nossas roupas, e não fomos negligentes na sua guarda, pelo contrário, deixámo-lo no nosso lugar seguro, e só nos afastámos dele por um breve momento, e o lobo o comeu, e tu não és quem nos acredite, ainda que fôssemos descritos como verdadeiros; pela intensidade do teu amor por José.",
+   "backSentences": [
+    "They said: O our father, we went to compete in running and in shooting arrows, and we left Joseph by our provisions and our clothes, and we were not negligent in guarding him, on the contrary, we left him in our safe place, and we moved away from him only for a short moment, and the wolf ate him, and you are not one who would believe us, even if we were described as truthful;",
+    "because of the intensity of your love for Joseph."
+   ],
+   "backTranslation": "They said: O our father, we went to compete in running and in shooting arrows, and we left Joseph by our provisions and our clothes, and we were not negligent in guarding him, on the contrary, we left him in our safe place, and we moved away from him only for a short moment, and the wolf ate him, and you are not one who would believe us, even if we were described as truthful; because of the intensity of your love for Joseph.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:19",
+   "ar": "وجاءت جماعة من المسافرين، فأرسلوا مَن يطلب لهم الماء، فلما أرسل دلوه في البئر تعلَّق بها يوسف، فقال واردهم: يا بشراي هذا غلام نفيس، وأخفى الواردُ وأصحابه يوسفَ من بقية المسافرين فلم يظهروه لهم، وقالوا: إن هذه بضاعة استبضعناها، والله عليم بما يعملونه بيوسف.",
+   "sentences": [
+    "E veio um grupo de viajantes, e enviaram quem lhes pedisse água, e quando este lançou o seu balde ao poço, José agarrou-se a ele, e disse o seu carregador de água: Que boa-nova, este é um rapaz precioso; e o aguadeiro e os seus companheiros esconderam José dos restantes viajantes e não o mostraram a eles, e disseram: Isto é uma mercadoria que obtivemos; e Allah é Conhecedor do que fazem a José."
+   ],
+   "text": "E veio um grupo de viajantes, e enviaram quem lhes pedisse água, e quando este lançou o seu balde ao poço, José agarrou-se a ele, e disse o seu carregador de água: Que boa-nova, este é um rapaz precioso; e o aguadeiro e os seus companheiros esconderam José dos restantes viajantes e não o mostraram a eles, e disseram: Isto é uma mercadoria que obtivemos; e Allah é Conhecedor do que fazem a José.",
+   "backSentences": [
+    "And a group of travellers came, and they sent someone to ask for water for them, and when he let down his bucket into the well, Joseph clung to it, and their water-drawer said: What good news, this is a precious boy; and the water-drawer and his companions hid Joseph from the rest of the travellers and did not show him to them, and said: This is merchandise we obtained; and Allah is Knowing of what they do to Joseph."
+   ],
+   "backTranslation": "And a group of travellers came, and they sent someone to ask for water for them, and when he let down his bucket into the well, Joseph clung to it, and their water-drawer said: What good news, this is a precious boy; and the water-drawer and his companions hid Joseph from the rest of the travellers and did not show him to them, and said: This is merchandise we obtained; and Allah is Knowing of what they do to Joseph.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:20",
+   "ar": "وباعه إخوته للواردين من المسافرين بثمن قليل من الدراهم، وكانوا زاهدين فيه راغبين في التخلص منه؛ وذلك أنهم لا يعلمون منزلته عند الله.",
+   "sentences": [
+    "E os seus irmãos venderam-no aos viajantes que vieram buscar água por um preço baixo em dirhams, e estavam desinteressados dele, desejosos de se livrarem dele;",
+    "isto porque não conheciam a sua posição junto de Allah."
+   ],
+   "text": "E os seus irmãos venderam-no aos viajantes que vieram buscar água por um preço baixo em dirhams, e estavam desinteressados dele, desejosos de se livrarem dele; isto porque não conheciam a sua posição junto de Allah.",
+   "backSentences": [
+    "And his brothers sold him to the travellers who came for water for a low price in dirhams, and they were uninterested in him, eager to be rid of him;",
+    "this because they did not know his standing with Allah."
+   ],
+   "backTranslation": "And his brothers sold him to the travellers who came for water for a low price in dirhams, and they were uninterested in him, eager to be rid of him; this because they did not know his standing with Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:22",
+   "ar": "ولما بلغ يوسف منتهى قوته في شبابه أعطيناه فهمًا وعلمًا، ومثل هذا الجزاء الذي جزينا به يوسف على إحسانه نجزي المحسنين على إحسانهم. وفي هذا تسلية للرسول صلى الله عليه وسلم.",
+   "sentences": [
+    "E quando José alcançou o auge da sua força na juventude, demos-lhe compreensão e conhecimento, e com uma retribuição como esta, com que retribuímos José pela sua bondade, retribuímos os benfeitores pela sua bondade.",
+    "E nisto há um conforto para o Mensageiro ﷺ."
+   ],
+   "text": "E quando José alcançou o auge da sua força na juventude, demos-lhe compreensão e conhecimento, e com uma retribuição como esta, com que retribuímos José pela sua bondade, retribuímos os benfeitores pela sua bondade. E nisto há um conforto para o Mensageiro ﷺ.",
+   "backSentences": [
+    "And when Joseph reached the peak of his strength in his youth, We gave him understanding and knowledge, and with a recompense like this, with which We recompensed Joseph for his goodness, We recompense the doers of good for their goodness.",
+    "And in this there is a consolation for the Messenger ﷺ."
+   ],
+   "backTranslation": "And when Joseph reached the peak of his strength in his youth, We gave him understanding and knowledge, and with a recompense like this, with which We recompensed Joseph for his goodness, We recompense the doers of good for their goodness. And in this there is a consolation for the Messenger ﷺ.",
+   "glossaryTerms": [
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:26",
+   "ar": "قال يوسف: هي التي طلبت مني ذلك، فشهد صبي في المهد مِن أهلها فقال: إن كان قميصه شُقَّ من الأمام فصدقت في اتِّهامها له، وهو من الكاذبين.",
+   "sentences": [
+    "Disse José: Foi ela quem me pediu isso; então testemunhou uma criança no berço, da família dela, e disse: Se a sua camisa foi rasgada pela frente, então ela disse a verdade ao acusá-lo, e ele é dos mentirosos."
+   ],
+   "text": "Disse José: Foi ela quem me pediu isso; então testemunhou uma criança no berço, da família dela, e disse: Se a sua camisa foi rasgada pela frente, então ela disse a verdade ao acusá-lo, e ele é dos mentirosos.",
+   "backSentences": [
+    "Joseph said: It was she who asked me for that; then a child in the cradle, from her family, testified and said: If his shirt was torn from the front, then she told the truth in accusing him, and he is among the liars."
+   ],
+   "backTranslation": "Joseph said: It was she who asked me for that; then a child in the cradle, from her family, testified and said: If his shirt was torn from the front, then she told the truth in accusing him, and he is among the liars.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:27",
+   "ar": "وإن كان قميصه شُقَّ من الخلف فكذبت في قولها، وهو من الصادقين.",
+   "sentences": [
+    "E se a sua camisa foi rasgada por trás, então ela mentiu no que disse, e ele é dos verdadeiros."
+   ],
+   "text": "E se a sua camisa foi rasgada por trás, então ela mentiu no que disse, e ele é dos verdadeiros.",
+   "backSentences": [
+    "And if his shirt was torn from behind, then she lied in what she said, and he is among the truthful."
+   ],
+   "backTranslation": "And if his shirt was torn from behind, then she lied in what she said, and he is among the truthful.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:29",
+   "ar": "قال عزيز \"مصر\": يا يوسف اترك ذِكْر ما كان منها فلا تذكره لأحد، واطلبي -أيتها المرأة- المغفرة لذنبك؛ إنك كنتِ من الآثمين في مراودة يوسف عن نفسه، وفي افترائك عليه.",
+   "sentences": [
+    "Disse o Aziz do Egito: Ó José, deixa de mencionar o que se passou com ela, não o menciones a ninguém; e tu, ó mulher, pede perdão pelo teu pecado;",
+    "pois foste das pecadoras ao tentares seduzir José e ao caluniá-lo."
+   ],
+   "text": "Disse o Aziz do Egito: Ó José, deixa de mencionar o que se passou com ela, não o menciones a ninguém; e tu, ó mulher, pede perdão pelo teu pecado; pois foste das pecadoras ao tentares seduzir José e ao caluniá-lo.",
+   "backSentences": [
+    "The Aziz of Egypt said: O Joseph, stop mentioning what happened with her, do not mention it to anyone; and you, O woman, ask forgiveness for your sin;",
+    "for you were among the sinners in trying to seduce Joseph and in slandering him."
+   ],
+   "backTranslation": "The Aziz of Egypt said: O Joseph, stop mentioning what happened with her, do not mention it to anyone; and you, O woman, ask forgiveness for your sin; for you were among the sinners in trying to seduce Joseph and in slandering him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:31",
+   "ar": "فلما سمعت امرأة العزيز بغِيْبتهن إياها واحتيالهن في ذمِّها، أرسلت إليهن تدعوهن لزيارتها، وهيَّأت لهن ما يتكئن عليه من الوسائد، وما يأكلنه من الطعام، وأعطت كل واحدة منهن سكينًا ليُقَطِّعن الطعام، ثم قالت ليوسف: اخرج عليهن، فلما رأينه أعظمنه وأجللنه، وأخَذَهن حسنه وجماله، فجرحن أيديهن وهن يُقَطِّعن الطعام من فرط الدهشة والذهول، وقلن متعجبات: معاذ الله، ما هذا من جنس البشر؛ لأن جماله غير معهود في البشر، ما هو إلا مَلَك كريم من الملائكة.",
+   "sentences": [
+    "Quando a mulher do Aziz ouviu da maledicência delas a seu respeito e do ardil delas em a difamar, enviou-lhes um convite para a visitarem, e preparou-lhes almofadas onde se reclinarem e comida que comessem, e deu a cada uma delas uma faca para cortarem a comida, depois disse a José: Sai diante delas; e quando o viram, engrandeceram-no e veneraram-no, e a sua beleza e formosura tomou-as, e feriram as mãos enquanto cortavam a comida, pelo excesso de assombro e perplexidade, e disseram, admiradas: Refugiamo-nos em Allah, este não é do género humano;",
+    "porque a sua beleza não é conhecida entre os humanos, ele não é senão um anjo nobre dentre os anjos."
+   ],
+   "text": "Quando a mulher do Aziz ouviu da maledicência delas a seu respeito e do ardil delas em a difamar, enviou-lhes um convite para a visitarem, e preparou-lhes almofadas onde se reclinarem e comida que comessem, e deu a cada uma delas uma faca para cortarem a comida, depois disse a José: Sai diante delas; e quando o viram, engrandeceram-no e veneraram-no, e a sua beleza e formosura tomou-as, e feriram as mãos enquanto cortavam a comida, pelo excesso de assombro e perplexidade, e disseram, admiradas: Refugiamo-nos em Allah, este não é do género humano; porque a sua beleza não é conhecida entre os humanos, ele não é senão um anjo nobre dentre os anjos.",
+   "backSentences": [
+    "When the wife of the Aziz heard of their backbiting about her and their scheming in disparaging her, she sent them an invitation to visit her, and prepared for them cushions on which to recline and food to eat, and gave each one of them a knife to cut the food, then she said to Joseph: Come out before them; and when they saw him, they magnified him and revered him, and his beauty and handsomeness took hold of them, and they cut their hands while cutting the food, from excess of amazement and bewilderment, and said, astonished: We take refuge in Allah, this is not of the human kind;",
+    "because his beauty is not known among humans, he is nothing but a noble angel among the angels."
+   ],
+   "backTranslation": "When the wife of the Aziz heard of their backbiting about her and their scheming in disparaging her, she sent them an invitation to visit her, and prepared for them cushions on which to recline and food to eat, and gave each one of them a knife to cut the food, then she said to Joseph: Come out before them; and when they saw him, they magnified him and revered him, and his beauty and handsomeness took hold of them, and they cut their hands while cutting the food, from excess of amazement and bewilderment, and said, astonished: We take refuge in Allah, this is not of the human kind; because his beauty is not known among humans, he is nothing but a noble angel among the angels.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:32",
+   "ar": "قالت امرأة العزيز للنسوة اللاتي قطَّعن أيديهن: فهذا الذي أصابكن في رؤيتكن إياه ما أصابكن هو الفتى الذي لُمتُنَّني في الافتتان به، ولقد طلبته وحاولت إغراءه؛ ليستجيب لي فامتنع وأبى، ولئن لم يفعل ما آمره به مستقبلا لَيعاقَبَنَّ بدخول السجن، ولَيكونن من الأذلاء.",
+   "sentences": [
+    "Disse a mulher do Aziz às mulheres que cortaram as mãos: Pois este é aquele cuja visão vos causou o que vos causou, é o jovem a respeito de cujo fascínio me censurastes; e eu certamente o procurei e tentei seduzi-lo;",
+    "para que me correspondesse, mas ele recusou e negou-se; e se não fizer, no futuro, o que lhe ordeno, será castigado com a entrada na prisão, e será dos humilhados."
+   ],
+   "text": "Disse a mulher do Aziz às mulheres que cortaram as mãos: Pois este é aquele cuja visão vos causou o que vos causou, é o jovem a respeito de cujo fascínio me censurastes; e eu certamente o procurei e tentei seduzi-lo; para que me correspondesse, mas ele recusou e negou-se; e se não fizer, no futuro, o que lhe ordeno, será castigado com a entrada na prisão, e será dos humilhados.",
+   "backSentences": [
+    "The wife of the Aziz said to the women who had cut their hands: So this is the one whose sight caused you what it caused you, he is the young man regarding whose fascination you blamed me; and I certainly sought him and tried to seduce him;",
+    "so that he would respond to me, but he refused and declined; and if he does not do in the future what I command him, he will be punished with entering the prison, and will be among the humiliated."
+   ],
+   "backTranslation": "The wife of the Aziz said to the women who had cut their hands: So this is the one whose sight caused you what it caused you, he is the young man regarding whose fascination you blamed me; and I certainly sought him and tried to seduce him; so that he would respond to me, but he refused and declined; and if he does not do in the future what I command him, he will be punished with entering the prison, and will be among the humiliated.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:33",
+   "ar": "قال يوسف مستعيذًا مِن شرهن ومكرهن: يا ربِّ السجنُ أحب إليَّ مما يدعونني إليه من عمل الفاحشة، وإن لم تدفع عني مكرهن أَمِلْ إليهن، وأكن من السفهاء الذين يرتكبون الإثم لجهلهم.",
+   "sentences": [
+    "Disse José, buscando refúgio do mal delas e do seu ardil: Ó (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi) – a saber, a prática da obscenidade; e se não afastares de mim o ardil delas, inclinar-me-ei para elas e serei dos insensatos que cometem o pecado pela sua ignorância."
+   ],
+   "text": "Disse José, buscando refúgio do mal delas e do seu ardil: Ó (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi) – a saber, a prática da obscenidade; e se não afastares de mim o ardil delas, inclinar-me-ei para elas e serei dos insensatos que cometem o pecado pela sua ignorância.",
+   "backSentences": [
+    "Joseph said, seeking refuge from their evil and their scheme: O (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi) – namely, the practice of obscenity; and if you do not turn their scheme away from me, I will incline toward them and be among the foolish who commit the sin through their ignorance."
+   ],
+   "backTranslation": "Joseph said, seeking refuge from their evil and their scheme: O (rabbi s-sijnu ahabbu ilayya mimma yad'unani ilayhi) – namely, the practice of obscenity; and if you do not turn their scheme away from me, I will incline toward them and be among the foolish who commit the sin through their ignorance.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "12:33",
+     "ar": "ربِّ السجنُ أحب إليَّ مما يدعونني إليه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:34",
+   "ar": "فاستجاب الله ليوسف دعاءه فصرف عنه ما أرادت منه امرأة العزيز وصواحباتها من معصية الله. إن الله هو السميع لدعاء يوسف، ودعاء كل داع مِن خلقه، العليم بمطلبه وحاجته وما يصلحه، وبحاجة جميع خلقه وما يصلحهم.",
+   "sentences": [
+    "E Allah atendeu a súplica de José, e afastou dele o que a mulher do Aziz e as suas companheiras queriam dele de desobediência a Allah.",
+    "Por certo, Allah é o Ouvinte da súplica de José e da súplica de todo o suplicante entre as Suas criaturas, o Conhecedor do seu pedido e da sua necessidade e do que lhe convém, e da necessidade de todas as Suas criaturas e do que lhes convém."
+   ],
+   "text": "E Allah atendeu a súplica de José, e afastou dele o que a mulher do Aziz e as suas companheiras queriam dele de desobediência a Allah. Por certo, Allah é o Ouvinte da súplica de José e da súplica de todo o suplicante entre as Suas criaturas, o Conhecedor do seu pedido e da sua necessidade e do que lhe convém, e da necessidade de todas as Suas criaturas e do que lhes convém.",
+   "backSentences": [
+    "And Allah answered the supplication of Joseph, and turned away from him what the wife of the Aziz and her companions wanted from him of disobedience to Allah.",
+    "Indeed, Allah is the Hearer of the supplication of Joseph and of the supplication of every supplicant among His creatures, the Knower of his request and his need and what is good for him, and of the need of all His creatures and what is good for them."
+   ],
+   "backTranslation": "And Allah answered the supplication of Joseph, and turned away from him what the wife of the Aziz and her companions wanted from him of disobedience to Allah. Indeed, Allah is the Hearer of the supplication of Joseph and of the supplication of every supplicant among His creatures, the Knower of his request and his need and what is good for him, and of the need of all His creatures and what is good for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:36",
+   "ar": "ودخل السجن مع يوسف فَتَيان، قال أحدهما: إني رأيت في المنام أني أعصر عنبًا ليصير خمرًا، وقال الآخر: إني رأيت أني أحمل فوق رأسي خبزًا تأكل الطير منه، أخبرنا -يا يوسف -بتفسير ما رأينا، إنا نراك من الذين يحسنون في عبادتهم لله، ومعاملتهم لخلقه.",
+   "sentences": [
+    "E entraram na prisão com José dois jovens; disse um deles: Vi em sonho que espremia uvas para se tornarem vinho, e disse o outro: Vi que eu (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu); informa-nos, ó José, da interpretação do que vimos, pois vemos-te dos que praticam o bem na sua adoração a Allah e no seu trato com as Suas criaturas."
+   ],
+   "text": "E entraram na prisão com José dois jovens; disse um deles: Vi em sonho que espremia uvas para se tornarem vinho, e disse o outro: Vi que eu (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu); informa-nos, ó José, da interpretação do que vimos, pois vemos-te dos que praticam o bem na sua adoração a Allah e no seu trato com as Suas criaturas.",
+   "backSentences": [
+    "And two young men entered the prison with Joseph; one of them said: I saw in a dream that I was pressing grapes to become wine, and the other said: I saw that I (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu); inform us, O Joseph, of the interpretation of what we saw, for we see you as one of those who do good in their worship of Allah and in their dealing with His creatures."
+   ],
+   "backTranslation": "And two young men entered the prison with Joseph; one of them said: I saw in a dream that I was pressing grapes to become wine, and the other said: I saw that I (ahmilu fawqa ra'si khubzan ta'kulu t-tayru minhu); inform us, O Joseph, of the interpretation of what we saw, for we see you as one of those who do good in their worship of Allah and in their dealing with His creatures.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:36",
+     "ar": "أحمل فوق رأسي خبزًا تأكل الطير منه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:37",
+   "ar": "قال لهما يوسف: لا يأتيكما طعام ترزقانه في حال من الأحوال إلا أخبرتكما بتفسيره قبل أن يأتيكما، ذلكما التعبير الذي سأعبِّره لكما مما علَّمني ربي؛ إني آمنت به، وأخلصت له العبادة، وابتعدت عن دين قوم لا يؤمنون بالله، وهم بالبعث والحساب جاحدون.",
+   "sentences": [
+    "Disse-lhes José: Não vos chegará comida de que sejais providos, em nenhuma condição, sem que vos informe da sua interpretação antes de vos chegar; essa é a interpretação que vos farei do que o meu Senhor me ensinou;",
+    "eu acreditei nEle, e dediquei-Lhe sinceramente a adoração, e afastei-me da religião de um povo que não crê em Allah e que nega a ressurreição e o ajuste de contas."
+   ],
+   "text": "Disse-lhes José: Não vos chegará comida de que sejais providos, em nenhuma condição, sem que vos informe da sua interpretação antes de vos chegar; essa é a interpretação que vos farei do que o meu Senhor me ensinou; eu acreditei nEle, e dediquei-Lhe sinceramente a adoração, e afastei-me da religião de um povo que não crê em Allah e que nega a ressurreição e o ajuste de contas.",
+   "backSentences": [
+    "Joseph said to them: No food with which you are provided will come to you, in any condition, without my informing you of its interpretation before it comes to you; this is the interpretation that I will make for you of what my Lord taught me;",
+    "I believed in Him, and devoted the worship to Him sincerely, and I moved away from the religion of a people who do not believe in Allah and who deny the resurrection and the settling of accounts."
+   ],
+   "backTranslation": "Joseph said to them: No food with which you are provided will come to you, in any condition, without my informing you of its interpretation before it comes to you; this is the interpretation that I will make for you of what my Lord taught me; I believed in Him, and devoted the worship to Him sincerely, and I moved away from the religion of a people who do not believe in Allah and who deny the resurrection and the settling of accounts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:38",
+   "ar": "واتبعت دين آبائي إبراهيم وإسحاق ويعقوب فعبدت الله وحده، ما كان لنا أن نجعل لله شريكًا في عبادته، ذلك التوحيد بإفراد الله بالعبادة، مما تفضل الله به علينا وعلى الناس، ولكن أكثر الناس لا يشكرون الله على نعمة التوحيد والإيمان.",
+   "sentences": [
+    "E segui a religião dos meus pais, Abraão, Isaac e Jacó, e adorei só a Allah; não nos cabe atribuir sócio a Allah na Sua adoração; esse monoteísmo, singularizando Allah só na adoração, é daquilo com que Allah favoreceu ('alayna wa-'ala n-nasi wa-lakinna akthara n-nasi la yashkurun) – a maioria das pessoas não agradece a Allah pela graça do monoteísmo e da fé."
+   ],
+   "text": "E segui a religião dos meus pais, Abraão, Isaac e Jacó, e adorei só a Allah; não nos cabe atribuir sócio a Allah na Sua adoração; esse monoteísmo, singularizando Allah só na adoração, é daquilo com que Allah favoreceu ('alayna wa-'ala n-nasi wa-lakinna akthara n-nasi la yashkurun) – a maioria das pessoas não agradece a Allah pela graça do monoteísmo e da fé.",
+   "backSentences": [
+    "And I followed the religion of my fathers, Abraham, Isaac and Jacob, and worshipped Allah alone; it is not for us to attribute a partner to Allah in His worship; this monotheism, singling out Allah alone in worship, is of that with which Allah favoured (‘alayna wa-‘ala n-nasi wa-lakinna akthara n-nasi la yashkurun) – most people do not thank Allah for the grace of monotheism and faith."
+   ],
+   "backTranslation": "And I followed the religion of my fathers, Abraham, Isaac and Jacob, and worshipped Allah alone; it is not for us to attribute a partner to Allah in His worship; this monotheism, singling out Allah alone in worship, is of that with which Allah favoured (‘alayna wa-‘ala n-nasi wa-lakinna akthara n-nasi la yashkurun) – most people do not thank Allah for the grace of monotheism and faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.iman",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:38",
+     "ar": "علينا وعلى الناس، ولكن أكثر الناس لا يشكرون"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:39",
+   "ar": "وقال يوسف للفَتَيين اللذين معه في السجن: أعبادةُ آلهةٍ مخلوقة شتى خير أم عبادة الله الواحد القهار؟",
+   "sentences": [
+    "E disse José aos dois jovens que estavam com ele na prisão: Adorar deuses criados e diversos é melhor, ou adorar Allah, o Único, o Dominador?"
+   ],
+   "text": "E disse José aos dois jovens que estavam com ele na prisão: Adorar deuses criados e diversos é melhor, ou adorar Allah, o Único, o Dominador?",
+   "backSentences": [
+    "And Joseph said to the two young men who were with him in the prison: Is worshipping created, diverse gods better, or worshipping Allah, the One, the Dominator?"
+   ],
+   "backTranslation": "And Joseph said to the two young men who were with him in the prison: Is worshipping created, diverse gods better, or worshipping Allah, the One, the Dominator?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:40",
+   "ar": "ما تعبدون من دون الله إلا أسماءً لا معاني وراءها، جعلتموها أنتم وآباؤكم أربابًا جهلا منكم وضلالا، ما أنزل الله من حجة أو برهان على صحتها، ما الحكم الحق إلا لله تعالى وحده، لا شريك له، أمر ألا تنقادوا ولا تخضعوا لغيره، وأن تعبدوه وحده، وهذا هو الدين القيم الذي لا عوج فيه، ولكن أكثر الناس يجهلون ذلك، فلا يعلمون حقيقته.",
+   "sentences": [
+    "Não adorais, em vez de Allah, senão nomes sem sentido por trás deles, que vós e os vossos pais fizestes senhores, por ignorância e desvio da vossa parte, Allah não fez descer prova nem argumento sobre a sua validade; o julgamento verdadeiro pertence só a Allah, o Altíssimo, sem associado, Ele ordenou que não vos submetais nem vos humilheis perante outro que não Ele, e que O adoreis só a Ele, e esta é a religião reta em que não há desvio, mas a maioria das pessoas ignora isto e não conhece a sua realidade."
+   ],
+   "text": "Não adorais, em vez de Allah, senão nomes sem sentido por trás deles, que vós e os vossos pais fizestes senhores, por ignorância e desvio da vossa parte, Allah não fez descer prova nem argumento sobre a sua validade; o julgamento verdadeiro pertence só a Allah, o Altíssimo, sem associado, Ele ordenou que não vos submetais nem vos humilheis perante outro que não Ele, e que O adoreis só a Ele, e esta é a religião reta em que não há desvio, mas a maioria das pessoas ignora isto e não conhece a sua realidade.",
+   "backSentences": [
+    "You do not worship, instead of Allah, anything but names with no meanings behind them, which you and your fathers made lords, out of ignorance and error on your part, Allah did not send down proof or argument for their validity; the true judgement belongs to Allah alone, the Most High, without associate, He commanded that you not submit nor humble yourselves to anyone other than Him, and that you worship Him alone, and this is the upright religion in which there is no crookedness, but most people are ignorant of this and do not know its reality."
+   ],
+   "backTranslation": "You do not worship, instead of Allah, anything but names with no meanings behind them, which you and your fathers made lords, out of ignorance and error on your part, Allah did not send down proof or argument for their validity; the true judgement belongs to Allah alone, the Most High, without associate, He commanded that you not submit nor humble yourselves to anyone other than Him, and that you worship Him alone, and this is the upright religion in which there is no crookedness, but most people are ignorant of this and do not know its reality.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:41",
+   "ar": "يا صاحبيَّ في السجن، إليكما تفسيرَ رؤياكما: أما الذي رأى أنه يعصر العنب في رؤياه فإنه يخرج من السجن ويكون ساقي الخمر للملك، وأما الآخر الذي رأى أنه يحمل على رأسه خبزًا فإنه يُصْلب ويُتْرك، وتأكل الطير من رأسه، قُضي الأمر الذي فيه تستفتيان وفُرغ منه.",
+   "sentences": [
+    "Ó meus dois companheiros da prisão, de vós a interpretação do vosso sonho: quanto àquele que viu em sonho que espremia uvas, sairá da prisão e será o copeiro do rei, e quanto ao outro, que viu que levava sobre a cabeça pão, será crucificado e deixado, e comerão (at-tayru min ra'sihi qudiya l-amru lladhi fihi tastaftiyan) – e a questão está concluída."
+   ],
+   "text": "Ó meus dois companheiros da prisão, de vós a interpretação do vosso sonho: quanto àquele que viu em sonho que espremia uvas, sairá da prisão e será o copeiro do rei, e quanto ao outro, que viu que levava sobre a cabeça pão, será crucificado e deixado, e comerão (at-tayru min ra'sihi qudiya l-amru lladhi fihi tastaftiyan) – e a questão está concluída.",
+   "backSentences": [
+    "O my two companions of the prison, from you the interpretation of your dream: as for the one who saw in a dream that he was pressing grapes, he will leave the prison and be the cupbearer of the king, and as for the other, who saw that he carried bread on his head, he will be crucified and left, and they will eat (at-tayru min ra'sihi qudiya l-amru lladhi fihi tastaftiyan) – and the matter is concluded."
+   ],
+   "backTranslation": "O my two companions of the prison, from you the interpretation of your dream: as for the one who saw in a dream that he was pressing grapes, he will leave the prison and be the cupbearer of the king, and as for the other, who saw that he carried bread on his head, he will be crucified and left, and they will eat (at-tayru min ra'sihi qudiya l-amru lladhi fihi tastaftiyan) – and the matter is concluded.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "12:41",
+     "ar": "الطير من رأسه، قُضي الأمر الذي فيه تستفتيان"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:43",
+   "ar": "وقال الملك: إني رأيت في منامي سبع بقرات سمان، يأكلهن سبع بقرات نحيلات من الهُزال، ورأيت سبع سنبلات خضر، وسبع سنبلات يابسات، يا أيها السادة والكبراء أخبروني عن هذه الرؤيا، إن كنتم للرؤيا تُفَسِّرون.",
+   "sentences": [
+    "E disse o rei: Vi no meu sonho sete vacas gordas que sete vacas magras de magreza comiam, e vi sete espigas verdes e sete secas; ó senhores e grandes, informai-me sobre este sonho, se sois intérpretes de sonhos."
+   ],
+   "text": "E disse o rei: Vi no meu sonho sete vacas gordas que sete vacas magras de magreza comiam, e vi sete espigas verdes e sete secas; ó senhores e grandes, informai-me sobre este sonho, se sois intérpretes de sonhos.",
+   "backSentences": [
+    "And the king said: I saw in my dream seven fat cows that seven cows lean from thinness were eating, and I saw seven green ears and seven dry ones; O lords and great ones, inform me about this dream, if you are interpreters of dreams."
+   ],
+   "backTranslation": "And the king said: I saw in my dream seven fat cows that seven cows lean from thinness were eating, and I saw seven green ears and seven dry ones; O lords and great ones, inform me about this dream, if you are interpreters of dreams.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:44",
+   "ar": "قالوا: رؤياك هذه أخلاط أحلام لا تأويل لها، وما نحن بتفسير الأحلام بعالمين.",
+   "sentences": [
+    "Disseram: Este teu sonho são confusões de sonhos sem interpretação, e nós não somos conhecedores da interpretação dos sonhos."
+   ],
+   "text": "Disseram: Este teu sonho são confusões de sonhos sem interpretação, e nós não somos conhecedores da interpretação dos sonhos.",
+   "backSentences": [
+    "They said: This dream of yours is a jumble of dreams without interpretation, and we are not knowers of the interpretation of dreams."
+   ],
+   "backTranslation": "They said: This dream of yours is a jumble of dreams without interpretation, and we are not knowers of the interpretation of dreams.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:45",
+   "ar": "وقال الذي نجا من القتل من صاحبَي يوسف في السجن وتذكر بعد مدة ما نسي من أمر يوسف: أنا أخبركم بتأويل هذه الرؤيا، فابعثوني إلى يوسف لآتيكم بتفسيرها.",
+   "sentences": [
+    "E disse aquele que escapou da morte, dos dois companheiros de José na prisão, e se lembrou, depois de um tempo, do que esquecera acerca de José: Eu vos informarei da interpretação deste sonho, enviai-me, pois, a José, para vos trazer a sua interpretação."
+   ],
+   "text": "E disse aquele que escapou da morte, dos dois companheiros de José na prisão, e se lembrou, depois de um tempo, do que esquecera acerca de José: Eu vos informarei da interpretação deste sonho, enviai-me, pois, a José, para vos trazer a sua interpretação.",
+   "backSentences": [
+    "And the one who escaped death, of the two companions of Joseph in the prison, and who remembered, after a while, what he had forgotten about Joseph, said: I will inform you of the interpretation of this dream, so send me to Joseph, to bring you its interpretation."
+   ],
+   "backTranslation": "And the one who escaped death, of the two companions of Joseph in the prison, and who remembered, after a while, what he had forgotten about Joseph, said: I will inform you of the interpretation of this dream, so send me to Joseph, to bring you its interpretation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:48",
+   "ar": "ثم يأتي بعد هذه السنين الخِصْبة سبع سنين شديدة الجَدْب، يأكل أهلها كل ما ادَّخرتم لهن من قبل، إلا قليلا مما تحفظونه وتدَّخرونه ليكون بذورًا للزراعة.",
+   "sentences": [
+    "Depois virão, após estes anos de fertilidade, sete anos de severa seca, cujo povo comerá tudo o que tiverdes guardado para eles antes, exceto um pouco do que preservais e guardais para ser semente para o cultivo."
+   ],
+   "text": "Depois virão, após estes anos de fertilidade, sete anos de severa seca, cujo povo comerá tudo o que tiverdes guardado para eles antes, exceto um pouco do que preservais e guardais para ser semente para o cultivo.",
+   "backSentences": [
+    "Then there will come, after these years of fertility, seven years of severe drought, whose people will eat everything you have stored for them before, except a little of what you preserve and store to be seed for cultivation."
+   ],
+   "backTranslation": "Then there will come, after these years of fertility, seven years of severe drought, whose people will eat everything you have stored for them before, except a little of what you preserve and store to be seed for cultivation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:12:53",
    "ar": "قالت امرأة العزيز: وما أزكي نفسي ولا أبرئها، إن النفس لكثيرة الأمر لصاحبها بعمل المعاصي طلبا لملذاتها، إلا مَن عصمه الله. إن الله غفور لذنوب مَن تاب مِن عباده، رحيم بهم.",
    "sentences": [
