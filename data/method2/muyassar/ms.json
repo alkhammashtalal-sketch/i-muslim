@@ -10659,22 +10659,32 @@
    "id": "quran:11:12",
    "ar": "فلعلك -أيها الرسول لعظم ما تراه منهم من الكفر والتكذيب- تارك بعض ما يوحى إليك مما أنزله الله عليك وأمرك بتبليغه، وضائق به صدرك؛ خشية أن يطلبوا منك بعض المطالب على وجه التعنت، كأن يقولوا: لولا أُنزل عليه مال كثير، أو جاء معه ملك يصدقه في رسالته، فبلغهم ما أوحيته إليك؛ فإنه ليس عليك إلا الإنذار بما أُوحي إليك. والله على كل شيء حفيظ يدَبِّر جميع شؤون خلقه.",
    "sentences": [
-    "Maka barangkali engkau, wahai Rasul, kerana besarnya apa yang engkau lihat daripada mereka daripada kekufuran dan pendustaan, meninggalkan sebahagian apa yang diwahyukan kepadamu daripada apa yang Allah turunkan kepadamu dan perintahkan engkau menyampaikannya, dan dadamu menjadi sempit dengannya;",
+    "(fa-la'allaka) – wahai Rasul, kerana besarnya apa yang engkau lihat daripada mereka daripada kekufuran dan pendustaan – (tarikun ba'da ma yuha ilayka) daripada apa yang Allah turunkan kepadamu dan perintahkan engkau menyampaikannya, dan dadamu menjadi sempit dengannya;",
     "kerana takut mereka meminta daripadamu beberapa permintaan dengan cara menyusahkan, seperti mereka berkata: Mengapa tidak diturunkan kepadanya harta yang banyak, atau datang bersamanya malaikat yang membenarkannya dalam risalahnya, maka sampaikanlah kepada mereka apa yang telah Aku wahyukan kepadamu;",
     "kerana tidak ada ke atasmu melainkan memberi amaran dengan apa yang diwahyukan kepadamu.",
     "Dan Allah Maha Memelihara atas segala sesuatu, mentadbir segala urusan makhluk-Nya."
    ],
-   "text": "Maka barangkali engkau, wahai Rasul, kerana besarnya apa yang engkau lihat daripada mereka daripada kekufuran dan pendustaan, meninggalkan sebahagian apa yang diwahyukan kepadamu daripada apa yang Allah turunkan kepadamu dan perintahkan engkau menyampaikannya, dan dadamu menjadi sempit dengannya; kerana takut mereka meminta daripadamu beberapa permintaan dengan cara menyusahkan, seperti mereka berkata: Mengapa tidak diturunkan kepadanya harta yang banyak, atau datang bersamanya malaikat yang membenarkannya dalam risalahnya, maka sampaikanlah kepada mereka apa yang telah Aku wahyukan kepadamu; kerana tidak ada ke atasmu melainkan memberi amaran dengan apa yang diwahyukan kepadamu. Dan Allah Maha Memelihara atas segala sesuatu, mentadbir segala urusan makhluk-Nya.",
+   "text": "(fa-la'allaka) – wahai Rasul, kerana besarnya apa yang engkau lihat daripada mereka daripada kekufuran dan pendustaan – (tarikun ba'da ma yuha ilayka) daripada apa yang Allah turunkan kepadamu dan perintahkan engkau menyampaikannya, dan dadamu menjadi sempit dengannya; kerana takut mereka meminta daripadamu beberapa permintaan dengan cara menyusahkan, seperti mereka berkata: Mengapa tidak diturunkan kepadanya harta yang banyak, atau datang bersamanya malaikat yang membenarkannya dalam risalahnya, maka sampaikanlah kepada mereka apa yang telah Aku wahyukan kepadamu; kerana tidak ada ke atasmu melainkan memberi amaran dengan apa yang diwahyukan kepadamu. Dan Allah Maha Memelihara atas segala sesuatu, mentadbir segala urusan makhluk-Nya.",
    "backSentences": [
-    "So perhaps you, O Messenger, because of the greatness of what you see from them of disbelief and denial, would leave some of what is revealed to you of what Allah sent down to you and commanded you to convey, and your chest be tight with it;",
+    "(fa-la'allaka) – O Messenger, because of the greatness of what you see from them of disbelief and denial – (tarikun ba'da ma yuha ilayka) of what Allah sent down to you and commanded you to convey, and your chest be tight with it;",
     "for fear that they ask you for some demands in an obstinate way, such as saying: Why has no abundant wealth been sent down to him, or an angel come with him to confirm him in his message, so convey to them what I have revealed to you;",
     "for upon you is only to warn with what has been revealed to you.",
     "And Allah is Guardian over everything, managing all the affairs of His creation."
    ],
-   "backTranslation": "So perhaps you, O Messenger, because of the greatness of what you see from them of disbelief and denial, would leave some of what is revealed to you of what Allah sent down to you and commanded you to convey, and your chest be tight with it; for fear that they ask you for some demands in an obstinate way, such as saying: Why has no abundant wealth been sent down to him, or an angel come with him to confirm him in his message, so convey to them what I have revealed to you; for upon you is only to warn with what has been revealed to you. And Allah is Guardian over everything, managing all the affairs of His creation.",
+   "backTranslation": "(fa-la'allaka) – O Messenger, because of the greatness of what you see from them of disbelief and denial – (tarikun ba'da ma yuha ilayka) of what Allah sent down to you and commanded you to convey, and your chest be tight with it; for fear that they ask you for some demands in an obstinate way, such as saying: Why has no abundant wealth been sent down to him, or an angel come with him to confirm him in his message, so convey to them what I have revealed to you; for upon you is only to warn with what has been revealed to you. And Allah is Guardian over everything, managing all the affairs of His creation.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:12",
+     "ar": "فلعلك"
+    },
+    {
+     "ref": "11:12",
+     "ar": "تارك بعض ما يوحى إليك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -10997,13 +11007,13 @@
    "id": "quran:11:26",
    "ar": "آمركم ألا تعبدوا إلا الله، إني أخاف عليكم -إن لم تفردوا الله وحده بالعبادة- عذاب يوم موجع.",
    "sentences": [
-    "Aku memerintahkan kamu supaya jangan (ta'budu illa Allaha inni akhafu 'alaykum), iaitu aku takut kamu ditimpa azab hari yang pedih jika kamu tidak mengesakan Allah semata-mata dalam ibadah."
+    "Aku memerintahkan kamu supaya jangan (ta'budu illa Allaha inni akhafu 'alaykum) – jika kamu tidak mengesakan Allah semata-mata dalam ibadah – ('adhaba yawmin) yang pedih."
    ],
-   "text": "Aku memerintahkan kamu supaya jangan (ta'budu illa Allaha inni akhafu 'alaykum), iaitu aku takut kamu ditimpa azab hari yang pedih jika kamu tidak mengesakan Allah semata-mata dalam ibadah.",
+   "text": "Aku memerintahkan kamu supaya jangan (ta'budu illa Allaha inni akhafu 'alaykum) – jika kamu tidak mengesakan Allah semata-mata dalam ibadah – ('adhaba yawmin) yang pedih.",
    "backSentences": [
-    "I command you not to (ta'budu illa Allaha inni akhafu 'alaykum), that is, I fear that the punishment of a painful day will befall you if you do not single out Allah alone in worship."
+    "I command you not to (ta'budu illa Allaha inni akhafu 'alaykum) – if you do not single out Allah alone in worship – ('adhaba yawmin) that is painful."
    ],
-   "backTranslation": "I command you not to (ta'budu illa Allaha inni akhafu 'alaykum), that is, I fear that the punishment of a painful day will befall you if you do not single out Allah alone in worship.",
+   "backTranslation": "I command you not to (ta'budu illa Allaha inni akhafu 'alaykum) – if you do not single out Allah alone in worship – ('adhaba yawmin) that is painful.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
@@ -11012,6 +11022,10 @@
     {
      "ref": "11:26",
      "ar": "تعبدوا إلا الله، إني أخاف عليكم"
+    },
+    {
+     "ref": "11:26",
+     "ar": "عذاب يوم"
     }
    ],
    "mark": "machine",
@@ -36150,32 +36164,36 @@
    "id": "quran:22:52",
    "ar": "وما أرسلنا من قبلك- أيها الرسول - من رسول ولا نبي إلا إذا قرأ كتاب الله ألقى الشيطان في قراءته الوساوس والشبهات؛ ليصدَّ الناس عن اتباع ما يقرؤه ويتلوه، لكن الله يبطل كيد الشيطان، فيزيل وساوسه، ويثبت آياته الواضحات. والله عليم بما كان ويكون، لا تخفى عليه خافية، حكيم في تقديره وأمره.",
    "sentences": [
-    "Dan Kami tidak mengutus sebelum engkau, wahai Rasul, (min rasulin wala nabiyyin illa idha) dia membaca kitab Allah, syaitan melontarkan dalam bacaannya bisikan dan syubhat;",
+    "(wa-ma arsalna min qablika) – wahai Rasul – (min rasulin wala nabiyyin illa idha) dia membaca kitab Allah, syaitan melontarkan dalam bacaannya bisikan dan syubhat;",
     "supaya menghalang manusia daripada mengikuti apa yang dibaca dan dilafazkannya, tetapi Allah membatalkan tipu daya syaitan, lalu menghilangkan bisikannya dan mengukuhkan ayat-ayat-Nya yang jelas.",
     "Dan Allah Maha Mengetahui apa yang telah berlaku dan yang akan berlaku, tiada sesuatu yang tersembunyi daripada-Nya, Maha Bijaksana dalam takdir-Nya dan perintah-Nya."
    ],
-   "text": "Dan Kami tidak mengutus sebelum engkau, wahai Rasul, (min rasulin wala nabiyyin illa idha) dia membaca kitab Allah, syaitan melontarkan dalam bacaannya bisikan dan syubhat; supaya menghalang manusia daripada mengikuti apa yang dibaca dan dilafazkannya, tetapi Allah membatalkan tipu daya syaitan, lalu menghilangkan bisikannya dan mengukuhkan ayat-ayat-Nya yang jelas. Dan Allah Maha Mengetahui apa yang telah berlaku dan yang akan berlaku, tiada sesuatu yang tersembunyi daripada-Nya, Maha Bijaksana dalam takdir-Nya dan perintah-Nya.",
+   "text": "(wa-ma arsalna min qablika) – wahai Rasul – (min rasulin wala nabiyyin illa idha) dia membaca kitab Allah, syaitan melontarkan dalam bacaannya bisikan dan syubhat; supaya menghalang manusia daripada mengikuti apa yang dibaca dan dilafazkannya, tetapi Allah membatalkan tipu daya syaitan, lalu menghilangkan bisikannya dan mengukuhkan ayat-ayat-Nya yang jelas. Dan Allah Maha Mengetahui apa yang telah berlaku dan yang akan berlaku, tiada sesuatu yang tersembunyi daripada-Nya, Maha Bijaksana dalam takdir-Nya dan perintah-Nya.",
    "backSentences": [
-    "And We did not send before you, O Messenger, (min rasulin wala nabiyyin illa idha) he recited Allah's book, the devil cast into his recitation whisperings and doubts,",
+    "(wa-ma arsalna min qablika) – O Messenger – (min rasulin wala nabiyyin illa idha) he recited Allah's book, the devil cast into his recitation whisperings and doubts,",
     "to bar people from following what he recites and reads, but Allah nullifies the devil's scheming, removing his whisperings and confirming His clear verses.",
     "And Allah is All-Knowing of what was and what will be, nothing hidden is concealed from Him, Wise in His decree and command."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, (min rasulin wala nabiyyin illa idha) he recited Allah's book, the devil cast into his recitation whisperings and doubts, to bar people from following what he recites and reads, but Allah nullifies the devil's scheming, removing his whisperings and confirming His clear verses. And Allah is All-Knowing of what was and what will be, nothing hidden is concealed from Him, Wise in His decree and command.",
+   "backTranslation": "(wa-ma arsalna min qablika) – O Messenger – (min rasulin wala nabiyyin illa idha) he recited Allah's book, the devil cast into his recitation whisperings and doubts, to bar people from following what he recites and reads, but Allah nullifies the devil's scheming, removing his whisperings and confirming His clear verses. And Allah is All-Knowing of what was and what will be, nothing hidden is concealed from Him, Wise in His decree and command.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.shaytan"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "22:52",
      "ar": "من رسول ولا نبي إلا إذا"
+    },
+    {
+     "ref": "22:52",
+     "ar": "وما أرسلنا من قبلك"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:22:53",
@@ -36426,18 +36444,28 @@
    "id": "quran:22:63",
    "ar": "ألم ترَ- أيها النبي- أن الله أنزل من السماء مطرًا، فتصبح الأرض مخضرة بما ينبت فيها من النبات؟ إن الله لطيف بعباده باستخراج النبات من الأرض بذلك الماء، خبير بمصالحهم.",
    "sentences": [
-    "Tidakkah engkau melihat, wahai Nabi, bahawa Allah menurunkan hujan daripada langit, lalu bumi menjadi hijau dengan tumbuhan yang tumbuh padanya?",
+    "(alam tara) – wahai Nabi – (anna llaha anzala mina s-sama'i) hujan, lalu bumi menjadi hijau dengan tumbuhan yang tumbuh padanya?",
     "Sesungguhnya Allah Maha Lembut terhadap hamba-hamba-Nya dengan mengeluarkan tumbuhan daripada bumi dengan air itu, Maha Mengetahui kemaslahatan mereka."
    ],
-   "text": "Tidakkah engkau melihat, wahai Nabi, bahawa Allah menurunkan hujan daripada langit, lalu bumi menjadi hijau dengan tumbuhan yang tumbuh padanya? Sesungguhnya Allah Maha Lembut terhadap hamba-hamba-Nya dengan mengeluarkan tumbuhan daripada bumi dengan air itu, Maha Mengetahui kemaslahatan mereka.",
+   "text": "(alam tara) – wahai Nabi – (anna llaha anzala mina s-sama'i) hujan, lalu bumi menjadi hijau dengan tumbuhan yang tumbuh padanya? Sesungguhnya Allah Maha Lembut terhadap hamba-hamba-Nya dengan mengeluarkan tumbuhan daripada bumi dengan air itu, Maha Mengetahui kemaslahatan mereka.",
    "backSentences": [
-    "Do you not see, O Prophet, that Allah sends down rain from the sky, so the earth becomes green with the plants that grow in it?",
+    "(alam tara) – O Prophet – (anna llaha anzala mina s-sama'i) rain, so the earth becomes green with the plants that grow in it?",
     "Allah is Subtle toward His servants by bringing forth plants from the earth with that water, Aware of their interests."
    ],
-   "backTranslation": "Do you not see, O Prophet, that Allah sends down rain from the sky, so the earth becomes green with the plants that grow in it? Allah is Subtle toward His servants by bringing forth plants from the earth with that water, Aware of their interests.",
+   "backTranslation": "(alam tara) – O Prophet – (anna llaha anzala mina s-sama'i) rain, so the earth becomes green with the plants that grow in it? Allah is Subtle toward His servants by bringing forth plants from the earth with that water, Aware of their interests.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "22:63",
+     "ar": "ألم ترَ"
+    },
+    {
+     "ref": "22:63",
+     "ar": "أن الله أنزل من السماء"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -36582,29 +36610,33 @@
    "id": "quran:22:70",
    "ar": "ألم تعلم- أيها النبي- أن الله يعلم ما في السماء والأرض علماً كاملا قد أثبته في اللوح المحفوظ؟ إن ذلك العلم أمر سهل على الله، الذي لا يعجزه شيء.",
    "sentences": [
-    "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) dengan ilmu yang sempurna yang telah dicatat-Nya dalam Lauh Mahfuz?",
+    "(alam ta'lam) – wahai Nabi – (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) dengan ilmu yang sempurna yang telah dicatat-Nya dalam Lauh Mahfuz?",
     "Sesungguhnya ilmu itu perkara mudah bagi Allah, yang tidak dilemahkan oleh sesuatu pun."
    ],
-   "text": "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) dengan ilmu yang sempurna yang telah dicatat-Nya dalam Lauh Mahfuz? Sesungguhnya ilmu itu perkara mudah bagi Allah, yang tidak dilemahkan oleh sesuatu pun.",
+   "text": "(alam ta'lam) – wahai Nabi – (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) dengan ilmu yang sempurna yang telah dicatat-Nya dalam Lauh Mahfuz? Sesungguhnya ilmu itu perkara mudah bagi Allah, yang tidak dilemahkan oleh sesuatu pun.",
    "backSentences": [
-    "Do you not know, O Prophet, (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) with complete knowledge that He recorded in the Preserved Tablet?",
+    "(alam ta'lam) – O Prophet – (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) with complete knowledge that He recorded in the Preserved Tablet?",
     "That knowledge is an easy matter for Allah, whom nothing renders powerless."
    ],
-   "backTranslation": "Do you not know, O Prophet, (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) with complete knowledge that He recorded in the Preserved Tablet? That knowledge is an easy matter for Allah, whom nothing renders powerless.",
+   "backTranslation": "(alam ta'lam) – O Prophet – (anna Allaha ya'lamu ma fi s-sama'i wal'ardi) with complete knowledge that He recorded in the Preserved Tablet? That knowledge is an easy matter for Allah, whom nothing renders powerless.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "22:70",
      "ar": "أن الله يعلم ما في السماء والأرض"
+    },
+    {
+     "ref": "22:70",
+     "ar": "ألم تعلم"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:22:71",
@@ -41071,26 +41103,22 @@
    "ar": "وما أرسلنا قبلك - أيها الرسول - أحدًا مِن رسلنا إلا كانوا بشرًا، يأكلون الطعام، ويمشون في الأسواق. وجعلنا بعضكم- أيها الناس- لبعض ابتلاء واختبارًا بالهدى والضلال، والغنى والفقر، والصحة والمرض، هل تصبرون، فتقوموا بما أوجبه الله عليكم، وتشكروا له، فيثيبكم مولاكم، أو لا تصبرون فتستحقوا العقوبة؟ وكان ربك - أيها الرسول - بصيرًا بمن يجزع أو يصبر، وبمن يكفر أو يشكر.",
    "sentences": [
     "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan (at-ta'ama wayamshuna fi l-'aswaqi).",
-    "(waja'alna ba'dakum), wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman?",
+    "(waja'alna ba'dakum) – wahai manusia – (li-ba'din) ujian dan cubaan dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman?",
     "Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur."
    ],
-   "text": "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum), wahai manusia, ujian dan cubaan bagi sebahagian yang lain dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman? Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur.",
+   "text": "Dan Kami tidak mengutus sebelummu, wahai Rasul, seorang pun daripada rasul-rasul Kami melainkan mereka manusia, makan (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum) – wahai manusia – (li-ba'din) ujian dan cubaan dengan petunjuk dan kesesatan, kekayaan dan kemiskinan, kesihatan dan penyakit, adakah kamu bersabar lalu kamu menunaikan apa yang Allah wajibkan ke atas kamu dan bersyukur kepada-Nya, lalu Tuhan kamu memberi kamu pahala, atau kamu tidak bersabar lalu layak mendapat hukuman? Dan Tuhanmu, wahai Rasul, Maha Melihat siapa yang berkeluh kesah atau bersabar, dan siapa yang kufur atau bersyukur.",
    "backSentences": [
     "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate (at-ta'ama wayamshuna fi l-'aswaqi).",
-    "(waja'alna ba'dakum), O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment?",
+    "(waja'alna ba'dakum) – O people – (li-ba'din) a trial and test with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment?",
     "And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks."
    ],
-   "backTranslation": "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum), O people, a trial and test for others with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment? And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks.",
+   "backTranslation": "We did not send before you, O Messenger, any of Our messengers except that they were humans, who ate (at-ta'ama wayamshuna fi l-'aswaqi). (waja'alna ba'dakum) – O people – (li-ba'din) a trial and test with guidance and misguidance, wealth and poverty, health and illness: will you be patient, so that you perform what Allah obligated on you and thank Him, so that your Master rewards you, or will you not be patient, so deserve punishment? And your Lord, O Messenger, is Ever Seeing of who is impatient or patient, and who disbelieves or gives thanks.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
     "m.rabb",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:20",
@@ -41099,8 +41127,16 @@
     {
      "ref": "25:20",
      "ar": "وجعلنا بعضكم"
+    },
+    {
+     "ref": "25:20",
+     "ar": "لبعض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:21",
@@ -55270,27 +55306,31 @@
    "id": "quran:31:6",
    "ar": "ومن الناس مَن يشتري لَهْو الحديث - وهو كل ما يُلهي عن طاعة الله ويصد عن مرضاته- ليضلَّ الناس عن طريق الهدى إلى طريق الهوى، ويتخذ آيات الله سخرية، أولئك لهم عذاب يهينهم ويخزيهم.",
    "sentences": [
-    "(wamina n-nasi man yashtari lahwa l-hadithi), iaitu segala yang melalaikan daripada ketaatan kepada Allah dan menghalang daripada keredaan-Nya, supaya dia menyesatkan manusia daripada jalan petunjuk kepada jalan hawa nafsu, dan menjadikan ayat-ayat Allah sebagai bahan ejekan, mereka itu mendapat azab yang menghinakan dan memalukan mereka."
+    "(wamina n-nasi man yashtari lahwa l-hadithi) – iaitu segala yang melalaikan daripada ketaatan kepada Allah dan menghalang daripada keredaan-Nya – (liyudilla) manusia daripada jalan petunjuk kepada jalan hawa nafsu, dan menjadikan ayat-ayat Allah sebagai bahan ejekan, mereka itu mendapat azab yang menghinakan dan memalukan mereka."
    ],
-   "text": "(wamina n-nasi man yashtari lahwa l-hadithi), iaitu segala yang melalaikan daripada ketaatan kepada Allah dan menghalang daripada keredaan-Nya, supaya dia menyesatkan manusia daripada jalan petunjuk kepada jalan hawa nafsu, dan menjadikan ayat-ayat Allah sebagai bahan ejekan, mereka itu mendapat azab yang menghinakan dan memalukan mereka.",
+   "text": "(wamina n-nasi man yashtari lahwa l-hadithi) – iaitu segala yang melalaikan daripada ketaatan kepada Allah dan menghalang daripada keredaan-Nya – (liyudilla) manusia daripada jalan petunjuk kepada jalan hawa nafsu, dan menjadikan ayat-ayat Allah sebagai bahan ejekan, mereka itu mendapat azab yang menghinakan dan memalukan mereka.",
    "backSentences": [
-    "(wamina n-nasi man yashtari lahwa l-hadithi), which is everything that distracts from obedience to Allah and bars from His pleasure, to lead people astray from the path of guidance to the path of desire, and takes Allah's ayat as mockery, those will have a punishment that humiliates and disgraces them."
+    "(wamina n-nasi man yashtari lahwa l-hadithi) – which is everything that distracts from obedience to Allah and bars from His pleasure – (liyudilla) people from the path of guidance to the path of desire, and takes Allah's ayat as mockery, those will have a punishment that humiliates and disgraces them."
    ],
-   "backTranslation": "(wamina n-nasi man yashtari lahwa l-hadithi), which is everything that distracts from obedience to Allah and bars from His pleasure, to lead people astray from the path of guidance to the path of desire, and takes Allah's ayat as mockery, those will have a punishment that humiliates and disgraces them.",
+   "backTranslation": "(wamina n-nasi man yashtari lahwa l-hadithi) – which is everything that distracts from obedience to Allah and bars from His pleasure – (liyudilla) people from the path of guidance to the path of desire, and takes Allah's ayat as mockery, those will have a punishment that humiliates and disgraces them.",
    "glossaryTerms": [
     "m.allah",
     "m.huda"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "31:6",
      "ar": "ومن الناس مَن يشتري لَهْو الحديث"
+    },
+    {
+     "ref": "31:6",
+     "ar": "ليضلَّ"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:31:7",
@@ -58356,13 +58396,13 @@
    "id": "quran:33:72",
    "ar": "إنا عرضنا الأمانة -التي ائتمن الله عليها المكلَّفين من امتثال الأوامر واجتناب النواهي- على السموات والأرض والجبال، فأبين أن يحملنها، وخفن أن لا يقمن بأدائها، وحملها الإنسان والتزم بها على ضعفه، إنه كان شديد الظلم والجهل لنفسه.",
    "sentences": [
-    "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya."
+    "(inna 'aradna l-amanata) – iaitu yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan – ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya."
    ],
-   "text": "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya.",
+   "text": "(inna 'aradna l-amanata) – iaitu yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan – ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya.",
    "backSentences": [
-    "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself."
+    "(inna 'aradna l-amanata) – that is, what Allah entrusted to those held accountable of carrying out commands and avoiding prohibitions – ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself."
    ],
-   "backTranslation": "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself.",
+   "backTranslation": "(inna 'aradna l-amanata) – that is, what Allah entrusted to those held accountable of carrying out commands and avoiding prohibitions – ('ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself.",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -58370,6 +58410,10 @@
     {
      "ref": "33:72",
      "ar": "على السموات والأرض والجبال، فأبين أن يحملنها"
+    },
+    {
+     "ref": "33:72",
+     "ar": "إنا عرضنا الأمانة"
     }
    ],
    "mark": "machine",
