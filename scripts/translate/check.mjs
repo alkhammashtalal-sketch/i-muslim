@@ -415,11 +415,16 @@ const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).
  *  of the ayah, word by word with the diacritics (and the Muyassar's punctuation) set aside, and a strict part of it.
  *  Returns the ayah's bytes for those words, as data/processed/quran.jsonl writes them. */
 export function ayahWordsOf(span, ayah) {
-  const fold = (w) => w.replace(/ة/g, 'ه') // decision 71: «ة» and «ه» are one letter here (the Muyassar writes «درجه» for the ayah's «درجة»)
+  // decision 71: «ة» and «ه» are one letter here (the Muyassar writes «درجه» for the ayah's «درجة»); decision 76: «سموات» and
+  // «سماوات» are one word. These two are folded in the words themselves.
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات')
+  // decision 77: two words that differ only by a final «ي» on one of them (يهديني/يهدين), or only by a final «ا» on one of them
+  // (فوج/فوجا, the tanween alif), are one word. Any other spelling difference stays a difference (بارك/بورك are two words).
+  const same = (a, b) => a === b || a === b + 'ي' || b === a + 'ي' || a === b + 'ا' || b === a + 'ا'
   const want = arWords(span).map(fold)
   const toks = [...String(ayah ?? '').matchAll(/\S+/g)].map((m) => ({ at: m.index, end: m.index + m[0].length, w: fold(arWords(m[0]).join(' ')) })).filter((t) => t.w)
   if (!want.length || want.length >= toks.length) return null
-  for (let i = 0; i + want.length <= toks.length; i++) if (want.every((w, j) => toks[i + j].w === w)) return ayah.slice(toks[i].at, toks[i + want.length - 1].end)
+  for (let i = 0; i + want.length <= toks.length; i++) if (want.every((w, j) => same(toks[i + j].w, w))) return ayah.slice(toks[i].at, toks[i + want.length - 1].end)
   return null
 }
 /** A quote the Muyassar marks with no reference: its spans in «…», "…" or “…”. */

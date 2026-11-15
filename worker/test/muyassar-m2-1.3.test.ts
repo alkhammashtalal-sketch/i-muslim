@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { ayahWordsOf, checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -318,6 +318,28 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     // the quote written in the translation must still be the ayah's own bytes, not the Muyassar's «ه»
     const bad = ['تو اس نے کہا: (لَهُ دَرَجَهً عَظِيمَهً عِندَ اللَّهِ)، تو جان لو۔']
     expect(((await partialQuotesOf({ ...r, sentences: bad }, 'ur', c)) as { errors: string[] }).errors.join()).toMatch(/byte for byte/)
+  })
+
+  it('decisions 76 and 77: «سموات»/«سماوات», a final «ي» on one word, and a final «ا» on one word are one word at matching; the bytes returned are the ayah’s; «بارك»/«بورك» stay two words', async () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 76: the Muyassar's «السموات» for the ayah's «السماوات»
+    const A1 = 'لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ'
+    expect(fold('له ما في السموات وما في الأرض', A1)).toBe('لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ')
+    // 77: a final «ي» dropped by the ayah (يهديني/يهدين, عبادي/عباد)
+    const A2 = 'وَاتَّقُونِ فَهُوَ يَهْدِينِ وَهُوَ رَبُّ الْعَالَمِينَ'
+    expect(fold('فهو يهديني وهو', A2)).toBe('فَهُوَ يَهْدِينِ وَهُوَ')
+    // 77: and the other way, the Muyassar without the «ي» the ayah has
+    const A2b = 'فَبَشِّرْ عِبَادِي الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ'
+    expect(fold('فبشر عباد الذين يستمعون', A2b)).toBe('فَبَشِّرْ عِبَادِي الَّذِينَ يَسْتَمِعُونَ')
+    // 77: the tanween alif («فوج» for «فوجًا»)
+    const A3 = 'كُلَّمَا أُلْقِيَ فِيهَا فَوْجٌ سَأَلَهُمْ خَزَنَتُهَا فَوْجًا وَاحِدًا'
+    expect(fold('سألهم خزنتها فوج واحد', A3)).toBe('سَأَلَهُمْ خَزَنَتُهَا فَوْجًا وَاحِدًا')
+    // still two words
+    const A4 = 'فَلَمَّا جَاءَهَا نُودِيَ أَن بُورِكَ مَن فِي النَّارِ وَمَنْ حَوْلَهَا'
+    expect(fold('نودي أن بارك من في النار', A4)).toBeNull()
+    expect(fold('نودي أن بورك من في النار', A4)).toBe('نُودِيَ أَن بُورِكَ مَن فِي النَّارِ')
+    // a whole ayah is not a part of it
+    expect(fold('نودي أن بورك من في النار ومن حولها فلما جاءها', A4)).toBeNull()
   })
 
   it('decision 65: the app’s guard is read without the declared quote, and an undeclared copy still fails', async () => {
