@@ -18,7 +18,8 @@ import { firstQuoted, type NameEntry } from './name-day-api'
 import type { Loaded } from './NameEntry'
 import { NAME_DAY } from './strings-name-day'
 
-export const NAME_IMAGE_TITLE = 'اسم الله لليوم'
+export const NAME_IMAGE_TITLE = 'هو الله'
+export const NAME_IMAGE_SUB = 'اسمٌ من أسمائه الحسنى كل يوم'
 const OTHER_TITLE = NAME_DAY.ar.title
 
 /** The Hijri date of a Riyadh day by Umm al-Qura, at its noon in Riyadh: «٣ جمادى الأولى ١٤٤٨ هـ»; `offset` is the
@@ -53,6 +54,7 @@ export function NameShareSheet({ open, onClose, entry, parts, day }: Props) {
       drawNameImage({
         name: entry.name,
         title: day ? NAME_IMAGE_TITLE : OTHER_TITLE,
+        sub: day ? NAME_IMAGE_SUB : undefined,
         evidence: ev!.evidence,
         // Outside Arabic, «النص بالعربية» above the evidence, which stays Arabic (add-on 0072-add23 §4.7).
         quoteNote: note ? { text: note, rtl: langMeta(lang).dir === 'rtl' } : null,

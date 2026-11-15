@@ -91,7 +91,7 @@ test.describe('the home card', () => {
   test('ar: the name and its ayah from D1, no tafsir and no readings before «أكمل القراءة», and the page from its footer', async ({ page, request }) => {
     const card = await home(page, 'ar', 2)
     await expect(card.locator('.nd-name')).toHaveText('الحفيظ')
-    await expect(card.getByTestId('name-line')).toContainText('اسم الله لليوم')
+    await expect(card.getByTestId('name-title')).toContainText('هو الله')
     const q = card.locator('[data-part="ayah"]')
     await expect(q).toHaveAttribute('data-id', 'quran:11:57')
     const p = (await (await request.get('/api/passage/quran:11:57')).json()) as { text: string }
@@ -109,7 +109,7 @@ test.describe('the home card', () => {
 
   test('en: the name in Arabic, the ayah with its meaning in English, «Continue reading»', async ({ page }) => {
     const card = await home(page, 'en', 2)
-    await expect(card.getByTestId('name-line')).toContainText('Allah’s Name for today')
+    await expect(card.getByTestId('name-title')).toContainText('He is Allah')
     await expect(card.locator('.nd-name')).toHaveText('الحفيظ')
     await expect(card.locator('.nd-ayah')).toHaveAttribute('lang', 'ar')
     await expect(card.locator('.translation[lang="en"]').first()).not.toBeEmpty()
@@ -195,7 +195,7 @@ test.describe('the name’s page', () => {
 test.describe('«أسماء الله», one page', () => {
   test('ar: the book’s parts kept, the 96 in the card’s order, the search, and the appendix with its notes', async ({ page }) => {
     await allNames(page, 'ar')
-    await expect(page.locator('.tool-head h1')).toHaveText('الأسماء الحسنى')
+    await expect(page.locator('.tool-head h1')).toHaveText('هو الله')
     await expect(page.getByTestId('names-order')).toContainText('٩٨')
     // The order is the card's, and each row opens its page.
     const rows = page.getByTestId('names-list').locator('li a')

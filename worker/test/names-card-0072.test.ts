@@ -131,7 +131,7 @@ describe('the card’s strings', () => {
     }
     const ar = NAME_CARD.ar
     expect([ar.today, ar.evidence, ar.meaning, ar.salaf, ar.heart, ar.dua, ar.tafsir, ar.readMore, ar.share]).toEqual([
-      'اسم الله لليوم',
+      'هو الله',
       'الدليل',
       'معنى الاسم عند العلماء',
       'من أقوال السلف في الاسم',
@@ -401,7 +401,7 @@ describe('the evidence names its subject (add-on 0072-add80 §3)', () => {
   // Approved exceptions: what the quote is, and why it stands.
   const REMINDER_EXCEPTIONS: Record<string, { id: string; why: string }> = {
     // The hadith of the Names, general to the subject (add80: «عام في الباب، فلا مشكلة»).
-    nameDay: { id: '64673', why: 'the general hadith of the 99 Names under «اسم الله لليوم»' },
+    nameDay: { id: '64673', why: 'the general hadith of the 99 Names under «هو الله»' },
   }
   // Known failures, to be fixed: the test fails once they are fixed, so the line is removed with the fix.
   // Friday's 65928 was the one, until add-on 0072-add87 took it out (cfa6f30): Friday's line stands alone, with no

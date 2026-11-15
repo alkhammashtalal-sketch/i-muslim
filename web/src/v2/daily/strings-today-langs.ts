@@ -7,7 +7,7 @@ const P = (other: string, one?: string): Plural => (one ? { one, other } : { oth
 export const ur: TodayStrings = {
   back: 'واپس',
   todayTitle: 'آپ کا دن',
-  tools: { times: 'اوقاتِ نماز', qibla: 'قبلہ', adhkar: 'اذکار', tasbih: 'تسبیح', calendar: 'کیلنڈر', mosques: 'مساجد', names: 'اسمائے حسنیٰ', goals: 'میرے اہداف' },
+  tools: { times: 'اوقاتِ نماز', qibla: 'قبلہ', adhkar: 'اذکار', tasbih: 'تسبیح', calendar: 'کیلنڈر', mosques: 'مساجد', names: 'وہی اللہ ہے', goals: 'میرے اہداف' },
   setCity: 'نماز کے اوقات کے لیے اپنا شہر منتخب کریں',
   nextLineLabel: 'نماز کے اوقات: {prayer} {when}',
   inDuration: '{d} بعد',
@@ -195,7 +195,7 @@ export const ur: TodayStrings = {
 export const id: TodayStrings = {
   back: 'Kembali',
   todayTitle: 'Hari Anda',
-  tools: { times: 'Waktu salat', qibla: 'Kiblat', adhkar: 'Zikir', tasbih: 'Tasbih', calendar: 'Kalender', mosques: 'Masjid', names: 'Asmaul Husna', goals: 'Targetku' },
+  tools: { times: 'Waktu salat', qibla: 'Kiblat', adhkar: 'Zikir', tasbih: 'Tasbih', calendar: 'Kalender', mosques: 'Masjid', names: 'Dialah Allah', goals: 'Targetku' },
   setCity: 'Pilih kota Anda untuk waktu salat',
   nextLineLabel: 'Waktu salat: {prayer} {when}',
   inDuration: '{d} lagi',
@@ -402,7 +402,7 @@ export const ms: TodayStrings = {
   },
   back: 'Kembali',
   todayTitle: 'Hari anda',
-  tools: { times: 'Waktu solat', qibla: 'Kiblat', adhkar: 'Zikir', tasbih: 'Tasbih', calendar: 'Kalendar', mosques: 'Masjid', names: 'Asmaul Husna', goals: 'Matlamat saya' },
+  tools: { times: 'Waktu solat', qibla: 'Kiblat', adhkar: 'Zikir', tasbih: 'Tasbih', calendar: 'Kalendar', mosques: 'Masjid', names: 'Dia lah Allah', goals: 'Matlamat saya' },
   setCity: 'Pilih bandar anda untuk waktu solat',
   nextLineLabel: 'Waktu solat: {prayer} {when}',
   inDuration: 'dalam {d}',
@@ -556,7 +556,7 @@ export const ms: TodayStrings = {
 export const tr: TodayStrings = {
   back: 'Geri',
   todayTitle: 'Gününüz',
-  tools: { times: 'Namaz vakitleri', qibla: 'Kıble', adhkar: 'Zikirler', tasbih: 'Tesbih', calendar: 'Takvim', mosques: 'Camiler', names: 'Esmâ-i Hüsnâ', goals: 'Hedeflerim' },
+  tools: { times: 'Namaz vakitleri', qibla: 'Kıble', adhkar: 'Zikirler', tasbih: 'Tesbih', calendar: 'Takvim', mosques: 'Camiler', names: 'O Allah’tır', goals: 'Hedeflerim' },
   setCity: 'Namaz vakitleri için şehrinizi seçin',
   nextLineLabel: 'Namaz vakitleri: {prayer} {when}',
   inDuration: '{d} sonra',
@@ -744,7 +744,7 @@ export const tr: TodayStrings = {
 export const fr: TodayStrings = {
   back: 'Retour',
   todayTitle: 'Votre journée',
-  tools: { times: 'Horaires', qibla: 'Qibla', adhkar: 'Adhkar', tasbih: 'Tasbih', calendar: 'Calendrier', mosques: 'Mosquées', names: 'Les plus beaux noms d’Allah', goals: 'Mes objectifs' },
+  tools: { times: 'Horaires', qibla: 'Qibla', adhkar: 'Adhkar', tasbih: 'Tasbih', calendar: 'Calendrier', mosques: 'Mosquées', names: 'هو الله (Huwa Allāh)', goals: 'Mes objectifs' },
   setCity: 'Choisissez votre ville pour les horaires de prière',
   nextLineLabel: 'Horaires de prière : {prayer} {when}',
   inDuration: 'dans {d}',
@@ -932,7 +932,7 @@ export const fr: TodayStrings = {
 export const es: TodayStrings = {
   back: 'Volver',
   todayTitle: 'Tu día',
-  tools: { times: 'Horarios', qibla: 'Qibla', adhkar: 'Adhkar', tasbih: 'Tasbih', calendar: 'Calendario', mosques: 'Mezquitas', names: 'Los más bellos nombres de Al-lah', goals: 'Mis metas' },
+  tools: { times: 'Horarios', qibla: 'Qibla', adhkar: 'Adhkar', tasbih: 'Tasbih', calendar: 'Calendario', mosques: 'Mezquitas', names: 'Él es Al-lah', goals: 'Mis metas' },
   setCity: 'Elige tu ciudad para los horarios de oración',
   nextLineLabel: 'Horarios de oración: {prayer} {when}',
   inDuration: 'en {d}',
@@ -1120,7 +1120,7 @@ export const es: TodayStrings = {
 export const bn: TodayStrings = {
   back: 'ফিরে যান',
   todayTitle: 'আপনার দিন',
-  tools: { times: 'নামাজের সময়', qibla: 'কিবলা', adhkar: 'যিকির', tasbih: 'তাসবিহ', calendar: 'ক্যালেন্ডার', mosques: 'মসজিদ', names: 'আসমাউল হুসনা', goals: 'আমার লক্ষ্য' },
+  tools: { times: 'নামাজের সময়', qibla: 'কিবলা', adhkar: 'যিকির', tasbih: 'তাসবিহ', calendar: 'ক্যালেন্ডার', mosques: 'মসজিদ', names: 'তিনিই আল্লাহ তা’আলা', goals: 'আমার লক্ষ্য' },
   setCity: 'নামাজের সময়ের জন্য আপনার শহর বেছে নিন',
   nextLineLabel: 'নামাজের সময়: {prayer} {when}',
   inDuration: '{d} পরে',
@@ -1308,7 +1308,7 @@ export const bn: TodayStrings = {
 export const hi: TodayStrings = {
   back: 'वापस',
   todayTitle: 'आपका दिन',
-  tools: { times: 'नमाज़ के समय', qibla: 'क़िबला', adhkar: 'अज़कार', tasbih: 'तस्बीह', calendar: 'कैलेंडर', mosques: 'मस्जिदें', names: 'अस्मा-उल-हुस्ना', goals: 'मेरे लक्ष्य' },
+  tools: { times: 'नमाज़ के समय', qibla: 'क़िबला', adhkar: 'अज़कार', tasbih: 'तस्बीह', calendar: 'कैलेंडर', mosques: 'मस्जिदें', names: 'वह अल्लाह ही है', goals: 'मेरे लक्ष्य' },
   setCity: 'नमाज़ के समय के लिए अपना शहर चुनें',
   nextLineLabel: 'नमाज़ के समय: {prayer} {when}',
   inDuration: '{d} बाद',
