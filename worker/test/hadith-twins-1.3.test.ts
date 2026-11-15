@@ -8,6 +8,7 @@
 //   - the audit (scripts/audit/lang-barrier.mjs hadithPageClasses): such a field counts human;
 //   - the eleven Japanese fields of review 12 §5.1, each covered.
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
@@ -18,6 +19,8 @@ import { hadithRows, humanTwin, scopeOf, sharhLangs } from '../../scripts/transl
 import { audit, hadithPageClasses } from '../../scripts/audit/lang-barrier.mjs'
 // @ts-expect-error a plain .mjs script
 import { checkSharhRow, sharhContext } from '../../scripts/translate/sharh-check.mjs'
+// @ts-expect-error a plain .mjs script
+import { prune, pruneDraft } from '../../scripts/translate/sharh-m2.mjs'
 import { twinCandidates, twinIds, twinShown, type TwinGroups } from '../../web/src/v2/hadith/twins'
 import type { Hadith, HadithPair } from '../../web/src/v2/hadith/api'
 
@@ -156,6 +159,58 @@ describe('the scope: a field with a human twin in the language is out of method 
   })
 })
 
+describe('prune: the draft rows the scope no longer asks for leave the draft, named with why', () => {
+  // a made-up scope: 900001 asks for its sharh only (its benefits have a human twin); 900003 is out of scope
+  const ctx = {
+    scope: new Map([['900001', ['sharh']]]),
+    items: [{ id: '900001', fields: ['sharh'], textShown: false }],
+    twinHuman: new Map([['900001:benefits', '900002']]),
+  }
+  const row = (id: string) => ({ id, hadith: id.split(':')[0], field: id.split(':')[1], sentences: ['x'] })
+  const draft = { lang: 'ja', set: 'sharh', planned: { hadiths: 2, rows: 4 }, rows: [row('900001:sharh'), row('900001:benefits'), row('900003:sharh')], left: [{ id: '900003:benefits', reason: 'decision 37' }] }
+
+  it('keeps a row in scope, removes the others, and says why', () => {
+    const { draft: d, removed } = pruneDraft(draft, ctx)
+    expect(d.rows.map((r: Any) => r.id)).toEqual(['900001:sharh'])
+    expect(d.left).toEqual([])
+    expect(removed).toEqual([
+      { id: '900001:benefits', kind: 'row', reason: 'human twin 900002' },
+      { id: '900003:sharh', kind: 'row', reason: expect.stringMatching(/^not in the scope/) },
+      { id: '900003:benefits', kind: 'left', reason: expect.stringMatching(/^not in the scope/) },
+    ])
+  })
+
+  it('rewrites the file, printing each id removed and its reason; a draft all in scope is left as it is', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'prune-'))
+    const file = path.join(dir, 'ja.json')
+    fs.writeFileSync(file, JSON.stringify(draft))
+    const out: string[] = []
+    await prune('ja', { file, ctx, log: (x: string) => out.push(x) })
+    expect(out.join('\n')).toMatch(/removed 900001:benefits: human twin 900002/)
+    expect(out.join('\n')).toMatch(/removed 900003:sharh: not in the scope/)
+    expect(out.join('\n')).toMatch(/removed left-out entry 900003:benefits/)
+    expect(out.join('\n')).not.toMatch(/900001:sharh/)
+    const after = JSON.parse(fs.readFileSync(file, 'utf8'))
+    expect(after.rows.map((r: Any) => r.id)).toEqual(['900001:sharh'])
+    expect(after.planned).toEqual({ hadiths: 1, rows: 1 })
+    const before = fs.readFileSync(file, 'utf8')
+    expect(await prune('ja', { file, ctx, log: () => {} })).toEqual([])
+    expect(fs.readFileSync(file, 'utf8')).toBe(before)
+    fs.rmSync(dir, { recursive: true })
+  })
+
+  it.skipIf(!DATA)('left the eleven Japanese fields out of the draft, and no draft holds a row out of scope', { timeout: T }, async () => {
+    const ja = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/method2/sharh/ja.json'), 'utf8'))
+    const ids = new Set(ja.rows.map((r: Any) => r.id))
+    for (const [id, field] of JA_ELEVEN) expect(ids.has(`${id}:${field}`), `${id}:${field}`).toBe(false)
+    for (const lang of await sharhLangs()) {
+      const f = path.join(ROOT, 'data/method2/sharh', `${lang}.json`)
+      if (!fs.existsSync(f)) continue
+      expect(pruneDraft(JSON.parse(fs.readFileSync(f, 'utf8')), await sharhContext(lang)).removed, lang).toEqual([])
+    }
+  })
+})
+
 describe('the hadith page: the twin’s human field, with the twin’s attribution', () => {
   const ar1 = h('900001', 'ar')
   const ar2 = h('900002', 'ar')
@@ -215,8 +270,8 @@ describe('the hadith page: the twin’s human field, with the twin’s attributi
 
 describe('the audit: a twin’s human field counts human', () => {
   const a = { explanation: true, hints: true }
-  it('counts the sharh and benefits human under the Arabic, the text still Arabic, noted', () => {
-    expect(hadithPageClasses(a, null, null, { text: false, sharh: true, benefits: true })).toEqual({ text: 'arabicOnly', via: 'hadith.text:understood-from-twin-human-sharh', sharh: 'human', benefits: 'human' })
+  it('counts the sharh and benefits human under the Arabic, the text understood from it as decision 82 counts it, noted', () => {
+    expect(hadithPageClasses(a, null, null, { text: false, sharh: true, benefits: true })).toEqual({ text: 'machine', via: 'hadith.text:understood-from-twin-human-sharh', sharh: 'human', benefits: 'human' })
     // over a published «معناه»: the twin's human field ranks first
     expect(hadithPageClasses(a, null, { sharh: true, benefits: true }, { text: false, sharh: false, benefits: true })).toEqual({ text: 'machine', via: 'hadith.text:understood-from-published-sharh', sharh: 'machine', benefits: 'human' })
     // the language row's own explanation, no benefits: the twin's benefits fill them
