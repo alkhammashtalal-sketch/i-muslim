@@ -1404,6 +1404,482 @@
    "reviewer": null
   },
   {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Abu ad-Darda, semoga Allah meredhainya, memberitahu bahawa mereka keluar dalam satu perjalanan pada bulan Ramadan, dan ketika itu cuaca sangat panas, sehingga kerana terik panas itu seseorang meletakkan tangannya di atas kepalanya untuk melindungi kepalanya dengan tangannya daripada kepanasan, dan tiada di kalangan mereka yang berpuasa kecuali Nabi ﷺ dan Abdullah bin Rawahah al-Ansari, semoga Allah meredhainya; keduanya menanggung kesukaran lalu berpuasa, yang menunjukkan bahawa harus berpuasa dalam perjalanan dengan kesukaran yang tidak sampai ke tahap kebinasaan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Abu ad-Darda, semoga Allah meredhainya, memberitahu bahawa mereka keluar dalam satu perjalanan pada bulan Ramadan, dan ketika itu cuaca sangat panas, sehingga kerana terik panas itu seseorang meletakkan tangannya di atas kepalanya untuk melindungi kepalanya dengan tangannya daripada kepanasan, dan tiada di kalangan mereka yang berpuasa kecuali Nabi ﷺ dan Abdullah bin Rawahah al-Ansari, semoga Allah meredhainya; keduanya menanggung kesukaran lalu berpuasa, yang menunjukkan bahawa harus berpuasa dalam perjalanan dengan kesukaran yang tidak sampai ke tahap kebinasaan.",
+   "backSentences": [
+    "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and at that time the weather was very hot, so that because of the scorching heat a man put his hand on his head to shield his head with his hand from the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which shows that fasting on a journey is permissible with a hardship that does not reach the point of destruction."
+   ],
+   "backTranslation": "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and at that time the weather was very hot, so that because of the scorching heat a man put his hand on his head to shield his head with his hand from the heat, and none among them was fasting except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which shows that fasting on a journey is permissible with a hardship that does not reach the point of destruction.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Harus bagi musafir berbuka puasa pada bulan Ramadan.",
+    "Bahawa berbuka lebih utama apabila ada kesukaran yang boleh ditanggung.",
+    "Jika berbuka pada bulan Ramadan dibolehkan kerana kesukaran yang berat dalam perjalanan, maka dibolehkan juga pada selain Ramadan, seperti puasa nazar; maka dia boleh berbuka.",
+    "Bahawa berwaspada daripada sebab-sebab mudarat tidak bercanggah dengan kesempurnaan bertawakal kepada Allah Taala."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Harus bagi musafir berbuka puasa pada bulan Ramadan.",
+    "Bahawa berbuka lebih utama apabila ada kesukaran yang boleh ditanggung.",
+    "Jika berbuka pada bulan Ramadan dibolehkan kerana kesukaran yang berat dalam perjalanan, maka dibolehkan juga pada selain Ramadan, seperti puasa nazar; maka dia boleh berbuka.",
+    "Bahawa berwaspada daripada sebab-sebab mudarat tidak bercanggah dengan kesempurnaan bertawakal kepada Allah Taala."
+   ],
+   "backSentences": [
+    "It is permissible for a traveller to break his fast in the month of Ramadan.",
+    "That breaking the fast is better when there is a hardship that can be borne.",
+    "If breaking the fast in Ramadan is allowed because of heavy hardship on a journey, it is also allowed outside Ramadan, such as a vowed fast; so he may break it.",
+    "That guarding against the causes of harm does not contradict the perfection of relying on Allah the Exalted."
+   ],
+   "backTranslation": "It is permissible for a traveller to break his fast in the month of Ramadan. That breaking the fast is better when there is a hardship that can be borne. If breaking the fast in Ramadan is allowed because of heavy hardship on a journey, it is also allowed outside Ramadan, such as a vowed fast; so he may break it. That guarding against the causes of harm does not contradict the perfection of relying on Allah the Exalted.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:sharh",
+   "hadith": "4508",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم أنْ يصوم المسلم قبل رمضان بيوم أو يومين على نية الاحتياط لرمضان؛ لأنّ وجوبَ صيام رمضان عُلِّق برؤية الهلال، ولا حاجة للتكلُّف، إلا أحد كان يصوم صومًا اعتاد عليه كصوم يوم وفطر يوم، أو يوم الاثنين أو الخميس فصادفه فليصمْه؛ وليس ذلك من استقبال رمضان في شيء، ويلحق بذلك ما كان صيامًا واجبًا كالقضاء والنَّذْر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Nabi ﷺ melarang seorang Muslim berpuasa sehari atau dua hari sebelum Ramadan dengan niat berjaga-jaga untuk Ramadan;",
+    "kerana kewajipan berpuasa Ramadan digantungkan pada melihat anak bulan, dan tidak perlu memaksa diri; kecuali seseorang yang «كان يصوم صومًا» yang telah menjadi kebiasaannya, seperti puasa sehari dan berbuka sehari, atau hari Isnin atau Khamis, lalu hari itu bertepatan dengannya, maka «فليصمْه»;",
+    "dan itu tidak termasuk menyambut Ramadan sedikit pun, dan dihubungkan dengannya puasa yang wajib seperti puasa ganti (qada) dan puasa nazar."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ melarang seorang Muslim berpuasa sehari atau dua hari sebelum Ramadan dengan niat berjaga-jaga untuk Ramadan; kerana kewajipan berpuasa Ramadan digantungkan pada melihat anak bulan, dan tidak perlu memaksa diri; kecuali seseorang yang «كان يصوم صومًا» yang telah menjadi kebiasaannya, seperti puasa sehari dan berbuka sehari, atau hari Isnin atau Khamis, lalu hari itu bertepatan dengannya, maka «فليصمْه»; dan itu tidak termasuk menyambut Ramadan sedikit pun, dan dihubungkan dengannya puasa yang wajib seperti puasa ganti (qada) dan puasa nazar.",
+   "backSentences": [
+    "The Prophet ﷺ forbade a Muslim to fast a day or two before Ramadan with the intention of taking precaution for Ramadan;",
+    "because the obligation to fast Ramadan is tied to seeing the new moon, and there is no need to force oneself; except someone who «كان يصوم صومًا» which had become his habit, such as fasting a day and breaking a day, or on Monday or Thursday, and that day coincides with it, then «فليصمْه»;",
+    "and that is not at all a welcoming of Ramadan, and what is an obligatory fast is joined to it, such as the make-up fast (qada) and the vowed fast."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade a Muslim to fast a day or two before Ramadan with the intention of taking precaution for Ramadan; because the obligation to fast Ramadan is tied to seeing the new moon, and there is no need to force oneself; except someone who «كان يصوم صومًا» which had become his habit, such as fasting a day and breaking a day, or on Monday or Thursday, and that day coincides with it, then «فليصمْه»; and that is not at all a welcoming of Ramadan, and what is an obligatory fast is joined to it, such as the make-up fast (qada) and the vowed fast.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "كان يصوم صومًا",
+    "فليصمْه"
+   ],
+   "keptMore": [
+    {
+     "ar": "كان يصوم صومًا",
+     "why": "sentence"
+    },
+    {
+     "ar": "فليصمْه",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4508:benefits",
+   "hadith": "4508",
+   "field": "benefits",
+   "ar": [
+    "النهي عن التكلف، ووجوب المحافظة على العبادة كما شُرعت بدون زيادة أو نقص.",
+    "من حكمة ذلك -والله أعلم- تمييز فرائض العبادات من نوافلها، والاستعداد لرمضان بنشاط ورغبة، وليكون الصيام شعار ذلك الشهر الفاضل المميز به."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4508",
+   "sentences": [
+    "Larangan memaksa diri, dan kewajipan menjaga ibadah sebagaimana yang disyariatkan tanpa tambahan atau kekurangan.",
+    "Antara hikmah hal itu, dan Allah lebih mengetahui, ialah membezakan ibadah-ibadah fardu daripada ibadah-ibadah sunatnya, bersiap menyambut Ramadan dengan semangat dan keinginan, dan supaya puasa menjadi syiar bulan yang mulia itu yang membezakannya."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "Larangan memaksa diri, dan kewajipan menjaga ibadah sebagaimana yang disyariatkan tanpa tambahan atau kekurangan.",
+    "Antara hikmah hal itu, dan Allah lebih mengetahui, ialah membezakan ibadah-ibadah fardu daripada ibadah-ibadah sunatnya, bersiap menyambut Ramadan dengan semangat dan keinginan, dan supaya puasa menjadi syiar bulan yang mulia itu yang membezakannya."
+   ],
+   "backSentences": [
+    "The prohibition of forcing oneself, and the duty to keep to worship as it was prescribed without addition or decrease.",
+    "Among the wisdom of that, and Allah knows best, is distinguishing the obligatory acts of worship from the voluntary ones, preparing for Ramadan with energy and desire, and that fasting be the emblem of that noble month which distinguishes it."
+   ],
+   "backTranslation": "The prohibition of forcing oneself, and the duty to keep to worship as it was prescribed without addition or decrease. Among the wisdom of that, and Allah knows best, is distinguishing the obligatory acts of worship from the voluntary ones, preparing for Ramadan with energy and desire, and that fasting be the emblem of that noble month which distinguishes it.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ibadah",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:sharh",
+   "hadith": "4527",
+   "field": "sharh",
+   "ar": "نَهَى النبيُّ صلى الله عليه وسلم عن صيام يوم عيد الفطر وعيد الأضحى؛ فأما عيد الفطر فيوم الفطر من صيام شهر رمضان، وأما يوم عيد الأضحى فيوم الأكل من الأضاحي.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Nabi ﷺ melarang berpuasa pada hari Aidilfitri dan Aidiladha;",
+    "adapun Aidilfitri, ia hari berbuka daripada puasa bulan Ramadan, dan adapun hari Aidiladha, ia hari memakan daging korban."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ melarang berpuasa pada hari Aidilfitri dan Aidiladha; adapun Aidilfitri, ia hari berbuka daripada puasa bulan Ramadan, dan adapun hari Aidiladha, ia hari memakan daging korban.",
+   "backSentences": [
+    "The Prophet ﷺ forbade fasting on the day of Eid al-Fitr and Eid al-Adha;",
+    "as for Eid al-Fitr, it is the day of breaking the fast of the month of Ramadan, and as for the day of Eid al-Adha, it is the day of eating the meat of the sacrifices."
+   ],
+   "backTranslation": "The Prophet ﷺ forbade fasting on the day of Eid al-Fitr and Eid al-Adha; as for Eid al-Fitr, it is the day of breaking the fast of the month of Ramadan, and as for the day of Eid al-Adha, it is the day of eating the meat of the sacrifices.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4527:benefits",
+   "hadith": "4527",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يَوْمَيْ عيد الفطر والأضحى وأيام التشريق؛ لأنها تابعة ليوم الأضحى إلا مَن لم يجدِ الهديَ فيجوز له صيام أيام التشريق.",
+    "قال ابن حجر: قيل: وفائدة وصف اليومين الإشارة إلى العلة في وجوب فطرهما، وهو الفَصْل من الصوم، وإظهار تمامه وحده بفطر ما بعده، والآخر لأجل النسك المتقرب بذبحه ليؤكل منه.",
+    "يستحب للخطيب أن يذكر في خطبته ما يتعلق بوقته من الأحكام ويتحرى المناسبات.",
+    "مشروعية الأكل من النُّسك."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4527",
+   "sentences": [
+    "Haram berpuasa pada dua hari raya, Aidilfitri dan Aidiladha, dan hari-hari yang mengikuti Aidiladha (Tasyriq);",
+    "kerana hari-hari itu mengikuti hari Aidiladha, kecuali orang yang tidak mendapati binatang sembelihan haji (hadyu), maka dibolehkan baginya berpuasa pada hari-hari Tasyriq.",
+    "Ibn Hajar berkata: Dikatakan: Faedah menyifatkan kedua-dua hari itu ialah isyarat kepada sebab wajib berbuka pada keduanya, iaitu pemisahan daripada puasa, dan menzahirkan kesempurnaannya semata-mata dengan berbuka sesudahnya, dan yang satu lagi kerana ibadah korban yang dijadikan pendekatan diri dengan menyembelihnya supaya dimakan daripadanya.",
+    "Disunatkan bagi khatib menyebut dalam khutbahnya hukum-hukum yang berkaitan dengan waktunya dan mengambil berat tentang peristiwa yang bersesuaian.",
+    "Disyariatkan makan daripada ibadah korban."
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Haram berpuasa pada dua hari raya, Aidilfitri dan Aidiladha, dan hari-hari yang mengikuti Aidiladha (Tasyriq); kerana hari-hari itu mengikuti hari Aidiladha, kecuali orang yang tidak mendapati binatang sembelihan haji (hadyu), maka dibolehkan baginya berpuasa pada hari-hari Tasyriq.",
+    "Ibn Hajar berkata: Dikatakan: Faedah menyifatkan kedua-dua hari itu ialah isyarat kepada sebab wajib berbuka pada keduanya, iaitu pemisahan daripada puasa, dan menzahirkan kesempurnaannya semata-mata dengan berbuka sesudahnya, dan yang satu lagi kerana ibadah korban yang dijadikan pendekatan diri dengan menyembelihnya supaya dimakan daripadanya.",
+    "Disunatkan bagi khatib menyebut dalam khutbahnya hukum-hukum yang berkaitan dengan waktunya dan mengambil berat tentang peristiwa yang bersesuaian.",
+    "Disyariatkan makan daripada ibadah korban."
+   ],
+   "backSentences": [
+    "It is forbidden to fast on the two feast days, Eid al-Fitr and Eid al-Adha, and the days that follow Eid al-Adha (Tashriq);",
+    "because those days follow the day of Eid al-Adha, except for one who does not find the pilgrimage sacrificial animal (hadyu), for whom fasting on the days of Tashriq is allowed.",
+    "Ibn Hajar said: It is said: The benefit of describing the two days is an indication of the reason it is obligatory to break the fast on them, which is the separation from fasting, and showing its completion by itself through breaking the fast after it, and the other because of the sacrificial worship by which one draws near through slaughtering it so that it may be eaten from.",
+    "It is recommended for the preacher to mention in his sermon the rulings that relate to its time and to attend to fitting occasions.",
+    "It is prescribed to eat from the sacrificial worship."
+   ],
+   "backTranslation": "It is forbidden to fast on the two feast days, Eid al-Fitr and Eid al-Adha, and the days that follow Eid al-Adha (Tashriq); because those days follow the day of Eid al-Adha, except for one who does not find the pilgrimage sacrificial animal (hadyu), for whom fasting on the days of Tashriq is allowed. Ibn Hajar said: It is said: The benefit of describing the two days is an indication of the reason it is obligatory to break the fast on them, which is the separation from fasting, and showing its completion by itself through breaking the fast after it, and the other because of the sacrificial worship by which one draws near through slaughtering it so that it may be eaten from. It is recommended for the preacher to mention in his sermon the rulings that relate to its time and to attend to fitting occasions. It is prescribed to eat from the sacrificial worship.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Dalam hadis ini terdapat dua riwayat, dan yang jelas daripada konteksnya ialah kedua-duanya dua peristiwa, bukan satu peristiwa.",
+    "Yang pertama: seorang lelaki datang kepada Nabi ﷺ lalu memberitahunya bahawa ibunya telah meninggal dan ada puasa sebulan atas ibunya, adakah dia boleh menggantikannya bagi pihak ibunya.",
+    "Dan riwayat kedua: seorang wanita datang kepada baginda ﷺ lalu memberitahunya bahawa ibunya telah meninggal dan ada puasa nazar atas ibunya: adakah dia boleh berpuasa bagi pihak ibunya?",
+    "Maka baginda memberi fatwa kepada kedua-duanya supaya menggantikan puasa yang menjadi tanggungan ibu bapa mereka, kemudian baginda memberi perumpamaan kepada mereka yang mendekatkan makna dan menambah penjelasan.",
+    "Iaitu: jika ibu bapa mereka mempunyai hutang kepada seorang manusia, adakah mereka akan membayarnya bagi pihak ibu bapa mereka?",
+    "Maka kedua-duanya berkata: Ya.",
+    "Lalu baginda memberitahu mereka bahawa puasa ini ialah hutang kepada Allah yang ditanggung ibu bapa mereka, maka jika hutang manusia dibayar, «فدَيْنُ الله أحق» untuk dibayar."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Dalam hadis ini terdapat dua riwayat, dan yang jelas daripada konteksnya ialah kedua-duanya dua peristiwa, bukan satu peristiwa.\n\nYang pertama: seorang lelaki datang kepada Nabi ﷺ lalu memberitahunya bahawa ibunya telah meninggal dan ada puasa sebulan atas ibunya, adakah dia boleh menggantikannya bagi pihak ibunya.\n\nDan riwayat kedua: seorang wanita datang kepada baginda ﷺ lalu memberitahunya bahawa ibunya telah meninggal dan ada puasa nazar atas ibunya: adakah dia boleh berpuasa bagi pihak ibunya?\n\nMaka baginda memberi fatwa kepada kedua-duanya supaya menggantikan puasa yang menjadi tanggungan ibu bapa mereka, kemudian baginda memberi perumpamaan kepada mereka yang mendekatkan makna dan menambah penjelasan.\n\nIaitu: jika ibu bapa mereka mempunyai hutang kepada seorang manusia, adakah mereka akan membayarnya bagi pihak ibu bapa mereka? Maka kedua-duanya berkata: Ya.\n\nLalu baginda memberitahu mereka bahawa puasa ini ialah hutang kepada Allah yang ditanggung ibu bapa mereka, maka jika hutang manusia dibayar, «فدَيْنُ الله أحق» untuk dibayar.",
+   "backSentences": [
+    "In this hadith there are two narrations, and what is clear from the context is that they are two events, not one event.",
+    "The first: a man came to the Prophet ﷺ and told him that his mother had died and there was a month of fasting owed by his mother, whether he could make it up on her behalf.",
+    "And the second narration: a woman came to him ﷺ and told him that her mother had died and there was a vowed fast owed by her mother: could she fast on her mother's behalf?",
+    "So he gave a ruling to both of them to make up the fasting that was owed by their parents, then he gave them an example that brings the meaning closer and adds to the clarity.",
+    "That is: if their parents had a debt to a human being, would they pay it on behalf of their parents?",
+    "So the two of them said: Yes.",
+    "Then he told them that this fast is a debt to Allah owed by their parents, so if a human's debt is paid, «فدَيْنُ الله أحق» to be paid."
+   ],
+   "backTranslation": "In this hadith there are two narrations, and what is clear from the context is that they are two events, not one event. The first: a man came to the Prophet ﷺ and told him that his mother had died and there was a month of fasting owed by his mother, whether he could make it up on her behalf. And the second narration: a woman came to him ﷺ and told him that her mother had died and there was a vowed fast owed by her mother: could she fast on her mother's behalf? So he gave a ruling to both of them to make up the fasting that was owed by their parents, then he gave them an example that brings the meaning closer and adds to the clarity. That is: if their parents had a debt to a human being, would they pay it on behalf of their parents? So the two of them said: Yes. Then he told them that this fast is a debt to Allah owed by their parents, so if a human's debt is paid, «فدَيْنُ الله أحق» to be paid.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Diambil daripada riwayat pertama: menggantikan puasa bagi pihak orang yang telah meninggal, sama ada puasa nazar atau puasa yang wajib pada asal syarak.",
+    "Riwayat kedua: menunjukkan menggantikan puasa nazar bagi pihak orang yang telah meninggal.",
+    "Baiknya cara pengajaran Nabi ﷺ.",
+    "Bahawa antara kebaikan pengajaran ialah memberi perumpamaan yang dapat dirasai, yang dengannya makna difahami dan hukum-hukum menjadi jelas.",
+    "Bahawa analogi (qiyas) ialah dalil syarak yang dengannya hukum-hukum ditetapkan.",
+    "Bahawa jika dibolehkan membayar hutang manusia yang telah meninggal, maka hutang Allah Taala lebih patut dibayar.",
+    "Mendahulukan zakat dan hak-hak Allah yang berkaitan harta, apabila hak-hak-Nya dan hak-hak manusia bertembung dalam harta peninggalan orang yang meninggal.",
+    "Semangat para sahabat, semoga Allah meredhai mereka, menuntut ilmu;",
+    "supaya mereka beribadah kepada Allah dengan pengetahuan yang jelas."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Diambil daripada riwayat pertama: menggantikan puasa bagi pihak orang yang telah meninggal, sama ada puasa nazar atau puasa yang wajib pada asal syarak.",
+    "Riwayat kedua: menunjukkan menggantikan puasa nazar bagi pihak orang yang telah meninggal.",
+    "Baiknya cara pengajaran Nabi ﷺ.",
+    "Bahawa antara kebaikan pengajaran ialah memberi perumpamaan yang dapat dirasai, yang dengannya makna difahami dan hukum-hukum menjadi jelas.",
+    "Bahawa analogi (qiyas) ialah dalil syarak yang dengannya hukum-hukum ditetapkan.",
+    "Bahawa jika dibolehkan membayar hutang manusia yang telah meninggal, maka hutang Allah Taala lebih patut dibayar.",
+    "Mendahulukan zakat dan hak-hak Allah yang berkaitan harta, apabila hak-hak-Nya dan hak-hak manusia bertembung dalam harta peninggalan orang yang meninggal.",
+    "Semangat para sahabat, semoga Allah meredhai mereka, menuntut ilmu; supaya mereka beribadah kepada Allah dengan pengetahuan yang jelas."
+   ],
+   "backSentences": [
+    "Taken from the first narration: making up the fast on behalf of the dead, whether it is a vowed fast or one obligatory by the original law.",
+    "The second narration: shows making up a vowed fast on behalf of the dead.",
+    "The goodness of the Prophet's ﷺ way of teaching.",
+    "That part of good teaching is giving tangible examples by which the meaning is understood and the rulings become clear.",
+    "That analogy (qiyas) is a legal proof by which rulings are established.",
+    "That if paying the debt of a dead person is allowed, then the debt of Allah the Exalted is more fitting to be paid.",
+    "Putting zakat and Allah's rights that concern wealth first, when His rights and people's rights collide in the estate of the deceased.",
+    "The eagerness of the companions, may Allah be pleased with them, for knowledge;",
+    "so that they worship Allah with clear knowledge."
+   ],
+   "backTranslation": "Taken from the first narration: making up the fast on behalf of the dead, whether it is a vowed fast or one obligatory by the original law. The second narration: shows making up a vowed fast on behalf of the dead. The goodness of the Prophet's ﷺ way of teaching. That part of good teaching is giving tangible examples by which the meaning is understood and the rulings become clear. That analogy (qiyas) is a legal proof by which rulings are established. That if paying the debt of a dead person is allowed, then the debt of Allah the Exalted is more fitting to be paid. Putting zakat and Allah's rights that concern wealth first, when His rights and people's rights collide in the estate of the deceased. The eagerness of the companions, may Allah be pleased with them, for knowledge; so that they worship Allah with clear knowledge.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4540:sharh",
+   "hadith": "4540",
+   "field": "sharh",
+   "ar": "حَثَّ النبيُّ صلى الله عليه وسلم على الاجتهاد في التماس وتَحرِّي وطلب ليلة القدر بالإكثار من العمل الصالح، وهي أرجى أن تكون في الليالي الوترية من العشر الأواخر من رمضان كل عام، وهي: الحادية والعشرون، والثالثة والعشرون، والخامسة والعشرون، والسابعة والعشرون، والتاسعة والعشرون.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Nabi ﷺ menggalakkan bersungguh-sungguh mencari dan menjejaki Lailatulqadar dengan memperbanyak amal soleh, dan yang paling diharapkan ialah ia berada pada malam-malam ganjil daripada sepuluh malam terakhir Ramadan pada setiap tahun, iaitu: malam kedua puluh satu, kedua puluh tiga, kedua puluh lima, kedua puluh tujuh dan kedua puluh sembilan."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Nabi ﷺ menggalakkan bersungguh-sungguh mencari dan menjejaki Lailatulqadar dengan memperbanyak amal soleh, dan yang paling diharapkan ialah ia berada pada malam-malam ganjil daripada sepuluh malam terakhir Ramadan pada setiap tahun, iaitu: malam kedua puluh satu, kedua puluh tiga, kedua puluh lima, kedua puluh tujuh dan kedua puluh sembilan.",
+   "backSentences": [
+    "The Prophet ﷺ encouraged striving to seek and look for Lailatulqadar by increasing good deeds, and the most hoped for is that it is in the odd nights of the last ten nights of Ramadan every year, namely: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth night."
+   ],
+   "backTranslation": "The Prophet ﷺ encouraged striving to seek and look for Lailatulqadar by increasing good deeds, and the most hoped for is that it is in the odd nights of the last ten nights of Ramadan every year, namely: the twenty-first, the twenty-third, the twenty-fifth, the twenty-seventh and the twenty-ninth night.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4540:benefits",
+   "hadith": "4540",
+   "field": "benefits",
+   "ar": [
+    "فضل ليلة القَدْر والحثّ على تَحَرِّيها.",
+    "من حكمة الله ورحمته أخفى هذه الليلة لِيَجِدَّ الناس في العبادة، طلبًا لها، فيَكثُر ثوابُهم.",
+    "ليلة القَدْر في العشر الأواخر من رمضان، وفي الأوتار منه أرجى.",
+    "ليلة القدر هي إحدى ليالي العشر الأواخر من رمضان، وهي الليلة التي أنزل الله عز وجل فيها القرآن على النبي صلى الله عليه وسلم، وجعل هذه الليلة خيرًا من ألف شهر في بركتها، وعظيم قدرها، وأثر العمل الصالح فيها.",
+    "سميت (ليلة القدْر) بسكون الدال بذلك، إما من الشرف، فيُقال: فلان عظيم القدر، فتكون إضافة الليلة من باب إضافة الشيء إلى صفته، أي الليلة الشريفة، يعني أنها عظيمة القدر شرفًا وفخامة ومكانة إلى آخره، ﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ ﴾ [الدخان: 3]، وإما من التقدير: فتكون إضافتها إليه من إضافة الظرف إلى ما يحتويه، أي هذه الليلة التي يكون فيها تقدير ما يجري في السنة، ﴿ فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ ﴾ [الدخان: 4]."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4540",
+   "sentences": [
+    "Keutamaan Lailatulqadar dan galakan mencarinya.",
+    "Antara hikmah Allah dan rahmat-Nya, Dia merahsiakan malam ini supaya manusia bersungguh-sungguh dalam ibadah kerana mencarinya, lalu bertambah banyak pahala mereka.",
+    "Lailatulqadar berada pada sepuluh malam terakhir Ramadan, dan pada malam-malam ganjilnya lebih diharapkan.",
+    "Lailatulqadar ialah salah satu malam daripada sepuluh malam terakhir Ramadan, dan ia malam yang pada malam itu Allah Azza wa Jalla menurunkan al-Quran kepada Nabi ﷺ, dan menjadikan malam ini lebih baik daripada seribu bulan dari segi keberkatannya, kebesaran kedudukannya dan kesan amal soleh padanya.",
+    "Dinamakan «ليلة القدْر» (dengan sukun pada huruf dal) demikian, sama ada daripada kemuliaan, maka dikatakan: si fulan besar kedudukannya, sehingga penyandaran malam itu termasuk penyandaran sesuatu kepada sifatnya, iaitu malam yang mulia, maksudnya ia besar kedudukannya dari segi kemuliaan, keagungan dan martabat dan seterusnya, (innā anzalnāhu fī laylatin mubārakah) [44:3], atau daripada penentuan (taqdir): maka penyandarannya kepadanya termasuk penyandaran tempat kepada apa yang dikandunginya, iaitu malam ini yang pada malam itu ditentukan apa yang berlaku dalam setahun, (Kami menurunkan Al-Quran pada malam yang tersebut, kerana) pada malam yang berkat itu, dijelaskan (kepada malaikat) tiap-tiap perkara yang mengandungi hikmat serta tetap berlaku, (tidak berubah atau bertukar). [44:4]"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "Keutamaan Lailatulqadar dan galakan mencarinya.",
+    "Antara hikmah Allah dan rahmat-Nya, Dia merahsiakan malam ini supaya manusia bersungguh-sungguh dalam ibadah kerana mencarinya, lalu bertambah banyak pahala mereka.",
+    "Lailatulqadar berada pada sepuluh malam terakhir Ramadan, dan pada malam-malam ganjilnya lebih diharapkan.",
+    "Lailatulqadar ialah salah satu malam daripada sepuluh malam terakhir Ramadan, dan ia malam yang pada malam itu Allah Azza wa Jalla menurunkan al-Quran kepada Nabi ﷺ, dan menjadikan malam ini lebih baik daripada seribu bulan dari segi keberkatannya, kebesaran kedudukannya dan kesan amal soleh padanya.",
+    "Dinamakan «ليلة القدْر» (dengan sukun pada huruf dal) demikian, sama ada daripada kemuliaan, maka dikatakan: si fulan besar kedudukannya, sehingga penyandaran malam itu termasuk penyandaran sesuatu kepada sifatnya, iaitu malam yang mulia, maksudnya ia besar kedudukannya dari segi kemuliaan, keagungan dan martabat dan seterusnya, (innā anzalnāhu fī laylatin mubārakah) [44:3], atau daripada penentuan (taqdir): maka penyandarannya kepadanya termasuk penyandaran tempat kepada apa yang dikandunginya, iaitu malam ini yang pada malam itu ditentukan apa yang berlaku dalam setahun, (Kami menurunkan Al-Quran pada malam yang tersebut, kerana) pada malam yang berkat itu, dijelaskan (kepada malaikat) tiap-tiap perkara yang mengandungi hikmat serta tetap berlaku, (tidak berubah atau bertukar). [44:4]"
+   ],
+   "backSentences": [
+    "The virtue of Lailatulqadar and the encouragement to seek it.",
+    "Among Allah's wisdom and His mercy, He hid this night so that people strive in worship by seeking it, and their reward increases.",
+    "Lailatulqadar is in the last ten nights of Ramadan, and in its odd nights it is more hoped for.",
+    "Lailatulqadar is one of the nights of the last ten nights of Ramadan, and it is the night in which Allah Azza wa Jalla sent down the Quran to the Prophet ﷺ, and made this night better than a thousand months in its blessing, the greatness of its standing and the effect of good deeds in it.",
+    "It was named «ليلة القدْر» (with a sukun on the letter dal) so, either from honour, so it is said: so-and-so is of great standing, so the attribution of the night is from attributing a thing to its quality, namely the honourable night, meaning it is great in standing in honour, majesty and rank and so on, (innā anzalnāhu fī laylatin mubārakah) [44:3], or from determination (taqdir): so its attribution to it is from attributing a place to what it contains, namely this night in which what will happen in the year is determined, (We sent it down on the said night, because) on that blessed night, every matter of wisdom and fixed is made clear (to the angels), (not changed or exchanged). [44:4]"
+   ],
+   "backTranslation": "The virtue of Lailatulqadar and the encouragement to seek it. Among Allah's wisdom and His mercy, He hid this night so that people strive in worship by seeking it, and their reward increases. Lailatulqadar is in the last ten nights of Ramadan, and in its odd nights it is more hoped for. Lailatulqadar is one of the nights of the last ten nights of Ramadan, and it is the night in which Allah Azza wa Jalla sent down the Quran to the Prophet ﷺ, and made this night better than a thousand months in its blessing, the greatness of its standing and the effect of good deeds in it. It was named «ليلة القدْر» (with a sukun on the letter dal) so, either from honour, so it is said: so-and-so is of great standing, so the attribution of the night is from attributing a thing to its quality, namely the honourable night, meaning it is great in standing in honour, majesty and rank and so on, (innā anzalnāhu fī laylatin mubārakah) [44:3], or from determination (taqdir): so its attribution to it is from attributing a place to what it contains, namely this night in which what will happen in the year is determined, (We sent it down on the said night, because) on that blessed night, every matter of wisdom and fixed is made clear (to the angels), (not changed or exchanged). [44:4]",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.quran",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "ليلة القدْر"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ",
+     "sura": 44,
+     "aya": 3,
+     "whole": false,
+     "translit": "innā anzalnāhu fī laylatin mubārakah"
+    },
+    {
+     "ar": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+     "sura": 44,
+     "aya": 4,
+     "whole": true,
+     "sourceKey": "ms_basmeih",
+     "source": "Basmeih (Malay - Basmeih)",
+     "text": "(Kami menurunkan Al-Quran pada malam yang tersebut, kerana) pada malam yang berkat itu, dijelaskan (kepada malaikat) tiap-tiap perkara yang mengandungi hikmat serta tetap berlaku, (tidak berubah atau bertukar)."
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here means the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4714:sharh",
    "hadith": "4714",
    "field": "sharh",
