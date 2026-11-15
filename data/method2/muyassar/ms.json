@@ -2080,21 +2080,31 @@
    "id": "quran:7:137",
    "ar": "وأررثنا بني إسرائيل الذين كانوا يُستَذَلُّون للخدمة، مشارق الأرض ومغاربها (وهي بلاد \"الشام\") التي باركنا فيها، بإخراج الزروع والثمار والأنهار، وتمت كلمة ربك -أيها الرسول- الحسنى على بني إسرائيل بالتمكين لهم في الأرض؛ بسبب صبرهم على أذى فرعون وقومه، ودمَّرنا ما كان يصنع فرعون وقومه من العمارات والمزارع، وما كانوا يبنون من الأبنية والقصور وغير ذلك.",
    "sentences": [
-    "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, dan sempurnalah kalimah Tuhanmu yang baik, wahai Rasul, ke atas Bani Israil dengan memberi mereka kekuasaan di bumi;",
+    "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, (wa tammat kalimatu rabbika) – wahai Rasul – (al-husna 'ala bani isra'ila), iaitu dengan memberi mereka kekuasaan di bumi;",
     "disebabkan kesabaran mereka terhadap gangguan Firaun dan kaumnya, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), iaitu apa yang mereka buat daripada bangunan dan ladang, dan apa yang mereka bina daripada binaan dan istana dan sebagainya."
    ],
-   "text": "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, dan sempurnalah kalimah Tuhanmu yang baik, wahai Rasul, ke atas Bani Israil dengan memberi mereka kekuasaan di bumi; disebabkan kesabaran mereka terhadap gangguan Firaun dan kaumnya, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), iaitu apa yang mereka buat daripada bangunan dan ladang, dan apa yang mereka bina daripada binaan dan istana dan sebagainya.",
+   "text": "Dan Kami mewariskan kepada Bani Israil, yang dahulu ditindas untuk berkhidmat, timur bumi dan baratnya, iaitu negeri Syam, yang Kami berkati padanya, dengan mengeluarkan tanaman dan buah-buahan dan sungai-sungai, (wa tammat kalimatu rabbika) – wahai Rasul – (al-husna 'ala bani isra'ila), iaitu dengan memberi mereka kekuasaan di bumi; disebabkan kesabaran mereka terhadap gangguan Firaun dan kaumnya, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), iaitu apa yang mereka buat daripada bangunan dan ladang, dan apa yang mereka bina daripada binaan dan istana dan sebagainya.",
    "backSentences": [
-    "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, and the good word of your Lord was fulfilled, O Messenger, upon the Children of Israel by giving them dominion in the land;",
+    "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, (wa tammat kalimatu rabbika) – O Messenger – (al-husna 'ala bani isra'ila), that is, by giving them dominion in the land;",
     "because of their patience over the harm of Firaun and his people, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), that is, what they made of buildings and farms, and what they constructed of structures and palaces and so on."
    ],
-   "backTranslation": "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, and the good word of your Lord was fulfilled, O Messenger, upon the Children of Israel by giving them dominion in the land; because of their patience over the harm of Firaun and his people, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), that is, what they made of buildings and farms, and what they constructed of structures and palaces and so on.",
+   "backTranslation": "And We made the Children of Israel, who used to be oppressed for service, inherit the east of the earth and its west, which is the land of Sham, which We blessed, by bringing forth crops and fruits and rivers, (wa tammat kalimatu rabbika) – O Messenger – (al-husna 'ala bani isra'ila), that is, by giving them dominion in the land; because of their patience over the harm of Firaun and his people, (wa dammarna ma kana yasna'u fir'awnu wa qawmuhu), that is, what they made of buildings and farms, and what they constructed of structures and palaces and so on.",
    "glossaryTerms": [
     "m.firawn",
-    "m.rabb",
     "m.rasul"
    ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
+    {
+     "ref": "7:137",
+     "ar": "وتمت كلمة ربك"
+    },
+    {
+     "ref": "7:137",
+     "ar": "الحسنى على بني إسرائيل"
+    },
     {
      "ref": "7:137",
      "ar": "ودمَّرنا ما كان يصنع فرعون وقومه"
@@ -3139,18 +3149,28 @@
    "id": "quran:7:185",
    "ar": "أولم ينظر هؤلاء المكذبون بآيات الله في ملك الله العظيم وسلطانه القاهر في السموات والأرض، وما خلق الله -جلَّ ثناؤه- من شيء فيهما، فيتدبروا ذلك ويعتبروا به، وينظروا في آجالهم التي عست أن تكون قَرُبَتْ فيهلكوا على كفرهم، ويصيروا إلى عذاب الله وأليم عقابه؟ فبأي تخويف وتحذير بعد تحذير القرآن يصدقون ويعملون؟",
    "sentences": [
-    "Tidakkah mereka yang mendustakan ayat-ayat Allah ini memandang kepada kerajaan Allah yang agung dan kekuasaan-Nya yang menundukkan di langit dan bumi, dan apa yang Allah ciptakan, Yang Maha Agung pujian-Nya, daripada sesuatu pada keduanya, lalu merenung perkara itu dan mengambil iktibar daripadanya, dan memerhatikan ajal mereka yang mungkin sudah hampir lalu mereka binasa atas kekufuran mereka, dan berakhir kepada azab Allah dan hukuman-Nya yang pedih?",
+    "Tidakkah mereka yang mendustakan ayat-ayat Allah ini memandang kepada kerajaan Allah yang agung dan kekuasaan-Nya yang menundukkan di (as-samawati wal'ardi wa-ma khalaqa llahu) – Yang Maha Agung pujian-Nya – (min shay'in) pada keduanya, lalu merenung perkara itu dan mengambil iktibar daripadanya, dan memerhatikan ajal mereka yang mungkin sudah hampir lalu mereka binasa atas kekufuran mereka, dan berakhir kepada azab Allah dan hukuman-Nya yang pedih?",
     "Maka dengan apakah ancaman dan amaran selepas amaran al-Quran mereka akan percaya dan beramal?"
    ],
-   "text": "Tidakkah mereka yang mendustakan ayat-ayat Allah ini memandang kepada kerajaan Allah yang agung dan kekuasaan-Nya yang menundukkan di langit dan bumi, dan apa yang Allah ciptakan, Yang Maha Agung pujian-Nya, daripada sesuatu pada keduanya, lalu merenung perkara itu dan mengambil iktibar daripadanya, dan memerhatikan ajal mereka yang mungkin sudah hampir lalu mereka binasa atas kekufuran mereka, dan berakhir kepada azab Allah dan hukuman-Nya yang pedih? Maka dengan apakah ancaman dan amaran selepas amaran al-Quran mereka akan percaya dan beramal?",
+   "text": "Tidakkah mereka yang mendustakan ayat-ayat Allah ini memandang kepada kerajaan Allah yang agung dan kekuasaan-Nya yang menundukkan di (as-samawati wal'ardi wa-ma khalaqa llahu) – Yang Maha Agung pujian-Nya – (min shay'in) pada keduanya, lalu merenung perkara itu dan mengambil iktibar daripadanya, dan memerhatikan ajal mereka yang mungkin sudah hampir lalu mereka binasa atas kekufuran mereka, dan berakhir kepada azab Allah dan hukuman-Nya yang pedih? Maka dengan apakah ancaman dan amaran selepas amaran al-Quran mereka akan percaya dan beramal?",
    "backSentences": [
-    "Have those who deny the ayat of Allah not looked at the great dominion of Allah and His overpowering authority in the heavens and the earth, and what Allah, exalted is His praise, created of anything in them, so as to reflect on that and take a lesson from it, and look at their terms which may well have drawn near so that they perish in their disbelief, and end in the punishment of Allah and His painful chastisement?",
+    "Have those who deny the ayat of Allah not looked at the great dominion of Allah and His overpowering authority in (as-samawati wal'ardi wa-ma khalaqa llahu) – exalted is His praise – (min shay'in) in the two of them, so as to reflect on that and take a lesson from it, and look at their terms which may well have drawn near so that they perish in their disbelief, and end in the punishment of Allah and His painful chastisement?",
     "So with what intimidation and warning, after the warning of the Quran, will they believe and act?"
    ],
-   "backTranslation": "Have those who deny the ayat of Allah not looked at the great dominion of Allah and His overpowering authority in the heavens and the earth, and what Allah, exalted is His praise, created of anything in them, so as to reflect on that and take a lesson from it, and look at their terms which may well have drawn near so that they perish in their disbelief, and end in the punishment of Allah and His painful chastisement? So with what intimidation and warning, after the warning of the Quran, will they believe and act?",
+   "backTranslation": "Have those who deny the ayat of Allah not looked at the great dominion of Allah and His overpowering authority in (as-samawati wal'ardi wa-ma khalaqa llahu) – exalted is His praise – (min shay'in) in the two of them, so as to reflect on that and take a lesson from it, and look at their terms which may well have drawn near so that they perish in their disbelief, and end in the punishment of Allah and His painful chastisement? So with what intimidation and warning, after the warning of the Quran, will they believe and act?",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:185",
+     "ar": "السموات والأرض، وما خلق الله"
+    },
+    {
+     "ref": "7:185",
+     "ar": "من شيء"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -3229,18 +3249,28 @@
    "id": "quran:7:189",
    "ar": "هو الذي خلقكم -أيها الناس- من نفس واحدة، وهي آدم عليه السلام وخَلَق منها زوجها، وهي حواء؛ ليأنس بها ويطمئن، فلما جامعها -والمراد جنس الزوجين من ذرية آدم- حملت ماءً خفيفًا، فقامت به وقعدت وأتمت الحمل، فلما قَرُبت ولادتها وأثقلت دعا الزوجان ربهما: لئن أعطيتنا بشرًا سويًا صالحًا لنكونن ممن يشكرك على ما وهبت لنا من الولد الصالح.",
    "sentences": [
-    "Dialah yang menciptakan kamu, wahai manusia, daripada satu diri, iaitu Adam alaihissalam, dan Dia menciptakan daripadanya pasangannya, iaitu Hawa;",
+    "(huwa lladhi khalaqakum) – wahai manusia – (min nafsin wahidatin), iaitu Adam alaihissalam, dan Dia menciptakan daripadanya pasangannya, iaitu Hawa;",
     "supaya dia berasa tenang dengannya dan tenteram, maka apabila dia bersetubuh dengannya, dan yang dimaksudkan ialah jenis pasangan daripada zuriat Adam, dia mengandung kandungan yang ringan, lalu dia berdiri dengannya dan duduk dan menyempurnakan kehamilan, maka apabila hampir kelahirannya dan dia menjadi berat, kedua-dua pasangan itu berdoa kepada Tuhan mereka: Jika Engkau memberi kami anak manusia yang sempurna lagi soleh, pasti kami akan termasuk orang-orang yang bersyukur kepada-Mu atas anak soleh yang Engkau kurniakan kepada kami."
    ],
-   "text": "Dialah yang menciptakan kamu, wahai manusia, daripada satu diri, iaitu Adam alaihissalam, dan Dia menciptakan daripadanya pasangannya, iaitu Hawa; supaya dia berasa tenang dengannya dan tenteram, maka apabila dia bersetubuh dengannya, dan yang dimaksudkan ialah jenis pasangan daripada zuriat Adam, dia mengandung kandungan yang ringan, lalu dia berdiri dengannya dan duduk dan menyempurnakan kehamilan, maka apabila hampir kelahirannya dan dia menjadi berat, kedua-dua pasangan itu berdoa kepada Tuhan mereka: Jika Engkau memberi kami anak manusia yang sempurna lagi soleh, pasti kami akan termasuk orang-orang yang bersyukur kepada-Mu atas anak soleh yang Engkau kurniakan kepada kami.",
+   "text": "(huwa lladhi khalaqakum) – wahai manusia – (min nafsin wahidatin), iaitu Adam alaihissalam, dan Dia menciptakan daripadanya pasangannya, iaitu Hawa; supaya dia berasa tenang dengannya dan tenteram, maka apabila dia bersetubuh dengannya, dan yang dimaksudkan ialah jenis pasangan daripada zuriat Adam, dia mengandung kandungan yang ringan, lalu dia berdiri dengannya dan duduk dan menyempurnakan kehamilan, maka apabila hampir kelahirannya dan dia menjadi berat, kedua-dua pasangan itu berdoa kepada Tuhan mereka: Jika Engkau memberi kami anak manusia yang sempurna lagi soleh, pasti kami akan termasuk orang-orang yang bersyukur kepada-Mu atas anak soleh yang Engkau kurniakan kepada kami.",
    "backSentences": [
-    "He is the One who created you, O people, from a single soul, who is Adam, peace be upon him, and created from it its mate, who is Hawwa;",
+    "(huwa lladhi khalaqakum) – O people – (min nafsin wahidatin), who is Adam, peace be upon him, and created from it its mate, who is Hawwa;",
     "so that he may find rest in her and be at ease, so when he had intercourse with her, and what is meant is the kind of the pair from the offspring of Adam, she carried a light burden, so she stood with it and sat and completed the pregnancy, so when her delivery drew near and she became heavy, the two spouses prayed to their Lord: If You give us a sound, righteous human child, we will surely be among those who thank You for the righteous child You have granted us."
    ],
-   "backTranslation": "He is the One who created you, O people, from a single soul, who is Adam, peace be upon him, and created from it its mate, who is Hawwa; so that he may find rest in her and be at ease, so when he had intercourse with her, and what is meant is the kind of the pair from the offspring of Adam, she carried a light burden, so she stood with it and sat and completed the pregnancy, so when her delivery drew near and she became heavy, the two spouses prayed to their Lord: If You give us a sound, righteous human child, we will surely be among those who thank You for the righteous child You have granted us.",
+   "backTranslation": "(huwa lladhi khalaqakum) – O people – (min nafsin wahidatin), who is Adam, peace be upon him, and created from it its mate, who is Hawwa; so that he may find rest in her and be at ease, so when he had intercourse with her, and what is meant is the kind of the pair from the offspring of Adam, she carried a light burden, so she stood with it and sat and completed the pregnancy, so when her delivery drew near and she became heavy, the two spouses prayed to their Lord: If You give us a sound, righteous human child, we will surely be among those who thank You for the righteous child You have granted us.",
    "glossaryTerms": [
     "m.as",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "7:189",
+     "ar": "هو الذي خلقكم"
+    },
+    {
+     "ref": "7:189",
+     "ar": "من نفس واحدة"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -6957,18 +6987,28 @@
    "ar": "يحلف لكم -أيها المؤمنون- هؤلاء المنافقون كذبًا؛ لتَرضَوا عنهم، فإن رضيتم عنهم -لأنكم لا تعلمون كذبهم- فإن الله لا يرضى عن هؤلاء وغيرهم ممن استمروا على الفسوق والخروج عن طاعة الله ورسوله.",
    "sentences": [
     "Orang-orang munafik ini bersumpah kepada kamu, wahai orang-orang beriman, dengan dusta;",
-    "supaya kamu reda terhadap mereka, maka jika kamu reda terhadap mereka kerana kamu tidak mengetahui dusta mereka, sesungguhnya Allah tidak reda terhadap mereka ini dan selain mereka daripada orang yang berterusan dalam kefasikan dan keluar daripada ketaatan kepada Allah dan Rasul-Nya."
+    "supaya kamu reda terhadap mereka, maka jika kamu reda ('anhum) – kerana kamu tidak mengetahui dusta mereka – (fa-inna llaha la yarda 'ani) mereka ini dan selain mereka daripada orang yang berterusan dalam kefasikan dan keluar daripada ketaatan kepada Allah dan Rasul-Nya."
    ],
-   "text": "Orang-orang munafik ini bersumpah kepada kamu, wahai orang-orang beriman, dengan dusta; supaya kamu reda terhadap mereka, maka jika kamu reda terhadap mereka kerana kamu tidak mengetahui dusta mereka, sesungguhnya Allah tidak reda terhadap mereka ini dan selain mereka daripada orang yang berterusan dalam kefasikan dan keluar daripada ketaatan kepada Allah dan Rasul-Nya.",
+   "text": "Orang-orang munafik ini bersumpah kepada kamu, wahai orang-orang beriman, dengan dusta; supaya kamu reda terhadap mereka, maka jika kamu reda ('anhum) – kerana kamu tidak mengetahui dusta mereka – (fa-inna llaha la yarda 'ani) mereka ini dan selain mereka daripada orang yang berterusan dalam kefasikan dan keluar daripada ketaatan kepada Allah dan Rasul-Nya.",
    "backSentences": [
     "These hypocrites swear to you, O believers, falsely;",
-    "so that you be pleased with them, so if you are pleased with them, because you do not know their lying, indeed Allah is not pleased with these and others who persisted in transgression and departing from obedience to Allah and His Messenger."
+    "so that you be pleased with them, so if you are pleased ('anhum) – because you do not know their lying – (fa-inna llaha la yarda 'ani) these and others who persisted in transgression and departing from obedience to Allah and His Messenger."
    ],
-   "backTranslation": "These hypocrites swear to you, O believers, falsely; so that you be pleased with them, so if you are pleased with them, because you do not know their lying, indeed Allah is not pleased with these and others who persisted in transgression and departing from obedience to Allah and His Messenger.",
+   "backTranslation": "These hypocrites swear to you, O believers, falsely; so that you be pleased with them, so if you are pleased ('anhum) – because you do not know their lying – (fa-inna llaha la yarda 'ani) these and others who persisted in transgression and departing from obedience to Allah and His Messenger.",
    "glossaryTerms": [
     "m.allah",
     "m.muminun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "9:96",
+     "ar": "عنهم"
+    },
+    {
+     "ref": "9:96",
+     "ar": "فإن الله لا يرضى عن"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -7875,15 +7915,15 @@
    "id": "quran:10:3",
    "ar": "إن ربكم الله الذي أوجد السموات والأرض في ستة أيام، ثم استوى -أي علا وارتفع- على العرش استواء يليق بجلاله وعظمته، يدبر أمور خلقه، لا يضادُّه في قضائه أحد، ولا يشفع عنده شافع يوم القيامة إلا من بعد أن يأذن له بالشفاعة، فاعبدوا الله ربكم المتصف بهذه الصفات، وأخلصوا له العبادة. أفلا تتعظون وتعتبرون بهذه الآيات والحجج؟",
    "sentences": [
-    "Sesungguhnya Tuhan kamu ialah Allah yang mengadakan (as-samawati wal'arda fi sittati ayyamin thumma stawa), iaitu tinggi dan naik ke atas Arasy dengan istiwa' yang layak bagi kebesaran dan keagungan-Nya, Dia mengatur urusan makhluk-Nya, tiada seorang pun menentang-Nya dalam ketetapan-Nya, dan tiada pemberi syafaat yang memberi syafaat di sisi-Nya pada Hari Kiamat melainkan setelah Dia mengizinkannya memberi syafaat, maka sembahlah Allah Tuhan kamu yang bersifat dengan sifat-sifat ini, dan ikhlaskanlah ibadah kepada-Nya.",
+    "Sesungguhnya Tuhan kamu ialah Allah yang mengadakan (as-samawati wal'arda fi sittati ayyamin thumma stawa) – iaitu tinggi dan naik – ('ala l-'arshi) dengan istiwa' yang layak bagi kebesaran dan keagungan-Nya, Dia mengatur urusan makhluk-Nya, tiada seorang pun menentang-Nya dalam ketetapan-Nya, dan tiada pemberi syafaat yang memberi syafaat di sisi-Nya pada Hari Kiamat melainkan setelah Dia mengizinkannya memberi syafaat, maka sembahlah Allah Tuhan kamu yang bersifat dengan sifat-sifat ini, dan ikhlaskanlah ibadah kepada-Nya.",
     "Tidakkah kamu mengambil pengajaran dan iktibar daripada ayat-ayat dan hujah-hujah ini?"
    ],
-   "text": "Sesungguhnya Tuhan kamu ialah Allah yang mengadakan (as-samawati wal'arda fi sittati ayyamin thumma stawa), iaitu tinggi dan naik ke atas Arasy dengan istiwa' yang layak bagi kebesaran dan keagungan-Nya, Dia mengatur urusan makhluk-Nya, tiada seorang pun menentang-Nya dalam ketetapan-Nya, dan tiada pemberi syafaat yang memberi syafaat di sisi-Nya pada Hari Kiamat melainkan setelah Dia mengizinkannya memberi syafaat, maka sembahlah Allah Tuhan kamu yang bersifat dengan sifat-sifat ini, dan ikhlaskanlah ibadah kepada-Nya. Tidakkah kamu mengambil pengajaran dan iktibar daripada ayat-ayat dan hujah-hujah ini?",
+   "text": "Sesungguhnya Tuhan kamu ialah Allah yang mengadakan (as-samawati wal'arda fi sittati ayyamin thumma stawa) – iaitu tinggi dan naik – ('ala l-'arshi) dengan istiwa' yang layak bagi kebesaran dan keagungan-Nya, Dia mengatur urusan makhluk-Nya, tiada seorang pun menentang-Nya dalam ketetapan-Nya, dan tiada pemberi syafaat yang memberi syafaat di sisi-Nya pada Hari Kiamat melainkan setelah Dia mengizinkannya memberi syafaat, maka sembahlah Allah Tuhan kamu yang bersifat dengan sifat-sifat ini, dan ikhlaskanlah ibadah kepada-Nya. Tidakkah kamu mengambil pengajaran dan iktibar daripada ayat-ayat dan hujah-hujah ini?",
    "backSentences": [
-    "Indeed your Lord is Allah who brought into being (as-samawati wal'arda fi sittati ayyamin thumma stawa), that is, high and risen above the Throne with an istiwa' that befits His majesty and greatness, He manages the affairs of His creation, no one opposes Him in His decree, and no intercessor intercedes with Him on the Day of Resurrection except after He permits him to intercede, so worship Allah your Lord who has these attributes, and devote worship to Him alone.",
+    "Indeed your Lord is Allah who brought into being (as-samawati wal'arda fi sittati ayyamin thumma stawa) – that is, high and risen – ('ala l-'arshi) with an istiwa' that befits His majesty and greatness, He manages the affairs of His creation, no one opposes Him in His decree, and no intercessor intercedes with Him on the Day of Resurrection except after He permits him to intercede, so worship Allah your Lord who has these attributes, and devote worship to Him alone.",
     "Do you not take admonition and lesson from these verses and proofs?"
    ],
-   "backTranslation": "Indeed your Lord is Allah who brought into being (as-samawati wal'arda fi sittati ayyamin thumma stawa), that is, high and risen above the Throne with an istiwa' that befits His majesty and greatness, He manages the affairs of His creation, no one opposes Him in His decree, and no intercessor intercedes with Him on the Day of Resurrection except after He permits him to intercede, so worship Allah your Lord who has these attributes, and devote worship to Him alone. Do you not take admonition and lesson from these verses and proofs?",
+   "backTranslation": "Indeed your Lord is Allah who brought into being (as-samawati wal'arda fi sittati ayyamin thumma stawa) – that is, high and risen – ('ala l-'arshi) with an istiwa' that befits His majesty and greatness, He manages the affairs of His creation, no one opposes Him in His decree, and no intercessor intercedes with Him on the Day of Resurrection except after He permits him to intercede, so worship Allah your Lord who has these attributes, and devote worship to Him alone. Do you not take admonition and lesson from these verses and proofs?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
@@ -7894,6 +7934,10 @@
     {
      "ref": "10:3",
      "ar": "السموات والأرض في ستة أيام، ثم استوى"
+    },
+    {
+     "ref": "10:3",
+     "ar": "على العرش"
     }
    ],
    "mark": "machine",
@@ -9365,20 +9409,30 @@
    "id": "quran:10:67",
    "ar": "هو الذي جعل لكم -أيها الناس- الليل لتسكنوا فيه وتهدؤوا من عناء الحركة في طلب المعاش، وجعل لكم النهار؛ لتبصروا فيه، ولتسعَوْا لطلب رزقكم. إن في اختلاف الليل والنهار وحال أهلهما فيهما لَدلالةً وحججًا على أن الله وحده هو المستحق للعبادة، لقوم يسمعون هذه الحجج، ويتفكرون فيها.",
    "sentences": [
-    "Dialah yang menjadikan bagi kamu, wahai manusia, malam supaya kamu berehat padanya dan tenang daripada kepayahan bergerak dalam mencari rezeki, dan menjadikan bagi kamu siang;",
+    "(huwa lladhi ja'ala lakum) – wahai manusia – (al-layla litaskunu fihi) dan supaya kamu tenang daripada kepayahan bergerak dalam mencari rezeki, dan menjadikan bagi kamu siang;",
     "supaya kamu melihat padanya, dan supaya kamu berusaha mencari rezeki kamu.",
     "Sesungguhnya dalam pertukaran malam dan siang dan keadaan penghuninya padanya benar-benar ada tanda dan hujah bahawa Allah semata-mata yang berhak atas ibadah, bagi kaum yang mendengar hujah-hujah ini dan memikirkannya."
    ],
-   "text": "Dialah yang menjadikan bagi kamu, wahai manusia, malam supaya kamu berehat padanya dan tenang daripada kepayahan bergerak dalam mencari rezeki, dan menjadikan bagi kamu siang; supaya kamu melihat padanya, dan supaya kamu berusaha mencari rezeki kamu. Sesungguhnya dalam pertukaran malam dan siang dan keadaan penghuninya padanya benar-benar ada tanda dan hujah bahawa Allah semata-mata yang berhak atas ibadah, bagi kaum yang mendengar hujah-hujah ini dan memikirkannya.",
+   "text": "(huwa lladhi ja'ala lakum) – wahai manusia – (al-layla litaskunu fihi) dan supaya kamu tenang daripada kepayahan bergerak dalam mencari rezeki, dan menjadikan bagi kamu siang; supaya kamu melihat padanya, dan supaya kamu berusaha mencari rezeki kamu. Sesungguhnya dalam pertukaran malam dan siang dan keadaan penghuninya padanya benar-benar ada tanda dan hujah bahawa Allah semata-mata yang berhak atas ibadah, bagi kaum yang mendengar hujah-hujah ini dan memikirkannya.",
    "backSentences": [
-    "It is He who made for you, O people, the night so that you rest in it and calm down from the toil of moving about in seeking a livelihood, and made for you the day;",
+    "(huwa lladhi ja'ala lakum) – O people – (al-layla litaskunu fihi) and so that you calm down from the toil of moving about in seeking a livelihood, and made for you the day;",
     "so that you see in it, and so that you strive to seek your provision.",
     "Indeed in the alternation of night and day and the state of their inhabitants in them there is surely a sign and proofs that Allah alone deserves worship, for people who hear these proofs and think about them."
    ],
-   "backTranslation": "It is He who made for you, O people, the night so that you rest in it and calm down from the toil of moving about in seeking a livelihood, and made for you the day; so that you see in it, and so that you strive to seek your provision. Indeed in the alternation of night and day and the state of their inhabitants in them there is surely a sign and proofs that Allah alone deserves worship, for people who hear these proofs and think about them.",
+   "backTranslation": "(huwa lladhi ja'ala lakum) – O people – (al-layla litaskunu fihi) and so that you calm down from the toil of moving about in seeking a livelihood, and made for you the day; so that you see in it, and so that you strive to seek your provision. Indeed in the alternation of night and day and the state of their inhabitants in them there is surely a sign and proofs that Allah alone deserves worship, for people who hear these proofs and think about them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:67",
+     "ar": "هو الذي جعل لكم"
+    },
+    {
+     "ref": "10:67",
+     "ar": "الليل لتسكنوا فيه"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9965,22 +10019,34 @@
    "ar": "ولقد أنزلنا بني إسرائيل منزلا صالحًا مختارًا في بلاد \"الشام\" و\"مصر\"، ورزقناهم الرزق الحلال الطيب من خيرات الأرض المباركة، فما اختلفوا في أمر دينهم إلا مِن بعد ما جاءهم العلم الموجب لاجتماعهم وائتلافهم، ومن ذلك ما اشتملت عليه التوراة من الإخبار بنبوة محمد صلى الله عليه وسلم. إن ربك -أيها الرسول- يقضي بينهم يوم القيامة، ويَفْصِل فيما كانوا يختلفون فيه من أمرك، فيدخل المكذبين النار والمؤمنين الجنة.",
    "sentences": [
     "Dan sesungguhnya Kami telah menempatkan Bani Israel di tempat tinggal yang baik lagi terpilih di negeri Syam dan Mesir, dan Kami kurniakan mereka rezeki yang halal lagi baik daripada kebaikan bumi yang diberkati, maka mereka tidak berselisih dalam urusan agama mereka melainkan selepas datang kepada mereka ilmu yang mewajibkan perhimpunan dan kesepakatan mereka, dan antaranya apa yang terkandung dalam Taurat tentang khabar kenabian Muhammad ﷺ.",
-    "Sesungguhnya Tuhanmu, wahai Rasul, akan memutuskan antara mereka pada Hari Kiamat, dan membuat keputusan tentang apa yang mereka perselisihkan daripada urusanmu, lalu memasukkan orang-orang yang mendustakan ke neraka dan orang-orang beriman ke syurga."
+    "(inna rabbaka) – wahai Rasul – (yaqdi baynahum yawma l-qiyamati), dan membuat keputusan tentang apa yang mereka perselisihkan daripada urusanmu, lalu memasukkan orang-orang yang mendustakan ke neraka dan orang-orang beriman ke syurga."
    ],
-   "text": "Dan sesungguhnya Kami telah menempatkan Bani Israel di tempat tinggal yang baik lagi terpilih di negeri Syam dan Mesir, dan Kami kurniakan mereka rezeki yang halal lagi baik daripada kebaikan bumi yang diberkati, maka mereka tidak berselisih dalam urusan agama mereka melainkan selepas datang kepada mereka ilmu yang mewajibkan perhimpunan dan kesepakatan mereka, dan antaranya apa yang terkandung dalam Taurat tentang khabar kenabian Muhammad ﷺ. Sesungguhnya Tuhanmu, wahai Rasul, akan memutuskan antara mereka pada Hari Kiamat, dan membuat keputusan tentang apa yang mereka perselisihkan daripada urusanmu, lalu memasukkan orang-orang yang mendustakan ke neraka dan orang-orang beriman ke syurga.",
+   "text": "Dan sesungguhnya Kami telah menempatkan Bani Israel di tempat tinggal yang baik lagi terpilih di negeri Syam dan Mesir, dan Kami kurniakan mereka rezeki yang halal lagi baik daripada kebaikan bumi yang diberkati, maka mereka tidak berselisih dalam urusan agama mereka melainkan selepas datang kepada mereka ilmu yang mewajibkan perhimpunan dan kesepakatan mereka, dan antaranya apa yang terkandung dalam Taurat tentang khabar kenabian Muhammad ﷺ. (inna rabbaka) – wahai Rasul – (yaqdi baynahum yawma l-qiyamati), dan membuat keputusan tentang apa yang mereka perselisihkan daripada urusanmu, lalu memasukkan orang-orang yang mendustakan ke neraka dan orang-orang beriman ke syurga.",
    "backSentences": [
     "And indeed We settled the Children of Israel in a good, chosen settlement in the lands of Sham and Egypt, and provided them with lawful, good provision from the good things of the blessed land, so they did not differ in the matter of their religion until after the knowledge came to them that necessitated their unity and harmony, and of that is what the Torah contains of the report of the prophethood of Muhammad ﷺ.",
-    "Indeed your Lord, O Messenger, will judge between them on the Day of Resurrection, and decide in what they differed about concerning you, so He admits the deniers into the Fire and the believers into Paradise."
+    "(inna rabbaka) – O Messenger – (yaqdi baynahum yawma l-qiyamati), and decide in what they differed about concerning you, so He admits the deniers into the Fire and the believers into Paradise."
    ],
-   "backTranslation": "And indeed We settled the Children of Israel in a good, chosen settlement in the lands of Sham and Egypt, and provided them with lawful, good provision from the good things of the blessed land, so they did not differ in the matter of their religion until after the knowledge came to them that necessitated their unity and harmony, and of that is what the Torah contains of the report of the prophethood of Muhammad ﷺ. Indeed your Lord, O Messenger, will judge between them on the Day of Resurrection, and decide in what they differed about concerning you, so He admits the deniers into the Fire and the believers into Paradise.",
+   "backTranslation": "And indeed We settled the Children of Israel in a good, chosen settlement in the lands of Sham and Egypt, and provided them with lawful, good provision from the good things of the blessed land, so they did not differ in the matter of their religion until after the knowledge came to them that necessitated their unity and harmony, and of that is what the Torah contains of the report of the prophethood of Muhammad ﷺ. (inna rabbaka) – O Messenger – (yaqdi baynahum yawma l-qiyamati), and decide in what they differed about concerning you, so He admits the deniers into the Fire and the believers into Paradise.",
    "glossaryTerms": [
     "m.jannah",
     "m.muminun",
     "m.nar",
-    "m.qiyamah",
-    "m.rabb",
     "m.rasul",
     "m.saw"
+   ],
+   "termExceptions": {
+    "m.qiyamah": "inside the ayah words kept in transliteration (decision 64), not translated",
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:93",
+     "ar": "إن ربك"
+    },
+    {
+     "ref": "10:93",
+     "ar": "يقضي بينهم يوم القيامة"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -10037,17 +10103,25 @@
    "id": "quran:10:96",
    "ar": "إن الذين حقَّت عليهم كلمة ربك -أيها الرسول- بطردهم من رحمته وعذابه لهم، لا يؤمنون بحجج الله، ولا يقرُّون بوحدانيته، ولا يعملون بشرعه.",
    "sentences": [
-    "Sesungguhnya orang-orang yang telah tetap ke atas mereka kalimah Tuhanmu, wahai Rasul, dengan menjauhkan mereka daripada rahmat-Nya dan mengazab mereka, tidak beriman kepada hujah-hujah Allah, tidak mengakui keesaan-Nya dan tidak beramal dengan syariat-Nya."
+    "(inna lladhina haqqat 'alayhim kalimatu rabbika) – wahai Rasul – iaitu dengan menjauhkan mereka daripada rahmat-Nya dan mengazab mereka, mereka tidak beriman kepada hujah-hujah Allah, tidak mengakui keesaan-Nya dan tidak beramal dengan syariat-Nya."
    ],
-   "text": "Sesungguhnya orang-orang yang telah tetap ke atas mereka kalimah Tuhanmu, wahai Rasul, dengan menjauhkan mereka daripada rahmat-Nya dan mengazab mereka, tidak beriman kepada hujah-hujah Allah, tidak mengakui keesaan-Nya dan tidak beramal dengan syariat-Nya.",
+   "text": "(inna lladhina haqqat 'alayhim kalimatu rabbika) – wahai Rasul – iaitu dengan menjauhkan mereka daripada rahmat-Nya dan mengazab mereka, mereka tidak beriman kepada hujah-hujah Allah, tidak mengakui keesaan-Nya dan tidak beramal dengan syariat-Nya.",
    "backSentences": [
-    "Indeed those upon whom your Lord's word, O Messenger, has become due by driving them away from His mercy and punishing them, do not believe in Allah's proofs, do not acknowledge His oneness and do not act by His law."
+    "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – that is, by driving them away from His mercy and punishing them, they do not believe in Allah's proofs, do not acknowledge His oneness and do not act by His law."
    ],
-   "backTranslation": "Indeed those upon whom your Lord's word, O Messenger, has become due by driving them away from His mercy and punishing them, do not believe in Allah's proofs, do not acknowledge His oneness and do not act by His law.",
+   "backTranslation": "(inna lladhina haqqat 'alayhim kalimatu rabbika) – O Messenger – that is, by driving them away from His mercy and punishing them, they do not believe in Allah's proofs, do not acknowledge His oneness and do not act by His law.",
    "glossaryTerms": [
     "m.allah",
-    "m.rabb",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:96",
+     "ar": "إن الذين حقَّت عليهم كلمة ربك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23660,17 +23734,29 @@
    "id": "quran:17:54",
    "ar": "ربكم أعلم بكم -أيها الناس- إن يشأ يرحمكم، فيوفقكم للإيمان، أو إن يشأ يمتكم على الكفر، فيعذبكم، وما أرسلناك -أيها الرسول- عليهم وكيلا تدبِّر أمرهم وتجازيهم على أفعالهم، وإنما مهمتك تبليغ ما أُرْسلتَ به، وبيان الصراط المستقيم.",
    "sentences": [
-    "Tuhan kamu, wahai manusia, lebih mengetahui tentang kamu, jika Dia kehendaki Dia merahmati kamu lalu memberi taufik kepada kamu untuk beriman, atau jika Dia kehendaki Dia mematikan kamu atas kekufuran lalu mengazab kamu, dan Kami tidak mengutus engkau, wahai Rasul, sebagai pengawal ke atas mereka yang mengatur urusan mereka dan membalas mereka atas perbuatan mereka, tugas engkau hanyalah menyampaikan apa yang engkau diutus dengannya dan menjelaskan jalan yang lurus."
+    "(rabbukum a'lamu bikum) – wahai manusia – (in yasha' yarhamkum), maka Dia memberi taufik kepada kamu untuk beriman, atau jika Dia kehendaki Dia mematikan kamu atas kekufuran lalu mengazab kamu, dan Kami tidak mengutus engkau, wahai Rasul, sebagai pengawal ke atas mereka yang mengatur urusan mereka dan membalas mereka atas perbuatan mereka, tugas engkau hanyalah menyampaikan apa yang engkau diutus dengannya dan menjelaskan jalan yang lurus."
    ],
-   "text": "Tuhan kamu, wahai manusia, lebih mengetahui tentang kamu, jika Dia kehendaki Dia merahmati kamu lalu memberi taufik kepada kamu untuk beriman, atau jika Dia kehendaki Dia mematikan kamu atas kekufuran lalu mengazab kamu, dan Kami tidak mengutus engkau, wahai Rasul, sebagai pengawal ke atas mereka yang mengatur urusan mereka dan membalas mereka atas perbuatan mereka, tugas engkau hanyalah menyampaikan apa yang engkau diutus dengannya dan menjelaskan jalan yang lurus.",
+   "text": "(rabbukum a'lamu bikum) – wahai manusia – (in yasha' yarhamkum), maka Dia memberi taufik kepada kamu untuk beriman, atau jika Dia kehendaki Dia mematikan kamu atas kekufuran lalu mengazab kamu, dan Kami tidak mengutus engkau, wahai Rasul, sebagai pengawal ke atas mereka yang mengatur urusan mereka dan membalas mereka atas perbuatan mereka, tugas engkau hanyalah menyampaikan apa yang engkau diutus dengannya dan menjelaskan jalan yang lurus.",
    "backSentences": [
-    "Your Lord, O people, knows you best; if He wills He has mercy on you and grants you success in faith, or if He wills He causes you to die upon disbelief and punishes you, and We did not send you, O Messenger, as a guardian over them managing their affair and repaying them for their deeds; your task is only to convey what you were sent with and to explain the straight path."
+    "(rabbukum a'lamu bikum) – O people – (in yasha' yarhamkum), then He grants you success in faith, or if He wills He causes you to die upon disbelief and punishes you, and We did not send you, O Messenger, as a guardian over them managing their affair and repaying them for their deeds; your task is only to convey what you were sent with and to explain the straight path."
    ],
-   "backTranslation": "Your Lord, O people, knows you best; if He wills He has mercy on you and grants you success in faith, or if He wills He causes you to die upon disbelief and punishes you, and We did not send you, O Messenger, as a guardian over them managing their affair and repaying them for their deeds; your task is only to convey what you were sent with and to explain the straight path.",
+   "backTranslation": "(rabbukum a'lamu bikum) – O people – (in yasha' yarhamkum), then He grants you success in faith, or if He wills He causes you to die upon disbelief and punishes you, and We did not send you, O Messenger, as a guardian over them managing their affair and repaying them for their deeds; your task is only to convey what you were sent with and to explain the straight path.",
    "glossaryTerms": [
     "m.iman",
-    "m.rabb",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "17:54",
+     "ar": "ربكم أعلم بكم"
+    },
+    {
+     "ref": "17:54",
+     "ar": "إن يشأ يرحمكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23681,19 +23767,21 @@
    "id": "quran:17:55",
    "ar": "وربك -أيها النبي- أعلم بمَن في السموات والأرض. ولقد فَضَّلْنا بعض النبيين على بعض بالفضائل وكثرة الأتباع وإنزال الكتب، وأعطينا داود الزبور.",
    "sentences": [
-    "Dan Tuhan engkau, wahai Nabi, (a'lamu biman fi s-samawati wal'ardi).",
+    "(wa-rabbuka) – wahai Nabi – (a'lamu biman fi s-samawati wal'ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din), iaitu Kami melebihkan sebahagian mereka dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur."
    ],
-   "text": "Dan Tuhan engkau, wahai Nabi, (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din), iaitu Kami melebihkan sebahagian mereka dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur.",
+   "text": "(wa-rabbuka) – wahai Nabi – (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din), iaitu Kami melebihkan sebahagian mereka dengan keutamaan-keutamaan, ramainya pengikut dan penurunan kitab-kitab, dan Kami memberikan kepada Daud Zabur.",
    "backSentences": [
-    "And your Lord, O Prophet, (a'lamu biman fi s-samawati wal'ardi).",
+    "(wa-rabbuka) – O Prophet – (a'lamu biman fi s-samawati wal'ardi).",
     "(walaqad faddalna ba'da n-nabiyyina 'ala ba'din), that is, We favoured some of them with virtues, many followers and the sending down of books, and We gave Dawud the Zabur."
    ],
-   "backTranslation": "And your Lord, O Prophet, (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din), that is, We favoured some of them with virtues, many followers and the sending down of books, and We gave Dawud the Zabur.",
+   "backTranslation": "(wa-rabbuka) – O Prophet – (a'lamu biman fi s-samawati wal'ardi). (walaqad faddalna ba'da n-nabiyyina 'ala ba'din), that is, We favoured some of them with virtues, many followers and the sending down of books, and We gave Dawud the Zabur.",
    "glossaryTerms": [
-    "m.nabi",
-    "m.rabb"
+    "m.nabi"
    ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "17:55",
@@ -23702,6 +23790,10 @@
     {
      "ref": "17:55",
      "ar": "أعلم بمَن في السموات والأرض"
+    },
+    {
+     "ref": "17:55",
+     "ar": "وربك"
     }
    ],
    "mark": "machine",
@@ -26996,24 +27088,28 @@
    "id": "quran:18:94",
    "ar": "قالوا يا ذا القرنين: إنَّ يأجوج ومأجوج -وهما أمَّتان عظيمتان من بني آدم- مفسدون في الأرض بإهلاك الحرث والنسل، فهل نجعل لك أجرًا، ونجمع لك مالا على أن تجعل بيننا وبينهم حاجزًا يحول بيننا وبينهم؟",
    "sentences": [
-    "(qalu ya dha l-qarnayni inna ya'juja wama'juja), iaitu dua umat yang besar daripada anak Adam, melakukan kerosakan di bumi dengan membinasakan tanaman dan keturunan, maka adakah kami boleh menjadikan bagimu upah, dan mengumpulkan harta untukmu, supaya engkau menjadikan antara kami dan mereka penghalang yang menghalang antara kami dan mereka?"
+    "(qalu ya dha l-qarnayni inna ya'juja wama'juja) – iaitu dua umat yang besar daripada anak Adam – (mufsiduna fi l-ardi) dengan membinasakan tanaman dan keturunan, maka adakah kami boleh menjadikan bagimu upah, dan mengumpulkan harta untukmu, supaya engkau menjadikan antara kami dan mereka penghalang yang menghalang antara kami dan mereka?"
    ],
-   "text": "(qalu ya dha l-qarnayni inna ya'juja wama'juja), iaitu dua umat yang besar daripada anak Adam, melakukan kerosakan di bumi dengan membinasakan tanaman dan keturunan, maka adakah kami boleh menjadikan bagimu upah, dan mengumpulkan harta untukmu, supaya engkau menjadikan antara kami dan mereka penghalang yang menghalang antara kami dan mereka?",
+   "text": "(qalu ya dha l-qarnayni inna ya'juja wama'juja) – iaitu dua umat yang besar daripada anak Adam – (mufsiduna fi l-ardi) dengan membinasakan tanaman dan keturunan, maka adakah kami boleh menjadikan bagimu upah, dan mengumpulkan harta untukmu, supaya engkau menjadikan antara kami dan mereka penghalang yang menghalang antara kami dan mereka?",
    "backSentences": [
-    "(qalu ya dha l-qarnayni inna ya'juja wama'juja), two great nations of the children of Adam, are corrupters in the land, destroying crops and offspring, so may we make for you a payment and collect wealth for you so that you make between us and them a barrier that stands between us and them?"
+    "(qalu ya dha l-qarnayni inna ya'juja wama'juja) – two great nations of the children of Adam – (mufsiduna fi l-ardi) by destroying crops and offspring, so may we make for you a payment and collect wealth for you so that you make between us and them a barrier that stands between us and them?"
    ],
-   "backTranslation": "(qalu ya dha l-qarnayni inna ya'juja wama'juja), two great nations of the children of Adam, are corrupters in the land, destroying crops and offspring, so may we make for you a payment and collect wealth for you so that you make between us and them a barrier that stands between us and them?",
+   "backTranslation": "(qalu ya dha l-qarnayni inna ya'juja wama'juja) – two great nations of the children of Adam – (mufsiduna fi l-ardi) by destroying crops and offspring, so may we make for you a payment and collect wealth for you so that you make between us and them a barrier that stands between us and them?",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "18:94",
      "ar": "قالوا يا ذا القرنين: إنَّ يأجوج ومأجوج"
+    },
+    {
+     "ref": "18:94",
+     "ar": "مفسدون في الأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:18:95",
@@ -29389,18 +29485,34 @@
    "id": "quran:20:2",
    "ar": "ما أنزلنا عليك - أيها الرسول - القرآن؛ لتشقى بما لا طاقة لك به من العمل.",
    "sentences": [
-    "Kami tidak menurunkan kepada engkau, wahai Rasul, al-Quran;",
-    "supaya engkau menjadi susah dengan apa yang engkau tidak mampu daripada amalan."
+    "(ma anzalna 'alayka) – wahai Rasul – (al-qur'ana);",
+    "(litashqa) dengan apa yang engkau tidak mampu daripada amalan."
    ],
-   "text": "Kami tidak menurunkan kepada engkau, wahai Rasul, al-Quran; supaya engkau menjadi susah dengan apa yang engkau tidak mampu daripada amalan.",
+   "text": "(ma anzalna 'alayka) – wahai Rasul – (al-qur'ana); (litashqa) dengan apa yang engkau tidak mampu daripada amalan.",
    "backSentences": [
-    "We did not send down the Quran to you, O Messenger,",
-    "so that you suffer with what you have no capacity for of deeds."
+    "(ma anzalna 'alayka) – O Messenger – (al-qur'ana);",
+    "(litashqa) with what you have no capacity for of deeds."
    ],
-   "backTranslation": "We did not send down the Quran to you, O Messenger, so that you suffer with what you have no capacity for of deeds.",
+   "backTranslation": "(ma anzalna 'alayka) – O Messenger – (al-qur'ana); (litashqa) with what you have no capacity for of deeds.",
    "glossaryTerms": [
-    "m.quran",
     "m.rasul"
+   ],
+   "termExceptions": {
+    "m.quran": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "20:2",
+     "ar": "ما أنزلنا عليك"
+    },
+    {
+     "ref": "20:2",
+     "ar": "القرآن"
+    },
+    {
+     "ref": "20:2",
+     "ar": "لتشقى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -32918,28 +33030,32 @@
    "id": "quran:21:25",
    "ar": "وما أرسلنا من قبلك - أيها الرسول - من رسول إلا نوحي إليه أنه لا معبود بحق إلا الله، فأخْلصوا العبادة له وحده.",
    "sentences": [
-    "Dan Kami tidak mengutus sebelum engkau, wahai Rasul, (min rasulin illa nuhi ilayhi annahu la) tiada yang berhak disembah dengan sebenar-benarnya melainkan Allah, maka ikhlaskanlah ibadah kepada-Nya sahaja."
+    "(wa-ma arsalna min qablika) – wahai Rasul – (min rasulin illa nuhi ilayhi annahu la) tiada yang berhak disembah dengan sebenar-benarnya melainkan Allah, maka ikhlaskanlah ibadah kepada-Nya sahaja."
    ],
-   "text": "Dan Kami tidak mengutus sebelum engkau, wahai Rasul, (min rasulin illa nuhi ilayhi annahu la) tiada yang berhak disembah dengan sebenar-benarnya melainkan Allah, maka ikhlaskanlah ibadah kepada-Nya sahaja.",
+   "text": "(wa-ma arsalna min qablika) – wahai Rasul – (min rasulin illa nuhi ilayhi annahu la) tiada yang berhak disembah dengan sebenar-benarnya melainkan Allah, maka ikhlaskanlah ibadah kepada-Nya sahaja.",
    "backSentences": [
-    "And We did not send before you, O Messenger, (min rasulin illa nuhi ilayhi annahu la) there is none truly worthy of worship but Allah, so devote worship purely to Him alone."
+    "(wa-ma arsalna min qablika) – O Messenger – (min rasulin illa nuhi ilayhi annahu la) there is none truly worthy of worship but Allah, so devote worship purely to Him alone."
    ],
-   "backTranslation": "And We did not send before you, O Messenger, (min rasulin illa nuhi ilayhi annahu la) there is none truly worthy of worship but Allah, so devote worship purely to Him alone.",
+   "backTranslation": "(wa-ma arsalna min qablika) – O Messenger – (min rasulin illa nuhi ilayhi annahu la) there is none truly worthy of worship but Allah, so devote worship purely to Him alone.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "21:25",
      "ar": "من رسول إلا نوحي إليه أنه لا"
+    },
+    {
+     "ref": "21:25",
+     "ar": "وما أرسلنا من قبلك"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:21:26",
@@ -40738,17 +40854,27 @@
    "id": "quran:25:10",
    "ar": "عَظُمَتْ بركات الله، وكَثُرَتْ خيراته، الذي إن شاء جعل لك - أيها الرسول - خيرًا مما تمنَّوه لك، فجعل لك في الدنيا حدائق كثيرة تتخللها الأنهار، وجعل لك فيها قصورًا عظيمة.",
    "sentences": [
-    "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia kehendaki, nescaya Dia menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar."
+    "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, (alladhi in sha'a ja'ala laka) – wahai Rasul – (khayran) yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar."
    ],
-   "text": "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, yang jika Dia kehendaki, nescaya Dia menjadikan bagimu, wahai Rasul, kebaikan yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar.",
+   "text": "Maha besar keberkatan Allah, dan banyak kebaikan-Nya, (alladhi in sha'a ja'ala laka) – wahai Rasul – (khayran) yang lebih baik daripada apa yang mereka inginkan untukmu, iaitu Dia menjadikan bagimu di dunia kebun-kebun yang banyak yang dialiri sungai-sungai, dan menjadikan bagimu padanya istana-istana yang besar.",
    "backSentences": [
-    "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces."
+    "Great is the blessing of Allah and abundant His goodness, (alladhi in sha'a ja'ala laka) – O Messenger – (khayran) that is better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces."
    ],
-   "backTranslation": "Great is the blessing of Allah and abundant His goodness, who, if He willed, would make for you, O Messenger, better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces.",
+   "backTranslation": "Great is the blessing of Allah and abundant His goodness, (alladhi in sha'a ja'ala laka) – O Messenger – (khayran) that is better than what they wished for you, that is, He would make for you in this world many gardens with rivers running through them, and make for you in them great palaces.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "25:10",
+     "ar": "الذي إن شاء جعل لك"
+    },
+    {
+     "ref": "25:10",
+     "ar": "خيرًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
