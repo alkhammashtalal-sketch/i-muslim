@@ -37,7 +37,7 @@ struct NextPrayerIntent: AppIntent {
 
 @available(iOS 16.0, *)
 struct NameOfDayIntent: AppIntent {
-    static let title = LocalizedStringResource("shortcut.name.title", defaultValue: "Name of Allah for today")
+    static let title = LocalizedStringResource("shortcut.name.title", defaultValue: "He is Allah")
     static let description = IntentDescription(LocalizedStringResource("shortcut.name.description", defaultValue: "Tells you the day’s Name of Allah as the app shows it, without opening it."))
     static let openAppWhenRun: Bool = false
     static let authenticationPolicy: IntentAuthenticationPolicy = .alwaysAllowed
@@ -74,7 +74,7 @@ struct MuslimShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: NextPrayerIntent(), phrases: ["When is the next prayer in \(.applicationName)", "Next prayer in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.next.short", defaultValue: "Next prayer"), systemImageName: "clock")
         AppShortcut(intent: OpenTasbihIntent(), phrases: ["Open the tasbih in \(.applicationName)", "Tasbih in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.tasbih.short", defaultValue: "Tasbih"), systemImageName: "circle.dotted")
-        AppShortcut(intent: NameOfDayIntent(), phrases: ["Name of Allah for today in \(.applicationName)", "Today's Name of Allah in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.name.short", defaultValue: "Name of Allah for today"), systemImageName: "sparkles")
+        AppShortcut(intent: NameOfDayIntent(), phrases: ["Name of Allah for today in \(.applicationName)", "Today's Name of Allah in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.name.short", defaultValue: "He is Allah"), systemImageName: "sparkles")
         AppShortcut(intent: OpenMawaqifIntent(situation: .travel), phrases: ["Travel prayer in \(.applicationName)"], shortTitle: "mawaqif.travel", systemImageName: "car")
         AppShortcut(intent: OpenMawaqifIntent(situation: .sleep), phrases: ["Sleep adhkar in \(.applicationName)"], shortTitle: "mawaqif.sleep", systemImageName: "moon")
         AppShortcut(intent: OpenMawaqifIntent(situation: .waking), phrases: ["Waking adhkar in \(.applicationName)"], shortTitle: "mawaqif.waking", systemImageName: "sunrise")
@@ -90,7 +90,7 @@ struct MuslimShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: NextPrayerIntent(), phrases: ["When is the next prayer in \(.applicationName)", "Next prayer in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.next.short", defaultValue: "Next prayer"), systemImageName: "clock")
         AppShortcut(intent: OpenTasbihIntent(), phrases: ["Open the tasbih in \(.applicationName)", "Tasbih in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.tasbih.short", defaultValue: "Tasbih"), systemImageName: "circle.dotted")
-        AppShortcut(intent: NameOfDayIntent(), phrases: ["Name of Allah for today in \(.applicationName)", "Today's Name of Allah in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.name.short", defaultValue: "Name of Allah for today"), systemImageName: "sparkles")
+        AppShortcut(intent: NameOfDayIntent(), phrases: ["Name of Allah for today in \(.applicationName)", "Today's Name of Allah in \(.applicationName)"], shortTitle: LocalizedStringResource("shortcut.name.short", defaultValue: "He is Allah"), systemImageName: "sparkles")
     }
 }
 #endif

@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): zh, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">今日的安拉尊名</string>
+    <string name="widget_name_name">他是安拉</string>
     <string name="widget_name_small_desc">日轮纹饰中的尊名，及其在99个中的序号</string>
     <string name="widget_name_medium_desc">日轮纹饰中的尊名，旁附其依据</string>
     <string name="widget_name_large_desc">尊名、依据及其各页，用“下一页”翻页</string>

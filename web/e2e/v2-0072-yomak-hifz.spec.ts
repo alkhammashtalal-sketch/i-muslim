@@ -12,7 +12,7 @@ import { namesRoute } from './names-stub'
 //   B2 «خطتي»: «تعاهدوا» under the setting, as our data has it; saved, «وِردي اليوم» comes first after the date card
 //   A6 «أوقف الخطة أيامًا»: no reason asked
 //   B8 the five minutes, «أدومها وإن قل» cut from the row
-//   D6 the Forty: 27 in two parts, 9 agreed upon
+//   D6 the Forty: the 42, all from HadeethEnc (decision 44 of 1.3, db406810), in two parts, 12 agreed upon; 41 (66535) in
 //   E1 the khatma: a month by default, seven suggested, never fewer than three days
 //   T  the self-test: no counter
 // SHOTS=dir saves each screen for the review (relay/w1/0072-review-queue/yomak-hifz/built/).
@@ -215,15 +215,17 @@ for (const [lang, width] of COMBOS)
       await shot(page, 'B8', lang, width)
     })
 
-    test('D6: the Forty: 27 in two parts, the agreed upon first; each title as our data has it', async ({ page }) => {
+    test('D6: the Forty: the 42 in two parts, the agreed upon first; each title as our data has it', async ({ page }) => {
       await setup(page)
       await go(page, lang, width, '/today/forty')
-      await expect(page.locator('.wd-forty-item')).toHaveCount(27, { timeout: 15000 })
-      await expect(page.locator('.wd-forty-item[data-part="agreed"]')).toHaveCount(9)
+      expect(FORTY).toHaveLength(42)
+      await expect(page.locator('.wd-forty-item')).toHaveCount(42, { timeout: 15000 })
+      await expect(page.locator('.wd-forty-item[data-part="agreed"]')).toHaveCount(12)
       const ids = await page.locator('.wd-forty-item').evaluateAll((els) => els.map((e) => e.getAttribute('data-hadith')))
       expect(ids).toEqual(FORTY.map((f) => f.id))
       expect(await page.locator('.wd-forty-title').first().textContent()).toBe(FORTY[0].title)
-      await expect(page.locator('[data-hadith="66535"]')).toHaveCount(0)
+      // Hadith 41 («حتى يكون هواه تبعًا») is among the 42 now, with its grade as HadeethEnc writes it (wird-0072.test.ts).
+      await expect(page.locator('[data-hadith="66535"]')).toHaveCount(1)
       await shot(page, 'D6', lang, width)
     })
 

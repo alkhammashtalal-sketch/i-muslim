@@ -385,7 +385,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 2,
+    "englishOnly": 0,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -581,7 +581,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 1279,
+    "englishOnly": 1163,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0

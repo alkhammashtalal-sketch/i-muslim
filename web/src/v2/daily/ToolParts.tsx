@@ -22,14 +22,17 @@ export function useTools() {
   return { lang, t, s: TOOLS[lang], num: numFmt(lang) }
 }
 
-export function ToolHead({ title }: { title: string }) {
+export function ToolHead({ title, sub }: { title: string; sub?: string }) {
   const { t } = useI18n()
   return (
     <div className="tool-head">
       <button type="button" className="v2-icon-btn" aria-label={t.back} onClick={() => (history.length > 1 ? history.back() : navigate('/'))}>
         <IconChevronBack />
       </button>
-      <h1>{title}</h1>
+      <div className="tool-head-text">
+        <h1>{title}</h1>
+        {sub && <p className="tool-head-sub">{sub}</p>}
+      </div>
     </div>
   )
 }

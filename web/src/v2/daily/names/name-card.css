@@ -128,6 +128,24 @@
 .nc-name-line {
   display: block;
 }
+/* «هو الله» over the shamsa and its line under it (add-on 0072-add169 §5). */
+.nc-title {
+  position: relative;
+  z-index: 1;
+  margin: 0 8px 8px;
+  line-height: 1.5;
+  color: var(--nc-gold2);
+}
+.nc-title b {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.nc-sub {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
 .nc-line {
   position: relative;
   z-index: 1;

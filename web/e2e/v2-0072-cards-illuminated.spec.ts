@@ -305,7 +305,7 @@ test.describe('the illuminated designs in every set', () => {
     await expect(page.getByTestId('name-page')).toHaveAttribute('data-n', String(n))
     await page.getByTestId('name-cards').click()
     await throughBuilder(page, 'ar')
-    await measured(page, `name-${n}-ar`, [['اسم الله لليوم', 0], ['الدليل', 'evidence'], ['أثره في قلبك (كلام التطبيق)', 'heart']])
+    await measured(page, `name-${n}-ar`, [['هو الله', 0], ['الدليل', 'evidence'], ['أثره في قلبك (كلام التطبيق)', 'heart']])
   })
 
   test('a saying of the Salaf', async ({ page }) => {

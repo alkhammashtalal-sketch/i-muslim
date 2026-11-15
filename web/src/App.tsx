@@ -741,7 +741,7 @@ export default function App() {
       </OnceOpened>
       {isNative() && (
         <Suspense fallback={null}>
-          <NativeDevice lang={lang} content={content} go={goNative} />
+          <NativeDevice lang={lang} content={content} go={goNative} welcomeUp={welcomeUp} />
         </Suspense>
       )}
     </I18nContext.Provider>

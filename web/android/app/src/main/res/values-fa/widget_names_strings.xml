@@ -2,7 +2,7 @@
 <!-- Made by scripts/i18n/native-later.mjs from scripts/i18n/native-later.json (add-on 0072-add158 §1.8): fa, machine translation
      like the rest of the interface in this language (CLAUDE.md §4); the words the interface already has are its pack's. -->
 <resources>
-    <string name="widget_name_name">نام الله برای امروز</string>
+    <string name="widget_name_name">او الله است</string>
     <string name="widget_name_small_desc">نام در شمسه، و شمارهٔ آن از ۹۹</string>
     <string name="widget_name_medium_desc">نام در شمسه، و دلیلش در کنار آن</string>
     <string name="widget_name_large_desc">نام، دلیل و صفحه‌هایش، که با دکمهٔ «بعدی» ورق می‌خورند</string>

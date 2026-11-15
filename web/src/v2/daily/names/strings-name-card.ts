@@ -9,6 +9,8 @@ import { withPacks } from '../../../i18n/pack-core'
 export type NameCardStrings = {
   /** The header's first words on the name of the Riyadh day. */
   today: string
+  /** The line under «هو الله» (add-on 0072-add169 §5). */
+  sub: string
   /** On another name's page: no date. */
   other: string
   /** «{n} من {count}» */
@@ -40,10 +42,11 @@ export type NameCardStrings = {
 }
 
 const ar: NameCardStrings = {
-  today: 'اسم الله لليوم',
+  today: 'هو الله',
+  sub: 'اسمٌ من أسمائه الحسنى كل يوم',
   other: 'اسم من أسماء الله',
   ofCount: '{n} من {count}',
-  cardLabel: 'اسم الله لليوم: {name}',
+  cardLabel: 'هو الله: {name}',
   evidence: 'الدليل',
   meaning: 'معنى الاسم عند العلماء',
   salaf: 'من أقوال السلف في الاسم',
@@ -61,10 +64,11 @@ const ar: NameCardStrings = {
 }
 
 const en: NameCardStrings = {
-  today: 'Allah’s Name for today',
+  today: 'He is Allah',
+  sub: 'One of His Most Beautiful Names, every day',
   other: 'A Name of Allah',
   ofCount: '{n} of {count}',
-  cardLabel: 'Allah’s Name for today: {name}',
+  cardLabel: 'He is Allah: {name}',
   evidence: 'The evidence',
   meaning: 'The meaning of the name according to the scholars',
   salaf: 'From the sayings of the Salaf on the name',
@@ -82,10 +86,11 @@ const en: NameCardStrings = {
 }
 
 const ur: NameCardStrings = {
-  today: 'آج کا اسمِ الٰہی',
+  today: 'وہی اللہ ہے',
+  sub: 'اس کے اسمائے حسنیٰ میں سے ایک نام، ہر روز',
   other: 'اللہ کے ناموں میں سے ایک نام',
   ofCount: '{count} میں سے {n}',
-  cardLabel: 'آج کا اسمِ الٰہی: {name}',
+  cardLabel: 'وہی اللہ ہے: {name}',
   evidence: 'دلیل',
   meaning: 'علما کے نزدیک اس نام کا معنی',
   salaf: 'اس نام کے بارے میں سلف کے اقوال سے',
@@ -103,10 +108,11 @@ const ur: NameCardStrings = {
 }
 
 const id: NameCardStrings = {
-  today: 'Nama Allah hari ini',
+  today: 'Dialah Allah',
+  sub: 'Satu dari nama-nama-Nya yang indah, setiap hari',
   other: 'Salah Satu Nama Allah',
   ofCount: '{n} dari {count}',
-  cardLabel: 'Nama Allah hari ini: {name}',
+  cardLabel: 'Dialah Allah: {name}',
   evidence: 'Dalil',
   meaning: 'Makna nama ini menurut para ulama',
   salaf: 'Dari perkataan Salaf tentang nama ini',
@@ -124,10 +130,11 @@ const id: NameCardStrings = {
 }
 
 const ms: NameCardStrings = {
-  today: 'Nama Allah hari ini',
+  today: 'Dia lah Allah',
+  sub: 'Satu daripada nama-nama-Nya yang sebaik-baiknya, setiap hari',
   other: 'Salah Satu Nama Allah',
   ofCount: '{n} daripada {count}',
-  cardLabel: 'Nama Allah hari ini: {name}',
+  cardLabel: 'Dia lah Allah: {name}',
   evidence: 'Dalil',
   meaning: 'Makna nama ini menurut para ulama',
   salaf: 'Daripada kata-kata Salaf tentang nama ini',
@@ -145,10 +152,11 @@ const ms: NameCardStrings = {
 }
 
 const tr: NameCardStrings = {
-  today: 'Günün Esmâsı',
+  today: 'O Allah’tır',
+  sub: 'Her gün O’nun en güzel isimlerinden biri',
   other: 'Allah’ın İsimlerinden Biri',
   ofCount: '{count} isimden {n}.',
-  cardLabel: 'Günün Esmâsı: {name}',
+  cardLabel: 'O Allah’tır: {name}',
   evidence: 'Delil',
   meaning: 'Âlimlere göre ismin anlamı',
   salaf: 'Selefin bu isimle ilgili sözlerinden',
@@ -166,10 +174,11 @@ const tr: NameCardStrings = {
 }
 
 const fr: NameCardStrings = {
-  today: 'Le Nom d’Allah du jour',
+  today: 'هو الله (Huwa Allāh)',
+  sub: 'Chaque jour, l’un de Ses noms les plus sublimes',
   other: 'Un des noms d’Allah',
   ofCount: '{n} sur {count}',
-  cardLabel: 'Le Nom d’Allah du jour : {name}',
+  cardLabel: 'هو الله (Huwa Allāh) : {name}',
   evidence: 'La preuve',
   meaning: 'Le sens du nom selon les savants',
   salaf: 'Des paroles des Salaf sur ce nom',
@@ -187,10 +196,11 @@ const fr: NameCardStrings = {
 }
 
 const es: NameCardStrings = {
-  today: 'El Nombre de Al-lah de hoy',
+  today: 'Él es Al-lah',
+  sub: 'Cada día, uno de Sus nombres más sublimes',
   other: 'Uno de los nombres de Al-lah',
   ofCount: '{n} de {count}',
-  cardLabel: 'El Nombre de Al-lah de hoy: {name}',
+  cardLabel: 'Él es Al-lah: {name}',
   evidence: 'La prueba',
   meaning: 'El significado del nombre según los sabios',
   salaf: 'De los dichos de los Salaf sobre el nombre',
@@ -208,10 +218,11 @@ const es: NameCardStrings = {
 }
 
 const bn: NameCardStrings = {
-  today: 'আজকের আল্লাহর নাম',
+  today: 'তিনিই আল্লাহ তা’আলা',
+  sub: 'প্রতিদিন তাঁর উত্তম নামসমূহের একটি',
   other: 'আল্লাহর নামসমূহের একটি',
   ofCount: '{count}টির মধ্যে {n}',
-  cardLabel: 'আজকের আল্লাহর নাম: {name}',
+  cardLabel: 'তিনিই আল্লাহ তা’আলা: {name}',
   evidence: 'দলিল',
   meaning: 'আলেমদের মতে নামটির অর্থ',
   salaf: 'এই নাম সম্পর্কে সালাফের উক্তি থেকে',
@@ -229,10 +240,11 @@ const bn: NameCardStrings = {
 }
 
 const hi: NameCardStrings = {
-  today: 'आज का अल्लाह का नाम',
+  today: 'वह अल्लाह ही है',
+  sub: 'हर दिन उसके अच्छे नामों में से एक नाम',
   other: 'अल्लाह के नामों में से एक नाम',
   ofCount: '{count} में से {n}',
-  cardLabel: 'आज का अल्लाह का नाम: {name}',
+  cardLabel: 'वह अल्लाह ही है: {name}',
   evidence: 'दलील',
   meaning: 'उलमा के अनुसार नाम का अर्थ',
   salaf: 'इस नाम के बारे में सलफ़ के कथनों से',

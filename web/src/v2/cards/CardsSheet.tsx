@@ -532,7 +532,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       </>
     )
   return (
-    <Sheet open={open} onClose={onClose} title={s.sheetTitle}>
+    <Sheet open={open} onClose={onClose} title={s.sheetTitle} sub={s.sheetSub}>
       <div className="cd-sheet" data-testid="cards-sheet">
         {body}
       </div>

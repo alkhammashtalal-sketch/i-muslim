@@ -256,7 +256,7 @@ enum MWFallback {
             "tasbih": ["المسبحة", "سبّح من الويدجت نفسها"],
             "adhkar": ["أذكار الوقت", "أذكار الصباح بعد الفجر، والمساء بعد العصر"],
             "mawaqif": ["أذكار", "افتح أذكار السفر والنوم وغيرها بلمسة"],
-            "name": ["اسم الله لليوم", "الاسم وشاهده من القرآن، وتتصفح صفحاته في الويدجت نفسها"],
+            "name": ["هو الله", "الاسم وشاهده من القرآن، وتتصفح صفحاته في الويدجت نفسها"],
             "salaf": ["من أقوال السلف", "قول من أقوال السلف كل يوم بكتابه وموضعه، بالعربية"],
         ], mawaqif: ["السفر", "النوم", "الاستيقاظ", "المنزل", "المسجد", "الطعام", "الكرب", "كل الأذكار"]),
         "en": Strings(openApp: "Open the app to update the times", names: [
@@ -268,7 +268,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Count from the widget itself"],
             "adhkar": ["Adhkar of the time", "Morning adhkar after Fajr, evening adhkar after Asr"],
             "mawaqif": ["Adhkar", "Open the adhkar for travel, sleep and more with a tap"],
-            "name": ["Name of Allah for today", "The name and its evidence from the Quran; turn its pages in the widget itself"],
+            "name": ["He is Allah", "The name and its evidence from the Quran; turn its pages in the widget itself"],
             "salaf": ["Sayings of the Salaf", "One saying of the Salaf a day, with its book and page, in Arabic"],
         ], mawaqif: ["Travel", "Sleep", "Waking up", "Home", "The mosque", "Food", "Distress", "All adhkar"]),
         "ur": Strings(openApp: "اوقات تازہ کرنے کے لیے ایپ کھولیں", names: [
@@ -280,7 +280,7 @@ enum MWFallback {
             "tasbih": ["تسبیح", "ویجیٹ ہی سے گنیں"],
             "adhkar": ["وقت کے اذکار", "فجر کے بعد صبح کے اذکار، عصر کے بعد شام کے"],
             "mawaqif": ["اذکار", "سفر، نیند اور دیگر اذکار ایک ٹچ میں کھولیں"],
-            "name": ["آج کا اسمِ الٰہی", "اسم اور قرآن سے اس کا شاہد؛ اس کے صفحات ویجیٹ ہی میں پلٹیں"],
+            "name": ["وہی اللہ ہے", "اسم اور قرآن سے اس کا شاہد؛ اس کے صفحات ویجیٹ ہی میں پلٹیں"],
             "salaf": ["سلف کے اقوال", "ہر روز سلف کا ایک قول، اپنی کتاب اور صفحے کے ساتھ، عربی میں"],
         ], mawaqif: ["سفر", "سونا", "جاگنا", "گھر", "مسجد", "کھانا", "پریشانی", "تمام اذکار"]),
         "id": Strings(openApp: "Buka aplikasi untuk memperbarui waktu", names: [
@@ -292,7 +292,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Hitung langsung dari widget"],
             "adhkar": ["Zikir waktu ini", "Zikir pagi setelah Subuh, zikir petang setelah Asar"],
             "mawaqif": ["Zikir", "Buka zikir bepergian, tidur, dan lainnya dengan sekali sentuh"],
-            "name": ["Nama Allah hari ini", "Nama dan dalilnya dari Al-Qur’an; buka halamannya di widget itu sendiri"],
+            "name": ["Dialah Allah", "Nama dan dalilnya dari Al-Qur’an; buka halamannya di widget itu sendiri"],
             "salaf": ["Perkataan Salaf", "Satu perkataan Salaf setiap hari, dengan kitab dan halamannya, dalam bahasa Arab"],
         ], mawaqif: ["Bepergian", "Tidur", "Bangun tidur", "Rumah", "Masjid", "Makan", "Kesusahan", "Semua zikir"]),
         "ms": Strings(openApp: "Buka aplikasi untuk mengemas kini waktu", names: [
@@ -304,7 +304,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Kira terus dari widget"],
             "adhkar": ["Zikir waktu ini", "Zikir pagi selepas Subuh, zikir petang selepas Asar"],
             "mawaqif": ["Zikir", "Buka zikir bermusafir, tidur dan lain-lain dengan sekali sentuh"],
-            "name": ["Nama Allah hari ini", "Nama dan dalilnya daripada al-Quran; selak halamannya dalam widget itu sendiri"],
+            "name": ["Dia lah Allah", "Nama dan dalilnya daripada al-Quran; selak halamannya dalam widget itu sendiri"],
             "salaf": ["Kata-kata Salaf", "Satu kata-kata Salaf setiap hari, dengan kitab dan halamannya, dalam bahasa Arab"],
         ], mawaqif: ["Bermusafir", "Tidur", "Bangun tidur", "Rumah", "Masjid", "Makan", "Kesusahan", "Semua zikir"]),
         "tr": Strings(openApp: "Vakitleri güncellemek için uygulamayı açın", names: [
@@ -316,7 +316,7 @@ enum MWFallback {
             "tasbih": ["Tesbih", "Widget üzerinden say"],
             "adhkar": ["Vaktin zikirleri", "Sabah namazından sonra sabah, ikindiden sonra akşam zikirleri"],
             "mawaqif": ["Zikirler", "Yolculuk, uyku ve diğer zikirleri tek dokunuşla açın"],
-            "name": ["Günün Esması", "İsim ve Kur’an’dan delili; sayfalarını widget’ın içinde çevirin"],
+            "name": ["O Allah’tır", "İsim ve Kur’an’dan delili; sayfalarını widget’ın içinde çevirin"],
             "salaf": ["Selef’in sözleri", "Her gün Selef’ten bir söz, kitabı ve sayfasıyla, Arapça"],
         ], mawaqif: ["Yolculuk", "Uyku", "Uyanma", "Ev", "Mescit", "Yemek", "Sıkıntı", "Tüm zikirler"]),
         "fr": Strings(openApp: "Ouvre l’application pour mettre à jour les horaires", names: [
@@ -328,7 +328,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Comptez depuis le widget lui-même"],
             "adhkar": ["Adhkar du moment", "Ceux du matin après Fajr, ceux du soir après Asr"],
             "mawaqif": ["Invocations", "Ouvrez les invocations du voyage, du sommeil et d’autres d’une touche"],
-            "name": ["Le nom d’Allah du jour", "Le nom et sa preuve tirée du Coran ; tournez ses pages dans le widget même"],
+            "name": ["هو الله (Huwa Allāh)", "Le nom et sa preuve tirée du Coran ; tournez ses pages dans le widget même"],
             "salaf": ["Paroles des Salaf", "Une parole des Salaf chaque jour, avec son livre et sa page, en arabe"],
         ], mawaqif: ["Le voyage", "Le sommeil", "Le réveil", "La maison", "La mosquée", "Le repas", "L'angoisse", "Toutes les invocations"]),
         "es": Strings(openApp: "Abre la aplicación para actualizar los horarios", names: [
@@ -340,7 +340,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Cuenta desde el propio widget"],
             "adhkar": ["Adhkar del momento", "Los de la mañana tras Fayr, los de la tarde tras Asr"],
             "mawaqif": ["Adhkar", "Abra los adhkar del viaje, del sueño y más con un toque"],
-            "name": ["El nombre de Allah de hoy", "El nombre y su evidencia del Corán; pasa sus páginas en el propio widget"],
+            "name": ["Él es Al-lah", "El nombre y su evidencia del Corán; pasa sus páginas en el propio widget"],
             "salaf": ["Dichos de los Salaf", "Un dicho de los Salaf cada día, con su libro y su página, en árabe"],
         ], mawaqif: ["El viaje", "El sueño", "Al despertar", "La casa", "La mezquita", "La comida", "La angustia", "Todos los adhkar"]),
         "bn": Strings(openApp: "সময় হালনাগাদ করতে অ্যাপ খুলুন", names: [
@@ -352,7 +352,7 @@ enum MWFallback {
             "tasbih": ["তাসবিহ", "উইজেট থেকেই গুনুন"],
             "adhkar": ["সময়ের যিকির", "ফজরের পর সকালের, আসরের পর সন্ধ্যার যিকির"],
             "mawaqif": ["যিকির", "এক ছোঁয়ায় সফর, ঘুম ও অন্যান্য যিকির খুলুন"],
-            "name": ["আজকের আল্লাহর নাম", "নামটি ও কুরআন থেকে তার দলিল; উইজেটেই এর পাতা উল্টান"],
+            "name": ["তিনিই আল্লাহ তা’আলা", "নামটি ও কুরআন থেকে তার দলিল; উইজেটেই এর পাতা উল্টান"],
             "salaf": ["সালাফের বাণী", "প্রতিদিন সালাফের একটি বাণী, তার গ্রন্থ ও পৃষ্ঠাসহ, আরবিতে"],
         ], mawaqif: ["সফর", "ঘুম", "জাগরণ", "ঘর", "মসজিদ", "খাবার", "বিপদ ও দুশ্চিন্তা", "সব যিকির"]),
         "hi": Strings(openApp: "समय अपडेट करने के लिए ऐप खोलें", names: [
@@ -364,7 +364,7 @@ enum MWFallback {
             "tasbih": ["तस्बीह", "विजेट से ही गिनें"],
             "adhkar": ["समय के अज़कार", "फ़ज्र के बाद सुबह के, अस्र के बाद शाम के अज़कार"],
             "mawaqif": ["अज़कार", "एक टच में सफ़र, नींद और दूसरे अज़कार खोलें"],
-            "name": ["आज का अल्लाह का नाम", "नाम और क़ुरआन से उसका प्रमाण; उसके पन्ने विजेट में ही पलटें"],
+            "name": ["वह अल्लाह ही है", "नाम और क़ुरआन से उसका प्रमाण; उसके पन्ने विजेट में ही पलटें"],
             "salaf": ["सलफ़ के कथन", "हर दिन सलफ़ का एक कथन, उसकी किताब और पन्ने के साथ, अरबी में"],
         ], mawaqif: ["सफ़र", "सोना", "जागना", "घर", "मस्जिद", "खाना", "परेशानी", "सभी अज़कार"]),
         "fa": Strings(openApp: "برای به‌روزرسانی اوقات، برنامه را باز کنید", names: [
@@ -376,7 +376,7 @@ enum MWFallback {
             "tasbih": ["تسبیح", "از خود ابزارک بشمارید"],
             "adhkar": ["اذکار این وقت", "اذکار صبح پس از فجر، اذکار شام پس از عصر"],
             "mawaqif": ["اذکار", "اذکار سفر، خواب و دیگر موقعیت‌ها را با یک لمس باز کنید"],
-            "name": ["نام الله برای امروز", "نام و دلیلش از قرآن؛ صفحه‌هایش را در خود ابزارک ورق بزنید"],
+            "name": ["او الله است", "نام و دلیلش از قرآن؛ صفحه‌هایش را در خود ابزارک ورق بزنید"],
             "salaf": ["از گفتار سلف", "هر روز سخنی از سلف، با کتاب و صفحه‌اش، به عربی"],
         ], mawaqif: ["سفر", "خواب", "بیدار شدن", "خانه", "مسجد", "خوراک", "اندوه سخت", "همهٔ اذکار"]),
         "ru": Strings(openApp: "Откройте приложение, чтобы обновить время", names: [
@@ -388,7 +388,7 @@ enum MWFallback {
             "tasbih": ["Тасбих", "Считайте прямо в виджете"],
             "adhkar": ["Азкары этого времени", "Утренние азкары после Фаджра, вечерние — после Асра"],
             "mawaqif": ["Азкары", "Открывайте азкары для поездки, сна и других случаев одним касанием"],
-            "name": ["Имя Аллаха на сегодня", "Имя и довод из Корана; листайте страницы прямо в виджете"],
+            "name": ["Он — Аллах", "Имя и довод из Корана; листайте страницы прямо в виджете"],
             "salaf": ["Изречения праведных предшественников", "Одно изречение праведных предшественников в день, с книгой и страницей, на арабском"],
         ], mawaqif: ["Поездка", "Сон", "Пробуждение", "Дом", "Мечеть", "Еда", "Беда", "Все азкары"]),
         "zh": Strings(openApp: "打开应用以更新时间", names: [
@@ -400,7 +400,7 @@ enum MWFallback {
             "tasbih": ["赞念", "直接在小组件中计数"],
             "adhkar": ["当时的记念词", "晨礼后为早晨记念词，晡礼后为傍晚记念词"],
             "mawaqif": ["记念词", "轻触即可打开旅行、睡前等记念词"],
-            "name": ["今日的安拉尊名", "尊名及其出自《古兰经》的依据；可在小组件中直接翻页"],
+            "name": ["他是安拉", "尊名及其出自《古兰经》的依据；可在小组件中直接翻页"],
             "salaf": ["先贤语录", "每天一句先贤语录，附书名和页码，为阿拉伯语"],
         ], mawaqif: ["旅行", "睡眠", "醒来", "家", "清真寺", "饮食", "忧患", "全部记念词"]),
         "sw": Strings(openApp: "Fungua programu kusasisha nyakati", names: [
@@ -412,7 +412,7 @@ enum MWFallback {
             "tasbih": ["Tasbihi", "Hesabu kutoka wijeti yenyewe"],
             "adhkar": ["Adhkari za wakati huu", "Adhkari za asubuhi baada ya Alfajiri, za jioni baada ya Alasiri"],
             "mawaqif": ["Adhkari", "Fungua adhkari za safari, kulala na nyinginezo kwa mguso mmoja"],
-            "name": ["Jina la Allah la leo", "Jina na dalili yake kutoka Qur'ani; pitia kurasa zake katika wijeti yenyewe"],
+            "name": ["Yeye ndiye Mwenyezi Mungu", "Jina na dalili yake kutoka Qur'ani; pitia kurasa zake katika wijeti yenyewe"],
             "salaf": ["Kauli za Salaf", "Kauli moja ya Salaf kila siku, pamoja na kitabu na ukurasa wake, kwa Kiarabu"],
         ], mawaqif: ["Safari", "Kulala", "Kuamka", "Nyumbani", "Msikiti", "Chakula", "Dhiki", "Adhkari zote"]),
         "ha": Strings(openApp: "Buɗe manhajar don sabunta lokuta", names: [
@@ -424,7 +424,7 @@ enum MWFallback {
             "tasbih": ["Tasbihi", "Ƙirga daga widget ɗin da kansa"],
             "adhkar": ["Zikiran lokaci", "Zikiran safiya bayan Asuba, zikiran yamma bayan La'asar"],
             "mawaqif": ["Zikirai", "Buɗe zikiran tafiya, barci da sauransu da taɓawa ɗaya"],
-            "name": ["Sunan Allah na yau", "Sunan da dalilinsa daga Alƙur'ani; juya shafukansa a cikin widget ɗin da kansa"],
+            "name": ["Shi ne Allah", "Sunan da dalilinsa daga Alƙur'ani; juya shafukansa a cikin widget ɗin da kansa"],
             "salaf": ["Maganganun Magabata", "Magana ɗaya ta Magabata kowace rana, tare da littafinta da shafinta, da Larabci"],
         ], mawaqif: ["Tafiya", "Barci", "Farkawa", "Gida", "Masallaci", "Abinci", "Damuwa", "Dukkan zikirai"]),
         "de": Strings(openApp: "Öffnen Sie die App, um die Zeiten zu aktualisieren", names: [
@@ -436,7 +436,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Direkt im Widget zählen"],
             "adhkar": ["Adhkar der Tageszeit", "Morgen-Adhkar nach Fadschr, Abend-Adhkar nach Asr"],
             "mawaqif": ["Adhkar", "Die Adhkar für Reise, Schlaf und mehr mit einem Tippen öffnen"],
-            "name": ["Name Allahs für heute", "Der Name und sein Beleg aus dem Quran; blättern Sie seine Seiten direkt im Widget"],
+            "name": ["Er ist Allah", "Der Name und sein Beleg aus dem Quran; blättern Sie seine Seiten direkt im Widget"],
             "salaf": ["Aussprüche der Salaf", "Ein Ausspruch der Salaf pro Tag, mit Buch und Seite, auf Arabisch"],
         ], mawaqif: ["Reise", "Schlaf", "Aufwachen", "Zuhause", "Die Moschee", "Essen", "Bedrängnis", "Alle Adhkar"]),
         "ps": Strings(openApp: "د وختونو د تازه کولو لپاره اپلیکېشن پرانیزئ", names: [
@@ -448,7 +448,7 @@ enum MWFallback {
             "tasbih": ["تسبیح", "په خپله وېجټ کې شمېرنه"],
             "adhkar": ["د وخت اذکار", "له سهار وروسته د سهار اذکار، له مازدیګر وروسته د ماښام اذکار"],
             "mawaqif": ["اذکار", "د سفر، خوب او نورو اذکار په یوه لمس پرانیزئ"],
-            "name": ["د نن ورځې لپاره د الله نوم", "نوم او له قرآن څخه د هغه دلیل؛ مخونه یې په خپله وېجټ کې واړوئ"],
+            "name": ["هو الله", "نوم او له قرآن څخه د هغه دلیل؛ مخونه یې په خپله وېجټ کې واړوئ"],
             "salaf": ["د سلفو وینا", "هره ورځ د سلفو یوه وینا، له خپل کتاب او مخ سره، په عربي"],
         ], mawaqif: ["سفر", "خوب", "راویښېدل", "کور", "جومات", "خواړه", "پرېشاني", "ټول اذکار"]),
         "uz": Strings(openApp: "Вақтларни янгилаш учун иловани очинг", names: [
@@ -460,7 +460,7 @@ enum MWFallback {
             "tasbih": ["Тасбеҳ", "Виджетнинг ўзидан санаш"],
             "adhkar": ["Вақт зикрлари", "Бомдоддан кейин тонг зикрлари, асрдан кейин кеч зикрлари"],
             "mawaqif": ["Зикрлар", "Сафар, уйқу ва бошқа зикрларни бир тегишда очинг"],
-            "name": ["Бугунги Аллоҳ исми", "Исм ва унинг Қуръондан далили; саҳифаларини виджетнинг ўзида варақланг"],
+            "name": ["هو الله (Ҳува Аллоҳ)", "Исм ва унинг Қуръондан далили; саҳифаларини виджетнинг ўзида варақланг"],
             "salaf": ["Салафлар сўзлари", "Ҳар куни салафларнинг бир сўзи, китоби ва саҳифаси билан, араб тилида"],
         ], mawaqif: ["Сафар", "Уйқу", "Уйғониш", "Уй", "Масжид", "Таом", "Ғам-ташвиш", "Барча зикрлар"]),
         "bs": Strings(openApp: "Otvorite aplikaciju da ažurirate vremena", names: [
@@ -472,7 +472,7 @@ enum MWFallback {
             "tasbih": ["Tespih", "Brojite u samom vidžetu"],
             "adhkar": ["Zikrovi vremena", "Jutarnji zikrovi nakon sabaha, večernji nakon ikindije"],
             "mawaqif": ["Zikrovi", "Otvorite zikrove za putovanje, spavanje i drugo jednim dodirom"],
-            "name": ["Allahovo ime za danas", "Ime i njegov dokaz iz Kur'ana; listajte stranice u samom vidžetu"],
+            "name": ["On je Allah", "Ime i njegov dokaz iz Kur'ana; listajte stranice u samom vidžetu"],
             "salaf": ["Izreke selefa", "Jedna izreka selefa dnevno, s knjigom i stranicom, na arapskom"],
         ], mawaqif: ["Putovanje", "Spavanje", "Buđenje", "Kuća", "Džamija", "Hrana", "Nevolja", "Svi zikrovi"]),
         "so": Strings(openApp: "Fur barnaamijka si aad u cusboonaysiiso waqtiyada", names: [
@@ -484,7 +484,7 @@ enum MWFallback {
             "tasbih": ["Tasbiix", "Ka tiri widget-ka laftiisa"],
             "adhkar": ["Adkaarta waqtiga", "Adkaarta subaxa Subaxa kadib, adkaarta galabta Casarka kadib"],
             "mawaqif": ["Adkaarta", "Ku fur adkaarta safarka, hurdada iyo kuwo kale hal taabasho"],
-            "name": ["Magaca Alle ee maanta", "Magaca iyo daliilkiisa Quraanka; boggiisa ku rog widget-ka laftiisa"],
+            "name": ["Waa Allaah", "Magaca iyo daliilkiisa Quraanka; boggiisa ku rog widget-ka laftiisa"],
             "salaf": ["Hadallada Salafka", "Hal hadal oo Salafka ah maalin kasta, iyo kitaabkiisa iyo boggiisa, Carabi"],
         ], mawaqif: ["Safarka", "Hurdada", "Toosidda", "Guriga", "Masjidka", "Cuntada", "Murugada", "Dhammaan adkaarta"]),
         "am": Strings(openApp: "ሰዓታቱን ለማዘመን መተግበሪያውን ይክፈቱ", names: [
@@ -496,7 +496,7 @@ enum MWFallback {
             "tasbih": ["ተስቢሕ", "ከዊጀቱ ራሱ ይቁጠሩ"],
             "adhkar": ["የሰዓቱ አዝካር", "ከፈጅር በኋላ የጠዋት አዝካር፣ ከዐስር በኋላ የማታ አዝካር"],
             "mawaqif": ["አዝካር", "የጉዞ፣ የእንቅልፍ እና ሌሎች አዝካርን በአንድ መንካት ይክፈቱ"],
-            "name": ["የዛሬው የአላህ ስም", "ስሙ እና ከቁርኣን ማስረጃው፤ ገጾቹን በዊጀቱ ራሱ ይግለጡ"],
+            "name": ["እርሱ አላህ ነው", "ስሙ እና ከቁርኣን ማስረጃው፤ ገጾቹን በዊጀቱ ራሱ ይግለጡ"],
             "salaf": ["የሰለፎች ንግግሮች", "በየቀኑ የሰለፎች አንድ ንግግር፣ ከመጽሐፉና ከገጹ ጋር፣ በዐረብኛ"],
         ], mawaqif: ["ጉዞ", "እንቅልፍ", "መንቃት", "ቤት", "መስጂድ", "ምግብ", "ጭንቀት", "ሁሉም አዝካር"]),
         "yo": Strings(openApp: "Ẹ ṣi ohun elo naa lati ṣe imudojuiwọn awọn akoko", names: [
@@ -508,7 +508,7 @@ enum MWFallback {
             "tasbih": ["Tasbiih", "Ka a lati inu widget funra rẹ"],
             "adhkar": ["Awọn iranti asiko yii", "Awọn iranti owurọ lẹyin Subhi, awọn iranti irọlẹ lẹyin Asri"],
             "mawaqif": ["Awọn iranti", "Ṣi awọn iranti irin-ajo, oorun ati awọn miiran pẹlu titẹ kan"],
-            "name": ["Orukọ Allahu ti oni", "Orukọ naa ati ẹri rẹ lati inu Al-Kuraani; ẹ yi awọn oju-iwe rẹ ninu widget funra rẹ"],
+            "name": ["Òun ni Allāhu", "Orukọ naa ati ẹri rẹ lati inu Al-Kuraani; ẹ yi awọn oju-iwe rẹ ninu widget funra rẹ"],
             "salaf": ["Awọn ọrọ awọn Salaf", "Ọrọ kan lati ọdọ awọn Salaf lojoojumọ, pẹlu iwe rẹ ati oju-iwe rẹ, ni ede Larubawa"],
         ], mawaqif: ["Irin-ajo", "Oorun", "Jiji", "Ile", "Mọṣalaaṣi", "Ounjẹ", "Ibanujẹ", "Gbogbo awọn iranti"]),
         "tl": Strings(openApp: "Buksan ang app para i-update ang mga oras", names: [
@@ -520,7 +520,7 @@ enum MWFallback {
             "tasbih": ["Tasbīḥ", "Magbilang mula mismo sa widget"],
             "adhkar": ["Adhkār sa oras na ito", "Adhkār sa umaga pagkatapos ng Fajr, adhkār sa gabi pagkatapos ng Asr"],
             "mawaqif": ["Adhkār", "Buksan sa isang tap ang adhkār sa paglalakbay, pagtulog at iba pa"],
-            "name": ["Pangalan ni Allāh ngayong araw", "Ang pangalan at ang patunay nito mula sa Qur'ān; ilipat ang mga pahina nito sa mismong widget"],
+            "name": ["Siya ay si Allāh", "Ang pangalan at ang patunay nito mula sa Qur'ān; ilipat ang mga pahina nito sa mismong widget"],
             "salaf": ["Mga sinabi ng mga Salaf", "Isang sinabi ng mga Salaf bawat araw, kasama ang aklat at pahina nito, sa Arabe"],
         ], mawaqif: ["Paglalakbay", "Pagtulog", "Paggising", "Bahay", "Ang masjid", "Pagkain", "Pighati", "Lahat ng adhkār"]),
         "ta": Strings(openApp: "நேரங்களைப் புதுப்பிக்கச் செயலியைத் திறங்கள்", names: [
@@ -532,7 +532,7 @@ enum MWFallback {
             "tasbih": ["தஸ்பீஹ்", "விட்ஜெட்டிலிருந்தே எண்ணுங்கள்"],
             "adhkar": ["நேரத்திற்கான அத்கார்", "ஃபஜ்ருக்குப் பின் காலை அத்கார், அஸ்ருக்குப் பின் மாலை அத்கார்"],
             "mawaqif": ["அத்கார்", "பயணம், உறக்கம் மற்றும் பலவற்றுக்கான அத்கார்களை ஒரு தட்டலில் திறங்கள்"],
-            "name": ["இன்றைய அல்லாஹ்வின் திருநாமம்", "திருநாமமும் குர்ஆனிலிருந்து அதன் ஆதாரமும்; அதன் பக்கங்களை விட்ஜெட்டிலேயே புரட்டுங்கள்"],
+            "name": ["அவன்தான் அல்லாஹ்", "திருநாமமும் குர்ஆனிலிருந்து அதன் ஆதாரமும்; அதன் பக்கங்களை விட்ஜெட்டிலேயே புரட்டுங்கள்"],
             "salaf": ["ஸலஃபுகளின் கூற்றுகள்", "ஒவ்வொரு நாளும் ஸலஃபுகளின் ஒரு கூற்று, அதன் நூல் மற்றும் பக்கத்துடன், அரபியில்"],
         ], mawaqif: ["பயணம்", "உறக்கம்", "விழித்தல்", "வீடு", "பள்ளிவாசல்", "உணவு", "துயரம்", "அனைத்து அத்கார்"]),
         "ml": Strings(openApp: "സമയങ്ങൾ പുതുക്കാൻ ആപ്പ് തുറക്കുക", names: [
@@ -544,7 +544,7 @@ enum MWFallback {
             "tasbih": ["തസ്ബീഹ്", "വിഡ്ജറ്റിൽ നിന്ന് തന്നെ എണ്ണുക"],
             "adhkar": ["സമയത്തിന്റെ അദ്കാർ", "ഫജ്റിന് ശേഷം പ്രഭാത അദ്കാർ, അസ്റിന് ശേഷം പ്രദോഷ അദ്കാർ"],
             "mawaqif": ["അദ്കാർ", "യാത്ര, ഉറക്കം തുടങ്ങിയവയുടെ അദ്കാർ ഒറ്റ ടാപ്പിൽ തുറക്കുക"],
-            "name": ["ഇന്നത്തെ അല്ലാഹുവിന്റെ നാമം", "നാമവും ഖുർആനിൽ നിന്നുള്ള തെളിവും; അതിന്റെ പേജുകൾ വിഡ്ജറ്റിൽ തന്നെ മറിക്കുക"],
+            "name": ["അല്ലാഹുവാണവന്‍", "നാമവും ഖുർആനിൽ നിന്നുള്ള തെളിവും; അതിന്റെ പേജുകൾ വിഡ്ജറ്റിൽ തന്നെ മറിക്കുക"],
             "salaf": ["സലഫിന്റെ വചനങ്ങൾ", "ഓരോ ദിവസവും സലഫിന്റെ ഒരു വചനം, ഗ്രന്ഥവും പേജും സഹിതം, അറബിയിൽ"],
         ], mawaqif: ["യാത്ര", "ഉറക്കം", "ഉണരൽ", "വീട്", "പള്ളി", "ഭക്ഷണം", "ദുരിതം", "എല്ലാ അദ്കാറുകളും"]),
         "ku": Strings(openApp: "بۆ نوێکردنەوەی کاتەکان ئەپەکە بکەنەوە", names: [
@@ -556,7 +556,7 @@ enum MWFallback {
             "tasbih": ["تەسبیح", "لە خودی ویجێتەکەوە بژمێرن"],
             "adhkar": ["زیکرەکانی کات", "زیکرەکانی بەیانی دوای نوێژی بەیانی، زیکرەکانی ئێوارە دوای عەسر"],
             "mawaqif": ["زیکرەکان", "زیکرەکانی سەفەر و خەوتن و ئەوانی تر بە یەک لێدان بکەنەوە"],
-            "name": ["ناوی خوای ئەمڕۆ", "ناوەکە و بەڵگەکەی لە قورئانەوە؛ لاپەڕەکانی لە خودی ویجێتەکەدا هەڵبدەنەوە"],
+            "name": ["هو الله", "ناوەکە و بەڵگەکەی لە قورئانەوە؛ لاپەڕەکانی لە خودی ویجێتەکەدا هەڵبدەنەوە"],
             "salaf": ["وتەکانی پێشینان", "هەموو ڕۆژێک وتەیەکی پێشینان، لەگەڵ کتێب و لاپەڕەکەی، بە عەرەبی"],
         ], mawaqif: ["سەفەر", "خەوتن", "لەخەوهەستان", "ماڵ", "مزگەوت", "خواردن", "خەم و پەژارە", "هەموو زیکرەکان"]),
         "th": Strings(openApp: "เปิดแอปเพื่ออัปเดตเวลาละหมาด", names: [
@@ -568,7 +568,7 @@ enum MWFallback {
             "tasbih": ["ตัสเบียะห์", "นับได้จากวิดเจ็ตเลย"],
             "adhkar": ["อัซการตามเวลา", "อัซการยามเช้าหลังศุบฮิ อัซการยามเย็นหลังอัศริ"],
             "mawaqif": ["อัซการ", "เปิดอัซการการเดินทาง ก่อนนอน และอื่น ๆ ด้วยการแตะครั้งเดียว"],
-            "name": ["พระนามของอัลลอฮ์ประจำวัน", "พระนามและหลักฐานจากอัลกุรอาน พลิกหน้าได้ในวิดเจ็ตเลย"],
+            "name": ["พระองค์คืออัลลอฮ์", "พระนามและหลักฐานจากอัลกุรอาน พลิกหน้าได้ในวิดเจ็ตเลย"],
             "salaf": ["คำพูดของสะลัฟ", "คำพูดของสะลัฟวันละหนึ่งบท พร้อมชื่อตำราและหน้า เป็นภาษาอาหรับ"],
         ], mawaqif: ["การเดินทาง", "การนอน", "การตื่นนอน", "บ้าน", "มัสยิด", "อาหาร", "ความทุกข์ยาก", "อัซการทั้งหมด"]),
         "vi": Strings(openApp: "Mở ứng dụng để cập nhật giờ lễ nguyện", names: [
@@ -580,7 +580,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Đếm ngay trên tiện ích"],
             "adhkar": ["Azkar theo thời điểm", "Azkar buổi sáng sau Fajr, Azkar buổi chiều sau Asr"],
             "mawaqif": ["Azkar", "Mở Azkar khi đi xa, trước khi ngủ và những Azkar khác bằng một chạm"],
-            "name": ["Tên gọi của Allah hôm nay", "Tên gọi và bằng chứng từ Kinh Qur'an; lật trang ngay trên tiện ích"],
+            "name": ["Ngài là Allah", "Tên gọi và bằng chứng từ Kinh Qur'an; lật trang ngay trên tiện ích"],
             "salaf": ["Lời của các Salaf", "Mỗi ngày một lời của các Salaf, kèm sách và trang, bằng tiếng Ả Rập"],
         ], mawaqif: ["Đi xa", "Giấc ngủ", "Thức dậy", "Nhà", "Masjid", "Ăn uống", "Phiền muộn", "Tất cả Azkar"]),
         "ja": Strings(openApp: "時刻を更新するにはアプリを開いてください", names: [
@@ -592,7 +592,7 @@ enum MWFallback {
             "tasbih": ["タスビーフ", "ウィジェットからそのまま数える"],
             "adhkar": ["時間帯のズィクル", "ファジュル後は朝のズィクル、アスル後は夕方のズィクル"],
             "mawaqif": ["ズィクル", "旅、睡眠などのズィクルをワンタップで開く"],
-            "name": ["今日のアッラーの御名", "御名とクルアーンからの根拠。ページはウィジェットの中でめくれます"],
+            "name": ["かれはアッラー", "御名とクルアーンからの根拠。ページはウィジェットの中でめくれます"],
             "salaf": ["サラフの言葉", "毎日一つのサラフの言葉を、書名とページを添えて、アラビア語で"],
         ], mawaqif: ["旅", "睡眠", "目覚め", "家", "モスク", "食事", "苦難", "すべてのズィクル"]),
         "pt": Strings(openApp: "Abra o app para atualizar os horários", names: [
@@ -604,7 +604,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Conte direto no widget"],
             "adhkar": ["Adhkar do momento", "Adhkar da manhã depois do Fajr, adhkar da tarde depois do Asr"],
             "mawaqif": ["Adhkar", "Abra com um toque os adhkar da viagem, do sono e outros"],
-            "name": ["O Nome de Allah de hoje", "O nome e a sua evidência do Alcorão; passe as suas páginas no próprio widget"],
+            "name": ["Ele é Allah", "O nome e a sua evidência do Alcorão; passe as suas páginas no próprio widget"],
             "salaf": ["Ditos dos Salaf", "Um dito dos Salaf por dia, com o seu livro e a sua página, em árabe"],
         ], mawaqif: ["Viagem", "Sono", "Ao acordar", "Casa", "A mesquita", "Comida", "Aflição", "Todos os adhkar"]),
         "it": Strings(openApp: "Apri l’app per aggiornare gli orari", names: [
@@ -616,7 +616,7 @@ enum MWFallback {
             "tasbih": ["Tasbih", "Conta direttamente dal widget"],
             "adhkar": ["Adhkar del momento", "Adhkar del mattino dopo il Fajr, adhkar della sera dopo l’Asr"],
             "mawaqif": ["Adhkar", "Apri con un tocco gli adhkar del viaggio, del sonno e altri"],
-            "name": ["Il Nome di Allah di oggi", "Il nome e la sua prova dal Corano; sfoglia le sue pagine nel widget stesso"],
+            "name": ["Lui è Allāh", "Il nome e la sua prova dal Corano; sfoglia le sue pagine nel widget stesso"],
             "salaf": ["Detti dei Salaf", "Un detto dei Salaf al giorno, con il suo libro e la sua pagina, in arabo"],
         ], mawaqif: ["Viaggio", "Sonno", "Il risveglio", "Casa", "La moschea", "Cibo", "Angoscia", "Tutti gli adhkar"]),
         "az": Strings(openApp: "Vaxtları yeniləmək üçün tətbiqi açın", names: [
@@ -628,7 +628,7 @@ enum MWFallback {
             "tasbih": ["Təsbeh", "Birbaşa vidjetdən sayın"],
             "adhkar": ["Vaxtın zikrləri", "Sübhdən sonra səhər zikrləri, əsrdən sonra axşam zikrləri"],
             "mawaqif": ["Zikrlər", "Səfər, yuxu və digər zikrləri bir toxunuşla açın"],
-            "name": ["Bu günün Allah adı", "Ad və onun Qurandan dəlili; səhifələrini vidjetin özündə çevirin"],
+            "name": ["هو الله (Huwa Allāh)", "Ad və onun Qurandan dəlili; səhifələrini vidjetin özündə çevirin"],
             "salaf": ["Sələfin sözləri", "Hər gün sələfin bir sözü, kitabı və səhifəsi ilə, ərəbcə"],
         ], mawaqif: ["Səfər", "Yuxu", "Oyanma", "Ev", "Məscid", "Yemək", "Kədər", "Bütün zikrlər"]),
     ]

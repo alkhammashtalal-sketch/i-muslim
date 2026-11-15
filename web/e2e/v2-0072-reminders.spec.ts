@@ -76,8 +76,8 @@ async function openSettings(page: Page, lang: 'ar' | 'en') {
 }
 
 const SWITCHES = {
-  ar: ['تذكير يوم الجمعة', 'تذكير صيام الأيام البيض', 'تذكير صيام الاثنين والخميس', 'تذكير اسم الله لليوم'],
-  en: ['Friday reminder', 'Reminder to fast the White Days', 'Reminder to fast Monday and Thursday', 'Reminder of the Name of Allah for today'],
+  ar: ['تذكير يوم الجمعة', 'تذكير صيام الأيام البيض', 'تذكير صيام الاثنين والخميس', 'تذكير «هو الله»'],
+  en: ['Friday reminder', 'Reminder to fast the White Days', 'Reminder to fast Monday and Thursday', 'Reminder: «He is Allah»'],
 }
 
 test.describe('0072-add30 §5: the optional reminders in the settings', () => {

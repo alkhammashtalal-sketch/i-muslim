@@ -190,8 +190,10 @@ export type NameEvidence = { kind: 'ayah'; text: string; ayaLabel: string; refLi
 export type QuoteNote = { text: string; rtl: boolean }
 export type NameImageInput = {
   name: string
-  /** «اسم الله لليوم» */
+  /** «هو الله» */
   title: string
+  /** «اسمٌ من أسمائه الحسنى كل يوم», small under the title (add-on 0072-add169 §5); none on another name's image. */
+  sub?: string
   evidence: NameEvidence
   quoteNote?: QuoteNote | null
   hijri: string
@@ -331,13 +333,19 @@ export async function drawNameImage(input: NameImageInput): Promise<HTMLCanvasEl
   ctx.textBaseline = 'middle'
   const cx = W / 2
 
-  // «اسم الله لليوم», then the shamsa with the name in it.
+  // «هو الله» and its line, then the shamsa with the name in it.
   const titleY = story ? 150 : 104
   ctx.fillStyle = c.gold
   ctx.font = `600 ${story ? 46 : 36}px ${UI_FONT}`
   ctx.fillText(input.title, cx, titleY)
+  const subH = input.sub ? (story ? 46 : 32) : 0
+  if (input.sub) {
+    ctx.fillStyle = c.muted
+    ctx.font = `500 ${story ? 32 : 24}px ${UI_FONT}`
+    ctx.fillText(input.sub, cx, titleY + (story ? 52 : 38))
+  }
   const size = story ? 620 : 380
-  const top = titleY + (story ? 50 : 32)
+  const top = titleY + (story ? 50 : 32) + subH
   shamsa(ctx, img, cx, top, size, input.look)
   nameInDisc(ctx, input.name, cx, top + size / 2, size * SHAMSA_DISC)
 

@@ -2325,6 +2325,9 @@
    "m.allah": {
     "ar": "الله",
     "translit": "Allāh",
+    "arForms": [
+     "لله"
+    ],
     "render": "اللہ",
     "back": "Allah"
    },

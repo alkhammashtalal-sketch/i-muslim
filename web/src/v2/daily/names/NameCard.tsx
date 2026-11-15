@@ -681,7 +681,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const hijri = day ? hijriDisc(lang, riyadhNoon(day), 'Asia/Riyadh', offset)?.full ?? '' : ''
   // The line's parts apart, a small gold star between them: a middle dot beside Arabic digits reads as a zero («٠»).
   const place = numLabel(e, num)
-  const line = [day ? c.today : c.other, place && fill(c.ofCount, { n: place, count: num(data.count) }), hijri].filter(Boolean)
+  // «هو الله» over the shamsa with its line under it (add-on 0072-add169 §5); the line under the shamsa keeps «n من 99» and the date.
+  const line = [day ? '' : c.other, place && fill(c.ofCount, { n: place, count: num(data.count) }), hijri].filter(Boolean)
   const outside = lang !== 'ar'
   const quoteNote = outside ? (
     <p className="nc-note" lang={lang}>
@@ -705,6 +706,12 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
       <header className="nc-head">
         <SkyStarsLayer />
         <span className="nc-frame" aria-hidden="true" />
+        {day && (
+          <p className="nc-title" data-testid="name-title">
+            <b>{c.today}</b>
+            <span className="nc-sub">{c.sub}</span>
+          </p>
+        )}
         <ShamsaName name={e.name} />
         <p className="nc-line" data-testid="name-line">
           {line.map((x, i) => (

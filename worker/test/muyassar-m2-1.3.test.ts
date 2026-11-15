@@ -354,6 +354,36 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('فلما جاءها نودي أن بورك من في النار ومن حولها', A4)).toBeNull()
   })
 
+  it('decision 89: the hamza seat «ؤ» (Muyassar) and «ء» on the line (ayah) are one word at matching; the bytes returned are the ayah’s; a different word stays different', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    const A = 'فَإِن كُنتَ فِي شَكٍّ مِّمَّا أَنزَلْنَا إِلَيْكَ فَاسْأَلِ الَّذِينَ يَقْرَءُونَ الْكِتَابَ مِن قَبْلِكَ ۚ لَقَدْ جَاءَكَ الْحَقُّ مِن رَّبِّكَ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ'
+    expect(fold('فاسأل الذين يقرؤون الكتاب من قبلك', A)).toBe('فَاسْأَلِ الَّذِينَ يَقْرَءُونَ الْكِتَابَ مِن قَبْلِكَ')
+    // a different word: «يقرون» (they read, no hamza) is not «يقرءون»
+    expect(fold('فاسأل الذين يقرون الكتاب من قبلك', A)).toBeNull()
+    // and another word with the same shape but other letters stays different
+    expect(fold('فاسأل الذين يقرؤوا الكتاب من قبلك', A)).toBeNull()
+    // review 14: the fold is the seat before the long «و» only; before another letter the seat is the case ending
+    const B = 'اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ ۖ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُم مِّنَ النُّورِ إِلَى الظُّلُمَاتِ ۗ أُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ'
+    expect(fold('والذين كفروا أولياؤهم الطاغوت', B)).toBe('وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ')
+    expect(fold('والذين كفروا أولياءهم الطاغوت', B)).toBeNull()
+    const C = 'إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَّكُم ۖ بَلْ هُوَ خَيْرٌ لَّكُمْ ۚ لِكُلِّ امْرِئٍ مِّنْهُم مَّا اكْتَسَبَ مِنَ الْإِثْمِ ۚ وَالَّذِي تَوَلَّىٰ كِبْرَهُ مِنْهُمْ لَهُ عَذَابٌ عَظِيمٌ'
+    expect(fold('إن الذين جاؤوا بالإفك عصبة منكم', C)).toBe('إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِّنكُمْ')
+    // and no other seat: «امرؤ» is not the ayah's «امْرِئٍ»
+    expect(fold('لكل امرؤ منهم ما اكتسب', C)).toBeNull()
+  })
+
+  it('decision 89: the «الله» term of the muyassar glossary sees «لله» in all four languages', () => {
+    for (const lang of ['ms', 'ur', 'de', 'pt']) {
+      const g = JSON.parse(fs.readFileSync(path.join(ROOT, `scripts/translate/glossary/${lang}.json`), 'utf8'))
+      const e = muyassarEntries(g).find((x: { key: string }) => x.key === 'm.allah')
+      expect(e.forms).toContain('لله')
+      const found = muyassarGlossaryTerms('شكرا لله على نعمه', `x ${g.muyassar.terms['m.allah'].render} x`, muyassarEntries(g))
+      expect(found).toContain('m.allah')
+      // and the term is called for when «لله» stands alone and the translation drops the name
+      expect(muyassarGlossaryTerms('شكرا لله على نعمه', 'xx', muyassarEntries(g))).not.toContain('m.allah')
+    }
+  })
+
   it('decision 65: the app’s guard is read without the declared quote, and an undeclared copy still fails', async () => {
     // six of the made-up ayah's seven words: the guard sees four of them between the quotation marks
     const six = 'إِنَّهُ نَصُّ آيَةٍ مُصْطَنَعٍ لِلِاخْتِبَارِ وَحْدَهُ'
