@@ -687,7 +687,7 @@
   "savedTitle": "Sačuvano",
   "tabBookmarks": "Oznake ({n})",
   "tabNotes": "Bilješke ({n})",
-  "savedPrivacy": "Vaše oznake i bilješke čuvaju se samo na vašem telefonu i nikada ne stižu do nas.",
+  "savedPrivacy": "Vaše oznake i bilješke čuvaju se na vašem telefonu i nikada ne stižu do nas.",
   "today": "Danas",
   "yesterday": "Jučer",
   "daysAgo": "Prije {n} dana",
@@ -1085,7 +1085,7 @@
   "presets.1": "Redovni sunneti",
   "presets.2": "Stranica Kur'ana",
   "presets.3": "Jutarnji i večernji zikrovi",
-  "privacyGoals": "Vaši ciljevi čuvaju se samo na vašem telefonu i ne stižu do nas.",
+  "privacyGoals": "Vaši ciljevi čuvaju se na vašem telefonu i ne stižu do nas.",
   "mosquesTitle": "Džamije",
   "around": "U vašoj blizini",
   "within": "u krugu od {d}",
@@ -2552,7 +2552,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Vaši podaci",
-  "hint": "Vaše oznake, bilješke, dnevni vird i postavke čuvaju se na ovom uređaju. Na iPhoneu se vaše oznake, dnevni vird i dio postavki kopiraju na vaš iCloud račun ako je uključen; bilješke se tamo ne kopiraju. Sve to može biti i u sigurnosnoj kopiji koju pravi sistem vašeg telefona, ako ste je uključili. Možete sačuvati njihovu kopiju u datoteci i vratiti je na ovom ili drugom uređaju.",
+  "hint": "Vaše oznake, bilješke, dnevni vird i postavke čuvaju se na ovom uređaju. Sve to može biti i u sigurnosnoj kopiji koju pravi sistem vašeg telefona, ako ste je uključili. Možete sačuvati njihovu kopiju u datoteci i vratiti je na ovom ili drugom uređaju.",
   "backup": "Napravi sigurnosnu kopiju podataka",
   "restore": "Vrati iz sigurnosne kopije",
   "confirm": "Podaci iz datoteke zamijenit će odgovarajuće podatke na ovom uređaju, a zatim će se aplikacija ponovo otvoriti.",
@@ -2562,6 +2562,13 @@
   "failed": "To trenutno nije uspjelo i ništa nije promijenjeno.",
   "fileTitle": "Sigurnosna kopija podataka Muslim",
   "later": "Vaši podaci ovaj put nisu učitani; pravljenje i vraćanje kopije bit će dostupno kad ponovo otvorite aplikaciju."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Sinhronizacija s iCloudom",
+  "on": "Vaše oznake i posljednje mjesto čitanja, dnevni vird, hatma, plan hifza i njegova ponavljanja te dio postavki kopiraju se na vaš iCloud račun, pa ih nalazite kada otvorite aplikaciju na drugim uređajima s istim računom i na novom telefonu. Bilješke se tamo ne kopiraju.",
+  "off": "Sinhronizacija je isključena na ovom uređaju: s njega se ništa ne kopira na iCloud, niti se odande išta uzima. Ono što je ranije kopirano ostaje na vašem računu, osim onoga što obrišete opcijom „Obriši moju aktivnost“.",
+  "noAccount": "iCloud nije uključen na ovom uređaju, pa se tamo ništa ne kopira.",
+  "android": "Na Androidu nema sinhronizacije između uređaja. Ako je Google sigurnosna kopija uključena u postavkama telefona, sistem sprema vaše podatke na vaš Google račun najviše jednom dnevno i vraća ih kada ponovo instalirate aplikaciju ili na novom telefonu s istim računom. To nije sinhronizacija uživo: ono što promijenite na jednom telefonu ne pojavljuje se na drugom. Preuzeta učenja, mushafi i zvukovi upozorenja nisu uključeni; ponovo se preuzimaju."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Mišljenja i ko ih je zastupao",

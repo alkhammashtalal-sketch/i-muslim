@@ -708,7 +708,7 @@
   "savedTitle": "Vilivyohifadhiwa",
   "tabBookmarks": "Alamisho ({n})",
   "tabNotes": "Madokezo ({n})",
-  "savedPrivacy": "Alamisho na madokezo yako huhifadhiwa kwenye simu yako tu na kamwe hayatufikii.",
+  "savedPrivacy": "Alamisho na madokezo yako huhifadhiwa kwenye simu yako na kamwe hayatufikii.",
   "today": "Leo",
   "yesterday": "Jana",
   "daysAgo": "Siku {n} zilizopita",
@@ -1100,7 +1100,7 @@
   "presets.1": "Swala za sunna za kawaida",
   "presets.2": "Ukurasa mmoja wa Qur'ani",
   "presets.3": "Adhkari za asubuhi na jioni",
-  "privacyGoals": "Malengo yako huhifadhiwa kwenye simu yako tu, na hayatufikii.",
+  "privacyGoals": "Malengo yako huhifadhiwa kwenye simu yako, na hayatufikii.",
   "mosquesTitle": "Misikiti",
   "around": "Karibu nawe",
   "within": "ndani ya {d}",
@@ -2560,7 +2560,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Data yako",
-  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki. Kwenye iPhone, ikiwa iCloud imewashwa, alama zako, sehemu yako ya kila siku na baadhi ya mipangilio hunakiliwa kwenye akaunti yako ya iCloud; maelezo hayanakiliwi huko. Ikiwa uliwasha nakala rudufu ya simu, vyote pia vinaweza kuwemo kwenye nakala rudufu ambayo mfumo wa simu yako hutengeneza. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
+  "hint": "Alama zako, maelezo, sehemu yako ya kila siku na mipangilio huhifadhiwa kwenye kifaa hiki. Ikiwa uliwasha nakala rudufu ya simu, vyote pia vinaweza kuwemo kwenye nakala rudufu ambayo mfumo wa simu yako hutengeneza. Unaweza kuhifadhi nakala yake katika faili, na kuirejesha kwenye kifaa hiki au kingine.",
   "backup": "Hifadhi nakala ya data yangu",
   "restore": "Rejesha kutoka kwa nakala",
   "confirm": "Data iliyo katika faili itachukua nafasi ya data inayolingana kwenye kifaa hiki, kisha programu itafunguka upya.",
@@ -2570,6 +2570,13 @@
   "failed": "Hilo halikuweza kufanyika sasa hivi, na hakuna kilichobadilishwa.",
   "fileTitle": "Nakala ya data ya Muslim",
   "later": "Data yako haikuweza kupakiwa wakati huu, kwa hiyo kuhifadhi na kurejesha nakala kutapatikana utakapofungua programu tena."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Usawazishaji wa iCloud",
+  "on": "Alamisho zako na mahali pa mwisho pa kusoma, wirdi ya kila siku, khitima, mpango wa kuhifadhi na marudio yake, na baadhi ya mipangilio yako hunakiliwa kwenye akaunti yako ya iCloud, ili uvipate unapofungua programu kwenye vifaa vyako vingine vyenye akaunti hiyo hiyo, na kwenye simu mpya. Maelezo hayanakiliwi huko.",
+  "off": "Usawazishaji umezimwa kwenye kifaa hiki: hakuna kinachonakiliwa kutoka hapa kwenda iCloud, wala hakuna kinachochukuliwa kutoka huko. Kilichonakiliwa awali kinabaki kwenye akaunti yako, isipokuwa unachofuta kwa “Futa shughuli zangu”.",
+  "noAccount": "iCloud haijawashwa kwenye kifaa hiki, kwa hiyo hakuna kinachonakiliwa huko.",
+  "android": "Kwenye Android hakuna usawazishaji kati ya vifaa. Ikiwa nakala rudufu ya Google imewashwa kwenye mipangilio ya simu yako, mfumo huhifadhi data yako kwenye akaunti yako ya Google si zaidi ya mara moja kwa siku, na huirejesha unaposakinisha programu upya, au kwenye simu mpya yenye akaunti hiyo hiyo. Si usawazishaji wa moja kwa moja: unachobadilisha kwenye simu moja hakionekani kwenye nyingine. Visomo, misahafu na sauti za arifa zilizopakuliwa hazimo; hupakuliwa tena."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rai na waliozishika",

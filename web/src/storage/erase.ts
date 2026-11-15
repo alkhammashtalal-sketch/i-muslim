@@ -2,7 +2,8 @@
 // iOS/Android app's settings (EraseSettings.tsx). Activity, by key (ACTIVITY_KEYS, the memorisation plan's juz keys, and
 // the activity fields of three keys that also hold preferences, ACTIVITY_FIELDS): the wird, bookmarks and notes, the
 // khatma and the memorisation plan, «يومك» order and state, «صليت», qada, goals, the tasbih's count, the starting path
-// and «المسلم الجديد», the adhkar's counts, the last reading place, the questions in review. Everything else stays:
+// and «المسلم الجديد», the adhkar's counts, the last reading place (marked as erased at its time, for iCloud's merge
+// field by field), the questions in review. Everything else stays:
 //   - the settings and the alert choices (decision 104: preferences, not activity); a key not named here stays too, so
 //     a new key is erased only once it is named (worker/test/promise-erase-0072-add174.test.ts makes every key of the
 //     inventory belong to one group);
@@ -40,8 +41,8 @@ export const isJuzKey = (k: string) => /^imuslim\.hifz\.j\d{2}\.v1$/.test(k)
 
 type Obj = Record<string, unknown>
 const omit = (o: Obj, fields: readonly string[]) => Object.fromEntries(Object.entries(o).filter(([k]) => !fields.includes(k)))
-/** Keys that hold activity beside preferences: what stays of each after the erase. */
-export const ACTIVITY_FIELDS: Record<string, (o: Obj) => Obj> = {
+/** Keys that hold activity beside preferences: what stays of each after the erase (`at`: the erase's time). */
+export const ACTIVITY_FIELDS: Record<string, (o: Obj, at: string) => Obj> = {
   // bookmarks, notes and the khatma go; the favourite reciters and the khatma's reminder switch stay
   'muslim.reading.v1': (o) => {
     const ward = o.ward && typeof o.ward === 'object' ? (o.ward as Obj) : null
@@ -49,9 +50,14 @@ export const ACTIVITY_FIELDS: Record<string, (o: Obj) => Obj> = {
   },
   // the count goes; the words chosen, the limit, the own words, the vibration and «بعد الصلاة» stay
   'muslim.tasbih.v1': (o) => omit(o, ['day', 'total', 'n', 'step']),
-  // the last place read goes; the reading mode, the print, the paper and the other choices stay
-  'imuslim.reader.v1': (o) => omit(o, ['last', 'lastPage']),
+  // the last place read goes, marked with the erase's time so that the place another device read before it does not
+  // come back in iCloud's merge field by field (cloud.ts mergeFields); the reading mode, the print, the paper and the
+  // other choices stay
+  'imuslim.reader.v1': (o, at) => ({ ...omit(o, ['last', 'lastPage']), at: { ...(o.at && typeof o.at === 'object' ? (o.at as Obj) : {}), last: at, lastPage: at } }),
 }
+/** The reader's key, which keeps the erase's mark even on a phone that never read (iCloud may hold another's place). */
+export const READER_KEY = 'imuslim.reader.v1'
+const readerMark = (at: string) => JSON.stringify(ACTIVITY_FIELDS[READER_KEY]({}, at))
 
 /** The place: erased only with «اللغة والمدينة». Every key of its prefix, so a place key added later (a new city
  *  waiting for the person's answer after a journey, add-on 0072-add174 #3) goes with the city too. */
@@ -78,6 +84,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.prayer.v1',
   'muslim.sources.v1',
   'muslim.welcome.v1',
+  'muslim.icloud.v1', // «مزامنة آي كلاود» (cloud.ts SYNC_KEY), this device's switch
 ]
 export const ALERT_KEYS: readonly string[] = [
   'muslim.adhan.v1',
@@ -104,40 +111,42 @@ export const erasedKey = (key: string, o: EraseOptions) => ACTIVITY_KEYS.include
 export const keptKey = (key: string, o: EraseOptions) => !erasedKey(key, o) && !(key in ACTIVITY_FIELDS) && !(key === SETTINGS_KEY && o.withLangPlace)
 
 /** What stays of a key that keeps a part (null: nothing). */
-export function partKept(key: string, raw: string | null, o: EraseOptions): string | null {
+export function partKept(key: string, raw: string | null, o: EraseOptions, at = new Date().toISOString()): string | null {
   try {
     const v = JSON.parse(raw ?? 'null') as Obj | null
-    if (!v || typeof v !== 'object' || Array.isArray(v)) return null
-    const kept = key === SETTINGS_KEY ? (o.withLangPlace ? omit(v, SETTINGS_LANG_FIELDS) : v) : (ACTIVITY_FIELDS[key]?.(v) ?? v)
+    if (!v || typeof v !== 'object' || Array.isArray(v)) return key === READER_KEY ? readerMark(at) : null
+    const kept = key === SETTINGS_KEY ? (o.withLangPlace ? omit(v, SETTINGS_LANG_FIELDS) : v) : (ACTIVITY_FIELDS[key]?.(v, at) ?? v)
     return Object.keys(kept).length ? JSON.stringify(kept) : null
   } catch {
-    return null
+    return key === READER_KEY ? readerMark(at) : null
   }
 }
 
 /** What the erase does with each of the person's keys on the phone. */
-export function planErase(entries: Map<string, string>, o: EraseOptions): ErasePlan {
+export function planErase(entries: Map<string, string>, o: EraseOptions, at = new Date().toISOString()): ErasePlan {
   const plan: ErasePlan = { remove: [], write: {}, keep: [] }
   for (const [key, value] of [...entries].sort(([a], [b]) => a.localeCompare(b))) {
     if (!isUserKey(key)) continue
     if (erasedKey(key, o)) plan.remove.push(key)
     else if (keptKey(key, o)) plan.keep.push(key)
     else {
-      const kept = partKept(key, value, o)
+      const kept = partKept(key, value, o, at)
       if (kept === null) plan.remove.push(key)
       else if (kept === value) plan.keep.push(key)
       else plan.write[key] = kept
     }
   }
+  if (!entries.has(READER_KEY)) plan.write[READER_KEY] = readerMark(at)
   return plan
 }
 
 /** The value a cloud key has in iCloud after the erase: undefined for a key left as it is; a key rewritten here goes as
- *  it is now when two copies of it are «the newest wins» (the settings, the reader), but as erased (null) when they are
- *  merged item by item (the bookmarks' key, the tasbih's count), since a partial value would let another phone's
- *  activity merge back; a key erased here, or one this phone never held that would be, goes as erased. */
+ *  it is now when two copies of it are «the newest wins» (the settings) or merged field by field with the erased field
+ *  marked (the reader), but as erased (null) when they are merged item by item (the bookmarks' key, the tasbih's
+ *  count), since a partial value would let another phone's activity merge back; a key erased here, or one this phone
+ *  never held that would be, goes as erased. */
 export const cloudAfter = (plan: ErasePlan, o: EraseOptions) => (key: CloudKey): string | null | undefined => {
-  if (key in plan.write) return CLOUD_KEYS[key] === 'newest' ? plan.write[key] : null
+  if (key in plan.write) return CLOUD_KEYS[key] === 'newest' || CLOUD_KEYS[key] === 'fields' ? plan.write[key] : null
   if (plan.remove.includes(key)) return null
   if (plan.keep.includes(key)) return undefined
   return erasedKey(key, o) || key in ACTIVITY_FIELDS ? null : undefined

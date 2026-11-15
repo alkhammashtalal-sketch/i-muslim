@@ -1,13 +1,16 @@
 // The reader's personal data (reply 0032 C): bookmarks, notes, the daily portion and favourite reciters. On this
-// device only (localStorage), never sent anywhere; no accounts. A small external store so every screen stays in step.
+// device (the storage layer), and on the iPhone in the person's own iCloud but the notes (storage/cloud.ts, add-on
+// 0072-add174 §5); never sent to our server; no accounts. A small external store so every screen stays in step.
 import { useSyncExternalStore } from 'react'
 import { deviceStorage } from '../../storage/device'
 
 export type Bookmark = { sura: number; aya: number; first: string; more: boolean; at: string }
 export type Note = { sura: number; aya: number; text: string; first: string; more: boolean; at: string }
 /** The khatma plan: its length in days and how many portions are done. No dates, no streak: a missed day changes
- *  nothing, the next portion waits where the reader stopped. */
-export type Ward = { days: number; done: number; reminder: boolean }
+ *  nothing, the next portion waits where the reader stopped. `since`: when this round began (a new length, or «ابدأ من
+ *  جديد»), so that iCloud's merge keeps the furthest progress of one round and never brings an old round back over a new
+ *  start (storage/cloud.ts, add-on 0072-add174 §5). */
+export type Ward = { days: number; done: number; reminder: boolean; since?: string }
 export type ReadingData = { bookmarks: Bookmark[]; notes: Note[]; ward: Ward; favReciters: number[] }
 
 const KEY = 'muslim.reading.v1'
@@ -80,7 +83,11 @@ export function saveNote(sura: number, aya: number, text: string, first: { cut: 
 }
 export const deleteNote = (sura: number, aya: number) => write({ ...data, notes: data.notes.filter((n) => !same(sura, aya)(n)) })
 
-export const setWard = (patch: Partial<Ward>) => write({ ...data, ward: { ...data.ward, ...patch } })
+export const setWard = (patch: Partial<Ward>) => {
+  // a new round: another length, or progress back to the start
+  const round = (patch.days !== undefined && patch.days !== data.ward.days) || (patch.done === 0 && data.ward.done !== 0)
+  write({ ...data, ward: { ...data.ward, ...patch, ...(round ? { since: now() } : {}) } })
+}
 
 export function toggleFavReciter(read: number) {
   const has = data.favReciters.includes(read)

@@ -678,7 +678,7 @@
   "savedTitle": "Saxlanılanlar",
   "tabBookmarks": "Əlfəcinlər ({n})",
   "tabNotes": "Qeydlər ({n})",
-  "savedPrivacy": "Əlfəcinləriniz və qeydləriniz yalnız telefonunuzda saxlanılır və heç vaxt bizə çatmır.",
+  "savedPrivacy": "Əlfəcinləriniz və qeydləriniz telefonunuzda saxlanılır və heç vaxt bizə çatmır.",
   "today": "Bu gün",
   "yesterday": "Dünən",
   "daysAgo": "{n} gün əvvəl",
@@ -1070,7 +1070,7 @@
   "presets.1": "Daimi sünnə namazları",
   "presets.2": "Qurandan bir səhifə",
   "presets.3": "Səhər və axşam zikrləri",
-  "privacyGoals": "Hədəfləriniz yalnız telefonunuzda saxlanılır və bizə çatmır.",
+  "privacyGoals": "Hədəfləriniz telefonunuzda saxlanılır və bizə çatmır.",
   "mosquesTitle": "Məscidlər",
   "around": "Ətrafınızda",
   "within": "{d} daxilində",
@@ -2530,7 +2530,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Məlumatlarınız",
-  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız bu cihazda saxlanılır. iPhone-da iCloud açıqdırsa, əlfəcinləriniz, gündəlik virdiniz və bəzi ayarlarınız iCloud hesabınıza kopyalanır; qeydlər ora kopyalanmır. Açmısınızsa, hamısı telefonunuzun sisteminin çıxardığı ehtiyat nüsxəyə də düşə bilər. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
+  "hint": "Əlfəcinləriniz, qeydləriniz, gündəlik virdiniz və ayarlarınız bu cihazda saxlanılır. Açmısınızsa, hamısı telefonunuzun sisteminin çıxardığı ehtiyat nüsxəyə də düşə bilər. Onların surətini fayla saxlayıb bu və ya başqa cihazda bərpa edə bilərsiniz.",
   "backup": "Məlumatlarımın ehtiyat nüsxəsini çıxar",
   "restore": "Ehtiyat nüsxədən bərpa et",
   "confirm": "Fayldakı məlumatlar bu cihazdakı uyğun məlumatların yerini tutacaq, sonra tətbiq yenidən açılacaq.",
@@ -2540,6 +2540,13 @@
   "failed": "Bunu indi etmək mümkün olmadı və heç nə dəyişmədi.",
   "fileTitle": "Muslim məlumatlarının ehtiyat nüsxəsi",
   "later": "Bu dəfə məlumatlarınız yüklənmədi; ehtiyat nüsxə və bərpa tətbiqi yenidən açdığınızda mümkün olacaq."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "iCloud sinxronizasiyası",
+  "on": "Əlfəcinləriniz və son oxu yeriniz, gündəlik virdiniz, xətminiz, hifz planınız və təkrarları, həmçinin bəzi ayarlarınız iCloud hesabınıza kopyalanır; beləliklə, eyni hesabdakı digər cihazlarınızda tətbiqi açanda və yeni telefonda onları taparsınız. Qeydlər ora kopyalanmır.",
+  "off": "Bu cihazda sinxronizasiya söndürülüb: buradan iCloud-a heç nə kopyalanmır və oradan heç nə götürülmür. Əvvəl kopyalananlar “Fəaliyyətimi sil” ilə sildikləriniz istisna olmaqla hesabınızda qalır.",
+  "noAccount": "Bu cihazda iCloud açıq deyil, ona görə ora heç nə kopyalanmır.",
+  "android": "Android-də cihazlar arasında sinxronizasiya yoxdur. Telefonunuzun ayarlarında Google ehtiyat nüsxəsi açıqdırsa, sistem məlumatlarınızı gündə ən çoxu bir dəfə Google hesabınıza saxlayır və tətbiqi yenidən quraşdıranda və ya eyni hesabla yeni telefonda geri qaytarır. Bu canlı sinxronizasiya deyil: bir telefonda dəyişdiyiniz digərində görünmür. Yüklənmiş tilavətlər, mushaflar və xəbərdarlıq səsləri buna daxil deyil; yenidən yüklənir."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Rəylər və onları deyənlər",

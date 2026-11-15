@@ -64,7 +64,8 @@ describe('§5 the font and sizes', () => {
   it('saving keeps the mode and the last ayah, in the key iCloud copies', () => {
     disp.setDisplay({ quran: 1.3, translation: 1.15, tafsir: 0.9, digits: 'latn', font: 'amiri-quran' })
     const saved = JSON.parse(store.getItem('imuslim.reader.v1')!)
-    expect(saved).toEqual({ mode: 'ayah', last: { sura: 36, aya: 12 }, display: { quran: 1.3, translation: 1.15, tafsir: 0.9, digits: 'latn', font: 'amiri-quran' } })
+    // with the time the display was changed, for iCloud's merge field by field (add-on 0072-add174 §5)
+    expect(saved).toEqual({ mode: 'ayah', last: { sura: 36, aya: 12 }, display: { quran: 1.3, translation: 1.15, tafsir: 0.9, digits: 'latn', font: 'amiri-quran' }, at: { display: expect.any(String) } })
     expect(Object.keys(CLOUD_KEYS)).toContain('imuslim.reader.v1')
     disp.resetDisplay()
     expect(JSON.parse(store.getItem('imuslim.reader.v1')!).display).toEqual(disp.DEFAULT_DISPLAY)

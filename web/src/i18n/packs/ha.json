@@ -717,7 +717,7 @@
   "savedTitle": "Abubuwan da aka adana",
   "tabBookmarks": "Alamomi ({n})",
   "tabNotes": "Bayanai ({n})",
-  "savedPrivacy": "Alamominka da bayananka ana ajiye su a wayarka kaɗai kuma ba sa taɓa isowa gare mu.",
+  "savedPrivacy": "Alamominka da bayananka ana ajiye su a wayarka kuma ba sa taɓa isowa gare mu.",
   "today": "Yau",
   "yesterday": "Jiya",
   "daysAgo": "Kwanaki {n} da suka wuce",
@@ -1109,7 +1109,7 @@
   "presets.1": "Sallolin sunnah na ratibi",
   "presets.2": "Shafi ɗaya na Alƙur'ani",
   "presets.3": "Zikiran safiya da yamma",
-  "privacyGoals": "Ana ajiye burikanka a wayarka kaɗai, kuma ba sa isowa gare mu.",
+  "privacyGoals": "Ana ajiye burikanka a wayarka, kuma ba sa isowa gare mu.",
   "mosquesTitle": "Masallatai",
   "around": "Kewaye da kai",
   "within": "cikin {d}",
@@ -2569,7 +2569,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Bayananka",
-  "hint": "Ana adana alamominka, bayanai, wirdin yau da kullum da saitunanka a wannan na'urar. A iPhone, idan iCloud yana kunne, ana kwafa alamominka, wirdin yau da kullum da wasu saitunanka zuwa asusunka na iCloud; ba a kwafa bayanan zuwa can. Duk su ma suna iya kasancewa cikin kwafin ajiya da tsarin wayarka ke yi, idan ka kunna shi. Za ka iya adana kwafinsu a cikin fayil, ka dawo da shi a wannan na'urar ko wata.",
+  "hint": "Ana adana alamominka, bayanai, wirdin yau da kullum da saitunanka a wannan na'urar. Duk su ma suna iya kasancewa cikin kwafin ajiya da tsarin wayarka ke yi, idan ka kunna shi. Za ka iya adana kwafinsu a cikin fayil, ka dawo da shi a wannan na'urar ko wata.",
   "backup": "Ajiye kwafin bayanaina",
   "restore": "Dawo daga kwafi",
   "confirm": "Bayanan da ke cikin fayil ɗin za su maye gurbin bayanan da suka dace a wannan na'urar, sannan manhajar za ta sake buɗewa.",
@@ -2579,6 +2579,13 @@
   "failed": "Ba a iya yin hakan yanzu ba, kuma ba a canza komai ba.",
   "fileTitle": "Kwafin bayanan Muslim",
   "later": "Ba a iya loda bayananka a wannan karon ba, don haka ajiye kwafi da dawo da shi za su samu idan ka sake buɗe manhajar."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Daidaita iCloud",
+  "on": "Ana kwafa alamominka da wurin karatunka na ƙarshe, wirdin yau da kullum, sauka, shirin haddacewa da maimaitawarsa, da wasu saitunanka zuwa asusunka na iCloud, don ka same su idan ka buɗe manhajar a sauran na’urorinka masu asusu ɗaya, da kuma a sabuwar waya. Ba a kwafa bayanan zuwa can.",
+  "off": "An kashe daidaitawa a wannan na’urar: ba a kwafa komai daga gare ta zuwa iCloud, kuma ba a ɗauki komai daga can. Abin da aka kwafa a baya yana nan a asusunka, sai dai abin da ka goge da “Goge ayyukana”.",
+  "noAccount": "Ba a kunna iCloud a wannan na’urar ba, don haka ba a kwafa komai zuwa can.",
+  "android": "Babu daidaitawa tsakanin na’urori a Android. Idan ajiyar Google tana kunne a saitunan wayarka, tsarin yana adana bayananka a asusunka na Google sau ɗaya a rana a mafi yawa, kuma yana dawo da su idan ka sake shigar da manhajar, ko a sabuwar waya mai asusu ɗaya. Ba daidaitawa kai tsaye ba ce: abin da ka canza a waya ɗaya ba ya bayyana a ɗayar. Karatun da aka sauke, mushafai da sautukan faɗakarwa ba sa ciki; ana sake sauke su."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "Ra'ayoyi da masu faɗinsu",

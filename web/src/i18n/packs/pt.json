@@ -803,7 +803,7 @@
   "savedTitle": "Salvos",
   "tabBookmarks": "Marcadores ({n})",
   "tabNotes": "Notas ({n})",
-  "savedPrivacy": "Os seus marcadores e notas ficam apenas no seu celular e nunca chegam até nós.",
+  "savedPrivacy": "Os seus marcadores e notas ficam no seu celular e nunca chegam até nós.",
   "today": "Hoje",
   "yesterday": "Ontem",
   "daysAgo": "Há {n} dias",
@@ -1201,7 +1201,7 @@
   "presets.1": "As orações sunnah regulares",
   "presets.2": "Uma página do Alcorão",
   "presets.3": "Os adhkar da manhã e da tarde",
-  "privacyGoals": "As suas metas ficam apenas no seu celular e não chegam até nós.",
+  "privacyGoals": "As suas metas ficam no seu celular e não chegam até nós.",
   "mosquesTitle": "Mesquitas",
   "around": "Ao seu redor",
   "within": "num raio de {d}",
@@ -2668,7 +2668,7 @@
  },
  "web/src/storage/backup-strings.ts#BACKUP_TEXT": {
   "section": "Os seus dados",
-  "hint": "Os seus marcadores, notas, porção diária e configurações são guardados neste aparelho. No iPhone, seus marcadores, sua porção diária e parte das configurações são copiados para sua conta do iCloud, se ela estiver ativada; as notas não são copiadas para lá. Tudo isso também pode estar no backup que o sistema do seu celular faz, se você o ativou. Você pode salvar uma cópia deles em um arquivo e restaurá-la neste ou em outro aparelho.",
+  "hint": "Os seus marcadores, notas, porção diária e configurações são guardados neste aparelho. Tudo isso também pode estar no backup que o sistema do seu celular faz, se você o ativou. Você pode salvar uma cópia deles em um arquivo e restaurá-la neste ou em outro aparelho.",
   "backup": "Fazer backup dos meus dados",
   "restore": "Restaurar de um backup",
   "confirm": "Os dados do arquivo vão substituir os dados correspondentes neste aparelho, e depois o app abre de novo.",
@@ -2678,6 +2678,13 @@
   "failed": "Não foi possível fazer isso agora, e nada foi alterado.",
   "fileTitle": "Backup de dados do Muslim",
   "later": "Os seus dados não puderam ser carregados desta vez; o backup e a restauração estarão disponíveis quando você abrir o app de novo."
+ },
+ "web/src/storage/sync-strings.ts#SYNC_TEXT": {
+  "label": "Sincronização com o iCloud",
+  "on": "Seus marcadores e seu último ponto de leitura, sua porção diária, a khatma, o plano de memorização e suas revisões, e parte das configurações são copiados para sua conta do iCloud, assim você os encontra ao abrir o app em seus outros aparelhos com a mesma conta e em um celular novo. As notas não são copiadas para lá.",
+  "off": "A sincronização está desligada neste aparelho: nada é copiado dele para o iCloud, e nada é trazido de lá. O que foi copiado antes continua na sua conta, exceto o que você apagar com “Apagar minha atividade”.",
+  "noAccount": "O iCloud não está ativado neste aparelho, então nada é copiado para lá.",
+  "android": "No Android não há sincronização entre aparelhos. Se o backup do Google estiver ativado nas configurações do celular, o sistema salva seus dados na sua conta Google no máximo uma vez por dia e os devolve quando você reinstala o app, ou em um celular novo com a mesma conta. Não é uma sincronização ao vivo: o que você muda em um celular não aparece no outro. As recitações, os mushafs e os sons de alerta baixados não fazem parte; são baixados de novo."
  },
  "web/src/v2/daily/names/strings-khilaf.ts#KHILAF": {
   "head": "As opiniões e quem as sustentou",
