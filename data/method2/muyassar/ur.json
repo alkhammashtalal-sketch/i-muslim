@@ -10,6 +10,118 @@
  "planned": 1423,
  "rows": [
   {
+   "id": "quran:2:9",
+   "ar": "يعتقدون بجهلهم أنهم يخادعون الله والذين آمنوا بإظهارهم الإيمان وإضمارهم الكفر، وما يخدعون إلا أنفسهم؛ لأن عاقبة خداعهم تعود عليهم. ومِن فرط جهلهم لا يُحِسُّون بذلك؛ لفساد قلوبهم.",
+   "sentences": [
+    "وہ اپنی جہالت سے سمجھتے ہیں کہ وہ اللہ اور ایمان والوں کو دھوکا دیتے ہیں ایمان ظاہر کر کے اور کفر چھپا کر، اور وہ صرف اپنے آپ ہی کو دھوکا دیتے ہیں؛",
+    "کیونکہ ان کے دھوکے کا انجام انہی پر لوٹتا ہے۔",
+    "اور اپنی انتہائی جہالت کی وجہ سے وہ اس کا احساس نہیں کرتے؛",
+    "ان کے دلوں کے بگاڑ کی وجہ سے۔"
+   ],
+   "text": "وہ اپنی جہالت سے سمجھتے ہیں کہ وہ اللہ اور ایمان والوں کو دھوکا دیتے ہیں ایمان ظاہر کر کے اور کفر چھپا کر، اور وہ صرف اپنے آپ ہی کو دھوکا دیتے ہیں؛ کیونکہ ان کے دھوکے کا انجام انہی پر لوٹتا ہے۔ اور اپنی انتہائی جہالت کی وجہ سے وہ اس کا احساس نہیں کرتے؛ ان کے دلوں کے بگاڑ کی وجہ سے۔",
+   "backSentences": [
+    "They think in their ignorance that they deceive Allah and those who believe by showing faith and concealing disbelief, and they deceive only themselves;",
+    "because the outcome of their deception returns upon them.",
+    "And because of their extreme ignorance they do not sense that;",
+    "because of the corruption of their hearts."
+   ],
+   "backTranslation": "They think in their ignorance that they deceive Allah and those who believe by showing faith and concealing disbelief, and they deceive only themselves; because the outcome of their deception returns upon them. And because of their extreme ignorance they do not sense that; because of the corruption of their hearts.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "اور جب انہیں نصیحت کی جاتی ہے کہ وہ زمین میں کفر اور نافرمانیوں، مومنوں کے رازوں کو افشا کرنے اور کافروں سے دوستی رکھنے کے ذریعے فساد پھیلانے سے باز آئیں تو وہ جھوٹ اور بحث کے طور پر کہتے ہیں: ہم تو صرف اصلاح کرنے والے ہیں۔"
+   ],
+   "text": "اور جب انہیں نصیحت کی جاتی ہے کہ وہ زمین میں کفر اور نافرمانیوں، مومنوں کے رازوں کو افشا کرنے اور کافروں سے دوستی رکھنے کے ذریعے فساد پھیلانے سے باز آئیں تو وہ جھوٹ اور بحث کے طور پر کہتے ہیں: ہم تو صرف اصلاح کرنے والے ہیں۔",
+   "backSentences": [
+    "And when they are advised to stop spreading corruption in the earth through disbelief and acts of disobedience, disclosing the secrets of the believers and allying with the disbelievers, they say, lying and disputing: We are only reformers."
+   ],
+   "backTranslation": "And when they are advised to stop spreading corruption in the earth through disbelief and acts of disobedience, disclosing the secrets of the believers and allying with the disbelievers, they say, lying and disputing: We are only reformers.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:18",
+   "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
+   "sentences": [
+    "وہ حق سننے سے بہرے ہیں اس طرح سننے سے جو غور و فکر والا ہو، اس کے بولنے سے گونگے ہیں، ہدایت کا نور دیکھنے سے اندھے ہیں؛",
+    "اس لیے وہ اس ایمان کی طرف لوٹنے کی طاقت نہیں رکھتے جسے انہوں نے چھوڑ دیا اور اس کے بدلے گمراہی کو اختیار کیا۔"
+   ],
+   "text": "وہ حق سننے سے بہرے ہیں اس طرح سننے سے جو غور و فکر والا ہو، اس کے بولنے سے گونگے ہیں، ہدایت کا نور دیکھنے سے اندھے ہیں؛ اس لیے وہ اس ایمان کی طرف لوٹنے کی طاقت نہیں رکھتے جسے انہوں نے چھوڑ دیا اور اس کے بدلے گمراہی کو اختیار کیا۔",
+   "backSentences": [
+    "They are deaf to hearing the truth, hearing with reflection, mute from speaking it, blind to seeing the light of guidance;",
+    "so they are unable to return to the faith that they left and replaced with misguidance."
+   ],
+   "backTranslation": "They are deaf to hearing the truth, hearing with reflection, mute from speaking it, blind to seeing the light of guidance; so they are unable to return to the faith that they left and replaced with misguidance.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:19",
+   "ar": "أو تُشْبه حالُ فريق آخر من المنافقين يظهر لهم الحق تارة، ويشكون فيه تارة أخرى، حالَ جماعة يمشون في العراء، فينصب عليهم مطر شديد، تصاحبه ظلمات بعضها فوق بعض، مع قصف الرعد، ولمعان البرق، والصواعق المحرقة، التي تجعلهم من شدة الهول يضعون أصابعهم في آذانهم؛ خوفًا من الهلاك. والله تعالى محيط بالكافرين لا يفوتونه ولا يعجزونه.",
+   "sentences": [
+    "یا منافقوں کے ایک اور گروہ کا حال، جس پر حق کبھی ظاہر ہوتا ہے اور کبھی وہ اس میں شک کرتے ہیں، ان لوگوں کے حال جیسا ہے جو کھلے میدان میں چل رہے ہوں تو ان پر شدید بارش برس پڑے جس کے ساتھ تہ بہ تہ اندھیرے ہوں، اور کڑکتی بجلی کی گرج، چمک اور جلا دینے والی کڑک ہو، جو شدتِ ہول سے انہیں اپنی انگلیاں اپنے کانوں میں ڈالنے پر مجبور کر دے؛",
+    "ہلاکت کے ڈر سے۔",
+    "اور اللہ تعالیٰ کافروں کو گھیرے ہوئے ہے، وہ اس سے بچ نہیں سکتے اور نہ اسے عاجز کر سکتے ہیں۔"
+   ],
+   "text": "یا منافقوں کے ایک اور گروہ کا حال، جس پر حق کبھی ظاہر ہوتا ہے اور کبھی وہ اس میں شک کرتے ہیں، ان لوگوں کے حال جیسا ہے جو کھلے میدان میں چل رہے ہوں تو ان پر شدید بارش برس پڑے جس کے ساتھ تہ بہ تہ اندھیرے ہوں، اور کڑکتی بجلی کی گرج، چمک اور جلا دینے والی کڑک ہو، جو شدتِ ہول سے انہیں اپنی انگلیاں اپنے کانوں میں ڈالنے پر مجبور کر دے؛ ہلاکت کے ڈر سے۔ اور اللہ تعالیٰ کافروں کو گھیرے ہوئے ہے، وہ اس سے بچ نہیں سکتے اور نہ اسے عاجز کر سکتے ہیں۔",
+   "backSentences": [
+    "Or the case of another group of the hypocrites, to whom the truth appears at one time and who doubt it at another, is like the case of people walking in the open when heavy rain pours on them, accompanied by darknesses one over another, with the roar of thunder, the flash of lightning and burning thunderbolts, which, from the intensity of terror, make them put their fingers in their ears;",
+    "for fear of destruction.",
+    "And Allah the Exalted encompasses the disbelievers, they cannot escape Him nor frustrate Him."
+   ],
+   "backTranslation": "Or the case of another group of the hypocrites, to whom the truth appears at one time and who doubt it at another, is like the case of people walking in the open when heavy rain pours on them, accompanied by darknesses one over another, with the roar of thunder, the flash of lightning and burning thunderbolts, which, from the intensity of terror, make them put their fingers in their ears; for fear of destruction. And Allah the Exalted encompasses the disbelievers, they cannot escape Him nor frustrate Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:31",
+   "ar": "وبيانًا لفضل آدم عليه السلام علَّمه الله أسماء الأشياء كلها، ثم عرض مسمياتها على الملائكة قائلا لهم: أخبروني بأسماء هؤلاء الموجودات، إن كنتم صادقين في أنكم أَوْلى بالاستخلاف في الأرض منهم.",
+   "sentences": [
+    "اور آدم علیہ السلام کی فضیلت کو واضح کرنے کے لیے اللہ نے انہیں تمام چیزوں کے نام سکھائے، پھر ان کے مسمیات فرشتوں کے سامنے پیش کیے، ان سے فرماتے ہوئے: مجھے ان موجودات کے نام بتاؤ، اگر تم اس دعوے میں سچے ہو کہ تم زمین میں خلافت کے زیادہ حق دار ہو بہ نسبت ان کے۔"
+   ],
+   "text": "اور آدم علیہ السلام کی فضیلت کو واضح کرنے کے لیے اللہ نے انہیں تمام چیزوں کے نام سکھائے، پھر ان کے مسمیات فرشتوں کے سامنے پیش کیے، ان سے فرماتے ہوئے: مجھے ان موجودات کے نام بتاؤ، اگر تم اس دعوے میں سچے ہو کہ تم زمین میں خلافت کے زیادہ حق دار ہو بہ نسبت ان کے۔",
+   "backSentences": [
+    "And to show the merit of Adam, peace be upon him, Allah taught him the names of all things, then presented their referents to the angels, saying to them: Tell Me the names of these existing things, if you are truthful in the claim that you are more deserving of succession on earth than they."
+   ],
+   "backTranslation": "And to show the merit of Adam, peace be upon him, Allah taught him the names of all things, then presented their referents to the angels, saying to them: Tell Me the names of these existing things, if you are truthful in the claim that you are more deserving of succession on earth than they.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:32",
    "ar": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
    "sentences": [
@@ -24,6 +136,620 @@
    "backTranslation": "The angels said: Our Lord, we declare Your purity; we have no knowledge except what You have taught us. Truly You alone fully know the affairs of Your creation, and are Wise in how You dispose of them.",
    "glossaryTerms": [
     "m.malaikah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:38",
+   "ar": "قال الله لهم: اهبطوا من الجنة جميعًا، وسيأتيكم أنتم وذرياتكم المتعاقبة ما فيه هدايتكم إلى الحق. فمن عمل بها فلا خوف عليهم فيما يستقبلونه من أمر الآخرة ولا هم يحزنون على ما فاتهم من أمور الدنيا.",
+   "sentences": [
+    "اللہ نے ان سے فرمایا: تم سب جنت سے اتر جاؤ، اور تمہارے پاس اور تمہاری یکے بعد دیگرے آنے والی نسلوں کے پاس وہ چیز آئے گی جس میں حق کی طرف تمہاری ہدایت ہے۔",
+    "پس جس نے اس پر عمل کیا تو ان پر کوئی خوف نہیں اس بارے میں جو وہ آخرت کے معاملے میں آگے پانے والے ہیں، اور نہ وہ اس پر غمگین ہوں گے جو دنیا کے معاملات میں سے ان سے چھوٹ گیا۔"
+   ],
+   "text": "اللہ نے ان سے فرمایا: تم سب جنت سے اتر جاؤ، اور تمہارے پاس اور تمہاری یکے بعد دیگرے آنے والی نسلوں کے پاس وہ چیز آئے گی جس میں حق کی طرف تمہاری ہدایت ہے۔ پس جس نے اس پر عمل کیا تو ان پر کوئی خوف نہیں اس بارے میں جو وہ آخرت کے معاملے میں آگے پانے والے ہیں، اور نہ وہ اس پر غمگین ہوں گے جو دنیا کے معاملات میں سے ان سے چھوٹ گیا۔",
+   "backSentences": [
+    "Allah said to them: Go down from Paradise, all of you, and there will come to you and your successive generations that in which is your guidance to the truth.",
+    "So whoever acted by it, there is no fear on them concerning what they will meet ahead in the matter of the Hereafter, and they will not grieve over what passed them by of the affairs of this world."
+   ],
+   "backTranslation": "Allah said to them: Go down from Paradise, all of you, and there will come to you and your successive generations that in which is your guidance to the truth. So whoever acted by it, there is no fear on them concerning what they will meet ahead in the matter of the Hereafter, and they will not grieve over what passed them by of the affairs of this world.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:42",
+   "ar": "ولا تخلِطوا الحق الذي بيَّنته لكم بالباطل الذي افتريتموه، واحذروا كتمان الحق الصريح من صفة نبي الله ورسوله محمد صلى الله عليه وسلم التي في كتبكم، وأنتم تجدونها مكتوبة عندكم، فيما تعلمون من الكتب التي بأيديكم.",
+   "sentences": [
+    "اور اس حق کو جو میں نے تمہارے سامنے واضح کیا اس باطل سے خلط ملط نہ کرو جو تم نے گھڑا، اور اللہ کے نبی اور رسول محمد ﷺ کی صفت کے صریح حق کو چھپانے سے بچو جو تمہاری کتابوں میں ہے، جبکہ تم اسے اپنے پاس لکھا ہوا پاتے ہو، اس کتاب کے مطابق جو تمہارے ہاتھوں میں ہے جیسا کہ تم جانتے ہو۔"
+   ],
+   "text": "اور اس حق کو جو میں نے تمہارے سامنے واضح کیا اس باطل سے خلط ملط نہ کرو جو تم نے گھڑا، اور اللہ کے نبی اور رسول محمد ﷺ کی صفت کے صریح حق کو چھپانے سے بچو جو تمہاری کتابوں میں ہے، جبکہ تم اسے اپنے پاس لکھا ہوا پاتے ہو، اس کتاب کے مطابق جو تمہارے ہاتھوں میں ہے جیسا کہ تم جانتے ہو۔",
+   "backSentences": [
+    "And do not mix the truth that I made clear to you with the falsehood that you invented, and beware of concealing the plain truth of the description of Allah's prophet and messenger Muhammad ﷺ which is in your books, while you find it written with you, in what you know of the books in your hands."
+   ],
+   "backTranslation": "And do not mix the truth that I made clear to you with the falsehood that you invented, and beware of concealing the plain truth of the description of Allah's prophet and messenger Muhammad ﷺ which is in your books, while you find it written with you, in what you know of the books in your hands.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:43",
+   "ar": "وادخلوا في دين الإسلام: بأن تقيموا الصلاة على الوجه الصحيح، كما جاء بها نبي الله ورسوله محمد صلى الله عليه وسلم، وتؤدوا الزكاة المفروضة على الوجه المشروع، وتكونوا مع الراكعين من أمته صلى الله عليه وسلم.",
+   "sentences": [
+    "اور اسلام کے دین میں داخل ہو جاؤ: اس طرح کہ نماز کو صحیح طریقے سے قائم کرو جیسا کہ اللہ کے نبی اور رسول محمد ﷺ اسے لائے، اور فرض زکوٰۃ مشروع طریقے سے ادا کرو، اور اس کی امت ﷺ کے رکوع کرنے والوں کے ساتھ ہو جاؤ۔"
+   ],
+   "text": "اور اسلام کے دین میں داخل ہو جاؤ: اس طرح کہ نماز کو صحیح طریقے سے قائم کرو جیسا کہ اللہ کے نبی اور رسول محمد ﷺ اسے لائے، اور فرض زکوٰۃ مشروع طریقے سے ادا کرو، اور اس کی امت ﷺ کے رکوع کرنے والوں کے ساتھ ہو جاؤ۔",
+   "backSentences": [
+    "And enter the religion of Islam: by establishing the prayer in the correct way as Allah's prophet and messenger Muhammad ﷺ brought it, and paying the obligatory zakah in the lawful way, and being with those who bow from his community ﷺ."
+   ],
+   "backTranslation": "And enter the religion of Islam: by establishing the prayer in the correct way as Allah's prophet and messenger Muhammad ﷺ brought it, and paying the obligatory zakah in the lawful way, and being with those who bow from his community ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rasul",
+    "m.salah",
+    "m.saw",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:44",
+   "ar": "ما أقبح حالَكم وحالَ علمائكم حين تأمرون الناس بعمل الخيرات، وتتركون أنفسكم، فلا تأمرونها بالخير العظيم، وهو الإسلام، وأنتم تقرءون التوراة، التي فيها صفات محمد صلى الله عليه وسلم، ووجوب الإيمان به!! أفلا تستعملون عقولكم استعمالا صحيحًا؟",
+   "sentences": [
+    "کتنا برا ہے تمہارا حال اور تمہارے علماء کا حال جب تم لوگوں کو نیکیوں کا حکم دیتے ہو اور اپنے آپ کو چھوڑ دیتے ہو، تو انہیں اس بڑی بھلائی کا حکم نہیں دیتے جو اسلام ہے، حالانکہ تم تورات پڑھتے ہو جس میں محمد ﷺ کی صفات اور ان پر ایمان لانے کی فرضیت ہے۔",
+    "تو کیا تم اپنی عقلوں کو صحیح طور پر استعمال نہیں کرتے؟"
+   ],
+   "text": "کتنا برا ہے تمہارا حال اور تمہارے علماء کا حال جب تم لوگوں کو نیکیوں کا حکم دیتے ہو اور اپنے آپ کو چھوڑ دیتے ہو، تو انہیں اس بڑی بھلائی کا حکم نہیں دیتے جو اسلام ہے، حالانکہ تم تورات پڑھتے ہو جس میں محمد ﷺ کی صفات اور ان پر ایمان لانے کی فرضیت ہے۔ تو کیا تم اپنی عقلوں کو صحیح طور پر استعمال نہیں کرتے؟",
+   "backSentences": [
+    "How ugly is your state and the state of your scholars when you command people to do good deeds and leave yourselves, so you do not command them to the great good which is Islam, though you recite the Torah in which are the attributes of Muhammad ﷺ and the obligation to believe in him.",
+    "So do you not use your minds in the correct way?"
+   ],
+   "backTranslation": "How ugly is your state and the state of your scholars when you command people to do good deeds and leave yourselves, so you do not command them to the great good which is Islam, though you recite the Torah in which are the attributes of Muhammad ﷺ and the obligation to believe in him. So do you not use your minds in the correct way?",
+   "glossaryTerms": [
+    "m.iman",
+    "m.islam",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:46",
+   "ar": "الذين يخشون الله ويرجون ما عنده، ويوقنون أنهم ملاقو ربِّهم جلَّ وعلا بعد الموت، وأنهم إليه راجعون يوم القيامة للحساب والجزاء.",
+   "sentences": [
+    "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ وہ موت کے بعد اپنے رب، جو بزرگ و برتر ہے، سے ملنے والے ہیں، اور یہ کہ وہ قیامت کے دن حساب اور جزا کے لیے اسی کی طرف لوٹنے والے ہیں۔"
+   ],
+   "text": "وہ لوگ جو اللہ سے ڈرتے ہیں اور اس چیز کی امید رکھتے ہیں جو اس کے پاس ہے، اور یقین رکھتے ہیں کہ وہ موت کے بعد اپنے رب، جو بزرگ و برتر ہے، سے ملنے والے ہیں، اور یہ کہ وہ قیامت کے دن حساب اور جزا کے لیے اسی کی طرف لوٹنے والے ہیں۔",
+   "backSentences": [
+    "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, the Majestic and Exalted, after death, and that they are returning to Him on the Day of Resurrection for reckoning and recompense."
+   ],
+   "backTranslation": "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, the Majestic and Exalted, after death, and that they are returning to Him on the Day of Resurrection for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:48",
+   "ar": "وخافوا يوم القيامة، يوم لا يغني أحد عن أحد شيئًا، ولا يقبل الله شفاعة في الكافرين، ولا يقبل منهم فدية، ولو كانت أموال الأرض جميعًا، ولا يملك أحد في هذا اليوم أن يتقدم لنصرتهم وإنقاذهم من العذاب.",
+   "sentences": [
+    "اور قیامت کے دن سے ڈرو، جس دن کوئی کسی کے کچھ کام نہ آئے گا، اور اللہ کافروں کے بارے میں کوئی شفاعت قبول نہیں کرے گا، اور نہ ان سے کوئی فدیہ قبول کرے گا، چاہے وہ زمین کے تمام مال ہوں، اور اس دن کوئی اس کا اختیار نہیں رکھے گا کہ ان کی مدد اور انہیں عذاب سے بچانے کے لیے آگے بڑھے۔"
+   ],
+   "text": "اور قیامت کے دن سے ڈرو، جس دن کوئی کسی کے کچھ کام نہ آئے گا، اور اللہ کافروں کے بارے میں کوئی شفاعت قبول نہیں کرے گا، اور نہ ان سے کوئی فدیہ قبول کرے گا، چاہے وہ زمین کے تمام مال ہوں، اور اس دن کوئی اس کا اختیار نہیں رکھے گا کہ ان کی مدد اور انہیں عذاب سے بچانے کے لیے آگے بڑھے۔",
+   "backSentences": [
+    "And fear the Day of Resurrection, the day when no one will avail anyone anything, and Allah will not accept intercession regarding the disbelievers, nor accept a ransom from them, even if it were all the wealth of the earth, and no one on that day will have the power to step forward to help them and rescue them from the punishment."
+   ],
+   "backTranslation": "And fear the Day of Resurrection, the day when no one will avail anyone anything, and Allah will not accept intercession regarding the disbelievers, nor accept a ransom from them, even if it were all the wealth of the earth, and no one on that day will have the power to step forward to help them and rescue them from the punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:52",
+   "ar": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى؛ رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+   "sentences": [
+    "پھر ہم نے اس بری حرکت سے درگزر کیا اور موسیٰ کے لوٹنے کے بعد تمہاری توبہ قبول کی؛",
+    "اس امید پر کہ تم اللہ کی نعمتوں اور احسانات کا شکر ادا کرو، اور کفر اور سرکشی میں حد سے نہ بڑھو۔"
+   ],
+   "text": "پھر ہم نے اس بری حرکت سے درگزر کیا اور موسیٰ کے لوٹنے کے بعد تمہاری توبہ قبول کی؛ اس امید پر کہ تم اللہ کی نعمتوں اور احسانات کا شکر ادا کرو، اور کفر اور سرکشی میں حد سے نہ بڑھو۔",
+   "backSentences": [
+    "Then We overlooked this evil deed and accepted your repentance after the return of Musa;",
+    "in the hope that you give thanks to Allah for His blessings and favours, and do not go to extremes in disbelief and transgression."
+   ],
+   "backTranslation": "Then We overlooked this evil deed and accepted your repentance after the return of Musa; in the hope that you give thanks to Allah for His blessings and favours, and do not go to extremes in disbelief and transgression.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:56",
+   "ar": "ثم أحييناكم مِن بعد موتكم بالصاعقة؛ لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+   "sentences": [
+    "پھر ہم نے تمہیں تمہاری موت کے بعد بجلی کی کڑک کے ذریعے زندہ کیا؛",
+    "تاکہ تم اپنے اوپر اللہ کی نعمت کا شکر ادا کرو، تو یہ موت ان کے لیے سزا تھی، پھر اللہ نے انہیں ان کی مقررہ مدتیں پوری کرنے کے لیے اٹھایا۔"
+   ],
+   "text": "پھر ہم نے تمہیں تمہاری موت کے بعد بجلی کی کڑک کے ذریعے زندہ کیا؛ تاکہ تم اپنے اوپر اللہ کی نعمت کا شکر ادا کرو، تو یہ موت ان کے لیے سزا تھی، پھر اللہ نے انہیں ان کی مقررہ مدتیں پوری کرنے کے لیے اٹھایا۔",
+   "backSentences": [
+    "Then We gave you life after your death through the thunderbolt;",
+    "so that you give thanks for Allah's blessing upon you, so this death was a punishment for them, then Allah raised them to complete their appointed terms."
+   ],
+   "backTranslation": "Then We gave you life after your death through the thunderbolt; so that you give thanks for Allah's blessing upon you, so this death was a punishment for them, then Allah raised them to complete their appointed terms.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:64",
+   "ar": "ثم خالفتم وعصيتم مرة أخرى، بعد أَخْذِ الميثاق ورَفْع الجبل كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة.",
+   "sentences": [
+    "پھر تم نے دوبارہ مخالفت کی اور نافرمانی کی، عہد لیے جانے اور پہاڑ اٹھائے جانے کے بعد، جیسا کہ ہمیشہ تمہارا طریقہ رہا ہے۔",
+    "پس اگر تم پر اللہ کا فضل اور اس کی رحمت نہ ہوتی کہ توبہ اور تمہاری خطاؤں سے درگزر ہو، تو تم دنیا اور آخرت میں نقصان اٹھانے والوں میں سے ہو جاتے۔"
+   ],
+   "text": "پھر تم نے دوبارہ مخالفت کی اور نافرمانی کی، عہد لیے جانے اور پہاڑ اٹھائے جانے کے بعد، جیسا کہ ہمیشہ تمہارا طریقہ رہا ہے۔ پس اگر تم پر اللہ کا فضل اور اس کی رحمت نہ ہوتی کہ توبہ اور تمہاری خطاؤں سے درگزر ہو، تو تم دنیا اور آخرت میں نقصان اٹھانے والوں میں سے ہو جاتے۔",
+   "backSentences": [
+    "Then you opposed and disobeyed again, after the taking of the covenant and the raising of the mountain, as is always your way.",
+    "So were it not for Allah's grace upon you and His mercy through repentance and the overlooking of your errors, you would have become among the losers in this world and the Hereafter."
+   ],
+   "backTranslation": "Then you opposed and disobeyed again, after the taking of the covenant and the raising of the mountain, as is always your way. So were it not for Allah's grace upon you and His mercy through repentance and the overlooking of your errors, you would have become among the losers in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:66",
+   "ar": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين؛ ليعلموا أنهم على الحق، فيثبتوا عليه.",
+   "sentences": [
+    "تو ہم نے اس بستی کو عبرت بنا دیا ان کے لیے جو اس کے پاس کی بستیوں میں تھے، جن تک اس کی خبر اور اس پر جو کچھ آیا پہنچتی ہے، اور ان کے لیے عبرت جو اس کے بعد ایسے گناہ کریں، اور اسے نیک لوگوں کے لیے نصیحت بنا دیا؛",
+    "تاکہ وہ جان لیں کہ وہ حق پر ہیں تو اس پر ثابت قدم رہیں۔"
+   ],
+   "text": "تو ہم نے اس بستی کو عبرت بنا دیا ان کے لیے جو اس کے پاس کی بستیوں میں تھے، جن تک اس کی خبر اور اس پر جو کچھ آیا پہنچتی ہے، اور ان کے لیے عبرت جو اس کے بعد ایسے گناہ کریں، اور اسے نیک لوگوں کے لیے نصیحت بنا دیا؛ تاکہ وہ جان لیں کہ وہ حق پر ہیں تو اس پر ثابت قدم رہیں۔",
+   "backSentences": [
+    "So We made this town a lesson for those of the towns near it, to whom its news and what befell it reaches, and a lesson for those who commit such sins after it, and We made it a reminder for the righteous;",
+    "so that they know that they are on the truth and remain firm upon it."
+   ],
+   "backTranslation": "So We made this town a lesson for those of the towns near it, to whom its news and what befell it reaches, and a lesson for those who commit such sins after it, and We made it a reminder for the righteous; so that they know that they are on the truth and remain firm upon it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:68",
+   "ar": "قالوا: ادع لنا ربَّك يوضح لنا صفة هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم.",
+   "sentences": [
+    "انہوں نے کہا: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے اس گائے کی صفت واضح کرے، تو اس نے انہیں جواب دیا: اللہ تم سے فرماتا ہے: اس کی صفت یہ ہے کہ وہ نہ بوڑھی عمر رسیدہ ہو اور نہ چھوٹی جوان، بلکہ ان دونوں کے درمیان درمیانی ہو، پس اپنے رب کے حکم کی تعمیل کی طرف جلدی کرو۔"
+   ],
+   "text": "انہوں نے کہا: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے اس گائے کی صفت واضح کرے، تو اس نے انہیں جواب دیا: اللہ تم سے فرماتا ہے: اس کی صفت یہ ہے کہ وہ نہ بوڑھی عمر رسیدہ ہو اور نہ چھوٹی جوان، بلکہ ان دونوں کے درمیان درمیانی ہو، پس اپنے رب کے حکم کی تعمیل کی طرف جلدی کرو۔",
+   "backSentences": [
+    "They said: Call on your Lord for us to make clear to us the description of this cow, so he answered them: Allah says to you: Its description is that it is neither old and aged nor young and youthful, but moderate between them, so hasten to carry out your Lord's command."
+   ],
+   "backTranslation": "They said: Call on your Lord for us to make clear to us the description of this cow, so he answered them: Allah says to you: Its description is that it is neither old and aged nor young and youthful, but moderate between them, so hasten to carry out your Lord's command.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:69",
+   "ar": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها.",
+   "sentences": [
+    "تو وہ اپنے جھگڑے کی طرف لوٹ آئے، کہتے ہوئے: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے اس کا رنگ واضح کرے۔",
+    "(قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ)، یعنی وہ گائے بہت گہرے زرد رنگ کی ہے جو دیکھنے والے کو خوش کرتی ہے۔"
+   ],
+   "text": "تو وہ اپنے جھگڑے کی طرف لوٹ آئے، کہتے ہوئے: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے اس کا رنگ واضح کرے۔ (قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ)، یعنی وہ گائے بہت گہرے زرد رنگ کی ہے جو دیکھنے والے کو خوش کرتی ہے۔",
+   "backSentences": [
+    "So they returned to their disputing, saying: Call on your Lord for us to make clear to us its colour.",
+    "(qala innahu yaqulu innaha baqaratun safra'u), meaning the cow is of a very deep yellow that pleases whoever looks at it."
+   ],
+   "backTranslation": "So they returned to their disputing, saying: Call on your Lord for us to make clear to us its colour. (qala innahu yaqulu innaha baqaratun safra'u), meaning the cow is of a very deep yellow that pleases whoever looks at it.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "2:69",
+     "ar": "قال: إنه يقول: إنها بقرة صفراء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:70",
+   "ar": "قال بنو إسرائيل لموسى: ادع لنا ربك يوضح لنا صفات أخرى غير ما سبق؛ لأن البقر -بهذه الصفات- كثير فاشْتَبَهَ علينا ماذا نختار؟ وإننا -إن شاء الله- لمهتدون إلى البقرة المأمور بذبحها.",
+   "sentences": [
+    "بنی اسرائیل نے موسیٰ سے کہا: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے پچھلی صفات کے سوا دوسری صفات واضح کرے؛",
+    "کیونکہ ان صفات کی گائیں بہت ہیں تو ہم پر مشتبہ ہو گیا کہ ہم کون سی چن لیں؟",
+    "اور ہم، اگر اللہ نے چاہا، اس گائے کی طرف ہدایت پانے والے ہوں گے جسے ذبح کرنے کا حکم دیا گیا ہے۔"
+   ],
+   "text": "بنی اسرائیل نے موسیٰ سے کہا: ہمارے لیے اپنے رب سے دعا کرو کہ وہ ہمارے لیے پچھلی صفات کے سوا دوسری صفات واضح کرے؛ کیونکہ ان صفات کی گائیں بہت ہیں تو ہم پر مشتبہ ہو گیا کہ ہم کون سی چن لیں؟ اور ہم، اگر اللہ نے چاہا، اس گائے کی طرف ہدایت پانے والے ہوں گے جسے ذبح کرنے کا حکم دیا گیا ہے۔",
+   "backSentences": [
+    "The Children of Israel said to Musa: Call on your Lord for us to make clear to us other attributes besides the previous ones;",
+    "because cows of these attributes are many so it is unclear to us which to choose?",
+    "And we, if Allah wills, will be guided to the cow that was commanded to be slaughtered."
+   ],
+   "backTranslation": "The Children of Israel said to Musa: Call on your Lord for us to make clear to us other attributes besides the previous ones; because cows of these attributes are many so it is unclear to us which to choose? And we, if Allah wills, will be guided to the cow that was commanded to be slaughtered.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:81",
+   "ar": "فحُكْمُ الله ثابت: أن من ارتكب الآثام حتى جَرَّته إلى الكفر، واستولت عليه ذنوبه مِن جميع جوانبه وهذا لا يكون إلا فيمن أشرك بالله، فالمشركون والكفار هم الذين يلازمون نار جهنم ملازمة دائمةً لا تنقطع.",
+   "sentences": [
+    "تو اللہ کا فیصلہ ثابت ہے: جس نے گناہوں کا ارتکاب کیا یہاں تک کہ وہ اسے کفر تک لے گئے، اور اس پر اس کے گناہ ہر طرف سے چھا گئے، اور یہ صرف اسی میں ہوتا ہے جس نے اللہ کے ساتھ شرک کیا، تو مشرک اور کافر وہی ہیں جو جہنم کی آگ کے ساتھ ہمیشہ لگے رہتے ہیں جو کبھی ختم نہیں ہوتی۔"
+   ],
+   "text": "تو اللہ کا فیصلہ ثابت ہے: جس نے گناہوں کا ارتکاب کیا یہاں تک کہ وہ اسے کفر تک لے گئے، اور اس پر اس کے گناہ ہر طرف سے چھا گئے، اور یہ صرف اسی میں ہوتا ہے جس نے اللہ کے ساتھ شرک کیا، تو مشرک اور کافر وہی ہیں جو جہنم کی آگ کے ساتھ ہمیشہ لگے رہتے ہیں جو کبھی ختم نہیں ہوتی۔",
+   "backSentences": [
+    "So Allah's judgement is firm: whoever committed sins until they led him to disbelief, and his sins overwhelmed him from all sides, and this occurs only in one who associated others with Allah, so the polytheists and disbelievers are those who remain with the fire of Hell permanently, which never ends."
+   ],
+   "backTranslation": "So Allah's judgement is firm: whoever committed sins until they led him to disbelief, and his sins overwhelmed him from all sides, and this occurs only in one who associated others with Allah, so the polytheists and disbelievers are those who remain with the fire of Hell permanently, which never ends.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.kuffar",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:83",
+   "ar": "واذكروا يا بني إسرائيل حين أخَذْنا عليكم عهدًا مؤكدًا: بأن تعبدوا الله وحده لا شريك له، وأن تحسنوا للوالدين، وللأقربين، وللأولاد الذين مات آباؤهم وهم دون بلوغ الحلم، وللمساكين، وأن تقولوا للناس أطيب الكلام، مع أداء الصلاة وإيتاء الزكاة، ثم أَعْرَضْتم ونقضتم العهد -إلا قليلا منكم ثبت عليه- وأنتم مستمرون في إعراضكم.",
+   "sentences": [
+    "اور یاد کرو، اے بنی اسرائیل، جب ہم نے تم سے پختہ عہد لیا: کہ تم اللہ اکیلے کی عبادت کرو جس کا کوئی شریک نہیں، اور والدین کے ساتھ احسان کرو، اور قریبی رشتہ داروں کے ساتھ، اور ان بچوں کے ساتھ جن کے باپ مر گئے اور وہ بلوغت سے پہلے ہیں، اور مسکینوں کے ساتھ، اور یہ کہ لوگوں سے بہترین بات کہو، اور نماز ادا کرتے اور زکوٰۃ دیتے رہو، پھر تم نے منہ موڑ لیا اور عہد توڑ دیا، سوائے تم میں سے تھوڑے لوگوں کے جو اس پر قائم رہے، اور تم اپنے اعراض پر قائم ہو۔"
+   ],
+   "text": "اور یاد کرو، اے بنی اسرائیل، جب ہم نے تم سے پختہ عہد لیا: کہ تم اللہ اکیلے کی عبادت کرو جس کا کوئی شریک نہیں، اور والدین کے ساتھ احسان کرو، اور قریبی رشتہ داروں کے ساتھ، اور ان بچوں کے ساتھ جن کے باپ مر گئے اور وہ بلوغت سے پہلے ہیں، اور مسکینوں کے ساتھ، اور یہ کہ لوگوں سے بہترین بات کہو، اور نماز ادا کرتے اور زکوٰۃ دیتے رہو، پھر تم نے منہ موڑ لیا اور عہد توڑ دیا، سوائے تم میں سے تھوڑے لوگوں کے جو اس پر قائم رہے، اور تم اپنے اعراض پر قائم ہو۔",
+   "backSentences": [
+    "And remember, O Children of Israel, when We took from you a firm covenant: that you worship Allah alone who has no partner, and be good to parents, and to relatives, and to the children whose fathers died while they were before puberty, and to the poor, and that you say to people the best of speech, along with performing the prayer and giving zakah, then you turned away and broke the covenant, except a few of you who held to it, and you continue in your turning away."
+   ],
+   "backTranslation": "And remember, O Children of Israel, when We took from you a firm covenant: that you worship Allah alone who has no partner, and be good to parents, and to relatives, and to the children whose fathers died while they were before puberty, and to the poor, and that you say to people the best of speech, along with performing the prayer and giving zakah, then you turned away and broke the covenant, except a few of you who held to it, and you continue in your turning away.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.salah",
+    "m.zakah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:94",
+   "ar": "قل -أيها الرسول- لليهود الذين يدَّعون أن الجنة خاصة بهم؛ لزعمهم أنهم أولياء الله من دون الناس، وأنهم أبناؤه وأحباؤه: إن كان الأمر كذلك فادْعُوا على الكاذبين منكم أو من غيركم بالموت، إن كنتم صادقين في دعواكم هذه.",
+   "sentences": [
+    "اے رسول، ان یہودیوں سے کہہ دیں جو دعویٰ کرتے ہیں کہ جنت صرف انہی کے لیے خاص ہے؛",
+    "اس بنا پر کہ وہ سمجھتے ہیں کہ وہ لوگوں کو چھوڑ کر اللہ کے دوست ہیں اور اس کے بیٹے اور محبوب ہیں: اگر بات ایسی ہی ہے تو اپنے یا دوسروں میں سے جھوٹوں کے لیے موت کی بددعا کرو، اگر تم اپنے اس دعوے میں سچے ہو۔"
+   ],
+   "text": "اے رسول، ان یہودیوں سے کہہ دیں جو دعویٰ کرتے ہیں کہ جنت صرف انہی کے لیے خاص ہے؛ اس بنا پر کہ وہ سمجھتے ہیں کہ وہ لوگوں کو چھوڑ کر اللہ کے دوست ہیں اور اس کے بیٹے اور محبوب ہیں: اگر بات ایسی ہی ہے تو اپنے یا دوسروں میں سے جھوٹوں کے لیے موت کی بددعا کرو، اگر تم اپنے اس دعوے میں سچے ہو۔",
+   "backSentences": [
+    "O Messenger, say to the Jews who claim that Paradise is exclusively theirs;",
+    "on the basis that they think they are Allah's friends to the exclusion of people, and His sons and beloved ones: If it is so, then invoke death upon the liars among you or others, if you are truthful in this claim of yours."
+   ],
+   "backTranslation": "O Messenger, say to the Jews who claim that Paradise is exclusively theirs; on the basis that they think they are Allah's friends to the exclusion of people, and His sons and beloved ones: If it is so, then invoke death upon the liars among you or others, if you are truthful in this claim of yours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:99",
+   "ar": "ولقد أنزلنا إليك-أيها الرسول- آيات بينات واضحات تدل على أنّك رسول من الله صدقا وحقا، وما ينكر تلك الآيات إلا الخارجون عن دين الله.",
+   "sentences": [
+    "اور ہم نے آپ پر، اے رسول، کھلی واضح آیات اتاریں جو دلالت کرتی ہیں کہ آپ اللہ کی طرف سے سچ مچ رسول ہیں، اور ان آیات کا انکار صرف اللہ کے دین سے نکل جانے والے کرتے ہیں۔"
+   ],
+   "text": "اور ہم نے آپ پر، اے رسول، کھلی واضح آیات اتاریں جو دلالت کرتی ہیں کہ آپ اللہ کی طرف سے سچ مچ رسول ہیں، اور ان آیات کا انکار صرف اللہ کے دین سے نکل جانے والے کرتے ہیں۔",
+   "backSentences": [
+    "And We sent down to you, O Messenger, clear, plain verses that indicate that you are truly a messenger from Allah, and none denies those verses except those who go out of Allah's religion."
+   ],
+   "backTranslation": "And We sent down to you, O Messenger, clear, plain verses that indicate that you are truly a messenger from Allah, and none denies those verses except those who go out of Allah's religion.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:100",
+   "ar": "ما أقبح حال بني إسرائيل في نقضهم للعهود!! فكلما عاهدوا عهدًا طرح ذلك العهد فريق منهم، ونقضوه، فتراهم يُبْرِمون العهد اليوم وينقضونه غدًا، بل أكثرهم لا يصدِّقون بما جاء به نبي الله ورسوله محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "بنی اسرائیل کا حال عہد توڑنے میں کتنا برا ہے۔",
+    "جب بھی انہوں نے کوئی عہد کیا ان میں سے ایک گروہ نے اس عہد کو پھینک دیا اور توڑ دیا، تم انہیں آج عہد پختہ کرتے اور کل توڑتے دیکھتے ہو، بلکہ ان میں سے اکثر اس کی تصدیق نہیں کرتے جو اللہ کے نبی اور رسول محمد ﷺ لائے۔"
+   ],
+   "text": "بنی اسرائیل کا حال عہد توڑنے میں کتنا برا ہے۔ جب بھی انہوں نے کوئی عہد کیا ان میں سے ایک گروہ نے اس عہد کو پھینک دیا اور توڑ دیا، تم انہیں آج عہد پختہ کرتے اور کل توڑتے دیکھتے ہو، بلکہ ان میں سے اکثر اس کی تصدیق نہیں کرتے جو اللہ کے نبی اور رسول محمد ﷺ لائے۔",
+   "backSentences": [
+    "How ugly is the state of the Children of Israel in their breaking of covenants.",
+    "Whenever they made a covenant a party of them threw that covenant away and broke it, you see them making a covenant firm today and breaking it tomorrow, rather most of them do not believe what Allah's prophet and messenger Muhammad ﷺ brought."
+   ],
+   "backTranslation": "How ugly is the state of the Children of Israel in their breaking of covenants. Whenever they made a covenant a party of them threw that covenant away and broke it, you see them making a covenant firm today and breaking it tomorrow, rather most of them do not believe what Allah's prophet and messenger Muhammad ﷺ brought.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:103",
+   "ar": "ولو أن اليهود آمنوا وخافوا الله لأيقنوا أن ثواب الله خير لهم من السِّحر ومما اكتسبوه به، لو كانوا يعلمون ما يحصل بالإيمان والتقوى من الثواب والجزاء علما حقيقيا لآمنوا.",
+   "sentences": [
+    "اور اگر یہودی ایمان لاتے اور اللہ سے ڈرتے تو انہیں یقین ہو جاتا کہ اللہ کا ثواب ان کے لیے جادو سے اور اس سے بہتر ہے جو انہوں نے اس کے ذریعے کمایا، اگر وہ ایمان اور تقویٰ سے حاصل ہونے والے ثواب اور جزا کو حقیقی علم کے ساتھ جانتے تو ضرور ایمان لاتے۔"
+   ],
+   "text": "اور اگر یہودی ایمان لاتے اور اللہ سے ڈرتے تو انہیں یقین ہو جاتا کہ اللہ کا ثواب ان کے لیے جادو سے اور اس سے بہتر ہے جو انہوں نے اس کے ذریعے کمایا، اگر وہ ایمان اور تقویٰ سے حاصل ہونے والے ثواب اور جزا کو حقیقی علم کے ساتھ جانتے تو ضرور ایمان لاتے۔",
+   "backSentences": [
+    "And if the Jews had believed and feared Allah they would have been certain that Allah's reward is better for them than magic and what they earned through it, if they knew with true knowledge the reward and recompense gained by faith and piety they would surely have believed."
+   ],
+   "backTranslation": "And if the Jews had believed and feared Allah they would have been certain that Allah's reward is better for them than magic and what they earned through it, if they knew with true knowledge the reward and recompense gained by faith and piety they would surely have believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:105",
+   "ar": "ما يحب الكفار من أهل الكتاب والمشركين أن يُنزَّل عليكم أدنى خير من ربكم قرآنًا أو علمًا، أو نصرًا أو بشارة. والله يختص برحمته مَن يشاء مِن عباده بالنبوة والرسالة. والله ذو العطاء الكثير الواسع.",
+   "sentences": [
+    "اہلِ کتاب کے کافر اور مشرک اس بات کو پسند نہیں کرتے کہ تم پر تمہارے رب کی طرف سے ادنیٰ سی بھلائی اتاری جائے، چاہے قرآن ہو یا علم، یا مدد یا خوشخبری۔",
+    "اور اللہ اپنی رحمت اپنے بندوں میں سے جسے چاہتا ہے خاص کرتا ہے، نبوت اور رسالت کے ذریعے۔",
+    "اور اللہ بہت زیادہ وسیع عطا والا ہے۔"
+   ],
+   "text": "اہلِ کتاب کے کافر اور مشرک اس بات کو پسند نہیں کرتے کہ تم پر تمہارے رب کی طرف سے ادنیٰ سی بھلائی اتاری جائے، چاہے قرآن ہو یا علم، یا مدد یا خوشخبری۔ اور اللہ اپنی رحمت اپنے بندوں میں سے جسے چاہتا ہے خاص کرتا ہے، نبوت اور رسالت کے ذریعے۔ اور اللہ بہت زیادہ وسیع عطا والا ہے۔",
+   "backSentences": [
+    "The disbelievers of the People of the Book and the polytheists do not like that the least good be sent down to you from your Lord, whether Quran or knowledge, or help or good news.",
+    "And Allah singles out for His mercy whom He wills of His servants, through prophethood and messengership.",
+    "And Allah is the Possessor of abundant, wide giving."
+   ],
+   "backTranslation": "The disbelievers of the People of the Book and the polytheists do not like that the least good be sent down to you from your Lord, whether Quran or knowledge, or help or good news. And Allah singles out for His mercy whom He wills of His servants, through prophethood and messengership. And Allah is the Possessor of abundant, wide giving.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:106",
+   "ar": "ما نبدِّل من آية أو نُزِلها من القلوب والأذهان نأت بأنفع لكم منها، أو نأت بمثلها في التكليف والثواب، ولكلٍ حكمة. ألم تعلم -أيها النبي- أنت وأمتك أن الله قادر لا يعجزه شيء؟",
+   "sentences": [
+    "ہم جو آیت بدلتے ہیں یا اسے دلوں اور ذہنوں سے زائل کر دیتے ہیں تو اس سے بہتر لے آتے ہیں جو تمہارے لیے زیادہ نفع بخش ہو، یا اس جیسی لے آتے ہیں احکام اور ثواب میں، اور ہر ایک میں حکمت ہے۔",
+    "اے نبی، کیا آپ اور آپ کی امت نہیں جانتے کہ اللہ قادر ہے، کوئی چیز اسے عاجز نہیں کرتی؟"
+   ],
+   "text": "ہم جو آیت بدلتے ہیں یا اسے دلوں اور ذہنوں سے زائل کر دیتے ہیں تو اس سے بہتر لے آتے ہیں جو تمہارے لیے زیادہ نفع بخش ہو، یا اس جیسی لے آتے ہیں احکام اور ثواب میں، اور ہر ایک میں حکمت ہے۔ اے نبی، کیا آپ اور آپ کی امت نہیں جانتے کہ اللہ قادر ہے، کوئی چیز اسے عاجز نہیں کرتی؟",
+   "backSentences": [
+    "Whatever verse We replace or remove from hearts and minds, We bring one better, more beneficial for you, or bring one like it in obligation and reward, and in each there is wisdom.",
+    "O Prophet, do you and your community not know that Allah is Able, nothing frustrates Him?"
+   ],
+   "backTranslation": "Whatever verse We replace or remove from hearts and minds, We bring one better, more beneficial for you, or bring one like it in obligation and reward, and in each there is wisdom. O Prophet, do you and your community not know that Allah is Able, nothing frustrates Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:109",
+   "ar": "تمنى كثير من أهل الكتاب أن يرجعوكم بعد إيمانكم كفارًا كما كنتم من قبلُ تعبدون الأصنام؛ بسبب الحقد الذي امتلأت به نفوسهم من بعد ما تبيَّن لهم صدق نبي الله ورسوله محمد صلى الله عليه وسلم فيما جاء به، فتجاوزوا عمَّا كان منهم من إساءة وخطأ، واصفحوا عن جهلهم، حتى يأتي الله بحكمه فيهم بقتالهم (وقد جاء ووقع)، وسيعاقبهم لسوء أفعالهم. إن الله على كل شيء قدير لا يعجزه شيء.",
+   "sentences": [
+    "اہلِ کتاب میں سے بہت سے لوگوں نے چاہا کہ تمہیں تمہارے ایمان کے بعد پھر کافر بنا دیں جیسا کہ تم پہلے بتوں کی پوجا کرتے تھے؛",
+    "اس کینے کی وجہ سے جس سے ان کے دل بھر گئے، اس کے بعد کہ ان پر اللہ کے نبی اور رسول محمد ﷺ کی سچائی اس میں جو وہ لائے واضح ہو چکی، تو درگزر کرو اس سے جو ان کی طرف سے برائی اور غلطی ہوئی، اور ان کی جہالت سے در گزر کرو، یہاں تک کہ اللہ ان کے بارے میں ان سے لڑنے کا اپنا حکم لے آئے (اور وہ آ چکا اور واقع ہو گیا)، اور وہ انہیں ان کے برے اعمال کی سزا دے گا۔",
+    "(إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ)، یعنی کوئی چیز اسے عاجز نہیں کرتی۔"
+   ],
+   "text": "اہلِ کتاب میں سے بہت سے لوگوں نے چاہا کہ تمہیں تمہارے ایمان کے بعد پھر کافر بنا دیں جیسا کہ تم پہلے بتوں کی پوجا کرتے تھے؛ اس کینے کی وجہ سے جس سے ان کے دل بھر گئے، اس کے بعد کہ ان پر اللہ کے نبی اور رسول محمد ﷺ کی سچائی اس میں جو وہ لائے واضح ہو چکی، تو درگزر کرو اس سے جو ان کی طرف سے برائی اور غلطی ہوئی، اور ان کی جہالت سے در گزر کرو، یہاں تک کہ اللہ ان کے بارے میں ان سے لڑنے کا اپنا حکم لے آئے (اور وہ آ چکا اور واقع ہو گیا)، اور وہ انہیں ان کے برے اعمال کی سزا دے گا۔ (إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ)، یعنی کوئی چیز اسے عاجز نہیں کرتی۔",
+   "backSentences": [
+    "Many of the People of the Book wished to turn you back after your faith into disbelievers as you were before, worshipping idols;",
+    "because of the rancour with which their souls were filled, after the truthfulness of Allah's prophet and messenger Muhammad ﷺ in what he brought had become clear to them, so overlook what came from them of wrong and error, and pardon their ignorance, until Allah brings His command concerning them to fight them (and it has come and occurred), and He will punish them for their evil deeds.",
+    "(inna Allaha 'ala kulli shay'in qadirun), that is, nothing frustrates Him."
+   ],
+   "backTranslation": "Many of the People of the Book wished to turn you back after your faith into disbelievers as you were before, worshipping idols; because of the rancour with which their souls were filled, after the truthfulness of Allah's prophet and messenger Muhammad ﷺ in what he brought had become clear to them, so overlook what came from them of wrong and error, and pardon their ignorance, until Allah brings His command concerning them to fight them (and it has come and occurred), and He will punish them for their evil deeds. (inna Allaha 'ala kulli shay'in qadirun), that is, nothing frustrates Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "2:109",
+     "ar": "إن الله على كل شيء قدير"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:116",
+   "ar": "وقالت اليهود والنصارى والمشركون: اتخذ الله لنفسه ولدًا، تنزَّه الله -سبحانه- عن هذا القول الباطل، بل كل مَن في السموات والأرض ملكه وعبيده، وهم جميعًا خاضعون له، مسخَّرون تحت تدبيره.",
+   "sentences": [
+    "اور یہودیوں، نصاریٰ اور مشرکوں نے کہا: اللہ نے اپنے لیے اولاد بنا لی ہے، اللہ، وہ پاک ذات، اس باطل بات سے پاک ہے، بلکہ آسمانوں اور زمین میں جو بھی ہے سب اس کی ملکیت اور اس کے بندے ہیں، وہ سب اس کے سامنے جھکے ہوئے ہیں، اس کی تدبیر کے تحت مسخر ہیں۔"
+   ],
+   "text": "اور یہودیوں، نصاریٰ اور مشرکوں نے کہا: اللہ نے اپنے لیے اولاد بنا لی ہے، اللہ، وہ پاک ذات، اس باطل بات سے پاک ہے، بلکہ آسمانوں اور زمین میں جو بھی ہے سب اس کی ملکیت اور اس کے بندے ہیں، وہ سب اس کے سامنے جھکے ہوئے ہیں، اس کی تدبیر کے تحت مسخر ہیں۔",
+   "backSentences": [
+    "And the Jews, Christians and polytheists said: Allah has taken a child for Himself, Allah, glorified be He, is above this false saying, rather everyone in the heavens and the earth is His possession and His servants, all of them submissive to Him, subjected under His management."
+   ],
+   "backTranslation": "And the Jews, Christians and polytheists said: Allah has taken a child for Himself, Allah, glorified be He, is above this false saying, rather everyone in the heavens and the earth is His possession and His servants, all of them submissive to Him, subjected under His management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:119",
+   "ar": "إنا أرسلناك -أيها الرسول- بالدين الحق المؤيد بالحجج والمعجزات، فبلِّغه للناس مع تبشير المؤمنين بخيري الدنيا والآخرة، وتخويف المعاندين بما ينتظرهم من عذاب الله، ولست -بعد البلاغ- مسئولا عن كفر مَن كفر بك؛ فإنهم يدخلون النار يوم القيامة، ولا يخرجون منها.",
+   "sentences": [
+    "ہم نے آپ کو، اے رسول، حق دین کے ساتھ بھیجا ہے جو دلیلوں اور معجزوں سے مؤید ہے، تو اسے لوگوں تک پہنچائیں، ساتھ ہی مومنوں کو دنیا اور آخرت کی دو بھلائیوں کی خوشخبری دیں، اور ضد کرنے والوں کو اللہ کے اس عذاب سے ڈرائیں جو ان کا منتظر ہے، اور آپ پہنچا دینے کے بعد اس کے کفر کے ذمہ دار نہیں جس نے آپ کا انکار کیا؛",
+    "کیونکہ وہ قیامت کے دن آگ میں داخل ہوں گے، اور اس سے نہیں نکلیں گے۔"
+   ],
+   "text": "ہم نے آپ کو، اے رسول، حق دین کے ساتھ بھیجا ہے جو دلیلوں اور معجزوں سے مؤید ہے، تو اسے لوگوں تک پہنچائیں، ساتھ ہی مومنوں کو دنیا اور آخرت کی دو بھلائیوں کی خوشخبری دیں، اور ضد کرنے والوں کو اللہ کے اس عذاب سے ڈرائیں جو ان کا منتظر ہے، اور آپ پہنچا دینے کے بعد اس کے کفر کے ذمہ دار نہیں جس نے آپ کا انکار کیا؛ کیونکہ وہ قیامت کے دن آگ میں داخل ہوں گے، اور اس سے نہیں نکلیں گے۔",
+   "backSentences": [
+    "We sent you, O Messenger, with the true religion supported by proofs and miracles, so convey it to people, along with giving the believers good news of the two goods of this world and the Hereafter, and warning the stubborn of Allah's punishment awaiting them, and you are not, after conveying, responsible for the disbelief of whoever disbelieved in you;",
+    "for they will enter the Fire on the Day of Resurrection, and will not come out of it."
+   ],
+   "backTranslation": "We sent you, O Messenger, with the true religion supported by proofs and miracles, so convey it to people, along with giving the believers good news of the two goods of this world and the Hereafter, and warning the stubborn of Allah's punishment awaiting them, and you are not, after conveying, responsible for the disbelief of whoever disbelieved in you; for they will enter the Fire on the Day of Resurrection, and will not come out of it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.nar",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:122",
+   "ar": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فَضَّلتكم على عالَمي زمانكم بكثرة أنبيائكم، وما أُنزل عليهم من الكتب.",
+   "sentences": [
+    "اے یعقوب کی اولاد، میری وہ بے شمار نعمتیں یاد کرو جو تم پر ہیں، اور یہ کہ میں نے تمہیں تمہارے زمانے کے جہان والوں پر فضیلت دی، تمہارے انبیاء کی کثرت اور ان پر اتاری گئی کتابوں کی وجہ سے۔"
+   ],
+   "text": "اے یعقوب کی اولاد، میری وہ بے شمار نعمتیں یاد کرو جو تم پر ہیں، اور یہ کہ میں نے تمہیں تمہارے زمانے کے جہان والوں پر فضیلت دی، تمہارے انبیاء کی کثرت اور ان پر اتاری گئی کتابوں کی وجہ سے۔",
+   "backSentences": [
+    "O descendants of Yaqub, remember My many blessings upon you, and that I favoured you over the worlds of your time, through the abundance of your prophets and the books sent down to them."
+   ],
+   "backTranslation": "O descendants of Yaqub, remember My many blessings upon you, and that I favoured you over the worlds of your time, through the abundance of your prophets and the books sent down to them.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:123",
+   "ar": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها.",
+   "sentences": [
+    "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔"
+   ],
+   "text": "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔",
+   "backSentences": [
+    "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it."
+   ],
+   "backTranslation": "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "2:123",
+     "ar": "نفس عن نفس شيئًا، ولا يقبل"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:127",
+   "ar": "واذكر -أيها النبي- حين رفع إبراهيم وإسماعيل أسس الكعبة، وهما يدعوان الله في خشوع: ربنا تقبل منَّا صالح أعمالنا ودعاءنا، إنك أنت السميع لأقوال عبادك، العليم بأحوالهم.",
+   "sentences": [
+    "اور یاد کریں، اے نبی، جب ابراہیم اور اسماعیل کعبہ کی بنیادیں اٹھا رہے تھے، اور وہ دونوں عاجزی کے ساتھ اللہ سے دعا کر رہے تھے: اے ہمارے رب، ہم سے ہمارے نیک اعمال اور ہماری دعا قبول فرما، بے شک تو ہی اپنے بندوں کی باتوں کو سننے والا، ان کے احوال کو جاننے والا ہے۔"
+   ],
+   "text": "اور یاد کریں، اے نبی، جب ابراہیم اور اسماعیل کعبہ کی بنیادیں اٹھا رہے تھے، اور وہ دونوں عاجزی کے ساتھ اللہ سے دعا کر رہے تھے: اے ہمارے رب، ہم سے ہمارے نیک اعمال اور ہماری دعا قبول فرما، بے شک تو ہی اپنے بندوں کی باتوں کو سننے والا، ان کے احوال کو جاننے والا ہے۔",
+   "backSentences": [
+    "And remember, O Prophet, when Ibrahim and Ismail raised the foundations of the Kabah, the two of them supplicating Allah in humility: Our Lord, accept from us our righteous deeds and our supplication, indeed You alone are the Hearer of Your servants' words, the Knower of their states."
+   ],
+   "backTranslation": "And remember, O Prophet, when Ibrahim and Ismail raised the foundations of the Kabah, the two of them supplicating Allah in humility: Our Lord, accept from us our righteous deeds and our supplication, indeed You alone are the Hearer of Your servants' words, the Knower of their states.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.kabah",
+    "m.nabi",
     "m.rabb"
    ],
    "mark": "machine",
