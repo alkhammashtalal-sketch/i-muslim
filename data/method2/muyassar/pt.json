@@ -1733,16 +1733,28 @@
    "id": "quran:10:80",
    "ar": "فلما جاء السحرة فرعون قال لهم موسى: ألقوا على الأرض ما معكم من حبالكم وعصيِّكم.",
    "sentences": [
-    "Então, quando os mágicos vieram a Faraó, Moisés disse-lhes: Lançai à terra o que tendes de cordas e de bastões vossos."
+    "(fa-lamma ja'a s-saharatu) – a Faraó – (qala lahum musa alqu) – lançai – à terra o que tendes de cordas e de bastões vossos."
    ],
-   "text": "Então, quando os mágicos vieram a Faraó, Moisés disse-lhes: Lançai à terra o que tendes de cordas e de bastões vossos.",
+   "text": "(fa-lamma ja'a s-saharatu) – a Faraó – (qala lahum musa alqu) – lançai – à terra o que tendes de cordas e de bastões vossos.",
    "backSentences": [
-    "Then, when the magicians came to Pharaoh, Moses said to them: Throw on the ground what you have of your ropes and your staffs."
+    "(fa-lamma ja'a s-saharatu) – to Pharaoh – (qala lahum musa alqu) – throw – on the ground what you have of your ropes and your staffs."
    ],
-   "backTranslation": "Then, when the magicians came to Pharaoh, Moses said to them: Throw on the ground what you have of your ropes and your staffs.",
+   "backTranslation": "(fa-lamma ja'a s-saharatu) – to Pharaoh – (qala lahum musa alqu) – throw – on the ground what you have of your ropes and your staffs.",
    "glossaryTerms": [
-    "m.firawn",
-    "m.musa"
+    "m.firawn"
+   ],
+   "termExceptions": {
+    "m.musa": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "10:80",
+     "ar": "فلما جاء السحرة"
+    },
+    {
+     "ref": "10:80",
+     "ar": "قال لهم موسى: ألقوا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4381,15 +4393,25 @@
    "id": "quran:12:66",
    "ar": "قال لهم يعقوب: لن أتركه يذهب معكم حتى تتعهدوا وتحلفوا لي بالله أن تردوه إليَّ، إلا أن تُغْلبوا عليه فلا تستطيعوا تخليصه، فلما أعطَوْه عهد الله على ما طلب، قال يعقوب: الله على ما نقول وكيل، أي تكفينا شهادته علينا وحفظه لنا.",
    "sentences": [
-    "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, Jacó disse: Allah é fiador do que dizemos, isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós."
+    "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, (qala) – Jacó – (allahu 'ala ma naqulu wakilun), isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós."
    ],
-   "text": "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, Jacó disse: Allah é fiador do que dizemos, isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós.",
+   "text": "Jacó disse-lhes: Não o deixarei ir convosco até que vos comprometais e jureis por Allah que mo devolvereis, a menos que sejais vencidos e não consigais libertá-lo; e quando lhe deram o pacto de Allah sobre o que pediu, (qala) – Jacó – (allahu 'ala ma naqulu wakilun), isto é, basta-nos o Seu testemunho contra nós e a Sua guarda de nós.",
    "backSentences": [
-    "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, Jacob said: Allah is guarantor of what we say, that is, His testimony against us and His guarding of us suffice for us."
+    "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, (qala) – Jacob – (allahu 'ala ma naqulu wakilun), that is, His testimony against us and His guarding of us suffice for us."
    ],
-   "backTranslation": "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, Jacob said: Allah is guarantor of what we say, that is, His testimony against us and His guarding of us suffice for us.",
+   "backTranslation": "Jacob said to them: I will not let him go with you until you commit yourselves and swear by Allah that you will return him to me, unless you are overpowered and cannot free him; and when they gave him the pact of Allah on what he asked, (qala) – Jacob – (allahu 'ala ma naqulu wakilun), that is, His testimony against us and His guarding of us suffice for us.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:66",
+     "ar": "قال"
+    },
+    {
+     "ref": "12:66",
+     "ar": "الله على ما نقول وكيل"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -16388,15 +16410,25 @@
    "id": "quran:20:117",
    "ar": "فقلنا: يا آدم إن إبليس هذا عدو لك ولزوجتك، فاحذرا منه، ولا تطيعاه بمعصيتي، فيخرجكما من الجنة، فتشقى إذا أُخرجت منها.",
    "sentences": [
-    "Então dissemos: Adão, este Iblis é inimigo para ti e para a tua esposa; acautelai-vos dele e não lhe obedeçais em desobediência a Mim, senão ele vos expulsará do Paraíso, e tu serás infeliz quando fores dele expulso."
+    "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – inimigo – e também para a tua esposa; acautelai-vos dele e não lhe obedeçais em desobediência a Mim, senão ele vos expulsará do Paraíso, e tu serás infeliz quando fores dele expulso."
    ],
-   "text": "Então dissemos: Adão, este Iblis é inimigo para ti e para a tua esposa; acautelai-vos dele e não lhe obedeçais em desobediência a Mim, senão ele vos expulsará do Paraíso, e tu serás infeliz quando fores dele expulso.",
+   "text": "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – inimigo – e também para a tua esposa; acautelai-vos dele e não lhe obedeçais em desobediência a Mim, senão ele vos expulsará do Paraíso, e tu serás infeliz quando fores dele expulso.",
    "backSentences": [
-    "Then We said: Adam, this Iblis is an enemy to you and to your wife; beware of him and do not obey him in disobedience to Me, or he will expel you from Paradise, and you will be unhappy when you are expelled from it."
+    "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – enemy – and also for your wife; beware of him and do not obey him in disobedience to Me, or he will expel you from Paradise, and you will be unhappy when you are expelled from it."
    ],
-   "backTranslation": "Then We said: Adam, this Iblis is an enemy to you and to your wife; beware of him and do not obey him in disobedience to Me, or he will expel you from Paradise, and you will be unhappy when you are expelled from it.",
+   "backTranslation": "(fa-qulna ya adamu inna) – Iblis – (hadha 'aduwwun laka) – enemy – and also for your wife; beware of him and do not obey him in disobedience to Me, or he will expel you from Paradise, and you will be unhappy when you are expelled from it.",
    "glossaryTerms": [
     "m.jannah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "20:117",
+     "ar": "فقلنا: يا آدم إن"
+    },
+    {
+     "ref": "20:117",
+     "ar": "هذا عدو لك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -21846,21 +21878,31 @@
     "E os que, entre os escravos e escravas, querem libertar-se por um contrato com os seus senhores mediante uma quantia que lhes pagam, compete aos seus donos celebrar com eles o contrato sobre isso, se reconhecerem neles bem: de discernimento, capacidade de ganho e retidão na religião, e devem dar-lhes algo do dinheiro ou abater-lhes do que foi contratado.",
     "E não vos é lícito forçar as vossas escravas à fornicação para obterdes dinheiro, e como pode isso vir de vós, quando elas querem a castidade e vós a recusais?",
     "E nisto há a máxima reprovação do seu ato feio.",
-    "E quem as força à fornicação, Allah, o Altíssimo, depois de elas serem forçadas, é Perdoador com elas e Misericordiador para com elas, e o pecado recai sobre quem as forçou."
+    "E quem as força à fornicação, (fa-inna llaha) – o Altíssimo – (min ba'di ikrahihinna ghafurun) – Perdoador – com elas e Misericordiador para com elas, e o pecado recai sobre quem as forçou."
    ],
-   "text": "E os que não podem casar por pobreza ou por outra razão procurem a castidade, evitando o que Allah proibiu, até que Allah os enriqueça do Seu favor e lhes facilite o casamento. E os que, entre os escravos e escravas, querem libertar-se por um contrato com os seus senhores mediante uma quantia que lhes pagam, compete aos seus donos celebrar com eles o contrato sobre isso, se reconhecerem neles bem: de discernimento, capacidade de ganho e retidão na religião, e devem dar-lhes algo do dinheiro ou abater-lhes do que foi contratado. E não vos é lícito forçar as vossas escravas à fornicação para obterdes dinheiro, e como pode isso vir de vós, quando elas querem a castidade e vós a recusais? E nisto há a máxima reprovação do seu ato feio. E quem as força à fornicação, Allah, o Altíssimo, depois de elas serem forçadas, é Perdoador com elas e Misericordiador para com elas, e o pecado recai sobre quem as forçou.",
+   "text": "E os que não podem casar por pobreza ou por outra razão procurem a castidade, evitando o que Allah proibiu, até que Allah os enriqueça do Seu favor e lhes facilite o casamento. E os que, entre os escravos e escravas, querem libertar-se por um contrato com os seus senhores mediante uma quantia que lhes pagam, compete aos seus donos celebrar com eles o contrato sobre isso, se reconhecerem neles bem: de discernimento, capacidade de ganho e retidão na religião, e devem dar-lhes algo do dinheiro ou abater-lhes do que foi contratado. E não vos é lícito forçar as vossas escravas à fornicação para obterdes dinheiro, e como pode isso vir de vós, quando elas querem a castidade e vós a recusais? E nisto há a máxima reprovação do seu ato feio. E quem as força à fornicação, (fa-inna llaha) – o Altíssimo – (min ba'di ikrahihinna ghafurun) – Perdoador – com elas e Misericordiador para com elas, e o pecado recai sobre quem as forçou.",
    "backSentences": [
     "And those who cannot marry because of poverty or another reason should seek chastity, avoiding what Allah forbade, until Allah enriches them from His favour and makes marriage easy for them.",
     "And those who, among male and female slaves, want to free themselves by a contract with their masters for a sum that they pay them, it is for their owners to conclude the contract with them on that, if they recognise good in them: discernment, capacity to earn and uprightness in religion, and they should give them something of the money or deduct for them from what was contracted.",
     "And it is not lawful for you to force your female slaves to fornication to obtain money, and how can that come from you, when they want chastity and you refuse it?",
     "And in this there is the utmost reproof of their ugly act.",
-    "And whoever forces them to fornication, Allah, the Most High, after their being forced, is Forgiver with them and Mercy-Giver toward them, and the sin falls on whoever forced them."
+    "And whoever forces them to fornication, (fa-inna llaha) – the Most High – (min ba'di ikrahihinna ghafurun) – Forgiver – with them and Mercy-Giver toward them, and the sin falls on whoever forced them."
    ],
-   "backTranslation": "And those who cannot marry because of poverty or another reason should seek chastity, avoiding what Allah forbade, until Allah enriches them from His favour and makes marriage easy for them. And those who, among male and female slaves, want to free themselves by a contract with their masters for a sum that they pay them, it is for their owners to conclude the contract with them on that, if they recognise good in them: discernment, capacity to earn and uprightness in religion, and they should give them something of the money or deduct for them from what was contracted. And it is not lawful for you to force your female slaves to fornication to obtain money, and how can that come from you, when they want chastity and you refuse it? And in this there is the utmost reproof of their ugly act. And whoever forces them to fornication, Allah, the Most High, after their being forced, is Forgiver with them and Mercy-Giver toward them, and the sin falls on whoever forced them.",
+   "backTranslation": "And those who cannot marry because of poverty or another reason should seek chastity, avoiding what Allah forbade, until Allah enriches them from His favour and makes marriage easy for them. And those who, among male and female slaves, want to free themselves by a contract with their masters for a sum that they pay them, it is for their owners to conclude the contract with them on that, if they recognise good in them: discernment, capacity to earn and uprightness in religion, and they should give them something of the money or deduct for them from what was contracted. And it is not lawful for you to force your female slaves to fornication to obtain money, and how can that come from you, when they want chastity and you refuse it? And in this there is the utmost reproof of their ugly act. And whoever forces them to fornication, (fa-inna llaha) – the Most High – (min ba'di ikrahihinna ghafurun) – Forgiver – with them and Mercy-Giver toward them, and the sin falls on whoever forced them.",
    "glossaryTerms": [
     "m.allah",
     "m.ghafur",
     "m.rahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:33",
+     "ar": "فإن الله"
+    },
+    {
+     "ref": "24:33",
+     "ar": "من بعد إكراههن غفور"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -22200,17 +22242,31 @@
    "id": "quran:24:59",
    "ar": "وإذا بلغ الأطفال منكم سن الاحتلام والتكليف بالأحكام الشرعية، فعليهم أن يستأذنوا إذا أرادوا الدخول في كل الأوقات كما يستأذن الكبار، وكما يبيِّن الله آداب الاستئذان يبيِّن الله تعالى لكم آياته. والله عليم بما يصلح عباده، حكيم في تشريعه.",
    "sentences": [
-    "E quando as crianças de entre vós atingirem a idade da puberdade e da sujeição às disposições legais, compete-lhes pedir licença se quiserem entrar, em todos os tempos, como os adultos pedem licença, e assim como Allah esclarece as normas do pedido de licença, Allah, o Altíssimo, esclarece-vos os Seus versículos.",
-    "E Allah é conhecedor do que melhora os Seus servos, sábio na Sua legislação."
+    "E quando as crianças de entre vós atingirem a idade da puberdade e da sujeição às disposições legais, compete-lhes pedir licença se quiserem entrar, em todos os tempos, como os adultos pedem licença, e assim como Allah esclarece as normas do pedido de licença, (yubayyinu llahu) – o Altíssimo – (lakum ayatihi).",
+    "(wa-llahu 'alimun) – conhecedor – do que melhora os Seus servos, sábio na Sua legislação."
    ],
-   "text": "E quando as crianças de entre vós atingirem a idade da puberdade e da sujeição às disposições legais, compete-lhes pedir licença se quiserem entrar, em todos os tempos, como os adultos pedem licença, e assim como Allah esclarece as normas do pedido de licença, Allah, o Altíssimo, esclarece-vos os Seus versículos. E Allah é conhecedor do que melhora os Seus servos, sábio na Sua legislação.",
+   "text": "E quando as crianças de entre vós atingirem a idade da puberdade e da sujeição às disposições legais, compete-lhes pedir licença se quiserem entrar, em todos os tempos, como os adultos pedem licença, e assim como Allah esclarece as normas do pedido de licença, (yubayyinu llahu) – o Altíssimo – (lakum ayatihi). (wa-llahu 'alimun) – conhecedor – do que melhora os Seus servos, sábio na Sua legislação.",
    "backSentences": [
-    "And when the children among you reach the age of puberty and of being subject to the legal provisions, it is for them to ask permission if they want to enter, at all times, as adults ask permission, and just as Allah clarifies the rules of asking permission, Allah, the Most High, clarifies His verses for you.",
-    "And Allah is aware of what improves His servants, wise in His legislation."
+    "And when the children among you reach the age of puberty and of being subject to the legal provisions, it is for them to ask permission if they want to enter, at all times, as adults ask permission, and just as Allah clarifies the rules of asking permission, (yubayyinu llahu) – the Most High – (lakum ayatihi).",
+    "(wa-llahu 'alimun) – aware – of what improves His servants, wise in His legislation."
    ],
-   "backTranslation": "And when the children among you reach the age of puberty and of being subject to the legal provisions, it is for them to ask permission if they want to enter, at all times, as adults ask permission, and just as Allah clarifies the rules of asking permission, Allah, the Most High, clarifies His verses for you. And Allah is aware of what improves His servants, wise in His legislation.",
+   "backTranslation": "And when the children among you reach the age of puberty and of being subject to the legal provisions, it is for them to ask permission if they want to enter, at all times, as adults ask permission, and just as Allah clarifies the rules of asking permission, (yubayyinu llahu) – the Most High – (lakum ayatihi). (wa-llahu 'alimun) – aware – of what improves His servants, wise in His legislation.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:59",
+     "ar": "يبيِّن الله"
+    },
+    {
+     "ref": "24:59",
+     "ar": "لكم آياته"
+    },
+    {
+     "ref": "24:59",
+     "ar": "والله عليم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23847,20 +23903,30 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23871,20 +23937,30 @@
    "id": "quran:26:13",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23895,20 +23971,30 @@
    "id": "quran:26:14",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
+    "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão;",
     "para que me auxilie.",
     "E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso."
    ],
-   "text": "Moisés disse: Senhor meu, receio que me desmintam na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
+   "text": "(qala) – Moisés – (rabbi inni akhafu an yukadhdhibuni) – que me desmintam – na mensagem e que o meu peito se encha de angústia pelo seu desmentido a mim, e que a minha língua não se solte no apelo; envia, então, Gabriel com a revelação a meu irmão Aarão; para que me auxilie. E eles têm contra mim uma culpa pela morte de um homem dos seus, que é o copta, e receio que me matem por isso.",
    "backSentences": [
-    "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
+    "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron;",
     "so that he may help me.",
     "And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it."
    ],
-   "backTranslation": "Moses said: My Lord, I fear that they will deny me in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
+   "backTranslation": "(qala) – Moses – (rabbi inni akhafu an yukadhdhibuni) – that they deny me – in the message and that my chest will fill with distress at their denial of me, and that my tongue will not loosen in the call; send, then, Gabriel with the revelation to my brother Aaron; so that he may help me. And they have a charge against me for the death of a man of theirs, who is the Copt, and I fear that they will kill me for it.",
    "glossaryTerms": [
     "m.jibril",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:12",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:12",
+     "ar": "رب إني أخاف أن يكذبوني"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -24059,16 +24145,26 @@
    "id": "quran:26:28",
    "ar": "قال موسى: رب المشرق والمغرب وما بينهما وما يكون فيهما من نور وظلمة، وهذا يستوجب الإيمان به وحده إن كنتم من أهل العقل والتدبر!",
    "sentences": [
-    "Moisés disse: O Senhor do Oriente e do Ocidente e do que há entre eles, e do que neles há de luz e de trevas, e isto exige a fé só n'Ele, se sois dos que têm entendimento e reflexão."
+    "(qala) – Moisés – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – o Senhor – e do que neles há de luz e de trevas, e isto exige a fé só n'Ele, se sois dos que têm entendimento e reflexão."
    ],
-   "text": "Moisés disse: O Senhor do Oriente e do Ocidente e do que há entre eles, e do que neles há de luz e de trevas, e isto exige a fé só n'Ele, se sois dos que têm entendimento e reflexão.",
+   "text": "(qala) – Moisés – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – o Senhor – e do que neles há de luz e de trevas, e isto exige a fé só n'Ele, se sois dos que têm entendimento e reflexão.",
    "backSentences": [
-    "Moses said: The Lord of the East and the West and of what is between them, and of what there is in them of light and darkness, and this requires faith in Him alone, if you are among those who have understanding and reflection."
+    "(qala) – Moses – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – the Lord – and of what there is in them of light and darkness, and this requires faith in Him alone, if you are among those who have understanding and reflection."
    ],
-   "backTranslation": "Moses said: The Lord of the East and the West and of what is between them, and of what there is in them of light and darkness, and this requires faith in Him alone, if you are among those who have understanding and reflection.",
+   "backTranslation": "(qala) – Moses – (rabbu l-mashriqi wa-l-maghribi wa-ma baynahuma) – the Lord – and of what there is in them of light and darkness, and this requires faith in Him alone, if you are among those who have understanding and reflection.",
    "glossaryTerms": [
     "m.iman",
     "m.musa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:28",
+     "ar": "قال"
+    },
+    {
+     "ref": "26:28",
+     "ar": "رب المشرق والمغرب وما بينهما"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -24118,26 +24214,30 @@
    "id": "quran:26:31",
    "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
    "sentences": [
-    "O Faraó disse: (fa-'ti bihi in kunta mina s-sadiqina) na tua alegação."
+    "(qala) – o Faraó – (fa-'ti bihi in kunta mina s-sadiqina) – dos que dizem a verdade – na tua alegação."
    ],
-   "text": "O Faraó disse: (fa-'ti bihi in kunta mina s-sadiqina) na tua alegação.",
+   "text": "(qala) – o Faraó – (fa-'ti bihi in kunta mina s-sadiqina) – dos que dizem a verdade – na tua alegação.",
    "backSentences": [
-    "Pharaoh said: (fa-'ti bihi in kunta mina s-sadiqina) in your claim."
+    "(qala) – the Pharaoh – (fa-'ti bihi in kunta mina s-sadiqina) – of those who tell the truth – in your claim."
    ],
-   "backTranslation": "Pharaoh said: (fa-'ti bihi in kunta mina s-sadiqina) in your claim.",
+   "backTranslation": "(qala) – the Pharaoh – (fa-'ti bihi in kunta mina s-sadiqina) – of those who tell the truth – in your claim.",
    "glossaryTerms": [
     "m.firawn"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "26:31",
+     "ar": "قال"
+    },
     {
      "ref": "26:31",
      "ar": "فأت به إن كنت من الصادقين"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:26:32",
@@ -30521,20 +30621,30 @@
    "id": "quran:28:29",
    "ar": "فلما وفى نبي الله موسى -عليه السلام- صاحبه المدة عشر سنين، وهي أكمل المدتين، وسار بأهله إلى \"مصر\" أبصر من جانب الطور نارًا، قال موسى لأهله: تمهلوا وانتظروا إني أبصرت نارًا؛ لعلي آتيكم منها بنبأ، أو آتيكم بشعلة من النار لعلكم تستدفئون بها.",
    "sentences": [
-    "Quando o Profeta de Allah Moisés - que a paz esteja com ele - cumpriu ao seu companheiro o prazo de dez anos, que é o mais completo dos dois prazos, e partiu com a sua família para o Egito, viu do lado do monte Tur um fogo; Moisés disse à sua família: Esperai e ficai, vi um fogo;",
+    "Quando o Profeta de Allah Moisés - que a paz esteja com ele - cumpriu ao seu companheiro o prazo de dez anos, que é o mais completo dos dois prazos, e partiu com a sua família para o Egito, viu (min jani bi t-turi naran qala) – Moisés – (li-ahlihi): Esperai e ficai, vi um fogo;",
     "talvez vos traga dele uma notícia ou vos traga um tição do fogo para que vos aqueçais."
    ],
-   "text": "Quando o Profeta de Allah Moisés - que a paz esteja com ele - cumpriu ao seu companheiro o prazo de dez anos, que é o mais completo dos dois prazos, e partiu com a sua família para o Egito, viu do lado do monte Tur um fogo; Moisés disse à sua família: Esperai e ficai, vi um fogo; talvez vos traga dele uma notícia ou vos traga um tição do fogo para que vos aqueçais.",
+   "text": "Quando o Profeta de Allah Moisés - que a paz esteja com ele - cumpriu ao seu companheiro o prazo de dez anos, que é o mais completo dos dois prazos, e partiu com a sua família para o Egito, viu (min jani bi t-turi naran qala) – Moisés – (li-ahlihi): Esperai e ficai, vi um fogo; talvez vos traga dele uma notícia ou vos traga um tição do fogo para que vos aqueçais.",
    "backSentences": [
-    "When the Prophet of Allah Musa - peace be upon him - had fulfilled to his companion the term of ten years, which is the more complete of the two terms, and set out with his family to Egypt, he saw on the side of Mount Tur a fire; Musa said to his family: Wait and stay, I have seen a fire;",
+    "When the Prophet of Allah Musa - peace be upon him - had fulfilled to his companion the term of ten years, which is the more complete of the two terms, and set out with his family to Egypt, he saw (min jani bi t-turi naran qala) – Moses – (li-ahlihi): Wait and stay, I have seen a fire;",
     "perhaps I will bring you news of it or bring you a brand from the fire so that you may warm yourselves."
    ],
-   "backTranslation": "When the Prophet of Allah Musa - peace be upon him - had fulfilled to his companion the term of ten years, which is the more complete of the two terms, and set out with his family to Egypt, he saw on the side of Mount Tur a fire; Musa said to his family: Wait and stay, I have seen a fire; perhaps I will bring you news of it or bring you a brand from the fire so that you may warm yourselves.",
+   "backTranslation": "When the Prophet of Allah Musa - peace be upon him - had fulfilled to his companion the term of ten years, which is the more complete of the two terms, and set out with his family to Egypt, he saw (min jani bi t-turi naran qala) – Moses – (li-ahlihi): Wait and stay, I have seen a fire; perhaps I will bring you news of it or bring you a brand from the fire so that you may warm yourselves.",
    "glossaryTerms": [
     "m.allah",
     "m.as",
     "m.musa",
     "m.nar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "28:29",
+     "ar": "من جانب الطور نارًا، قال"
+    },
+    {
+     "ref": "28:29",
+     "ar": "لأهله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -31329,21 +31439,25 @@
    "id": "quran:28:78",
    "ar": "قال قارون لقومه الذين وعظوه: إنما أُعطيتُ هذه الكنوز بما عندي من العلم والقدرة، أولم يعلم قارون أن الله قد أهلك مِن قبله من الأمم مَن هو أشد منه بطشًا، وأكثر جمعًا للأموال؟ ولا يُسأل عن ذنوبهم المجرمون؛ لعلم الله تعالى بها، إنما يُسْألون سؤال توبيخ وتقرير، ويعاقبهم الله على ما علمه منهم.",
    "sentences": [
-    "Qarun disse ao seu povo, que o exortava: Só me foram dados estes tesouros pelo conhecimento e capacidade que tenho; não soube Qarun (anna llaha qad ahlaka min qablihi mina) as comunidades, quem era mais forte do que ele em poder e maior em acumular bens?",
+    "Qarun disse ao seu povo, que o exortava: Só me foram dados estes tesouros pelo conhecimento e capacidade que tenho; (a-wa-lam ya'lam) – Qarun – (anna llaha qad ahlaka min qablihi mina) as comunidades, quem era mais forte do que ele em poder e maior em acumular bens?",
     "E os criminosos não são interrogados sobre os seus pecados;",
     "porque Allah, o Altíssimo, os conhece, mas são interrogados com uma pergunta de repreensão e reconhecimento, e Allah castiga-os pelo que sabe deles."
    ],
-   "text": "Qarun disse ao seu povo, que o exortava: Só me foram dados estes tesouros pelo conhecimento e capacidade que tenho; não soube Qarun (anna llaha qad ahlaka min qablihi mina) as comunidades, quem era mais forte do que ele em poder e maior em acumular bens? E os criminosos não são interrogados sobre os seus pecados; porque Allah, o Altíssimo, os conhece, mas são interrogados com uma pergunta de repreensão e reconhecimento, e Allah castiga-os pelo que sabe deles.",
+   "text": "Qarun disse ao seu povo, que o exortava: Só me foram dados estes tesouros pelo conhecimento e capacidade que tenho; (a-wa-lam ya'lam) – Qarun – (anna llaha qad ahlaka min qablihi mina) as comunidades, quem era mais forte do que ele em poder e maior em acumular bens? E os criminosos não são interrogados sobre os seus pecados; porque Allah, o Altíssimo, os conhece, mas são interrogados com uma pergunta de repreensão e reconhecimento, e Allah castiga-os pelo que sabe deles.",
    "backSentences": [
-    "Qarun said to his people who admonished him: I was given these treasures only because of the knowledge and ability I have; did Qarun not know (anna llaha qad ahlaka min qablihi mina) the communities those who were stronger than he in power and greater in amassing wealth?",
+    "Qarun said to his people who admonished him: I was given these treasures only because of the knowledge and ability I have; (a-wa-lam ya'lam) – Qarun – (anna llaha qad ahlaka min qablihi mina) the communities those who were stronger than he in power and greater in amassing wealth?",
     "And the criminals are not asked about their sins;",
     "because Allah, the Exalted, knows them, rather they are asked in a questioning of rebuke and acknowledgment, and Allah punishes them for what He knows of them."
    ],
-   "backTranslation": "Qarun said to his people who admonished him: I was given these treasures only because of the knowledge and ability I have; did Qarun not know (anna llaha qad ahlaka min qablihi mina) the communities those who were stronger than he in power and greater in amassing wealth? And the criminals are not asked about their sins; because Allah, the Exalted, knows them, rather they are asked in a questioning of rebuke and acknowledgment, and Allah punishes them for what He knows of them.",
+   "backTranslation": "Qarun said to his people who admonished him: I was given these treasures only because of the knowledge and ability I have; (a-wa-lam ya'lam) – Qarun – (anna llaha qad ahlaka min qablihi mina) the communities those who were stronger than he in power and greater in amassing wealth? And the criminals are not asked about their sins; because Allah, the Exalted, knows them, rather they are asked in a questioning of rebuke and acknowledgment, and Allah punishes them for what He knows of them.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
+    {
+     "ref": "28:78",
+     "ar": "أولم يعلم"
+    },
     {
      "ref": "28:78",
      "ar": "أن الله قد أهلك مِن قبله من"
@@ -40141,19 +40255,29 @@
    "id": "quran:37:90",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Então Abraão lançou um olhar às estrelas, refletindo no que poderia usar como desculpa para não sair com eles para as suas festas, e disse-lhes: Estou doente.",
+    "(fa-nazara) – Abraão – (nazratan fi n-nujumi), refletindo no que poderia usar como desculpa para não sair com eles para as suas festas, e disse-lhes: Estou doente.",
     "E isto foi da sua parte uma alusão.",
     "Então deixaram-no atrás das suas costas."
    ],
-   "text": "Então Abraão lançou um olhar às estrelas, refletindo no que poderia usar como desculpa para não sair com eles para as suas festas, e disse-lhes: Estou doente. E isto foi da sua parte uma alusão. Então deixaram-no atrás das suas costas.",
+   "text": "(fa-nazara) – Abraão – (nazratan fi n-nujumi), refletindo no que poderia usar como desculpa para não sair com eles para as suas festas, e disse-lhes: Estou doente. E isto foi da sua parte uma alusão. Então deixaram-no atrás das suas costas.",
    "backSentences": [
-    "Then Ibrahim cast a glance at the stars, reflecting on what he could excuse himself with for not going out with them to their festivals, and said to them: I am sick.",
+    "(fa-nazara) – Abraham – (nazratan fi n-nujumi), reflecting on what he could use as an excuse not to go out with them to their festivals, and said to them: I am sick.",
     "And that was an allusion from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "Then Ibrahim cast a glance at the stars, reflecting on what he could excuse himself with for not going out with them to their festivals, and said to them: I am sick. And that was an allusion from him. So they left him behind their backs.",
+   "backTranslation": "(fa-nazara) – Abraham – (nazratan fi n-nujumi), reflecting on what he could use as an excuse not to go out with them to their festivals, and said to them: I am sick. And that was an allusion from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "37:88",
+     "ar": "فنظر"
+    },
+    {
+     "ref": "37:88",
+     "ar": "نظرة في النجوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -45527,17 +45651,21 @@
    "id": "quran:40:57",
    "ar": "لَخَلْق الله السموات والأرض أكبر من خَلْق الناس وإعادتهم بعد موتهم، ولكن أكثر الناس لا يعلمون أن خلق جميع ذلك هيِّن على الله.",
    "sentences": [
-    "A criação por Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) – maior também do que o seu restabelecimento depois da sua morte –; mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah."
+    "(la-khalqu) – de Allah – (as-samawati wa-l-arda akbaru min khalqi n-nasi) – maior também do que o seu restabelecimento depois da sua morte –; mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah."
    ],
-   "text": "A criação por Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) – maior também do que o seu restabelecimento depois da sua morte –; mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah.",
+   "text": "(la-khalqu) – de Allah – (as-samawati wa-l-arda akbaru min khalqi n-nasi) – maior também do que o seu restabelecimento depois da sua morte –; mas a maioria das pessoas não sabe que a criação de tudo isso é fácil para Allah.",
    "backSentences": [
-    "The creation by Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) – greater also than their re-establishment after their death –; but most people do not know that the creation of all that is easy for Allah."
+    "(la-khalqu) – of Allah – (as-samawati wa-l-arda akbaru min khalqi n-nasi) – greater also than their re-establishment after their death –; but most people do not know that the creation of all that is easy for Allah."
    ],
-   "backTranslation": "The creation by Allah (as-samawati wa-l-arda akbaru min khalqi n-nasi) – greater also than their re-establishment after their death –; but most people do not know that the creation of all that is easy for Allah.",
+   "backTranslation": "(la-khalqu) – of Allah – (as-samawati wa-l-arda akbaru min khalqi n-nasi) – greater also than their re-establishment after their death –; but most people do not know that the creation of all that is easy for Allah.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
+    {
+     "ref": "40:57",
+     "ar": "لَخَلْق"
+    },
     {
      "ref": "40:57",
      "ar": "السموات والأرض أكبر من خَلْق الناس"
@@ -51565,16 +51693,28 @@
    "id": "quran:48:5",
    "ar": "ليدخل الله المؤمنين والمؤمنات جنات تجري مِن تحت أشجارها وقصورها الأنهار، ماكثين فيها أبدًا، ويمحو عنهم سيِّئ ما عملوا، فلا يعاقبهم عليه، وكان ذلك الجزاء عند الله نجاة من كل غم، وظَفَرًا بكل مطلوب.",
    "sentences": [
-    "Para que Allah faça entrar os crentes e as crentes em jardins abaixo de cujas árvores e palácios correm os rios, neles permanecendo para sempre, e apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo."
+    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – jardins abaixo de cujas árvores e palácios correm os rios – neles permanecendo para sempre, e apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo."
    ],
-   "text": "Para que Allah faça entrar os crentes e as crentes em jardins abaixo de cujas árvores e palácios correm os rios, neles permanecendo para sempre, e apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo.",
+   "text": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – jardins abaixo de cujas árvores e palácios correm os rios – neles permanecendo para sempre, e apague deles o mal do que fizeram, e não os castigue por isso; e essa retribuição é, junto de Allah, salvação de toda aflição e conquista de todo objetivo.",
    "backSentences": [
-    "So that Allah may admit the believing men and the believing women into gardens beneath whose trees and palaces rivers flow, abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
+    "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces the rivers flow – abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim."
    ],
-   "backTranslation": "So that Allah may admit the believing men and the believing women into gardens beneath whose trees and palaces rivers flow, abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
+   "backTranslation": "(li-yudkhila) – Allah – (l-mu'minina wa-l-mu'minati jannatin tajri min) – gardens beneath whose trees and palaces the rivers flow – abiding in them forever, and erase from them the evil of what they did, so He does not punish them for it; and that recompense is, with Allah, a deliverance from every distress and an attainment of every aim.",
    "glossaryTerms": [
-    "m.allah",
-    "m.muminun"
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.muminun": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "48:5",
+     "ar": "ليدخل"
+    },
+    {
+     "ref": "48:5",
+     "ar": "المؤمنين والمؤمنات جنات تجري مِن"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -60541,19 +60681,19 @@
    "id": "quran:59:21",
    "ar": "لو أنزلنا هذا القرآن على جبل من الجبال، ففهم ما فيه مِن وعد ووعيد، لأبصَرْته على قوته وشدة صلابته وضخامته، خاضعًا ذليلا متشققًا من خشية الله تعالى. وتلك الأمثال نضربها، ونوضحها للناس؛ لعلهم يتفكرون في قدرة الله وعظمته. وفي الآية حث على تدبر القرآن، وتفهم معانيه، والعمل به.",
    "sentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada, fendida pelo temor de Allah, o Altíssimo.",
-    "E estes exemplos propomo-los e esclarecemo-los às pessoas;",
+    "(law anzalna hadha l-qur'ana 'ala jabalin) das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida (min khashyati llahi) – o Altíssimo –.",
+    "(wa-tilka l-amthalu nadribuha) – nós as propomos – e esclarecemo-las às pessoas;",
     "para que reflitam no poder e na grandeza de Allah.",
     "No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele."
    ],
-   "text": "(law anzalna hadha l-qur'ana 'ala jabalin) das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada, fendida pelo temor de Allah, o Altíssimo. E estes exemplos propomo-los e esclarecemo-los às pessoas; para que reflitam no poder e na grandeza de Allah. No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele.",
+   "text": "(law anzalna hadha l-qur'ana 'ala jabalin) das montanhas, e ela compreendesse o que ele contém de promessa e de ameaça, tê-la-ias visto, apesar da sua força, da sua grande dureza e do seu volume, humilde, rebaixada e fendida (min khashyati llahi) – o Altíssimo –. (wa-tilka l-amthalu nadribuha) – nós as propomos – e esclarecemo-las às pessoas; para que reflitam no poder e na grandeza de Allah. No versículo há um incentivo a meditar no Alcorão, compreender os seus significados e agir segundo ele.",
    "backSentences": [
-    "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart from fear of Allah the Exalted.",
-    "And these parables We strike and make clear for people;",
+    "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart (min khashyati llahi) – the Most High –.",
+    "(wa-tilka l-amthalu nadribuha) – we propose them – and we clarify them to the people;",
     "so that they may reflect on the power and greatness of Allah.",
     "In the ayah is an urging to reflect on the Quran, understand its meanings and act by it."
    ],
-   "backTranslation": "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased, split apart from fear of Allah the Exalted. And these parables We strike and make clear for people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
+   "backTranslation": "(law anzalna hadha l-qur'ana 'ala jabalin) of the mountains, and it understood what is in it of promise and threat, you would have seen it, despite its strength, great hardness and bulk, humbled, abased and split apart (min khashyati llahi) – the Most High –. (wa-tilka l-amthalu nadribuha) – we propose them – and we clarify them to the people; so that they may reflect on the power and greatness of Allah. In the ayah is an urging to reflect on the Quran, understand its meanings and act by it.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
@@ -60562,6 +60702,14 @@
     {
      "ref": "59:21",
      "ar": "لو أنزلنا هذا القرآن على جبل"
+    },
+    {
+     "ref": "59:21",
+     "ar": "من خشية الله"
+    },
+    {
+     "ref": "59:21",
+     "ar": "وتلك الأمثال نضربها"
     }
    ],
    "mark": "machine",
@@ -64831,13 +64979,13 @@
    "id": "quran:70:2",
    "ar": "دعا داع من المشركين على نفسه وقومه بنزول العذاب عليهم، وهو واقع بهم يوم القيامة لا محالة، ليس له مانع يمنعه من الله ذي العلو والجلال، تصعد الملائكة وجبريل إليه تعالى في يوم كان مقداره خمسين ألف سنة من سني الدنيا، وهو على المؤمن مثل صلاة مكتوبة.",
    "sentences": [
-    "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem a Ele, exaltado seja, (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória."
+    "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem (ilayhi) – exaltado seja – (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória."
    ],
-   "text": "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem a Ele, exaltado seja, (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória.",
+   "text": "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem (ilayhi) – exaltado seja – (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória.",
    "backSentences": [
-    "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend to Him, exalted be He, (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer."
+    "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend (ilayhi) – exalted be He – (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer."
    ],
-   "backTranslation": "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend to Him, exalted be He, (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer.",
+   "backTranslation": "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend (ilayhi) – exalted be He – (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -64847,6 +64995,10 @@
     "m.qiyamah"
    ],
    "partialQuotes": [
+    {
+     "ref": "70:4",
+     "ar": "إليه"
+    },
     {
      "ref": "70:4",
      "ar": "في يوم كان مقداره خمسين ألف سنة"
@@ -64861,13 +65013,13 @@
    "id": "quran:70:3",
    "ar": "دعا داع من المشركين على نفسه وقومه بنزول العذاب عليهم، وهو واقع بهم يوم القيامة لا محالة، ليس له مانع يمنعه من الله ذي العلو والجلال، تصعد الملائكة وجبريل إليه تعالى في يوم كان مقداره خمسين ألف سنة من سني الدنيا، وهو على المؤمن مثل صلاة مكتوبة.",
    "sentences": [
-    "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem a Ele, exaltado seja, (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória."
+    "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem (ilayhi) – exaltado seja – (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória."
    ],
-   "text": "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem a Ele, exaltado seja, (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória.",
+   "text": "Um invocador dentre os idólatras pediu contra si mesmo e contra o seu povo que o castigo descesse sobre eles, e ele os atingirá no Dia da Ressurreição, inevitavelmente; nada o pode afastar de Allah, Possuidor da elevação e da majestade; os anjos e Gabriel ascendem (ilayhi) – exaltado seja – (fi yawmin kana miqdaruhu khamsina alfa sanatin) dos anos deste mundo, e para o crente ele é como uma oração obrigatória.",
    "backSentences": [
-    "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend to Him, exalted be He, (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer."
+    "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend (ilayhi) – exalted be He – (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer."
    ],
-   "backTranslation": "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend to Him, exalted be He, (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer.",
+   "backTranslation": "A caller among the idolaters called down upon himself and his people the descent of punishment on them, and it will befall them on the Day of Resurrection without fail; nothing can avert it from Allah, the Possessor of highness and majesty; the angels and Gabriel ascend (ilayhi) – exalted be He – (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of this world, and for the believer it is like an obligatory prayer.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -64877,6 +65029,10 @@
     "m.qiyamah"
    ],
    "partialQuotes": [
+    {
+     "ref": "70:4",
+     "ar": "إليه"
+    },
     {
      "ref": "70:4",
      "ar": "في يوم كان مقداره خمسين ألف سنة"
@@ -66857,23 +67013,33 @@
    "id": "quran:73:16",
    "ar": "إنا أرسلنا إليكم- يا أهل \"مكة\"- محمدًا رسولا شاهدًا عليكم بما صدر منكم من الكفر والعصيان، كما أرسلنا موسى رسولا إلى الطاغية فرعون، فكذَّب فرعون بموسى، ولم يؤمن برسالته، وعصى أمره، فأهلكناه إهلاكًا شديدًا. وفي هذا تحذير من معصية الرسول محمد، صلى الله عليه وسلم؛ خشية أن يصيب العاصي مثل ما أصاب فرعون وقومه.",
    "sentences": [
-    "Nós enviamos a vós, ó gente de Makkah, Muhammad como mensageiro, testemunha contra vós do que procedeu de vós de descrença e desobediência, como enviamos Moisés como mensageiro ao tirano Faraó; mas Faraó desmentiu Moisés, não creu na sua mensagem e desobedeceu à sua ordem, e Nós o aniquilamos com uma aniquilação severa.",
+    "(inna arsalna ilaykum) – ó gente de Makkah – Muhammad – (rasulan shahidan 'alaykum) – como testemunha – do que procedeu de vós de descrença e desobediência, como enviamos Moisés como mensageiro ao tirano Faraó; mas Faraó desmentiu Moisés, não creu na sua mensagem e desobedeceu à sua ordem, e Nós o aniquilamos com uma aniquilação severa.",
     "E nisto há uma advertência contra a desobediência ao Mensageiro Muhammad ﷺ;",
     "por receio de que o desobediente seja atingido pelo mesmo que atingiu Faraó e o seu povo."
    ],
-   "text": "Nós enviamos a vós, ó gente de Makkah, Muhammad como mensageiro, testemunha contra vós do que procedeu de vós de descrença e desobediência, como enviamos Moisés como mensageiro ao tirano Faraó; mas Faraó desmentiu Moisés, não creu na sua mensagem e desobedeceu à sua ordem, e Nós o aniquilamos com uma aniquilação severa. E nisto há uma advertência contra a desobediência ao Mensageiro Muhammad ﷺ; por receio de que o desobediente seja atingido pelo mesmo que atingiu Faraó e o seu povo.",
+   "text": "(inna arsalna ilaykum) – ó gente de Makkah – Muhammad – (rasulan shahidan 'alaykum) – como testemunha – do que procedeu de vós de descrença e desobediência, como enviamos Moisés como mensageiro ao tirano Faraó; mas Faraó desmentiu Moisés, não creu na sua mensagem e desobedeceu à sua ordem, e Nós o aniquilamos com uma aniquilação severa. E nisto há uma advertência contra a desobediência ao Mensageiro Muhammad ﷺ; por receio de que o desobediente seja atingido pelo mesmo que atingiu Faraó e o seu povo.",
    "backSentences": [
-    "We have sent to you, O people of Makkah, Muhammad as a messenger, a witness against you of what has come from you of disbelief and disobedience, as We sent Musa as a messenger to the tyrant Pharaoh; but Pharaoh denied Musa, did not believe in his message and disobeyed his command, so We destroyed him with a severe destruction.",
+    "(inna arsalna ilaykum) – O people of Makkah – Muhammad – (rasulan shahidan 'alaykum) – as a witness – of what has come from you of disbelief and disobedience, as We sent Musa as a messenger to the tyrant Pharaoh; but Pharaoh denied Musa, did not believe in his message and disobeyed his command, so We destroyed him with a severe destruction.",
     "In this is a warning against disobeying the Messenger Muhammad ﷺ;",
     "for fear that the disobedient be struck by the like of what struck Pharaoh and his people."
    ],
-   "backTranslation": "We have sent to you, O people of Makkah, Muhammad as a messenger, a witness against you of what has come from you of disbelief and disobedience, as We sent Musa as a messenger to the tyrant Pharaoh; but Pharaoh denied Musa, did not believe in his message and disobeyed his command, so We destroyed him with a severe destruction. In this is a warning against disobeying the Messenger Muhammad ﷺ; for fear that the disobedient be struck by the like of what struck Pharaoh and his people.",
+   "backTranslation": "(inna arsalna ilaykum) – O people of Makkah – Muhammad – (rasulan shahidan 'alaykum) – as a witness – of what has come from you of disbelief and disobedience, as We sent Musa as a messenger to the tyrant Pharaoh; but Pharaoh denied Musa, did not believe in his message and disobeyed his command, so We destroyed him with a severe destruction. In this is a warning against disobeying the Messenger Muhammad ﷺ; for fear that the disobedient be struck by the like of what struck Pharaoh and his people.",
    "glossaryTerms": [
     "m.firawn",
     "m.makkah",
     "m.musa",
     "m.rasul",
     "m.saw"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "73:15",
+     "ar": "إنا أرسلنا إليكم"
+    },
+    {
+     "ref": "73:15",
+     "ar": "رسولا شاهدًا عليكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
