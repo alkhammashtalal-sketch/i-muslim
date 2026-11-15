@@ -1898,6 +1898,267 @@
    "reviewer": null
   },
   {
+   "id": "quran:12:90",
+   "ar": "قالوا: أإنَّك لأنت يوسف؟ قال: نعم أنا يوسف، وهذا شقيقي، قد تفضَّل الله علينا، فجمع بيننا بعد الفرقة، إنه من يتق الله، ويصبر على المحن، فإن الله لا يذهب ثواب إحسانه، وإنما يجزيه أحسن الجزاء.",
+   "sentences": [
+    "Sie sagten: Bist du wirklich Yusuf?",
+    "Er sagte: Ja, ich bin Yusuf, und dies ist mein leiblicher Bruder; Allah hat uns Gnade erwiesen und uns nach der Trennung zusammengeführt; wer Allah fürchtet und bei den Prüfungen geduldig ist, dem lässt Allah den Lohn seiner guten Tat nicht verloren gehen, und Er vergilt ihm nur mit der besten Vergeltung."
+   ],
+   "text": "Sie sagten: Bist du wirklich Yusuf? Er sagte: Ja, ich bin Yusuf, und dies ist mein leiblicher Bruder; Allah hat uns Gnade erwiesen und uns nach der Trennung zusammengeführt; wer Allah fürchtet und bei den Prüfungen geduldig ist, dem lässt Allah den Lohn seiner guten Tat nicht verloren gehen, und Er vergilt ihm nur mit der besten Vergeltung.",
+   "backSentences": [
+    "They said: Are you really Yusuf?",
+    "He said: Yes, I am Yusuf, and this is my full brother; Allah has shown us grace and brought us together after the separation; whoever fears Allah and is patient in the trials, Allah does not let the reward of his good deed be lost, and He only repays him with the best repayment."
+   ],
+   "backTranslation": "They said: Are you really Yusuf? He said: Yes, I am Yusuf, and this is my full brother; Allah has shown us grace and brought us together after the separation; whoever fears Allah and is patient in the trials, Allah does not let the reward of his good deed be lost, and He only repays him with the best repayment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:91",
+   "ar": "قالوا: تالله لقد فَضَّلك الله علينا وأعزَّك بالعلم والحلم والفضل، وإن كنا لخاطئين بما فعلناه عمدًا بك وبأخيك.",
+   "sentences": [
+    "Sie sagten: Bei Allah, Allah hat dich über uns bevorzugt und dich mit Wissen, Nachsicht und Vorzug geehrt, und wir waren wahrlich Sünder in dem, was wir dir und deinem Bruder absichtlich angetan haben."
+   ],
+   "text": "Sie sagten: Bei Allah, Allah hat dich über uns bevorzugt und dich mit Wissen, Nachsicht und Vorzug geehrt, und wir waren wahrlich Sünder in dem, was wir dir und deinem Bruder absichtlich angetan haben.",
+   "backSentences": [
+    "They said: By Allah, Allah has preferred you over us and honoured you with knowledge, forbearance and excellence, and we were truly sinners in what we did to you and to your brother on purpose."
+   ],
+   "backTranslation": "They said: By Allah, Allah has preferred you over us and honoured you with knowledge, forbearance and excellence, and we were truly sinners in what we did to you and to your brother on purpose.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:92",
+   "ar": "قال لهم يوسف: لا تأنيب عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين لمن تاب من ذنبه وأناب إلى طاعته.",
+   "sentences": [
+    "Yusuf sagte zu ihnen: Kein Tadel ('alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – Er ist der Barmherzigste für den, der von seiner Sünde umkehrte und sich Seinem Gehorsam zuwandte."
+   ],
+   "text": "Yusuf sagte zu ihnen: Kein Tadel ('alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – Er ist der Barmherzigste für den, der von seiner Sünde umkehrte und sich Seinem Gehorsam zuwandte.",
+   "backSentences": [
+    "Yusuf said to them: No reproach ('alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – He is the Most Merciful for the one who turned back from his sin and turned to His obedience."
+   ],
+   "backTranslation": "Yusuf said to them: No reproach ('alaykumu l-yawma yaghfiru llahu lakum wa-huwa arhamu r-rahimina) – He is the Most Merciful for the one who turned back from his sin and turned to His obedience.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "12:92",
+     "ar": "عليكم اليوم، يغفر الله لكم، وهو أرحم الراحمين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:93",
+   "ar": "ولما سألهم عن أبيه أخبروه بذهاب بصره من البكاء عليه، فقال لهم: عودوا إلى أبيكم ومعكم قميصي هذا فاطرحوه على وجه أبي يَعُدْ إليه بصره، ثم أحضروا إليَّ جميع أهلكم.",
+   "sentences": [
+    "Und als er sie nach ihrem Vater fragte, berichteten sie ihm, dass sein Augenlicht vom Weinen um ihn geschwunden war; da sagte er zu ihnen: Kehrt zu eurem Vater zurück, mit diesem meinem Hemd bei euch, und legt es auf das Gesicht meines Vaters, dann kehrt ihm sein Augenlicht zurück; danach bringt alle eure Angehörigen zu mir."
+   ],
+   "text": "Und als er sie nach ihrem Vater fragte, berichteten sie ihm, dass sein Augenlicht vom Weinen um ihn geschwunden war; da sagte er zu ihnen: Kehrt zu eurem Vater zurück, mit diesem meinem Hemd bei euch, und legt es auf das Gesicht meines Vaters, dann kehrt ihm sein Augenlicht zurück; danach bringt alle eure Angehörigen zu mir.",
+   "backSentences": [
+    "And when he asked them about their father, they told him that his eyesight had faded from weeping over him; then he said to them: Return to your father, with this shirt of mine with you, and put it on my father's face, then his eyesight returns to him; after that bring all your family to me."
+   ],
+   "backTranslation": "And when he asked them about their father, they told him that his eyesight had faded from weeping over him; then he said to them: Return to your father, with this shirt of mine with you, and put it on my father's face, then his eyesight returns to him; after that bring all your family to me.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:94",
+   "ar": "ولما خرجت القافلة من أرض \"مصر\"، ومعهم القميص قال يعقوب لمن حضره: إني لأجد ريح يوسف لولا أن تسفهوني وتسخروا مني، وتزعموا أن هذا الكلام صدر مني من غير شعور.",
+   "sentences": [
+    "Und als die Karawane aus dem Land Ägypten aufgebrochen war, mit dem Hemd bei ihnen, sagte Yaqub zu denen, die bei ihm waren: (inni la-ajidu riha yusufa law-la an) – wenn ihr mich nicht für töricht erklärtet und über mich spottetet und behauptetet, diese Rede sei ohne Bewusstsein von mir ausgegangen."
+   ],
+   "text": "Und als die Karawane aus dem Land Ägypten aufgebrochen war, mit dem Hemd bei ihnen, sagte Yaqub zu denen, die bei ihm waren: (inni la-ajidu riha yusufa law-la an) – wenn ihr mich nicht für töricht erklärtet und über mich spottetet und behauptetet, diese Rede sei ohne Bewusstsein von mir ausgegangen.",
+   "backSentences": [
+    "And when the caravan had set out from the land of Egypt, with the shirt with them, Yaqub said to those who were with him: (inni la-ajidu riha yusufa law-la an) – if you did not declare me foolish and mock me and claim that this speech had come from me without awareness."
+   ],
+   "backTranslation": "And when the caravan had set out from the land of Egypt, with the shirt with them, Yaqub said to those who were with him: (inni la-ajidu riha yusufa law-la an) – if you did not declare me foolish and mock me and claim that this speech had come from me without awareness.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "12:94",
+     "ar": "إني لأجد ريح يوسف لولا أن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:95",
+   "ar": "قال الحاضرون عنده: تالله إنك لا تزال في خطئك القديم مِن حب يوسف، وأنك لا تنساه.",
+   "sentences": [
+    "Die bei ihm Anwesenden sagten: Bei Allah, du bleibst gewiss in deinem alten Irrtum aus Liebe zu Yusuf, und du vergisst ihn nicht."
+   ],
+   "text": "Die bei ihm Anwesenden sagten: Bei Allah, du bleibst gewiss in deinem alten Irrtum aus Liebe zu Yusuf, und du vergisst ihn nicht.",
+   "backSentences": [
+    "Those present with him said: By Allah, you remain surely in your old error out of love for Yusuf, and you do not forget him."
+   ],
+   "backTranslation": "Those present with him said: By Allah, you remain surely in your old error out of love for Yusuf, and you do not forget him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:96",
+   "ar": "فلما أن جاء من يُبشِّر يعقوب بأن يوسف حيٌّ، وطرح قميص يوسف على وجهه فعاد يعقوب مبصرًا، وعمَّه السرور فقال لمن عنده: ألـمْ أخبركم أني أعلم من الله ما لا تعلمونه من فضل الله ورحمته وكرمه؟",
+   "sentences": [
+    "Als nun der kam, der Yaqub die frohe Botschaft brachte, dass Yusuf lebt, und das Hemd Yusufs auf sein Gesicht legte, da konnte Yaqub wieder sehen, und die Freude erfüllte ihn ganz; da sagte er zu denen, die bei ihm waren: Habe ich euch nicht berichtet, dass ich von Allah weiß, was ihr nicht wisst, von der Huld Allahs, Seiner Barmherzigkeit und Seiner Großzügigkeit?"
+   ],
+   "text": "Als nun der kam, der Yaqub die frohe Botschaft brachte, dass Yusuf lebt, und das Hemd Yusufs auf sein Gesicht legte, da konnte Yaqub wieder sehen, und die Freude erfüllte ihn ganz; da sagte er zu denen, die bei ihm waren: Habe ich euch nicht berichtet, dass ich von Allah weiß, was ihr nicht wisst, von der Huld Allahs, Seiner Barmherzigkeit und Seiner Großzügigkeit?",
+   "backSentences": [
+    "And when the one came who brought Yaqub the good news that Yusuf was alive, and laid Yusuf's shirt on his face, then Yaqub could see again, and joy filled him completely; then he said to those who were with him: Did I not tell you that I know from Allah what you do not know, of the bounty of Allah, His mercy and His generosity?"
+   ],
+   "backTranslation": "And when the one came who brought Yaqub the good news that Yusuf was alive, and laid Yusuf's shirt on his face, then Yaqub could see again, and joy filled him completely; then he said to those who were with him: Did I not tell you that I know from Allah what you do not know, of the bounty of Allah, His mercy and His generosity?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:97",
+   "ar": "قال بنوه: يا أبانا سل لنا ربك أن يعفو عنا ويستر علينا ذنوبنا، إنا كنا خاطئين فيما فعلناه بيوسف وشقيقه.",
+   "sentences": [
+    "Seine Söhne sagten: O unser Vater, bitte deinen Herrn für uns, dass Er uns verzeiht und unsere Sünden verdeckt; wir waren wahrlich Sünder in dem, was wir Yusuf und seinem leiblichen Bruder angetan haben."
+   ],
+   "text": "Seine Söhne sagten: O unser Vater, bitte deinen Herrn für uns, dass Er uns verzeiht und unsere Sünden verdeckt; wir waren wahrlich Sünder in dem, was wir Yusuf und seinem leiblichen Bruder angetan haben.",
+   "backSentences": [
+    "His sons said: O our father, ask your Lord for us that He pardons us and covers our sins; we were truly sinners in what we did to Yusuf and his full brother."
+   ],
+   "backTranslation": "His sons said: O our father, ask your Lord for us that He pardons us and covers our sins; we were truly sinners in what we did to Yusuf and his full brother.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:98",
+   "ar": "قال يعقوب: سوف أسأل ربي أن يغفر لكم ذنوبكم، إنه هو الغفور لذنوب عباده التائبين، الرحيم بهم.",
+   "sentences": [
+    "Yaqub sagte: Ich werde meinen Herrn bitten, euch eure Sünden zu vergeben; wahrlich, Er ist der Vergebende der Sünden Seiner reuigen Diener, der Barmherzige mit ihnen."
+   ],
+   "text": "Yaqub sagte: Ich werde meinen Herrn bitten, euch eure Sünden zu vergeben; wahrlich, Er ist der Vergebende der Sünden Seiner reuigen Diener, der Barmherzige mit ihnen.",
+   "backSentences": [
+    "Yaqub said: I will ask my Lord to forgive you your sins; truly, He is the Forgiving of the sins of His repentant servants, the Merciful to them."
+   ],
+   "backTranslation": "Yaqub said: I will ask my Lord to forgive you your sins; truly, He is the Forgiving of the sins of His repentant servants, the Merciful to them.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:99",
+   "ar": "وخرج يعقوب وأهله إلى \"مصر\" قاصدين يوسف، فلما وصلوا إليه ضمَّ يوسف إليه أبويه، وقال لهم: ادخلوا \"مصر\" بمشيئة الله، وأنتم آمنون من الجهد والقحط، ومن كل مكروه.",
+   "sentences": [
+    "Und Yaqub und seine Angehörigen zogen nach Ägypten, in der Absicht, Yusuf aufzusuchen; als sie bei ihm angekommen waren, schloss Yusuf seine Eltern an sich und sagte zu ihnen: Tretet in Ägypten ein, mit dem Willen Allahs, und ihr seid in Sicherheit vor Not und Dürre und vor allem Unangenehmen."
+   ],
+   "text": "Und Yaqub und seine Angehörigen zogen nach Ägypten, in der Absicht, Yusuf aufzusuchen; als sie bei ihm angekommen waren, schloss Yusuf seine Eltern an sich und sagte zu ihnen: Tretet in Ägypten ein, mit dem Willen Allahs, und ihr seid in Sicherheit vor Not und Dürre und vor allem Unangenehmen.",
+   "backSentences": [
+    "And Yaqub and his family set out for Egypt, intending to visit Yusuf; when they had reached him, Yusuf drew his parents to himself and said to them: Enter Egypt, by the will of Allah, and you are safe from hardship and drought and from everything unpleasant."
+   ],
+   "backTranslation": "And Yaqub and his family set out for Egypt, intending to visit Yusuf; when they had reached him, Yusuf drew his parents to himself and said to them: Enter Egypt, by the will of Allah, and you are safe from hardship and drought and from everything unpleasant.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:100",
+   "ar": "وأجْلَسَ أباه وأمه على سرير ملكه بجانبه؛ إكرامًا لهما، وحيَّاه أبواه وإخوته الأحد عشر بالسجود له تحية وتكريمًا، لا عبادة وخضوعًا، وكان ذلك جائزًا في شريعتهم، وقد حَرُم في شريعتنا؛ سدًا لذريعة الشرك بالله. وقال يوسف لأبيه: هذا السجود هو تفسير رؤياي التي قصصتها عليك من قبل في صغري، قد جعلها ربي صدقًا، وقد تفضَّل عليَّ حين أخرجني من السجن، وجاء بكم إليَّ من البادية، من بعد أن أفسد الشيطان رابطة الأخوة بيني وبين إخوتي. إن ربي لطيف التدبير لما يشاء، إنه هو العليم بمصالح عباده، الحكيم في أقواله وأفعاله.",
+   "sentences": [
+    "Und er ließ seinen Vater und seine Mutter auf seinem Königsthron an seiner Seite Platz nehmen;",
+    "ihnen zu Ehren; und seine Eltern und seine elf Brüder grüßten ihn mit der Niederwerfung vor ihm als Gruß und Ehrerbietung, nicht als Anbetung und Unterwerfung, und das war in ihrer Gesetzgebung erlaubt, während es in unserer Gesetzgebung verboten ist;",
+    "um dem Weg zum Götzendienst an Allah einen Riegel vorzuschieben.",
+    "Und Yusuf sagte zu seinem Vater: Diese Niederwerfung ist die Deutung meines Traumgesichts, das ich dir früher in meiner Kindheit erzählt habe; mein Herr hat es wahr gemacht, und Er hat mir Gnade erwiesen, als Er mich aus dem Gefängnis herausführte und euch aus der Wüste zu mir brachte, nachdem der Satan das Band der Bruderschaft verdorben hatte (bayni wa-bayna ikhwati).",
+    "(inna rabbi latifun) – in der Lenkung dessen, was Er will; wahrlich, Er ist der Allwissende um die Belange Seiner Diener, der Weise in Seinen Worten und Taten."
+   ],
+   "text": "Und er ließ seinen Vater und seine Mutter auf seinem Königsthron an seiner Seite Platz nehmen; ihnen zu Ehren; und seine Eltern und seine elf Brüder grüßten ihn mit der Niederwerfung vor ihm als Gruß und Ehrerbietung, nicht als Anbetung und Unterwerfung, und das war in ihrer Gesetzgebung erlaubt, während es in unserer Gesetzgebung verboten ist; um dem Weg zum Götzendienst an Allah einen Riegel vorzuschieben. Und Yusuf sagte zu seinem Vater: Diese Niederwerfung ist die Deutung meines Traumgesichts, das ich dir früher in meiner Kindheit erzählt habe; mein Herr hat es wahr gemacht, und Er hat mir Gnade erwiesen, als Er mich aus dem Gefängnis herausführte und euch aus der Wüste zu mir brachte, nachdem der Satan das Band der Bruderschaft verdorben hatte (bayni wa-bayna ikhwati). (inna rabbi latifun) – in der Lenkung dessen, was Er will; wahrlich, Er ist der Allwissende um die Belange Seiner Diener, der Weise in Seinen Worten und Taten.",
+   "backSentences": [
+    "And he had his father and his mother sit on the throne of his kingship at his side;",
+    "in their honour; and his parents and his eleven brothers greeted him with the prostration before him as a greeting and a mark of respect, not as worship and submission, and that was permitted in their law, while it is forbidden in our law;",
+    "to bar the way to idolatry toward Allah.",
+    "And Yusuf said to his father: This prostration is the interpretation of my vision that I told you earlier in my childhood; my Lord has made it true, and He showed me grace when He brought me out of the prison and brought you to me from the desert, after Satan had spoiled the bond of brotherhood (bayni wa-bayna ikhwati).",
+    "(inna rabbi latifun) – in the managing of what He wills; truly, He is the All-Knowing of the interests of His servants, the Wise in His words and deeds."
+   ],
+   "backTranslation": "And he had his father and his mother sit on the throne of his kingship at his side; in their honour; and his parents and his eleven brothers greeted him with the prostration before him as a greeting and a mark of respect, not as worship and submission, and that was permitted in their law, while it is forbidden in our law; to bar the way to idolatry toward Allah. And Yusuf said to his father: This prostration is the interpretation of my vision that I told you earlier in my childhood; my Lord has made it true, and He showed me grace when He brought me out of the prison and brought you to me from the desert, after Satan had spoiled the bond of brotherhood (bayni wa-bayna ikhwati). (inna rabbi latifun) – in the managing of what He wills; truly, He is the All-Knowing of the interests of His servants, the Wise in His words and deeds.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "12:100",
+     "ar": "بيني وبين إخوتي"
+    },
+    {
+     "ref": "12:100",
+     "ar": "إن ربي لطيف"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:12:101",
+   "ar": "ثم دعا يوسف ربه قائلا ربِّ قد أعطيتني من ملك \"مصر\"، وعلَّمتني من تفسير الرؤى وغير ذلك من العلم، يا خالق السموات والأرض ومبدعهما، أنت متولي جميع شأني في الدنيا والآخرة، توفني إليك مسلمًا، وألحقني بعبادك الصالحين من الأنبياء الأبرار والأصفياء الأخيار.",
+   "sentences": [
+    "Dann rief Yusuf seinen Herrn an und sagte: Mein Herr, Du hast mir von der Herrschaft über Ägypten gegeben und mich in der Deutung der Träume und in anderem Wissen unterwiesen; o Schöpfer der Himmel und der Erde und ihr Urheber, Du bist der Lenker all meiner Angelegenheiten im Diesseits und im Jenseits; lass mich als Muslim zu Dir abberufen werden und füge mich Deinen rechtschaffenen Dienern bei, den guten Propheten und den auserwählten Besten."
+   ],
+   "text": "Dann rief Yusuf seinen Herrn an und sagte: Mein Herr, Du hast mir von der Herrschaft über Ägypten gegeben und mich in der Deutung der Träume und in anderem Wissen unterwiesen; o Schöpfer der Himmel und der Erde und ihr Urheber, Du bist der Lenker all meiner Angelegenheiten im Diesseits und im Jenseits; lass mich als Muslim zu Dir abberufen werden und füge mich Deinen rechtschaffenen Dienern bei, den guten Propheten und den auserwählten Besten.",
+   "backSentences": [
+    "Then Yusuf called upon his Lord and said: My Lord, You have given me of the rule over Egypt and taught me the interpretation of dreams and other knowledge; O Creator of the heavens and the earth and their Originator, You are the manager of all my affairs in this world and in the Hereafter; let me be taken back to You as a Muslim and join me to Your righteous servants, the good prophets and the chosen best."
+   ],
+   "backTranslation": "Then Yusuf called upon his Lord and said: My Lord, You have given me of the rule over Egypt and taught me the interpretation of dreams and other knowledge; O Creator of the heavens and the earth and their Originator, You are the manager of all my affairs in this world and in the Hereafter; let me be taken back to You as a Muslim and join me to Your righteous servants, the good prophets and the chosen best.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:13:9",
    "ar": "الله عالم بما خفي عن الأبصار، وبما هو مشاهَد، الكبير في ذاته وأسمائه وصفاته، المتعال على جميع خلقه بذاته وقدرته وقهره.",
    "sentences": [
