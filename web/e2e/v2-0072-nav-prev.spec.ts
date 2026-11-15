@@ -6,7 +6,7 @@ import { DATA, namesRoute } from './names-stub'
 
 // Add-on 0072-add54: «السابق» beside «التالي» wherever pages turn, both buttons at least 44 px to touch, «السابق» at the
 // reading's start (the right in Arabic) and «التالي» at its end, and a swipe turning them both ways: the name's page,
-// the cards' preview of «اصنع كروت», the starting path, and the lessons (their buttons were there; the swipe is new).
+// the cards' fan of «شارك العلم», the starting path, and the lessons (their buttons were there; the swipe is new).
 // The name's page and the cards read their texts from the server under test (vite dev with VITE_API_PROXY, as
 // v2-0072-cards); the lessons run under the app's CSP, which the dev server's inline preamble does not pass, so on
 // vite preview (their texts answered from data/processed by lesson-helpers.ts):
@@ -105,9 +105,11 @@ test.describe('the name’s page', () => {
     })
 })
 
-test.describe('«اصنع كروت»: the preview', () => {
+test.describe('«شارك العلم»: the fan (add-on 0072-add169 §١)', () => {
   for (const lang of ['ar', 'en'] as const)
-    test(`«السابق» and «التالي» under the strip, the dots, the strip still scrolls (${lang})`, async ({ page }) => {
+    test(`«السابق» and «التالي» under the fan, the dots, the finger still drags it (${lang})`, async ({ page }) => {
+      // the fan still (it turns by itself otherwise): the buttons' steps alone
+      await page.emulateMedia({ reducedMotion: 'reduce' })
       await namesRoute(page)
       await page.clock.setFixedTime(dayOf(2))
       await page.goto(`/today/name/2?lang=${lang}&theme=light`)
@@ -138,11 +140,17 @@ test.describe('«اصنع كروت»: the preview', () => {
       }
       await expect(next).toBeDisabled()
       await expect(prev).toBeEnabled()
-      // the strip scrolled by the finger still follows: back to the first card by scrolling (after the glide to the
-      // last has settled; a finger's touch ends the glide at once)
-      await page.waitForTimeout(1000)
-      await page.getByTestId('cards-preview').evaluate((el) => (el.firstElementChild as HTMLElement).scrollIntoView({ inline: 'center', block: 'nearest' }))
-      await expect(pager).toHaveAttribute('data-at', '0')
+      // the finger still turns it: a drag toward the reading's end brings the card before (at the last card)
+      const fan = page.getByTestId('cards-preview')
+      const box = (await fan.boundingBox())!
+      const y = box.y + box.height / 2
+      const x = box.x + box.width / 2
+      const back = lang === 'ar' ? -120 : 120
+      await page.mouse.move(x, y)
+      await page.mouse.down()
+      for (let k = 1; k <= 6; k++) await page.mouse.move(x + (back * k) / 6, y)
+      await page.mouse.up()
+      await expect(pager).toHaveAttribute('data-at', String(n - 2))
     })
 })
 
