@@ -271,6 +271,16 @@
   overflow-wrap: break-word;
   max-width: 100%;
 }
+/* «لا يسع هذه المجموعة» under the name of a design whose frame does not hold the set (decision 72), before it is chosen */
+.cd-style-unfit {
+  max-width: 100%;
+  font-size: 0.6875rem;
+  line-height: 1.35;
+  font-weight: 400;
+  text-align: center;
+  color: var(--warn);
+  overflow-wrap: break-word;
+}
 /* The chosen design larger, under the choices. */
 .cd-chosen {
   display: flex;

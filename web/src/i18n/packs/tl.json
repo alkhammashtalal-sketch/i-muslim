@@ -1592,6 +1592,7 @@
   "postsNote": "Ang isang post sa Instagram ay may 20 larawan, kaya ang mga card ay ginawang ilang post, bawat isa ay may sariling pabalat at pangwakas na card. Ang “I-save lahat” ay nagse-save sa lahat.",
   "styleTooSmall": "Hindi kayang ilagay ng frame ng “{name}” ang ilang bahagi sa komportableng teksto sa laking ito, kaya ang mga card ay ginawa sa “{other}”.",
   "noStyleHolds": "Walang disenyong kayang ilagay ang ilang bahagi sa komportableng teksto sa laking ito; subukan ang ibang laki.",
+  "styleNoFit": "Hindi kayang ilagay ang set na ito",
   "continues": "Itutuloy…",
   "sadu": "Habing Sadu",
   "ruqaa": "Ruqʿa",

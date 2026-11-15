@@ -19,13 +19,14 @@
 // faces, its Latin faces, and for the ten of add-on 0072-add162 §٤ its palette and its ornament drawn by code); the ayah
 // always in the Complex's Hafs face; four shapes (the post, «قصة إنستغرام», «سناب», the square), each story its own
 // app's bands; «حجم الخط في الكروت» (the body 52, 60 or 68 px) and Urdu in Nastaliq or the kit's naskh; the seven drawn
-// from the art with a larger text frame, a panel over the art on their text cards, their cover and closing card the
-// art's own composition.
+// from the art with their cover and closing card the art's own composition, and their text cards the cover's own shape
+// grown, the ornament a band round it at its own scale (add-on 0072-add171, ./templates.ts).
 import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
 import { drawStoreQr, qrCount } from './qr'
-import { drawPanel, ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, panelShape, type IllShape, type Panel, type Rect } from './illuminated'
+import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
+import { textShape, type TextShape } from './templates'
 import { kitOf, KITS } from './styles'
 import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look } from './styles/kit'
 import { loadFamilies } from './styles/fonts'
@@ -42,11 +43,14 @@ import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 import { BOUAZZI, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
 import { sepOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
-export { illShape, panelShape } from './illuminated'
+export { illShape } from './illuminated'
+export { textShape } from './templates'
 
 const NASKH = '"Amiri Arabic", "Amiri", serif'
 /** The illuminated designs' two faces, registered by loadFonts under names of their own. */
 export const HAFS = '"Cards Hafs", "Amiri Arabic", "Amiri", serif'
+/** The ayah's least size: the body's, held by the Hafs face's letters (decision 67: 64 px; ./legible.ts BODY_FACES). */
+export const AYAH_LEAST = leastPx('body', `400 10px ${HAFS}`)
 const KATIBEH = '"Cards Katibeh", "IBM Plex Sans Arabic", serif'
 // The two Noto faces first, limited to their scripts (styles/fonts-bnhi.css): a Bengali or Hindi line is not drawn
 // as boxes by system-ui on iOS 26 (add-on 0072-add58 §2); Arabic and Latin are drawn by IBM Plex Sans Arabic as before.
@@ -118,11 +122,11 @@ type Spec = {
   gap: number
   ink: (tone: Tone) => Ink
   /** The illuminated designs: the crop and the cartouche at this size (./illuminated.ts); the ayah's largest size when it
-   *  has its card alone (r3's short ayah). Its text cards' frame: the larger panel over the art (add-on 0072-add163 §٤
-   *  الوضوح 1, `panel`), and the art's own frame for the cover and the closing card (`illCover`). */
+   *  has its card alone (r3's short ayah). Its text cards' frame: the cover's own shape grown (add-on 0072-add171,
+   *  ./templates.ts, `text`), and the art's own frame for the cover and the closing card (`illCover`). */
   ill?: IllShape
   illCover?: IllShape
-  panel?: { p: Panel; r: Rect }
+  text?: TextShape
   ayahMax?: number
   /** The band of the card text may be written in, top to bottom: a story keeps out of its app's bands (SAFE), the other
    *  sizes the whole card; and the app's side band. */
@@ -143,6 +147,10 @@ type Spec = {
   /** The short lines of a text (the source, the takhrij, the headings) in the design's naskh (a plain Latin face for
    *  other scripts) instead of its decorative face, for a section its frame holds only so (decision 63). */
   plainShort?: boolean
+  /** A section of an ayah whose part between two waqf marks no card of the design holds at the ayah's least (64 px,
+   *  decision 67): its ayah as large as its card holds it, down to the body's least (45), as before decision 67, and
+   *  never left out (add-on 0072-add162 §2; decision 73). */
+  ayahLow?: boolean
 }
 
 /** Whether a design writes its short lines in a decorative face its least sizes make larger (add-on 0072-add170 §٢:
@@ -194,9 +202,11 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
   const foot = (post: number) => (story ? safe.bottom - 30 : post)
   const chromeAt = { safe, band: 120, bandMid: 70, kit, opt, shape }
   if (isIlluminated(style)) {
-    // The text cards: the panel over the art (or «كوفي»'s page), at the sizes of the designs drawn by code; the cover
-    // and the closing card in the art's own frame, at the art's own sizes (drawCoverIll, drawClosingIll).
-    const ill = panelShape(style, shape, W, H)
+    // The text cards: the cover's own shape grown (add-on 0072-add171, ./templates.ts; «كوفي»'s page as it is), at the
+    // sizes of the designs drawn by code; the cover and the closing card in the art's own frame, at the art's own sizes
+    // (drawCoverIll, drawClosingIll).
+    const text = textShape(style, shape, W, H) ?? undefined
+    const ill = text ?? illShape(style, shape, W, H)
     const z = illSizes(style)
     const kq = square ? 0.92 : 1
     return {
@@ -204,7 +214,7 @@ export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): 
       style, W, H, box: { ...ill.body, x0: ill.body.x0 + 6, x1: ill.body.x1 - 6 }, center: ill.center, headInFlow: false,
       big: 58 * f * kq, bigLh: z.ayahLh, bigQuote: 50 * f * kq, txt: 50 * f * kq, txtLh: 1.6, explain: 46 * f * kq, latin: 44 * f * kq, ref: 34 * f, refGap: 16, label: 32 * f, gap: 36,
       ink: () => ({ ink: ill.ink, big: ill.ink, ref: ill.srcInk, label: ill.srcInk }),
-      ill, illCover: illShape(style, shape, W, H), panel: ill.panel && ill.panelRect ? { p: ill.panel, r: ill.panelRect } : undefined, ayahMax: z.ayahMax,
+      ill, illCover: illShape(style, shape, W, H), text, ayahMax: z.ayahMax,
       ...chromeAt, headY: 0, footY: 0,
     }
   }
@@ -346,12 +356,34 @@ function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
  *  before it (add-on 0072-add158 §2.5: «۩ ١٥» of 13:15 opened a line of its own in «المخطوطة» and «الورق»). */
 const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
+/** A separator between the parts of a source line never ends a line: it goes down with the word after it; and a
+ *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
+ *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
+const SEPARATOR = /^[✦·•|]$/
+const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
+/** The two words of a store's name never part («App Store», «Google Play»: the second goes with the first; the review of
+ *  decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
+const PAIRS: [RegExp, RegExp][] = [
+  [/^App$/, /^Store\b/],
+  [/^Google$/, /^Play\b/],
+]
+
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
- *  the ayah's number never starts a line (the illuminated designs' ayah). */
+ *  the ayah's number never starts a line (the illuminated designs' ayah). A separator never ends a line, a version never
+ *  starts one (SEPARATOR, VERSION), and a store's name stays whole (PAIRS). */
 export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: number, cling = false): string[] {
   const out: string[] = []
   for (const para of text.split(/\n+/)) {
-    const words = para.split(/\s+/).filter(Boolean).reduce<string[]>((ws, w) => (cling && ws.length && CLINGS.test(w) ? (ws[ws.length - 1] += ` ${w}`, ws) : (ws.push(w), ws)), [])
+    const words = para
+      .split(/\s+/)
+      .filter(Boolean)
+      .reduce<string[]>((ws, w) => {
+        const prev = ws[ws.length - 1]
+        const last = prev?.slice(prev.lastIndexOf(' ') + 1) ?? ''
+        if (prev !== undefined && (SEPARATOR.test(last) || VERSION.test(w) || PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
+        else ws.push(w)
+        return ws
+      }, [])
     let line = ''
     for (const w of words) {
       const next = line ? `${line} ${w}` : w
@@ -564,7 +596,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
   if (b.kind === 'quote' && b.context && p.first) add('context', b.context, textFont(d.txt * 0.8, b.context, 'ar'), dpx(d.txt * 0.8, 'body') * 1.7, 'rtl', before())
   const first = rows.length ? 14 * s : 0
   if (b.kind === 'ayah') {
-    const px = floorPx('body', d.big * s * grow)
+    const px = Math.max(d.ayahLow ? 0 : AYAH_LEAST, floorPx('body', d.big * s * grow))
     add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px}px ${HAFS}`, px * d.bigLh, 'rtl', first, { balance: true, cling: true })
     const tag = p.parts > 1 ? partTag(deck.lang, b.ref, p.part, p.parts) : undefined
     const refFont = deco(d.ref, b.ref)
@@ -676,8 +708,10 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // Where the reader has its page's font (add-on 0072-add167, ./page-face.ts): the ayah whole on its card, in its own
     // glyphs from the reader's page data, the print's end mark with them; a cut ayah stays in the Complex's face.
     const g = b.glyphs && p.parts === 1 && p.text.trim() === b.text.trim() ? b.glyphs : null
-    if (g) add('lines', g.text, `400 ${px(d.big, 'body')}px '${g.family}'`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
-    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px(d.big, 'body')}px ${HAFS}`, px(d.big, 'body') * d.bigLh, 'rtl', c.big, first, { cling: true })
+    // at the Hafs face's least (decision 67), the page's font as the Hafs face it is
+    const ap = Math.max(d.ayahLow ? 0 : AYAH_LEAST, px(d.big, 'body'))
+    if (g) add('lines', g.text, `400 ${ap}px '${g.family}'`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
+    else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${ap}px ${HAFS}`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
     const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
@@ -756,6 +790,9 @@ const measures = new WeakMap<Deck, { gen: number; byForm: Map<string, Measure> }
 
 /** The room and the pieces' heights for a design and a size, for ./model.ts layoutDeck. Each piece measured once (by
  *  its block, its text, whether it is the block's first, and its section's heading and tone). */
+/** The designs a set falls back to when its own cannot hold it, in the builder's order (./CardsSheet.tsx FALLBACK). */
+const LAST_RESORT: Style[] = ['manuscript', 'paper', 'geometry']
+
 export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript', opt: CardOpts = DEFAULT_OPTS): Measure {
   let kept = measures.get(deck)
   if (!kept || kept.gen !== fontGen) measures.set(deck, (kept = { gen: fontGen, byForm: new Map() }))
@@ -766,9 +803,13 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
   // a design drawn from the art whose decorative short lines are larger by their letters: a section it holds only with
   // them in its naskh is held so (decision 63)
   const dp = decoUp(d) ? plainOf(d) : null
+  // and an ayah's part between two waqf marks no card holds at the ayah's least: measured as large as a card holds it
+  // (decision 73), only where it is not held at the least
+  const low = (x: Spec): Spec => ({ ...x, ayahLow: true })
   const ctx = measureCtx()
   const heights = new WeakMap<Block, Map<string, number>>()
   const fitting = new WeakMap<Block, Map<string, boolean>>()
+  const fittingWhole = new WeakMap<Block, Map<string, boolean>>()
   const once = <T,>(memo: WeakMap<Block, Map<string, T>>, block: Block, key: string, f: () => T): T => {
     let byText = memo.get(block)
     if (!byText) memo.set(block, (byText = new Map()))
@@ -786,6 +827,16 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     // a text with no other cut a card holds, between two words with «يتبع» (add-on 0072-add162 §2), outside its
     // quotations; in every design now that the seven drawn from the art have their larger frame (add-on 0072-add163 §٤)
     words: true,
+    // a window's text card of a word or two is no card (add-on 0072-add171, decision 72)
+    minWords: d.text ? 6 : undefined,
+    // a short matn is drawn whole in the set's last resort where this design cannot hold it on one card (add-on 0072-add172
+    // §٤): «المخطوطة», else «الورق» or «الهندسة», the builder's own order (CardsSheet FALLBACK)
+    wholeElsewhere: (block, text, section) =>
+      LAST_RESORT.some((st) => {
+        if (st === style) return false
+        const x = measureFor(deck, shape, st, opt)
+        return x.piece(block, text, false, section) <= x.room || (x.fitsWhole ?? x.fits)(block, text, false, section)
+      }),
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
         const h = (dd: Spec) => {
@@ -793,7 +844,9 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
           const [top, bot] = inkOver([rows])
           return rowsHeight(rows) + top + bot
         }
-        return dp ? Math.min(h(d), h(dp)) : h(d)
+        const at64 = dp ? Math.min(h(d), h(dp)) : h(d)
+        if (block.kind !== 'ayah' || at64 <= m.room || m.fits(block, text, first, section)) return at64
+        return Math.min(at64, h(low(d)), ...(dp ? [h(low(dp))] : []))
       }),
     // Drawn smaller, as drawPage would, down to the design's scale floor (every text at its least size there, add-on
     // 0072-add162 §1): it fits when it fits at the smallest size scaleFor tries (scaleFor takes that size whatever the
@@ -807,8 +860,25 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
           if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
           return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
         }
-        return fitsIn(d) || (!!dp && fitsIn(dp))
+        const at64 = fitsIn(d) || (!!dp && fitsIn(dp))
+        return at64 || (block.kind === 'ayah' && (fitsIn(low(d)) || (!!dp && fitsIn(low(dp)))))
       }),
+    // a whole ayah (add-on 0072-add172 §٤) drawn as small as 45 px, as an ayah's part is (decision 73), but not in a design
+    // whose decorative short lines are larger by their letters (decoUp): there they reach 45 px, and the ayah would no
+    // longer be the card's largest text (CLAUDE.md §11; «زليج»'s story): there the ayah whole at its least, 64 px
+    fitsWhole: (block, text, first, section) => {
+      if (block.kind !== 'ayah' || !dp) return m.fits(block, text, first, section)
+      return once(fittingWhole, block, keyOf(text, first, section), () => {
+        const piece = pieceOf(block, text, first)
+        const tone = toneOf(deck, section.tone)
+        const fitsIn = (dd: Spec) => {
+          const rows = [rowsOf(ctx, deck, piece, dd, smallestOf(dd), section.heading, tone, true)]
+          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+          return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
+        }
+        return fitsIn(d) || (!!dp && fitsIn(dp))
+      })
+    },
   }
   kept.byForm.set(form, m)
   return m
@@ -958,14 +1028,18 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
     }
     return { each, amiss }
   }
-  const deco = fitAll(d0)
-  let each = deco.each
-  // a section the design's frame holds only with its short lines in its naskh (decision 63): the layout measured its
-  // texts so (measureFor: the lower of the two heights), and it is drawn so
-  if (deco.amiss && decoUp(d0)) {
-    const plain = fitAll(plainOf(d0))
-    if (!plain.amiss || (plain.each.every((e) => e.fits) && deco.each.some((e) => !e.fits))) each = plain.each
+  // a section the design's frame holds only with its short lines in its naskh (decision 63), or only with an ayah's part
+  // as large as its card holds it (decision 73), or both: the layout measured its texts so (measureFor: the lowest of
+  // the heights), and it is drawn in the first of these that holds every card
+  const ayah = p.section.blocks.some((b) => b.kind === 'ayah')
+  const variants: Spec[] = [...(decoUp(d0) ? [plainOf(d0)] : []), ...(ayah ? [{ ...d0, ayahLow: true }] : []), ...(ayah && decoUp(d0) ? [{ ...plainOf(d0), ayahLow: true }] : [])]
+  let cur = fitAll(d0)
+  for (const v of variants) {
+    if (!cur.amiss) break
+    const f = fitAll(v)
+    if (!f.amiss || (f.each.every((e) => e.fits) && cur.each.some((e) => !e.fits))) cur = f
   }
+  const each = cur.each
   if (mine.length <= 1) m.set(p, each[0])
   else mine.forEach((x, k) => m!.set(x, each[k]))
   return m.get(p)!
@@ -1267,7 +1341,8 @@ function codeGround(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, scale: n
   const { W, H } = d
   const art = pics.art ?? null
   const art2 = pics.art2 ?? null
-  const key = `${d.style}|${W}x${H}|${scale}|${art?.src ?? ''}|${art2?.src ?? ''}`
+  // a text card's ground apart from its cover's (add-on 0072-add171)
+  const key = `${d.style}|${W}x${H}|${scale}|${art?.src ?? ''}|${art2?.src ?? ''}|${(d.ill as TextShape | undefined)?.key ?? ''}`
   let g = codeGrounds.get(key)
   if (g) codeGrounds.delete(key)
   else {
@@ -1307,12 +1382,7 @@ function ground(ctx: CanvasRenderingContext2D, d: Spec, pics: Pics, tone: Tone, 
     d.look.ground(ctx, frameOf(d, kind, tone, rtl), d.lay!)
     return
   }
-  // the larger frame of a design drawn from the art (add-on 0072-add163 §٤): the panel over the art on a text card
-  if (d.ill && body && d.panel) {
-    groundIll(ctx, d, pics, scale)
-    drawPanel(ctx, d.panel.p, d.panel.r)
-    return
-  }
+  // a design drawn from the art: its cover's ground, or its text card's (the cover's shape grown, add-on 0072-add171)
   if (d.ill) {
     groundIll(ctx, d, pics, scale)
     return
@@ -1714,8 +1784,8 @@ function chromeIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   const z = illSizes(ill.style)
   const lang = o.deck.lang
   const { i: at, n } = numberIn(o.pages, i)
-  // on a text card's panel the short lines at 32 (add-on 0072-add163 §٤), in the art's own slots at its size
-  const px = d.panel ? 32 : z.chrome
+  // on a text card the short lines at 32 (add-on 0072-add163 §٤), in the art's own slots at its size
+  const px = d.text ? 32 : z.chrome
   slotText(ctx, d, 'corner', `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`, ill.crown, px, o.deck.dir)
   if (foot) slotText(ctx, d, 'app', o.appName, ill.foot, px, o.deck.dir)
 }
@@ -1951,7 +2021,7 @@ function between(ctx: CanvasRenderingContext2D, d: Spec, y: number, s: number, d
     d.look.sep?.(ctx, cx, d.box.x0, d.box.x1, y + d.gap * s * 0.5, frameOf(d, 'body', 'ayah', dir === 'rtl'))
   } else if (d.ill) {
     // A hairline of the ink between two texts in the cartouche.
-    ctx.fillStyle = d.panel ? d.panel.p.inner : 'rgba(10,12,34,0.55)'
+    ctx.fillStyle = d.text ? d.text.rule : 'rgba(10,12,34,0.55)'
     const w = 90
     const x = d.center ? (d.box.x0 + d.box.x1) / 2 - w / 2 : dir === 'rtl' ? d.box.x1 - w : d.box.x0
     ctx.fillRect(x, y + d.gap * s * 0.5 - 1, w, 2)
@@ -2447,7 +2517,7 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
 }
 
 /** A design drawn from the art at its own frame (its cartouche, shamsa, arch): its cover and its closing card. */
-const artSpec = (d: Spec): Spec => (d.illCover && d.panel ? { ...d, ill: d.illCover, panel: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
+const artSpec = (d: Spec): Spec => (d.illCover && d.text ? { ...d, ill: d.illCover, text: undefined, box: { ...d.illCover.body, x0: d.illCover.body.x0 + 6, x1: d.illCover.body.x1 - 6 }, center: d.illCover.center } : d)
 
 /** A card drawn; on its canvas, for the checks, each name and number it writes in a shape with that shape (in the
  *  card's pixels: dataset.wells, add-on 0072-add170 §٣). */
@@ -2528,6 +2598,8 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
   canvas.dataset.scale = s.toFixed(2)
   canvas.dataset.single = String(p.pieces.length === 1 && p.pieces[0].units === 1)
   canvas.dataset.fits = String(fits)
+  // and whether its ayah is drawn under the ayah's least, its part held no other way (decision 73), for the checks
+  canvas.dataset.ayahLow = String(rows.flat().some((r) => r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font) && pxIn(r.font) < AYAH_LEAST))
   if (!fits) return canvas
   let y = (d.ill?.specks.length ? clearOfSpecks(ctx, d, rows, s, room, total) : null) ?? d.box.top + Math.max(0, (room + head - total - head) / 2) + inkOver(rows)[0]
   if (d.headInFlow) {
@@ -2553,8 +2625,8 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
   if (d.ill) {
     const sl = (x: { cx: number; y0: number; y1: number; w: number }) => ({ x0: x.cx - x.w / 2, x1: x.cx + x.w / 2, top: x.y0, bottom: x.y1 })
     const own = (x: IllShape) => [x.body, sl(x.crown), sl(x.foot)]
-    // the text cards' panel and the art's own frame (the cover, the closing card)
-    return { rects: [...own(d.ill), ...(d.illCover && d.panel ? own(d.illCover) : [])] }
+    // the text cards' window (add-on 0072-add171) and the art's own frame (the cover, the closing card)
+    return { rects: [...own(d.ill), ...(d.illCover && d.text ? own(d.illCover) : [])] }
   }
   // a design of ./styles: inside the page's 40 px margin
   const m = style === 'manuscript' ? 50.75 : style === 'paper' || d.look ? 40 : 30
