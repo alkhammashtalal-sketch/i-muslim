@@ -313,10 +313,12 @@ export async function audit(opts = {}) {
     T.add(l, 'ayah', 'meaning', l === 'en' ? 'arabicOnly' : 'englishOnly', AYAT - rows)
     // the word by word (the word sheet, web/src/quran/word-meanings.ts; add-on 0072-add130 §1.3, item A7 of 1.3): QUL's
     // words in the language, or Quran Foundation's (Persian and Tamil, worker/src/qf-wbw.ts, read while the Worker's
-    // QF_WBW is on), else English with the ayah's human meaning beside it (counted in `via`, still a barrier)
+    // QF_WBW is on). A language with neither shows no word meaning at all since add-on 0072-add177 §2 (Talal, 15 November
+    // 20:44: «تُخفى في اللغات التي لا مصدر لها، ولا تظهر بالعربية أو الإنجليزية بدلًا منها»), as the Arabic reader sees none:
+    // nothing on screen to count, said in `via` (ayah.wbw:hidden-no-source) so the gap stays visible.
     const ownWbw = entry[l].wbw === 'qul' || entry[l].wbw === 'qf'
-    T.add(l, 'ayah', 'wbw', ownWbw ? 'human' : 'englishOnly', AYAT)
-    if (!ownWbw) T.viaAdd(l, 'ayah.wbw:english-word-beside-human-ayah-meaning', rows)
+    if (ownWbw) T.add(l, 'ayah', 'wbw', 'human', AYAT)
+    else T.viaAdd(l, 'ayah.wbw:hidden-no-source', AYAT)
   }
   T.add('ar', 'ayah', 'meaning', 'human', AYAT)
   T.add('ar', 'ayah', 'wbw', 'human', AYAT)
