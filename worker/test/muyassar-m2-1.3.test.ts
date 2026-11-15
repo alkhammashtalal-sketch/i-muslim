@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { ayahWordsOf, checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -318,6 +318,40 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     // the quote written in the translation must still be the ayah's own bytes, not the Muyassar's «ه»
     const bad = ['تو اس نے کہا: (لَهُ دَرَجَهً عَظِيمَهً عِندَ اللَّهِ)، تو جان لو۔']
     expect(((await partialQuotesOf({ ...r, sentences: bad }, 'ur', c)) as { errors: string[] }).errors.join()).toMatch(/byte for byte/)
+  })
+
+  it('decisions 76 and 77: «سموات»/«سماوات», the dropped final «ي» (the word without it ends in a kasra), and the tanween alif (the ayah’s word carries tanween) are one word at matching; the bytes returned are the ayah’s; «بارك»/«بورك» stay two words', async () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 76: the Muyassar's «السموات» for the ayah's «السماوات»
+    const A1 = 'لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ'
+    expect(fold('له ما في السموات وما في الأرض', A1)).toBe('لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ')
+    // 77: a final «ي» dropped by the ayah (يهديني/يهدين, عبادي/عباد)
+    const A2 = 'وَاتَّقُونِ فَهُوَ يَهْدِينِ وَهُوَ رَبُّ الْعَالَمِينَ'
+    expect(fold('فهو يهديني وهو', A2)).toBe('فَهُوَ يَهْدِينِ وَهُوَ')
+    // 77: and the other way, the Muyassar without the «ي» the ayah has: only when the Muyassar's word ends in a kasra
+    const A2b = 'فَبَشِّرْ عِبَادِي الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ'
+    expect(fold('فبشر عبادِ الذين يستمعون', A2b)).toBe('فَبَشِّرْ عِبَادِي الَّذِينَ يَسْتَمِعُونَ')
+    expect(fold('فبشر عباد الذين يستمعون', A2b)).toBeNull()
+    // 77: the tanween alif («فوج» for «فوجًا»)
+    const A3 = 'كُلَّمَا أُلْقِيَ فِيهَا فَوْجٌ سَأَلَهُمْ خَزَنَتُهَا فَوْجًا وَاحِدًا'
+    expect(fold('سألهم خزنتها فوج واحد', A3)).toBe('سَأَلَهُمْ خَزَنَتُهَا فَوْجًا وَاحِدًا')
+    // 77: and the Muyassar's tanween alif on a word the ayah gives with another tanween (39:71 «رسلا» for «رُسُلٌ», 7:24 «عدوًا» for «عَدُوٌّ»)
+    expect(fold('رسلا منكم يتلون عليكم', 'وَسِيقَ الَّذِينَ كَفَرُوا إِلَىٰ جَهَنَّمَ زُمَرًا ۖ حَتَّىٰ إِذَا جَاءُوهَا فُتِحَتْ أَبْوَابُهَا وَقَالَ لَهُمْ خَزَنَتُهَا أَلَمْ يَأْتِكُمْ رُسُلٌ مِّنكُمْ يَتْلُونَ عَلَيْكُمْ آيَاتِ رَبِّكُمْ وَيُنذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا ۚ قَالُوا بَلَىٰ وَلَٰكِنْ حَقَّتْ كَلِمَةُ الْعَذَابِ عَلَى الْكَافِرِينَ')).toBe('رُسُلٌ مِّنكُمْ يَتْلُونَ عَلَيْكُمْ')
+    expect(fold('بعضكم لبعض عدوًا،', 'قَالَ اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ')).toBe('بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ')
+    // review 12: a final «ا» or «ي» that is a word of its own is not folded: the dual «قالا» (7:23) is not the Muyassar's «قال»,
+    // «إني» (12:4) not «إن», «إنا» (15:9) not «إن», «ولهم» (2:7) not «ولهما», «إذ» (8:9) not «إذا»
+    expect(fold('قال ربنا ظلمنا', 'قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ')).toBeNull()
+    expect(fold('قالا ربنا ظلمنا', 'قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ')).toBe('قَالَا رَبَّنَا ظَلَمْنَا')
+    expect(fold('إن رأيت أحد عشر كوكبا', 'إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَا أَبَتِ إِنِّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ رَأَيْتُهُمْ لِي سَاجِدِينَ')).toBeNull()
+    expect(fold('إن نحن نزلنا الذكر', 'إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ')).toBeNull()
+    expect(fold('ولهما عذاب عظيم', 'خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ')).toBeNull()
+    expect(fold('إذا تستغيثون ربكم', 'إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُم بِأَلْفٍ مِّنَ الْمَلَائِكَةِ مُرْدِفِينَ')).toBeNull()
+    // still two words
+    const A4 = 'فَلَمَّا جَاءَهَا نُودِيَ أَن بُورِكَ مَن فِي النَّارِ وَمَنْ حَوْلَهَا'
+    expect(fold('نودي أن بارك من في النار', A4)).toBeNull()
+    expect(fold('نودي أن بورك من في النار', A4)).toBe('نُودِيَ أَن بُورِكَ مَن فِي النَّارِ')
+    // a whole ayah is not a part of it
+    expect(fold('فلما جاءها نودي أن بورك من في النار ومن حولها', A4)).toBeNull()
   })
 
   it('decision 65: the app’s guard is read without the declared quote, and an undeclared copy still fails', async () => {
