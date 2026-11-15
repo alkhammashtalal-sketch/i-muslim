@@ -978,19 +978,16 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
     }
     return { each, amiss }
   }
-  const deco = fitAll(d0)
-  let cur = deco
-  let curD = d0
-  // a section the design's frame holds only with its short lines in its naskh (decision 63): the layout measured its
-  // texts so (measureFor: the lower of the two heights), and it is drawn so
-  if (deco.amiss && decoUp(d0)) {
-    const plain = fitAll(plainOf(d0))
-    if (!plain.amiss || (plain.each.every((e) => e.fits) && deco.each.some((e) => !e.fits))) [cur, curD] = [plain, plainOf(d0)]
-  }
-  // an ayah's part no card holds at the ayah's least: as large as its card holds it (decision 73)
-  if (cur.each.some((e) => !e.fits) && p.section.blocks.some((b) => b.kind === 'ayah')) {
-    const lowFit = fitAll({ ...curD, ayahLow: true })
-    if (lowFit.each.every((e) => e.fits)) cur = lowFit
+  // a section the design's frame holds only with its short lines in its naskh (decision 63), or only with an ayah's part
+  // as large as its card holds it (decision 73), or both: the layout measured its texts so (measureFor: the lowest of
+  // the heights), and it is drawn in the first of these that holds every card
+  const ayah = p.section.blocks.some((b) => b.kind === 'ayah')
+  const variants: Spec[] = [...(decoUp(d0) ? [plainOf(d0)] : []), ...(ayah ? [{ ...d0, ayahLow: true }] : []), ...(ayah && decoUp(d0) ? [{ ...plainOf(d0), ayahLow: true }] : [])]
+  let cur = fitAll(d0)
+  for (const v of variants) {
+    if (!cur.amiss) break
+    const f = fitAll(v)
+    if (!f.amiss || (f.each.every((e) => e.fits) && cur.each.some((e) => !e.fits))) cur = f
   }
   const each = cur.each
   if (mine.length <= 1) m.set(p, each[0])
@@ -2551,6 +2548,8 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
   canvas.dataset.scale = s.toFixed(2)
   canvas.dataset.single = String(p.pieces.length === 1 && p.pieces[0].units === 1)
   canvas.dataset.fits = String(fits)
+  // and whether its ayah is drawn under the ayah's least, its part held no other way (decision 73), for the checks
+  canvas.dataset.ayahLow = String(rows.flat().some((r) => r.kind === 'lines' && /Cards Hafs|'QCF /.test(r.font) && pxIn(r.font) < AYAH_LEAST))
   if (!fits) return canvas
   let y = (d.ill?.specks.length ? clearOfSpecks(ctx, d, rows, s, room, total) : null) ?? d.box.top + Math.max(0, (room + head - total - head) / 2) + inkOver(rows)[0]
   if (d.headInFlow) {

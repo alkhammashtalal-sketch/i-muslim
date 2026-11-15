@@ -105,7 +105,9 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
       const t = `«${squash(r.text).slice(0, 28)}»`
       // the size, by its role and its face
       const role = roleFor(r.text, roles, page.kind)
-      const least = L.leastPx(role, r.font)
+      // an ayah whose part between two waqf marks no card holds at 64 px: drawn as large as its card holds it, down to
+      // the body's least (decision 73; the card says so)
+      const least = canvas.dataset.ayahLow === 'true' && /Cards Hafs|'QCF /.test(r.font) ? L.minPx('body') : L.leastPx(role, r.font)
       if (r.px < least - 0.01) add('size', `${t} ${r.px}px < ${least} (${role}, ${r.font.replace(/,.*/, '')})`)
       // the frame and the card; a story's bands
       const b = r.ink!
