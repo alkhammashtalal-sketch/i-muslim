@@ -3014,7 +3014,7 @@
   "ads": "Nessuna pubblicità.",
   "tracking": "Nessun tracciamento: nessun account e nessuna libreria di analisi o tracciamento nell’app.",
   "paid": "Nessun pacchetto a pagamento: ogni recitatore e ogni tafsir sono gratuiti, senza acquisti in-app.",
-  "device": "I tuoi segnalibri, le note e i progressi restano sul tuo dispositivo e non arrivano al nostro server.",
+  "device": "I tuoi segnalibri, le note e i progressi sono salvati sul tuo dispositivo e non arrivano al nostro server.",
   "limit": "Per il limite d’uso giornaliero, il nostro server ricava dall’indirizzo del tuo dispositivo un codice che cambia ogni giorno e viene cancellato dopo una settimana; l’indirizzo stesso non viene conservato.",
   "crash": "L’app non invia segnalazioni di arresto anomalo. È il sistema del tuo telefono a inviarle ad Apple o a Google, se lo hai permesso nelle sue impostazioni."
  },
@@ -3031,7 +3031,7 @@
   "withLangPlace": "Cancella anche la lingua e la città",
   "keptLangPlace": "La lingua e la città restano, a meno che tu non le scelga.",
   "keptDownloads": "Le recitazioni e i mushaf scaricati restano.",
-  "keptSettings": "Le tue impostazioni e i promemoria restano come sono.",
+  "keptSettings": "Le tue impostazioni e i tuoi avvisi restano come sono.",
   "noUndo": "Ciò che viene cancellato non si può recuperare, se non da un backup salvato prima.",
   "confirmYes": "Cancella",
   "cancel": "Annulla",

@@ -2974,7 +2974,7 @@
   "ads": "Keine Werbung.",
   "tracking": "Kein Tracking: kein Konto und keine Analyse- oder Tracking-Bibliothek in der App.",
   "paid": "Keine kostenpflichtigen Pakete: Jeder Rezitator und jeder Tafsir ist kostenlos, ohne In-App-Käufe.",
-  "device": "Ihre Lesezeichen, Notizen und Fortschritte bleiben auf Ihrem Gerät und erreichen unseren Server nicht.",
+  "device": "Ihre Lesezeichen, Notizen und Fortschritte werden auf Ihrem Gerät gespeichert und erreichen unseren Server nicht.",
   "limit": "Für das tägliche Nutzungslimit bildet unser Server aus der Adresse Ihres Geräts einen Code, der sich jeden Tag ändert und nach einer Woche gelöscht wird; die Adresse selbst wird nicht gespeichert.",
   "crash": "Die App sendet keine Absturzberichte. Das System Ihres Telefons sendet sie an Apple oder Google, wenn Sie das in seinen Einstellungen erlaubt haben."
  },
@@ -2991,7 +2991,7 @@
   "withLangPlace": "Auch Sprache und Stadt löschen",
   "keptLangPlace": "Sprache und Stadt bleiben, außer Sie wählen sie.",
   "keptDownloads": "Heruntergeladene Rezitationen und Mushafe bleiben.",
-  "keptSettings": "Ihre Einstellungen und Erinnerungen bleiben, wie sie sind.",
+  "keptSettings": "Ihre Einstellungen und Benachrichtigungen bleiben, wie sie sind.",
   "noUndo": "Was gelöscht ist, lässt sich nicht wiederherstellen, außer aus einer zuvor gespeicherten Sicherung.",
   "confirmYes": "Löschen",
   "cancel": "Abbrechen",

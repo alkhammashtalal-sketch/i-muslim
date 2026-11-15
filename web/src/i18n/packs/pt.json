@@ -3023,7 +3023,7 @@
   "ads": "Sem anúncios.",
   "tracking": "Sem rastreamento: sem conta e sem nenhuma biblioteca de análise ou rastreamento no aplicativo.",
   "paid": "Sem pacotes pagos: todo recitador e todo tafsir são gratuitos, sem compras no aplicativo.",
-  "device": "Seus marcadores, notas e progresso ficam no seu dispositivo e não chegam ao nosso servidor.",
+  "device": "Seus marcadores, notas e progresso são guardados no seu dispositivo e não chegam ao nosso servidor.",
   "limit": "Para o limite de uso diário, nosso servidor cria, a partir do endereço do seu dispositivo, um código que muda todo dia e é apagado depois de uma semana; o endereço em si não é guardado.",
   "crash": "O aplicativo não envia relatórios de falhas. É o sistema do seu celular que os envia à Apple ou ao Google, se você permitiu isso nas configurações dele."
  },

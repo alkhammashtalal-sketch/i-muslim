@@ -2908,7 +2908,7 @@
   "tracking": "Bez praćenja: bez računa i bez ikakve biblioteke za analitiku ili praćenje u aplikaciji.",
   "paid": "Bez plaćenih paketa: svaki učač i svaki tefsir su besplatni, bez kupovine u aplikaciji.",
   "device": "Vaše oznake, bilješke i napredak čuvaju se na vašem uređaju i ne stižu do našeg servera.",
-  "limit": "Za dnevno ograničenje korištenja naš server od adrese vašeg uređaja pravi kod koji se mijenja svaki dan i briše nakon sedmicu dana; sama adresa se ne čuva.",
+  "limit": "Za dnevno ograničenje korištenja naš server od adrese vašeg uređaja pravi kod koji se mijenja svaki dan i briše nakon sedmice; sama adresa se ne čuva.",
   "crash": "Aplikacija ne šalje izvještaje o padu. Sistem vašeg telefona ih šalje Appleu ili Googleu ako ste to dozvolili u njegovim postavkama."
  },
  "web/src/storage/erase-strings.ts#ERASE_TEXT": {
@@ -2924,7 +2924,7 @@
   "withLangPlace": "Obriši i jezik i grad",
   "keptLangPlace": "Jezik i grad ostaju, osim ako ih odaberete.",
   "keptDownloads": "Preuzeta učenja i mushafi ostaju.",
-  "keptSettings": "Vaše postavke i podsjetnici ostaju kakvi jesu.",
+  "keptSettings": "Vaše postavke i obavijesti ostaju kakve jesu.",
   "noUndo": "Obrisano se ne može vratiti, osim iz sigurnosne kopije koju ste ranije sačuvali.",
   "confirmYes": "Obriši",
   "cancel": "Otkaži",
