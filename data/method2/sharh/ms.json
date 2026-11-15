@@ -2766,6 +2766,147 @@
    "reviewer": null
   },
   {
+   "id": "6207:benefits",
+   "hadith": "6207",
+   "field": "benefits",
+   "ar": [
+    "كراهية رفع الصوت بالذكر والدعاء.",
+    "إثبات السمع والبصر والقرب لله تعالى بلا تحريف ولا تمثيل، ولا تكييف ولا تعطيل.",
+    "تفسير معية الله، وأنها معية علم بكافة الخلق، ورعاية وقرب للمؤمنين.",
+    "إشفاق النبي -صلى الله عليه وسلم- على أصحابه."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6207",
+   "sentences": [
+    "Makruh meninggikan suara dalam zikir dan doa.",
+    "Menetapkan sifat mendengar, melihat dan dekat bagi Allah Taala tanpa mengubah maknanya (tahrif), tanpa menyerupakan (tamthil), tanpa menentukan bagaimananya (takyif) dan tanpa menafikannya (ta'til).",
+    "Tafsiran kebersamaan Allah (maiyyah), dan bahawa ia kebersamaan ilmu terhadap seluruh makhluk, dan penjagaan serta kedekatan terhadap orang-orang mukmin.",
+    "Kasih sayang Nabi ﷺ terhadap para sahabatnya."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Makruh meninggikan suara dalam zikir dan doa.",
+    "Menetapkan sifat mendengar, melihat dan dekat bagi Allah Taala tanpa mengubah maknanya (tahrif), tanpa menyerupakan (tamthil), tanpa menentukan bagaimananya (takyif) dan tanpa menafikannya (ta'til).",
+    "Tafsiran kebersamaan Allah (maiyyah), dan bahawa ia kebersamaan ilmu terhadap seluruh makhluk, dan penjagaan serta kedekatan terhadap orang-orang mukmin.",
+    "Kasih sayang Nabi ﷺ terhadap para sahabatnya."
+   ],
+   "backSentences": [
+    "It is disliked to raise the voice in remembrance and supplication.",
+    "Affirming hearing, seeing and nearness for Allah the Exalted without changing their meaning (tahrif), without likening (tamthil), without specifying how (takyif) and without denying them (ta'til).",
+    "The explanation of Allah's being with (maiyyah), that it is a being with by knowledge over all creation, and care and nearness toward the believers.",
+    "The compassion of the Prophet ﷺ for his companions."
+   ],
+   "backTranslation": "It is disliked to raise the voice in remembrance and supplication. Affirming hearing, seeing and nearness for Allah the Exalted without changing their meaning (tahrif), without likening (tamthil), without specifying how (takyif) and without denying them (ta'til). The explanation of Allah's being with (maiyyah), that it is a being with by knowledge over all creation, and care and nearness toward the believers. The compassion of the Prophet ﷺ for his companions.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dhikr",
+    "s.dua",
+    "s.mumin",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:sharh",
+   "hadith": "6213",
+   "field": "sharh",
+   "ar": "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله. وفي رواية: كان يصوم شعبان إلا قليلاً. الثاني تفسير للأول وبيان أن قولها: كله، أي: غالبه، وقيل: كان يصومه كله في وقت، ويصوم بعضه في سنة أخرى، وقيل: كان يصوم تارة من أوله، وتارة من آخره، وتارة بينهما، وما يخلي منه شيئاً بلا صيام لكن في سنين، فلهذا ينبغي للإنسان أن يكثر من الصيام في شهر شعبان أكثر من غيره؛ لأن النبي صلى الله عليه وسلم كان يصومه، والحكمة من ذلك أنه يكون بين يدي رمضان كالرواتب بين يدي الفريضة، وقيل: في تخصيص شعبان بكثرة الصوم لكونه ترفع فيه أعمال العباد، كما دلت عليه السنة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "Yang kedua ialah tafsiran bagi yang pertama dan penjelasan bahawa «قولها: كله» iaitu: kebanyakannya. Dan dikatakan: baginda berpuasa seluruhnya pada satu masa, dan berpuasa sebahagiannya pada tahun lain, dan dikatakan: baginda berpuasa kadang-kadang dari awalnya, kadang-kadang dari akhirnya, kadang-kadang di antaranya, dan tidak membiarkan sedikit pun daripadanya tanpa puasa tetapi dalam beberapa tahun, maka oleh sebab itu seseorang sepatutnya memperbanyak puasa dalam bulan Syaaban lebih daripada bulan lain;",
+    "kerana Nabi ﷺ berpuasa padanya, dan hikmahnya ialah ia berada di hadapan Ramadan seperti solat-solat sunat rawatib di hadapan solat fardu, dan dikatakan: mengkhususkan Syaaban dengan banyak puasa kerana pada bulan itu diangkat amalan para hamba, sebagaimana yang ditunjukkan oleh sunnah."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» Yang kedua ialah tafsiran bagi yang pertama dan penjelasan bahawa «قولها: كله» iaitu: kebanyakannya. Dan dikatakan: baginda berpuasa seluruhnya pada satu masa, dan berpuasa sebahagiannya pada tahun lain, dan dikatakan: baginda berpuasa kadang-kadang dari awalnya, kadang-kadang dari akhirnya, kadang-kadang di antaranya, dan tidak membiarkan sedikit pun daripadanya tanpa puasa tetapi dalam beberapa tahun, maka oleh sebab itu seseorang sepatutnya memperbanyak puasa dalam bulan Syaaban lebih daripada bulan lain; kerana Nabi ﷺ berpuasa padanya, dan hikmahnya ialah ia berada di hadapan Ramadan seperti solat-solat sunat rawatib di hadapan solat fardu, dan dikatakan: mengkhususkan Syaaban dengan banyak puasa kerana pada bulan itu diangkat amalan para hamba, sebagaimana yang ditunjukkan oleh sunnah.",
+   "backSentences": [
+    "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله»",
+    "«وفي رواية: كان يصوم شعبان إلا قليلاً»",
+    "The second is an explanation of the first and a clarification that «قولها: كله» that is: most of it. And it is said: he fasted all of it at one time, and fasted part of it in another year, and it is said: he fasted sometimes from its beginning, sometimes from its end, sometimes in between, and did not leave any of it without fasting but over several years, so for this reason a person should fast more in the month of Shaaban than in other months;",
+    "because the Prophet ﷺ fasted in it, and the wisdom of that is that it is before Ramadan like the regular voluntary prayers before the obligatory prayer, and it is said: the singling out of Shaaban for much fasting is because the deeds of the servants are raised in it, as the sunnah shows."
+   ],
+   "backTranslation": "«عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله» «وفي رواية: كان يصوم شعبان إلا قليلاً» The second is an explanation of the first and a clarification that «قولها: كله» that is: most of it. And it is said: he fasted all of it at one time, and fasted part of it in another year, and it is said: he fasted sometimes from its beginning, sometimes from its end, sometimes in between, and did not leave any of it without fasting but over several years, so for this reason a person should fast more in the month of Shaaban than in other months; because the Prophet ﷺ fasted in it, and the wisdom of that is that it is before Ramadan like the regular voluntary prayers before the obligatory prayer, and it is said: the singling out of Shaaban for much fasting is because the deeds of the servants are raised in it, as the sunnah shows.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "عن عائشة رضي الله عنها قالت: لم يكن النبي صلى الله عليه وسلم يصوم من شهر أكثر من شعبان، فإنه كان يصوم شعبان كله",
+    "وفي رواية: كان يصوم شعبان إلا قليلاً",
+    "قولها: كله"
+   ],
+   "keptMore": [
+    {
+     "ar": "قولها: كله",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6213:benefits",
+   "hadith": "6213",
+   "field": "benefits",
+   "ar": [
+    "فضل صيام شعبان.",
+    "الحكمة في تفضيله أنه بمثابة الاستعداد لرمضان، وهو شهر ترفع فيه الأعمال إلى الله -تعالى-.",
+    "أنه لا يشرع صومه كله، وإنما الثابت عنه -عليه الصلاة والسلام- صوم أكثره كما هو مقتضى الروايات، وبه تفتي اللجنة الدائمة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6213",
+   "sentences": [
+    "Keutamaan puasa Syaaban.",
+    "Hikmah mengutamakannya ialah ia seumpama persediaan untuk Ramadan, dan ia bulan yang diangkat padanya amalan-amalan kepada Allah Taala.",
+    "Bahawa tidak disyariatkan berpuasa sepenuhnya, dan yang sabit daripada baginda ﷺ hanyalah berpuasa kebanyakannya sebagaimana tuntutan riwayat-riwayat, dan dengan itu Jawatankuasa Tetap (al-Lajnah ad-Daimah) memberi fatwa."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Keutamaan puasa Syaaban.",
+    "Hikmah mengutamakannya ialah ia seumpama persediaan untuk Ramadan, dan ia bulan yang diangkat padanya amalan-amalan kepada Allah Taala.",
+    "Bahawa tidak disyariatkan berpuasa sepenuhnya, dan yang sabit daripada baginda ﷺ hanyalah berpuasa kebanyakannya sebagaimana tuntutan riwayat-riwayat, dan dengan itu Jawatankuasa Tetap (al-Lajnah ad-Daimah) memberi fatwa."
+   ],
+   "backSentences": [
+    "The virtue of fasting in Shaaban.",
+    "The wisdom in preferring it is that it is like a preparation for Ramadan, and it is a month in which deeds are raised to Allah the Exalted.",
+    "That fasting all of it is not prescribed, and what is established from him ﷺ is only fasting most of it as the requirement of the narrations, and the Permanent Committee (al-Lajnah ad-Daimah) gives its ruling by this."
+   ],
+   "backTranslation": "The virtue of fasting in Shaaban. The wisdom in preferring it is that it is like a preparation for Ramadan, and it is a month in which deeds are raised to Allah the Exalted. That fasting all of it is not prescribed, and what is established from him ﷺ is only fasting most of it as the requirement of the narrations, and the Permanent Committee (al-Lajnah ad-Daimah) gives its ruling by this.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10951:sharh",
    "hadith": "10951",
    "field": "sharh",
@@ -3003,6 +3144,10 @@
   {
    "id": "5776:sharh",
    "reason": "الشرح يعيد الحديث بلفظه (القرار 79): نحو 50٪ من كلماته محفوظة بالعربية بقاعدة المدقق، وفوق النصف بتتبع أطول"
+  },
+  {
+   "id": "6207:sharh",
+   "reason": "يقتبس «تدعون سميعاً بصيراً قريباً» من رواية أخرى للحديث بلا رقم في بياناتنا (القرار 37)"
   }
  ]
 }
