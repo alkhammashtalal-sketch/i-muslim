@@ -718,7 +718,7 @@
   "bookmarkRemoved": "Calaamadda waa laga saaray",
   "noteTitle": "Qoraal ku saabsan aayadda",
   "noteLabel": "Qoraalkaaga ku saabsan aayadda",
-  "notePrivacy": "Wuxuu ku jiraa taleefankaaga oo keliya marnaba nama soo gaaro.",
+  "notePrivacy": "Wuxuu ku jiraa taleefankaaga, marnaba nama soo gaaro.",
   "noteSave": "Kaydi qoraalka",
   "noteDelete": "Tirtir qoraalka",
   "noteSaved": "Qoraalka waa la kaydiyay",
@@ -2566,7 +2566,7 @@
  "web/src/storage/sync-strings.ts#SYNC_TEXT": {
   "label": "Isku-xidhka iCloud",
   "on": "Calaamadahaaga iyo meeshii ugu dambaysay ee aad akhriday, wirdigaaga maalinlaha ah, khatmiga, qorshaha xifdinta iyo dib-u-eegistiisa, iyo qaar ka mid ah dejimahaaga waxaa loo koobiyeeyaa akoonkaaga iCloud, si aad u hesho markaad app-ka ka furto qalabkaaga kale ee isla akoonka leh iyo taleefan cusub. Qoraallada halkaas looma koobiyeeyo.",
-  "off": "Isku-xidhku wuu ka dansan yahay qalabkan: waxba lagama koobiyeeyo iCloud, waxna lagama soo qaado halkaas. Wixii hore loo koobiyeeyay waxay ku jiraan akoonkaaga, marka laga reebo waxaad ku tirtirto “Tirtir dhaqdhaqaaqayga”.",
+  "off": "Isku-xidhku wuu ka dansan yahay qalabkan: waxba looma koobiyeeyo iCloud, waxna lagama soo qaado iCloud. Wixii hore loo koobiyeeyay waxay ku jiraan akoonkaaga, marka laga reebo waxaad ku tirtirto “Tirtir dhaqdhaqaaqayga”.",
   "noAccount": "iCloud kuma shidna qalabkan, sidaas darteed waxba looma koobiyeeyo.",
   "android": "Android-ka ma jiro isku-xidh u dhexeeya qalabka. Haddii kaydinta Google ay ka shidan tahay dejimaha taleefankaaga, nidaamku wuxuu xogtaada ku kaydiyaa akoonkaaga Google ugu badnaan hal mar maalintii, wuuna soo celiyaa markaad app-ka dib u rakibto ama taleefan cusub oo isla akoonka leh. Ma aha isku-xidh toos ah: waxaad ku beddesho hal taleefan kuma muuqdo kan kale. Akhrisyada, mushafyada iyo codadka digniinta ee la soo dejiyay kuma jiraan; mar kale ayaa la soo dejiyaa."
  },

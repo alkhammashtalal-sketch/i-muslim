@@ -14,6 +14,8 @@ import { PROMISE, PROMISE_LINES, promiseLines, type PromiseText } from '../../we
 import { ERASE_TEXT, joinSentences, type EraseText } from '../../web/src/storage/erase-strings'
 import { BACKUP_TEXT } from '../../web/src/storage/backup-strings'
 import { SYNC_TEXT } from '../../web/src/storage/sync-strings'
+import { READING as READING_TEXT } from '../../web/src/v2/reading/strings'
+import { TODAY as TODAY_TEXT } from '../../web/src/v2/daily/strings-today'
 import { ACTIVITY_FIELDS, ACTIVITY_KEYS, ALERT_KEYS, cloudAfter, createEraseFlow, eraseActivity, erasedKey, isJuzKey, keptKey, LANG_KEYS, NOT_ERASED, partKept, PLACE_KEYS, PLACE_PREFIX, planErase, SETTINGS_KEY, SETTINGS_KEYS, type EraseDeps, type EraseOptions } from '../../web/src/storage/erase'
 import { CLOUD_KEYS, ICLOUD_SYNC, mergeKey, parseEntry, readStamps, startCloud, toCloud, unsilenceForTests, type CloudApi, type CloudKey } from '../../web/src/storage/cloud'
 import { cloudOn, eraseCloud } from '../../web/src/storage/erase-cloud'
@@ -183,6 +185,29 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
     }
     const excluded = files(path.join(ROOT, 'web/ios/App'), /\.swift$/).filter((f) => /isExcludedFromBackup = true/.test(fs.readFileSync(f, 'utf8')))
     expect(excluded.map((f) => path.basename(f)).sort()).toEqual(['AlertSoundsPlugin.swift', 'RecitationStorePlugin.swift'])
+  })
+
+  it('«on your phone», never «only»: the bookmarks, the notes and the goals lines in 32 languages (decision 117: the notes skip iCloud but are in the phone’s own backup when it is on)', () => {
+    loadPacks()
+    expect(READING_TEXT.ar.notePrivacy).toBe('تبقى على جوالك، ولا تصلنا.')
+    expect(READING_TEXT.ar.savedPrivacy).toBe('علاماتك وملاحظاتك محفوظة على جوالك، ولا تصلنا.')
+    expect(TODAY_TEXT.ar.privacyGoals).toBe('أهدافك محفوظة على جوالك، ولا تصلنا.')
+    // the notes stay off iCloud (what «تبقى على جوالك» rests on), but go into the phone's backup like the rest
+    expect(JSON.parse(toCloud('muslim.reading.v1', READING) ?? 'null').notes).toBeUndefined()
+    // each language's word for «only» / «alone» (strings-review-7.md)
+    const ONLY: Record<string, RegExp> = {
+      ar: /فقط|وحده|وحدها/, en: /\bonly\b|\balone\b/i, ur: /صرف/, id: /\bsaja\b|\bhanya\b/i, ms: /\bsahaja\b|\bhanya\b/i, tr: /yalnızca|sadece/i,
+      fr: /seulement|uniquement/i, es: /(?<!\p{L})s[oó]lo(?!\p{L})|únicamente/iu, bn: /কেবল|শুধু/, hi: /केवल|सिर्फ़|सिर्फ/, am: /ብቻ/, az: /yalnız|ancaq/i,
+      bs: /\bsamo\b/i, de: /\bnur\b|ausschließlich/i, fa: /تنها|فقط/, ha: /kaɗai|kawai/i, it: /\bsolo\b|soltanto/i, ja: /だけ|のみ/, ku: /تەنها|تەنیا/,
+      ml: /മാത്രം/, ps: /یوازې|یواځې|فقط/, pt: /apenas|somente|(?<!\p{L})só(?!\p{L})/iu, ru: /только/i, so: /keliya|kaliya/i, sw: /(?<!\p{L})tu(?!\p{L})/iu,
+      ta: /மட்டு/, th: /เท่านั้น/, tl: /\blamang\b|\blang\b/i, uz: /фақат|faqat/i, vi: /(?<!\p{L})chỉ(?!\p{L})/iu, yo: /\bnikan\b/i, zh: /只|仅/,
+    }
+    expect(Object.keys(ONLY).sort()).toEqual([...ALL_LANGS].sort())
+    for (const l of ALL_LANGS)
+      for (const line of [READING_TEXT[l].notePrivacy, READING_TEXT[l].savedPrivacy, TODAY_TEXT[l].privacyGoals]) {
+        expect(line, l).toBeTruthy()
+        expect(line, `${l}: ${line}`).not.toMatch(ONLY[l])
+      }
   })
 
   it('the daily limit’s code: from the address and the day with a secret, a new one each day, never the address; deleted after seven days by the daily job on next', async () => {

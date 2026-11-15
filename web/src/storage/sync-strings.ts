@@ -66,7 +66,7 @@ const SYNC_TEXT_BASE: Record<BaseLang, SyncText> = {
   fr: {
     label: "Synchronisation iCloud",
     on: "Vos signets et votre dernier endroit de lecture, votre portion quotidienne, la khatma, le plan de mémorisation et ses révisions, ainsi qu’une partie de vos réglages sont copiés dans votre compte iCloud : vous les retrouvez en ouvrant l’application sur vos autres appareils du même compte, et sur un nouveau téléphone. Les notes n’y sont pas copiées.",
-    off: "La synchronisation est désactivée sur cet appareil : rien n’en est copié vers iCloud, et rien n’en est pris. Ce qui a été copié avant reste dans votre compte, sauf ce que vous effacez avec « Supprimer mon activité ».",
+    off: "La synchronisation est désactivée sur cet appareil : rien n’en est copié vers iCloud, et rien n’est repris d’iCloud. Ce qui a été copié avant reste dans votre compte, sauf ce que vous effacez avec « Supprimer mon activité ».",
     noAccount: "iCloud n’est pas activé sur cet appareil, donc rien n’y est copié.",
     android: "Il n’y a pas de synchronisation entre appareils sur Android. Si la sauvegarde Google est activée dans les réglages de votre téléphone, le système enregistre vos données dans votre compte Google au plus une fois par jour, et les remet quand vous réinstallez l’application, ou sur un nouveau téléphone avec le même compte. Ce n’est pas une synchronisation en direct : ce que vous changez sur un téléphone n’apparaît pas sur l’autre. Les récitations, les mushafs et les sons d’alerte téléchargés n’en font pas partie ; ils se téléchargent de nouveau.",
   },
