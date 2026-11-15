@@ -3,6 +3,7 @@ import { Sheet } from '../../components/Sheet'
 import { Cartouche, Mkp } from '../../components/Ornaments'
 import { langMeta, useI18n } from '../../i18n'
 import { AyahEnd } from '../../quran/AyahEnd'
+import { arMinutes } from '../daily/format'
 import { arabicDigits, fmt, foldArabic, numFmt } from '../../quran/format'
 import { RecitationCredit } from '../../quran/Listen'
 import {
@@ -279,7 +280,7 @@ export function NowPlaying({ open, onClose, sura, suraName, ayat, onOpenAyah }: 
             testId="np-sleep"
             icon={<IcTimer />}
             label={p.sleep}
-            value={opts.sleep ? fmt(p.sleepMin, { n: num(opts.sleep) }) : p.sleepOff}
+            value={opts.sleep ? fmt(p.sleepMin, { n: num(opts.sleep), min: arMinutes(opts.sleep, false) }) : p.sleepOff}
             onPress={() => setSleep(next(SLEEP_MINUTES, opts.sleep))}
           />
         </div>

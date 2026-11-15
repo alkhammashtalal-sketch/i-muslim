@@ -92,7 +92,7 @@ describe('the words', () => {
     for (const lang of LANGS) {
       const s = PUSH_TEXT[lang]
       expect(s.before, lang).toMatch(/\{p\}/)
-      expect(s.before, lang).toMatch(/\{n\}/)
+      expect(s.before, lang).toMatch(/\{(n|min)\}/)
       expect(digitsLocale(lang)).toBe(numberLocale(lang))
       const m = preMessage(lang, 'asr', 15)
       expect(m.body, lang).toContain(s.prayer.asr)
@@ -102,6 +102,7 @@ describe('the words', () => {
       const t = ALERT_TEXT[lang]
       expect(t.pre.length && (t.preWhen.includes('{n}') || t.preWhen.includes('{min}')), lang).toBeTruthy()
     }
+    for (const [n, w] of [[1, 'دقيقة'], [2, 'دقيقتين'], [5, '٥ دقائق'], [10, '١٠ دقائق'], [15, '١٥ دقيقة'], [30, '٣٠ دقيقة']] as const) expect(preMessage('ar', 'asr', n).body).toBe(`صلاة العصر بعد ${w}`)
     expect(preMessage('ar', 'asr', 15).body).toBe('صلاة العصر بعد ١٥ دقيقة')
     expect(preMessage('en', 'isha', 30).body).toBe('Isha prayer in 30 minutes')
     // A language outside the registry (shared/langs.ts) falls back to Arabic, as the bells do; German is one of the

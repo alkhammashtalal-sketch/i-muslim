@@ -4,6 +4,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { arMinutes, num } from '../../web/src/v2/daily/format'
+import { PUSH_TEXT } from '../../web/src/daily/notify-text'
+import { PLAYER } from '../../web/src/v2/reading/player-strings'
 import { ALERT_TEXT, withMin } from '../../web/src/native/alert-strings'
 import { REMINDER_TEXT } from '../../web/src/native/reminder-strings'
 import { ADHAN_TEXT } from '../../web/src/native/adhan-strings'
@@ -41,6 +43,36 @@ describe('no Arabic string keeps «{n} دقيقة»', () => {
     expect(REMINDER_TEXT.ar.fridayWhen).toContain('{min}')
     expect(ADHAN_TEXT.ar.iqamaWhen).toContain('{min}')
     expect(WIRD_REMINDER_TEXT.ar.when).toContain('{min}')
+  })
+})
+
+describe('no «{n} دقيقة» or «{p} دقيقة» anywhere in the app', () => {
+  const walk = (d: string, out: string[] = []): string[] => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      if (['node_modules', 'build', 'Pods', 'DerivedData', 'dist', '.gradle'].includes(e.name)) continue
+      const f = path.join(d, e.name)
+      if (e.isDirectory()) walk(f, out)
+      else if (/\.(ts|tsx|swift|kt|java|xml|strings|json)$/.test(e.name)) out.push(f)
+    }
+    return out
+  }
+  it('web/src (apart from three lines whose number cannot fall between 3 and 10: the adjust buttons' fixed one-minute step, the isha interval of 90 or 120, and the plural table's «many»/«other» forms) and the native projects', () => {
+    const root = path.join(__dirname, '../..')
+    const bad: string[] = []
+    for (const d of ['web/src', 'web/ios', 'web/android']) {
+      if (!fs.existsSync(path.join(root, d))) continue
+      for (const f of walk(path.join(root, d))) {
+        const lines = fs.readFileSync(f, 'utf8').split('\n')
+        lines.forEach((l, i) => {
+          if (/\{[np]\}\s*دقيقة/.test(l) && !/adjust(Earlier|Later)|ishaInterval|many: /.test(l)) bad.push(`${path.relative(root, f)}:${i + 1}`)
+        })
+      }
+    }
+    expect(bad).toEqual([])
+  })
+  it('the notification and the sleep timer say the noun with the number', () => {
+    expect(PUSH_TEXT.ar.before).toContain('{min}')
+    expect(PLAYER.ar.sleepMin).toBe('{min}')
   })
 })
 

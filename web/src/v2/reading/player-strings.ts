@@ -57,7 +57,7 @@ const ar: PlayerStrings = {
   afterStop: 'توقف',
   sleep: 'مؤقت الإيقاف',
   sleepOff: 'بلا مؤقت',
-  sleepMin: '{n} دقيقة',
+  sleepMin: '{min}',
   tapToChange: 'اضغط للتغيير',
 }
 
