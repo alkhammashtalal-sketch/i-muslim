@@ -743,6 +743,464 @@
    "reviewer": null
   },
   {
+   "id": "quran:10:15",
+   "ar": "وإذا تتلى على المشركين آيات الله التي أنزلناها إليك -أيها الرسول- واضحات، قال الذين لا يخافون الحساب، ولا يرجون الثواب، ولا يؤمنون بيوم البعث والنشور: ائت بقرآن غير هذا، أو بدِّل هذا القرآن: بأن تجعل الحلال حرامًا، والحرام حلالا والوعد وعيدًا، والوعيد وعدًا، وأن تُسْقط ما فيه مِن عيب آلهتنا وتسفيه أحلامنا، قل لهم -أيها الرسول-: إن ذلك ليس إليَّ، وإنما أتبع في كل ما آمركم به وأنهاكم عنه ما ينزله عليَّ ربي ويأمرني به، إني أخشى من الله -إن خالفت أمره- عذاب يوم عظيم وهو يوم القيامة.",
+   "sentences": [
+    "E quando são recitados aos idólatras os versículos de Allah, que fizemos descer para ti, ó Mensageiro, claros, disseram aqueles que não temem a prestação de contas, nem esperam a recompensa, nem creem no dia da ressurreição e do ressurgimento: Traz um Alcorão que não seja este, ou substitui este Alcorão: tornando lícito o ilícito e ilícito o lícito, e a promessa em ameaça e a ameaça em promessa, e eliminando o que nele há de censura aos nossos deuses e de declaração de insensatez às nossas mentes; diz-lhes, ó Mensageiro: Isso não me compete, e eu limito-me a seguir, em tudo o que vos ordeno e vos proíbo, o que o meu Senhor faz descer sobre mim e me ordena, eu temo de Allah – se desobedecer à Sua ordem – o castigo de um dia grandioso, e é o Dia da Ressurreição."
+   ],
+   "text": "E quando são recitados aos idólatras os versículos de Allah, que fizemos descer para ti, ó Mensageiro, claros, disseram aqueles que não temem a prestação de contas, nem esperam a recompensa, nem creem no dia da ressurreição e do ressurgimento: Traz um Alcorão que não seja este, ou substitui este Alcorão: tornando lícito o ilícito e ilícito o lícito, e a promessa em ameaça e a ameaça em promessa, e eliminando o que nele há de censura aos nossos deuses e de declaração de insensatez às nossas mentes; diz-lhes, ó Mensageiro: Isso não me compete, e eu limito-me a seguir, em tudo o que vos ordeno e vos proíbo, o que o meu Senhor faz descer sobre mim e me ordena, eu temo de Allah – se desobedecer à Sua ordem – o castigo de um dia grandioso, e é o Dia da Ressurreição.",
+   "backSentences": [
+    "And when the verses of Allah, which We sent down to you, o Messenger, clear, are recited to the idolaters, said those who do not fear the rendering of accounts, nor hope for the reward, nor believe in the day of the resurrection and the rising: Bring a Quran that is not this one, or replace this Quran: making the lawful unlawful and the unlawful lawful, and the promise into a threat and the threat into a promise, and removing what there is in it of censure of our gods and of declaring our minds foolish; say to them, o Messenger: That is not for me, and I limit myself to following, in everything that I command you and forbid you, what my Lord sends down upon me and commands me, I fear from Allah – if I disobeyed His command – the punishment of a grand day, and it is the Day of Resurrection."
+   ],
+   "backTranslation": "And when the verses of Allah, which We sent down to you, o Messenger, clear, are recited to the idolaters, said those who do not fear the rendering of accounts, nor hope for the reward, nor believe in the day of the resurrection and the rising: Bring a Quran that is not this one, or replace this Quran: making the lawful unlawful and the unlawful lawful, and the promise into a threat and the threat into a promise, and removing what there is in it of censure of our gods and of declaring our minds foolish; say to them, o Messenger: That is not for me, and I limit myself to following, in everything that I command you and forbid you, what my Lord sends down upon me and commands me, I fear from Allah – if I disobeyed His command – the punishment of a grand day, and it is the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:17",
+   "ar": "لا أحد أشد ظلمًا ممن اختلق على الله الكذب أو كذَّب بآياته إنه لا ينجح مَن كذَّب أنبياء الله ورسله، ولا ينالون الفلاح.",
+   "sentences": [
+    "Ninguém é mais injusto do que quem forjou mentira contra Allah ou desmentiu os Seus versículos; por certo, não vence quem desmentiu os profetas de Allah e os Seus mensageiros, e eles não alcançam o êxito."
+   ],
+   "text": "Ninguém é mais injusto do que quem forjou mentira contra Allah ou desmentiu os Seus versículos; por certo, não vence quem desmentiu os profetas de Allah e os Seus mensageiros, e eles não alcançam o êxito.",
+   "backSentences": [
+    "No one is more unjust than the one who forged a lie against Allah or called His verses lies; surely, the one who called the prophets of Allah and His messengers liars does not prevail, and they do not attain success."
+   ],
+   "backTranslation": "No one is more unjust than the one who forged a lie against Allah or called His verses lies; surely, the one who called the prophets of Allah and His messengers liars does not prevail, and they do not attain success.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:20",
+   "ar": "ويقول هؤلاء الكفرة المعاندون: هلاَّ أُنزل على محمد علم ودليل، وآية حسية من ربه نعلم بها أنه على حق فيما يقول، فقل لهم -أيها الرسول-: لا يعلم الغيب أحد إلا الله، فإن شاء فعل وإن شاء لم يفعل، فانتظروا -أيها القوم- قضاء الله بيننا وبينكم بتعجيل عقوبته للمبطل منا، ونصرة صاحب الحق، إني منتظر ذلك.",
+   "sentences": [
+    "E dizem estes descrentes obstinados: Porque não foi feito descer sobre Muhammad um saber e uma prova, e um sinal sensível do seu Senhor, pelo qual saibamos que ele está na verdade no que diz; então diz-lhes, ó Mensageiro: Ninguém conhece o invisível senão Allah, se quiser faz, e se quiser não faz; esperai, ó gente, o julgamento de Allah entre nós e vós, apressando o Seu castigo ao falsário de entre nós e dando vitória ao detentor da verdade, eu sou um que espera isso."
+   ],
+   "text": "E dizem estes descrentes obstinados: Porque não foi feito descer sobre Muhammad um saber e uma prova, e um sinal sensível do seu Senhor, pelo qual saibamos que ele está na verdade no que diz; então diz-lhes, ó Mensageiro: Ninguém conhece o invisível senão Allah, se quiser faz, e se quiser não faz; esperai, ó gente, o julgamento de Allah entre nós e vós, apressando o Seu castigo ao falsário de entre nós e dando vitória ao detentor da verdade, eu sou um que espera isso.",
+   "backSentences": [
+    "And these obstinate disbelievers say: Why was there not sent down upon Muhammad a knowledge and a proof, and a sensible sign from his Lord, by which we may know that he is in the truth in what he says; then say to them, o Messenger: No one knows the unseen except Allah, if He wills He does, and if He wills He does not; wait, o people, for the judgement of Allah between us and you, hastening His punishment to the falsifier among us and giving victory to the possessor of the truth, I am one who waits for that."
+   ],
+   "backTranslation": "And these obstinate disbelievers say: Why was there not sent down upon Muhammad a knowledge and a proof, and a sensible sign from his Lord, by which we may know that he is in the truth in what he says; then say to them, o Messenger: No one knows the unseen except Allah, if He wills He does, and if He wills He does not; wait, o people, for the judgement of Allah between us and you, hastening His punishment to the falsifier among us and giving victory to the possessor of the truth, I am one who waits for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:21",
+   "ar": "وإذا أذقنا المشركين يسرًا وفرجًا ورخاءً بعد عسر وشدة وكرب أصابهم، إذا هم يكذِّبون، ويستهزئون بآيات الله، قل -أيها الرسول- لهؤلاء المشركين المستهزئين: الله أسرع مكرًا واستدراجًا وعقوبة لكم. إن حَفَظَتَنا الذين نرسلهم إليكم يكتبون عليكم ما تمكرون في آياتنا، ثم نحاسبكم على ذلك.",
+   "sentences": [
+    "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, no engodo gradual e no castigo contra vós.",
+    "Por certo, os Nossos guardiões que vos enviamos escrevem contra vós o que tramais contra os Nossos versículos; depois, pedimo-vos contas disso."
+   ],
+   "text": "E quando fazemos os idólatras provar a facilidade, o alívio e a prosperidade depois de uma dificuldade, um aperto e uma aflição que os atingiu, eis que eles desmentem e zombam dos versículos de Allah; diz – ó Mensageiro – a estes idólatras zombadores: Allah é mais rápido no ardil, no engodo gradual e no castigo contra vós. Por certo, os Nossos guardiões que vos enviamos escrevem contra vós o que tramais contra os Nossos versículos; depois, pedimo-vos contas disso.",
+   "backSentences": [
+    "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in the gradual luring and in the punishment against you.",
+    "Surely, Our guardians whom We send to you write down against you what you plot against Our verses; then We ask you for accounts of that."
+   ],
+   "backTranslation": "And when We make the idolaters taste ease, relief and prosperity after a hardship, a tightness and a distress that afflicted them, behold, they call lies and mock the verses of Allah; say – o Messenger – to these mocking idolaters: Allah is quicker in the scheme, in the gradual luring and in the punishment against you. Surely, Our guardians whom We send to you write down against you what you plot against Our verses; then We ask you for accounts of that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:23",
+   "ar": "فلما أنجاهم الله من الشدائد والأهوال إذا هم يعملون في الأرض بالفساد وبالمعاصي. يا أيها الناس إنما وَبالُ بغيكم راجع على أنفسكم، لكم متاع في الحياة الدنيا الزائلة، ثم إلينا مصيركم ومرجعكم، فنخبركم بجميع أعمالكم، ونحاسبكم عليها.",
+   "sentences": [
+    "Então, quando Allah os salvou das provações e dos terrores, eis que eles agem na terra com corrupção e com desobediências.",
+    "Ó gente, a consequência da vossa transgressão recai somente sobre vós mesmos; tendes um gozo na vida mundana efémera, depois, para Nós é o vosso destino e o vosso retorno, e então informar-vos-emos de todas as vossas ações e ajustaremos contas convosco por elas."
+   ],
+   "text": "Então, quando Allah os salvou das provações e dos terrores, eis que eles agem na terra com corrupção e com desobediências. Ó gente, a consequência da vossa transgressão recai somente sobre vós mesmos; tendes um gozo na vida mundana efémera, depois, para Nós é o vosso destino e o vosso retorno, e então informar-vos-emos de todas as vossas ações e ajustaremos contas convosco por elas.",
+   "backSentences": [
+    "Then, when Allah saved them from the trials and the terrors, behold, they act on the earth with corruption and with disobediences.",
+    "O people, the consequence of your transgression falls only upon yourselves; you have an enjoyment in the transient worldly life, then, to Us is your destination and your return, and then We will inform you of all your deeds and settle accounts with you for them."
+   ],
+   "backTranslation": "Then, when Allah saved them from the trials and the terrors, behold, they act on the earth with corruption and with disobediences. O people, the consequence of your transgression falls only upon yourselves; you have an enjoyment in the transient worldly life, then, to Us is your destination and your return, and then We will inform you of all your deeds and settle accounts with you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:27",
+   "ar": "والذين عملوا السيئات في الدنيا فكفروا وعصَوا الله لهم جزاء أعمالهم السيئة التي عملوها بمثلها من عقاب الله في الآخرة، وتغشاهم ذلَّة وهوان، وليس لهم مِن عذاب الله مِن مانع يمنعهم إذا عاقبهم، كأنما أُلبست وجوههم طائفة من سواد الليل المظلم. هؤلاء هم أهل النار ماكثون فيها أبدًا.",
+   "sentences": [
+    "E aqueles que praticaram más ações no mundo, descreram e desobedeceram a Allah, terão a retribuição das suas más ações que praticaram com o equivalente delas do castigo de Allah na Outra Vida, e cobri-los-á humilhação e aviltamento, e não terão contra o castigo de Allah nenhum impedimento que os proteja quando os castigar, como se os seus rostos tivessem sido revestidos de uma porção da escuridão da noite tenebrosa.",
+    "Estes são os companheiros do Fogo, nele permanecerão para sempre."
+   ],
+   "text": "E aqueles que praticaram más ações no mundo, descreram e desobedeceram a Allah, terão a retribuição das suas más ações que praticaram com o equivalente delas do castigo de Allah na Outra Vida, e cobri-los-á humilhação e aviltamento, e não terão contra o castigo de Allah nenhum impedimento que os proteja quando os castigar, como se os seus rostos tivessem sido revestidos de uma porção da escuridão da noite tenebrosa. Estes são os companheiros do Fogo, nele permanecerão para sempre.",
+   "backSentences": [
+    "And those who did evil deeds in the world, disbelieved and disobeyed Allah, will have the recompense of their evil deeds that they did with the like of them of the punishment of Allah in the Other Life, and humiliation and degradation will cover them, and they will have against the punishment of Allah no obstacle that protects them when He punishes them, as if their faces had been clothed with a portion of the darkness of the gloomy night.",
+    "These are the companions of the Fire, they will remain in it forever."
+   ],
+   "backTranslation": "And those who did evil deeds in the world, disbelieved and disobeyed Allah, will have the recompense of their evil deeds that they did with the like of them of the punishment of Allah in the Other Life, and humiliation and degradation will cover them, and they will have against the punishment of Allah no obstacle that protects them when He punishes them, as if their faces had been clothed with a portion of the darkness of the gloomy night. These are the companions of the Fire, they will remain in it forever.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:29",
+   "ar": "فكفى بالله شهيدًا بيننا وبينكم، إننا لم نكن نعلم ما كنتم تقولون وتفعلون، ولقد كنَّا عن عبادتكم إيانا غافلين، لا نشعر بها.",
+   "sentences": [
+    "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, indiferentes à vossa adoração de nós, sem a sentir."
+   ],
+   "text": "Basta Allah como testemunha entre nós e vós; nós não sabíamos o que dizíeis e fazíeis, e éramos, na verdade, indiferentes à vossa adoração de nós, sem a sentir.",
+   "backSentences": [
+    "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, indifferent to your worship of us, without feeling it."
+   ],
+   "backTranslation": "Allah suffices as a witness between us and you; we did not know what you said and did, and we were, in truth, indifferent to your worship of us, without feeling it.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:30",
+   "ar": "في ذلك الموقف للحساب تتفقد كل نفس أحوالها وأعمالها التي سلفت وتعاينها، وتجازى بحسبها: إن خيرًا فخير، وإن شرًا فشر، ورُدَّ الجميع إلى الله الحكم العدل، فأُدخِلَ أهل الجنةِ الجنةَ وأهل النار النار، وذهب عن المشركين ما كانوا يعبدون من دون الله افتراء عليه.",
+   "sentences": [
+    "Naquela posição para a prestação de contas, cada alma examina as suas condições e as suas ações passadas e vê-as, e é retribuída de acordo com elas: se bem, bem; se mal, mal; e todos são devolvidos a Allah, o Árbitro, o Justo, e os companheiros do Paraíso são introduzidos no Paraíso e os companheiros do Fogo no Fogo, e desvanece-se, para os idólatras, aquilo que adoravam em vez de Allah, por invenção contra Ele."
+   ],
+   "text": "Naquela posição para a prestação de contas, cada alma examina as suas condições e as suas ações passadas e vê-as, e é retribuída de acordo com elas: se bem, bem; se mal, mal; e todos são devolvidos a Allah, o Árbitro, o Justo, e os companheiros do Paraíso são introduzidos no Paraíso e os companheiros do Fogo no Fogo, e desvanece-se, para os idólatras, aquilo que adoravam em vez de Allah, por invenção contra Ele.",
+   "backSentences": [
+    "In that position for the rendering of accounts, every soul examines its conditions and its past deeds and sees them, and is recompensed according to them: if good, good; if bad, bad; and all are returned to Allah, the Arbiter, the Just, and the companions of the Paradise are introduced into the Paradise and the companions of the Fire into the Fire, and there vanishes, for the idolaters, that which they used to worship instead of Allah, by invention against Him."
+   ],
+   "backTranslation": "In that position for the rendering of accounts, every soul examines its conditions and its past deeds and sees them, and is recompensed according to them: if good, good; if bad, bad; and all are returned to Allah, the Arbiter, the Just, and the companions of the Paradise are introduced into the Paradise and the companions of the Fire into the Fire, and there vanishes, for the idolaters, that which they used to worship instead of Allah, by invention against Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.jannah",
+    "m.mushrikun",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:32",
+   "ar": "فذلكم الله ربكم هو الحق الذي لا ريب فيه، المستَحِق للعبادة وحده لا شريك له، فأي شيء سوى الحق إلا الضلال؟، فكيف تُصْرَفون عن عبادته إلى عبادة ما سواه؟",
+   "sentences": [
+    "Esse é Allah, o vosso Senhor, a Verdade em que não há dúvida, o único digno de adoração, sem associado; então, o que há para além da Verdade senão o desvio, e como sois desviados da Sua adoração para a adoração de outro que não Ele?"
+   ],
+   "text": "Esse é Allah, o vosso Senhor, a Verdade em que não há dúvida, o único digno de adoração, sem associado; então, o que há para além da Verdade senão o desvio, e como sois desviados da Sua adoração para a adoração de outro que não Ele?",
+   "backSentences": [
+    "That is Allah, your Lord, the Truth in which there is no doubt, the only one worthy of worship, without associate; then, what is there beyond the Truth except straying, and how are you turned away from His worship to the worship of other than Him?"
+   ],
+   "backTranslation": "That is Allah, your Lord, the Truth in which there is no doubt, the only one worthy of worship, without associate; then, what is there beyond the Truth except straying, and how are you turned away from His worship to the worship of other than Him?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:33",
+   "ar": "كما كفر هؤلاء المشركون واستمرُّوا على شركهم، حقت كلمة ربك وحكمه وقضاؤه على الذين خرجوا عن طاعة ربهم إلى معصيته وكفروا به أنَّهم لا يصدقون بوحدانية الله، ولا بنبوة نبيِّه محمد صلى الله عليه وسلم، ولا يعملون بهديه.",
+   "sentences": [
+    "Assim como estes idólatras descreram e persistiram na sua idolatria, cumpriu-se a palavra do teu Senhor, o Seu juízo e o Seu decreto, sobre aqueles que saíram da obediência ao seu Senhor para a desobediência a Ele e descreram d'Ele: que eles não acreditam na unicidade de Allah, nem na profecia do Seu Profeta Muhammad ﷺ, e não agem segundo a Sua orientação."
+   ],
+   "text": "Assim como estes idólatras descreram e persistiram na sua idolatria, cumpriu-se a palavra do teu Senhor, o Seu juízo e o Seu decreto, sobre aqueles que saíram da obediência ao seu Senhor para a desobediência a Ele e descreram d'Ele: que eles não acreditam na unicidade de Allah, nem na profecia do Seu Profeta Muhammad ﷺ, e não agem segundo a Sua orientação.",
+   "backSentences": [
+    "Just as these idolaters disbelieved and persisted in their idolatry, the word of your Lord, His judgement and His decree, was fulfilled upon those who went out from obedience to their Lord into disobedience to Him and disbelieved in Him: that they do not believe in the oneness of Allah, nor in the prophethood of His Prophet Muhammad ﷺ, and do not act according to His guidance."
+   ],
+   "backTranslation": "Just as these idolaters disbelieved and persisted in their idolatry, the word of your Lord, His judgement and His decree, was fulfilled upon those who went out from obedience to their Lord into disobedience to Him and disbelieved in Him: that they do not believe in the oneness of Allah, nor in the prophethood of His Prophet Muhammad ﷺ, and do not act according to His guidance.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.nabi",
+    "m.rabb",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:34",
+   "ar": "قل لهم -أيها الرسول-: هل من آلهتكم ومعبوداتكم مَن يبدأ خَلْق أي شيء من غير أصل، ثم يفنيه بعد إنشائه، ثم يعيده كهيئته قبل أن يفنيه؟ فإنهم لا يقدرون على دعوى ذلك، قل -أيها الرسول-: الله تعالى وحده هو الذي ينشئ الخلق ثم يفنيه ثم يعيده، فكيف تنصرفون عن طريق الحق إلى الباطل، وهو عبادة غير الله؟",
+   "sentences": [
+    "Diz-lhes, ó Mensageiro: Há entre os vossos deuses e objetos de adoração quem inicie a criação de qualquer coisa sem origem, depois a aniquile depois de a ter produzido, depois a restitua como era antes de a aniquilar?",
+    "Eles não são capazes de reivindicar isso; diz, ó Mensageiro: Allah, o Exaltado, sozinho é Quem produz a criação, depois a aniquila, depois a restitui, então como vos desviais do caminho da verdade para a falsidade, que é a adoração de outro que não Allah?"
+   ],
+   "text": "Diz-lhes, ó Mensageiro: Há entre os vossos deuses e objetos de adoração quem inicie a criação de qualquer coisa sem origem, depois a aniquile depois de a ter produzido, depois a restitua como era antes de a aniquilar? Eles não são capazes de reivindicar isso; diz, ó Mensageiro: Allah, o Exaltado, sozinho é Quem produz a criação, depois a aniquila, depois a restitui, então como vos desviais do caminho da verdade para a falsidade, que é a adoração de outro que não Allah?",
+   "backSentences": [
+    "Say to them, o Messenger: Is there among your gods and objects of worship anyone who begins the creation of anything without an origin, then annihilates it after having produced it, then restores it as it was before annihilating it?",
+    "They are not able to claim that; say, o Messenger: Allah, the Exalted, alone is the One who produces the creation, then annihilates it, then restores it, so how are you turned away from the way of truth to falsehood, which is the worship of other than Allah?"
+   ],
+   "backTranslation": "Say to them, o Messenger: Is there among your gods and objects of worship anyone who begins the creation of anything without an origin, then annihilates it after having produced it, then restores it as it was before annihilating it? They are not able to claim that; say, o Messenger: Allah, the Exalted, alone is the One who produces the creation, then annihilates it, then restores it, so how are you turned away from the way of truth to falsehood, which is the worship of other than Allah?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:35",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: هل مِن شركائكم مَن يرشد إلى الطريق المستقيم؟ فإنهم لا يقدرون على ذلك، قل لهم: الله وحده يهدي الضال عن الهدى إلى الحق. أيهما أحق بالاتباع: مَن يهدي وحده للحق أم من لا يهتدي لعدم علمه ولضلاله، وهي شركاؤكم التي لا تَهدي ولا تَهتدي إلا أن تُهدَى؟ فما بالكم كيف سوَّيتم بين الله وخلقه؟ وهذا حكم باطل.",
+   "sentences": [
+    "Diz, ó Mensageiro, a estes idólatras: Há entre os vossos associados quem oriente para o caminho reto?",
+    "Eles não são capazes disso; diz-lhes: Só Allah orienta o desviado da orientação para a verdade.",
+    "Qual dos dois é mais digno de ser seguido: quem orienta sozinho para a verdade ou quem não se orienta por falta de saber e por desvio, e são os vossos associados, que nem orientam nem se orientam a menos que sejam orientados?",
+    "Que se passa convosco, como igualastes Allah e a Sua criação?",
+    "E isto é um juízo falso."
+   ],
+   "text": "Diz, ó Mensageiro, a estes idólatras: Há entre os vossos associados quem oriente para o caminho reto? Eles não são capazes disso; diz-lhes: Só Allah orienta o desviado da orientação para a verdade. Qual dos dois é mais digno de ser seguido: quem orienta sozinho para a verdade ou quem não se orienta por falta de saber e por desvio, e são os vossos associados, que nem orientam nem se orientam a menos que sejam orientados? Que se passa convosco, como igualastes Allah e a Sua criação? E isto é um juízo falso.",
+   "backSentences": [
+    "Say, o Messenger, to these idolaters: Is there among your associates anyone who guides to the straight way?",
+    "They are not able to do that; say to them: Only Allah guides the one strayed from guidance to the truth.",
+    "Which of the two is more worthy of being followed: the one who guides alone to the truth or the one who does not guide himself for lack of knowledge and for straying, and they are your associates, who neither guide nor are guided unless they are guided?",
+    "What is the matter with you, how did you make equal Allah and His creation?",
+    "And this is a false judgement."
+   ],
+   "backTranslation": "Say, o Messenger, to these idolaters: Is there among your associates anyone who guides to the straight way? They are not able to do that; say to them: Only Allah guides the one strayed from guidance to the truth. Which of the two is more worthy of being followed: the one who guides alone to the truth or the one who does not guide himself for lack of knowledge and for straying, and they are your associates, who neither guide nor are guided unless they are guided? What is the matter with you, how did you make equal Allah and His creation? And this is a false judgement.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:36",
+   "ar": "وما يتبع أكثر هؤلاء المشركين في جعلهم الأصنام آلهة واعتقادهم بأنها تقرِّب إلى الله إلا تخرصًا وظنًا، وهو لا يغني من اليقين شيئًا. إن الله عليم بما يفعل هؤلاء المشركون من الكفر والتكذيب.",
+   "sentences": [
+    "E a maioria destes idólatras, ao tomarem os ídolos por deuses e ao acreditarem que eles aproximam de Allah, só segue conjetura e suposição, e esta de nada serve face à certeza.",
+    "Por certo, Allah é Conhecedor do que fazem estes idólatras de descrença e de desmentido."
+   ],
+   "text": "E a maioria destes idólatras, ao tomarem os ídolos por deuses e ao acreditarem que eles aproximam de Allah, só segue conjetura e suposição, e esta de nada serve face à certeza. Por certo, Allah é Conhecedor do que fazem estes idólatras de descrença e de desmentido.",
+   "backSentences": [
+    "And the majority of these idolaters, by taking the idols as gods and by believing that they bring close to Allah, follow only conjecture and supposition, and this is of no use in the face of certainty.",
+    "Surely, Allah is Knowing of what these idolaters do of disbelief and of calling lies."
+   ],
+   "backTranslation": "And the majority of these idolaters, by taking the idols as gods and by believing that they bring close to Allah, follow only conjecture and supposition, and this is of no use in the face of certainty. Surely, Allah is Knowing of what these idolaters do of disbelief and of calling lies.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:41",
+   "ar": "وإن كذَّبك -أيها الرسول- هؤلاء المشركون فقل لهم: لي ديني وعملي، ولكم دينكم وعملكم، فأنتم لا تؤاخَذون بعملي، وأنا لا أؤاخَذ بعملكم.",
+   "sentences": [
+    "E se te desmentirem, ó Mensageiro, estes idólatras, então diz-lhes: Tenho a minha religião e a minha obra, e tendes a vossa religião e a vossa obra; vós não sois responsabilizados pela minha obra, e eu não sou responsabilizado pela vossa obra."
+   ],
+   "text": "E se te desmentirem, ó Mensageiro, estes idólatras, então diz-lhes: Tenho a minha religião e a minha obra, e tendes a vossa religião e a vossa obra; vós não sois responsabilizados pela minha obra, e eu não sou responsabilizado pela vossa obra.",
+   "backSentences": [
+    "And if they call you a liar, o Messenger, these idolaters, then say to them: I have my religion and my work, and you have your religion and your work; you are not held accountable for my work, and I am not held accountable for your work."
+   ],
+   "backTranslation": "And if they call you a liar, o Messenger, these idolaters, then say to them: I have my religion and my work, and you have your religion and your work; you are not held accountable for my work, and I am not held accountable for your work.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:42",
+   "ar": "ومِنَ الكفار مَن يسمعون كلامك الحق، وتلاوتك القرآن، ولكنهم لا يهتدون. أفأنت تَقْدر على إسماع الصم؟ فكذلك لا تقدر على هداية هؤلاء إلا أن يشاء الله هدايتهم؛ لأنهم صمٌّ عن سماع الحق، لا يعقلونه.",
+   "sentences": [
+    "E entre os descrentes há os que ouvem a tua palavra verdadeira e a tua recitação do Alcorão, mas não se orientam.",
+    "Então, és tu capaz de fazer ouvir os surdos?",
+    "Assim, não és capaz de orientar estes, a não ser que Allah queira a sua orientação;",
+    "porque são surdos para a audição da verdade, não a compreendem."
+   ],
+   "text": "E entre os descrentes há os que ouvem a tua palavra verdadeira e a tua recitação do Alcorão, mas não se orientam. Então, és tu capaz de fazer ouvir os surdos? Assim, não és capaz de orientar estes, a não ser que Allah queira a sua orientação; porque são surdos para a audição da verdade, não a compreendem.",
+   "backSentences": [
+    "And among the disbelievers there are those who hear your true word and your recitation of the Quran, but they are not guided.",
+    "Then, are you able to make the deaf hear?",
+    "Thus, you are not able to guide these, unless Allah wills their guidance;",
+    "because they are deaf to the hearing of the truth, they do not understand it."
+   ],
+   "backTranslation": "And among the disbelievers there are those who hear your true word and your recitation of the Quran, but they are not guided. Then, are you able to make the deaf hear? Thus, you are not able to guide these, unless Allah wills their guidance; because they are deaf to the hearing of the truth, they do not understand it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:43",
+   "ar": "ومِنَ الكفار مَن ينظر إليك وإلى أدلة نبوتك الصادقة، ولكنه لا يبصر ما آتاك الله من نور الإيمان، أفأنت -أيها الرسول- تقدر على أن تخلق للعمي أبصارًا يهتدون بها؟ فكذلك لا تقدر على هدايتهم إذا كانوا فاقدي البصيرة، وإنما ذلك كلُّه لله وحده.",
+   "sentences": [
+    "E entre os descrentes há quem olhe para ti e para as provas da tua profecia verídica, mas não vê o que Allah te concedeu de luz da fé; serás tu capaz, ó Mensageiro, de criar para os cegos olhos com que se orientem?",
+    "Assim, não és capaz de os orientar se forem privados de perspicácia; tudo isso pertence apenas a Allah."
+   ],
+   "text": "E entre os descrentes há quem olhe para ti e para as provas da tua profecia verídica, mas não vê o que Allah te concedeu de luz da fé; serás tu capaz, ó Mensageiro, de criar para os cegos olhos com que se orientem? Assim, não és capaz de os orientar se forem privados de perspicácia; tudo isso pertence apenas a Allah.",
+   "backSentences": [
+    "And among the disbelievers there is the one who looks at you and at the proofs of your truthful prophethood, but does not see what Allah has given you of the light of faith; will you be able, o Messenger, to create for the blind eyes with which they are guided?",
+    "Thus, you are not able to guide them if they are deprived of insight; all that belongs only to Allah."
+   ],
+   "backTranslation": "And among the disbelievers there is the one who looks at you and at the proofs of your truthful prophethood, but does not see what Allah has given you of the light of faith; will you be able, o Messenger, to create for the blind eyes with which they are guided? Thus, you are not able to guide them if they are deprived of insight; all that belongs only to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:44",
+   "ar": "إن الله لا يظلم الناس شيئًا بزيادة في سيئاتهم أو نقص من حسناتهم، ولكن الناس هم الذين يظلمون أنفسهم بالكفر والمعصية ومخالفة أمر الله ونهيه.",
+   "sentences": [
+    "(inna llaha la yazlimu n-nasa shay'an) nem por aumento nas suas más ações nem por diminuição das suas boas ações, mas são os homens que oprimem a si mesmos pela descrença, pela desobediência e pela contrariedade à ordem e à proibição de Allah."
+   ],
+   "text": "(inna llaha la yazlimu n-nasa shay'an) nem por aumento nas suas más ações nem por diminuição das suas boas ações, mas são os homens que oprimem a si mesmos pela descrença, pela desobediência e pela contrariedade à ordem e à proibição de Allah.",
+   "backSentences": [
+    "(inna llaha la yazlimu n-nasa shay'an) neither by an increase in their evil deeds nor by a decrease of their good deeds, but it is the people who oppress themselves through disbelief, through disobedience and through opposition to the command and the prohibition of Allah."
+   ],
+   "backTranslation": "(inna llaha la yazlimu n-nasa shay'an) neither by an increase in their evil deeds nor by a decrease of their good deeds, but it is the people who oppress themselves through disbelief, through disobedience and through opposition to the command and the prohibition of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "10:44",
+     "ar": "إن الله لا يظلم الناس شيئًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:45",
+   "ar": "ويوم يَحشر الله هؤلاء المشركين يوم البعث والحساب، كأنهم قبل ذلك لم يمكثوا في الحياة الدنيا إلا قدر ساعة من النهار، يعرف بعضهم بعضًا كحالهم في الدنيا، ثم انقطعت تلك المعرفة وانقضت تلك الساعة. قد خسر الذين كفروا وكذَّبوا بلقاء الله وثوابه وعقابه، وما كانوا موفَّقين لإصابة الرشد فيما فعلوا.",
+   "sentences": [
+    "E no dia em que Allah reunir estes idólatras, no dia da ressurreição e da prestação de contas, como se antes disso não tivessem permanecido na vida mundana senão o tempo de uma hora do dia, reconhecer-se-ão uns aos outros como era o seu estado no mundo; depois, cessou aquele reconhecimento e passou aquela hora.",
+    "Perderam-se aqueles que descreram e desmentiram o encontro com Allah, a Sua recompensa e o Seu castigo, e não eram assistidos a alcançar a retidão no que fizeram."
+   ],
+   "text": "E no dia em que Allah reunir estes idólatras, no dia da ressurreição e da prestação de contas, como se antes disso não tivessem permanecido na vida mundana senão o tempo de uma hora do dia, reconhecer-se-ão uns aos outros como era o seu estado no mundo; depois, cessou aquele reconhecimento e passou aquela hora. Perderam-se aqueles que descreram e desmentiram o encontro com Allah, a Sua recompensa e o Seu castigo, e não eram assistidos a alcançar a retidão no que fizeram.",
+   "backSentences": [
+    "And on the day when Allah gathers these idolaters, on the day of the resurrection and the rendering of accounts, as if before that they had not stayed in the worldly life except the length of one hour of the day, they will recognise one another as was their state in the world; then that recognition ceased and that hour passed.",
+    "Those who disbelieved and called lies the meeting with Allah, His reward and His punishment have lost, and they were not assisted to attain rectitude in what they did."
+   ],
+   "backTranslation": "And on the day when Allah gathers these idolaters, on the day of the resurrection and the rendering of accounts, as if before that they had not stayed in the worldly life except the length of one hour of the day, they will recognise one another as was their state in the world; then that recognition ceased and that hour passed. Those who disbelieved and called lies the meeting with Allah, His reward and His punishment have lost, and they were not assisted to attain rectitude in what they did.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.hisab",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:48",
+   "ar": "ويقول المشركون من قومك -أيها الرسول-: متى قيام الساعة إن كنت أنت ومَن تبعك من الصادقين فيما تَعِدوننا به؟",
+   "sentences": [
+    "E os idólatras do teu povo dizem, ó Mensageiro: Quando é o advento da Hora, se tu e quem te seguiu sois dos verídicos naquilo que nos prometeis?"
+   ],
+   "text": "E os idólatras do teu povo dizem, ó Mensageiro: Quando é o advento da Hora, se tu e quem te seguiu sois dos verídicos naquilo que nos prometeis?",
+   "backSentences": [
+    "And the idolaters of your people say, o Messenger: When is the advent of the Hour, if you and whoever followed you are among the truthful in what you promise us?"
+   ],
+   "backTranslation": "And the idolaters of your people say, o Messenger: When is the advent of the Hour, if you and whoever followed you are among the truthful in what you promise us?",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:10:49",
+   "ar": "قل لهم -أيها الرسول-: لا أستطيع أن أدفع عن نفسي ضرًا، ولا أجلب لها نفعًا، إلا ما شاء الله أن يدفع عني مِن ضرٍّ أو يجلب لي من نفع. لكل قوم وقت لانقضاء مدتهم وأجلهم، إذا جاء وقت انقضاء أجلهم وفناء أعمارهم، فلا يستأخرون عنه ساعة فيُمْهلون، ولا يتقدم أجلهم عن الوقت المعلوم.",
+   "sentences": [
+    "Diz-lhes, ó Mensageiro: Não sou capaz de afastar de mim um dano nem de atrair para mim um benefício, exceto o que Allah quiser que Ele afaste de mim de dano ou atraia para mim de benefício.",
+    "Para cada povo há um tempo para o fim do seu prazo e do seu termo; quando chega o tempo do fim do seu termo e da extinção das suas vidas, não se atrasam dele uma hora, de modo a serem poupados, e o seu termo não se antecipa em relação ao tempo conhecido."
+   ],
+   "text": "Diz-lhes, ó Mensageiro: Não sou capaz de afastar de mim um dano nem de atrair para mim um benefício, exceto o que Allah quiser que Ele afaste de mim de dano ou atraia para mim de benefício. Para cada povo há um tempo para o fim do seu prazo e do seu termo; quando chega o tempo do fim do seu termo e da extinção das suas vidas, não se atrasam dele uma hora, de modo a serem poupados, e o seu termo não se antecipa em relação ao tempo conhecido.",
+   "backSentences": [
+    "Say to them, o Messenger: I am not able to ward off from myself a harm nor to draw to myself a benefit, except what Allah wills that He ward off from me of harm or draw to me of benefit.",
+    "For every people there is a time for the end of their period and their term; when the time of the end of their term and of the extinction of their lives comes, they are not delayed from it by an hour, so as to be spared, and their term is not advanced in relation to the known time."
+   ],
+   "backTranslation": "Say to them, o Messenger: I am not able to ward off from myself a harm nor to draw to myself a benefit, except what Allah wills that He ward off from me of harm or draw to me of benefit. For every people there is a time for the end of their period and their term; when the time of the end of their term and of the extinction of their lives comes, they are not delayed from it by an hour, so as to be spared, and their term is not advanced in relation to the known time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:10:107",
    "ar": "وإن يصبك الله -أيها الرسول- بشدة أو بلاء فلا كاشف لذلك إلا هو جلَّ وعلا وإن يُرِدْك برخاء أو نعمة لا يمنعه عنك أحد، يصيب الله عز وجل بالسراء والضراء من يشاء من عباده، وهو الغفور لذنوب مَن تاب، الرحيم بمن آمن به وأطاعه.",
    "sentences": [
