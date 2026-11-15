@@ -462,6 +462,435 @@
    "reviewer": null
   },
   {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Abu al-Darda, cầu xin Allah hài lòng về ông, cho biết họ đã lên đường đi xa vào tháng Ramadan, lúc ấy nóng gay gắt đến nỗi vì cái nóng dữ dội, có người phải đặt tay lên đầu để tay che đầu khỏi cái nóng, và trong số họ không ai nhịn chay ngoài Nabi ﷺ và Abdullah ibn Rawahah al-Ansari, cầu xin Allah hài lòng về ông; hai người đã chịu đựng khó khăn và nhịn chay, điều đó cho thấy việc nhịn chay khi đi đường được phép với khó khăn chưa đến mức hủy hoại."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Abu al-Darda, cầu xin Allah hài lòng về ông, cho biết họ đã lên đường đi xa vào tháng Ramadan, lúc ấy nóng gay gắt đến nỗi vì cái nóng dữ dội, có người phải đặt tay lên đầu để tay che đầu khỏi cái nóng, và trong số họ không ai nhịn chay ngoài Nabi ﷺ và Abdullah ibn Rawahah al-Ansari, cầu xin Allah hài lòng về ông; hai người đã chịu đựng khó khăn và nhịn chay, điều đó cho thấy việc nhịn chay khi đi đường được phép với khó khăn chưa đến mức hủy hoại.",
+   "backSentences": [
+    "Abu al-Darda, may Allah be pleased with him, informs that they set out on a journey in the month of Ramadan, and it was in such intense heat that because of the severity of the heat a man would put his hand on his head to shield his head with his hand from the heat, and none of them was fasting except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which shows that fasting on a journey is permitted with a hardship that has not reached the point of destruction."
+   ],
+   "backTranslation": "Abu al-Darda, may Allah be pleased with him, informs that they set out on a journey in the month of Ramadan, and it was in such intense heat that because of the severity of the heat a man would put his hand on his head to shield his head with his hand from the heat, and none of them was fasting except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which shows that fasting on a journey is permitted with a hardship that has not reached the point of destruction.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Rawaha), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Việc người đi đường không nhịn chay trong Ramadan là được phép.",
+    "Việc không nhịn chay tốt hơn khi có khó khăn còn chịu đựng được.",
+    "Nếu việc không nhịn chay trong Ramadan được phép vì khó khăn nặng khi đi đường thì cũng được phép ngoài Ramadan, như nhịn chay do thề nguyện, nên người ấy được không nhịn.",
+    "Việc đề phòng các nguyên nhân gây hại không trái với sự hoàn hảo của việc phó thác (tawakkul) nơi Allah Tối Cao."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Việc người đi đường không nhịn chay trong Ramadan là được phép.",
+    "Việc không nhịn chay tốt hơn khi có khó khăn còn chịu đựng được.",
+    "Nếu việc không nhịn chay trong Ramadan được phép vì khó khăn nặng khi đi đường thì cũng được phép ngoài Ramadan, như nhịn chay do thề nguyện, nên người ấy được không nhịn.",
+    "Việc đề phòng các nguyên nhân gây hại không trái với sự hoàn hảo của việc phó thác (tawakkul) nơi Allah Tối Cao."
+   ],
+   "backSentences": [
+    "It is permitted for the traveler not to fast in Ramadan.",
+    "Not fasting is better when there is a hardship that can be borne.",
+    "If not fasting in Ramadan is permitted because of the severe hardship on a journey, it is also permitted outside Ramadan, such as a vowed fast, so he may not fast.",
+    "Guarding against causes of harm does not contradict the perfection of relying (tawakkul) on Allah the Most High."
+   ],
+   "backTranslation": "It is permitted for the traveler not to fast in Ramadan. Not fasting is better when there is a hardship that can be borne. If not fasting in Ramadan is permitted because of the severe hardship on a journey, it is also permitted outside Ramadan, such as a vowed fast, so he may not fast. Guarding against causes of harm does not contradict the perfection of relying (tawakkul) on Allah the Most High.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Trong Hadith này có hai lời thuật, và điều rõ ràng từ ngữ cảnh là chúng là hai sự việc chứ không phải một sự việc.",
+    "Lời thứ nhất: một người đến gặp Nabi ﷺ và báo rằng mẹ ông đã mất và còn nợ nhịn chay một tháng, vậy ông có thể nhịn bù thay cho bà không.",
+    "Lời thuật thứ hai: một người phụ nữ đến gặp Người ﷺ và báo rằng mẹ bà đã mất và còn nợ một kỳ nhịn chay đã thề nguyện: bà có nhịn chay thay cho mẹ không?",
+    "Người ra phán quyết cho cả hai là nhịn bù phần nhịn chay mà cha mẹ họ còn nợ, rồi nêu cho họ một ví dụ làm ý nghĩa gần hơn và rõ ràng thêm.",
+    "Đó là: nếu cha mẹ họ còn nợ một món nợ của người khác, thì họ có trả thay cho cha mẹ không?",
+    "Họ nói: có.",
+    "Người báo cho họ: nhịn chay này là món nợ đối với Allah của cha mẹ họ, nên nếu nợ của con người phải trả thì «فدَيْنُ الله أحق» được trả hơn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "Trong Hadith này có hai lời thuật, và điều rõ ràng từ ngữ cảnh là chúng là hai sự việc chứ không phải một sự việc.\n\nLời thứ nhất: một người đến gặp Nabi ﷺ và báo rằng mẹ ông đã mất và còn nợ nhịn chay một tháng, vậy ông có thể nhịn bù thay cho bà không.\n\nLời thuật thứ hai: một người phụ nữ đến gặp Người ﷺ và báo rằng mẹ bà đã mất và còn nợ một kỳ nhịn chay đã thề nguyện: bà có nhịn chay thay cho mẹ không?\n\nNgười ra phán quyết cho cả hai là nhịn bù phần nhịn chay mà cha mẹ họ còn nợ, rồi nêu cho họ một ví dụ làm ý nghĩa gần hơn và rõ ràng thêm.\n\nĐó là: nếu cha mẹ họ còn nợ một món nợ của người khác, thì họ có trả thay cho cha mẹ không? Họ nói: có.\n\nNgười báo cho họ: nhịn chay này là món nợ đối với Allah của cha mẹ họ, nên nếu nợ của con người phải trả thì «فدَيْنُ الله أحق» được trả hơn.",
+   "backSentences": [
+    "In this hadith there are two narrations, and what is clear from the context is that they are two incidents and not one incident.",
+    "The first: a man came to the Prophet ﷺ and told him that his mother had died and owed a month of fasting, so could he make it up on her behalf.",
+    "The second narration: a woman came to him ﷺ and told him that her mother had died and owed a vowed fast: may she fast on her behalf?",
+    "He gave both of them the ruling to make up the fasting that their parents owed, then gave them an example that brings the meaning closer and adds clarity.",
+    "It is: if their parents owed a debt of another person, would they pay it on behalf of their parents?",
+    "They said: yes.",
+    "He informed them: this fast is a debt owed to Allah by their parents, so if the debt of a person must be paid then «فدَيْنُ الله أحق» to be paid."
+   ],
+   "backTranslation": "In this hadith there are two narrations, and what is clear from the context is that they are two incidents and not one incident. The first: a man came to the Prophet ﷺ and told him that his mother had died and owed a month of fasting, so could he make it up on her behalf. The second narration: a woman came to him ﷺ and told him that her mother had died and owed a vowed fast: may she fast on her behalf? He gave both of them the ruling to make up the fasting that their parents owed, then gave them an example that brings the meaning closer and adds clarity. It is: if their parents owed a debt of another person, would they pay it on behalf of their parents? They said: yes. He informed them: this fast is a debt owed to Allah by their parents, so if the debt of a person must be paid then «فدَيْنُ الله أحق» to be paid.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "Rút ra từ lời thuật thứ nhất: nhịn chay bù thay cho người chết, dù là điều thề nguyện hay điều bắt buộc theo gốc giáo luật.",
+    "Lời thuật thứ hai: chỉ ra việc nhịn bù kỳ nhịn chay đã thề nguyện thay cho người chết.",
+    "Cách dạy tốt đẹp của Nabi ﷺ.",
+    "Một phần của cách dạy tốt là nêu những ví dụ cảm nhận được để hiểu được ý nghĩa và làm sáng tỏ các phán quyết.",
+    "Suy luận tương tự (qiyas) là một bằng chứng giáo luật mà nhờ đó các phán quyết được xác lập.",
+    "Nếu việc trả nợ của người chết được phép thì món nợ của Allah Tối Cao càng đáng được trả hơn.",
+    "Ưu tiên Zakah và các quyền về tài sản của Allah, khi quyền của Ngài và quyền của con người xung đột trong di sản của người đã mất.",
+    "Sự ham học của các Sahabah, cầu xin Allah hài lòng về họ;",
+    "để họ thờ phượng Allah với sự sáng suốt."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "Rút ra từ lời thuật thứ nhất: nhịn chay bù thay cho người chết, dù là điều thề nguyện hay điều bắt buộc theo gốc giáo luật.",
+    "Lời thuật thứ hai: chỉ ra việc nhịn bù kỳ nhịn chay đã thề nguyện thay cho người chết.",
+    "Cách dạy tốt đẹp của Nabi ﷺ.",
+    "Một phần của cách dạy tốt là nêu những ví dụ cảm nhận được để hiểu được ý nghĩa và làm sáng tỏ các phán quyết.",
+    "Suy luận tương tự (qiyas) là một bằng chứng giáo luật mà nhờ đó các phán quyết được xác lập.",
+    "Nếu việc trả nợ của người chết được phép thì món nợ của Allah Tối Cao càng đáng được trả hơn.",
+    "Ưu tiên Zakah và các quyền về tài sản của Allah, khi quyền của Ngài và quyền của con người xung đột trong di sản của người đã mất.",
+    "Sự ham học của các Sahabah, cầu xin Allah hài lòng về họ; để họ thờ phượng Allah với sự sáng suốt."
+   ],
+   "backSentences": [
+    "Taken from the first narration: fasting to make up on behalf of the dead, whether it is a vow or obligatory by the origin of the law.",
+    "The second narration: it indicates making up the vowed fast on behalf of the dead.",
+    "The excellent teaching of the Prophet ﷺ.",
+    "Part of good teaching is giving perceptible examples by which the meaning is understood and the rulings are made clear.",
+    "Reasoning by analogy (qiyas) is a legal proof by which rulings are established.",
+    "If paying the debt of the dead is permitted, then the debt of Allah the Most High is more deserving of being paid.",
+    "Giving priority to Zakah and the financial rights of Allah, when His rights and the rights of people conflict in the estate of the deceased.",
+    "The eagerness of the Companions, may Allah be pleased with them, for knowledge;",
+    "so that they worship Allah with insight."
+   ],
+   "backTranslation": "Taken from the first narration: fasting to make up on behalf of the dead, whether it is a vow or obligatory by the origin of the law. The second narration: it indicates making up the vowed fast on behalf of the dead. The excellent teaching of the Prophet ﷺ. Part of good teaching is giving perceptible examples by which the meaning is understood and the rulings are made clear. Reasoning by analogy (qiyas) is a legal proof by which rulings are established. If paying the debt of the dead is permitted, then the debt of Allah the Most High is more deserving of being paid. Giving priority to Zakah and the financial rights of Allah, when His rights and the rights of people conflict in the estate of the deceased. The eagerness of the Companions, may Allah be pleased with them, for knowledge; so that they worship Allah with insight.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Abu Qilabah nói: Malik ibn al-Huwayrith, cầu xin Allah hài lòng về ông, một trong các Sahabah, đến với chúng tôi trong masjid của chúng tôi và nói: tôi đến để dâng lễ nguyện cùng các bạn, một lễ nguyện mà tôi có ý dạy các bạn lễ nguyện của Nabi ﷺ theo cách thực hành;",
+    "để việc dạy ở dạng hành động gần hơn và lưu lại lâu hơn trong tâm trí các bạn,",
+    "người thuật hỏi Abu Qilabah: Malik ibn al-Huwayrith, người dạy các bạn lễ nguyện của Nabi ﷺ, đã dâng lễ nguyện như thế nào?",
+    "Ông nói: như lễ nguyện của vị trưởng lão của chúng tôi Abu Yazid Amr ibn Salamah al-Jarmi, và ông ngồi một lúc ngắn khi nâng đầu khỏi lạy để đứng lên, trước khi đứng thẳng."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Abu Qilabah nói: Malik ibn al-Huwayrith, cầu xin Allah hài lòng về ông, một trong các Sahabah, đến với chúng tôi trong masjid của chúng tôi và nói: tôi đến để dâng lễ nguyện cùng các bạn, một lễ nguyện mà tôi có ý dạy các bạn lễ nguyện của Nabi ﷺ theo cách thực hành; để việc dạy ở dạng hành động gần hơn và lưu lại lâu hơn trong tâm trí các bạn,\n\nngười thuật hỏi Abu Qilabah: Malik ibn al-Huwayrith, người dạy các bạn lễ nguyện của Nabi ﷺ, đã dâng lễ nguyện như thế nào?\n\nÔng nói: như lễ nguyện của vị trưởng lão của chúng tôi Abu Yazid Amr ibn Salamah al-Jarmi, và ông ngồi một lúc ngắn khi nâng đầu khỏi lạy để đứng lên, trước khi đứng thẳng.",
+   "backSentences": [
+    "Abu Qilabah says: Malik ibn al-Huwayrith, may Allah be pleased with him, one of the Companions, came to us in our masjid and said: I have come to pray with you a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that the teaching in the form of action is closer and stays longer in your minds,",
+    "the narrator asked Abu Qilabah: how did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray?",
+    "He said: like the prayer of our elder Abu Yazid Amr ibn Salamah al-Jarmi, and he would sit a short while when raising his head from the prostration to stand, before standing upright."
+   ],
+   "backTranslation": "Abu Qilabah says: Malik ibn al-Huwayrith, may Allah be pleased with him, one of the Companions, came to us in our masjid and said: I have come to pray with you a prayer by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching in the form of action is closer and stays longer in your minds, the narrator asked Abu Qilabah: how did Malik ibn al-Huwayrith, who taught you the prayer of the Prophet ﷺ, pray? He said: like the prayer of our elder Abu Yazid Amr ibn Salamah al-Jarmi, and he would sit a short while when raising his head from the prostration to stand, before standing upright.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.sujud"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Được phép làm việc thờ phượng;",
+    "vì mục đích dạy học cùng với ý định thờ phượng, và việc ấy không phải là pha trộn ý định (tashrik) trong việc làm, vì động cơ gốc của lễ nguyện này là ý muốn dạy, và đó là sự đến gần Allah (qurbah) như lễ nguyện là sự đến gần.",
+    "Được phép dạy bằng hành động;",
+    "để lưu lại lâu hơn trong tâm trí người học.",
+    "Dùng những cách gần nhất để đưa kiến thức đến sự hiểu biết của mọi người.",
+    "Sự ham muốn của các Sahabah trong việc truyền bá Sunnah.",
+    "Khuyến khích ngồi nghỉ ngắn (jalsat al-istirahah).",
+    "Vị trí của việc ngồi nghỉ là lúc đứng lên từ lạy sang đứng.",
+    "Mục đích của nó là nghỉ ngơi;",
+    "vì lạy cách xa đứng;",
+    "do đó không quy định cho nó Takbir hay lời tụng niệm."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "Được phép làm việc thờ phượng; vì mục đích dạy học cùng với ý định thờ phượng, và việc ấy không phải là pha trộn ý định (tashrik) trong việc làm, vì động cơ gốc của lễ nguyện này là ý muốn dạy, và đó là sự đến gần Allah (qurbah) như lễ nguyện là sự đến gần.",
+    "Được phép dạy bằng hành động; để lưu lại lâu hơn trong tâm trí người học.",
+    "Dùng những cách gần nhất để đưa kiến thức đến sự hiểu biết của mọi người.",
+    "Sự ham muốn của các Sahabah trong việc truyền bá Sunnah.",
+    "Khuyến khích ngồi nghỉ ngắn (jalsat al-istirahah).",
+    "Vị trí của việc ngồi nghỉ là lúc đứng lên từ lạy sang đứng.",
+    "Mục đích của nó là nghỉ ngơi; vì lạy cách xa đứng; do đó không quy định cho nó Takbir hay lời tụng niệm."
+   ],
+   "backSentences": [
+    "It is permitted to do an act of worship;",
+    "for the purpose of teaching together with the intention of worship, and that is not a mixing of intentions (tashrik) in the deed, because the original motive of this prayer is the wish to teach, and that is a drawing near to Allah (qurbah) as prayer is a drawing near.",
+    "It is permitted to teach by action;",
+    "so that it stays longer in the mind of the learner.",
+    "Using the nearest ways to bring knowledge to the understanding of people.",
+    "The eagerness of the Companions in spreading the Sunnah.",
+    "Encouraging the short rest sitting (jalsat al-istirahah).",
+    "The place of the rest sitting is when rising from the prostration to standing.",
+    "Its purpose is rest;",
+    "because prostration is far from standing;",
+    "therefore neither Takbir nor remembrance is prescribed for it."
+   ],
+   "backTranslation": "It is permitted to do an act of worship; for the purpose of teaching together with the intention of worship, and that is not a mixing of intentions (tashrik) in the deed, because the original motive of this prayer is the wish to teach, and that is a drawing near to Allah (qurbah) as prayer is a drawing near. It is permitted to teach by action; so that it stays longer in the mind of the learner. Using the nearest ways to bring knowledge to the understanding of people. The eagerness of the Companions in spreading the Sunnah. Encouraging the short rest sitting (jalsat al-istirahah). The place of the rest sitting is when rising from the prostration to standing. Its purpose is rest; because prostration is far from standing; therefore neither Takbir nor remembrance is prescribed for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:sharh",
+   "hadith": "5446",
+   "field": "sharh",
+   "ar": "يقول أنس رضي الله عنه : \n\"حضرت الصلاة\" أي بينما كان الصحابة مع النبي صلى الله عليه وسلم بالمدينة حضرت صلاة العصر. \n\"فقام من كان قريباً من المسجد\" أي: فذهب الذين دارهم قريبة من ذلك المكان إلى الدار ليتوضؤوا منها.\n\"وبقي قوم\" أي: وبقي الذين دارهم بعيدة مع النبي صلى الله عليه وسلم .\n\"فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء\" أي: فأحضر إلى النبي صلى الله عليه وسلم إناء صغير من حجر فيه قليل من الماء، وجاء في بعض الروايات وصفه بالرحراح.\n\"فصغر المخضب أن يبسط كفه فيه\" أي فضاق ذلك الإِناء الصغير على كف رسول الله صلى الله عليه وسلم حين أراد أن يمدها في وسطه. \nقال أنس: \"فتوضأ القوم كلهم، قلنا كم كنتم؟ قال: ثمانين وزيادة\" أي: ثمانين فأكثر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Anas, cầu xin Allah hài lòng về ông, nói:",
+    "«حضرت الصلاة» nghĩa là: khi các Sahabah cùng Nabi ﷺ ở Madinah thì đến giờ lễ nguyện buổi chiều.",
+    "«فقام من كان قريباً من المسجد» nghĩa là: những người có nhà gần nơi ấy đi về nhà để làm Wudu ở đó.",
+    "«وبقي قوم» nghĩa là: những người có nhà xa ở lại với Nabi ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» nghĩa là: người ta mang đến cho Nabi ﷺ một cái chậu nhỏ bằng đá có chút nước, và trong một số lời thuật nó được mô tả là «rahrah» (rộng và nông).",
+    "«فصغر المخضب أن يبسط كفه فيه» nghĩa là: cái chậu nhỏ ấy chật so với bàn tay của Thiên Sứ của Allah ﷺ khi Người muốn xòe tay vào giữa nó.",
+    "Anas nói: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» nghĩa là: tám mươi người hoặc hơn."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Anas, cầu xin Allah hài lòng về ông, nói:\n\n«حضرت الصلاة» nghĩa là: khi các Sahabah cùng Nabi ﷺ ở Madinah thì đến giờ lễ nguyện buổi chiều.\n\n«فقام من كان قريباً من المسجد» nghĩa là: những người có nhà gần nơi ấy đi về nhà để làm Wudu ở đó.\n\n«وبقي قوم» nghĩa là: những người có nhà xa ở lại với Nabi ﷺ.\n\n«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» nghĩa là: người ta mang đến cho Nabi ﷺ một cái chậu nhỏ bằng đá có chút nước, và trong một số lời thuật nó được mô tả là «rahrah» (rộng và nông).\n\n«فصغر المخضب أن يبسط كفه فيه» nghĩa là: cái chậu nhỏ ấy chật so với bàn tay của Thiên Sứ của Allah ﷺ khi Người muốn xòe tay vào giữa nó.\n\nAnas nói: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» nghĩa là: tám mươi người hoặc hơn.",
+   "backSentences": [
+    "Anas, may Allah be pleased with him, said:",
+    "«حضرت الصلاة» meaning: when the Companions were with the Prophet ﷺ in Madinah, the time of the afternoon prayer came.",
+    "«فقام من كان قريباً من المسجد» meaning: those whose homes were near that place went to the house to perform Wudu there.",
+    "«وبقي قوم» meaning: those whose homes were far stayed with the Prophet ﷺ.",
+    "«فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» meaning: a small stone basin with a little water in it was brought to the Prophet ﷺ, and in some narrations it is described as \"rahrah\" (wide and shallow).",
+    "«فصغر المخضب أن يبسط كفه فيه» meaning: that small basin was too narrow for the hand of the Messenger of Allah ﷺ when he wanted to spread it in its middle.",
+    "Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟»",
+    "«قال: ثمانين وزيادة» meaning: eighty people or more."
+   ],
+   "backTranslation": "Anas, may Allah be pleased with him, said: «حضرت الصلاة» meaning: when the Companions were with the Prophet ﷺ in Madinah, the time of the afternoon prayer came. «فقام من كان قريباً من المسجد» meaning: those whose homes were near that place went to the house to perform Wudu there. «وبقي قوم» meaning: those whose homes were far stayed with the Prophet ﷺ. «فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء» meaning: a small stone basin with a little water in it was brought to the Prophet ﷺ, and in some narrations it is described as \"rahrah\" (wide and shallow). «فصغر المخضب أن يبسط كفه فيه» meaning: that small basin was too narrow for the hand of the Messenger of Allah ﷺ when he wanted to spread it in its middle. Anas said: «فتوضأ القوم كلهم، قلنا كم كنتم؟» «قال: ثمانين وزيادة» meaning: eighty people or more.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "حضرت الصلاة",
+    "فقام من كان قريباً من المسجد",
+    "وبقي قوم",
+    "فأتي النبي صلى الله عليه وسلم بمخضب من حجارة فيه ماء",
+    "فصغر المخضب أن يبسط كفه فيه",
+    "فتوضأ القوم كلهم، قلنا كم كنتم؟",
+    "قال: ثمانين وزيادة"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5446:benefits",
+   "hadith": "5446",
+   "field": "benefits",
+   "ar": [
+    "جواز استعمال أواني الحجر للوضوء وغيره.",
+    "معجزة النبي -صلى الله عليه وسلم- بتكثير الماء ببركته ونبعه من بين أصابعه.",
+    "الوضوء غير مقدر بقدر من الماء معين؛ لأن الصحابة اغترفوا من ذلك القدح بغير تقدير؛ لأن الماء النابع لم يكن قدره معلوما لهم فدل على عدم التقدير، لكن بشرط عدم الإسراف والتبذير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5446",
+   "sentences": [
+    "Được phép dùng đồ đựng bằng đá để làm Wudu và việc khác.",
+    "Phép lạ của Nabi ﷺ là làm nước nhiều lên nhờ phúc lành của Người và nước chảy ra từ giữa các ngón tay Người.",
+    "Wudu không bị định bằng một lượng nước nhất định;",
+    "vì các Sahabah múc từ chiếc chén ấy mà không định lượng;",
+    "vì lượng nước chảy ra họ không biết, nên điều đó chỉ ra là không có định lượng, nhưng với điều kiện không lãng phí và không phung phí."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Được phép dùng đồ đựng bằng đá để làm Wudu và việc khác.",
+    "Phép lạ của Nabi ﷺ là làm nước nhiều lên nhờ phúc lành của Người và nước chảy ra từ giữa các ngón tay Người.",
+    "Wudu không bị định bằng một lượng nước nhất định; vì các Sahabah múc từ chiếc chén ấy mà không định lượng; vì lượng nước chảy ra họ không biết, nên điều đó chỉ ra là không có định lượng, nhưng với điều kiện không lãng phí và không phung phí."
+   ],
+   "backSentences": [
+    "It is permitted to use stone vessels for Wudu and other things.",
+    "The miracle of the Prophet ﷺ is the multiplication of the water by his blessing and its flowing from between his fingers.",
+    "Wudu is not fixed to a certain amount of water;",
+    "because the Companions scooped from that cup without measuring;",
+    "because the amount of the flowing water was not known to them, so that indicates there is no fixed measure, but on condition of no waste and no squandering."
+   ],
+   "backTranslation": "It is permitted to use stone vessels for Wudu and other things. The miracle of the Prophet ﷺ is the multiplication of the water by his blessing and its flowing from between his fingers. Wudu is not fixed to a certain amount of water; because the Companions scooped from that cup without measuring; because the amount of the flowing water was not known to them, so that indicates there is no fixed measure, but on condition of no waste and no squandering.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sahabah",
+    "s.saw",
+    "s.wudu"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65532:sharh",
    "hadith": "65532",
    "field": "sharh",
