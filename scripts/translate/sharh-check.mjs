@@ -33,6 +33,13 @@
 //      31); `hadithQuotes`. A quoted span of OTHER_MIN words or more that is none of these is declared by the row in
 //      `otherQuotes` with what it is (a scholar's words, a phrase of the explainer) and is translated; a hadith with no
 //      number in our data is never declared so: the row is left out (decision 37, the file's `left`);
+//   5b. THE ROW'S OWN DECLARATION (decision 79): `keptMore: [{ ar, why }]`, why one of KEPT_WHY (speech: what a speaker in
+//      the hadith says; citation: after «قوله/لقوله»; sentence: the hadith's own sentence or its predicate restated).
+//      Accepted only if `ar` stands byte for byte in an Arabic sentence and shares a word with the hadith's text (as
+//      normWord folds) or follows «قوله/لقوله/وقوله»; it then counts as kept Arabic, like the spans the checker finds;
+//      a row more than KEPT_SHARE_MAX Arabic words kept is left out («الشرح يعيد الحديث بلفظه»);
+//   3b. in a language not written in Latin letters, the letters of a part of an ayah declared in `ayahQuotes` (the
+//      `translit`, decisions 62 and 78) are exempt from the four-word rule when they stand in that ayah's words;
 //   8. no exclamation mark in our words (a verbatim human quote is exempt: decisions-1.3 #47); a back-translation in
 //      English for every sentence (no Arabic in it but the kept Arabic); marked machine «ترجمة آلية», a draft with no
 //      reviewer, or reviewed with one.
@@ -71,6 +78,12 @@ const SCRIPT = {
   ja: /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/gu,
   zh: /\p{Script=Han}/gu,
 }
+/** What a declared keptMore span may be (decision 79, the reviewer's rules A, B, C). */
+export const KEPT_WHY = ['speech', 'citation', 'sentence']
+/** A row with more than this share of its Arabic words kept in Arabic is left out: it restates the hadith by its words. */
+export const KEPT_SHARE_MAX = 0.5
+/** The words after which a span is a citation of the hadith's words, as normWord folds them. */
+const CITE = new Set(['قوله', 'لقوله', 'وقوله', 'فقوله', 'كقوله', 'بقوله'])
 const ARABIC_SCRIPT_LANGS = new Set(['ur', 'fa'])
 /** Quotation marks (the hadith's words and another hadith are kept inside these), and the brackets a transliteration
  *  may take instead (decision 48). */
@@ -371,6 +384,12 @@ function ayahOf(piece, located) {
   const q = { sura: loc.sura, aya: loc.aya, ...(loc.suraTo !== loc.sura ? { suraTo: loc.suraTo, ayaTo: loc.ayaTo } : loc.ayaTo !== loc.aya ? { ayaTo: loc.ayaTo } : {}) }
   return { ar: piece, located: true, ...q, whole: (ayahWords(q) ?? []).join(' ') === ws.join(' ') }
 }
+/** Do the Arabic letters of a declared part of an ayah (`translit`) stand, word for word, in the ayat its reference names? */
+function inAyah(q) {
+  const range = ayahWords(q)
+  const ws = tokens(q.translit).map((t) => t.w)
+  return Boolean(range && ws.length && padded(range).includes(padded(ws)))
+}
 /** The words of the ayat a quote names, from { sura, aya } to { suraTo, ayaTo } (null when there is none). */
 function ayahWords(q) {
   const { ayat } = quranIndex()
@@ -387,6 +406,67 @@ function ayahWords(q) {
 }
 const refOf = (q) => (q.ayaTo && (q.suraTo ?? q.sura) === q.sura ? `${q.sura}:${q.aya}-${q.ayaTo}` : q.suraTo ? `${q.sura}:${q.aya}-${q.suraTo}:${q.ayaTo}` : `${q.sura}:${q.aya}`)
 export { refOf as ayahRef }
+
+// --- what the row declares it keeps (decision 79) ---------------------------------------------------------------------
+/**
+ * Add a row's `keptMore` to the analysis A (per sentence: { ar, kept, … }). Returns { A, errors }: a new analysis in
+ * which each accepted span is kept Arabic in the first sentence that has it (a span the checker found itself and that
+ * lies inside it is dropped, and the sentence's kept spans are put in the order they stand). A span is accepted if it
+ * stands in the sentence byte for byte and shares a word with `hadithText` or follows «قوله/لقوله/وقوله».
+ */
+export function applyKeptMore(A, keptMore, hadithText) {
+  const errors = []
+  if (keptMore == null) return { A, errors }
+  if (!Array.isArray(keptMore)) return { A, errors: ['keptMore is a list of { ar, why }'] }
+  const own = new Set(tokens(hadithText ?? '').map((t) => t.w))
+  const add = A.map(() => [])
+  for (const e of keptMore) {
+    const ar = typeof e?.ar === 'string' ? e.ar : ''
+    const label = `keptMore «${ar.slice(0, 30)}»`
+    if (!ar.trim() || ar !== ar.trim()) {
+      errors.push(`${label}: an Arabic span with no outer spaces`)
+      continue
+    }
+    if (!KEPT_WHY.includes(e.why)) {
+      errors.push(`${label}: why is one of ${KEPT_WHY.join(' | ')}`)
+      continue
+    }
+    const count = (s, x) => s.split(x).length - 1
+    const si = A.findIndex((x, i) => count(x.ar, ar) > add[i].filter((y) => y.ar === ar).length)
+    if (si < 0) {
+      errors.push(`${label}: not in the Arabic sentences byte for byte`)
+      continue
+    }
+    const ws = tokens(ar).map((t) => t.w)
+    if (!ws.length) {
+      errors.push(`${label}: no Arabic word`)
+      continue
+    }
+    const at = A[si].ar.indexOf(ar)
+    const before = tokens(A[si].ar.slice(0, at)).map((t) => t.w)
+    const cited = CITE.has(before[before.length - 1])
+    if (!cited && !ws.some((w) => own.has(w))) {
+      errors.push(`${label}: shares no word with the hadith's text and does not follow «قوله/لقوله»`)
+      continue
+    }
+    add[si].push({ ar, at })
+  }
+  const out = A.map((x, i) => {
+    if (!add[i].length) return x
+    const extra = add[i].map((y) => y.ar)
+    const auto = x.kept.filter((k) => !extra.some((y) => y.includes(k)))
+    const all = [...new Set([...auto, ...extra])]
+    return { ...x, kept: all.sort((a, b) => x.ar.indexOf(a) - x.ar.indexOf(b)) }
+  })
+  return { A: out, errors }
+}
+/** The share of a row's Arabic words kept in Arabic (the hadith's words, declared or found, and other hadiths quoted). */
+export function keptShare(A) {
+  const n = (l) => l.reduce((k, s) => k + tokens(s).length, 0)
+  const all = A.reduce((k, x) => k + tokens(x.ar).length, 0)
+  const kept = A.reduce((k, x) => k + n(x.kept) + n(x.hadith.map((y) => y.ar)), 0)
+  return all ? kept / all : 0
+}
 
 // --- the glossary --------------------------------------------------------------------------------------------------
 /** The glossary's sharh terms as termOccurrences reads them, the longest Arabic first. */
@@ -451,7 +531,13 @@ export async function checkSharhRow(row, lang, ctx) {
   if (list.length !== arS.length) err(`count_mismatch: ${list.length} for ${arS.length} Arabic sentences`)
   if (JSON.stringify(row.breaks) !== JSON.stringify(breaks)) err(`breaks should be ${JSON.stringify(breaks)}`)
   if (JSON.stringify(row.text) !== JSON.stringify(rebuildText(field, list, breaks))) err('text is not its sentences rebuilt by paragraph')
-  const A = await analyse(row.ar ?? '', hadith, a?.hadeeth ?? null)
+  const A0 = await analyse(row.ar ?? '', hadith, a?.hadeeth ?? null)
+  const km = applyKeptMore(A0, row.keptMore, a?.hadeeth ?? null)
+  for (const e of km.errors) err(e)
+  const A = km.A
+  const share = keptShare(A)
+  if (share > KEPT_SHARE_MAX) err(`kept_share ${share.toFixed(2)}: more than half of the Arabic words stay in Arabic: leave the row out («الشرح يعيد الحديث بلفظه», decision 79)`)
+  else if (share > 0.35) warnings.push(`${where}: ${(share * 100).toFixed(0)}% of the Arabic words are kept in Arabic`)
   const hq = Array.isArray(row.hadithQuotes) ? row.hadithQuotes : []
   const aq = Array.isArray(row.ayahQuotes) ? row.ayahQuotes : []
   const oq = Array.isArray(row.otherQuotes) ? row.otherQuotes : []
@@ -540,8 +626,11 @@ export async function checkSharhRow(row, lang, ctx) {
   }
   if (lang !== 'ja' && lang !== 'zh' && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(ours)) err('wrong_script')
   for (let i = 0; i < n; i++) {
+    // decision 78: in a language not written in Latin letters, the letters of a part of an ayah declared in ayahQuotes
+    // (decision 62), when they stand in that ayah's words, are not a carried-over sentence
+    const ayahLetters = NON_LATIN.has(lang) ? aq.filter((q) => !q.whole && typeof q.translit === 'string' && /[ء-ي]/.test(q.translit) && inAyah(q)).map((q) => q.translit) : []
     const xs = tokens(without(A[i].ar, [...A[i].kept, ...A[i].hadith.map((y) => y.ar)])).map((t) => t.w)
-    const ts = padded(tokens(without(list[i], [...A[i].kept, ...A[i].hadith.map((y) => y.ar)])).map((t) => t.w))
+    const ts = padded(tokens(without(list[i], [...A[i].kept, ...A[i].hadith.map((y) => y.ar), ...ayahLetters])).map((t) => t.w))
     for (let k = 0; k + 4 <= xs.length; k++)
       if (ts.includes(padded(xs.slice(k, k + 4)))) {
         err(`sentence ${i + 1}: four words of the Arabic carried over untranslated outside the kept Arabic: «${xs.slice(k, k + 4).join(' ')}»`)
