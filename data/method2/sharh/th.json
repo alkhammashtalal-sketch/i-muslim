@@ -1,0 +1,294 @@
+{
+ "lang": "th",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Thai by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Thai has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 875,
+  "rows": 1750
+ },
+ "rows": [
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "อบูอัดดัรดาอ์ ขออัลลอฮ์ทรงพอพระทัยในท่าน แจ้งว่าพวกเขาออกเดินทางในเดือนเราะมะฎอน และขณะนั้นอากาศร้อนจัดมาก จนถึงขั้นที่คนหนึ่งต้องเอามือวางบนศีรษะของตนเพื่อกันศีรษะจากความร้อนด้วยมือของเขา และไม่มีผู้ใดในหมู่พวกเขาถือศีลอดเลย นอกจากท่านนบี ﷺ และอับดุลลอฮ์ บินเราะวาฮะฮ์ อัลอันศอรี ขออัลลอฮ์ทรงพอพระทัยในท่าน ทั้งสองอดทนต่อความลำบากและถือศีลอด ซึ่งชี้ว่าการถือศีลอดในการเดินทางทำได้ แม้มีความลำบากที่ยังไม่ถึงขั้นหายนะ"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "อบูอัดดัรดาอ์ ขออัลลอฮ์ทรงพอพระทัยในท่าน แจ้งว่าพวกเขาออกเดินทางในเดือนเราะมะฎอน และขณะนั้นอากาศร้อนจัดมาก จนถึงขั้นที่คนหนึ่งต้องเอามือวางบนศีรษะของตนเพื่อกันศีรษะจากความร้อนด้วยมือของเขา และไม่มีผู้ใดในหมู่พวกเขาถือศีลอดเลย นอกจากท่านนบี ﷺ และอับดุลลอฮ์ บินเราะวาฮะฮ์ อัลอันศอรี ขออัลลอฮ์ทรงพอพระทัยในท่าน ทั้งสองอดทนต่อความลำบากและถือศีลอด ซึ่งชี้ว่าการถือศีลอดในการเดินทางทำได้ แม้มีความลำบากที่ยังไม่ถึงขั้นหายนะ",
+   "backSentences": [
+    "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and at that time the weather was extremely hot, to the point that a man had to put his hand on his head to shield his head from the heat with his hand, and none among them was fasting at all except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which indicates that fasting on a journey is allowed, even with a hardship that has not reached the point of disaster."
+   ],
+   "backTranslation": "Abu ad-Darda, may Allah be pleased with him, reports that they set out on a journey in the month of Ramadan, and at that time the weather was extremely hot, to the point that a man had to put his hand on his head to shield his head from the heat with his hand, and none among them was fasting at all except the Prophet ﷺ and Abdullah ibn Rawahah al-Ansari, may Allah be pleased with him; the two bore the hardship and fasted, which indicates that fasting on a journey is allowed, even with a hardship that has not reached the point of disaster.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "ผู้เดินทางไม่ถือศีลอดได้ในเดือนเราะมะฎอน",
+    "การละศีลอดดีกว่าเมื่อมีความลำบากที่พอทนได้",
+    "หากการละศีลอดในเดือนเราะมะฎอนได้รับอนุญาตเพราะความลำบากอย่างหนักในการเดินทาง ก็ย่อมได้รับอนุญาตนอกเดือนเราะมะฎอนด้วย เช่น การถือศีลอดบนบาน เขาจึงละศีลอดได้",
+    "การระวังจากสาเหตุของอันตรายไม่ขัดกับความสมบูรณ์ของการมอบหมายต่ออัลลอฮ์ผู้ทรงสูงส่ง (ตะวักกุล)"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "ผู้เดินทางไม่ถือศีลอดได้ในเดือนเราะมะฎอน",
+    "การละศีลอดดีกว่าเมื่อมีความลำบากที่พอทนได้",
+    "หากการละศีลอดในเดือนเราะมะฎอนได้รับอนุญาตเพราะความลำบากอย่างหนักในการเดินทาง ก็ย่อมได้รับอนุญาตนอกเดือนเราะมะฎอนด้วย เช่น การถือศีลอดบนบาน เขาจึงละศีลอดได้",
+    "การระวังจากสาเหตุของอันตรายไม่ขัดกับความสมบูรณ์ของการมอบหมายต่ออัลลอฮ์ผู้ทรงสูงส่ง (ตะวักกุล)"
+   ],
+   "backSentences": [
+    "A traveller may not fast in the month of Ramadan.",
+    "Breaking the fast is better when there is a hardship that can be borne.",
+    "If breaking the fast in Ramadan is permitted because of heavy hardship on a journey, it is also permitted outside Ramadan, such as a vowed fast, so he may break it.",
+    "Guarding against the causes of harm does not contradict the perfection of entrusting oneself to Allah the Exalted (tawakkul)."
+   ],
+   "backTranslation": "A traveller may not fast in the month of Ramadan. Breaking the fast is better when there is a hardship that can be borne. If breaking the fast in Ramadan is permitted because of heavy hardship on a journey, it is also permitted outside Ramadan, such as a vowed fast, so he may break it. Guarding against the causes of harm does not contradict the perfection of entrusting oneself to Allah the Exalted (tawakkul).",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:sharh",
+   "hadith": "4531",
+   "field": "sharh",
+   "ar": "وقع في هذا الحديث روايتان، والظاهر من السياق، أنهما واقعتان لا واقعة واحدة.\nفالأولى: - أن رجلاً جاء إلى النبي صلى الله عليه وسلم فأخبره أن أمه ماتت وعليها صوم شهر فهل يقضيه عنها.\nوالرواية الثانية: أن امرأة جاءت إليه صلى الله عليه وسلم فأخبرته أن أمها ماتت وعليها صوم نَذَرَ: فهل تصوم عنها؟\nفأفتاهما جميعًا بقضاء ما على والديهما من الصوم، ثم ضرب لهما مثلاً يُقرب لهما المعنى، ويزيد في التوضيح.\nوهو: أنه لو كان على والديهما دَيْنٌ لآدمي، فهل يقضيانه عنهما؟ فقالا: نعم.\nفأخبرهما : أن هذا الصوم دَيْنٌ لله على أبويهما، فإذا كان دَيْنُ الآدمي يُقضى، فدَيْنُ الله أحق بالقضاء.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "ในหะดีษนี้มีสองสายรายงาน และสิ่งที่ชัดเจนจากบริบทคือทั้งสองเป็นสองเหตุการณ์ ไม่ใช่เหตุการณ์เดียว",
+    "สายแรก: ชายคนหนึ่งมาหาท่านนบี ﷺ และแจ้งท่านว่ามารดาของเขาเสียชีวิตแล้ว และยังค้างการถือศีลอดหนึ่งเดือน เขาจะถือศีลอดชดเชยแทนนางได้หรือไม่",
+    "และสายที่สอง: หญิงคนหนึ่งมาหาท่าน ﷺ และแจ้งท่านว่ามารดาของนางเสียชีวิตแล้ว และยังค้างการถือศีลอดบนบาน นางจะถือศีลอดแทนมารดาได้หรือไม่",
+    "ท่านจึงวินิจฉัยแก่ทั้งสองให้ชดเชยการถือศีลอดที่บิดามารดาของพวกเขาค้างอยู่ แล้วท่านก็ยกอุปมาให้ทั้งสองเพื่อให้ความหมายใกล้เข้าและกระจ่างยิ่งขึ้น",
+    "นั่นคือ หากบิดามารดาของพวกเขามีหนี้สินต่อมนุษย์ พวกเขาจะชำระแทนบิดามารดาหรือไม่",
+    "ทั้งสองตอบว่า ใช่",
+    "ท่านจึงแจ้งทั้งสองว่า การถือศีลอดนี้เป็นหนี้ต่ออัลลอฮ์ที่บิดามารดาของพวกเขาค้างอยู่ ดังนั้นหากหนี้ของมนุษย์ยังต้องชำระ «فدَيْنُ الله أحق» ที่จะได้รับการชำระ"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "text": "ในหะดีษนี้มีสองสายรายงาน และสิ่งที่ชัดเจนจากบริบทคือทั้งสองเป็นสองเหตุการณ์ ไม่ใช่เหตุการณ์เดียว\n\nสายแรก: ชายคนหนึ่งมาหาท่านนบี ﷺ และแจ้งท่านว่ามารดาของเขาเสียชีวิตแล้ว และยังค้างการถือศีลอดหนึ่งเดือน เขาจะถือศีลอดชดเชยแทนนางได้หรือไม่\n\nและสายที่สอง: หญิงคนหนึ่งมาหาท่าน ﷺ และแจ้งท่านว่ามารดาของนางเสียชีวิตแล้ว และยังค้างการถือศีลอดบนบาน นางจะถือศีลอดแทนมารดาได้หรือไม่\n\nท่านจึงวินิจฉัยแก่ทั้งสองให้ชดเชยการถือศีลอดที่บิดามารดาของพวกเขาค้างอยู่ แล้วท่านก็ยกอุปมาให้ทั้งสองเพื่อให้ความหมายใกล้เข้าและกระจ่างยิ่งขึ้น\n\nนั่นคือ หากบิดามารดาของพวกเขามีหนี้สินต่อมนุษย์ พวกเขาจะชำระแทนบิดามารดาหรือไม่ ทั้งสองตอบว่า ใช่\n\nท่านจึงแจ้งทั้งสองว่า การถือศีลอดนี้เป็นหนี้ต่ออัลลอฮ์ที่บิดามารดาของพวกเขาค้างอยู่ ดังนั้นหากหนี้ของมนุษย์ยังต้องชำระ «فدَيْنُ الله أحق» ที่จะได้รับการชำระ",
+   "backSentences": [
+    "In this hadith there are two narrations, and what is clear from the context is that they are two events, not one event",
+    "The first: a man came to the Prophet ﷺ and told him that his mother had died and still owed a month of fasting, could he fast to make it up on her behalf",
+    "And the second: a woman came to him ﷺ and told him that her mother had died and still owed a vowed fast, could she fast on behalf of her mother",
+    "So he ruled for both of them to make up the fasting their parents still owed, then he gave them an analogy so that the meaning would be closer and clearer",
+    "That is, if their parents had a debt to a human being, would they pay it on behalf of their parents",
+    "The two answered: yes",
+    "So he told the two that this fast is a debt to Allah that their parents still owe, so if a human debt must be paid, «فدَيْنُ الله أحق» to be paid"
+   ],
+   "backTranslation": "In this hadith there are two narrations, and what is clear from the context is that they are two events, not one event The first: a man came to the Prophet ﷺ and told him that his mother had died and still owed a month of fasting, could he fast to make it up on her behalf And the second: a woman came to him ﷺ and told him that her mother had died and still owed a vowed fast, could she fast on behalf of her mother So he ruled for both of them to make up the fasting their parents still owed, then he gave them an analogy so that the meaning would be closer and clearer That is, if their parents had a debt to a human being, would they pay it on behalf of their parents The two answered: yes So he told the two that this fast is a debt to Allah that their parents still owe, so if a human debt must be paid, «فدَيْنُ الله أحق» to be paid",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فدَيْنُ الله أحق"
+   ],
+   "keptMore": [
+    {
+     "ar": "فدَيْنُ الله أحق",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4531:benefits",
+   "hadith": "4531",
+   "field": "benefits",
+   "ar": [
+    "يؤخذ من الرواية الأولى: قضاء الصوم عن الميت، سواء أكان نَذْرًا، أم واجبًا بأصل الشرع.",
+    "الرواية الثانية: تدل على قضاء الصيام الْمَنْذُورِ عن الميت.",
+    "حسن تعليم النبي -صلى الله عليه وسلم-.",
+    "أن من حسن التعليم ضرب الأمثال المحسوسة التي يعقل بها المعنى وتنجلي بها الأحكام.",
+    "أن القياس دليل شرعي تثبت به الأحكام.",
+    "أنه إذا جاز  قضاء دينِ الآدمي الميت، فدين الله -تعالى- أولى بالقضاء.",
+    "تقديم الزكاة وحقوق الله المالية، إذا تزاحمت حقوقه وحقوق الآدميين في تركة المتوفى.",
+    "حرص الصحابة -رضي الله عنهم- على العلم؛ ليعبدوا الله على بصيرة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4531",
+   "sentences": [
+    "ได้ข้อพิจารณาจากสายแรก: การถือศีลอดชดเชยแทนผู้ตาย ไม่ว่าจะเป็นการบนบานหรือเป็นข้อบังคับตามหลักเดิมของศาสนบัญญัติ",
+    "สายที่สอง: ชี้ถึงการชดเชยการถือศีลอดบนบานแทนผู้ตาย",
+    "ความงดงามในการสอนของท่านนบี ﷺ",
+    "ส่วนหนึ่งของการสอนที่ดีคือการยกอุปมาที่จับต้องได้ ซึ่งทำให้เข้าใจความหมายและทำให้บทบัญญัติกระจ่าง",
+    "การเทียบเคียง (กิยาส) เป็นหลักฐานทางศาสนบัญญัติที่ใช้กำหนดบทบัญญัติได้",
+    "หากการชำระหนี้ของมนุษย์ที่เสียชีวิตทำได้ หนี้ของอัลลอฮ์ผู้ทรงสูงส่งก็สมควรได้รับการชำระยิ่งกว่า",
+    "การให้ความสำคัญแก่ซะกาตและสิทธิของอัลลอฮ์ที่เกี่ยวกับทรัพย์สินก่อน เมื่อสิทธิของพระองค์และสิทธิของมนุษย์ขัดกันในมรดกของผู้ตาย",
+    "ความกระตือรือร้นของเหล่าสาวก ขออัลลอฮ์ทรงพอพระทัยในพวกเขา ในการแสวงหาความรู้",
+    "เพื่อพวกเขาจะเคารพภักดีต่ออัลลอฮ์อย่างรู้แจ้ง"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": [
+    "ได้ข้อพิจารณาจากสายแรก: การถือศีลอดชดเชยแทนผู้ตาย ไม่ว่าจะเป็นการบนบานหรือเป็นข้อบังคับตามหลักเดิมของศาสนบัญญัติ",
+    "สายที่สอง: ชี้ถึงการชดเชยการถือศีลอดบนบานแทนผู้ตาย",
+    "ความงดงามในการสอนของท่านนบี ﷺ",
+    "ส่วนหนึ่งของการสอนที่ดีคือการยกอุปมาที่จับต้องได้ ซึ่งทำให้เข้าใจความหมายและทำให้บทบัญญัติกระจ่าง",
+    "การเทียบเคียง (กิยาส) เป็นหลักฐานทางศาสนบัญญัติที่ใช้กำหนดบทบัญญัติได้",
+    "หากการชำระหนี้ของมนุษย์ที่เสียชีวิตทำได้ หนี้ของอัลลอฮ์ผู้ทรงสูงส่งก็สมควรได้รับการชำระยิ่งกว่า",
+    "การให้ความสำคัญแก่ซะกาตและสิทธิของอัลลอฮ์ที่เกี่ยวกับทรัพย์สินก่อน เมื่อสิทธิของพระองค์และสิทธิของมนุษย์ขัดกันในมรดกของผู้ตาย",
+    "ความกระตือรือร้นของเหล่าสาวก ขออัลลอฮ์ทรงพอพระทัยในพวกเขา ในการแสวงหาความรู้ เพื่อพวกเขาจะเคารพภักดีต่ออัลลอฮ์อย่างรู้แจ้ง"
+   ],
+   "backSentences": [
+    "Taken from the first narration: making up the fast on behalf of the dead, whether vowed or obligatory by the original rule of the law",
+    "The second narration: indicates making up a vowed fast on behalf of the dead",
+    "The beauty of the Prophet's ﷺ teaching",
+    "Part of good teaching is giving tangible analogies that make the meaning understood and the rulings clear",
+    "Analogy (qiyas) is a legal proof by which rulings are established",
+    "If paying the debt of a dead human is possible, the debt of Allah the Exalted is more deserving of being paid",
+    "Giving priority to zakat and Allah's rights concerning wealth, when His rights and people's rights conflict in the estate of the deceased",
+    "The eagerness of the companions, may Allah be pleased with them, to seek knowledge",
+    "so that they worship Allah with insight"
+   ],
+   "backTranslation": "Taken from the first narration: making up the fast on behalf of the dead, whether vowed or obligatory by the original rule of the law The second narration: indicates making up a vowed fast on behalf of the dead The beauty of the Prophet's ﷺ teaching Part of good teaching is giving tangible analogies that make the meaning understood and the rulings clear Analogy (qiyas) is a legal proof by which rulings are established If paying the debt of a dead human is possible, the debt of Allah the Exalted is more deserving of being paid Giving priority to zakat and Allah's rights concerning wealth, when His rights and people's rights conflict in the estate of the deceased The eagerness of the companions, may Allah be pleased with them, to seek knowledge so that they worship Allah with insight",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw",
+    "s.siyam",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "ท่านหญิงอาอิชะฮ์ ผู้เป็นมารดาของบรรดาผู้ศรัทธา ขออัลลอฮ์ทรงพอพระทัยในนาง แจ้งเกี่ยวกับศาสนทูตของอัลลอฮ์ ﷺ ว่าท่านพากเพียรและตั้งใจถือศีลอดวันจันทร์และวันพฤหัสบดี",
+    "เพราะบรรดาการงานถูกนำเสนอแด่อัลลอฮ์ผู้ทรงสูงส่งในสองวันนั้น ท่าน ﷺ จึงชอบให้การงานของท่านถูกนำเสนอขณะท่านถือศีลอดอยู่ และเพราะพระองค์ผู้ทรงสูงส่งทรงอภัยโทษในสองวันนั้นแก่มุสลิมทุกคน ยกเว้นผู้ที่ผูกใจเจ็บแค้นต่อกัน ดังที่มีมาในหะดีษอื่น ๆ"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "ท่านหญิงอาอิชะฮ์ ผู้เป็นมารดาของบรรดาผู้ศรัทธา ขออัลลอฮ์ทรงพอพระทัยในนาง แจ้งเกี่ยวกับศาสนทูตของอัลลอฮ์ ﷺ ว่าท่านพากเพียรและตั้งใจถือศีลอดวันจันทร์และวันพฤหัสบดี เพราะบรรดาการงานถูกนำเสนอแด่อัลลอฮ์ผู้ทรงสูงส่งในสองวันนั้น ท่าน ﷺ จึงชอบให้การงานของท่านถูกนำเสนอขณะท่านถือศีลอดอยู่ และเพราะพระองค์ผู้ทรงสูงส่งทรงอภัยโทษในสองวันนั้นแก่มุสลิมทุกคน ยกเว้นผู้ที่ผูกใจเจ็บแค้นต่อกัน ดังที่มีมาในหะดีษอื่น ๆ",
+   "backSentences": [
+    "Lady Aisha, mother of the believers, may Allah be pleased with her, reports about the Messenger of Allah ﷺ that he strove and made a point of fasting Monday and Thursday",
+    "because deeds are presented to Allah the Exalted on those two days, so he ﷺ liked his deeds to be presented while he was fasting, and because He the Exalted forgives on those two days every Muslim except those who bear grudges against each other, as came in other hadiths"
+   ],
+   "backTranslation": "Lady Aisha, mother of the believers, may Allah be pleased with her, reports about the Messenger of Allah ﷺ that he strove and made a point of fasting Monday and Thursday because deeds are presented to Allah the Exalted on those two days, so he ﷺ liked his deeds to be presented while he was fasting, and because He the Exalted forgives on those two days every Muslim except those who bear grudges against each other, as came in other hadiths",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "เป็นที่ส่งเสริมให้ถือศีลอดวันจันทร์และวันพฤหัสบดีเพราะความยิ่งใหญ่ของความประเสริฐของสองวันนั้น",
+    "เป็นที่ส่งเสริมให้มองหาเวลาแห่งการตอบรับและการยอมรับ และเติมเวลานั้นด้วยการภักดีและการเคารพภักดี"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "เป็นที่ส่งเสริมให้ถือศีลอดวันจันทร์และวันพฤหัสบดีเพราะความยิ่งใหญ่ของความประเสริฐของสองวันนั้น",
+    "เป็นที่ส่งเสริมให้มองหาเวลาแห่งการตอบรับและการยอมรับ และเติมเวลานั้นด้วยการภักดีและการเคารพภักดี"
+   ],
+   "backSentences": [
+    "Fasting on Monday and Thursday is encouraged because of the greatness of the virtue of those two days",
+    "It is encouraged to look for the times of answering and acceptance, and to fill them with obedience and worship"
+   ],
+   "backTranslation": "Fasting on Monday and Thursday is encouraged because of the greatness of the virtue of those two days It is encouraged to look for the times of answering and acceptance, and to fill them with obedience and worship",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": []
+}
