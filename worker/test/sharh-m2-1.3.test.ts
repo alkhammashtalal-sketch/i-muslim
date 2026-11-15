@@ -189,6 +189,53 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     expect(UNQUOTED_RUN).toBe(6)
   })
 
+  it('wants a kept span that stands twice in the Arabic sentence twice in the translation (decision 116: 65255 «ما لا يعنيه»)', { timeout: T }, async () => {
+    const ar = 'وقال النبي صلى الله عليه وسلم: «في حفظ الله» أي: في رعايته، وأعاد قوله: «في حفظ الله» أي: في عنايته.'
+    const c = ctxFor('en', { explanation: ar })
+    const one = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: that is, in His protection.'
+    const two = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: «في حفظ الله» that is, in His protection.'
+    // once in the translation, twice in the Arabic: refused
+    const short = await joined(await rowFor('en', 'sharh', [one], [one], {}, c), 'en', c)
+    expect(short).toMatch(/«في حفظ الله» stand 2 times in the Arabic and 1 time\(s\) in Arabic inside quotation marks/)
+    // twice, each in quotation marks: accepted
+    expect(await errorsOf(await rowFor('en', 'sharh', [two], [two], {}, c), 'en', c)).toEqual([])
+    // twice, the second without quotation marks: refused
+    const bare = 'The Prophet ﷺ said: «في حفظ الله» that is, in His care, and he repeated: في حفظ الله that is, in His protection.'
+    expect(await joined(await rowFor('en', 'sharh', [bare], [bare], {}, c), 'en', c)).toMatch(/stand 2 times/)
+    // a span declared by keptMore (decision 114: 65255) counts the same: both occurrences, written twice
+    const ar2 = 'بين النبي ﷺ أن من الكمال ابتعاده عن في حفظ الله أو عن غيره مما في حفظ الله من أمور الدين.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const k = [{ ar: 'في حفظ الله', why: 'sentence' }]
+    const t1 = 'The Prophet ﷺ made clear that part of perfection is to keep away from «في حفظ الله» or from others of what is in His care, of matters of the religion.'
+    expect(await joined(await rowFor('en', 'sharh', [t1], [t1], { k }, c2), 'en', c2)).toMatch(/stand 2 times/)
+    const t2 = 'The Prophet ﷺ made clear that part of perfection is to keep away from «في حفظ الله» or from others of what is «في حفظ الله», of matters of the religion.'
+    expect(await joined(await rowFor('en', 'sharh', [t2], [t2], { k }, c2), 'en', c2)).not.toMatch(/stand 2 times/)
+    // a word or two quoted and used again by the commentator in his own words is not a repeated kept span
+    const ar3 = 'وقوله: «شحناء» أي عداوة، فإذا زالت الشحناء بينهما، فإن الشحناء تفسد القلوب، قوله: «شحناء» تكرر.'
+    const c3 = ctxFor('en', { explanation: ar3 })
+    const t3 = 'His words «شحناء» means enmity, so when the grudge between them is gone, since grudge corrupts hearts, his words «شحناء» are repeated.'
+    expect(await joined(await rowFor('en', 'sharh', [t3], [t3], {}, c3), 'en', c3)).not.toMatch(/stand \d+ times/)
+  })
+
+  it('counts a short kept span the commentator quotes again, and an occurrence spelled with other marks (review 13)', { timeout: T }, async () => {
+    // a word or two the commentator himself quotes twice: both stay in Arabic (rule (a)); bare, it stays his speech
+    const ar = 'وقوله: «حفظ الله» أي رعايته، ثم أعاد: «حفظ الله» أي عنايته.'
+    const c = ctxFor('en', { explanation: ar })
+    const once = 'His words «حفظ الله» mean His care, then he repeated: Allah\'s keeping, that is, His protection.'
+    const both = 'His words «حفظ الله» mean His care, then he repeated: «حفظ الله», that is, His protection.'
+    expect(await joined(await rowFor('en', 'sharh', [once], [once], {}, c), 'en', c)).toMatch(/«حفظ الله» stand 2 times in the Arabic and 1 time\(s\)/)
+    expect(await errorsOf(await rowFor('en', 'sharh', [both], [both], {}, c), 'en', c)).toEqual([])
+    // a second occurrence of a three-word span spelled with other marks is the same words: kept as it is spelled there
+    const ar2 = 'وقوله: «في حِفْظِ الله» أي رعايته، فمن كان في حفظ الله لم يضره شيء.'
+    const c2 = ctxFor('en', { explanation: ar2 })
+    const t1 = 'His words «في حِفْظِ الله» mean His care, so whoever is in Allah\'s keeping, nothing harms him.'
+    expect(await joined(await rowFor('en', 'sharh', [t1], [t1], {}, c2), 'en', c2)).toMatch(/«في حِفْظِ الله» stand 2 times in the Arabic and 1 time\(s\)/)
+    // the second spelling kept byte for byte (declared by keptMore, as the checker finds only the first): accepted
+    const t2 = 'His words «في حِفْظِ الله» mean His care, so whoever is «في حفظ الله», nothing harms him.'
+    const k2 = [{ ar: 'في حفظ الله', why: 'sentence' }]
+    expect(await errorsOf(await rowFor('en', 'sharh', [t2], [t2], { k: k2 }, c2), 'en', c2)).toEqual([])
+  })
+
   it('gives a whole ayah by its human translation from our data with its reference; a part by its transliteration (decision 48)', { timeout: T }, async () => {
     expect(await joined(await rowFor('en', 'sharh', EN, BACK), 'en')).toMatch(/has no ayahQuotes entry/)
     expect(await joined(await rowFor('en', 'sharh', EN, BACK, { q: [{ ...AYAH_WHOLE, text: 'Say, He is God, One.' }] }), 'en')).toMatch(/not in the sentence verbatim|not in sahih_international/)
@@ -217,6 +264,36 @@ describe.skipIf(!DATA)('A2: the checker of the sharh rows', () => {
     const tr = ['Starting with the right was his way; and in another hadith: “he liked to start with the right in putting on his sandals, combing and purifying” (HadeethEnc 3018, https://hadeethenc.com/ar/browse/hadith/3018).']
     expect(await joined(await rowFor('en', 'sharh', tr, tr, { h: [h] }, ctx), 'en', ctx)).toMatch(/not kept in Arabic/)
     expect(await joined(await rowFor('en', 'sharh', [`Starting with the right was his way; and in another hadith: «${quote}».`], ok, { h: [h] }, ctx), 'en', ctx)).toMatch(/carries no «HadeethEnc 3018»/)
+  })
+
+  it('keeps an unquoted, unabridged run of another hadith (WARN_RUN words) in Arabic with its number when the row names it unquoted (review 13: 66530)', { timeout: T }, async () => {
+    const run = 'كان النبي صلى الله عليه وسلم يعجبه التيمن في تنعله وترجله وطهوره وفي شأنه كله'
+    const lead = 'وكان من هديه التيامن في الأمور الشريفة كلها، وهو أدب حسن ينبغي للمسلم أن يحرص عليه في يومه وليلته، قالت عائشة:'
+    const ar = `${lead} ${run}.`
+    const ctx = ctxFor('en', { explanation: ar })
+    const A = await analyse(ar, ID, HADITH)
+    expect(A[0].hadith).toEqual([])
+    expect(A[0].unquoted.map((y: Any) => y.ar)).toEqual([run])
+    expect(A[0].unquoted[0].ids).toContain('3018')
+    const url = 'https://hadeethenc.com/ar/browse/hadith/3018'
+    const say = 'Starting with the right was his way in all noble matters, a good manner a Muslim should keep to in his day and night; Aisha said:'
+    const ok = [`${say} «${run}» (HadeethEnc 3018, ${url}).`]
+    const h = { kind: 'hadith', ar: run, source: 'HadeethEnc', hadith: '3018', url, unquoted: true }
+    const r = await rowFor('en', 'sharh', ok, ok, { h: [h] }, ctx)
+    const res = (await checkSharhRow(r, 'en', ctx)) as { errors: string[]; warnings: string[] }
+    expect(res.errors).toEqual([])
+    expect(res.warnings.join('\n')).not.toMatch(/unquoted/)
+    // not named unquoted: the checker does not take it for another hadith quoted here
+    expect(await joined(await rowFor('en', 'sharh', ok, ok, { h: [{ ...h, unquoted: undefined }] }, ctx), 'en', ctx)).toMatch(/not another hadith quoted here/)
+    // named, but with no number and link in the sentence; or the wrong hadith
+    const bare = [`${say} «${run}».`]
+    expect(await joined(await rowFor('en', 'sharh', bare, bare, { h: [h] }, ctx), 'en', ctx)).toMatch(/carries no «HadeethEnc 3018»/)
+    expect(await joined(await rowFor('en', 'sharh', ok, ok, { h: [{ ...h, hadith: '3014' }] }, ctx), 'en', ctx)).toMatch(/hadithQuotes for/)
+    // abridged (a clause dropped, as 66511): not one run of the hadith, so it cannot be named (decision 116)
+    const cut = 'كان النبي صلى الله عليه وسلم يعجبه التيمن وترجله وطهوره وفي شأنه كله'
+    const ctx2 = ctxFor('en', { explanation: `${lead} ${cut}.` })
+    const cutT = [`${say} «${cut}» (HadeethEnc 3018, ${url}).`]
+    expect(await joined(await rowFor('en', 'sharh', cutT, cutT, { h: [{ ...h, ar: cut }] }, ctx2), 'en', ctx2)).toMatch(/not another hadith quoted here/)
   })
 
   it('wants any other long quote declared for what it is; a hadith with no number in our data leaves the row out (decision 37)', { timeout: T }, async () => {
