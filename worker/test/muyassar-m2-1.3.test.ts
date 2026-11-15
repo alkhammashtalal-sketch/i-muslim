@@ -390,6 +390,22 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('إن رحمات الله قريب من المحسنين', B)).toBeNull()
   })
 
+  it('review 18: the name «داود» (Muyassar) and the ayah’s «دَاوُودَ» are one word at matching; the bytes returned are the ayah’s; another word stays different', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    // 6:84: the Muyassar's «داود وسليمان وأيوب ويوسف وموسى وهارون» for the ayah's six names
+    const A = 'وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِ دَاوُودَ وَسُلَيْمَانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَارُونَ ۚ وَكَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ'
+    expect(fold('داود وسليمان وأيوب ويوسف وموسى وهارون', A)).toBe('دَاوُودَ وَسُلَيْمَانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَارُونَ')
+    // the ayah's own spelling still matches
+    expect(fold('داوود وسليمان', A)).toBe('دَاوُودَ وَسُلَيْمَانَ')
+    // 4:163: with a word before it
+    const B = '۞ إِنَّا أَوْحَيْنَا إِلَيْكَ كَمَا أَوْحَيْنَا إِلَىٰ نُوحٍ وَالنَّبِيِّينَ مِن بَعْدِهِ ۚ وَأَوْحَيْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَارُونَ وَسُلَيْمَانَ ۚ وَآتَيْنَا دَاوُودَ زَبُورًا'
+    expect(fold('وآتينا داود', B)).toBe('وَآتَيْنَا دَاوُودَ')
+    // no general waw fold: «دود», «داوم» and «داودي» are other words
+    expect(fold('دود وسليمان', A)).toBeNull()
+    expect(fold('داوم وسليمان', A)).toBeNull()
+    expect(fold('داودي وسليمان', A)).toBeNull()
+  })
+
   it('decision 107: «أن لا» (two words) and «ألّا» (one word) are one word at matching, either way round; the bytes returned are the ayah’s; «إلا» and the opening «ألا» are not folded', () => {
     const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
     // 11:26: the Muyassar's «ألا تعبدوا» for the ayah's «أَن لَّا تَعْبُدُوا»

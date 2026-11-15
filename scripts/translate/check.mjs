@@ -423,7 +423,10 @@ export function ayahWordsOf(span, ayah) {
   // Review 14: only before the long «و» («ؤو» = «ءو»: يقرؤون/يقرءون، رؤوس/رءوس، جاؤوا/جاءوا), where the two are spellings of
   // one sound. Before any other letter the seat is the case ending: «أولياؤهم» (nominative) is not «أولياءهم» (accusative),
   // nor «جزاؤه» «جزاءه», nor «أهواؤهم» «أهواءهم»; those stay two words.
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو')
+  // Review 18 (as decision 77: a spelling added by name after measurement): the name «داود» (the Muyassar) and the ayah's
+  // «دَاوُودَ» (two waws) are one word, at matching only; the bytes returned stay the ayah's. Measured on the four files: it
+  // brings out ms 6:84 alone (the six names «داود وسليمان وأيوب ويوسف وموسى وهارون»).
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود')
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
