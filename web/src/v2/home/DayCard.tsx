@@ -9,6 +9,10 @@ import { useUthmaniSura } from '../../quran/uthmani'
 import { ListenAyah } from '../../listen/Listen'
 import { hadithPath, navigate, quranPath } from '../../quran/route'
 import { getToday, splitIntro, type HadithPair } from '../hadith/api'
+import { getSharhM2, type SharhFile } from '../hadith/sharh-m2'
+import { SharhM2 } from '../hadith/SharhM2'
+import { HADITH } from '../hadith/strings'
+import { contentDir } from '../lang/served'
 import { GradeBadge } from '../hadith/GradeBadge'
 import { juzOf, pageOf, SURA_AYAT, SURA_TYPE } from '../reading/meta'
 import { useReadingStrings } from '../reading/ui'
@@ -237,7 +241,9 @@ export function AyahOfDay() {
     : ''
   // The card waits for the Complex's file as it waits for the ayah, so the ayah never shows in one face and then another.
   if (!a || !ayah || complex === undefined) return null
-  if (isCompact(view)) return <CompactCard seal={<SealBook />} title={s.ayahDayTitle} line={refLine} />
+  // Folded (add-on 0072-add177 §0): the title and the ayah's first words in Arabic with «…»; a screen reader hears its
+  // reference instead (the ayah's words are not read by the machine voice, CLAUDE.md §11).
+  if (isCompact(view)) return <CompactCard seal={<SealBook />} title={s.ayahDayTitle} glimpseOf={ayah.text} lineAr lineSay={refLine} />
   const suraName = lang === 'ar' ? `سورة ${a.suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(a.sura) })
   const page = pageOf(a.sura, a.aya)
   return (
@@ -280,13 +286,19 @@ export function AyahOfDay() {
 }
 
 /** «حديث اليوم» (reply 0071 §3): the hadith (a part; the whole text on its page), its grade badge and attribution. In
- *  «يومك» compact: its title as HadeethEnc gives it, its grade and takhrij as received. */
+ *  «يومك» compact: its title and the hadith's first words (add-on 0072-add177 §0).
+ *  Outside Arabic (add-on 0072-add177 §2): the Worker chooses the day's hadith among those the reader can understand in
+ *  the content language; the card shows HadeethEnc's own translation under the Arabic, or, where it has none, our
+ *  reviewed «معناه» (its explanation, marked «ترجمة آلية»). A hadith with neither is not shown at all: never its
+ *  Arabic alone. */
 export function HadithOfDay() {
   const { lang, content } = useI18n()
   const s = HOME[lang]
   const view = useCardView()
   const hadithTitle = useId()
   const [hadith, setHadith] = useState<HadithPair | null>(null)
+  // «معناه» in the content language, read only where HadeethEnc has no row in it: undefined while it is read.
+  const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
   useEffect(() => {
     let alive = true
     // HadeethEnc's row in the content language (reply 0033 §أ1); a language it has no rows in reads the Arabic alone.
@@ -299,10 +311,23 @@ export function HadithOfDay() {
     }
   }, [content])
   const h = hadith?.ar
+  const tr = content !== 'ar' && hadith?.tr?.text?.trim() ? hadith.tr : null
+  const needM2 = !!h && content !== 'ar' && !tr
+  useEffect(() => {
+    let alive = true
+    if (needM2 && h) void getSharhM2(h.id, content).then((file) => alive && setM2({ id: h.id, file }))
+    return () => {
+      alive = false
+    }
+  }, [needM2, h, content])
   const split = h ? splitIntro(h) : null
   if (!h || !split) return null
-  if (isCompact(view))
-    return <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} line={h.title ?? undefined} lineAr sub={[h.grade, h.attribution].filter(Boolean).join(' · ')} subAr />
+  const m2File = needM2 ? (m2?.id === h.id ? m2.file : undefined) : null
+  const m2Row = m2File?.rows.sharh ?? null
+  // outside Arabic: nothing until the meaning is known, and nothing at all without one
+  if (needM2 && (m2File === undefined || !m2Row)) return null
+  // Folded (add-on 0072-add177 §0): the title and the hadith's first words in Arabic with «…».
+  if (isCompact(view)) return <CompactCard seal={<SealQuote />} title={s.hadithDayTitle} glimpseOf={split.body} lineAr />
   return (
     <article className="dc-card dc-hadith-card" aria-labelledby={hadithTitle}>
       <h2 className="dc-title" id={hadithTitle}>
@@ -331,6 +356,21 @@ export function HadithOfDay() {
           )}
         </span>
       </a>
+      {/* HadeethEnc's own translation in the content language (human), as on the hadith page. */}
+      {tr && (
+        <div className="dc-hadith-tr" data-testid="day-hadith-tr">
+          <p className="dc-tr-label">{HADITH[lang].translation}</p>
+          <p className="dc-tr-text" lang={tr.lang} dir={contentDir(tr.lang)}>
+            {tr.text}
+          </p>
+        </div>
+      )}
+      {/* Where HadeethEnc has none: our reviewed «معناه», its explanation translated and marked. */}
+      {!tr && m2File && m2Row && (
+        <div className="dc-hadith-tr" data-testid="day-hadith-m2">
+          <SharhM2 file={m2File} row={m2Row} field="sharh" withSource />
+        </div>
+      )}
     </article>
   )
 }

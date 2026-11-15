@@ -1776,7 +1776,8 @@
   "shareLabel": "«{name}»ни улашиш",
   "navLabel": "Аллоҳнинг исмлари",
   "pairedBy": "Саъдий бу икки исмни бирга зикр қилади",
-  "pairOpen": "«{name}» исмига ўтиш"
+  "pairOpen": "«{name}» исмига ўтиш",
+  "sharhInArabic": "Араб тилидаги изоҳ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Рўза зикрлари",
@@ -2039,7 +2040,8 @@
   "dorarName": "Dorar.net (ад-Дурар ас-Санийя)",
   "notFound": "Бу ҳадис манбада топилмади.",
   "loading": "Ҳадис олинмоқда…",
-  "networkError": "Уланиб бўлмади. Қайта уриниб кўринг."
+  "networkError": "Уланиб бўлмади. Қайта уриниб кўринг.",
+  "untranslatedFold": "Араб матнидаги ҳадислар, ҳали тилингизга таржима қилинмаган ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Кунингиз кўриниши",
@@ -2172,7 +2174,9 @@
   "stepByStep": "Қадам-бақадам",
   "lessonSub": "Ҳар бир қадам матни ва манбаси билан",
   "fastingOpen": "Рўза кунлари далиллари билан, тақвимда",
-  "qiblaDeg": "Шимолдан {deg}"
+  "qiblaDeg": "Шимолдан {deg}",
+  "folded": "Йиғилган",
+  "unfolded": "Очилган"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Тил",

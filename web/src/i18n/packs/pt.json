@@ -1923,7 +1923,8 @@
   "shareLabel": "Compartilhar «{name}»",
   "navLabel": "Os Nomes de Allah",
   "pairedBy": "Al-Saʿdi associa os dois nomes",
-  "pairOpen": "Ir para «{name}»"
+  "pairOpen": "Ir para «{name}»",
+  "sharhInArabic": "A explicação em árabe"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar do jejum",
@@ -2189,7 +2190,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Este hadith não foi encontrado na fonte.",
   "loading": "Buscando o hadith…",
-  "networkError": "Não foi possível conectar. Tente novamente."
+  "networkError": "Não foi possível conectar. Tente novamente.",
+  "untranslatedFold": "Hadiths no seu texto árabe, ainda não traduzidos para a sua língua ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "O visual do seu dia",
@@ -2324,7 +2326,9 @@
   "stepByStep": "Passo a passo",
   "lessonSub": "Cada passo com seu texto e sua referência",
   "fastingOpen": "Os dias de jejum com suas evidências, no calendário",
-  "qiblaDeg": "{deg} a partir do norte"
+  "qiblaDeg": "{deg} a partir do norte",
+  "folded": "Recolhido",
+  "unfolded": "Expandido"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Idioma",

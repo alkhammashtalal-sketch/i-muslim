@@ -1769,7 +1769,8 @@
   "shareLabel": "اشتراک «{name}»",
   "navLabel": "نام‌های الله",
   "pairedBy": "سعدی این دو نام را با هم می‌آورد",
-  "pairOpen": "رفتن به «{name}»"
+  "pairOpen": "رفتن به «{name}»",
+  "sharhInArabic": "توضیح به عربی"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "اذکار روزه",
@@ -2032,7 +2033,8 @@
   "dorarName": "الدرر السنیة",
   "notFound": "این حدیث در منبع یافت نشد.",
   "loading": "در حال دریافت حدیث…",
-  "networkError": "اتصال برقرار نشد. دوباره امتحان کنید."
+  "networkError": "اتصال برقرار نشد. دوباره امتحان کنید.",
+  "untranslatedFold": "احادیث با متن عربی، که هنوز به زبان شما ترجمه نشده‌اند ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "نمای روز شما",
@@ -2165,7 +2167,9 @@
   "stepByStep": "گام به گام",
   "lessonSub": "هر گام با متن و منبعش",
   "fastingOpen": "روزهای روزه با دلیل‌هایشان، در تقویم",
-  "qiblaDeg": "{deg} از شمال"
+  "qiblaDeg": "{deg} از شمال",
+  "folded": "بسته",
+  "unfolded": "باز"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "زبان",

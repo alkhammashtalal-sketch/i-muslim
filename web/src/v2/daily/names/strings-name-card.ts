@@ -27,6 +27,9 @@ export type NameCardStrings = {
   readMore: string
   /** Above an Arabic quote outside Arabic. */
   quoteInArabic: string
+  /** Outside Arabic, on the home card: the link to the name's page, where the scholars' Arabic words are (add-on
+   *  0072-add177 §2). */
+  sharhInArabic: string
   /** Over the HadeethEnc hadith on the name's meaning, first in «معنى الاسم» (add-on 0072-add16 §4). */
   meaningSunnah: string
   share: string
@@ -55,6 +58,7 @@ const ar: NameCardStrings = {
   tafsir: 'تفسير الآية',
   readMore: 'أكمل القراءة',
   quoteInArabic: 'النص بالعربية كما في مصدره',
+  sharhInArabic: 'الشرح بالعربية',
   meaningSunnah: 'من السنة في معنى الاسم',
   share: 'شارك',
   shareLabel: 'شارك «{name}»',
@@ -77,6 +81,7 @@ const en: NameCardStrings = {
   tafsir: 'Tafsir of the ayah',
   readMore: 'Continue reading',
   quoteInArabic: 'The text is in Arabic, as in its source',
+  sharhInArabic: 'The explanation in Arabic',
   meaningSunnah: 'From the Sunnah on the meaning of the name',
   share: 'Share',
   shareLabel: 'Share «{name}»',
@@ -99,6 +104,7 @@ const ur: NameCardStrings = {
   tafsir: 'آیت کی تفسیر',
   readMore: 'مزید پڑھیں',
   quoteInArabic: 'متن عربی میں ہے، جیسا کہ اس کے ماخذ میں',
+  sharhInArabic: 'شرح عربی میں',
   meaningSunnah: 'نام کے معنی میں سنت سے',
   share: 'شیئر کریں',
   shareLabel: '«{name}» شیئر کریں',
@@ -121,6 +127,7 @@ const id: NameCardStrings = {
   tafsir: 'Tafsir ayat',
   readMore: 'Lanjutkan membaca',
   quoteInArabic: 'Teks ini berbahasa Arab, sebagaimana dalam sumbernya',
+  sharhInArabic: 'Penjelasan dalam bahasa Arab',
   meaningSunnah: 'Dari Sunnah tentang makna nama ini',
   share: 'Bagikan',
   shareLabel: 'Bagikan «{name}»',
@@ -143,6 +150,7 @@ const ms: NameCardStrings = {
   tafsir: 'Tafsir ayat',
   readMore: 'Teruskan membaca',
   quoteInArabic: 'Teks ini dalam bahasa Arab, seperti dalam sumbernya',
+  sharhInArabic: 'Penjelasan dalam bahasa Arab',
   meaningSunnah: 'Daripada Sunnah tentang makna nama ini',
   share: 'Kongsi',
   shareLabel: 'Kongsi «{name}»',
@@ -165,6 +173,7 @@ const tr: NameCardStrings = {
   tafsir: 'Ayetin tefsiri',
   readMore: 'Okumaya devam et',
   quoteInArabic: 'Metin, kaynağındaki gibi Arapçadır',
+  sharhInArabic: 'Arapça açıklama',
   meaningSunnah: 'İsmin anlamına dair Sünnetten',
   share: 'Paylaş',
   shareLabel: '«{name}» paylaş',
@@ -187,6 +196,7 @@ const fr: NameCardStrings = {
   tafsir: 'Tafsir du verset',
   readMore: 'Continuer la lecture',
   quoteInArabic: 'Le texte est en arabe, tel que dans sa source',
+  sharhInArabic: 'L’explication en arabe',
   meaningSunnah: 'De la Sunna sur le sens du nom',
   share: 'Partager',
   shareLabel: 'Partager «{name}»',
@@ -209,6 +219,7 @@ const es: NameCardStrings = {
   tafsir: 'Tafsir de la aleya',
   readMore: 'Seguir leyendo',
   quoteInArabic: 'El texto está en árabe, como en su fuente',
+  sharhInArabic: 'La explicación en árabe',
   meaningSunnah: 'De la Sunna sobre el significado del nombre',
   share: 'Compartir',
   shareLabel: 'Compartir «{name}»',
@@ -231,6 +242,7 @@ const bn: NameCardStrings = {
   tafsir: 'আয়াতের তাফসীর',
   readMore: 'আরও পড়ুন',
   quoteInArabic: 'পাঠটি আরবিতে, যেমন তার উৎসে আছে',
+  sharhInArabic: 'আরবিতে ব্যাখ্যা',
   meaningSunnah: 'নামটির অর্থ বিষয়ে সুন্নাহ থেকে',
   share: 'শেয়ার করুন',
   shareLabel: '«{name}» শেয়ার করুন',
@@ -253,6 +265,7 @@ const hi: NameCardStrings = {
   tafsir: 'आयत की तफ़सीर',
   readMore: 'आगे पढ़ें',
   quoteInArabic: 'पाठ अरबी में है, जैसा उसके स्रोत में है',
+  sharhInArabic: 'अरबी में व्याख्या',
   meaningSunnah: 'नाम के अर्थ के बारे में सुन्नत से',
   share: 'शेयर करें',
   shareLabel: '«{name}» शेयर करें',

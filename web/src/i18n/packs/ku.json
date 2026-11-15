@@ -1771,7 +1771,8 @@
   "shareLabel": "«{name}» هاوبەش بکە",
   "navLabel": "ناوەکانی خوا",
   "pairedBy": "سەعدی ئەم دوو ناوە پێکەوە دەهێنێت",
-  "pairOpen": "بڕۆ بۆ «{name}»"
+  "pairOpen": "بڕۆ بۆ «{name}»",
+  "sharhInArabic": "ڕوونکردنەوەکە بە عەرەبی"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "زیکرەکانی ڕۆژوو",
@@ -2034,7 +2035,8 @@
   "dorarName": "ئەلدوڕەر ئەلسەنییە",
   "notFound": "ئەم فەرموودەیە لە سەرچاوەکەدا نەدۆزرایەوە.",
   "loading": "فەرموودەکە دەهێنرێت…",
-  "networkError": "پەیوەندی نەکرا. دووبارە هەوڵ بدەنەوە."
+  "networkError": "پەیوەندی نەکرا. دووبارە هەوڵ بدەنەوە.",
+  "untranslatedFold": "فەرموودەکان بە دەقی عەرەبییان، هێشتا بۆ زمانەکەت وەرنەگێڕدراون ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "ڕوخساری ڕۆژەکەتان",
@@ -2167,7 +2169,9 @@
   "stepByStep": "هەنگاو بە هەنگاو",
   "lessonSub": "هەر هەنگاوێک لەگەڵ دەق و سەرچاوەکەی",
   "fastingOpen": "ڕۆژانی ڕۆژوو لەگەڵ بەڵگەکانیان، لە ساڵنامەدا",
-  "qiblaDeg": "{deg} لە باکوورەوە"
+  "qiblaDeg": "{deg} لە باکوورەوە",
+  "folded": "داخراو",
+  "unfolded": "کراوە"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "زمان",

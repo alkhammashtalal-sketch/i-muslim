@@ -1792,7 +1792,8 @@
   "shareLabel": "Paylaş: «{name}»",
   "navLabel": "Allahın adları",
   "pairedBy": "əs-Sədi bu iki adı birlikdə zikr edir",
-  "pairOpen": "«{name}» adına keçin"
+  "pairOpen": "«{name}» adına keçin",
+  "sharhInArabic": "Ərəbcə izah"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Oruc zikrləri",
@@ -2055,7 +2056,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Bu hədis mənbədə tapılmadı.",
   "loading": "Hədis gətirilir…",
-  "networkError": "Qoşulmaq mümkün olmadı. Yenidən cəhd edin."
+  "networkError": "Qoşulmaq mümkün olmadı. Yenidən cəhd edin.",
+  "untranslatedFold": "Ərəb mətni ilə hədislər, hələ dilinizə tərcümə olunmayıb ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Gününüzün görünüşü",
@@ -2188,7 +2190,9 @@
   "stepByStep": "Addım-addım",
   "lessonSub": "Hər addım öz mətni və istinadı ilə",
   "fastingOpen": "Oruc günləri dəlilləri ilə, təqvimdə",
-  "qiblaDeg": "Şimaldan {deg}"
+  "qiblaDeg": "Şimaldan {deg}",
+  "folded": "Yığılmış",
+  "unfolded": "Açılmış"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Dil",

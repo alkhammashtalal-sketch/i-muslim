@@ -1749,7 +1749,8 @@
   "shareLabel": "分享“{name}”",
   "navLabel": "安拉的尊名",
   "pairedBy": "赛阿迪将这两个尊名并提",
-  "pairOpen": "前往“{name}”"
+  "pairOpen": "前往“{name}”",
+  "sharhInArabic": "阿拉伯语解释"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斋戒记念词",
@@ -2009,7 +2010,8 @@
   "dorarName": "Dorar.net（圣训珠宝网）",
   "notFound": "来源中没有找到这段圣训。",
   "loading": "正在获取圣训…",
-  "networkError": "无法连接。请重试。"
+  "networkError": "无法连接。请重试。",
+  "untranslatedFold": "阿拉伯语原文的圣训，尚未译成您的语言（{n}）"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "您的一天的外观",
@@ -2140,7 +2142,9 @@
   "stepByStep": "逐步",
   "lessonSub": "每一步都附有原文和出处",
   "fastingOpen": "斋戒日及其依据，见日历",
-  "qiblaDeg": "自北起{deg}"
+  "qiblaDeg": "自北起{deg}",
+  "folded": "已折叠",
+  "unfolded": "已展开"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "语言",

@@ -1831,7 +1831,8 @@
   "shareLabel": "Raba «{name}»",
   "navLabel": "Sunayen Allah",
   "pairedBy": "Al-Sa'di yana ambaton sunayen biyu tare",
-  "pairOpen": "Je zuwa «{name}»"
+  "pairOpen": "Je zuwa «{name}»",
+  "sharhInArabic": "Bayanin da Larabci"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikiran azumi",
@@ -2094,7 +2095,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Ba a sami wannan hadisi a majiya ba.",
   "loading": "Ana ɗauko hadisin…",
-  "networkError": "Ba a iya haɗawa ba. Ka sake gwadawa."
+  "networkError": "Ba a iya haɗawa ba. Ka sake gwadawa.",
+  "untranslatedFold": "Hadisai da nassinsu na Larabci, ba a fassara su zuwa harshenka ba tukuna ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Kamannin ranarka",
@@ -2227,7 +2229,9 @@
   "stepByStep": "Mataki-mataki",
   "lessonSub": "Kowane mataki da rubutunsa da madogararsa",
   "fastingOpen": "Ranakun azumi tare da dalilansu, a kalanda",
-  "qiblaDeg": "{deg} daga arewa"
+  "qiblaDeg": "{deg} daga arewa",
+  "folded": "A naɗe",
+  "unfolded": "A buɗe"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Harshe",

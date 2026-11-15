@@ -1770,7 +1770,8 @@
   "shareLabel": "«{name}» شریکول",
   "navLabel": "د الله نومونه",
   "pairedBy": "سعدي دا دوه نومونه یو ځای یادوي",
-  "pairOpen": "«{name}» ته لاړ شئ"
+  "pairOpen": "«{name}» ته لاړ شئ",
+  "sharhInArabic": "شرح په عربي"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "د روژې اذکار",
@@ -2033,7 +2034,8 @@
   "dorarName": "الدرر السنية",
   "notFound": "دا حدیث په سرچینه کې ونه موندل شو.",
   "loading": "حدیث راوړل کېږي…",
-  "networkError": "اړیکه ونه نیول شوه. بیا هڅه وکړئ."
+  "networkError": "اړیکه ونه نیول شوه. بیا هڅه وکړئ.",
+  "untranslatedFold": "احادیث په عربي متن سره، چې لا ستاسو ژبې ته نه دي ژباړل شوي ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "د ستاسو د ورځې بڼه",
@@ -2166,7 +2168,9 @@
   "stepByStep": "ګام په ګام",
   "lessonSub": "هر ګام د خپل متن او ماخذ سره",
   "fastingOpen": "د روژې ورځې د خپلو دلیلونو سره، په جنتري کې",
-  "qiblaDeg": "له شماله {deg}"
+  "qiblaDeg": "له شماله {deg}",
+  "folded": "تړل شوی",
+  "unfolded": "پرانیستی"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ژبه",

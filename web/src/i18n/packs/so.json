@@ -1814,7 +1814,8 @@
   "shareLabel": "La wadaag «{name}»",
   "navLabel": "Magacyada Alle",
   "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
-  "pairOpen": "U gudub «{name}»"
+  "pairOpen": "U gudub «{name}»",
+  "sharhInArabic": "Sharaxaadda Carabiga"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",
@@ -2077,7 +2078,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Xadiiskan isha laguma helin.",
   "loading": "Xadiiska ayaa la keenayaa…",
-  "networkError": "Lama xiriirin karo. Mar kale isku day."
+  "networkError": "Lama xiriirin karo. Mar kale isku day.",
+  "untranslatedFold": "Axaadiis qoraalkoodii Carabiga ah, aan weli loo turjumin luqaddaada ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Muuqaalka maalintaada",
@@ -2210,7 +2212,9 @@
   "stepByStep": "Tallaabo tallaabo",
   "lessonSub": "Tallaabo kasta oo leh qoraalkeeda iyo tixraaceeda",
   "fastingOpen": "Maalmaha soonka iyo daliilkooda, jadwalka taariikhda",
-  "qiblaDeg": "{deg} waqooyiga laga bilaabo"
+  "qiblaDeg": "{deg} waqooyiga laga bilaabo",
+  "folded": "La duubay",
+  "unfolded": "La furay"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Luqadda",
