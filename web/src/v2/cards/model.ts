@@ -436,6 +436,10 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
     if (fits && !held(units)) {
       units = cut(true)
       if (!held(units) && m.words) {
+        // a window design (decision 72): where not even a card of its least words holds, the section is not held, and
+        // no cut between words is measured (on a long tafsir it is thousands of measures)
+        const head = block.text.trim().split(/\s+/).slice(0, m.minWords ?? 0).join(' ')
+        if (m.minWords && m.piece(block, head, true, section) > m.room && !m.fits(block, head, true, section)) return { cards: [], fits: false }
         units = cut(true, true)
         byWords = true
       }
@@ -469,7 +473,8 @@ function layoutOf(section: Section, m: Measure): { cards: Piece[][]; fits: boole
     if (i < units.length) {
       const fill = greedy(i, m.room)
       let best = fill
-      if (fill.length > 1) {
+      // spread evenly over the cards, but not a window design's cut between words (its cards hold their least words)
+      if (fill.length > 1 && !(byWords && m.minWords)) {
         const total = h(i, units.length - i)
         for (let cap = Math.ceil(total / fill.length); cap < m.room; cap += Math.max(8, Math.round(m.room * 0.02))) {
           const g = greedy(i, cap)

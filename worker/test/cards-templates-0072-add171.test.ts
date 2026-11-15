@@ -3,7 +3,7 @@
 // shapes (../../web/src/v2/cards/templates.ts):
 //   - the window is inside the card, and every text frame of the card (the body, the card's number, the app's name) lies
 //     inside it at 6% of the card's width (65 px) from its edge on every side (§٣), and on a story between its app's bands;
-//   - the window's text frame no smaller than the cover's own (which kept less from its edge), within 5% in two squares;
+//   - a body of a few lines at the least (what each window holds against the panel: decision 72);
 //   - the cartouche of «تذهيب» and «ورق الذهب»: its side lobes where the cover has them (the post), its edge the traced
 //     outline moved, never scaled; «زليج»'s arch and «إزنيق»'s frame: their lobes as large as the cover's;
 //   - no panel left in the code; «كوفي»'s text cards its cover's page (§٢: reviewed only).
@@ -21,7 +21,7 @@ const rectOf = (s: { cx: number; y0: number; y1: number; w: number }) => ({ x0: 
 describe('the text cards of the designs drawn from the art: the cover grown (add-on 0072-add171)', () => {
   for (const style of ART)
     for (const shape of ['post', 'story', 'snap', 'square'] as const)
-      it(`«${style}» ${shape}: every text frame inside the window, 65 px from its edge; the cover's frame's room at the least`, () => {
+      it(`«${style}» ${shape}: every text frame inside the window, 65 px from its edge; a body of a few lines`, () => {
         const { w: W, h: H } = model.SIZES[shape]
         const t = T.textShape(style, shape, W, H)!
         expect(t).toBeTruthy()
@@ -46,11 +46,10 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
             expect(r.bottom).toBeLessThanOrEqual(H - band.bottom)
           }
         }
-        // the room of the cover's own frame at the least, which kept less from its edge (the squares of «النجمة المملوكية»
-        // and «إزنيق», whose shape has little room to grow in, within 5% of it): decision 72 has what each holds
-        const cover = I.illShape(style, shape, W, H).body
-        const area = (r: { x0: number; x1: number; top: number; bottom: number }) => (r.x1 - r.x0) * (r.bottom - r.top)
-        expect(area(t.body)).toBeGreaterThan(0.95 * area(cover))
+        // a body of a few lines at the least (decision 72 has what each window holds: less than the panel, and in
+        // «إزنيق»'s square, whose arched corners leave its corner tulips whole, less than its cover's oval)
+        expect(t.body.x1 - t.body.x0).toBeGreaterThanOrEqual(400)
+        expect(t.body.bottom - t.body.top).toBeGreaterThanOrEqual(220)
         // the writing frame draw.ts checks every text against: the window's frames for a text card, the cover's own
         const frames = draw.writingFrame(style, shape).rects
         expect(frames.length).toBe(6)

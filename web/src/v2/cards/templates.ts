@@ -1054,19 +1054,22 @@ function zelligeShape(shape: Shape, W: number, H: number): TextShape {
 
 // MARK: - «إزنيق»: the lobed oval grown into a lobed frame with arched corners
 
-/** The cover's tile (./designs-r7.ts iznikGround: its corner sprays, cintemani and clouds, side sprays and border, at
- *  their sizes and places) with its lobed oval grown, in the same box (the flowers round it, its band), into a
- *  rectangle with arched corners: the same three lobed lines (turquoise, the rose's, the cobalt field's edge) and the
- *  white line inside, the lobes as large as the cover's (its 30 round the oval: more round the longer frame), each
- *  corner arched wide enough to leave the corner's tulip and saz leaf as the cover leaves them. */
+/** The cover's tile (./designs-r7.ts iznikGround, its border, cintemani and clouds as the cover's) with its tulips,
+ *  carnations and saz leaves become a band (add-on 0072-add171 §٢), on a running stem down each side at their sizes,
+ *  and its lobed oval grown into a rectangle with arched corners in the middle: the same three lobed lines (turquoise,
+ *  the rose's, the cobalt field's edge) and the white line inside, the lobes as large as the cover's (its 30 round the
+ *  oval: more round the longer frame). */
 function iznikShape(shape: Shape, W: number, H: number): TextShape {
   const base = illShape('iznik', shape, W, H)
   const band = bandOf(shape, H)
-  const C: P = [W / 2, IZNIK[shape].cy]
-  const EA = 352
-  const EB = IZNIK[shape].eb
+  // the window in the middle of the band of flowers (iznikGround's `band`): its turquoise line's lobes 118 px from the
+  // card's edge across (the flowers on their stem by the border), 124 down from the top and up from the foot (under the
+  // cintemani and the clouds); its corners arched round the corner rosettes
+  const C: P = [W / 2, H / 2]
+  const EA = W / 2 - 46 - 118 - 34
+  const EB = H / 2 - 46 - 124 - 34
   // the corner's radius at the oval's own line (o = 0)
-  const R0 = 300 - 34
+  const R0 = 150 - 34
   const ax = EA - R0
   const by = EB - R0
   // the frame's line at o = 0 by its length from the top's middle, clockwise: its point and its outward normal
@@ -1096,7 +1099,8 @@ function iznikShape(shape: Shape, W: number, H: number): TextShape {
     return [[C[0] + cx + R0 * n[0], C[1] + cy + R0 * n[1]], n]
   }
   // the cover's lobe: its oval's length at the rose's line over its 30
-  const ovalLen = Math.PI * (3 * (EA + EB + 4) - Math.sqrt((3 * (EA + 2) + EB + 2) * (EA + 2 + 3 * (EB + 2))))
+  const [ca, cb] = [352 + 2, IZNIK[shape].eb + 2]
+  const ovalLen = Math.PI * (3 * (ca + cb) - Math.sqrt((3 * ca + cb) * (ca + 3 * cb)))
   const n = Math.round((per + 8 * Math.PI) / (ovalLen / 30))
   const lobed = (ctx: { moveTo(x: number, y: number): void; quadraticCurveTo(a: number, b: number, c: number, d: number): void; closePath(): void }, o: number, depth: number) => {
     const pt = (s: number, off: number): P => {
@@ -1151,7 +1155,7 @@ function iznikShape(shape: Shape, W: number, H: number): TextShape {
         ctx.lineWidth = 2.5
         ctx.strokeStyle = I.white
         ctx.stroke()
-      })
+      }, true)
     },
   }
 }

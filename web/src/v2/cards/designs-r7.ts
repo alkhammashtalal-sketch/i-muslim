@@ -699,8 +699,11 @@ R7.iznik = (shape, W) => {
 
 /** The tile of «إزنيق» (the cover's drawing, by code): its ground and grid, its corner sprays of tulips, carnations and
  *  saz leaves, its cintemani and cloud bands, its side sprays, its cartouche (`cartouche`, given the ink and the lobed
- *  ellipse it draws with: the cover's lobed oval, a text card's lobed frame, add-on 0072-add171) and its border. */
-export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number, shape: Shape, C: P, cartouche: (ctx: CanvasRenderingContext2D, ink: (fill: string, lw?: number) => void, lobed: (a: number, b: number, n: number, depth: number) => void) => void) {
+ *  ellipse it draws with: the cover's lobed oval, a text card's lobed frame, add-on 0072-add171) and its border.
+ *  `band`: a text card's (add-on 0072-add171 §٢: «زهور التوليب والقرنفل تصير حزامًا»): the same tulips, carnations,
+ *  saz leaves and rosettes, at their sizes, on a running stem down each side, a rosette in each corner, the cintemani
+ *  and the cloud bands at the top's and the foot's middle as on the cover. */
+export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number, shape: Shape, C: P, cartouche: (ctx: CanvasRenderingContext2D, ink: (fill: string, lw?: number) => void, lobed: (a: number, b: number, n: number, depth: number) => void) => void, band = false) {
   const lobed = (a: number, b: number, n: number, depth: number) => {
     ctx.beginPath()
     for (let i = 0; i < n; i++) {
@@ -915,68 +918,140 @@ export function iznikGround(ctx: CanvasRenderingContext2D, W: number, H: number,
     at(196, 120, 58, Math.PI - 0.9, tulip)
     ctx.restore()
   }
-  corner(BORDER, BORDER, 1, 1)
-  corner(W - BORDER, BORDER, -1, 1)
-  corner(BORDER, H - BORDER, 1, -1)
-  corner(W - BORDER, H - BORDER, -1, -1)
-  at(C[0], 104, 72, 0, cintemani)
-  at(C[0], H - 128, 72, 0, cintemani)
-  for (const sx of [-1, 1]) {
-    at(C[0] + sx * 66, 96, 190, sx < 0 ? Math.PI : 0, () => {
-      ctx.scale(1, sx)
-      cloud()
-    })
-    at(C[0] + sx * 66, H - 96, 190, sx < 0 ? Math.PI : 0, () => {
-      ctx.scale(1, -sx)
-      cloud()
-    })
-    if (shape === 'square') continue
-    const xs = C[0] + sx * 456
-    const cy = C[1]
-    stem(
-      [
-        [xs, cy],
-        [xs + sx * 14, cy - 72],
-        [xs - sx * 10, cy - 112],
-        [xs, cy - 164],
-      ],
-      3.5,
-    )
-    stem(
-      [
-        [xs, cy],
-        [xs + sx * 14, cy + 72],
-        [xs - sx * 10, cy + 112],
-        [xs, cy + 164],
-      ],
-      3.5,
-    )
-    at(xs, cy - 22, 128, -Math.PI / 2 - sx * 0.25, () => {
-      ctx.scale(1, sx)
-      saz()
-    })
-    at(xs, cy + 22, 128, Math.PI / 2 + sx * 0.25, () => {
-      ctx.scale(1, -sx)
-      saz()
-    })
-    at(xs, cy - 160, 80, 0, tulip)
-    at(xs, cy + 160, 80, Math.PI, tulip)
-    at(xs, cy, 48, 0, () => {
-      ctx.beginPath()
-      ctx.arc(0, 0, 0.5, 0, 2 * Math.PI)
-      ink(I.cobaltMid, 0.06)
-      for (let q = 0; q < 6; q++) {
-        const a = (q * Math.PI) / 3
+  if (!band) {
+    corner(BORDER, BORDER, 1, 1)
+    corner(W - BORDER, BORDER, -1, 1)
+    corner(BORDER, H - BORDER, 1, -1)
+    corner(W - BORDER, H - BORDER, -1, -1)
+    at(C[0], 104, 72, 0, cintemani)
+    at(C[0], H - 128, 72, 0, cintemani)
+    for (const sx of [-1, 1]) {
+      at(C[0] + sx * 66, 96, 190, sx < 0 ? Math.PI : 0, () => {
+        ctx.scale(1, sx)
+        cloud()
+      })
+      at(C[0] + sx * 66, H - 96, 190, sx < 0 ? Math.PI : 0, () => {
+        ctx.scale(1, -sx)
+        cloud()
+      })
+      if (shape === 'square') continue
+      const xs = C[0] + sx * 456
+      const cy = C[1]
+      stem(
+        [
+          [xs, cy],
+          [xs + sx * 14, cy - 72],
+          [xs - sx * 10, cy - 112],
+          [xs, cy - 164],
+        ],
+        3.5,
+      )
+      stem(
+        [
+          [xs, cy],
+          [xs + sx * 14, cy + 72],
+          [xs - sx * 10, cy + 112],
+          [xs, cy + 164],
+        ],
+        3.5,
+      )
+      at(xs, cy - 22, 128, -Math.PI / 2 - sx * 0.25, () => {
+        ctx.scale(1, sx)
+        saz()
+      })
+      at(xs, cy + 22, 128, Math.PI / 2 + sx * 0.25, () => {
+        ctx.scale(1, -sx)
+        saz()
+      })
+      at(xs, cy - 160, 80, 0, tulip)
+      at(xs, cy + 160, 80, Math.PI, tulip)
+      at(xs, cy, 48, 0, () => {
         ctx.beginPath()
-        ctx.arc(0.3 * Math.cos(a), 0.3 * Math.sin(a), 0.11, 0, 2 * Math.PI)
-        ctx.fillStyle = I.white
+        ctx.arc(0, 0, 0.5, 0, 2 * Math.PI)
+        ink(I.cobaltMid, 0.06)
+        for (let q = 0; q < 6; q++) {
+          const a = (q * Math.PI) / 3
+          ctx.beginPath()
+          ctx.arc(0.3 * Math.cos(a), 0.3 * Math.sin(a), 0.11, 0, 2 * Math.PI)
+          ctx.fillStyle = I.white
+          ctx.fill()
+        }
+        ctx.beginPath()
+        ctx.arc(0, 0, 0.12, 0, 2 * Math.PI)
+        ctx.fillStyle = I.turqLight
         ctx.fill()
-      }
+      })
+    }
+  } else {
+    // the band: the cintemani and the cloud bands as the cover's
+    at(C[0], 104, 72, 0, cintemani)
+    at(C[0], H - 128, 72, 0, cintemani)
+    for (const sx of [-1, 1]) {
+      at(C[0] + sx * 66, 96, 190, sx < 0 ? Math.PI : 0, () => {
+        ctx.scale(1, sx)
+        cloud()
+      })
+      at(C[0] + sx * 66, H - 96, 190, sx < 0 ? Math.PI : 0, () => {
+        ctx.scale(1, -sx)
+        cloud()
+      })
+    }
+    const rosette = (x: number, y: number) =>
+      at(x, y, 48, 0, () => {
+        ctx.beginPath()
+        ctx.arc(0, 0, 0.5, 0, 2 * Math.PI)
+        ink(I.cobaltMid, 0.06)
+        for (let q = 0; q < 6; q++) {
+          const a = (q * Math.PI) / 3
+          ctx.beginPath()
+          ctx.arc(0.3 * Math.cos(a), 0.3 * Math.sin(a), 0.11, 0, 2 * Math.PI)
+          ctx.fillStyle = I.white
+          ctx.fill()
+        }
+        ctx.beginPath()
+        ctx.arc(0, 0, 0.12, 0, 2 * Math.PI)
+        ctx.fillStyle = I.turqLight
+        ctx.fill()
+      })
+    // each side: a running stem by the window, a flower every 150 px or so, tulip and carnation in turn, its head to the
+    // border, a saz leaf along the stem between two
+    const x0 = BORDER + 100
+    for (const sx of [-1, 1]) {
+      const x = sx < 0 ? x0 : W - x0
+      const y0 = BORDER + 130
+      const y1 = H - BORDER - 130
+      const n = Math.max(2, Math.round((y1 - y0) / 150))
+      const step = (y1 - y0) / n
+      const wave = (y: number) => x - sx * 8 * Math.sin(((y - y0) / step) * Math.PI)
       ctx.beginPath()
-      ctx.arc(0, 0, 0.12, 0, 2 * Math.PI)
-      ctx.fillStyle = I.turqLight
-      ctx.fill()
-    })
+      for (let y = y0 - 40; y <= y1 + 40; y += 4) {
+        if (y === y0 - 40) ctx.moveTo(wave(y), y)
+        else ctx.lineTo(wave(y), y)
+      }
+      ctx.lineCap = 'round'
+      ctx.lineWidth = 6
+      ctx.strokeStyle = I.black
+      ctx.stroke()
+      ctx.lineWidth = 3.5
+      ctx.strokeStyle = I.green
+      ctx.stroke()
+      for (let i = 0; i < n; i++) {
+        const y = y0 + (i + 0.5) * step
+        at(wave(y), y, i % 2 ? 84 : 80, sx < 0 ? -Math.PI / 2 : Math.PI / 2, i % 2 ? carnation : tulip)
+        if (i < n - 1)
+          at(wave(y + step / 2), y + step / 2 - 40, 96, Math.PI / 2 + sx * 0.35, () => {
+            ctx.scale(1, -sx)
+            saz()
+          })
+      }
+    }
+    for (const [x, y] of [
+      [x0, BORDER + 74],
+      [W - x0, BORDER + 74],
+      [x0, H - BORDER - 74],
+      [W - x0, H - BORDER - 74],
+    ])
+      rosette(x, y)
   }
   cartouche(ctx, ink, lobed)
   // the border: cobalt, a white running scroll, black and turquoise rules
