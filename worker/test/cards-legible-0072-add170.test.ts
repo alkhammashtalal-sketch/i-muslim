@@ -40,12 +40,13 @@ beforeAll(async () => {
   const { NAME_CARD } = await import('../../web/src/v2/daily/names/strings-name-card')
   const { HOME } = await import('../../web/src/v2/home/strings')
   const { cardsStrings } = await import('../../web/src/v2/cards/strings')
+  const { fanStrings } = await import('../../web/src/v2/cards/strings-fan')
   const { storeMark, APP_NAME_ON_IMAGE } = await import('../../web/src/v2/reading/store-mark')
   for (const l of LANGS3) {
     KICK.name[l] = (NAME_CARD as Record<string, { today: string }>)[l]?.today ?? NAME_CARD.ar.today
     KICK.hadith[l] = (HOME as Record<string, { hadithDayTitle: string }>)[l]?.hadithDayTitle ?? HOME.ar.hadithDayTitle
     const s = cardsStrings(l)
-    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: storeMark(l, false).line, scanHint: s.scanHint, partOf: s.partOf }
+    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: storeMark(l, false).line, scanHint: fanStrings(l).scanHint, partOf: s.partOf }
   }
 })
 

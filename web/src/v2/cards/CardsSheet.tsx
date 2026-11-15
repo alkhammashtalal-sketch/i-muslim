@@ -1,31 +1,56 @@
-// «اصنع كروت» (add-on 0072-add30 §1): the builder sheet the button under a text opens (the button: ./MakeCardsButton.tsx;
-// this sheet is loaded when first opened, through ./LazyCardsSheet.tsx). Before saving, the person
-// keeps or leaves out each section and moves it up or down, picks the shape (an Instagram post 3:4, «قصة إنستغرام»,
-// «سناب», a square), the font size and, for Urdu, its face, and the design (twenty, each its kit: add-on 0072-add163
-// §٤), sees every card, then «احفظ الكل» (Photos) or «شارك» (the system sheet with all the cards at once). Made on the device by code (./model.ts, ./draw.ts): no network, no model.
+// «شارك العلم» with «انشرها» under it (add-ons 0072-add30 §1, 0072-add169 §١, 0072-add172 §١): the builder sheet the
+// button under a text opens (the button: ./MakeCardsButton.tsx; this sheet, and the fan with it, loaded when first
+// opened, through ./LazyCardsSheet.tsx: nothing of it before the first screen). The set's cards in a fan (the board Talal
+// approved, relay/w1/0072-review-queue/cards-fan-1.3/fan-mockup.dc.html): the card shown in the middle, the others
+// leaning on either side; it turns by itself every 3.4 s, stops while the finger, the pointer or the focus is on it, a
+// card is open, the files are made or the cards turn over; the finger drags it to a card; «تقليل الحركة» stills it.
+// A tap on a card opens a sheet with what the card holds and two buttons: «افتحه في التطبيق» (its place in the app) and
+// «تابع العرض». Then «احفظ الكل» (Photos) and «شارك» (the system sheet with all the cards at once); «حفظ فيديو» behind
+// its switch until the video is built (add-on 0072-add169 §٢). «اختر تصميمك»: the twenty designs (add-on 0072-add163
+// §٤), each a small fan of three cards in its colours and frame, a word in its face on the middle one, its name and a
+// short line under it; choosing one turns the large cards over to it one after another. Before saving, the person keeps
+// or leaves out each section and moves it, picks the shape (an Instagram post 3:4, «قصة إنستغرام», «سناب», a square),
+// the font size and, for Urdu, its face. Made on the device by code (./model.ts, ./draw.ts): no network, no model.
 // No limit to the cards (add-on 0072-add162 §2): over Instagram's 20 a post (a post or a square), the set is made as
 // several posts, each with its cover and closing card, listed «المنشور ١ (١–٢٠)»; «احفظ الكل» saves them all; a story
 // is one run. No section is left out: a design whose frame cannot hold a chosen section at the least sizes (./legible.ts)
 // is shown with that line and not taken; the set is drawn in the first design that holds it.
-import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { useEffect, useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react'
 import { withPageFaces } from './page-face'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
 import { deviceStorage } from '../../storage/device'
 import { saveImages, shareImages } from '../../native/photos'
+import { isCurrentPath, navigate } from '../../quran/route'
 import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
-import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, STYLES, unfitIn, type CardOpts, type Deck, type FontSize, type Shape, type Style, type UrduFace } from './model'
-import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
+import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
+import { drawCards, drawSwatch, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
+import { fanStrings } from './strings-fan'
 import './cards.css'
+import './cards-fan.css'
 import { numberLocale } from '../../i18n/digits'
 
 /** The app's name on the cards' foot, per interface language (CLAUDE.md §8: «مسلم», never the letter i), as the share
  *  images write it (../reading/store-mark.ts). */
 export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeof APP_NAME_ON_IMAGE] ?? APP_NAME_ON_IMAGE.ar
+
+/** «حفظ فيديو» (add-on 0072-add169 §٢): off until the video is built on each platform; the button is not shown. */
+export const SAVE_VIDEO = false
+
+/** The fan (add-on 0072-add169 §١, the approved board): each card 62 px further and 9° more turned than the one before
+ *  it, 14 px lower and 7% smaller; gone past 2.4 cards from the middle. It turns every 3.4 s. */
+export const FAN = { step: 62, turn: 9, drop: 14, shrink: 0.07, gone: 2.4, every: 3400, drag: 0.7 / 64, swipe: 40, tap: 8 } as const
+/** The cards turning over to a design chosen (add-on 0072-add169 §١): the new one drawn first, then each card turned
+ *  edge-on (rotateY 90°) 70 ms after the one before it, in 420 ms; the pictures changed at 520 ms; turned back by 1150. */
+export const FLIP = { stagger: 70, turn: 420, swap: 520, done: 1150 } as const
+/** A card's size in the fan by its shape (css px): the board's 214 px wide for the post. */
+const FAN_CARD: Record<Shape, { w: number; h: number }> = { post: { w: 214, h: 285 }, story: { w: 176, h: 313 }, snap: { w: 176, h: 313 }, square: { w: 236, h: 236 } }
+/** A design's small card in «اختر تصميمك»: 64 css px wide (the board's), drawn at twice that. */
+const SWATCH_W = 64
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
@@ -75,6 +100,30 @@ function saveStyle(v: Style) {
     // storage blocked: the choice holds while the sheet is open
   }
 }
+const stillQuery = () => (typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : null)
+/** «تقليل الحركة» on the device, followed while the sheet is open: no turning, no turning over. */
+function useStill(): boolean {
+  const [still, setStill] = useState(() => !!stillQuery()?.matches)
+  useEffect(() => {
+    const q = stillQuery()
+    if (!q) return
+    const h = () => setStill(q.matches)
+    q.addEventListener?.('change', h)
+    return () => q.removeEventListener?.('change', h)
+  }, [])
+  return still
+}
+
+/** «افتحه في التطبيق» (add-on 0072-add169 §١): the card's section's own place, else its ayah's in the Mushaf, else the
+ *  set's; none: the builder closes. */
+export function placeOf(deck: Deck, page: Page | undefined): string | undefined {
+  if (page?.kind === 'body') {
+    if (page.section.href) return page.section.href
+    const at = page.section.blocks.map((b) => (b.kind === 'ayah' ? b.at : undefined)).find(Boolean)
+    if (at) return `/quran/${at[0]}/${at[1]}`
+  }
+  return deck.href
+}
 
 type Props = {
   open: boolean
@@ -100,9 +149,13 @@ const pictureOf = (c: HTMLCanvasElement) =>
     }, 'image/png'),
   )
 
+type Preview = { key: string; style: Style; shape: Shape; urls: string[]; scale: string[]; single: string[]; fits: string[] }
+
 export function CardsSheet({ open, onClose, deck: given }: Props) {
   const { lang } = useI18n()
   const s = cardsStrings(lang)
+  const f = fanStrings(lang)
+  const still = useStill()
   const [deck, setDeck] = useState<Deck | null>(null)
   const [order, setOrder] = useState<string[]>([])
   const [kept, setKept] = useState<Set<string>>(new Set())
@@ -120,8 +173,8 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // The chosen design's faces (its kit, ./styles: loaded only now), for this set and these options: no measure before.
   const kitKey = `${style}|${size}|${urdu}`
   const [kitFor, setKitFor] = useState<{ deck: Deck; key: string } | null>(null)
-  const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Record<Style, string> } | null>(null)
-  const [preview, setPreview] = useState<{ key: string; urls: string[]; scale: string[]; single: string[]; fits: string[] } | null>(null)
+  const [swatches, setSwatches] = useState<{ deck: Deck; shape: Shape; word: Partial<Record<Style, string>>; plain: Partial<Record<Style, string>>; done: boolean } | null>(null)
+  const [preview, setPreview] = useState<Preview | null>(null)
   const [busy, setBusy] = useState(false)
   // The making's progress (add-on 0072-add90 §2): the share done, and the way to stop it.
   const [made, setMade] = useState(0)
@@ -192,14 +245,15 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const offered = useMemo(() => (shape === 'square' ? STYLES.filter((st) => !NOT_SQUARE.includes(st)) : STYLES), [shape])
   const picked = offered.includes(style) ? style : drawn
   // The designs whose frame does not hold this set at this shape and size (decision 72): said on each one's swatch
-  // before it is chosen («لا يسع هذه المجموعة»), measured after the covers, one design at a time (its faces loaded
+  // before it is chosen («لا يسع هذه المجموعة»), measured after the swatches, one design at a time (its faces loaded
   // first: no measure before them), the six window designs first; the chosen one's own as the builder measured it.
   const fitKey = deck && chosen.length ? `${shape}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}` : ''
   const [noFit, setNoFit] = useState<{ key: string; deck: Deck; styles: Style[]; done: boolean } | null>(null)
   const nofitId = useId()
-  const coversIn = covers?.deck === deck && covers?.shape === shape
+  const swatchesFor = swatches?.deck === deck && swatches?.shape === shape ? swatches : null
+  const swatchesIn = !!swatchesFor?.done
   useEffect(() => {
-    if (!open || !deck || fontsFor !== deck || !fitKey || !coversIn) return
+    if (!open || !deck || fontsFor !== deck || !fitKey || !swatchesIn) return
     let alive = true
     const out: Style[] = []
     const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
@@ -215,13 +269,13 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, fitKey, coversIn, shape, offered, chosen, opt])
+  }, [open, deck, fontsFor, fitKey, swatchesIn, shape, offered, chosen, opt])
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
   const opts = useMemo(
-    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt } : null),
-    [deck, shape, drawn, pages, s.of, s.scanHint, s.partOf, lang, opt],
+    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
+    [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
   )
   const key = `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
 
@@ -231,27 +285,64 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     void drawCards(opts, PREVIEW).then(async (cs) => {
       if (!alive) return
       const urls = await Promise.all(cs.map(pictureOf))
-      if (alive) setPreview({ key, urls, scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') })
+      if (alive) setPreview({ key, style: opts.style, shape: opts.shape, urls, scale: cs.map((c) => c.dataset.scale ?? '1'), single: cs.map((c) => c.dataset.single ?? 'false'), fits: cs.map((c) => c.dataset.fits ?? 'false') })
     })
     return () => {
       alive = false
     }
   }, [open, opts, pages.length, key])
 
-  // Each design's cover, small, for its choice (the set's own cover at the size chosen).
+  // The cards shown in the fan: the preview as it comes; when the design changes, the new cards drawn first, then the
+  // cards turned over to them one after another (add-on 0072-add169 §١), at once under «تقليل الحركة».
+  const [shownPv, setShownPv] = useState<Preview | null>(null)
+  const shownRef = useRef<Preview | null>(null)
+  const [flip, setFlip] = useState<0 | 1 | 2>(0)
+  useEffect(() => {
+    if (!preview || preview.key !== key || shownRef.current?.key === preview.key) return
+    const was = shownRef.current
+    const show = () => {
+      shownRef.current = preview
+      setShownPv(preview)
+    }
+    if (still || !was || was.style === preview.style || was.shape !== preview.shape) {
+      show()
+      return
+    }
+    setFlip(1)
+    const t1 = window.setTimeout(() => {
+      show()
+      setFlip(2)
+    }, FLIP.swap)
+    const t2 = window.setTimeout(() => setFlip(0), FLIP.done)
+    return () => {
+      window.clearTimeout(t1)
+      window.clearTimeout(t2)
+      setFlip(0)
+    }
+  }, [preview, key, still])
+
+  // Each design's small card for «اختر تصميمك» (drawSwatch): its ground, frame and diamonds, a word in its face on the
+  // middle one (the set's name of Allah, else the app's name), and the two beside it without the word.
   useEffect(() => {
     if (!open || !deck || fontsFor !== deck) return
     let alive = true
-    const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: s.scanHint, partOf: s.partOf, opt }
-    void Promise.all(STYLES.map((st) => drawCover({ ...base, style: st, pages: pages.length ? pages : undefined }, 0.16))).then(async (cs) => {
-      if (!alive) return
-      const urls = await Promise.all(cs.map(pictureOf))
-      if (alive) setCovers({ deck, shape, urls: Object.fromEntries(STYLES.map((st, k) => [st, urls[k]])) as Record<Style, string> })
-    })
+    const word = deck.shamsaName ?? appNameOn(lang)
+    void (async () => {
+      const w: Partial<Record<Style, string>> = {}
+      const p: Partial<Record<Style, string>> = {}
+      const sc = (SWATCH_W * 2) / SIZES[shape].w
+      // one design after another, each shown as it comes
+      for (const [k, st] of STYLES.entries()) {
+        const [a, b] = await Promise.all([drawSwatch({ style: st, shape, deck, word, opt }, sc), drawSwatch({ style: st, shape, deck, opt }, sc)])
+        ;[w[st], p[st]] = await Promise.all([pictureOf(a), pictureOf(b)])
+        if (!alive) return
+        setSwatches({ deck, shape, word: { ...w }, plain: { ...p }, done: k === STYLES.length - 1 })
+      }
+    })()
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, shape, pages, s.of, s.scanHint, s.partOf, lang, opt])
+  }, [open, deck, fontsFor, shape, lang, opt])
 
   const files = async (signal: AbortSignal) => {
     const blobs = await makeFiles(opts!, { signal, progress: (p) => {
@@ -270,10 +361,10 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     const ctl = new AbortController()
     stop.current = ctl
     try {
-      const f = await files(ctl.signal)
-      const r = what === 'save' ? await saveImages(f, deck!.title) : await shareImages(f, deck!.title)
+      const fl = await files(ctl.signal)
+      const r = what === 'save' ? await saveImages(fl, deck!.title) : await shareImages(fl, deck!.title)
       if (r === 'saved') say(s.saved)
-      else if (r === 'none' && what === 'share') await saveImages(f, deck!.title)
+      else if (r === 'none' && what === 'share') await saveImages(fl, deck!.title)
     } catch (e) {
       if ((e as Error)?.name !== 'AbortError') throw e
     } finally {
@@ -300,47 +391,76 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     })
   }
 
-  const shown = preview?.key === key ? preview.urls : null
-  // «السابق» and «التالي» under the strip (add-on 0072-add54): the card in the middle of the strip is the one shown;
-  // the buttons bring the one before or after it to the middle, and the strip still scrolls by the finger.
-  const strip = useRef<HTMLDivElement>(null)
+  const ready = shownPv?.key === key
+  // The fan shows the cards it has (the last design's while the new one is drawn and turned over to).
+  const shown = shownPv && shownPv.shape === shape && shownPv.urls.length === pages.length ? shownPv : ready ? shownPv : null
+  const total = shown ? shown.urls.length : pages.length
   const [at, setAt] = useState(0)
-  // The card a button asked for, while the strip glides to it: the cards it passes on the way are not «shown».
-  const asked = useRef<number | null>(null)
-  const total = shown ? shown.length : pages.length
   const cur = Math.max(0, Math.min(at, total - 1))
   const nf = new Intl.NumberFormat(numberLocale(lang))
   const pct = new Intl.NumberFormat(numberLocale(lang), { style: 'percent' })
-  const onStripScroll = () => {
-    const el = strip.current
-    if (!el) return
-    const box = el.getBoundingClientRect()
-    const mid = box.left + box.width / 2
-    let best = 0
-    let gap = Infinity
-    Array.from(el.children).forEach((c, i) => {
-      const r = c.getBoundingClientRect()
-      const d = Math.abs(r.left + r.width / 2 - mid)
-      if (d < gap) [gap, best] = [d, i]
-    })
-    if (asked.current != null && best !== asked.current) return
-    asked.current = null
-    setAt(best)
+  const side = document.documentElement.dir === 'rtl' ? -1 : 1
+  // «السابق» and «التالي» under the fan (add-on 0072-add54), with no wrapping; the arrows on the fan the same.
+  const turnTo = (i: number) => setAt(Math.max(0, Math.min(i, total - 1)))
+
+  // The finger's drag (the board's, with its direction fixed for both reading directions: handoff 3b0afdba §3).
+  const [drag, setDrag] = useState<number | null>(null)
+  const dragRef = useRef<{ x: number; dx: number; id: number } | null>(null)
+  const moved = useRef(0)
+  const shift = drag == null ? 0 : (side * drag * FAN.drag)
+  const onDown = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0 || total < 2) return
+    dragRef.current = { x: e.clientX, dx: 0, id: e.pointerId }
+    moved.current = 0
   }
-  const turnTo = (i: number) => {
-    const to = Math.max(0, Math.min(i, total - 1))
-    const c = strip.current?.children[to] as HTMLElement | undefined
-    const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-    asked.current = c ? to : null
-    c?.scrollIntoView({ behavior: still ? 'auto' : 'smooth', inline: 'center', block: 'nearest' })
-    setAt(to)
-    // The glide is over by then, or there was none (the last card cannot come to the middle).
-    window.setTimeout(() => {
-      if (asked.current === to) asked.current = null
-    }, 800)
+  useEffect(() => {
+    const mv = (e: PointerEvent) => {
+      const d = dragRef.current
+      if (!d || e.pointerId !== d.id) return
+      d.dx = Math.max(-160, Math.min(160, e.clientX - d.x))
+      moved.current = e.clientX - d.x
+      if (Math.abs(moved.current) > FAN.tap) setDrag(d.dx)
+    }
+    const up = (e: PointerEvent) => {
+      const d = dragRef.current
+      if (!d || e.pointerId !== d.id) return
+      dragRef.current = null
+      const sh = side * d.dx * FAN.drag
+      if (Math.abs(d.dx) > FAN.swipe) setAt((a) => Math.max(0, Math.min(a - Math.sign(sh), total - 1)))
+      setDrag(null)
+      window.setTimeout(() => (moved.current = 0), 0)
+    }
+    window.addEventListener('pointermove', mv)
+    window.addEventListener('pointerup', up)
+    window.addEventListener('pointercancel', up)
+    return () => {
+      window.removeEventListener('pointermove', mv)
+      window.removeEventListener('pointerup', up)
+      window.removeEventListener('pointercancel', up)
+    }
+  }, [side, total])
+
+  // The card opened (its sheet), and what stills the fan.
+  const [card, setCard] = useState<number | null>(null)
+  const [hover, setHover] = useState(false)
+  const [focusIn, setFocusIn] = useState(false)
+  const paused = hover || focusIn || drag != null || card != null || busy || flip !== 0
+  useEffect(() => {
+    if (!open || still || !ready || total < 2 || paused) return
+    const t = window.setTimeout(() => setAt((a) => (a + 1) % total), FAN.every)
+    return () => window.clearTimeout(t)
+  }, [open, still, ready, total, paused, cur])
+
+  const onFanKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    const back = side < 0 ? 'ArrowRight' : 'ArrowLeft'
+    const fwd = side < 0 ? 'ArrowLeft' : 'ArrowRight'
+    const to = e.key === fwd ? cur + 1 : e.key === back ? cur - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? total - 1 : null
+    if (to == null) return
+    e.preventDefault()
+    turnTo(to)
+    window.requestAnimationFrame(() => (e.currentTarget?.querySelector(`[data-card="${Math.max(0, Math.min(to, total - 1))}"]`) as HTMLElement | null)?.focus())
   }
-  // The finger takes the strip again: what it shows is what counts.
-  const onStripTouch = () => (asked.current = null)
+
   // The arrows along the designs (right-to-left: the right arrow goes back), Home and End to the first and last.
   const onStyleKey = (e: KeyboardEvent<HTMLDivElement>) => {
     const i = offered.indexOf(picked)
@@ -353,16 +473,36 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyle(offered[to])
     ;(e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null)?.focus()
   }
-  // the chosen design in view in the picker when its covers come (the twenty scroll sideways)
+  // the chosen design in view in the strip when its swatches come (the twenty scroll sideways)
   const stylesRef = useRef<HTMLDivElement>(null)
-  const coversShown = covers?.deck === deck && covers?.shape === shape
   useEffect(() => {
-    if (!coversShown) return
+    if (!swatchesIn) return
     const el = stylesRef.current?.querySelector('[aria-checked="true"]') as HTMLElement | null
     const box = stylesRef.current
     if (el && box) box.scrollLeft += el.getBoundingClientRect().left + el.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
-  }, [coversShown])
+  }, [swatchesIn])
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
+
+  const size_ = FAN_CARD[shape]
+  const cardStyle = (k: number): CSSProperties => {
+    const off = k - cur
+    const eff = off + shift
+    const a = Math.abs(eff)
+    let tf = `translateX(${(side * eff * FAN.step).toFixed(1)}px) translateY(${(a * FAN.drop).toFixed(1)}px) rotate(${(side * eff * FAN.turn).toFixed(2)}deg) scale(${(1 - a * FAN.shrink).toFixed(3)})`
+    if (flip === 1) tf += ' rotateY(90deg)'
+    const delay = Math.round(Math.abs(off) * FLIP.stagger)
+    const transition = still || drag != null ? 'none' : flip ? `transform ${FLIP.turn}ms cubic-bezier(.4,0,.2,1) ${delay}ms` : 'transform 700ms cubic-bezier(.2,.8,.2,1), opacity 600ms ease'
+    return { width: size_.w, height: size_.h, marginInlineStart: -size_.w / 2, transform: tf, transition, zIndex: 10 - Math.round(a), opacity: a > FAN.gone ? 0 : 1 }
+  }
+
+  const page = card != null ? pages[card] : undefined
+  const place = deck ? placeOf(deck, page) : undefined
+  const openInApp = () => {
+    setCard(null)
+    onClose()
+    if (place && !isCurrentPath(place)) navigate(place)
+  }
+
   let body: ReactNode
   if (!setReady(deck, fontsFor))
     body = (
@@ -373,32 +513,79 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   else
     body = (
       <>
-        <div ref={strip} onScroll={onStripScroll} onTouchStart={onStripTouch} onWheel={onStripTouch} className="cd-strip" role="list" data-testid="cards-preview" data-count={pages.length} data-shape={shape} data-style={drawn} data-ready={shown ? 'true' : 'false'}>
-          {shown
-            ? shown.map((u, i) => (
-                <img key={i} role="listitem" className="cd-thumb" src={u} alt={fill(s.cardAlt, { i: i + 1, n: shown.length })} data-shape={shape} data-scale={preview!.scale[i]} data-single={preview!.single[i]} data-fits={preview!.fits[i]} />
-              ))
-            : pages.map((_, i) => <span key={i} role="listitem" className="cd-thumb is-wait" data-shape={shape} />)}
-        </div>
-        {total > 1 && (
-          <div className="cd-pager" data-testid="cards-pager" data-at={cur}>
-            <button type="button" className="cd-turn" onClick={() => turnTo(cur - 1)} disabled={cur === 0} aria-label={cur === 0 ? s.prev : turnLabel(s.prev, cur - 1)} data-testid="cards-prev">
-              <Chevron back />
-              <span>{s.prev}</span>
-            </button>
-            {total <= 12 && (
-              <span className="cd-dots" aria-hidden="true">
-                {Array.from({ length: total }, (_, i) => (
-                  <i key={i} className={i === cur ? 'on' : undefined} />
-                ))}
-              </span>
-            )}
-            <button type="button" className="cd-turn" onClick={() => turnTo(cur + 1)} disabled={cur === total - 1} aria-label={cur === total - 1 ? s.next : turnLabel(s.next, cur + 1)} data-testid="cards-next">
-              <span>{s.next}</span>
-              <Chevron />
-            </button>
+        <div
+          className="cd-fan-wrap"
+          // the keyboard's focus stills it (a tap's focus, and the focus a closed card sheet gives back, do not)
+          onFocus={(e) => setFocusIn(e.target.matches(':focus-visible'))}
+          onBlur={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocusIn(false)
+          }}
+        >
+          <div
+            className="cd-fan"
+            role="group"
+            aria-label={s.sheetTitle}
+            data-testid="cards-preview"
+            data-count={pages.length}
+            data-shape={shape}
+            data-style={drawn}
+            data-ready={ready ? 'true' : 'false'}
+            data-flip={flip}
+            data-at={cur}
+            data-turning={!still && ready && total > 1 && !paused ? 'true' : 'false'}
+            style={{ height: size_.h + 84 }}
+            onPointerDown={onDown}
+            onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(true)}
+            onPointerLeave={(e) => e.pointerType === 'mouse' && setHover(false)}
+            onKeyDown={onFanKey}
+          >
+            {(shown ? shown.urls : pages.map(() => '')).map((u, k) => {
+              const off = Math.abs(k - cur)
+              const away = off > FAN.gone
+              return (
+                <button
+                  key={k}
+                  type="button"
+                  className={k === cur ? 'cd-card is-on' : 'cd-card'}
+                  data-card={k}
+                  tabIndex={k === cur ? 0 : -1}
+                  aria-hidden={away ? true : undefined}
+                  style={cardStyle(k)}
+                  onClick={() => {
+                    if (Math.abs(moved.current) > FAN.tap) return
+                    setAt(k)
+                    setCard(k)
+                  }}
+                >
+                  {u ? (
+                    <img className="cd-thumb" src={u} alt={fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })} data-shape={shape} data-scale={shown!.scale[k]} data-single={shown!.single[k]} data-fits={shown!.fits[k]} draggable={false} />
+                  ) : (
+                    <span className="cd-thumb is-wait" data-shape={shape} role="img" aria-label={fill(s.cardAlt, { i: nf.format(k + 1), n: nf.format(total) })} />
+                  )}
+                </button>
+              )
+            })}
           </div>
-        )}
+          {total > 1 && (
+            <div className="cd-pager" data-testid="cards-pager" data-at={cur}>
+              <button type="button" className="cd-turn" onClick={() => turnTo(cur - 1)} disabled={cur === 0} aria-label={cur === 0 ? s.prev : turnLabel(s.prev, cur - 1)} data-testid="cards-prev">
+                <Chevron back />
+                <span>{s.prev}</span>
+              </button>
+              {total <= 12 && (
+                <span className="cd-dots" aria-hidden="true">
+                  {Array.from({ length: total }, (_, i) => (
+                    <i key={i} className={i === cur ? 'on' : undefined} />
+                  ))}
+                </span>
+              )}
+              <button type="button" className="cd-turn" onClick={() => turnTo(cur + 1)} disabled={cur === total - 1} aria-label={cur === total - 1 ? s.next : turnLabel(s.next, cur + 1)} data-testid="cards-next">
+                <span>{s.next}</span>
+                <Chevron />
+              </button>
+            </div>
+          )}
+        </div>
         <p className="cd-count" role="status" data-testid="cards-count">
           {chosen.length ? countLine(lang, pages.length, new Intl.NumberFormat(numberLocale(lang)).format(pages.length)) : s.none}
         </p>
@@ -421,29 +608,68 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {drawn !== style ? fill(s.styleTooSmall, { name: s[style], other: s[drawn] }) : s.noStyleHolds}
           </p>
         )}
-        <fieldset className="cd-sections">
-          <legend>{s.sections}</legend>
-          <ol>
-            {order.map((id, i) => {
-              const sec = deck.sections.find((x) => x.id === id)!
-              return (
-                <li key={id} className="cd-row" data-section={id} data-fits={unfit.includes(id) ? 'false' : 'true'}>
-                  <label>
-                    <input type="checkbox" checked={kept.has(id)} onChange={() => toggle(id)} />
-                    <span>{sec.label}</span>
-                  </label>
-                  <button type="button" className="cd-move" aria-label={fill(s.moveUp, { name: sec.label })} disabled={i === 0} onClick={() => move(id, -1)}>
-                    <Arrow up />
-                  </button>
-                  <button type="button" className="cd-move" aria-label={fill(s.moveDown, { name: sec.label })} disabled={i === order.length - 1} onClick={() => move(id, 1)}>
-                    <Arrow />
-                  </button>
-                </li>
-              )
-            })}
-          </ol>
-        </fieldset>
+        <div className="rd-share-buttons cd-buttons">
+          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
+            <IcDownload />
+            {s.saveAll}
+          </button>
+          {SAVE_VIDEO && (
+            <button type="button" className="rd-secondary" disabled data-testid="cards-video">
+              <IcVideo />
+              {f.saveVideo}
+            </button>
+          )}
+          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
+            <IcShare />
+            {s.share}
+          </button>
+        </div>
+        {busy && (
+          <div className="cd-making" data-testid="cards-making">
+            <div className="cd-bar" role="progressbar" aria-label={fill(s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
+              <span className="cd-bar-fill" style={{ transform: `scaleX(${made})` }} />
+            </div>
+            <span className="rd-status" aria-hidden="true">
+              {fill(s.makingFiles, { p: pct.format(made) })}
+            </span>
+            <button type="button" className="rd-secondary" onClick={() => stop.current?.abort()} data-testid="cards-cancel">
+              {s.cancel}
+            </button>
+          </div>
+        )}
+        {isNative() && <p className="rd-status">{s.instagram}</p>}
         <div className="cd-pick">
+          {/* «اختر تصميمك» (add-on 0072-add169 §١): the twenty designs (add-on 0072-add163 §٤) in one row that scrolls
+              sideways, each a small fan of three of its cards, a word in its face on the middle one, its name and its
+              line under it. A radio group: one stop in the tab order, the arrows move the choice (and the focus) along
+              the designs, and the chosen one is brought into view. */}
+          <h3 className="cd-pick-title" id={`${nofitId}-title`}>
+            {f.chooseDesign}
+          </h3>
+          <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-labelledby={`${nofitId}-title`} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
+            {offered.map((st) => (
+              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => setStyle(st)}>
+                <span className="cd-minifan" data-shape={shape} aria-hidden="true">
+                  {swatchesFor?.word[st] ? (
+                    <>
+                      <span className="cd-mini is-a" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
+                      <span className="cd-mini is-b" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
+                      <img className="cd-mini is-mid" src={swatchesFor.word[st]} alt="" data-shape={shape} />
+                    </>
+                  ) : (
+                    <span className="cd-mini is-mid cd-style-wait" />
+                  )}
+                </span>
+                <span className="cd-style-name">{s[st]}</span>
+                <span className="cd-style-about">{f.about[st]}</span>
+                {unfitStyles.has(st) && (
+                  <span className="cd-style-unfit" id={`${nofitId}-${st}`} data-testid="cards-style-nofit">
+                    {s.styleNoFit}
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
           <Tabs
             label={s.shape}
             value={shape}
@@ -483,52 +709,29 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
               />
             </div>
           )}
-          {/* The twenty designs (add-on 0072-add163 §٤): a grid of their real covers with this set's text, in two rows
-              that scroll sideways, each its name under it. A radio group: one stop in the tab order, the arrows move the
-              choice (and the focus) along the designs, and the chosen one is brought into view. */}
-          <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-label={s.style} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
-            {offered.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => setStyle(st)}>
-                {covers?.deck === deck && covers.shape === shape ? <img src={covers.urls[st]} alt="" data-shape={shape} /> : <span className="cd-style-wait" data-shape={shape} />}
-                <span className="cd-style-name">{s[st]}</span>
-                {unfitStyles.has(st) && (
-                  <span className="cd-style-unfit" id={`${nofitId}-${st}`} data-testid="cards-style-nofit">
-                    {s.styleNoFit}
-                  </span>
-                )}
-              </button>
-            ))}
-          </div>
-          {/* The chosen design larger, the card now shown in the strip, before «احفظ الكل» or «شارك». */}
-          <figure className="cd-chosen" data-testid="cards-style-preview" data-style={drawn} data-shape={shape}>
-            {shown?.[cur] ? <img src={shown[cur]} alt={fill(s.cardAlt, { i: cur + 1, n: shown.length })} data-shape={shape} /> : <span className="cd-chosen-wait" data-shape={shape} />}
-            <figcaption>{fill(s.stylePreview, { name: s[drawn] })}</figcaption>
-          </figure>
         </div>
-        <div className="rd-share-buttons">
-          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
-            <IcDownload />
-            {s.saveAll}
-          </button>
-          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
-            <IcShare />
-            {s.share}
-          </button>
-        </div>
-        {busy && (
-          <div className="cd-making" data-testid="cards-making">
-            <div className="cd-bar" role="progressbar" aria-label={fill(s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
-              <span className="cd-bar-fill" style={{ transform: `scaleX(${made})` }} />
-            </div>
-            <span className="rd-status" aria-hidden="true">
-              {fill(s.makingFiles, { p: pct.format(made) })}
-            </span>
-            <button type="button" className="rd-secondary" onClick={() => stop.current?.abort()} data-testid="cards-cancel">
-              {s.cancel}
-            </button>
-          </div>
-        )}
-        {isNative() && <p className="rd-status">{s.instagram}</p>}
+        <fieldset className="cd-sections">
+          <legend>{s.sections}</legend>
+          <ol>
+            {order.map((id, i) => {
+              const sec = deck.sections.find((x) => x.id === id)!
+              return (
+                <li key={id} className="cd-row" data-section={id} data-fits={unfit.includes(id) ? 'false' : 'true'}>
+                  <label>
+                    <input type="checkbox" checked={kept.has(id)} onChange={() => toggle(id)} />
+                    <span>{sec.label}</span>
+                  </label>
+                  <button type="button" className="cd-move" aria-label={fill(s.moveUp, { name: sec.label })} disabled={i === 0} onClick={() => move(id, -1)}>
+                    <Arrow up />
+                  </button>
+                  <button type="button" className="cd-move" aria-label={fill(s.moveDown, { name: sec.label })} disabled={i === order.length - 1} onClick={() => move(id, 1)}>
+                    <Arrow />
+                  </button>
+                </li>
+              )
+            })}
+          </ol>
+        </fieldset>
       </>
     )
   return (
@@ -537,9 +740,114 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         {body}
       </div>
       {toast}
+      {/* The card opened (add-on 0072-add169 §١): what it holds, and its two buttons; the fan waits under it. */}
+      <Sheet open={card != null && !!page && !!deck} onClose={() => setCard(null)} title={page && deck ? titleOf(page, deck) : ''} sub={card != null ? fill(s.cardAlt, { i: nf.format(card + 1), n: nf.format(total) }) : undefined}>
+        {page && deck && (
+          <div className="cd-card-sheet" data-testid="cards-card-sheet" data-card={card ?? undefined} data-kind={page.kind}>
+            <CardText page={page} deck={deck} appName={appNameOn(lang)} scanHint={f.scanHint} />
+            <div className="cd-card-buttons">
+              <button type="button" className="rd-primary" onClick={openInApp} data-testid="cards-open-in-app" data-href={place ?? ''}>
+                {f.openInApp}
+              </button>
+              <button type="button" className="rd-secondary" onClick={() => setCard(null)} data-testid="cards-resume">
+                {f.resume}
+              </button>
+            </div>
+          </div>
+        )}
+      </Sheet>
     </Sheet>
   )
 }
+
+/** The card sheet's title: its section's heading, the set's title on the cover, the app's name on the closing card. */
+const titleOf = (p: Page, d: Deck) => (p.kind === 'body' ? p.section.heading : p.kind === 'cover' ? d.title : appNameOn(d.lang))
+
+/** What a card holds, as the card writes it: each text of it (the ayah in the Complex's Hafs face, add-on 0072-add162),
+ *  then its source; the cover's kicker and title; the closing card's name and hint. Nothing written here that is not
+ *  the set's own text. */
+function CardText({ page, deck, appName, scanHint }: { page: Page; deck: Deck; appName: string; scanHint: string }) {
+  if (page.kind === 'cover')
+    return (
+      <div className="cd-card-text">
+        {deck.kicker && <p className="cd-card-kicker">{deck.kicker}</p>}
+        <p className="cd-card-title" dir="auto">
+          {deck.title}
+        </p>
+      </div>
+    )
+  if (page.kind === 'closing')
+    return (
+      <div className="cd-card-text">
+        <p className="cd-card-title">{appName}</p>
+        <p className="cd-card-source">{scanHint}</p>
+      </div>
+    )
+  return (
+    <div className="cd-card-text">
+      {page.pieces.map((pc, k) => (
+        <PieceText key={k} block={pc.block} text={pc.text} last={pc.last} />
+      ))}
+    </div>
+  )
+}
+
+function PieceText({ block: b, text, last }: { block: Block; text: string; last: boolean }) {
+  if (b.kind === 'ayah')
+    return (
+      <figure className="cd-card-piece">
+        <p className="cd-card-ayah" lang="ar" dir="rtl">
+          {text}
+        </p>
+        {last && b.meaning?.text && (
+          <p className="cd-card-meaning" lang={b.meaning.lang} dir="auto">
+            {b.meaning.text}
+          </p>
+        )}
+        <figcaption className="cd-card-source" dir="auto">
+          {[b.ref, b.source].filter(Boolean).join(' ✦ ')}
+        </figcaption>
+      </figure>
+    )
+  if (b.kind === 'quote')
+    return (
+      <figure className="cd-card-piece">
+        {b.context && (
+          <p className="cd-card-context" dir={b.dir}>
+            {b.context}
+          </p>
+        )}
+        <p className="cd-card-quote" lang={b.lang} dir={b.dir}>
+          {text}
+        </p>
+        {last && (
+          <figcaption className="cd-card-source" dir="auto">
+            {[b.by, b.source].filter(Boolean).join(' ✦ ')}
+          </figcaption>
+        )}
+      </figure>
+    )
+  return (
+    <figure className="cd-card-piece">
+      <p className="cd-card-quote" lang={b.lang} dir={b.dir}>
+        {text}
+      </p>
+      {last && b.note && (
+        <figcaption className="cd-card-source" dir="auto">
+          {b.note}
+        </figcaption>
+      )}
+    </figure>
+  )
+}
+
+/** «حفظ فيديو»'s icon: a frame with the play mark (the board's). */
+const IcVideo = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <rect x="3" y="5" width="18" height="14" rx="3" />
+    <path d="M10 9l5 3-5 3z" />
+  </svg>
+)
 
 /** «السابق»'s arrow points to the reading's start (the right in Arabic), «التالي»'s to its end; mirrored in LTR (cards.css). */
 const Chevron = ({ back }: { back?: boolean }) => (
