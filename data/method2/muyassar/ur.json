@@ -9972,17 +9972,25 @@
    "id": "quran:19:24",
    "ar": "فناداها جبريل أو عيسى: أن لا تَحزني، قد جعل ربك تحتك جَدْول ماء.",
    "sentences": [
-    "تو جبریل نے یا عیسیٰ نے انہیں پکارا: غم نہ کرو، تمہارے رب نے تمہارے نیچے پانی کی ایک نہر بنا دی ہے۔"
+    "تو جبریل نے یا عیسیٰ نے انہیں پکارا: (أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ) – اس نے پانی کی ایک نہر بنا دی ہے۔"
    ],
-   "text": "تو جبریل نے یا عیسیٰ نے انہیں پکارا: غم نہ کرو، تمہارے رب نے تمہارے نیچے پانی کی ایک نہر بنا دی ہے۔",
+   "text": "تو جبریل نے یا عیسیٰ نے انہیں پکارا: (أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ) – اس نے پانی کی ایک نہر بنا دی ہے۔",
    "backSentences": [
-    "So Jibril or Isa called her: do not grieve, your Lord has placed beneath you a stream of water."
+    "So Jibril or Isa called her: (alla tahzani qad ja'ala rabbuki tahtaki) – He has made a stream of water."
    ],
-   "backTranslation": "So Jibril or Isa called her: do not grieve, your Lord has placed beneath you a stream of water.",
+   "backTranslation": "So Jibril or Isa called her: (alla tahzani qad ja'ala rabbuki tahtaki) – He has made a stream of water.",
    "glossaryTerms": [
     "m.isa",
-    "m.jibril",
-    "m.rabb"
+    "m.jibril"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in the ayah's Arabic (decision 62), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "19:24",
+     "ar": "أن لا تَحزني، قد جعل ربك تحتك"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
