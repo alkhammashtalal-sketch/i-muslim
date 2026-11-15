@@ -13,6 +13,485 @@
  },
  "rows": [
   {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "एक व्यक्ति नबी ﷺ के पास आया और उनसे सबसे उत्तम सदक़ा के बारे में पूछा, तो आपने उससे कहा: यह कि तुम इस हाल में सदक़ा करो कि तुम शरीर से स्वस्थ हो और जी के कंजूस हो, अगर तुम्हारी ज़िंदगी लंबी हुई तो निर्धनता से डरते हो और धनवान होने की लालसा रखते हो;",
+    "और सदक़ा को इतना टालो मत कि जब मौत आ जाए और तुम्हें पता चल जाए कि तुम दुनिया से जाने वाले हो तो कहो कि अमुक के लिए इतना माल सदक़ा या वसीयत है, और अमुक के लिए इतना माल सदक़ा या वसीयत है;",
+    "जबकि वह माल तो तुम्हारे अलावा उसका है जो तुम्हारा वारिस होगा।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "एक व्यक्ति नबी ﷺ के पास आया और उनसे सबसे उत्तम सदक़ा के बारे में पूछा, तो आपने उससे कहा: यह कि तुम इस हाल में सदक़ा करो कि तुम शरीर से स्वस्थ हो और जी के कंजूस हो, अगर तुम्हारी ज़िंदगी लंबी हुई तो निर्धनता से डरते हो और धनवान होने की लालसा रखते हो; और सदक़ा को इतना टालो मत कि जब मौत आ जाए और तुम्हें पता चल जाए कि तुम दुनिया से जाने वाले हो तो कहो कि अमुक के लिए इतना माल सदक़ा या वसीयत है, और अमुक के लिए इतना माल सदक़ा या वसीयत है; जबकि वह माल तो तुम्हारे अलावा उसका है जो तुम्हारा वारिस होगा।",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him about the best charity, so you said to him: that you give charity in the state that you are healthy in body and stingy at heart, if your life is long you fear poverty and have a longing to be rich;",
+    "and do not delay charity so far that when death comes and you know that you are going from the world you say that for so-and-so this much property is charity or a will, and for so-and-so this much property is charity or a will;",
+    "while that property is other than yours, belonging to the one who will be your heir."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him about the best charity, so you said to him: that you give charity in the state that you are healthy in body and stingy at heart, if your life is long you fear poverty and have a longing to be rich; and do not delay charity so far that when death comes and you know that you are going from the world you say that for so-and-so this much property is charity or a will, and for so-and-so this much property is charity or a will; while that property is other than yours, belonging to the one who will be your heir.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "स्वास्थ्य की अवस्था का सदक़ा बीमारी की अवस्था के सदक़े से उत्तम है;",
+    "क्योंकि स्वास्थ्य की हालत में इनसान पर कंजूसी हावी होती है, तो जब वह उदारता से देता और सदक़ा करता है तो यह उसकी नीयत की सच्चाई और महान अल्लाह के प्रति उसके बड़े प्रेम को दर्शाता है।",
+    "भलाइयों की ओर जल्दी करने और इनसान पर मौत की आहटें उतरने से पहले सदक़ात अदा करने की प्रेरणा।"
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "स्वास्थ्य की अवस्था का सदक़ा बीमारी की अवस्था के सदक़े से उत्तम है; क्योंकि स्वास्थ्य की हालत में इनसान पर कंजूसी हावी होती है, तो जब वह उदारता से देता और सदक़ा करता है तो यह उसकी नीयत की सच्चाई और महान अल्लाह के प्रति उसके बड़े प्रेम को दर्शाता है।",
+    "भलाइयों की ओर जल्दी करने और इनसान पर मौत की आहटें उतरने से पहले सदक़ात अदा करने की प्रेरणा।"
+   ],
+   "backSentences": [
+    "The charity of the state of health is better than the charity of the state of illness;",
+    "because in the state of health stinginess dominates a human, so when he gives generously and gives charity this shows the truthfulness of his intention and his great love for the great Allah.",
+    "The encouragement to hasten toward good things and to pay charities before the signs of death descend upon a human."
+   ],
+   "backTranslation": "The charity of the state of health is better than the charity of the state of illness; because in the state of health stinginess dominates a human, so when he gives generously and gives charity this shows the truthfulness of his intention and his great love for the great Allah. The encouragement to hasten toward good things and to pay charities before the signs of death descend upon a human.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:sharh",
+   "hadith": "5775",
+   "field": "sharh",
+   "ar": "كان المَلك جبريل عليه السلام قاعدًا عند النبي صلى الله عليه وسلم، فسمع صوتًا من السماء كصوت الباب إذا فُتح، فرفع جبريل رأسه وبصره إلى السماء، ثم أخبر النبي صلى الله عليه وسلم أن هذا باب من السماء فُتح اليوم، ولم يَسبق أنْ فُتح قط إلا هذا اليوم، فنزل منه ملك من الملائكة إلى الأرض، لم ينزل من قبل إلا هذا اليوم، فسلّم الملك على النبي صلى الله عليه وسلم، وقال له: \n\nأبشر بنورين أعطيتهما لم يعطهما نبي قبلك؛ وهما: سورة الفاتحة، وآخر آيتين من سورة البقرة. \n\nثم قال الملك: لن يقرأ أحد بحرف منهما إلا آتاه الله تعالى ما فيهما من الخير والدعاء والطلب.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "फ़रिश्ता जिबरील अलैहिस्सलाम नबी ﷺ के पास बैठे थे, तो उन्होंने आसमान से दरवाज़े के खुलने जैसी आवाज़ सुनी, तो जिबरील ने अपना सिर और अपनी नज़र आसमान की ओर उठाई, फिर नबी ﷺ को बताया कि «هذا باب من السماء فُتح اليوم», और इससे पहले यह आज के दिन के सिवा कभी नहीं खुला था, तो उससे फ़रिश्तों में से एक फ़रिश्ता ज़मीन पर उतरा, जो आज के दिन के सिवा पहले कभी नहीं उतरा था, तो फ़रिश्ते ने नबी ﷺ को सलाम किया, और उनसे कहा:",
+    "तुम्हें दो नूरों की शुभ सूचना हो जो तुम्हें दिए गए हैं, जो तुमसे पहले किसी नबी को नहीं दिए गए;",
+    "और वे दोनों हैं: सूरा अल-फ़ातिहा, और सूरा अल-बक़रा की अंतिम दो आयतें।",
+    "फिर फ़रिश्ते ने कहा: कोई भी नहीं पढ़ेगा «بحرف منهما إلا» महान अल्लाह ने उसे वह दे दिया हो जो उनमें भलाई, दुआ और माँग है।"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": "फ़रिश्ता जिबरील अलैहिस्सलाम नबी ﷺ के पास बैठे थे, तो उन्होंने आसमान से दरवाज़े के खुलने जैसी आवाज़ सुनी, तो जिबरील ने अपना सिर और अपनी नज़र आसमान की ओर उठाई, फिर नबी ﷺ को बताया कि «هذا باب من السماء فُتح اليوم», और इससे पहले यह आज के दिन के सिवा कभी नहीं खुला था, तो उससे फ़रिश्तों में से एक फ़रिश्ता ज़मीन पर उतरा, जो आज के दिन के सिवा पहले कभी नहीं उतरा था, तो फ़रिश्ते ने नबी ﷺ को सलाम किया, और उनसे कहा:\n\nतुम्हें दो नूरों की शुभ सूचना हो जो तुम्हें दिए गए हैं, जो तुमसे पहले किसी नबी को नहीं दिए गए; और वे दोनों हैं: सूरा अल-फ़ातिहा, और सूरा अल-बक़रा की अंतिम दो आयतें।\n\nफिर फ़रिश्ते ने कहा: कोई भी नहीं पढ़ेगा «بحرف منهما إلا» महान अल्लाह ने उसे वह दे दिया हो जो उनमें भलाई, दुआ और माँग है।",
+   "backSentences": [
+    "The angel Jibril, peace be upon him, was sitting near the Prophet ﷺ, so he heard a sound from the sky like the opening of a door, so Jibril raised his head and his sight toward the sky, then told the Prophet ﷺ that «هذا باب من السماء فُتح اليوم», and before this it had never opened except today, so from it an angel among the angels descended on the earth, who had never descended before except today, so the angel greeted the Prophet ﷺ, and said to him:",
+    "Be given good news of two lights that have been given to you, that were not given to any prophet before you;",
+    "and they two are: Surah Al-Fatihah, and the last two verses of Surah Al-Baqarah.",
+    "Then the angel said: no one will read «بحرف منهما إلا» the great Allah has given him that which is in them of good, supplication and request."
+   ],
+   "backTranslation": "The angel Jibril, peace be upon him, was sitting near the Prophet ﷺ, so he heard a sound from the sky like the opening of a door, so Jibril raised his head and his sight toward the sky, then told the Prophet ﷺ that «هذا باب من السماء فُتح اليوم», and before this it had never opened except today, so from it an angel among the angels descended on the earth, who had never descended before except today, so the angel greeted the Prophet ﷺ, and said to him: Be given good news of two lights that have been given to you, that were not given to any prophet before you; and they two are: Surah Al-Fatihah, and the last two verses of Surah Al-Baqarah. Then the angel said: no one will read «بحرف منهما إلا» the great Allah has given him that which is in them of good, supplication and request.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.dua",
+    "s.malaikah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "هذا باب من السماء فُتح اليوم",
+    "بحرف منهما إلا"
+   ],
+   "keptMore": [
+    {
+     "ar": "بحرف منهما إلا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5775:benefits",
+   "hadith": "5775",
+   "field": "benefits",
+   "ar": [
+    "فضل سورة الفاتحة وخواتيم سورة البقرة، والحث على قراءتهما والعمل بما فيهما.",
+    "السماء لها أبواب ينزل منها الأمر الإلهي، ولا تفتح إلا بأمر الله تعالى.",
+    "بيان كرامة النبي صلى الله عليه وسلم على ربه، حيث أكرمه بما لم يكرم الأنبياء الذين قبله، فأعطاه هذين النورين.",
+    "من أساليب الدعوة إلى الله البشارة بالخير."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5775",
+   "sentences": [
+    "सूरा अल-फ़ातिहा और सूरा अल-बक़रा के अंतिम भाग की श्रेष्ठता, और उन्हें पढ़ने तथा उनमें जो है उस पर अमल करने की प्रेरणा।",
+    "आसमान के दरवाज़े हैं जिनसे ईश्वरीय आदेश उतरता है, और वे केवल महान अल्लाह के आदेश से खुलते हैं।",
+    "नबी ﷺ का अपने रब के यहाँ सम्मान का वर्णन, कि उसने आपको वह सम्मान दिया जो आपसे पहले के नबियों को नहीं दिया, तो आपको ये दो नूर दिए।",
+    "अल्लाह की ओर दावत के तरीक़ों में से भलाई की शुभ सूचना देना है।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "सूरा अल-फ़ातिहा और सूरा अल-बक़रा के अंतिम भाग की श्रेष्ठता, और उन्हें पढ़ने तथा उनमें जो है उस पर अमल करने की प्रेरणा।",
+    "आसमान के दरवाज़े हैं जिनसे ईश्वरीय आदेश उतरता है, और वे केवल महान अल्लाह के आदेश से खुलते हैं।",
+    "नबी ﷺ का अपने रब के यहाँ सम्मान का वर्णन, कि उसने आपको वह सम्मान दिया जो आपसे पहले के नबियों को नहीं दिया, तो आपको ये दो नूर दिए।",
+    "अल्लाह की ओर दावत के तरीक़ों में से भलाई की शुभ सूचना देना है।"
+   ],
+   "backSentences": [
+    "The excellence of Surah Al-Fatihah and the last part of Surah Al-Baqarah, and the encouragement to read them and to act on what is in them.",
+    "The sky has doors from which the divine command descends, and they open only by the command of the great Allah.",
+    "The description of the honor of the Prophet ﷺ with his Lord, that He gave you the honor which He did not give to the prophets before you, so He gave you these two lights.",
+    "Among the methods of the invitation to Allah is giving the good news of good."
+   ],
+   "backTranslation": "The excellence of Surah Al-Fatihah and the last part of Surah Al-Baqarah, and the encouragement to read them and to act on what is in them. The sky has doors from which the divine command descends, and they open only by the command of the great Allah. The description of the honor of the Prophet ﷺ with his Lord, that He gave you the honor which He did not give to the prophets before you, so He gave you these two lights. Among the methods of the invitation to Allah is giving the good news of good.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5776:benefits",
+   "hadith": "5776",
+   "field": "benefits",
+   "ar": [
+    "فضل الصدقة والإحسان إلى المساكين وأبناء السبيل.",
+    "الصدقة تنتج بالبركة والمعونة من الله -تعالى-.",
+    "فضل أكل الإنسان من كسبه والإنفاق على العيال.",
+    "من الملائكة من هو موكل بالأرزاق أو السحاب.",
+    "إثبات كرامات الأولياء."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5776",
+   "sentences": [
+    "सदक़ा और मिस्कीनों तथा यात्रियों के साथ भलाई की श्रेष्ठता।",
+    "सदक़ा से महान अल्लाह की ओर से बरकत और सहायता प्राप्त होती है।",
+    "इनसान का अपनी कमाई से खाने और अपने परिवार पर ख़र्च करने की श्रेष्ठता।",
+    "फ़रिश्तों में कुछ ऐसे हैं जिन्हें रोज़ियों या बादलों पर नियुक्त किया गया है।",
+    "औलिया की करामतों का सिद्ध होना।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "सदक़ा और मिस्कीनों तथा यात्रियों के साथ भलाई की श्रेष्ठता।",
+    "सदक़ा से महान अल्लाह की ओर से बरकत और सहायता प्राप्त होती है।",
+    "इनसान का अपनी कमाई से खाने और अपने परिवार पर ख़र्च करने की श्रेष्ठता।",
+    "फ़रिश्तों में कुछ ऐसे हैं जिन्हें रोज़ियों या बादलों पर नियुक्त किया गया है।",
+    "औलिया की करामतों का सिद्ध होना।"
+   ],
+   "backSentences": [
+    "The excellence of charity and of goodness toward the poor and travellers.",
+    "From charity blessing and help are obtained from the great Allah.",
+    "The excellence of a human's eating from his own earnings and spending on his family.",
+    "Among the angels there are some who are appointed over provisions or clouds.",
+    "The proof of the miracles of the friends of Allah."
+   ],
+   "backTranslation": "The excellence of charity and of goodness toward the poor and travellers. From charity blessing and help are obtained from the great Allah. The excellence of a human's eating from his own earnings and spending on his family. Among the angels there are some who are appointed over provisions or clouds. The proof of the miracles of the friends of Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.malaikah",
+    "s.sadaqah",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "अबू सईद ख़ुदरी रज़ियल्लाहु अन्हु ने बताया कि वे नबी ﷺ के साथ एक सफ़र में थे, तो एक व्यक्ति ऊँटनी पर आया, वह दाएँ-बाएँ देख रहा था ताकि कोई ऐसी चीज़ पा ले जिससे अपनी ज़रूरत पूरी कर सके, तो नबी ﷺ ने कहा: जिसके पास सवारी से अधिक कुछ हो वह उसे उस पर सदक़ा कर दे जिसके पास सवारी नहीं, और जिसके पास खाने से अधिक कुछ हो वह उसे उस पर सदक़ा कर दे जिसके पास खाना नहीं।",
+    "रावी कहते हैं: यहाँ तक कि हमने समझ लिया «أنه لا حق لأحدنا» अपनी ज़रूरत से अधिक चीज़ में।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "अबू सईद ख़ुदरी रज़ियल्लाहु अन्हु ने बताया कि वे नबी ﷺ के साथ एक सफ़र में थे, तो एक व्यक्ति ऊँटनी पर आया, वह दाएँ-बाएँ देख रहा था ताकि कोई ऐसी चीज़ पा ले जिससे अपनी ज़रूरत पूरी कर सके, तो नबी ﷺ ने कहा: जिसके पास सवारी से अधिक कुछ हो वह उसे उस पर सदक़ा कर दे जिसके पास सवारी नहीं, और जिसके पास खाने से अधिक कुछ हो वह उसे उस पर सदक़ा कर दे जिसके पास खाना नहीं।\n\nरावी कहते हैं: यहाँ तक कि हमने समझ लिया «أنه لا حق لأحدنا» अपनी ज़रूरत से अधिक चीज़ में।",
+   "backSentences": [
+    "Abu Said al-Khudri, may Allah be pleased with him, told that they were with the Prophet ﷺ on a journey, so a man came on a she-camel, he was looking right and left so that he might find something with which he could fulfil his need, so the Prophet ﷺ said: the one who has something more than a mount, let him give it in charity to the one who has no mount, and the one who has something more than food, let him give it in charity to the one who has no food.",
+    "The narrator says: until we understood «أنه لا حق لأحدنا» in a thing beyond his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri, may Allah be pleased with him, told that they were with the Prophet ﷺ on a journey, so a man came on a she-camel, he was looking right and left so that he might find something with which he could fulfil his need, so the Prophet ﷺ said: the one who has something more than a mount, let him give it in charity to the one who has no mount, and the one who has something more than food, let him give it in charity to the one who has no food. The narrator says: until we understood «أنه لا حق لأحدنا» in a thing beyond his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "संकटों में सहयोग और आपसी ज़िम्मेदारी की प्रेरणा।",
+    "संपन्न व्यक्ति की ओर से ग़मख़्वारी करने का आदेश।",
+    "इमाम अपनी प्रजा की देखभाल करता है और उसे उसके सबसे सही मार्ग की ओर मार्गदर्शन देता है।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "संकटों में सहयोग और आपसी ज़िम्मेदारी की प्रेरणा।",
+    "संपन्न व्यक्ति की ओर से ग़मख़्वारी करने का आदेश।",
+    "इमाम अपनी प्रजा की देखभाल करता है और उसे उसके सबसे सही मार्ग की ओर मार्गदर्शन देता है।"
+   ],
+   "backSentences": [
+    "The encouragement of cooperation and mutual responsibility in crises.",
+    "The command of sympathy and sharing from the well-off person.",
+    "The imam looks after his subjects and guides them toward their most correct path."
+   ],
+   "backTranslation": "The encouragement of cooperation and mutual responsibility in crises. The command of sympathy and sharing from the well-off person. The imam looks after his subjects and guides them toward their most correct path.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:sharh",
+   "hadith": "6183",
+   "field": "sharh",
+   "ar": "تخبر أم المؤمنين عائشة رضي الله عنها عن رسول الله صلى الله عليه وسلم أنه كان يجتهد ويتقصد صوم الاثنين والخميس؛ لأن الأعمال تعرض فيهما على الله تعالى ، فأحبَّ صلى الله عليه وسلم أن يُعرض عمله وهو صائم، ولأنه تعالى يغفر فيهما لكل مسلم إلا المتشاحنين كما ورد في الأحاديث الأخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "उम्मुल मोमिनीन आइशा रज़ियल्लाहु अन्हा अल्लाह के रसूल ﷺ के बारे में बताती हैं कि वे सोमवार और बृहस्पतिवार का रोज़ा रखने का प्रयास करते और उसका ध्यान रखते थे;",
+    "क्योंकि इन दोनों दिनों में कर्म महान अल्लाह के सामने पेश किए जाते हैं, तो आप ﷺ ने पसंद किया कि आपका कर्म इस हाल में पेश हो कि आप रोज़े से हों, और इसलिए भी कि महान अल्लाह इन दोनों में हर मुसलमान को क्षमा कर देता है सिवाय आपस में बैर रखने वालों के, जैसा कि अन्य हदीसों में आया है।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "उम्मुल मोमिनीन आइशा रज़ियल्लाहु अन्हा अल्लाह के रसूल ﷺ के बारे में बताती हैं कि वे सोमवार और बृहस्पतिवार का रोज़ा रखने का प्रयास करते और उसका ध्यान रखते थे; क्योंकि इन दोनों दिनों में कर्म महान अल्लाह के सामने पेश किए जाते हैं, तो आप ﷺ ने पसंद किया कि आपका कर्म इस हाल में पेश हो कि आप रोज़े से हों, और इसलिए भी कि महान अल्लाह इन दोनों में हर मुसलमान को क्षमा कर देता है सिवाय आपस में बैर रखने वालों के, जैसा कि अन्य हदीसों में आया है।",
+   "backSentences": [
+    "The mother of the believers Aisha, may Allah be pleased with her, tells about the Messenger of Allah ﷺ that he used to make effort and take care to keep the fast of Monday and Thursday;",
+    "because on these two days deeds are presented before the great Allah, so you ﷺ liked that your deed be presented in the state that you are fasting, and also because the great Allah forgives on these two days every Muslim except those who hold enmity against each other, as has come in other hadiths."
+   ],
+   "backTranslation": "The mother of the believers Aisha, may Allah be pleased with her, tells about the Messenger of Allah ﷺ that he used to make effort and take care to keep the fast of Monday and Thursday; because on these two days deeds are presented before the great Allah, so you ﷺ liked that your deed be presented in the state that you are fasting, and also because the great Allah forgives on these two days every Muslim except those who hold enmity against each other, as has come in other hadiths.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.mumin",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "6183:benefits",
+   "hadith": "6183",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الاثنين والخميس لعظم فضلهما.",
+    "يستحب تحري أوقات الإجابة والقبول، وملؤها بالطاعة والعبادة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/6183",
+   "sentences": [
+    "सोमवार और बृहस्पतिवार के रोज़े का पसंदीदा होना, उनकी बड़ी श्रेष्ठता के कारण।",
+    "क़ुबूलियत और स्वीकार्यता के समयों की खोज करना और उन्हें आज्ञापालन और इबादत से भरना पसंदीदा है।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "सोमवार और बृहस्पतिवार के रोज़े का पसंदीदा होना, उनकी बड़ी श्रेष्ठता के कारण।",
+    "क़ुबूलियत और स्वीकार्यता के समयों की खोज करना और उन्हें आज्ञापालन और इबादत से भरना पसंदीदा है।"
+   ],
+   "backSentences": [
+    "The preferredness of the fast of Monday and Thursday, because of their great excellence.",
+    "It is preferred to seek the times of acceptance and approval and to fill them with obedience and worship."
+   ],
+   "backTranslation": "The preferredness of the fast of Monday and Thursday, because of their great excellence. It is preferred to seek the times of acceptance and approval and to fill them with obedience and worship.",
+   "glossaryTerms": [
+    "s.ibadah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10100:sharh",
+   "hadith": "10100",
+   "field": "sharh",
+   "ar": "بينا رجل يمشي في الطريق مسافرًا، أصابه العطش، فنزل بئرًا فشرب منها، وانتهى عطشه، فلما خرج وجد كلباً يأكل الطين المبتل الرطب بسبب العطش، من أجل أن يمص ما فيه من الماء، من شدة عطشه، فقال الرجل: والله لقد أصاب الكلب من العطش ما أصابني، ثم نزل البئر وملأ خفه ماء وأمسكه بفيه، وجعل يصعد بيديه، حتى صعد من البئر، فسقى الكلب، فلما سقى الكلب شكر الله له ذلك العمل وغفر له، وأدخله الجنة بسببه.\nولَمَّا حَدَّثَ صلى الله عليه وسلم الصحابةَ بهذا الحديث، سألوا النبي -عليه الصلاة والسلام- قالوا: يا رسول الله، إن لنا في البهائم أجرًا؟ يعني: تكون سببًا لنا في الأجر إذا سقيناها، قال: (في كل كبدٍ رطبةٍ أجر)؛ أي: في إروائها، فالكبد الرطبة تحتاج إلى الماء؛ لأنه لولا الماء ليبست وهلك الحيوان.\nوفي رواية: أن امرأة زانية من بني إسرائيل رأت كلباً يدور حول بئر عطشان، لكن لا يمكن أن يصل إلى الماء؛ فنزعت خفها فملأته ماء وسقت الكلب فغفر الله لها بسبب ذلك العمل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "एक व्यक्ति रास्ते में यात्रा कर रहा था, उसे प्यास लगी, तो वह एक कुएँ में उतरा और उससे पिया, और उसकी प्यास बुझ गई, फिर जब वह बाहर निकला तो उसने एक कुत्ते को देखा जो प्यास के कारण गीली ताज़ा मिट्टी खा रहा था, ताकि उसमें जो पानी है उसे चूसे, अपनी तीव्र प्यास के कारण, तो उस व्यक्ति ने कहा: अल्लाह की क़सम, कुत्ते को भी प्यास की वही तकलीफ़ पहुँची है जो मुझे पहुँची थी, फिर वह कुएँ में उतरा और अपना मोज़ा पानी से भरा और उसे अपने मुँह में पकड़ा, और अपने हाथों से चढ़ने लगा, यहाँ तक कि कुएँ से ऊपर आ गया, फिर उसने कुत्ते को पिलाया, तो जब उसने कुत्ते को पिलाया तो अल्लाह ने उसके उस कर्म की क़द्र की और उसे क्षमा कर दिया और उसके कारण उसे जन्नत में दाख़िल किया।",
+    "और जब आप ﷺ ने सहाबा को यह हदीस सुनाई तो उन्होंने नबी ﷺ से पूछा: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»?",
+    "अर्थात: यदि हम उन्हें पानी पिलाएँ तो वे हमारे लिए प्रतिफल का कारण बनेंगे, आपने कहा: («في كل كبدٍ رطبةٍ أجر»);",
+    "अर्थात: उसे तृप्त करने में, क्योंकि गीले कलेजे को पानी की आवश्यकता होती है;",
+    "क्योंकि यदि पानी न होता तो वह सूख जाता और प्राणी मर जाता।",
+    "और एक रिवायत में: बनी इसराईल की एक व्यभिचारिणी महिला ने एक प्यासे कुत्ते को कुएँ के चारों ओर घूमते देखा, पर वह पानी तक नहीं पहुँच सकता था;",
+    "तो उसने अपना मोज़ा उतारा और उसे पानी से भरा और कुत्ते को पिलाया, तो अल्लाह ने उसके उस कर्म के कारण उसे क्षमा कर दिया।"
+   ],
+   "breaks": [
+    0,
+    1,
+    5
+   ],
+   "text": "एक व्यक्ति रास्ते में यात्रा कर रहा था, उसे प्यास लगी, तो वह एक कुएँ में उतरा और उससे पिया, और उसकी प्यास बुझ गई, फिर जब वह बाहर निकला तो उसने एक कुत्ते को देखा जो प्यास के कारण गीली ताज़ा मिट्टी खा रहा था, ताकि उसमें जो पानी है उसे चूसे, अपनी तीव्र प्यास के कारण, तो उस व्यक्ति ने कहा: अल्लाह की क़सम, कुत्ते को भी प्यास की वही तकलीफ़ पहुँची है जो मुझे पहुँची थी, फिर वह कुएँ में उतरा और अपना मोज़ा पानी से भरा और उसे अपने मुँह में पकड़ा, और अपने हाथों से चढ़ने लगा, यहाँ तक कि कुएँ से ऊपर आ गया, फिर उसने कुत्ते को पिलाया, तो जब उसने कुत्ते को पिलाया तो अल्लाह ने उसके उस कर्म की क़द्र की और उसे क्षमा कर दिया और उसके कारण उसे जन्नत में दाख़िल किया।\n\nऔर जब आप ﷺ ने सहाबा को यह हदीस सुनाई तो उन्होंने नबी ﷺ से पूछा: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»? अर्थात: यदि हम उन्हें पानी पिलाएँ तो वे हमारे लिए प्रतिफल का कारण बनेंगे, आपने कहा: («في كل كبدٍ رطبةٍ أجر»); अर्थात: उसे तृप्त करने में, क्योंकि गीले कलेजे को पानी की आवश्यकता होती है; क्योंकि यदि पानी न होता तो वह सूख जाता और प्राणी मर जाता।\n\nऔर एक रिवायत में: बनी इसराईल की एक व्यभिचारिणी महिला ने एक प्यासे कुत्ते को कुएँ के चारों ओर घूमते देखा, पर वह पानी तक नहीं पहुँच सकता था; तो उसने अपना मोज़ा उतारा और उसे पानी से भरा और कुत्ते को पिलाया, तो अल्लाह ने उसके उस कर्म के कारण उसे क्षमा कर दिया।",
+   "backSentences": [
+    "A man was travelling on the road, thirst came upon him, so he went down into a well and drank from it, and his thirst ended, then when he came out he saw a dog eating wet fresh mud because of thirst, in order to suck the water in it, because of his intense thirst, so the man said: by Allah, the dog has been reached by the same trouble of thirst that reached me, then he went down into the well and filled his shoe with water and held it in his mouth, and began climbing with his hands, until he came up from the well, then he gave the dog to drink, so when he gave the dog to drink Allah appreciated that deed of his and forgave him and because of it made him enter Paradise.",
+    "And when you ﷺ narrated this hadith to the companions they asked the Prophet ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»?",
+    "That is: if we give them water to drink they will be a cause of reward for us, you said: («في كل كبدٍ رطبةٍ أجر»);",
+    "That is: in satisfying it, because a wet liver needs water;",
+    "because if there were no water it would dry up and the creature would die.",
+    "And in a narration: a woman of the Children of Israel who was an adulteress saw a thirsty dog going around a well, but it could not reach the water;",
+    "so she took off her shoe and filled it with water and gave the dog to drink, so Allah forgave her because of that deed."
+   ],
+   "backTranslation": "A man was travelling on the road, thirst came upon him, so he went down into a well and drank from it, and his thirst ended, then when he came out he saw a dog eating wet fresh mud because of thirst, in order to suck the water in it, because of his intense thirst, so the man said: by Allah, the dog has been reached by the same trouble of thirst that reached me, then he went down into the well and filled his shoe with water and held it in his mouth, and began climbing with his hands, until he came up from the well, then he gave the dog to drink, so when he gave the dog to drink Allah appreciated that deed of his and forgave him and because of it made him enter Paradise. And when you ﷺ narrated this hadith to the companions they asked the Prophet ﷺ: «قالوا: يا رسول الله، إن لنا في البهائم أجرًا»? That is: if we give them water to drink they will be a cause of reward for us, you said: («في كل كبدٍ رطبةٍ أجر»); That is: in satisfying it, because a wet liver needs water; because if there were no water it would dry up and the creature would die. And in a narration: a woman of the Children of Israel who was an adulteress saw a thirsty dog going around a well, but it could not reach the water; so she took off her shoe and filled it with water and gave the dog to drink, so Allah forgave her because of that deed.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.jannah",
+    "s.nabi",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "قالوا: يا رسول الله، إن لنا في البهائم أجرًا",
+    "في كل كبدٍ رطبةٍ أجر"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10100:benefits",
+   "hadith": "10100",
+   "field": "benefits",
+   "ar": [
+    "فضل الإحسان إلى كل مخلوق ذي حياة والحث عليه، وأن ذلك من أعمال الخير التي يكافئ الله عليها بالثواب العظيم.",
+    "فضل سقي الماء.",
+    "عموم رحمة الله -تعالى- حتى شملت الحيوان.",
+    "سعة فضل الله -سبحانه وتعالى- فقد يغفر الذنوب الكبيرة بعمل الخير اليسير.",
+    "لا ينبغي احتقار شيء من أعمال البر؛ لأنها قد تكون سبب غفران الذنوب."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10100",
+   "sentences": [
+    "हर जीवित प्राणी के साथ भलाई की श्रेष्ठता और उसकी प्रेरणा, और यह कि यह उन नेक कर्मों में से है जिन पर अल्लाह बड़े प्रतिफल से बदला देता है।",
+    "पानी पिलाने की श्रेष्ठता।",
+    "महान अल्लाह की रहमत की व्यापकता, यहाँ तक कि उसमें जानवर भी शामिल हुए।",
+    "पवित्र एवं महान अल्लाह की कृपा की विशालता, कि वह थोड़ी-सी भलाई के कर्म से बड़े गुनाह क्षमा कर देता है।",
+    "नेकी के किसी भी कर्म को तुच्छ नहीं समझना चाहिए;",
+    "क्योंकि वह गुनाहों की क्षमा का कारण हो सकता है।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "text": [
+    "हर जीवित प्राणी के साथ भलाई की श्रेष्ठता और उसकी प्रेरणा, और यह कि यह उन नेक कर्मों में से है जिन पर अल्लाह बड़े प्रतिफल से बदला देता है।",
+    "पानी पिलाने की श्रेष्ठता।",
+    "महान अल्लाह की रहमत की व्यापकता, यहाँ तक कि उसमें जानवर भी शामिल हुए।",
+    "पवित्र एवं महान अल्लाह की कृपा की विशालता, कि वह थोड़ी-सी भलाई के कर्म से बड़े गुनाह क्षमा कर देता है।",
+    "नेकी के किसी भी कर्म को तुच्छ नहीं समझना चाहिए; क्योंकि वह गुनाहों की क्षमा का कारण हो सकता है।"
+   ],
+   "backSentences": [
+    "The excellence of goodness toward every living creature and the encouragement to it, and that this is among the good deeds for which Allah rewards with a great reward.",
+    "The excellence of giving water to drink.",
+    "The vastness of the mercy of the great Allah, so far that animals were included in it.",
+    "The vastness of the favor of the pure and great Allah, that He forgives big sins by a deed of a little good.",
+    "No deed of righteousness should be considered insignificant;",
+    "because it may be a cause of the forgiveness of sins."
+   ],
+   "backTranslation": "The excellence of goodness toward every living creature and the encouragement to it, and that this is among the good deeds for which Allah rewards with a great reward. The excellence of giving water to drink. The vastness of the mercy of the great Allah, so far that animals were included in it. The vastness of the favor of the pure and great Allah, that He forgives big sins by a deed of a little good. No deed of righteousness should be considered insignificant; because it may be a cause of the forgiveness of sins.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "10552:sharh",
    "hadith": "10552",
    "field": "sharh",
@@ -103,6 +582,97 @@
     "s.malaikah",
     "s.quran",
     "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:sharh",
+   "hadith": "10656",
+   "field": "sharh",
+   "ar": "يبين الحديث الشريف أن النبي صلى الله عليه وسلم كان يصلي بالناس وهو حامل أمامة بنت العاص بنت ابنته زينب رضي الله عنهما حتى إنه حال ركوعه وسجوده يضعها فإذا قام حملها وهكذا، ويدل ذلك على أنه لا حرج في حمل الأطفال حال الصلاة.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "हदीस स्पष्ट करती है कि नबी ﷺ लोगों को नमाज़ पढ़ाते थे जबकि आप उमामा बिन्त अल-आस, अपनी बेटी ज़ैनब की बेटी, रज़ियल्लाहु अन्हुमा, को उठाए होते थे, यहाँ तक कि रुकू और सजदे की हालत में उन्हें नीचे रख देते, और जब खड़े होते तो उन्हें उठा लेते, और इसी तरह; और यह इस बात का प्रमाण है कि नमाज़ की हालत में बच्चों को उठाने में कोई हर्ज नहीं।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "हदीस स्पष्ट करती है कि नबी ﷺ लोगों को नमाज़ पढ़ाते थे जबकि आप उमामा बिन्त अल-आस, अपनी बेटी ज़ैनब की बेटी, रज़ियल्लाहु अन्हुमा, को उठाए होते थे, यहाँ तक कि रुकू और सजदे की हालत में उन्हें नीचे रख देते, और जब खड़े होते तो उन्हें उठा लेते, और इसी तरह; और यह इस बात का प्रमाण है कि नमाज़ की हालत में बच्चों को उठाने में कोई हर्ज नहीं।",
+   "backSentences": [
+    "The noble hadith makes clear that the Prophet ﷺ used to lead people in prayer while carrying Umamah daughter of Al-As, the daughter of his daughter Zaynab, may Allah be pleased with the two of them, so far that in the state of ruku and sujud he would put her down, and when he stood he would lift her, and so on; and this is proof that in the state of prayer there is no harm in carrying children."
+   ],
+   "backTranslation": "The noble hadith makes clear that the Prophet ﷺ used to lead people in prayer while carrying Umamah daughter of Al-As, the daughter of his daughter Zaynab, may Allah be pleased with the two of them, so far that in the state of ruku and sujud he would put her down, and when he stood he would lift her, and so on; and this is proof that in the state of prayer there is no harm in carrying children.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.salah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "10656:benefits",
+   "hadith": "10656",
+   "field": "benefits",
+   "ar": [
+    "تواضع النبي -صلى الله عليه وسلم-، وحسن خلقه، ورحمته بالكبير والصغير، فصلوات الله وسلامه عليه، فهو -صلى الله عليه وسلم- قدوة في حسن الخلق، وفي الرأفة، والرحمة، والحنان، ولا سيَّما على الصغار والضعفاء، كما أنَّ في الحديث بيان سماحة ويسر الشريعة.",
+    "جواز مثل هذه الحركة في الصلاة فرضًا أو نفلًا، من الإمام والمأموم والمنفرد، ولو بلا ضرورة إليها.",
+    "جواز ملامسة وحمل من تُخشى نجاسته، تغليبًا للأصل، وهو الطهارة على غلبة الظن، فاليقين لا يزول بالشك، فاليقين هو أصل طهارة الأشياء، والشك هو مظنة نجاسة ثياب الأطفال وأبدانهم، وأمامة وقت حمله لها بنت ثلاث سنين.",
+    "جواز دخول الأطفال المساجد إذا لم يحصل منهم أذية للمصلين، وإشغال لهم عن صلاتهم، وحُفِظوا من توسيخ المسجد وتنجيسه.",
+    "ترك مستحبات الصلاة عند الحاجة إلى تركها، فالحامل لهذه الطفلة لن يتمكن من وضع اليدين مقبوضتين على الصدر، ولا يتمكن من وضع الراحتين على الركبتين في الركوع، وغير ذلك من فضائل الصلاة.",
+    "في الحديث دليل على يسر الشريعة الإسلامية وسماحتها، حيث إن العمل القليل لا يبطل الصلاة، وكذا الكثير المتفرق."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/10656",
+   "sentences": [
+    "नबी ﷺ की विनम्रता, उनका सुंदर अख़लाक़, और बड़े-छोटे सब पर उनकी रहमत, तो उन पर अल्लाह की रहमत और सलाम हो; वे ﷺ सुंदर अख़लाक़, स्नेह, दया और ममता में आदर्श हैं, विशेषकर छोटों और कमज़ोरों के प्रति, और हदीस में शरीअत की सहजता और आसानी का भी वर्णन है।",
+    "नमाज़ में ऐसी हरकत का जायज़ होना, चाहे फ़र्ज़ नमाज़ हो या नफ़्ल, इमाम की ओर से, मुक़्तदी की ओर से और अकेले नमाज़ी की ओर से, चाहे उसकी आवश्यकता न हो।",
+    "जिसकी नापाकी की आशंका हो उसे छूना और उठाना जायज़ है, मूल स्थिति, यानी पवित्रता, को अनुमान की प्रबलता पर प्राथमिकता देते हुए, क्योंकि यक़ीन शक से नहीं जाता, तो यक़ीन चीज़ों की पवित्रता का मूल है, और शक बच्चों के कपड़ों और शरीरों की नापाकी का अंदेशा है, और उमामा उन्हें उठाए जाने के समय तीन वर्ष की थीं।",
+    "बच्चों का मस्जिदों में प्रवेश जायज़ है जब उनसे नमाज़ियों को कष्ट न पहुँचे और वे उन्हें नमाज़ से व्यस्त न करें, और वे मस्जिद को गंदा और नापाक करने से सुरक्षित रखे जाएँ।",
+    "नमाज़ के मुस्तहब कामों को छोड़ना जब उन्हें छोड़ने की आवश्यकता हो, क्योंकि इस बच्ची को उठाने वाला हाथों को छाती पर बाँधकर नहीं रख पाएगा, और रुकू में हथेलियों को घुटनों पर नहीं रख पाएगा, और नमाज़ की अन्य श्रेष्ठताओं को भी।",
+    "हदीस में इस्लामी शरीअत की सहजता और आसानी का प्रमाण है, क्योंकि थोड़ा-सा कर्म नमाज़ को नहीं तोड़ता, और इसी तरह बहुत-सा बिखरा हुआ कर्म भी।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "नबी ﷺ की विनम्रता, उनका सुंदर अख़लाक़, और बड़े-छोटे सब पर उनकी रहमत, तो उन पर अल्लाह की रहमत और सलाम हो; वे ﷺ सुंदर अख़लाक़, स्नेह, दया और ममता में आदर्श हैं, विशेषकर छोटों और कमज़ोरों के प्रति, और हदीस में शरीअत की सहजता और आसानी का भी वर्णन है।",
+    "नमाज़ में ऐसी हरकत का जायज़ होना, चाहे फ़र्ज़ नमाज़ हो या नफ़्ल, इमाम की ओर से, मुक़्तदी की ओर से और अकेले नमाज़ी की ओर से, चाहे उसकी आवश्यकता न हो।",
+    "जिसकी नापाकी की आशंका हो उसे छूना और उठाना जायज़ है, मूल स्थिति, यानी पवित्रता, को अनुमान की प्रबलता पर प्राथमिकता देते हुए, क्योंकि यक़ीन शक से नहीं जाता, तो यक़ीन चीज़ों की पवित्रता का मूल है, और शक बच्चों के कपड़ों और शरीरों की नापाकी का अंदेशा है, और उमामा उन्हें उठाए जाने के समय तीन वर्ष की थीं।",
+    "बच्चों का मस्जिदों में प्रवेश जायज़ है जब उनसे नमाज़ियों को कष्ट न पहुँचे और वे उन्हें नमाज़ से व्यस्त न करें, और वे मस्जिद को गंदा और नापाक करने से सुरक्षित रखे जाएँ।",
+    "नमाज़ के मुस्तहब कामों को छोड़ना जब उन्हें छोड़ने की आवश्यकता हो, क्योंकि इस बच्ची को उठाने वाला हाथों को छाती पर बाँधकर नहीं रख पाएगा, और रुकू में हथेलियों को घुटनों पर नहीं रख पाएगा, और नमाज़ की अन्य श्रेष्ठताओं को भी।",
+    "हदीस में इस्लामी शरीअत की सहजता और आसानी का प्रमाण है, क्योंकि थोड़ा-सा कर्म नमाज़ को नहीं तोड़ता, और इसी तरह बहुत-सा बिखरा हुआ कर्म भी।"
+   ],
+   "backSentences": [
+    "The humility of the Prophet ﷺ, his beautiful character, and his mercy on the big and the small, so upon him be the mercy of Allah and peace; he ﷺ is a model in beautiful character, affection, compassion and tenderness, especially toward the small and the weak, and in the hadith there is also the description of the ease and simplicity of the sharia.",
+    "The permissibility of such a movement in prayer, whether it is an obligatory prayer or a voluntary one, from the imam, from the follower and from the one praying alone, even if there is no need for it.",
+    "It is permissible to touch and to carry one of whom impurity is feared, giving priority to the original state, that is purity, over the strength of conjecture, because certainty does not go by doubt, so certainty is the origin of the purity of things, and doubt is the suspicion of impurity of the clothes and bodies of children, and Umamah at the time of his carrying her was three years old.",
+    "The entry of children into mosques is permissible when no harm from them reaches the worshippers and they do not keep them busy from their prayer, and they are kept safe from making the mosque dirty and impure.",
+    "Leaving the recommended acts of prayer when there is a need to leave them, because the one who carries this girl will not be able to keep the hands folded on the chest, and will not be able to place the palms on the knees in ruku, and the other excellences of prayer as well.",
+    "In the hadith there is proof of the ease and simplicity of the Islamic sharia, because a little work does not break the prayer, and likewise much scattered work."
+   ],
+   "backTranslation": "The humility of the Prophet ﷺ, his beautiful character, and his mercy on the big and the small, so upon him be the mercy of Allah and peace; he ﷺ is a model in beautiful character, affection, compassion and tenderness, especially toward the small and the weak, and in the hadith there is also the description of the ease and simplicity of the sharia. The permissibility of such a movement in prayer, whether it is an obligatory prayer or a voluntary one, from the imam, from the follower and from the one praying alone, even if there is no need for it. It is permissible to touch and to carry one of whom impurity is feared, giving priority to the original state, that is purity, over the strength of conjecture, because certainty does not go by doubt, so certainty is the origin of the purity of things, and doubt is the suspicion of impurity of the clothes and bodies of children, and Umamah at the time of his carrying her was three years old. The entry of children into mosques is permissible when no harm from them reaches the worshippers and they do not keep them busy from their prayer, and they are kept safe from making the mosque dirty and impure. Leaving the recommended acts of prayer when there is a need to leave them, because the one who carries this girl will not be able to keep the hands folded on the chest, and will not be able to place the palms on the knees in ruku, and the other excellences of prayer as well. In the hadith there is proof of the ease and simplicity of the Islamic sharia, because a little work does not break the prayer, and likewise much scattered work.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.masjid",
+    "s.nabi",
+    "s.ruku",
+    "s.salah",
     "s.saw"
    ],
    "keptArabic": [],
@@ -1091,6 +1661,10 @@
   }
  ],
  "left": [
+  {
+   "id": "5776:sharh",
+   "reason": "الشرح يعيد الحديث بلفظه (القرار 79): 51٪ من كلماته محفوظة بالعربية بقاعدة المدقق"
+  },
   {
    "id": "65523:sharh",
    "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
