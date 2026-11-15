@@ -147,6 +147,10 @@ type Spec = {
   /** The short lines of a text (the source, the takhrij, the headings) in the design's naskh (a plain Latin face for
    *  other scripts) instead of its decorative face, for a section its frame holds only so (decision 63). */
   plainShort?: boolean
+  /** A section of an ayah whose part between two waqf marks no card of the design holds at the ayah's least (64 px,
+   *  decision 67): its ayah as large as its card holds it, down to the body's least (45), as before decision 67, and
+   *  never left out (add-on 0072-add162 §2; decision 73). */
+  ayahLow?: boolean
 }
 
 /** Whether a design writes its short lines in a decorative face its least sizes make larger (add-on 0072-add170 §٢:
@@ -570,7 +574,7 @@ function rowsIll(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s
   if (b.kind === 'quote' && b.context && p.first) add('context', b.context, textFont(d.txt * 0.8, b.context, 'ar'), dpx(d.txt * 0.8, 'body') * 1.7, 'rtl', before())
   const first = rows.length ? 14 * s : 0
   if (b.kind === 'ayah') {
-    const px = Math.max(AYAH_LEAST, floorPx('body', d.big * s * grow))
+    const px = Math.max(d.ayahLow ? 0 : AYAH_LEAST, floorPx('body', d.big * s * grow))
     add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${px}px ${HAFS}`, px * d.bigLh, 'rtl', first, { balance: true, cling: true })
     const tag = p.parts > 1 ? partTag(deck.lang, b.ref, p.part, p.parts) : undefined
     const refFont = deco(d.ref, b.ref)
@@ -683,7 +687,7 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     // glyphs from the reader's page data, the print's end mark with them; a cut ayah stays in the Complex's face.
     const g = b.glyphs && p.parts === 1 && p.text.trim() === b.text.trim() ? b.glyphs : null
     // at the Hafs face's least (decision 67), the page's font as the Hafs face it is
-    const ap = Math.max(AYAH_LEAST, px(d.big, 'body'))
+    const ap = Math.max(d.ayahLow ? 0 : AYAH_LEAST, px(d.big, 'body'))
     if (g) add('lines', g.text, `400 ${ap}px '${g.family}'`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${ap}px ${HAFS}`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
@@ -774,6 +778,9 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
   // a design drawn from the art whose decorative short lines are larger by their letters: a section it holds only with
   // them in its naskh is held so (decision 63)
   const dp = decoUp(d) ? plainOf(d) : null
+  // and an ayah's part between two waqf marks no card holds at the ayah's least: measured as large as a card holds it
+  // (decision 73), only where it is not held at the least
+  const low = (x: Spec): Spec => ({ ...x, ayahLow: true })
   const ctx = measureCtx()
   const heights = new WeakMap<Block, Map<string, number>>()
   const fitting = new WeakMap<Block, Map<string, boolean>>()
@@ -803,7 +810,9 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
           const [top, bot] = inkOver([rows])
           return rowsHeight(rows) + top + bot
         }
-        return dp ? Math.min(h(d), h(dp)) : h(d)
+        const at64 = dp ? Math.min(h(d), h(dp)) : h(d)
+        if (block.kind !== 'ayah' || at64 <= m.room || m.fits(block, text, first, section)) return at64
+        return Math.min(at64, h(low(d)), ...(dp ? [h(low(dp))] : []))
       }),
     // Drawn smaller, as drawPage would, down to the design's scale floor (every text at its least size there, add-on
     // 0072-add162 §1): it fits when it fits at the smallest size scaleFor tries (scaleFor takes that size whatever the
@@ -817,7 +826,8 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
           if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
           return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
         }
-        return fitsIn(d) || (!!dp && fitsIn(dp))
+        const at64 = fitsIn(d) || (!!dp && fitsIn(dp))
+        return at64 || (block.kind === 'ayah' && (fitsIn(low(d)) || (!!dp && fitsIn(low(dp)))))
       }),
   }
   kept.byForm.set(form, m)
@@ -969,13 +979,20 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
     return { each, amiss }
   }
   const deco = fitAll(d0)
-  let each = deco.each
+  let cur = deco
+  let curD = d0
   // a section the design's frame holds only with its short lines in its naskh (decision 63): the layout measured its
   // texts so (measureFor: the lower of the two heights), and it is drawn so
   if (deco.amiss && decoUp(d0)) {
     const plain = fitAll(plainOf(d0))
-    if (!plain.amiss || (plain.each.every((e) => e.fits) && deco.each.some((e) => !e.fits))) each = plain.each
+    if (!plain.amiss || (plain.each.every((e) => e.fits) && deco.each.some((e) => !e.fits))) [cur, curD] = [plain, plainOf(d0)]
   }
+  // an ayah's part no card holds at the ayah's least: as large as its card holds it (decision 73)
+  if (cur.each.some((e) => !e.fits) && p.section.blocks.some((b) => b.kind === 'ayah')) {
+    const lowFit = fitAll({ ...curD, ayahLow: true })
+    if (lowFit.each.every((e) => e.fits)) cur = lowFit
+  }
+  const each = cur.each
   if (mine.length <= 1) m.set(p, each[0])
   else mine.forEach((x, k) => m!.set(x, each[k]))
   return m.get(p)!
