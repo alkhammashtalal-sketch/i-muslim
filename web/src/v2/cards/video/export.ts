@@ -134,7 +134,7 @@ export async function makeVideos(job: VideoJob): Promise<VideoFile[]> {
     for (const [k, clip] of clips.entries()) {
       check()
       if (isNative()) out.push(await nativeClip(clip, paint, nameOf(k, 'mp4'), k === 0, check, tell))
-      else out.push(await webClip(clip, paint, canvas, nameOf, k, check, tell))
+      else out.push(await webClip(clip, paint, (p) => cards.at(p, n), canvas, nameOf, k, check, tell))
       done += clip.frames
       tell(0)
     }
@@ -174,7 +174,7 @@ async function nativeClip(clip: Clip, paint: (p: number, on: CanvasRenderingCont
 }
 
 /** A clip in a browser: the canvas recorded in real time, a frame requested at each of the 30 a second. */
-async function webClip(clip: Clip, paint: (p: number) => Promise<void>, canvas: HTMLCanvasElement, nameOf: (k: number, ext: string) => string, k: number, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
+async function webClip(clip: Clip, paint: (p: number) => Promise<void>, ready: (p: number) => Promise<void>, canvas: HTMLCanvasElement, nameOf: (k: number, ext: string) => string, k: number, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
   const type = webType()
   if (!type) throw new Error('no video type')
   type Track = MediaStreamTrack & { requestFrame?: () => void }
@@ -207,9 +207,13 @@ async function webClip(clip: Clip, paint: (p: number) => Promise<void>, canvas: 
       // painted at every frame, the same picture too: a browser records a canvas only when it was drawn on (Chrome
       // drops requestFrame on an unchanged canvas, and a card at rest came out as one frame); and once more at the
       // end, so the last card has its whole 3 s
-      await paint(places[Math.min(f, places.length - 1)])
+      const at = places[Math.min(f, places.length - 1)]
+      await paint(at)
       track.requestFrame?.()
       if (f % 15 === 0) tell(f)
+      // a card come to rest: the cards the next turn shows drawn now, in its 2.4 s, not in the turn's 0.6 s (drawing
+      // them in the turn made the clip run late, and longer, on a busy machine)
+      if (f < places.length && Number.isInteger(at) && (f === 0 || places[f - 1] !== at)) await ready(at + 1)
     }
   } finally {
     if (rec.state !== 'inactive') rec.stop()
