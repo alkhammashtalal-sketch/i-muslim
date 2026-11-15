@@ -894,14 +894,20 @@
    "id": "quran:5:120",
    "ar": "لله وحده لا شريك له ملك السموات والأرض وما فيهن، وهو -سبحانه- على كل شيء قدير لا يعجزه شيء.",
    "sentences": [
-    "آسمانوں اور زمین اور ان میں جو کچھ ہے اس کی بادشاہی تنہا اللہ ہی کے لیے ہے، اس کا کوئی شریک نہیں، اور وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔"
+    "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ)، یعنی وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔"
    ],
-   "text": "آسمانوں اور زمین اور ان میں جو کچھ ہے اس کی بادشاہی تنہا اللہ ہی کے لیے ہے، اس کا کوئی شریک نہیں، اور وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔",
+   "text": "تنہا اللہ ہی کے لیے، اس کا کوئی شریک نہیں، (مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَا فِيهِنَّ ۚ وَهُوَ)، یعنی وہ، پاک ہے وہ، ہر چیز پر قادر ہے، کوئی چیز اسے عاجز نہیں کرتی۔",
    "backSentences": [
-    "The kingdom of the heavens and the earth and what is in them belongs to Allah alone, He has no partner, and He, glorified be He, is able to do all things, nothing makes Him helpless."
+    "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless."
    ],
-   "backTranslation": "The kingdom of the heavens and the earth and what is in them belongs to Allah alone, He has no partner, and He, glorified be He, is able to do all things, nothing makes Him helpless.",
+   "backTranslation": "For Allah alone, He has no partner, (mulku s-samawati wal'ardi wama fihinna wahuwa), that is, He, glorified be He, is able to do all things, nothing makes Him helpless.",
    "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "5:120",
+     "ar": "ملك السموات والأرض وما فيهن، وهو"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -1565,18 +1571,24 @@
    "id": "quran:7:24",
    "ar": "قال تعالى مخاطبًا آدم وحواء وإبليس: اهبطوا من السماء إلى الأرض، وسيكون بعضكم لبعض عدوًا، ولكم في الأرض مكان تستقرون فيه، وتتمتعون إلى انقضاء آجالكم.",
    "sentences": [
-    "اللہ تعالیٰ نے آدم، حوا اور ابلیس کو مخاطب کر کے فرمایا: آسمان سے زمین کی طرف اترو، اور تم میں سے بعض بعض کے دشمن ہوں گے، اور تمہارے لیے زمین میں ٹھکانا ہے جس میں تم ٹھہرو گے اور اپنی مدتیں ختم ہونے تک فائدہ اٹھاؤ گے۔"
+    "اللہ تعالیٰ نے آدم، حوا اور ابلیس کو مخاطب کر کے فرمایا: آسمان سے زمین کی طرف اترو، اور ایسا ہوگا کہ (بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ)، یعنی تمہارے لیے زمین میں ٹھکانا ہے جس میں تم ٹھہرو گے اور اپنی مدتیں ختم ہونے تک فائدہ اٹھاؤ گے۔"
    ],
+   "text": "اللہ تعالیٰ نے آدم، حوا اور ابلیس کو مخاطب کر کے فرمایا: آسمان سے زمین کی طرف اترو، اور ایسا ہوگا کہ (بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ)، یعنی تمہارے لیے زمین میں ٹھکانا ہے جس میں تم ٹھہرو گے اور اپنی مدتیں ختم ہونے تک فائدہ اٹھاؤ گے۔",
    "backSentences": [
-    "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Go down from the sky to the earth, and some of you will be enemies to others, and you will have in the earth a place in which you will settle and enjoy yourselves until the end of your terms."
+    "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Go down from the sky to the earth, and it will be that (ba'dukum liba'din 'aduwwun walakum fi l-'ardi), that is, you will have in the earth a place in which you will settle and enjoy yourselves until the end of your terms."
+   ],
+   "backTranslation": "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Go down from the sky to the earth, and it will be that (ba'dukum liba'din 'aduwwun walakum fi l-'ardi), that is, you will have in the earth a place in which you will settle and enjoy yourselves until the end of your terms.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "7:24",
+     "ar": "بعضكم لبعض عدوًا، ولكم في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null,
-   "text": "اللہ تعالیٰ نے آدم، حوا اور ابلیس کو مخاطب کر کے فرمایا: آسمان سے زمین کی طرف اترو، اور تم میں سے بعض بعض کے دشمن ہوں گے، اور تمہارے لیے زمین میں ٹھکانا ہے جس میں تم ٹھہرو گے اور اپنی مدتیں ختم ہونے تک فائدہ اٹھاؤ گے۔",
-   "backTranslation": "Allah the Exalted said, addressing Adam, Hawwa and Iblis: Go down from the sky to the earth, and some of you will be enemies to others, and you will have in the earth a place in which you will settle and enjoy yourselves until the end of your terms.",
-   "glossaryTerms": []
+   "reviewer": null
   },
   {
    "id": "quran:7:25",
@@ -3058,20 +3070,20 @@
    "id": "quran:10:6",
    "ar": "إن في تعاقب الليل والنهار وما خلق الله في السموات والأرض من عجائب الخلق وما فيهما من إبداع ونظام، لأدلة وحججًا واضحة لقوم يخشون عقاب الله وسخطه وعذابه.",
    "sentences": [
-    "بے شک ایک دوسرے کے پیچھے آنے میں (اللَّيْلِ وَالنَّهَارِ وَمَا خَلَقَ اللَّهُ فِي) آسمانوں اور زمین میں پیدا کی گئی مخلوق کے عجائب میں اور ان میں موجود تخلیقی کمال اور نظام میں ان لوگوں کے لیے واضح دلیلیں اور حجتیں ہیں جو اللہ کی سزا، اس کی ناراضی اور اس کے عذاب سے ڈرتے ہیں۔"
+    "بے شک ایک دوسرے کے پیچھے آنے میں (اللَّيْلِ وَالنَّهَارِ وَمَا خَلَقَ اللَّهُ فِي السَّمَاوَاتِ وَالْأَرْضِ)، یعنی مخلوق کے عجائب میں اور ان میں موجود تخلیقی کمال اور نظام میں ان لوگوں کے لیے واضح دلیلیں اور حجتیں ہیں جو اللہ کی سزا، اس کی ناراضی اور اس کے عذاب سے ڈرتے ہیں۔"
    ],
-   "text": "بے شک ایک دوسرے کے پیچھے آنے میں (اللَّيْلِ وَالنَّهَارِ وَمَا خَلَقَ اللَّهُ فِي) آسمانوں اور زمین میں پیدا کی گئی مخلوق کے عجائب میں اور ان میں موجود تخلیقی کمال اور نظام میں ان لوگوں کے لیے واضح دلیلیں اور حجتیں ہیں جو اللہ کی سزا، اس کی ناراضی اور اس کے عذاب سے ڈرتے ہیں۔",
+   "text": "بے شک ایک دوسرے کے پیچھے آنے میں (اللَّيْلِ وَالنَّهَارِ وَمَا خَلَقَ اللَّهُ فِي السَّمَاوَاتِ وَالْأَرْضِ)، یعنی مخلوق کے عجائب میں اور ان میں موجود تخلیقی کمال اور نظام میں ان لوگوں کے لیے واضح دلیلیں اور حجتیں ہیں جو اللہ کی سزا، اس کی ناراضی اور اس کے عذاب سے ڈرتے ہیں۔",
    "backSentences": [
-    "Indeed, in the succession of (al-layli wannahari wama khalaqa Allahu fi) the heavens and the earth, in the wonders of creation and the artistry and order in them, there are clear proofs and arguments for people who fear Allah's punishment, His anger and His torment."
+    "Indeed, in the succession of (al-layli wannahari wama khalaqa Allahu fi s-samawati wal'ardi), that is, in the wonders of creation and the artistry and order in them, there are clear proofs and arguments for people who fear Allah's punishment, His anger and His torment."
    ],
-   "backTranslation": "Indeed, in the succession of (al-layli wannahari wama khalaqa Allahu fi) the heavens and the earth, in the wonders of creation and the artistry and order in them, there are clear proofs and arguments for people who fear Allah's punishment, His anger and His torment.",
+   "backTranslation": "Indeed, in the succession of (al-layli wannahari wama khalaqa Allahu fi s-samawati wal'ardi), that is, in the wonders of creation and the artistry and order in them, there are clear proofs and arguments for people who fear Allah's punishment, His anger and His torment.",
    "glossaryTerms": [
     "m.allah"
    ],
    "partialQuotes": [
     {
      "ref": "10:6",
-     "ar": "الليل والنهار وما خلق الله في"
+     "ar": "الليل والنهار وما خلق الله في السموات والأرض"
     }
    ],
    "mark": "machine",
@@ -3791,17 +3803,23 @@
    "id": "quran:11:123",
    "ar": "ولله سبحانه وتعالى علم كل ما غاب في السموات والأرض، وإليه يُرْجَع الأمر كله يوم القيامة، فاعبده -أيها النبي- وفوِّض أمرك إليه، وما ربك بغافل عما تعملون من الخير والشر، وسيجازي كلاًّ بعمله.",
    "sentences": [
-    "اور اللہ پاک اور بلند ہی کے لیے آسمانوں اور زمین کی ہر پوشیدہ چیز کا علم ہے، اور اسی کی طرف سارا معاملہ قیامت کے دن لوٹایا جائے گا، تو اے نبی، اس کی عبادت کیجیے اور اپنا معاملہ اسی کے سپرد کر دیجیے، اور آپ کا رب اس سے غافل نہیں جو تم خیر اور شر کے کام کرتے ہو، اور وہ ہر ایک کو اس کے عمل کا بدلہ دے گا۔"
+    "اور اللہ پاک اور بلند ہی کے لیے ہر اس چیز کا علم ہے جو پوشیدہ ہے، (السَّمَاوَاتِ وَالْأَرْضِ وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ)، یعنی قیامت کے دن لوٹایا جائے گا، تو اے نبی، اس کی عبادت کیجیے اور اپنا معاملہ اسی کے سپرد کر دیجیے، اور آپ کا رب اس سے غافل نہیں جو تم خیر اور شر کے کام کرتے ہو، اور وہ ہر ایک کو اس کے عمل کا بدلہ دے گا۔"
    ],
-   "text": "اور اللہ پاک اور بلند ہی کے لیے آسمانوں اور زمین کی ہر پوشیدہ چیز کا علم ہے، اور اسی کی طرف سارا معاملہ قیامت کے دن لوٹایا جائے گا، تو اے نبی، اس کی عبادت کیجیے اور اپنا معاملہ اسی کے سپرد کر دیجیے، اور آپ کا رب اس سے غافل نہیں جو تم خیر اور شر کے کام کرتے ہو، اور وہ ہر ایک کو اس کے عمل کا بدلہ دے گا۔",
+   "text": "اور اللہ پاک اور بلند ہی کے لیے ہر اس چیز کا علم ہے جو پوشیدہ ہے، (السَّمَاوَاتِ وَالْأَرْضِ وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ)، یعنی قیامت کے دن لوٹایا جائے گا، تو اے نبی، اس کی عبادت کیجیے اور اپنا معاملہ اسی کے سپرد کر دیجیے، اور آپ کا رب اس سے غافل نہیں جو تم خیر اور شر کے کام کرتے ہو، اور وہ ہر ایک کو اس کے عمل کا بدلہ دے گا۔",
    "backSentences": [
-    "And to Allah, the Pure and Exalted, belongs the knowledge of everything hidden in the heavens and the earth, and to Him the whole matter is returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him; your Lord is not unaware of what you do of good and evil, and He will repay each according to his deeds."
+    "And to Allah, the Pure and Exalted, belongs the knowledge of everything that is hidden, (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, on the Day of Resurrection it will be returned, so worship Him, O Prophet, and entrust your affair to Him; your Lord is not unaware of what you do of good and evil, and He will repay each according to his deeds."
    ],
-   "backTranslation": "And to Allah, the Pure and Exalted, belongs the knowledge of everything hidden in the heavens and the earth, and to Him the whole matter is returned on the Day of Resurrection, so worship Him, O Prophet, and entrust your affair to Him; your Lord is not unaware of what you do of good and evil, and He will repay each according to his deeds.",
+   "backTranslation": "And to Allah, the Pure and Exalted, belongs the knowledge of everything that is hidden, (as-samawati wal'ardi wa'ilayhi yurja'u l-'amru kulluhu), that is, on the Day of Resurrection it will be returned, so worship Him, O Prophet, and entrust your affair to Him; your Lord is not unaware of what you do of good and evil, and He will repay each according to his deeds.",
    "glossaryTerms": [
     "m.nabi",
     "m.qiyamah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:123",
+     "ar": "السموات والأرض، وإليه يُرْجَع الأمر كله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -4171,19 +4189,25 @@
    "id": "quran:14:2",
    "ar": "الله الذي له ما في السموات وما في الأرض، خلقًا وملكًا وتصرُّفًا, فهو الذي يجب أن تكون العبادة له وحده. وسوف يصيب الذين لم يؤمنوا بالله ولم يتبعوا رسله يوم القيامة هلاك وعذاب شديد.",
    "sentences": [
-    "وہ اللہ جس کا ہے جو کچھ آسمانوں میں اور جو زمین میں ہے، پیدا کرنے، ملکیت اور تصرف کے اعتبار سے، تو وہی ہے جس کے لیے اکیلے عبادت ہونی چاہیے۔",
+    "(اللَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، پیدا کرنے، ملکیت اور تصرف کے اعتبار سے، تو وہی ہے جس کے لیے اکیلے عبادت ہونی چاہیے۔",
     "اور جو لوگ اللہ پر ایمان نہ لائے اور اس کے رسولوں کی پیروی نہ کی ان پر قیامت کے دن ہلاکت اور سخت عذاب آئے گا۔"
    ],
-   "text": "وہ اللہ جس کا ہے جو کچھ آسمانوں میں اور جو زمین میں ہے، پیدا کرنے، ملکیت اور تصرف کے اعتبار سے، تو وہی ہے جس کے لیے اکیلے عبادت ہونی چاہیے۔ اور جو لوگ اللہ پر ایمان نہ لائے اور اس کے رسولوں کی پیروی نہ کی ان پر قیامت کے دن ہلاکت اور سخت عذاب آئے گا۔",
+   "text": "(اللَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، پیدا کرنے، ملکیت اور تصرف کے اعتبار سے، تو وہی ہے جس کے لیے اکیلے عبادت ہونی چاہیے۔ اور جو لوگ اللہ پر ایمان نہ لائے اور اس کے رسولوں کی پیروی نہ کی ان پر قیامت کے دن ہلاکت اور سخت عذاب آئے گا۔",
    "backSentences": [
-    "Allah, to whom belongs all that is in the heavens and on the earth, in creation, ownership and disposal, so He is the One to whom worship alone must be directed.",
+    "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship alone must be directed.",
     "And those people who did not believe in Allah and did not follow His messengers will be struck on the Day of Resurrection by destruction and severe punishment."
    ],
-   "backTranslation": "Allah, to whom belongs all that is in the heavens and on the earth, in creation, ownership and disposal, so He is the One to whom worship alone must be directed. And those people who did not believe in Allah and did not follow His messengers will be struck on the Day of Resurrection by destruction and severe punishment.",
+   "backTranslation": "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship alone must be directed. And those people who did not believe in Allah and did not follow His messengers will be struck on the Day of Resurrection by destruction and severe punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.qiyamah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "14:2",
+     "ar": "الله الذي له ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5378,29 +5402,29 @@
    "id": "quran:16:49",
    "ar": "ولله وحده يسجد كل ما في السموات وما في الأرض مِن دابة، والملائكة يسجدون لله، وهم لا يستكبرون عن عبادته. وخصَّهم بالذكر بعد العموم لفَضْلهم وشرفهم وكثرة عبادتهم.",
    "sentences": [
-    "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور (وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ) اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔",
+    "اور اکیلے اللہ ہی کو سجدہ کرتا ہے ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ)، یعنی وہ اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔",
     "اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔"
    ],
-   "text": "اور اکیلے اللہ ہی کو وہ سب سجدہ کرتا ہے جو آسمانوں میں ہے اور (وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ) اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔ اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔",
+   "text": "اور اکیلے اللہ ہی کو سجدہ کرتا ہے ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مِن دَابَّةٍ وَالْمَلَائِكَةُ)، یعنی وہ اللہ کو سجدہ کرتے ہیں اور وہ اس کی عبادت سے تکبر نہیں کرتے۔ اور عمومی ذکر کے بعد انہیں خاص طور پر ذکر کیا ان کی فضیلت، شرف اور کثرتِ عبادت کی وجہ سے۔",
    "backSentences": [
-    "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah and are not arrogant toward worshipping Him.",
+    "And to Allah alone prostrates each one (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), that is, they prostrate to Allah and are not arrogant toward worshipping Him.",
     "And He mentioned them specifically after the general mention because of their merit, honour and abundant worship."
    ],
-   "backTranslation": "And to Allah alone prostrates everything in the heavens and (wama fi l-'ardi min dabbatin walmala'ikatu) prostrate to Allah and are not arrogant toward worshipping Him. And He mentioned them specifically after the general mention because of their merit, honour and abundant worship.",
+   "backTranslation": "And to Allah alone prostrates each one (ma fi s-samawati wama fi l-'ardi min dabbatin walmala'ikatu), that is, they prostrate to Allah and are not arrogant toward worshipping Him. And He mentioned them specifically after the general mention because of their merit, honour and abundant worship.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.malaikah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "16:49",
-     "ar": "وما في الأرض مِن دابة، والملائكة"
+     "ar": "ما في السموات وما في الأرض مِن دابة، والملائكة"
     }
    ],
-   "termExceptions": {
-    "m.malaikah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:16:54",
@@ -6195,19 +6219,25 @@
    "sentences": [
     "اور آپ کسی ایسی چیز کے بارے میں جس کے کرنے کا آپ ارادہ کریں ہرگز نہ کہیں: میں کل وہ کام کروں گا، مگر یہ کہ اپنی بات کو مشیت سے وابستہ کریں، تو کہیں: ان شاء اللہ۔",
     "اور بھول کے وقت اپنے رب کو یاد کریں یہ کہہ کر: ان شاء اللہ، اور جب بھی بھول جائیں تو اللہ کو یاد کریں،",
-    "کیونکہ اللہ کا ذکر بھولنے کو دور کر دیتا ہے، اور کہیں: امید ہے کہ میرا رب مجھے ہدایت اور بھلائی تک پہنچانے والے سب سے قریب راستوں کی طرف رہنمائی کرے گا۔"
+    "کیونکہ اللہ کا ذکر بھولنے کو دور کر دیتا ہے، (وَقُلْ عَسَىٰ أَن يَهْدِيَنِ رَبِّي لِأَقْرَبَ)، یعنی ہدایت اور بھلائی تک پہنچانے والے راستوں کی طرف۔"
    ],
-   "text": "اور آپ کسی ایسی چیز کے بارے میں جس کے کرنے کا آپ ارادہ کریں ہرگز نہ کہیں: میں کل وہ کام کروں گا، مگر یہ کہ اپنی بات کو مشیت سے وابستہ کریں، تو کہیں: ان شاء اللہ۔ اور بھول کے وقت اپنے رب کو یاد کریں یہ کہہ کر: ان شاء اللہ، اور جب بھی بھول جائیں تو اللہ کو یاد کریں، کیونکہ اللہ کا ذکر بھولنے کو دور کر دیتا ہے، اور کہیں: امید ہے کہ میرا رب مجھے ہدایت اور بھلائی تک پہنچانے والے سب سے قریب راستوں کی طرف رہنمائی کرے گا۔",
+   "text": "اور آپ کسی ایسی چیز کے بارے میں جس کے کرنے کا آپ ارادہ کریں ہرگز نہ کہیں: میں کل وہ کام کروں گا، مگر یہ کہ اپنی بات کو مشیت سے وابستہ کریں، تو کہیں: ان شاء اللہ۔ اور بھول کے وقت اپنے رب کو یاد کریں یہ کہہ کر: ان شاء اللہ، اور جب بھی بھول جائیں تو اللہ کو یاد کریں، کیونکہ اللہ کا ذکر بھولنے کو دور کر دیتا ہے، (وَقُلْ عَسَىٰ أَن يَهْدِيَنِ رَبِّي لِأَقْرَبَ)، یعنی ہدایت اور بھلائی تک پہنچانے والے راستوں کی طرف۔",
    "backSentences": [
     "And do not ever say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills.",
     "And remember your Lord when you forget, by saying: if Allah wills, and whenever you forget, remember Allah,",
-    "for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction."
+    "for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction."
    ],
-   "backTranslation": "And do not ever say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget, by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction.",
+   "backTranslation": "And do not ever say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget, by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:24",
+     "ar": "وقل: عسى أن يهديني ربي لأقرب"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -9826,14 +9856,25 @@
    "id": "quran:23:86",
    "ar": "قل مَن رب السموات السبع ورب العرش العظيم، الذي هو أعظم المخلوقات وأعلاها؟",
    "sentences": [
-    "کہہ دیں: سات آسمانوں کا رب اور عرشِ عظیم کا رب کون ہے، جو سب مخلوقات میں سب سے عظیم اور سب سے بلند ہے؟"
+    "[(ان سے) پوچھو کہ سات آسمانوں کا کون مالک ہے اور عرش عظیم کا (کون) مالک (ہے؟)] (سورہ مؤمنون 23:86) جو سب مخلوقات میں سب سے عظیم اور سب سے بلند ہے؟"
    ],
-   "text": "کہہ دیں: سات آسمانوں کا رب اور عرشِ عظیم کا رب کون ہے، جو سب مخلوقات میں سب سے عظیم اور سب سے بلند ہے؟",
+   "text": "[(ان سے) پوچھو کہ سات آسمانوں کا کون مالک ہے اور عرش عظیم کا (کون) مالک (ہے؟)] (سورہ مؤمنون 23:86) جو سب مخلوقات میں سب سے عظیم اور سب سے بلند ہے؟",
    "backSentences": [
-    "Say: who is the Lord of the seven heavens and the Lord of the Mighty Throne, which is the greatest and highest of creatures?"
+    "\"Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\"\" [23:86, in the Sahih International translation] which is the greatest and highest of creatures?"
    ],
-   "backTranslation": "Say: who is the Lord of the seven heavens and the Lord of the Mighty Throne, which is the greatest and highest of creatures?",
+   "backTranslation": "\"Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\"\" [23:86, in the Sahih International translation] which is the greatest and highest of creatures?",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:86",
+     "sura": 23,
+     "aya": 86,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "(ان سے) پوچھو کہ سات آسمانوں کا کون مالک ہے اور عرش عظیم کا (کون) مالک (ہے؟)"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -10692,31 +10733,31 @@
    "id": "quran:25:59",
    "ar": "الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى على العرش- أي علا وارتفع- استواءً يليق بجلاله، هو الرحمن، فاسأل - أيها النبي - به خبيرًا، يعني بذلك سبحانه نفسه الكريمة، فهو الذي يعلم صفاته وعظمته وجلاله. ولا أحد من البشر أعلم بالله ولا أخبر به من عبده ورسوله محمد صلى الله عليه وسلم.",
    "sentences": [
-    "جس نے پیدا کیا آسمانوں کو (وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ) یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔",
+    "(الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ)، یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔",
     "اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔"
    ],
-   "text": "جس نے پیدا کیا آسمانوں کو (وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ) یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔ اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔",
+   "text": "(الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ)، یعنی بلند ہوا اور اوپر ہوا، ایسا استواء جو اس کی شان کے لائق ہے، وہی رحمان ہے، تو اے نبی، اس کے بارے میں کسی باخبر سے پوچھیے، اس سے مراد سبحانہ و تعالیٰ کی اپنی ذاتِ کریم ہے، کیونکہ وہی اپنی صفات اور اپنی عظمت اور جلال کو جانتا ہے۔ اور انسانوں میں سے کوئی بھی اللہ کو اس کے بندے اور رسول محمد ﷺ سے زیادہ نہیں جانتا اور نہ ان سے زیادہ اس سے باخبر ہے۔",
    "backSentences": [
-    "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
+    "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
     "And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ."
    ],
-   "backTranslation": "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
+   "backTranslation": "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
     "m.rasul",
     "m.saw"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:59",
-     "ar": "والأرض وما بينهما في ستة أيام، ثم استوى على العرش"
+     "ar": "الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى على العرش"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:64",
@@ -19722,15 +19763,21 @@
    "id": "quran:49:18",
    "ar": "إن الله يعلم غيب السموات والأرض، لا يخفى عليه شيء من ذلك، والله بصير بأعمالكم وسيجازيكم عليها، إن خيرًا فخير، وإن شرًا فشر.",
    "sentences": [
-    "بے شک اللہ آسمانوں اور زمین کے غیب کو جانتا ہے، اس میں سے کوئی چیز اس سے پوشیدہ نہیں، اور اللہ تمہارے اعمال کو دیکھ رہا ہے اور وہ تمہیں ان کا بدلہ دے گا، اگر اچھے ہوں تو اچھا اور اگر برے ہوں تو برا۔"
+    "(إِنَّ اللَّهَ يَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ)، اس میں سے کوئی چیز اس سے پوشیدہ نہیں، اور اللہ تمہارے اعمال کو دیکھ رہا ہے اور وہ تمہیں ان کا بدلہ دے گا، اگر اچھے ہوں تو اچھا اور اگر برے ہوں تو برا۔"
    ],
-   "text": "بے شک اللہ آسمانوں اور زمین کے غیب کو جانتا ہے، اس میں سے کوئی چیز اس سے پوشیدہ نہیں، اور اللہ تمہارے اعمال کو دیکھ رہا ہے اور وہ تمہیں ان کا بدلہ دے گا، اگر اچھے ہوں تو اچھا اور اگر برے ہوں تو برا۔",
+   "text": "(إِنَّ اللَّهَ يَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ)، اس میں سے کوئی چیز اس سے پوشیدہ نہیں، اور اللہ تمہارے اعمال کو دیکھ رہا ہے اور وہ تمہیں ان کا بدلہ دے گا، اگر اچھے ہوں تو اچھا اور اگر برے ہوں تو برا۔",
    "backSentences": [
-    "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
+    "(inna Allaha ya'lamu ghayba s-samawati wal'ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
    ],
-   "backTranslation": "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
+   "backTranslation": "(inna Allaha ya'lamu ghayba s-samawati wal'ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "49:18",
+     "ar": "إن الله يعلم غيب السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -21113,19 +21160,30 @@
    "sentences": [
     "اور یقیناً ہم نے نوح کا ان کی قوم کے ساتھ قصہ نوح کے بعد والوں کے لیے عبرت اور اپنی قدرت کی دلیل کے طور پر باقی رکھا؛",
     "تاکہ وہ اس امت کے انجام سے عبرت اور نصیحت حاصل کریں جس نے اپنے رب کا انکار کیا، تو کیا کوئی ہے جو نصیحت حاصل کرے؟",
-    "پھر میرا عذاب اور میرا ڈرانا اس کے لیے کیسا تھا جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان کی لائی ہوئی بات سے نصیحت حاصل نہ کی؟",
+    "[سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا؟] (سورہ قمر 54:16) اس کے لیے جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان کی لائی ہوئی بات سے نصیحت حاصل نہ کی؟",
     "یقیناً وہ بہت بڑا اور دردناک تھا۔"
    ],
-   "text": "اور یقیناً ہم نے نوح کا ان کی قوم کے ساتھ قصہ نوح کے بعد والوں کے لیے عبرت اور اپنی قدرت کی دلیل کے طور پر باقی رکھا؛ تاکہ وہ اس امت کے انجام سے عبرت اور نصیحت حاصل کریں جس نے اپنے رب کا انکار کیا، تو کیا کوئی ہے جو نصیحت حاصل کرے؟ پھر میرا عذاب اور میرا ڈرانا اس کے لیے کیسا تھا جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان کی لائی ہوئی بات سے نصیحت حاصل نہ کی؟ یقیناً وہ بہت بڑا اور دردناک تھا۔",
+   "text": "اور یقیناً ہم نے نوح کا ان کی قوم کے ساتھ قصہ نوح کے بعد والوں کے لیے عبرت اور اپنی قدرت کی دلیل کے طور پر باقی رکھا؛ تاکہ وہ اس امت کے انجام سے عبرت اور نصیحت حاصل کریں جس نے اپنے رب کا انکار کیا، تو کیا کوئی ہے جو نصیحت حاصل کرے؟ [سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا؟] (سورہ قمر 54:16) اس کے لیے جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان کی لائی ہوئی بات سے نصیحت حاصل نہ کی؟ یقیناً وہ بہت بڑا اور دردناک تھا۔",
    "backSentences": [
     "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh;",
     "that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition?",
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
+    "\"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
+   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? \"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:16",
+     "sura": 54,
+     "aya": 16,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا؟"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -21157,16 +21215,27 @@
    "id": "quran:54:21",
    "ar": "فكيف كان عذابي ونذري لمن كفر بي، وكذَّب رسلي ولم يؤمن بهم؟ إنه كان عظيمًا مؤلمًا.",
    "sentences": [
-    "پھر میرا عذاب اور میرا ڈرانا اس کے لیے کیسا تھا جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان پر ایمان نہ لایا؟",
+    "[سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا] (سورہ قمر 54:21) اس کے لیے جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان پر ایمان نہ لایا؟",
     "یقیناً وہ بہت بڑا اور دردناک تھا۔"
    ],
-   "text": "پھر میرا عذاب اور میرا ڈرانا اس کے لیے کیسا تھا جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان پر ایمان نہ لایا؟ یقیناً وہ بہت بڑا اور دردناک تھا۔",
+   "text": "[سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا] (سورہ قمر 54:21) اس کے لیے جس نے میرا انکار کیا، میرے رسولوں کو جھٹلایا اور ان پر ایمان نہ لایا؟ یقیناً وہ بہت بڑا اور دردناک تھا۔",
    "backSentences": [
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them?",
+    "\"And how [severe] were My punishment and warning.\" [54:21, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not believe in them?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
+   "backTranslation": "\"And how [severe] were My punishment and warning.\" [54:21, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:21",
+     "sura": 54,
+     "aya": 21,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "سو (دیکھ لو کہ) میرا عذاب اور ڈرانا کیسا ہوا"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -22899,16 +22968,24 @@
    "id": "quran:57:5",
    "ar": "له ملك السموات والأرض، وإلى الله مصير أمور الخلائق في الآخرة، وسيجازيهم على أعمالهم.",
    "sentences": [
-    "آسمانوں اور زمین کی بادشاہی اسی کی ہے، اور آخرت میں مخلوقات کے تمام معاملات کا انجام اللہ ہی کی طرف ہے، اور وہ انہیں ان کے اعمال کا بدلہ دے گا۔"
+    "(لَّهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَإِلَى اللَّهِ)، یعنی آخرت میں مخلوقات کے تمام معاملات کا انجام ہے، اور وہ انہیں ان کے اعمال کا بدلہ دے گا۔"
    ],
-   "text": "آسمانوں اور زمین کی بادشاہی اسی کی ہے، اور آخرت میں مخلوقات کے تمام معاملات کا انجام اللہ ہی کی طرف ہے، اور وہ انہیں ان کے اعمال کا بدلہ دے گا۔",
+   "text": "(لَّهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۚ وَإِلَى اللَّهِ)، یعنی آخرت میں مخلوقات کے تمام معاملات کا انجام ہے، اور وہ انہیں ان کے اعمال کا بدلہ دے گا۔",
    "backSentences": [
-    "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds."
+    "(lahu mulku s-samawati wal'ardi wa'ila Allahi), that is, the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds."
    ],
-   "backTranslation": "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds.",
+   "backTranslation": "(lahu mulku s-samawati wal'ardi wa'ila Allahi), that is, the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds.",
    "glossaryTerms": [
-    "m.akhirah",
-    "m.allah"
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "57:5",
+     "ar": "له ملك السموات والأرض، وإلى الله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23031,15 +23108,21 @@
    "id": "quran:59:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في قَدَره وتدبيره وصنعه وتشريعه، يضع الأمور في مواضعها.",
    "sentences": [
-    "آسمانوں اور زمین میں جو کچھ ہے سب اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہ ایسا غالب ہے جس پر غلبہ نہیں پایا جا سکتا، اپنی تقدیر، تدبیر، کاری گری اور شریعت سازی میں حکمت والا ہے، ہر چیز کو اس کی جگہ پر رکھتا ہے۔"
+    "اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنی تقدیر، تدبیر، کاری گری اور شریعت سازی میں حکمت والا ہے، ہر چیز کو اس کی جگہ پر رکھتا ہے۔"
    ],
-   "text": "آسمانوں اور زمین میں جو کچھ ہے سب اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہ ایسا غالب ہے جس پر غلبہ نہیں پایا جا سکتا، اپنی تقدیر، تدبیر، کاری گری اور شریعت سازی میں حکمت والا ہے، ہر چیز کو اس کی جگہ پر رکھتا ہے۔",
+   "text": "اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنی تقدیر، تدبیر، کاری گری اور شریعت سازی میں حکمت والا ہے، ہر چیز کو اس کی جگہ پر رکھتا ہے۔",
    "backSentences": [
-    "Everything in the heavens and the earth declares Allah free of every matter that does not befit Him, and He is the Mighty who cannot be overcome, Wise in His decree, management, craftsmanship and lawgiving; He puts everything in its place."
+    "Declares Allah free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who cannot be overcome, Wise in His decree, management, craftsmanship and lawgiving; He puts everything in its place."
    ],
-   "backTranslation": "Everything in the heavens and the earth declares Allah free of every matter that does not befit Him, and He is the Mighty who cannot be overcome, Wise in His decree, management, craftsmanship and lawgiving; He puts everything in its place.",
+   "backTranslation": "Declares Allah free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who cannot be overcome, Wise in His decree, management, craftsmanship and lawgiving; He puts everything in its place.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23101,15 +23184,21 @@
    "id": "quran:61:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
-    "آسمانوں اور زمین میں جو کچھ ہے سب اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہ ایسا غالب ہے جس پر غلبہ نہیں پایا جا سکتا، اپنے اقوال اور افعال میں حکمت والا ہے۔"
+    "اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنے اقوال اور افعال میں حکمت والا ہے۔"
    ],
-   "text": "آسمانوں اور زمین میں جو کچھ ہے سب اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہ ایسا غالب ہے جس پر غلبہ نہیں پایا جا سکتا، اپنے اقوال اور افعال میں حکمت والا ہے۔",
+   "text": "اللہ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ وَهُوَ الْعَزِيزُ)، یعنی وہ جس پر غلبہ نہیں پایا جا سکتا، اپنے اقوال اور افعال میں حکمت والا ہے۔",
    "backSentences": [
-    "Everything in the heavens and the earth declares Allah free of every matter that does not befit Him, and He is the Mighty who cannot be overcome, Wise in His words and deeds."
+    "Declares Allah free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who cannot be overcome, Wise in His words and deeds."
    ],
-   "backTranslation": "Everything in the heavens and the earth declares Allah free of every matter that does not befit Him, and He is the Mighty who cannot be overcome, Wise in His words and deeds.",
+   "backTranslation": "Declares Allah free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who cannot be overcome, Wise in His words and deeds.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "61:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -23179,15 +23268,21 @@
    "id": "quran:62:1",
    "ar": "ينزِّه الله تعالى عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو وحده المالك لكل شيء، المتصرف فيه بلا منازع، المنزَّه عن كل نقص، العزيز الذي لا يغالَب، الحكيم في تدبيره وصنعه.",
    "sentences": [
-    "آسمانوں اور زمین میں جو کچھ ہے سب اللہ تعالیٰ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہی اکیلا ہر چیز کا مالک ہے، بلا مزاحمت اس میں تصرف کرنے والا، ہر عیب سے پاک، ایسا غالب جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور کاری گری میں حکمت والا ہے۔"
+    "اللہ تعالیٰ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، اور وہی اکیلا ہر چیز کا مالک ہے، بلا مزاحمت اس میں تصرف کرنے والا، ہر عیب سے پاک، ایسا غالب جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور کاری گری میں حکمت والا ہے۔"
    ],
-   "text": "آسمانوں اور زمین میں جو کچھ ہے سب اللہ تعالیٰ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، اور وہی اکیلا ہر چیز کا مالک ہے، بلا مزاحمت اس میں تصرف کرنے والا، ہر عیب سے پاک، ایسا غالب جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور کاری گری میں حکمت والا ہے۔",
+   "text": "اللہ تعالیٰ کو ہر اس بات سے پاک قرار دیتا ہے جو اس کے لائق نہیں، ہر ایک (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ)، اور وہی اکیلا ہر چیز کا مالک ہے، بلا مزاحمت اس میں تصرف کرنے والا، ہر عیب سے پاک، ایسا غالب جس پر غلبہ نہیں پایا جا سکتا، اپنی تدبیر اور کاری گری میں حکمت والا ہے۔",
    "backSentences": [
-    "Everything in the heavens and the earth declares Allah the Exalted free of every matter that does not befit Him; and He alone is the Owner of everything, disposing of it without opposition, free of every defect, Mighty so that He cannot be overcome, Wise in His management and craftsmanship."
+    "Declares Allah the Exalted free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi); and He alone is the Owner of everything, disposing of it without opposition, free of every defect, Mighty so that He cannot be overcome, Wise in His management and craftsmanship."
    ],
-   "backTranslation": "Everything in the heavens and the earth declares Allah the Exalted free of every matter that does not befit Him; and He alone is the Owner of everything, disposing of it without opposition, free of every defect, Mighty so that He cannot be overcome, Wise in His management and craftsmanship.",
+   "backTranslation": "Declares Allah the Exalted free of every matter that does not befit Him, each one (ma fi s-samawati wama fi l-'ardi); and He alone is the Owner of everything, disposing of it without opposition, free of every defect, Mighty so that He cannot be overcome, Wise in His management and craftsmanship.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "62:1",
+     "ar": "ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
