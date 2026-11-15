@@ -149,11 +149,13 @@
 
 /* MARK: the buttons: «احفظ الكل» and «شارك» (and «حفظ فيديو» when its switch is on), side by side */
 .cd-buttons {
+  flex-wrap: wrap;
   margin-top: 12px;
 }
+/* each label on one line: two buttons share the row while their labels fit, else each takes its own row */
 .cd-buttons > button {
-  flex: 1 1 0;
-  min-width: 0;
+  flex: 1 1 auto;
+  white-space: nowrap;
 }
 
 /* MARK: the card's sheet (a sheet over the builder) */
@@ -222,9 +224,12 @@
   display: flex;
   gap: 10px;
 }
+.cd-card-buttons {
+  flex-wrap: wrap;
+}
 .cd-card-buttons > button {
-  flex: 1 1 0;
-  min-width: 0;
+  flex: 1 1 auto;
+  white-space: nowrap;
 }
 
 /* MARK: «اختر تصميمك» and the options */

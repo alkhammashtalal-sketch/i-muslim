@@ -183,6 +183,12 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     let fan = await open(page, 'ar')
     await fan.hover()
     const group = page.getByTestId('cards-styles')
+    // every value data-flip takes, in order
+    await fan.evaluate((el) => {
+      const seen: string[] = []
+      ;(window as unknown as { __flips: string[] }).__flips = seen
+      new MutationObserver(() => seen.push(el.getAttribute('data-flip') ?? '')).observe(el, { attributes: true, attributeFilter: ['data-flip'] })
+    })
     await group.getByRole('radio', { name: 'الليل', exact: true }).click()
     await expect(fan).toHaveAttribute('data-style', 'night')
     await expect(fan).toHaveAttribute('data-flip', '1', { timeout: 30_000 })
@@ -192,9 +198,10 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
     expect(turns[0]).toBe('0s')
     expect(turns[1]).toBe('0.07s')
     await shot(page, 'fan-flip-ar-390')
-    await expect(fan).toHaveAttribute('data-flip', '2', { timeout: 2_000 })
+    // turned edge-on, the pictures changed, turned back: 1, 2, 0
+    await expect(fan).toHaveAttribute('data-flip', '0', { timeout: 3_000 })
     await expect(fan).toHaveAttribute('data-ready', 'true')
-    await expect(fan).toHaveAttribute('data-flip', '0', { timeout: 2_000 })
+    expect(await page.evaluate(() => (window as unknown as { __flips: string[] }).__flips)).toEqual(['1', '2', '0'])
     // «تقليل الحركة»: no turning over, no turning by itself
     await page.emulateMedia({ reducedMotion: 'reduce' })
     await page.reload()
