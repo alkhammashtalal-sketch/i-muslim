@@ -1569,18 +1569,24 @@
    "id": "quran:11:28",
    "ar": "قال نوح: يا قومي أرأيتم إن كنتُ على حجة ظاهرة من ربي فيما جئتكم به تبيِّن لكم أنني على الحق من عنده، وآتاني رحمة من عنده، وهي النبوة والرسالة فأخفاها عليكم بسبب جهلكم وغروركم، فهل يصح أن نُلْزمكم إياها بالإكراه وأنتم جاحدون بها؟ لا نفعل ذلك، ولكن نَكِل أمركم إلى الله حتى يقضي في أمركم ما يشاء.",
    "sentences": [
-    "Nuh berkata: Wahai kaumku, bagaimana pendapat kamu jika aku berada di atas hujah yang nyata daripada Tuhanku tentang apa yang aku bawa kepada kamu yang menjelaskan kepada kamu bahawa aku di atas kebenaran daripada-Nya, dan Dia memberiku rahmat daripada-Nya, iaitu kenabian dan risalah, lalu ia tersembunyi daripada kamu kerana kejahilan dan keangkuhan kamu, maka adakah wajar kami memaksa kamu menerimanya sedangkan kamu mengingkarinya?",
+    "Nuh berkata: (ya qawmi ara'aytum in kuntu 'ala), iaitu jika aku berada di atas hujah yang nyata daripada Tuhanku tentang apa yang aku bawa kepada kamu yang menjelaskan kepada kamu bahawa aku di atas kebenaran daripada-Nya, dan Dia memberiku rahmat daripada-Nya, iaitu kenabian dan risalah, lalu ia tersembunyi daripada kamu kerana kejahilan dan keangkuhan kamu, maka adakah wajar kami memaksa kamu menerimanya sedangkan kamu mengingkarinya?",
     "Kami tidak melakukan itu, tetapi kami menyerahkan urusan kamu kepada Allah sehingga Dia menetapkan dalam urusan kamu apa yang Dia kehendaki."
    ],
-   "text": "Nuh berkata: Wahai kaumku, bagaimana pendapat kamu jika aku berada di atas hujah yang nyata daripada Tuhanku tentang apa yang aku bawa kepada kamu yang menjelaskan kepada kamu bahawa aku di atas kebenaran daripada-Nya, dan Dia memberiku rahmat daripada-Nya, iaitu kenabian dan risalah, lalu ia tersembunyi daripada kamu kerana kejahilan dan keangkuhan kamu, maka adakah wajar kami memaksa kamu menerimanya sedangkan kamu mengingkarinya? Kami tidak melakukan itu, tetapi kami menyerahkan urusan kamu kepada Allah sehingga Dia menetapkan dalam urusan kamu apa yang Dia kehendaki.",
+   "text": "Nuh berkata: (ya qawmi ara'aytum in kuntu 'ala), iaitu jika aku berada di atas hujah yang nyata daripada Tuhanku tentang apa yang aku bawa kepada kamu yang menjelaskan kepada kamu bahawa aku di atas kebenaran daripada-Nya, dan Dia memberiku rahmat daripada-Nya, iaitu kenabian dan risalah, lalu ia tersembunyi daripada kamu kerana kejahilan dan keangkuhan kamu, maka adakah wajar kami memaksa kamu menerimanya sedangkan kamu mengingkarinya? Kami tidak melakukan itu, tetapi kami menyerahkan urusan kamu kepada Allah sehingga Dia menetapkan dalam urusan kamu apa yang Dia kehendaki.",
    "backSentences": [
-    "Nuh said: O my people, what do you think if I am on a clear proof from my Lord regarding what I brought you, which makes clear to you that I am on the truth from Him, and He gave me mercy from Him, which is prophethood and the message, and it was hidden from you because of your ignorance and conceit, is it fitting that we force it on you while you reject it?",
+    "Nuh said: (ya qawmi ara'aytum in kuntu 'ala), that is, if I am upon a clear proof from my Lord regarding what I brought you, which makes clear to you that I am on the truth from Him, and He gave me mercy from Him, which is prophethood and the message, and it was hidden from you because of your ignorance and conceit, is it fitting that we force it on you while you reject it?",
     "We do not do that, but we entrust your matter to Allah until He decides in your matter what He wills."
    ],
-   "backTranslation": "Nuh said: O my people, what do you think if I am on a clear proof from my Lord regarding what I brought you, which makes clear to you that I am on the truth from Him, and He gave me mercy from Him, which is prophethood and the message, and it was hidden from you because of your ignorance and conceit, is it fitting that we force it on you while you reject it? We do not do that, but we entrust your matter to Allah until He decides in your matter what He wills.",
+   "backTranslation": "Nuh said: (ya qawmi ara'aytum in kuntu 'ala), that is, if I am upon a clear proof from my Lord regarding what I brought you, which makes clear to you that I am on the truth from Him, and He gave me mercy from Him, which is prophethood and the message, and it was hidden from you because of your ignorance and conceit, is it fitting that we force it on you while you reject it? We do not do that, but we entrust your matter to Allah until He decides in your matter what He wills.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "11:28",
+     "ar": "يا قومي أرأيتم إن كنتُ على"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -5014,19 +5020,25 @@
    "id": "quran:14:2",
    "ar": "الله الذي له ما في السموات وما في الأرض، خلقًا وملكًا وتصرُّفًا, فهو الذي يجب أن تكون العبادة له وحده. وسوف يصيب الذين لم يؤمنوا بالله ولم يتبعوا رسله يوم القيامة هلاك وعذاب شديد.",
    "sentences": [
-    "Allah yang bagi-Nya apa yang ada di langit dan apa yang ada di bumi, dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata.",
+    "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata.",
     "Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras."
    ],
-   "text": "Allah yang bagi-Nya apa yang ada di langit dan apa yang ada di bumi, dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata. Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras.",
+   "text": "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), dari segi penciptaan, pemilikan dan pentadbiran, maka Dialah yang wajib ibadah itu bagi-Nya semata-mata. Dan akan menimpa orang-orang yang tidak beriman kepada Allah dan tidak mengikuti para Rasul-Nya pada Hari Kiamat kebinasaan dan azab yang keras.",
    "backSentences": [
-    "Allah, to whom belongs what is in the heavens and what is in the earth, in creation, ownership and disposal, so He is the One to whom worship must be for Him alone.",
+    "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship must be for Him alone.",
     "And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment."
    ],
-   "backTranslation": "Allah, to whom belongs what is in the heavens and what is in the earth, in creation, ownership and disposal, so He is the One to whom worship must be for Him alone. And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment.",
+   "backTranslation": "(Allahi lladhi lahu ma fi s-samawati wama fi l-'ardi), in creation, ownership and disposal, so He is the One to whom worship must be for Him alone. And there will befall those who did not believe in Allah and did not follow His Messengers on the Day of Resurrection destruction and severe punishment.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.qiyamah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "14:2",
+     "ar": "الله الذي له ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -7892,21 +7904,27 @@
    "id": "quran:15:85",
    "ar": "وما خلَقْنا السموات والأرض وما بينهما إلا بالحق دالتين على كمال خالقهما واقتداره، وأنه الذي لا تنبغي العبادة إلا له وحده لا شريك له. وإن الساعة التي تقوم فيها القيامة لآتية لا محالة؛ لتوفَّى كل نفس بما عملت، فاعف -أيها الرسول- عن المشركين، واصفح عنهم وتجاوز عما يفعلونه.",
    "sentences": [
-    "Dan Kami tidak menciptakan langit dan bumi serta apa yang di antara keduanya melainkan dengan kebenaran, menunjukkan kesempurnaan dan kekuasaan Penciptanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya.",
+    "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya.",
     "Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang;",
     "supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan."
    ],
-   "text": "Dan Kami tidak menciptakan langit dan bumi serta apa yang di antara keduanya melainkan dengan kebenaran, menunjukkan kesempurnaan dan kekuasaan Penciptanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya. Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang; supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan.",
+   "text": "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), dalam keadaan keduanya menunjukkan kesempurnaan dan kekuasaan Pencipta keduanya, dan bahawa Dialah yang tidak patut ibadah melainkan kepada-Nya sahaja, tiada sekutu bagi-Nya. Dan sesungguhnya Saat yang berlaku padanya Hari Kiamat itu pasti akan datang; supaya setiap jiwa dibalas sepenuhnya dengan apa yang telah dikerjakannya, maka maafkanlah, wahai Rasul, orang-orang musyrik, dan berlapang dadalah terhadap mereka serta lupakan apa yang mereka lakukan.",
    "backSentences": [
-    "And We did not create the heavens and the earth and what is between them except with truth, showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner.",
+    "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner.",
     "And indeed the Hour in which the Day of Resurrection takes place is bound to come;",
     "so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do."
    ],
-   "backTranslation": "And We did not create the heavens and the earth and what is between them except with truth, showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner. And indeed the Hour in which the Day of Resurrection takes place is bound to come; so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do.",
+   "backTranslation": "(wama khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), both showing the perfection and power of their Creator, and that He is the One to whom alone worship is due, with no partner. And indeed the Hour in which the Day of Resurrection takes place is bound to come; so that every soul is fully repaid for what it did; so pardon, O Messenger, the polytheists, and overlook them and forgive what they do.",
    "glossaryTerms": [
     "m.ibadah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "15:85",
+     "ar": "وما خلَقْنا السموات والأرض وما بينهما إلا بالحق"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -13276,19 +13294,25 @@
    "id": "quran:17:99",
    "ar": "أَغَفَل هؤلاء المشركون، فلم يتبصروا ويعلموا أن الله الذي خلق السموات والأرض وما فيهن من المخلوقات على غير مثال سابق، قادر على أن يخلق أمثالهم بعد فنائهم؟ وقد جعل الله لهؤلاء المشركين وقتًا محددًا لموتهم وعذابهم، لا شك أنه آتيهم، ومع وضوح الحق ودلائله أبى الكافرون إلا جحودًا لدين الله عزَّ وجلَّ.",
    "sentences": [
-    "Adakah orang-orang musyrik ini lalai, lalu tidak memerhati dan mengetahui bahawa Allah yang menciptakan langit dan bumi dan apa yang di dalamnya daripada makhluk tanpa contoh terdahulu, berkuasa menciptakan seumpama mereka selepas kebinasaan mereka?",
+    "Adakah orang-orang musyrik ini lalai, lalu tidak memerhati dan mengetahui (anna Allaha lladhi khalaqa s-samawati wal'arda), iaitu Dia menciptakan apa yang ada padanya daripada makhluk tanpa contoh terdahulu, berkuasa menciptakan seumpama mereka selepas kebinasaan mereka?",
     "Dan Allah telah menjadikan bagi orang-orang musyrik ini waktu yang ditentukan untuk kematian dan azab mereka, tidak syak ia akan datang kepada mereka, dan dengan jelasnya kebenaran dan bukti-buktinya orang-orang kafir enggan melainkan mengingkari agama Allah Yang Maha Perkasa lagi Maha Agung."
    ],
-   "text": "Adakah orang-orang musyrik ini lalai, lalu tidak memerhati dan mengetahui bahawa Allah yang menciptakan langit dan bumi dan apa yang di dalamnya daripada makhluk tanpa contoh terdahulu, berkuasa menciptakan seumpama mereka selepas kebinasaan mereka? Dan Allah telah menjadikan bagi orang-orang musyrik ini waktu yang ditentukan untuk kematian dan azab mereka, tidak syak ia akan datang kepada mereka, dan dengan jelasnya kebenaran dan bukti-buktinya orang-orang kafir enggan melainkan mengingkari agama Allah Yang Maha Perkasa lagi Maha Agung.",
+   "text": "Adakah orang-orang musyrik ini lalai, lalu tidak memerhati dan mengetahui (anna Allaha lladhi khalaqa s-samawati wal'arda), iaitu Dia menciptakan apa yang ada padanya daripada makhluk tanpa contoh terdahulu, berkuasa menciptakan seumpama mereka selepas kebinasaan mereka? Dan Allah telah menjadikan bagi orang-orang musyrik ini waktu yang ditentukan untuk kematian dan azab mereka, tidak syak ia akan datang kepada mereka, dan dengan jelasnya kebenaran dan bukti-buktinya orang-orang kafir enggan melainkan mengingkari agama Allah Yang Maha Perkasa lagi Maha Agung.",
    "backSentences": [
-    "Were these polytheists heedless, so they did not reflect and know that Allah, who created the heavens and the earth and the creatures in them without earlier model, is able to create their like after their destruction?",
+    "Were these polytheists heedless, so they did not reflect and know (anna Allaha lladhi khalaqa s-samawati wal'arda), that is, He created what is in them of creatures without earlier model, is able to create their like after their destruction?",
     "And Allah has made for these polytheists a fixed time for their death and punishment, no doubt it will come to them, and despite the clarity of the truth and its evidences, the disbelievers refused except denying the religion of Allah the Almighty, the Majestic."
    ],
-   "backTranslation": "Were these polytheists heedless, so they did not reflect and know that Allah, who created the heavens and the earth and the creatures in them without earlier model, is able to create their like after their destruction? And Allah has made for these polytheists a fixed time for their death and punishment, no doubt it will come to them, and despite the clarity of the truth and its evidences, the disbelievers refused except denying the religion of Allah the Almighty, the Majestic.",
+   "backTranslation": "Were these polytheists heedless, so they did not reflect and know (anna Allaha lladhi khalaqa s-samawati wal'arda), that is, He created what is in them of creatures without earlier model, is able to create their like after their destruction? And Allah has made for these polytheists a fixed time for their death and punishment, no doubt it will come to them, and despite the clarity of the truth and its evidences, the disbelievers refused except denying the religion of Allah the Almighty, the Majestic.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.mushrikun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "17:99",
+     "ar": "أن الله الذي خلق السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -14046,19 +14070,25 @@
    "sentences": [
     "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah.",
     "Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah;",
-    "kerana zikir kepada Allah menghilangkan lupa, dan katakanlah: mudah-mudahan Tuhanku memberi aku petunjuk kepada jalan yang paling dekat yang menyampaikan kepada petunjuk dan kebenaran."
+    "kerana zikir kepada Allah menghilangkan lupa, (waqul 'asa an yahdiyani rabbi li'aqraba), iaitu kepada jalan-jalan yang menyampaikan kepada petunjuk dan kebenaran."
    ],
-   "text": "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah. Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah; kerana zikir kepada Allah menghilangkan lupa, dan katakanlah: mudah-mudahan Tuhanku memberi aku petunjuk kepada jalan yang paling dekat yang menyampaikan kepada petunjuk dan kebenaran.",
+   "text": "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah. Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah; kerana zikir kepada Allah menghilangkan lupa, (waqul 'asa an yahdiyani rabbi li'aqraba), iaitu kepada jalan-jalan yang menyampaikan kepada petunjuk dan kebenaran.",
    "backSentences": [
     "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills.",
     "And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah,",
-    "for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction."
+    "for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction."
    ],
-   "backTranslation": "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction.",
+   "backTranslation": "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:24",
+     "ar": "وقل: عسى أن يهديني ربي لأقرب"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -14071,19 +14101,25 @@
    "sentences": [
     "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah.",
     "Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah;",
-    "kerana zikir kepada Allah menghilangkan lupa, dan katakanlah: mudah-mudahan Tuhanku memberi aku petunjuk kepada jalan yang paling dekat yang menyampaikan kepada petunjuk dan kebenaran."
+    "kerana zikir kepada Allah menghilangkan lupa, (waqul 'asa an yahdiyani rabbi li'aqraba), iaitu kepada jalan-jalan yang menyampaikan kepada petunjuk dan kebenaran."
    ],
-   "text": "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah. Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah; kerana zikir kepada Allah menghilangkan lupa, dan katakanlah: mudah-mudahan Tuhanku memberi aku petunjuk kepada jalan yang paling dekat yang menyampaikan kepada petunjuk dan kebenaran.",
+   "text": "Dan janganlah engkau sekali-kali berkata tentang sesuatu yang engkau azam melakukannya: aku akan melakukan perkara itu esok, melainkan engkau mengaitkan perkataan engkau dengan kehendak Allah, maka katakanlah: insya-Allah. Dan ingatlah Tuhan engkau ketika lupa dengan ucapan: insya-Allah, dan setiap kali engkau lupa maka ingatlah Allah; kerana zikir kepada Allah menghilangkan lupa, (waqul 'asa an yahdiyani rabbi li'aqraba), iaitu kepada jalan-jalan yang menyampaikan kepada petunjuk dan kebenaran.",
    "backSentences": [
     "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills.",
     "And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah,",
-    "for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction."
+    "for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction."
    ],
-   "backTranslation": "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, and say: perhaps my Lord will guide me to the nearest ways leading to guidance and right direction.",
+   "backTranslation": "And never say of anything you intend to do: I will do that thing tomorrow, unless you attach your words to the will of Allah, so say: if Allah wills. And remember your Lord when you forget by saying: if Allah wills, and whenever you forget, remember Allah, for the remembrance of Allah removes forgetfulness, (waqul 'asa an yahdiyani rabbi li'aqraba), that is, to the ways leading to guidance and right direction.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:24",
+     "ar": "وقل: عسى أن يهديني ربي لأقرب"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -14111,19 +14147,25 @@
    "id": "quran:18:26",
    "ar": "وإذا سُئلت -أيها الرسول- عن مدة لبثهم في الكهف، وليس عندك علم في ذلك وتوقيف من الله، فلا تتقدم فيه بشيء، بل قل: الله أعلم بمدة لبثهم، له غيب السموات والأرض، أَبْصِرْ به وأسمع، أي: تعجب من كمال بصره وسمعه وإحاطته بكل شيء. ليس للخلق أحد غيره يتولى أمورهم، وليس له شريك في حكمه وقضائه وتشريعه، سبحانه وتعالى.",
    "sentences": [
-    "Dan apabila engkau ditanya, wahai Rasul, tentang tempoh tinggal mereka di gua, sedang engkau tidak mempunyai ilmu tentang itu dan pemberitahuan daripada Allah, maka janganlah engkau mendahului padanya dengan sesuatu, bahkan katakanlah: Allah lebih mengetahui tempoh tinggal mereka, bagi-Nya perkara ghaib langit dan bumi, alangkah terang penglihatan-Nya dan alangkah jelas pendengaran-Nya, iaitu: hairanlah akan sempurnanya penglihatan-Nya dan pendengaran-Nya dan liputan-Nya terhadap segala sesuatu.",
+    "Dan apabila engkau ditanya, wahai Rasul, tentang tempoh tinggal mereka di gua, sedang engkau tidak mempunyai ilmu tentang itu dan pemberitahuan daripada Allah, maka janganlah engkau mendahului padanya dengan sesuatu, bahkan katakanlah: Allah lebih mengetahui tempoh tinggal mereka, (lahu ghaybu s-samawati wal'ardi absir bihi wa'asmi'), iaitu: hairanlah akan sempurnanya penglihatan-Nya dan pendengaran-Nya dan liputan-Nya terhadap segala sesuatu.",
     "Tiada bagi makhluk sesiapa selain-Nya yang mengurus urusan mereka, dan tiada bagi-Nya sekutu dalam hukum-Nya, ketetapan-Nya dan syariat-Nya, Maha Suci lagi Maha Tinggi."
    ],
-   "text": "Dan apabila engkau ditanya, wahai Rasul, tentang tempoh tinggal mereka di gua, sedang engkau tidak mempunyai ilmu tentang itu dan pemberitahuan daripada Allah, maka janganlah engkau mendahului padanya dengan sesuatu, bahkan katakanlah: Allah lebih mengetahui tempoh tinggal mereka, bagi-Nya perkara ghaib langit dan bumi, alangkah terang penglihatan-Nya dan alangkah jelas pendengaran-Nya, iaitu: hairanlah akan sempurnanya penglihatan-Nya dan pendengaran-Nya dan liputan-Nya terhadap segala sesuatu. Tiada bagi makhluk sesiapa selain-Nya yang mengurus urusan mereka, dan tiada bagi-Nya sekutu dalam hukum-Nya, ketetapan-Nya dan syariat-Nya, Maha Suci lagi Maha Tinggi.",
+   "text": "Dan apabila engkau ditanya, wahai Rasul, tentang tempoh tinggal mereka di gua, sedang engkau tidak mempunyai ilmu tentang itu dan pemberitahuan daripada Allah, maka janganlah engkau mendahului padanya dengan sesuatu, bahkan katakanlah: Allah lebih mengetahui tempoh tinggal mereka, (lahu ghaybu s-samawati wal'ardi absir bihi wa'asmi'), iaitu: hairanlah akan sempurnanya penglihatan-Nya dan pendengaran-Nya dan liputan-Nya terhadap segala sesuatu. Tiada bagi makhluk sesiapa selain-Nya yang mengurus urusan mereka, dan tiada bagi-Nya sekutu dalam hukum-Nya, ketetapan-Nya dan syariat-Nya, Maha Suci lagi Maha Tinggi.",
    "backSentences": [
-    "And when you are asked, O Messenger, about the duration of their stay in the cave, while you have no knowledge of that and no notification from Allah, do not go ahead with anything about it, but say: Allah knows best the duration of their stay, to Him belongs the unseen of the heavens and the earth, how clear is His seeing and how clear His hearing, that is: marvel at the perfection of His seeing, hearing and encompassing of everything.",
+    "And when you are asked, O Messenger, about the duration of their stay in the cave, while you have no knowledge of that and no notification from Allah, do not go ahead with anything about it, but say: Allah knows best the duration of their stay, (lahu ghaybu s-samawati wal'ardi absir bihi wa'asmi'), that is: marvel at the perfection of His seeing, hearing and encompassing of everything.",
     "None of creation other than Him manages their affairs, and He has no partner in His judgement, decree and legislation, the Glorified, the Exalted."
    ],
-   "backTranslation": "And when you are asked, O Messenger, about the duration of their stay in the cave, while you have no knowledge of that and no notification from Allah, do not go ahead with anything about it, but say: Allah knows best the duration of their stay, to Him belongs the unseen of the heavens and the earth, how clear is His seeing and how clear His hearing, that is: marvel at the perfection of His seeing, hearing and encompassing of everything. None of creation other than Him manages their affairs, and He has no partner in His judgement, decree and legislation, the Glorified, the Exalted.",
+   "backTranslation": "And when you are asked, O Messenger, about the duration of their stay in the cave, while you have no knowledge of that and no notification from Allah, do not go ahead with anything about it, but say: Allah knows best the duration of their stay, (lahu ghaybu s-samawati wal'ardi absir bihi wa'asmi'), that is: marvel at the perfection of His seeing, hearing and encompassing of everything. None of creation other than Him manages their affairs, and He has no partner in His judgement, decree and legislation, the Glorified, the Exalted.",
    "glossaryTerms": [
     "m.allah",
     "m.rasul",
     "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "18:26",
+     "ar": "له غيب السموات والأرض، أَبْصِرْ به وأسمع"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -18031,24 +18073,24 @@
    "id": "quran:20:6",
    "ar": "له ما في السموات وما في الأرض وما بينهما وما تحت الأرض، خَلْقًا ومُلْكًا وتدبيرًا.",
    "sentences": [
-    "Kepunyaan-Nya apa yang di langit dan (wama fi l-'ardi wama baynahuma wama tahta) bumi, dari segi penciptaan, pemilikan dan pengaturan."
+    "(lahu ma fi s-samawati wama fi l-'ardi wama baynahuma wama tahta), iaitu di bawah bumi, dari segi penciptaan, pemilikan dan pengaturan."
    ],
-   "text": "Kepunyaan-Nya apa yang di langit dan (wama fi l-'ardi wama baynahuma wama tahta) bumi, dari segi penciptaan, pemilikan dan pengaturan.",
+   "text": "(lahu ma fi s-samawati wama fi l-'ardi wama baynahuma wama tahta), iaitu di bawah bumi, dari segi penciptaan, pemilikan dan pengaturan.",
    "backSentences": [
-    "To Him belongs what is in the heavens, and (wama fi l-'ardi wama baynahuma wama tahta) earth, in creation, ownership and management."
+    "(lahu ma fi s-samawati wama fi l-'ardi wama baynahuma wama tahta), that is, beneath the earth, in creation, ownership and management."
    ],
-   "backTranslation": "To Him belongs what is in the heavens, and (wama fi l-'ardi wama baynahuma wama tahta) earth, in creation, ownership and management.",
+   "backTranslation": "(lahu ma fi s-samawati wama fi l-'ardi wama baynahuma wama tahta), that is, beneath the earth, in creation, ownership and management.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "20:6",
-     "ar": "وما في الأرض وما بينهما وما تحت"
+     "ar": "له ما في السموات وما في الأرض وما بينهما وما تحت"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:20:7",
@@ -21587,27 +21629,31 @@
    "id": "quran:21:30",
    "ar": "أولم يعلم هؤلاء الذين كفروا أن السموات والأرض كانتا ملتصقتين لا فاصل بينهما، فلا مطر من السماء ولا نبات من الأرض، ففصلناهما بقدرتنا، وأنزلنا المطر من السماء، وأخرجنا النبات من الأرض، وجعلنا من الماء كل شيء حي، أفلا يؤمن هؤلاء الجاحدون فيصدقوا بما يشاهدونه، ويخصُّوا الله بالعبادة؟",
    "sentences": [
-    "Tidakkah orang-orang yang kafir ini mengetahui bahawa langit dan bumi dahulunya bercantum tiada pemisah antara keduanya, maka tiada hujan daripada langit dan tiada tumbuhan daripada bumi, lalu Kami memisahkan keduanya dengan kekuasaan Kami, dan Kami menurunkan hujan daripada langit, dan mengeluarkan tumbuhan daripada bumi, (waja'alna mina l-ma'i kulla shay'in hayyin afala) tidakkah orang-orang yang mengingkari ini beriman lalu membenarkan apa yang mereka saksikan, dan mengkhususkan ibadah kepada Allah?"
+    "Tidakkah mereka ini mengetahui (alladhina kafaru anna s-samawati wal'arda kanata), iaitu dahulunya bercantum tiada pemisah antara keduanya, maka tiada hujan daripada langit dan tiada tumbuhan daripada bumi, lalu Kami memisahkan keduanya dengan kekuasaan Kami, dan Kami menurunkan hujan daripada langit, dan mengeluarkan tumbuhan daripada bumi, (waja'alna mina l-ma'i kulla shay'in hayyin afala) tidakkah orang-orang yang mengingkari ini beriman lalu membenarkan apa yang mereka saksikan, dan mengkhususkan ibadah kepada Allah?"
    ],
-   "text": "Tidakkah orang-orang yang kafir ini mengetahui bahawa langit dan bumi dahulunya bercantum tiada pemisah antara keduanya, maka tiada hujan daripada langit dan tiada tumbuhan daripada bumi, lalu Kami memisahkan keduanya dengan kekuasaan Kami, dan Kami menurunkan hujan daripada langit, dan mengeluarkan tumbuhan daripada bumi, (waja'alna mina l-ma'i kulla shay'in hayyin afala) tidakkah orang-orang yang mengingkari ini beriman lalu membenarkan apa yang mereka saksikan, dan mengkhususkan ibadah kepada Allah?",
+   "text": "Tidakkah mereka ini mengetahui (alladhina kafaru anna s-samawati wal'arda kanata), iaitu dahulunya bercantum tiada pemisah antara keduanya, maka tiada hujan daripada langit dan tiada tumbuhan daripada bumi, lalu Kami memisahkan keduanya dengan kekuasaan Kami, dan Kami menurunkan hujan daripada langit, dan mengeluarkan tumbuhan daripada bumi, (waja'alna mina l-ma'i kulla shay'in hayyin afala) tidakkah orang-orang yang mengingkari ini beriman lalu membenarkan apa yang mereka saksikan, dan mengkhususkan ibadah kepada Allah?",
    "backSentences": [
-    "Do these disbelievers not know that the heavens and the earth were joined together with no separation between them, so no rain from the sky and no plants from the earth, then We separated them by Our power, and sent down rain from the sky, and brought forth plants from the earth, (waja'alna mina l-ma'i kulla shay'in hayyin afala) will these deniers not believe and affirm what they witness, and devote worship to Allah alone?"
+    "Do these not know (alladhina kafaru anna s-samawati wal'arda kanata), that is, they were joined together with no separation between them, so no rain from the sky and no plants from the earth, then We separated them by Our power, and sent down rain from the sky, and brought forth plants from the earth, (waja'alna mina l-ma'i kulla shay'in hayyin afala) will these deniers not believe and affirm what they witness, and devote worship to Allah alone?"
    ],
-   "backTranslation": "Do these disbelievers not know that the heavens and the earth were joined together with no separation between them, so no rain from the sky and no plants from the earth, then We separated them by Our power, and sent down rain from the sky, and brought forth plants from the earth, (waja'alna mina l-ma'i kulla shay'in hayyin afala) will these deniers not believe and affirm what they witness, and devote worship to Allah alone?",
+   "backTranslation": "Do these not know (alladhina kafaru anna s-samawati wal'arda kanata), that is, they were joined together with no separation between them, so no rain from the sky and no plants from the earth, then We separated them by Our power, and sent down rain from the sky, and brought forth plants from the earth, (waja'alna mina l-ma'i kulla shay'in hayyin afala) will these deniers not believe and affirm what they witness, and devote worship to Allah alone?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "21:30",
+     "ar": "الذين كفروا أن السموات والأرض كانتا"
+    },
     {
      "ref": "21:30",
      "ar": "وجعلنا من الماء كل شيء حي، أفلا"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:21:31",
@@ -24632,21 +24678,31 @@
    "id": "quran:22:54",
    "ar": "وليعلم أهل العلم الذين يفرقون بعلمهم بين الحق والباطل أن القرآن الكريم هو الحق النازل من عند الله عليك أيها الرسول، لا شبهة فيه، ولا سبيل للشيطان إليه، فيزداد به إيمانهم، وتخضع له قلوبهم. وإن الله لهادي الذين آمنوا به وبرسوله إلى طريق الحق الواضح، وهو الإسلام ينقذهم به من الضلال.",
    "sentences": [
-    "Dan supaya orang-orang berilmu, yang membezakan dengan ilmu mereka antara yang benar dan yang batil, mengetahui bahawa al-Quran yang mulia ialah kebenaran yang turun daripada sisi Allah kepadamu, wahai Rasul, tiada syubhat padanya, dan tiada jalan bagi syaitan kepadanya, maka bertambahlah iman mereka dengannya, dan tunduklah hati mereka kepadanya.",
-    "Dan sesungguhnya Allah pasti memberi petunjuk kepada orang-orang yang beriman kepada-Nya dan Rasul-Nya ke jalan kebenaran yang jelas, iaitu Islam, yang dengannya Dia menyelamatkan mereka daripada kesesatan."
+    "Dan supaya orang-orang berilmu, yang membezakan dengan ilmu mereka antara yang benar dan yang batil, mengetahui bahawa al-Quran yang mulia ialah kebenaran yang turun daripada sisi Allah kepadamu, wahai Rasul, tiada syubhat padanya, dan tiada jalan bagi syaitan kepadanya, maka bertambahlah iman mereka dengannya, dan tunduk (lahu qulubuhum).",
+    "(wa'inna Allaha lahadi lladhina amanu), iaitu mereka yang beriman kepada-Nya dan kepada Rasul-Nya, menuju jalan kebenaran yang jelas, iaitu Islam, yang dengannya Dia menyelamatkan mereka daripada kesesatan."
    ],
-   "text": "Dan supaya orang-orang berilmu, yang membezakan dengan ilmu mereka antara yang benar dan yang batil, mengetahui bahawa al-Quran yang mulia ialah kebenaran yang turun daripada sisi Allah kepadamu, wahai Rasul, tiada syubhat padanya, dan tiada jalan bagi syaitan kepadanya, maka bertambahlah iman mereka dengannya, dan tunduklah hati mereka kepadanya. Dan sesungguhnya Allah pasti memberi petunjuk kepada orang-orang yang beriman kepada-Nya dan Rasul-Nya ke jalan kebenaran yang jelas, iaitu Islam, yang dengannya Dia menyelamatkan mereka daripada kesesatan.",
+   "text": "Dan supaya orang-orang berilmu, yang membezakan dengan ilmu mereka antara yang benar dan yang batil, mengetahui bahawa al-Quran yang mulia ialah kebenaran yang turun daripada sisi Allah kepadamu, wahai Rasul, tiada syubhat padanya, dan tiada jalan bagi syaitan kepadanya, maka bertambahlah iman mereka dengannya, dan tunduk (lahu qulubuhum). (wa'inna Allaha lahadi lladhina amanu), iaitu mereka yang beriman kepada-Nya dan kepada Rasul-Nya, menuju jalan kebenaran yang jelas, iaitu Islam, yang dengannya Dia menyelamatkan mereka daripada kesesatan.",
    "backSentences": [
-    "And so that the people of knowledge, who distinguish by their knowledge between truth and falsehood, know that the noble Quran is the truth sent down from Allah to you, O Messenger, no doubt in it and no way for the devil to it, so their faith increases through it and their hearts submit to it.",
-    "And Allah will surely guide those who believe in Him and His Messenger to the path of clear truth, which is Islam, by which He rescues them from error."
+    "And so that the people of knowledge, who distinguish by their knowledge between truth and falsehood, know that the noble Quran is the truth sent down from Allah to you, O Messenger, no doubt in it and no way for the devil to it, so their faith increases through it and submit (lahu qulubuhum).",
+    "(wa'inna Allaha lahadi lladhina amanu), that is, those who believe in Him and in His Messenger, toward the path of clear truth, which is Islam, by which He rescues them from error."
    ],
-   "backTranslation": "And so that the people of knowledge, who distinguish by their knowledge between truth and falsehood, know that the noble Quran is the truth sent down from Allah to you, O Messenger, no doubt in it and no way for the devil to it, so their faith increases through it and their hearts submit to it. And Allah will surely guide those who believe in Him and His Messenger to the path of clear truth, which is Islam, by which He rescues them from error.",
+   "backTranslation": "And so that the people of knowledge, who distinguish by their knowledge between truth and falsehood, know that the noble Quran is the truth sent down from Allah to you, O Messenger, no doubt in it and no way for the devil to it, so their faith increases through it and submit (lahu qulubuhum). (wa'inna Allaha lahadi lladhina amanu), that is, those who believe in Him and in His Messenger, toward the path of clear truth, which is Islam, by which He rescues them from error.",
    "glossaryTerms": [
     "m.allah",
     "m.islam",
     "m.quran",
     "m.rasul",
     "m.shaytan"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "22:54",
+     "ar": "له قلوبهم"
+    },
+    {
+     "ref": "22:54",
+     "ar": "وإن الله لهادي الذين آمنوا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -26617,16 +26673,22 @@
    "id": "quran:23:71",
    "ar": "ولو شرع الله لهم ما يوافق أهواءهم لفسدت السموات والأرض ومَن فيهن، بل أتيناهم بما فيه عزهم وشرفهم، وهو القرآن، فهم عنه معرضون.",
    "sentences": [
-    "Dan sekiranya Allah mensyariatkan bagi mereka apa yang menepati hawa nafsu mereka nescaya rosaklah langit dan bumi dan sesiapa yang ada padanya, bahkan Kami telah datang kepada mereka dengan apa yang di dalamnya kemuliaan dan kehormatan mereka, iaitu al-Quran, tetapi mereka berpaling daripadanya."
+    "Dan sekiranya Allah mensyariatkan bagi mereka apa yang menepati (ahwa'ahum lafasadati s-samawatu wal'ardu waman fihinna bal ataynahum), iaitu Kami mendatangi mereka dengan apa yang di dalamnya kemuliaan dan kehormatan mereka, dan ia ialah al-Quran, tetapi mereka berpaling daripadanya."
    ],
-   "text": "Dan sekiranya Allah mensyariatkan bagi mereka apa yang menepati hawa nafsu mereka nescaya rosaklah langit dan bumi dan sesiapa yang ada padanya, bahkan Kami telah datang kepada mereka dengan apa yang di dalamnya kemuliaan dan kehormatan mereka, iaitu al-Quran, tetapi mereka berpaling daripadanya.",
+   "text": "Dan sekiranya Allah mensyariatkan bagi mereka apa yang menepati (ahwa'ahum lafasadati s-samawatu wal'ardu waman fihinna bal ataynahum), iaitu Kami mendatangi mereka dengan apa yang di dalamnya kemuliaan dan kehormatan mereka, dan ia ialah al-Quran, tetapi mereka berpaling daripadanya.",
    "backSentences": [
-    "Had Allah legislated for them what accords with their desires, the heavens and the earth and whoever is in them would have been corrupted; rather We brought them what holds their honour and distinction, the Quran, but they turn away from it."
+    "Had Allah legislated for them what accords with (ahwa'ahum lafasadati s-samawatu wal'ardu waman fihinna bal ataynahum), that is, We came to them with what holds their honour and distinction, and it is the Quran, but they turn away from it."
    ],
-   "backTranslation": "Had Allah legislated for them what accords with their desires, the heavens and the earth and whoever is in them would have been corrupted; rather We brought them what holds their honour and distinction, the Quran, but they turn away from it.",
+   "backTranslation": "Had Allah legislated for them what accords with (ahwa'ahum lafasadati s-samawatu wal'ardu waman fihinna bal ataynahum), that is, We came to them with what holds their honour and distinction, and it is the Quran, but they turn away from it.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "23:71",
+     "ar": "أهواءهم لفسدت السموات والأرض ومَن فيهن، بل أتيناهم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -26899,14 +26961,25 @@
    "id": "quran:23:86",
    "ar": "قل مَن رب السموات السبع ورب العرش العظيم، الذي هو أعظم المخلوقات وأعلاها؟",
    "sentences": [
-    "Katakanlah: Siapakah Tuhan tujuh langit dan Tuhan Arasy yang agung, yang paling agung dan paling tinggi antara makhluk?"
+    "“Tanyakanlah lagi: \"Siapakah Tuhan yang memiliki dan mentadbirkan langit yang tujuh, dan Tuhan yang mempunyai Arasy yang besar?\"” [al-Mu'minun 23:86, terjemahan makna Basmeih] yang merupakan makhluk yang paling agung dan paling tinggi?"
    ],
-   "text": "Katakanlah: Siapakah Tuhan tujuh langit dan Tuhan Arasy yang agung, yang paling agung dan paling tinggi antara makhluk?",
+   "text": "“Tanyakanlah lagi: \"Siapakah Tuhan yang memiliki dan mentadbirkan langit yang tujuh, dan Tuhan yang mempunyai Arasy yang besar?\"” [al-Mu'minun 23:86, terjemahan makna Basmeih] yang merupakan makhluk yang paling agung dan paling tinggi?",
    "backSentences": [
-    "Say: who is the Lord of the seven heavens and the Lord of the Mighty Throne, which is the greatest and highest of creatures?"
+    "\"Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\"\" [23:86, in the Sahih International translation] which is the greatest and highest of creatures?"
    ],
-   "backTranslation": "Say: who is the Lord of the seven heavens and the Lord of the Mighty Throne, which is the greatest and highest of creatures?",
+   "backTranslation": "\"Say, \"Who is Lord of the seven heavens and Lord of the Great Throne?\"\" [23:86, in the Sahih International translation] which is the greatest and highest of creatures?",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:86",
+     "sura": 23,
+     "aya": 86,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Tanyakanlah lagi: \"Siapakah Tuhan yang memiliki dan mentadbirkan langit yang tujuh, dan Tuhan yang mempunyai Arasy yang besar?\""
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -28483,32 +28556,32 @@
    "id": "quran:24:41",
    "ar": "ألم تعلم - أيها النبي - أن الله يُسَبِّح له مَن في السموات والأرض من المخلوقات، والطير صافات أجنحتها في السماء تسبح ربها؟ كل مخلوق قد أرشده الله كيف يصلي له ويسبحه. وهو سبحانه عليم، مُطَّلِع على ما يفعله كل عابد ومسبِّح، لا يخفى عليه منها شيء، وسيجازيهم بذلك.",
    "sentences": [
-    "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha yusabbihu lahu man fi) langit dan bumi daripada makhluk, dan burung yang mengembangkan sayapnya di langit bertasbih kepada Tuhannya?",
+    "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha yusabbihu lahu man fi s-samawati wal'ardi), iaitu mereka daripada kalangan makhluk, dan burung yang mengembangkan sayapnya di langit bertasbih kepada Tuhannya?",
     "Setiap makhluk telah ditunjukkan oleh Allah bagaimana bersolat kepada-Nya dan bertasbih kepada-Nya.",
     "Dan Dia, Maha Suci Dia, Maha Mengetahui, mengetahui apa yang dilakukan oleh setiap penyembah dan pentasbih, tiada sesuatu pun daripadanya tersembunyi daripada-Nya, dan Dia akan membalas mereka dengan itu."
    ],
-   "text": "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha yusabbihu lahu man fi) langit dan bumi daripada makhluk, dan burung yang mengembangkan sayapnya di langit bertasbih kepada Tuhannya? Setiap makhluk telah ditunjukkan oleh Allah bagaimana bersolat kepada-Nya dan bertasbih kepada-Nya. Dan Dia, Maha Suci Dia, Maha Mengetahui, mengetahui apa yang dilakukan oleh setiap penyembah dan pentasbih, tiada sesuatu pun daripadanya tersembunyi daripada-Nya, dan Dia akan membalas mereka dengan itu.",
+   "text": "Tidakkah engkau mengetahui, wahai Nabi, (anna Allaha yusabbihu lahu man fi s-samawati wal'ardi), iaitu mereka daripada kalangan makhluk, dan burung yang mengembangkan sayapnya di langit bertasbih kepada Tuhannya? Setiap makhluk telah ditunjukkan oleh Allah bagaimana bersolat kepada-Nya dan bertasbih kepada-Nya. Dan Dia, Maha Suci Dia, Maha Mengetahui, mengetahui apa yang dilakukan oleh setiap penyembah dan pentasbih, tiada sesuatu pun daripadanya tersembunyi daripada-Nya, dan Dia akan membalas mereka dengan itu.",
    "backSentences": [
-    "Do you not know, O Prophet, (anna Allaha yusabbihu lahu man fi) the heavens and earth of creatures, and the birds with wings spread in the sky glorify their Lord?",
+    "Do you not know, O Prophet, (anna Allaha yusabbihu lahu man fi s-samawati wal'ardi), that is, those among creatures, and the birds with wings spread in the sky glorify their Lord?",
     "Every creature has been taught by Allah how to pray to Him and glorify Him.",
     "And He, glorified, is Knowing, aware of what every worshipper and glorifier does, none of it hidden from Him, and He will recompense them for it."
    ],
-   "backTranslation": "Do you not know, O Prophet, (anna Allaha yusabbihu lahu man fi) the heavens and earth of creatures, and the birds with wings spread in the sky glorify their Lord? Every creature has been taught by Allah how to pray to Him and glorify Him. And He, glorified, is Knowing, aware of what every worshipper and glorifier does, none of it hidden from Him, and He will recompense them for it.",
+   "backTranslation": "Do you not know, O Prophet, (anna Allaha yusabbihu lahu man fi s-samawati wal'ardi), that is, those among creatures, and the birds with wings spread in the sky glorify their Lord? Every creature has been taught by Allah how to pray to Him and glorify Him. And He, glorified, is Knowing, aware of what every worshipper and glorifier does, none of it hidden from Him, and He will recompense them for it.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
     "m.rabb"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "24:41",
-     "ar": "أن الله يُسَبِّح له مَن في"
+     "ar": "أن الله يُسَبِّح له مَن في السموات والأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:24:42",
@@ -29009,16 +29082,22 @@
    "id": "quran:24:64",
    "ar": "ألا إن لله ما في السموات والأرض خلقًا وملكًا وعبادة، قد أحاط علمه بجميع ما أنتم عليه، ويوم يرجع العباد إليه في الآخرة، يخبرهم بعملهم، ويجازيهم عليه، والله بكل شيء عليم، لا تخفى عليه أعمالهم وأحوالهم.",
    "sentences": [
-    "Ketahuilah bahawa bagi Allah apa yang di langit dan bumi daripada segi penciptaan, kerajaan dan ibadah, ilmu-Nya meliputi segala yang kamu berada padanya, dan pada hari hamba-hamba kembali kepada-Nya di akhirat, Dia memberitahu mereka amalan mereka dan membalas mereka atasnya, dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya amalan dan keadaan mereka."
+    "(ala inna lillahi ma fi s-samawati wal'ardi), daripada segi penciptaan, kerajaan dan ibadah, ilmu-Nya meliputi segala yang kamu berada padanya, dan pada hari hamba-hamba kembali kepada-Nya di akhirat, Dia memberitahu mereka amalan mereka dan membalas mereka atasnya, dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya amalan dan keadaan mereka."
    ],
-   "text": "Ketahuilah bahawa bagi Allah apa yang di langit dan bumi daripada segi penciptaan, kerajaan dan ibadah, ilmu-Nya meliputi segala yang kamu berada padanya, dan pada hari hamba-hamba kembali kepada-Nya di akhirat, Dia memberitahu mereka amalan mereka dan membalas mereka atasnya, dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya amalan dan keadaan mereka.",
+   "text": "(ala inna lillahi ma fi s-samawati wal'ardi), daripada segi penciptaan, kerajaan dan ibadah, ilmu-Nya meliputi segala yang kamu berada padanya, dan pada hari hamba-hamba kembali kepada-Nya di akhirat, Dia memberitahu mereka amalan mereka dan membalas mereka atasnya, dan Allah Maha Mengetahui segala sesuatu, tidak tersembunyi daripada-Nya amalan dan keadaan mereka.",
    "backSentences": [
-    "Know that to Allah belongs what is in the heavens and earth in creation, kingship and worship; His knowledge has encompassed all that you are on, and on the day the servants return to Him in the Hereafter, He informs them of their deeds and recompenses them for it; and Allah is Knowing of all things; their deeds and states are not hidden from Him."
+    "(ala inna lillahi ma fi s-samawati wal'ardi), in creation, kingship and worship; His knowledge has encompassed all that you are on, and on the day the servants return to Him in the Hereafter, He informs them of their deeds and recompenses them for it; and Allah is Knowing of all things; their deeds and states are not hidden from Him."
    ],
-   "backTranslation": "Know that to Allah belongs what is in the heavens and earth in creation, kingship and worship; His knowledge has encompassed all that you are on, and on the day the servants return to Him in the Hereafter, He informs them of their deeds and recompenses them for it; and Allah is Knowing of all things; their deeds and states are not hidden from Him.",
+   "backTranslation": "(ala inna lillahi ma fi s-samawati wal'ardi), in creation, kingship and worship; His knowledge has encompassed all that you are on, and on the day the servants return to Him in the Hereafter, He informs them of their deeds and recompenses them for it; and Allah is Knowing of all things; their deeds and states are not hidden from Him.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:64",
+     "ar": "ألا إن لله ما في السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -29053,24 +29132,24 @@
    "id": "quran:25:2",
    "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في ملكه، وهو الذي خلق كل شيء، فسوَّاه على ما يناسبه من الخلق وَفْق ما تقتضيه حكمته دون نقص أو خلل.",
    "sentences": [
-    "Yang memiliki kerajaan langit (wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi) kerajaan-Nya, dan Dialah yang menciptakan segala sesuatu lalu menyempurnakannya menurut apa yang sesuai baginya daripada ciptaan mengikut apa yang dikehendaki oleh hikmah-Nya tanpa kekurangan atau kecacatan."
+    "(alladhi lahu mulku s-samawati wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi), iaitu dalam kerajaan-Nya, dan Dialah yang menciptakan segala sesuatu lalu menyempurnakannya menurut apa yang sesuai baginya daripada ciptaan mengikut apa yang dikehendaki oleh hikmah-Nya tanpa kekurangan atau kecacatan."
    ],
-   "text": "Yang memiliki kerajaan langit (wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi) kerajaan-Nya, dan Dialah yang menciptakan segala sesuatu lalu menyempurnakannya menurut apa yang sesuai baginya daripada ciptaan mengikut apa yang dikehendaki oleh hikmah-Nya tanpa kekurangan atau kecacatan.",
+   "text": "(alladhi lahu mulku s-samawati wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi), iaitu dalam kerajaan-Nya, dan Dialah yang menciptakan segala sesuatu lalu menyempurnakannya menurut apa yang sesuai baginya daripada ciptaan mengikut apa yang dikehendaki oleh hikmah-Nya tanpa kekurangan atau kecacatan.",
    "backSentences": [
-    "He to whom belongs the kingdom of the heavens (wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi) His kingdom, and who created everything and proportioned it as suits it of creation according to what His wisdom requires, without deficiency or flaw."
+    "(alladhi lahu mulku s-samawati wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi), that is, in His kingdom, and who created everything and proportioned it as suits it of creation according to what His wisdom requires, without deficiency or flaw."
    ],
-   "backTranslation": "He to whom belongs the kingdom of the heavens (wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi) His kingdom, and who created everything and proportioned it as suits it of creation according to what His wisdom requires, without deficiency or flaw.",
+   "backTranslation": "(alladhi lahu mulku s-samawati wal'ardi walam yattakhidh waladan walam yakun lahu sharikun fi), that is, in His kingdom, and who created everything and proportioned it as suits it of creation according to what His wisdom requires, without deficiency or flaw.",
    "glossaryTerms": [],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:2",
-     "ar": "والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في"
+     "ar": "الذي له ملك السموات والأرض، ولم يتخذ ولدًا، ولم يكن له شريك في"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:3",
@@ -29137,18 +29216,24 @@
    "id": "quran:25:6",
    "ar": "قل - أيها الرسول - لهؤلاء الكفار: إن الذي أنزل القرآن هو الله الذي أحاط علمه بما في السموات والأرض، إنه كان غفورًا لمن تاب من الذنوب والمعاصي، رحيمًا بهم حيث لم يعاجلهم بالعقوبة.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada orang-orang kafir ini: Sesungguhnya yang menurunkan al-Quran ialah Allah yang ilmu-Nya meliputi apa yang di langit dan bumi, sesungguhnya Dia Maha Pengampun kepada sesiapa yang bertaubat daripada dosa dan maksiat, Maha Penyayang kepada mereka kerana Dia tidak menyegerakan hukuman ke atas mereka."
+    "Katakanlah, wahai Rasul, kepada orang-orang kafir ini: Sesungguhnya yang menurunkan al-Quran ialah Allah yang ilmu-Nya meliputi apa yang ada (fi s-samawati wal'ardi innahu kana ghafuran), iaitu bagi sesiapa yang bertaubat daripada dosa dan maksiat, Maha Penyayang kepada mereka kerana Dia tidak menyegerakan hukuman ke atas mereka."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada orang-orang kafir ini: Sesungguhnya yang menurunkan al-Quran ialah Allah yang ilmu-Nya meliputi apa yang di langit dan bumi, sesungguhnya Dia Maha Pengampun kepada sesiapa yang bertaubat daripada dosa dan maksiat, Maha Penyayang kepada mereka kerana Dia tidak menyegerakan hukuman ke atas mereka.",
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang kafir ini: Sesungguhnya yang menurunkan al-Quran ialah Allah yang ilmu-Nya meliputi apa yang ada (fi s-samawati wal'ardi innahu kana ghafuran), iaitu bagi sesiapa yang bertaubat daripada dosa dan maksiat, Maha Penyayang kepada mereka kerana Dia tidak menyegerakan hukuman ke atas mereka.",
    "backSentences": [
-    "Say, O Messenger, to these disbelievers: He who sent down the Quran is Allah whose knowledge encompasses what is in the heavens and earth; He is Forgiving to whoever repents of sins and disobedience, Merciful to them in that He did not hasten punishment upon them."
+    "Say, O Messenger, to these disbelievers: He who sent down the Quran is Allah whose knowledge encompasses what is (fi s-samawati wal'ardi innahu kana ghafuran), that is, for whoever repents of sins and disobedience, Merciful to them in that He did not hasten punishment upon them."
    ],
-   "backTranslation": "Say, O Messenger, to these disbelievers: He who sent down the Quran is Allah whose knowledge encompasses what is in the heavens and earth; He is Forgiving to whoever repents of sins and disobedience, Merciful to them in that He did not hasten punishment upon them.",
+   "backTranslation": "Say, O Messenger, to these disbelievers: He who sent down the Quran is Allah whose knowledge encompasses what is (fi s-samawati wal'ardi innahu kana ghafuran), that is, for whoever repents of sins and disobedience, Merciful to them in that He did not hasten punishment upon them.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar",
     "m.quran",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "25:6",
+     "ar": "في السموات والأرض، إنه كان غفورًا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -30355,31 +30440,31 @@
    "id": "quran:25:59",
    "ar": "الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى على العرش- أي علا وارتفع- استواءً يليق بجلاله، هو الرحمن، فاسأل - أيها النبي - به خبيرًا، يعني بذلك سبحانه نفسه الكريمة، فهو الذي يعلم صفاته وعظمته وجلاله. ولا أحد من البشر أعلم بالله ولا أخبر به من عبده ورسوله محمد صلى الله عليه وسلم.",
    "sentences": [
-    "Yang menciptakan langit (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi) iaitu tinggi dan meninggi, istiwa yang layak dengan keagungan-Nya, Dialah Yang Maha Pemurah, maka tanyalah, wahai Nabi, tentang-Nya orang yang mengetahui, dengan itu Dia maksudkan diri-Nya yang mulia, Maha Suci Dia, kerana Dialah yang mengetahui sifat-sifat-Nya, keagungan-Nya dan kemuliaan-Nya.",
+    "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi) iaitu tinggi dan meninggi, istiwa yang layak dengan keagungan-Nya, Dialah Yang Maha Pemurah, maka tanyalah, wahai Nabi, tentang-Nya orang yang mengetahui, dengan itu Dia maksudkan diri-Nya yang mulia, Maha Suci Dia, kerana Dialah yang mengetahui sifat-sifat-Nya, keagungan-Nya dan kemuliaan-Nya.",
     "Dan tidak ada seorang pun daripada manusia yang lebih mengetahui tentang Allah dan lebih mengenal-Nya daripada hamba dan rasul-Nya Muhammad ﷺ."
    ],
-   "text": "Yang menciptakan langit (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi) iaitu tinggi dan meninggi, istiwa yang layak dengan keagungan-Nya, Dialah Yang Maha Pemurah, maka tanyalah, wahai Nabi, tentang-Nya orang yang mengetahui, dengan itu Dia maksudkan diri-Nya yang mulia, Maha Suci Dia, kerana Dialah yang mengetahui sifat-sifat-Nya, keagungan-Nya dan kemuliaan-Nya. Dan tidak ada seorang pun daripada manusia yang lebih mengetahui tentang Allah dan lebih mengenal-Nya daripada hamba dan rasul-Nya Muhammad ﷺ.",
+   "text": "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi) iaitu tinggi dan meninggi, istiwa yang layak dengan keagungan-Nya, Dialah Yang Maha Pemurah, maka tanyalah, wahai Nabi, tentang-Nya orang yang mengetahui, dengan itu Dia maksudkan diri-Nya yang mulia, Maha Suci Dia, kerana Dialah yang mengetahui sifat-sifat-Nya, keagungan-Nya dan kemuliaan-Nya. Dan tidak ada seorang pun daripada manusia yang lebih mengetahui tentang Allah dan lebih mengenal-Nya daripada hamba dan rasul-Nya Muhammad ﷺ.",
    "backSentences": [
-    "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
+    "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty.",
     "And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ."
    ],
-   "backTranslation": "He who created the heavens (wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
+   "backTranslation": "(alladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin thumma stawa 'ala l-'arshi), that is, was high and elevated, a rising that befits His majesty; He is the Most Merciful; so ask, O Prophet, about Him one who is aware, meaning by that Himself, glorified and exalted, the noble Self, for He is the One who knows His attributes, His greatness and His majesty. And none among human beings knows Allah better or is more aware of Him than His servant and messenger Muhammad ﷺ.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
     "m.rasul",
     "m.saw"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "25:59",
-     "ar": "والأرض وما بينهما في ستة أيام، ثم استوى على العرش"
+     "ar": "الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى على العرش"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:25:60",
@@ -37754,41 +37839,41 @@
    "id": "quran:27:60",
    "ar": "واسألهم مَن خلق السموات والأرض، وأنزل لكم من السماء ماء، فأنبت به حدائق ذات منظر حسن؟ ما كان لكم أن تنبتوا شجرها، لولا أن الله أنزل عليكم الماء من السماء. إن عبادته سبحانه هي الحق، وعبادة ما سواه هي الباطل. أمعبود مع الله فعل هذه الأفعال حتى يُعبد معه ويُشرك به؟ بل هؤلاء المشركون قوم ينحرفون عن طريق الحق والإيمان، فيسوون بالله غيره في العبادة والتعظيم.",
    "sentences": [
-    "Dan tanyalah mereka siapakah yang menciptakan langit (wal'arda wa'anzala lakum mina s-sama'i ma'an) lalu menumbuhkan dengannya taman-taman yang indah pemandangannya?",
+    "Dan tanyalah mereka siapakah yang (khalaqa s-samawati wal'arda wa'anzala lakum mina s-sama'i ma'an) lalu menumbuhkan dengannya taman-taman yang indah pemandangannya?",
     "(ma kana lakum an tunbitu shajaraha) kalaulah tidak kerana Allah menurunkan kepada kamu air dari langit.",
     "Sesungguhnya ibadah kepada-Nya, Yang Maha Suci, itulah kebenaran, dan ibadah kepada selain-Nya itulah kebatilan.",
     "Adakah ada sembahan bersama Allah yang melakukan perbuatan-perbuatan ini sehingga disembah bersama-Nya dan dipersekutukan dengan-Nya?",
     "Bahkan orang-orang musyrik ini kaum yang menyimpang daripada jalan kebenaran dan iman, lalu mereka menyamakan selain Allah dengan-Nya dalam ibadah dan pengagungan."
    ],
-   "text": "Dan tanyalah mereka siapakah yang menciptakan langit (wal'arda wa'anzala lakum mina s-sama'i ma'an) lalu menumbuhkan dengannya taman-taman yang indah pemandangannya? (ma kana lakum an tunbitu shajaraha) kalaulah tidak kerana Allah menurunkan kepada kamu air dari langit. Sesungguhnya ibadah kepada-Nya, Yang Maha Suci, itulah kebenaran, dan ibadah kepada selain-Nya itulah kebatilan. Adakah ada sembahan bersama Allah yang melakukan perbuatan-perbuatan ini sehingga disembah bersama-Nya dan dipersekutukan dengan-Nya? Bahkan orang-orang musyrik ini kaum yang menyimpang daripada jalan kebenaran dan iman, lalu mereka menyamakan selain Allah dengan-Nya dalam ibadah dan pengagungan.",
+   "text": "Dan tanyalah mereka siapakah yang (khalaqa s-samawati wal'arda wa'anzala lakum mina s-sama'i ma'an) lalu menumbuhkan dengannya taman-taman yang indah pemandangannya? (ma kana lakum an tunbitu shajaraha) kalaulah tidak kerana Allah menurunkan kepada kamu air dari langit. Sesungguhnya ibadah kepada-Nya, Yang Maha Suci, itulah kebenaran, dan ibadah kepada selain-Nya itulah kebatilan. Adakah ada sembahan bersama Allah yang melakukan perbuatan-perbuatan ini sehingga disembah bersama-Nya dan dipersekutukan dengan-Nya? Bahkan orang-orang musyrik ini kaum yang menyimpang daripada jalan kebenaran dan iman, lalu mereka menyamakan selain Allah dengan-Nya dalam ibadah dan pengagungan.",
    "backSentences": [
-    "And ask them who created the heavens (wal'arda wa'anzala lakum mina s-sama'i ma'an), and caused to grow with it gardens of beautiful sight?",
+    "And ask them who (khalaqa s-samawati wal'arda wa'anzala lakum mina s-sama'i ma'an), and caused to grow with it gardens of beautiful sight?",
     "(ma kana lakum an tunbitu shajaraha), were it not that Allah sent down to you water from the sky.",
     "Indeed worship of Him, the Glorified, is the truth, and worship of anything besides Him is falsehood.",
     "Is there a god with Allah who did these deeds so that he be worshipped with Him and associated with Him?",
     "Rather these polytheists are a people who deviate from the path of truth and faith, so they equate others with Allah in worship and veneration."
    ],
-   "backTranslation": "And ask them who created the heavens (wal'arda wa'anzala lakum mina s-sama'i ma'an), and caused to grow with it gardens of beautiful sight? (ma kana lakum an tunbitu shajaraha), were it not that Allah sent down to you water from the sky. Indeed worship of Him, the Glorified, is the truth, and worship of anything besides Him is falsehood. Is there a god with Allah who did these deeds so that he be worshipped with Him and associated with Him? Rather these polytheists are a people who deviate from the path of truth and faith, so they equate others with Allah in worship and veneration.",
+   "backTranslation": "And ask them who (khalaqa s-samawati wal'arda wa'anzala lakum mina s-sama'i ma'an), and caused to grow with it gardens of beautiful sight? (ma kana lakum an tunbitu shajaraha), were it not that Allah sent down to you water from the sky. Indeed worship of Him, the Glorified, is the truth, and worship of anything besides Him is falsehood. Is there a god with Allah who did these deeds so that he be worshipped with Him and associated with Him? Rather these polytheists are a people who deviate from the path of truth and faith, so they equate others with Allah in worship and veneration.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.iman",
     "m.mushrikun"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "27:60",
-     "ar": "والأرض، وأنزل لكم من السماء ماء"
+     "ar": "ما كان لكم أن تنبتوا شجرها"
     },
     {
      "ref": "27:60",
-     "ar": "ما كان لكم أن تنبتوا شجرها"
+     "ar": "خلق السموات والأرض، وأنزل لكم من السماء ماء"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:27:61",
@@ -38305,18 +38390,24 @@
    "id": "quran:27:84",
    "ar": "حتى إذا جاء من كل أمة فوج ممن يكذب بآياتنا فاجتمعوا قال الله: أكذَّبْتم بآياتي التي أنزلتها على رسلي، وبالآيات التي أقمتها دلالة على توحيدي واستحقاقي وحدي للعبادة ولم تحيطوا علمًا ببطلانها، حتى تُعرضوا عنها وتُكَذِّبوا بها، أم أي شيء كنتم تعملون؟ وحقت عليهم كلمة العذاب بسبب ظلمهم وتكذيبهم، فهم لا ينطقون بحجة يدفعون بها عن أنفسهم ما حلَّ بهم من سوء العذاب.",
    "sentences": [
-    "Sehingga apabila datang daripada setiap umat satu rombongan daripada orang yang mendustakan ayat-ayat Kami lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan?",
+    "Sehingga apabila datang (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina) lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan?",
     "Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka."
    ],
-   "text": "Sehingga apabila datang daripada setiap umat satu rombongan daripada orang yang mendustakan ayat-ayat Kami lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan? Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka.",
+   "text": "Sehingga apabila datang (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina) lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan? Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka.",
    "backSentences": [
-    "Until when there comes from every nation a group of those who deny Our ayat and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do?",
+    "Until when there comes (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina), and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do?",
     "And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them."
    ],
-   "backTranslation": "Until when there comes from every nation a group of those who deny Our ayat and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do? And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them.",
+   "backTranslation": "Until when there comes (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina), and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do? And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:83",
+     "ar": "من كل أمة فوج ممن يكذب بآياتنا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -38327,18 +38418,24 @@
    "id": "quran:27:85",
    "ar": "حتى إذا جاء من كل أمة فوج ممن يكذب بآياتنا فاجتمعوا قال الله: أكذَّبْتم بآياتي التي أنزلتها على رسلي، وبالآيات التي أقمتها دلالة على توحيدي واستحقاقي وحدي للعبادة ولم تحيطوا علمًا ببطلانها، حتى تُعرضوا عنها وتُكَذِّبوا بها، أم أي شيء كنتم تعملون؟ وحقت عليهم كلمة العذاب بسبب ظلمهم وتكذيبهم، فهم لا ينطقون بحجة يدفعون بها عن أنفسهم ما حلَّ بهم من سوء العذاب.",
    "sentences": [
-    "Sehingga apabila datang daripada setiap umat satu rombongan daripada orang yang mendustakan ayat-ayat Kami lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan?",
+    "Sehingga apabila datang (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina) lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan?",
     "Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka."
    ],
-   "text": "Sehingga apabila datang daripada setiap umat satu rombongan daripada orang yang mendustakan ayat-ayat Kami lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan? Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka.",
+   "text": "Sehingga apabila datang (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina) lalu mereka berhimpun, Allah berfirman: Adakah kamu mendustakan ayat-ayat-Ku yang Aku turunkan kepada rasul-rasul-Ku, dan tanda-tanda yang Aku tegakkan sebagai bukti atas tauhid-Ku dan hak-Ku semata-mata untuk diibadahi sedangkan kamu tidak meliputi pengetahuan tentang kebatilannya, sehingga kamu berpaling daripadanya dan mendustakannya, atau apakah yang dahulu kamu lakukan? Dan telah tetap atas mereka kalimah azab disebabkan kezaliman dan pendustaan mereka, maka mereka tidak berkata-kata dengan hujah yang dengannya mereka menolak daripada diri mereka azab buruk yang menimpa mereka.",
    "backSentences": [
-    "Until when there comes from every nation a group of those who deny Our ayat and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do?",
+    "Until when there comes (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina), and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do?",
     "And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them."
    ],
-   "backTranslation": "Until when there comes from every nation a group of those who deny Our ayat and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do? And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them.",
+   "backTranslation": "Until when there comes (min kulli ummatin fawjan mimman yukadhdhibu bi'ayatina), and they gather, Allah says: Did you deny My ayat that I sent down to My messengers, and the signs I set up as evidence of My oneness and My sole right to be worshipped, while you did not encompass knowledge of their falsity, so that you turn away from them and deny them, or what was it that you used to do? And the word of punishment has been established against them because of their wrongdoing and denial, so they do not speak with an argument by which they repel from themselves the evil punishment that has befallen them.",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:83",
+     "ar": "من كل أمة فوج ممن يكذب بآياتنا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -38370,17 +38467,23 @@
    "id": "quran:27:87",
    "ar": "واذكر -أيها الرسول- يوم يَنفخ الملَك في \"القرن\" ففزع مَن في السموات ومَن في الأرض فزعًا شديدًا مِن هول النفخة، إلا مَنِ استثناه الله ممن أكرمه وحفظه من الفزع، وكل المخلوقات يأتون إلى ربهم صاغرين مطيعين.",
    "sentences": [
-    "Dan ingatlah, wahai Rasul, hari malaikat meniup sangkakala lalu gemparlah orang yang di langit dan orang yang di bumi dengan kegemparan yang amat sangat daripada kedahsyatan tiupan itu, kecuali orang yang Allah kecualikan daripada orang yang Dia muliakan dan peliharakan daripada kegemparan, dan semua makhluk datang kepada Tuhan mereka dengan hina lagi patuh."
+    "Dan ingatlah, wahai Rasul, hari malaikat meniup sangkakala (fafazi'a man fi s-samawati waman fi l-'ardi), dengan kegemparan yang amat sangat daripada kedahsyatan tiupan itu, kecuali orang yang Allah kecualikan daripada orang yang Dia muliakan dan peliharakan daripada kegemparan, dan semua makhluk datang kepada Tuhan mereka dengan hina lagi patuh."
    ],
-   "text": "Dan ingatlah, wahai Rasul, hari malaikat meniup sangkakala lalu gemparlah orang yang di langit dan orang yang di bumi dengan kegemparan yang amat sangat daripada kedahsyatan tiupan itu, kecuali orang yang Allah kecualikan daripada orang yang Dia muliakan dan peliharakan daripada kegemparan, dan semua makhluk datang kepada Tuhan mereka dengan hina lagi patuh.",
+   "text": "Dan ingatlah, wahai Rasul, hari malaikat meniup sangkakala (fafazi'a man fi s-samawati waman fi l-'ardi), dengan kegemparan yang amat sangat daripada kedahsyatan tiupan itu, kecuali orang yang Allah kecualikan daripada orang yang Dia muliakan dan peliharakan daripada kegemparan, dan semua makhluk datang kepada Tuhan mereka dengan hina lagi patuh.",
    "backSentences": [
-    "And remember, O Messenger, the day the angel blows the horn and those in the heavens and those on the earth are terrified with great terror from the dread of the blast, except those whom Allah excepted of whom He honoured and protected from terror, and all creatures come to their Lord humbled and obedient."
+    "And remember, O Messenger, the day the angel blows the horn (fafazi'a man fi s-samawati waman fi l-'ardi), with great terror from the dread of the blast, except those whom Allah excepted of whom He honoured and protected from terror, and all creatures come to their Lord humbled and obedient."
    ],
-   "backTranslation": "And remember, O Messenger, the day the angel blows the horn and those in the heavens and those on the earth are terrified with great terror from the dread of the blast, except those whom Allah excepted of whom He honoured and protected from terror, and all creatures come to their Lord humbled and obedient.",
+   "backTranslation": "And remember, O Messenger, the day the angel blows the horn (fafazi'a man fi s-samawati waman fi l-'ardi), with great terror from the dread of the blast, except those whom Allah excepted of whom He honoured and protected from terror, and all creatures come to their Lord humbled and obedient.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "27:87",
+     "ar": "ففزع مَن في السموات ومَن في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -42305,36 +42408,40 @@
    "ar": "أولم يتفكر هؤلاء المكذِّبون برسل الله ولقائه في خلق الله إياهم، وأنه خلقهم، ولم يكونوا شيئًا. ما خلق الله السموات والأرض وما بينهما إلا لإقامة العدل والثواب والعقاب، والدلالة على توحيده وقدرته، وأجل مسمى تنتهي إليه وهو يوم القيامة؟ وإن كثيرًا من الناس بلقاء ربهم لجاحدون منكرون؛ جهلا منهم بأن معادهم إلى الله بعد فنائهم، وغفلةً منهم عن الآخرة.",
    "sentences": [
     "Tidakkah orang-orang yang mendustakan rasul-rasul Allah dan pertemuan dengan-Nya ini memikirkan tentang penciptaan Allah akan mereka, dan bahawa Dia menciptakan mereka sedangkan mereka bukan sesuatu pun.",
-    "Allah tidak menciptakan langit dan bumi dan apa yang ada di antara keduanya melainkan untuk menegakkan keadilan, pahala dan seksa, dan sebagai petunjuk kepada keesaan dan kekuasaan-Nya, dan untuk satu tempoh yang ditentukan yang menjadi penghujungnya iaitu Hari Kiamat?",
+    "(ma khalaqa Allahu s-samawati wal'arda wama baynahuma illa), iaitu melainkan untuk menegakkan keadilan, pahala dan seksa, dan sebagai petunjuk kepada keesaan dan kekuasaan-Nya, dan untuk satu tempoh yang ditentukan yang menjadi penghujungnya iaitu Hari Kiamat?",
     "(wa'inna kathiran mina n-nasi biliqa'i rabbihim) benar-benar mengingkari dan menafikan;",
     "kerana kejahilan mereka bahawa tempat kembali mereka kepada Allah selepas kebinasaan mereka, dan kelalaian mereka daripada akhirat."
    ],
-   "text": "Tidakkah orang-orang yang mendustakan rasul-rasul Allah dan pertemuan dengan-Nya ini memikirkan tentang penciptaan Allah akan mereka, dan bahawa Dia menciptakan mereka sedangkan mereka bukan sesuatu pun. Allah tidak menciptakan langit dan bumi dan apa yang ada di antara keduanya melainkan untuk menegakkan keadilan, pahala dan seksa, dan sebagai petunjuk kepada keesaan dan kekuasaan-Nya, dan untuk satu tempoh yang ditentukan yang menjadi penghujungnya iaitu Hari Kiamat? (wa'inna kathiran mina n-nasi biliqa'i rabbihim) benar-benar mengingkari dan menafikan; kerana kejahilan mereka bahawa tempat kembali mereka kepada Allah selepas kebinasaan mereka, dan kelalaian mereka daripada akhirat.",
+   "text": "Tidakkah orang-orang yang mendustakan rasul-rasul Allah dan pertemuan dengan-Nya ini memikirkan tentang penciptaan Allah akan mereka, dan bahawa Dia menciptakan mereka sedangkan mereka bukan sesuatu pun. (ma khalaqa Allahu s-samawati wal'arda wama baynahuma illa), iaitu melainkan untuk menegakkan keadilan, pahala dan seksa, dan sebagai petunjuk kepada keesaan dan kekuasaan-Nya, dan untuk satu tempoh yang ditentukan yang menjadi penghujungnya iaitu Hari Kiamat? (wa'inna kathiran mina n-nasi biliqa'i rabbihim) benar-benar mengingkari dan menafikan; kerana kejahilan mereka bahawa tempat kembali mereka kepada Allah selepas kebinasaan mereka, dan kelalaian mereka daripada akhirat.",
    "backSentences": [
     "Have these deniers of Allah's messengers and of meeting Him not reflected on Allah's creating them, and that He created them when they were nothing.",
-    "Allah did not create the heavens and the earth and what is between them except to establish justice, reward and punishment, and as an indication of His oneness and power, and for a set term at which they end, which is the Day of Resurrection?",
+    "(ma khalaqa Allahu s-samawati wal'arda wama baynahuma illa), that is, except to establish justice, reward and punishment, and as an indication of His oneness and power, and for a set term at which they end, which is the Day of Resurrection?",
     "(wa'inna kathiran mina n-nasi biliqa'i rabbihim) are deniers and rejecters;",
     "out of their ignorance that their return is to Allah after their perishing, and their heedlessness of the Hereafter."
    ],
-   "backTranslation": "Have these deniers of Allah's messengers and of meeting Him not reflected on Allah's creating them, and that He created them when they were nothing. Allah did not create the heavens and the earth and what is between them except to establish justice, reward and punishment, and as an indication of His oneness and power, and for a set term at which they end, which is the Day of Resurrection? (wa'inna kathiran mina n-nasi biliqa'i rabbihim) are deniers and rejecters; out of their ignorance that their return is to Allah after their perishing, and their heedlessness of the Hereafter.",
+   "backTranslation": "Have these deniers of Allah's messengers and of meeting Him not reflected on Allah's creating them, and that He created them when they were nothing. (ma khalaqa Allahu s-samawati wal'arda wama baynahuma illa), that is, except to establish justice, reward and punishment, and as an indication of His oneness and power, and for a set term at which they end, which is the Day of Resurrection? (wa'inna kathiran mina n-nasi biliqa'i rabbihim) are deniers and rejecters; out of their ignorance that their return is to Allah after their perishing, and their heedlessness of the Hereafter.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah",
     "m.qiyamah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
    "partialQuotes": [
     {
      "ref": "30:8",
      "ar": "وإن كثيرًا من الناس بلقاء ربهم"
+    },
+    {
+     "ref": "30:8",
+     "ar": "ما خلق الله السموات والأرض وما بينهما إلا"
     }
    ],
-   "termExceptions": {
-    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
-   }
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:30:9",
@@ -43993,19 +44100,25 @@
    "id": "quran:31:25",
    "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين بالله: مَن خلق السموات والأرض؟ ليقولُنَّ الله، فإذا قالوا ذلك فقل لهم: الحمد لله الذي أظهر الاستدلال عليكم من أنفسكم، بل أكثر هؤلاء المشركين لا ينظرون ولا يتدبرون مَن الذي له الحمد والشكر، فلذلك أشركوا معه غيره.",
    "sentences": [
-    "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang yang mempersekutukan Allah ini: Siapakah yang menciptakan langit dan bumi?",
+    "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang yang mempersekutukan Allah ini: (man khalaqa s-samawati wal'arda)?",
     "Mereka pasti berkata: Allah, maka apabila mereka berkata demikian katakanlah kepada mereka: Segala puji bagi Allah yang menzahirkan dalil atas kamu daripada diri kamu sendiri, bahkan kebanyakan orang musyrik ini tidak memerhati dan tidak merenung siapakah yang berhak mendapat pujian dan kesyukuran, kerana itulah mereka mempersekutukan yang lain bersama-Nya."
    ],
-   "text": "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang yang mempersekutukan Allah ini: Siapakah yang menciptakan langit dan bumi? Mereka pasti berkata: Allah, maka apabila mereka berkata demikian katakanlah kepada mereka: Segala puji bagi Allah yang menzahirkan dalil atas kamu daripada diri kamu sendiri, bahkan kebanyakan orang musyrik ini tidak memerhati dan tidak merenung siapakah yang berhak mendapat pujian dan kesyukuran, kerana itulah mereka mempersekutukan yang lain bersama-Nya.",
+   "text": "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang yang mempersekutukan Allah ini: (man khalaqa s-samawati wal'arda)? Mereka pasti berkata: Allah, maka apabila mereka berkata demikian katakanlah kepada mereka: Segala puji bagi Allah yang menzahirkan dalil atas kamu daripada diri kamu sendiri, bahkan kebanyakan orang musyrik ini tidak memerhati dan tidak merenung siapakah yang berhak mendapat pujian dan kesyukuran, kerana itulah mereka mempersekutukan yang lain bersama-Nya.",
    "backSentences": [
-    "And if you ask, O Messenger, these who associate others with Allah: Who created the heavens and the earth?",
+    "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wal'arda)?",
     "They will surely say: Allah, so when they say that, say to them: Praise be to Allah who made the evidence against you manifest from yourselves, rather most of these polytheists do not look or reflect on who has the praise and the thanks, so for that reason they associated others with Him."
    ],
-   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: Who created the heavens and the earth? They will surely say: Allah, so when they say that, say to them: Praise be to Allah who made the evidence against you manifest from yourselves, rather most of these polytheists do not look or reflect on who has the praise and the thanks, so for that reason they associated others with Him.",
+   "backTranslation": "And if you ask, O Messenger, these who associate others with Allah: (man khalaqa s-samawati wal'arda)? They will surely say: Allah, so when they say that, say to them: Praise be to Allah who made the evidence against you manifest from yourselves, rather most of these polytheists do not look or reflect on who has the praise and the thanks, so for that reason they associated others with Him.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "31:25",
+     "ar": "مَن خلق السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -44282,32 +44395,32 @@
    "id": "quran:32:4",
    "ar": "الله الذي خلق السموات والأرض وما بينهما في ستة أيام لحكمة يعلمها، وهو قادر أن يخلقها بكلمة \"كن\" فتكون، ثم استوى سبحانه وتعالى -أي علا وارتفع- على عرشه استواء يليق بجلاله، لا يكيَّف، ولا يشبَّه باستواء المخلوقين. ليس لكم -أيها الناس- من وليٍّ يلي أموركم، أو شفيع يشفع لكم عند الله؛ لتنجوا من عذابه، أفلا تتعظون وتتفكرون -أيها الناس-، فتُفردوا الله بالألوهية وتُخلصوا له العبادة؟",
    "sentences": [
-    "Allah yang menciptakan langit (wal'arda wama baynahuma fi sittati ayyamin) kerana hikmah yang Dia ketahui, dan Dia berkuasa menciptakannya dengan kalimah (Kun) lalu jadilah ia, kemudian Dia, Yang Maha Suci lagi Maha Tinggi, beristiwa', iaitu tinggi dan meninggi, di atas Arasy-Nya dengan istiwa' yang layak bagi keagungan-Nya, tidak dikaifiyatkan dan tidak diserupakan dengan istiwa' makhluk.",
+    "(Allahu lladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin) kerana hikmah yang Dia ketahui, dan Dia berkuasa menciptakannya dengan kalimah (Kun) lalu jadilah ia, kemudian Dia, Yang Maha Suci lagi Maha Tinggi, beristiwa', iaitu tinggi dan meninggi, di atas Arasy-Nya dengan istiwa' yang layak bagi keagungan-Nya, tidak dikaifiyatkan dan tidak diserupakan dengan istiwa' makhluk.",
     "Tiada bagi kamu, wahai manusia, seorang pelindung yang mengurus urusan kamu atau pemberi syafaat yang memberi syafaat kepada kamu di sisi Allah;",
     "supaya kamu terselamat daripada azab-Nya, maka tidakkah kamu mengambil pengajaran dan berfikir, wahai manusia, lalu mengesakan Allah dengan uluhiyah dan mengikhlaskan ibadah kepada-Nya?"
    ],
-   "text": "Allah yang menciptakan langit (wal'arda wama baynahuma fi sittati ayyamin) kerana hikmah yang Dia ketahui, dan Dia berkuasa menciptakannya dengan kalimah (Kun) lalu jadilah ia, kemudian Dia, Yang Maha Suci lagi Maha Tinggi, beristiwa', iaitu tinggi dan meninggi, di atas Arasy-Nya dengan istiwa' yang layak bagi keagungan-Nya, tidak dikaifiyatkan dan tidak diserupakan dengan istiwa' makhluk. Tiada bagi kamu, wahai manusia, seorang pelindung yang mengurus urusan kamu atau pemberi syafaat yang memberi syafaat kepada kamu di sisi Allah; supaya kamu terselamat daripada azab-Nya, maka tidakkah kamu mengambil pengajaran dan berfikir, wahai manusia, lalu mengesakan Allah dengan uluhiyah dan mengikhlaskan ibadah kepada-Nya?",
+   "text": "(Allahu lladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin) kerana hikmah yang Dia ketahui, dan Dia berkuasa menciptakannya dengan kalimah (Kun) lalu jadilah ia, kemudian Dia, Yang Maha Suci lagi Maha Tinggi, beristiwa', iaitu tinggi dan meninggi, di atas Arasy-Nya dengan istiwa' yang layak bagi keagungan-Nya, tidak dikaifiyatkan dan tidak diserupakan dengan istiwa' makhluk. Tiada bagi kamu, wahai manusia, seorang pelindung yang mengurus urusan kamu atau pemberi syafaat yang memberi syafaat kepada kamu di sisi Allah; supaya kamu terselamat daripada azab-Nya, maka tidakkah kamu mengambil pengajaran dan berfikir, wahai manusia, lalu mengesakan Allah dengan uluhiyah dan mengikhlaskan ibadah kepada-Nya?",
    "backSentences": [
-    "Allah is the One who created the heavens (wal'arda wama baynahuma fi sittati ayyamin) for a wisdom He knows, and He is able to create them with the word (Kun) and they are, then He, the Glorified, the Exalted, rose above, that is, was high and elevated, over His Throne with a rising that befits His majesty, not given a how and not likened to the rising of creatures.",
+    "(Allahu lladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin) for a wisdom He knows, and He is able to create them with the word (Kun) and they are, then He, the Glorified, the Exalted, rose above, that is, was high and elevated, over His Throne with a rising that befits His majesty, not given a how and not likened to the rising of creatures.",
     "You have no, O people, protector who manages your affairs or intercessor who intercedes for you with Allah;",
     "so that you be saved from His punishment, so will you not take admonition and think, O people, and single out Allah in divinity and be sincere in worship to Him?"
    ],
-   "backTranslation": "Allah is the One who created the heavens (wal'arda wama baynahuma fi sittati ayyamin) for a wisdom He knows, and He is able to create them with the word (Kun) and they are, then He, the Glorified, the Exalted, rose above, that is, was high and elevated, over His Throne with a rising that befits His majesty, not given a how and not likened to the rising of creatures. You have no, O people, protector who manages your affairs or intercessor who intercedes for you with Allah; so that you be saved from His punishment, so will you not take admonition and think, O people, and single out Allah in divinity and be sincere in worship to Him?",
+   "backTranslation": "(Allahu lladhi khalaqa s-samawati wal'arda wama baynahuma fi sittati ayyamin) for a wisdom He knows, and He is able to create them with the word (Kun) and they are, then He, the Glorified, the Exalted, rose above, that is, was high and elevated, over His Throne with a rising that befits His majesty, not given a how and not likened to the rising of creatures. You have no, O people, protector who manages your affairs or intercessor who intercedes for you with Allah; so that you be saved from His punishment, so will you not take admonition and think, O people, and single out Allah in divinity and be sincere in worship to Him?",
    "glossaryTerms": [
     "m.allah",
     "m.ibadah",
     "m.subhanahu"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "32:4",
-     "ar": "والأرض وما بينهما في ستة أيام"
+     "ar": "الله الذي خلق السموات والأرض وما بينهما في ستة أيام"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:32:5",
@@ -46650,15 +46763,21 @@
    "id": "quran:33:72",
    "ar": "إنا عرضنا الأمانة -التي ائتمن الله عليها المكلَّفين من امتثال الأوامر واجتناب النواهي- على السموات والأرض والجبال، فأبين أن يحملنها، وخفن أن لا يقمن بأدائها، وحملها الإنسان والتزم بها على ضعفه، إنه كان شديد الظلم والجهل لنفسه.",
    "sentences": [
-    "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, kepada langit, bumi dan gunung-ganang, lalu mereka enggan memikulnya, dan takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya."
+    "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, (ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya."
    ],
-   "text": "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, kepada langit, bumi dan gunung-ganang, lalu mereka enggan memikulnya, dan takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya.",
+   "text": "Sesungguhnya Kami telah mengemukakan amanah, yang Allah mempercayakannya kepada mukalaf daripada melaksanakan perintah dan menjauhi larangan, (ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), dan mereka takut tidak dapat menunaikannya, dan manusia memikulnya dan komited dengannya walaupun lemah, sesungguhnya dia sangat zalim dan jahil terhadap dirinya.",
    "backSentences": [
-    "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, to the heavens, the earth and the mountains, but they refused to bear it, and feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself."
+    "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, (ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself."
    ],
-   "backTranslation": "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, to the heavens, the earth and the mountains, but they refused to bear it, and feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself.",
+   "backTranslation": "Indeed We presented the trust, with which Allah entrusted those held accountable of carrying out commands and avoiding prohibitions, (ala s-samawati wal'ardi waljibali fa'abayna an yahmilnaha), and they feared not fulfilling it, and the human bore it and committed to it despite his weakness, indeed he was very unjust and ignorant to himself.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:72",
+     "ar": "على السموات والأرض والجبال، فأبين أن يحملنها"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -46701,16 +46820,22 @@
    "id": "quran:34:1",
    "ar": "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي له ملك ما في السموات وما في الأرض، وله الثناء التام في الآخرة، وهو الحكيم في فعله، الخبير بشؤون خلقه.",
    "sentences": [
-    "Sanjungan kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan agama dan dunia, yang bagi-Nya kerajaan apa yang ada di langit dan apa yang ada di bumi, dan bagi-Nya sanjungan yang sempurna di akhirat, dan Dialah Maha Bijaksana dalam perbuatan-Nya, Maha Mengetahui urusan makhluk-Nya."
+    "Sanjungan kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan agama dan dunia, yang bagi-Nya kerajaan (ma fi s-samawati wama fi l-'ardi walahu), iaitu sanjungan yang sempurna di akhirat, dan Dialah Maha Bijaksana dalam perbuatan-Nya, Maha Mengetahui urusan makhluk-Nya."
    ],
-   "text": "Sanjungan kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan agama dan dunia, yang bagi-Nya kerajaan apa yang ada di langit dan apa yang ada di bumi, dan bagi-Nya sanjungan yang sempurna di akhirat, dan Dialah Maha Bijaksana dalam perbuatan-Nya, Maha Mengetahui urusan makhluk-Nya.",
+   "text": "Sanjungan kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan agama dan dunia, yang bagi-Nya kerajaan (ma fi s-samawati wama fi l-'ardi walahu), iaitu sanjungan yang sempurna di akhirat, dan Dialah Maha Bijaksana dalam perbuatan-Nya, Maha Mengetahui urusan makhluk-Nya.",
    "backSentences": [
-    "Commendation of Allah by His attributes, all of which are attributes of perfection, and by His outward and inward blessings, religious and worldly, to whom belongs the dominion of what is in the heavens and what is in the earth, and to Him belongs complete commendation in the Hereafter, and He is the Wise in His acts, the Aware of the affairs of His creation."
+    "Commendation of Allah by His attributes, all of which are attributes of perfection, and by His outward and inward blessings, religious and worldly, to whom belongs the dominion (ma fi s-samawati wama fi l-'ardi walahu), that is, complete commendation in the Hereafter, and He is the Wise in His acts, the Aware of the affairs of His creation."
    ],
-   "backTranslation": "Commendation of Allah by His attributes, all of which are attributes of perfection, and by His outward and inward blessings, religious and worldly, to whom belongs the dominion of what is in the heavens and what is in the earth, and to Him belongs complete commendation in the Hereafter, and He is the Wise in His acts, the Aware of the affairs of His creation.",
+   "backTranslation": "Commendation of Allah by His attributes, all of which are attributes of perfection, and by His outward and inward blessings, religious and worldly, to whom belongs the dominion (ma fi s-samawati wama fi l-'ardi walahu), that is, complete commendation in the Hereafter, and He is the Wise in His acts, the Aware of the affairs of His creation.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "34:1",
+     "ar": "ما في السموات وما في الأرض، وله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -57901,18 +58026,24 @@
    "id": "quran:39:44",
    "ar": "قل -أيها الرسول- لهؤلاء المشركين: لله الشفاعة جميعًا، له ملك السموات والأرض وما فيهما، فالأمر كله لله وحده، ولا يشفع أحد عنده إلا بإذنه، فهو الذي يملك السموات والأرض ويتصرف فيهما، فالواجب أن تُطلب الشفاعة ممن يملكها، وأن تُخلص له العبادة، ولا تُطلب من هذه الآلهة التي لا تضر ولا تنفع، ثم إليه تُرجَعون بعد مماتكم للحساب والجزاء.",
    "sentences": [
-    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Bagi Allah semua syafaat, bagi-Nya kerajaan langit dan bumi dan apa yang ada pada keduanya, maka segala urusan adalah bagi Allah sahaja, dan tiada seorang pun yang memberi syafaat di sisi-Nya melainkan dengan izin-Nya, maka Dialah yang memiliki langit dan bumi dan mengurus keduanya, maka wajib syafaat itu dimohon daripada yang memilikinya, dan ibadah diikhlaskan kepada-Nya, dan tidak dimohon daripada tuhan-tuhan ini yang tidak memudaratkan dan tidak memberi manfaat, kemudian kepada-Nya kamu dikembalikan selepas kematian kamu untuk perhitungan dan pembalasan."
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wal'ardi), dan kerajaan apa yang ada pada keduanya, maka segala urusan adalah bagi Allah sahaja, dan tiada seorang pun yang memberi syafaat di sisi-Nya melainkan dengan izin-Nya, maka Dialah yang memiliki langit dan bumi dan mengurus keduanya, maka wajib syafaat itu dimohon daripada yang memilikinya, dan ibadah diikhlaskan kepada-Nya, dan tidak dimohon daripada tuhan-tuhan ini yang tidak memudaratkan dan tidak memberi manfaat, kemudian kepada-Nya kamu dikembalikan selepas kematian kamu untuk perhitungan dan pembalasan."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Bagi Allah semua syafaat, bagi-Nya kerajaan langit dan bumi dan apa yang ada pada keduanya, maka segala urusan adalah bagi Allah sahaja, dan tiada seorang pun yang memberi syafaat di sisi-Nya melainkan dengan izin-Nya, maka Dialah yang memiliki langit dan bumi dan mengurus keduanya, maka wajib syafaat itu dimohon daripada yang memilikinya, dan ibadah diikhlaskan kepada-Nya, dan tidak dimohon daripada tuhan-tuhan ini yang tidak memudaratkan dan tidak memberi manfaat, kemudian kepada-Nya kamu dikembalikan selepas kematian kamu untuk perhitungan dan pembalasan.",
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wal'ardi), dan kerajaan apa yang ada pada keduanya, maka segala urusan adalah bagi Allah sahaja, dan tiada seorang pun yang memberi syafaat di sisi-Nya melainkan dengan izin-Nya, maka Dialah yang memiliki langit dan bumi dan mengurus keduanya, maka wajib syafaat itu dimohon daripada yang memilikinya, dan ibadah diikhlaskan kepada-Nya, dan tidak dimohon daripada tuhan-tuhan ini yang tidak memudaratkan dan tidak memberi manfaat, kemudian kepada-Nya kamu dikembalikan selepas kematian kamu untuk perhitungan dan pembalasan.",
    "backSentences": [
-    "Say, O Messenger, to these polytheists: to Allah belongs all intercession, to Him belongs the dominion of the heavens and the earth and what is in them, so the whole matter is for Allah alone, and no one intercedes with Him except by His permission, for He is the One who owns the heavens and the earth and administers them, so it is obligatory that intercession be asked from the One who owns it, and that worship be made sincere to Him, and it not be asked from these gods who neither harm nor benefit, then to Him you will be returned after your death for reckoning and recompense."
+    "Say, O Messenger, to these polytheists: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wal'ardi), and the dominion of what is in them, so the whole matter is for Allah alone, and no one intercedes with Him except by His permission, for He is the One who owns the heavens and the earth and administers them, so it is obligatory that intercession be asked from the One who owns it, and that worship be made sincere to Him, and it not be asked from these gods who neither harm nor benefit, then to Him you will be returned after your death for reckoning and recompense."
    ],
-   "backTranslation": "Say, O Messenger, to these polytheists: to Allah belongs all intercession, to Him belongs the dominion of the heavens and the earth and what is in them, so the whole matter is for Allah alone, and no one intercedes with Him except by His permission, for He is the One who owns the heavens and the earth and administers them, so it is obligatory that intercession be asked from the One who owns it, and that worship be made sincere to Him, and it not be asked from these gods who neither harm nor benefit, then to Him you will be returned after your death for reckoning and recompense.",
+   "backTranslation": "Say, O Messenger, to these polytheists: (lillahi sh-shafa'atu jami'an lahu mulku s-samawati wal'ardi), and the dominion of what is in them, so the whole matter is for Allah alone, and no one intercedes with Him except by His permission, for He is the One who owns the heavens and the earth and administers them, so it is obligatory that intercession be asked from the One who owns it, and that worship be made sincere to Him, and it not be asked from these gods who neither harm nor benefit, then to Him you will be returned after your death for reckoning and recompense.",
    "glossaryTerms": [
     "m.hisab",
     "m.ibadah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:44",
+     "ar": "لله الشفاعة جميعًا، له ملك السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -58426,19 +58557,27 @@
    "ar": "وما عظَّم هؤلاء المشركون اللهَ حق تعظيمه؛ إذ عبدوا معه غيره مما لا ينفع ولا يضر، فسوَّوا المخلوق مع عجزه بالخالق العظيم، الذي من عظيم قدرته أن جميع الأرض في قبضته يوم القيامة، والسموات مطويات بيمينه، تنزه وتعاظم سبحانه وتعالى عما يشرك به هؤلاء المشركون، وفي الآية دليل على إثبات القبضة، واليمين، والطيِّ، لله كما يليق بجلاله وعظمته، من غير تكييف ولا تشبيه.",
    "sentences": [
     "Dan orang-orang musyrik ini tidak mengagungkan Allah dengan sebenar-benar pengagungan;",
-    "apabila mereka menyembah bersama-Nya yang lain daripada apa yang tidak memberi manfaat dan tidak memudaratkan, maka mereka menyamakan makhluk dengan kelemahannya dengan Pencipta Yang Maha Agung, yang antara kebesaran kekuasaan-Nya ialah bahawa seluruh bumi dalam genggaman-Nya pada Hari Kiamat, dan langit-langit dilipat dengan tangan kanan-Nya, Maha Suci dan Maha Agung Dia Yang Maha Suci lagi Maha Tinggi daripada apa yang disyirikkan oleh orang-orang musyrik ini, dan pada ayat ini terdapat dalil atas penetapan genggaman, tangan kanan dan lipatan bagi Allah sebagaimana yang layak bagi keagungan dan kebesaran-Nya, tanpa menentukan kaifiat dan tanpa penyerupaan."
+    "apabila mereka menyembah bersama-Nya yang lain daripada apa yang tidak memberi manfaat dan tidak memudaratkan, maka mereka menyamakan makhluk dengan kelemahannya dengan Pencipta Yang Maha Agung, yang antara kebesaran kekuasaan-Nya ialah bahawa seluruh bumi dalam (qabdatuhu yawma l-qiyamati was-samawatu matwiyyatun biyaminihi), Maha Suci dan Maha Agung Dia Yang Maha Suci lagi Maha Tinggi daripada apa yang disyirikkan oleh orang-orang musyrik ini, dan pada ayat ini terdapat dalil atas penetapan genggaman, tangan kanan dan lipatan bagi Allah sebagaimana yang layak bagi keagungan dan kebesaran-Nya, tanpa menentukan kaifiat dan tanpa penyerupaan."
    ],
-   "text": "Dan orang-orang musyrik ini tidak mengagungkan Allah dengan sebenar-benar pengagungan; apabila mereka menyembah bersama-Nya yang lain daripada apa yang tidak memberi manfaat dan tidak memudaratkan, maka mereka menyamakan makhluk dengan kelemahannya dengan Pencipta Yang Maha Agung, yang antara kebesaran kekuasaan-Nya ialah bahawa seluruh bumi dalam genggaman-Nya pada Hari Kiamat, dan langit-langit dilipat dengan tangan kanan-Nya, Maha Suci dan Maha Agung Dia Yang Maha Suci lagi Maha Tinggi daripada apa yang disyirikkan oleh orang-orang musyrik ini, dan pada ayat ini terdapat dalil atas penetapan genggaman, tangan kanan dan lipatan bagi Allah sebagaimana yang layak bagi keagungan dan kebesaran-Nya, tanpa menentukan kaifiat dan tanpa penyerupaan.",
+   "text": "Dan orang-orang musyrik ini tidak mengagungkan Allah dengan sebenar-benar pengagungan; apabila mereka menyembah bersama-Nya yang lain daripada apa yang tidak memberi manfaat dan tidak memudaratkan, maka mereka menyamakan makhluk dengan kelemahannya dengan Pencipta Yang Maha Agung, yang antara kebesaran kekuasaan-Nya ialah bahawa seluruh bumi dalam (qabdatuhu yawma l-qiyamati was-samawatu matwiyyatun biyaminihi), Maha Suci dan Maha Agung Dia Yang Maha Suci lagi Maha Tinggi daripada apa yang disyirikkan oleh orang-orang musyrik ini, dan pada ayat ini terdapat dalil atas penetapan genggaman, tangan kanan dan lipatan bagi Allah sebagaimana yang layak bagi keagungan dan kebesaran-Nya, tanpa menentukan kaifiat dan tanpa penyerupaan.",
    "backSentences": [
     "And these polytheists did not esteem Allah with the true esteem;",
-    "when they worshipped with Him others who neither benefit nor harm, so they equated the creature with its weakness with the great Creator, among the greatness of whose power is that the whole earth will be in His grip on the Day of Resurrection, and the heavens rolled up in His right hand, glorified and exalted is He, the Glorified, the Exalted, above what these polytheists associate, and in the ayah is evidence for the affirmation of the grip, the right hand and the rolling up for Allah as befits His majesty and greatness, without specifying how and without likening."
+    "when they worshipped with Him others who neither benefit nor harm, so they equated the creature with its weakness with the great Creator, among the greatness of whose power is that the whole earth in (qabdatuhu yawma l-qiyamati was-samawatu matwiyyatun biyaminihi), glorified and exalted is He, the Glorified, the Exalted, above what these polytheists associate, and in the ayah is evidence for the affirmation of the grip, the right hand and the rolling up for Allah as befits His majesty and greatness, without specifying how and without likening."
    ],
-   "backTranslation": "And these polytheists did not esteem Allah with the true esteem; when they worshipped with Him others who neither benefit nor harm, so they equated the creature with its weakness with the great Creator, among the greatness of whose power is that the whole earth will be in His grip on the Day of Resurrection, and the heavens rolled up in His right hand, glorified and exalted is He, the Glorified, the Exalted, above what these polytheists associate, and in the ayah is evidence for the affirmation of the grip, the right hand and the rolling up for Allah as befits His majesty and greatness, without specifying how and without likening.",
+   "backTranslation": "And these polytheists did not esteem Allah with the true esteem; when they worshipped with Him others who neither benefit nor harm, so they equated the creature with its weakness with the great Creator, among the greatness of whose power is that the whole earth in (qabdatuhu yawma l-qiyamati was-samawatu matwiyyatun biyaminihi), glorified and exalted is He, the Glorified, the Exalted, above what these polytheists associate, and in the ayah is evidence for the affirmation of the grip, the right hand and the rolling up for Allah as befits His majesty and greatness, without specifying how and without likening.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
-    "m.qiyamah",
     "m.subhanahu"
+   ],
+   "termExceptions": {
+    "m.qiyamah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "39:67",
+     "ar": "قبضته يوم القيامة، والسموات مطويات بيمينه"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -58519,20 +58658,26 @@
    "ar": "وسيق الذين كفروا بالله ورسله إلى جهنم جماعات، حتى إذا جاؤوها فتح الخزنة الموكَّلون بها أبوابها السبعة، وزجروهم قائلين: كيف تعصون الله وتجحدون أنه الإله الحق وحده؟ ألم يرسل إليكم رسلا منكم يتلون عليكم آيات ربكم، ويحذِّرونكم أهوال هذا اليوم؟ قالوا مقرين بذنبهم: بلى قد جاءت رسل ربنا بالحق، وحذَّرونا هذا اليوم، ولكن وجبت كلمة الله أن عذابه لأهل الكفر به.",
    "sentences": [
     "Dan orang-orang yang kafir kepada Allah dan rasul-rasul-Nya digiring ke Jahanam berpuak-puak, sehingga apabila mereka tiba padanya, penjaga-penjaga yang ditugaskan atasnya membuka tujuh pintunya, dan menghardik mereka dengan berkata: Bagaimana kamu menderhaka kepada Allah dan mengingkari bahawa Dialah Tuhan yang benar sahaja?",
-    "Bukankah telah diutus kepada kamu rasul-rasul daripada kalangan kamu yang membacakan kepada kamu tanda-tanda Tuhan kamu dan memberi amaran kepada kamu tentang kedahsyatan hari ini?",
+    "Bukankah telah diutus kepada kamu (rusulun minkum yatluna 'alaykum ayati rabbikum), dan mereka memberi amaran kepada kamu tentang kedahsyatan hari ini?",
     "Mereka berkata sambil mengakui dosa mereka: Ya, telah datang rasul-rasul Tuhan kami dengan kebenaran, dan mereka memberi amaran kepada kami tentang hari ini, tetapi telah wajib kalimah Allah bahawa azab-Nya bagi orang-orang yang kafir kepada-Nya."
    ],
-   "text": "Dan orang-orang yang kafir kepada Allah dan rasul-rasul-Nya digiring ke Jahanam berpuak-puak, sehingga apabila mereka tiba padanya, penjaga-penjaga yang ditugaskan atasnya membuka tujuh pintunya, dan menghardik mereka dengan berkata: Bagaimana kamu menderhaka kepada Allah dan mengingkari bahawa Dialah Tuhan yang benar sahaja? Bukankah telah diutus kepada kamu rasul-rasul daripada kalangan kamu yang membacakan kepada kamu tanda-tanda Tuhan kamu dan memberi amaran kepada kamu tentang kedahsyatan hari ini? Mereka berkata sambil mengakui dosa mereka: Ya, telah datang rasul-rasul Tuhan kami dengan kebenaran, dan mereka memberi amaran kepada kami tentang hari ini, tetapi telah wajib kalimah Allah bahawa azab-Nya bagi orang-orang yang kafir kepada-Nya.",
+   "text": "Dan orang-orang yang kafir kepada Allah dan rasul-rasul-Nya digiring ke Jahanam berpuak-puak, sehingga apabila mereka tiba padanya, penjaga-penjaga yang ditugaskan atasnya membuka tujuh pintunya, dan menghardik mereka dengan berkata: Bagaimana kamu menderhaka kepada Allah dan mengingkari bahawa Dialah Tuhan yang benar sahaja? Bukankah telah diutus kepada kamu (rusulun minkum yatluna 'alaykum ayati rabbikum), dan mereka memberi amaran kepada kamu tentang kedahsyatan hari ini? Mereka berkata sambil mengakui dosa mereka: Ya, telah datang rasul-rasul Tuhan kami dengan kebenaran, dan mereka memberi amaran kepada kami tentang hari ini, tetapi telah wajib kalimah Allah bahawa azab-Nya bagi orang-orang yang kafir kepada-Nya.",
    "backSentences": [
     "And those who disbelieved in Allah and His messengers are driven to Hell in groups, until when they arrive at it, the keepers entrusted with it open its seven gates and rebuke them, saying: how do you disobey Allah and deny that He alone is the true God?",
-    "Were messengers not sent to you from among you who recited to you the signs of your Lord and warned you of the terrors of this day?",
+    "Were messengers not sent to you (rusulun minkum yatluna 'alaykum ayati rabbikum), and they warned you of the terrors of this day?",
     "They said, acknowledging their sin: yes, the messengers of our Lord came with the truth, and warned us of this day, but the word of Allah became due that His punishment is for those who disbelieve in Him."
    ],
-   "backTranslation": "And those who disbelieved in Allah and His messengers are driven to Hell in groups, until when they arrive at it, the keepers entrusted with it open its seven gates and rebuke them, saying: how do you disobey Allah and deny that He alone is the true God? Were messengers not sent to you from among you who recited to you the signs of your Lord and warned you of the terrors of this day? They said, acknowledging their sin: yes, the messengers of our Lord came with the truth, and warned us of this day, but the word of Allah became due that His punishment is for those who disbelieve in Him.",
+   "backTranslation": "And those who disbelieved in Allah and His messengers are driven to Hell in groups, until when they arrive at it, the keepers entrusted with it open its seven gates and rebuke them, saying: how do you disobey Allah and deny that He alone is the true God? Were messengers not sent to you (rusulun minkum yatluna 'alaykum ayati rabbikum), and they warned you of the terrors of this day? They said, acknowledging their sin: yes, the messengers of our Lord came with the truth, and warned us of this day, but the word of Allah became due that His punishment is for those who disbelieve in Him.",
    "glossaryTerms": [
     "m.allah",
     "m.jahannam",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "39:71",
+     "ar": "رسلا منكم يتلون عليكم آيات ربكم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -59925,15 +60070,21 @@
    "id": "quran:40:57",
    "ar": "لَخَلْق الله السموات والأرض أكبر من خَلْق الناس وإعادتهم بعد موتهم، ولكن أكثر الناس لا يعلمون أن خلق جميع ذلك هيِّن على الله.",
    "sentences": [
-    "Sesungguhnya penciptaan langit dan bumi oleh Allah lebih besar daripada penciptaan manusia dan mengembalikan mereka selepas kematian mereka, tetapi kebanyakan manusia tidak mengetahui bahawa penciptaan semua itu mudah bagi Allah."
+    "Sesungguhnya penciptaan Allah (as-samawati wal'ardi akbaru min khalqi n-nasi), serta pengembalian mereka selepas kematian mereka, tetapi kebanyakan manusia tidak mengetahui bahawa penciptaan semua itu mudah bagi Allah."
    ],
-   "text": "Sesungguhnya penciptaan langit dan bumi oleh Allah lebih besar daripada penciptaan manusia dan mengembalikan mereka selepas kematian mereka, tetapi kebanyakan manusia tidak mengetahui bahawa penciptaan semua itu mudah bagi Allah.",
+   "text": "Sesungguhnya penciptaan Allah (as-samawati wal'ardi akbaru min khalqi n-nasi), serta pengembalian mereka selepas kematian mereka, tetapi kebanyakan manusia tidak mengetahui bahawa penciptaan semua itu mudah bagi Allah.",
    "backSentences": [
-    "Indeed Allah's creation of the heavens and the earth is greater than the creation of people and their return after their death, but most people do not know that the creation of all that is easy for Allah."
+    "Indeed Allah's creation (as-samawati wal'ardi akbaru min khalqi n-nasi), and their return after their death, but most people do not know that the creation of all that is easy for Allah."
    ],
-   "backTranslation": "Indeed Allah's creation of the heavens and the earth is greater than the creation of people and their return after their death, but most people do not know that the creation of all that is easy for Allah.",
+   "backTranslation": "Indeed Allah's creation (as-samawati wal'ardi akbaru min khalqi n-nasi), and their return after their death, but most people do not know that the creation of all that is easy for Allah.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "40:57",
+     "ar": "السموات والأرض أكبر من خَلْق الناس"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -63031,17 +63182,17 @@
    "sentences": [
     "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi?",
     "Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus.",
-    "Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua yang ada di langit dan apa yang ada di bumi, tiada sekutu bagi-Nya dalam hal itu.",
+    "Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua (ma fi s-samawati wama fi l-'ardi), tiada sekutu bagi-Nya dalam hal itu.",
     "Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat."
    ],
-   "text": "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi? Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus. Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua yang ada di langit dan apa yang ada di bumi, tiada sekutu bagi-Nya dalam hal itu. Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat.",
+   "text": "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi? Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus. Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua (ma fi s-samawati wama fi l-'ardi), tiada sekutu bagi-Nya dalam hal itu. Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat.",
    "backSentences": [
     "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws?",
     "But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path.",
-    "And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything in the heavens and the earth, with no partner in that.",
+    "And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything (ma fi s-samawati wama fi l-'ardi), with no partner in that.",
     "Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil."
    ],
-   "backTranslation": "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws? But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything in the heavens and the earth, with no partner in that. Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil.",
+   "backTranslation": "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws? But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything (ma fi s-samawati wama fi l-'ardi), with no partner in that. Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -63050,16 +63201,20 @@
     "m.quran",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "42:52",
      "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:42:53",
@@ -63067,17 +63222,17 @@
    "sentences": [
     "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi?",
     "Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus.",
-    "Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua yang ada di langit dan apa yang ada di bumi, tiada sekutu bagi-Nya dalam hal itu.",
+    "Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua (ma fi s-samawati wama fi l-'ardi), tiada sekutu bagi-Nya dalam hal itu.",
     "Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat."
    ],
-   "text": "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi? Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus. Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua yang ada di langit dan apa yang ada di bumi, tiada sekutu bagi-Nya dalam hal itu. Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat.",
+   "text": "Dan sebagaimana Kami mewahyukan kepada para nabi sebelummu, wahai Nabi, Kami mewahyukan kepadamu al-Quran daripada Kami, yang sebelumnya engkau tidak mengetahui apakah kitab-kitab terdahulu, tidak juga iman, tidak juga syariat-syariat ilahi? Tetapi Kami menjadikan al-Quran cahaya bagi manusia, (nahdi bihi man nasha'u min 'ibadina) ke jalan yang lurus. Dan sesungguhnya engkau, wahai Rasul, menunjuki dan membimbing dengan izin Allah ke jalan yang lurus, iaitu Islam, jalan Allah yang memiliki kerajaan semua (ma fi s-samawati wama fi l-'ardi), tiada sekutu bagi-Nya dalam hal itu. Ketahuilah, wahai manusia, kepada Allah dikembalikan segala urusan kamu daripada kebaikan dan kejahatan, lalu Dia membalas setiap orang dengan amalannya: jika baik maka baik, dan jika jahat maka jahat.",
    "backSentences": [
     "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws?",
     "But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path.",
-    "And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything in the heavens and the earth, with no partner in that.",
+    "And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything (ma fi s-samawati wama fi l-'ardi), with no partner in that.",
     "Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil."
    ],
-   "backTranslation": "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws? But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything in the heavens and the earth, with no partner in that. Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil.",
+   "backTranslation": "And just as We revealed to the prophets before you, O Prophet, We revealed to you a Quran from Us, before which you did not know what the earlier books were, nor faith, nor the divine laws? But We made the Quran a light for people, (nahdi bihi man nasha'u min 'ibadina) to the straight path. And indeed you, O Messenger, point and guide, by Allah's permission, to a straight path, which is Islam, the path of Allah to whom belongs the dominion of everything (ma fi s-samawati wama fi l-'ardi), with no partner in that. Know, O people, that to Allah all your affairs of good and evil return, and He recompenses each according to his deed: if good then good, and if evil then evil.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
@@ -63086,16 +63241,20 @@
     "m.quran",
     "m.rasul"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "42:52",
      "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:43:1",
@@ -63317,18 +63476,28 @@
    "id": "quran:43:9",
    "ar": "ولئن سألت -أيها الرسول- هؤلاء المشركين من قومك مَن خلق السموات والأرض؟ ليقولُنَّ: خلقهنَّ العزيز في سلطانه، العليم بهن وما فيهن من الأشياء، لا يخفى عليه شيء.",
    "sentences": [
-    "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang musyrik daripada kaummu ini siapakah yang menciptakan langit dan bumi?",
-    "Mereka pasti akan menjawab: Yang menciptakannya ialah Yang Maha Perkasa dalam kekuasaan-Nya, Yang Maha Mengetahuinya dan apa yang ada padanya daripada segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya."
+    "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang musyrik daripada kaummu ini (man khalaqa s-samawati wal'arda)?",
+    "(layaqulunna khalaqahunna l-'azizu) dalam kekuasaan-Nya, Yang Maha Mengetahuinya dan apa yang ada padanya daripada segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya."
    ],
-   "text": "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang musyrik daripada kaummu ini siapakah yang menciptakan langit dan bumi? Mereka pasti akan menjawab: Yang menciptakannya ialah Yang Maha Perkasa dalam kekuasaan-Nya, Yang Maha Mengetahuinya dan apa yang ada padanya daripada segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya.",
+   "text": "Dan sesungguhnya jika engkau bertanya, wahai Rasul, kepada orang-orang musyrik daripada kaummu ini (man khalaqa s-samawati wal'arda)? (layaqulunna khalaqahunna l-'azizu) dalam kekuasaan-Nya, Yang Maha Mengetahuinya dan apa yang ada padanya daripada segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya.",
    "backSentences": [
-    "And if you ask, O Messenger, these polytheists of your people who created the heavens and the earth?",
-    "They will surely say: it was created by the Almighty in His authority, the Knowing of them and of what is in them of all things, nothing is hidden from Him."
+    "And if you ask, O Messenger, these polytheists of your people (man khalaqa s-samawati wal'arda)?",
+    "(layaqulunna khalaqahunna l-'azizu) in His authority, the Knowing of them and of what is in them of all things, nothing is hidden from Him."
    ],
-   "backTranslation": "And if you ask, O Messenger, these polytheists of your people who created the heavens and the earth? They will surely say: it was created by the Almighty in His authority, the Knowing of them and of what is in them of all things, nothing is hidden from Him.",
+   "backTranslation": "And if you ask, O Messenger, these polytheists of your people (man khalaqa s-samawati wal'arda)? (layaqulunna khalaqahunna l-'azizu) in His authority, the Knowing of them and of what is in them of all things, nothing is hidden from Him.",
    "glossaryTerms": [
     "m.mushrikun",
     "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:9",
+     "ar": "مَن خلق السموات والأرض"
+    },
+    {
+     "ref": "43:9",
+     "ar": "ليقولُنَّ: خلقهنَّ العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -64657,16 +64826,22 @@
    "id": "quran:43:68",
    "ar": "يقال لهؤلاء المتقين: يا عبادي لا خوف عليكم اليوم من عقابي، ولا أنتم تحزنون على ما فاتكم مِن حظوظ الدنيا.",
    "sentences": [
-    "Dikatakan kepada orang-orang yang bertakwa ini: Wahai hamba-hamba-Ku, tiada ketakutan ke atas kamu pada hari ini daripada hukuman-Ku, dan kamu tidak berdukacita atas apa yang terlepas daripada kamu daripada habuan dunia."
+    "Dikatakan kepada orang-orang yang bertakwa ini: (ya 'ibadi la khawfun 'alaykumu l-yawma), iaitu tiada ketakutan daripada hukuman-Ku, dan kamu tidak berdukacita atas apa yang terlepas daripada kamu daripada habuan dunia."
    ],
-   "text": "Dikatakan kepada orang-orang yang bertakwa ini: Wahai hamba-hamba-Ku, tiada ketakutan ke atas kamu pada hari ini daripada hukuman-Ku, dan kamu tidak berdukacita atas apa yang terlepas daripada kamu daripada habuan dunia.",
+   "text": "Dikatakan kepada orang-orang yang bertakwa ini: (ya 'ibadi la khawfun 'alaykumu l-yawma), iaitu tiada ketakutan daripada hukuman-Ku, dan kamu tidak berdukacita atas apa yang terlepas daripada kamu daripada habuan dunia.",
    "backSentences": [
-    "It will be said to these God-fearing: O My servants, there is no fear upon you today of My punishment, nor will you grieve over what you missed of worldly shares."
+    "It will be said to these God-fearing: (ya 'ibadi la khawfun 'alaykumu l-yawma), that is, no fear of My punishment, nor will you grieve over what you missed of worldly shares."
    ],
-   "backTranslation": "It will be said to these God-fearing: O My servants, there is no fear upon you today of My punishment, nor will you grieve over what you missed of worldly shares.",
+   "backTranslation": "It will be said to these God-fearing: (ya 'ibadi la khawfun 'alaykumu l-yawma), that is, no fear of My punishment, nor will you grieve over what you missed of worldly shares.",
    "glossaryTerms": [
     "m.dunya",
     "m.taqwa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "43:68",
+     "ar": "يا عبادي لا خوف عليكم اليوم"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -67422,20 +67597,26 @@
    "id": "quran:46:3",
    "ar": "ما خلقنا السموات والأرض وما بينهما إلا بالحق، لا عبثًا ولا سدى؛ بل ليعرف العباد عظمة خالقهما فيعبدوه وحده، ويعلموا أنه قادر على أن يعيد العباد بعد موتهم، وليقيموا الحق والعدل فيما بينهم وإلى أجل معلوم عنده. والذين جحدوا أن الله هو الإله الحق، عما أنذرهم به القرآن معرضون، لا يتعظون ولا يتفكرون.",
    "sentences": [
-    "Kami tidak menciptakan langit dan bumi serta apa yang ada di antara keduanya melainkan dengan kebenaran, bukan sia-sia dan bukan tanpa tujuan;",
+    "(ma khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), bukan sia-sia dan bukan tanpa tujuan;",
     "bahkan supaya hamba-hamba mengetahui keagungan Pencipta keduanya lalu menyembah-Nya semata-mata, dan mengetahui bahawa Dia berkuasa mengembalikan hamba-hamba selepas kematian mereka, dan supaya mereka menegakkan kebenaran dan keadilan di antara mereka, hingga ke suatu tempoh yang diketahui di sisi-Nya.",
     "Dan orang-orang yang mengingkari bahawa Allah ialah Tuhan yang sebenar berpaling daripada apa yang diperingatkan oleh al-Quran kepada mereka; mereka tidak mengambil pengajaran dan tidak berfikir."
    ],
-   "text": "Kami tidak menciptakan langit dan bumi serta apa yang ada di antara keduanya melainkan dengan kebenaran, bukan sia-sia dan bukan tanpa tujuan; bahkan supaya hamba-hamba mengetahui keagungan Pencipta keduanya lalu menyembah-Nya semata-mata, dan mengetahui bahawa Dia berkuasa mengembalikan hamba-hamba selepas kematian mereka, dan supaya mereka menegakkan kebenaran dan keadilan di antara mereka, hingga ke suatu tempoh yang diketahui di sisi-Nya. Dan orang-orang yang mengingkari bahawa Allah ialah Tuhan yang sebenar berpaling daripada apa yang diperingatkan oleh al-Quran kepada mereka; mereka tidak mengambil pengajaran dan tidak berfikir.",
+   "text": "(ma khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), bukan sia-sia dan bukan tanpa tujuan; bahkan supaya hamba-hamba mengetahui keagungan Pencipta keduanya lalu menyembah-Nya semata-mata, dan mengetahui bahawa Dia berkuasa mengembalikan hamba-hamba selepas kematian mereka, dan supaya mereka menegakkan kebenaran dan keadilan di antara mereka, hingga ke suatu tempoh yang diketahui di sisi-Nya. Dan orang-orang yang mengingkari bahawa Allah ialah Tuhan yang sebenar berpaling daripada apa yang diperingatkan oleh al-Quran kepada mereka; mereka tidak mengambil pengajaran dan tidak berfikir.",
    "backSentences": [
-    "We did not create the heavens and the earth and what is between them except in truth, not in vain or without purpose;",
+    "(ma khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), not in vain or without purpose;",
     "but so that the servants may know the greatness of their Creator and worship Him alone, and know that He is able to bring back the servants after their death, and that they may establish truth and justice among themselves, until a term known to Him.",
     "And those who denied that Allah is the true God are turning away from what the Quran warned them of; they take no admonition and do not reflect."
    ],
-   "backTranslation": "We did not create the heavens and the earth and what is between them except in truth, not in vain or without purpose; but so that the servants may know the greatness of their Creator and worship Him alone, and know that He is able to bring back the servants after their death, and that they may establish truth and justice among themselves, until a term known to Him. And those who denied that Allah is the true God are turning away from what the Quran warned them of; they take no admonition and do not reflect.",
+   "backTranslation": "(ma khalaqna s-samawati wal'arda wama baynahuma illa bilhaqqi), not in vain or without purpose; but so that the servants may know the greatness of their Creator and worship Him alone, and know that He is able to bring back the servants after their death, and that they may establish truth and justice among themselves, until a term known to Him. And those who denied that Allah is the true God are turning away from what the Quran warned them of; they take no admonition and do not reflect.",
    "glossaryTerms": [
     "m.allah",
     "m.quran"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "46:3",
+     "ar": "ما خلقنا السموات والأرض وما بينهما إلا بالحق"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -68121,17 +68302,23 @@
    "id": "quran:46:33",
    "ar": "أغَفَلوا ولم يعلموا أنَّ الله الذي خلق السموات والأرض على غير مثال سبق، ولم يعجز عن خلقهن، قادر على إحياء الموتى الذين خلقهم أوّلا؟ بلى، ذلك أمر يسير على الله تعالى الذي لا يعجزه شيء، إنه على كل شيء قدير.",
    "sentences": [
-    "Adakah mereka lalai dan tidak mengetahui bahawa Allah yang menciptakan langit dan bumi tanpa contoh yang terdahulu, dan tidak lemah dalam menciptakannya, berkuasa menghidupkan orang-orang mati yang telah Dia ciptakan pada kali pertama?",
+    "Adakah mereka lalai dan tidak mengetahui (anna Allaha lladhi khalaqa s-samawati wal'arda), iaitu Dia menciptakannya tanpa contoh yang terdahulu, dan tidak lemah dalam menciptakannya, berkuasa menghidupkan orang-orang mati yang telah Dia ciptakan pada kali pertama?",
     "Bahkan, itu perkara yang mudah bagi Allah Ta'ala yang tiada sesuatu pun yang dapat melemahkan-Nya; sesungguhnya Dia Maha Berkuasa atas segala sesuatu."
    ],
-   "text": "Adakah mereka lalai dan tidak mengetahui bahawa Allah yang menciptakan langit dan bumi tanpa contoh yang terdahulu, dan tidak lemah dalam menciptakannya, berkuasa menghidupkan orang-orang mati yang telah Dia ciptakan pada kali pertama? Bahkan, itu perkara yang mudah bagi Allah Ta'ala yang tiada sesuatu pun yang dapat melemahkan-Nya; sesungguhnya Dia Maha Berkuasa atas segala sesuatu.",
+   "text": "Adakah mereka lalai dan tidak mengetahui (anna Allaha lladhi khalaqa s-samawati wal'arda), iaitu Dia menciptakannya tanpa contoh yang terdahulu, dan tidak lemah dalam menciptakannya, berkuasa menghidupkan orang-orang mati yang telah Dia ciptakan pada kali pertama? Bahkan, itu perkara yang mudah bagi Allah Ta'ala yang tiada sesuatu pun yang dapat melemahkan-Nya; sesungguhnya Dia Maha Berkuasa atas segala sesuatu.",
    "backSentences": [
-    "Are they heedless and do they not know that Allah, who created the heavens and the earth without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time?",
+    "Are they heedless and do they not know (anna Allaha lladhi khalaqa s-samawati wal'arda), that is, He created them without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time?",
     "Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things."
    ],
-   "backTranslation": "Are they heedless and do they not know that Allah, who created the heavens and the earth without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
+   "backTranslation": "Are they heedless and do they not know (anna Allaha lladhi khalaqa s-samawati wal'arda), that is, He created them without any previous model and was not wearied by their creation, is able to give life to the dead whom He created the first time? Yes indeed, that is an easy matter for Allah the Exalted, whom nothing can render incapable; He has power over all things.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "46:33",
+     "ar": "أنَّ الله الذي خلق السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -70194,34 +70381,34 @@
    "id": "quran:49:16",
    "ar": "قل -أيها النبي- لهؤلاء الأعراب: أتُخَبِّرون الله بدينكم وبما في ضمائركم، والله يعلم ما في السموات وما في الأرض؟ والله بكل شيء عليم، لا يخفى عليه ما في قلوبكم من الإيمان أو الكفر، والبر أو الفجور.",
    "sentences": [
-    "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit (wama fi l-'ardi)?",
+    "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan (wallahu ya'lamu ma fi s-samawati wama fi l-'ardi)?",
     "(wallahu bikulli shay'in 'alimun), tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan."
    ],
-   "text": "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan Allah mengetahui apa yang ada di langit (wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun), tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan.",
+   "text": "Katakanlah, wahai Nabi, kepada orang-orang Arab Badwi ini: Adakah kamu hendak memberitahu Allah tentang agama kamu dan apa yang ada di dalam hati kamu, sedangkan (wallahu ya'lamu ma fi s-samawati wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun), tidak tersembunyi daripada-Nya apa yang ada di dalam hati kamu berupa iman atau kekufuran, kebaikan atau kejahatan.",
    "backSentences": [
-    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wama fi l-'ardi)?",
+    "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when (wallahu ya'lamu ma fi s-samawati wama fi l-'ardi)?",
     "(wallahu bikulli shay'in 'alimun); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness."
    ],
-   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when Allah knows what is in the heavens (wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
+   "backTranslation": "Say, O Prophet, to these Bedouins: Do you inform Allah of your religion and of what is in your consciences, when (wallahu ya'lamu ma fi s-samawati wama fi l-'ardi)? (wallahu bikulli shay'in 'alimun); there is not hidden from Him what is in your hearts of faith or disbelief, piety or wickedness.",
    "glossaryTerms": [
     "m.allah",
     "m.iman",
     "m.nabi"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "49:16",
-     "ar": "وما في الأرض"
+     "ar": "والله يعلم ما في السموات وما في الأرض"
     },
     {
      "ref": "49:16",
      "ar": "والله بكل شيء عليم"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:49:17",
@@ -70251,15 +70438,21 @@
    "id": "quran:49:18",
    "ar": "إن الله يعلم غيب السموات والأرض، لا يخفى عليه شيء من ذلك، والله بصير بأعمالكم وسيجازيكم عليها، إن خيرًا فخير، وإن شرًا فشر.",
    "sentences": [
-    "Sesungguhnya Allah mengetahui perkara ghaib di langit dan di bumi, tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya; dan Allah Maha Melihat amalan kamu dan Dia akan membalas kamu atasnya: jika baik maka baiklah balasannya, dan jika buruk maka buruklah balasannya."
+    "(inna Allaha ya'lamu ghayba s-samawati wal'ardi), tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya; dan Allah Maha Melihat amalan kamu dan Dia akan membalas kamu atasnya: jika baik maka baiklah balasannya, dan jika buruk maka buruklah balasannya."
    ],
-   "text": "Sesungguhnya Allah mengetahui perkara ghaib di langit dan di bumi, tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya; dan Allah Maha Melihat amalan kamu dan Dia akan membalas kamu atasnya: jika baik maka baiklah balasannya, dan jika buruk maka buruklah balasannya.",
+   "text": "(inna Allaha ya'lamu ghayba s-samawati wal'ardi), tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya; dan Allah Maha Melihat amalan kamu dan Dia akan membalas kamu atasnya: jika baik maka baiklah balasannya, dan jika buruk maka buruklah balasannya.",
    "backSentences": [
-    "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
+    "(inna Allaha ya'lamu ghayba s-samawati wal'ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil."
    ],
-   "backTranslation": "Indeed Allah knows the unseen of the heavens and the earth; nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
+   "backTranslation": "(inna Allaha ya'lamu ghayba s-samawati wal'ardi); nothing of that is hidden from Him; and Allah sees your deeds and will recompense you for them: if good, then good, and if evil, then evil.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "49:18",
+     "ar": "إن الله يعلم غيب السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -75612,19 +75805,30 @@
    "sentences": [
     "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh;",
     "supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran?",
-    "Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa?",
+    "“Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.” [al-Qamar 54:16, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa?",
     "Sesungguhnya ia amat dahsyat lagi menyakitkan."
    ],
-   "text": "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh; supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran? Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
+   "text": "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh; supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran? “Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.” [al-Qamar 54:16, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
    "backSentences": [
     "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh;",
     "that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition?",
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
+    "\"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
+   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? \"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:16",
+     "sura": 54,
+     "aya": 16,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu."
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -75637,19 +75841,30 @@
    "sentences": [
     "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh;",
     "supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran?",
-    "Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa?",
+    "“Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.” [al-Qamar 54:16, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa?",
     "Sesungguhnya ia amat dahsyat lagi menyakitkan."
    ],
-   "text": "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh; supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran? Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
+   "text": "Dan sesungguhnya Kami telah mengekalkan kisah Nuh bersama kaumnya sebagai iktibar dan bukti kekuasaan Kami bagi orang-orang selepas Nuh; supaya mereka mengambil iktibar dan pengajaran daripada apa yang menimpa umat yang kufur kepada Tuhannya ini; maka adakah sesiapa yang mahu mengambil pengajaran? “Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu.” [al-Qamar 54:16, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak mengambil pengajaran daripada apa yang mereka bawa? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
    "backSentences": [
     "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh;",
     "that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition?",
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
+    "\"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
+   "backTranslation": "And We have left the story of Nuh with his people as a lesson and an evidence of Our power for those after Nuh; that they may take a lesson and be admonished by what befell this nation that disbelieved in its Lord; so is there anyone who will take admonition? \"And how [severe] were My punishment and warning.\" [54:16, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not take admonition from what they brought? It was tremendous and painful.",
    "glossaryTerms": [
     "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:16",
+     "sura": 54,
+     "aya": 16,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Oleh itu, perhatikanlah bagaimana buruknya azabKu dan kesan amaran-amaranKu."
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -75734,16 +75949,27 @@
    "id": "quran:54:21",
    "ar": "فكيف كان عذابي ونذري لمن كفر بي، وكذَّب رسلي ولم يؤمن بهم؟ إنه كان عظيمًا مؤلمًا.",
    "sentences": [
-    "Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak beriman kepada mereka?",
+    "“Maka perhatikanlah, bagaimana buruknya azabKu dan kesan amaran-amaranKu!” [al-Qamar 54:21, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak beriman kepada mereka?",
     "Sesungguhnya ia amat dahsyat lagi menyakitkan."
    ],
-   "text": "Maka bagaimanakah azab-Ku dan peringatan-Ku terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak beriman kepada mereka? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
+   "text": "“Maka perhatikanlah, bagaimana buruknya azabKu dan kesan amaran-amaranKu!” [al-Qamar 54:21, terjemahan makna Basmeih] terhadap orang yang kufur kepada-Ku, mendustakan rasul-rasul-Ku dan tidak beriman kepada mereka? Sesungguhnya ia amat dahsyat lagi menyakitkan.",
    "backSentences": [
-    "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them?",
+    "\"And how [severe] were My punishment and warning.\" [54:21, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not believe in them?",
     "It was tremendous and painful."
    ],
-   "backTranslation": "So how was My punishment and My warning to those who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
+   "backTranslation": "\"And how [severe] were My punishment and warning.\" [54:21, in the Sahih International translation] to those who disbelieved in Me, denied My messengers and did not believe in them? It was tremendous and painful.",
    "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "54:21",
+     "sura": 54,
+     "aya": 21,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Maka perhatikanlah, bagaimana buruknya azabKu dan kesan amaran-amaranKu!"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -80017,16 +80243,22 @@
    "id": "quran:57:5",
    "ar": "له ملك السموات والأرض، وإلى الله مصير أمور الخلائق في الآخرة، وسيجازيهم على أعمالهم.",
    "sentences": [
-    "Milik-Nya kerajaan langit dan bumi, dan kepada Allah kembalinya segala urusan makhluk di akhirat, dan Dia akan membalas mereka atas amalan-amalan mereka."
+    "(lahu mulku s-samawati wal'ardi wa'ila Allahi), iaitu kembalinya segala urusan makhluk di akhirat, dan Dia akan membalas mereka atas amalan-amalan mereka."
    ],
-   "text": "Milik-Nya kerajaan langit dan bumi, dan kepada Allah kembalinya segala urusan makhluk di akhirat, dan Dia akan membalas mereka atas amalan-amalan mereka.",
+   "text": "(lahu mulku s-samawati wal'ardi wa'ila Allahi), iaitu kembalinya segala urusan makhluk di akhirat, dan Dia akan membalas mereka atas amalan-amalan mereka.",
    "backSentences": [
-    "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds."
+    "(lahu mulku s-samawati wal'ardi wa'ila Allahi), that is, the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds."
    ],
-   "backTranslation": "To Him belongs the dominion of the heavens and the earth, and to Allah is the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds.",
+   "backTranslation": "(lahu mulku s-samawati wal'ardi wa'ila Allahi), that is, the return of the affairs of all creatures in the Hereafter, and He will recompense them for their deeds.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:5",
+     "ar": "له ملك السموات والأرض، وإلى الله"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -80119,22 +80351,32 @@
    "id": "quran:57:10",
    "ar": "وأيُّ شيء يمنعكم من الإنفاق في سبيل الله؟ ولله ميراث السموات والأرض يرث كلَّ ما فيهما، ولا يبقى أحد مالكًا لشيء فيهما. لا يستوي في الأجر والمثوبة منكم مَن أنفق من قبل فتح \"مكة\" وقاتل الكفار، أولئك أعظم درجة عند الله من الذين أنفقوا في سبيل الله من بعد الفتح وقاتلوا الكفار، وكلا من الفريقين وعد الله الجنة، والله بأعمالكم خبير لا يخفى عليه شيء منها، وسيجازيكم عليها.",
    "sentences": [
-    "Dan apakah yang menghalang kamu daripada berinfak di jalan Allah?",
-    "Dan milik Allah warisan langit dan bumi; Dia mewarisi segala yang ada di dalam keduanya, dan tiada seorang pun yang kekal memiliki sesuatu di dalam keduanya.",
+    "Dan apakah yang menghalang kamu daripada berinfak (fi sabili Allahi)?",
+    "(walillahi mirathu s-samawati wal'ardi); Dia mewarisi segala yang ada di dalam keduanya, dan tiada seorang pun yang kekal memiliki sesuatu di dalam keduanya.",
     "Tidak sama dalam pahala dan ganjaran di antara kamu orang yang berinfak sebelum pembukaan Mekah dan memerangi orang-orang kafir; mereka itu lebih tinggi darjatnya di sisi Allah daripada orang-orang yang berinfak di jalan Allah selepas pembukaan itu dan memerangi orang-orang kafir; dan kepada setiap golongan daripada kedua-duanya Allah menjanjikan syurga; dan Allah Maha Mengetahui amalan-amalan kamu, tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya, dan Dia akan membalas kamu atasnya."
    ],
-   "text": "Dan apakah yang menghalang kamu daripada berinfak di jalan Allah? Dan milik Allah warisan langit dan bumi; Dia mewarisi segala yang ada di dalam keduanya, dan tiada seorang pun yang kekal memiliki sesuatu di dalam keduanya. Tidak sama dalam pahala dan ganjaran di antara kamu orang yang berinfak sebelum pembukaan Mekah dan memerangi orang-orang kafir; mereka itu lebih tinggi darjatnya di sisi Allah daripada orang-orang yang berinfak di jalan Allah selepas pembukaan itu dan memerangi orang-orang kafir; dan kepada setiap golongan daripada kedua-duanya Allah menjanjikan syurga; dan Allah Maha Mengetahui amalan-amalan kamu, tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya, dan Dia akan membalas kamu atasnya.",
+   "text": "Dan apakah yang menghalang kamu daripada berinfak (fi sabili Allahi)? (walillahi mirathu s-samawati wal'ardi); Dia mewarisi segala yang ada di dalam keduanya, dan tiada seorang pun yang kekal memiliki sesuatu di dalam keduanya. Tidak sama dalam pahala dan ganjaran di antara kamu orang yang berinfak sebelum pembukaan Mekah dan memerangi orang-orang kafir; mereka itu lebih tinggi darjatnya di sisi Allah daripada orang-orang yang berinfak di jalan Allah selepas pembukaan itu dan memerangi orang-orang kafir; dan kepada setiap golongan daripada kedua-duanya Allah menjanjikan syurga; dan Allah Maha Mengetahui amalan-amalan kamu, tiada sesuatu pun daripadanya yang tersembunyi daripada-Nya, dan Dia akan membalas kamu atasnya.",
    "backSentences": [
-    "And what prevents you from spending in the way of Allah?",
-    "To Allah belongs the inheritance of the heavens and the earth; He inherits all that is in them, and no one remains owner of anything in them.",
+    "And what prevents you from spending (fi sabili Allahi)?",
+    "(walillahi mirathu s-samawati wal'ardi); He inherits all that is in them, and no one remains owner of anything in them.",
     "Not equal in wage and reward among you are those who spent before the conquest of Makkah and fought the disbelievers; those are greater in rank with Allah than those who spent in the way of Allah after the conquest and fought the disbelievers; and to each of the two groups Allah has promised Paradise; and Allah is Aware of your deeds, nothing of them is hidden from Him, and He will recompense you for them."
    ],
-   "backTranslation": "And what prevents you from spending in the way of Allah? To Allah belongs the inheritance of the heavens and the earth; He inherits all that is in them, and no one remains owner of anything in them. Not equal in wage and reward among you are those who spent before the conquest of Makkah and fought the disbelievers; those are greater in rank with Allah than those who spent in the way of Allah after the conquest and fought the disbelievers; and to each of the two groups Allah has promised Paradise; and Allah is Aware of your deeds, nothing of them is hidden from Him, and He will recompense you for them.",
+   "backTranslation": "And what prevents you from spending (fi sabili Allahi)? (walillahi mirathu s-samawati wal'ardi); He inherits all that is in them, and no one remains owner of anything in them. Not equal in wage and reward among you are those who spent before the conquest of Makkah and fought the disbelievers; those are greater in rank with Allah than those who spent in the way of Allah after the conquest and fought the disbelievers; and to each of the two groups Allah has promised Paradise; and Allah is Aware of your deeds, nothing of them is hidden from Him, and He will recompense you for them.",
    "glossaryTerms": [
     "m.allah",
     "m.jannah",
     "m.kuffar",
     "m.makkah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:10",
+     "ar": "في سبيل الله"
+    },
+    {
+     "ref": "57:10",
+     "ar": "ولله ميراث السموات والأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -81139,15 +81381,21 @@
    "id": "quran:59:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في قَدَره وتدبيره وصنعه وتشريعه، يضع الأمور في مواضعها.",
    "sentences": [
-    "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada segala yang tidak layak bagi-Nya, dan Dialah Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam takdir, pentadbiran, ciptaan dan pensyariatan-Nya, yang meletakkan segala perkara di tempatnya."
+    "Menyucikan Allah daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), iaitu Dia yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam takdir, pentadbiran, ciptaan dan pensyariatan-Nya, yang meletakkan segala perkara di tempatnya."
    ],
-   "text": "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada segala yang tidak layak bagi-Nya, dan Dialah Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam takdir, pentadbiran, ciptaan dan pensyariatan-Nya, yang meletakkan segala perkara di tempatnya.",
+   "text": "Menyucikan Allah daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), iaitu Dia yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam takdir, pentadbiran, ciptaan dan pensyariatan-Nya, yang meletakkan segala perkara di tempatnya.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
+    "Declaring Allah free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
+   "backTranslation": "Declaring Allah free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who is not overcome, the Wise in His decree, management, making and legislation, who puts matters in their places.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -81966,15 +82214,21 @@
    "id": "quran:61:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
-    "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada segala yang tidak layak bagi-Nya, dan Dialah Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam perkataan dan perbuatan-Nya."
+    "Menyucikan Allah daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), iaitu Dia yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam perkataan dan perbuatan-Nya."
    ],
-   "text": "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada segala yang tidak layak bagi-Nya, dan Dialah Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam perkataan dan perbuatan-Nya.",
+   "text": "Menyucikan Allah daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), iaitu Dia yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam perkataan dan perbuatan-Nya.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His words and deeds."
+    "Declaring Allah free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who is not overcome, the Wise in His words and deeds."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of all that does not befit Him, and He is the Mighty who is not overcome, the Wise in His words and deeds.",
+   "backTranslation": "Declaring Allah free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi wahuwa l-'azizu), that is, He who is not overcome, the Wise in His words and deeds.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "61:1",
+     "ar": "ما في السموات وما في الأرض، وهو العزيز"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -82322,15 +82576,21 @@
    "id": "quran:62:1",
    "ar": "ينزِّه الله تعالى عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو وحده المالك لكل شيء، المتصرف فيه بلا منازع، المنزَّه عن كل نقص، العزيز الذي لا يغالَب، الحكيم في تدبيره وصنعه.",
    "sentences": [
-    "Segala yang ada di langit dan yang ada di bumi menyucikan Allah Ta'ala daripada segala yang tidak layak bagi-Nya; dan Dia sahajalah Pemilik segala sesuatu, yang mentadbirnya tanpa sebarang penentang, yang suci daripada segala kekurangan, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam pentadbiran dan ciptaan-Nya."
+    "Menyucikan Allah Ta'ala daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi); dan Dia sahajalah Pemilik segala sesuatu, yang mentadbirnya tanpa sebarang penentang, yang suci daripada segala kekurangan, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam pentadbiran dan ciptaan-Nya."
    ],
-   "text": "Segala yang ada di langit dan yang ada di bumi menyucikan Allah Ta'ala daripada segala yang tidak layak bagi-Nya; dan Dia sahajalah Pemilik segala sesuatu, yang mentadbirnya tanpa sebarang penentang, yang suci daripada segala kekurangan, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam pentadbiran dan ciptaan-Nya.",
+   "text": "Menyucikan Allah Ta'ala daripada segala yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi); dan Dia sahajalah Pemilik segala sesuatu, yang mentadbirnya tanpa sebarang penentang, yang suci daripada segala kekurangan, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Bijaksana dalam pentadbiran dan ciptaan-Nya.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah the Exalted free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
+    "Declaring Allah the Exalted free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah the Exalted free of all that does not befit Him; and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
+   "backTranslation": "Declaring Allah the Exalted free of all that does not befit Him, everything (ma fi s-samawati wama fi l-'ardi); and He alone is the Owner of everything, disposing of it without contender, free of every deficiency, the Mighty who is not overcome, the Wise in His management and making.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "62:1",
+     "ar": "ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -82832,15 +83092,21 @@
    "id": "quran:64:1",
    "ar": "ينزِّه الله عما لا يليق به كل ما في السموات وما في الأرض، له سبحانه التصرف المطلق في كل شيء، وله الثناء الحسن الجميل، وهو على كل شيء قدير.",
    "sentences": [
-    "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada apa yang tidak layak bagi-Nya; bagi-Nya Yang Maha Suci kuasa mutlak atas segala sesuatu, dan bagi-Nya pujian yang baik lagi indah, dan Dia Maha Berkuasa atas segala sesuatu."
+    "Menyucikan Allah daripada apa yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi lahu), iaitu bagi-Nya Yang Maha Suci kuasa mutlak atas segala sesuatu, dan bagi-Nya pujian yang baik lagi indah, dan Dia Maha Berkuasa atas segala sesuatu."
    ],
-   "text": "Segala yang ada di langit dan yang ada di bumi menyucikan Allah daripada apa yang tidak layak bagi-Nya; bagi-Nya Yang Maha Suci kuasa mutlak atas segala sesuatu, dan bagi-Nya pujian yang baik lagi indah, dan Dia Maha Berkuasa atas segala sesuatu.",
+   "text": "Menyucikan Allah daripada apa yang tidak layak bagi-Nya segala (ma fi s-samawati wama fi l-'ardi lahu), iaitu bagi-Nya Yang Maha Suci kuasa mutlak atas segala sesuatu, dan bagi-Nya pujian yang baik lagi indah, dan Dia Maha Berkuasa atas segala sesuatu.",
    "backSentences": [
-    "Everything in the heavens and everything on earth declares Allah free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
+    "Declaring Allah free of what does not befit Him, everything (ma fi s-samawati wama fi l-'ardi lahu), that is, to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things."
    ],
-   "backTranslation": "Everything in the heavens and everything on earth declares Allah free of what does not befit Him; to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
+   "backTranslation": "Declaring Allah free of what does not befit Him, everything (ma fi s-samawati wama fi l-'ardi lahu), that is, to Him, glorified be He, belongs absolute disposal of everything, and to Him belongs good and beautiful praise, and He has power over all things.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "64:1",
+     "ar": "ما في السموات وما في الأرض، له"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -82890,18 +83156,24 @@
    "id": "quran:64:4",
    "ar": "يعلم سبحانه وتعالى كل ما في السموات والأرض، ويعلم ما تخفونه -أيها الناس- فيما بينكم وما تظهرونه. والله عليم بما تضمره الصدور وما تخفيه النفوس.",
    "sentences": [
-    "Dia Subhanahu wa Ta'ala mengetahui segala yang ada di langit dan di bumi, dan mengetahui apa yang kamu sembunyikan, wahai manusia, di antara kamu dan apa yang kamu nyatakan.",
+    "Dia Subhanahu wa Ta'ala mengetahui segala (ma fi s-samawati wal'ardi waya'lamu ma), iaitu apa yang kamu sembunyikan, wahai manusia, di antara kamu dan apa yang kamu nyatakan.",
     "Dan Allah Maha Mengetahui apa yang tersimpan di dalam dada dan apa yang disembunyikan oleh jiwa."
    ],
-   "text": "Dia Subhanahu wa Ta'ala mengetahui segala yang ada di langit dan di bumi, dan mengetahui apa yang kamu sembunyikan, wahai manusia, di antara kamu dan apa yang kamu nyatakan. Dan Allah Maha Mengetahui apa yang tersimpan di dalam dada dan apa yang disembunyikan oleh jiwa.",
+   "text": "Dia Subhanahu wa Ta'ala mengetahui segala (ma fi s-samawati wal'ardi waya'lamu ma), iaitu apa yang kamu sembunyikan, wahai manusia, di antara kamu dan apa yang kamu nyatakan. Dan Allah Maha Mengetahui apa yang tersimpan di dalam dada dan apa yang disembunyikan oleh jiwa.",
    "backSentences": [
-    "He, glorified and exalted, knows everything in the heavens and the earth, and knows what you conceal, O people, among yourselves and what you disclose.",
+    "He, glorified and exalted, knows everything (ma fi s-samawati wal'ardi waya'lamu ma), that is, what you conceal, O people, among yourselves and what you disclose.",
     "And Allah knows what the breasts hide and what the souls conceal."
    ],
-   "backTranslation": "He, glorified and exalted, knows everything in the heavens and the earth, and knows what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
+   "backTranslation": "He, glorified and exalted, knows everything (ma fi s-samawati wal'ardi waya'lamu ma), that is, what you conceal, O people, among yourselves and what you disclose. And Allah knows what the breasts hide and what the souls conceal.",
    "glossaryTerms": [
     "m.allah",
     "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "64:4",
+     "ar": "ما في السموات والأرض، ويعلم ما"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
