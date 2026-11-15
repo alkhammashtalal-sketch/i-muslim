@@ -85,6 +85,13 @@ export function paintFrame(ctx: CanvasRenderingContext2D, n: number, at: number,
     }
     ctx.restore()
   }
+  // The ground once more, behind all that is drawn (destination-over: only where nothing is): Android's web view
+  // (Chrome 113 on Android 14) handed frames whose ground was gone outside one card's box, the cards whole.
+  ctx.save()
+  ctx.globalCompositeOperation = 'destination-over'
+  ctx.fillStyle = GROUND
+  ctx.fillRect(0, 0, W, H)
+  ctx.restore()
 }
 
 /** A rounded rectangle's path (not ctx.roundRect: Android's older web views lack it). */

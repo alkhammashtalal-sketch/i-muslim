@@ -60,21 +60,37 @@ export function canMakeVideo(): boolean {
   return !!webType() && typeof HTMLCanvasElement !== 'undefined' && 'captureStream' in HTMLCanvasElement.prototype
 }
 
+type Pic = HTMLCanvasElement | ImageBitmap
+const letGo = (c: Pic) => ('close' in c ? c.close() : (c.width = c.height = 0))
+/** A drawn card as a still picture (createImageBitmap), its canvas let go: Android's web view (Chrome 113) drew a card's
+ *  canvas into the frame in the task that had drawn it with the frames before it showing through and no ground; a
+ *  picture taken first, and awaited, is drawn whole. Where there is no createImageBitmap, the canvas itself. */
+async function still(c: HTMLCanvasElement): Promise<Pic> {
+  if (typeof createImageBitmap !== 'function') return c
+  try {
+    const b = await createImageBitmap(c)
+    c.width = c.height = 0
+    return b
+  } catch {
+    return c
+  }
+}
+
 /** The cards in view, drawn at the video's size and kept while the fan is near them: the few it shows at once. */
 function cardCache(draw: (i: number) => HTMLCanvasElement) {
-  const kept = new Map<number, HTMLCanvasElement>()
+  const kept = new Map<number, Pic>()
   return {
-    at(place: number, n: number) {
+    async at(place: number, n: number) {
       for (const [i, c] of kept)
         if (Math.abs(i - place) > 3.5) {
-          c.width = c.height = 0
+          letGo(c)
           kept.delete(i)
         }
-      for (let i = Math.max(0, Math.floor(place - 3)); i <= Math.min(n - 1, Math.ceil(place + 3)); i++) if (!kept.has(i)) kept.set(i, draw(i))
+      for (let i = Math.max(0, Math.floor(place - 3)); i <= Math.min(n - 1, Math.ceil(place + 3)); i++) if (!kept.has(i)) kept.set(i, await still(draw(i)))
     },
     get: (i: number) => kept.get(i) ?? null,
     clear() {
-      for (const c of kept.values()) c.width = c.height = 0
+      for (const c of kept.values()) letGo(c)
       kept.clear()
     },
   }
@@ -107,9 +123,9 @@ export async function makeVideos(job: VideoJob): Promise<VideoFile[]> {
   const check = () => {
     if (job.signal?.aborted) throw abortError()
   }
-  const paint = (place: number) => {
-    cards.at(place, n)
-    paintFrame(ctx, n, place, f, cards.get)
+  const paint = async (place: number, on: CanvasRenderingContext2D = ctx) => {
+    await cards.at(place, n)
+    paintFrame(on, n, place, f, cards.get)
   }
   const w = Math.max(2, String(clips.length).length)
   const nameOf = (k: number, ext: string) => (clips.length > 1 ? `${job.base}-${String(k + 1).padStart(w, '0')}.${ext}` : `${job.base}.${ext}`)
@@ -117,7 +133,7 @@ export async function makeVideos(job: VideoJob): Promise<VideoFile[]> {
   try {
     for (const [k, clip] of clips.entries()) {
       check()
-      if (isNative()) out.push(await nativeClip(clip, paint, canvas, nameOf(k, 'mp4'), k === 0, check, tell))
+      if (isNative()) out.push(await nativeClip(clip, paint, nameOf(k, 'mp4'), k === 0, check, tell))
       else out.push(await webClip(clip, paint, canvas, nameOf, k, check, tell))
       done += clip.frames
       tell(0)
@@ -130,14 +146,22 @@ export async function makeVideos(job: VideoJob): Promise<VideoFile[]> {
 }
 
 /** A clip in the app: each distinct picture once to the plugin, with the frames it lasts. */
-async function nativeClip(clip: Clip, paint: (p: number) => void, canvas: HTMLCanvasElement, name: string, fresh: boolean, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
+async function nativeClip(clip: Clip, paint: (p: number, on: CanvasRenderingContext2D) => Promise<void>, name: string, fresh: boolean, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
   const { id } = await CardsVideo.start({ width: VIDEO.w, height: VIDEO.h, fps: VIDEO.fps, name, fresh })
   let k = 0
   try {
     for (const s of shotsOf(clip)) {
       check()
-      paint(s.place)
-      await CardsVideo.frame({ id, data: await base64Of(await jpegOf(canvas)), count: s.frames })
+      // each picture on a canvas of its own, let go once read: Android's web view (Chrome 113 on the emulator) read a
+      // canvas drawn again and again back without its ground and with the frames before it showing through
+      const c = document.createElement('canvas')
+      c.width = VIDEO.w
+      c.height = VIDEO.h
+      // drawn in memory (willReadFrequently), not on the graphics chip: the picture is read back at once
+      await paint(s.place, (c.getContext('2d', { willReadFrequently: true }) ?? c.getContext('2d'))!)
+      const jpeg = await jpegOf(c)
+      c.width = c.height = 0
+      await CardsVideo.frame({ id, data: await base64Of(jpeg), count: s.frames })
       k += s.frames
       tell(k)
     }
@@ -150,7 +174,7 @@ async function nativeClip(clip: Clip, paint: (p: number) => void, canvas: HTMLCa
 }
 
 /** A clip in a browser: the canvas recorded in real time, a frame requested at each of the 30 a second. */
-async function webClip(clip: Clip, paint: (p: number) => void, canvas: HTMLCanvasElement, nameOf: (k: number, ext: string) => string, k: number, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
+async function webClip(clip: Clip, paint: (p: number) => Promise<void>, canvas: HTMLCanvasElement, nameOf: (k: number, ext: string) => string, k: number, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
   const type = webType()
   if (!type) throw new Error('no video type')
   type Track = MediaStreamTrack & { requestFrame?: () => void }
@@ -171,7 +195,7 @@ async function webClip(clip: Clip, paint: (p: number) => void, canvas: HTMLCanva
   // each frame's place, in order
   const places: number[] = []
   for (const s of clip.steps) for (let f = 0; f < s.frames; f++) places.push(placeAt(s, f))
-  paint(places[0])
+  await paint(places[0])
   rec.start(1000)
   const t0 = performance.now()
   const frameMs = 1000 / VIDEO.fps
@@ -183,7 +207,7 @@ async function webClip(clip: Clip, paint: (p: number) => void, canvas: HTMLCanva
       // painted at every frame, the same picture too: a browser records a canvas only when it was drawn on (Chrome
       // drops requestFrame on an unchanged canvas, and a card at rest came out as one frame); and once more at the
       // end, so the last card has its whole 3 s
-      paint(places[Math.min(f, places.length - 1)])
+      await paint(places[Math.min(f, places.length - 1)])
       track.requestFrame?.()
       if (f % 15 === 0) tell(f)
     }
