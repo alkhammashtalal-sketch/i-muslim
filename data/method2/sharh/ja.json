@@ -2322,6 +2322,289 @@
    "reviewer": null
   },
   {
+   "id": "66527:sharh",
+   "hadith": "66527",
+   "field": "sharh",
+   "ar": "بَيَّنَ النبيُّ صلى الله عليه وسلم أنَّ على كلِّ مسلم مُكلَّف كلّ يوم بعدد كل مفصل من مفاصل عظامه صدقة تطوع لله تعالى على سبيل الشكر له على العافية، وأن جعل عظامه مفاصل يتمكن بها من القبض والبسط، وأنّ تلك الصدقة تتأدّى بأعمال البر كلها ولا تتوقف على إعطاء مال، ومنها: عدلك وإصلاحك بيـن متخاصمين صدقةٌ، وفي إعانتك لعاجز في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة من ذكر ودعاء وسلام وغيرها صدقةٌ، وبكل خطوةٍ تمشيها إلى الصلاة صدقةٌ، وإزالة ما يُتَأذّى به عن الطريق صدقةٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66527",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、責任能力のあるムスリムすべてに、毎日、その骨の関節一つ一つの数だけ、至高なるアッラーのための任意の施し（サダカ）があることを明らかにした。それは、健康への感謝としてであり、また骨を関節とし、それによってつかむことと広げることができるようにしてくださったことへの感謝としてである。そしてその施しは、あらゆる善行によって果たされ、財産を与えることに左右されない。その中には次のものがある。あなたが争う二人の間を公正にし、和解させることは施しであり、また動物のことで助けを要する者を助けることは、«في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة» 、すなわちズィクルや祈願や挨拶などであり、それらも施しである。そして «خطوةٍ تمشيها إلى الصلاة صدقةٌ» 、さらに、人を害するものを «عن الطريق صدقةٌ» 取り除くこと。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、責任能力のあるムスリムすべてに、毎日、その骨の関節一つ一つの数だけ、至高なるアッラーのための任意の施し（サダカ）があることを明らかにした。それは、健康への感謝としてであり、また骨を関節とし、それによってつかむことと広げることができるようにしてくださったことへの感謝としてである。そしてその施しは、あらゆる善行によって果たされ、財産を与えることに左右されない。その中には次のものがある。あなたが争う二人の間を公正にし、和解させることは施しであり、また動物のことで助けを要する者を助けることは、«في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة» 、すなわちズィクルや祈願や挨拶などであり、それらも施しである。そして «خطوةٍ تمشيها إلى الصلاة صدقةٌ» 、さらに、人を害するものを «عن الطريق صدقةٌ» 取り除くこと。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) made clear that upon every responsible Muslim there is, every day, according to the number of each joint of his bones, a voluntary charity (sadaqa) for Allah the Exalted, as thanks to Him for well-being and for making his bones joints by which he is able to grasp and to extend. And that this charity is fulfilled by all good deeds and does not depend on giving money. Among them are the following. Your being just between two who are quarreling and making peace between them is a charity, and helping one in need with regard to an animal is «في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة», that is, dhikr, supplication, greeting and the like, and these too are charity. And «خطوةٍ تمشيها إلى الصلاة صدقةٌ», and further, removing what harms people «عن الطريق صدقةٌ»."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) made clear that upon every responsible Muslim there is, every day, according to the number of each joint of his bones, a voluntary charity (sadaqa) for Allah the Exalted, as thanks to Him for well-being and for making his bones joints by which he is able to grasp and to extend. And that this charity is fulfilled by all good deeds and does not depend on giving money. Among them are the following. Your being just between two who are quarreling and making peace between them is a charity, and helping one in need with regard to an animal is «في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة», that is, dhikr, supplication, greeting and the like, and these too are charity. And «خطوةٍ تمشيها إلى الصلاة صدقةٌ», and further, removing what harms people «عن الطريق صدقةٌ».",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة",
+    "خطوةٍ تمشيها إلى الصلاة صدقةٌ",
+    "عن الطريق صدقةٌ"
+   ],
+   "keptMore": [
+    {
+     "ar": "في دابته فتحمله عليها أو ترفع له متاعه صدقةٌ، والكلمة الطيبة",
+     "why": "speech"
+    },
+    {
+     "ar": "خطوةٍ تمشيها إلى الصلاة صدقةٌ",
+     "why": "speech"
+    },
+    {
+     "ar": "عن الطريق صدقةٌ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66529:sharh",
+   "hadith": "66529",
+   "field": "sharh",
+   "ar": "وَعَظَ النبيُّ صلى الله عليه وسلم أصحابَه مَوعظةً بَلِيْغَةً خافتْ منها القلوبُ ودَمَعتْ منها العيونُ، فقالوا: يا رسول الله كأنها مَوعظةُ مُودِّعٍ لِمَا رأوا مِن مبالغتِه صلى الله عليه وسلم في الموعظة، فطلبوا وصيةً ليتمسكوا بها مِن بعده، قال: أوصيكم بتقوى الله عز وجل، وذلك بفعل الواجبات وترك المحرمات، والسمع والطاعة، أي: للأمراء، وإنْ تَأَمَّر عليكم عَبْدٌ أو استولى عليكم، أي صار أدنى الخَلْقِ أميرًا عليكم فلا تَسْتَنْكِفُوا عن ذلك وأطيعوه، مخافةَ إثارةِ الفتن، فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا، ثم بَيَّنَ لهم المَخْرَجَ مِن هذا الاختلاف، وذلك بالتمسُّك بِسُنَّتِهِ وسُنّةِ الخلفاء الراشدين المهديين مِن بعده، أبي بكر الصديق، وعمر بن الخطاب، وعثمان بن عفان، وعلي بن أبي طالب رضي الله عنهم أجمعين، والعَضُّ عليها بالنواجذ أي –الأضراس الأخيرة-: يعني بذلك الجِدُّ في لزوم السنة والتمسك بها، وحَذَّرَهم من الأمور المُحدَثة المُبْتَدَعة في الدِّين، فإنِّ كلَّ بدعةٍ ضلالةٌ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66529",
+   "sentences": [
+    "預言者（アッラーからの祝福と平安あれ）は、教友たちに、心が恐れ、目が涙するほどの雄弁な訓戒を与えた。すると彼らは言った。«يا رسول الله كأنها مَوعظةُ مُودِّعٍ» 。それは、彼（アッラーからの祝福と平安あれ）が訓戒において尽くしたのを見たからであり、そこで彼らは、彼の後にそれにしがみつくための遺言を求めた。彼は言った。«أوصيكم بتقوى الله» 、偉大にして荘厳なる御方への、すなわち義務を行い禁じられたことを捨てることによってであり、そして聴従と服従を、すなわち統治者たちに対して。«وإنْ تَأَمَّر عليكم عَبْدٌ» 、あるいはあなたがたを支配したとしても、すなわち、被造物の中で最も低い者があなたがたの統治者となったとしても、それを嫌がってはならず、争いが起こることを恐れて、彼に従いなさい。«فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا» 。それから彼は彼らに、この不一致からの出口を示した。それは、彼のスンナ、«وسُنّةِ الخلفاء الراشدين المهديين» 、彼の後の者たち、すなわちアブー・バクル・アッ＝スィッディーク、ウマル・ブン・アル＝ハッターブ、ウスマーン・ブン・アッファーン、アリー・ブン・アビー・ターリブ（皆にアッラーのご満悦あれ）に固執することによってである。そして、それを奥歯で噛みしめること、すなわち最後の臼歯で、つまりスンナを守ることに真剣に取り組み、それに固執することを意味する。彼は彼らに、宗教において新たに作られた事柄を警告した。«فإنِّ كلَّ بدعةٍ ضلالةٌ» 。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "預言者（アッラーからの祝福と平安あれ）は、教友たちに、心が恐れ、目が涙するほどの雄弁な訓戒を与えた。すると彼らは言った。«يا رسول الله كأنها مَوعظةُ مُودِّعٍ» 。それは、彼（アッラーからの祝福と平安あれ）が訓戒において尽くしたのを見たからであり、そこで彼らは、彼の後にそれにしがみつくための遺言を求めた。彼は言った。«أوصيكم بتقوى الله» 、偉大にして荘厳なる御方への、すなわち義務を行い禁じられたことを捨てることによってであり、そして聴従と服従を、すなわち統治者たちに対して。«وإنْ تَأَمَّر عليكم عَبْدٌ» 、あるいはあなたがたを支配したとしても、すなわち、被造物の中で最も低い者があなたがたの統治者となったとしても、それを嫌がってはならず、争いが起こることを恐れて、彼に従いなさい。«فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا» 。それから彼は彼らに、この不一致からの出口を示した。それは、彼のスンナ、«وسُنّةِ الخلفاء الراشدين المهديين» 、彼の後の者たち、すなわちアブー・バクル・アッ＝スィッディーク、ウマル・ブン・アル＝ハッターブ、ウスマーン・ブン・アッファーン、アリー・ブン・アビー・ターリブ（皆にアッラーのご満悦あれ）に固執することによってである。そして、それを奥歯で噛みしめること、すなわち最後の臼歯で、つまりスンナを守ることに真剣に取り組み、それに固執することを意味する。彼は彼らに、宗教において新たに作られた事柄を警告した。«فإنِّ كلَّ بدعةٍ ضلالةٌ» 。",
+   "backSentences": [
+    "The Prophet (blessings and peace of Allah be upon him) gave his companions an eloquent admonition by which hearts were afraid and eyes shed tears. Then they said: «يا رسول الله كأنها مَوعظةُ مُودِّعٍ». That is because they saw that he (blessings and peace of Allah be upon him) did his utmost in the admonition, so they asked for a bequest to hold fast to after him. He said: «أوصيكم بتقوى الله», of the One great and majestic, that is, by doing the obligations and leaving the forbidden, and hearing and obeying, that is, toward the rulers. «وإنْ تَأَمَّر عليكم عَبْدٌ», or he overcame you, that is, even if the lowest of creation became ruler over you, do not disdain that, and obey him, for fear of stirring up trials. «فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا». Then he showed them the way out of this disagreement. It is by holding fast to his Sunnah, «وسُنّةِ الخلفاء الراشدين المهديين», those after him, that is, Abu Bakr al-Siddiq, Umar ibn al-Khattab, Uthman ibn Affan, Ali ibn Abi Talib (may Allah be pleased with them all). And biting on it with the molars, that is, the last molars, meaning by that taking seriously the keeping of the Sunnah and holding fast to it. He warned them about the matters newly invented in the religion. «فإنِّ كلَّ بدعةٍ ضلالةٌ»."
+   ],
+   "backTranslation": "The Prophet (blessings and peace of Allah be upon him) gave his companions an eloquent admonition by which hearts were afraid and eyes shed tears. Then they said: «يا رسول الله كأنها مَوعظةُ مُودِّعٍ». That is because they saw that he (blessings and peace of Allah be upon him) did his utmost in the admonition, so they asked for a bequest to hold fast to after him. He said: «أوصيكم بتقوى الله», of the One great and majestic, that is, by doing the obligations and leaving the forbidden, and hearing and obeying, that is, toward the rulers. «وإنْ تَأَمَّر عليكم عَبْدٌ», or he overcame you, that is, even if the lowest of creation became ruler over you, do not disdain that, and obey him, for fear of stirring up trials. «فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا». Then he showed them the way out of this disagreement. It is by holding fast to his Sunnah, «وسُنّةِ الخلفاء الراشدين المهديين», those after him, that is, Abu Bakr al-Siddiq, Umar ibn al-Khattab, Uthman ibn Affan, Ali ibn Abi Talib (may Allah be pleased with them all). And biting on it with the molars, that is, the last molars, meaning by that taking seriously the keeping of the Sunnah and holding fast to it. He warned them about the matters newly invented in the religion. «فإنِّ كلَّ بدعةٍ ضلالةٌ».",
+   "glossaryTerms": [
+    "s.azza",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.sunnah"
+   ],
+   "keptArabic": [
+    "يا رسول الله كأنها مَوعظةُ مُودِّعٍ",
+    "أوصيكم بتقوى الله",
+    "وإنْ تَأَمَّر عليكم عَبْدٌ",
+    "فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا",
+    "وسُنّةِ الخلفاء الراشدين المهديين",
+    "فإنِّ كلَّ بدعةٍ ضلالةٌ"
+   ],
+   "keptMore": [
+    {
+     "ar": "يا رسول الله كأنها مَوعظةُ مُودِّعٍ",
+     "why": "speech"
+    },
+    {
+     "ar": "أوصيكم بتقوى الله",
+     "why": "speech"
+    },
+    {
+     "ar": "وإنْ تَأَمَّر عليكم عَبْدٌ",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنه مَن يعِش منكم فسيرى اختلافًا كثيرًا",
+     "why": "speech"
+    },
+    {
+     "ar": "وسُنّةِ الخلفاء الراشدين المهديين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإنِّ كلَّ بدعةٍ ضلالةٌ",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66530:sharh",
+   "hadith": "66530",
+   "field": "sharh",
+   "ar": "قال معاذٌ رضي الله عنه: كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن عمل عظيم فِعْلُه على النفوس، وإنه لَهَيِِّنٌ سَهْلٌ على مَن يَسَّرَه الله عليه؛ أَدِّ فرائض الإسلام:\nالأول: تعبد الله وحده ولا تشرك به شيئًا.\nالثاني: تُقيم الصلوات الخمس المفروضات في اليوم والليلة: الفجر، والظهر، والعصر، والمغرب، والعشاء، بشروطها وأركانها وواجباتها.\nالثالث: تُخرِج الزكاة المفروضة، وهي عبادة مالية واجبة في كل مال بلغَ قدرًا مُحددًا في الشرع، تعطى لمستحقيها.\nالرابع: تصوم رمضان، وهو الإمساك عن الأكل والشرب وغيرهما من المفطرات بنية التعبد، من طلوع الفجر إلى غروب الشمس.\nالخامس: تحج البيت بقَصْد مكة لإقامة المناسك، تعبُّدًا لله عز وجل.\nثم قال صلى الله عليه وسلم: أَلَا أُعَرِّفُك على الطريق المُوصِلة لأبواب الخير؟ وذلك بإتْبَاع تلك الفرائض بالنوافل:\nأولًا: صوم التطوع، وهو مانع من الوقوع في المعاصي وذلك بكسر الشهوة، وإضعاف القوة.\nثانيًا: صدقة التطوع تطفئ الخطيئة بعد اقترافها وتُذْهِبُها وتَمحو أثرَها.\nثالثًا: صلاة التهجد في ثلث الليل الآخر، ثم قرأ صلى الله عليه وسلم قوله تعالى: {تتجافى جنوبهم} أي: تتباعد {عن المضاجع} أي: المراقد {يدعون ربهم} بالصلاة والذكر والقراءة والدعاء، {خوفا وطمعا ومما رزقناهم ينفقون، فلا تعلم نفس ما أخفي لهم من قرة أعين} أي ما تَقَرُّ به أعينُهم يوم القيامة وفي الجنة من نعيم، {جزاء بما كانوا يعملون}.\nثم قال صلى الله عليه وسلم: أَلَا أُخْبِرُك بأصل الدين؟ وعموده الذي يعتمد عليه؟ وذروة سنامه؟\nقال معاذ رضي الله عنه: بلى يا رسول الله.\nقال النبي صلى الله عليه وسلم: رأس الأمر: الإسلام وهو الشهادتان، وبهما يصبح مع الإنسان أصل الدين. وعموده: الصلاة، فلا إسلام بلا صلاة، كما أنه لا يكون البيت بلا عمود، فمن صلى قوي دينه وارتفع؛ وذروة سنامه وارتفاعه بالجهاد وبذل الجَهد في قتال أعداء الدين لإعلاء كلمة الله.\nثم قال صلى الله عليه وسلم: ألا أخبرك بإحكام وإتقان ما مضى؟ فأخذ صلى الله عليه وسلم بلسانه، وقال: امنع هذا ولا تَكَلَّمَ بما لا يَعنيك. قال معاذ: هل يؤاخِذُنا ويحاسبنا ربُّنا ويعاقبنا بكل ما نتكلَّم به؟!\nقال صلى الله عليه وسلم: فَقَدَتْك أمُّك! وليس المراد به الدعاء عليه، ولكنها من كلام العرب لِتَنبيهه إلى أَمر كان ينبغي أن ينتبه له ويعرفه، ثم قال: وهل يُلقِي الناسَ ويُسقِطُهم على وجوههم في النار إلا حصائد ألسنتهم من الكفر والقذف والشتم والغيبة والنميمة والبهتان ونحوها.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66530",
+   "sentences": [
+    "ムアーズ（アッラーのご満悦あれ）は言った。«كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن» （HadeethEnc 4303、https://hadeethenc.com/ar/browse/hadith/4303）、行いを、すなわち魂にとってその実行が重い偉大な行いを。そしてそれは容易で、簡単である、«على مَن يَسَّرَه الله عليه» 。",
+    "イスラームの義務を果たせ。",
+    "第一に、アッラーのみを崇拝し、«ولا تشرك به شيئًا» 。",
+    "第二に、一昼夜に義務づけられた五回の礼拝、すなわち夜明け（ファジュル）、正午（ズフル）、午後（アスル）、日没（マグリブ）、夜（イシャー）を、その条件、柱、義務を備えて行うこと。",
+    "第三に、義務の浄財（ザカー）を出すこと。それは、法で定められた額に達したすべての財産に課される、財産に関わる義務の崇拝行為であり、それを受ける資格のある者に与えられる。",
+    "第四に、ラマダーンを断食すること。それは、崇拝の意図をもって、夜明けから日没まで、飲食やその他の断食を破るものを控えることである。",
+    "第五に、聖なる家を巡礼すること。それは、至高なるアッラー（偉大にして荘厳なる）への崇拝として、巡礼の儀式を行うためにマッカを目指すことである。",
+    "それから彼（アッラーからの祝福と平安あれ）は言った。善の扉に通じる道を、あなたに教えようか。",
+    "それは、それらの義務に任意の行いを続けることによってである。",
+    "第一に、任意の断食。それは、欲望を砕き、力を弱めることによって、背きに陥ることを防ぐものである。",
+    "第二に、任意の施し（サダカ）。それは過ちが犯された後にそれを消し、拭い去り、その跡を消す。",
+    "第三に、夜の最後の三分の一における夜間の礼拝（タハッジュド）。それから彼（アッラーからの祝福と平安あれ）は、至高なる御方の言葉を読んだ。«تَتَجَافَىٰ جُنُوبُهُمْ»（32:16）、すなわち遠ざかる、«عَنِ الْمَضَاجِعِ»（32:16）、すなわち寝床から、«يَدْعُونَ رَبَّهُمْ»（32:16）、礼拝とズィクルと朗誦と祈願によって、«خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ»（32:16-17）、すなわち審判の日に、また天国で、彼らの目が喜ぶ恵みのことであり、«جَزَاءً بِمَا كَانُوا يَعْمَلُونَ»（32:17）。",
+    "それから彼（アッラーからの祝福と平安あれ）は言った。宗教の根本を、あなたに知らせようか。",
+    "その柱であり、それが頼るものを。",
+    "その頂点を。",
+    "ムアーズ（アッラーのご満悦あれ）は言った。«بلى يا رسول الله» 。",
+    "預言者（アッラーからの祝福と平安あれ）は言った。«رأس الأمر: الإسلام» 、それは二つの証言であり、それによって人のもとに宗教の根本が備わる。",
+    "そしてその柱は礼拝である。礼拝なくしてイスラームはない。家が柱なくしてはありえないのと同じである。礼拝する者は、その宗教が強くなり、高まる。",
+    "そしてその頂点と高みは、ジハード、すなわち至高なるアッラーの御言葉を高めるために、宗教の敵と戦うことに力を尽くすことにある。",
+    "それから彼（アッラーからの祝福と平安あれ）は言った。これまでのことを確かなものとし、完成させるものを、あなたに知らせようか。",
+    "そこで彼（アッラーからの祝福と平安あれ）は自分の舌をつかみ、言った。これを抑えよ。自分に関わりのないことを話すな。",
+    "ムアーズは言った。私たちの主は、私たちが話すすべてのことで、私たちを咎め、問い、罰するのですか。",
+    "彼（アッラーからの祝福と平安あれ）は言った。あなたの母はあなたを失った。",
+    "これは彼に対する祈願、すなわち呪いを意味するのではなく、気づき、知るべきであった事柄に彼の注意を促すための、アラブ人の言い回しである。それから彼は言った。人々を顔から地獄に投げ入れ、落とすのは、«إلا حصائد ألسنتهم» ではないか。それは不信仰、中傷、悪口、陰口、告げ口、虚偽の中傷などである。"
+   ],
+   "breaks": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    19,
+    22
+   ],
+   "text": "ムアーズ（アッラーのご満悦あれ）は言った。«كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن» （HadeethEnc 4303、https://hadeethenc.com/ar/browse/hadith/4303）、行いを、すなわち魂にとってその実行が重い偉大な行いを。そしてそれは容易で、簡単である、«على مَن يَسَّرَه الله عليه» 。 イスラームの義務を果たせ。\n\n第一に、アッラーのみを崇拝し、«ولا تشرك به شيئًا» 。\n\n第二に、一昼夜に義務づけられた五回の礼拝、すなわち夜明け（ファジュル）、正午（ズフル）、午後（アスル）、日没（マグリブ）、夜（イシャー）を、その条件、柱、義務を備えて行うこと。\n\n第三に、義務の浄財（ザカー）を出すこと。それは、法で定められた額に達したすべての財産に課される、財産に関わる義務の崇拝行為であり、それを受ける資格のある者に与えられる。\n\n第四に、ラマダーンを断食すること。それは、崇拝の意図をもって、夜明けから日没まで、飲食やその他の断食を破るものを控えることである。\n\n第五に、聖なる家を巡礼すること。それは、至高なるアッラー（偉大にして荘厳なる）への崇拝として、巡礼の儀式を行うためにマッカを目指すことである。\n\nそれから彼（アッラーからの祝福と平安あれ）は言った。善の扉に通じる道を、あなたに教えようか。 それは、それらの義務に任意の行いを続けることによってである。\n\n第一に、任意の断食。それは、欲望を砕き、力を弱めることによって、背きに陥ることを防ぐものである。\n\n第二に、任意の施し（サダカ）。それは過ちが犯された後にそれを消し、拭い去り、その跡を消す。\n\n第三に、夜の最後の三分の一における夜間の礼拝（タハッジュド）。それから彼（アッラーからの祝福と平安あれ）は、至高なる御方の言葉を読んだ。«تَتَجَافَىٰ جُنُوبُهُمْ»（32:16）、すなわち遠ざかる、«عَنِ الْمَضَاجِعِ»（32:16）、すなわち寝床から、«يَدْعُونَ رَبَّهُمْ»（32:16）、礼拝とズィクルと朗誦と祈願によって、«خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ»（32:16-17）、すなわち審判の日に、また天国で、彼らの目が喜ぶ恵みのことであり、«جَزَاءً بِمَا كَانُوا يَعْمَلُونَ»（32:17）。\n\nそれから彼（アッラーからの祝福と平安あれ）は言った。宗教の根本を、あなたに知らせようか。 その柱であり、それが頼るものを。 その頂点を。\n\nムアーズ（アッラーのご満悦あれ）は言った。«بلى يا رسول الله» 。\n\n預言者（アッラーからの祝福と平安あれ）は言った。«رأس الأمر: الإسلام» 、それは二つの証言であり、それによって人のもとに宗教の根本が備わる。 そしてその柱は礼拝である。礼拝なくしてイスラームはない。家が柱なくしてはありえないのと同じである。礼拝する者は、その宗教が強くなり、高まる。 そしてその頂点と高みは、ジハード、すなわち至高なるアッラーの御言葉を高めるために、宗教の敵と戦うことに力を尽くすことにある。\n\nそれから彼（アッラーからの祝福と平安あれ）は言った。これまでのことを確かなものとし、完成させるものを、あなたに知らせようか。 そこで彼（アッラーからの祝福と平安あれ）は自分の舌をつかみ、言った。これを抑えよ。自分に関わりのないことを話すな。 ムアーズは言った。私たちの主は、私たちが話すすべてのことで、私たちを咎め、問い、罰するのですか。\n\n彼（アッラーからの祝福と平安あれ）は言った。あなたの母はあなたを失った。 これは彼に対する祈願、すなわち呪いを意味するのではなく、気づき、知るべきであった事柄に彼の注意を促すための、アラブ人の言い回しである。それから彼は言った。人々を顔から地獄に投げ入れ、落とすのは、«إلا حصائد ألسنتهم» ではないか。それは不信仰、中傷、悪口、陰口、告げ口、虚偽の中傷などである。",
+   "backSentences": [
+    "Muadh (may Allah be pleased with him) said: «كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن» (HadeethEnc 4303, https://hadeethenc.com/ar/browse/hadith/4303), a deed, that is, a great deed whose performance is heavy on the souls. And it is easy and simple, «على مَن يَسَّرَه الله عليه».",
+    "Perform the obligations of Islam.",
+    "First, worship Allah alone, and «ولا تشرك به شيئًا».",
+    "Second, performing the five obligatory prayers in the day and night, that is, dawn (Fajr), noon (Dhuhr), afternoon (Asr), sunset (Maghrib) and night (Isha), with their conditions, pillars and obligations.",
+    "Third, paying the obligatory zakat. It is a financial act of worship that is obligatory on every property that reaches a specified amount in the law, and is given to those entitled to it.",
+    "Fourth, fasting Ramadan. It is abstaining from eating, drinking and other things that break the fast, with the intention of worship, from the rising of dawn to the setting of the sun.",
+    "Fifth, performing pilgrimage to the House. It is heading for Makkah to perform the rites, as worship of Allah (great and majestic).",
+    "Then he (blessings and peace of Allah be upon him) said: shall I make known to you the road that leads to the doors of good?",
+    "That is by following those obligations with voluntary acts.",
+    "First, voluntary fasting. It prevents falling into disobedience by breaking desire and weakening strength.",
+    "Second, voluntary charity (sadaqa). It extinguishes the error after it was committed, removes it, and erases its trace.",
+    "Third, the night prayer (tahajjud) in the last third of the night. Then he (blessings and peace of Allah be upon him) recited the words of the Exalted: (tatajafa junubuhum) (32:16), that is, they keep away, (ani l-madaji') (32:16), that is, from the beds, (yad'una rabbahum) (32:16), by prayer, dhikr, recitation and supplication, (khawfan wa tama'an wa mimma razaqnahum yunfiqun fa la ta'lamu nafsun ma ukhfiya lahum min qurrati a'yun) (32:16-17), that is, of the blessing in which their eyes rejoice on the Day of Judgment and in Paradise, and (jaza'an bima kanu ya'malun) (32:17).",
+    "Then he (blessings and peace of Allah be upon him) said: shall I inform you of the root of the religion?",
+    "And its pillar, on which it depends?",
+    "And its summit?",
+    "Muadh (may Allah be pleased with him) said: «بلى يا رسول الله».",
+    "The Prophet (blessings and peace of Allah be upon him) said: «رأس الأمر: الإسلام», that is the two testimonies, and by them the root of the religion is with the person.",
+    "And its pillar is prayer. There is no Islam without prayer, just as a house cannot be without a pillar. Whoever prays, his religion becomes strong and rises.",
+    "And its summit and its height are in jihad, that is, exerting effort in fighting the enemies of the religion to raise the word of Allah the Exalted.",
+    "Then he (blessings and peace of Allah be upon him) said: shall I inform you of what makes firm and perfect what has passed?",
+    "Then he (blessings and peace of Allah be upon him) took hold of his tongue and said: restrain this. Do not speak of what does not concern you.",
+    "Muadh said: does our Lord blame us, call us to account and punish us for everything we speak?",
+    "He (blessings and peace of Allah be upon him) said: your mother has lost you.",
+    "This does not mean a supplication, that is, a curse, against him, but it is a saying of the Arabs to draw his attention to a matter he should have noticed and known. Then he said: is it not that what throws people and drops them on their faces into Hell is «إلا حصائد ألسنتهم», from disbelief, slander, cursing, backbiting, tale-bearing, false accusation and the like."
+   ],
+   "backTranslation": "Muadh (may Allah be pleased with him) said: «كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن» (HadeethEnc 4303, https://hadeethenc.com/ar/browse/hadith/4303), a deed, that is, a great deed whose performance is heavy on the souls. And it is easy and simple, «على مَن يَسَّرَه الله عليه». Perform the obligations of Islam. First, worship Allah alone, and «ولا تشرك به شيئًا». Second, performing the five obligatory prayers in the day and night, that is, dawn (Fajr), noon (Dhuhr), afternoon (Asr), sunset (Maghrib) and night (Isha), with their conditions, pillars and obligations. Third, paying the obligatory zakat. It is a financial act of worship that is obligatory on every property that reaches a specified amount in the law, and is given to those entitled to it. Fourth, fasting Ramadan. It is abstaining from eating, drinking and other things that break the fast, with the intention of worship, from the rising of dawn to the setting of the sun. Fifth, performing pilgrimage to the House. It is heading for Makkah to perform the rites, as worship of Allah (great and majestic). Then he (blessings and peace of Allah be upon him) said: shall I make known to you the road that leads to the doors of good? That is by following those obligations with voluntary acts. First, voluntary fasting. It prevents falling into disobedience by breaking desire and weakening strength. Second, voluntary charity (sadaqa). It extinguishes the error after it was committed, removes it, and erases its trace. Third, the night prayer (tahajjud) in the last third of the night. Then he (blessings and peace of Allah be upon him) recited the words of the Exalted: (tatajafa junubuhum) (32:16), that is, they keep away, (ani l-madaji') (32:16), that is, from the beds, (yad'una rabbahum) (32:16), by prayer, dhikr, recitation and supplication, (khawfan wa tama'an wa mimma razaqnahum yunfiqun fa la ta'lamu nafsun ma ukhfiya lahum min qurrati a'yun) (32:16-17), that is, of the blessing in which their eyes rejoice on the Day of Judgment and in Paradise, and (jaza'an bima kanu ya'malun) (32:17). Then he (blessings and peace of Allah be upon him) said: shall I inform you of the root of the religion? And its pillar, on which it depends? And its summit? Muadh (may Allah be pleased with him) said: «بلى يا رسول الله». The Prophet (blessings and peace of Allah be upon him) said: «رأس الأمر: الإسلام», that is the two testimonies, and by them the root of the religion is with the person. And its pillar is prayer. There is no Islam without prayer, just as a house cannot be without a pillar. Whoever prays, his religion becomes strong and rises. And its summit and its height are in jihad, that is, exerting effort in fighting the enemies of the religion to raise the word of Allah the Exalted. Then he (blessings and peace of Allah be upon him) said: shall I inform you of what makes firm and perfect what has passed? Then he (blessings and peace of Allah be upon him) took hold of his tongue and said: restrain this. Do not speak of what does not concern you. Muadh said: does our Lord blame us, call us to account and punish us for everything we speak? He (blessings and peace of Allah be upon him) said: your mother has lost you. This does not mean a supplication, that is, a curse, against him, but it is a saying of the Arabs to draw his attention to a matter he should have noticed and known. Then he said: is it not that what throws people and drops them on their faces into Hell is «إلا حصائد ألسنتهم», from disbelief, slander, cursing, backbiting, tale-bearing, false accusation and the like.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.dhikr",
+    "s.dua",
+    "s.islam",
+    "s.jannah",
+    "s.nabi",
+    "s.nar",
+    "s.qiyamah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala",
+    "s.zakah"
+   ],
+   "keptArabic": [
+    "كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن",
+    "على مَن يَسَّرَه الله عليه",
+    "ولا تشرك به شيئًا",
+    "بلى يا رسول الله",
+    "رأس الأمر: الإسلام",
+    "إلا حصائد ألسنتهم"
+   ],
+   "ayahQuotes": [
+    {
+     "ar": "تتجافى جنوبهم",
+     "sura": 32,
+     "aya": 16,
+     "whole": false,
+     "translit": "تَتَجَافَىٰ جُنُوبُهُمْ"
+    },
+    {
+     "ar": "عن المضاجع",
+     "sura": 32,
+     "aya": 16,
+     "whole": false,
+     "translit": "عَنِ الْمَضَاجِعِ"
+    },
+    {
+     "ar": "يدعون ربهم",
+     "sura": 32,
+     "aya": 16,
+     "whole": false,
+     "translit": "يَدْعُونَ رَبَّهُمْ"
+    },
+    {
+     "ar": "خوفا وطمعا ومما رزقناهم ينفقون، فلا تعلم نفس ما أخفي لهم من قرة أعين",
+     "sura": 32,
+     "aya": 16,
+     "ayaTo": 17,
+     "whole": false,
+     "translit": "خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ"
+    },
+    {
+     "ar": "جزاء بما كانوا يعملون",
+     "sura": 32,
+     "aya": 17,
+     "whole": false,
+     "translit": "جَزَاءً بِمَا كَانُوا يَعْمَلُونَ"
+    }
+   ],
+   "keptMore": [
+    {
+     "ar": "كنتُ مع النبي صلى الله عليه وسلم في سَفَر، فأصبحت يومًا قريبًا منه ونحن نسير، فقلت: يا رسول الله أَخْبِرني بعمل يُدخلني الجنة ويباعدني عن النار، قال: لقد سألتني عن",
+     "why": "speech"
+    },
+    {
+     "ar": "على مَن يَسَّرَه الله عليه",
+     "why": "speech"
+    },
+    {
+     "ar": "ولا تشرك به شيئًا",
+     "why": "speech"
+    },
+    {
+     "ar": "بلى يا رسول الله",
+     "why": "speech"
+    },
+    {
+     "ar": "رأس الأمر: الإسلام",
+     "why": "speech"
+    },
+    {
+     "ar": "إلا حصائد ألسنتهم",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "66531:sharh",
    "hadith": "66531",
    "field": "sharh",
