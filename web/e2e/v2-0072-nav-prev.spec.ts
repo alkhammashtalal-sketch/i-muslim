@@ -122,6 +122,9 @@ test.describe('«شارك العلم»: the fan (add-on 0072-add169 §١)', () =
       const prev = page.getByTestId('cards-prev')
       const next = page.getByTestId('cards-next')
       await placed(prev, next, lang === 'ar')
+      // it opens on the first text card (add-on 0072-add173): «السابق» back to the cover
+      await expect(pager).toHaveAttribute('data-at', '1')
+      await prev.click()
       await expect(pager).toHaveAttribute('data-at', '0')
       // the first card: no «السابق», and it does not turn to the last
       await expect(prev).toBeDisabled()

@@ -49,6 +49,9 @@ class AppViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(TasbihSessionPlugin())
         // And «احفظ الكل» of «اصنع كروت», add-only to Photos (add-on 0072-add30 §1; PhotoSavePlugin.swift).
         bridge?.registerPluginInstance(PhotoSavePlugin())
+        // And «حفظ فيديو» of «شارك العلم»: the fan as a video, AVAssetWriter, to Photos add-only (add-on 0072-add169 §٢;
+        // CardsVideoPlugin.swift, CardsVideoWriter.swift).
+        bridge?.registerPluginInstance(CardsVideoPlugin())
         // And «أيقونة التطبيق», the Home Screen icon chosen in the settings (add-on 0072-add31 §2; AppIconPlugin.swift).
         bridge?.registerPluginInstance(AppIconPlugin())
         // And the copy of the person's data in their own iCloud (add-on 0072-add34 §ب2; CloudStorePlugin.swift).

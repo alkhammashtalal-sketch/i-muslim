@@ -451,8 +451,47 @@ export function ayahWordsOf(span, ayah) {
     m[0].split(/[^\p{L}\p{M}\p{N}]+/u).filter((p) => unmark(p)).map((p) => ({ raw: p, w: fold(unmark(p)) })),
   )
   const toks = [...String(ayah ?? '').matchAll(/\S+/g)].map((m) => ({ raw: m[0], at: m.index, end: m.index + m[0].length, w: fold(arWords(m[0]).join(' ')) })).filter((t) => t.w)
-  if (!want.length || want.length >= toks.length) return null
-  for (let i = 0; i + want.length <= toks.length; i++) if (want.every((w, j) => same(toks[i + j], w))) return ayah.slice(toks[i].at, toks[i + want.length - 1].end)
+  if (!want.length) return null
+  // decision 107: «أن لا» (two words) and «ألّا» (one word, the nun assimilated into the lam) are one word at matching only,
+  // either way round (the ayah's «أَن لَّا تَعْبُدُوا» for the Muyassar's «ألا تعبدوا», 11:26; the ayah's «أَلَّا تَحْزَنِي» for
+  // the Muyassar's «أن لا تحزني», 19:24), with the same «و»/«ف» before both when there is one («وَأَن لَّا» for «وألا»). The
+  // bytes returned stay the ayah's. The one-word side is the assimilated «ألّا» only: a shadda on its lam, or no mark on the
+  // lam at all (the Muyassar's unvowelled «ألا»). So the opening particle «أَلَا» (a fatha on the lam, no shadda: «أَلَا إِنَّ
+  // أَوْلِيَاءَ اللَّهِ») is never «أن لا», and «إلا» (another letter) never either.
+  const anOf = (t) => /^([وف]?)أن$/.exec(t?.w ?? '')?.[1]
+  const allaOf = (t) => {
+    const m = /^([وف]?)ألا$/.exec(t?.w ?? '')
+    if (!m) return undefined
+    const lam = /ل(\p{Mn}*)/u.exec(String(t.raw))?.[1] ?? ''
+    return lam === '' || lam.includes('\u0651') ? m[1] : undefined
+  }
+  const anLa = (two, next, one) => {
+    const p = anOf(two)
+    return p !== undefined && next?.w === 'لا' && allaOf(one) === p
+  }
+  // the end (exclusive) in toks of a match of want[j..] from toks[i], or -1
+  const from = (i, j) => {
+    if (j === want.length) return i
+    if (i >= toks.length) return -1
+    if (same(toks[i], want[j])) {
+      const e = from(i + 1, j + 1)
+      if (e >= 0) return e
+    }
+    if (anLa(toks[i], toks[i + 1], want[j])) {
+      const e = from(i + 2, j + 1)
+      if (e >= 0) return e
+    }
+    if (anLa(want[j], want[j + 1], toks[i])) {
+      const e = from(i + 1, j + 2)
+      if (e >= 0) return e
+    }
+    return -1
+  }
+  for (let i = 0; i < toks.length; i++) {
+    const e = from(i, 0)
+    // a strict part of the ayah: not every one of its words
+    if (e >= 0 && e - i < toks.length) return ayah.slice(toks[i].at, toks[e - 1].end)
+  }
   return null
 }
 /** A quote the Muyassar marks with no reference: its spans in «…», "…" or “…”. */
@@ -504,16 +543,21 @@ export async function partialQuotesOf(row, lang, ctx = {}) {
       }
     }
     let span = null
+    let spanAt = -1
     let words = null
     if (named) {
       const s = typeof entry.ar === 'string' ? entry.ar : ''
-      const at = s ? ar.indexOf(s) : -1
       const edge = (i) => i < 0 || i >= ar.length || !/[\p{L}\p{M}]/u.test(ar[i])
-      if (at < 0 || !edge(at - 1) || !edge(at + s.length)) {
+      // decision 107: the first occurrence that stands as whole words, not the first run of its letters (ms 67:3: «من» is
+      // first found inside «الرحمن», and only its second occurrence is the word)
+      let at = s ? ar.indexOf(s) : -1
+      while (at >= 0 && !(edge(at - 1) && edge(at + s.length))) at = ar.indexOf(s, at + 1)
+      if (at < 0) {
         out.errors.push(`partialQuotes ${ref}: «${s}» is not the Muyassar's own words, whole words, byte for byte`)
         continue
       }
       span = s
+      spanAt = at
       words = ayahWordsOf(s, ayah)
     } else
       for (const s of markedSpans(ar)) {
@@ -527,7 +571,16 @@ export async function partialQuotesOf(row, lang, ctx = {}) {
       out.errors.push(`partialQuotes: each must be the "S:A" of a quote that is a strict part of that ayah (${ref}: no quoted span of the Muyassar is whole words of it)`)
       continue
     }
-    const i = arS.findIndex((s) => s.includes(span))
+    // the Arabic sentence that holds the span: by where the span stands (a one-word span may be found inside an earlier word)
+    const at = spanAt >= 0 ? spanAt : ar.indexOf(span)
+    let i = -1
+    for (let k = 0, pos = 0; k < arS.length; k++) {
+      const st = ar.indexOf(arS[k], pos)
+      if (st < 0) break
+      if (st <= at) i = k
+      pos = st + arS[k].length
+    }
+    if (i < 0 || !arS[i].includes(span)) i = arS.findIndex((s) => s.includes(span))
     const where = sentences.length === arS.length && i >= 0 ? sentences[i] : sentences.join(' ')
     if (arabic) {
       const m = new RegExp(`[(“”«»"]${esc(words)}[)“”«»"]`).exec(where)

@@ -5,8 +5,8 @@
 // leaning on either side; it turns by itself every 3.4 s, stops while the finger, the pointer or the focus is on it, a
 // card is open, the files are made or the cards turn over; the finger drags it to a card; «تقليل الحركة» stills it.
 // A tap on a card opens a sheet with what the card holds and two buttons: «افتحه في التطبيق» (its place in the app) and
-// «تابع العرض». Then «احفظ الكل» (Photos) and «شارك» (the system sheet with all the cards at once); «حفظ فيديو» behind
-// its switch until the video is built (add-on 0072-add169 §٢). «اختر تصميمك»: the twenty designs (add-on 0072-add163
+// «تابع العرض». Then «احفظ الكل» (Photos), «حفظ فيديو» (the fan as a vertical video made on the device, add-on 0072-add169
+// §٢: ./video, loaded when pressed) and «شارك» (the system sheet with all the cards at once). «اختر تصميمك»: the twenty designs (add-on 0072-add163
 // §٤), each a small fan of three cards in its colours and frame, a word in its face on the middle one, its name and a
 // short line under it; choosing one turns the large cards over to it one after another. Before saving, the person keeps
 // or leaves out each section and moves it, picks the shape (an Instagram post 3:4, «قصة إنستغرام», «سناب», a square),
@@ -27,7 +27,7 @@ import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
 import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
-import { drawCards, drawSwatch, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
+import { drawCards, drawCover, layoutFor, loadFonts, loadKit, makeFiles, measureFor } from './draw'
 import { cardsStrings, countLine, fill } from './strings'
 import { fanStrings } from './strings-fan'
 import './cards.css'
@@ -38,8 +38,9 @@ import { numberLocale } from '../../i18n/digits'
  *  images write it (../reading/store-mark.ts). */
 export const appNameOn = (lang: string) => APP_NAME_ON_IMAGE[lang as keyof typeof APP_NAME_ON_IMAGE] ?? APP_NAME_ON_IMAGE.ar
 
-/** «حفظ فيديو» (add-on 0072-add169 §٢): off until the video is built on each platform; the button is not shown. */
-export const SAVE_VIDEO = false
+/** «حفظ فيديو» (add-on 0072-add169 §٢): the fan as a vertical video 1080 × 1920, made on the device (./video/export.ts:
+ *  AVAssetWriter in the iOS app, MediaCodec and MediaMuxer in the Android app, MediaRecorder in a browser). */
+export const SAVE_VIDEO = true
 
 /** The fan (add-on 0072-add169 §١, the approved board): each card 62 px further and 9° more turned than the one before
  *  it, 14 px lower and 7% smaller; gone past 2.4 cards from the middle. It turns every 3.4 s. */
@@ -51,6 +52,18 @@ export const FLIP = { stagger: 70, turn: 420, swap: 520, done: 1150 } as const
 const FAN_CARD: Record<Shape, { w: number; h: number }> = { post: { w: 214, h: 285 }, story: { w: 176, h: 313 }, snap: { w: 176, h: 313 }, square: { w: 236, h: 236 } }
 /** A design's small card in «اختر تصميمك»: 64 css px wide (the board's), drawn at twice that. */
 const SWATCH_W = 64
+/** The designs' small covers already drawn (add-on 0072-add173): a design's cover of a set, at a shape and the options,
+ *  in a language, drawn once while the app is open, so reopening the builder or going back to a shape draws nothing. */
+const COVERS = new Map<string, string>()
+const coverKey = (d: Deck, st: Style, shape: Shape, o: CardOpts, lang: string) => `${d.fileBase}|${d.title}|${lang}|${shape}|${o.size}|${o.urdu}|${st}`
+/** The fan's place among the cards: the shortest way round (the board's), so the cards before the first show beside it,
+ *  as the ones after it do; a set of two lies in a row. */
+const offOf = (k: number, at: number, n: number) => {
+  if (n < 3) return k - at
+  let off = (((k - at) % n) + n) % n
+  if (off > n / 2) off -= n
+  return off
+}
 
 /** The last design chosen, kept with the person's other choices (storage/device.ts; without it, «المخطوطة»). */
 const STYLE_KEY = 'muslim.cards.style.v1'
@@ -165,6 +178,19 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     setStyleState(v)
     saveStyle(v)
   }
+  // A design chosen down in «اختر تصميمك» (add-on 0072-add173): the sheet brings the whole fan back into view under its
+  // head, so the cards are seen turning over to it.
+  const fanRef = useRef<HTMLDivElement>(null)
+  const pickStyle = (v: Style) => {
+    setStyle(v)
+    const el = fanRef.current
+    const body = el?.closest('.sheet-body') as HTMLElement | null
+    if (!el || !body) return
+    const r = el.getBoundingClientRect()
+    const b = body.getBoundingClientRect()
+    const by = r.top < b.top ? r.top - b.top : r.bottom > b.bottom ? Math.min(r.bottom - b.bottom, r.top - b.top) : 0
+    if (by) body.scrollBy({ top: by, behavior: stillQuery()?.matches ? 'auto' : 'smooth' })
+  }
   const [size, setSizeState] = useState<FontSize>(() => saved(SIZE_KEY, SIZES_OF, DEFAULT_OPTS.size))
   const [urdu, setUrduState] = useState<UrduFace>(() => saved(URDU_KEY, URDU_OF, DEFAULT_OPTS.urdu))
   const setSize = (v: FontSize) => (setSizeState(v), keep(SIZE_KEY, v))
@@ -173,12 +199,17 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // The chosen design's faces (its kit, ./styles: loaded only now), for this set and these options: no measure before.
   const kitKey = `${style}|${size}|${urdu}`
   const [kitFor, setKitFor] = useState<{ deck: Deck; key: string } | null>(null)
-  const [swatches, setSwatches] = useState<{ deck: Deck; shape: Shape; word: Partial<Record<Style, string>>; plain: Partial<Record<Style, string>>; done: boolean } | null>(null)
+  const [covers, setCovers] = useState<{ deck: Deck; shape: Shape; urls: Partial<Record<Style, string>> } | null>(null)
+  const stylesRef = useRef<HTMLDivElement>(null)
   const [preview, setPreview] = useState<Preview | null>(null)
   const [busy, setBusy] = useState(false)
   // The making's progress (add-on 0072-add90 §2): the share done, and the way to stop it.
   const [made, setMade] = useState(0)
   const stop = useRef<AbortController | null>(null)
+  // «حفظ فيديو» (add-on 0072-add169 §٢): what is being made, the clips made (to share them after), a calm line on failure.
+  const [making, setMaking] = useState<'files' | 'video'>('files')
+  const [video, setVideo] = useState<{ key: string; files: import('./video/export').VideoFile[]; saved: import('./video/export').VideoSaved } | null>(null)
+  const [videoFailed, setVideoFailed] = useState<string | null>(null)
   // No measure before the faces are loaded: a measure in a fallback face lays the cards out wrong.
   const [fontsFor, setFontsFor] = useState<Deck | null>(null)
   const [toast, say] = useToast()
@@ -245,15 +276,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const offered = useMemo(() => (shape === 'square' ? STYLES.filter((st) => !NOT_SQUARE.includes(st)) : STYLES), [shape])
   const picked = offered.includes(style) ? style : drawn
   // The designs whose frame does not hold this set at this shape and size (decision 72): said on each one's swatch
-  // before it is chosen («لا يسع هذه المجموعة»), measured after the swatches, one design at a time (its faces loaded
+  // before it is chosen («لا يسع هذه المجموعة»), measured after the fan's own cards, one design at a time (its faces loaded
   // first: no measure before them), the six window designs first; the chosen one's own as the builder measured it.
   const fitKey = deck && chosen.length ? `${shape}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}` : ''
   const [noFit, setNoFit] = useState<{ key: string; deck: Deck; styles: Style[]; done: boolean } | null>(null)
   const nofitId = useId()
-  const swatchesFor = swatches?.deck === deck && swatches?.shape === shape ? swatches : null
-  const swatchesIn = !!swatchesFor?.done
+  const coversFor = covers?.deck === deck && covers?.shape === shape ? covers.urls : null
+  // measured once the fan's own cards are drawn (they come first)
+  const previewIn = !!preview && preview.key === `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
   useEffect(() => {
-    if (!open || !deck || fontsFor !== deck || !fitKey || !swatchesIn) return
+    if (!open || !deck || fontsFor !== deck || !fitKey || !previewIn) return
     let alive = true
     const out: Style[] = []
     const todo = [...WINDOWS, ...offered.filter((st) => !WINDOWS.includes(st))].filter((st) => offered.includes(st))
@@ -269,10 +301,13 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, fitKey, swatchesIn, shape, offered, chosen, opt])
+  }, [open, deck, fontsFor, fitKey, previewIn, shape, offered, chosen, opt])
   const unfitStyles = new Set<Style>(noFit?.key === fitKey && noFit.deck === deck ? noFit.styles : [])
   if (unfit.length) unfitStyles.add(style)
   const posts = useMemo(() => postRanges(pages), [pages])
+  // the video's clips: 20 cards of 3 s to a clip of 60 s at most (./video/timeline.ts clipRanges, its unit test holds
+  // this count; not imported, so the video's code stays in its own chunk, loaded when the button is pressed)
+  const clips = Math.ceil(pages.length / 20)
   const opts = useMemo(
     () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
     [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
@@ -321,28 +356,42 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     }
   }, [preview, key, still])
 
-  // Each design's small card for «اختر تصميمك» (drawSwatch): its ground, frame and diamonds, a word in its face on the
-  // middle one (the set's name of Allah, else the app's name), and the two beside it without the word.
+  // Each design's small fan in «اختر تصميمك» (add-on 0072-add173): its own cover of this set (drawCover: the set's
+  // text, the name of Allah in its shamsa or the ayah's place, in the design's frame and faces), small, the same picture
+  // on its three cards. Drawn when the strip comes near the screen, after the fan's cards, one design after another,
+  // and kept (COVERS) while the app is open.
+  const [near, setNear] = useState(false)
   useEffect(() => {
-    if (!open || !deck || fontsFor !== deck) return
+    const el = stylesRef.current
+    if (!open || near || !el) return
+    if (typeof IntersectionObserver !== 'function') return setNear(true)
+    const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && setNear(true), { rootMargin: '400px 0px' })
+    io.observe(el)
+    return () => io.disconnect()
+  })
+  useEffect(() => {
+    if (!open || !near || !deck || fontsFor !== deck || !previewIn) return
     let alive = true
-    const word = deck.shamsaName ?? appNameOn(lang)
     void (async () => {
-      const w: Partial<Record<Style, string>> = {}
-      const p: Partial<Record<Style, string>> = {}
+      const urls: Partial<Record<Style, string>> = {}
       const sc = (SWATCH_W * 2) / SIZES[shape].w
-      // one design after another, each shown as it comes
-      for (const [k, st] of STYLES.entries()) {
-        const [a, b] = await Promise.all([drawSwatch({ style: st, shape, deck, word, opt }, sc), drawSwatch({ style: st, shape, deck, opt }, sc)])
-        ;[w[st], p[st]] = await Promise.all([pictureOf(a), pictureOf(b)])
+      const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt }
+      for (const st of STYLES) {
+        const k = coverKey(deck, st, shape, opt, lang)
+        let u = COVERS.get(k)
+        if (!u) {
+          u = await pictureOf(await drawCover({ ...base, style: st }, sc))
+          COVERS.set(k, u)
+        }
         if (!alive) return
-        setSwatches({ deck, shape, word: { ...w }, plain: { ...p }, done: k === STYLES.length - 1 })
+        urls[st] = u
+        setCovers({ deck, shape, urls: { ...urls } })
       }
     })()
     return () => {
       alive = false
     }
-  }, [open, deck, fontsFor, shape, lang, opt])
+  }, [open, near, deck, fontsFor, previewIn, shape, lang, opt, s.of, s.partOf, f.scanHint])
 
   const files = async (signal: AbortSignal) => {
     const blobs = await makeFiles(opts!, { signal, progress: (p) => {
@@ -357,6 +406,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const run = async (what: 'save' | 'share') => {
     if (!opts || busy) return
     setBusy(true)
+    setMaking('files')
     setMade(0)
     const ctl = new AbortController()
     stop.current = ctl
@@ -371,6 +421,34 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
       stop.current = null
       setBusy(false)
     }
+  }
+
+  // «حفظ فيديو»: the fan as clips of 60 s at most, saved to Photos (a download in a browser); then «شارك» passes the files.
+  const runVideo = async () => {
+    if (!opts || busy) return
+    setBusy(true)
+    setMaking('video')
+    setMade(0)
+    setVideo(null)
+    setVideoFailed(null)
+    const ctl = new AbortController()
+    stop.current = ctl
+    try {
+      const v = await import('./video/export')
+      const made = await v.makeVideos({ o: opts, still, side: side as 1 | -1, fan: FAN, css: FAN_CARD[shape], base: `${deck!.fileBase}-${shape}-${drawn}-video`, signal: ctl.signal, progress: setMade })
+      const saved = await v.saveVideos(made)
+      setVideo({ key, files: made, saved })
+    } catch (e) {
+      if ((e as Error)?.name !== 'AbortError') setVideoFailed(key)
+    } finally {
+      stop.current = null
+      setBusy(false)
+    }
+  }
+  const shareVideo = async () => {
+    if (!video || busy) return
+    const v = await import('./video/export')
+    await v.shareVideos(video.files, deck!.title)
   }
 
   const move = (id: string, by: number) =>
@@ -402,6 +480,16 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   const side = document.documentElement.dir === 'rtl' ? -1 : 1
   // «السابق» and «التالي» under the fan (add-on 0072-add54), with no wrapping; the arrows on the fan the same.
   const turnTo = (i: number) => setAt(Math.max(0, Math.min(i, total - 1)))
+  // The fan opens on the set's first text card (add-on 0072-add173, as the approved board: the ayah or the hadith in
+  // front, the cover beside it), once for each set; the person's own turning after that is kept.
+  const openedOn = useRef<Deck | null>(null)
+  useEffect(() => {
+    if (!open) openedOn.current = null
+    else if (deck && pages.length && openedOn.current !== deck) {
+      openedOn.current = deck
+      setAt(Math.max(0, pages.findIndex((p) => p.kind === 'body')))
+    }
+  }, [open, deck, pages])
 
   // The finger's drag (the board's, with its direction fixed for both reading directions: handoff 3b0afdba §3).
   const [drag, setDrag] = useState<number | null>(null)
@@ -470,22 +558,26 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     const to = e.key === fwd || e.key === 'ArrowDown' ? (i + 1) % n : e.key === back || e.key === 'ArrowUp' ? (i - 1 + n) % n : e.key === 'Home' ? 0 : e.key === 'End' ? n - 1 : -1
     if (to < 0) return
     e.preventDefault()
-    setStyle(offered[to])
-    ;(e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null)?.focus()
+    pickStyle(offered[to])
+    const b = e.currentTarget.querySelector(`[data-style="${offered[to]}"]`) as HTMLButtonElement | null
+    b?.focus({ preventScroll: true })
+    // along the strip only: the sheet itself stays on the fan
+    const box = e.currentTarget
+    if (b) box.scrollLeft += b.getBoundingClientRect().left + b.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
   }
-  // the chosen design in view in the strip when its swatches come (the twenty scroll sideways)
-  const stylesRef = useRef<HTMLDivElement>(null)
+  // the chosen design in view in the strip when it is first shown (the twenty scroll sideways)
+  const coversIn = !!coversFor
   useEffect(() => {
-    if (!swatchesIn) return
+    if (!coversIn) return
     const el = stylesRef.current?.querySelector('[aria-checked="true"]') as HTMLElement | null
     const box = stylesRef.current
     if (el && box) box.scrollLeft += el.getBoundingClientRect().left + el.offsetWidth / 2 - (box.getBoundingClientRect().left + box.clientWidth / 2)
-  }, [swatchesIn])
+  }, [coversIn])
   const turnLabel = (b: string, to: number) => fill(s.navCard, { b, card: fill(s.cardAlt, { i: nf.format(to + 1), n: nf.format(total) }) })
 
   const size_ = FAN_CARD[shape]
   const cardStyle = (k: number): CSSProperties => {
-    const off = k - cur
+    const off = offOf(k, cur, total)
     const eff = off + shift
     const a = Math.abs(eff)
     let tf = `translateX(${(side * eff * FAN.step).toFixed(1)}px) translateY(${(a * FAN.drop).toFixed(1)}px) rotate(${(side * eff * FAN.turn).toFixed(2)}deg) scale(${(1 - a * FAN.shrink).toFixed(3)})`
@@ -522,6 +614,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           }}
         >
           <div
+            ref={fanRef}
             className="cd-fan"
             role="group"
             aria-label={s.sheetTitle}
@@ -540,8 +633,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             onKeyDown={onFanKey}
           >
             {(shown ? shown.urls : pages.map(() => '')).map((u, k) => {
-              const off = Math.abs(k - cur)
-              const away = off > FAN.gone
+              const away = Math.abs(offOf(k, cur, total)) > FAN.gone
               return (
                 <button
                   key={k}
@@ -608,34 +700,54 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
             {drawn !== style ? fill(s.styleTooSmall, { name: s[style], other: s[drawn] }) : s.noStyleHolds}
           </p>
         )}
+        {/* one row under the fan, as the approved board (decision 103): «احفظ الكل»، «حفظ فيديو»، «شارك» the filled one */}
         <div className="rd-share-buttons cd-buttons">
-          <button type="button" className="rd-primary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
+          <button type="button" className="rd-secondary" onClick={() => void run('save')} disabled={!pages.length || busy} data-testid="cards-save">
             <IcDownload />
             {s.saveAll}
           </button>
           {SAVE_VIDEO && (
-            <button type="button" className="rd-secondary" disabled data-testid="cards-video">
+            <button type="button" className="rd-secondary" onClick={() => void runVideo()} disabled={!pages.length || busy} data-testid="cards-video">
               <IcVideo />
               {f.saveVideo}
             </button>
           )}
-          <button type="button" className="rd-secondary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
+          <button type="button" className="rd-primary" onClick={() => void run('share')} disabled={!pages.length || busy} data-testid="cards-share">
             <IcShare />
             {s.share}
           </button>
         </div>
         {busy && (
           <div className="cd-making" data-testid="cards-making">
-            <div className="cd-bar" role="progressbar" aria-label={fill(s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
+            <div className="cd-bar" role="progressbar" aria-label={fill(making === 'video' ? f.makingVideo : s.makingFiles, { p: pct.format(made) })} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(made * 100)}>
               <span className="cd-bar-fill" style={{ transform: `scaleX(${made})` }} />
             </div>
             <span className="rd-status" aria-hidden="true">
-              {fill(s.makingFiles, { p: pct.format(made) })}
+              {fill(making === 'video' ? f.makingVideo : s.makingFiles, { p: pct.format(made) })}
             </span>
             <button type="button" className="rd-secondary" onClick={() => stop.current?.abort()} data-testid="cards-cancel">
               {s.cancel}
             </button>
           </div>
+        )}
+        {SAVE_VIDEO && clips > 1 && (
+          <p className="rd-status" data-testid="cards-video-clips" data-count={clips}>
+            {f.videoClips}
+          </p>
+        )}
+        {video?.key === key && !busy && (
+          <div className="cd-video-done" data-testid="cards-video-done" data-saved={video.saved} data-count={video.files.length} data-type={video.files[0]?.type}>
+            {(video.saved === 'saved' || video.saved === 'downloaded') && <p className="rd-status" role="status">{video.saved === 'saved' ? f.videoSaved : f.videoDownloaded}</p>}
+            <button type="button" className="rd-secondary" onClick={() => void shareVideo()} data-testid="cards-video-share">
+              <IcShare />
+              {s.share}
+            </button>
+          </div>
+        )}
+        {videoFailed === key && !busy && (
+          <p className="rd-status" role="status" data-testid="cards-video-failed">
+            {f.videoFailed}
+          </p>
         )}
         {isNative() && <p className="rd-status">{s.instagram}</p>}
         <div className="cd-pick">
@@ -648,13 +760,13 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
           </h3>
           <div ref={stylesRef} className="cd-styles" role="radiogroup" aria-labelledby={`${nofitId}-title`} data-testid="cards-styles" data-count={offered.length} data-measured={noFit?.key === fitKey && noFit.deck === deck && noFit.done ? 'true' : 'false'} onKeyDown={onStyleKey}>
             {offered.map((st) => (
-              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => setStyle(st)}>
+              <button key={st} type="button" role="radio" aria-checked={picked === st} tabIndex={picked === st ? 0 : -1} className="cd-style" data-style={st} data-drawn={st === drawn ? 'true' : undefined} data-fits={unfitStyles.has(st) ? 'false' : undefined} aria-label={s[st]} aria-describedby={unfitStyles.has(st) ? `${nofitId}-${st}` : undefined} onClick={() => pickStyle(st)}>
                 <span className="cd-minifan" data-shape={shape} aria-hidden="true">
-                  {swatchesFor?.word[st] ? (
+                  {coversFor?.[st] ? (
                     <>
-                      <span className="cd-mini is-a" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
-                      <span className="cd-mini is-b" style={{ backgroundImage: `url("${swatchesFor.plain[st]}")` }} />
-                      <img className="cd-mini is-mid" src={swatchesFor.word[st]} alt="" data-shape={shape} />
+                      <span className="cd-mini is-a" style={{ backgroundImage: `url("${coversFor[st]}")` }} />
+                      <span className="cd-mini is-b" style={{ backgroundImage: `url("${coversFor[st]}")` }} />
+                      <img className="cd-mini is-mid" src={coversFor[st]} alt="" data-shape={shape} data-kind="cover" />
                     </>
                   ) : (
                     <span className="cd-mini is-mid cd-style-wait" />
