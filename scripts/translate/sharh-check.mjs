@@ -456,7 +456,8 @@ export function applyKeptMore(A, keptMore, hadithText) {
     const extra = add[i].map((y) => y.ar)
     const auto = x.kept.filter((k) => !extra.some((y) => y.includes(k)))
     const all = [...new Set([...auto, ...extra])]
-    return { ...x, kept: all.sort((a, b) => x.ar.indexOf(a) - x.ar.indexOf(b)) }
+    // a quoted span the row declares kept (the hadith's own words with a word added or changed) is no longer an "other" quote
+    return { ...x, kept: all.sort((a, b) => x.ar.indexOf(a) - x.ar.indexOf(b)), other: x.other.filter((o) => !extra.some((y) => y.includes(o.ar))) }
   })
   return { A: out, errors }
 }
