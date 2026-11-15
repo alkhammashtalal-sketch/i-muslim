@@ -1,0 +1,621 @@
+{
+ "lang": "hi",
+ "set": "sharh",
+ "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; relay/w1/0072-review-queue/decisions-1.3.md #49 (ب)): «معناه», HadeethEnc's Arabic explanation (الشرح, field sharh) and benefits (الفوائد, field benefits) translated into Hindi by method 2 (CLAUDE.md §1, rule 2), for the hadiths the app shows by itself whose HadeethEnc row in Hindi has no explanation of its own (scripts/translate/sharh-scope.mjs). Our own translation, not a source text: `ar` is the field of the Arabic row of data/processed/hadith.jsonl (HadeethEnc, source ب) byte for byte; `sentences` one per Arabic sentence (each paragraph or benefit split after . ؛ ؟ !), `breaks` the first sentence of each paragraph or benefit; `keptArabic` the hadith's own words inside the explanation, kept in Arabic in quotation marks, never translated; `ayahQuotes` a quoted ayah by its human translation (whole) or transliteration (part); `hadithQuotes` another hadith kept in Arabic with its HadeethEnc number; `backSentences` the translation back into English for the reviewer. The hadith's text itself is never translated. Draft: not shown in the app until an independent review by another model passes it; shown then marked «ترجمة آلية» with the Arabic beside it, and HadeethEnc named as the source of the Arabic.",
+ "source": "data/processed/hadith.jsonl `explanation` and `hints` of the Arabic rows (hadeethenc.com, source ب)",
+ "translator": "Claude Sonnet 5.5",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": {
+  "hadiths": 752,
+  "rows": 1504
+ },
+ "rows": [
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "अबू हुरैरा रज़ियल्लाहु अन्हु ने कहा: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, किसी एक रावी को अबू हुरैरा के कथन में संदेह होने के कारण: रोज़े की नीयत करो और रात में उसका पक्का इरादा कर लो, या जब रोज़े का समय आए तब रोज़ा रखो, और वह अगले दिन की फ़ज्र से है, जब तुम रमज़ान का चाँद देखो, और जब शव्वाल का चाँद देखो तो रोज़ा खोल दो; और यदि बादल या इसी जैसी किसी चीज़ के कारण चाँद का दिखना तुम से छिपा रहे, तो शाबान के महीने के तीस दिन पूरे करो; और संदेह का दिन, अर्थात शाबान की तीसवीं तारीख़, देखने के बिना रमज़ान का नहीं होता।",
+    "और मुराद यह नहीं है कि हर व्यक्ति के लिए उसे स्वयं देखना ज़रूरी है, बल्कि चाँद देखने की कोशिश फ़र्ज़-ए-किफ़ाया है; अतः जब यह ख़बर पक्की हो जाए कि वह देखा गया, तो हदीस का हुक्म उस पर लागू हो गया, जैसा कि अन्य हदीसों में आया है।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "अबू हुरैरा रज़ियल्लाहु अन्हु ने कहा: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, किसी एक रावी को अबू हुरैरा के कथन में संदेह होने के कारण: रोज़े की नीयत करो और रात में उसका पक्का इरादा कर लो, या जब रोज़े का समय आए तब रोज़ा रखो, और वह अगले दिन की फ़ज्र से है, जब तुम रमज़ान का चाँद देखो, और जब शव्वाल का चाँद देखो तो रोज़ा खोल दो; और यदि बादल या इसी जैसी किसी चीज़ के कारण चाँद का दिखना तुम से छिपा रहे, तो शाबान के महीने के तीस दिन पूरे करो; और संदेह का दिन, अर्थात शाबान की तीसवीं तारीख़, देखने के बिना रमज़ान का नहीं होता।\n\nऔर मुराद यह नहीं है कि हर व्यक्ति के लिए उसे स्वयं देखना ज़रूरी है, बल्कि चाँद देखने की कोशिश फ़र्ज़-ए-किफ़ाया है; अतः जब यह ख़बर पक्की हो जाए कि वह देखा गया, तो हदीस का हुक्म उस पर लागू हो गया, जैसा कि अन्य हदीसों में आया है।",
+   "backSentences": [
+    "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the doubt of one narrator in the statement of Abu Hurayrah: make the intention of the fast and make firm its resolve in the night, or keep the fast when the time of the fast comes, and that is from the dawn of the next day, when you see the moon of Ramadan, and when you see the moon of Shawwal break the fast; and if because of cloud or something like it the seeing of the moon stays hidden from you, then complete thirty days of the month of Shaban; and the day of doubt, that is the thirtieth date of Shaban, does not belong to Ramadan without seeing.",
+    "And what is meant is not that it is necessary for every person to see it himself, but that the effort of seeing the moon is a farz-e-kifaya; so when the news becomes firm that it was seen, the ruling of the hadith applied upon it, as has come in other hadiths."
+   ],
+   "backTranslation": "Abu Hurayrah, may Allah be pleased with him, said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» ﷺ, because of the doubt of one narrator in the statement of Abu Hurayrah: make the intention of the fast and make firm its resolve in the night, or keep the fast when the time of the fast comes, and that is from the dawn of the next day, when you see the moon of Ramadan, and when you see the moon of Shawwal break the fast; and if because of cloud or something like it the seeing of the moon stays hidden from you, then complete thirty days of the month of Shaban; and the day of doubt, that is the thirtieth date of Shaban, does not belong to Ramadan without seeing. And what is meant is not that it is necessary for every person to see it himself, but that the effort of seeing the moon is a farz-e-kifaya; so when the news becomes firm that it was seen, the ruling of the hadith applied upon it, as has come in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "महीने का आरंभ और अंत चाँद देखने से जुड़ा है; अतः जब वह न देखा जाए तो महीना पूरा किया जाता है।",
+    "रोज़ा ज़रूरी नहीं होता, और कोई दिन रमज़ान का होना देखने के बिना सिद्ध नहीं होता;",
+    "न बादल में चाँद का अनुमान लगाने से, और न खगोलीय हिसाब पर निर्भर होने से।",
+    "हदीस के रावियों की सटीकता।"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "महीने का आरंभ और अंत चाँद देखने से जुड़ा है; अतः जब वह न देखा जाए तो महीना पूरा किया जाता है।",
+    "रोज़ा ज़रूरी नहीं होता, और कोई दिन रमज़ान का होना देखने के बिना सिद्ध नहीं होता; न बादल में चाँद का अनुमान लगाने से, और न खगोलीय हिसाब पर निर्भर होने से।",
+    "हदीस के रावियों की सटीकता।"
+   ],
+   "backSentences": [
+    "The beginning and end of the month is tied to the seeing of the moon; so when it is not seen the month is completed.",
+    "The fast is not necessary, and a day being of Ramadan is not established without seeing;",
+    "not by estimating the moon in the cloud, and not by depending on astronomical calculation.",
+    "The accuracy of the narrators of the hadith."
+   ],
+   "backTranslation": "The beginning and end of the month is tied to the seeing of the moon; so when it is not seen the month is completed. The fast is not necessary, and a day being of Ramadan is not established without seeing; not by estimating the moon in the cloud, and not by depending on astronomical calculation. The accuracy of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "सिला बिन ज़ुफ़र ताबिई, अल्लाह उन पर दया करे, ने रिवायत किया कि वे शाबान की तीसवीं तारीख़ को अम्मार बिन यासिर रज़ियल्लाहु अन्हु के पास थे, और यह वह दिन है जो रमज़ान का भी हो सकता है और शाबान का भी हो सकता है, और चाँद नहीं देखा गया, तो वह शाबान का रहा; फिर बकरी का मांस लाया गया, तो उपस्थित लोगों में से कुछ दूर हो गए और उन्होंने नहीं खाया क्योंकि वे उस दिन रोज़े से थे, अतः: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "क्योंकि आप ﷺ ने इस दिन के रोज़े से मना किया, अतः यह दिन, जब चाँद न देखा जाए, शाबान का है;",
+    "इस आधार पर जो अल्लाह के रसूल ﷺ ने संख्या पूरी करने के बारे में कहा; अतः यही हुक्म है, चाहे आसमान साफ़ हो और उन्होंने चाँद न देखा हो, या बादल हों और चाँद देखने का कोई रास्ता न हो, वे संख्या पूरी करेंगे, और «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ।",
+    "परंतु यदि उसका रोज़ा रखना किसी ऐसी आदत के कारण हो जो उसने बना रखी थी, जैसे कोई सोमवार और बृहस्पतिवार का रोज़ा रखने का आदी हो और उनमें से कोई एक पड़ जाए, या एक दिन रोज़ा और एक दिन बिना रोज़े के रखता हो और वह उसके रोज़े के दिन से मेल खा जाए, तो वह इसमें शामिल नहीं है, क्योंकि जिसकी कोई आदत हो वह इससे अलग रखा गया है, क्योंकि वह आदत के रोज़े पर प्रभाव नहीं डालता; और वर्जित केवल रमज़ान की सावधानी के लिए रोज़ा रखना है।"
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "सिला बिन ज़ुफ़र ताबिई, अल्लाह उन पर दया करे, ने रिवायत किया कि वे शाबान की तीसवीं तारीख़ को अम्मार बिन यासिर रज़ियल्लाहु अन्हु के पास थे, और यह वह दिन है जो रमज़ान का भी हो सकता है और शाबान का भी हो सकता है, और चाँद नहीं देखा गया, तो वह शाबान का रहा; फिर बकरी का मांस लाया गया, तो उपस्थित लोगों में से कुछ दूर हो गए और उन्होंने नहीं खाया क्योंकि वे उस दिन रोज़े से थे, अतः: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; क्योंकि आप ﷺ ने इस दिन के रोज़े से मना किया, अतः यह दिन, जब चाँद न देखा जाए, शाबान का है; इस आधार पर जो अल्लाह के रसूल ﷺ ने संख्या पूरी करने के बारे में कहा; अतः यही हुक्म है, चाहे आसमान साफ़ हो और उन्होंने चाँद न देखा हो, या बादल हों और चाँद देखने का कोई रास्ता न हो, वे संख्या पूरी करेंगे, और «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ।\n\nपरंतु यदि उसका रोज़ा रखना किसी ऐसी आदत के कारण हो जो उसने बना रखी थी, जैसे कोई सोमवार और बृहस्पतिवार का रोज़ा रखने का आदी हो और उनमें से कोई एक पड़ जाए, या एक दिन रोज़ा और एक दिन बिना रोज़े के रखता हो और वह उसके रोज़े के दिन से मेल खा जाए, तो वह इसमें शामिल नहीं है, क्योंकि जिसकी कोई आदत हो वह इससे अलग रखा गया है, क्योंकि वह आदत के रोज़े पर प्रभाव नहीं डालता; और वर्जित केवल रमज़ान की सावधानी के लिए रोज़ा रखना है।",
+   "backSentences": [
+    "Sila ibn Zufar the tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth date of Shaban, and this is the day which could be of Ramadan and could be of Shaban, and the moon was not seen, so it remained of Shaban; then goat's meat was brought, so some of those present moved away and did not eat because they were fasting that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because you ﷺ forbade the fast of this day, so this day, when the moon is not seen, is of Shaban;",
+    "on this basis of what the Messenger of Allah ﷺ said about completing the number; so this is the ruling, whether the sky is clear and they did not see the moon, or there are clouds and there is no way of seeing the moon, they will complete the number, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ.",
+    "But if his keeping the fast is because of a habit that he had made, like someone used to keeping the fast on Monday and Thursday and one of them falls, or keeps the fast one day and is without the fast one day and it matches the day of his fast, then he is not included in this, because the one who has a habit is set apart from this, because it does not affect the fast of habit; and what is prohibited is only keeping the fast as a precaution for Ramadan."
+   ],
+   "backTranslation": "Sila ibn Zufar the tabi'i, may Allah have mercy on him, narrated that they were with Ammar ibn Yasir, may Allah be pleased with him, on the thirtieth date of Shaban, and this is the day which could be of Ramadan and could be of Shaban, and the moon was not seen, so it remained of Shaban; then goat's meat was brought, so some of those present moved away and did not eat because they were fasting that day, so: «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because you ﷺ forbade the fast of this day, so this day, when the moon is not seen, is of Shaban; on this basis of what the Messenger of Allah ﷺ said about completing the number; so this is the ruling, whether the sky is clear and they did not see the moon, or there are clouds and there is no way of seeing the moon, they will complete the number, and «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» ﷺ. But if his keeping the fast is because of a habit that he had made, like someone used to keeping the fast on Monday and Thursday and one of them falls, or keeps the fast one day and is without the fast one day and it matches the day of his fast, then he is not included in this, because the one who has a habit is set apart from this, because it does not affect the fast of habit; and what is prohibited is only keeping the fast as a precaution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "संदेह के दिन का रोज़ा हराम है।",
+    "संदेह के दिन का रोज़ा रखना उसके लिए जायज़ है जिसकी आदत के रोज़े से वह दिन मेल खाए, और वह रमज़ान की सावधानी के लिए न हो।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "संदेह के दिन का रोज़ा हराम है।",
+    "संदेह के दिन का रोज़ा रखना उसके लिए जायज़ है जिसकी आदत के रोज़े से वह दिन मेल खाए, और वह रमज़ान की सावधानी के लिए न हो।"
+   ],
+   "backSentences": [
+    "The fast of the day of doubt is forbidden.",
+    "Keeping the fast of the day of doubt is permissible for the one whose habit fast that day matches, and it is not for precaution of Ramadan."
+   ],
+   "backTranslation": "The fast of the day of doubt is forbidden. Keeping the fast of the day of doubt is permissible for the one whose habit fast that day matches, and it is not for precaution of Ramadan.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:sharh",
+   "hadith": "65519",
+   "field": "sharh",
+   "ar": "بيّن رسول الله صلى الله عليه وسلم تحريم الصوم أيام التشريق، وهي الأيام الثلاثة التي بعد يوم النحر، وسميت أيام التشريق؛ لأن لحوم الأضاحي كانت تُنشر في الشمس في هذه الأيام، أو لأن الهدي لا ينحر حتى تشرق الشمس، فهي أيام للأكل والشرب فلا يشرع صومها، إلا لمن لم يصم الثلاثة الأيام في التمتع؛ لاستثناء ذلك في حديث آخر صحيح.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "अल्लाह के रसूल ﷺ ने तशरीक़ के दिनों में रोज़ा रखने का निषेध स्पष्ट किया, और ये क़ुरबानी के दिन के बाद के तीन दिन हैं, और इन्हें तशरीक़ के दिन कहा गया;",
+    "क्योंकि इन दिनों क़ुरबानियों का मांस धूप में फैलाया जाता था, या इसलिए कि हदी तब तक ज़बह नहीं की जाती जब तक सूरज न निकल आए, तो «فهي أيام للأكل والشرب», अतः इनका रोज़ा विधिसम्मत नहीं है, सिवाय उसके जिसने तमत्तु में तीन दिन के रोज़े नहीं रखे;",
+    "क्योंकि इसका अपवाद एक अन्य सहीह हदीस में आया है।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "अल्लाह के रसूल ﷺ ने तशरीक़ के दिनों में रोज़ा रखने का निषेध स्पष्ट किया, और ये क़ुरबानी के दिन के बाद के तीन दिन हैं, और इन्हें तशरीक़ के दिन कहा गया; क्योंकि इन दिनों क़ुरबानियों का मांस धूप में फैलाया जाता था, या इसलिए कि हदी तब तक ज़बह नहीं की जाती जब तक सूरज न निकल आए, तो «فهي أيام للأكل والشرب», अतः इनका रोज़ा विधिसम्मत नहीं है, सिवाय उसके जिसने तमत्तु में तीन दिन के रोज़े नहीं रखे; क्योंकि इसका अपवाद एक अन्य सहीह हदीस में आया है।",
+   "backSentences": [
+    "The Messenger of Allah ﷺ made clear the prohibition of keeping the fast in the days of Tashriq, and these are the three days after the day of sacrifice, and they were called the days of Tashriq;",
+    "because in these days the meat of the sacrifices used to be spread in the sun, or because the hady is not slaughtered until the sun comes out, so «فهي أيام للأكل والشرب», therefore the fast of these is not lawful, except for the one who did not keep the three days of fasts in tamattu';",
+    "because its exception has come in another sahih hadith."
+   ],
+   "backTranslation": "The Messenger of Allah ﷺ made clear the prohibition of keeping the fast in the days of Tashriq, and these are the three days after the day of sacrifice, and they were called the days of Tashriq; because in these days the meat of the sacrifices used to be spread in the sun, or because the hady is not slaughtered until the sun comes out, so «فهي أيام للأكل والشرب», therefore the fast of these is not lawful, except for the one who did not keep the three days of fasts in tamattu'; because its exception has come in another sahih hadith.",
+   "glossaryTerms": [
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فهي أيام للأكل والشرب"
+   ],
+   "keptMore": [
+    {
+     "ar": "فهي أيام للأكل والشرب",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65519:benefits",
+   "hadith": "65519",
+   "field": "benefits",
+   "ar": [
+    "بيان تحريم صوم أيام التشريق مطلقًا إلا ما استثني، وهو صوم المحرم المتمتع الذي فاتته الأيام الثلاثة.",
+    "استحباب ذكر الله عز وجل في هذه الأيام."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65519",
+   "sentences": [
+    "तशरीक़ के दिनों के रोज़े के निषेध का वर्णन, सामान्य रूप से सिवाय उसके जिसे अलग किया गया, और वह इहराम वाले तमत्तु करने वाले का रोज़ा है जिससे वे तीन दिन छूट गए।",
+    "इन दिनों में सर्वशक्तिमान अल्लाह का ज़िक्र करना पसंदीदा है।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "तशरीक़ के दिनों के रोज़े के निषेध का वर्णन, सामान्य रूप से सिवाय उसके जिसे अलग किया गया, और वह इहराम वाले तमत्तु करने वाले का रोज़ा है जिससे वे तीन दिन छूट गए।",
+    "इन दिनों में सर्वशक्तिमान अल्लाह का ज़िक्र करना पसंदीदा है।"
+   ],
+   "backSentences": [
+    "The description of the prohibition of the fast of the days of Tashriq, in general except what was set apart, and that is the fast of the one in ihram performing tamattu' from whom those three days were missed.",
+    "In these days to do the remembrance of the all-powerful Allah is preferred."
+   ],
+   "backTranslation": "The description of the prohibition of the fast of the days of Tashriq, in general except what was set apart, and that is the fast of the one in ihram performing tamattu' from whom those three days were missed. In these days to do the remembrance of the all-powerful Allah is preferred.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65523:benefits",
+   "hadith": "65523",
+   "field": "benefits",
+   "ar": [
+    "استحباب صيام الست من شوال.",
+    "فضل صيام الست من شوال.",
+    "وجوب إتمام رمضان لمن عليه قضاء، ثم صيام الست من شوال بعده، لقوله: أتبعه.",
+    "أجر صيام الست من شوال حاصل لصائمها سواء كانت مجموعة أو متفرقة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65523",
+   "sentences": [
+    "शव्वाल के छह रोज़े रखना पसंदीदा है।",
+    "शव्वाल के छह रोज़ों की श्रेष्ठता।",
+    "जिस पर क़ज़ा है उसके लिए रमज़ान पूरा करना आवश्यक है, फिर उसके बाद शव्वाल के छह रोज़े रखना, क्योंकि कहा गया: «أتبعه»।",
+    "शव्वाल के छह रोज़ों का प्रतिफल उन्हें रखने वाले को प्राप्त होता है, चाहे वे इकट्ठे हों या अलग-अलग।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "शव्वाल के छह रोज़े रखना पसंदीदा है।",
+    "शव्वाल के छह रोज़ों की श्रेष्ठता।",
+    "जिस पर क़ज़ा है उसके लिए रमज़ान पूरा करना आवश्यक है, फिर उसके बाद शव्वाल के छह रोज़े रखना, क्योंकि कहा गया: «أتبعه»।",
+    "शव्वाल के छह रोज़ों का प्रतिफल उन्हें रखने वाले को प्राप्त होता है, चाहे वे इकट्ठे हों या अलग-अलग।"
+   ],
+   "backSentences": [
+    "Keeping the six fasts of Shawwal is preferred.",
+    "The excellence of the six fasts of Shawwal.",
+    "For the one on whom there is a qaza it is necessary to complete Ramadan, then after it to keep the six fasts of Shawwal, because it was said: «أتبعه».",
+    "The reward of the six fasts of Shawwal is obtained by the one who keeps them, whether they are together or separate."
+   ],
+   "backTranslation": "Keeping the six fasts of Shawwal is preferred. The excellence of the six fasts of Shawwal. For the one on whom there is a qaza it is necessary to complete Ramadan, then after it to keep the six fasts of Shawwal, because it was said: «أتبعه». The reward of the six fasts of Shawwal is obtained by the one who keeps them, whether they are together or separate.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "أتبعه"
+   ],
+   "keptMore": [
+    {
+     "ar": "أتبعه",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:sharh",
+   "hadith": "65532",
+   "field": "sharh",
+   "ar": "قالت عائشة رضي الله عنها: أمر الله تعالى بالصلوات حين فرضها ركعتين ركعتين، وكررت لفظ ركعتين لتفيد عموم التثنية لكل صلاة، في الحضر والسفر، \nفثبتت صلاة السفر على ما كانت عليه، وزادت عدد الركعات في صلاة الحضر لما قدم عليه الصلاة والسلام المدينة، وتركت الصبح لطول القراءة فيها، وفي بعض الروايات استثناء صلاة المغرب، فهي فُرضت ابتداءً ثلاث ركعات؛ لأنها وتر النهار.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "आइशा रज़ियल्लाहु अन्हा ने कहा: महान अल्लाह ने नमाज़ों का आदेश दिया «حين فرضها ركعتين ركعتين», और उन्होंने शब्द «ركعتين» को दोहराया ताकि हर नमाज़ में दो-दो का सामान्य होना बताया जाए, «في الحضر والسفر»,",
+    "तो सफ़र की नमाज़ वैसी ही बनी रही जैसी थी, और मुक़ीम की नमाज़ में रकअतों की संख्या बढ़ाई गई जब आप ﷺ मदीना आए, और सुबह की नमाज़ पढ़ने की लंबाई के कारण वैसी ही छोड़ दी गई, और कुछ रिवायतों में मग़रिब की नमाज़ अपवाद है, क्योंकि वह शुरू से ही तीन रकअत फ़र्ज़ की गई थी;",
+    "क्योंकि वह दिन का वित्र है।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "आइशा रज़ियल्लाहु अन्हा ने कहा: महान अल्लाह ने नमाज़ों का आदेश दिया «حين فرضها ركعتين ركعتين», और उन्होंने शब्द «ركعتين» को दोहराया ताकि हर नमाज़ में दो-दो का सामान्य होना बताया जाए, «في الحضر والسفر»,\n\nतो सफ़र की नमाज़ वैसी ही बनी रही जैसी थी, और मुक़ीम की नमाज़ में रकअतों की संख्या बढ़ाई गई जब आप ﷺ मदीना आए, और सुबह की नमाज़ पढ़ने की लंबाई के कारण वैसी ही छोड़ दी गई, और कुछ रिवायतों में मग़रिब की नमाज़ अपवाद है, क्योंकि वह शुरू से ही तीन रकअत फ़र्ज़ की गई थी; क्योंकि वह दिन का वित्र है।",
+   "backSentences": [
+    "Aisha, may Allah be pleased with her, said: the great Allah commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» so that the generality of two-by-two in every prayer might be told, «في الحضر والسفر»,",
+    "so the prayer of travel remained as it was, and the number of rak'ahs was increased in the prayer of the resident when he ﷺ came to Madinah, and the morning prayer was left as it was because of the length of reading in it, and in some narrations the prayer of Maghrib is an exception, because it was made obligatory from the beginning as three rak'ahs;",
+    "because it is the witr of the day."
+   ],
+   "backTranslation": "Aisha, may Allah be pleased with her, said: the great Allah commanded the prayers «حين فرضها ركعتين ركعتين», and she repeated the word «ركعتين» so that the generality of two-by-two in every prayer might be told, «في الحضر والسفر», so the prayer of travel remained as it was, and the number of rak'ahs was increased in the prayer of the resident when he ﷺ came to Madinah, and the morning prayer was left as it was because of the length of reading in it, and in some narrations the prayer of Maghrib is an exception, because it was made obligatory from the beginning as three rak'ahs; because it is the witr of the day.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.salah",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "حين فرضها ركعتين ركعتين",
+    "ركعتين",
+    "في الحضر والسفر"
+   ],
+   "keptMore": [
+    {
+     "ar": "حين فرضها ركعتين ركعتين",
+     "why": "speech"
+    },
+    {
+     "ar": "في الحضر والسفر",
+     "why": "speech"
+    },
+    {
+     "ar": "ركعتين",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65532:benefits",
+   "hadith": "65532",
+   "field": "benefits",
+   "ar": [
+    "بيان ما كانت عليه عدد الصلوات.",
+    "القصر في صلاة السفر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65532",
+   "sentences": [
+    "नमाज़ों की संख्या की पूर्व स्थिति का वर्णन।",
+    "सफ़र की नमाज़ में क़स्र।"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "नमाज़ों की संख्या की पूर्व स्थिति का वर्णन।",
+    "सफ़र की नमाज़ में क़स्र।"
+   ],
+   "backSentences": [
+    "The description of the former state of the number of the prayers.",
+    "The shortening in the prayer of travel."
+   ],
+   "backTranslation": "The description of the former state of the number of the prayers. The shortening in the prayer of travel.",
+   "glossaryTerms": [
+    "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:sharh",
+   "hadith": "65874",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم فسأله: كيف تصوم؟ فغضب عليه الصلاة والسلام من قوله، وكره أن يجيبه خوفًا من أن يعجز عن المجيء بمثله، أو أن يفرض على أمته بسبب سؤاله، فلما رأى عمر رضي الله عنه غضب النبي عليه الصلاة والسلام على السائل خاف من أن يغضب الله عز وجل لغضب نبيه، فقال اعتذارًا إليه واسترضاءً منه: رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله صلى الله عليه وسلم، وأصبح عمر يكرر هذا الكلام حتى هدأ غضب النبي عليه الصلاة والسلام، فقال عمر: يا رسول الله، من يصوم السنة كلها هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: لم يصم صومًا فيه كمال الفضيلة، ولا أفطر فطرًا يمنع جوعه وعطشه، وهذا يدل على أنه مذموم، قال عمر: ومن يصوم يومين ويفطر يومًا، فهل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: وهل يَقْدِرُ أحدٌ أن يفعل ذلك؟ قال عمر: ومن يصوم يومًا ويفطر يومًا هل صومه مذموم أم محمود؟ قال عليه الصلاة والسلام: ذلك مثل صيام داود عليه السلام، وهو في غاية من الاعتدال، ومراعاة لجانبي العبادة وحق النفس بأحسن الأحوال، قال عمر: ومن يصوم يومًا ويفطر يومين كيف صيامه؟ قال عليه الصلاة والسلام: أحببت أن يجعلني الله مطيقًا لهذا الصوم، ولم تشغلني الحقوق عن ذلك، ثم قال النبي صلى الله عليه وسلم: صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله، والمراد هو تكفير الصغائر دون الكبائر.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "एक व्यक्ति नबी ﷺ के पास आया और उनसे पूछा: आप रोज़ा कैसे रखते हैं?",
+    "आप ﷺ उसकी बात से नाराज़ हुए, और उसे उत्तर देना नापसंद किया इस भय से कि पूछने वाला उनके जैसा करने में असमर्थ रहे, या उसके प्रश्न के कारण यह उनकी उम्मत पर फ़र्ज़ कर दिया जाए; तो जब उमर रज़ियल्लाहु अन्हु ने पूछने वाले पर नबी ﷺ की नाराज़गी देखी, तो उन्हें डर हुआ कि सर्वशक्तिमान अल्लाह अपने नबी की नाराज़गी के कारण नाराज़ हो जाएगा, तो उन्होंने क्षमा चाहते हुए और उनकी प्रसन्नता माँगते हुए कहा: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, और उमर यह बात दोहराते रहे यहाँ तक कि नबी ﷺ की नाराज़गी थम गई, फिर उमर ने कहा: ऐ अल्लाह के रसूल, जो पूरे साल रोज़ा रखे, उसका रोज़ा निंदनीय है या प्रशंसनीय?",
+    "आप ﷺ ने कहा: उसने ऐसा रोज़ा नहीं रखा जिसमें श्रेष्ठता की पूर्णता हो, और न ऐसा रोज़ा खोला जो उसकी भूख और प्यास को रोक दे, और यह दर्शाता है कि वह निंदनीय है; उमर ने कहा: «ومن يصوم يومين ويفطر يومًا», तो उसका रोज़ा निंदनीय है या प्रशंसनीय?",
+    "आप ﷺ ने कहा: और क्या कोई ऐसा कर सकता है?",
+    "उमर ने कहा: «ومن يصوم يومًا ويفطر يومًا», उसका रोज़ा निंदनीय है या प्रशंसनीय?",
+    "आप ﷺ ने कहा: वह दावूद अलैहिस्सलाम के रोज़े जैसा है, और वह संतुलन की चरम सीमा पर है, और इबादत तथा नफ़्स के हक़, दोनों पक्षों का सर्वोत्तम रूप में ध्यान रखना है; उमर ने कहा: «ومن يصوم يومًا ويفطر يومين», उसका रोज़ा कैसा है?",
+    "आप ﷺ ने कहा: मैंने चाहा कि अल्लाह मुझे इस रोज़े की सामर्थ्य दे, और हक़ मुझे इससे व्यस्त न करें; फिर नबी ﷺ ने कहा: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; और मुराद छोटे गुनाहों का मिटना है, बड़े गुनाहों का नहीं।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "एक व्यक्ति नबी ﷺ के पास आया और उनसे पूछा: आप रोज़ा कैसे रखते हैं? आप ﷺ उसकी बात से नाराज़ हुए, और उसे उत्तर देना नापसंद किया इस भय से कि पूछने वाला उनके जैसा करने में असमर्थ रहे, या उसके प्रश्न के कारण यह उनकी उम्मत पर फ़र्ज़ कर दिया जाए; तो जब उमर रज़ियल्लाहु अन्हु ने पूछने वाले पर नबी ﷺ की नाराज़गी देखी, तो उन्हें डर हुआ कि सर्वशक्तिमान अल्लाह अपने नबी की नाराज़गी के कारण नाराज़ हो जाएगा, तो उन्होंने क्षमा चाहते हुए और उनकी प्रसन्नता माँगते हुए कहा: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, और उमर यह बात दोहराते रहे यहाँ तक कि नबी ﷺ की नाराज़गी थम गई, फिर उमर ने कहा: ऐ अल्लाह के रसूल, जो पूरे साल रोज़ा रखे, उसका रोज़ा निंदनीय है या प्रशंसनीय? आप ﷺ ने कहा: उसने ऐसा रोज़ा नहीं रखा जिसमें श्रेष्ठता की पूर्णता हो, और न ऐसा रोज़ा खोला जो उसकी भूख और प्यास को रोक दे, और यह दर्शाता है कि वह निंदनीय है; उमर ने कहा: «ومن يصوم يومين ويفطر يومًا», तो उसका रोज़ा निंदनीय है या प्रशंसनीय? आप ﷺ ने कहा: और क्या कोई ऐसा कर सकता है? उमर ने कहा: «ومن يصوم يومًا ويفطر يومًا», उसका रोज़ा निंदनीय है या प्रशंसनीय? आप ﷺ ने कहा: वह दावूद अलैहिस्सलाम के रोज़े जैसा है, और वह संतुलन की चरम सीमा पर है, और इबादत तथा नफ़्स के हक़, दोनों पक्षों का सर्वोत्तम रूप में ध्यान रखना है; उमर ने कहा: «ومن يصوم يومًا ويفطر يومين», उसका रोज़ा कैसा है? आप ﷺ ने कहा: मैंने चाहा कि अल्लाह मुझे इस रोज़े की सामर्थ्य दे, और हक़ मुझे इससे व्यस्त न करें; फिर नबी ﷺ ने कहा: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; और मुराद छोटे गुनाहों का मिटना है, बड़े गुनाहों का नहीं।",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked him: how do you keep the fast?",
+    "You ﷺ became angry at his statement, and disliked giving him an answer out of fear that the asker might be unable to do like him, or that because of his question this might be made obligatory on their ummah; so when Umar, may Allah be pleased with him, saw the Prophet's ﷺ anger at the asker, fear came to him that the all-powerful Allah would become angry because of the anger of His Prophet, so, seeking pardon and asking for his pleasure, he said: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating this statement until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast blameworthy or praiseworthy?",
+    "You ﷺ said: he has not kept such a fast in which is the completeness of excellence, and neither broken such a fast that stops his hunger and thirst, and this shows that it is blameworthy; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fast blameworthy or praiseworthy?",
+    "You ﷺ said: and can anyone do that?",
+    "Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast blameworthy or praiseworthy?",
+    "You ﷺ said: it is like the fast of Dawud, peace be upon him, and it is at the extreme limit of balance, and it is taking care in the best form of both sides, worship and the right of the self; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast?",
+    "You ﷺ said: I wished that Allah would give me capacity for this fast, and that the rights would not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the erasing of small sins, not of big sins."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked him: how do you keep the fast? You ﷺ became angry at his statement, and disliked giving him an answer out of fear that the asker might be unable to do like him, or that because of his question this might be made obligatory on their ummah; so when Umar, may Allah be pleased with him, saw the Prophet's ﷺ anger at the asker, fear came to him that the all-powerful Allah would become angry because of the anger of His Prophet, so, seeking pardon and asking for his pleasure, he said: «رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله» ﷺ, and Umar kept repeating this statement until the anger of the Prophet ﷺ subsided, then Umar said: O Messenger of Allah, one who fasts the whole year, is his fast blameworthy or praiseworthy? You ﷺ said: he has not kept such a fast in which is the completeness of excellence, and neither broken such a fast that stops his hunger and thirst, and this shows that it is blameworthy; Umar said: «ومن يصوم يومين ويفطر يومًا», so is his fast blameworthy or praiseworthy? You ﷺ said: and can anyone do that? Umar said: «ومن يصوم يومًا ويفطر يومًا», is his fast blameworthy or praiseworthy? You ﷺ said: it is like the fast of Dawud, peace be upon him, and it is at the extreme limit of balance, and it is taking care in the best form of both sides, worship and the right of the self; Umar said: «ومن يصوم يومًا ويفطر يومين», how is his fast? You ﷺ said: I wished that Allah would give me capacity for this fast, and that the rights would not keep me busy from it; then the Prophet ﷺ said: «صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله»; and what is meant is the erasing of small sins, not of big sins.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.as",
+    "s.azza",
+    "s.ibadah",
+    "s.nabi",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam",
+    "s.ummah"
+   ],
+   "keptArabic": [
+    "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+    "ومن يصوم يومين ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومًا",
+    "ومن يصوم يومًا ويفطر يومين",
+    "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله"
+   ],
+   "keptMore": [
+    {
+     "ar": "رضينا أن يكون الله ربنا، والإسلام ديننا، ومحمد نبينا، نعوذ بالله من غضب الله وغضب رسوله",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومين ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومًا",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن يصوم يومًا ويفطر يومين",
+     "why": "speech"
+    },
+    {
+     "ar": "صيام ثلاثة أيام من كل شهر، وصيام شهر رمضان من كل سنة، فهذا مثل صيام السنة كلها، وصيام يوم عرفة أرجو من الله أن يكفر ذنوب السنة التي قبله والسنة التي بعده، وصيام يوم عاشوراء أرجو من الله أن يكفر ذنوب السنة التي قبله",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65874:benefits",
+   "hadith": "65874",
+   "field": "benefits",
+   "ar": [
+    "جواز الغضب للإمام أو المفتي إذا أساء السائل وجه السؤال.",
+    "بيان استحباب صيام ثلاثة أيام من كل شهر، وذلك كصيام الدهر ثوابًا.",
+    "بيان ما كان عليه عمر من تعظيم النبي صلى الله عليه وسلم، وشدة خوفه من أن يغضب، فيغضب الله عز وجل لغضبه.",
+    "النهي عن صوم الدهر.",
+    "بيان فضل صوم عرفة، وأنه يكفر السنة الماضية والآتية، وهذا لغير الحاج، وأما الحاج فيكره له صومه.",
+    "بيان فضل صوم عاشوراء، وأنه يكفر السنة الماضية."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65874",
+   "sentences": [
+    "इमाम या मुफ़्ती के लिए नाराज़ होना जायज़ है जब पूछने वाला प्रश्न का ढंग बिगाड़े।",
+    "हर महीने तीन दिन के रोज़े के पसंदीदा होने का वर्णन, और वह प्रतिफल में पूरे ज़माने के रोज़े जैसा है।",
+    "उमर का नबी ﷺ के प्रति सम्मान कैसा था और उनके इस भय की तीव्रता का वर्णन कि वे नाराज़ होंगे तो सर्वशक्तिमान अल्लाह उनकी नाराज़गी से नाराज़ हो जाएगा।",
+    "पूरे ज़माने का रोज़ा रखने की मनाही।",
+    "अरफ़ा के दिन के रोज़े की श्रेष्ठता का वर्णन, और यह कि वह बीते और आने वाले साल के गुनाह मिटाता है, और यह हाजी के अलावा के लिए है, जबकि हाजी के लिए उस दिन रोज़ा रखना मकरूह है।",
+    "आशूरा के रोज़े की श्रेष्ठता का वर्णन, और यह कि वह बीते साल के गुनाह मिटाता है।"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "text": [
+    "इमाम या मुफ़्ती के लिए नाराज़ होना जायज़ है जब पूछने वाला प्रश्न का ढंग बिगाड़े।",
+    "हर महीने तीन दिन के रोज़े के पसंदीदा होने का वर्णन, और वह प्रतिफल में पूरे ज़माने के रोज़े जैसा है।",
+    "उमर का नबी ﷺ के प्रति सम्मान कैसा था और उनके इस भय की तीव्रता का वर्णन कि वे नाराज़ होंगे तो सर्वशक्तिमान अल्लाह उनकी नाराज़गी से नाराज़ हो जाएगा।",
+    "पूरे ज़माने का रोज़ा रखने की मनाही।",
+    "अरफ़ा के दिन के रोज़े की श्रेष्ठता का वर्णन, और यह कि वह बीते और आने वाले साल के गुनाह मिटाता है, और यह हाजी के अलावा के लिए है, जबकि हाजी के लिए उस दिन रोज़ा रखना मकरूह है।",
+    "आशूरा के रोज़े की श्रेष्ठता का वर्णन, और यह कि वह बीते साल के गुनाह मिटाता है।"
+   ],
+   "backSentences": [
+    "It is permissible for the imam or mufti to be angry when the asker spoils the manner of the question.",
+    "The description of the preferredness of the fast of three days every month, and it is like the fast of the whole age in reward.",
+    "The description of how Umar's respect for the Prophet ﷺ was and of the intensity of his fear that if he becomes angry the all-powerful Allah will become angry at his anger.",
+    "The prohibition of keeping the fast of the whole age.",
+    "The description of the excellence of the fast of the day of Arafah, and that it erases the sins of the past and coming year, and this is for other than the pilgrim, whereas for the pilgrim keeping the fast on that day is makruh.",
+    "The description of the excellence of the fast of Ashura, and that it erases the sins of the past year."
+   ],
+   "backTranslation": "It is permissible for the imam or mufti to be angry when the asker spoils the manner of the question. The description of the preferredness of the fast of three days every month, and it is like the fast of the whole age in reward. The description of how Umar's respect for the Prophet ﷺ was and of the intensity of his fear that if he becomes angry the all-powerful Allah will become angry at his anger. The prohibition of keeping the fast of the whole age. The description of the excellence of the fast of the day of Arafah, and that it erases the sins of the past and coming year, and this is for other than the pilgrim, whereas for the pilgrim keeping the fast on that day is makruh. The description of the excellence of the fast of Ashura, and that it erases the sins of the past year.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.azza",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.sunnah": "«السنة» here is the year, not the Sunnah"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:sharh",
+   "hadith": "66227",
+   "field": "sharh",
+   "ar": "سُئل النبي صلى الله عليه وسلم: ماهي أحب الأعمال إلى الله؟ قال: ما كان صاحبها أكثر دوامًا عليها وثباتًا، وإن كان العملُ قليلًا، فالمداومة على عمل من أعمال البر ولو كان مفضولًا أحبُّ إلى الله من عمل يكون أعظم أجرًا لكن ليس فيه مداومة، وقال عليه الصلاة والسلام: تحمَّلوا وعالجوا العمل المستحب الذي تطيقونه؛ ليحصل لكم الدوام عليه من غير توقف في المستقبل.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "नबी ﷺ से पूछा गया: कौन-से कर्म अल्लाह को सबसे प्रिय हैं?",
+    "आपने कहा: वह कर्म जिसे करने वाला उस पर सबसे अधिक निरंतरता और दृढ़ता रखे, भले ही कर्म थोड़ा हो; क्योंकि नेकी के किसी कर्म पर निरंतरता, भले ही वह कम श्रेष्ठ हो, अल्लाह को उस कर्म से अधिक प्रिय है जिसका प्रतिफल बड़ा हो परंतु उसमें निरंतरता न हो, और आपने ﷺ कहा: वह पसंदीदा कर्म अपने ऊपर लो और उसे करने का प्रयास करो जिसकी तुम में सामर्थ्य हो;",
+    "ताकि भविष्य में बिना रुके तुम्हें उस पर निरंतरता प्राप्त हो।"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "नबी ﷺ से पूछा गया: कौन-से कर्म अल्लाह को सबसे प्रिय हैं? आपने कहा: वह कर्म जिसे करने वाला उस पर सबसे अधिक निरंतरता और दृढ़ता रखे, भले ही कर्म थोड़ा हो; क्योंकि नेकी के किसी कर्म पर निरंतरता, भले ही वह कम श्रेष्ठ हो, अल्लाह को उस कर्म से अधिक प्रिय है जिसका प्रतिफल बड़ा हो परंतु उसमें निरंतरता न हो, और आपने ﷺ कहा: वह पसंदीदा कर्म अपने ऊपर लो और उसे करने का प्रयास करो जिसकी तुम में सामर्थ्य हो; ताकि भविष्य में बिना रुके तुम्हें उस पर निरंतरता प्राप्त हो।",
+   "backSentences": [
+    "The Prophet ﷺ was asked: which deeds are the dearest of all to Allah?",
+    "You said: the deed whose doer keeps the most continuity and firmness upon it, even if the deed is little; because continuity upon some deed of goodness, even if it is less excellent, is dearer to Allah than the deed whose reward is great but there is no continuity in it, and you ﷺ said: take upon yourselves that preferred deed and make an effort at it which you have the capacity for;",
+    "so that in the future you may obtain continuity upon it without stopping."
+   ],
+   "backTranslation": "The Prophet ﷺ was asked: which deeds are the dearest of all to Allah? You said: the deed whose doer keeps the most continuity and firmness upon it, even if the deed is little; because continuity upon some deed of goodness, even if it is less excellent, is dearer to Allah than the deed whose reward is great but there is no continuity in it, and you ﷺ said: take upon yourselves that preferred deed and make an effort at it which you have the capacity for; so that in the future you may obtain continuity upon it without stopping.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "66227:benefits",
+   "hadith": "66227",
+   "field": "benefits",
+   "ar": [
+    "الحث على المداومة على العمل، وأن قليله الدائم خير من كثير ينقطع، وإنما كان القليل الدائم خير من الكثير المنقطع؛ لأن بدوام القليل تدوم الطاعة والذكر والمراقبة.",
+    "النهي عن تكلف النفس مالا تطيقه من الأعمال.",
+    "المراد بالحديث عمل التطوع والنافلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/66227",
+   "sentences": [
+    "कर्म पर निरंतरता की प्रेरणा, और यह कि थोड़ा लेकिन निरंतर कर्म, बहुत लेकिन टूटने वाले कर्म से उत्तम है; और थोड़ा निरंतर कर्म बहुत टूटने वाले कर्म से उत्तम इसलिए है कि,",
+    "थोड़े की निरंतरता से आज्ञापालन, ज़िक्र और सजगता बनी रहती है।",
+    "ऐसे कर्मों का बोझ अपने ऊपर डालने की मनाही जो उसकी सामर्थ्य से बाहर हों।",
+    "हदीस से अभिप्राय नफ़्ल और ऐच्छिक कर्म है।"
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": [
+    "कर्म पर निरंतरता की प्रेरणा, और यह कि थोड़ा लेकिन निरंतर कर्म, बहुत लेकिन टूटने वाले कर्म से उत्तम है; और थोड़ा निरंतर कर्म बहुत टूटने वाले कर्म से उत्तम इसलिए है कि, थोड़े की निरंतरता से आज्ञापालन, ज़िक्र और सजगता बनी रहती है।",
+    "ऐसे कर्मों का बोझ अपने ऊपर डालने की मनाही जो उसकी सामर्थ्य से बाहर हों।",
+    "हदीस से अभिप्राय नफ़्ल और ऐच्छिक कर्म है।"
+   ],
+   "backSentences": [
+    "The encouragement to continuity upon deeds, and that the little but continuous deed is better than the much but breaking deed; and the little continuous deed is better than the much breaking deed because,",
+    "from the continuity of the little, obedience, remembrance and alertness remain.",
+    "The prohibition of putting upon oneself the burden of such deeds as are outside his capacity.",
+    "What is meant by the hadith is the voluntary and optional deed."
+   ],
+   "backTranslation": "The encouragement to continuity upon deeds, and that the little but continuous deed is better than the much but breaking deed; and the little continuous deed is better than the much breaking deed because, from the continuity of the little, obedience, remembrance and alertness remain. The prohibition of putting upon oneself the burden of such deeds as are outside his capacity. What is meant by the hadith is the voluntary and optional deed.",
+   "glossaryTerms": [
+    "s.dhikr"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ],
+ "left": [
+  {
+   "id": "65523:sharh",
+   "reason": "يقتبس حديث ثوبان «صيام شهر رمضان بعشرة أشهر…» (ابن ماجه والنسائي) بلا رقم له في بياناتنا (القرار 37)"
+  }
+ ]
+}
