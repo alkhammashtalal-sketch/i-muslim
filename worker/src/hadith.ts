@@ -167,19 +167,31 @@ export function daySeq(now = Date.now(), n = Number((dayConfig as { tier1_ar?: n
 
 /** Outside Arabic (add-on 0072-add177 §2, Talal 15 November 20:44): the day's seqs the reader can understand in the
  *  language, HadeethEnc's own row with the text or our reviewed «معناه» (config/hadith-day-langs.json, written by
- *  scripts/index/hadith-day-langs.mjs), less the long and the excluded ones; in order. Empty: none (no card). */
+ *  scripts/index/hadith-day-langs.mjs), less the long and the excluded ones; in order. Empty when the config was written
+ *  for another day list than hadith-day.json's (a stale file after the loader renumbered the seqs): the day then falls
+ *  back to Arabic's cycle, and hadithOfDay still gives no hadith the reader cannot understand. */
+const bitsOf = (b64: string | undefined): number[] => {
+  const out: number[] = []
+  if (!b64) return out
+  const bin = atob(b64.replace(/-/g, '+').replace(/_/g, '/'))
+  for (let k = 0; k < bin.length; k++) for (let j = 0; j < 8; j++) if (bin.charCodeAt(k) & (1 << j)) out.push(k * 8 + j)
+  return out
+}
+/** Whether the config was written for this day list. */
+export const dayLangsCurrent = () => dayLangs.n === Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)
 const LANG_SEQS = new Map<string, number[]>()
 export function daySeqsIn(lang: string): number[] {
   let got = LANG_SEQS.get(lang)
   if (got) return got
-  const b64 = (dayLangs.langs as Record<string, string | undefined>)[lang]
-  got = []
-  if (b64) {
-    const bin = atob(b64.replace(/-/g, '+').replace(/_/g, '/'))
-    for (let k = 0; k < bin.length; k++) for (let j = 0; j < 8; j++) if (bin.charCodeAt(k) & (1 << j)) got.push(k * 8 + j)
-    got = got.filter((s) => s < dayLangs.n && !skipSeq(s))
-  }
+  got = dayLangsCurrent() ? bitsOf((dayLangs.langs as Record<string, string | undefined>)[lang]).filter((s) => s < dayLangs.n && !skipSeq(s)) : []
   LANG_SEQS.set(lang, got)
+  return got
+}
+/** The seqs whose hadith HadeethEnc has in the language (the rest of the language's list is understood by «معناه»). */
+const HUMAN_SEQS = new Map<string, Set<number>>()
+export function humanSeqsIn(lang: string): Set<number> {
+  let got = HUMAN_SEQS.get(lang)
+  if (!got) HUMAN_SEQS.set(lang, (got = new Set(dayLangsCurrent() ? bitsOf((dayLangs.human as Record<string, string | undefined>)[lang]) : [])))
   return got
 }
 
@@ -192,12 +204,21 @@ export function daySeqIn(lang: string, now = Date.now()): number | null {
 
 /** The hadith of the day: tier 1 (agreed upon, or narrated by al-Bukhari or Muslim, and sahih) from the chapters of
  *  creed or virtues and manners (reply 0031-add16 §1), by seq; never one longer than one post of cards (daySeq).
- *  Outside Arabic, only one the reader can understand in the language (daySeqIn, add-on 0072-add177 §2). */
+ *  Outside Arabic, only one the reader can understand in the language (daySeqIn, add-on 0072-add177 §2): with
+ *  HadeethEnc's row in it from D1 (a row the config counts but D1 lacks gives no hadith, never the Arabic alone), or,
+ *  without one, a hadith whose reviewed «معناه» is published (the app shows it under the Arabic). */
 export async function hadithOfDay(env: Env, lang: string, now = Date.now()): Promise<{ ar: Hadith; tr?: Hadith } | null> {
   const n = Number((dayConfig as { tier1_ar?: number }).tier1_ar ?? 0)
   if (!n) return null
-  const seq = lang === 'ar' ? daySeq(now, n) : daySeqIn(lang, now)
-  if (seq === null) return null
+  const own = lang === 'ar' ? null : daySeqIn(lang, now)
+  // a language with no list (none in the config, or the config stale): Arabic's cycle, checked below
+  const seq = own ?? daySeq(now, n)
+  const pair = await hadithAtSeq(env, seq, lang)
+  if (!pair || lang === 'ar' || pair.tr?.text?.trim()) return pair
+  return own !== null && !humanSeqsIn(lang).has(own) ? pair : null
+}
+
+async function hadithAtSeq(env: Env, seq: number, lang: string): Promise<{ ar: Hadith; tr?: Hadith } | null> {
   const row = await env.DB.prepare(`SELECT * FROM hadiths WHERE lang = 'ar' AND tier = '1' AND seq = ?`).bind(seq).first<Row>()
   // The card takes a grade of exactly «صحيح» (no partial or multiple grade), never a mawquf report (reply 0031-add14
   // §2), and only a hadith under root 3 or 5 (reply 0031-add16 §1). The loader numbers only such rows; this check holds
@@ -271,7 +292,9 @@ export async function handleHadith(request: Request, env: Env, url: URL): Promis
         const h = await hadithOfDay(env, lang, at).catch(() => null)
         // HadeethEnc's own row in the reader's language (never a machine translation), only where it has the text
         const tr = h?.tr && lang !== 'ar' && h.tr.text?.trim() ? { tr: { lang: h.tr.lang, text: h.tr.text } } : {}
-        const brief: HadithBrief | null = h ? { id: h.ar.id, text: h.ar.text, grade: h.ar.grade, attribution: h.ar.attribution, ...tr } : null
+        // outside Arabic the widgets show a hadith only with that row (add-on 0072-add177 §2): a day understood by
+        // «معناه» alone gives them none, never the Arabic alone (the fields as before; only fewer hadiths)
+        const brief: HadithBrief | null = h && (lang === 'ar' || 'tr' in tr) ? { id: h.ar.id, text: h.ar.text, grade: h.ar.grade, attribution: h.ar.attribution, ...tr } : null
         return { day: riyadhDay(at), hadith: brief }
       }),
     )

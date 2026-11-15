@@ -67,24 +67,27 @@ const bits = (seqs) => {
   return b.toString('base64url')
 }
 const langs = {}
+const human = {}
 const counts = {}
 for (const l of LANGS) {
   const sh = sharhOf(l)
-  const human = []
+  const humanSeqs = []
   const m2 = []
   seqIds.forEach((id, s) => {
-    if (tr.get(l).has(id)) human.push(s)
+    if (tr.get(l).has(id)) humanSeqs.push(s)
     else if (sh.has(id)) m2.push(s)
   })
-  langs[l] = bits([...human, ...m2])
-  counts[l] = { human: human.length, sharh: m2.length }
+  langs[l] = bits([...humanSeqs, ...m2])
+  human[l] = bits(humanSeqs)
+  counts[l] = { human: humanSeqs.length, sharh: m2.length }
 }
 const file = {
   _about:
-    'Add-on 0072-add177 §2: for each language, the seqs of the day hadiths (hadith-day.json) the reader can understand in it: HadeethEnc\'s own row with the text (human), or our reviewed «معناه» published in web/public/sharh (sharh). worker/src/hadith.ts daySeq chooses the day only among them outside Arabic. Bit k is seq k, base64url. Written by scripts/index/hadith-day-langs.mjs.',
+    'Add-on 0072-add177 §2: for each language, the seqs of the day hadiths (hadith-day.json) the reader can understand in it (`langs`): HadeethEnc\'s own row with the text (`human`, also apart), or our reviewed «معناه» published in web/public/sharh. worker/src/hadith.ts daySeqIn chooses the day only among them outside Arabic; a day whose hadith is understood by «معناه» alone gives the widgets no hadith. Bit k is seq k, base64url. `n` is the day list it was written for (hadith-day.json tier1_ar). Written by scripts/index/hadith-day-langs.mjs.',
   n: seqIds.length,
   counts,
   langs,
+  human,
 }
 const text = JSON.stringify(file, null, 1) + '\n'
 if (process.argv.includes('--check')) {
