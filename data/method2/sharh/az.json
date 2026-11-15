@@ -196,6 +196,78 @@
    "reviewer": null
   },
   {
+   "id": "4252:sharh",
+   "hadith": "4252",
+   "field": "sharh",
+   "ar": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Bir adam Peyğəmbərin ﷺ yanına gəlib sədəqənin ən üstününü soruşdu, o da ona dedi: Bədənən sağlam, nəfsən xəsis ikən, ömrün uzansa yoxsulluqdan qorxub, var-dövlətə tamah salaraq sədəqə verməyin;",
+    "və sədəqəni təxirə salma, ölüm gəlib dünyadan getdiyini biləndə: filankəsə malından bu qədər sədəqə və ya vəsiyyət, filankəsə bu qədər sədəqə və ya vəsiyyət deyənə qədər;",
+    "halbuki mal sənə varis olan başqasının idi."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Bir adam Peyğəmbərin ﷺ yanına gəlib sədəqənin ən üstününü soruşdu, o da ona dedi: Bədənən sağlam, nəfsən xəsis ikən, ömrün uzansa yoxsulluqdan qorxub, var-dövlətə tamah salaraq sədəqə verməyin; və sədəqəni təxirə salma, ölüm gəlib dünyadan getdiyini biləndə: filankəsə malından bu qədər sədəqə və ya vəsiyyət, filankəsə bu qədər sədəqə və ya vəsiyyət deyənə qədər; halbuki mal sənə varis olan başqasının idi.",
+   "backSentences": [
+    "A man came to the Prophet ﷺ and asked about the best charity, and he told him: that you give charity while physically healthy and stingy in soul, fearing poverty if your life gets long, and longing for wealth;",
+    "and do not put charity off until death comes and you know you are leaving the world and say: to so-and-so this much of the property as charity or bequest, and to so-and-so this much as charity or bequest;",
+    "while the property was another person's, who inherits from you."
+   ],
+   "backTranslation": "A man came to the Prophet ﷺ and asked about the best charity, and he told him: that you give charity while physically healthy and stingy in soul, fearing poverty if your life gets long, and longing for wealth; and do not put charity off until death comes and you know you are leaving the world and say: to so-and-so this much of the property as charity or bequest, and to so-and-so this much as charity or bequest; while the property was another person's, who inherits from you.",
+   "glossaryTerms": [
+    "s.dunya",
+    "s.nabi",
+    "s.sadaqah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4252:benefits",
+   "hadith": "4252",
+   "field": "benefits",
+   "ar": [
+    "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+    "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+   "sentences": [
+    "Sağlamlıq vaxtı verilən sədəqə xəstəlik vaxtı verilən sədəqədən üstündür;",
+    "çünki xəsislik insana sağlamlıq halında qalib gəlir, ondan keçib sədəqə verəndə bu, niyyətinin doğruluğuna və Uca Allaha olan sevgisinin böyüklüyünə dəlalət edir.",
+    "Xeyirlərə tələsməyə və insana ölümün əlamətləri enməmişdən əvvəl sədəqələri ödəməyə təşviq."
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "Sağlamlıq vaxtı verilən sədəqə xəstəlik vaxtı verilən sədəqədən üstündür; çünki xəsislik insana sağlamlıq halında qalib gəlir, ondan keçib sədəqə verəndə bu, niyyətinin doğruluğuna və Uca Allaha olan sevgisinin böyüklüyünə dəlalət edir.",
+    "Xeyirlərə tələsməyə və insana ölümün əlamətləri enməmişdən əvvəl sədəqələri ödəməyə təşviq."
+   ],
+   "backSentences": [
+    "Charity given in time of health is better than charity given in time of sickness;",
+    "because stinginess overcomes a person in the state of health, so when he gets past it and gives charity, this points to the sincerity of his intention and the greatness of his love for the Exalted Allah.",
+    "Encouragement to hurry to good deeds and to pay charities before the signs of death come down upon a person."
+   ],
+   "backTranslation": "Charity given in time of health is better than charity given in time of sickness; because stinginess overcomes a person in the state of health, so when he gets past it and gives charity, this points to the sincerity of his intention and the greatness of his love for the Exalted Allah. Encouragement to hurry to good deeds and to pay charities before the signs of death come down upon a person.",
+   "glossaryTerms": [
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4449:sharh",
    "hadith": "4449",
    "field": "sharh",
@@ -261,6 +333,87 @@
      "why": "sentence"
     }
    ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:sharh",
+   "hadith": "4505",
+   "field": "sharh",
+   "ar": "يخبر أبو الدَّرْدَاءِ رضي الله عنه أنهم خرجوا في سفر في شهر رمضان، وكان ذلك في حرٍ شديد، حتى إنه من شدة الحر ليَضع الرجل يده على رأسه ليقي رأسه بيده من شدة الحر ، وما فيهم صائم إلا النبي صلى الله عليه وسلم ، وعبد الله بن رَوَاحَةَ الأنصاري رضي الله عنه ، فقد تحملا الشدة وصاما، مما يدل على جواز الصيام في السفر مع المشقة التي لا تصل إلى حد التَّهْلُكَةِ.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Əbu Dərda (Allah ondan razı olsun) xəbər verir ki, onlar Ramazan ayında səfərə çıxdılar, bu şiddətli istidə idi, hətta istinin şiddətindən adam əlini başının üstünə qoyardı, əli ilə başını istinin şiddətindən qorumaq üçün, və onlarda oruclu Peyğəmbər ﷺ və Əbdullah ibn Rəvaha əl-Ənsari (Allah ondan razı olsun) istisna olmaqla heç kim yox idi; onlar çətinliyə dözüb oruc tutdular, bu isə həlak həddinə çatmayan çətinliklə səfərdə oruc tutmağın caiz olduğuna dəlalət edir."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Əbu Dərda (Allah ondan razı olsun) xəbər verir ki, onlar Ramazan ayında səfərə çıxdılar, bu şiddətli istidə idi, hətta istinin şiddətindən adam əlini başının üstünə qoyardı, əli ilə başını istinin şiddətindən qorumaq üçün, və onlarda oruclu Peyğəmbər ﷺ və Əbdullah ibn Rəvaha əl-Ənsari (Allah ondan razı olsun) istisna olmaqla heç kim yox idi; onlar çətinliyə dözüb oruc tutdular, bu isə həlak həddinə çatmayan çətinliklə səfərdə oruc tutmağın caiz olduğuna dəlalət edir.",
+   "backSentences": [
+    "Abu Darda (may Allah be pleased with him) reports that they set out on a journey in the month of Ramadan, and it was in intense heat, so much that from the severity of the heat a man would put his hand on top of his head, to shield his head from the severity of the heat with his hand, and among them there was nobody fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari (may Allah be pleased with him); they endured the hardship and fasted, which points to the permissibility of fasting on a journey with hardship that does not reach the point of destruction."
+   ],
+   "backTranslation": "Abu Darda (may Allah be pleased with him) reports that they set out on a journey in the month of Ramadan, and it was in intense heat, so much that from the severity of the heat a man would put his hand on top of his head, to shield his head from the severity of the heat with his hand, and among them there was nobody fasting except the Prophet ﷺ and Abdullah ibn Rawaha al-Ansari (may Allah be pleased with him); they endured the hardship and fasted, which points to the permissibility of fasting on a journey with hardship that does not reach the point of destruction.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "termExceptions": {
+    "s.allah": "«الله» here is part of the personal name عبد الله (Abdullah ibn Rawaha), not the divine name"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4505:benefits",
+   "hadith": "4505",
+   "field": "benefits",
+   "ar": [
+    "جواز فطر المسافر في رمضان.",
+    "أن الفطر أفضل مع المشقة المحتملة.",
+    "إذا جاز الفطر في رمضان لأجل المشقة الشديدة في السفر جاز في غير رمضان، كصيام النذر، فله الفطر.",
+    "أن التوقي من أسباب الضرر لا ينافي كمال التوكل على الله -تعالى-."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4505",
+   "sentences": [
+    "Müsafirin Ramazanda iftar etməsinin caiz olması.",
+    "Dözülə bilən çətinlikdə iftar etmək daha yaxşıdır.",
+    "Əgər səfərdəki şiddətli çətinliyə görə Ramazanda iftar caizdirsə, Ramazandan başqasında da caizdir, məsələn nəzir orucunda, ona iftar etmək olar.",
+    "Zərər səbəblərindən qorunmaq Uca Allaha təvəkkülün kamilliyinə zidd deyil."
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "text": [
+    "Müsafirin Ramazanda iftar etməsinin caiz olması.",
+    "Dözülə bilən çətinlikdə iftar etmək daha yaxşıdır.",
+    "Əgər səfərdəki şiddətli çətinliyə görə Ramazanda iftar caizdirsə, Ramazandan başqasında da caizdir, məsələn nəzir orucunda, ona iftar etmək olar.",
+    "Zərər səbəblərindən qorunmaq Uca Allaha təvəkkülün kamilliyinə zidd deyil."
+   ],
+   "backSentences": [
+    "It is permissible for the traveller to break his fast in Ramadan.",
+    "Breaking the fast is better when the hardship is bearable.",
+    "If breaking the fast in Ramadan is permissible because of severe hardship on a journey, then it is permissible outside Ramadan too, for example in a vowed fast, he may break it.",
+    "Protecting oneself from causes of harm does not contradict the perfection of trust in the Exalted Allah."
+   ],
+   "backTranslation": "It is permissible for the traveller to break his fast in Ramadan. Breaking the fast is better when the hardship is bearable. If breaking the fast in Ramadan is permissible because of severe hardship on a journey, then it is permissible outside Ramadan too, for example in a vowed fast, he may break it. Protecting oneself from causes of harm does not contradict the perfection of trust in the Exalted Allah.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.taala"
+   ],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -530,6 +683,219 @@
    "termExceptions": {
     "s.sunnah": "«السنة» here is the year, not the Sunnah"
    },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:sharh",
+   "hadith": "5391",
+   "field": "sharh",
+   "ar": "يقول أبو قلابة: جاءنا مالك بن الحويرث رضي الله عنه أحد الصحابة في مسجدنا، فقال: إني جئت إليكم لأصلي بكم صلاةً قصدت بها تعليمكم صلاة النبي صلى الله عليه وسلم بطريقة عملية؛ ليكون التعليم بصورة الفعل أقرب وأبقى في أذهانكم،\nفقال الراوي عن أبي قلابة: كيف كان مالك بن الحويرث الذي علمكم صلاة النبي صلى الله عليه وسلم يصلى؟\nفقال: مثل صلاة شيخنا أبي يزيد عمرو بن سلمة الجرمي، وكان يجلس جلسة خفيفة إذا رفع رأسه من السجود للقيام، قبل أن ينهض قائماً.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "Əbu Qilabə deyir: Bizə səhabələrdən biri Malik ibn əl-Huveyris (Allah ondan razı olsun) məscidimizə gəldi və dedi: Mən sizə namaz qıldıracağam, bununla Peyğəmbərin ﷺ namazını praktik şəkildə sizə öyrətməyi qəsd etdim;",
+    "ki, təlim fel şəklində olsun, zehninizdə daha yaxın və daha qalıcı olsun,",
+    "Onda Əbu Qilabədən rəvayət edən dedi: Sizə Peyğəmbərin ﷺ namazını öyrədən Malik ibn əl-Huveyris necə namaz qılırdı?",
+    "«فقال: مثل صلاة شيخنا» Əbu Yəzid Amr ibn Sələmə əl-Cərmi, «وكان يجلس» qısa müddət «إذا رفع رأسه من السجود» ayağa qalxmaq üçün, «قبل أن ينهض» ayaq üstə dayanaraq."
+   ],
+   "breaks": [
+    0,
+    2,
+    3
+   ],
+   "text": "Əbu Qilabə deyir: Bizə səhabələrdən biri Malik ibn əl-Huveyris (Allah ondan razı olsun) məscidimizə gəldi və dedi: Mən sizə namaz qıldıracağam, bununla Peyğəmbərin ﷺ namazını praktik şəkildə sizə öyrətməyi qəsd etdim; ki, təlim fel şəklində olsun, zehninizdə daha yaxın və daha qalıcı olsun,\n\nOnda Əbu Qilabədən rəvayət edən dedi: Sizə Peyğəmbərin ﷺ namazını öyrədən Malik ibn əl-Huveyris necə namaz qılırdı?\n\n«فقال: مثل صلاة شيخنا» Əbu Yəzid Amr ibn Sələmə əl-Cərmi, «وكان يجلس» qısa müddət «إذا رفع رأسه من السجود» ayağa qalxmaq üçün, «قبل أن ينهض» ayaq üstə dayanaraq.",
+   "backSentences": [
+    "Abu Qilaba says: One of the companions, Malik ibn al-Huwayris (may Allah be pleased with him), came to us in our mosque and said: I will lead you in prayer, by which I intended to teach you the prayer of the Prophet ﷺ in a practical way;",
+    "so that the teaching is in the form of an act, closer and more lasting in your minds,",
+    "Then the one who narrates from Abu Qilaba said: How did Malik ibn al-Huwayris, who taught you the prayer of the Prophet ﷺ, pray?",
+    "«فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» for a short time «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» standing on his feet."
+   ],
+   "backTranslation": "Abu Qilaba says: One of the companions, Malik ibn al-Huwayris (may Allah be pleased with him), came to us in our mosque and said: I will lead you in prayer, by which I intended to teach you the prayer of the Prophet ﷺ in a practical way; so that the teaching is in the form of an act, closer and more lasting in your minds, Then the one who narrates from Abu Qilaba said: How did Malik ibn al-Huwayris, who taught you the prayer of the Prophet ﷺ, pray? «فقال: مثل صلاة شيخنا» Abu Yazid Amr ibn Salama al-Jarmi, «وكان يجلس» for a short time «إذا رفع رأسه من السجود» in order to stand, «قبل أن ينهض» standing on his feet.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.sahabah",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "فقال: مثل صلاة شيخنا",
+    "وكان يجلس",
+    "إذا رفع رأسه من السجود",
+    "قبل أن ينهض"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: مثل صلاة شيخنا",
+     "why": "speech"
+    },
+    {
+     "ar": "وكان يجلس",
+     "why": "speech"
+    },
+    {
+     "ar": "إذا رفع رأسه من السجود",
+     "why": "speech"
+    },
+    {
+     "ar": "قبل أن ينهض",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5391:benefits",
+   "hadith": "5391",
+   "field": "benefits",
+   "ar": [
+    "جواز فعل العبادة؛ لأجل التعليم مع نية العبادة، وأنه ليس من التشريك في العمل فإن الأصل الباعث على هذه الصلاة هو إرادة التعليم، وهو قربة كما أن الصلاة قربة.",
+    "جواز التعليم بالفعل؛ ليكون أبقى في ذهن المتعلم.",
+    "استعمال أقرب الطرق في إيصال العلم إلى أفهام الناس.",
+    "حرص الصحابة على نشر السنة.",
+    "استحباب جلسة الاستراحة.",
+    "أن موضع جلسة الاستراحة عند النهوض من السجود إلى القيام.",
+    "أن القصد منها الاستراحة؛ لبعد السجود من القيام؛ لذا لم يشرع لها تكبير ولا ذكر."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5391",
+   "sentences": [
+    "İbadəti yerinə yetirməyin caiz olması;",
+    "təlim üçün ibadət niyyəti ilə, və bu əməldə şərik qoşmaq deyil, çünki bu namazın əsl səbəbi təlim etmək istəyidir, o isə itaətdir, necə ki namaz itaətdir.",
+    "Təlimi əməllə verməyin caiz olması;",
+    "öyrənənin yaddaşında daha qalıcı olsun deyə.",
+    "Elmi insanların anlayışına çatdırmaqda ən yaxın yollardan istifadə etmək.",
+    "Səhabələrin sünnəni yaymağa həvəsi.",
+    "Qısa istirahət oturuşunun (cəlsətül-istirahə) müstəhəb olması.",
+    "İstirahət oturuşunun yeri səcdədən qiyama qalxan zamandır.",
+    "Ondan məqsəd istirahətdir;",
+    "çünki səcdə qiyamdan uzaqdır;",
+    "buna görə ona nə təkbir, nə zikr şəriət edilməyib."
+   ],
+   "breaks": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": [
+    "İbadəti yerinə yetirməyin caiz olması; təlim üçün ibadət niyyəti ilə, və bu əməldə şərik qoşmaq deyil, çünki bu namazın əsl səbəbi təlim etmək istəyidir, o isə itaətdir, necə ki namaz itaətdir.",
+    "Təlimi əməllə verməyin caiz olması; öyrənənin yaddaşında daha qalıcı olsun deyə.",
+    "Elmi insanların anlayışına çatdırmaqda ən yaxın yollardan istifadə etmək.",
+    "Səhabələrin sünnəni yaymağa həvəsi.",
+    "Qısa istirahət oturuşunun (cəlsətül-istirahə) müstəhəb olması.",
+    "İstirahət oturuşunun yeri səcdədən qiyama qalxan zamandır.",
+    "Ondan məqsəd istirahətdir; çünki səcdə qiyamdan uzaqdır; buna görə ona nə təkbir, nə zikr şəriət edilməyib."
+   ],
+   "backSentences": [
+    "It is permissible to perform an act of worship;",
+    "for the sake of teaching together with the intention of worship, and this is not adding a partner in the act, because the original reason for this prayer is the wish to teach, which is obedience, just as prayer is obedience.",
+    "It is permissible to teach by action;",
+    "so that it is more lasting in the learner's memory.",
+    "Using the nearest ways in bringing knowledge to people's understanding.",
+    "The eagerness of the companions to spread the Sunnah.",
+    "The recommendation of the short sitting for rest (jalsat al-istirahah).",
+    "The place of the sitting for rest is when rising from prostration to standing.",
+    "The aim of it is rest;",
+    "because prostration is far from standing;",
+    "therefore neither takbir nor remembrance is prescribed for it."
+   ],
+   "backTranslation": "It is permissible to perform an act of worship; for the sake of teaching together with the intention of worship, and this is not adding a partner in the act, because the original reason for this prayer is the wish to teach, which is obedience, just as prayer is obedience. It is permissible to teach by action; so that it is more lasting in the learner's memory. Using the nearest ways in bringing knowledge to people's understanding. The eagerness of the companions to spread the Sunnah. The recommendation of the short sitting for rest (jalsat al-istirahah). The place of the sitting for rest is when rising from prostration to standing. The aim of it is rest; because prostration is far from standing; therefore neither takbir nor remembrance is prescribed for it.",
+   "glossaryTerms": [
+    "s.ibadah",
+    "s.sahabah",
+    "s.salah",
+    "s.sujud",
+    "s.sunnah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:sharh",
+   "hadith": "5906",
+   "field": "sharh",
+   "ar": "ذكر أبو سعيد الخدري رضي الله عنه أنهم كانوا في سفر مع النبي صلى الله عليه وسلم ، فجاء رجل على ناقة ينظر يمينا وشمالا ليجد شيئا يدفع به حاجته، فقال النبي صلى الله عليه وسلم : من كان معه زيادة في المركوب فليتصدق به على من ليس معه، ومن كان معه زيادة في الطعام فليتصدق به على من ليس معه.\nيقول الراوي: حتى ظننا أنه لا حق لأحدنا فيما هو زائد عن حاجته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Əbu Səid əl-Xudri (Allah ondan razı olsun) xatırladı ki, onlar Peyğəmbərlə ﷺ səfərdə idilər, bir adam dəvə üstündə gəlib ehtiyacını ödəyəcək bir şey tapmaq üçün sağa-sola baxmağa başladı. Peyğəmbər ﷺ dedi: Kimin mindiyindən artığı varsa, ondan olmayana sədəqə versin, kimin yeməkdən artığı varsa, ondan olmayana sədəqə versin.",
+    "Rəvi deyir: o qədər ki, biz «أنه لا حق لأحدنا» ehtiyacından artıq şeydə, deyə düşündük."
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "Əbu Səid əl-Xudri (Allah ondan razı olsun) xatırladı ki, onlar Peyğəmbərlə ﷺ səfərdə idilər, bir adam dəvə üstündə gəlib ehtiyacını ödəyəcək bir şey tapmaq üçün sağa-sola baxmağa başladı. Peyğəmbər ﷺ dedi: Kimin mindiyindən artığı varsa, ondan olmayana sədəqə versin, kimin yeməkdən artığı varsa, ondan olmayana sədəqə versin.\n\nRəvi deyir: o qədər ki, biz «أنه لا حق لأحدنا» ehtiyacından artıq şeydə, deyə düşündük.",
+   "backSentences": [
+    "Abu Said al-Khudri (may Allah be pleased with him) recalled that they were on a journey with the Prophet ﷺ, and a man came on a camel and began looking right and left to find something to meet his need. The Prophet ﷺ said: Whoever has more than he rides, let him give charity from it to the one who has none, and whoever has more food, let him give charity from it to the one who has none.",
+    "The narrator says: so much so that we thought «أنه لا حق لأحدنا» in what is beyond his need."
+   ],
+   "backTranslation": "Abu Said al-Khudri (may Allah be pleased with him) recalled that they were on a journey with the Prophet ﷺ, and a man came on a camel and began looking right and left to find something to meet his need. The Prophet ﷺ said: Whoever has more than he rides, let him give charity from it to the one who has none, and whoever has more food, let him give charity from it to the one who has none. The narrator says: so much so that we thought «أنه لا حق لأحدنا» in what is beyond his need.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.ra",
+    "s.saw"
+   ],
+   "keptArabic": [
+    "أنه لا حق لأحدنا"
+   ],
+   "keptMore": [
+    {
+     "ar": "أنه لا حق لأحدنا",
+     "why": "speech"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5906:benefits",
+   "hadith": "5906",
+   "field": "benefits",
+   "ar": [
+    "الحض على التعاون والتكافل في الأزمات.",
+    "الأمر بالمواساة من الفاضل.",
+    "الإمام يرعى رعيته ويرشدها إلى أرشد أمرها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5906",
+   "sentences": [
+    "Çətinlik zamanı əməkdaşlığa və qarşılıqlı dəstəyə təşviq.",
+    "Artıqdan paylaşmağa əmr.",
+    "İmam rəiyyətini güdür və onu işin ən doğru tərəfinə yönəldir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Çətinlik zamanı əməkdaşlığa və qarşılıqlı dəstəyə təşviq.",
+    "Artıqdan paylaşmağa əmr.",
+    "İmam rəiyyətini güdür və onu işin ən doğru tərəfinə yönəldir."
+   ],
+   "backSentences": [
+    "Encouragement to cooperation and mutual support at times of hardship.",
+    "The command to share from the surplus.",
+    "The leader looks after his subjects and guides them to the soundest side of the matter."
+   ],
+   "backTranslation": "Encouragement to cooperation and mutual support at times of hardship. The command to share from the surplus. The leader looks after his subjects and guides them to the soundest side of the matter.",
+   "glossaryTerms": [],
+   "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -1441,6 +1807,91 @@
    "reviewer": null
   },
   {
+   "id": "65361:sharh",
+   "hadith": "65361",
+   "field": "sharh",
+   "ar": "جاء المهاجر بن قُنْفُذ إلى النبي صلى الله عليه وسلم وهو يبول، فسلم المهاجر عليه، فلم يرد النبي صلى الله عليه وسلم على الرجل سلامه، ثم بعد أن فرغ النبي صلى الله عليه وسلم توضأ وأعتذر عن عدم الرد عليه، فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة، فأخر النبي صلى الله عليه وسلم الرد حتى يتطهر؛ لتعظيم اسم الله تعالى، وهو يدل على عدم ذكر الله حال قضاء الحاجة، ولو كان واجبا كرد السلام، ولا يستحق المُسلِّم في تلك الحال جوابًا، وفيه أنه ينبغي لمن سُلِّم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد، ويحتمل أن هذا المنع حتى لو خشي فوت المُسلِّم.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Əl-Muhacir ibn Qunfuz Peyğəmbərin ﷺ yanına o sidik edərkən gəldi, əl-Muhacir ona salam verdi, lakin Peyğəmbər ﷺ adamın salamını almadı, sonra Peyğəmbər ﷺ qurtardıqdan sonra dəstəmaz aldı və ona cavab vermədiyi üçün üzr istədi, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», beləliklə Peyğəmbər ﷺ cavabı təmizlənənə qədər gecikdirdi;",
+    "Uca Allahın adını ucaltmaq üçün, və bu ehtiyac giderərkən Allahı zikr etməməyə dəlalət edir, hətta o salamı almaq kimi vacib olsa belə, və salam verən bu halda cavaba layiq deyil, və bunda bu halda salam verilən şəxsin dəstəmaz alana və ya torpaqla təmizlənənə (təyəmmüm) qədər cavabı tərk edib sonra cavab verməsinin gərəkli olması var, və bu qadağanın salam verənin keçib getməsindən qorxsa belə olması ehtimalı var."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Əl-Muhacir ibn Qunfuz Peyğəmbərin ﷺ yanına o sidik edərkən gəldi, əl-Muhacir ona salam verdi, lakin Peyğəmbər ﷺ adamın salamını almadı, sonra Peyğəmbər ﷺ qurtardıqdan sonra dəstəmaz aldı və ona cavab vermədiyi üçün üzr istədi, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», beləliklə Peyğəmbər ﷺ cavabı təmizlənənə qədər gecikdirdi; Uca Allahın adını ucaltmaq üçün, və bu ehtiyac giderərkən Allahı zikr etməməyə dəlalət edir, hətta o salamı almaq kimi vacib olsa belə, və salam verən bu halda cavaba layiq deyil, və bunda bu halda salam verilən şəxsin dəstəmaz alana və ya torpaqla təmizlənənə (təyəmmüm) qədər cavabı tərk edib sonra cavab verməsinin gərəkli olması var, və bu qadağanın salam verənin keçib getməsindən qorxsa belə olması ehtimalı var.",
+   "backSentences": [
+    "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting, then after the Prophet ﷺ had finished, he made ablution and apologized for not having replied to him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the reply until he was purified;",
+    "to exalt the name of the Exalted Allah, and it points to not remembering Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets in this state does not deserve a reply, and in it there is the need for the one greeted in this state to leave the reply until he performs ablution or purifies himself with earth (tayammum) and then replies, and there is a possibility that this prohibition applies even if he fears the greeter will pass on."
+   ],
+   "backTranslation": "Al-Muhajir ibn Qunfudh came to the Prophet ﷺ while he was urinating, al-Muhajir greeted him, but the Prophet ﷺ did not return the man's greeting, then after the Prophet ﷺ had finished, he made ablution and apologized for not having replied to him, «فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة», so the Prophet ﷺ postponed the reply until he was purified; to exalt the name of the Exalted Allah, and it points to not remembering Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets in this state does not deserve a reply, and in it there is the need for the one greeted in this state to leave the reply until he performs ablution or purifies himself with earth (tayammum) and then replies, and there is a possibility that this prohibition applies even if he fears the greeter will pass on.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.nabi",
+    "s.saw",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال: إني كرهت أن أذكر الله عز وجل إلا وأنا على طهر أو على طهارة",
+     "why": "speech"
+    }
+   ],
+   "termExceptions": {
+    "s.muslim": "«المُسلِّم» is the one who gives the greeting, not a Muslim as such"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65361:benefits",
+   "hadith": "65361",
+   "field": "benefits",
+   "ar": [
+    "عدم ذكر الله حال قضاء الحاجة، ولو كان واجبًا كرد السلام، ولا يستحق مَن سلَّم على من هو فيتلك الحال جوابًا.",
+    "حسن وعلو أخلاقه صلى الله عليه وسلم، إذ أعتذر للصحابي بعد أن توضأ وبيّن له العلة من عدم الرد عليه.",
+    "ينبغي لمن سُلم عليه في تلك الحال أن يدع الرد حتى يتوضأ أو يتيمم ثم يرد."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65361",
+   "sentences": [
+    "Ehtiyac giderərkən Allahı zikr etməmək, hətta o salamı almaq kimi vacib olsa belə, və bu halda olan kəsə salam verən cavaba layiq olmaz.",
+    "Onun ﷺ əxlaqının gözəlliyi və yüksəkliyi: dəstəmaz aldıqdan sonra səhabəyə üzr istədi və ona cavab verməməsinin səbəbini bəyan etdi.",
+    "Bu halda salam verilən şəxsin dəstəmaz alana və ya təyəmmüm edənə qədər cavabı tərk edib sonra cavab verməsi gərəkdir."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Ehtiyac giderərkən Allahı zikr etməmək, hətta o salamı almaq kimi vacib olsa belə, və bu halda olan kəsə salam verən cavaba layiq olmaz.",
+    "Onun ﷺ əxlaqının gözəlliyi və yüksəkliyi: dəstəmaz aldıqdan sonra səhabəyə üzr istədi və ona cavab verməməsinin səbəbini bəyan etdi.",
+    "Bu halda salam verilən şəxsin dəstəmaz alana və ya təyəmmüm edənə qədər cavabı tərk edib sonra cavab verməsi gərəkdir."
+   ],
+   "backSentences": [
+    "Not remembering Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets a person in this state does not deserve a reply.",
+    "The beauty and loftiness of his ﷺ character: he apologized to the companion after making ablution and explained to him the reason for not replying to him.",
+    "The one greeted in this state should leave the reply until he performs ablution or tayammum, and then reply."
+   ],
+   "backTranslation": "Not remembering Allah while relieving oneself, even if it is obligatory like returning a greeting, and the one who greets a person in this state does not deserve a reply. The beauty and loftiness of his ﷺ character: he apologized to the companion after making ablution and explained to him the reason for not replying to him. The one greeted in this state should leave the reply until he performs ablution or tayammum, and then reply.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65492:sharh",
    "hadith": "65492",
    "field": "sharh",
@@ -1815,6 +2266,100 @@
    "backTranslation": "Explaining what the number of prayers was. Shortening in the travel prayer.",
    "glossaryTerms": [
     "s.salah"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:sharh",
+   "hadith": "65674",
+   "field": "sharh",
+   "ar": "أتت امرأة إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج، فهل يصح مني أن أكون نائبة عنها فأحج عنها؟ فكان جواب النبي صلى الله عليه وسلم: نعم حجي عنها، أخبريني لو كان على أمك دين لمخلوق هل كنت ستقضيه عنها؟ قالت: نعم، قال: فاقضوا أيها المسلمون الحق الذي له سبحانه وتعالى، ودخلت المرأة في هذا الخطاب دخولا بالقصد الأول، فإن الله تعالى أحق بالوفاء من غيره.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Bir qadın gəldi «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», belə isə onun yerinə vəkil olub onun adından həcc etməyim mənə düzgündürmü?",
+    "Peyğəmbərin ﷺ cavabı: «نعم حجي عنها», mənə de: «لو كان على أمك دين» bir məxluqa, onu onun adından ödəyərdinmi?",
+    "O dedi: Bəli. O ﷺ dedi: Elə isə, ey müsəlmanlar, Pak və Uca Olanın haqqını ödəyin, və qadın bu xitaba birinci qəsdlə daxil oldu, çünki «فإن الله تعالى أحق بالوفاء» başqasından."
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "Bir qadın gəldi «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», belə isə onun yerinə vəkil olub onun adından həcc etməyim mənə düzgündürmü? Peyğəmbərin ﷺ cavabı: «نعم حجي عنها», mənə de: «لو كان على أمك دين» bir məxluqa, onu onun adından ödəyərdinmi? O dedi: Bəli. O ﷺ dedi: Elə isə, ey müsəlmanlar, Pak və Uca Olanın haqqını ödəyin, və qadın bu xitaba birinci qəsdlə daxil oldu, çünki «فإن الله تعالى أحق بالوفاء» başqasından.",
+   "backSentences": [
+    "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it correct for me to be a deputy in her place and perform the pilgrimage on her behalf?",
+    "The Prophet's ﷺ answer: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf?",
+    "She said: Yes. He ﷺ said: Then, O Muslims, pay the right of the Pure and Exalted One, and the woman was included in this address by the first intention, because «فإن الله تعالى أحق بالوفاء» than anyone else."
+   ],
+   "backTranslation": "A woman came «إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج», so is it correct for me to be a deputy in her place and perform the pilgrimage on her behalf? The Prophet's ﷺ answer: «نعم حجي عنها», tell me: «لو كان على أمك دين» owed to a creature, would you pay it on her behalf? She said: Yes. He ﷺ said: Then, O Muslims, pay the right of the Pure and Exalted One, and the woman was included in this address by the first intention, because «فإن الله تعالى أحق بالوفاء» than anyone else.",
+   "glossaryTerms": [
+    "s.muslim",
+    "s.nabi",
+    "s.saw",
+    "s.subhanahu"
+   ],
+   "keptArabic": [
+    "إلى النبي صلى الله عليه وسلم فقالت: إن أمي نذرت أن تحج فماتت قبل أن تحج",
+    "نعم حجي عنها",
+    "لو كان على أمك دين",
+    "فإن الله تعالى أحق بالوفاء"
+   ],
+   "keptMore": [
+    {
+     "ar": "نعم حجي عنها",
+     "why": "speech"
+    },
+    {
+     "ar": "لو كان على أمك دين",
+     "why": "speech"
+    },
+    {
+     "ar": "فإن الله تعالى أحق بالوفاء",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65674:benefits",
+   "hadith": "65674",
+   "field": "benefits",
+   "ar": [
+    "دليل على وقوع القياس منه صلى الله عليه وسلم.",
+    "صحة القياس.",
+    "دخول النساء في خطاب الرجال لا سيما عند القرينة المدخلة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65674",
+   "sentences": [
+    "Bu onun ﷺ tərəfindən qiyasın (analogiya ilə hökm çıxarmağın) baş verdiyinə dəlildir.",
+    "Qiyasın düzgünlüyü.",
+    "Qadınların kişilərə ünvanlanan xitaba daxil olması, xüsusilə onları daxil edən qərinə olduqda."
+   ],
+   "breaks": [
+    0,
+    1,
+    2
+   ],
+   "text": [
+    "Bu onun ﷺ tərəfindən qiyasın (analogiya ilə hökm çıxarmağın) baş verdiyinə dəlildir.",
+    "Qiyasın düzgünlüyü.",
+    "Qadınların kişilərə ünvanlanan xitaba daxil olması, xüsusilə onları daxil edən qərinə olduqda."
+   ],
+   "backSentences": [
+    "This is proof that qiyas (ruling by analogy) took place from him ﷺ.",
+    "The soundness of qiyas.",
+    "Women being included in the address directed to men, especially when there is an indication that includes them."
+   ],
+   "backTranslation": "This is proof that qiyas (ruling by analogy) took place from him ﷺ. The soundness of qiyas. Women being included in the address directed to men, especially when there is an indication that includes them.",
+   "glossaryTerms": [
+    "s.saw"
    ],
    "keptArabic": [],
    "mark": "machine",
