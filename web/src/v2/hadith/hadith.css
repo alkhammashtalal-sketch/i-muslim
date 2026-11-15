@@ -475,3 +475,12 @@
   outline-offset: 2px;
   border-radius: 4px;
 }
+/* A twin's human field under the Arabic (decisions-1.3 #116): HadeethEnc's own translation, named with its page. */
+.hd-twin {
+  margin: 10px 0 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--hairline);
+}
+.hd-twin .hd-ex {
+  margin: 0;
+}

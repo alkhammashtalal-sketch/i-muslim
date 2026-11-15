@@ -21,6 +21,7 @@ import { Understand } from './Understand'
 import { getSharhM2, type SharhFile } from './sharh-m2'
 import { sharhShown } from './sharh-m2-model'
 import { SharhM2 } from './SharhM2'
+import { twinCandidates, twinShown } from './twins'
 import './hadith.css'
 import { shareLink } from '../../native/share'
 import { CardsSheet } from '../cards/LazyCardsSheet'
@@ -93,6 +94,20 @@ export function SourceLine({ name, detail, onOpen, label }: { name: string; deta
   )
 }
 
+/** A twin's field is HadeethEnc's, named with the twin's own page and version (decisions-1.3 #116): the attribution
+ *  points to where the text is. */
+function TwinSource({ row }: { row: Hadith }) {
+  const { lang } = useI18n()
+  const s = HADITH[lang]
+  const v = row.version?.replace(/^v/, '')
+  return (
+    <a className="hd-m2-src" href={row.url} target="_blank" rel="noopener noreferrer" data-testid="hadith-twin-source" data-twin={row.id}>
+      {s.sourceName}
+      {v && <> · {fmt(s.sourceVersion, { v })}</>}
+    </a>
+  )
+}
+
 function Row({ k, children, lang }: { k: string; children: ReactNode; lang?: string }) {
   return (
     <div className="hd-row">
@@ -135,6 +150,9 @@ export function HadithPage({ id }: { id: string }) {
   // «معناه» (item A2 of 1.3): the reviewed translation of the Arabic explanation and benefits in the content language,
   // read from its static file once the page opens (null: Arabic, none published, offline).
   const [sharhRes, setSharhRes] = useState<{ key: string; file: SharhFile | null } | null>(null)
+  // HadeethEnc's twins (decisions-1.3 #116): the pages of the ids whose Arabic field is this hadith's byte for byte,
+  // in the content language, read once the page opens (none in Arabic, none for a hadith with no twin).
+  const [twinRes, setTwinRes] = useState<{ key: string; pairs: Map<string, HadithPair> } | null>(null)
   // «تأكد من فهمك» (reply 0033 §أ2): the questions of the row in the quiz's language, and whether an answer has folded
   // the explanation (for this hadith only: the page stays mounted between hadiths).
   const qLang = quizLang(content)
@@ -175,6 +193,17 @@ export function HadithPage({ id }: { id: string }) {
   useEffect(() => {
     let alive = true
     if (content !== 'ar') void getSharhM2(id, content).then((file) => alive && setSharhRes({ key, file }))
+    return () => {
+      alive = false
+    }
+  }, [id, content, key])
+  useEffect(() => {
+    let alive = true
+    const ids = content !== 'ar' ? twinCandidates(id) : []
+    if (ids.length)
+      void Promise.all(ids.map((t) => getHadith(t, content).then((p) => [t, p] as const, () => null))).then(
+        (got) => alive && setTwinRes({ key, pairs: new Map(got.filter((x) => x !== null)) }),
+      )
     return () => {
       alive = false
     }
@@ -263,9 +292,14 @@ export function HadithPage({ id }: { id: string }) {
   // «معناه» under the Arabic, where the page shows HadeethEnc's Arabic explanation and benefits (decisions-1.3 #82); a
   // language row with its own explanation shows that instead, and nothing of ours. HadeethEnc named once, at the end.
   const sharhFile = sharhRes?.key === key ? sharhRes.file : null
-  const benefitsShown = !!quiz && !quizOn && ex.hints.length > 0
-  const m2Sharh = sharhShown(content, ex === ar && !!ex.explanation, sharhFile, 'sharh')
-  const m2Benefits = sharhShown(content, ex === ar && benefitsShown, sharhFile, 'benefits')
+  // A twin's human field (decisions-1.3 #116) under the Arabic, attributed to the twin's own page; it ranks above our
+  // «معناه», which is then not shown for that field.
+  // While a twin's page is still being read, «معناه» waits too, so it never shows and is then replaced.
+  const twinWait = content !== 'ar' && twinRes?.key !== key && twinCandidates(id).length > 0
+  const twin = twinRes?.key === key ? twinShown(content, pair, twinRes.pairs) : {}
+  const benefitsShown = !!quiz && !quizOn && (ex.hints.length > 0 || !!twin.benefits)
+  const m2Sharh = twin.sharh || twinWait ? null : sharhShown(content, ex === ar && !!ex.explanation, sharhFile, 'sharh')
+  const m2Benefits = twin.benefits || twinWait ? null : sharhShown(content, ex === ar && benefitsShown, sharhFile, 'benefits')
   const reread = () => {
     setMore(true)
     requestAnimationFrame(() => {
@@ -313,6 +347,15 @@ export function HadithPage({ id }: { id: string }) {
               <p className="hd-tr-text" lang={trLang} dir={RTL.has(trLang) ? 'rtl' : 'ltr'}>
                 {tr.text}
               </p>
+            </div>
+          )}
+          {!showTr && twin.text && (
+            <div className="hd-tr hd-twin" data-testid="hadith-twin-text">
+              <p className="hd-part-sub">{s.translation}</p>
+              <p className="hd-tr-text" lang={twin.text.lang} dir={RTL.has(twin.text.lang) ? 'rtl' : 'ltr'}>
+                {twin.text.text}
+              </p>
+              <TwinSource row={twin.text} />
             </div>
           )}
           {!weak && (
@@ -403,7 +446,7 @@ export function HadithPage({ id }: { id: string }) {
 
         <DorarGrade />
 
-        {(ex.explanation || (!quizOn && ex.hints.length > 0) || ar.words.length > 0) && (
+        {(ex.explanation || (!quizOn && (ex.hints.length > 0 || !!twin.benefits)) || ar.words.length > 0) && (
           <Part id="hd-sharh" title={s.explanation} source={<SourceLine name={s.sourceName} detail={sourceDetail} label={sourceLabel} onOpen={() => setSheet(true)} />}>
             {ex.explanation && (
               <div
@@ -422,21 +465,46 @@ export function HadithPage({ id }: { id: string }) {
                 <IconChevronOpen open={more} />
               </button>
             )}
+            {twin.sharh && (
+              <div className="hd-twin" data-testid="hadith-twin-sharh">
+                <p className="hd-ex" lang={twin.sharh.lang} dir={RTL.has(twin.sharh.lang) ? 'rtl' : 'ltr'}>
+                  {twin.sharh.explanation}
+                </p>
+                <TwinSource row={twin.sharh} />
+              </div>
+            )}
             {sharhFile && m2Sharh && <SharhM2 file={sharhFile} row={m2Sharh} field="sharh" withSource={!m2Benefits} />}
             {/* With the quiz, the benefits have their own part after it (folded until an answer); while it loads, none. */}
             {benefitsShown && (
               <>
                 <p className="hd-part-sub">{s.benefits}</p>
-                <ol className="hd-hints" lang={exLang} dir={RTL.has(exLang) ? 'rtl' : 'ltr'}>
-                  {ex.hints.map((h, k) => (
-                    <li key={k}>
-                      <span className="hd-num" aria-hidden="true">
-                        {num(k + 1)}
-                      </span>
-                      <span>{h}</span>
-                    </li>
-                  ))}
-                </ol>
+                {ex.hints.length > 0 && (
+                  <ol className="hd-hints" lang={exLang} dir={RTL.has(exLang) ? 'rtl' : 'ltr'}>
+                    {ex.hints.map((h, k) => (
+                      <li key={k}>
+                        <span className="hd-num" aria-hidden="true">
+                          {num(k + 1)}
+                        </span>
+                        <span>{h}</span>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+                {twin.benefits && (
+                  <div className="hd-twin" data-testid="hadith-twin-benefits">
+                    <ol className="hd-hints" lang={twin.benefits.lang} dir={RTL.has(twin.benefits.lang) ? 'rtl' : 'ltr'}>
+                      {twin.benefits.hints.map((h, k) => (
+                        <li key={k}>
+                          <span className="hd-num" aria-hidden="true">
+                            {num(k + 1)}
+                          </span>
+                          <span>{h}</span>
+                        </li>
+                      ))}
+                    </ol>
+                    <TwinSource row={twin.benefits} />
+                  </div>
+                )}
                 {sharhFile && m2Benefits && <SharhM2 file={sharhFile} row={m2Benefits} field="benefits" withSource />}
               </>
             )}
