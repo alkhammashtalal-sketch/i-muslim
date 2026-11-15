@@ -567,6 +567,77 @@
    "reviewer": null
   },
   {
+   "id": "4449:sharh",
+   "hadith": "4449",
+   "field": "sharh",
+   "ar": "نهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة، إلا أن يُقرن به صوم يومٍ قبله أو بعده، أو يكون ضمن صوم معتاد.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "先知（愿主福安之）禁止在星期五封斋，除非连着封它之前或之后的一天，或属于惯常的斋戒之内。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "先知（愿主福安之）禁止在星期五封斋，除非连着封它之前或之后的一天，或属于惯常的斋戒之内。",
+   "backSentences": [
+    "The Prophet (peace and blessings of Allah be upon him) forbade fasting on Friday, unless fasting a day before or after it is joined to it, or it falls within a customary fast."
+   ],
+   "backTranslation": "The Prophet (peace and blessings of Allah be upon him) forbade fasting on Friday, unless fasting a day before or after it is joined to it, or it falls within a customary fast.",
+   "glossaryTerms": [
+    "s.nabi",
+    "s.saw"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "4449:benefits",
+   "hadith": "4449",
+   "field": "benefits",
+   "ar": [
+    "النهي عن صوم يوم الجمعة إلا أن يصوم يوما قبله أو يوما بعده.",
+    "حكمة التشريع الإسلامي ، حيث فُرق بين صوم يومي العيدين ويوم الجمعة."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/4449",
+   "sentences": [
+    "禁止封«يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده»。",
+    "伊斯兰立法的智慧，在于区分了两大节日的封斋与星期五的封斋。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "禁止封«يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده»。",
+    "伊斯兰立法的智慧，在于区分了两大节日的封斋与星期五的封斋。"
+   ],
+   "backSentences": [
+    "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده».",
+    "The wisdom of the Islamic legislation, in that a distinction was made between fasting on the two festival days and on Friday."
+   ],
+   "backTranslation": "The prohibition of fasting «يوم الجمعة إلا أن يصوم يوما قبله أو» «يوما بعده». The wisdom of the Islamic legislation, in that a distinction was made between fasting on the two festival days and on Friday.",
+   "glossaryTerms": [],
+   "keptArabic": [
+    "يوم الجمعة إلا أن يصوم يوما قبله أو",
+    "يوما بعده"
+   ],
+   "keptMore": [
+    {
+     "ar": "يوما بعده",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "4505:sharh",
    "hadith": "4505",
    "field": "sharh",
@@ -1219,6 +1290,99 @@
     "The leader takes care of those he leads and guides them to the soundest of their affairs."
    ],
    "backTranslation": "Urging cooperation and mutual support in times of crisis. The command to console others from what one has in excess. The leader takes care of those he leads and guides them to the soundest of their affairs.",
+   "glossaryTerms": [],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:sharh",
+   "hadith": "5908",
+   "field": "sharh",
+   "ar": "\"تعرض الأعمال\" أي: على الله تعالى ، \"يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم\"، أي: طلباً لزيادة رفعة الدرجة، وحصول الأجر.\nواللفظ الآخر: \"تفتح أبواب الجنة في كل يوم اثنين وخميس\" حقيقة؛ لأن الجنة مخلوقة، قوله: \"فيغفر فيهما لكل عبد لا يشرك بالله شيئاً\" أي: تغفر ذنوبه الصغائر، وأما الكبائر فلابد لها من توبة، قوله: \"إلا رجل\" أي: إنسان، \"كان بينه وبين أخيه\" أي: في الإسلام، \"شحناء\" أي عداوة وبغضاء \"فيقال: انظروا\" يعني: يقول الله للملائكة: أخروا وأمهلوا، \"هذين\" أي: الرجلين الذي بينهما عداوة، زجراً لهما أو من ذنب الهجران \"حتى\" ترتفع الشحناء و\"يصطلحا\" أي: يتصالحا ويزول عنهما الشحناء، فدل ذلك على أنه يجب على الإنسان أن يبادر بإزالة الشحناء والعداوة والبغضاء بينه وبين إخوانه، حتى وإن رأى في نفسه غضاضة وثقلاً في طلب إزالة الشحناء فليصبر وليحتسب؛ لأن العاقبة في ذلك حميدة، والإنسان إذا رأى ما في العمل من الخير والأجر والثواب سهل عليه، وكذلك إذا رأى الوعيد على تركه سهل عليه فعله.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "«تعرض الأعمال» 意即：呈给至高的安拉，«يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» 意即：为了追求品级的提升和获得回赐。",
+    "而另一种说法：«تفتح أبواب الجنة في كل يوم اثنين وخميس» 应按字面理解；",
+    "因为天堂是已被创造的。他的话：«فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» 意即：他的小罪被饶恕，而大罪则必须忏悔。他的话：«إلا رجل» 意即：一个人，«كان بينه وبين أخيه» 意即：在伊斯兰中，«شحناء» 意即：仇恨与憎恶，«فيقال: انظروا» 意即：安拉对天使们说：延缓并宽限，«هذين» 意即：两个彼此有仇恨的人，以此警戒他们俩，或因断绝关系之罪，«حتى» 怨恨消除，并且«يصطلحا» 意即：他们和解，怨恨从他们之间消失。这表明人必须赶紧消除他与兄弟们之间的怨恨、仇恨与憎恶；即使他觉得自己在设法消除怨恨时感到屈辱与沉重，也应当忍耐并期望安拉的回赐；",
+    "因为其结局是美好的；人若看到该功修中的福利、回赐与报酬，就觉得容易；同样，若看到放弃它的警告，也觉得做它容易。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "«تعرض الأعمال» 意即：呈给至高的安拉，«يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» 意即：为了追求品级的提升和获得回赐。\n\n而另一种说法：«تفتح أبواب الجنة في كل يوم اثنين وخميس» 应按字面理解； 因为天堂是已被创造的。他的话：«فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» 意即：他的小罪被饶恕，而大罪则必须忏悔。他的话：«إلا رجل» 意即：一个人，«كان بينه وبين أخيه» 意即：在伊斯兰中，«شحناء» 意即：仇恨与憎恶，«فيقال: انظروا» 意即：安拉对天使们说：延缓并宽限，«هذين» 意即：两个彼此有仇恨的人，以此警戒他们俩，或因断绝关系之罪，«حتى» 怨恨消除，并且«يصطلحا» 意即：他们和解，怨恨从他们之间消失。这表明人必须赶紧消除他与兄弟们之间的怨恨、仇恨与憎恶；即使他觉得自己在设法消除怨恨时感到屈辱与沉重，也应当忍耐并期望安拉的回赐； 因为其结局是美好的；人若看到该功修中的福利、回赐与报酬，就觉得容易；同样，若看到放弃它的警告，也觉得做它容易。",
+   "backSentences": [
+    "«تعرض الأعمال» meaning: to Allah the Most High, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» meaning: seeking an increase in the elevation of rank and the attainment of reward.",
+    "And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is to be taken literally;",
+    "because Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» meaning: his minor sins are forgiven, while major sins necessarily require repentance. His words: «إلا رجل» meaning: a person, «كان بينه وبين أخيه» meaning: in Islam, «شحناء» meaning: enmity and hatred, «فيقال: انظروا» meaning: Allah says to the angels: delay and give respite, «هذين» meaning: the two men between whom there is enmity, as a warning to them or because of the sin of cutting off relations, «حتى» the grudge is removed and «يصطلحا» meaning: they reconcile and the grudge disappears from them. That indicates that it is obligatory for a person to hasten to remove the grudge, enmity and hatred between himself and his brothers; even if he sees in himself humiliation and heaviness in seeking to remove the grudge, let him be patient and hope for the reward of Allah;",
+    "because the outcome in that is praiseworthy, and when a person sees the good, reward and recompense in a deed it becomes easy for him, and likewise when he sees the warning against leaving it, doing it becomes easy for him."
+   ],
+   "backTranslation": "«تعرض الأعمال» meaning: to Allah the Most High, «يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم» meaning: seeking an increase in the elevation of rank and the attainment of reward. And the other wording: «تفتح أبواب الجنة في كل يوم اثنين وخميس» is to be taken literally; because Paradise is created. His words: «فيغفر فيهما لكل عبد لا يشرك بالله شيئاً» meaning: his minor sins are forgiven, while major sins necessarily require repentance. His words: «إلا رجل» meaning: a person, «كان بينه وبين أخيه» meaning: in Islam, «شحناء» meaning: enmity and hatred, «فيقال: انظروا» meaning: Allah says to the angels: delay and give respite, «هذين» meaning: the two men between whom there is enmity, as a warning to them or because of the sin of cutting off relations, «حتى» the grudge is removed and «يصطلحا» meaning: they reconcile and the grudge disappears from them. That indicates that it is obligatory for a person to hasten to remove the grudge, enmity and hatred between himself and his brothers; even if he sees in himself humiliation and heaviness in seeking to remove the grudge, let him be patient and hope for the reward of Allah; because the outcome in that is praiseworthy, and when a person sees the good, reward and recompense in a deed it becomes easy for him, and likewise when he sees the warning against leaving it, doing it becomes easy for him.",
+   "glossaryTerms": [
+    "s.ajr",
+    "s.allah",
+    "s.islam",
+    "s.jannah",
+    "s.malaikah",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "تعرض الأعمال",
+    "يوم الاثنين والخميس فأحب أن يعرض عملي، وأنا صائم",
+    "تفتح أبواب الجنة في كل يوم اثنين وخميس",
+    "فيغفر فيهما لكل عبد لا يشرك بالله شيئاً",
+    "إلا رجل",
+    "كان بينه وبين أخيه",
+    "شحناء",
+    "فيقال: انظروا",
+    "هذين",
+    "حتى",
+    "يصطلحا"
+   ],
+   "keptMore": [
+    {
+     "ar": "إلا رجل",
+     "why": "citation"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "5908:benefits",
+   "hadith": "5908",
+   "field": "benefits",
+   "ar": [
+    "استحباب صوم يوم الاثنين والخميس؛ لأن فيهما تعرض الأعمال.",
+    "النهي عن التقاطع لغير سبب يسمح به الشرع."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/5908",
+   "sentences": [
+    "提倡星期一和星期四封斋；",
+    "因为善功在这两天被呈报。",
+    "禁止无教法所容许之缘由而断绝关系。"
+   ],
+   "breaks": [
+    0,
+    2
+   ],
+   "text": [
+    "提倡星期一和星期四封斋； 因为善功在这两天被呈报。",
+    "禁止无教法所容许之缘由而断绝关系。"
+   ],
+   "backSentences": [
+    "The recommendation of fasting on Monday and Thursday;",
+    "because the deeds are presented on them.",
+    "The prohibition of cutting off relations without a reason that the law allows."
+   ],
+   "backTranslation": "The recommendation of fasting on Monday and Thursday; because the deeds are presented on them. The prohibition of cutting off relations without a reason that the law allows.",
    "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
@@ -2642,6 +2806,101 @@
    "reviewer": null
   },
   {
+   "id": "64673:sharh",
+   "hadith": "64673",
+   "field": "sharh",
+   "ar": "هذا الحديث فيه بيان أنَّ أسماء الله الحسنى منها 99 اسمًا من حفظها وآمن بها وعمل بمدلولها فيما لا يختص به سبحانه فله الجنة، ويجوز القسم بأي واحدٍ منها، وانعقاده بها، فاليمين التي تجب بها الكفارة إذا حنث فيها هي اليمين بالله تعالى ، والرحمن الرحيم، أو بصفة من صفاته تعالى؛ كوجه الله تعالى وعظمته وجلاله وعزته.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "这段圣训阐明，安拉的至美尊名中有九十九个，谁记住它们、信仰它们并依其含义（在非清高的祂所独有之事上）而行，他将获得天堂；可以以其中任何一个发誓，且誓言因之成立；故此，违誓时须赎罪的誓，是以至高的安拉、至仁至慈的主，或以祂至高的某一属性所发的誓；",
+    "如安拉（至高）的面容、祂的伟大、祂的尊严与祂的万能。"
+   ],
+   "breaks": [
+    0
+   ],
+   "text": "这段圣训阐明，安拉的至美尊名中有九十九个，谁记住它们、信仰它们并依其含义（在非清高的祂所独有之事上）而行，他将获得天堂；可以以其中任何一个发誓，且誓言因之成立；故此，违誓时须赎罪的誓，是以至高的安拉、至仁至慈的主，或以祂至高的某一属性所发的誓； 如安拉（至高）的面容、祂的伟大、祂的尊严与祂的万能。",
+   "backSentences": [
+    "This hadith explains that of the most beautiful names of Allah there are ninety-nine names, that whoever memorizes them, believes in them and acts on their meaning in what is not specific to Him, the Glorified, will have Paradise, and that swearing by any one of them is permissible and the oath is made binding by them; so the oath for which expiation is due if one breaks it is the oath by Allah the Most High, the Most Merciful the Most Compassionate, or by one of His attributes, the Most High;",
+    "such as the face of Allah the Most High, His greatness, His majesty and His might."
+   ],
+   "backTranslation": "This hadith explains that of the most beautiful names of Allah there are ninety-nine names, that whoever memorizes them, believes in them and acts on their meaning in what is not specific to Him, the Glorified, will have Paradise, and that swearing by any one of them is permissible and the oath is made binding by them; so the oath for which expiation is due if one breaks it is the oath by Allah the Most High, the Most Merciful the Most Compassionate, or by one of His attributes, the Most High; such as the face of Allah the Most High, His greatness, His majesty and His might.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.jannah",
+    "s.subhanahu",
+    "s.taala"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "64673:benefits",
+   "hadith": "64673",
+   "field": "benefits",
+   "ar": [
+    "اليمين بالله -تعالى- منعقدة بأسماء الله الحسنى، كالرحمن والرحيم والحي، وغيرها باتفاق.",
+    "الحديث ليس فيه حصرٌ لأسمائه -تعالى- بالاتفاق، وإنَّما المقصود منه أنَّ هذه التسعة والتسعين اسمًا مَنْ أَحْصاها دخل الجنَّة.",
+    "فيه عظمة الله -تعالى- لأن تعدد الأسماء يدل على عظمة المسمى.",
+    "فيه التشجيع على الاجتهاد في طلب الأسماء الحسنى؛ لأنها أبهمت.",
+    "من إحصاء الأسماء الحسنى الدعاء بها."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/64673",
+   "sentences": [
+    "以至高的安拉发誓，以安拉的至美尊名而成立，如至仁、至慈、永生者等，这是公认的。",
+    "公认这段圣训并不限定祂（至高）的尊名，而是其目的在于：对这九十九个名字，«مَنْ أَحْصاها دخل الجنَّة»。",
+    "其中有至高的安拉之伟大，因为名称的众多表明被命名者的伟大。",
+    "其中有鼓励努力寻求至美的尊名；",
+    "因为它们是被隐晦的。",
+    "至美尊名的“记数”之一，是以它们祈祷。"
+   ],
+   "breaks": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "text": [
+    "以至高的安拉发誓，以安拉的至美尊名而成立，如至仁、至慈、永生者等，这是公认的。",
+    "公认这段圣训并不限定祂（至高）的尊名，而是其目的在于：对这九十九个名字，«مَنْ أَحْصاها دخل الجنَّة»。",
+    "其中有至高的安拉之伟大，因为名称的众多表明被命名者的伟大。",
+    "其中有鼓励努力寻求至美的尊名； 因为它们是被隐晦的。",
+    "至美尊名的“记数”之一，是以它们祈祷。"
+   ],
+   "backSentences": [
+    "An oath by Allah the Most High is binding by the most beautiful names of Allah, such as the Most Merciful, the Most Compassionate, the Ever-Living and others, by agreement.",
+    "It is agreed that the hadith contains no limiting of His (Most High) names, rather what is intended by it is that for these ninety-nine names, «مَنْ أَحْصاها دخل الجنَّة».",
+    "In it is the greatness of Allah the Most High, because the multiplicity of names indicates the greatness of the one named.",
+    "In it is encouragement to strive in seeking the most beautiful names;",
+    "because they were left vague.",
+    "Part of the enumeration of the most beautiful names is supplicating by them."
+   ],
+   "backTranslation": "An oath by Allah the Most High is binding by the most beautiful names of Allah, such as the Most Merciful, the Most Compassionate, the Ever-Living and others, by agreement. It is agreed that the hadith contains no limiting of His (Most High) names, rather what is intended by it is that for these ninety-nine names, «مَنْ أَحْصاها دخل الجنَّة». In it is the greatness of Allah the Most High, because the multiplicity of names indicates the greatness of the one named. In it is encouragement to strive in seeking the most beautiful names; because they were left vague. Part of the enumeration of the most beautiful names is supplicating by them.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.dua",
+    "s.taala"
+   ],
+   "keptArabic": [
+    "مَنْ أَحْصاها دخل الجنَّة"
+   ],
+   "keptMore": [
+    {
+     "ar": "مَنْ أَحْصاها دخل الجنَّة",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "65361:sharh",
    "hadith": "65361",
    "field": "sharh",
@@ -2720,6 +2979,168 @@
     "s.allah",
     "s.saw"
    ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:sharh",
+   "hadith": "65492",
+   "field": "sharh",
+   "ar": "قال أبو هريرة رضي الله عنه: قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم صلى الله عليه وسلم، بالشك من أحد الرواة فيما قاله أبو هريرة، أنووا الصيام وبيتوا على ذلك أو صوموا إذا دخل وقت الصوم، وهو من فجر الغد، إذا رأيتم هلال رمضان، وأفطروا إذا رأيتم هلال شوال، فإذا خَفي عليكم رؤية الهلال، لغيم أو نحوه، فأتموا شهر شعبان ثلاثين يومًا، فيوم الشك، وهو الثلاثين من شعبان، لا يكون من رمضان إلا بالرؤية.\nوليس المراد أنه يجب أنه يراه كلُّ أحد، بل الترائي من فروض الكفاية، فإذا ثبت الخبر أنه رؤي فقد دخل في حكم الحديث، كما جاء في أحاديث أخرى.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "艾布·胡莱赖（愿主喜悦之）说：«قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم»（愿主福安之），传述者中有一人对艾布·胡莱赖所说的内容有疑：你们要立意封斋，并在夜间立此意，或在封斋时间开始时封斋，即从次日黎明起，当你们看见斋月的新月；当你们看见闪瓦鲁月的新月时就开斋。如果新月因云或类似原因使你们看不见，就把舍尔邦月满足三十天。疑日，即舍尔邦月的第三十日，除非见月，不属于斋月。",
+    "并非指每个人都必须亲自看见它，而是寻月是集体义务（法尔德·基法亚）；如果确凿的消息表明它已被看见，就已进入圣训的判决，如其他圣训中所述。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": "艾布·胡莱赖（愿主喜悦之）说：«قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم»（愿主福安之），传述者中有一人对艾布·胡莱赖所说的内容有疑：你们要立意封斋，并在夜间立此意，或在封斋时间开始时封斋，即从次日黎明起，当你们看见斋月的新月；当你们看见闪瓦鲁月的新月时就开斋。如果新月因云或类似原因使你们看不见，就把舍尔邦月满足三十天。疑日，即舍尔邦月的第三十日，除非见月，不属于斋月。\n\n并非指每个人都必须亲自看见它，而是寻月是集体义务（法尔德·基法亚）；如果确凿的消息表明它已被看见，就已进入圣训的判决，如其他圣训中所述。",
+   "backSentences": [
+    "Abu Huraira (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» (peace and blessings of Allah be upon him), with doubt from one of the narrators about what Abu Huraira said: form the intention to fast and form it at night, or fast when the time of fasting begins, which is from the dawn of the next day, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal. If seeing the new moon is hidden from you, because of cloud or the like, complete the month of Shaban as thirty days. The day of doubt, which is the thirtieth of Shaban, is not part of Ramadan except by sighting.",
+    "What is meant is not that everyone must see it, rather looking out for it is a collective obligation (fard kifaya); and if the report is established that it was seen, it has entered the ruling of the hadith, as came in other hadiths."
+   ],
+   "backTranslation": "Abu Huraira (may Allah be pleased with him) said: «قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم» (peace and blessings of Allah be upon him), with doubt from one of the narrators about what Abu Huraira said: form the intention to fast and form it at night, or fast when the time of fasting begins, which is from the dawn of the next day, when you see the new moon of Ramadan, and break the fast when you see the new moon of Shawwal. If seeing the new moon is hidden from you, because of cloud or the like, complete the month of Shaban as thirty days. The day of doubt, which is the thirtieth of Shaban, is not part of Ramadan except by sighting. What is meant is not that everyone must see it, rather looking out for it is a collective obligation (fard kifaya); and if the report is established that it was seen, it has entered the ruling of the hadith, as came in other hadiths.",
+   "glossaryTerms": [
+    "s.ra",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "قال النبي صلى الله عليه وسلم أو قال: قال أبو القاسم"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65492:benefits",
+   "hadith": "65492",
+   "field": "benefits",
+   "ar": [
+    "دخول الشهر وخروجه متعلق برؤية الهلال، فإذا لم يُر أُكمِل الشهر.",
+    "لا يلزم الصوم، ولا يثبت كون يومٍ من رمضان بغير رؤية؛ لا بتقدير الهلال تحت السحاب في الغيم، ولا بالرجوع إلى الحساب الفلكي.",
+    "دقة رواة الحديث."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65492",
+   "sentences": [
+    "月份的开始与结束取决于见月，若未见到，就满足整月。",
+    "没有见月，就不必封斋，也不能确定某天属于斋月；",
+    "既不能凭估算云层下的新月，也不能凭天文计算。",
+    "圣训传述者的精确。"
+   ],
+   "breaks": [
+    0,
+    1,
+    3
+   ],
+   "text": [
+    "月份的开始与结束取决于见月，若未见到，就满足整月。",
+    "没有见月，就不必封斋，也不能确定某天属于斋月； 既不能凭估算云层下的新月，也不能凭天文计算。",
+    "圣训传述者的精确。"
+   ],
+   "backSentences": [
+    "The entry and exit of the month depend on the sighting of the new moon, so if it is not seen the month is completed.",
+    "Fasting is not required, and a day is not established as part of Ramadan, without sighting;",
+    "neither by estimating the new moon under cloud cover, nor by reverting to astronomical calculation.",
+    "The precision of the narrators of the hadith."
+   ],
+   "backTranslation": "The entry and exit of the month depend on the sighting of the new moon, so if it is not seen the month is completed. Fasting is not required, and a day is not established as part of Ramadan, without sighting; neither by estimating the new moon under cloud cover, nor by reverting to astronomical calculation. The precision of the narrators of the hadith.",
+   "glossaryTerms": [
+    "s.siyam"
+   ],
+   "keptArabic": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:sharh",
+   "hadith": "65509",
+   "field": "sharh",
+   "ar": "روى صِلَة بن زُفَر التابعي رحمه الله أنهم كانوا عند عمار بن ياسر رضي الله عنه في يوم الثلاثين من شعبان، وهو اليوم الذي يحتمل أن يكون من رمضان، ويحتمل أن يكون من شعبان، ولم يُر الهلال، فكان من شعبان، فجيء بلحم شاةٍ، فابتعد بعض مَن حضر ولم يأكلوا بسبب صيامهم ذلك اليوم، فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم؛ لأنه عليه الصلاة والسلام نهى عن صيام هذا اليوم، إذن فيكون هذا اليوم إذا لم يُرَ الهلال من شعبان؛ بناءً على ما قاله رسول الله صلى الله عليه وسلم من إكمال العدة، فهذا هو الحكم سواء كان الجو صحوًا ولم يروا الهلال، أو كان غيمًا ولا سبيل إلى رؤية الهلال، فإنهم يكملون العدة، ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم صلى الله عليه وسلم.\nأما إذا كان صيامه إياه لعادة كان قد اعتادها كمن اعتاد صيام الإثنين والخميس، فوافق أحدهما، أو صيام يوم وإفطار يوم، فوافق يوم صومه، فإنه لا يدخل في ذلك، لأنه استثني منه من كان له عادة، فإن ذلك لا يؤثر على صيام العادة، وإنما المحذور هو الصيام للاحتياط لرمضان.",
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "再传弟子绥莱·本·祖法尔（愿安拉怜悯他）传述，他们在舍尔邦月三十日那天在安马尔·本·亚希尔（愿主喜悦之）那里，那天可能属于斋月，也可能属于舍尔邦月，而新月未被看见，所以它属于舍尔邦月；于是有人拿来羊肉，一些在场者躲开了，不吃，因为他们那天封了斋，«فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»；",
+    "因为他（愿主福安之）禁止封这一天，所以这一天，若新月未被看见，就属于舍尔邦月；",
+    "这是基于安拉的使者（愿主福安之）所说的“满足月数”，这是规定，不论天气晴朗而他们没有看见新月，还是多云而无法见到新月，他们都满足月数；«ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم»（愿主福安之）。",
+    "但如果他封这一天是出于他已有的习惯，如习惯封星期一和星期四的人，而恰逢其中一天，或隔日封斋的人，而恰逢其封斋之日，则不在此列，因为有习惯的人被例外了，那不影响惯常的斋戒，所禁止的只是出于对斋月的谨慎而封斋。"
+   ],
+   "breaks": [
+    0,
+    3
+   ],
+   "text": "再传弟子绥莱·本·祖法尔（愿安拉怜悯他）传述，他们在舍尔邦月三十日那天在安马尔·本·亚希尔（愿主喜悦之）那里，那天可能属于斋月，也可能属于舍尔邦月，而新月未被看见，所以它属于舍尔邦月；于是有人拿来羊肉，一些在场者躲开了，不吃，因为他们那天封了斋，«فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»； 因为他（愿主福安之）禁止封这一天，所以这一天，若新月未被看见，就属于舍尔邦月； 这是基于安拉的使者（愿主福安之）所说的“满足月数”，这是规定，不论天气晴朗而他们没有看见新月，还是多云而无法见到新月，他们都满足月数；«ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم»（愿主福安之）。\n\n但如果他封这一天是出于他已有的习惯，如习惯封星期一和星期四的人，而恰逢其中一天，或隔日封斋的人，而恰逢其封斋之日，则不在此列，因为有习惯的人被例外了，那不影响惯常的斋戒，所禁止的只是出于对斋月的谨慎而封斋。",
+   "backSentences": [
+    "The follower Silah ibn Zufar (may Allah have mercy on him) narrated that they were with Ammar ibn Yasir (may Allah be pleased with him) on the thirtieth day of Shaban, which is a day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it was part of Shaban; mutton was brought, and some of those present kept away and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»;",
+    "because he (peace and blessings of Allah be upon him) forbade fasting this day, so this day, if the new moon was not seen, is part of Shaban;",
+    "this is based on what the Messenger of Allah (peace and blessings of Allah be upon him) said about completing the count, and this is the ruling whether the sky was clear and they did not see the new moon, or it was cloudy and there was no way to see the new moon, they complete the count; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» (peace and blessings of Allah be upon him).",
+    "But if he fasts it because of a habit that he had, like one who is accustomed to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking a day and it coincides with his day of fasting, then he does not come under that, because one who has a habit is excepted from it, and that does not affect the customary fast, and what is forbidden is only fasting out of caution for Ramadan."
+   ],
+   "backTranslation": "The follower Silah ibn Zufar (may Allah have mercy on him) narrated that they were with Ammar ibn Yasir (may Allah be pleased with him) on the thirtieth day of Shaban, which is a day that may be part of Ramadan and may be part of Shaban, and the new moon was not seen, so it was part of Shaban; mutton was brought, and some of those present kept away and did not eat because they were fasting that day, «فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم»; because he (peace and blessings of Allah be upon him) forbade fasting this day, so this day, if the new moon was not seen, is part of Shaban; this is based on what the Messenger of Allah (peace and blessings of Allah be upon him) said about completing the count, and this is the ruling whether the sky was clear and they did not see the new moon, or it was cloudy and there was no way to see the new moon, they complete the count; «ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم» (peace and blessings of Allah be upon him). But if he fasts it because of a habit that he had, like one who is accustomed to fasting Monday and Thursday and one of them coincides, or fasting a day and breaking a day and it coincides with his day of fasting, then he does not come under that, because one who has a habit is excepted from it, and that does not affect the customary fast, and what is forbidden is only fasting out of caution for Ramadan.",
+   "glossaryTerms": [
+    "s.allah",
+    "s.ra",
+    "s.rasul",
+    "s.saw",
+    "s.siyam"
+   ],
+   "keptArabic": [
+    "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+    "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم"
+   ],
+   "keptMore": [
+    {
+     "ar": "فقال عمار: من صام هذا اليوم فقد عصى النبي صلى الله عليه وسلم",
+     "why": "speech"
+    },
+    {
+     "ar": "ومن صام ذلك اليوم احتياطًا لرمضان فقد عصى أبا القاسم",
+     "why": "sentence"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "65509:benefits",
+   "hadith": "65509",
+   "field": "benefits",
+   "ar": [
+    "تحريم صوم يوم الشك.",
+    "جواز صيام يوم الشك لمن وافق صومه عادةً له، ولم تكن للاحتياط لرمضان."
+   ],
+   "version": "v1.7.0",
+   "url": "https://hadeethenc.com/ar/browse/hadith/65509",
+   "sentences": [
+    "禁止封疑日。",
+    "对于恰逢其惯常斋戒、且并非出于对斋月的谨慎者，封疑日是允许的。"
+   ],
+   "breaks": [
+    0,
+    1
+   ],
+   "text": [
+    "禁止封疑日。",
+    "对于恰逢其惯常斋戒、且并非出于对斋月的谨慎者，封疑日是允许的。"
+   ],
+   "backSentences": [
+    "The prohibition of fasting the day of doubt.",
+    "The permissibility of fasting the day of doubt for one whose fast coincides with a habit of his and was not out of caution for Ramadan."
+   ],
+   "backTranslation": "The prohibition of fasting the day of doubt. The permissibility of fasting the day of doubt for one whose fast coincides with a habit of his and was not out of caution for Ramadan.",
+   "glossaryTerms": [],
    "keptArabic": [],
    "mark": "machine",
    "label": "ترجمة آلية",
