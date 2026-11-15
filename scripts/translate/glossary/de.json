@@ -3374,8 +3374,9 @@
    "s.tawhid": {
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
-    "render": "Tauhid",
+    "render": "Monotheismus (Tauhid)",
     "forms": [
+     "Tauhid",
      "Monotheismus"
     ],
     "back": "the Oneness of Allah",
@@ -3391,7 +3392,8 @@
       "3414"
      ]
     },
-    "status": "draft"
+    "status": "draft",
+    "note": "Decision 97: meaning first, then the pronunciation, as HadeethEnc de writes it (3389 «Monotheismus (Tauhid)», 3390 «Tauhid (d. h. Monotheismus)»); «Tauhid» alone stays accepted where the explainer already uses it."
    },
    "s.tawbah": {
     "ar": "التوبة",
@@ -3502,6 +3504,33 @@
      ]
     },
     "status": "draft"
+   },
+   "s.jalsat": {
+    "ar": "جلسة الاستراحة",
+    "translit": "jalsat al-istirāḥa",
+    "render": "das kurze Sitzen zum Ausruhen (Dschalsat al-istirāḥa)",
+    "forms": [
+     "Dschalsat al-istirāḥa"
+    ],
+    "back": "the short sitting for rest (jalsat al-istiraha)",
+    "hadeethenc": null,
+    "status": "draft",
+    "note": "Decision 97; «Ruhesitz» is German for a retirement residence and is not used."
+   },
+   "s.karamat": {
+    "ar": "كرامات الأولياء",
+    "arForms": [
+     "كرامة الأولياء"
+    ],
+    "translit": "karāmāt al-awliyāʾ",
+    "render": "Wunder der Gottesfreunde (Karāmāt al-Awliyāʾ)",
+    "forms": [
+     "Karāmāt al-Awliyāʾ"
+    ],
+    "back": "the miracles of the friends of Allah (karamat al-awliya)",
+    "hadeethenc": null,
+    "status": "draft",
+    "note": "Decision 97; decision 32 took «Freunde» for the awliya."
    }
   }
  }
