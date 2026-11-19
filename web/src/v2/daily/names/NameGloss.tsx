@@ -4,6 +4,8 @@
 // and link. Nothing when the language has nothing reviewed: the Arabic name alone, as before.
 import { useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
+import { useTools } from '../ToolParts'
+import { fill } from '../strings-tools'
 import { M2Mark } from '../../method2/M2Mark'
 import { glossDir, glossOf, loadNamesI18n, peekNamesI18n, type NamesI18nFile } from './name-i18n'
 
@@ -25,8 +27,9 @@ type Place = 'head' | 'list' | 'sheet'
 
 /** `pronOnly`: the pronunciation alone (the book's small grid; the meaning is in the name's sheet). */
 export function NameGloss({ name, n, place, file, lang, pronOnly = false }: { name: string; n?: number; place: Place; file: NamesI18nFile | null; lang: string; pronOnly?: boolean }) {
+  const { s, num } = useTools()
   const g0 = glossOf(file, lang, name, n)
-  const g = g0 && pronOnly ? (g0.pron ? { ...g0, meaning: null, machine: false, human: null } : null) : g0
+  const g = g0 && pronOnly ? (g0.pron ? { ...g0, meaning: null, machine: false, human: null, refs: undefined } : null) : g0
   if (!g) return null
   const dir = glossDir(lang)
   const Tag = place === 'list' ? 'span' : 'div'
@@ -47,6 +50,11 @@ export function NameGloss({ name, n, place, file, lang, pronOnly = false }: { na
               {[g.human.book, g.human.translator].filter(Boolean).join(' · ')} ↗
             </a>
           )}
+          {g.refs?.map((r) => (
+            <a key={r.id} className="ng-src" href={r.url} target="_blank" rel="noopener noreferrer" data-testid="name-evidence-ref">
+              {s.hadithSource} · {fill(s.hadithNo, { n: num(Number(r.id)) })} ↗
+            </a>
+          ))}
         </Line>
       )}
     </Tag>

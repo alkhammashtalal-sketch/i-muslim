@@ -6,7 +6,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { checkAll, LANGS, rowFaults, scope, nameIn } from '../../scripts/names/i18n-check.mjs'
 import { buildAll, webOf } from '../../scripts/names/i18n-build.mjs'
-import { glossOf, type NamesI18nFile } from '../../web/src/v2/daily/names/name-i18n'
+import { evidenceRefs, glossOf, type NamesI18nFile } from '../../web/src/v2/daily/names/name-i18n'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const card1 = () => scope().find((c: { n: number }) => c.n === 1)!
@@ -74,6 +74,23 @@ describe('the names’ meaning outside Arabic (add-on 0072-add177 §3د)', () =>
       })()
       const shown = new Set(rows.filter((r) => r.mark === 'human' || r.status === 'reviewed').map((r) => String(r.n)))
       expect(Object.keys(w?.meaning ?? {}).sort(), lang).toEqual([...shown].sort())
+    }
+  })
+
+  it('batch 4: the screen shows the evidence’s HadeethEnc number with its page in the reader’s language', () => {
+    const src = (id: string) => `evidence: the hadith's Arabic as in HadeethEnc hadith ${id} (Muslim 2713); no de human translation of it in the app's data`
+    expect(evidenceRefs('de', [{ text: 'x', source: src('6335') }])).toEqual([{ id: '6335', url: 'https://hadeethenc.com/de/browse/hadith/6335' }])
+    expect(evidenceRefs('de', [{ text: 'x', source: src('6335') }, { text: 'y', source: src('6335') }]).length).toBe(1)
+    expect(evidenceRefs('de', [{ text: 'x', source: 'a book' }])).toEqual([])
+    expect(evidenceRefs('de', undefined)).toEqual([])
+    const file: NamesI18nFile = { lang: 'de', tag: 'de', script: 'Latn', pron: null, meaning: { '15': { text: 'Al-Awwal … «x»', evidence: [{ text: 'x', source: src('6335') }] }, '1': { text: 'plain' } }, cardOf: { الأول: 15, الصمد: 1 } }
+    expect(glossOf(file, 'de', 'الأول')?.refs).toEqual([{ id: '6335', url: 'https://hadeethenc.com/de/browse/hadith/6335' }])
+    expect(glossOf(file, 'de', 'الصمد')).not.toHaveProperty('refs')
+    // every built evidence row of every language gives a reference
+    for (const lang of LANGS) {
+      for (const r of (webOf(lang)?.meaning ? Object.values(webOf(lang)!.meaning) : []) as Array<{ evidence?: Array<{ source: string }> }>) {
+        if (r.evidence?.length) expect(evidenceRefs(lang, r.evidence as never).length, lang).toBeGreaterThan(0)
+      }
     }
   })
 
