@@ -13,8 +13,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "As-Samad is the One whom all things seek in all their needs."
   },
   {
    "id": "name-2.meaning",
@@ -25,7 +26,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-หะฟีซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-3.meaning",
@@ -36,7 +38,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-ละฏีฟ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-4.meaning",
@@ -46,8 +49,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ash-Shāfī is Allah alone; there is no healing other than His healing."
   },
   {
    "id": "name-5.meaning",
@@ -57,8 +61,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Wakīl manages the affairs of the things He created with His knowledge, power and wisdom."
   },
   {
    "id": "name-6.meaning",
@@ -68,8 +73,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ash-Shakūr accepts a small deed done with sincerity, and forgives many mistakes."
   },
   {
    "id": "name-7.meaning",
@@ -79,8 +85,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Jabbār heals broken hearts, makes the poor rich, and gives ease to the one in hardship."
   },
   {
    "id": "name-8.meaning",
@@ -90,8 +97,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Ghafūr forgives sins, and accepts the repentance of everyone who repents."
   },
   {
    "id": "name-9.meaning",
@@ -101,8 +109,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qarīb is near to everyone by His knowledge and by His encompassing."
   },
   {
    "id": "name-10.meaning",
@@ -112,8 +121,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Allah is the One worthy of worship whom hearts love and worship, because of His perfection."
   },
   {
    "id": "name-11.meaning",
@@ -123,8 +133,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Ahad is One in perfection; there is nothing like Him and none equal to Him."
   },
   {
    "id": "name-12.meaning",
@@ -134,8 +145,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Aʿlā has all highness: the highness of Himself, the highness of rank, and the highness of power."
   },
   {
    "id": "name-13.meaning",
@@ -146,7 +158,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อักเราะม» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-14.meaning",
@@ -156,8 +169,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Ilāh is the One who alone is worthy of worship, because He is perfect in all His attributes."
   },
   {
    "id": "name-15.meaning",
@@ -176,7 +190,7 @@
      "source": "kept in Arabic: no th text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อัววัล» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-16.meaning",
@@ -186,8 +200,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس بعده شيء",
@@ -195,7 +209,8 @@
      "source": "kept in Arabic: no th text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: [Arabic kept: \"nothing is after Him\"]. He endures, and all things pass away."
   },
   {
    "id": "name-17.meaning",
@@ -205,8 +220,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس فوقه شيء",
@@ -214,7 +229,8 @@
      "source": "kept in Arabic: no th text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: [Arabic kept: \"nothing is above Him\"]. He is supremely high above all things."
   },
   {
    "id": "name-18.meaning",
@@ -224,8 +240,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Bātin is the One from whom nothing is hidden; He knows what is in hearts, what is concealed, and its fine details."
   },
   {
    "id": "name-19.meaning",
@@ -235,8 +252,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Bāriʾ is the One who brings what He decreed out into existence; then the created thing comes to be after it never was."
   },
   {
    "id": "name-20.meaning",
@@ -246,8 +264,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Barr is the One whose goodness covers all things; so every blessing, open or hidden, is a trace of His goodness."
   },
   {
    "id": "name-21.meaning",
@@ -257,8 +276,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Basīr sees all things, however small or hidden, in the earth and in the heavens."
   },
   {
    "id": "name-22.meaning",
@@ -269,7 +289,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัต-ตัววาบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-23.meaning",
@@ -280,7 +301,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-หาฟิซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-24.meaning",
@@ -290,8 +312,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hasīb knows the deeds of His servants, small and great, and repays them accordingly."
   },
   {
    "id": "name-25.meaning",
@@ -301,8 +324,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Allah is Al-Haqq, meaning the Truth: He exists without ceasing, perfect in attributes, and nothing exists except through Him."
   },
   {
    "id": "name-26.meaning",
@@ -312,8 +336,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them."
   },
   {
    "id": "name-27.meaning",
@@ -323,8 +348,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hakīm creates nothing in vain, and lays down no ruling without benefit."
   },
   {
    "id": "name-28.meaning",
@@ -334,8 +360,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Halīm does not hasten to punish the disobedient, but gives them time so that they repent."
   },
   {
    "id": "name-29.meaning",
@@ -345,8 +372,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hamīd is the One praised in Himself, His names, attributes and acts."
   },
   {
    "id": "name-30.meaning",
@@ -356,8 +384,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hayy: His life is perfect; no deficiency comes to it."
   },
   {
    "id": "name-31.meaning",
@@ -367,8 +396,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qayyūm subsists by Himself, and needs no one."
   },
   {
    "id": "name-32.meaning",
@@ -378,8 +408,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Khabīr knows the apparent and the hidden, past, present and future; so nothing is hidden from Him."
   },
   {
    "id": "name-33.meaning",
@@ -389,8 +420,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Khāliq is the One who created all existing things, and arranged them with His wisdom."
   },
   {
    "id": "name-34.meaning",
@@ -400,8 +432,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Khallāq is the Creator of every created thing; He creates abundantly."
   },
   {
    "id": "name-35.meaning",
@@ -412,7 +445,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะอูฟ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-36.meaning",
@@ -422,8 +456,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ar-Rahmān: His mercy is vast, covering every created thing."
   },
   {
    "id": "name-37.meaning",
@@ -433,8 +468,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ar-Rahīm is merciful to His servants, and has recorded complete mercy for those who fear Him and follow His messengers."
   },
   {
    "id": "name-38.meaning",
@@ -445,7 +481,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะซซาก» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-39.meaning",
@@ -455,8 +492,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ar-Raqīb knows what is in hearts and everything people do."
   },
   {
    "id": "name-40.meaning",
@@ -466,8 +504,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "As-Salām is free of every defect and deficiency."
   },
   {
    "id": "name-41.meaning",
@@ -477,8 +516,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "As-Samīʿ hears all voices, in every language, however different people's needs may be."
   },
   {
    "id": "name-42.meaning",
@@ -488,8 +528,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ash-Shākir accepts a small sincere deed and gives a great reward in return."
   },
   {
    "id": "name-43.meaning",
@@ -499,8 +540,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ash-Shahīd is aware of everything; He hears every voice and sees everything that exists."
   },
   {
    "id": "name-44.meaning",
@@ -510,8 +552,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-ʿĀlim knows the unseen and the manifest: what is hidden from people and what they see."
   },
   {
    "id": "name-45.meaning",
@@ -522,7 +565,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-อะซีซ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-46.meaning",
@@ -532,8 +576,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-ʿAzīm has all the attributes of greatness, exaltedness and glory."
   },
   {
    "id": "name-47.meaning",
@@ -543,8 +588,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-ʿAfuww has always pardoned His servants and forgiven them."
   },
   {
    "id": "name-48.meaning",
@@ -554,8 +600,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-ʿAlīm knows everything, in every place and every time."
   },
   {
    "id": "name-49.meaning",
@@ -565,8 +612,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-ʿAliyy is exalted in Himself above His Throne, exalted in power over all created things, exalted in rank because of the perfection of His attributes."
   },
   {
    "id": "name-50.meaning",
@@ -576,8 +624,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ผู้ลุแก่โทษ และศรัทธา และประกอบการดี จากนั้นแล้วยึดมั่นอยู่ในทางนำ",
@@ -585,7 +633,8 @@
      "source": "QuranEnc Rowwad Translation Center v1.0.1 (thai_rwwad), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār greatly forgives «the one who repents, believes and does good, and then holds firmly to the guidance»."
   },
   {
    "id": "name-51.meaning",
@@ -595,8 +644,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Ghaniyy needs no one in anything, and His richness is perfect in every respect."
   },
   {
    "id": "name-52.meaning",
@@ -606,8 +656,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Fattāh judges between His servants with truth."
   },
   {
    "id": "name-53.meaning",
@@ -617,8 +668,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qādir: nothing renders Him incapable, and His power is perfect."
   },
   {
    "id": "name-54.meaning",
@@ -628,8 +680,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qāhir: nothing moves or stays still except by His will."
   },
   {
    "id": "name-55.meaning",
@@ -640,7 +693,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-กุดดูส์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-56.meaning",
@@ -650,8 +704,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qadīr has perfect power; by that power He brought things into being and manages them."
   },
   {
    "id": "name-57.meaning",
@@ -661,8 +716,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qawiyy has all strength, and no one has strength except through Him."
   },
   {
    "id": "name-58.meaning",
@@ -672,8 +728,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qahhār has prevailed over everything; so the created things humble themselves before Him."
   },
   {
    "id": "name-59.meaning",
@@ -683,8 +740,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Kabīr has greatness in Himself and His attributes."
   },
   {
    "id": "name-60.meaning",
@@ -694,8 +752,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Karīm has much good; He gives to both the grateful and the disbeliever."
   },
   {
    "id": "name-61.meaning",
@@ -705,8 +764,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muʾmin is the One who confirmed the truth of His messengers with clear signs and proofs."
   },
   {
    "id": "name-62.meaning",
@@ -716,8 +776,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Mutaʿāl is exalted above all created things in Himself, His power and His dominance."
   },
   {
    "id": "name-63.meaning",
@@ -727,8 +788,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Mutakabbir is pure of every evil, defect and deficiency, because of His greatness and exaltedness."
   },
   {
    "id": "name-64.meaning",
@@ -738,8 +800,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Matīn is supremely strong; He has all strength and power."
   },
   {
    "id": "name-65.meaning",
@@ -749,8 +812,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Mujīb answers the supplication of the one who supplicates to Him, and gives to the one who asks of Him."
   },
   {
    "id": "name-66.meaning",
@@ -760,8 +824,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Majīd has great glory, which is the greatness and vastness of His attributes."
   },
   {
    "id": "name-67.meaning",
@@ -772,7 +837,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มุหีฏ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-68.meaning",
@@ -783,7 +849,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มุเศาะววิร» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-69.meaning",
@@ -793,8 +860,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muqtadir has perfect power; He does what He wills."
   },
   {
    "id": "name-70.meaning",
@@ -804,8 +872,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muqīt sends food and provision to reach each created thing."
   },
   {
    "id": "name-71.meaning",
@@ -815,8 +884,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Malik has all dominion; He disposes of what He created and of His command as He wills."
   },
   {
    "id": "name-72.meaning",
@@ -826,8 +896,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Malīk is the great King, who created and decreed all things."
   },
   {
    "id": "name-73.meaning",
@@ -838,7 +909,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-มัวลา» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-74.meaning",
@@ -848,8 +920,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muhaymin knows hidden matters and what breasts conceal."
   },
   {
    "id": "name-75.meaning",
@@ -859,8 +932,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "An-Nasīr helps His servants against their enemies, and drives away from them what they hate."
   },
   {
    "id": "name-76.meaning",
@@ -870,8 +944,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Wāhid is One in Himself, His attributes and His acts; He has no partner."
   },
   {
    "id": "name-77.meaning",
@@ -882,7 +957,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-วาริษ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-78.meaning",
@@ -892,8 +968,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Wāsiʿ: His attributes are vast; no one can count His praise."
   },
   {
    "id": "name-79.meaning",
@@ -903,8 +980,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Wadūd loves His messengers and His friends, and they love Him more than anything."
   },
   {
    "id": "name-80.meaning",
@@ -914,8 +992,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Waliyy looks after the affairs of His servants, and manages the interests of their religion and their world."
   },
   {
    "id": "name-81.meaning",
@@ -925,8 +1004,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Wahhāb is vast in giving; He grants many gifts."
   },
   {
    "id": "name-82.meaning",
@@ -936,8 +1016,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Jamīl is beautiful in Himself, His names, attributes and acts."
   },
   {
    "id": "name-83.meaning",
@@ -947,8 +1028,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Jawād: His generosity covers all created things, and He filled them with His favour and kindness."
   },
   {
    "id": "name-84.meaning",
@@ -958,8 +1040,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hakam judges between His servants with justice; so He wrongs no one, even by an atom."
   },
   {
    "id": "name-85.meaning",
@@ -969,8 +1052,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "يحب الحياء والستر",
@@ -978,7 +1061,8 @@
      "source": "kept in Arabic: no th text of the hadith in the app's data (HadeethEnc #8292)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: [Arabic kept: \"He loves modesty and covering\"]."
   },
   {
    "id": "name-86.meaning",
@@ -989,7 +1073,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัร-เราะบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-87.meaning",
@@ -999,19 +1084,23 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ar-Rafīq is gentle with His servants, wills ease for them, and does not compel them beyond their strength."
   },
   {
    "id": "name-88.meaning",
    "n": 88,
    "ar": "السبوح هو الذي يُسبَّح ويُنزَّه عن كل نقص.",
-   "tr": "อัส-สุบบูห์ คือผู้ที่ได้รับการสรรเสริญและถูกชำระให้บริสุทธิ์จากทุกข้อบกพร่อง",
+   "tr": "อัส-สุบบูห์ คือผู้ที่ได้รับการสรรเสริญ และได้รับการยกย่องว่าบริสุทธิ์จากทุกข้อบกพร่อง",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "trBefore": "อัส-สุบบูห์ คือผู้ที่ได้รับการสรรเสริญและถูกชำระให้บริสุทธิ์จากทุกข้อบกพร่อง",
+   "reviewNote": "fixed in review (claude-opus-5-5, batch 2, 2026-11-19): «ถูกชำระให้บริสุทธิ์» («is cleansed to be pure», as if of something) now «ได้รับการยกย่องว่าบริสุทธิ์» («is extolled as pure») for «يُنزَّه»",
+   "back": "As-Subbūh is the One who is praised, and extolled as pure of every defect."
   },
   {
    "id": "name-89.meaning",
@@ -1021,8 +1110,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "As-Sayyid is Allah; He has complete mastery over created things, and they are His servants."
   },
   {
    "id": "name-90.meaning",
@@ -1033,7 +1123,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัฏ-เฏาะยยิบ» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-91.meaning",
@@ -1044,7 +1135,8 @@
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the meaning is faithful, but the name «อัล-กอบิฎ์ / อัล-บาสิฏ์» is written by the Thai column, which this review failed (data/names-pron.json review.Thai); respell after the scheme is fixed, then review again"
   },
   {
    "id": "name-92.meaning",
@@ -1054,8 +1146,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allah brings forward whom He wills and puts later whom He wills, by His wisdom."
   },
   {
    "id": "name-93.meaning",
@@ -1065,8 +1158,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ไม่มีใครสามารถยับยั้งสิ่งที่พระองค์มอบให้ได้ และไม่มีใครสามารถมอบให้ในสิ่งที่พระองค์ทรงยับยั้งได้",
@@ -1074,7 +1167,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), th text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «no one can hold back what You give, and no one can give what You hold back»."
   },
   {
    "id": "name-94.meaning",
@@ -1084,8 +1178,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Mannān always does good; He gives abundantly."
   },
   {
    "id": "name-95.meaning",
@@ -1095,8 +1190,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Witr is the One who has no partner."
   },
   {
    "id": "name-96.meaning",
@@ -1106,8 +1202,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "As-Sittīr conceals the faults of His servants, and loves concealing."
   },
   {
    "id": "name-97.meaning",
@@ -1117,8 +1214,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Hafiyy is the One merciful and kind to His servant, who cares for him attentively."
   },
   {
    "id": "name-98.meaning",
@@ -1128,8 +1226,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muhsin is the One who gives favour and kindness to created things, merciful to them."
   },
   {
    "id": "name-99.meaning",
@@ -1139,8 +1238,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Māniʿ withholds from whom He wills by His wisdom and mercy, just as He gives to whom He wills."
   }
  ]
 }
