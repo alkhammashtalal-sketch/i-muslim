@@ -643,8 +643,11 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
         // a hadith kept in Arabic (decisions-1.3 #31) is the Muyassar's own bytes: the script is read without it
         const hq = r.hadithQuotes ?? []
         if (hq.length) {
-          expect([null, 'not_target_language'], `${lang} ${r.id}`).toContain(g.rejected)
-          expect(languageCheck(withoutHadith(r.sentences.join(' '), hq), lang), `${lang} ${r.id}`).toBeNull()
+          // review 30 / batch 31: a kept hadith's reference («(HadeethEnc N: url)») is Latin in Urdu, bn and hi: read without it too
+          const noRef = (x: string) => x.replace(/\(HadeethEnc \d+: https?:\/\/[^\s)]+\)/g, ' ')
+          const g2 = alignedCheck({ sentences: (await sentencesForGuard(r, lang)).map(noRef) }, splitSentences(r.ar), lang, [ayah.get(r.id) ?? ''])
+          expect([null, 'not_target_language'], `${lang} ${r.id}`).toContain(g2.rejected)
+          expect(languageCheck(noRef(withoutHadith(r.sentences.join(' '), hq)), lang), `${lang} ${r.id}`).toBeNull()
         } else if ((r.humanQuotes ?? []).length) {
           // decision 47: the sentence-length guard is read without an exempt human quote (the checker does that); the rest of the guard stands
           const cut = r.sentences.map((x) => (r.humanQuotes ?? []).reduce((a, q) => a.split(q.text).join(' '), x))

@@ -413,6 +413,13 @@ export function muyassarTerms(ar, text, entries) {
 /** `glossaryTerms` of a row: the terms found in the Arabic and rendered in the translation, sorted. */
 export const muyassarGlossaryTerms = (ar, text, entries) => [...new Set(muyassarTerms(ar, text, entries).flatMap((o) => o.rendered))].sort()
 
+let quranScanCache = null
+/** Decision 156: the Quran's 6-word runs, loaded once (muyassar-quran-scan.mjs). */
+async function loadQuranScan() {
+  quranScanCache ??= (await import('./muyassar-quran-scan.mjs')).loadQuran()
+  return quranScanCache
+}
+
 let normalizeArabicFn = null
 async function normalizer() {
   normalizeArabicFn ??= (await import(new URL('../../worker/src/lib/normalize.ts', import.meta.url).href)).normalizeArabic
@@ -728,6 +735,18 @@ export async function checkMuyassarRow(row, lang, ctx) {
       else err(msg)
     }
   }
+  // decision 156: six or more words of the Muyassar's Arabic that are an ayah's wording in another sura, with no quote marker, are
+  // still the ayah's wording: quoted, never translated. An error in a new or changed row, a warning in a published one as it is.
+  const qscan = ctx.quranScan ? await ctx.quranScan() : null
+  if (qscan) {
+    const { rowRuns } = await import('./muyassar-quran-scan.mjs')
+    const pub = ctx.publishedText?.(row.id)
+    for (const r of rowRuns({ id: row.id, ar: row.ar, text, partialQuotes: row.partialQuotes, humanQuotes: row.humanQuotes }, qscan)) {
+      const msg = `«${r.words.join(' ')}» (${r.words.length} words) is also ayah wording of ${r.refs.join(', ')}: with no quote marker it is still the ayah's wording, quoted, never translated (decision 156)`
+      if (pub === text) warnings.push(`${where}: ${msg} [published]`)
+      else err(msg)
+    }
+  }
   const arOut = withoutHadith(row.ar, hq6)
   const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
   // decision 47: the whole-text length ratio is the same length guard, read without the exempt quotes (and the quoted Arabic)
@@ -862,7 +881,7 @@ export async function muyassarContext(lang) {
     const f = m && P(`web/public/explain/${lang}/${m[1]}_${m[2]}.json`)
     return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).text : null
   }
-  return { gl: glossaryOf(lang), publishedText: published, hadithScan: loadHadithScan, source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
+  return { gl: glossaryOf(lang), publishedText: published, hadithScan: loadHadithScan, quranScan: loadQuranScan, source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
 }
 
 /** Check data/method2/muyassar/<lang>.json for each language that has one. */

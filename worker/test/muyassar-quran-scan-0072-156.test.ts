@@ -1,0 +1,78 @@
+// Decision 156: six or more words of the Muyassar's Arabic that are an ayah's wording in another sura, with no quote marker,
+// are still ayah wording: quoted, never translated (scripts/translate/muyassar-quran-scan.mjs, and check.mjs for a row).
+// Made-up Arabic words stand for the ayat (not source texts); one test reads the real data when it is there.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+// @ts-expect-error a plain .mjs script
+import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran } from '../../scripts/translate/muyassar-quran-scan.mjs'
+// @ts-expect-error a plain .mjs script
+import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const rows = [
+  { sura: 2, aya: 1, text: 'اول ثاني ثالث رابع خامس سادس سابع' },
+  { sura: 2, aya: 2, text: 'ثامن تاسع عاشر' },
+  { sura: 9, aya: 1, text: 'كلمة اولى كلمة ثانيه كلمة ثالثه كلمة رابعه' },
+]
+const idx = quranRunIndex(rows)
+
+describe('A1 batch 31 (decision 156): the Muyassar against the whole Quran', () => {
+  it('indexes six-word keys that run on across the ayat of a sura, and not across suras', () => {
+    expect(idx.get('اول ثاني ثالث رابع خامس سادس')).toEqual(new Set(['2:1']))
+    expect(idx.get('ثالث رابع خامس سادس سابع ثامن')).toEqual(new Set(['2:1', '2:2']))
+    expect([...idx.keys()].some((k) => k.includes('عاشر') && k.includes('كلمة'))).toBe(false)
+  })
+
+  it('finds a run of six words that is an ayah of another sura, however far it runs on', () => {
+    const ar = 'وقال لهم اول ثاني ثالث رابع خامس سادس سابع ثم ذهبوا'
+    const runs = crossSuraRuns(ar, '9:5', idx)
+    expect(runs).toHaveLength(1)
+    expect(runs[0].words.join(' ')).toBe('اول ثاني ثالث رابع خامس سادس سابع')
+    expect(runs[0].refs).toEqual(['2:1'])
+  })
+
+  it('leaves out five words, a run in the row\'s own sura, and a run made only of the ayat the text explains', () => {
+    expect(crossSuraRuns('اول ثاني ثالث رابع خامس', '9:5', idx)).toEqual([])
+    expect(crossSuraRuns('اول ثاني ثالث رابع خامس سادس', '2:7', idx)).toEqual([])
+    const own = new Set('اول ثاني ثالث رابع خامس سادس'.split(' '))
+    expect(crossSuraRuns('اول ثاني ثالث رابع خامس سادس', '9:5', idx, { ownWords: own })).toEqual([])
+  })
+
+  it('leaves out a run the row quotes: a partial quote, a human quote of that ayah, or the Arabic bytes kept', () => {
+    const ayahText = (ref: string) => rows.find((r) => `${r.sura}:${r.aya}` === ref)?.text
+    const q = { idx, ayahText, ownWordsOf: () => new Set<string>() }
+    const ar = 'قال اول ثاني ثالث رابع خامس سادس سابع'
+    const base = { id: 'quran:9:5', ar, text: 'Er sagte: (awwal thani …).' }
+    expect(rowRuns(base, q)).toHaveLength(1)
+    expect(rowRuns({ ...base, partialQuotes: [{ ref: '2:1', ar: 'اول ثاني ثالث رابع خامس سادس سابع' }] }, q)).toEqual([])
+    expect(rowRuns({ ...base, humanQuotes: [{ kind: 'ayah', ref: '2:1' }] }, q)).toEqual([])
+    expect(rowRuns({ ...base, text: 'Er sagte: اول ثاني ثالث رابع خامس سادس سابع.' }, q)).toEqual([])
+    expect(quotedSpans({ partialQuotes: ['2:1'] }, ayahText)[0].words).toHaveLength(7)
+  })
+
+  it('the row checker: an error in a new or changed row, a warning in a published one as it is', async () => {
+    const AR = 'وقال اول ثاني ثالث رابع خامس سادس سابع لقومه.'
+    const DE = ['Und er sagte zu seinem Volk etwas, das sie nicht verstanden und das sie ablehnten.']
+    const ayahText = (ref: string) => rows.find((r) => `${r.sura}:${r.aya}` === ref)?.text
+    const gl = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/translate/glossary/de.json'), 'utf8'))
+    const row = { id: 'quran:1:1', ar: AR, sentences: DE, text: DE[0], backSentences: ['And he said to his people something that they did not understand and that they rejected.'], backTranslation: 'And he said to his people something that they did not understand and that they rejected.', glossaryTerms: muyassarGlossaryTerms(AR, DE[0], muyassarEntries(gl)), mark: 'machine', label: 'ترجمة آلية', status: 'draft', reviewer: null }
+    const ctx = (published: string | null) => ({ gl, source: () => AR, ayah: () => ({ ar: 'نص', en: null }), scope: new Set(['quran:1:1']), publishedText: () => published, quranScan: async () => ({ idx, ayahText, ownWordsOf: () => new Set<string>() }) })
+    const changed = (await checkMuyassarRow(row, 'de', ctx(null))) as { errors: string[]; warnings: string[] }
+    expect(changed.errors.join()).toMatch(/also ayah wording of 2:1.*decision 156/)
+    const pub = (await checkMuyassarRow(row, 'de', ctx(DE[0]))) as { errors: string[]; warnings: string[] }
+    expect(pub.errors.join()).not.toMatch(/decision 156/)
+    expect(pub.warnings.join()).toMatch(/decision 156.*\[published\]/)
+    const quoted = { ...row, partialQuotes: [{ ref: '2:1', ar: 'اول ثاني ثالث رابع خامس سادس سابع' }] }
+    expect(((await checkMuyassarRow(quoted, 'de', ctx(null))) as { errors: string[] }).errors.join()).not.toMatch(/decision 156/)
+  })
+
+  it('writes a report per language, and finds the named cases in the real data (43:40 against 2:272)', () => {
+    expect(reportMd({ de: { scanned: 2, found: [{ id: 'quran:9:5', where: 'published', runs: [{ run: 'اول ثاني', words: 6, refs: ['2:1'] }] }] } })).toMatch(/## de\n\n- 9:5 \(published\): «اول ثاني» \(6 words\), also 2:1/)
+    if (!fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))) return
+    const q = loadQuran()
+    const muy = q.muyassar.get('quran:43:40') as string
+    const runs = crossSuraRuns(muy, '43:40', q.idx)
+    expect(runs.some((r: { refs: string[] }) => r.refs.includes('2:272'))).toBe(true)
+  })
+})
