@@ -2118,6 +2118,20 @@
    "render": "इसमाईल",
    "back": "Ismail",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (14:39)"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "वहब बिन मुनब्बिह",
+   "back": "Wahb ibn Munabbih",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, quoted in the card of al-Quddus"
+  },
+  "name.mujahidshort": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "मुजाहिद",
+   "back": "Mujahid",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, quoted in the card of al-Quddus"
   }
  },
  "templates": {
