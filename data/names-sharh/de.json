@@ -520,7 +520,7 @@
      "tr": "Al-Jabbār, Al-Mutakabbir, das heißt: Der, dem allein die Übergewalt zukommt und dem allein das Hochsein gemäß Seiner Größe zukommt"
     },
     "deep.6": {
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
     },
     "deep.7": {
      "tr": "Zur Vollkommenheit ihres Schönstseins gehört, dass Er nur mit ihnen angerufen wird; deshalb sagte Er: «so ruft Ihn damit an». Das umfasst die Anrufung der Anbetung und die Anrufung der Bitte: In jedem Anliegen wird Er mit dem angerufen, was zu diesem Anliegen passt.",
@@ -780,17 +780,13 @@
      "tr": "Dann hob Er das Gebet besonders hervor, obwohl es in der Anbetung enthalten ist, wegen seines Vorzugs und seiner Würde und weil es die Dienerschaft des Herzens, der Zunge und der Glieder einschließt."
     },
     "deep.3": {
-     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «لا إله إلا الله، وحده لا شريك له»",
+     "tr": "Dies ist die erste Pflicht der Mündigen, nämlich zu wissen: «Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا إله إلا الله، وحده لا شريك له",
-       "source": "hadith:3008",
-       "en": {
-        "text": "There is no god but Allah, alone without any partner",
-        "source": "hadeethenc:3008",
-        "translator": "HadeethEnc"
-       }
+       "kind": "human",
+       "text": "Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er",
+       "source": "hadith:6203",
+       "translator": "HadeethEnc"
       }
      ]
     },
@@ -4645,7 +4641,7 @@
      "tr": "Al-Mutakabbir, erhaben über das Übel, den Mangel und die Fehler wegen Seiner Größe und Seiner Hoheit"
     },
     "meaning.1": {
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
     },
     "meaning.2": {
      "tr": "Al-Jabbār, Al-Mutakabbir, das heißt: Der, dem allein die Übergewalt zukommt und dem allein das Hochsein gemäß Seiner Größe zukommt"
@@ -7077,7 +7073,29 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
+     "tr": "«وهو وتر», das heißt: Allah ist einer, ohne Teilhaber. Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وهو وتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He is One",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -7089,9 +7107,33 @@
      }
     },
     "easy.1": {
-     "tr": "Und Er liebt das Ungerade bei vielen Taten und Gehorsamswerken.",
+     "tr": "Und Er «يحب الوتر» bei vielen Taten und Gehorsamswerken.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
+      "tr": "Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يحب الوتر",
+        "source": "hadith:10416",
+        "en": {
+         "text": "He loves odd numbers",
+         "source": "hadeethenc:10416",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.2": {
