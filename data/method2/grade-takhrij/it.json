@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 400,
-  "reviewed": 399,
+  "reviewed": 400,
   "freeNotes": 45,
   "untranslated": 0,
   "humanGrade": 275,
@@ -2973,8 +2973,8 @@
    "backTranslation": "Narrated by the two imams of the hadith scholars, Abu Abdullah Muhammad ibn Isma'il ibn Ibrahim ibn al-Mughirah ibn Bardizbah al-Bukhari, and Abu al-Husayn Muslim ibn al-Hajjaj ibn Muslim al-Qushayri al-Naysaburi, in their two Sahihs, the most authentic books ever compiled",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "sonnet-independent",
    "mark": "machine",
    "uses": 1
   },

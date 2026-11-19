@@ -29,6 +29,10 @@
    "names": 99,
    "complete": 98
   },
+  "vi": {
+   "names": 99,
+   "complete": 95
+  },
   "pt": {
    "names": 99,
    "complete": 95
@@ -52,6 +56,10 @@
   "ur": {
    "names": 99,
    "complete": 99
+  },
+  "fa": {
+   "names": 99,
+   "complete": 98
   }
  }
 }
