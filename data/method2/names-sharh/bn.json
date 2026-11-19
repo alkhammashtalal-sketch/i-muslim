@@ -26363,15 +26363,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "আর তিনি বিতর (বেজোড়), অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-     "quotes": [],
-     "back": "And He is Witr (single), that is: Allah is One, with no partner; He loves the witr (odd), that is: He prefers it in deeds and in many acts of obedience.",
+     "tr": "আর তিনি বিতর (বেজোড়), অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; «তিনি বিতরকে (বিজোড়কে) ভালবাসেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "তিনি বিতরকে (বিজোড়কে) ভালবাসেন",
+       "source": "hadith:11271",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "back": "He is Witr, that is: Allah is one, with no partner; He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He is witr (odd, single), that is: Allah is one, with no partner; He loves witr, meaning He gives it preference in deeds and many acts of obedience"
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.meaning.1",
@@ -26440,16 +26446,22 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-      "quotes": []
+      "tr": "«তিনি বিতরকে (বিজোড়কে) ভালবাসেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "তিনি বিতরকে (বিজোড়কে) ভালবাসেন",
+        "source": "hadith:11271",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience.",
+     "back": "And He loves the odd in many deeds and acts of obedience. (basis: He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.easy.2",

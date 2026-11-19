@@ -26261,15 +26261,25 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Dan Dia witr (ganjil), iaitu: Allah itu esa tiada sekutu bagi-Nya, Dia menyukai yang ganjil (al-witr), bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
-     "quotes": [],
+     "tr": "Dan Dia witr (ganjil), iaitu: Allah itu esa tiada sekutu bagi-Nya, Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:11271",
+       "en": {
+        "text": "loves what is Witr (single, odd)",
+        "source": "hadeethenc:11271",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "back": "He is Witr, that is: Allah is one, with no partner; He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "And He is witr (odd, single), that is: Allah is one with no partner; He loves the odd (al-witr), meaning: He prefers it in deeds and many acts of obedience",
-     "translatorBack": "And He is witr (odd), that is: Allah is one with no partner, He loves the odd (al-witr), meaning: He prefers it in deeds and many acts of obedience"
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.meaning.1",
@@ -26338,15 +26348,26 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Dia menyukai yang ganjil (al-witr), bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
-      "quotes": []
+      "tr": "Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يحب الوتر",
+        "source": "hadith:11271",
+        "en": {
+         "text": "loves what is Witr (single, odd)",
+         "source": "hadeethenc:11271",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      },
+     "back": "And He loves the odd (al-witr) in many deeds and acts of obedience. (basis: He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "And He loves the odd (al-witr) in many deeds and acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.easy.2",

@@ -3103,31 +3103,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya14.html",
-     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «لا إله إلا الله، وحده لا شريك له»",
+     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا إله إلا الله، وحده لا شريك له",
-       "source": "hadith:3008",
-       "en": {
-        "text": "There is no god but Allah, alone without any partner",
-        "source": "hadeethenc:3008",
-        "translator": "HadeethEnc"
-       }
+       "kind": "human",
+       "text": "Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er",
+       "source": "hadith:6203",
+       "translator": "HadeethEnc"
       }
      ],
-     "back": "This is the first duty of those held responsible: to know that «لا إله إلا الله، وحده لا شريك له» (HadeethEnc's English beside it)",
+     "back": "This is the first duty of those held responsible: to know that «There is no deity worthy of worship but Allah, Him alone, He has no partner» (HadeethEnc 6203 in German)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "This is the first obligation of the accountable: to know that «There is no god but Allah, alone without any partner»",
-     "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "item: no German HadeethEnc text of 3008, and ALSO («وحده لا شريك له» → 6203, 6112) is keyed to that run alone, not to this longer run «لا إله إلا الله، وحده لا شريك له», so the Arabic stays with HadeethEnc's English beside it (#135 (ب)); 6203's German says the whole formula, so an ALSO entry for this run would let it be quoted (sharh-runs, not ours to change)"
-     }
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-10.deep.4",
@@ -27281,20 +27271,25 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
-     "quotes": [],
-     "back": "He is Witr, that is: Allah is one, without partner. He loves the odd, that is: He prefers it in deeds and many acts of obedience",
+     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:11271",
+       "en": {
+        "text": "loves what is Witr (single, odd)",
+        "source": "hadeethenc:11271",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
+     "back": "He is Witr, that is: Allah is one, with no partner; He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience",
-     "review": {
-      "status": "pass",
-      "fixed": false,
-      "note": "item: «يحب الوتر» is two words of the hadith «إن الله وتر يحب الوتر», below the run length and translated in every reviewed language; #161 forced the two-word «السيد الله» as the Prophet's whole answer, which this is not (for Talal, if it should be forced too)"
-     }
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.meaning.1",
@@ -27363,16 +27358,26 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
-      "quotes": []
+      "tr": "Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يحب الوتر",
+        "source": "hadith:11271",
+        "en": {
+         "text": "loves what is Witr (single, odd)",
+         "source": "hadeethenc:11271",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience.",
+     "back": "And He loves the odd in many deeds and acts of obedience. (basis: He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.easy.2",
