@@ -4009,6 +4009,230 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:40",
+   "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
+   "sentences": [
+    "Zacarias disse, alegre e admirado: Senhor meu, como terei um rapaz, se a velhice já me atingiu em toda a sua medida e a minha mulher é estéril e não dá à luz?",
+    "Ele disse: Assim Allah faz o que quer dos atos maravilhosos que contrariam o costume."
+   ],
+   "text": "Zacarias disse, alegre e admirado: Senhor meu, como terei um rapaz, se a velhice já me atingiu em toda a sua medida e a minha mulher é estéril e não dá à luz? Ele disse: Assim Allah faz o que quer dos atos maravilhosos que contrariam o costume.",
+   "backSentences": [
+    "Zechariah said, joyful and astonished: My Lord, how shall I have a boy, when old age has already reached me to its full extent and my wife is barren and does not bear?",
+    "He said: Thus Allah does what He wills of the marvelous acts that go against custom."
+   ],
+   "backTranslation": "Zechariah said, joyful and astonished: My Lord, how shall I have a boy, when old age has already reached me to its full extent and my wife is barren and does not bear? He said: Thus Allah does what He wills of the marvelous acts that go against custom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:42",
+   "ar": "واذكر -أيها الرسول- حين قالت الملائكة: يا مريم إن الله اختاركِ لطاعته وطهَّركِ من الأخلاق الرذيلة، واختاركِ على نساء العالمين في زمانك.",
+   "sentences": [
+    "E recorda – ó Mensageiro – de quando “os anjos disseram: \"Ó Maria! Por certo, Allah” [3:42, tradução do significado, Nasr] te escolheu para a Sua obediência, te purificou das condutas vis e te escolheu sobre as mulheres dos mundos no teu tempo."
+   ],
+   "text": "E recorda – ó Mensageiro – de quando “os anjos disseram: \"Ó Maria! Por certo, Allah” [3:42, tradução do significado, Nasr] te escolheu para a Sua obediência, te purificou das condutas vis e te escolheu sobre as mulheres dos mundos no teu tempo.",
+   "backSentences": [
+    "And remember – O Messenger – when \"the angels said: \"O Mary, indeed Allah\" [3:42, translation of the meaning, Nasr] chose you for His obedience, purified you of the base conduct and chose you over the women of the worlds in your time."
+   ],
+   "backTranslation": "And remember – O Messenger – when \"the angels said: \"O Mary, indeed Allah\" [3:42, translation of the meaning, Nasr] chose you for His obedience, purified you of the base conduct and chose you over the women of the worlds in your time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:42",
+     "sura": 3,
+     "aya": 42,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "os anjos disseram: \"Ó Maria! Por certo, Allah",
+     "ar": "قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:45",
+   "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
+   "sentences": [
+    "E tu não estavas ali – ó Profeta de Allah – quando “os anjos disseram: \"Ó Maria! Por certo, Allah te alvissara” [3:45, tradução do significado, Nasr] um filho cuja existência será por uma palavra de Allah, isto é, Ele lhe diz: (Kun), e ele passa a ser; o seu nome é o Messias, Jesus, filho de Maria, que tem grande honra no mundo e na Outra Vida e está entre os achegados a Allah no Dia da Ressurreição."
+   ],
+   "text": "E tu não estavas ali – ó Profeta de Allah – quando “os anjos disseram: \"Ó Maria! Por certo, Allah te alvissara” [3:45, tradução do significado, Nasr] um filho cuja existência será por uma palavra de Allah, isto é, Ele lhe diz: (Kun), e ele passa a ser; o seu nome é o Messias, Jesus, filho de Maria, que tem grande honra no mundo e na Outra Vida e está entre os achegados a Allah no Dia da Ressurreição.",
+   "backSentences": [
+    "And you were not there – O Prophet of Allah – when \"the angels said: \"O Mary, indeed Allah gives you glad tidings\" [3:45, translation of the meaning, Nasr] of a son whose existence will be by a word of Allah, that is, He says to him: (Kun), and he comes to be; his name is the Messiah, Jesus, son of Mary, who has great honor in this world and the Hereafter and is among those brought near to Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "And you were not there – O Prophet of Allah – when \"the angels said: \"O Mary, indeed Allah gives you glad tidings\" [3:45, translation of the meaning, Nasr] of a son whose existence will be by a word of Allah, that is, He says to him: (Kun), and he comes to be; his name is the Messiah, Jesus, son of Mary, who has great honor in this world and the Hereafter and is among those brought near to Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.isa",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:45",
+     "sura": 3,
+     "aya": 45,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "os anjos disseram: \"Ó Maria! Por certo, Allah te alvissara",
+     "ar": "قَالَتِ الْمَلَائِكَةُ يَا مَرْيَمُ إِنَّ اللَّهَ يُبَشِّرُكِ",
+     "span": true
+    }
+   ],
+   "partialQuotes": [
+    "3:47"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:46",
+   "ar": "ويكلم الناس في المهد بعد ولادته، وكذلك يكلمهم في حال كهولته بما أوحاه الله إليه. وهذا تكليم النبوَّة والدعوة والإرشاد، وهو معدود من أهل الصلاح والفضل في قوله وعمله.",
+   "sentences": [
+    "E falará aos homens no berço, depois do seu nascimento, e assim lhes falará na sua idade madura com o que Allah lhe revelou.",
+    "E esta é a fala da profecia, da chamada e da orientação, e ele é contado entre os homens de retidão e de excelência nas suas palavras e nos seus atos."
+   ],
+   "text": "E falará aos homens no berço, depois do seu nascimento, e assim lhes falará na sua idade madura com o que Allah lhe revelou. E esta é a fala da profecia, da chamada e da orientação, e ele é contado entre os homens de retidão e de excelência nas suas palavras e nos seus atos.",
+   "backSentences": [
+    "And he will speak to people in the cradle, after his birth, and likewise he will speak to them in his maturity with what Allah revealed to him.",
+    "And this is the speech of prophethood, of calling and of guidance, and he is counted among the people of righteousness and excellence in his words and his deeds."
+   ],
+   "backTranslation": "And he will speak to people in the cradle, after his birth, and likewise he will speak to them in his maturity with what Allah revealed to him. And this is the speech of prophethood, of calling and of guidance, and he is counted among the people of righteousness and excellence in his words and his deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "Maria disse, admirada deste assunto: Como terei um filho, se não tenho marido nem sou depravada?",
+    "O anjo disse-lhe: Isto que te acontece não é improvável para o Deus Todo-Poderoso, que faz existir o que quer a partir do nada; e quando quer fazer existir algo, apenas lhe diz: (Kun), e ele passa a ser."
+   ],
+   "text": "Maria disse, admirada deste assunto: Como terei um filho, se não tenho marido nem sou depravada? O anjo disse-lhe: Isto que te acontece não é improvável para o Deus Todo-Poderoso, que faz existir o que quer a partir do nada; e quando quer fazer existir algo, apenas lhe diz: (Kun), e ele passa a ser.",
+   "backSentences": [
+    "Mary said, astonished at this matter: How shall I have a child when I have no husband and am not unchaste?",
+    "The angel said to her: This that is happening to you is not improbable for the Almighty God, who brings into existence what He wills out of nothing; and when He wants to bring something into existence, He only says to it: (Kun), and it comes to be."
+   ],
+   "backTranslation": "Mary said, astonished at this matter: How shall I have a child when I have no husband and am not unchaste? The angel said to her: This that is happening to you is not improbable for the Almighty God, who brings into existence what He wills out of nothing; and when He wants to bring something into existence, He only says to it: (Kun), and it comes to be.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    "3:47"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:49",
+   "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
+   "sentences": [
+    "E Allah fará dele um Mensageiro para os Filhos de Israel, e ele lhes dirá: Por certo, trouxe-vos um sinal do vosso Senhor que indica que sou enviado por Allah, e é que eu faço para vós, do barro, algo semelhante à forma de um pássaro, e sopro nele, e ele se torna um pássaro verdadeiro com a permissão de Allah; e curo quem nasceu cego e quem tem lepra, e dou a vida a quem estava morto com a permissão de Allah, e informo-vos do que comeis e do que entesourais nas vossas casas da vossa comida.",
+    "Por certo, nestas grandes coisas que não estão ao alcance do poder dos homens há uma prova de que sou o profeta de Allah e o Seu Mensageiro, se acreditais nos argumentos de Allah e nos Seus versículos e reconheceis a Sua unicidade."
+   ],
+   "text": "E Allah fará dele um Mensageiro para os Filhos de Israel, e ele lhes dirá: Por certo, trouxe-vos um sinal do vosso Senhor que indica que sou enviado por Allah, e é que eu faço para vós, do barro, algo semelhante à forma de um pássaro, e sopro nele, e ele se torna um pássaro verdadeiro com a permissão de Allah; e curo quem nasceu cego e quem tem lepra, e dou a vida a quem estava morto com a permissão de Allah, e informo-vos do que comeis e do que entesourais nas vossas casas da vossa comida. Por certo, nestas grandes coisas que não estão ao alcance do poder dos homens há uma prova de que sou o profeta de Allah e o Seu Mensageiro, se acreditais nos argumentos de Allah e nos Seus versículos e reconheceis a Sua unicidade.",
+   "backSentences": [
+    "And Allah will make him a Messenger to the Children of Israel, and he will say to them: Indeed, I have brought you a sign from your Lord that indicates that I am sent by Allah, and it is that I make for you, out of clay, something like the form of a bird, and I breathe into it, and it becomes a real bird by the permission of Allah; and I heal one born blind and one who has leprosy, and I give life to one who was dead by the permission of Allah, and I inform you of what you eat and what you store in your houses of your food.",
+    "Indeed, in these great things that are not within the power of humans there is proof that I am the prophet of Allah and His Messenger, if you believe in the arguments of Allah and His verses and acknowledge His oneness."
+   ],
+   "backTranslation": "And Allah will make him a Messenger to the Children of Israel, and he will say to them: Indeed, I have brought you a sign from your Lord that indicates that I am sent by Allah, and it is that I make for you, out of clay, something like the form of a bird, and I breathe into it, and it becomes a real bird by the permission of Allah; and I heal one born blind and one who has leprosy, and I give life to one who was dead by the permission of Allah, and I inform you of what you eat and what you store in your houses of your food. Indeed, in these great things that are not within the power of humans there is proof that I am the prophet of Allah and His Messenger, if you believe in the arguments of Allah and His verses and acknowledge His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "E vim a vós confirmando o que há na Torá, e para tornar lícito para vós, por revelação de Allah, parte do que Allah vos proibiu, como alívio e misericórdia da parte de Allah; e vim a vós com uma prova do vosso Senhor da veracidade do que vos digo; temei, pois, a Allah, não contrarieis a Sua ordem e obedecei-me no que vos transmito da parte de Allah."
+   ],
+   "text": "E vim a vós confirmando o que há na Torá, e para tornar lícito para vós, por revelação de Allah, parte do que Allah vos proibiu, como alívio e misericórdia da parte de Allah; e vim a vós com uma prova do vosso Senhor da veracidade do que vos digo; temei, pois, a Allah, não contrarieis a Sua ordem e obedecei-me no que vos transmito da parte de Allah.",
+   "backSentences": [
+    "And I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah forbade you, as relief and mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "And I have come to you confirming what is in the Torah, and to make lawful for you, by revelation from Allah, some of what Allah forbade you, as relief and mercy from Allah; and I have come to you with a proof from your Lord of the truth of what I tell you; so fear Allah, do not go against His command and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "Por certo, Allah, a quem vos convoco, é, só Ele, o meu Senhor e o vosso Senhor; adorai-O, pois; eu e vós somos iguais na servidão e na submissão a Ele, e este é o caminho em que não há desvio."
+   ],
+   "text": "Por certo, Allah, a quem vos convoco, é, só Ele, o meu Senhor e o vosso Senhor; adorai-O, pois; eu e vós somos iguais na servidão e na submissão a Ele, e este é o caminho em que não há desvio.",
+   "backSentences": [
+    "Indeed, Allah, to whom I call you, is, He alone, my Lord and your Lord; so worship Him; I and you are equal in servitude and submission to Him, and this is the path in which there is no crookedness."
+   ],
+   "backTranslation": "Indeed, Allah, to whom I call you, is, He alone, my Lord and your Lord; so worship Him; I and you are equal in servitude and submission to Him, and this is the path in which there is no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "Quando Jesus sentiu neles a determinação na descrença, chamou os seus companheiros sinceros: Quem estará comigo no auxílio à religião de Allah?",
+    "Os escolhidos de Jesus disseram: Nós somos os auxiliares da religião de Allah e os que a ela convocam; acreditamos em Allah e seguimo-te; e testemunha tu, ó Jesus, que somos submissos a Allah, na unicidade e na obediência."
+   ],
+   "text": "Quando Jesus sentiu neles a determinação na descrença, chamou os seus companheiros sinceros: Quem estará comigo no auxílio à religião de Allah? Os escolhidos de Jesus disseram: Nós somos os auxiliares da religião de Allah e os que a ela convocam; acreditamos em Allah e seguimo-te; e testemunha tu, ó Jesus, que somos submissos a Allah, na unicidade e na obediência.",
+   "backSentences": [
+    "When Jesus sensed in them determination in disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah?",
+    "The chosen ones of Jesus said: We are the supporters of the religion of Allah and those who call to it; we believe in Allah and follow you; and bear witness, O Jesus, that we are submissive to Allah, in oneness and in obedience."
+   ],
+   "backTranslation": "When Jesus sensed in them determination in disbelief, he called to his sincere companions: Who will be with me in supporting the religion of Allah? The chosen ones of Jesus said: We are the supporters of the religion of Allah and those who call to it; we believe in Allah and follow you; and bear witness, O Jesus, that we are submissive to Allah, in oneness and in obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:53",
    "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
    "sentences": [
@@ -4025,6 +4249,496 @@
     "m.rabb",
     "m.rasul",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:55",
+   "ar": "ومكر الله بهم حين قال الله لعيسى: إني قابضك من الأرض من غير أن ينالك سوء، ورافعك إليَّ ببدنك وروحك، ومخلصك من الذين كفروا بك، وجاعل الذين اتبعوك أي على دينك وما جئت به عن الله من الدين والبشارة بمحمد صلى الله عليه وسلم وآمَنوا بمحمد صلى الله عليه وسلم، بعد بعثته، والتزموا شريعته ظاهرين على الذين جحدوا نبوتك إلى يوم القيامة، ثم إليّ مصيركم جميعًا يوم الحساب، فأفصِل بينكم فيما كنتم فيه تختلفون من أمر عيسى عليه السلام.",
+   "sentences": [
+    "E Allah usou de estratagemas contra eles, quando Allah disse a Jesus: Por certo, recolher-te-ei da terra sem que te atinja mal algum, e elevar-te-ei até Mim com o teu corpo e a tua alma, e livrar-te-ei dos que descreram de ti, e colocarei os que te seguiram – isto é, os que seguiram a tua religião e o que trouxeste da parte de Allah de religião e da boa-nova de Muhammad ﷺ, e creram em Muhammad ﷺ, depois da sua missão, e se comprometeram com a sua Lei – acima dos que negaram a tua profecia até o Dia da Ressurreição; depois, a Mim será o retorno de todos vós no dia do ajuste de contas, e decidirei entre vós sobre aquilo em que discrepáveis a respeito de Jesus – que a paz esteja com ele."
+   ],
+   "text": "E Allah usou de estratagemas contra eles, quando Allah disse a Jesus: Por certo, recolher-te-ei da terra sem que te atinja mal algum, e elevar-te-ei até Mim com o teu corpo e a tua alma, e livrar-te-ei dos que descreram de ti, e colocarei os que te seguiram – isto é, os que seguiram a tua religião e o que trouxeste da parte de Allah de religião e da boa-nova de Muhammad ﷺ, e creram em Muhammad ﷺ, depois da sua missão, e se comprometeram com a sua Lei – acima dos que negaram a tua profecia até o Dia da Ressurreição; depois, a Mim será o retorno de todos vós no dia do ajuste de contas, e decidirei entre vós sobre aquilo em que discrepáveis a respeito de Jesus – que a paz esteja com ele.",
+   "backSentences": [
+    "And Allah plotted against them, when Allah said to Jesus: Indeed, I will take you from the earth without any harm touching you, and I will raise you to Me with your body and your soul, and I will deliver you from those who disbelieved in you, and I will place those who followed you – that is, those who followed your religion and what you brought from Allah of religion and the good news of Muhammad ﷺ, and believed in Muhammad ﷺ, after his mission, and committed to his Law – above those who denied your prophethood until the Day of Resurrection; then to Me will be the return of all of you on the day of the reckoning, and I will decide between you regarding what you used to differ about concerning Jesus – peace be upon him."
+   ],
+   "backTranslation": "And Allah plotted against them, when Allah said to Jesus: Indeed, I will take you from the earth without any harm touching you, and I will raise you to Me with your body and your soul, and I will deliver you from those who disbelieved in you, and I will place those who followed you – that is, those who followed your religion and what you brought from Allah of religion and the good news of Muhammad ﷺ, and believed in Muhammad ﷺ, after his mission, and committed to his Law – above those who denied your prophethood until the Day of Resurrection; then to Me will be the return of all of you on the day of the reckoning, and I will decide between you regarding what you used to differ about concerning Jesus – peace be upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hisab",
+    "m.isa",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "Quanto aos que descreram do Messias, dentre os judeus, ou que exageraram a seu respeito, dentre os cristãos, castigá-los-ei com um castigo severo no mundo: pela morte, pelo despojo de bens e pela remoção do reino, e na Outra Vida, pelo Fogo; e não terão auxiliar que os auxilie e repila deles o castigo de Allah."
+   ],
+   "text": "Quanto aos que descreram do Messias, dentre os judeus, ou que exageraram a seu respeito, dentre os cristãos, castigá-los-ei com um castigo severo no mundo: pela morte, pelo despojo de bens e pela remoção do reino, e na Outra Vida, pelo Fogo; e não terão auxiliar que os auxilie e repila deles o castigo de Allah.",
+   "backSentences": [
+    "As for those who disbelieved in the Messiah, among the Jews, or who exaggerated about him, among the Christians, I will punish them with a severe punishment in this world: by killing, by the plundering of property and by the removal of kingship, and in the Hereafter, by the Fire; and they will have no helper to help them and repel from them the punishment of Allah."
+   ],
+   "backTranslation": "As for those who disbelieved in the Messiah, among the Jews, or who exaggerated about him, among the Christians, I will punish them with a severe punishment in this world: by killing, by the plundering of property and by the removal of kingship, and in the Hereafter, by the Fire; and they will have no helper to help them and repel from them the punishment of Allah.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "E quanto aos que creram em Allah e nos Seus mensageiros e fizeram as boas obras, Allah lhes dará a recompensa das suas obras completa, sem diminuição.",
+    "E Allah não ama os injustos pela idolatria e pela descrença."
+   ],
+   "text": "E quanto aos que creram em Allah e nos Seus mensageiros e fizeram as boas obras, Allah lhes dará a recompensa das suas obras completa, sem diminuição. E Allah não ama os injustos pela idolatria e pela descrença.",
+   "backSentences": [
+    "And as for those who believed in Allah and His messengers and did righteous deeds, Allah will give them the reward of their deeds in full, undiminished.",
+    "And Allah does not love the wrongdoers through idolatry and disbelief."
+   ],
+   "backTranslation": "And as for those who believed in Allah and His messengers and did righteous deeds, Allah will give them the reward of their deeds in full, undiminished. And Allah does not love the wrongdoers through idolatry and disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:59",
+   "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
+   "sentences": [
+    "Por certo, a criação de Jesus por Allah sem pai é como a criação de Adão por Allah sem pai nem mãe, quando o criou do pó da terra e depois lhe disse: (Kun) humano, e ele passou a ser.",
+    "Assim, a alegação da divindade de Jesus, porque foi criado sem pai, é uma alegação falsa;",
+    "pois Adão – que a paz esteja com ele – foi criado sem pai nem mãe, e todos concordam que ele é um servo dentre os servos de Allah."
+   ],
+   "text": "Por certo, a criação de Jesus por Allah sem pai é como a criação de Adão por Allah sem pai nem mãe, quando o criou do pó da terra e depois lhe disse: (Kun) humano, e ele passou a ser. Assim, a alegação da divindade de Jesus, porque foi criado sem pai, é uma alegação falsa; pois Adão – que a paz esteja com ele – foi criado sem pai nem mãe, e todos concordam que ele é um servo dentre os servos de Allah.",
+   "backSentences": [
+    "Indeed, Allah's creation of Jesus without a father is like Allah's creation of Adam without a father or mother, when He created him from the dust of the earth and then said to him: (Kun) a human, and he came to be.",
+    "So the claim of the divinity of Jesus, because he was created without a father, is a false claim;",
+    "for Adam – peace be upon him – was created without a father or mother, and all agree that he is a servant among the servants of Allah."
+   ],
+   "backTranslation": "Indeed, Allah's creation of Jesus without a father is like Allah's creation of Adam without a father or mother, when He created him from the dust of the earth and then said to him: (Kun) a human, and he came to be. So the claim of the divinity of Jesus, because he was created without a father, is a false claim; for Adam – peace be upon him – was created without a father or mother, and all agree that he is a servant among the servants of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:59",
+     "ar": "كن"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:60",
+   "ar": "الحق الذي لا شك فيه في أمر عيسى هو الذي جاءك -أيها الرسول- من ربك، فدل على يقينك، وعلى ما أنت عليه من ترك الافتراء، ولا تكن من الشاكِّين، وفي هذا تثبيت وطمأنة لرسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "A verdade em que não há dúvida a respeito de Jesus é a que te veio – ó Mensageiro – do teu Senhor; isso confirma a tua certeza e o fato de te absteres da invenção; e não sejas dos que duvidam; e nisto há firmeza e tranquilização para o Mensageiro de Allah ﷺ."
+   ],
+   "text": "A verdade em que não há dúvida a respeito de Jesus é a que te veio – ó Mensageiro – do teu Senhor; isso confirma a tua certeza e o fato de te absteres da invenção; e não sejas dos que duvidam; e nisto há firmeza e tranquilização para o Mensageiro de Allah ﷺ.",
+   "backSentences": [
+    "The truth in which there is no doubt about Jesus is what came to you – O Messenger – from your Lord; that confirms your certainty and your abstaining from fabrication; and do not be among those who doubt; and in this there is reassurance and calming for the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "The truth in which there is no doubt about Jesus is what came to you – O Messenger – from your Lord; that confirms your certainty and your abstaining from fabrication; and do not be among those who doubt; and in this there is reassurance and calming for the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:62",
+   "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Por certo, isto de que te informei a respeito de Jesus é a notícia verdadeira em que não há dúvida; e não há quem mereça adoração senão Allah, só Ele; e por certo Allah é o Todo-Poderoso no Seu reino, o Sábio na Sua administração e na Sua ação."
+   ],
+   "text": "Por certo, isto de que te informei a respeito de Jesus é a notícia verdadeira em que não há dúvida; e não há quem mereça adoração senão Allah, só Ele; e por certo Allah é o Todo-Poderoso no Seu reino, o Sábio na Sua administração e na Sua ação.",
+   "backSentences": [
+    "Indeed, this of which I informed you concerning Jesus is the true news in which there is no doubt; and there is none who deserves worship but Allah alone; and indeed Allah is the Almighty in His dominion, the Wise in His management and His action."
+   ],
+   "backTranslation": "Indeed, this of which I informed you concerning Jesus is the true news in which there is no doubt; and there is none who deserves worship but Allah alone; and indeed Allah is the Almighty in His dominion, the Wise in His management and His action.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:63",
+   "ar": "فإن أعرضوا عن تصديقك واتباعك فهم المفسدون، والله عليم بهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Se se afastarem de acreditar em ti e de te seguir, eles são os corruptores; e Allah é Onisciente a seu respeito e os retribuirá por isso."
+   ],
+   "text": "Se se afastarem de acreditar em ti e de te seguir, eles são os corruptores; e Allah é Onisciente a seu respeito e os retribuirá por isso.",
+   "backSentences": [
+    "If they turn away from believing you and following you, they are the corrupters; and Allah is All-Knowing of them and will recompense them for that."
+   ],
+   "backTranslation": "If they turn away from believing you and following you, they are the corrupters; and Allah is All-Knowing of them and will recompense them for that.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:69",
+   "ar": "تمنَّت جماعة من اليهود والنصارى لو يضلونكم - أيها المسلمون - عن الإسلام، وما يضلون إلا أنفسهم وأتباعهم، وما يدرون ذلك ولا يعلمونه.",
+   "sentences": [
+    "Um grupo de judeus e cristãos desejou que vos desviassem – ó muçulmanos – do Islam; mas só desviam a si mesmos e aos seus seguidores, e não o percebem nem o sabem."
+   ],
+   "text": "Um grupo de judeus e cristãos desejou que vos desviassem – ó muçulmanos – do Islam; mas só desviam a si mesmos e aos seus seguidores, e não o percebem nem o sabem.",
+   "backSentences": [
+    "A group of Jews and Christians wished that they could lead you astray – O Muslims – from Islam; but they only lead astray themselves and their followers, and they do not perceive it or know it."
+   ],
+   "backTranslation": "A group of Jews and Christians wished that they could lead you astray – O Muslims – from Islam; but they only lead astray themselves and their followers, and they do not perceive it or know it.",
+   "glossaryTerms": [
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:70",
+   "ar": "يا أهل التوراة والإنجيل لم تجحدون آيات الله التي أنزلها على رسله في كتبكم، وفيها أن محمدًا صلى الله عليه وسلم هو الرسول المنتظر، وأن ما جاءكم به هو الحق، وأنتم تشهدون بذلك؟ ولكنكم تنكرونه.",
+   "sentences": [
+    "Ó gente da Torá e do Evangelho, por que negais os versículos de Allah que Ele fez descer sobre os Seus mensageiros nos vossos livros, nos quais consta que Muhammad ﷺ é o Mensageiro esperado e que o que ele vos trouxe é a verdade, e vós testemunhais isso?",
+    "Mas vós o negais."
+   ],
+   "text": "Ó gente da Torá e do Evangelho, por que negais os versículos de Allah que Ele fez descer sobre os Seus mensageiros nos vossos livros, nos quais consta que Muhammad ﷺ é o Mensageiro esperado e que o que ele vos trouxe é a verdade, e vós testemunhais isso? Mas vós o negais.",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you deny the verses of Allah that He sent down upon His messengers in your books, in which it is stated that Muhammad ﷺ is the awaited Messenger and that what he brought you is the truth, while you bear witness to that?",
+    "But you deny it."
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you deny the verses of Allah that He sent down upon His messengers in your books, in which it is stated that Muhammad ﷺ is the awaited Messenger and that what he brought you is the truth, while you bear witness to that? But you deny it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:74",
+   "ar": "إن الله يختص مِن خلقه مَن يشاء بالنبوة والهداية إلى أكمل الشرائع، والله ذو الفضل العظيم.",
+   "sentences": [
+    "Por certo, Allah distingue, dentre as Suas criaturas, quem Ele quer, com a profecia e a orientação para as leis mais perfeitas; e Allah é Possuidor da imensa graça."
+   ],
+   "text": "Por certo, Allah distingue, dentre as Suas criaturas, quem Ele quer, com a profecia e a orientação para as leis mais perfeitas; e Allah é Possuidor da imensa graça.",
+   "backSentences": [
+    "Indeed, Allah singles out from among His creatures whom He wills with prophethood and guidance to the most perfect laws; and Allah is the Possessor of immense bounty."
+   ],
+   "backTranslation": "Indeed, Allah singles out from among His creatures whom He wills with prophethood and guidance to the most perfect laws; and Allah is the Possessor of immense bounty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:76",
+   "ar": "ليس الأمر كما زعم هؤلاء الكاذبون، فإن المتقي حقاً هو من أوفى بما عاهد الله عليه من أداء الأمانة والإيمان به وبرسله والتزم هديه وشرعه، وخاف الله عز وجل فامتثل أمره وانتهى عما نهى عنه. والله يحب المتقين الذين يتقون الشرك والمعاصي.",
+   "sentences": [
+    "Não é como alegaram esses mentirosos; pois o verdadeiro piedoso é quem cumpriu o que pactuou com Allah, de restituir o depósito e de ter fé Nele e nos Seus mensageiros, e se comprometeu com a Sua orientação e a Sua lei, e temeu a Allah, o Poderoso e Majestoso, de modo que cumpriu a Sua ordem e se absteve do que Ele proibiu.",
+    "E Allah ama os piedosos, que se guardam da idolatria e das desobediências."
+   ],
+   "text": "Não é como alegaram esses mentirosos; pois o verdadeiro piedoso é quem cumpriu o que pactuou com Allah, de restituir o depósito e de ter fé Nele e nos Seus mensageiros, e se comprometeu com a Sua orientação e a Sua lei, e temeu a Allah, o Poderoso e Majestoso, de modo que cumpriu a Sua ordem e se absteve do que Ele proibiu. E Allah ama os piedosos, que se guardam da idolatria e das desobediências.",
+   "backSentences": [
+    "It is not as these liars claimed; for the truly pious is the one who fulfilled what he covenanted with Allah, of returning the trust and of having faith in Him and in His messengers, and committed to His guidance and His law, and feared Allah, the Mighty and Majestic, so that he carried out His command and refrained from what He forbade.",
+    "And Allah loves the pious, who guard themselves against idolatry and disobedience."
+   ],
+   "backTranslation": "It is not as these liars claimed; for the truly pious is the one who fulfilled what he covenanted with Allah, of returning the trust and of having faith in Him and in His messengers, and committed to His guidance and His law, and feared Allah, the Mighty and Majestic, so that he carried out His command and refrained from what He forbade. And Allah loves the pious, who guard themselves against idolatry and disobedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:77",
+   "ar": "إن الذين يستبدلون بعهد الله ووصيته التي أوصى بها في الكتب التي أنزلها على أنبيائهم، عوضًا وبدلا خسيسًا من عرض الدنيا وحطامها، أولئك لا نصيب لهم من الثواب في الآخرة، ولا يكلمهم الله بما يسرهم، ولا ينظر إليهم يوم القيامة بعين الرحمة، ولا يطهرهم من دنس الذنوب والكفر، ولهم عذاب موجع.",
+   "sentences": [
+    "Por certo, os que trocam o pacto de Allah e a Sua recomendação, que Ele recomendou nos livros que fez descer sobre os seus profetas, por uma recompensa e um substituto vil dos bens e da ninharia deste mundo, esses não terão quinhão algum da recompensa na Outra Vida, e Allah não lhes falará com o que os alegra, nem olhará para eles no Dia da Ressurreição com o olhar da misericórdia, nem os purificará da sujeira dos pecados e da descrença; e terão um castigo doloroso."
+   ],
+   "text": "Por certo, os que trocam o pacto de Allah e a Sua recomendação, que Ele recomendou nos livros que fez descer sobre os seus profetas, por uma recompensa e um substituto vil dos bens e da ninharia deste mundo, esses não terão quinhão algum da recompensa na Outra Vida, e Allah não lhes falará com o que os alegra, nem olhará para eles no Dia da Ressurreição com o olhar da misericórdia, nem os purificará da sujeira dos pecados e da descrença; e terão um castigo doloroso.",
+   "backSentences": [
+    "Indeed, those who exchange the covenant of Allah and His bequest, which He bequeathed in the books He sent down upon their prophets, for a vile compensation and substitute from the goods and trifles of this world, those will have no share of reward in the Hereafter, and Allah will not speak to them with what pleases them, nor will He look at them on the Day of Resurrection with the look of mercy, nor will He purify them from the filth of sins and disbelief; and they will have a painful punishment."
+   ],
+   "backTranslation": "Indeed, those who exchange the covenant of Allah and His bequest, which He bequeathed in the books He sent down upon their prophets, for a vile compensation and substitute from the goods and trifles of this world, those will have no share of reward in the Hereafter, and Allah will not speak to them with what pleases them, nor will He look at them on the Day of Resurrection with the look of mercy, nor will He purify them from the filth of sins and disbelief; and they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:79",
+   "ar": "ما ينبغي لأحد من البشر أن يُنزِّل الله عليه كتابه ويجعله حكمًا بين خلقه ويختاره نبياً، ثم يقول للناس: اعبدوني من دون الله، ولكن يقول: كونوا حكماء فقهاء علماء بما كنتم تُعَلِّمونه غيركم من وحي الله تعالى، وبما تدرسونه منه حفظًا وعلمًا وفقهًا.",
+   "sentences": [
+    "Não convém a nenhum ser humano que Allah faça descer sobre ele o Seu Livro, faça dele um juiz entre as Suas criaturas e o escolha como profeta, e depois diga aos homens: Adorai-me em vez de Allah; mas ele diz: Sede sábios, entendidos e doutos, pelo que ensinais a outros da revelação de Allah, o Altíssimo, e pelo que estudais dela, em memorização, ciência e compreensão."
+   ],
+   "text": "Não convém a nenhum ser humano que Allah faça descer sobre ele o Seu Livro, faça dele um juiz entre as Suas criaturas e o escolha como profeta, e depois diga aos homens: Adorai-me em vez de Allah; mas ele diz: Sede sábios, entendidos e doutos, pelo que ensinais a outros da revelação de Allah, o Altíssimo, e pelo que estudais dela, em memorização, ciência e compreensão.",
+   "backSentences": [
+    "It is not fitting for any human that Allah sends down His Book upon him, makes him a judge among His creatures and chooses him as a prophet, and then he says to the people: Worship me instead of Allah; but he says: Be wise, learned and knowledgeable, through what you teach others of the revelation of Allah, the Most High, and through what you study of it, in memorization, knowledge and understanding."
+   ],
+   "backTranslation": "It is not fitting for any human that Allah sends down His Book upon him, makes him a judge among His creatures and chooses him as a prophet, and then he says to the people: Worship me instead of Allah; but he says: Be wise, learned and knowledgeable, through what you teach others of the revelation of Allah, the Most High, and through what you study of it, in memorization, knowledge and understanding.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:80",
+   "ar": "وما كان لأحد منهم أن يأمركم باتخاذ الملائكة والنبيين أربابًا تعبدونهم من دون الله. أَيُعْقَلُ -أيها الناس- أن يأمركم بالكفر بالله بعد انقيادكم لأمره؟",
+   "sentences": [
+    "E não cabe a nenhum deles ordenar-vos que tomeis os anjos e os profetas por senhores que adorais em vez de Allah.",
+    "É concebível – ó gente – que vos ordene a descrença em Allah depois da vossa submissão à Sua ordem?"
+   ],
+   "text": "E não cabe a nenhum deles ordenar-vos que tomeis os anjos e os profetas por senhores que adorais em vez de Allah. É concebível – ó gente – que vos ordene a descrença em Allah depois da vossa submissão à Sua ordem?",
+   "backSentences": [
+    "And it is not for any of them to command you to take the angels and the prophets as lords whom you worship instead of Allah.",
+    "Is it conceivable – O people – that he would command you to disbelieve in Allah after your submission to His command?"
+   ],
+   "backTranslation": "And it is not for any of them to command you to take the angels and the prophets as lords whom you worship instead of Allah. Is it conceivable – O people – that he would command you to disbelieve in Allah after your submission to His command?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:81",
+   "ar": "واذكر -أيها الرسول- إذ أخذ الله سبحانه العهد المؤكد على جميع الأنبياء: لَئِنْ آتيتكم من كتاب وحكمة، ثم جاءكم رسول من عندي، مصدق لما معكم لتؤمنن به ولتنصرنَّه. فهل أقررتم واعترفتم بذلك وأخذتم على ذلك عهدي الموثق؟ قالوا: أقررنا بذلك، قال: فليشهدْ بعضكم على بعض، واشهدوا على أممكم بذلك، وأنا معكم من الشاهدين عليكم وعليهم. وفي هذا أن الله أخذ الميثاق على كل نبي أن يؤمن بمحمد صلى الله عليه وسلم، وأخذ الميثاق على أمم الأنبياء بذلك.",
+   "sentences": [
+    "E recorda – ó Mensageiro – quando Allah, glorificado seja, firmou a aliança reforçada com todos os profetas: sempre que “Eu vos haja concedido, de Livro e de Sabedoria, se em seguida, vos chegar um Mensageiro” [3:81, tradução do significado, Nasr] de junto de Mim, “confirmador do que está convosco, deveis nele crer e deveis o socorrer” [3:81, tradução do significado, Nasr].",
+    "Reconhecestes e admitistes isso e assumistes, quanto a isso, o Meu compromisso firmado?",
+    "Disseram: Reconhecemos isso. Ele disse: Que uns de vós testemunhem sobre os outros e testemunhai sobre as vossas comunidades quanto a isso, e Eu estou convosco entre os que testemunham sobre vós e sobre elas.",
+    "E nisto há que Allah tomou o pacto de cada profeta de que creria em Muhammad ﷺ, e tomou o pacto das comunidades dos profetas quanto a isso."
+   ],
+   "text": "E recorda – ó Mensageiro – quando Allah, glorificado seja, firmou a aliança reforçada com todos os profetas: sempre que “Eu vos haja concedido, de Livro e de Sabedoria, se em seguida, vos chegar um Mensageiro” [3:81, tradução do significado, Nasr] de junto de Mim, “confirmador do que está convosco, deveis nele crer e deveis o socorrer” [3:81, tradução do significado, Nasr]. Reconhecestes e admitistes isso e assumistes, quanto a isso, o Meu compromisso firmado? Disseram: Reconhecemos isso. Ele disse: Que uns de vós testemunhem sobre os outros e testemunhai sobre as vossas comunidades quanto a isso, e Eu estou convosco entre os que testemunham sobre vós e sobre elas. E nisto há que Allah tomou o pacto de cada profeta de que creria em Muhammad ﷺ, e tomou o pacto das comunidades dos profetas quanto a isso.",
+   "backSentences": [
+    "And remember – O Messenger – when Allah, glorified be He, took the firm covenant from all the prophets: whenever \"I have given you of Book and Wisdom, if then there comes to you a Messenger\" [3:81, translation of the meaning, Nasr] from Me, \"confirming what is with you, you must believe in him and you must help him\" [3:81, translation of the meaning, Nasr].",
+    "Have you acknowledged and admitted that and taken on, concerning that, My firm commitment?",
+    "They said: We acknowledge that. He said: Let some of you bear witness over others and bear witness over your communities concerning that, and I am with you among those who bear witness over you and over them.",
+    "And in this is that Allah took the covenant from every prophet that he would believe in Muhammad ﷺ, and took the covenant from the communities of the prophets concerning that."
+   ],
+   "backTranslation": "And remember – O Messenger – when Allah, glorified be He, took the firm covenant from all the prophets: whenever \"I have given you of Book and Wisdom, if then there comes to you a Messenger\" [3:81, translation of the meaning, Nasr] from Me, \"confirming what is with you, you must believe in him and you must help him\" [3:81, translation of the meaning, Nasr]. Have you acknowledged and admitted that and taken on, concerning that, My firm commitment? They said: We acknowledge that. He said: Let some of you bear witness over others and bear witness over your communities concerning that, and I am with you among those who bear witness over you and over them. And in this is that Allah took the covenant from every prophet that he would believe in Muhammad ﷺ, and took the covenant from the communities of the prophets concerning that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:81",
+     "sura": 3,
+     "aya": 81,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Eu vos haja concedido, de Livro e de Sabedoria, se em seguida, vos chegar um Mensageiro",
+     "ar": "آتَيْتُكُم مِّن كِتَابٍ وَحِكْمَةٍ ثُمَّ جَاءَكُمْ رَسُولٌ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "3:81",
+     "sura": 3,
+     "aya": 81,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "confirmador do que está convosco, deveis nele crer e deveis o socorrer",
+     "ar": "مُّصَدِّقٌ لِّمَا مَعَكُمْ لَتُؤْمِنُنَّ بِهِ وَلَتَنصُرُنَّهُ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:82",
+   "ar": "فمن أعرض عن دعوة الإسلام بعد هذا البيان وهذا العهد الذي أخذه الله على أنبيائه، فأولئك هم الخارجون عن دين الله وطاعة ربهم.",
+   "sentences": [
+    "Quem se afastar do chamado do Islam depois desta explicação e deste pacto que Allah tomou dos Seus profetas, esses são os que saem da religião de Allah e da obediência ao seu Senhor."
+   ],
+   "text": "Quem se afastar do chamado do Islam depois desta explicação e deste pacto que Allah tomou dos Seus profetas, esses são os que saem da religião de Allah e da obediência ao seu Senhor.",
+   "backSentences": [
+    "Whoever turns away from the call of Islam after this explanation and this covenant that Allah took from His prophets, those are the ones who go out of the religion of Allah and obedience to their Lord."
+   ],
+   "backTranslation": "Whoever turns away from the call of Islam after this explanation and this covenant that Allah took from His prophets, those are the ones who go out of the religion of Allah and obedience to their Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:84",
+   "ar": "قل لهم -أيها الرسول-: صدَّقنا بالله وأطعنا، فلا رب لنا غيره، ولا معبود لنا سواه، وآمنَّا بالوحي الذي أنزله الله علينا، والذي أنزله على إبراهيم خليل الله، وابنيه إسماعبل وإسحاق، وابن ابنه يعقوب بن إسحاق، والذي أنزله على الأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة مِن ولد يعقوب- وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله، ولا نفرق بين أحد منهم، ونحن لله وحده منقادون بالطاعة، مُقِرُّون له بالربوبية والألوهية والعبادة.",
+   "sentences": [
+    "Dize-lhes – ó Mensageiro –: Acreditamos em Allah e obedecemos; não temos senhor senão Ele nem adorado senão Ele; e cremos na revelação que Allah fez descer sobre nós, e na que fez descer sobre Abraão, o amigo íntimo de Allah, e sobre os seus dois filhos, Ismael e Isaque, e sobre o filho do seu filho, Jacó, filho de Isaque, e na que fez descer sobre as Tribos – que são os profetas que estiveram nas doze tribos dos Filhos de Israel, da descendência de Jacó – e no que foi dado a Moisés e a Jesus, da Torá e do Evangelho, e no que Allah fez descer sobre os Seus profetas; cremos em tudo isso e não fazemos distinção entre nenhum deles; e somos submissos só a Allah, na obediência, reconhecendo-Lhe a senhoria, a divindade e a adoração."
+   ],
+   "text": "Dize-lhes – ó Mensageiro –: Acreditamos em Allah e obedecemos; não temos senhor senão Ele nem adorado senão Ele; e cremos na revelação que Allah fez descer sobre nós, e na que fez descer sobre Abraão, o amigo íntimo de Allah, e sobre os seus dois filhos, Ismael e Isaque, e sobre o filho do seu filho, Jacó, filho de Isaque, e na que fez descer sobre as Tribos – que são os profetas que estiveram nas doze tribos dos Filhos de Israel, da descendência de Jacó – e no que foi dado a Moisés e a Jesus, da Torá e do Evangelho, e no que Allah fez descer sobre os Seus profetas; cremos em tudo isso e não fazemos distinção entre nenhum deles; e somos submissos só a Allah, na obediência, reconhecendo-Lhe a senhoria, a divindade e a adoração.",
+   "backSentences": [
+    "Say to them – O Messenger –: We believe in Allah and obey; we have no lord but Him and none worshipped but Him; and we believe in the revelation that Allah sent down upon us, and in what He sent down upon Abraham, the close friend of Allah, and upon his two sons, Ishmael and Isaac, and upon his son's son, Jacob, son of Isaac, and in what He sent down upon the Tribes – who are the prophets who were in the twelve tribes of the Children of Israel, of the descendants of Jacob – and in what was given to Moses and Jesus, of the Torah and the Gospel, and in what Allah sent down upon His prophets; we believe in all of that and make no distinction between any of them; and we are submissive to Allah alone, in obedience, acknowledging to Him lordship, divinity and worship."
+   ],
+   "backTranslation": "Say to them – O Messenger –: We believe in Allah and obey; we have no lord but Him and none worshipped but Him; and we believe in the revelation that Allah sent down upon us, and in what He sent down upon Abraham, the close friend of Allah, and upon his two sons, Ishmael and Isaac, and upon his son's son, Jacob, son of Isaac, and in what He sent down upon the Tribes – who are the prophets who were in the twelve tribes of the Children of Israel, of the descendants of Jacob – and in what was given to Moses and Jesus, of the Torah and the Gospel, and in what Allah sent down upon His prophets; we believe in all of that and make no distinction between any of them; and we are submissive to Allah alone, in obedience, acknowledging to Him lordship, divinity and worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.musa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:85",
+   "ar": "ومن يطلب دينًا غير دين الإسلام الذي هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، والعبودية، ولرسوله النبي الخاتم محمد صلى الله عليه وسلم بالإيمان به وبمتابعته ومحبته ظاهرًا وباطنًا، فلن يُقبل منه ذلك، وهو في الآخرة من الخاسرين الذين بخسوا أنفسهم حظوظها.",
+   "sentences": [
+    "E quem buscar uma religião que não seja a religião do Islam – que é a submissão a Allah pela unicidade e a sujeição a Ele pela obediência e pela servidão, e ao Seu Mensageiro, o Profeta Selo, Muhammad ﷺ, pela fé nele, pelo seguimento e pelo amor a ele, por fora e por dentro – isso não será aceito dele, e ele estará, na Outra Vida, entre os perdedores, que defraudaram a si mesmos dos seus quinhões."
+   ],
+   "text": "E quem buscar uma religião que não seja a religião do Islam – que é a submissão a Allah pela unicidade e a sujeição a Ele pela obediência e pela servidão, e ao Seu Mensageiro, o Profeta Selo, Muhammad ﷺ, pela fé nele, pelo seguimento e pelo amor a ele, por fora e por dentro – isso não será aceito dele, e ele estará, na Outra Vida, entre os perdedores, que defraudaram a si mesmos dos seus quinhões.",
+   "backSentences": [
+    "And whoever seeks a religion other than the religion of Islam – which is submission to Allah through oneness and subjection to Him through obedience and servitude, and to His Messenger, the Seal of the Prophets, Muhammad ﷺ, through faith in him, following him and loving him, outwardly and inwardly – that will not be accepted from him, and he will be, in the Hereafter, among the losers, who cheated themselves of their shares."
+   ],
+   "backTranslation": "And whoever seeks a religion other than the religion of Islam – which is submission to Allah through oneness and subjection to Him through obedience and servitude, and to His Messenger, the Seal of the Prophets, Muhammad ﷺ, through faith in him, following him and loving him, outwardly and inwardly – that will not be accepted from him, and he will be, in the Hereafter, among the losers, who cheated themselves of their shares.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.rasul",
+    "m.saw",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:86",
+   "ar": "كيف يوفق الله للإيمان به وبرسوله قومًا جحدوا نبوة محمد صلى الله عليه وسلم بعد إيمانهم به، وشهدوا أن محمدًا صلى الله عليه وسلم حق وما جاء به هو الحق، وجاءهم الحجج من عند الله والدلائل بصحة ذلك؟ والله لا يوفق للحق والصواب الجماعة الظلمة، وهم الذين عدلوا عن الحق إلى الباطل، فاختاروا الكفر على الإيمان.",
+   "sentences": [
+    "Como Allah concederia êxito, na fé Nele e no Seu Mensageiro, a um povo que negou a profecia de Muhammad ﷺ depois da sua fé nele e testemunhou que Muhammad ﷺ é verdadeiro e que o que ele trouxe é a verdade, e a quem vieram, da parte de Allah, os argumentos e as provas da sua veracidade?",
+    "E Allah não concede êxito, na verdade e no acerto, ao grupo de injustos, que são os que se desviaram da verdade para a falsidade e preferiram a descrença à fé."
+   ],
+   "text": "Como Allah concederia êxito, na fé Nele e no Seu Mensageiro, a um povo que negou a profecia de Muhammad ﷺ depois da sua fé nele e testemunhou que Muhammad ﷺ é verdadeiro e que o que ele trouxe é a verdade, e a quem vieram, da parte de Allah, os argumentos e as provas da sua veracidade? E Allah não concede êxito, na verdade e no acerto, ao grupo de injustos, que são os que se desviaram da verdade para a falsidade e preferiram a descrença à fé.",
+   "backSentences": [
+    "How would Allah grant success, in faith in Him and in His Messenger, to a people who denied the prophethood of Muhammad ﷺ after their faith in him and testified that Muhammad ﷺ is true and that what he brought is the truth, and to whom came, from Allah, the arguments and the proofs of its truth?",
+    "And Allah does not grant success, in truth and correctness, to the group of wrongdoers, who are those who turned from the truth to falsehood and preferred disbelief over faith."
+   ],
+   "backTranslation": "How would Allah grant success, in faith in Him and in His Messenger, to a people who denied the prophethood of Muhammad ﷺ after their faith in him and testified that Muhammad ﷺ is true and that what he brought is the truth, and to whom came, from Allah, the arguments and the proofs of its truth? And Allah does not grant success, in truth and correctness, to the group of wrongdoers, who are those who turned from the truth to falsehood and preferred disbelief over faith.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:87",
+   "ar": "أولئك الظالمون جزاؤهم أنَّ عليهم لعنة الله والملائكة والناسِ أجمعين، فهم مطرودون من رحمة الله.",
+   "sentences": [
+    "Esses injustos, “sua recompensa será estar, sobre eles, a maldição de Allah e dos anjos e de toda a humanidade” [3:87, tradução do significado, Nasr], estão, pois, expulsos da misericórdia de Allah."
+   ],
+   "text": "Esses injustos, “sua recompensa será estar, sobre eles, a maldição de Allah e dos anjos e de toda a humanidade” [3:87, tradução do significado, Nasr], estão, pois, expulsos da misericórdia de Allah.",
+   "backSentences": [
+    "Those wrongdoers, \"their recompense will be that upon them is the curse of Allah and of the angels and of all humanity\" [3:87, translation of the meaning, Nasr], are therefore expelled from the mercy of Allah."
+   ],
+   "backTranslation": "Those wrongdoers, \"their recompense will be that upon them is the curse of Allah and of the angels and of all humanity\" [3:87, translation of the meaning, Nasr], are therefore expelled from the mercy of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:87",
+     "sura": 3,
+     "aya": 87,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "sua recompensa será estar, sobre eles, a maldição de Allah e dos anjos e de toda a humanidade",
+     "ar": "جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
