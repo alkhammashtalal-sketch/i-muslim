@@ -1615,12 +1615,13 @@
       "tr": "He is the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips",
       "quotes": []
      },
-     "back": "Ash-Shakūr accepts a small sincere deed, and pardons many slips.",
+     "back": "Ash-Shakur accepts a small sincere deed, and pardons many slips.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (en), 2026-11-19",
+     "translatorBack": "Ash-Shakūr accepts a small sincere deed, and pardons many slips."
     },
     {
      "id": "name-6.easy.1",

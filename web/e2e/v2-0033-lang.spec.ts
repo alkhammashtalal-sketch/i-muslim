@@ -140,8 +140,11 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
     // Since add-on 0072-add60 §7, QuranEnc's 28 other languages (the meanings alone, no hadith yet) in a group of their
     // own under the 31, so the first screen stays as the welcome page's lock has it; 33 since add-on 0072-add158 §1.6
     // (Russian and Italian).
-    await expect(page.locator('.lp-head h2')).toHaveText([AR.allLangs, AR.meaningsOnly])
-    await expect(page.locator('.lp-count')).toHaveText(['٣٣ لغة', '٢٨ لغة'])
+    // and since add-on 0072-add181, the any-language layer's listed world languages under «لغات أخرى» (anylang-ten-1.3.spec.ts
+    // holds that list, its tiers and its legend)
+    await expect(page.locator('.lp-head h2')).toHaveText([AR.allLangs, AR.meaningsOnly, AR.worldLangs])
+    await expect(page.locator('.lp-count').nth(0)).toHaveText('٣٣ لغة')
+    await expect(page.locator('.lp-count').nth(1)).toHaveText('٢٨ لغة')
     const all = page.locator('.lp-card').nth(1).locator('.lp-row')
     await expect(all).toHaveCount(33)
     const more = page.getByTestId('lp-meanings-only').locator('.lp-row')
@@ -167,8 +170,10 @@ test.describe('the list (LangPicker, LangPickerN)', () => {
     // 21 languages without an interface, so the eight machine-translated ones are named, and English for the rest.
     // One line for each badge the list shows, in the badges' order.
     const shown = (['full', 'no-tafsir', 'some-hadith-ar', 'hadith-ar'] as const).filter((b) => served.langs.some((l) => l.badges.includes(b)))
-    await expect(page.locator('.lp-legend-row span:last-child')).toHaveText(shown.map((b) => LEGEND_AR[b]))
-    await expect(page.locator('.lp-legend')).toContainText(AR.legendFull)
+    // the content badges' legend (the tiers' legend above it, data-testid lp-tiers, is anylang-ten-1.3.spec.ts's)
+    const legend = page.locator('.lp-legend:not([data-testid="lp-tiers"])')
+    await expect(legend.locator('.lp-legend-row span:last-child')).toHaveText(shown.map((b) => LEGEND_AR[b]))
+    await expect(legend).toContainText(AR.legendFull)
     await expect(page.getByText('وبقية اللغات مترجمة آليًا')).toHaveCount(0)
     await expect(page.locator('.lp-note')).toHaveText(AR.uiNote)
     await expect(page.locator('.lp-note')).toContainText('مترجمة آليًا')

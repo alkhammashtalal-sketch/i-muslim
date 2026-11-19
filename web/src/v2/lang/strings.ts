@@ -40,6 +40,18 @@ export type LangStrings = {
   requestFailed: string
   requestLetters: string
   untilThen: string
+  /** The world languages of the any-language layer (add-on 0072-add181 §2, §6), a group under the others, and the tier
+   *  each language is shown with, with their legend (scripts/anylang/picker-tiers.json). */
+  worldLangs: string
+  tierReviewed: string
+  tierA: string
+  tierB: string
+  tierC: string
+  legendTiers: string
+  legendReviewed: string
+  legendA: string
+  legendB: string
+  legendC: string
 }
 
 const ar: LangStrings = {
@@ -57,8 +69,8 @@ const ar: LangStrings = {
   badgeNoTafsir: 'بدون تفسير مترجم',
   badgeSomeHadithAr: 'بعض الأحاديث بالعربية',
   badgeHadithAr: 'الأحاديث بالعربية',
-  legendLabel: 'معنى الشارات',
-  legendFull: 'معنى الآية وتفسيرها، والحديث وشرحه، كلها بترجمة بشرية.',
+  legendLabel: 'شارات المحتوى',
+  legendFull: 'محتوى كامل: معنى الآية وتفسيرها، والحديث وشرحه، كلها بترجمة بشرية.',
   legendNoTafsir: 'معنى الآية والحديث بترجمة بشرية، والتفسير بالعربية حتى تتوفر ترجمته.',
   legendSomeHadithAr: 'ما لم يُترجم من الأحاديث بعد يظهر بالعربية.',
   legendHadithAr: 'الأحاديث بالعربية حتى تتوفر ترجمتها.',
@@ -76,6 +88,16 @@ const ar: LangStrings = {
   requestFailed: 'ما وصل الطلب. حاول مرة ثانية.',
   requestLetters: 'اكتب اسم اللغة بالحروف فقط، من حرفين إلى ٤٠ حرفًا.',
   untilThen: 'وحتى ذلك الحين',
+  worldLangs: 'لغات أخرى',
+  tierReviewed: 'مراجَعة',
+  tierA: 'كاملة',
+  tierB: 'القرآن والأساسيات',
+  tierC: 'أي لغة',
+  legendTiers: 'الدرجات',
+  legendReviewed: 'مراجَعة: الواجهة والمحتوى بعملنا المراجَع.',
+  legendA: 'كاملة: القرآن والأحاديث وشرحها بترجمة بشرية، والواجهة بترجمة آلية.',
+  legendB: 'القرآن والأساسيات: معاني القرآن بترجمة بشرية، والباقي بترجمة آلية.',
+  legendC: 'أي لغة: الواجهة والشروح بترجمة آلية، والآية والحديث بالعربية بجانب ترجمة بشرية.',
 }
 
 const en: LangStrings = {
@@ -93,8 +115,8 @@ const en: LangStrings = {
   badgeNoTafsir: 'No translated tafsir',
   badgeSomeHadithAr: 'Some hadiths in Arabic',
   badgeHadithAr: 'Hadiths in Arabic',
-  legendLabel: 'What the badges mean',
-  legendFull: 'The ayah’s meaning and its tafsir, the hadith and its explanation, all in a human translation.',
+  legendLabel: 'The content badges',
+  legendFull: 'Complete content: the ayah’s meaning and its tafsir, the hadith and its explanation, all in a human translation.',
   legendNoTafsir: 'The ayah’s meaning and the hadith in a human translation; the tafsir in Arabic until its translation is available.',
   legendSomeHadithAr: 'Hadiths not yet translated appear in Arabic.',
   legendHadithAr: 'The hadiths are in Arabic until their translation is available.',
@@ -112,6 +134,16 @@ const en: LangStrings = {
   requestFailed: 'The request didn’t arrive. Please try again.',
   requestLetters: 'Write the language’s name in letters only, 2 to 40 of them.',
   untilThen: 'Until then',
+  worldLangs: 'More languages',
+  tierReviewed: 'Reviewed',
+  tierA: 'Complete',
+  tierB: 'Quran and essentials',
+  tierC: 'Any language',
+  legendTiers: 'The levels',
+  legendReviewed: 'Reviewed: the interface and the content are our reviewed work.',
+  legendA: 'Complete: the Quran and the hadiths with their explanation in human translation; the interface by machine translation.',
+  legendB: 'Quran and essentials: the meanings of the Quran in human translation; the rest by machine translation.',
+  legendC: 'Any language: the interface and the explanations by machine translation; the ayah and the hadith in Arabic beside a human translation.',
 }
 
 const ur: LangStrings = {
@@ -129,8 +161,8 @@ const ur: LangStrings = {
   badgeNoTafsir: 'تفسیر کا ترجمہ نہیں',
   badgeSomeHadithAr: 'کچھ احادیث عربی میں',
   badgeHadithAr: 'احادیث عربی میں',
-  legendLabel: 'نشانات کا مطلب',
-  legendFull: 'آیت کا معنی اور اس کی تفسیر، حدیث اور اس کی شرح، سب انسانی ترجمے میں۔',
+  legendLabel: 'مواد کی نشانات',
+  legendFull: 'مکمل مواد: آیت کا معنی اور اس کی تفسیر، حدیث اور اس کی شرح، سب انسانی ترجمے میں۔',
   legendNoTafsir: 'آیت کا معنی اور حدیث انسانی ترجمے میں، اور تفسیر عربی میں جب تک اس کا ترجمہ دستیاب نہ ہو۔',
   legendSomeHadithAr: 'جن احادیث کا ترجمہ ابھی نہیں ہوا وہ عربی میں دکھائی دیتی ہیں۔',
   legendHadithAr: 'احادیث عربی میں، جب تک ان کا ترجمہ دستیاب نہ ہو۔',
@@ -148,6 +180,16 @@ const ur: LangStrings = {
   requestFailed: 'درخواست نہیں پہنچی۔ دوبارہ کوشش کریں۔',
   requestLetters: 'زبان کا نام صرف حروف میں لکھیں، دو سے چالیس حروف تک۔',
   untilThen: 'تب تک',
+  worldLangs: 'مزید زبانیں',
+  tierReviewed: 'نظرثانی شدہ',
+  tierA: 'مکمل',
+  tierB: 'قرآن اور بنیادی باتیں',
+  tierC: 'کوئی بھی زبان',
+  legendTiers: 'درجے',
+  legendReviewed: 'نظرثانی شدہ: انٹرفیس اور مواد ہمارا نظرثانی شدہ کام ہے۔',
+  legendA: 'مکمل: قرآن اور احادیث اپنی شرح کے ساتھ انسانی ترجمے میں؛ انٹرفیس مشینی ترجمے سے۔',
+  legendB: 'قرآن اور بنیادی باتیں: قرآن کے معانی انسانی ترجمے میں؛ باقی مشینی ترجمے سے۔',
+  legendC: 'کوئی بھی زبان: انٹرفیس اور تشریحات مشینی ترجمے سے؛ آیت اور حدیث عربی میں، انسانی ترجمے کے ساتھ۔',
 }
 
 const id: LangStrings = {
@@ -165,8 +207,8 @@ const id: LangStrings = {
   badgeNoTafsir: 'Tanpa tafsir terjemahan',
   badgeSomeHadithAr: 'Sebagian hadis berbahasa Arab',
   badgeHadithAr: 'Hadis berbahasa Arab',
-  legendLabel: 'Arti lencana',
-  legendFull: 'Makna ayat dan tafsirnya, hadis dan syarahnya, semuanya dalam terjemahan manusia.',
+  legendLabel: 'Lencana konten',
+  legendFull: 'Konten lengkap: makna ayat dan tafsirnya, hadis dan syarahnya, semuanya dalam terjemahan manusia.',
   legendNoTafsir: 'Makna ayat dan hadis dalam terjemahan manusia; tafsirnya dalam bahasa Arab sampai terjemahannya tersedia.',
   legendSomeHadithAr: 'Hadis yang belum diterjemahkan tampil dalam bahasa Arab.',
   legendHadithAr: 'Hadis dalam bahasa Arab sampai terjemahannya tersedia.',
@@ -184,6 +226,16 @@ const id: LangStrings = {
   requestFailed: 'Permintaan tidak sampai. Silakan coba lagi.',
   requestLetters: 'Tulis nama bahasa dengan huruf saja, 2 sampai 40 huruf.',
   untilThen: 'Sementara itu',
+  worldLangs: 'Bahasa lainnya',
+  tierReviewed: 'Ditinjau',
+  tierA: 'Lengkap',
+  tierB: 'Al-Qur\'an dan dasar-dasar',
+  tierC: 'Bahasa apa pun',
+  legendTiers: 'Tingkatan',
+  legendReviewed: 'Ditinjau: antarmuka dan isinya adalah karya kami yang telah ditinjau.',
+  legendA: 'Lengkap: Al-Qur\'an dan hadis beserta penjelasannya dalam terjemahan manusia; antarmuka dengan terjemahan mesin.',
+  legendB: 'Al-Qur\'an dan dasar-dasar: makna Al-Qur\'an dalam terjemahan manusia; selebihnya dengan terjemahan mesin.',
+  legendC: 'Bahasa apa pun: antarmuka dan penjelasan dengan terjemahan mesin; ayat dan hadis dalam bahasa Arab di samping terjemahan manusia.',
 }
 
 const ms: LangStrings = {
@@ -201,8 +253,8 @@ const ms: LangStrings = {
   badgeNoTafsir: 'Tiada tafsir terjemahan',
   badgeSomeHadithAr: 'Sebahagian hadis berbahasa Arab',
   badgeHadithAr: 'Hadis berbahasa Arab',
-  legendLabel: 'Maksud lencana',
-  legendFull: 'Makna ayat dan tafsirnya, hadis dan syarahnya, semuanya dalam terjemahan manusia.',
+  legendLabel: 'Lencana kandungan',
+  legendFull: 'Kandungan lengkap: makna ayat dan tafsirnya, hadis dan syarahnya, semuanya dalam terjemahan manusia.',
   legendNoTafsir: 'Makna ayat dan hadis dalam terjemahan manusia; tafsirnya dalam bahasa Arab sehingga terjemahannya tersedia.',
   legendSomeHadithAr: 'Hadis yang belum diterjemah dipaparkan dalam bahasa Arab.',
   legendHadithAr: 'Hadis dalam bahasa Arab sehingga terjemahannya tersedia.',
@@ -220,6 +272,16 @@ const ms: LangStrings = {
   requestFailed: 'Permintaan tidak sampai. Sila cuba lagi.',
   requestLetters: 'Tulis nama bahasa dengan huruf sahaja, 2 hingga 40 huruf.',
   untilThen: 'Sementara itu',
+  worldLangs: 'Bahasa lain',
+  tierReviewed: 'Disemak',
+  tierA: 'Lengkap',
+  tierB: 'Al-Quran dan asas',
+  tierC: 'Apa-apa bahasa',
+  legendTiers: 'Tahap',
+  legendReviewed: 'Disemak: antara muka dan kandungannya ialah kerja kami yang telah disemak.',
+  legendA: 'Lengkap: al-Quran dan hadis berserta huraiannya dalam terjemahan manusia; antara muka dengan terjemahan mesin.',
+  legendB: 'Al-Quran dan asas: makna al-Quran dalam terjemahan manusia; selebihnya dengan terjemahan mesin.',
+  legendC: 'Apa-apa bahasa: antara muka dan huraian dengan terjemahan mesin; ayat dan hadis dalam bahasa Arab di sisi terjemahan manusia.',
 }
 
 const tr: LangStrings = {
@@ -237,8 +299,8 @@ const tr: LangStrings = {
   badgeNoTafsir: 'Tefsir çevirisi yok',
   badgeSomeHadithAr: 'Bazı hadisler Arapça',
   badgeHadithAr: 'Hadisler Arapça',
-  legendLabel: 'Rozetlerin anlamı',
-  legendFull: 'Ayetin anlamı ve tefsiri, hadis ve şerhi; hepsi insan çevirisiyle.',
+  legendLabel: 'İçerik rozetleri',
+  legendFull: 'İçerik tam: ayetin anlamı ve tefsiri, hadis ve şerhi; hepsi insan çevirisiyle.',
   legendNoTafsir: 'Ayetin anlamı ve hadis insan çevirisiyle; tefsir, çevirisi çıkana kadar Arapça.',
   legendSomeHadithAr: 'Henüz çevrilmemiş hadisler Arapça görünür.',
   legendHadithAr: 'Hadisler, çevirileri çıkana kadar Arapça.',
@@ -256,6 +318,16 @@ const tr: LangStrings = {
   requestFailed: 'Talep ulaşmadı. Lütfen yeniden deneyin.',
   requestLetters: 'Dilin adını yalnızca harflerle yazın, 2 ile 40 harf arası.',
   untilThen: 'O zamana kadar',
+  worldLangs: 'Diğer diller',
+  tierReviewed: 'Gözden geçirildi',
+  tierA: 'Tam',
+  tierB: 'Kur\'an ve temel bilgiler',
+  tierC: 'Herhangi bir dil',
+  legendTiers: 'Seviyeler',
+  legendReviewed: 'Gözden geçirildi: arayüz ve içerik, gözden geçirdiğimiz kendi çalışmamızdır.',
+  legendA: 'Tam: Kur\'an ve hadisler açıklamalarıyla birlikte insan çevirisiyle; arayüz makine çevirisiyle.',
+  legendB: 'Kur\'an ve temel bilgiler: Kur\'an\'ın anlamları insan çevirisiyle; geri kalanı makine çevirisiyle.',
+  legendC: 'Herhangi bir dil: arayüz ve açıklamalar makine çevirisiyle; ayet ve hadis Arapça, yanında insan çevirisiyle.',
 }
 
 const fr: LangStrings = {
@@ -273,8 +345,8 @@ const fr: LangStrings = {
   badgeNoTafsir: 'Sans tafsir traduit',
   badgeSomeHadithAr: 'Certains hadiths en arabe',
   badgeHadithAr: 'Hadiths en arabe',
-  legendLabel: 'Signification des badges',
-  legendFull: 'Le sens du verset et son tafsir, le hadith et son explication, le tout en traduction humaine.',
+  legendLabel: 'Badges du contenu',
+  legendFull: 'Contenu complet : le sens du verset et son tafsir, le hadith et son explication, le tout en traduction humaine.',
   legendNoTafsir: 'Le sens du verset et le hadith en traduction humaine ; le tafsir en arabe en attendant sa traduction.',
   legendSomeHadithAr: 'Les hadiths pas encore traduits s’affichent en arabe.',
   legendHadithAr: 'Les hadiths en arabe en attendant leur traduction.',
@@ -292,6 +364,16 @@ const fr: LangStrings = {
   requestFailed: 'La demande n’est pas arrivée. Veuillez réessayer.',
   requestLetters: 'Écrivez le nom de la langue en lettres seulement, de 2 à 40 lettres.',
   untilThen: 'En attendant',
+  worldLangs: 'Autres langues',
+  tierReviewed: 'Révisée',
+  tierA: 'Complète',
+  tierB: 'Coran et essentiel',
+  tierC: 'Toute langue',
+  legendTiers: 'Les niveaux',
+  legendReviewed: 'Révisée : l’interface et le contenu sont notre travail révisé.',
+  legendA: 'Complète : le Coran et les hadiths avec leur explication en traduction humaine ; l’interface en traduction automatique.',
+  legendB: 'Coran et essentiel : le sens du Coran en traduction humaine ; le reste en traduction automatique.',
+  legendC: 'Toute langue : l’interface et les explications en traduction automatique ; le verset et le hadith en arabe, à côté d’une traduction humaine.',
 }
 
 const es: LangStrings = {
@@ -309,8 +391,8 @@ const es: LangStrings = {
   badgeNoTafsir: 'Sin tafsir traducido',
   badgeSomeHadithAr: 'Algunos hadices en árabe',
   badgeHadithAr: 'Hadices en árabe',
-  legendLabel: 'Qué significan las insignias',
-  legendFull: 'El significado de la aleya y su tafsir, el hadiz y su explicación, todo en traducción humana.',
+  legendLabel: 'Insignias del contenido',
+  legendFull: 'Contenido completo: el significado de la aleya y su tafsir, el hadiz y su explicación, todo en traducción humana.',
   legendNoTafsir: 'El significado de la aleya y el hadiz en traducción humana; el tafsir en árabe hasta que haya traducción.',
   legendSomeHadithAr: 'Los hadices aún no traducidos aparecen en árabe.',
   legendHadithAr: 'Los hadices en árabe hasta que haya traducción.',
@@ -328,6 +410,16 @@ const es: LangStrings = {
   requestFailed: 'La solicitud no llegó. Inténtalo de nuevo.',
   requestLetters: 'Escribe el nombre del idioma solo con letras, de 2 a 40 letras.',
   untilThen: 'Mientras tanto',
+  worldLangs: 'Más idiomas',
+  tierReviewed: 'Revisado',
+  tierA: 'Completo',
+  tierB: 'Corán y lo esencial',
+  tierC: 'Cualquier idioma',
+  legendTiers: 'Los niveles',
+  legendReviewed: 'Revisado: la interfaz y el contenido son nuestro trabajo revisado.',
+  legendA: 'Completo: el Corán y los hadices con su explicación en traducción humana; la interfaz en traducción automática.',
+  legendB: 'Corán y lo esencial: el significado del Corán en traducción humana; lo demás en traducción automática.',
+  legendC: 'Cualquier idioma: la interfaz y las explicaciones en traducción automática; la aleya y el hadiz en árabe junto a una traducción humana.',
 }
 
 const bn: LangStrings = {
@@ -345,8 +437,8 @@ const bn: LangStrings = {
   badgeNoTafsir: 'তাফসীরের অনুবাদ নেই',
   badgeSomeHadithAr: 'কিছু হাদীস আরবিতে',
   badgeHadithAr: 'হাদীস আরবিতে',
-  legendLabel: 'ব্যাজের অর্থ',
-  legendFull: 'আয়াতের অর্থ ও তার তাফসীর, হাদীস ও তার ব্যাখ্যা, সবই মানুষের করা অনুবাদে।',
+  legendLabel: 'বিষয়বস্তুর ব্যাজ',
+  legendFull: 'সম্পূর্ণ বিষয়বস্তু: আয়াতের অর্থ ও তার তাফসীর, হাদীস ও তার ব্যাখ্যা, সবই মানুষের করা অনুবাদে।',
   legendNoTafsir: 'আয়াতের অর্থ ও হাদীস মানুষের করা অনুবাদে; তাফসীর আরবিতে, যতদিন না তার অনুবাদ পাওয়া যায়।',
   legendSomeHadithAr: 'যেসব হাদীসের অনুবাদ এখনও হয়নি, সেগুলো আরবিতে দেখা যায়।',
   legendHadithAr: 'হাদীস আরবিতে, যতদিন না তার অনুবাদ পাওয়া যায়।',
@@ -364,6 +456,16 @@ const bn: LangStrings = {
   requestFailed: 'অনুরোধ পৌঁছায়নি। আবার চেষ্টা করুন।',
   requestLetters: 'ভাষার নাম শুধু অক্ষরে লিখুন, ২ থেকে ৪০টি অক্ষর।',
   untilThen: 'ততক্ষণ পর্যন্ত',
+  worldLangs: 'আরও ভাষা',
+  tierReviewed: 'পর্যালোচিত',
+  tierA: 'সম্পূর্ণ',
+  tierB: 'কুরআন ও মৌলিক বিষয়',
+  tierC: 'যেকোনো ভাষা',
+  legendTiers: 'স্তর',
+  legendReviewed: 'পর্যালোচিত: ইন্টারফেস ও বিষয়বস্তু আমাদের পর্যালোচিত কাজ।',
+  legendA: 'সম্পূর্ণ: কুরআন ও হাদিস ব্যাখ্যাসহ মানব অনুবাদে; ইন্টারফেস যান্ত্রিক অনুবাদে।',
+  legendB: 'কুরআন ও মৌলিক বিষয়: কুরআনের অর্থ মানব অনুবাদে; বাকিটা যান্ত্রিক অনুবাদে।',
+  legendC: 'যেকোনো ভাষা: ইন্টারফেস ও ব্যাখ্যা যান্ত্রিক অনুবাদে; আয়াত ও হাদিস আরবিতে, পাশে মানব অনুবাদ।',
 }
 
 const hi: LangStrings = {
@@ -381,8 +483,8 @@ const hi: LangStrings = {
   badgeNoTafsir: 'तफ़सीर का अनुवाद नहीं',
   badgeSomeHadithAr: 'कुछ हदीसें अरबी में',
   badgeHadithAr: 'हदीसें अरबी में',
-  legendLabel: 'बैज का अर्थ',
-  legendFull: 'आयत का अर्थ और उसकी तफ़सीर, हदीस और उसकी व्याख्या, सब मानव अनुवाद में।',
+  legendLabel: 'सामग्री के बैज',
+  legendFull: 'पूर्ण सामग्री: आयत का अर्थ और उसकी तफ़सीर, हदीस और उसकी व्याख्या, सब मानव अनुवाद में।',
   legendNoTafsir: 'आयत का अर्थ और हदीस मानव अनुवाद में; तफ़सीर अरबी में, जब तक उसका अनुवाद उपलब्ध न हो।',
   legendSomeHadithAr: 'जिन हदीसों का अनुवाद अभी नहीं हुआ, वे अरबी में दिखती हैं।',
   legendHadithAr: 'हदीसें अरबी में, जब तक उनका अनुवाद उपलब्ध न हो।',
@@ -400,6 +502,16 @@ const hi: LangStrings = {
   requestFailed: 'अनुरोध नहीं पहुँचा। कृपया फिर कोशिश करें।',
   requestLetters: 'भाषा का नाम केवल अक्षरों में लिखें, 2 से 40 अक्षर।',
   untilThen: 'तब तक',
+  worldLangs: 'और भाषाएँ',
+  tierReviewed: 'समीक्षित',
+  tierA: 'पूर्ण',
+  tierB: 'क़ुरआन और बुनियादी बातें',
+  tierC: 'कोई भी भाषा',
+  legendTiers: 'स्तर',
+  legendReviewed: 'समीक्षित: इंटरफ़ेस और सामग्री हमारा समीक्षित काम है।',
+  legendA: 'पूर्ण: क़ुरआन और हदीसें अपनी व्याख्या के साथ मानवीय अनुवाद में; इंटरफ़ेस मशीनी अनुवाद से।',
+  legendB: 'क़ुरआन और बुनियादी बातें: क़ुरआन के अर्थ मानवीय अनुवाद में; बाक़ी मशीनी अनुवाद से।',
+  legendC: 'कोई भी भाषा: इंटरफ़ेस और व्याख्याएँ मशीनी अनुवाद से; आयत और हदीस अरबी में, साथ में मानवीय अनुवाद।',
 }
 
 export const LANG_PICKER: Record<Lang, LangStrings> = withPacks<LangStrings>('web/src/v2/lang/strings.ts#LANG_PICKER', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

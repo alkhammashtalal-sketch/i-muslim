@@ -17,7 +17,9 @@ export type Method2File = {
   takhrij: Record<string, string>
   salaf: Method2Salaf | null
 }
-export type Method2Salaf = { labels: { title: string; shamela: string; proof: string; explain: string }; cards: Record<string, Method2SalafCard> }
+/** `proof` («ثبوت الإسناد») may be missing where the review did not pass it (add-on 0072-add181 §5, the eight drafts): the
+ *  card then shows no proof link in that language. */
+export type Method2Salaf = { labels: { title: string; shamela: string; proof?: string; explain: string }; cards: Record<string, Method2SalafCard> }
 /** A salaf card in the language: its saying (`human`: HadeethEnc's own words, with their source), and the card's lines. */
 export type Method2SalafCard = { text: string; human?: { source: 'hadeethenc'; hadith: string; url: string }; topic?: string; sayer?: string; source?: string; explain?: string }
 

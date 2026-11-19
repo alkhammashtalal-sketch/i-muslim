@@ -171,7 +171,8 @@
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -731,6 +732,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Do app Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Ouvir",
@@ -2328,7 +2332,12 @@
   "stepByStep": "Passo a passo",
   "lessonSub": "Cada passo com seu texto e sua referência",
   "fastingOpen": "Os dias de jejum com suas evidências, no calendário",
-  "qiblaDeg": "{deg} a partir do norte"
+  "qiblaDeg": "{deg} a partir do norte",
+  "shareTitle": "Compartilhe a recompensa",
+  "shareSub": "Compartilhe o bem com quem você ama",
+  "shareApp": "Compartilhe o app Muslim",
+  "shareInvite": "O app Muslim: o Alcorão, os hadiths e os adhkar, com seus textos e referências.",
+  "copied": "Copiado, com o link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Idioma",
@@ -2347,8 +2356,8 @@
   "badgeNoTafsir": "Sem tafsir traduzido",
   "badgeSomeHadithAr": "Alguns hadiths em árabe",
   "badgeHadithAr": "Hadiths em árabe",
-  "legendLabel": "O que os selos significam",
-  "legendFull": "O significado do versículo e o seu tafsir, o hadith e a sua explicação, tudo em tradução humana.",
+  "legendLabel": "Selos do conteúdo",
+  "legendFull": "Conteúdo completo: o significado do versículo e o seu tafsir, o hadith e a sua explicação, tudo em tradução humana.",
   "legendNoTafsir": "O significado do versículo e o hadith em tradução humana; o tafsir em árabe até a sua tradução estar disponível.",
   "legendSomeHadithAr": "Os hadiths ainda não traduzidos aparecem em árabe.",
   "legendHadithAr": "Os hadiths estão em árabe até a sua tradução estar disponível.",
@@ -2365,7 +2374,17 @@
   "requestLimited": "Os pedidos de hoje atingiram o limite. Você pode pedir amanhã.",
   "requestFailed": "O pedido não chegou. Tente novamente, por favor.",
   "requestLetters": "Escreva o nome do idioma apenas com letras, de 2 a 40.",
-  "untilThen": "Até lá"
+  "untilThen": "Até lá",
+  "worldLangs": "Mais idiomas",
+  "tierReviewed": "Revisto",
+  "tierA": "Completo",
+  "tierB": "Alcorão e o essencial",
+  "tierC": "Qualquer idioma",
+  "legendTiers": "Os níveis",
+  "legendReviewed": "Revisto: a interface e o conteúdo são o nosso trabalho revisto.",
+  "legendA": "Completo: o Alcorão e os hadiths com a sua explicação em tradução humana; a interface em tradução automática.",
+  "legendB": "Alcorão e o essencial: o significado do Alcorão em tradução humana; o resto em tradução automática.",
+  "legendC": "Qualquer idioma: a interface e as explicações em tradução automática; o versículo e o hadith em árabe ao lado de uma tradução humana."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2438,7 +2457,7 @@
   "sources.alifta.take": "Encaminhamos a ela as perguntas de fatwa e os casos pessoais, e não citamos nenhum texto dela",
   "sources.mp3quran.take": "Recitações nas vozes dos recitadores, e os tempos dos versículos",
   "sources.mp3quran.terms": "Da API pública deles; o áudio toca dos servidores deles quando você toca, e nunca o hospedamos.",
-  "sources.adhan-doha.take": "As gravações do adhan de Doha para as cinco orações, entre elas a própria do Fajr",
+  "sources.adhan-doha.take": "As gravações do adhan de Doha para as cinco orações, entre elas a própria do Fajr. Um corte no terceiro takbir foi reparado a partir da gravação do próprio muezim",
   "sources.photo-alqatami.name": "Foto do Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "A sua foto na página dos recitadores, na seção de escuta e nas configurações, recortada na cabeça e nos ombros e colocada sobre um fundo branco",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2527,7 +2546,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Uma foto real sob os passos «Prostração» na lição da oração, recortada no homem que se prostra",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
-  "sources.islamhouse.take": "A fortificação do muçulmano na sua língua, traduzida por pessoas: o significado de cada dhikr sob o seu texto árabe, onde as suas palavras coincidem com as nossas",
+  "sources.islamhouse.take": "A fortificação do muçulmano, os Quarenta hadices de an-Nawawi e Riyad as-Salihin na sua língua, traduzidos por pessoas: o significado de cada dhikr e de cada hadith sob o seu texto árabe, onde o seu número e o seu texto árabe coincidem com os nossos",
   "sources.islamhouse.terms": "A sua política escrita permite republicar, também em aplicações, sem permissão prévia, sob condições, entre elas: o texto inalterado; a fonte citada com o tradutor ou o editor; a versão mantida e atualizada; e nenhum anúncio inadequado junto do Alcorão e do hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -3043,7 +3062,11 @@
   "fatiha": "A surata al-Fatiha no Mushaf",
   "stepsHead": "Os passos",
   "opened": "aberto",
-  "current": "Você está aqui"
+  "current": "Você está aqui",
+  "ihHead": "Do IslamHouse no seu idioma",
+  "ihMatters": "Questões do novo muçulmano",
+  "ihEmbrace": "Como abraçar o Islão",
+  "ihNote": "Livros e materiais em tradução humana, abertos no site deles."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "O novo muçulmano: passos curtos e um plano para os primeiros {n} dias"

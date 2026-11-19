@@ -2254,6 +2254,201 @@
    "back": "p. {p}"
   }
  },
+ "muyassar": {
+  "about": "Decision 147 (relay/w1/0072-review-queue/decisions-1.3.md #147): the 18 terms of the seven ayat 2:255, 37:35, 42:13, 42:53, 48:26, 59:23 and 59:24 as our method-2 translation into Bengali renders them (data/method2/muyassar/bn.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other forms the checker accepts, the ones the reviewed 1.2 text of the language already uses. Each form is read from the language's existing glossary (w.allah, w.dunya) or the displayed human Quran translation or HadeethEnc in the language, never from memory: «evidence» gives the whole-corpus counts (Q: the displayed Quran translation, H: HadeethEnc); a form with 0 and 0 is the reviewed 1.2 text's own and is named for the reviewer. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "আল্লাহ",
+    "back": "Allah",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: আল্লাহ: Q2919 H2167"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "দুনিয়া",
+    "back": "this world",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: দুনিয়া: Q39 H96"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "ইবাদত",
+    "forms": [
+     "এবাদত"
+    ],
+    "back": "worship",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: ইবাদত: Q4 H43; এবাদত: Q114 H0"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "ইব্রাহীম",
+    "forms": [
+     "ইবরাহীম"
+    ],
+    "back": "Ibrahim (Abraham)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: ইব্রাহীম: Q80 H11; ইবরাহীম: Q0 H15"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "ঈমান",
+    "back": "faith (iman)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: ঈমান: Q274 H96"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "ঈসা",
+    "back": "'Isa (Jesus)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: ঈসা: Q27 H18"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "ইসলাম",
+    "back": "Islam",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: ইসলাম: Q8 H73"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "মুমিন",
+    "back": "the believers",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: মুমিন: Q162 H64"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "মূসা",
+    "back": "Musa (Moses)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: মূসা: Q181 H86"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "মুশরিক",
+    "forms": [
+     "মুশরেক"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: মুশরিক: Q29 H26; মুশরেক: Q16 H0"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "নবী",
+    "back": "the Prophet",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: নবী: Q85 H856"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "কুরআন",
+    "forms": [
+     "কোরআন"
+    ],
+    "back": "the Quran",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: কুরআন: Q0 H81; কোরআন: Q113 H0"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "রব",
+    "forms": [
+     "পালনকর্তা",
+     "প্রতিপালক"
+    ],
+    "back": "Lord",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: রব: Q1573 H1473; পালনকর্তা: Q791 H4; প্রতিপালক: Q55 H10"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "রাসূল",
+    "forms": [
+     "রসূল"
+    ],
+    "back": "the Messenger",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: রাসূল: Q21 H1853; রসূল: Q304 H135"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম",
+    "forms": [
+     "সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম",
+     "ﷺ"
+    ],
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম: Q0 H1108; সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম: Q0 H139; ﷺ: Q0 H9"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "পবিত্র ও মহান",
+    "back": "the Glorified, the Exalted",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: পবিত্র ও মহান: Q2 H0"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "তাকওয়া",
+    "forms": [
+     "সংযম"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: তাকওয়া: Q5 H17; সংযম: Q5 H0"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "তাওহীদ",
+    "forms": [
+     "একত্ববাদ"
+    ],
+    "back": "the oneness of Allah (tawhid)",
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: তাওহীদ: H97 (and the render of the glossary's s.tawhid, 56 of 64); একত্ববাদ: Q1 H2"
+   }
+  }
+ },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/bn.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
   "status": "draft",

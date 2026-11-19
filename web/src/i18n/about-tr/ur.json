@@ -64,9 +64,9 @@
   },
   "names": {
    "human": 142,
-   "machine": 0,
+   "machine": 1038,
    "englishOnly": 0,
-   "arabicOnly": 1179,
+   "arabicOnly": 141,
    "absent": 0
   },
   "salaf": {
@@ -106,9 +106,9 @@
   },
   "cards": {
    "human": 1553,
-   "machine": 2018,
+   "machine": 2117,
    "englishOnly": 0,
-   "arabicOnly": 99,
+   "arabicOnly": 0,
    "absent": 0
   },
   "extras": {

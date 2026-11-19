@@ -3,11 +3,15 @@
  "langs": {
   "en": {
    "names": 99,
-   "complete": 98
+   "complete": 99
   },
   "id": {
    "names": 99,
-   "complete": 98
+   "complete": 99
+  },
+  "ms": {
+   "names": 1,
+   "complete": 0
   },
   "ms": {
    "names": 99,
@@ -15,15 +19,19 @@
   },
   "tr": {
    "names": 99,
-   "complete": 96
+   "complete": 97
   },
   "fr": {
    "names": 99,
-   "complete": 97
+   "complete": 99
   },
   "es": {
    "names": 99,
-   "complete": 98
+   "complete": 99
+  },
+  "ur": {
+   "names": 99,
+   "complete": 99
   }
  }
 }

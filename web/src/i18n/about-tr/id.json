@@ -61,17 +61,17 @@
    "absent": 1400
   },
   "adhkar": {
-   "human": 302,
+   "human": 313,
    "machine": 58,
    "englishOnly": 0,
-   "arabicOnly": 68,
+   "arabicOnly": 57,
    "absent": 0
   },
   "names": {
    "human": 142,
-   "machine": 0,
+   "machine": 1038,
    "englishOnly": 0,
-   "arabicOnly": 1179,
+   "arabicOnly": 141,
    "absent": 0
   },
   "salaf": {
@@ -111,9 +111,9 @@
   },
   "cards": {
    "human": 2258,
-   "machine": 1313,
+   "machine": 1412,
    "englishOnly": 0,
-   "arabicOnly": 99,
+   "arabicOnly": 0,
    "absent": 0
   },
   "extras": {

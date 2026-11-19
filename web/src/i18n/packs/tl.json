@@ -118,7 +118,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -677,6 +678,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Mula sa app na Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Makinig",
@@ -2263,7 +2267,12 @@
   "stepByStep": "Hakbang-hakbang",
   "lessonSub": "Bawat hakbang kasama ang teksto at sanggunian nito",
   "fastingOpen": "Ang mga araw ng pag-aayuno kasama ang mga patunay, sa kalendaryo",
-  "qiblaDeg": "{deg} mula sa hilaga"
+  "qiblaDeg": "{deg} mula sa hilaga",
+  "shareTitle": "Ibahagi ang gantimpala",
+  "shareSub": "Ibahagi ang kabutihan sa mga mahal mo",
+  "shareApp": "Ibahagi ang app na Muslim",
+  "shareInvite": "Ang app na Muslim: ang Qur'ān, Ḥadīth, at Adhkār, kasama ang kanilang teksto at sanggunian.",
+  "copied": "Nakopya, kasama ang link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Wika",
@@ -2281,8 +2290,8 @@
   "badgeNoTafsir": "Walang isinaling tafsīr",
   "badgeSomeHadithAr": "Ilang ḥadīth sa Arabe",
   "badgeHadithAr": "Mga ḥadīth sa Arabe",
-  "legendLabel": "Ang kahulugan ng mga tsapa",
-  "legendFull": "Ang kahulugan ng talata at ang tafsīr nito, ang ḥadīth at ang paliwanag nito, lahat sa salin ng tao.",
+  "legendLabel": "Ang mga tsapa ng nilalaman",
+  "legendFull": "Kumpletong nilalaman: ang kahulugan ng talata at ang tafsīr nito, ang ḥadīth at ang paliwanag nito, lahat sa salin ng tao.",
   "legendNoTafsir": "Ang kahulugan ng talata at ang ḥadīth sa salin ng tao; ang tafsīr sa Arabe hanggang magkaroon ng salin nito.",
   "legendSomeHadithAr": "Lumilitaw sa Arabe ang mga ḥadīth na hindi pa naisasalin.",
   "legendHadithAr": "Nasa Arabe ang mga ḥadīth hanggang magkaroon ng salin ng mga ito.",
@@ -2299,7 +2308,17 @@
   "requestLimited": "Naabot na ng mga hiling ngayong araw ang limitasyon. Maaari mo itong hilingin bukas.",
   "requestFailed": "Hindi dumating ang hiling. Pakisubukang muli.",
   "requestLetters": "Isulat ang pangalan ng wika gamit ang mga titik lamang, 2 hanggang 40.",
-  "untilThen": "Hanggang sa panahong iyon"
+  "untilThen": "Hanggang sa panahong iyon",
+  "worldLangs": "Iba pang wika",
+  "tierReviewed": "Nasuri",
+  "tierA": "Buo",
+  "tierB": "Qur'an at mga saligan",
+  "tierC": "Anumang wika",
+  "legendTiers": "Mga antas",
+  "legendReviewed": "Nasuri: ang interface at ang nilalaman ay aming nasuring gawa.",
+  "legendA": "Buo: ang Qur'an at ang mga ḥadīth kasama ang paliwanag nito sa salin ng tao; ang interface sa salin ng makina.",
+  "legendB": "Qur'an at mga saligan: ang mga kahulugan ng Qur'an sa salin ng tao; ang iba pa sa salin ng makina.",
+  "legendC": "Anumang wika: ang interface at ang mga paliwanag sa salin ng makina; ang talata at ang ḥadīth sa Arabe katabi ng salin ng tao."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2372,7 +2391,7 @@
   "sources.alifta.take": "Dito namin ipinapasa ang mga tanong sa fatwā at ang mga personal na kaso, at wala kaming sinisiping teksto mula rito",
   "sources.mp3quran.take": "Mga pagbigkas sa mga tinig ng mga mambibigkas, at ang mga timing ng mga talata",
   "sources.mp3quran.terms": "Mula sa kanilang pampublikong API; tumutugtog ang audio mula sa kanilang mga server kapag pinindot mo, at hindi namin ito kailanman hino-host.",
-  "sources.adhan-doha.take": "Mga rekording ng adhan mula sa Doha para sa limang salah, kasama ang sariling adhan ng Fajr",
+  "sources.adhan-doha.take": "Mga rekording ng adhan mula sa Doha para sa limang salah, kasama ang sariling adhan ng Fajr. Inayos ang isang putol sa ikatlong takbīr mula sa sariling rekording ng muezzin",
   "sources.photo-alqatami.name": "Larawan ni Shaykh Nasser Alqatami",
   "sources.photo-alqatami.take": "Ang larawan niya sa pahina ng mga mambibigkas, sa bahagi ng pakikinig at sa mga setting, pinutol hanggang ulo at balikat at inilagay sa puting likuran",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2461,7 +2480,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Isang totoong larawan sa ilalim ng mga hakbang na «Pagpapatirapa» sa aralin sa ṣalāh, pinutol hanggang sa lalaking nagpapatirapa",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, sa pamamagitan ng Wikimedia Commons",
-  "sources.islamhouse.take": "Ang Hisnul Muslim sa iyong wika, isinalin ng mga tao: ang kahulugan ng bawat dhikr sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang mga salita nito sa amin",
+  "sources.islamhouse.take": "Ang Hisnul Muslim, ang Apatnapung Hadith ni an-Nawawi at ang Riyad as-Salihin sa iyong wika, isinalin ng mga tao: ang kahulugan ng bawat dhikr at hadith sa ilalim ng tekstong Arabe nito, kung saan tumutugma ang numero at tekstong Arabe nito sa amin",
   "sources.islamhouse.terms": "Pinapayagan ng kanilang nakasulat na patakaran ang muling paglalathala, pati sa mga app, nang walang paunang pahintulot, sa ilang kondisyon, kabilang ang: hindi binabago ang teksto; binabanggit ang pinagmulan kasama ang tagasalin o tagapaglathala; iniingatan at ina-update ang bersyon; at walang di-angkop na patalastas sa tabi ng Qur’an at hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2976,7 +2995,11 @@
   "fatiha": "Sūrah al-Fātiḥah sa Muṣḥaf",
   "stepsHead": "Ang mga hakbang",
   "opened": "nabuksan",
-  "current": "Narito ka"
+  "current": "Narito ka",
+  "ihHead": "Mula sa IslamHouse sa iyong wika",
+  "ihMatters": "Mga usapin ng bagong Muslim",
+  "ihEmbrace": "Paano yumakap sa Islam",
+  "ihNote": "Mga aklat at materyal sa salin ng tao, binubuksan sa kanilang site."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Ang bagong Muslim: maiikling hakbang at plano para sa unang {n} araw"

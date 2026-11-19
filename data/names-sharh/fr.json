@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Parmi Ses noms, le Très-Haut, figurent Ash-Shākir et Ash-Shakūr : Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
@@ -403,6 +403,12 @@
     },
     "meaning.2": {
      "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
+     "basis": {
+      "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
+     }
     },
     "easy.1": {
      "tr": "«Nous ne laisserons jamais se perdre la récompense de ceux qui font le bien» ; bien plus, Il la multiplie de nombreuses fois.",
@@ -3727,7 +3733,7 @@
    }
   },
   "51": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Il est Al-Ghaniyy par Son Essence, Celui qui possède la suffisance complète et absolue, sous tous les rapports et toutes les considérations, en raison de Sa perfection et de la perfection de Ses attributs."
@@ -3772,6 +3778,20 @@
         "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
        }
       ]
+     }
+    },
+    "easy.2": {
+     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, «cela ne diminuerait en rien Mon royaume».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "cela ne diminuerait en rien Mon royaume",
+       "source": "hadith:4810",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "et Il a donné à chacun d’eux ce qu’il a demandé et ce qu’ont atteint ses souhaits, et cela n’a pas diminué Son royaume du poids d’un atome"
      }
     },
     "deep.1": {

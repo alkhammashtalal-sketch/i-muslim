@@ -183,8 +183,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الأولُ فليس قبلك شيء",
@@ -192,8 +192,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ta human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Awwal indicates that everything other than Him came into being only after having not existed. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
@@ -212,8 +212,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الآخرُ فليس بعدك شيء",
@@ -221,8 +221,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ta human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Akhir indicates that He is the final goal, and that He is As-Samad whom the creatures seek out. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
@@ -241,8 +241,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الظاهرُ فليس فوقك شيء",
@@ -250,9 +250,9 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ta human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
    "trBefore": "அஸ்-ஸாஹிர்: «ليس فوقه شيء». அவன் அனைத்தையும் விட உயர்ந்தவன்.",
-   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "back": "Az-Zahir indicates the greatness of His attributes, that everything including things and attributes disappears before His greatness, and His highness. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
@@ -1081,12 +1081,12 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "அல்-ஹயிய்: தன் வள்ளன்மையால், அனைத்துப் படைப்புகளையும் தேவையற்றவனாக இருந்தும், இறைவன் அடியாரை அம்பலப்படுத்தவும், அவரை இழிவுபடுத்தவும், தண்டனையை இறக்கவும் நாணுகிறான்; எனவே அவருக்காக அவன் பொழியும் மறைப்புக் காரணங்களால் அவரை மறைக்கிறான், மன்னிக்கிறான், பிழை பொறுக்கிறான். அவனுடைய நாணம் அவனுக்குத் தகுந்தது; படைப்புகளின் நாணத்தைப் போன்றதன்று. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "tr": "அல்-ஹயிய்: தன் வள்ளன்மையால், அனைத்துப் படைப்புகளையும் தேவையற்றவனாக இருந்தும், இறைவன் அடியாரை அம்பலப்படுத்தவும், அவரை இழிவுபடுத்தவும், தண்டனையை இறக்கவும் நாணுகிறான்; எனவே அவருக்காக அவன் பொழியும் மறைப்புக் காரணங்களால் அவரை மறைக்கிறான், மன்னிக்கிறான், பிழை பொறுக்கிறான். அவனுடைய நாணம் அவனுக்குத் தகுந்த பண்பாகும்; படைப்புகளின் நாணத்தைப் போன்றதன்று. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
@@ -1094,8 +1094,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no ta human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; fixed by Opus (batch 3): the second basis was the card's own plain sentence («وحياؤه يليق به، لا يشبه حياء المخلوقين») credited to the commentator; it is now his own words in the card («وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين», شرح الحديث 8292), and the line says «an attribute» (وصف) as he does («تعالى» is left as an honorific)",
+   "back": "Al-Hayiyy: By His generosity, though having no need of all creatures, the Lord is shy to expose the servant, to disgrace him and to bring down punishment; so He covers him with the means of covering He pours out for him, forgives and pardons. His modesty is an attribute befitting Him; it is not like the modesty of creatures. «evidence: the hadith's Arabic, HadeethEnc 8292»",
    "basis": [
     {
      "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
@@ -1105,12 +1105,11 @@
      "url": "https://shamela.ws/book/10090/58#p2"
     },
     {
-     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "ar": "وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين",
      "author": "شارح موسوعة الأحاديث النبوية",
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8292",
-     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292"
     }
    ]
   },

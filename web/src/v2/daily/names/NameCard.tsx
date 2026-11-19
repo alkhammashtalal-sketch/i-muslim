@@ -57,6 +57,7 @@ import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { SharhTr, useNamesSharh } from './NameSharh'
+import { AnyRich } from '../../../anylang/AnyRich'
 import { sharhOf, type NamesSharhFile } from './name-sharh'
 import { NameBooks } from './NameBooks'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
@@ -457,6 +458,7 @@ function QuotedPart({ label, items, part, n, sharh }: { label: string; items: Qu
             <Fragment key={`${i}-${k}`}>
               <Quote q={q} />
               {k === 0 && <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} q={q} />}
+              {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}`} />}
             </Fragment>
           ))
         ) : it.kind === 'simple' ? (
@@ -465,10 +467,12 @@ function QuotedPart({ label, items, part, n, sharh }: { label: string; items: Qu
               {it.text}
             </p>
             <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} />
+            <AnyRich route="names" id={`${n}.${part}.${i}`} />
             {it.quotes.map((q, k) => (
               <Fragment key={k}>
                 <Quote q={q} />
                 {k === 0 && <SharhTr unit={tr(i)?.basis ?? null} file={sharh.file} lang={sharh.lang} q={q} />}
+                {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}.basis`} />}
               </Fragment>
             ))}
           </div>
@@ -805,8 +809,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
             )}
             {/* A matter of more than one view on the name (add-on 0072-add157 §2), once the section shows all it has. */}
             {data.khilaf && !trimmed && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
-            {/* Outside Arabic, the name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2). */}
-            {outside && n('meaning') === meaningItems.length && <NameBooks n={e.n} open={!home} />}
+            {/* Outside Arabic, the name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2), folded under its title (NameBooks.tsx). Only on the name's page: the home card keeps no «معنى الاسم» outside Arabic (`trimmed`). */}
+            {outside && n('meaning') === meaningItems.length && <NameBooks n={e.n} open={false} />}
           </Section>
         )}
         {n('salaf') > 0 && (

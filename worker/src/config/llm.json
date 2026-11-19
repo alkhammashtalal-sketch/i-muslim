@@ -1,7 +1,7 @@
 {
   "provider": "workers-ai",
-  "model": "@cf/deepseek-ai/deepseek-v4-flash-0731",
-  "altModel": "@cf/deepseek-ai/deepseek-v4-pro-0813",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "altModel": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
   "reasoningEffort": "none",
   "thinking": false,
   "temperature": 0,
@@ -12,5 +12,6 @@
   "maxTokensBlock": 60,
   "maxTokensUnderstand": 160,
   "_maxTokensUnderstand": "Reply 0071 §2.3, fix «understand»: the search step returns {kind, terms, quote}, Arabic search words only.",
+  "_model": "19 Nov 2026 (Talal): Cloudflare retires deepseek-v4-flash-0731 and deepseek-v4-pro-0813 on 20 Nov 2026 (their model pages: «Planned Deprecation | 11/20/2026»). The catalog has no other DeepSeek pro model that is not retired, so altModel (the eval runner's «pro») is the new model itself.",
   "_maxTokensBlock": "0048-add8: the hadiths' block call returns {\"ids\": [...]} only, at most two ids."
 }

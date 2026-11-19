@@ -15,6 +15,7 @@ import { useI18n } from '../../i18n'
 import { launchReady } from '../../native/launch'
 import { isAndroid, isNative } from '../../native/platform'
 import { shortNativeName } from '../lang/served'
+import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
 import './welcome.css'
 
@@ -69,7 +70,11 @@ function inkOf(el: HTMLElement) {
 
 export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?: 'first' | 'brief'; onStart: () => void; onLanguage: () => void; onDone?: () => void }) {
   const brief = mode === 'brief'
-  const { t, lang, content } = useI18n()
+  const { t, lang, content, world } = useI18n()
+  // the language button's name: the world language's own while one is the interface (add-on 0072-add179 §1), else the
+  // content language's, as in build 17
+  const pillName = world ? (worldLang(world)?.native ?? world) : shortNativeName(content)
+  const pillLang = world ? (worldLang(world)?.tag ?? world) : content
   const w = WELCOME[lang]
   const start = useRef<HTMLButtonElement>(null)
   const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
@@ -154,7 +159,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
       font(`400 21px ${TEXT_FONT}`, t.tagline),
       !brief && font(`700 26px ${TEXT_FONT}`, w.start),
-      !brief && font(`500 15px 'IBM Plex Sans Arabic'`, shortNativeName(content)),
+      !brief && font(`500 15px 'IBM Plex Sans Arabic'`, pillName),
     ]).then(() => f?.ready)
     void Promise.race([ready, new Promise((r) => setTimeout(r, isNative() ? 3500 : 800))]).then(() => {
       // «مسلم» measured again in its own face before the page is shown.
@@ -218,7 +223,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     }
     el.style.setProperty('--fit', before)
     setFit(f)
-  }, [box.width, content, fonts])
+  }, [box.width, content, pillName, fonts])
   // «ابدأ» likewise within the room between the marks (140 of 440): a long word («Commencer») set smaller, never over a mark.
   const [fitStart, setFitStart] = useState(1)
   useLayoutEffect(() => {
@@ -276,12 +281,12 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
           type="button"
           className="wl-lang"
           onClick={onLanguage}
-          aria-label={`${t.language}: ${shortNativeName(content)}`}
+          aria-label={`${t.language}: ${pillName}`}
           data-testid="welcome-lang"
         >
           <span className="wl-lang-pill" ref={pill} style={{ ['--fit' as string]: String(fit) }}>
             <IcGlobe />
-            <bdi lang={content}>{shortNativeName(content)}</bdi>
+            <bdi lang={pillLang}>{pillName}</bdi>
           </span>
         </button>
         )}

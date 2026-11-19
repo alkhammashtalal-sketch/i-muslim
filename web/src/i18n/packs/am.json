@@ -585,6 +585,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "ከ«ሙስሊም» መተግበሪያ"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "ፕሌይ ስቶር"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "ያዳምጡ",
   "listenAyah": "አንቀጹን ያዳምጡ",
@@ -2170,7 +2173,12 @@
   "stepByStep": "ደረጃ በደረጃ",
   "lessonSub": "እያንዳንዱ ደረጃ ከጽሑፉና ከማጣቀሻው ጋር",
   "fastingOpen": "የጾም ቀናት ከማስረጃዎቻቸው ጋር፣ በቀን መቁጠሪያው ውስጥ",
-  "qiblaDeg": "ከሰሜን {deg}"
+  "qiblaDeg": "ከሰሜን {deg}",
+  "shareTitle": "የምንዳው ተካፋይ ያድርጓቸው",
+  "shareSub": "መልካምን ከሚወዷቸው ጋር ያጋሩ",
+  "shareApp": "የ«ሙስሊም» መተግበሪያን ያጋሩ",
+  "shareInvite": "የ«ሙስሊም» መተግበሪያ፦ ቁርኣን፣ ሐዲሥ እና አዝካር ከጽሑፋቸውና ከምንጫቸው ጋር።",
+  "copied": "ከሊንኩ ጋር ተቀድቷል"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ቋንቋ",
@@ -2188,8 +2196,8 @@
   "badgeNoTafsir": "የተተረጎመ ተፍሲር የለም",
   "badgeSomeHadithAr": "አንዳንድ ሐዲሦች በዐረብኛ",
   "badgeHadithAr": "ሐዲሦች በዐረብኛ",
-  "legendLabel": "የምልክቶቹ ትርጉም",
-  "legendFull": "የአንቀጹ ትርጉምና ተፍሲሩ፣ ሐዲሡና ማብራሪያው፣ ሁሉም በሰው ትርጉም።",
+  "legendLabel": "የይዘት ምልክቶች",
+  "legendFull": "የተሟላ ይዘት፦ የአንቀጹ ትርጉምና ተፍሲሩ፣ ሐዲሡና ማብራሪያው፣ ሁሉም በሰው ትርጉም።",
   "legendNoTafsir": "የአንቀጹ ትርጉምና ሐዲሡ በሰው ትርጉም፤ ተፍሲሩ ትርጉሙ እስኪገኝ ድረስ በዐረብኛ።",
   "legendSomeHadithAr": "ገና ያልተተረጎሙ ሐዲሦች በዐረብኛ ይታያሉ።",
   "legendHadithAr": "ሐዲሦቹ ትርጉማቸው እስኪገኝ ድረስ በዐረብኛ ናቸው።",
@@ -2206,7 +2214,17 @@
   "requestLimited": "የዛሬ ጥያቄዎች ገደባቸው ላይ ደርሰዋል። ነገ መጠየቅ ይችላሉ።",
   "requestFailed": "ጥያቄው አልደረሰም። እባክዎ እንደገና ይሞክሩ።",
   "requestLetters": "የቋንቋውን ስም በፊደላት ብቻ፣ ከ2 እስከ 40 ይጻፉ።",
-  "untilThen": "እስከዚያው ድረስ"
+  "untilThen": "እስከዚያው ድረስ",
+  "worldLangs": "ተጨማሪ ቋንቋዎች",
+  "tierReviewed": "የተገመገመ",
+  "tierA": "ሙሉ",
+  "tierB": "ቁርኣንና መሠረታዊ ነገሮች",
+  "tierC": "ማንኛውም ቋንቋ",
+  "legendTiers": "ደረጃዎች",
+  "legendReviewed": "የተገመገመ፦ በይነገጹና ይዘቱ የተገመገመ ሥራችን ነው።",
+  "legendA": "ሙሉ፦ ቁርኣንና ሐዲሦች ከማብራሪያቸው ጋር በሰው ትርጉም፤ በይነገጹ በማሽን ትርጉም።",
+  "legendB": "ቁርኣንና መሠረታዊ ነገሮች፦ የቁርኣን ትርጉም በሰው ትርጉም፤ ቀሪው በማሽን ትርጉም።",
+  "legendC": "ማንኛውም ቋንቋ፦ በይነገጹና ማብራሪያዎቹ በማሽን ትርጉም፤ አንቀጹና ሐዲሡ በዐረብኛ ከሰው ትርጉም ጎን።"
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "ሙስሊም"
@@ -2279,7 +2297,7 @@
   "sources.alifta.take": "የፈትዋ ጥያቄዎችንና የግል ጉዳዮችን ወደዚህ አካል እንመራለን፤ ከእሱም ምንም ጽሑፍ አንጠቅስም",
   "sources.mp3quran.take": "የቃሪኦች የድምፅ ቂርኣትና የአንቀጾች ሰዓታት",
   "sources.mp3quran.terms": "ከሕዝባዊ የፕሮግራም በይነገጻቸው፤ ሲጫኑ ድምፁ ከአገልጋዮቻቸው ይጫወታል፤ እኛ ፈጽሞ አናስተናግደውም",
-  "sources.adhan-doha.take": "ከዶሃ የአዛን ቅጂዎች ለአምስቱ ሶላቶች፣ የፈጅር የራሱ አዛን ጭምር",
+  "sources.adhan-doha.take": "ከዶሃ የአዛን ቅጂዎች ለአምስቱ ሶላቶች፣ የፈጅር የራሱ አዛን ጭምር። በሦስተኛው ተክቢር ውስጥ የነበረ መቋረጥ ከራሱ ከሙአዚኑ ቅጂ ተስተካክሏል",
   "sources.photo-alqatami.name": "የሸይኽ ናሲር አል-ቀጧሚ ምስል",
   "sources.photo-alqatami.take": "ምስላቸው በቃሪኡ ገጽ፣ በማዳመጫው ክፍልና በቅንብሮች ውስጥ፣ እስከ ራስና ትከሻ ተቆርጦ በነጭ ጀርባ ላይ",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2368,7 +2386,7 @@
   "sources.photo-lesson-prayer-sujud.take": "በሶላት ትምህርት ውስጥ ከ«ሱጁድ» ደረጃ ሥር ያለ እውነተኛ ምስል፣ እስከ ሰጋጁ ተቆርጦ",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih፣ CC BY-SA 4.0፣ Wikimedia Commons በኩል",
-  "sources.islamhouse.take": "ሒስኑል ሙስሊም በቋንቋዎ፣ በሰዎች የተተረጎመ፦ የእያንዳንዱ ዚክር ትርጉም ከዐረብኛው በታች፣ ቃሉ ከእኛ ጋር በሚገጥምበት",
+  "sources.islamhouse.take": "ሒስኑል ሙስሊም፣ የኢማም ነወዊ አርባ ሐዲሶችና ሪያዱ ሷሊሒን በቋንቋዎ፣ በሰዎች የተተረጎመ፦ የእያንዳንዱ ዚክርና ሐዲስ ትርጉም ከዐረብኛው በታች፣ ቁጥሩና ዐረብኛው ከእኛ ጋር በሚገጥምበት",
   "sources.islamhouse.terms": "የጽሑፍ ፖሊሲያቸው ያለ ቅድመ ፈቃድ እንደገና ማተምንና በመተግበሪያዎች መጠቀምን ይፈቅዳል፤ በሁኔታዎች፦ ጽሑፉ አይቀየርም፤ ምንጩ ከተርጓሚው ወይም ከአሳታሚው ጋር ይጠቀሳል፤ እትሙ ይጠበቃል ይታደሳልም፤ ከቁርኣንና ከሐዲስ አጠገብ ያልተገቡ ማስታወቂያዎች አይቀመጡም።"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2883,7 +2901,11 @@
   "fatiha": "በሙስሐፍ ውስጥ ሱረቱል ፋቲሓ",
   "stepsHead": "ደረጃዎች",
   "opened": "ተከፍቷል",
-  "current": "እዚህ ናችሁ"
+  "current": "እዚህ ናችሁ",
+  "ihHead": "ከኢስላምሃውስ በቋንቋዎ",
+  "ihMatters": "የአዲስ ሙስሊም ጉዳዮች",
+  "ihEmbrace": "እንዴት እስልምናን መቀበል እንደሚቻል",
+  "ihNote": "በሰው ትርጉም መጻሕፍትና ቁሳቁሶች፣ በድረ ገጻቸው ይከፈታሉ።"
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "አዲሱ ሙስሊም፦ አጫጭር ደረጃዎችና ለመጀመሪያዎቹ {n} ቀናት እቅድ"

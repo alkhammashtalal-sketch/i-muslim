@@ -1,0 +1,178 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846946, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "id",
+ "source": {
+  "item": 2846946,
+  "url": "https://islamhouse.com/id/books/2846946/",
+  "title": "ḤIṢNUL MUSLIM KUMPULAN ZIKIR DARI AL-QUR`AN DAN SUNNAH",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_id_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/id/ih_books/single/risala_id_hisnulmuslim.pdf",
+  "version": "id24v5.0 - 04/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku dari kesalahan-kesalahanku sebagaimana kain putih yang dibersihkan dari noda. Ya Allah, basuhlah aku dari kesalahan-kesalahanku dengan salju, air, dan embun."
+  },
+  "3104": {
+   "text": "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku dari kesalahan-kesalahanku sebagaimana kain putih yang dibersihkan dari noda. Ya Allah, basuhlah aku dari kesalahan-kesalahanku dengan salju, air, dan embun."
+  },
+  "3492": {
+   "text": "Semoga Allah membekalimu dengan ketakwaan, mengampuni dosamu, dan memudahkanmu meraih kebaikan di mana pun engkau berada."
+  },
+  "3504": {
+   "text": "Dengan nama Allah, aku bertawakal kepada Allah, dan tidak ada daya dan kekuatan kecuali dengan pertolongan Allah."
+  },
+  "3518": {
+   "text": "Ya Allah, bantulah aku untuk berzikir kepada-Mu, bersyukur kepada-Mu, dan beribadah dengan benar kepada-Mu."
+  },
+  "4949": {
+   "text": "Cukuplah Allah bagi kami, dan Allah adalah sebaik-baik pelindung."
+  },
+  "5141": {
+   "text": "Tidak ada tuhan (yang berhak disembah) selain Allah Yang Maha Agung lagi Maha Lembut. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan Arasy yang agung. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan langit, Tuhan bumi, dan Tuhan Arasy yang mulia."
+  },
+  "5431": {
+   "text": "Segala puji hanya bagi Allah yang telah memberikan makanan ini kepadaku sebagai rezeki dari-Nya tanpa daya dan kekuatan dariku."
+  },
+  "5473": {
+   "text": "Ya Allah, sesungguhnya kami menjadikan-Mu di leher mereka, dan kami berlindung kepada-Mu dari kejahatan mereka."
+  },
+  "5882": {
+   "text": "Segala puji bagi Allah yang telah memberi kami makan, minum, kecukupan, dan perlindungan. Betapa banyak orang yang tidak memiliki pemberi kecukupan dan pelindung baginya."
+  },
+  "5884": {
+   "text": "Ya Allah, cukupkanlah aku dengan rezeki-Mu yang halal dari yang haram, dan cukupkanlah aku dengan karunia-Mu dari selain-Mu."
+  },
+  "6203": {
+   "text": "Tidak ada tuhan (yang berhak disembah) selain Allah semata, tidak ada sekutu bagi-Nya. Hanya milik-Nya semua kerajaan dan hanya bagi-Nya seluruh pujian, dan Dia Maha Kuasa atas segala sesuatu. Tidak ada upaya dan kekuatan kecuali dengan pertolongan Allah. Tidak ada tuhan (yang berhak disembah) selain Allah. Kita tidak beribadah kecuali hanya kepada-Nya. Hanya milik-Nya semua nikmat, hanya milik-Nya semua kebaikan, dan hanya milik - Nya semua pujian yang baik. Tidak ada tuhan (yang berhak disembah) selain Allah, dengan memurnikan ibadah seluruhnya hanya kepada-Nya, walaupun orang-orang kafir tidak menyukainya."
+  },
+  "65461": {
+   "text": "Ya Allah, sungguh aku telah menzalimi diriku dengan kezaliman yang banyak, dan tidak ada yang mengampuni dosa kecuali Engkau, maka berilah aku ampunan dari sisi-Mu dan rahmati aku. Sesungguhnya Engkau Maha Pengampun, Maha Penyayang."
+  },
+  "65511": {
+   "text": "Telah hilang dahaga, urat-urat sudah basah, dan pahala pun telah diraih, dengan kehendak Allah."
+  },
+  "65527": {
+   "text": "Ya Allah, jadikanlah hujan ini bermanfaat."
+  },
+  "65873": {
+   "text": "Ya Allah, turunkanlah kepada kami hujan yang menolong, yang baik dan nikmat, yang mendatangkan manfaat bukan mudarat, yang segera tidak tertunda."
+  },
+  "8294": {
+   "text": "Aku berlindung kepada Allah Yang Maha Agung, dengan wajah-Nya yang Maha Mulia, dan dengan kekuasaan-Nya yang azali, dari setan yang terkutuk."
+  },
+  "8956": {
+   "text": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikannya, kebaikan yang terkandung di dalamnya, dan kebaikan yang dengannya ia dikirim. Aku berlindung kepada-Mu dari keburukannya, keburukan yang terkandung di dalamnya, serta keburukan yang dengannya ia dikirim."
+  },
+  "evening:6093": {
+   "text": "Dengan nama Allah yang tidak akan berbahaya sesuatu apa pun di bumi dan di langit bersama nama-Nya, dan Dia Maha Mendengar lagi Maha Mengetahui. Dibaca 3 kali."
+  },
+  "morning:3008": {
+   "text": "Kami memasuki waktu pagi dan seluruh kerajaan milik Allah, segala puji milik Allah. Tidak ada tuhan yang berhak disembah kecuali Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Hanya milik - Nya seluruh kerajaan dan hanya milik-Nya seluruh pujian, dan Dia Maha Kuasa atas segala sesuatu. Ya Tuhanku, Aku memohon kepada-Mu kebaikan yang ada pada hari ini dan kebaikan yang ada setelahnya. Aku berlindung kepada-Mu dari keburukan yang ada pada hari ini dan keburukan yang ada setelahnya. Ya Tuhanku, aku berlindung kepada-Mu dari kemalasan dan kejelekan umur tua. Aku berlindung kepada-Mu dari siksa di neraka dan siksa di kubur."
+  },
+  "morning:5490": {
+   "text": "Ya Allah, dengan pertolongan dan rahmat-Mu kami memasuki pagi hari, dengan pertolongan dan rahmat-Mu kami memasuki sore hari, dengan pertolongan dan rahmat-Mu kami hidup, dengan pertolongan dan rahmat-Mu kami mati, dan hanya kepada-Mu kebangkitan semua makhluk."
+  },
+  "morning:5508": {
+   "text": "Maha Suci Allah dan segala puji bagi-Nya, sejumlah makhluk-Nya, sebesar keridaan diri-Nya, seberat 'Arasy-Nya dan sebanyak tinta tulisan kalimat-kalimat-Nya. Dibaca 3 kali pada pagi hari."
+  },
+  "morning:6093": {
+   "text": "Dengan nama Allah yang tidak akan berbahaya sesuatu apa pun di bumi dan di langit bersama nama-Nya, dan Dia Maha Mendengar lagi Maha Mengetahui. Dibaca 3 kali."
+  },
+  "mq:adhan-0": {
+   "text": "Dan aku bersaksi bahwa tidak ada tuhan yang berhak disembah kecuali Allah semata, tidak ada sekutu bagi-Nya. Aku juga bersaksi bahwa Muhammad adalah hamba dan rasul-Nya. Aku rida Allah sebagai tuhanku, Muhammad sebagai rasulku, dan Islam sebagai agamaku."
+  },
+  "mq:calamity-0": {
+   "text": "Sesungguhnya kita adalah milik Allah dan kita akan kembali kepada-Nya. Ya Allah, berilah aku pahala atas musibah yang menimpaku ini, dan berilah aku ganti yang lebih baik darinya."
+  },
+  "mq:clothes-0": {
+   "text": "Ya Allah, hanya milik-Mu segala pujian. Engkaulah yang telah memberikannya kepadaku. Aku memohon kepada-Mu kebaikannya dan kebaikan tujuan pembuatannya. Aku berlindung kepada-Mu dari keburukannya dan keburukan tujuan pembuatannya."
+  },
+  "mq:debt-0": {
+   "text": "Ya Allah, cukupkanlah aku dengan rezeki-Mu yang halal dari yang haram, dan cukupkanlah aku dengan karunia-Mu dari selain-Mu."
+  },
+  "mq:distress-0": {
+   "text": "Tidak ada tuhan (yang berhak disembah) selain Allah Yang Maha Agung lagi Maha Lembut. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan Arasy yang agung. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan langit, Tuhan bumi, dan Tuhan Arasy yang mulia."
+  },
+  "mq:fasting-2": {
+   "text": "Telah hilang dahaga, urat-urat sudah basah, dan pahala pun telah diraih, dengan kehendak Allah."
+  },
+  "mq:fasting-3": {
+   "text": "Telah berbuka di tempat kalian orang-orang yang berpuasa dan makanan kalian dimakan oleh orang-orang yang baik serta para malaikat mendoakan kalian."
+  },
+  "mq:fear-0": {
+   "text": "Ya Allah, sesungguhnya kami menjadikan-Mu di leher mereka, dan kami berlindung kepada-Mu dari kejahatan mereka."
+  },
+  "mq:food-2": {
+   "text": "Segala puji hanya bagi Allah yang telah memberikan makanan ini kepadaku sebagai rezeki dari-Nya tanpa daya dan kekuatan dariku."
+  },
+  "mq:food-6": {
+   "text": "Ya Allah, berikan keberkahan untuk kami padanya, dan tambahkanlah darinya untuk kami."
+  },
+  "mq:food-7": {
+   "text": "Ya Allah, berkahilah rezeki yang Engkau anugerahkan kepada mereka, ampuni mereka, dan berikanlah rahmat kepada mereka."
+  },
+  "mq:home-1": {
+   "text": "Dengan nama Allah, aku bertawakal kepada Allah, dan tidak ada daya dan kekuatan kecuali dengan pertolongan Allah."
+  },
+  "mq:iftar-0": {
+   "text": "Telah hilang dahaga, urat-urat sudah basah, dan pahala pun telah diraih, dengan kehendak Allah."
+  },
+  "mq:marriage-0": {
+   "text": "Semoga Allah memberikan keberkahan kepadamu dan menurunkan keberkahan-Nya kepadamu, dan mengumpulkan kalian berdua dalam kebaikan."
+  },
+  "mq:mosque-0": {
+   "text": "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu."
+  },
+  "mq:mosque-1": {
+   "text": "Aku berlindung kepada Allah Yang Maha Agung, dengan wajah-Nya yang Maha Mulia, dan dengan kekuasaan-Nya yang azali, dari setan yang terkutuk."
+  },
+  "mq:mosque-2": {
+   "text": "Ya Allah, aku memohon karunia-Mu."
+  },
+  "mq:pain-1": {
+   "text": "Aku berlindung kepada Allah dan kekuasaan-Nya dari keburukan yang aku dapatkan dan aku takutkan."
+  },
+  "mq:rain-0": {
+   "text": "Ya Allah, jadikanlah hujan ini bermanfaat."
+  },
+  "mq:rain-1": {
+   "text": "Kita diberi hujan karena karunia dan rahmat Allah."
+  },
+  "mq:sick-0": {
+   "text": "Aku memohon kepada Allah Yang Maha Agung Tuhan Arasy yang besar, semoga Dia menyembuhkanmu. Dibaca 7 kali."
+  },
+  "mq:sleep-0": {
+   "text": "Dengan nama-Mu, ya Allah, aku tidur dan aku bangun."
+  },
+  "mq:sleep-5": {
+   "text": "Ya Allah, sesungguhnya Engkau menciptakan jiwaku dan Engkau pula yang akan mematikannya. Milik-Mu kematian dan kehidupannya. Jika Engkau menghidupkannya maka jagalah ia. Namun jika Engkau mematikannya maka ampunilah ia. Ya Allah, sungguh aku memohon kepada-Mu keselamatan."
+  },
+  "mq:sleep-6": {
+   "text": "Segala puji bagi Allah yang telah memberi kami makan, minum, kecukupan, dan perlindungan. Betapa banyak orang yang tidak memiliki pemberi kecukupan dan pelindung baginya."
+  },
+  "mq:sneeze-1": {
+   "text": "Semoga Allah memberimu hidayah dan memperbaiki keadaanmu."
+  },
+  "mq:toilet-0": {
+   "text": "[Dengan nama Allah]. Ya Allah, aku berlindung kepada-Mu dari setan laki-laki dan perempuan."
+  },
+  "mq:toilet-2": {
+   "text": "Ampunilah aku."
+  },
+  "mq:travel-10": {
+   "text": "Kami kembali kepada Allah, kami bertobat, dan kami beribadah. Hanya kepada Allah kami memuji."
+  },
+  "mq:travel-8": {
+   "text": "Aku titipkan kepada Allah agamamu, amanahmu, dan penutup amalanmu."
+  },
+  "mq:waking-0": {
+   "text": "Segala puji bagi Allah yang menghidupkan kami setelah kami dimatikan oleh-Nya, dan hanya kepada-Nyalah kami dibangkitkan."
+  },
+  "mq:wind-0": {
+   "text": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikannya, kebaikan yang terkandung di dalamnya, dan kebaikan yang dengannya ia dikirim. Aku berlindung kepada-Mu dari keburukannya, keburukan yang terkandung di dalamnya, serta keburukan yang dengannya ia dikirim."
+  }
+ }
+}

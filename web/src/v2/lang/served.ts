@@ -6,6 +6,7 @@ import type { Lang } from '../../../../shared/api'
 import data from '../../../../data/served-langs.json'
 import { isLang } from '../../i18n'
 import { BASE_LANGS } from '../../../../shared/langs'
+import { LISTED_WORLD, type WorldNames, type WorldTier } from '../../../../shared/world-langs'
 
 /** The badges, in the order they are shown (reply 0033-add2 §2; scripts/daily/served-langs-rule.mjs): they say what
  *  is missing, and «كامل» when nothing is. */
@@ -96,7 +97,8 @@ export const englishName = (code: string) => capital(nameIn('en', code) ?? code,
 const SHORT_NATIVE: Record<string, string> = { ku: 'کوردی' }
 export const shortNativeName = (code: string) => SHORT_NATIVE[code] ?? nativeName(code)
 
-export type LangRow = { code: string; native: string; ui: string; en: string; badges: Badge[]; dir: 'rtl' | 'ltr'; namesAs?: string }
+/** `tier`: a language of the any-language layer (shared/world-langs.ts) shows its tier (add-on 0072-add181 §2, §6). */
+export type LangRow = { code: string; native: string; ui: string; en: string; badges: Badge[]; dir: 'rtl' | 'ltr'; namesAs?: string; tier?: WorldTier }
 
 /** Every served language with its names, ordered by its name in the interface language (Intl.Collator). */
 export function servedRows(uiLang: Lang): LangRow[] {
@@ -104,6 +106,33 @@ export function servedRows(uiLang: Lang): LangRow[] {
   return SERVED.map((l) => ({ code: l.code, native: nativeName(l.code), ui: uiName(l.code, uiLang), en: englishName(l.code), badges: l.badges, dir: l.dir, namesAs: l.namesAs })).sort(
     (a, b) => coll.compare(a.ui, b.ui) || a.code.localeCompare(b.code),
   )
+}
+
+// The world languages' English and Arabic names (shared/world-names.json), loaded with the picker, not with the first
+// screen (worker/test/budget-0072-add160.test.ts): until they arrive a row shows its own name alone.
+let WORLD_NAMES: WorldNames | null = null
+let namesGen = 0
+/** The names, once (the picker and its search ask for them when opened). */
+export async function loadWorldNames(): Promise<WorldNames | null> {
+  if (WORLD_NAMES) return WORLD_NAMES
+  try {
+    WORLD_NAMES = ((await import('../../../../shared/world-names.json')).default as unknown as { names: WorldNames }).names
+    namesGen++
+  } catch {
+    // not reachable now (the chunk): the rows keep their own names
+  }
+  return WORLD_NAMES
+}
+/** Changes when the names arrive (the search's index is built again). */
+export const worldNamesGen = () => namesGen
+
+/** The listed world languages the app serves no content in (add-on 0072-add179 §1): their own names (the sources' and
+ *  ours), their tier, in the list's order. */
+export function worldRows(uiLang: Lang): LangRow[] {
+  return LISTED_WORLD.filter((w) => !BY_CODE.has(w.code)).map((w) => {
+    const [english, ar] = WORLD_NAMES?.[w.code] ?? [w.native, w.native]
+    return { code: w.code, native: w.native, ui: uiLang === 'ar' ? ar : english, en: english, badges: [], dir: w.dir, tier: w.tier }
+  })
 }
 
 /** The badges that some row of the list carries, in their order: one line under the list for each (reply 0033-add2 §2). */

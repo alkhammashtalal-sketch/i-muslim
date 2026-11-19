@@ -42,9 +42,9 @@
    "note": "the Japanese Muslim style, length and doubling kept, so no two names collide"
   },
   "Thai": {
-   "status": "draft",
-   "reviewer": null,
-   "note": "scheme fixed after the failed review (claude-sonnet-5-5, 2026-11-19): (1) closed short vowel after ร ศ ฎ ฏ ซ is «-็อ-» (อัร-ร็อบ, อัร-ร็อซซาก, อัฏ-ฏ็อยยิบ), «เ-าะ» only in an open syllable (and before a silent ห์: อัร-เราะห์มาน); (2) the diphthong aw is «เ-า» (อัล-เมาลา, อัล-เอาวัล, อัต-เตาวาบ, อัล-มุเศาวิร); (3) no thanthakhat on a final ซ ฟ ส ษ ฏ ฎ (ห ฮ ญ keep it), and a space between words stays a space. Waits for a second independent review."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "note": "passed: the three failed rules are fixed as asked, and no other form changed (22 of 110 changed, each one of the three rules or the space): (1) the closed short vowel after ร ศ ฎ ฏ ซ is «-็อ-» («อัล-อักร็อม», «อัร-ร็อซซาก», «อัร-ร็อบ», «อัฏ-ฏ็อยยิบ»), «เ-าะ» stays in an open syllable («อัศ-เศาะมัด», «อัร-เราะกีบ», «อัร-เราะอูฟ») and before the silent ห์ («อัร-เราะห์มาน»); (2) the diphthong aw is «เ-า» («อัล-เมาลา», «อัล-เอาวัล», «อัต-เตาวาบ», «อัล-มุเศาวิร»), a doubled w keeping its second half; (3) a final ซ ฟ ส ษ ฏ ฎ is written bare and so is sounded («อัล-อะซีซ», «อัล-ละฏีฟ», «อัล-กุดดูส», «อัล-มุหีฏ», «อัล-วาริษ», «อัล-กอบิฎ»), the thanthakhat stays on ห ฮ («อัล-อิลาฮ์», «อัล-ฟัตตาห์», «อัส-สุบบูห์»); a space between words is a space («อัล-กอบิฎ อัล-บาสิฏ», «มาลิก อัล-มุลก»). No two names collide but the two written twice in the data (الحيي/الحييُ, السبوح/السُّبوح). Noted, not failed: a word-final cluster cannot be held by Thai, so «อัล-วิตร» may be read like «มิตร» with the r silent, and «มุลก» is unclear; Thai Muslim writing marks the vowelless consonant with the phinthu («วิตรฺ», «มุลกฺ»), as the scheme already does for the ʿayn («อฺ»): an improvement for later, with the Arabic name shown above"
   },
   "Taml": {
    "status": "reviewed",

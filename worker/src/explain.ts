@@ -8,7 +8,7 @@
 // minute, 60 a day, shared with /api/ask) and the monthly budget (limits.ts). Mock results are cached under
 // "<lang>~mock" so they never reach live mode.
 import type { Lang } from '../../shared/api'
-import { EXPLAIN_LANGS, LANG_REGISTRY } from '../../shared/langs'
+import { EXPLAIN_LANGS, LANG_REGISTRY, METHOD2_DRAFT_LANGS } from '../../shared/langs'
 import limits from './config/limits.json'
 import type { Env } from './index'
 import { bump, newCallRefusal } from './limits'
@@ -17,9 +17,17 @@ import { callLlm, llmMode, type ChatMessage } from './llm'
 import { MUYASSAR_NAME, MUYASSAR_URL } from './passage'
 import { d1Lookup, guardFreeText, logGuard } from './fatwa-guard'
 import { quotedSacredTexts } from '../../web/src/trust/sacred'
+import { isWorldLang, scriptShare, worldLang } from '../../shared/world-langs'
+import { worldEnglish } from '../../shared/world-names'
+import anylangCfg from './config/anylang.json'
+import { carriesAyah } from './anylang/content'
+import { runModel } from './anylang/models'
+import { backMessages, itemsOf, sameLang, scriptName, type GlossaryTerm } from './anylang/prompts'
+import { record } from './anylang/spend'
 
-// Arabic and the 23 languages whose method-2 work is reviewed (decision 29 of 1.3, A9; shared/langs.ts); the eight drafts
-// are refused here and get no button in the web. The language's name for the prompt is the registry's English one.
+// The 32 (shared/langs.ts EXPLAIN_LANGS, add-on 0072-add178 §3.8) and the listed world languages (add-on 0072-add179 §1);
+// the eight method-2 drafts and the world languages with another model's review of each explanation (needsReview). The
+// language's name for the prompt is the registry's English one, or the world list's.
 const LANG_NAMES: Record<string, string> = Object.fromEntries(LANG_REGISTRY.map((l) => [l.code, l.english]))
 const AYAH_ID = /^quran:\d{1,3}:\d{1,3}$/
 const PASSAGE_ID = /^aqeedah:[a-z]{1,20}:\d{3}$/
@@ -94,7 +102,20 @@ const TERMS: Record<string, string> = {
   az: 'Use the usual Azerbaijani Islamic terms: namaz, zəkat, tövhid, dəstəmaz, təyəmmüm, oruc, həcc.',
 }
 
-export function explainMessages(source: ExplainSource, lang: string): ChatMessage[] {
+/** «اشرح لي بلغتي» is offered in the 32 (add-on 0072-add178 §3.8: «يعملان بلغته») and in every listed world language of
+ *  the any-language layer (add-on 0072-add179 §1). */
+export const explainLangOk = (lang: unknown): lang is string => (EXPLAIN_LANGS as readonly unknown[]).includes(lang) || isWorldLang(lang)
+/** The languages whose explanation is reviewed by another model before it is shown or kept (CLAUDE.md §1 method 2): the
+ *  world languages, and the eight whose method-2 glossary no speaker has reviewed yet (decision 8). */
+export const needsReview = (lang: string): boolean => isWorldLang(lang) || (METHOD2_DRAFT_LANGS as readonly string[]).includes(lang)
+
+function worldHow(lang: string, glossary: readonly GlossaryTerm[]): string {
+  const w = { ...worldLang(lang)!, english: worldEnglish(lang) }
+  const forms = glossary.length ? ` Use exactly these forms: ${glossary.map((g) => `${g.term} → ${g.form}`).join('; ')}.` : ''
+  return `Write in ${w.english} (ISO 639 ${w.code}), in its ${scriptName(w.script)} script${w.script === 'Latn' ? '' : ', never in Latin letters'}, for someone new to Islam. Keep the name Allah as "Allah" in ${w.english}'s usual spelling; Islamic terms in their usual form in ${w.english}, else the Arabic term in its letters.${forms}`
+}
+
+export function explainMessages(source: ExplainSource, lang: string, glossary: readonly GlossaryTerm[] = []): ChatMessage[] {
   const what =
     source.kind === 'ayah'
       ? 'an approved Quran commentary (al-Tafsir al-Muyassar)'
@@ -102,7 +123,9 @@ export function explainMessages(source: ExplainSource, lang: string): ChatMessag
   const how =
     lang === 'ar'
       ? 'Write in plain, easy Modern Standard Arabic, as for someone new to Islam.'
-      : `Write in ${LANG_NAMES[lang]} for someone new to Islam. ${TERMS[lang] ?? ''}`
+      : !LANG_NAMES[lang] && isWorldLang(lang)
+        ? worldHow(lang, glossary)
+        : `Write in ${LANG_NAMES[lang]} for someone new to Islam. ${TERMS[lang] ?? ''}`
   return [
     {
       role: 'system',
@@ -179,6 +202,15 @@ const NO_LATIN = ['ur', 'hi', 'bn', 'fa', 'ps', 'ku', 'ta', 'ml', 'am', 'th', 'r
  *  Hangul; Japanese: no Hangul); at least 80% of the letters in the language's script (Arabic: and at most 5% Latin);
  *  no Latin inside a non-Latin script; no U+066A/U+066C in Arabic or Urdu. */
 export function languageCheck(t: string, lang: string): string | null {
+  // a world language of the any-language layer: its own script (shared/world-langs.json), the same rules
+  const w = !SCRIPT_OF[lang] && !LATIN_LANGS.includes(lang) && lang !== 'ar' ? worldLang(lang) : undefined
+  if (w) {
+    const cjkOk = ['Hans', 'Hant', 'Jpan', 'Hang'].includes(w.script)
+    if (!cjkOk && /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(t)) return 'wrong_script'
+    if (scriptShare(t, w.script) < 0.8) return 'not_target_language'
+    if (w.script !== 'Latn' && (t.match(/[A-Za-z]/g) ?? []).length > 3) return 'latin_in_script'
+    return null
+  }
   // The text must be in the language asked for (reply 0021: English in the Arabic slot, Chinese inside Urdu).
   const cjk =
     lang === 'zh'
@@ -262,6 +294,21 @@ export function alignedCheck(
   return { rejected: null, warnings }
 }
 
+/** The independent review of an explanation in a language that needs it (needsReview): another model, in a fresh call
+ *  that sees only the explanation, names its language and translates it back into English; the language must be the one
+ *  asked for, and the English must not carry six words in a row of the ayah's Sahih International meaning (a translated
+ *  ayah inside a non-Latin explanation, which the checks on its own letters cannot see). Null: it passes. */
+export async function reviewExplanation(env: Env, text: string, lang: string, ayahEn?: string | null): Promise<string | null> {
+  const r = await runModel(env.AI, anylangCfg.reviewModel, backMessages([text]))
+  await record(env, anylangCfg.reviewModel, r.usage)
+  if (!r.ok) return 'review_failed'
+  const back = itemsOf(r.raw, 1)?.[0]
+  if (!back) return 'review_failed'
+  if (!sameLang(lang, (r.raw as { lang?: unknown }).lang)) return 'review_other_language'
+  if (carriesAyah(back, ayahEn ?? null)) return 'review_carries_ayah'
+  return null
+}
+
 export function validExplanation(text: unknown, protectedTexts: string[], opts: { lang?: string; ayahEn?: string | null } = {}): text is string {
   return explainCheck(text, protectedTexts, opts) === null
 }
@@ -271,13 +318,15 @@ export async function handleExplain(request: Request, env: Env, url: URL): Promi
   // Switched off: the status says so with 200 (a 404 here logged an error in every page's console); POST is 404.
   if (!explainEnabled(env)) return request.method === 'GET' ? json({ enabled: false }) : null
   const mode = llmMode(env)
-  if (request.method === 'GET') return json({ enabled: true, mode })
+  // `anylang`: this Worker explains in the world languages too (the app asks in them only when it says so); `anyrich`: it
+  // has the explanations with an ayah or a hadith inside on request too (anylang/rich.ts: the names, the lessons, the adhkar)
+  if (request.method === 'GET') return json({ enabled: true, mode, anylang: true, anyrich: true })
   if (request.method !== 'POST') return null
 
   const body = (await request.json().catch(() => null)) as { id?: unknown; lang?: unknown } | null
   const id = typeof body?.id === 'string' ? body.id : ''
   const lang = body?.lang as Lang
-  if (!(AYAH_ID.test(id) || PASSAGE_ID.test(id)) || !EXPLAIN_LANGS.includes(lang)) return json({ error: 'bad_input' }, 400)
+  if (!(AYAH_ID.test(id) || PASSAGE_ID.test(id)) || !explainLangOk(lang)) return json({ error: 'bad_input' }, 400)
   const cacheLang = mode === 'mock' ? `${lang}~mock` : lang
 
   const source = await loadSource(env, id)
@@ -302,9 +351,14 @@ export async function handleExplain(request: Request, env: Env, url: URL): Promi
   const refused = await newCallRefusal(env, request)
   if (refused) return json({ error: refused }, refused === 'monthly_cap' ? 503 : 429)
 
-  const r = await callLlm(env, explainMessages(source, lang), [id])
+  // a world language's glossary, where the any-language layer made it (D1 anylang_glossary, by its key)
+  const glossary = isWorldLang(lang)
+    ? await env.DB.prepare('SELECT terms FROM anylang_glossary WHERE lang = ?').bind(lang).first<{ terms: string }>().then((g) => (g ? (JSON.parse(g.terms) as GlossaryTerm[]) : []), () => [])
+    : []
+  const r = await callLlm(env, explainMessages(source, lang, glossary), [id])
   const text = r.mode === 'mock' ? (lang === 'ar' ? MOCK_TEXT_AR : MOCK_TEXT) : (r.raw as { text?: unknown } | null)?.text
   if (!validExplanation(text, source.protectedTexts, { lang, ayahEn: source.ayahEn })) return json({ error: 'unavailable' }, 502)
+  if (r.mode === 'live' && needsReview(lang) && (await reviewExplanation(env, text.trim(), lang, source.ayahEn))) return json({ error: 'unavailable' }, 502)
 
   // The fatwa guard (add-on 0072-add69 §2): a sentence naming a fatwa number not in our index is removed, before the cache.
   const g = await guardFreeText(d1Lookup(env), text.trim())

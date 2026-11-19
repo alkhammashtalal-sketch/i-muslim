@@ -86,7 +86,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -645,6 +646,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Daga manhajar Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Saurara",
@@ -2231,7 +2235,12 @@
   "stepByStep": "Mataki-mataki",
   "lessonSub": "Kowane mataki da rubutunsa da madogararsa",
   "fastingOpen": "Ranakun azumi tare da dalilansu, a kalanda",
-  "qiblaDeg": "{deg} daga arewa"
+  "qiblaDeg": "{deg} daga arewa",
+  "shareTitle": "Sa su cikin lada",
+  "shareSub": "Raba alheri da waɗanda kake so",
+  "shareApp": "Raba manhajar Muslim",
+  "shareInvite": "Manhajar Muslim: Alƙur'ani, Hadisi da Zikirai, tare da matanansu da madogaransu.",
+  "copied": "An kwafa, tare da mahaɗin"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Harshe",
@@ -2249,8 +2258,8 @@
   "badgeNoTafsir": "Babu tafsirin da aka fassara",
   "badgeSomeHadithAr": "Wasu hadisai da Larabci",
   "badgeHadithAr": "Hadisai da Larabci",
-  "legendLabel": "Ma'anar alamomi",
-  "legendFull": "Ma'anar aya da tafsirinta, hadisi da sharhinsa, duka a fassarar mutum.",
+  "legendLabel": "Alamomin abun ciki",
+  "legendFull": "Cikakken abun ciki: ma'anar aya da tafsirinta, hadisi da sharhinsa, duka a fassarar mutum.",
   "legendNoTafsir": "Ma'anar aya da hadisi a fassarar mutum; tafsirin da Larabci har sai fassararsa ta samu.",
   "legendSomeHadithAr": "Hadisan da ba a fassara ba tukuna suna bayyana da Larabci.",
   "legendHadithAr": "Hadisai suna da Larabci har sai fassararsu ta samu.",
@@ -2267,7 +2276,17 @@
   "requestLimited": "Buƙatun yau sun kai iyakarsu. Za ka iya nema gobe.",
   "requestFailed": "Buƙatar ba ta iso ba. Don Allah ka sake gwadawa.",
   "requestLetters": "Rubuta sunan harshen da haruffa kaɗai, daga 2 zuwa 40.",
-  "untilThen": "Har zuwa lokacin"
+  "untilThen": "Har zuwa lokacin",
+  "worldLangs": "Ƙarin harsuna",
+  "tierReviewed": "An duba",
+  "tierA": "Cikakke",
+  "tierB": "Alƙur'ani da muhimman abubuwa",
+  "tierC": "Kowane harshe",
+  "legendTiers": "Matakai",
+  "legendReviewed": "An duba: fuskar manhaja da abin ciki aikinmu ne da aka duba.",
+  "legendA": "Cikakke: Alƙur'ani da hadisai tare da sharhinsu a fassarar mutum; fuskar manhaja a fassarar na'ura.",
+  "legendB": "Alƙur'ani da muhimman abubuwa: ma'anonin Alƙur'ani a fassarar mutum; sauran a fassarar na'ura.",
+  "legendC": "Kowane harshe: fuskar manhaja da sharhohi a fassarar na'ura; aya da hadisi da Larabci tare da fassarar mutum."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2340,7 +2359,7 @@
   "sources.alifta.take": "Muna tura tambayoyin fatawa da lamuran kai zuwa gare ta, kuma ba mu ɗauko wani nassi daga gare ta ba",
   "sources.mp3quran.take": "Karatuttuka da muryoyin makaranta, da lokutan ayoyi",
   "sources.mp3quran.terms": "Daga API ɗinsu na jama'a; sautin yana kunnawa daga sabobinsu idan ka danna, kuma ba mu taɓa ajiye shi a namu ba.",
-  "sources.adhan-doha.take": "Rikodin kiran sallah daga Doha don salloli biyar, har da kiran sallar Asuba na musamman",
+  "sources.adhan-doha.take": "Rikodin kiran sallah daga Doha don salloli biyar, har da kiran sallar Asuba na musamman. An gyara wani yankewa a kabbara ta uku daga rikodin ladanin da kansa",
   "sources.photo-alqatami.name": "Hoton Shaikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Hotonsa a shafin makaranta, a sashen sauraro da kuma a saituna, an yanke shi zuwa kai da kafaɗu kuma an ɗora shi a kan farin bango",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2429,7 +2448,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Haƙiƙanin hoto a ƙarƙashin matakan «Sujada» a darasin sallah, an yanke shi zuwa mai sujada",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, ta hanyar Wikimedia Commons",
-  "sources.islamhouse.take": "Garkuwar Musulmi da harshenka, fassarar mutane: ma’anar kowane zikiri a ƙarƙashin rubutunsa na Larabci, inda kalmominsa suka dace da namu",
+  "sources.islamhouse.take": "Garkuwar Musulmi, Hadisai Arba’in na Nawawi da Riyadus Salihin da harshenka, fassarar mutane: ma’anar kowane zikiri da hadisi a ƙarƙashin rubutunsa na Larabci, inda lambarsa da rubutunsa na Larabci suka dace da namu",
   "sources.islamhouse.terms": "Rubutacciyar manufarsu ta halatta sake wallafawa, har a manhajoji, ba tare da izini tun farko ba, bisa sharuɗɗa, daga ciki: ba a canza rubutun ba; ana ambaton tushe tare da mai fassara ko mawallafi; ana adana sigar kuma a sabunta ta; kuma babu tallace-tallacen da ba su dace ba kusa da Alƙur’ani da hadisi."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2944,7 +2963,11 @@
   "fatiha": "Suratul Fatiha a cikin Mushafi",
   "stepsHead": "Matakai",
   "opened": "an buɗe",
-  "current": "Kana nan"
+  "current": "Kana nan",
+  "ihHead": "Daga IslamHouse a harshenka",
+  "ihMatters": "Al'amuran sabon Musulmi",
+  "ihEmbrace": "Yadda ake shiga Musulunci",
+  "ihNote": "Littattafai da kayan karatu a fassarar mutum, suna buɗewa a shafinsu."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Sabon Musulmi: gajerun matakai da tsari na kwanaki {n} na farko"

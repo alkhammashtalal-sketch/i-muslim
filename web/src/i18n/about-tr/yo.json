@@ -71,10 +71,10 @@
   },
   "salaf": {
    "human": 0,
-   "machine": 0,
+   "machine": 27,
    "englishOnly": 0,
    "arabicOnly": 0,
-   "absent": 49
+   "absent": 22
   },
   "lessons": {
    "human": 0,
@@ -106,9 +106,9 @@
   },
   "cards": {
    "human": 397,
-   "machine": 0,
+   "machine": 99,
    "englishOnly": 0,
-   "arabicOnly": 3273,
+   "arabicOnly": 3174,
    "absent": 0
   },
   "extras": {

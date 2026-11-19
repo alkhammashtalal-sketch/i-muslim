@@ -1,6 +1,7 @@
 // Method 2 wired into the screens (add-on 0072-add163 §ب; CLAUDE.md §1, the first rule, «الطريقة 2»; §3.10):
 //   - only the rows the independent review passed reach the app (data/method2/web, scripts/translate/build-web.mjs);
-//     the languages still in draft (am, yo, so, ta, ml, ha, ps, ku) have no file and keep today's display;
+//     the languages still in draft (am, yo, so, ta, ml, ha, ps, ku) have no grade or takhrij line, and their salaf card
+//     only with the rows another model reviewed (add-on 0072-add181 §5, scripts/anylang/salaf-review.ts);
 //   - human first: where HadeethEnc's row gives the grade or the takhrij in the language, that is shown, never ours;
 //   - ours is marked: every machine part carries the flag the screens draw «ترجمة آلية» from, and the notifications'
 //     text the language's own mark;
@@ -42,10 +43,28 @@ const hadith = (lang: string, grade: string | null, attribution: string | null, 
 })
 
 describe('method 2 wired: the files the app reads (scripts/translate/build-web.mjs)', () => {
-  it('a language still in draft has no file; each reviewed one has its file and its mark', () => {
-    for (const l of DRAFT) expect(fs.existsSync(path.join(ROOT, `data/method2/web/${l}.json`)), l).toBe(false)
+  it('a language still in draft has no grade or takhrij line; its salaf card once its rows are reviewed (add-on 0072-add181 §5); each reviewed one has its file and its mark', () => {
     const index = read('data/method2/web/index.json')
-    expect(index.salaf).toHaveLength(23)
+    const wired = DRAFT.filter((l) => fs.existsSync(path.join(ROOT, `data/method2/web/${l}.json`)))
+    for (const l of DRAFT) {
+      if (!wired.includes(l)) {
+        expect(index.salaf, l).not.toContain(l)
+        continue
+      }
+      const f = web(l)
+      expect(Object.keys(f.grade).length + Object.keys(f.takhrij).length, l).toBe(0)
+      expect(f.salaf, l).toBeTruthy()
+      expect(index.salaf).toContain(l)
+      expect(index.gradeTakhrij).not.toContain(l)
+      // each card's saying is a row the other model reviewed (scripts/anylang/salaf-review.ts), as stored
+      const rows = new Map((read(`data/method2/salaf/${l}.json`).rows as { id: string; tr: string; status: string; reviewer: string | null; mark: string }[]).map((r) => [r.id, r]))
+      for (const [n, c] of Object.entries(f.salaf!.cards)) {
+        const r = rows.get(`salaf-${n}.text`)!
+        expect(c.text, `${l} ${n}`).toBe(r.tr)
+        expect(r.status === 'reviewed' || r.mark === 'human', `${l} ${n}`).toBe(true)
+      }
+    }
+    expect(index.salaf).toHaveLength(23 + wired.filter((l) => index.salaf.includes(l)).length)
     for (const l of LANGS.filter((x) => !DRAFT.includes(x))) {
       const f = web(l)
       expect(f.lang).toBe(l)

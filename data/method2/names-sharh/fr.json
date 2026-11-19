@@ -1596,12 +1596,13 @@
       "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes",
       "quotes": []
      },
-     "back": "Ash-Shakūr accepts the little of sincere work, and forgives many faults.",
+     "back": "Ash-Shakur accepts the little of sincere work, and pardons many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
+     "translatorBack": "Ash-Shakūr accepts the little of sincere work, and forgives many faults."
     },
     {
      "id": "name-6.easy.1",
@@ -13869,12 +13870,13 @@
       "tr": "et Il a donné à chacun d’eux ce qu’il a demandé et ce qu’ont atteint ses souhaits, et cela n’a pas diminué Son royaume du poids d’un atome",
       "quotes": []
      },
-     "back": "And even if He gave all creation what it asked of Him, «that would not diminish My dominion in the least».",
+     "back": "And even if He gave all creation what it asked of Him, «that would diminish My kingdom in nothing».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
+     "translatorBack": "And even if He gave all creation what it asked of Him, «that would not diminish My dominion in the least»."
     },
     {
      "id": "name-51.deep.1",

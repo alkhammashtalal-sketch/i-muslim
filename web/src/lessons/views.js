@@ -5,6 +5,7 @@
 // ours; the box's own fixed sentence and its referral stay as they are. The data: data/disputed-views.json, keyed by
 // the box's Arabic topic, each quote checked against its page by scripts/links/check-links.mjs.
 import data from '../../../data/disputed-views.json'
+import { viewId } from '../anylang/rich-ids'
 
 const BY_KEY = new Map(data.places.map((p) => [p.key, p]))
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
@@ -33,7 +34,7 @@ const WORDS = {
 
 /** The block, drawn with the lesson's own `h`. `shown`: the texts the box already shows (Ibn Baz's slices), so a view
  *  whose quote is one of them gives its line and link without repeating the words. */
-export function viewsBlock(h, lang, place, shown = [], tr = null) {
+export function viewsBlock(h, lang, place, shown = [], tr = null, rich = null) {
   if (!place?.views?.length) return null
   const base = WORDS[lang === 'ar' ? 'ar' : 'en']
   // in the other interface languages, the box's own words in the reader's language (./tr.ts, add-on 0072-add157 §7)
@@ -51,12 +52,15 @@ export function viewsBlock(h, lang, place, shown = [], tr = null) {
   const seen = new Set(shown.map((t) => String(t).trim()))
   return h('div', { class: 'views', 'data-views': place.key },
     h('p', { class: 'views-head', text: w.head }),
-    ...place.views.map((v) =>
+    ...place.views.map((v, i) =>
       h('div', { class: 'view', 'data-site': v.site, 'data-view': v.number ?? v.id },
         h('p', { class: 'view-line' },
           h('strong', { lang: 'ar', dir: 'rtl', text: v.ruling }),
           w.sep,
           h('span', { text: byOf(v) + (v.via ? w.via(v) : '') })),
         seen.has(v.quote.trim()) ? null : h('p', { class: 'ar view-quote', lang: 'ar', dir: 'rtl', text: `«${v.quote}»` }),
+        // in a world language, the scholar's words in it on request (decision 143 of 1.3; ../lesson-host.tsx draws it): his
+        // quote where it is drawn here, else his ruling (the quote is then the excerpt the box shows, with its own)
+        rich ? rich(viewId(place.key, i, seen.has(v.quote.trim()) ? 'ruling' : 'quote')) : null,
         h('p', { class: 'src' }, h('span', { text: w.src(v) }), h('a', { href: v.url, target: '_blank', rel: 'noopener', text: w.open })))))
 }

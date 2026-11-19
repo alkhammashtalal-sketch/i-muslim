@@ -1580,7 +1580,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr acepta la obra poca y sincera, y perdona muchas faltas.",
+     "tr": "Ash-Shakūr acepta la poca obra sincera y perdona muchas faltas.",
      "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
@@ -1588,15 +1588,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
-      "tr": "Él es Aquel que agradece la obra poca, sincera, pura y útil, y perdona muchas faltas",
+      "tr": "Él es Aquel que agradece la poca obra sincera, pura y útil, y perdona muchas faltas",
       "quotes": []
      },
-     "back": "Ash-Shakūr accepts the small and sincere work, and forgives many faults.",
+     "back": "Ash-Shakur accepts the little sincere work and forgives many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «la obra poca» is not Spanish word order (rule 5 of #148): «la poca obra»"
+     },
+     "translatorBack": "Ash-Shakūr accepts the small and sincere work, and forgives many faults."
     },
     {
      "id": "name-6.easy.1",

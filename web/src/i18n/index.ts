@@ -10,7 +10,7 @@ import hi from './hi'
 import id from './id'
 import ms from './ms'
 import tr from './tr'
-import { withPacks } from './pack-core'
+import { overlayLang, withPacks } from './pack-core'
 import ur from './ur'
 
 export type { Strings }
@@ -31,8 +31,14 @@ export const isLang = (v: unknown): v is Lang => isInterfaceLang(v)
 /** `lang` is the interface language; `content` the language of the sources' translations (the ayat's meanings,
  *  al-Mukhtasar, HadeethEnc), the same as `lang` or any other served language with the English interface (reply 0033
  *  §أ1). Generated explanations and answers stay in `lang`. */
-export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string; packGen?: number }>({ lang: 'ar', t: ar, content: 'ar' })
+/** `world`: a world language of the any-language layer while it is the interface (web/src/anylang/overlay.ts): `lang`
+ *  is then 'en', whose tables read the world language's strings, and `content` the reader's support language. */
+export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string; packGen?: number; world?: string | null }>({ lang: 'ar', t: ar, content: 'ar' })
 export const useI18n = () => useContext(I18nContext)
+
+/** Whether the interface text is a machine translation to be marked «ترجمة آلية»: every language but the two reviewed
+ *  ones, and a world language of the any-language layer, whose interface rides on English's (pack-core.ts setOverlay). */
+export const machineUi = (lang: Lang): boolean => overlayLang() !== null || !langEntry(lang)?.reviewed
 
 export const levelLabel = (t: Strings, level: 'A' | 'B' | 'C' | 'D') =>
   ({ A: t.levelA, B: t.levelB, C: t.levelC, D: t.levelD })[level]

@@ -4,7 +4,8 @@
 // - Every section of «يومك» under the locked first screen is a card, in one order kept on this device and in iCloud
 //   (storage/cloud.ts): shown or hidden, compact or expanded.
 // - The default: the cards that were there, in their order, shown; the six new cards hidden; «وِردي اليوم» first after
-//   the date card (add-on 0072-add154 §5), shown only with a plan. Every card compact (Talal's decision of 15 November
+//   the date card (add-on 0072-add154 §5), shown only with a plan; «شاركهم الأجر» (add-on 0072-add179 §2) shown after
+//   «من أقوال السلف». Every card compact (Talal's decision of 15 November
 //   20:44, add-on 0072-add177 §0: «كل كروت يومك مختصرة», for new readers and existing ones alike): a layout stored by an
 //   earlier build (no `v`, or `v` below LAYOUT_VERSION) comes back with every card compact, once; after that the
 //   reader's own «وسّع الكل» or «اجعله موسّعًا» is kept. A reader who never arranges has nothing stored: the key is
@@ -24,6 +25,7 @@ export const CARD_IDS = [
   'ramadan',
   'name',
   'salaf',
+  'shareAjr',
   'nextPrayer',
   'prayerLesson',
   'wuduLesson',
@@ -51,6 +53,8 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   ramadan: { on: true, size: 'compact' },
   name: { on: true, size: 'compact' },
   salaf: { on: true, size: 'compact' },
+  // «شاركهم الأجر» (add-on 0072-add179 §2): shown, after the day's texts; an older layout gets it at this place.
+  shareAjr: { on: true, size: 'compact' },
   nextPrayer: { on: false, size: 'compact' },
   prayerLesson: { on: false, size: 'compact' },
   wuduLesson: { on: false, size: 'compact' },

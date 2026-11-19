@@ -183,8 +183,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الأولُ فليس قبلك شيء",
@@ -192,8 +192,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Awwal shows that everything other than Him began to exist after it had not yet been. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
@@ -208,12 +208,12 @@
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Al-Ākhir fi hàn pé Òun ni ibi ìkẹyìn àti As-Samad tí àwọn ẹ̀dá ń lọ sọ́dọ̀ Rẹ̀. «أنت الآخرُ فليس بعدك شيء»",
+   "tr": "Al-Ākhir fi hàn pé Òun ni òpin àti As-Samad tí àwọn ẹ̀dá ń lọ sọ́dọ̀ Rẹ̀. «أنت الآخرُ فليس بعدك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الآخرُ فليس بعدك شيء",
@@ -221,8 +221,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "reviewNote": "redrafted (batch 4) after the failed review: «ibi ìkẹyìn» (the last place) replaced by «òpin» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin» says for «المنتهى».; passed by Opus (batch 4): «òpin» for «الغاية» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin (ìrìn-àjò ẹ̀dá)» for «المنتهى»; basis is the card's scholar sentence, no three words of the hadith translated, the evidence verbatim from HadeethEnc and last (decision 135 (ج))",
+   "back": "Al-Ākhir shows that He is the end, and As-Samad to whom the creatures go. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
@@ -241,8 +241,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الظاهرُ فليس فوقك شيء",
@@ -250,8 +250,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Az-Zahir shows how great His attributes are, how everything, creatures and attributes, becomes nothing before His majesty, and how high He is. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
@@ -928,10 +928,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «Olùdájọ́ wọn» («their Judge») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the Yoruba for it; fail rather than guess",
-   "back": "Al-Malik is the great King, the Creator of all things and the One who decrees their measure."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «Olùdájọ́ wọn» («their Judge») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the Yoruba for it; fail rather than guess",
+   "back": "Al-Malik is the great King, the Creator of all things and the One who determines their measure."
   },
   {
    "id": "name-73.meaning",
@@ -1081,12 +1081,12 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Al-Hayiyy: Olúwa, ẹni tí kò nílò ẹ̀dá kankan, nítorí ọ̀làwọ́ Rẹ̀ ń tijú láti tú ẹrú sí gbangba, láti dójú tì í àti láti mú ìjìyà bá a; nítorí náà Ó ń bò ó mọ́lẹ̀ pẹ̀lú àwọn ọ̀nà ìbòmọ́lẹ̀ tí Ó ń fún un, Ó ń dárí jì í, Ó sì ń foríjì í. Ìtìjú Rẹ̀ bá Òun mu, kò sì dà bí ìtìjú àwọn ẹ̀dá. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "tr": "Al-Hayiyy: Olúwa, ẹni tí kò nílò ẹ̀dá kankan, nítorí ọ̀làwọ́ Rẹ̀ ń tijú láti tú ẹrú sí gbangba, láti dójú tì í àti láti mú ìjìyà bá a; nítorí náà Ó ń bò ó mọ́lẹ̀ pẹ̀lú àwọn ọ̀nà ìbòmọ́lẹ̀ tí Ó ń fún un, Ó ń dárí jì í, Ó sì ń foríjì í. Ìtìjú Rẹ̀ jẹ́ ànímọ́ tí ó bá Òun mu, kò sì dà bí ìtìjú àwọn ẹ̀dá. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
@@ -1094,8 +1094,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; fixed by Opus (batch 3): the second basis was the card's own plain sentence («وحياؤه يليق به، لا يشبه حياء المخلوقين») credited to the commentator; it is now his own words in the card («وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين», شرح الحديث 8292), and the line says «an attribute» (وصف) as he does («تعالى» is left as an honorific)",
+   "back": "Al-Hayiyy: The Lord, who needs no creature, because of His generosity is shy to expose the servant openly, to put him to shame and to bring punishment on him; so He covers him with the ways of covering He gives him, He forgives him, and He pardons him. His modesty is an attribute that befits Him, and it is not like the modesty of creatures. «evidence: the hadith's Arabic, HadeethEnc 8292»",
    "basis": [
     {
      "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
@@ -1105,12 +1105,11 @@
      "url": "https://shamela.ws/book/10090/58#p2"
     },
     {
-     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "ar": "وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين",
      "author": "شارح موسوعة الأحاديث النبوية",
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8292",
-     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292"
     }
    ]
   },
@@ -1206,17 +1205,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
      "kind": "evidence",
-     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); no yo human translation of it in the app's data"
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); HadeethEnc has yo, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Muti: All benefits are asked of Him and desire for them is turned to Him; it is He who gives them to whom He wills and withholds them from whom He wills, by His wisdom and mercy.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last; the source line now gives the true reason (HadeethEnc has the language, see `source`), not «no human translation in the app's data»",
+   "back": "Al-Mu'ti: All benefits are what we ask of Him, and to Him we turn our desire; He is the One who gives to whom He wills and does not give to whom He wills, by His wisdom and mercy. «evidence: the hadith's Arabic, HadeethEnc 65102»",
    "basis": [
     {
      "ar": "فجميع المصالح والمنافع منه تطلب، وإليه يرغب فيها، وهو الذي يعطيها لمن شاء ويمنعها من يشاء بحكمته ورحمته",
@@ -1295,10 +1294,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «ń dá dúró fún ẹni …» and «ń fúnni ní ẹni tí Ó bá fẹ́» do not give «يمنع من يشاء … كما يعطي من يشاء» in a form the reviewer can confirm («gives someone the person he wills»); fail rather than guess",
-   "back": "Al-Mani does not give to whom He wills, by His wisdom and mercy, just as He gives to whom He wills."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «ń dá dúró fún ẹni …» and «ń fúnni ní ẹni tí Ó bá fẹ́» do not give «يمنع من يشاء … كما يعطي من يشاء» in a form the reviewer can confirm («gives someone the person he wills»); fail rather than guess",
+   "back": "Al-Mani' does not give to whom He wills, by His wisdom and mercy, just as He gives to whom He wills."
   }
  ]
 }

@@ -136,7 +136,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
-   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq"
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -695,6 +696,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Aus der App „Muslim“"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Anhören",
@@ -2281,7 +2285,12 @@
   "stepByStep": "Schritt für Schritt",
   "lessonSub": "Jeder Schritt mit seinem Text und seiner Quelle",
   "fastingOpen": "Die Fastentage mit ihren Belegen, im Kalender",
-  "qiblaDeg": "{deg} von Norden"
+  "qiblaDeg": "{deg} von Norden",
+  "shareTitle": "Teilen Sie den Lohn",
+  "shareSub": "Teilen Sie das Gute mit denen, die Sie lieben",
+  "shareApp": "Teilen Sie die App „Muslim“",
+  "shareInvite": "Die App „Muslim“: der Quran, Hadithe und Adhkar, mit ihren Texten und Quellen.",
+  "copied": "Kopiert, mit dem Link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Sprache",
@@ -2299,8 +2308,8 @@
   "badgeNoTafsir": "Kein übersetzter Tafsir",
   "badgeSomeHadithAr": "Einige Hadithe auf Arabisch",
   "badgeHadithAr": "Hadithe auf Arabisch",
-  "legendLabel": "Was die Abzeichen bedeuten",
-  "legendFull": "Die Bedeutung des Verses und sein Tafsir, der Hadith und seine Erläuterung, alles in menschlicher Übersetzung.",
+  "legendLabel": "Abzeichen des Inhalts",
+  "legendFull": "Vollständiger Inhalt: die Bedeutung des Verses und sein Tafsir, der Hadith und seine Erläuterung, alles in menschlicher Übersetzung.",
   "legendNoTafsir": "Die Bedeutung des Verses und der Hadith in menschlicher Übersetzung; der Tafsir auf Arabisch, bis seine Übersetzung verfügbar ist.",
   "legendSomeHadithAr": "Noch nicht übersetzte Hadithe erscheinen auf Arabisch.",
   "legendHadithAr": "Die Hadithe sind auf Arabisch, bis ihre Übersetzung verfügbar ist.",
@@ -2317,7 +2326,17 @@
   "requestLimited": "Die Anfragen für heute haben ihr Limit erreicht. Sie können sie morgen anfordern.",
   "requestFailed": "Die Anfrage ist nicht angekommen. Bitte versuchen Sie es erneut.",
   "requestLetters": "Schreiben Sie den Namen der Sprache nur mit Buchstaben, 2 bis 40.",
-  "untilThen": "Bis dahin"
+  "untilThen": "Bis dahin",
+  "worldLangs": "Weitere Sprachen",
+  "tierReviewed": "Geprüft",
+  "tierA": "Vollständig",
+  "tierB": "Koran und Grundlagen",
+  "tierC": "Jede Sprache",
+  "legendTiers": "Die Stufen",
+  "legendReviewed": "Geprüft: Oberfläche und Inhalt sind unsere geprüfte Arbeit.",
+  "legendA": "Vollständig: der Koran und die Hadithe mit ihrer Erläuterung in menschlicher Übersetzung; die Oberfläche in maschineller Übersetzung.",
+  "legendB": "Koran und Grundlagen: die Bedeutungen des Korans in menschlicher Übersetzung; der Rest in maschineller Übersetzung.",
+  "legendC": "Jede Sprache: Oberfläche und Erläuterungen in maschineller Übersetzung; der Vers und der Hadith auf Arabisch neben einer menschlichen Übersetzung."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2390,7 +2409,7 @@
   "sources.alifta.take": "Wir verweisen Fatwa-Fragen und persönliche Fälle dorthin und zitieren keinen Text daraus",
   "sources.mp3quran.take": "Rezitationen mit den Stimmen der Rezitatoren und die Verszeiten",
   "sources.mp3quran.terms": "Aus ihrer öffentlichen Schnittstelle; das Audio wird auf Ihren Druck von ihren Servern abgespielt, und wir hosten es nie.",
-  "sources.adhan-doha.take": "Die Adhan-Aufnahmen aus Doha für die fünf Gebete, darunter der eigene Adhan des Fadschr",
+  "sources.adhan-doha.take": "Die Adhan-Aufnahmen aus Doha für die fünf Gebete, darunter der eigene Adhan des Fadschr. Eine Unterbrechung im dritten Takbir wurde aus der Aufnahme desselben Muezzins behoben",
   "sources.photo-alqatami.name": "Foto von Scheich Nasser Alqatami",
   "sources.photo-alqatami.take": "Sein Foto auf der Seite der Rezitatoren, im Hörbereich und in den Einstellungen, auf Kopf und Schultern zugeschnitten und auf weißen Hintergrund gesetzt",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2479,7 +2498,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Ein echtes Foto unter den Schritten „Niederwerfung“ in der Lektion zum Gebet, auf den sich Niederwerfenden zugeschnitten",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, über Wikimedia Commons",
-  "sources.islamhouse.take": "Die Festung des Muslims in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr unter seinem arabischen Text, wo seine Worte mit unseren übereinstimmen",
+  "sources.islamhouse.take": "Die Festung des Muslims, die Vierzig Hadithe von an-Nawawi und Riyad as-Salihin in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr und jedes Hadith unter seinem arabischen Text, wo seine Nummer und sein arabischer Text mit unseren übereinstimmen",
   "sources.islamhouse.terms": "Ihre schriftliche Richtlinie erlaubt die Weiterveröffentlichung, auch in Apps, ohne vorherige Erlaubnis, unter Bedingungen, darunter: der Text bleibt unverändert; die Quelle wird mit Übersetzer oder Verlag genannt; die Version wird bewahrt und aktualisiert; und keine unpassende Werbung neben Koran und Hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2994,7 +3013,11 @@
   "fatiha": "Sure al-Fatiha im Mushaf",
   "stepsHead": "Die Schritte",
   "opened": "geöffnet",
-  "current": "Du bist hier"
+  "current": "Du bist hier",
+  "ihHead": "Von IslamHouse in deiner Sprache",
+  "ihMatters": "Fragen des neuen Muslims",
+  "ihEmbrace": "Wie man den Islam annimmt",
+  "ihNote": "Bücher und Materialien in menschlicher Übersetzung, auf ihrer Seite geöffnet."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Der neue Muslim: kurze Schritte und ein Plan für die ersten {n} Tage"

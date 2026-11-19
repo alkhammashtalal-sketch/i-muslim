@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names, the Exalted, are Ash-Shākir and Ash-Shakūr: the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
@@ -403,6 +403,12 @@
     },
     "meaning.2": {
      "tr": "He is Forgiving, that is, of their sins, and Appreciative of the little they do"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr accepts a small sincere deed, and pardons many slips.",
+     "basis": {
+      "tr": "He is the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
+     }
     },
     "easy.1": {
      "tr": "«We will not allow to be lost the reward of any who did well in deeds», rather He multiplies it many times over.",

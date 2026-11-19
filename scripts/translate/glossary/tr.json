@@ -2345,6 +2345,194 @@
    "back": "p. {p}"
   }
  },
+ "muyassar": {
+  "about": "Decision 147 (relay/w1/0072-review-queue/decisions-1.3.md #147): the 18 terms of the seven ayat 2:255, 37:35, 42:13, 42:53, 48:26, 59:23 and 59:24 as our method-2 translation into Turkish renders them (data/method2/muyassar/tr.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other forms the checker accepts, the ones the reviewed 1.2 text of the language already uses. Each form is read from the language's existing glossary (w.allah, w.dunya) or the displayed human Quran translation or HadeethEnc in the language, never from memory: «evidence» gives the whole-corpus counts (Q: the displayed Quran translation, H: HadeethEnc); a form with 0 and 0 is the reviewed 1.2 text's own and is named for the reviewer. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Allah",
+    "back": "Allah",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Allah: Q3100 H8341"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "dünya",
+    "back": "this world",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: dünya: Q171 H132"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "ibadet",
+    "forms": [
+     "kulluk"
+    ],
+    "back": "worship",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: ibadet: Q184 H78; kulluk: Q8 H4"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "İbrahim",
+    "back": "Ibrahim (Abraham)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: İbrahim: Q93 H27"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "iman",
+    "back": "faith (iman)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: iman: Q552 H92"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "İsa",
+    "forms": [
+     "Îsâ"
+    ],
+    "back": "'Isa (Jesus)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: İsa: Q17 H10; Îsâ: Q3 H5"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "İslam",
+    "back": "Islam",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: İslam: Q11 H38"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "mümin",
+    "back": "the believers",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: mümin: Q195 H129"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Mûsâ",
+    "forms": [
+     "Musa"
+    ],
+    "back": "Musa (Moses)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Mûsâ: Q175 H66; Musa: Q4 H49"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "müşrik",
+    "back": "the polytheists (who associate others with Allah)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: müşrik: Q50 H41"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Peygamber",
+    "forms": [
+     "nebi"
+    ],
+    "back": "the Prophet",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Peygamber: Q259 H386; nebi: Q11 H592"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Kur’an",
+    "forms": [
+     "Kur'an"
+    ],
+    "back": "the Quran",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Kur’an: Q92 H29; Kur'an: Q60 H52"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Rab",
+    "back": "Lord",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Rab: Q1123 H465"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Rasûl",
+    "forms": [
+     "Rasul",
+     "Resul"
+    ],
+    "back": "the Messenger",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Rasûl: Q180 H2723; Rasul: Q27 H80; Resul: Q2 H6"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "sallallahu aleyhi ve sellem",
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: sallallahu aleyhi ve sellem: Q1 H3229"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "Teâlâ",
+    "forms": [
+     "Subhânehu ve Teâlâ"
+    ],
+    "back": "the Glorified, the Exalted",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: Teâlâ: Q4 H198; Subhânehu ve Teâlâ: H13; Subhânehu: H19"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "takva",
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: takva: Q73 H14"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "tevhid",
+    "back": "the oneness of Allah (tawhid)",
+    "evidence": "displayed translation (QuranEnc turkish_rwwad) / HadeethEnc tr, whole-corpus counts: tevhid: Q6 H1"
+   }
+  }
+ },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/tr.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
   "status": "draft",

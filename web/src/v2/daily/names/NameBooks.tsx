@@ -33,7 +33,7 @@ export function NameBooks({ n, open }: { n: number; open: boolean }) {
       {[...byBook.values()].map((list) => {
         const b = list[0].book
         return (
-          <details key={b.item} className="nb" open={open} lang={content} dir={dir} data-testid="name-book" data-item={b.item}>
+          <details key={b.item} className="nb" open={open} lang={content} dir={dir} data-testid="name-islamhouse-book" data-item={b.item}>
             <summary className="nb-head">
               <span className="nb-title">{b.title}</span>
               <span className="nb-by">{[...b.author, ...b.translator.filter((t) => !b.author.includes(t))].join(' · ')}</span>

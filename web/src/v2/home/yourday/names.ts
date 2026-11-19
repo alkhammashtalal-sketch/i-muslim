@@ -39,6 +39,8 @@ export function cardName(id: CardId, lang: Lang): string {
       return NAME_DAY[lang].title
     case 'salaf':
       return SALAF_TITLE
+    case 'shareAjr':
+      return H.shareTitle
     case 'nextPrayer':
       return H.nextPrayer
     case 'prayerLesson':

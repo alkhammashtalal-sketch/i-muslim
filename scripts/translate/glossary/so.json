@@ -2199,5 +2199,377 @@
    "t": "b. {p}",
    "back": "p. {p}"
   }
+ },
+ "muyassar": {
+  "about": "Item A1, batch 1 (decisions-1.3 #28): the recurring terms of al-Tafsir al-Muyassar as our method-2 translation into Somali renders them every time (data/method2/muyassar/so.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other inflections the checker accepts (plurals, adjectives, the grammatical case). A row where the Arabic word does not carry the term's sense (al-jannah as a garden, al-nar as an ordinary fire, «ربك» in a quoted saying) names the term in its «termExceptions» with the reason. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Alle",
+    "forms": [
+     "Allaah"
+    ],
+    "back": "Allah"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Rasuul",
+    "back": "the Messenger"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Nabi",
+    "back": "the Prophet"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "ﷺ",
+    "back": "ﷺ (peace and blessings of Allah be upon him)"
+   },
+   "m.as": {
+    "ar": "عليه السلام",
+    "translit": "ʿalayhi al-salām",
+    "render": "calayhi salaam",
+    "back": "peace be upon him"
+   },
+   "m.salah": {
+    "ar": "الصلاة",
+    "translit": "al-ṣalāh",
+    "render": "salaad",
+    "back": "the prayer (salah)"
+   },
+   "m.zakah": {
+    "ar": "الزكاة",
+    "translit": "al-zakāh",
+    "render": "Zakada",
+    "forms": [
+     "Zakaat",
+     "zakada"
+    ],
+    "back": "zakah"
+   },
+   "m.siyam": {
+    "ar": "الصيام",
+    "arForms": [
+     "الصوم"
+    ],
+    "translit": "al-ṣiyām",
+    "render": "soon",
+    "forms": [
+     "soomo",
+     "sooma"
+    ],
+    "back": "fasting"
+   },
+   "m.hajj": {
+    "ar": "الحج",
+    "translit": "al-ḥajj",
+    "render": "Xaj",
+    "back": "the Hajj"
+   },
+   "m.umrah": {
+    "ar": "العمرة",
+    "translit": "al-ʿumrah",
+    "render": "Cumrad",
+    "back": "'Umrah"
+   },
+   "m.kabah": {
+    "ar": "الكعبة",
+    "translit": "al-Kaʿbah",
+    "render": "Kacbad",
+    "back": "the Ka'bah"
+   },
+   "m.jannah": {
+    "ar": "الجنة",
+    "translit": "al-jannah",
+    "render": "Jannad",
+    "forms": [
+     "Janno",
+     "Jannooyin"
+    ],
+    "back": "Paradise"
+   },
+   "m.jahannam": {
+    "ar": "جهنم",
+    "translit": "jahannam",
+    "render": "Jahannam",
+    "back": "Hell (Jahannam)"
+   },
+   "m.nar": {
+    "ar": "النار",
+    "translit": "al-nār",
+    "render": "Naar",
+    "back": "the Fire"
+   },
+   "m.qiyamah": {
+    "ar": "يوم القيامة",
+    "translit": "yawm al-qiyāmah",
+    "render": "Maalinta Qiyaamaha",
+    "forms": [
+     "Maalinta Qiyaame",
+     "Maalinta Qiyaamo"
+    ],
+    "back": "the Day of Resurrection"
+   },
+   "m.akhirah": {
+    "ar": "الآخرة",
+    "translit": "al-ākhirah",
+    "render": "Aakhiro",
+    "forms": [
+     "Aakhirada"
+    ],
+    "back": "the Hereafter"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "adduun",
+    "forms": [
+     "adduunyo"
+    ],
+    "back": "this world"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Qur’aan",
+    "forms": [
+     "Qur'aan"
+    ],
+    "back": "the Quran"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "Islaam",
+    "back": "Islam"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "iimaan",
+    "forms": [
+     "iman"
+    ],
+    "back": "faith (iman)"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "mu’miniin",
+    "forms": [
+     "mu'miniin",
+     "mu’min",
+     "mu'min"
+    ],
+    "back": "the believers"
+   },
+   "m.kuffar": {
+    "ar": "الكفار",
+    "arForms": [
+     "الكافرين",
+     "الكافرون"
+    ],
+    "translit": "al-kuffār",
+    "render": "gaalo",
+    "forms": [
+     "gaalad"
+    ],
+    "back": "the disbelievers"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "mushrikiin",
+    "back": "the polytheists (who associate others with Allah)"
+   },
+   "m.shirk": {
+    "ar": "الشرك",
+    "translit": "al-shirk",
+    "render": "shirk",
+    "back": "associating others with Allah (shirk)"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "Tawxiid",
+    "back": "the oneness of Allah (tawhid)"
+   },
+   "m.malaikah": {
+    "ar": "الملائكة",
+    "translit": "al-malāʾikah",
+    "render": "malaa’ig",
+    "forms": [
+     "malaa'ig"
+    ],
+    "back": "the angels"
+   },
+   "m.jibril": {
+    "ar": "جبريل",
+    "translit": "Jibrīl",
+    "render": "Jabriil",
+    "back": "Jibril (Gabriel)"
+   },
+   "m.shaytan": {
+    "ar": "الشيطان",
+    "arForms": [
+     "الشياطين"
+    ],
+    "translit": "al-shayṭān",
+    "render": "Shaydaan",
+    "back": "Satan"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Rabbi",
+    "back": "Lord"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "dhowrsan",
+    "forms": [
+     "dhowrsada",
+     "dhowrsoon"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "cibaad",
+    "back": "worship"
+   },
+   "m.huda": {
+    "ar": "الهدى",
+    "translit": "al-hudā",
+    "render": "hanuun",
+    "back": "guidance"
+   },
+   "m.bath": {
+    "ar": "البعث",
+    "translit": "al-baʿth",
+    "render": "soo bixin",
+    "forms": [
+     "soo nooleyn"
+    ],
+    "back": "the raising of the dead (resurrection)"
+   },
+   "m.hisab": {
+    "ar": "الحساب",
+    "translit": "al-ḥisāb",
+    "render": "xisaab",
+    "forms": [
+     "Xisaab"
+    ],
+    "back": "the reckoning"
+   },
+   "m.surah": {
+    "ar": "السورة",
+    "translit": "al-sūrah",
+    "render": "suurad",
+    "forms": [
+     "Suurad"
+    ],
+    "back": "the sura"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Muuse",
+    "back": "Musa (Moses)"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "Ibraahiim",
+    "back": "Ibrahim (Abraham)"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "Ciise",
+    "back": "'Isa (Jesus)"
+   },
+   "m.firawn": {
+    "ar": "فرعون",
+    "translit": "Firʿawn",
+    "render": "Fircoon",
+    "back": "Pharaoh"
+   },
+   "m.thamud": {
+    "ar": "ثمود",
+    "translit": "Thamūd",
+    "render": "Thamuud",
+    "back": "Thamud"
+   },
+   "m.quraysh": {
+    "ar": "قريش",
+    "translit": "Quraysh",
+    "render": "Quraysh",
+    "back": "Quraysh"
+   },
+   "m.makkah": {
+    "ar": "مكة",
+    "translit": "Makkah",
+    "render": "Makkah",
+    "forms": [
+     "Makka"
+    ],
+    "back": "Makkah"
+   },
+   "m.tabaraka": {
+    "ar": "تبارك وتعالى",
+    "translit": "tabāraka wa taʿālā",
+    "render": "Tabaaraka wa Tacaalaa",
+    "back": "the Blessed, the Exalted"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "Subxaanahu wa Tacaalaa",
+    "back": "the Glorified, the Exalted"
+   }
+  }
  }
 }

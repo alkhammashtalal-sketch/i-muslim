@@ -20,6 +20,7 @@ import { HADITH } from '../../hadith/strings'
 import { SALAF_LANGS, salafIn, useMethod2 } from '../../method2/m2-load'
 import type { Method2Salaf, Method2SalafCard } from '../../method2/m2-model'
 import { M2Mark } from '../../method2/M2Mark'
+import { AnyText } from '../../../anylang/AnyText'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { salafDeck } from '../../cards/decks'
@@ -207,14 +208,15 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
           )}
         </details>
       ) : (
-        (proof || explain) && (
+        // the proof link only with its label reviewed in the language (add-on 0072-add181 §5)
+        ((proof && tr.labels.proof) || explain) && (
           <p className="sl-ref sl-more" data-testid="salaf-more">
-            {proof && (
+            {proof && tr.labels.proof && (
               <a className="sl-link" href={proof} target="_blank" rel="noopener noreferrer" data-testid="salaf-proof">
                 {tr.labels.proof}
               </a>
             )}
-            {proof && explain && <span aria-hidden="true"> · </span>}
+            {proof && tr.labels.proof && explain && <span aria-hidden="true"> · </span>}
             {explain && (
               <a className="sl-link" href={explain} onClick={(e) => (e.preventDefault(), navigate(explain))} data-testid="salaf-explain">
                 {tr.labels.explain}
@@ -237,7 +239,7 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
 }
 
 export function SalafCard() {
-  const { lang, content, t } = useI18n()
+  const { lang, content, t, world } = useI18n()
   const view = useCardView()
   // One date per visit of the page, as the other day cards.
   const [now] = useState(() => Date.now())
@@ -245,7 +247,9 @@ export function SalafCard() {
   const [sharing, setSharing] = useState(false)
   const [cards, setCards] = useState(false)
   // outside Arabic, the card shows in a language whose rows are reviewed (add-on 0072-add163 §ب), in its words once read
-  const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : null
+  // in a world language (add-on 0072-add179 §1) the card of its support language, or English's where that has none, so it
+  // never vanishes, with the saying in the world language under it (AnyText)
+  const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : world && SALAF_LANGS.has('en') ? 'en' : null
   const m2 = useMethod2(trLang ?? 'ar')
   // outside Arabic, the day's card only among those whose saying has its meaning in the language (add-on 0072-add177 §2)
   const card = useMemo(
@@ -265,6 +269,8 @@ export function SalafCard() {
   return (
     <>
       <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} tr={tr} />
+      {/* the scholar's words in the world language, by method 2, marked, the Arabic above (add-on 0072-add179 §1) */}
+      {world && <AnyText kind="salaf" id={String(card.n)} />}
       <OnceOpened open={sharing}>
         <SalafShareSheet open={sharing} onClose={() => setSharing(false)} card={card} day={day} />
       </OnceOpened>

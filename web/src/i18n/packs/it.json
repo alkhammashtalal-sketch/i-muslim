@@ -162,7 +162,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -722,6 +723,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Dall’app Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Ascolta",
@@ -2319,7 +2323,12 @@
   "stepByStep": "Passo dopo passo",
   "lessonSub": "Ogni passo con il suo testo e il suo riferimento",
   "fastingOpen": "I giorni di digiuno con le loro prove, nel calendario",
-  "qiblaDeg": "{deg} da nord"
+  "qiblaDeg": "{deg} da nord",
+  "shareTitle": "Condividi la ricompensa",
+  "shareSub": "Condividi il bene con chi ami",
+  "shareApp": "Condividi l’app Muslim",
+  "shareInvite": "L’app Muslim: il Corano, gli hadith e gli adhkar, con i loro testi e riferimenti.",
+  "copied": "Copiato, con il link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lingua",
@@ -2338,8 +2347,8 @@
   "badgeNoTafsir": "Nessun tafsir tradotto",
   "badgeSomeHadithAr": "Alcuni hadith in arabo",
   "badgeHadithAr": "Hadith in arabo",
-  "legendLabel": "Che cosa significano i contrassegni",
-  "legendFull": "Il significato del versetto e il suo tafsir, l’hadith e la sua spiegazione, tutto in traduzione umana.",
+  "legendLabel": "Contrassegni del contenuto",
+  "legendFull": "Contenuto completo: il significato del versetto e il suo tafsir, l’hadith e la sua spiegazione, tutto in traduzione umana.",
   "legendNoTafsir": "Il significato del versetto e l’hadith in traduzione umana; il tafsir in arabo finché la sua traduzione non sarà disponibile.",
   "legendSomeHadithAr": "Gli hadith non ancora tradotti appaiono in arabo.",
   "legendHadithAr": "Gli hadith sono in arabo finché la loro traduzione non sarà disponibile.",
@@ -2356,7 +2365,17 @@
   "requestLimited": "Le richieste di oggi hanno raggiunto il limite. Puoi richiederla domani.",
   "requestFailed": "La richiesta non è arrivata. Per favore, riprova.",
   "requestLetters": "Scrivi il nome della lingua solo con lettere, da 2 a 40.",
-  "untilThen": "Fino ad allora"
+  "untilThen": "Fino ad allora",
+  "worldLangs": "Altre lingue",
+  "tierReviewed": "Revisionato",
+  "tierA": "Completo",
+  "tierB": "Corano ed essenziale",
+  "tierC": "Qualsiasi lingua",
+  "legendTiers": "I livelli",
+  "legendReviewed": "Revisionato: l’interfaccia e il contenuto sono il nostro lavoro revisionato.",
+  "legendA": "Completo: il Corano e gli hadith con la loro spiegazione in traduzione umana; l’interfaccia in traduzione automatica.",
+  "legendB": "Corano ed essenziale: il significato del Corano in traduzione umana; il resto in traduzione automatica.",
+  "legendC": "Qualsiasi lingua: l’interfaccia e le spiegazioni in traduzione automatica; il versetto e l’hadith in arabo accanto a una traduzione umana."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2429,7 +2448,7 @@
   "sources.alifta.take": "Le rimandiamo le domande di fatwa e i casi personali, e non citiamo alcun testo da essa",
   "sources.mp3quran.take": "Recitazioni con le voci dei recitatori, e i tempi dei versetti",
   "sources.mp3quran.terms": "Dalla loro API pubblica; l’audio viene riprodotto dai loro server quando premi, e non lo ospitiamo mai.",
-  "sources.adhan-doha.take": "Le registrazioni dell'adhan da Doha per le cinque preghiere, tra cui quello proprio del Fajr",
+  "sources.adhan-doha.take": "Le registrazioni dell'adhan da Doha per le cinque preghiere, tra cui quello proprio del Fajr. Un'interruzione nel terzo takbir è stata riparata con la registrazione dello stesso muezzin",
   "sources.photo-alqatami.name": "Foto dello Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "La sua foto nella pagina dei recitatori, nella sezione di ascolto e nelle impostazioni, ritagliata a testa e spalle e posta su uno sfondo bianco",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2518,7 +2537,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Una foto reale sotto i passi «Prosternazione» nella lezione della preghiera, ritagliata sull’uomo prosternato",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
-  "sources.islamhouse.take": "La fortezza del musulmano nella tua lingua, tradotta da persone: il significato di ogni dhikr sotto il suo testo arabo, dove le sue parole corrispondono alle nostre",
+  "sources.islamhouse.take": "La fortezza del musulmano, i Quaranta hadith di an-Nawawi e Riyad as-Salihin nella tua lingua, tradotti da persone: il significato di ogni dhikr e di ogni hadith sotto il suo testo arabo, dove il suo numero e il suo testo arabo corrispondono ai nostri",
   "sources.islamhouse.terms": "La loro politica scritta consente di ripubblicare, anche nelle app, senza permesso preventivo, a condizioni, tra cui: il testo invariato; la fonte citata con il traduttore o l’editore; la versione conservata e aggiornata; e nessuna pubblicità inappropriata accanto al Corano e agli hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -3034,7 +3053,11 @@
   "fatiha": "La sura al-Fatiha nel Mushaf",
   "stepsHead": "I passi",
   "opened": "aperto",
-  "current": "Sei qui"
+  "current": "Sei qui",
+  "ihHead": "Da IslamHouse nella tua lingua",
+  "ihMatters": "Questioni del nuovo musulmano",
+  "ihEmbrace": "Come abbracciare l’Islam",
+  "ihNote": "Libri e materiali in traduzione umana, aperti sul loro sito."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Il nuovo musulmano: brevi passi e un piano per i primi {n} giorni"

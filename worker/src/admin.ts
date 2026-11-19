@@ -233,7 +233,7 @@ async function handleGeneral(request: Request, env: Env): Promise<Response> {
 
 // POST /api/admin/llm-probe { model, format, reasoning_effort } → one short message to a Workers AI model
 // (command 15, first connection). Returns status, latency and the reply's shape (field names and types, no values).
-const PROBE_MODELS = ['@cf/deepseek-ai/deepseek-v4-flash-0731', '@cf/deepseek-ai/deepseek-v4-pro-0813']
+const PROBE_MODELS = ['@cf/deepseek-ai/deepseek-v4.1-flash-1017']
 function shapeOf(v: unknown, depth = 0): unknown {
   if (Array.isArray(v)) return v.length ? [shapeOf(v[0], depth + 1)] : []
   if (v && typeof v === 'object' && depth < 5) return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, shapeOf(x, depth + 1)]))

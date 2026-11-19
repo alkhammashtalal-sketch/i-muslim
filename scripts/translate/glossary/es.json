@@ -2527,6 +2527,199 @@
    "back": "p. {p}"
   }
  },
+ "muyassar": {
+  "about": "Decision 147 (relay/w1/0072-review-queue/decisions-1.3.md #147): the 18 terms of the seven ayat 2:255, 37:35, 42:13, 42:53, 48:26, 59:23 and 59:24 as our method-2 translation into Spanish renders them (data/method2/muyassar/es.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other forms the checker accepts, the ones the reviewed 1.2 text of the language already uses. Each form is read from the language's existing glossary (w.allah, w.dunya) or the displayed human Quran translation or HadeethEnc in the language, never from memory: «evidence» gives the whole-corpus counts (Q: the displayed Quran translation, H: HadeethEnc); a form with 0 and 0 is the reviewed 1.2 text's own and is named for the reviewer. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Al-lah",
+    "forms": [
+     "Dios",
+     "Alá",
+     "Allah"
+    ],
+    "back": "Allah",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Al-lah: Q10 H6779; Dios: Q3403 H87; Alá: Q16 H17; Allah: Q0 H403"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "mundo",
+    "forms": [
+     "vida mundanal"
+    ],
+    "back": "this world",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: mundo: Q53 H42; vida mundanal: Q83 H12"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "adoración",
+    "back": "worship",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: adoración: Q58 H22"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "Abraham",
+    "back": "Ibrahim (Abraham)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Abraham: Q92 H12"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "fe",
+    "back": "faith (iman)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: fe: Q500 H1059"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "Jesús",
+    "back": "'Isa (Jesus)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Jesús: Q41 H11"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "Islam",
+    "back": "Islam",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Islam: Q42 H70"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "creyentes",
+    "back": "the believers",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: creyentes: Q429 H58"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Moisés",
+    "back": "Musa (Moses)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Moisés: Q199 H13"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "idólatras",
+    "forms": [
+     "asociadores"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: idólatras: Q94 H16; asociadores: Q0 H8"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Profeta",
+    "forms": [
+     "profetas"
+    ],
+    "back": "the Prophet",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Profeta: Q167 H784; profetas: Q58 H24"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Corán",
+    "back": "the Quran",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Corán: Q166 H153"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Señor",
+    "back": "Lord",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Señor: Q941 H273"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Mensajero",
+    "back": "the Messenger",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: Mensajero: Q386 H2409"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "la paz y las bendiciones de Al-lah sean con él",
+    "forms": [
+     "la paz y las bendiciones de Allah sean con él",
+     "la paz sea con él"
+    ],
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: la paz y las bendiciones de Al-lah sean con él: H3726; la paz sea con él: Q0 H57"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "glorificado",
+    "forms": [
+     "exaltado"
+    ],
+    "back": "the Glorified, the Exalted",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: glorificado: Q39 H24; exaltado: Q3 H45"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "piedad",
+    "forms": [
+     "temor"
+    ],
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: piedad: Q23 H31; temor: Q231 H26"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "monoteísmo",
+    "forms": [
+     "unicidad"
+    ],
+    "back": "the oneness of Allah (tawhid)",
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: monoteísmo: Q11 H0; unicidad: Q6 H1"
+   }
+  }
+ },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/es.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
   "status": "draft",

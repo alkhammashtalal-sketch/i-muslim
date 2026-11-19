@@ -2,13 +2,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import data from '../../data/salaf-daily.json' with { type: 'json' }
+import { openCard } from './helpers/yourday-open'
 
 // «من أقوال السلف» on the home page (reply 0072 item 11; add-on 0072-add4): one card a day by the Riyadh date, under
 // «يومك» after «اسم من أسماء الله», in the Arabic interface only. By a fixed clock: day 0 (1 January 2026) is card 32
 // (عوف بن مالك, add-on 0072-add157 §5.1: it replaced the «يُروى عن» card 1, with «ثبوت الإسناد»), day 5 a «قال» card (8,
 // طلق بن حبيب), day 3 card 35 (ابن عمر, with «التوضيح» to HadeethEnc 4704), day 21 the gloss (23), day 10 «المَلِك»
 // (13). The source line «الكتاب» لمؤلفه، ج…، ص… (add-on 0072-add7 §3.4). At 390 and 320, at 100% and 135% text: the card whole and nothing of it cut; the link a 44 px target opening
-// outside; a language whose method 2 rows are still in draft (Amharic) without the card (add-on 0072-add163 §ب). The card needs no server: its words are data/salaf-daily.json's.
+// outside; the eight languages whose method 2 rows were drafts (am, ha, ku, ml, ps, so, ta, yo) with the card since their rows' review by another model (add-on 0072-add181 §5; before it, add-on 0072-add163 §ب kept it off). The card needs no server: its words are data/salaf-daily.json's.
 //   npx vite preview --port 4193 && BASE_URL=http://127.0.0.1:4193 npx playwright test e2e/v2-0072-salaf.spec.ts --project=mobile
 // SHOTS=<dir> also saves the card at 390 (ar, by day and with the phone on dark: the app is day only, reply 0043-add7)
 // and the English home without it.
@@ -21,6 +22,9 @@ const HEIGHT: Record<number, number> = { 390: 844, 320: 568 }
 /** Noon in Riyadh, `d` days after the rotation's epoch. */
 const dayAt = (d: number) => new Date(Date.parse(`${data.epoch}T09:00:00Z`) + d * 86_400_000)
 const cardOf = (n: number) => data.cards.find((c) => c.n === n) as Card
+const EIGHT = ['am', 'ha', 'ku', 'ml', 'ps', 'so', 'ta', 'yo']
+type M2Salaf = { salaf: { labels: { title: string }; cards: Record<string, { text: string }> } }
+const M2 = (lang: string) => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../../data/method2/web/${lang}.json`), 'utf8')) as M2Salaf
 
 async function open(page: Page, lang: string, width: number, day: number, scale?: string, dark = false) {
   await page.setViewportSize({ width, height: HEIGHT[width] ?? 844 })
@@ -29,6 +33,8 @@ async function open(page: Page, lang: string, width: number, day: number, scale?
   await page.clock.setFixedTime(dayAt(day))
   await page.goto(`/?lang=${lang}${dark ? '' : '&theme=light'}`)
   await expect(page.locator('.dt-today')).toBeVisible()
+  // «يومك» folds every card since add-on 0072-add177 §0: the salaf card opened as the reader does, where it is shown
+  if (await page.locator('.yd-frame[data-card="salaf"]').count()) await openCard(page, 'salaf')
   await page.evaluate(() => document.fonts.ready)
 }
 
@@ -39,6 +45,10 @@ async function cutOf(page: Page) {
     const box = card.getBoundingClientRect()
     if (box.left < -0.5 || box.right > window.innerWidth + 0.5) out.push(`card out of the screen ${box.left}–${box.right}`)
     for (const el of card.querySelectorAll<HTMLElement>('*')) {
+      // kept for screen readers alone (the opened card's title, under its header's same words: yourday.css)
+      if (getComputedStyle(el).clip === 'rect(0px, 0px, 0px, 0px)') continue
+      // inside a closed «التوضيح» (a <details>): laid out by the browser, not drawn until it is opened
+      if (el.closest('details:not([open])') && !el.closest('summary')) continue
       const r = el.getBoundingClientRect()
       if (r.left < box.left - 0.5 || r.right > box.right + 0.5 || r.bottom > box.bottom + 0.5) out.push(`${el.className || el.tagName} out of the card`)
       if (el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).display !== 'inline') out.push(`${el.className || el.tagName} wider than its box`)
@@ -183,20 +193,33 @@ for (const width of [390, 320]) {
 
   // add-on 0072-add163 §ب: the card shows in each language whose method 2 rows are reviewed (English among them,
   // e2e/method2-wired-0072-add163.spec.ts); a language still in draft (Amharic) keeps the home without it
-  test(`am at ${width}: the home page without the card`, async ({ page }) => {
-    await open(page, 'am', width, 5)
-    await expect(page.locator('.dt-today h2')).toBeVisible()
-    await expect(page.getByTestId('salaf-day')).toHaveCount(0)
-    await expect(page.locator('.sl-card')).toHaveCount(0)
-    await expect(page.getByText('من أقوال السلف')).toHaveCount(0)
-    if (width === 390 && SHOTS) {
-      fs.mkdirSync(SHOTS, { recursive: true })
-      const end = await page.locator('.dt-today').evaluate((el) => el.getBoundingClientRect().bottom + (document.querySelector('.scroll')?.scrollTop ?? 0))
-      await page.setViewportSize({ width, height: Math.ceil(end) + 400 })
-      await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))))
-      await page.screenshot({ path: path.join(SHOTS, 'am-home-390-hidden.png'), fullPage: false })
-    }
-  })
+  // Add-on 0072-add181 §5: the eight languages whose method-2 rows were in draft (am, ha, ku, ml, ps, so, ta, yo) now
+  // show the card, their rows reviewed by another model: the title and lines in the language, the saying in Arabic in
+  // its frame, its meaning under it marked «ترجمة آلية». The day's card is one with words in the language.
+  for (const lang of width === 390 ? EIGHT : ['am'])
+    test(`${lang} at ${width}: the card in the language's reviewed words, marked, the Arabic above them (add181 §5)`, async ({ page }) => {
+      const m2 = M2(lang)
+      await open(page, lang, width, 5)
+      const card = page.getByTestId('salaf-day')
+      await expect(card).toBeVisible()
+      await expect(card).toHaveAttribute('lang', lang)
+      const n = Number(await card.getAttribute('data-n'))
+      const row = m2.salaf.cards[String(n)]
+      expect(row, `card ${n} has its reviewed words in ${lang}`).toBeTruthy()
+      await expect(card.locator('.sl-title')).toHaveText(m2.salaf.labels.title)
+      // the Arabic saying as on the Arabic card, then its meaning in the language, marked
+      const ar = card.locator('.sl-quote')
+      await expect(ar).toHaveAttribute('lang', 'ar')
+      await expect(ar.locator('.sl-text')).toHaveText(cardOf(n).text)
+      const tr = card.getByTestId('salaf-tr')
+      await expect(tr).toContainText(row.text)
+      await expect(tr).toHaveAttribute('data-machine', '')
+      await expect(tr.getByTestId('m2-mark')).toBeVisible()
+      const [qa, qt] = [(await ar.boundingBox())!, (await tr.boundingBox())!]
+      expect(qt.y).toBeGreaterThanOrEqual(qa.y + qa.height - 0.5)
+      expect(await cutOf(page)).toEqual([])
+      await shoot(page, `${lang}-card-${width}.png`)
+    })
 }
 
 test('ar at 390 with the phone on dark: the same day look (the app is day only, reply 0043-add7)', async ({ page }) => {

@@ -698,6 +698,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Từ ứng dụng Muslim"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Cửa hàng Play"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Nghe",
   "listenAyah": "Nghe câu Kinh",
@@ -2272,7 +2275,12 @@
   "stepByStep": "Từng bước một",
   "lessonSub": "Mỗi bước kèm văn bản và nguồn của nó",
   "fastingOpen": "Các ngày nhịn chay cùng bằng chứng, trong lịch",
-  "qiblaDeg": "{deg} từ hướng bắc"
+  "qiblaDeg": "{deg} từ hướng bắc",
+  "shareTitle": "Cùng chia sẻ phần thưởng",
+  "shareSub": "Chia sẻ điều tốt đẹp với những người bạn thương yêu",
+  "shareApp": "Chia sẻ ứng dụng Muslim",
+  "shareInvite": "Ứng dụng Muslim: Kinh Qur'an, Hadith và Azkar, kèm văn bản và nguồn dẫn.",
+  "copied": "Đã sao chép, kèm liên kết"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ngôn ngữ",
@@ -2289,8 +2297,8 @@
   "badgeNoTafsir": "Không có Tafsir được dịch",
   "badgeSomeHadithAr": "Một số Hadith bằng tiếng Ả Rập",
   "badgeHadithAr": "Hadith bằng tiếng Ả Rập",
-  "legendLabel": "Ý nghĩa của các huy hiệu",
-  "legendFull": "Ý nghĩa câu Kinh và Tafsir, Hadith và lời giải thích, tất cả đều do con người dịch.",
+  "legendLabel": "Huy hiệu nội dung",
+  "legendFull": "Nội dung đầy đủ: ý nghĩa câu Kinh và Tafsir, Hadith và lời giải thích, tất cả đều do con người dịch.",
   "legendNoTafsir": "Ý nghĩa câu Kinh và Hadith do con người dịch; Tafsir bằng tiếng Ả Rập cho đến khi có bản dịch.",
   "legendSomeHadithAr": "Các Hadith chưa được dịch hiển thị bằng tiếng Ả Rập.",
   "legendHadithAr": "Các Hadith bằng tiếng Ả Rập cho đến khi có bản dịch.",
@@ -2307,7 +2315,17 @@
   "requestLimited": "Số yêu cầu hôm nay đã đạt giới hạn. Bạn có thể yêu cầu vào ngày mai.",
   "requestFailed": "Yêu cầu chưa đến. Vui lòng thử lại.",
   "requestLetters": "Viết tên ngôn ngữ chỉ bằng chữ cái, từ 2 đến 40 chữ.",
-  "untilThen": "Trong lúc chờ đợi"
+  "untilThen": "Trong lúc chờ đợi",
+  "worldLangs": "Ngôn ngữ khác",
+  "tierReviewed": "Đã duyệt",
+  "tierA": "Đầy đủ",
+  "tierB": "Kinh Qur'an và điều cơ bản",
+  "tierC": "Bất kỳ ngôn ngữ nào",
+  "legendTiers": "Các mức",
+  "legendReviewed": "Đã duyệt: giao diện và nội dung là công sức đã được chúng tôi duyệt.",
+  "legendA": "Đầy đủ: Kinh Qur'an và các Hadith cùng lời giải thích do con người dịch; giao diện do máy dịch.",
+  "legendB": "Kinh Qur'an và điều cơ bản: ý nghĩa Kinh Qur'an do con người dịch; phần còn lại do máy dịch.",
+  "legendC": "Bất kỳ ngôn ngữ nào: giao diện và lời giải thích do máy dịch; câu Kinh và Hadith bằng tiếng Ả Rập bên cạnh bản dịch của con người."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2380,7 +2398,7 @@
   "sources.alifta.take": "Chúng tôi chuyển các câu hỏi về Fatwa và trường hợp cá nhân đến cơ quan này, và không trích dẫn văn bản nào từ đó",
   "sources.mp3quran.take": "Các bài đọc tụng bằng giọng của các Qari, và thời gian các câu Kinh",
   "sources.mp3quran.terms": "Từ API công khai của họ; âm thanh phát từ máy chủ của họ khi bạn nhấn, và chúng tôi không bao giờ lưu trữ.",
-  "sources.adhan-doha.take": "Các bản ghi âm adhan từ Doha cho năm lễ nguyện, trong đó có adhan riêng của Fajr",
+  "sources.adhan-doha.take": "Các bản ghi âm adhan từ Doha cho năm lễ nguyện, trong đó có adhan riêng của Fajr. Một chỗ đứt quãng trong lần Takbir thứ ba đã được sửa từ chính bản ghi âm của vị muezzin",
   "sources.photo-alqatami.name": "Ảnh của Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Ảnh của ông trên trang các Qari, trong phần nghe và trong cài đặt, được cắt đến đầu và vai và đặt trên nền trắng",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2469,7 +2487,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Ảnh thật dưới các bước «Sujud» trong bài học lễ nguyện Salah, cắt đến người đang Sujud",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, qua Wikimedia Commons",
-  "sources.islamhouse.take": "Hisnul Muslim bằng ngôn ngữ của bạn, do con người dịch: ý nghĩa của từng lời tụng niệm dưới văn bản tiếng Ả Rập, nơi lời lẽ trùng với của chúng tôi",
+  "sources.islamhouse.take": "Hisnul Muslim, Bốn mươi Hadith của an-Nawawi và Riyad as-Salihin bằng ngôn ngữ của bạn, do con người dịch: ý nghĩa của từng lời tụng niệm và từng Hadith dưới văn bản tiếng Ả Rập, nơi số thứ tự và văn bản tiếng Ả Rập trùng với của chúng tôi",
   "sources.islamhouse.terms": "Chính sách bằng văn bản của họ cho phép tái xuất bản, kể cả trong ứng dụng, không cần xin phép trước, với các điều kiện, trong đó: không thay đổi văn bản; ghi nguồn cùng người dịch hoặc nhà xuất bản; giữ và cập nhật phiên bản; và không có quảng cáo không phù hợp bên cạnh Qur’an và hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2983,7 +3001,11 @@
   "fatiha": "Chương al-Fatihah trong Mushaf",
   "stepsHead": "Các bước",
   "opened": "đã mở",
-  "current": "Bạn ở đây"
+  "current": "Bạn ở đây",
+  "ihHead": "Từ IslamHouse bằng ngôn ngữ của bạn",
+  "ihMatters": "Các vấn đề của người mới theo Islam",
+  "ihEmbrace": "Cách gia nhập Islam",
+  "ihNote": "Sách và tài liệu do con người dịch, mở trên trang của họ."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Người Muslim mới: những bước ngắn và kế hoạch cho {n} ngày đầu"

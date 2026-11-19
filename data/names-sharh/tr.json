@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Yüce Allah'ın isimlerinden biri de Ash-Shākir ve Ash-Shakūr'dur: halis, temiz ve faydalı amelin azını takdir eden, çok kusuru affeden Zât"
@@ -403,6 +403,12 @@
     },
     "meaning.2": {
      "tr": "O, bağışlayıcıdır; yani günahlarını; ve amellerinin azını takdir edicidir"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr halis amelin azını kabul eder ve çok kusuru affeder.",
+     "basis": {
+      "tr": "O, halis, temiz ve faydalı amelin azını takdir eden ve çok kusuru affeden Zât'tır"
+     }
     },
     "easy.1": {
      "tr": "«elbette biz iyi iş yapanların ecrini zayi etmeyiz», aksine onu kat kat artırır.",

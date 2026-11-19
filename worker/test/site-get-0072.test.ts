@@ -1,4 +1,4 @@
-// Add-on 0072-add81 §2: the site's stable link /get (site/src/get.js), the Google Play button «قيد الاختبار»
+// Add-on 0072-add81 §2: the site's stable link /get (site/src/get.js), the Play Store button «قيد الاختبار»
 // (site/src/stores.js), and the QR code of /get (scripts/qr/make-site-qr.mjs → design/qr/muslim-qr-site.png and .svg).
 // After a deploy, add81 §2.4 checks the same three answers on the live site with curl.
 import fs from 'node:fs'
@@ -56,13 +56,13 @@ describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
     }
   })
 
-  it('Android: 200, the download page with Google Play disabled, «قيد الاختبار», as curl -A Android sees it', async () => {
+  it('Android: 200, the download page with the Play Store disabled, «قيد الاختبار», as curl -A Android sees it', async () => {
     expect(PLAY_STORE_URL).toBeNull()
     for (const ua of [UA.android, UA.samsung, 'Android']) {
       const r = await get({ 'user-agent': ua })
       expect(r.status, ua).toBe(200)
       const html = await r.text()
-      expect(html).toContain('<span class="btn" data-store="google-play" role="link" aria-disabled="true">جوجل بلاي: قيد الاختبار</span>')
+      expect(html).toContain('<span class="btn" data-store="google-play" role="link" aria-disabled="true">بلاي ستور: قيد الاختبار</span>')
       expect(html).not.toMatch(/play\.google\.com/)
     }
   })
@@ -81,14 +81,14 @@ describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
     }
   })
 
-  it('once PLAY_STORE_URL is set: Android goes to Google Play with a 302, the rest as before', async () => {
+  it('once PLAY_STORE_URL is set: Android goes to the Play Store with a 302, the rest as before', async () => {
     const android = await get({ 'user-agent': UA.android }, { play: PLAY })
     expect([android.status, android.headers.get('location')]).toEqual([302, PLAY])
     const iphone = await get({ 'user-agent': UA.iphone }, { play: PLAY })
     expect([iphone.status, iphone.headers.get('location')]).toEqual([302, APP_STORE_URL])
     expect((await get({ 'user-agent': UA.mac }, { play: PLAY })).status).toBe(200)
-    expect(playButton('ar', PLAY)).toBe(`<a class="btn" data-store="google-play" href="${PLAY}" rel="noopener noreferrer">حمّله من جوجل بلاي</a>`)
-    expect(playButton('en', PLAY)).toBe(`<a class="btn" data-store="google-play" href="${PLAY}" rel="noopener noreferrer">Get it on Google Play</a>`)
+    expect(playButton('ar', PLAY)).toBe(`<a class="btn" data-store="google-play" href="${PLAY}" rel="noopener noreferrer">حمّله من بلاي ستور</a>`)
+    expect(playButton('en', PLAY)).toBe(`<a class="btn" data-store="google-play" href="${PLAY}" rel="noopener noreferrer">Download on the Play Store</a>`)
   })
 
   it('the page is Arabic or English by the browser’s language, as the rest of the site; ?lang= chooses it outright', async () => {
@@ -133,15 +133,15 @@ describe('/get: the three answers (add-on 0072-add81 §2.1)', () => {
   })
 })
 
-describe('the Google Play button (add-on 0072-add81 §2.2)', () => {
+describe('the Play Store button (add-on 0072-add81 §2.2, its name add-on 0072-add179 §3)', () => {
   it('the four pages carry exactly playButton() of stores.js, so the one line flips them with site/scripts/stores.mjs', () => {
     expect(STORE_PAGES.map(([f]: [string]) => f)).toEqual(['index.html', 'en/index.html', 'get.html', 'en/get.html'])
     for (const [file, lang] of STORE_PAGES as [string, string][]) {
       const html = fs.readFileSync(path.join(PUBLIC, file), 'utf8')
       expect(html.match(PLAY_TAG), file).toEqual([playButton(lang)])
     }
-    expect(playButton('ar', null)).toContain('>جوجل بلاي: قيد الاختبار<')
-    expect(playButton('en', null)).toContain('>Google Play: in testing<')
+    expect(playButton('ar', null)).toContain('>بلاي ستور: قيد الاختبار<')
+    expect(playButton('en', null)).toContain('>Play Store: in testing<')
   })
 
   it('looks disabled without opacity, so «قيد الاختبار» stays AA (CLAUDE.md §8)', () => {

@@ -94,7 +94,8 @@ for (const p of PAGES) {
   })
 }
 
-/** The store buttons of a home or download page: App Store first, a link; Google Play after it, disabled «in testing». */
+/** The store buttons of a home or download page: App Store first, a link; the Play Store after it, disabled «in testing»
+ *  (its name «بلاي ستور» / «Play Store», add-on 0072-add179 §3). */
 async function expectStores(page: Page, lang: string) {
   const stores = page.locator('[data-store]')
   await expect(stores).toHaveCount(2)
@@ -105,7 +106,7 @@ async function expectStores(page: Page, lang: string) {
   await expect(stores.nth(1)).toBeVisible()
   await expect(stores.nth(1)).toHaveAttribute('aria-disabled', 'true')
   expect(await stores.nth(1).getAttribute('href')).toBeNull()
-  await expect(stores.nth(1)).toHaveText(lang === 'ar' ? 'جوجل بلاي: قيد الاختبار' : 'Google Play: in testing')
+  await expect(stores.nth(1)).toHaveText(lang === 'ar' ? 'بلاي ستور: قيد الاختبار' : 'Play Store: in testing')
   await expect(page.locator('[data-web]')).toBeVisible()
 }
 
@@ -207,7 +208,7 @@ for (const scheme of ['light', 'dark'] as const) {
   })
 }
 
-test('every link inside the site leads to a page; App Store a link, Google Play disabled «in testing» until it exists', async ({ page, request, baseURL }) => {
+test('every link inside the site leads to a page; App Store a link, the Play Store disabled «in testing» until it exists', async ({ page, request, baseURL }) => {
   const origin = new URL(baseURL!).origin
   for (const p of PAGES) {
     await page.goto(p.path)
@@ -222,7 +223,7 @@ test('every link inside the site leads to a page; App Store a link, Google Play 
       if (!href.startsWith(origin)) expect(await a.getAttribute('rel'), href).toContain('noreferrer')
     }
     // Add-on 0072-add61 §3 and add-on 0072-add81 §2.2: on the two home pages the App Store button shows, with
-    // «افتح على الويب», and Google Play shows disabled, with no link, «قيد الاختبار», until Android is published. The
+    // «افتح على الويب», and the Play Store shows disabled, with no link, «قيد الاختبار», until Android is published. The
     // other pages carry no store button.
     if (p.path === '/' || p.path === '/en/') await expectStores(page, p.lang)
     else await expect(page.locator('[data-store]')).toHaveCount(0)
