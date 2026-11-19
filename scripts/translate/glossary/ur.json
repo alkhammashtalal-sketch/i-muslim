@@ -2166,6 +2166,13 @@
    "render": "زکریا",
    "back": "Zakariyya",
    "how": "arabic-script"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "ابن عثیمین",
+   "back": "Ibn Uthaymin",
+   "how": "arabic-script"
   }
  },
  "templates": {
