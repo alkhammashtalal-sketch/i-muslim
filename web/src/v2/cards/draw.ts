@@ -1102,7 +1102,7 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
 }
 
 /** `art`: the illuminated design's crop (./illuminated.ts), loaded only for that design. */
-type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null }
+type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null; extra?: Record<string, HTMLImageElement | null> }
 
 /** The app's lapis paper (add-on 0072-add180 §٤ 9): the welcome painting's starless lapis as the widgets carry it
  *  (public/art/sky-lapis.png, 1121 × 253), at the card's width, every other row mirrored so no seam shows, never
@@ -1113,6 +1113,16 @@ const ON_LAPIS: Style[] = ['manuscript', 'night']
 /** The sky's gold, its rays and lilies (add-on 0072-add193): «الليل». */
 const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
 const ON_GOLD: Style[] = ['night']
+/** A design's own pictures, by name (the rounds' vectors from their generators, add-ons 0072-add196 to 0072-add204). */
+const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
+  desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
+}
+async function stylePics(style?: Style): Promise<Record<string, HTMLImageElement | null>> {
+  const want = style ? [STYLE_PICS[style] ?? {}] : Object.values(STYLE_PICS)
+  const out: Record<string, HTMLImageElement | null> = {}
+  await Promise.all(want.flatMap((m) => Object.entries(m!).map(async ([k, src]) => void (out[k] = await loadImage(src)))))
+  return out
+}
 /** «الرخام»'s marble, generated once by the round's method (add-on 0072-add195 §1). */
 const MARBLE_SRC = '/art/cards/marble.webp'
 function lapisPaper(ctx: CanvasRenderingContext2D, W: number, H: number, img: HTMLImageElement | null | undefined, under = LAPIS_SOLID) {
@@ -2490,6 +2500,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add196 §5: three lines of Amiri at 96, the small sun between two fading rules, the by-line, the source on
+  // two lines at 38; the words 0.18 of the size apart
+  desert: { max: 96, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 46, srcPx: 38, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 96, gapBy: 0, gapSrc: 8, wordSpacing: 0.18, spaceAll: true, ink: { quote: '#4a2412', by: '#8a4a22', src: '#6b4a33' } },
   // add-on 0072-add195 §4: Amiri; three lines at 96, the small star of twelve points between two rules, the by-line gold
   // at 46, the source on two lines grey at 38
   marble: { max: 96, lines: [3, 4], fill: 0.64, lh: 1.6, byPx: 46, srcPx: 38, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 70, gapBy: 0, gapSrc: 8, ink: { quote: '#2a2824', by: '#6f531c', src: '#565045' } },
@@ -2767,7 +2780,7 @@ const loadPics = async (style?: Style): Promise<Pics> => {
     !style || ON_GOLD.includes(style) ? loadImage(SKY_GOLD_SRC) : Promise.resolve(null),
     !style || style === 'marble' ? loadImage(MARBLE_SRC) : Promise.resolve(null),
   ])
-  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg, gold: goldImg, marble: marbleImg }
+  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg, gold: goldImg, marble: marbleImg, extra: await stylePics(style) }
 }
 
 /** The cover alone, small: the design's picture in the builder. */
@@ -3215,7 +3228,10 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const signFont = MF(o.appName, SIGN_PX)
   const signY = inkWithin(ctx, o.appName, signFont, deck.dir, R.signY?.(fr) ?? L.footY, band.lo, band.hi)
   const kick = deck.kicker && !name ? deck.kicker : ''
-  const kickFont = kick ? KF(kick, R.kick.px) : ''
+  // the kicker on one line as large as the round's size, smaller to fit the card's width (a long one, «موسوعة الأحاديث
+  // النبوية المترجمة» in English)
+  const kickFit = kick ? fitTitle(ctx, kick, (px) => KF(kick, px), R.kick.px, CHROME, L.x1 - L.x0, 2) : null
+  const kickFont = kick ? KF(kick, kickFit!.px) : ''
   const kickH = kick ? R.kick.px * 1.5 + R.kick.gap : 0
   // the emblem's middle: the round's, or the block's in the middle between the top band and «مسلم»
   // under «الجزء ١ من ٢» at the head when the set is made as several posts
@@ -3237,13 +3253,14 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const reach = (sz: number) => R.reach?.(sz) ?? sz / 2
   if (tFit) {
     const blockH = () => kickH + 2 * reach(size) + 30 + tFit!.lines.length * tLh()
-    while (blockH() > bottom - top && size > R.size(fr) * 0.6) size -= 20
+    // a design whose emblem is its ground's (the sun of «الصحراء» and «الفجر») keeps it where it is
+    while (!R.fixed && blockH() > bottom - top && size > R.size(fr) * 0.6) size -= 20
     while (blockH() > bottom - top && tFit.px > CHROME) {
       const next = fitTitle(ctx, deck.title, (px) => MF(deck.title, px), tFit.px - 2, CHROME, L.x1 - L.x0, 4)
       if (next.px >= tFit.px) break
       tFit = next
     }
-    cy = top + (bottom - top - blockH()) / 2 + kickH + reach(size)
+    if (!R.fixed) cy = top + (bottom - top - blockH()) / 2 + kickH + reach(size)
   }
   const e = look.emblem(ctx, cx - size / 2, cy - size / 2, size, fr, !!name)
   const cv = ctx.canvas as HTMLCanvasElement
@@ -3259,8 +3276,13 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
     ctx.font = MF(deck.title, tFit.px)
     inkW = Math.max(inkW, ...tFit.lines.map((l) => nrWidth(ctx, l)))
   } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name)
-  const kickY = R.kick.y && !tFit ? R.kick.y(fr) : cy - reach(size) - Math.max(0, R.kick.gap - (reach(size) - size / 2)) - (R.kick.px * 1.5) / 2
-  if (kick) text(ctx, kick, cx, kickY, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
+  const kickY = R.kick.y && (!tFit || R.fixed) ? R.kick.y(fr) : cy - reach(size) - Math.max(0, R.kick.gap - (reach(size) - size / 2)) - (R.kick.px * 1.5) / 2
+  if (kick && kickFit) {
+    const klh = clearLh(kickFont, kickFit.lines, kickFit.px * Math.max(1.4, faceLh(kickFont)), 'center')
+    // its first line clear of a story's band
+    const k0 = Math.max(kickY - ((kickFit.lines.length - 1) * klh) / 2, band.lo + kickFit.px * 0.8)
+    textLines(ctx, kickFit.lines, cx, k0, klh, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
+  }
   // the design's ornament round the cover's block once it is placed (add-on 0072-add193 §6: «الليل»'s stars), clear of
   // the kicker, the emblem with its reach, the title and «مسلم»
   look.around?.(ctx, fr, { x0: cx - inkW / 2, x1: cx + inkW / 2, y0: kick ? kickY - R.kick.px : cy - reach(size), y1: Math.max(inkY1, signY + SIGN_PX) })
@@ -3287,7 +3309,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
 }
 
 function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
-  pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold, marble: pics.marble }
+  pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold, marble: pics.marble, extra: pics.extra }
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
   const d = p.kind === 'body' ? d0 : artSpec(d0)
@@ -3458,11 +3480,12 @@ export function cornerDiamonds(style: Style, shape: Shape, kind: Page['kind'] = 
   while (k > 0.2 && !clear(at(k).c, at(k).half)) k -= 0.02
   const { c, half } = at(k)
   const color = diamondColor(style, kind)
+  const foot = kitOf(style).look?.diamondFoot ?? color
   return [
     { x: c, y: c, half, color },
     { x: W - c, y: c, half, color },
-    { x: c, y: H - c, half, color },
-    { x: W - c, y: H - c, half, color },
+    { x: c, y: H - c, half, color: foot },
+    { x: W - c, y: H - c, half, color: foot },
   ]
 }
 

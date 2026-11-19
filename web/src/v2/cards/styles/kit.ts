@@ -88,7 +88,7 @@ export type Palette = {
 export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean; pics?: LookPics }
 /** The app's pictures a design may draw with (loaded by ../draw.ts for the designs that use them): the welcome
  *  painting's starless lapis (art/sky-lapis.png), the shamsa (art/medallion.png), the sky's gold (art/sky-gold-mask.png). */
-export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null }
+export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null; extra?: Record<string, HTMLImageElement | null> }
 /** The place of a card's text and its head and foot lines. */
 export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
 
@@ -127,6 +127,8 @@ export type Look = {
   qrRim?: string
   /** the card's number as «٢ / ٣» (add-on 0072-add194 §4), not the interface's «٢ من ٣» */
   numSlash?: boolean
+  /** the colour of the two lower corner diamonds, where the foot's ground is dark */
+  diamondFoot?: string
   /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
   around?: (ctx: CanvasRenderingContext2D, f: Frame, ink: { x0: number; x1: number; y0: number; y1: number }) => void
 }
@@ -139,6 +141,8 @@ export type LookRound = {
   cy?: (f: Frame) => number
   kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
   title: { from: (size: number) => number; face?: Face; ink?: string }
+  /** the emblem is the ground's (drawn by the scene): it stays at its place and size */
+  fixed?: boolean
   /** the highest the cover's block may begin (under an arch's apex) */
   top?: (f: Frame) => number
   /** how far over and under its middle the emblem draws (its rays), where it passes its side's half */
