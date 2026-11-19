@@ -128,6 +128,13 @@ export const FORCE = [
   // decisions-1.3 #158 (53.deep.3): as-Saʿdī's «انظر كيف نصرف الآيات» is on 6:65 (the item's link); the finder takes the first ayah
   // with these words, 6:46, whose human text says it in other words
   ['انظر كيف نصرف الآيات', 'quran:6:65'],
+  // the Russian review (as-Saʿdī's «الرحيم الذي وسعت رحمته كل شيء», 1.deep.2, 66.meaning.1, 66.easy.1's basis): 7:156's «ورحمتي
+  // وسعت كل شيء» said again with its person changed and its subject after the verb. A change of person does not cut a run
+  // (#114), and the one word between «وسعت» and «كل شيء» is the ayah's own subject naming its referent (#115 (ب)); the finder
+  // misses it as no three words stand in a row. The plain sentence of 66 («ورحمته وسعت كل شيء») is already 7:156's run
+  ['وسعت رحمته كل شيء', 'quran:7:156'],
+  // the same review (59.deep.1): «أن كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض», its subject before the verb
+  ['كرسيه وسع السماوات والأرض', 'quran:2:255'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
