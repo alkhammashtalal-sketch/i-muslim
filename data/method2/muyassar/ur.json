@@ -712,13 +712,13 @@
    "id": "quran:2:123",
    "ar": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها.",
    "sentences": [
-    "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔"
+    "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ) – اللہ – (مِنْهَا) – قبول نہیں کرے گا – ایسا فدیہ جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔"
    ],
-   "text": "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔",
+   "text": "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ) – اللہ – (مِنْهَا) – قبول نہیں کرے گا – ایسا فدیہ جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔",
    "backSentences": [
-    "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it."
+    "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu) – Allah – (minha) – will not accept – such a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it."
    ],
-   "backTranslation": "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it.",
+   "backTranslation": "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu) – Allah – (minha) – will not accept – such a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab"
@@ -727,6 +727,10 @@
     {
      "ref": "2:123",
      "ar": "نفس عن نفس شيئًا، ولا يقبل"
+    },
+    {
+     "ref": "2:123",
+     "ar": "منها"
     }
    ],
    "mark": "machine",
@@ -3157,20 +3161,24 @@
    "id": "quran:4:116",
    "ar": "إن الله تعالى لا يغفر أن يشرك به، ويغفر ما دون الشرك من الذنوب لمن يشاء من عباده. ومن يجعل لله تعالى الواحد الأحد شريكًا من خلقه، فقد بَعُدَ عن الحق بعدًا كبيرًا.",
    "sentences": [
-    "بے شک اللہ تعالیٰ (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ)، یعنی شرک سے کمتر گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔",
+    "(إِنَّ اللَّهَ) – تعالیٰ – (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ) – شرک سے کمتر – گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔",
     "اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔"
    ],
-   "text": "بے شک اللہ تعالیٰ (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ)، یعنی شرک سے کمتر گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔ اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔",
+   "text": "(إِنَّ اللَّهَ) – تعالیٰ – (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ) – شرک سے کمتر – گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔ اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔",
    "backSentences": [
-    "Indeed Allah the Exalted (la yaghfiru an yushraka bihi wayaghfiru ma duna), that is, He forgives sins lesser than associating others with Him for whom He wills of His servants.",
+    "(inna llaha) – the Exalted – (la yaghfiru an yushraka bihi wayaghfiru ma duna) – lesser than associating others – sins that He forgives for whom He wills of His servants.",
     "And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance."
    ],
-   "backTranslation": "Indeed Allah the Exalted (la yaghfiru an yushraka bihi wayaghfiru ma duna), that is, He forgives sins lesser than associating others with Him for whom He wills of His servants. And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance.",
+   "backTranslation": "(inna llaha) – the Exalted – (la yaghfiru an yushraka bihi wayaghfiru ma duna) – lesser than associating others – sins that He forgives for whom He wills of His servants. And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
    ],
    "partialQuotes": [
+    {
+     "ref": "4:116",
+     "ar": "إن الله"
+    },
     {
      "ref": "4:116",
      "ar": "لا يغفر أن يشرك به، ويغفر ما دون"
@@ -14157,11 +14165,11 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
+    "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ مجھے جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
     "تاکہ وہ میری مدد کریں۔",
     "اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔"
    ],
-   "text": "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
+   "text": "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ مجھے جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
    "backSentences": [
     "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
@@ -14289,26 +14297,30 @@
    "id": "quran:26:31",
    "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
    "sentences": [
-    "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔"
+    "(قَالَ) – فرعون – (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ) – اگر تم سچے ہو – اپنے دعوے میں۔"
    ],
-   "text": "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔",
+   "text": "(قَالَ) – فرعون – (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ) – اگر تم سچے ہو – اپنے دعوے میں۔",
    "backSentences": [
-    "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim."
+    "(qala) – Pharaoh – (fa'ti bihi in kunta mina s-sadiqina) – if you are truthful – in your claim."
    ],
-   "backTranslation": "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim.",
+   "backTranslation": "(qala) – Pharaoh – (fa'ti bihi in kunta mina s-sadiqina) – if you are truthful – in your claim.",
    "glossaryTerms": [
     "m.firawn"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "26:31",
+     "ar": "قال"
+    },
     {
      "ref": "26:31",
      "ar": "فأت به إن كنت من الصادقين"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:26:36",
@@ -24291,20 +24303,30 @@
    "id": "quran:53:51",
    "ar": "وأنه سبحانه وتعالى أهلك عادًا الأولى، وهم قوم هود، وأهلك ثمود، وهم قوم صالح، فلم يُبْقِ منهم أحدًا، وأهلك قوم نوح قبلُ. هؤلاء كانوا أشد تمردًا وأعظم كفرًا من الذين جاؤوا من بعدهم. ومدائن قوم لوط قلبها الله عليهم، وجعل عاليها سافلها، فألبسها ما ألبسها من الحجارة.",
    "sentences": [
-    "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
+    "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
     "یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔",
     "اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔"
    ],
-   "text": "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
+   "text": "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
    "backSentences": [
-    "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
+    "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
     "These were more rebellious and greater in disbelief than those who came after them.",
     "And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones."
    ],
-   "backTranslation": "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
+   "backTranslation": "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
    "glossaryTerms": [
     "m.allah",
     "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "53:50",
+     "ar": "وأنه"
+    },
+    {
+     "ref": "53:50",
+     "ar": "أهلك عادًا الأولى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -24315,20 +24337,30 @@
    "id": "quran:53:52",
    "ar": "وأنه سبحانه وتعالى أهلك عادًا الأولى، وهم قوم هود، وأهلك ثمود، وهم قوم صالح، فلم يُبْقِ منهم أحدًا، وأهلك قوم نوح قبلُ. هؤلاء كانوا أشد تمردًا وأعظم كفرًا من الذين جاؤوا من بعدهم. ومدائن قوم لوط قلبها الله عليهم، وجعل عاليها سافلها، فألبسها ما ألبسها من الحجارة.",
    "sentences": [
-    "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
+    "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
     "یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔",
     "اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔"
    ],
-   "text": "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
+   "text": "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
    "backSentences": [
-    "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
+    "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
     "These were more rebellious and greater in disbelief than those who came after them.",
     "And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones."
    ],
-   "backTranslation": "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
+   "backTranslation": "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
    "glossaryTerms": [
     "m.allah",
     "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "53:50",
+     "ar": "وأنه"
+    },
+    {
+     "ref": "53:50",
+     "ar": "أهلك عادًا الأولى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -27403,13 +27435,13 @@
    "id": "quran:70:2",
    "ar": "دعا داع من المشركين على نفسه وقومه بنزول العذاب عليهم، وهو واقع بهم يوم القيامة لا محالة، ليس له مانع يمنعه من الله ذي العلو والجلال، تصعد الملائكة وجبريل إليه تعالى في يوم كان مقداره خمسين ألف سنة من سني الدنيا، وهو على المؤمن مثل صلاة مكتوبة.",
    "sentences": [
-    "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل اس کی طرف چڑھتے ہیں (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) دنیا کے سالوں میں سے، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔"
+    "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل چڑھتے ہیں (إِلَيْهِ) – تعالیٰ – (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) – سال – دنیا کے سالوں کے مطابق، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔"
    ],
-   "text": "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل اس کی طرف چڑھتے ہیں (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) دنیا کے سالوں میں سے، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔",
+   "text": "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل چڑھتے ہیں (إِلَيْهِ) – تعالیٰ – (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) – سال – دنیا کے سالوں کے مطابق، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔",
    "backSentences": [
-    "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend to Him (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of the world, and for the believer it will be like one obligatory prayer."
+    "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend (ilayhi) – the Exalted – (fi yawmin kana miqdaruhu khamsina alfa sanatin) – years – according to the years of the world, and for the believer it will be like one obligatory prayer."
    ],
-   "backTranslation": "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend to Him (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of the world, and for the believer it will be like one obligatory prayer.",
+   "backTranslation": "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend (ilayhi) – the Exalted – (fi yawmin kana miqdaruhu khamsina alfa sanatin) – years – according to the years of the world, and for the believer it will be like one obligatory prayer.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -27418,16 +27450,20 @@
     "m.mushrikun",
     "m.qiyamah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "70:4",
      "ar": "في يوم كان مقداره خمسين ألف سنة"
+    },
+    {
+     "ref": "70:4",
+     "ar": "إليه"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:70:5",
