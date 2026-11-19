@@ -897,13 +897,14 @@
    "id": "name-72.meaning",
    "n": 72,
    "ar": "المليك هو الملك العظيم، خالق الأشياء كلها ومقدّرها.",
-   "tr": "Al-Malīk ni Ọba ńlá, Ẹlẹ́dàá ohun gbogbo àti Olùdájọ́ wọn.",
+   "tr": "Al-Malīk ni Ọba ńlá, Ẹlẹ́dàá ohun gbogbo àti Ẹni tí Ó pinnu ìwọ̀n wọn.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «Olùdájọ́ wọn» («their Judge») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the Yoruba for it; fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «Olùdájọ́ wọn» («their Judge») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the Yoruba for it; fail rather than guess",
+   "back": "Al-Malik is the great King, the Creator of all things and the One who decrees their measure."
   },
   {
    "id": "name-73.meaning",
@@ -1237,13 +1238,14 @@
    "id": "name-99.meaning",
    "n": 99,
    "ar": "المانع يمنع من يشاء بحكمته ورحمته، كما يعطي من يشاء.",
-   "tr": "Al-Māniʿ ń dá dúró fún ẹni tí Ó bá fẹ́ pẹ̀lú ọgbọ́n àti àánú Rẹ̀, bí Ó ṣe ń fúnni ní ẹni tí Ó bá fẹ́.",
+   "tr": "Al-Māniʿ kì í fún ẹni tí Ó bá fẹ́ ní nǹkan, pẹ̀lú ọgbọ́n àti àánú Rẹ̀, bí Ó ṣe ń fún ẹni tí Ó bá fẹ́ ní nǹkan.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «ń dá dúró fún ẹni …» and «ń fúnni ní ẹni tí Ó bá fẹ́» do not give «يمنع من يشاء … كما يعطي من يشاء» in a form the reviewer can confirm («gives someone the person he wills»); fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «ń dá dúró fún ẹni …» and «ń fúnni ní ẹni tí Ó bá fẹ́» do not give «يمنع من يشاء … كما يعطي من يشاء» in a form the reviewer can confirm («gives someone the person he wills»); fail rather than guess",
+   "back": "Al-Mani does not give to whom He wills, by His wisdom and mercy, just as He gives to whom He wills."
   }
  ]
 }

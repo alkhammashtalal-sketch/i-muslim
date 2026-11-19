@@ -395,13 +395,14 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "አል-ቀዩም በራሱ የቆመ፣ ከሁሉም ሰው ተብቃቂ ነው።",
+   "tr": "አል-ቀዩም በራሱ የቆመ ነው፤ ማንንም አይፈልግም።",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «ከሁሉም ሰው ተብቃቂ ነው»: «ተብቃቂ» is not a word the reviewer can confirm for «غني عن كل أحد» (free of need of anyone); fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «ከሁሉም ሰው ተብቃቂ ነው»: «ተብቃቂ» is not a word the reviewer can confirm for «غني عن كل أحد» (free of need of anyone); fail rather than guess",
+   "back": "Al-Qayyum stands by Himself; He needs no one."
   },
   {
    "id": "name-32.meaning",
@@ -897,13 +898,14 @@
    "id": "name-72.meaning",
    "n": 72,
    "ar": "المليك هو الملك العظيم، خالق الأشياء كلها ومقدّرها.",
-   "tr": "አል-መሊክ ታላቅ ንጉሥ ነው፤ የነገሮች ሁሉ ፈጣሪና አስቀማጭ ነው።",
+   "tr": "አል-መሊክ ታላቅ ንጉሥ ነው፤ የነገሮች ሁሉ ፈጣሪና መጠናቸውን የሚወስን ነው።",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «አስቀማጭ» («one who places/sets down») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the right Amharic word; fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «አስቀማጭ» («one who places/sets down») is not «مقدّرها» (the One who decrees and measures them); the reviewer cannot confirm the right Amharic word; fail rather than guess",
+   "back": "Al-Malik is the great King, the Creator of all things and the One who decides their measure."
   },
   {
    "id": "name-73.meaning",

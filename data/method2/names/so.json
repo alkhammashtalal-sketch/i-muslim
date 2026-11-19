@@ -285,13 +285,14 @@
    "id": "name-22.meaning",
    "n": 22,
    "ar": "التواب يقبل توبة كل من رجع إليه صادقًا، مهما كان ذنبه.",
-   "tr": "At-Tawwāb wuxuu aqbalaa towbadda qof kasta oo runta ku soo noqda, dambigiisu wuu kasta ha ahaadee.",
+   "tr": "At-Tawwāb wuxuu aqbalaa towbadda qof kasta oo si daacad ah isaga u soo noqda, dambigiisu wuxuu doono ha ahaadee.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «dambigiisu wuu kasta ha ahaadee» is not a Somali construction («whatever his sin may be» is «wuxuu doono ha ahaadee»); the reviewer will not write the Somali (the brief: fail rather than guess)"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «dambigiisu wuu kasta ha ahaadee» is not a Somali construction («whatever his sin may be» is «wuxuu doono ha ahaadee»); the reviewer will not write the Somali (the brief: fail rather than guess)",
+   "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin may be."
   },
   {
    "id": "name-23.meaning",
@@ -311,13 +312,14 @@
    "id": "name-24.meaning",
    "n": 24,
    "ar": "الحسيب يعلم أعمال عباده صغيرها وكبيرها، ويجازيهم عليها.",
-   "tr": "Al-Hasīb wuu og yahay camalka addoomihiisa, yaryarka iyo weyneeyaba, wuuna abaal marinayaa.",
+   "tr": "Al-Hasīb wuu og yahay falalka addoomihiisa, kuwa yaryar iyo kuwa waaweynba, wuuna abaal marinayaa.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «yaryarka iyo weyneeyaba»: «weyneeyaba» is not a form the reviewer can confirm (the plural of «weyn» is «waaweyn»); fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «yaryarka iyo weyneeyaba»: «weyneeyaba» is not a form the reviewer can confirm (the plural of «weyn» is «waaweyn»); fail rather than guess",
+   "back": "Al-Hasib knows the deeds of His servants, the small and the great, and rewards them."
   },
   {
    "id": "name-25.meaning",
@@ -397,13 +399,14 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "Al-Qayyūm waa kan isagu ku taagan yahay, oo kasii maaltoobay qof kasta.",
+   "tr": "Al-Qayyūm waa kan isagu ku taagan yahay, qofna ma u baahna.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «oo kasii maaltoobay qof kasta»: «maaltoobay» is not a word the reviewer can confirm for «غني عن كل أحد» (free of need of anyone); fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «oo kasii maaltoobay qof kasta»: «maaltoobay» is not a word the reviewer can confirm for «غني عن كل أحد» (free of need of anyone); fail rather than guess",
+   "back": "Al-Qayyum is the One who stands by Himself; He needs no one."
   },
   {
    "id": "name-32.meaning",
@@ -669,25 +672,27 @@
    "id": "name-53.meaning",
    "n": 53,
    "ar": "القادر لا يعجزه شيء، وقدرته كاملة.",
-   "tr": "Al-Qādir waxba ma ka dhaafaan, awooddiisuna waa kaamil.",
+   "tr": "Al-Qādir wax uusan awoodin ma jiro, awooddiisuna waa kaamil.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «waxba ma ka dhaafaan» reads «nothing escapes/passes beyond Him», not «لا يعجزه شيء» (nothing is beyond His power), and the form is doubtful; fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «waxba ma ka dhaafaan» reads «nothing escapes/passes beyond Him», not «لا يعجزه شيء» (nothing is beyond His power), and the form is doubtful; fail rather than guess",
+   "back": "Al-Qadir: there is nothing He is unable to do, and His power is perfect."
   },
   {
    "id": "name-54.meaning",
    "n": 54,
    "ar": "القاهر لا يتحرك شيء ولا يسكن إلا بمشيئته.",
-   "tr": "Al-Qāhir wax kastoo dhaqaaqa ama degaa kama jiraan aan doonistiisa ahayn.",
+   "tr": "Al-Qāhir waxba ma dhaqaaqo, waxbana ma joogsado haddii uusan isagu doonin.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «wax kastoo dhaqaaqa ama degaa kama jiraan aan doonistiisa ahayn» is garbled («everything that moves or rests does not exist [from] what is not His will»); fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «wax kastoo dhaqaaqa ama degaa kama jiraan aan doonistiisa ahayn» is garbled («everything that moves or rests does not exist [from] what is not His will»); fail rather than guess",
+   "back": "Al-Qahir: nothing moves and nothing stops unless He wills it."
   },
   {
    "id": "name-55.meaning",
@@ -815,13 +820,14 @@
    "id": "name-65.meaning",
    "n": 65,
    "ar": "المجيب يجيب دعوة من دعاه، ويعطي من سأله.",
-   "tr": "Al-Mujīb wuxuu ka jawaabaa baryadda ku bari, wuxuuna siiyaa kii weyddiista.",
+   "tr": "Al-Mujīb wuxuu jawaabaa qofka isaga u yeedha, wuxuuna siiyaa qofka weydiista.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «wuxuu ka jawaabaa baryadda ku bari»: «ku bari» does not give «the one who calls on Him» in a form the reviewer can confirm; fail rather than guess"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «wuxuu ka jawaabaa baryadda ku bari»: «ku bari» does not give «the one who calls on Him» in a form the reviewer can confirm; fail rather than guess",
+   "back": "Al-Mujib answers the one who calls to Him and gives to the one who asks."
   },
   {
    "id": "name-66.meaning",
@@ -911,13 +917,14 @@
    "id": "name-73.meaning",
    "n": 73,
    "ar": "المولى يتولى أمور عباده المؤمنين بلطفه، وينصرهم.",
-   "tr": "Al-Mawlā wuxuu maamulaa arrimaha addoomihiisa mu'miniinta tusaalihiisa, wuuna ka caawiyaa.",
+   "tr": "Al-Mawlā wuxuu maamulaa arrimaha addoomihiisa mu'miniinta si naxariis leh, wuuna gargaaraa.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 2, 2026-11-19): «tusaalihiisa» means «His example», not «بلطفه» («by His kindness»); and «wuuna ka caawiyaa» is doubtful for «وينصرهم»; fail rather than guess the Somali"
+   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «tusaalihiisa» means «His example», not «بلطفه» («by His kindness»); and «wuuna ka caawiyaa» is doubtful for «وينصرهم»; fail rather than guess the Somali",
+   "back": "Al-Mawla manages the affairs of His believing servants with mercy, and helps them."
   },
   {
    "id": "name-74.meaning",
