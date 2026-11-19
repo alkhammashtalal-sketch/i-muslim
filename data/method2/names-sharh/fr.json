@@ -12316,21 +12316,22 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص215",
       "url": "https://shamela.ws/book/10090/86#p1",
-      "tr": "Et la puissance de l’inaccessibilité : Il se suffit à Lui-même, Il n’a donc besoin de personne, et les serviteurs ne peuvent parvenir ni à Lui nuire ni à Lui être utiles",
-      "quotes": [],
-      "back": "And the might of inaccessibility: He is self-sufficient, so He needs no one, and the servants can reach neither to harm Him nor to benefit Him"
+      "tr": "Et la puissance de l’inaccessibilité : Il se suffit à Lui-même, Il n’a donc besoin de personne, comme Il le dit à Ses serviteurs : «Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
+     "back": "He is self-sufficient by His own self; no one harms Him and no one benefits Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "He is self-sufficient by His own self; no one harms Him and no one benefits Him.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "basis: «atteindre à Lui nuire pour Lui nuire» was not French"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-45.easy.2",
@@ -14471,27 +14472,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«Vois comment Nous leur exposons toutes sortes d’arguments» c’est-à-dire : Nous les varions et les apportons sous de nombreuses formes, toutes indiquant la vérité.",
+     "tr": "«Vois comment Nous leur exposons clairement Nos enseignements» c’est-à-dire : Nous les varions et les apportons sous de nombreuses formes, toutes indiquant la vérité.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Vois comment Nous leur exposons toutes sortes d’arguments",
-       "source": "quran:6:46",
+       "text": "Vois comment Nous leur exposons clairement Nos enseignements",
+       "source": "quran:6:65",
        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)",
        "span": true
       }
      ],
+     "back": "See how We explain Our teachings to them clearly, that is: We vary them and bring them in many forms, all pointing to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "«See how We set out for them all kinds of arguments» that is: We vary them and bring them in many forms, all pointing to the truth.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «variions» (imperfect) for the present"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-53.deep.4",
