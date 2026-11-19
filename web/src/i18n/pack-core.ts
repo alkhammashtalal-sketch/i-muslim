@@ -150,8 +150,16 @@ export function localizeData<D>(id: string, data: D, skip: readonly string[] = [
   TABLES.set(id, { id, kind: 'data', base })
   for (const [path, { node }] of texts) {
     // English: itself, or the world language's text while one is chosen (setOverlay)
-    const en = node.en
-    Object.defineProperty(node, 'en', { enumerable: true, configurable: false, get: () => (overlay ? (tableOf(overlay, id)?.[path] ?? en) : en) })
+    let en = node.en
+    Object.defineProperty(node, 'en', {
+      enumerable: true,
+      configurable: false,
+      get: () => (overlay ? (tableOf(overlay, id)?.[path] ?? en) : en),
+      // a write (none in the app today) keeps English's text, as a plain property would
+      set: (v: unknown) => {
+        if (typeof v === 'string') en = v
+      },
+    })
     for (const code of PACK_LANGS)
       if (!(code in node))
         Object.defineProperty(node, code, { enumerable: false, configurable: false, get: () => tableOf(code, id)?.[path] ?? en })
