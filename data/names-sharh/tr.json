@@ -1036,16 +1036,6 @@
     "meaning.0": {
      "tr": "Al-Haqq zâtında ve sıfatlarında: O Vâcibü'l-Vücûd'dur; sıfatları ve vasıfları kâmildir, varlığı zâtının lâzımıdır ve hiçbir şey O'ndan başka bir yolla var olmaz."
     },
-    "meaning.1": {
-     "tr": "Dolayısıyla sözü haktır, fiili haktır, O'na kavuşmak haktır, resûlü haktır, kitapları haktır, dini haktır, O'na ibadet «وحده لا شريك له» haktır ve O'na dönen her şey haktır",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "وحده لا شريك له",
-       "source": "hadith:3008"
-      }
-     ]
-    },
     "easy.0": {
      "tr": "Allah Al-Haqq'tır: vardır ve yok olmaz, sıfatlarında kâmildir; her şey ancak O'nunla var olur.",
      "basis": {
@@ -1244,21 +1234,6 @@
     },
     "deep.2": {
      "tr": "ve ikisini bir araya getirmek son derece yerindedir; nitekim Allah onları Kitabı'nın birkaç yerinde birleştirdi"
-    },
-    "deep.3": {
-     "tr": "Bu yüzden bazı muhakkikler dediler ki: ikisi İsm-i Â'zam'dır: «إذا دعي الله به أجاب», «وإذا سئل به أعطى»",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "إذا دعي الله به أجاب",
-       "source": "hadith:5486"
-      },
-      {
-       "kind": "arabic",
-       "text": "وإذا سئل به أعطى",
-       "source": "hadith:5486"
-      }
-     ]
     },
     "deep.4": {
      "tr": "Al-Hayy, Al-Qayyūm: bu iki kerîm isim, diğer bütün güzel isimlere mutabakat, tazammun ve iltizam yoluyla delâlet eder"
@@ -3265,26 +3240,6 @@
       "tr": "Ve Yüce Allah'ın hayâsı, O'na yakışan bir sıfattır; yaratılmışların hayâsı gibi değildir"
      }
     },
-    "easy.2": {
-     "tr": "Ve «يديه إليه أن يردّهما خائبتين» uzatandan hayâ eder.",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "يديه إليه أن يردّهما خائبتين",
-       "source": "hadith:5499"
-      }
-     ],
-     "basis": {
-      "tr": "Ve ellerini «يديه إليه أن يردهما صفراً» uzatandan; ve kullarını kendisine dua etmeye çağırır ve onlara icabet vaat eder.",
-      "quotes": [
-       {
-        "kind": "arabic",
-        "text": "يديه إليه أن يردهما صفراً",
-        "source": "hadith:5499"
-       }
-      ]
-     }
-    },
     "deep.1": {
      "tr": "Ve Rab, bütün yaratılmışlardan müstağni olmasına rağmen cömertliğinden dolayı onun perdesini yırtmaktan, onu rezil etmekten ve ona ceza indirmekten hayâ eder; bu yüzden ona örtü sebeplerini bahşederek onu örter, onu affeder ve bağışlar"
     },
@@ -3327,32 +3282,6 @@
      "tr": "Ve velî kullarını kalplerini ve ahlâklarını ıslah ederek özel bir terbiyeyle terbiye eder; bu yüzden peygamberler çok Rab diye dua eder.",
      "basis": {
       "tr": "Bundan daha özel olan, seçkin kullarını kalplerini, ruhlarını ve ahlâklarını ıslah ederek terbiye etmesidir; bu yüzden bu celîl isimle O'na çok dua ederler"
-     }
-    },
-    "easy.2": {
-     "tr": "Ve Ar-Rabb, rükûda «سبحان ربي العظيم» denilerek yüceltilir.",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "سبحان ربي العظيم",
-       "source": "hadith:3727"
-      }
-     ],
-     "basis": {
-      "tr": "Ve onun şu sözü: «Rükûya gelince Rab -Azze ve Celle-'yi rükuda yüceltin»; yani: «سبحان ربي العظيم» deyin",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "Rükûya gelince Rab -Azze ve Celle-'yi rükuda yüceltin",
-        "source": "hadith:10922",
-        "translator": "HadeethEnc"
-       },
-       {
-        "kind": "arabic",
-        "text": "سبحان ربي العظيم",
-        "source": "hadith:3727"
-       }
-      ]
      }
     },
     "deep.2": {
@@ -3541,19 +3470,6 @@
       ]
      }
     },
-    "easy.1": {
-     "tr": "Ve O, «لا يقبل من العمل إلا ما كان خالصًا له», Peygamberinin yoluna uygun olarak.",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا يقبل من العمل إلا ما كان خالصًا له",
-       "source": "hadith:65107"
-      }
-     ],
-     "basis": {
-      "tr": "ancak güzel olanı; o da yalnız Allah için halis olan ve Peygamber sallallahu aleyhi ve sellem'in yoluna uygun olandır"
-     }
-    },
     "easy.2": {
      "tr": "Ve amelin kendisiyle güzelleştiği en büyük şeylerden biri yiyeceğin helâl olmasıdır.",
      "basis": {
@@ -3682,41 +3598,11 @@
   "93": {
    "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "O, Al-Muʿtī, Al-Māniʿ'dir: «لا مانع لما أعطى، ولا معطي لما منع»; bu yüzden bütün maslahatlar ve menfaatler O'ndan istenir ve onlar için O'na rağbet edilir; onları dilediğine verir, dilediğinden hikmetiyle ve rahmetiyle esirger",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-Muʿtī, Al-Māniʿ karşıt çift isimlerdendir; Allah ancak her biri diğeriyle birlikte olarak övülür, çünkü mutlak kemal iki sıfatın birleşmesindedir"
     },
     "meaning.2": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
-    },
-    "easy.0": {
-     "tr": "Al-Muʿtī: «لا مانع لما أعطى، ولا معطي لما منع».",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
-      }
-     ],
-     "basis": {
-      "tr": "«لا مانع لما أعطى، ولا معطي لما منع»",
-      "quotes": [
-       {
-        "kind": "arabic",
-        "text": "لا مانع لما أعطى، ولا معطي لما منع",
-        "source": "hadith:65102"
-       }
-      ]
-     }
     },
     "easy.1": {
      "tr": "Bu yüzden bütün menfaatler O'ndan istenir ve onlar için O'na rağbet edilir.",
@@ -3729,21 +3615,6 @@
      "basis": {
       "tr": "ve onları dilediğine verir, dilediğinden hikmetiyle ve rahmetiyle esirger"
      }
-    },
-    "deep.0": {
-     "tr": "Yüce Allah, Al-Māniʿ ve Al-Muʿtī'dir; bu yüzden «لا معطي لما منع», «ولا مانع لما أعطى»",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا معطي لما منع",
-       "source": "hadith:65102"
-      },
-      {
-       "kind": "arabic",
-       "text": "ولا مانع لما أعطى",
-       "source": "hadith:65102"
-      }
-     ]
     },
     "deep.1": {
      "tr": "Ve es-Sa'dî, Al-Muʿtī ve Al-Māniʿ'in karşıt isimlerden olduğunu ve kemalin ikisinin birleşmesinde olduğunu belirtir.",
@@ -4001,63 +3872,10 @@
   "99": {
    "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "O, Al-Muʿtī, Al-Māniʿ'dir: «لا مانع لما أعطى، ولا معطي لما منع»; bu yüzden bütün maslahatlar ve menfaatler O'ndan istenir ve onlar için O'na rağbet edilir; onları dilediğine verir, dilediğinden hikmetiyle ve rahmetiyle esirger",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
-      }
-     ]
-    },
-    "meaning.1": {
-     "tr": "Yüce Allah, Al-Māniʿ ve Al-Muʿtī'dir; bu yüzden «لا معطي لما منع», «ولا مانع لما أعطى»",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا معطي لما منع",
-       "source": "hadith:65102"
-      },
-      {
-       "kind": "arabic",
-       "text": "ولا مانع لما أعطى",
-       "source": "hadith:65102"
-      }
-     ]
-    },
-    "meaning.2": {
-     "tr": "Yüce Allah, dilediğinin olduğunu, dilemediğinin olmadığını ve «لا مانع لما أعطى، ولا معطي لما منع» olduğunu bildirir",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
-      }
-     ]
-    },
     "easy.0": {
      "tr": "Al-Māniʿ, dilediğine verdiği gibi dilediğinden de hikmetiyle ve rahmetiyle esirger.",
      "basis": {
       "tr": "ve onları dilediğine verir, dilediğinden hikmetiyle ve rahmetiyle esirger"
-     }
-    },
-    "easy.1": {
-     "tr": "Ve Allah'ın engellediğini kimse veremez.",
-     "basis": {
-      "tr": "Bu yüzden «لا معطي لما منع», «ولا مانع لما أعطى»",
-      "quotes": [
-       {
-        "kind": "arabic",
-        "text": "لا معطي لما منع",
-        "source": "hadith:65102"
-       },
-       {
-        "kind": "arabic",
-        "text": "ولا مانع لما أعطى",
-        "source": "hadith:65102"
-       }
-      ]
      }
     },
     "easy.2": {
@@ -4077,16 +3895,6 @@
     },
     "deep.2": {
      "tr": "Ve bu işlerin hepsi O'nun adaletine, hikmetine ve hamdine tâbidir; çünkü alçalttığını alçaltmada, zelil kılıp mahrum bırakmada hikmeti vardır ve Allah'a karşı kimsenin hücceti yoktur; nitekim yükselttiği, verdiği ve kendisine hayırları yaydığı kimse üzerinde gizli bir fazlı da vardır."
-    },
-    "deep.3": {
-     "tr": "«ولا معطي لما منعت» yani: Senin hikmetin ve adaletinle vermekten mahrum bırakmak istediğine verecek kimse yoktur",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "ولا معطي لما منعت",
-       "source": "hadith:10924"
-      }
-     ]
     },
     "deep.4": {
      "tr": "Ve Allah'ın takdir ettiği verme veya esirgemeyi geri çevirecek yoktur"
