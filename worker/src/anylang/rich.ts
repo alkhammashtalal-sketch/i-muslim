@@ -50,7 +50,8 @@ export const MARK = { mark: 'machine', label: 'ترجمة آلية' } as const
 export const WHOLE_HADITH_MAX = 700
 
 export type Span = { text: string; source: string; translator: string }
-export type Run = { t: string; k: 'ayah' | 'hadith'; src: string | null; whole: boolean; also?: string[]; spans?: Record<string, Span> }
+/** `spans`: the human span the independent review passed for this run in a language (`l`: en, id, tr). */
+export type Run = { t: string; k: 'ayah' | 'hadith'; src: string | null; whole: boolean; also?: string[]; spans?: (Span & { l: string })[] }
 /** A quote as the app shows it: a human translation in the reader's language inside the sentence, or the Arabic kept with
  *  the support language's human text beside it (`whole`: the whole ayah or hadith, not a span of it). */
 export type RichQuote =
@@ -139,7 +140,7 @@ export async function quoteOf(run: Run, lang: string, support: string, read: Rea
   if (!run.src) return null
   const src = run.src
   const span = (l: string) => {
-    const s = run.spans?.[l]
+    const s = run.spans?.find((x) => x.l === l)
     return s ? { text: s.text, source: s.source, translator: s.translator, lang: l, whole: false } : null
   }
   if (run.k === 'ayah') {

@@ -23,7 +23,8 @@
 // an ayah, four or more of a hadith, with its FORCE, NOT_QUOTE and ALSO lists), then, for the lessons and the notes, the
 // cases below. Each run keeps its source (`quran:S:A`, `hadith:N`, or null where the words are a hadith's and our data has
 // no human text of it: such a text is not shown in any language, decision 145). For a name, each run also carries the human
-// span the independent review passed in en, id and tr (data/method2/names-sharh/<lang>.json, `status: reviewed`): the
+// span the independent review passed in en, id and tr (data/method2/names-sharh/<lang>.json, `status: reviewed`; `spans`, a
+// list by `l`): the
 // Worker shows it beside the Arabic when that is the reader's support language (decision 135 (ب) for a hadith).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -138,7 +139,8 @@ export async function runsFor(ar, more = false) {
   return runs.map(({ s, e, ...r }) => r)
 }
 
-/** The reviewed human spans of a name's runs, by language: unit id -> [run index -> { lang: { text, source, translator } }]. */
+/** The reviewed human spans of a name's runs, by language: unit id -> [run index -> { lang: { text, source, translator } }]
+ *  (written into the file as a list [{ l, text, source, translator }]). */
 export function reviewedSpans() {
   const out = new Map()
   for (const lang of ['en', 'id', 'tr']) {
@@ -180,7 +182,9 @@ export async function build() {
           const same = (x) => x.source === r.src || (r.also ?? []).some((a) => x.source === `hadith:${a}`)
           if (s) {
             const ok = Object.fromEntries(Object.entries(s).filter(([, x]) => same(x)))
-            if (Object.keys(ok).length) r.spans = ok
+            // a list, each with its language (`l`), not a map by language code: the language inventory reads such a map
+            // as a text of the interface in those languages (scripts/i18n/inventory.mjs)
+            if (Object.keys(ok).length) r.spans = Object.entries(ok).map(([l, x]) => ({ l, ...x }))
           }
         })
         name[key] = { h: fnv(ar), runs }

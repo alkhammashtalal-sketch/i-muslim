@@ -49,7 +49,8 @@ describe('config/anylang-rich.json (scripts/anylang/rich-build.mjs)', () => {
   it('a name’s runs carry the reviewed human span in en, id and tr where the review passed one', () => {
     const r = (rich.name as Record<string, { runs: Run[] }>)['1.deep.6'].runs[0]
     expect(r).toMatchObject({ t: 'فَادْعُوهُ بِهَا', k: 'ayah', src: 'quran:7:180', whole: false })
-    expect(r.spans?.en).toEqual({ text: 'so invoke Him by them', source: 'quran:7:180', translator: 'Sahih International' })
+    expect(r.spans?.find((x) => x.l === 'en')).toEqual({ l: 'en', text: 'so invoke Him by them', source: 'quran:7:180', translator: 'Sahih International' })
+    expect(r.spans?.map((x) => x.l)).toEqual(['en', 'id', 'tr'])
   })
   it('the lessons’ prophetic words the finder misses are forced, with no source where our data has none', () => {
     const lesson = rich.lesson as Record<string, { runs: Run[] }>
@@ -71,7 +72,7 @@ const reader = (ayah: Record<string, string>, hadith: Record<string, string>): R
 })
 
 describe('the quotes (rich.ts quoteOf): never translated, never without a meaning beside', () => {
-  const part: Run = { t: 'فَادْعُوهُ بِهَا', k: 'ayah', src: 'quran:7:180', whole: false, spans: { en: { text: 'so invoke Him by them', source: 'quran:7:180', translator: 'Sahih International' } } }
+  const part: Run = { t: 'فَادْعُوهُ بِهَا', k: 'ayah', src: 'quran:7:180', whole: false, spans: [{ l: 'en', text: 'so invoke Him by them', source: 'quran:7:180', translator: 'Sahih International' }] }
   const whole: Run = { t: 'بسم الله الرحمن الرحيم', k: 'ayah', src: 'quran:1:1', whole: true }
   const hadith: Run = { t: 'ربِّ اغفر لي', k: 'hadith', src: 'hadith:65104', whole: false }
   it('a whole ayah in the reader’s own human translation, inside the sentence', async () => {
