@@ -7,14 +7,14 @@
    "note": "every ph checked against the Arabic; reads as the Islamic books write the names in Latin letters"
   },
   "Cyrl": {
-   "status": "draft",
-   "reviewer": null,
-   "note": "Cyrl now serves Russian alone (batch 2, 2026-11-19); the Uzbek reader has CyrlUz. The first review judged it right for Russian as written (the Russian books drop length: الحفيظ/الحافظ, الملك/المليك, العالم/العليم, القادر/القدير read alike, accepted for ru); to be passed again for ru. Earlier note: failed review (claude-opus-5-5, independent review, 2026-11-19): right for Russian as written (the Russian Islamic books drop length, so الحفيظ/الحافظ, الملك/المليك, العالم/العليم, القادر/القدير read alike; accepted for ru), but the column also serves uz, and Uzbek reads х as kh, к as k, г as g: «Ар-Рахман», «Аль-Кадир», «Аль-Гафур», «Аллах» are mispronounced in Uzbek, which writes ҳ қ ғ and «Аллоҳ» (the uz glossary). Fix: give uz its own Uzbek Cyrillic scheme (ḥ h → ҳ, ḫ → х, q → қ, ġ → ғ, j → ж, the article «ал-»), then pass Cyrl for ru"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "note": "passed for Russian alone (Uzbek now reads CyrlUz): unchanged since the first review, which judged it right for Russian as written; the Russian Islamic books drop length and ʿayn, so الحفيظ/الحافظ («Аль-Хафиз»), الملك/المليك («Аль-Малик»), العالم/العليم («Аль-Алим»), القادر/القدير («Аль-Кадир») read alike, accepted for ru with the Arabic name shown above"
   },
   "CyrlUz": {
-   "status": "draft",
-   "reviewer": null,
-   "note": "new scheme (batch 2, 2026-11-19, claude-sonnet-5-5) for Uzbek apart from Russian, as the first review asked: ҳ for ḥ and h, х for ḫ, қ for q, ғ for ġ, ж for j, о for ā, ий for ī, ъ for ʿayn and an inner hamza, no soft sign (Ал-), «Аллоҳ». For re-review."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "note": "passed: reads as the Uzbek Islamic books write the names (ҳ қ ғ ж, о for ā, ий for ī, ъ for ʿayn and an inner hamza, «Ал-», «Аллоҳ» as the uz glossary), and length is kept, so no two of the 110 names collide (Ал-Ҳафийз/Ал-Ҳофиз, Ал-Малик/Ал-Малийк, Ал-Олим/Ал-Алийм, Ал-Қодир/Ал-Қадийр). Noted, not failed: a final hamza is dropped («Ал-Бори», books also «Ал-Бориъ»), and the short a after an emphatic is «а» where some books write «о» («Ас-Самад»/«Ас-Сомад»)"
   },
   "Deva": {
    "status": "reviewed",
@@ -22,9 +22,9 @@
    "note": "the Hindi of Muslim writing, ʿayn and hamza as अ as Hindi writes them («मुअमिन», «मअरूफ़»)"
   },
   "Beng": {
-   "status": "draft",
-   "reviewer": null,
-   "note": "scheme fixed (batch 2, 2026-11-19, claude-sonnet-5-5) per the failed review: final -iyy as ী («আল-আলী», «আল-ওয়ালী», «আল-কাওয়ী», «আল-হাফী»), a coda ʿ or ʾ inside a word as an apostrophe («আল-আ’লা», «আল-মু’মিন», «আল-মু’তী»), a doubled w before i as «ওয়্যি» («আল-মুসাওয়্যির»). For re-review. Earlier note: failed review (claude-opus-5-5, independent review, 2026-11-19): rows: العلي «আল-আলিই», الغني «আল-গানিই», القوي «আল-কাউইই», الولي «আল-ওয়ালিই», الحيي/الحييُ «আল-হায়িই», الحفي «আল-হাফিই» (final -iyy; the Bengali books write «আল-আলী», «আল-গনী/গানী», «আল-ওয়ালী», «আল-কাবী/কাওয়ী», «আল-হাফী»); الأعلى «আল-আআলা», المؤمن «আল-মুআমিন», المعطي «আল-মুআতী», المسعر «আল-মুসাআইর» (a coda ʿayn or hamza written as the full vowel আ, which adds a syllable; the books write «আল-আ’লা», «আল-মু’মিন», «আল-মু’তী»); المصور «আল-মুসাউইর» (books «আল-মুসাওয়্যির»). Fix: final -iyy as ী, a coda ʿ/ʾ inside a word as an apostrophe (or nothing), a doubled w before i as «ওয়্যি»; the other names pass"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "note": "passed: the first review's rows are fixed as asked: final -iyy as ী («আল-আলী», «আল-গানী», «আল-কাওয়ী», «আল-ওয়ালী», «আল-হাফী», «আল-হায়ী»), a coda ʿayn or hamza inside a word as an apostrophe («আল-আ’লা», «আল-মু’মিন», «আল-মু’তী», «আল-মুসা’ইর»), «আল-মুসাওয়্যির»; «আল-ওয়িতর» for الوتر; no two names collide"
   },
   "Arab": {
    "status": "reviewed",
@@ -44,12 +44,12 @@
   "Thai": {
    "status": "draft",
    "reviewer": null,
-   "note": "scheme fixed (batch 2, 2026-11-19, claude-sonnet-5-5) per the failed review: ʿayn «อฺ» and hamza «อ์» in a coda («อัล-มุอ์มิน», «อัส-สะมีอฺ», «อัล-อะอฺลา»), the vowel after r ṣ ḍ ṭ ẓ «เ-าะ» and after q ḫ ġ «-็อ», the article’s consonant with no mark, a doubled consonant plain or once at a word’s end; kept «ترجمة آلية» (decision 132). For re-review. Earlier note: failed review (claude-opus-5-5, independent review, 2026-11-19): decision 132 brought it into scope. Thai Muslim writing (the Thai Quran translations) keeps ʿayn and hamza in a coda as «อฺ»/«อ์» («อัล-มุอ์มิน», «อัส-สะมีอฺ», «อัล-อะอฺลา»), which the column drops («อัลฺ-มุมิน», «อัสฺ-สะมี», «อัลฺ-อัลา», «อัลฺ-วาสิ», «อัลฺ-มานิ», «อัลฺ-มุฏี», «อัลฺ-บาริ»), and colours the vowel after r, ṣ ḍ ṭ ẓ, q, ḫ, ġ («อัร-เราะห์มาน», «อัศ-เศาะมัด», «อัล-ก็อดีร», «อัล-คอลิก», «อัล-ฆ็อฟฟาร»), which the column writes plain («อัรฺ-รัหฺมาน», «อัศฺ-ศะมัด», «อัลฺ-กาดิรฺ», «อัลฺ-คาลิก»); «อัลฺ-บัรฺรฺ» doubles the phinthu. Fix the scheme to those conventions and keep the speaker request of decision 113"
+   "note": "failed review (claude-opus-5-5, batch 2, 2026-11-19): the first review's points are fixed (ʿayn «อฺ», hamza «อ์», «เ-าะ» and «-็อ» after the heavy consonants, the article plain), but three rules of the new scheme misread in Thai. (1) «เ-าะ» is a vowel of an open syllable and cannot take a closing consonant; Thai writes the closed short vowel «-็อ-»: الأكرم «อัล-อักเราะม», الرزاق «อัร-เราะซซาก», الرب «อัร-เราะบ», الطيب «อัฏ-เฏาะยยิบ», المصور «อัล-มุเศาะววิร» (Thai Muslim writing «อัล-อักร็อม», «อัร-ร็อซซาก», «อัร-ร็อบ», «อัฏ-ฏ็อยยิบ», «อัล-มุเศาวิร»). (2) a + w closing a syllable is written «-ัว», which Thai reads /ua/ («ตัว», «มัว»): المولى «อัล-มัวลา», الأول «อัล-อัววัล», التواب «อัต-ตัววาบ» (Thai Muslim writing «อัล-เมาลา», «อัล-เอาวัล», «อัต-เตาวาบ»: the diphthong is «เ-า»). (3) the thanthakhat makes a letter silent in Thai, so it cannot mark a sounded final ซ ฟ ส ษ ฏ ฎ: الحفيظ «อัล-หะฟีซ์», اللطيف «อัล-ละฏีฟ์», الحافظ «อัล-หาฟิซ์», الرؤوف «อัร-เราะอูฟ์», العزيز «อัล-อะซีซ์», القدوس «อัล-กุดดูส์», المحيط «อัล-มุหีฏ์», الوارث «อัล-วาริษ์», القابض/الباسط «อัล-กอบิฎ์», «อัล-บาสิฏ์» read with the last letter dropped (Thai Muslim writing «อัล-อะซีซ», «อัล-กุดดูส», «อัล-ละฏีฟ»; the mark stays right on ห ฮ ญ: «อิลาฮ์», «ฟัตตาห์»); and a space between words is written «-», which drops the mark on the first word of a pair («อัล-กอบิฎ-อัล-บาสิฏ์»). Fix the three rules, keep the space, then review again; the meanings that write these names wait (data/method2/names/th.json, 17 rows)"
   },
   "Taml": {
-   "status": "draft",
-   "reviewer": null,
-   "note": "scheme fixed (batch 2, 2026-11-19, claude-sonnet-5-5) per the failed review: a doubled consonant at a word’s end written once («அல்-ஹய்», «அல்-பர்», «அர்-ரப்»), ḫ as ஹ («அல்-ஹபீர்» apart from «அல்-கபீர்»), ḏ as த («துல்-ஜலாலி»). For re-review. Earlier note: failed review (claude-opus-5-5, independent review, 2026-11-19): rows: a doubled consonant at the word’s end is written twice with two pulli, which Tamil does not write or say: الحي «அல்-ஹய்ய்», الحق «அல்-ஹக்க்», البر «அல்-பர்ர்», العفو «அல்-அஃபுவ்வ்», العلي «அல்-அலிய்ய்», الغني «அல்-கனிய்ய்», القوي «அல்-கவிய்ய்», الولي «அல்-வலிய்ய்», الحيي «அல்-ஹயிய்ய்», الحفي «அல்-ஹஃபிய்ய்», الرب «அர்-ரப்ப்» (write once, as the Malayalam fix 2adf369b did); الخبير and الكبير are both «அல்-கபீர்» (ḫ as க; write ḫ as ஹ, as in «ஹதீஜா»); ذو الجلال والإكرام «ஸுல்-ஜலாலி» (Tamil Muslims write ذ as த: «துல்-ஜலாலி», as in «திக்ர்»)"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "note": "passed: the first review's rows are fixed as asked: a doubled consonant at a word's end once («அல்-ஹய்», «அல்-ஹக்», «அல்-பர்», «அர்-ரப்», «அல்-அலிய்»), ḫ as ஹ so الخبير «அல்-ஹபீர்» and الكبير «அல்-கபீர்» differ, ذ as த («துல்-ஜலாலி»); no two names collide. Noted, not failed (as for Mlym): a coda ʿayn or hamza is dropped («அல்-அலா», «அல்-முமின்», «அல்-முதீ») where Tamil Muslim books write the aytham («அல்-அஃலா», «அல்-முஃமின்», «அல்-முஃதீ»): an improvement for later"
   },
   "Mlym": {
    "status": "reviewed",
