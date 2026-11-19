@@ -2628,6 +2628,167 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:90",
+   "ar": "إن الذين كفروا بعد إيمانهم واستمروا على الكفر إلى الممات لن تُقبل لهم توبة عند حضور الموت، وأولئك هم الذين ضلُّوا السبيل، فأخطَؤُوا منهجه.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang kufur selepas iman mereka dan terus berada dalam kekufuran hingga mati, tidak akan diterima taubat mereka ketika hadirnya kematian, dan mereka itulah orang-orang yang sesat jalan, lalu tersilap manhajnya."
+   ],
+   "text": "Sesungguhnya orang-orang yang kufur selepas iman mereka dan terus berada dalam kekufuran hingga mati, tidak akan diterima taubat mereka ketika hadirnya kematian, dan mereka itulah orang-orang yang sesat jalan, lalu tersilap manhajnya.",
+   "backSentences": [
+    "Indeed those who disbelieved after their faith and persisted in disbelief until death, their repentance will not be accepted when death arrives, and those are the ones who lost the way, so they erred from its course."
+   ],
+   "backTranslation": "Indeed those who disbelieved after their faith and persisted in disbelief until death, their repentance will not be accepted when death arrives, and those are the ones who lost the way, so they erred from its course.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:91",
+   "ar": "إن الذين جحدوا نبوة محمد صلى الله عليه وسلم، وماتوا على الكفر بالله ورسوله، فلن يُقبل من أحدهم يوم القيامة ملء الأرض ذهبًا؛ ليفتدي به نفسه من عذاب الله، ولو افتدى به نفسه فِعْلا. أولئك لهم عذاب موجع، وما لهم من أحد ينقذهم من عذاب الله.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, maka tidak akan diterima daripada seorang pun daripada mereka pada Hari Kiamat emas sepenuh bumi;",
+    "untuk dia menebus dirinya dengannya daripada azab Allah, walaupun dia benar-benar menebus dirinya dengannya.",
+    "Mereka itu bagi mereka azab yang pedih, dan mereka tiada seorang pun yang menyelamatkan mereka daripada azab Allah."
+   ],
+   "text": "Sesungguhnya orang-orang yang mengingkari kenabian Muhammad ﷺ, dan mati dalam kekufuran terhadap Allah dan Rasul-Nya, maka tidak akan diterima daripada seorang pun daripada mereka pada Hari Kiamat emas sepenuh bumi; untuk dia menebus dirinya dengannya daripada azab Allah, walaupun dia benar-benar menebus dirinya dengannya. Mereka itu bagi mereka azab yang pedih, dan mereka tiada seorang pun yang menyelamatkan mereka daripada azab Allah.",
+   "backSentences": [
+    "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, then there will not be accepted from any one of them on the Day of Resurrection the earth's fill of gold;",
+    "that he might ransom himself with it from the punishment of Allah, even if he really ransomed himself with it.",
+    "Those have a painful punishment, and they have no one who will rescue them from the punishment of Allah."
+   ],
+   "backTranslation": "Indeed those who denied the prophethood of Muhammad ﷺ and died in disbelief in Allah and His Messenger, then there will not be accepted from any one of them on the Day of Resurrection the earth's fill of gold; that he might ransom himself with it from the punishment of Allah, even if he really ransomed himself with it. Those have a painful punishment, and they have no one who will rescue them from the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:92",
+   "ar": "لن تدركوا الجنة حتى تتصدقوا مما تحبون، وأي شيء تتصدقوا به مهما كان قليلا أو كثيرًا فإن الله به عليم، وسيجازي كل منفق بحسب عمله.",
+   "sentences": [
+    "Kamu tidak akan mencapai syurga sehingga kamu bersedekah daripada apa yang kamu sukai, dan apa jua yang kamu sedekahkan, sama ada sedikit atau banyak, maka sesungguhnya Allah Maha Mengetahuinya, dan Dia akan membalas setiap yang berinfak menurut amalnya."
+   ],
+   "text": "Kamu tidak akan mencapai syurga sehingga kamu bersedekah daripada apa yang kamu sukai, dan apa jua yang kamu sedekahkan, sama ada sedikit atau banyak, maka sesungguhnya Allah Maha Mengetahuinya, dan Dia akan membalas setiap yang berinfak menurut amalnya.",
+   "backSentences": [
+    "You will not attain Paradise until you give in charity from what you love, and whatever you give in charity, whether little or much, indeed Allah is All-Knowing of it, and He will recompense every spender according to his deed."
+   ],
+   "backTranslation": "You will not attain Paradise until you give in charity from what you love, and whatever you give in charity, whether little or much, indeed Allah is All-Knowing of it, and He will recompense every spender according to his deed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:93",
+   "ar": "كل الأطعمة الطيِّبة كانت حلالا لأبناء يعقوب عليه السلام إلا ما حرَّم يعقوب على نفسه لمرض نزل به، وذلك مِن قبل أن تُنَزَّل التوراة. فلما نُزِّلت التوراة حرَّم الله على بني إسرائيل بعض الأطعمة التي كانت حلالا لهم؛ وذلك لظلمهم وبغيهم. قل لهم -أيها الرسول-: هاتوا التوراة، واقرؤوا ما فيها إن كنتم محقين في دعواكم أن الله أنزل فيها تحريم ما حرَّمه يعقوب على نفسه، حتى تعلموا صدق ما جاء في القرآن من أن الله لم يحرم على بني إسرائيل شيئًا من قبل نزول التوراة، إلا ما حرَّمه يعقوب على نفسه.",
+   "sentences": [
+    "Semua makanan yang baik dahulu halal bagi anak-anak Yaakub alaihissalam kecuali apa yang diharamkan oleh Yaakub ke atas dirinya kerana suatu penyakit yang menimpanya, dan itu sebelum Taurat diturunkan.",
+    "Maka apabila Taurat diturunkan, Allah mengharamkan ke atas Bani Israil sebahagian makanan yang dahulu halal bagi mereka;",
+    "dan itu kerana kezaliman dan pelampauan mereka.",
+    "Katakanlah kepada mereka – wahai Rasul –: bawalah Taurat, dan bacalah apa yang ada di dalamnya jika kamu benar dalam dakwaan kamu bahawa Allah menurunkan padanya pengharaman apa yang diharamkan Yaakub ke atas dirinya, supaya kamu mengetahui kebenaran apa yang datang dalam al-Quran bahawa Allah tidak mengharamkan ke atas Bani Israil sesuatu pun sebelum turunnya Taurat, kecuali apa yang diharamkan Yaakub ke atas dirinya."
+   ],
+   "text": "Semua makanan yang baik dahulu halal bagi anak-anak Yaakub alaihissalam kecuali apa yang diharamkan oleh Yaakub ke atas dirinya kerana suatu penyakit yang menimpanya, dan itu sebelum Taurat diturunkan. Maka apabila Taurat diturunkan, Allah mengharamkan ke atas Bani Israil sebahagian makanan yang dahulu halal bagi mereka; dan itu kerana kezaliman dan pelampauan mereka. Katakanlah kepada mereka – wahai Rasul –: bawalah Taurat, dan bacalah apa yang ada di dalamnya jika kamu benar dalam dakwaan kamu bahawa Allah menurunkan padanya pengharaman apa yang diharamkan Yaakub ke atas dirinya, supaya kamu mengetahui kebenaran apa yang datang dalam al-Quran bahawa Allah tidak mengharamkan ke atas Bani Israil sesuatu pun sebelum turunnya Taurat, kecuali apa yang diharamkan Yaakub ke atas dirinya.",
+   "backSentences": [
+    "All good foods were lawful for the sons of Yaakub, peace be upon him, except what Yaakub made unlawful for himself because of an illness that befell him, and that was before the Torah was sent down.",
+    "Then when the Torah was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them;",
+    "and that was because of their wrongdoing and transgression.",
+    "Say to them – O Messenger –: bring the Torah and read what is in it, if you are truthful in your claim that Allah sent down in it the prohibition of what Yaakub made unlawful for himself, so that you may know the truth of what came in the Quran, that Allah did not make anything unlawful for the Children of Israel before the Torah was sent down, except what Yaakub made unlawful for himself."
+   ],
+   "backTranslation": "All good foods were lawful for the sons of Yaakub, peace be upon him, except what Yaakub made unlawful for himself because of an illness that befell him, and that was before the Torah was sent down. Then when the Torah was sent down, Allah made unlawful for the Children of Israel some foods that had been lawful for them; and that was because of their wrongdoing and transgression. Say to them – O Messenger –: bring the Torah and read what is in it, if you are truthful in your claim that Allah sent down in it the prohibition of what Yaakub made unlawful for himself, so that you may know the truth of what came in the Quran, that Allah did not make anything unlawful for the Children of Israel before the Torah was sent down, except what Yaakub made unlawful for himself.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:94",
+   "ar": "فمَن كذب على الله من بعد قراءة التوراة ووضوح الحقيقة، فأولئك هم الظالمون القائلون على الله بالباطل.",
+   "sentences": [
+    "Maka sesiapa yang berdusta terhadap Allah selepas pembacaan Taurat dan jelasnya kebenaran, maka mereka itulah orang-orang yang zalim, yang mengatakan terhadap Allah dengan yang batil."
+   ],
+   "text": "Maka sesiapa yang berdusta terhadap Allah selepas pembacaan Taurat dan jelasnya kebenaran, maka mereka itulah orang-orang yang zalim, yang mengatakan terhadap Allah dengan yang batil.",
+   "backSentences": [
+    "So whoever lies against Allah after the reading of the Torah and the clarity of the truth, those are the wrongdoers, who say about Allah what is false."
+   ],
+   "backTranslation": "So whoever lies against Allah after the reading of the Torah and the clarity of the truth, those are the wrongdoers, who say about Allah what is false.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:95",
+   "ar": "قل لهم -أيها الرسول- صَدَق الله فيما أخبر به وفيما شرعه. فإن كنتم صادقين في محبتكم وانتسابكم لخليل الله إبراهيم عليه السلام فاتبعوا ملَّته التي شرعها الله على لسان محمد صلى الله عليه وسلم، فإنها الحق الذي لا شك فيه. وما كان إبراهيم عليه السلام من المشركين بالله في توحيده وعبادته أحدًا.",
+   "sentences": [
+    "Katakanlah kepada mereka – wahai Rasul –: Allah benar dalam apa yang Dia khabarkan dan dalam apa yang Dia syariatkan.",
+    "Maka jika kamu benar dalam kecintaan kamu dan penisbahan kamu kepada khalil Allah Ibrahim alaihissalam, ikutilah agamanya yang disyariatkan Allah melalui lisan Muhammad ﷺ, kerana ia ialah kebenaran yang tiada syak padanya.",
+    "Dan Ibrahim alaihissalam bukanlah termasuk orang-orang musyrik terhadap Allah dalam tauhid dan ibadah-Nya, walau seorang pun."
+   ],
+   "text": "Katakanlah kepada mereka – wahai Rasul –: Allah benar dalam apa yang Dia khabarkan dan dalam apa yang Dia syariatkan. Maka jika kamu benar dalam kecintaan kamu dan penisbahan kamu kepada khalil Allah Ibrahim alaihissalam, ikutilah agamanya yang disyariatkan Allah melalui lisan Muhammad ﷺ, kerana ia ialah kebenaran yang tiada syak padanya. Dan Ibrahim alaihissalam bukanlah termasuk orang-orang musyrik terhadap Allah dalam tauhid dan ibadah-Nya, walau seorang pun.",
+   "backSentences": [
+    "Say to them – O Messenger –: Allah has told the truth in what He reported and in what He legislated.",
+    "So if you are truthful in your love and your attribution to the friend of Allah Ibrahim, peace be upon him, follow his religion that Allah legislated through the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt.",
+    "And Ibrahim, peace be upon him, was not among those who associated others with Allah in His oneness and worship, not even one."
+   ],
+   "backTranslation": "Say to them – O Messenger –: Allah has told the truth in what He reported and in what He legislated. So if you are truthful in your love and your attribution to the friend of Allah Ibrahim, peace be upon him, follow his religion that Allah legislated through the tongue of Muhammad ﷺ, for it is the truth in which there is no doubt. And Ibrahim, peace be upon him, was not among those who associated others with Allah in His oneness and worship, not even one.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:96",
+   "ar": "إن أول بيت بُني لعبادة الله في الأرض لهو بيت الله الحرام الذي في \"مكة\"، وهذا البيت مبارك تضاعف فيه الحسنات، وتتنزل فيه الرحمات، وفي استقباله في الصلاة، وقصده لأداء الحج والعمرة، صلاح وهداية للناس أجمعين.",
+   "sentences": [
+    "Sesungguhnya rumah pertama yang dibina untuk ibadah kepada Allah di bumi ialah Baitullah al-Haram yang di \"Makkah\", dan rumah ini diberkati, dilipatgandakan padanya kebaikan dan turun padanya rahmat, dan pada menghadapnya dalam solat dan menujunya untuk menunaikan haji dan umrah terdapat kebaikan dan petunjuk bagi seluruh manusia."
+   ],
+   "text": "Sesungguhnya rumah pertama yang dibina untuk ibadah kepada Allah di bumi ialah Baitullah al-Haram yang di \"Makkah\", dan rumah ini diberkati, dilipatgandakan padanya kebaikan dan turun padanya rahmat, dan pada menghadapnya dalam solat dan menujunya untuk menunaikan haji dan umrah terdapat kebaikan dan petunjuk bagi seluruh manusia.",
+   "backSentences": [
+    "Indeed the first house built for the worship of Allah on earth is the Sacred House of Allah that is in \"Makkah\", and this house is blessed, good deeds are multiplied in it and mercies descend in it, and in facing it in prayer and heading to it to perform hajj and umrah there is goodness and guidance for all people."
+   ],
+   "backTranslation": "Indeed the first house built for the worship of Allah on earth is the Sacred House of Allah that is in \"Makkah\", and this house is blessed, good deeds are multiplied in it and mercies descend in it, and in facing it in prayer and heading to it to perform hajj and umrah there is goodness and guidance for all people.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hajj",
+    "m.makkah",
+    "m.salah",
+    "m.umrah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:97",
    "ar": "في هذا البيت دلالات ظاهرات أنه من بناء إبراهيم، وأن الله عظَّمه وشرَّفه، منها: مقام إبراهيم عليه السلام، وهو الحَجَر الذي كان يقف عليه حين كان يرفع القواعد من البيت هو وابنه إسماعيل، ومن دخل هذا البيت أَمِنَ على نفسه فلا يناله أحد بسوء. وقد أوجب الله على المستطيع من الناس في أي مكان قَصْدَ هذا البيت لأداء مناسك الحج. ومن جحد فريضة الحج فقد كفر، والله غني عنه وعن حجِّه وعمله، وعن سائر خَلْقه.",
    "sentences": [
