@@ -125,6 +125,8 @@ export type Look = {
   heroSep?: (ctx: CanvasRenderingContext2D, cx: number, y: number, f?: Frame) => void
   /** a rim round the closing card's tile of the code, in this colour */
   qrRim?: string
+  /** the card's number as «٢ / ٣» (add-on 0072-add194 §4), not the interface's «٢ من ٣» */
+  numSlash?: boolean
   /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
   around?: (ctx: CanvasRenderingContext2D, f: Frame, ink: { x0: number; x1: number; y0: number; y1: number }) => void
 }
@@ -137,6 +139,8 @@ export type LookRound = {
   cy?: (f: Frame) => number
   kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
   title: { from: (size: number) => number; face?: Face; ink?: string }
+  /** the highest the cover's block may begin (under an arch's apex) */
+  top?: (f: Frame) => number
   /** how far over and under its middle the emblem draws (its rays), where it passes its side's half */
   reach?: (size: number) => number
   /** «مسلم»'s middle on the cover (else the layout's foot) */

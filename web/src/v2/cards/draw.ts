@@ -1710,7 +1710,7 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   const rtl = o.deck.dir === 'rtl'
   const dir = o.deck.dir
   const P = look.pal
-  const num = cornerOf(lang, o.corner, at, n)
+  const num = look.numSlash ? `${digitsOf(lang, at)} / ${digitsOf(lang, n)}` : cornerOf(lang, o.corner, at, n)
   const mf0 = (t: string, px: number) => metaFont(d, t, cpx(px), lang)
   // the number in the design's face for numbers where it has one (add-on 0072-add192 §2)
   const mf = (t: string, px: number) => (t === num && look.numFace && katibehFor(t) ? fontIn(look.numFace, cpx(px), 'chrome') : mf0(t, px))
@@ -2488,6 +2488,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add194 §4: three lines at 96 with a line of 1.6, the star between two rules, the by-line, the source on
+  // two lines 20 px at the least under it
+  mihrab: { max: 96, lines: [3, 4], fill: 0.66, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 70, gapBy: 0, gapSrc: 20, ink: { quote: '#0b3a2e', by: '#6a531f', src: '#5a5040' } },
   // add-on 0072-add193 §4, §5: «من أقوال السلف» over the saying with more room, three even lines in Amiri bold, the small
   // shamsa between two gold rules, the by-line gold at 42, the source on two lines in a cream at 70% at 36; the words
   // 0.18 of the size apart in every Amiri line (its own space is narrow: «عمرو بن», «ولو مرة»)
@@ -3209,7 +3212,9 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const kickFont = kick ? KF(kick, R.kick.px) : ''
   const kickH = kick ? R.kick.px * 1.5 + R.kick.gap : 0
   // the emblem's middle: the round's, or the block's in the middle between the top band and «مسلم»
-  const top = isStory(d.shape) ? d.safe.top + 20 : 60
+  // under «الجزء ١ من ٢» at the head when the set is made as several posts
+  const part = partLine(o, o.pages[i] ?? { kind: 'cover' })
+  const top = Math.max(R.top?.(fr) ?? 0, isStory(d.shape) ? d.safe.top + 20 : 60, part ? L.headY + 50 : 0)
   const bottom = signY - SIGN_PX
   let cy = R.cy?.(fr) ?? top + (bottom - top - size - kickH) / 2 + kickH + size / 2
   // the emblem drawn on the measures' canvas first: whether its shape holds the title
@@ -3253,7 +3258,6 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   // the design's ornament round the cover's block once it is placed (add-on 0072-add193 §6: «الليل»'s stars), clear of
   // the kicker, the emblem with its reach, the title and «مسلم»
   look.around?.(ctx, fr, { x0: cx - inkW / 2, x1: cx + inkW / 2, y0: kick ? kickY - R.kick.px : cy - reach(size), y1: Math.max(inkY1, signY + SIGN_PX) })
-  const part = partLine(o, o.pages[i] ?? { kind: 'cover' })
   if (part) text(ctx, part, cx, inkWithin(ctx, part, MF(part, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(part, cpx(32)), P.kicker, 'center', deck.dir)
   text(ctx, o.appName, cx, signY, signFont, P.app, 'center', deck.dir)
   return true
