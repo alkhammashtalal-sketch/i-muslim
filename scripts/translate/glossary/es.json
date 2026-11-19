@@ -2201,6 +2201,20 @@
    "render": "Wahb ibn Munabbih",
    "back": "Wahb ibn Munabbih",
    "how": "transliteration"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "Ad-Dahhak",
+   "back": "al-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
   }
  },
  "templates": {
