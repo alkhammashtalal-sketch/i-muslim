@@ -1,0 +1,31 @@
+{
+ "lang": "ms",
+ "tag": "ms",
+ "label": "ترجمة آلية",
+ "sources": {
+  "عبد الرحمن بن ناصر السعدي": "ʿAbd ar-Raḥmān bin Nāṣir as-Saʿdī",
+  "ابن كثير": "Ibn Kathīr",
+  "محمد بن صالح العثيمين": "Muḥammad bin Ṣāliḥ al-ʿUthaymīn",
+  "ابن جرير الطبري": "Ibn Jarīr aṭ-Ṭabarī",
+  "شارح موسوعة الأحاديث النبوية": "Pensyarah Ensiklopedia Hadis Nabawi",
+  "تفسير أسماء الله الحسنى": "Tafsir Asma’ al-Husna",
+  "تيسير الكريم الرحمن في تفسير كلام المنان": "Taysīr al-Karīm ar-Raḥmān fī Tafsīr Kalām al-Mannān",
+  "تفسير القرآن العظيم": "Tafsīr al-Qurʾān al-ʿAẓīm",
+  "موسوعة الأحاديث النبوية": "Ensiklopedia Hadis Nabawi",
+  "القواعد المثلى في صفات الله وأسمائه الحسنى": "Kaedah-Kaedah Terbaik tentang Sifat dan Nama-Nama Allah yang Indah",
+  "جامع البيان عن تأويل آي القرآن": "Jāmiʿ al-Bayān tentang Tafsiran Ayat-Ayat al-Quran"
+ },
+ "names": {
+  "6": {
+   "complete": false,
+   "items": {
+    "easy.0": {
+     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kesilapan.",
+     "basis": {
+      "tr": "Dialah yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kesilapan"
+     }
+    }
+   }
+  }
+ }
+}

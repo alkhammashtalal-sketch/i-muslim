@@ -2061,6 +2061,195 @@
    "how": "arabic-script",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "آدم",
+   "back": "Adam",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the prophet's name in Junagarhi's form (QuranEnc urdu_junagarhi), rule 2 of decision 148"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "یعقوب",
+   "back": "Yaqub",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the prophet's name in Junagarhi's form (QuranEnc urdu_junagarhi), rule 2 of decision 148"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "ابراہیم",
+   "back": "Ibrahim",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the prophet's name in Junagarhi's form (QuranEnc urdu_junagarhi), rule 2 of decision 148"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "اسماعیل",
+   "back": "Ismail",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the prophet's name in Junagarhi's form (QuranEnc urdu_junagarhi), rule 2 of decision 148"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "وہب بن منبہ",
+   "back": "Wahb ibn Munabbih",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.mujahidshort": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "مجاہد",
+   "back": "Mujahid",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "الضحاک",
+   "back": "al-Dahhak",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ابن زید",
+   "back": "Ibn Zayd",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "ابن کثیر",
+   "back": "Ibn Kathir",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "عطاء",
+   "back": "Ata",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the checker also matches the common noun «عطاء» (giving, 99.deep.4), which then has to be written «عطاء»: a person name that is also a common word needs an exception"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "عطیہ",
+   "back": "Atiyyah",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "السدی",
+   "back": "as-Suddi",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "مطر الوراق",
+   "back": "Matar al-Warraq",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "سعید بن جبیر",
+   "back": "Sa'id ibn Jubayr",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "زکریا",
+   "back": "Zakariyya",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072); the prophet's name in Junagarhi's form (QuranEnc urdu_junagarhi), rule 2 of decision 148"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "ابن عثیمین",
+   "back": "Ibn Uthaymin",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "علی بن ابی طلحہ",
+   "back": "Ali ibn Abi Talhah",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "الاعمش",
+   "back": "al-A'mash",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "شقیق",
+   "back": "Shaqiq",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "ابو وائل",
+   "back": "Abu Wa'il",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "السعدی",
+   "back": "as-Sa'di",
+   "how": "arabic-script",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh batch 3 (ur), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-1.3-0072)"
   }
  },
  "templates": {
