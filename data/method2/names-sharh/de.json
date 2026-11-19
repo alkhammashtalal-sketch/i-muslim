@@ -24699,7 +24699,13 @@
       "fixed": true,
       "note": "item: decision 168 as ruled in the Opus review of force5: «رب العالمين» is 1:2's words that as-Saʿdī sets as the lemma of his tafsir, outside his sentence (FORCE, ctx «رب العالمين الرب»); our «Herr der Welten» becomes the language's human text of 1:2, verbatim, the shortest span that says the two words (Rowwad's dative, so «Zu …:» frames it); the rest of the item as reviewed before"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim in the language's human text of 1:2 and the whole of its phrase for «رب العالمين»; our words are faithful to the Arabic (nurtures/educates all the worlds = all besides Allah, by creating them, preparing the means, bestowing great blessings), third person, nothing added, the run is not translated by us; back fair. The frame «Zu …:» is slightly stiff but natural enough, and the dative comes from the quote itself."
+     }
     },
     {
      "id": "name-86.easy.0",

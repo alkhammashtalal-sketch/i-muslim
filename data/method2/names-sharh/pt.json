@@ -24218,7 +24218,13 @@
        "1:2 [1]"
       ]
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "«O Senhor dos mundos» verbatim from Nasr 1:2 (leading article «O» kept as in the text; «Senhor dos mundos» would be one word shorter, minor, not a fault); words faithful to the Arabic; back fair."
+     }
     },
     {
      "id": "name-86.easy.0",
@@ -26860,7 +26866,13 @@
       "fixed": true,
       "note": "item: decision 166 as reviewed (FORCE «وهو وتر» and «يحب الوتر» from 10416, the hadith the card explains): both clauses are 10416's words, never translated however short (#161); each span is HadeethEnc's Portuguese of 10416 verbatim, the shortest that says the clause («Ele é impar», «gosta do Witr»; «impar» without the accent and «Witr» in Latin letters are HadeethEnc's own); «Ele é impar» is now declared in `quotes`. The tr and its words around the spans are unchanged"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans verbatim in HadeethEnc pt 10416 («Ele é impar», «gosta do Witr»), each the shortest span for its Arabic run; our words follow the Arabic (Único, sem associado; prefere-o nas obras e em muitos atos de obediência), third person, nothing added, no translating of the runs; back fair."
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26958,7 +26970,13 @@
       "fixed": true,
       "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (decision 166 as reviewed, ctx «ويحب الوتر في كثير»); «ama o ímpar» (ours) becomes HadeethEnc's Portuguese of 10416 «gosta do Witr», the same span as the basis, and our words around it keep the third person"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "«gosta do Witr» verbatim in 10416; the sentence and its basis are faithful to the Arabic, third person, nothing added; back fair."
+     }
     },
     {
      "id": "name-95.easy.2",
