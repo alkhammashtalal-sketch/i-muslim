@@ -70,6 +70,7 @@ export const numberingSystem = (lang: string): string => {
 let world: { tag: string; numbering: string } | null = null
 /** The world language whose digits and dates 'en' takes now (null: English's own). */
 export function setWorldDigits(w: { tag: string; numbering: string } | null) {
+  if (w?.tag === world?.tag && w?.numbering === world?.numbering) return
   world = w
   perDigit.clear()
 }

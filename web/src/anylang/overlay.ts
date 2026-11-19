@@ -24,11 +24,14 @@ export function activateWorld(code: string | null): Layout | null {
     setWorldDigits(null)
     return null
   }
-  registerStored(w.code)
+  // its digits with its strings: from the start when some of its interface is stored, else once a part arrives (App)
+  setWorldDigits(registerStored(w.code) ? { tag: w.tag, numbering: w.numbering } : null)
   setOverlay(w.code)
-  setWorldDigits({ tag: w.tag, numbering: w.numbering })
   return layoutOf(w)
 }
+
+/** The world language's digits, once its interface has begun to arrive (App, on each part). */
+export const worldDigitsOn = (l: Layout | null) => setWorldDigits(l ? { tag: l.tag, numbering: l.numbering } : null)
 
 /** The root's lang, dir and marks for the interface (the world language's, or the 32's as before). */
 export function applyRoot(root: HTMLElement, layout: Layout | null, own: { tag: string; dir: 'rtl' | 'ltr' }) {

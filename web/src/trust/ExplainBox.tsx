@@ -5,7 +5,7 @@ import { getExplainStatus, postExplain, type ExplainResult } from '../quran/api'
 import { fmt } from '../quran/format'
 import './trust.css'
 import { ListenText } from '../listen/Listen'
-import { explainOffered } from '../../../shared/langs'
+import { explainOffered, METHOD2_DRAFT_LANGS } from '../../../shared/langs'
 
 type Props = {
   /** Passage id: an ayah (explained from al-Muyassar) or a book passage (explained from its own text). */
@@ -43,8 +43,10 @@ export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
     }
   }, [])
 
-  // The 32 (shared/langs.ts EXPLAIN_LANGS; add-on 0072-add178 §3.8), and a world language through its carrier.
-  if (!enabled || !explainOffered(lang)) return null
+  // The 32 (shared/langs.ts EXPLAIN_LANGS; add-on 0072-add178 §3.8), and a world language through its carrier. The
+  // eight drafts only once the Worker says it reviews their explanations (`anylang`, the deploy of add179): before it,
+  // its answer would be a refusal, so no button, as before.
+  if (!enabled || !explainOffered(lang) || ((METHOD2_DRAFT_LANGS as readonly string[]).includes(lang) && !anylang)) return null
   const cur = state?.key === key ? state.r : null
   const run = async () => {
     setState({ key, r: 'loading' })

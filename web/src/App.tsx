@@ -30,8 +30,8 @@ import offlineSearch from './config/offline-search.json'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
-import { activateWorld, applyRoot } from './anylang/overlay'
-import { dropOthers, fetchParts } from './anylang/ui-pack'
+import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
+import { dropOthers, fetchParts, progressOf } from './anylang/ui-pack'
 import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
 import './anylang/anylang.css'
 import { IcGlobeSmall } from './v2/lang/icons'
@@ -180,7 +180,12 @@ export default function App() {
     }
   }, [world])
   const t = STRINGS[lang]
-  const dir = layout?.dir ?? langMeta(lang).dir
+  // the world language's lang and direction once some of its interface is on the device (before the Worker's deploy of
+  // add179 none arrives, and the English stays as English, left to right, with no error)
+  const rootLayout = world && layout && (progressOf(world)?.have ?? 0) > 0 ? layout : null
+  // and its digits with it (idempotent; read by this render's numbers)
+  if (world) worldDigitsOn(rootLayout)
+  const dir = rootLayout?.dir ?? langMeta(lang).dir
   const i18n = useMemo(() => ({ lang, t, content, packGen, world }), [lang, t, content, packGen, world])
 
   const [turns, setTurns] = useState<Turn[]>([])
@@ -250,10 +255,10 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement
     // the tag that names the script where the code alone does not (zh-Hans, uz-Cyrl: shared/langs.ts)
-    applyRoot(root, layout, { tag: langTag(lang), dir })
+    applyRoot(root, rootLayout, { tag: langTag(lang), dir })
     root.dataset.font = settings.fontSize
     document.title = t.appName
-  }, [lang, dir, layout, settings.fontSize, t.appName])
+  }, [lang, dir, rootLayout, packGen, settings.fontSize, t.appName])
 
   const run = useCallback(
     async (id: number, q: string, demo?: DemoKind) => {

@@ -2,8 +2,9 @@
 // world language is the interface (useI18n().world). What is kept shows at once, marked «ترجمة آلية»; else a button
 // «اعرضه بلغتي» asks for it (method 2 on the Worker, then kept for everyone). Capped, failed or offline: the button
 // gives way to a quiet line that the English stays for now; never an error. The Arabic is never hidden by this.
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
+import { getExplainStatus } from '../quran/api'
 import { anyText } from './overlay'
 import { askText, keptText, type AnyKind } from './text-client'
 import './anylang.css'
@@ -12,6 +13,16 @@ export function AnyText({ kind, id }: { kind: AnyKind; id: string }) {
   const { lang, world } = useI18n()
   const [got, setGot] = useState<string | null>(() => (world ? keptText(kind, id, world) : null))
   const [state, setState] = useState<'idle' | 'busy' | 'later'>('idle')
+  // the button only where the Worker has the any-language routes (its GET /api/explain says `anylang`): before that
+  // deploy, nothing is offered, so nothing can fail
+  const [served, setServed] = useState(false)
+  useEffect(() => {
+    let alive = true
+    if (world) void getExplainStatus().then((s) => alive && setServed(!!s.anylang))
+    return () => {
+      alive = false
+    }
+  }, [world])
   if (!world) return null
   const w = world
   if (got)
@@ -21,6 +32,7 @@ export function AnyText({ kind, id }: { kind: AnyKind; id: string }) {
         <span className="al-mark">{anyText('mark', lang)}</span>
       </p>
     )
+  if (!served) return null
   if (state === 'later')
     return (
       <p className="al-line" role="status">
