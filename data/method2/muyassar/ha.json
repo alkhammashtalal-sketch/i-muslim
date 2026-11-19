@@ -389,7 +389,13 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "hadithExceptions": [
+    {
+     "run": "ليغفر الله لك ما تقدم من",
+     "reason": "the Muyassar's own paraphrase of 48:2 («لِيَغْفِرَ لَكَ اللَّهُ مَا تَقَدَّمَ مِن ذَنبِكَ»), not the Prophet's wording; the words are given in transliteration inside the ayah quote (decision 154)"
+    }
+   ]
   },
   {
    "id": "quran:48:4",
