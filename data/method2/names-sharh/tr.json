@@ -7001,25 +7001,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص184",
      "url": "https://shamela.ws/book/10090/48#p6",
-     "tr": "Dolayısıyla sözü haktır, fiili haktır, O'na kavuşmak haktır, resûlü haktır, kitapları haktır, dini haktır, O'na ibadet «وحده لا شريك له» haktır ve O'na dönen her şey haktır",
+     "tr": "Dolayısıyla sözü haktır, fiili haktır, O'na kavuşmak haktır, resûlü haktır, kitapları haktır, dini haktır, O'na ibadet «yalnız O vardır; O'nun ortağı yoktur» haktır ve O'na dönen her şey haktır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وحده لا شريك له",
-       "source": "hadith:3008"
+       "kind": "human",
+       "text": "yalnız O vardır; O'nun ortağı yoktur",
+       "source": "hadith:3008",
+       "translator": "HadeethEnc"
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "So His word is true, His act is true, meeting Him is true, His messenger is true, His books are true, His religion is the truth, worship of Him «وحده لا شريك له» (Arabic kept) is the truth, and everything that goes back to Him is true",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «الحق» is the truth, not the Name («dini Al-Haqq'tır»); HadeethEnc's Turkish of 3008 has the formula as a clause that does not fit this phrase, so it stays Arabic"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-25.meaning.2",
@@ -8503,7 +8498,12 @@
       {
        "kind": "arabic",
        "text": "إذا دعي الله به أجاب",
-       "source": "hadith:5486"
+       "source": "hadith:5486",
+       "en": {
+        "text": "by which He answers when supplicated",
+        "source": "hadeethenc:5486",
+        "translator": "HadeethEnc"
+       }
       },
       {
        "kind": "arabic",
@@ -8514,14 +8514,8 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "That is why some verifying scholars said: the two are the Greatest Name: «إذا دعي الله به أجاب», «وإذا سئل به أعطى» (the hadith's words kept Arabic)",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the hadith's words (5486) were translated; HadeethEnc's Turkish words them so they do not map, so they stay Arabic (#133 (ب))"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-30.deep.4",
@@ -9920,24 +9914,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya3.html",
-     "tr": "Ar-Rahmān, Ar-Rahīm, Yüce Allah'ın, «وسعت كل شيء» ve her canlıyı kuşatan, peygamberlerine ve resûllerine uyan müttakiler için de yazdığı geniş ve büyük rahmet sahibi olduğuna delâlet eden iki isimdir",
+     "tr": "Ar-Rahmān, Ar-Rahīm, Yüce Allah'ın, «Rahmetim ise her şeyi kuşatmıştır» ve her canlıyı kuşatan, peygamberlerine ve resûllerine uyan müttakiler için de yazdığı geniş ve büyük rahmet sahibi olduğuna delâlet eden iki isimdir",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وسعت كل شيء",
-       "source": "quran:7:156"
+       "kind": "human",
+       "text": "Rahmetim ise her şeyi kuşatmıştır",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-36.easy.0",
@@ -9957,12 +9948,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص200",
       "url": "https://shamela.ws/book/10090/68#p3",
-      "tr": "«وسعت كل شيء» ve her yaratılmışı kuşatan geniş ve büyük rahmet sahibi",
+      "tr": "«Rahmetim ise her şeyi kuşatmıştır» ve her yaratılmışı kuşatan geniş ve büyük rahmet sahibi",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وسعت كل شيء",
-        "source": "quran:7:156"
+        "kind": "human",
+        "text": "Rahmetim ise her şeyi kuşatmıştır",
+        "source": "quran:7:156",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -9970,12 +9963,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-36.easy.1",
@@ -10407,29 +10395,35 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "Allah Ar-Razzāq'tır, yani: rızkı çok olandır; öyle ki gökte hiçbir «من دابة في الأرض ولا» «إلا على الله رزقها، ويعلم مستقرها ومستودعها»",
+     "tr": "«Şüphesiz rızık veren, güç ve kuvvet sahibi olan ancak Allah’tır» yani: rızkı çok olan, hakkında şöyle buyrulan: «Yeryüzünde hiçbir canlı yoktur», gökte de, «rızkı Allah’a ait olmasın. Her birinin (dünyada) duracakları yeri de, (öldükten sonra) emaneten konulacakları yeri de O bilir»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من دابة في الأرض ولا",
-       "source": "quran:6:38"
+       "kind": "human",
+       "text": "Şüphesiz rızık veren, güç ve kuvvet sahibi olan ancak Allah’tır",
+       "source": "quran:51:58",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "إلا على الله رزقها، ويعلم مستقرها ومستودعها",
-       "source": "quran:11:6"
+       "kind": "human",
+       "text": "Yeryüzünde hiçbir canlı yoktur",
+       "source": "quran:11:6",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "rızkı Allah’a ait olmasın. Her birinin (dünyada) duracakları yeri de, (öldükten sonra) emaneten konulacakları yeri de O bilir",
+       "source": "quran:11:6",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إن الله هو الرزاق» (quran:51:58), «ما من دابة في الأرض» (quran:11:6), «إلا على الله رزقها، ويعلم مستقرها ومستودعها» (quran:11:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-38.easy.0",
@@ -10656,24 +10650,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص207",
      "url": "https://shamela.ws/book/10090/76#p7",
-     "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «على كل نفس بما كسبت» ayakta tutan, yaratılmışları koruyan ve en güzel düzenle ve en kâmil idareyle işleten Zât'tır",
+     "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «Herkesin kazandığını görüp gözeten Allah'a»; yaratılmışları koruyan ve en güzel düzenle ve en kâmil idareyle işleten Zât'tır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "Herkesin kazandığını görüp gözeten Allah'a",
+       "source": "quran:13:33",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-39.meaning.2",
@@ -10712,12 +10703,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص207",
       "url": "https://shamela.ws/book/10090/76#p7",
-      "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «على كل نفس بما كسبت» ayakta tutan Zât'tır",
+      "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «Herkesin kazandığını görüp gözeten Allah'a» Zât'tır",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "على كل نفس بما كسبت",
-        "source": "quran:13:33"
+        "kind": "human",
+        "text": "Herkesin kazandığını görüp gözeten Allah'a",
+        "source": "quran:13:33",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -10725,12 +10718,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-39.easy.1",
@@ -11288,29 +11276,27 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص210",
      "url": "https://shamela.ws/book/10090/80#p1",
-     "tr": "Ve bundandır Yüce Allah'ın şu sözü: «إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ» ve namaz kılanın sözü «سمع الله لمن حمده» yani: icabet etti",
+     "tr": "Ve bundandır Yüce Allah'ın şu sözü: «Şüphesiz Rabbim duayı işitendir» ve namaz kılanın sözü «Allah, kendisine hamt eden kuluna icabet etti» yani: icabet etti",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ",
-       "source": "quran:14:39"
+       "kind": "human",
+       "text": "Şüphesiz Rabbim duayı işitendir",
+       "source": "quran:14:39",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "سمع الله لمن حمده",
-       "source": "hadith:3095"
+       "kind": "human",
+       "text": "Allah, kendisine hamt eden kuluna icabet etti",
+       "source": "hadith:3095",
+       "translator": "HadeethEnc"
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ» (quran:14:39) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-41.deep.3",
@@ -11374,24 +11360,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص210",
      "url": "https://shamela.ws/book/10090/80#p3",
-     "tr": "Yüce Allah'ın isimlerinden biri de Ash-Shākir ve Ash-Shakūr'dur: halis, temiz ve faydalı amelin azını takdir eden, çok kusuru affeden ve «أجر من أحسن عملا» zayi etmeyen, aksine onu hesapsız ve sayısız kat kat artıran Zât",
+     "tr": "Yüce Allah'ın isimlerinden biri de Ash-Shākir ve Ash-Shakūr'dur: halis, temiz ve faydalı amelin azını takdir eden, çok kusuru affeden, «elbette biz iyi iş yapanların ecrini zayi etmeyiz», aksine onu hesapsız ve sayısız kat kat artıran Zât",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أجر من أحسن عملا",
-       "source": "quran:18:30"
+       "kind": "human",
+       "text": "elbette biz iyi iş yapanların ecrini zayi etmeyiz",
+       "source": "quran:18:30",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولا يضيع أجر من أحسن عملا» (quran:18:30) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-42.meaning.1",
@@ -11637,24 +11620,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya9.html",
-     "tr": "«والله على كل شيء شهيد» ilim, işitme ve görme bakımından",
+     "tr": "«Allah, her şeye şahittir» ilim, işitme ve görme bakımından",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله على كل شيء شهيد",
-       "source": "quran:58:6"
+       "kind": "human",
+       "text": "Allah, her şeye şahittir",
+       "source": "quran:58:6",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله على كل شيء شهيد» (quran:58:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-43.easy.0",
@@ -11791,24 +11771,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya117.html",
-     "tr": "«وأنت على كل شيء شهيد» ilim, işitme ve görme bakımından: ilmin malûmatı, işitmen işitilenleri ve görmen görülenleri kuşatmıştır",
+     "tr": "«Sen, her şeye hakkıyla şahitsin» ilim, işitme ve görme bakımından: ilmin malûmatı, işitmen işitilenleri ve görmen görülenleri kuşatmıştır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت على كل شيء شهيد",
-       "source": "quran:5:117"
+       "kind": "human",
+       "text": "Sen, her şeye hakkıyla şahitsin",
+       "source": "quran:5:117",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت على كل شيء شهيد» (quran:5:117) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-43.deep.5",
@@ -11978,18 +11955,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya22.html",
-     "tr": "Bu yüzden kendisinin, kendisinden başka ilâh olmayan ma'bûd Allah olduğunu bildirdi; bu da O'nun büyük kemali, kapsamlı ihsanı ve genel idaresi sebebiyledir",
-     "quotes": [],
+     "tr": "Bu yüzden kendisinin, «O'ndan başka (hakkıyla ibadete layık hiçbir) ilah yoktur» diye vasıflanan ma'bûd Allah olduğunu bildirdi; bu da O'nun büyük kemali, kapsamlı ihsanı ve genel idaresi sebebiyledir",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O'ndan başka (hakkıyla ibadete layık hiçbir) ilah yoktur",
+       "source": "quran:59:22",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «الذي لا إله إلا هو» (quran:59:22) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-44.deep.2",
@@ -12266,24 +12246,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura60-aya5.html",
-     "tr": "«ربنا إنك أنت العزيز» her şeyi kahreden",
+     "tr": "«Rabbimiz, şüphesiz güçlü ve Hakim sensin» her şeyi kahreden",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ربنا إنك أنت العزيز",
-       "source": "quran:60:5"
+       "kind": "human",
+       "text": "Rabbimiz, şüphesiz güçlü ve Hakim sensin",
+       "source": "quran:60:5",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ربنا إنك أنت العزيز» (quran:60:5) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-45.deep.5",
@@ -12591,24 +12568,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
-     "tr": "«فأولئك عسى الله أن يعفو عنهم» yani: hicreti terk etmeyi bağışlayarak onlardan geçer; Allah'tan gelen asâ kelimesi ise bağlayıcıdır",
+     "tr": "«Umulur ki Allah onları affeder» yani: hicreti terk etmeyi bağışlayarak onlardan geçer; Allah'tan gelen asâ kelimesi ise bağlayıcıdır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "فأولئك عسى الله أن يعفو عنهم",
-       "source": "quran:4:99"
+       "kind": "human",
+       "text": "Umulur ki Allah onları affeder",
+       "source": "quran:4:99",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فأولئك عسى الله أن يعفو عنهم» (quran:4:99) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-47.easy.0",
@@ -12869,12 +12843,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Gaflet etmez, unutmaz ve O'ndan hiçbir şey «عنه مثقال ذرة» kaybolmaz.",
+     "tr": "Gaflet etmez, unutmaz ve âyetin dediği gibi: «zerre miktarı bir şey bile O’ndan gizli değildir».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عنه مثقال ذرة",
-       "source": "quran:34:3"
+       "kind": "human",
+       "text": "zerre miktarı bir şey bile O’ndan gizli değildir",
+       "source": "quran:34:3",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -12883,12 +12859,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص195",
       "url": "https://shamela.ws/book/10090/61#p3",
-      "tr": "ve O'ndan «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» gizli kalmaz ve O gaflet etmez, unutmaz",
+      "tr": "ve O'ndan «Ne yerde, ne de gökte zerre ağırlığınca, (hatta) bu zerreden daha küçük veya daha büyük olsun» gizli kalmaz ve O gaflet etmez, unutmaz",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر",
-        "source": "quran:10:61"
+        "kind": "human",
+        "text": "Ne yerde, ne de gökte zerre ağırlığınca, (hatta) bu zerreden daha küçük veya daha büyük olsun",
+        "source": "quran:10:61",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -12896,12 +12874,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عنه مثقال ذرة» (quran:34:3) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» (quran:10:61) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-48.easy.2",
@@ -13295,24 +13268,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden, «بالله وملائكته وكتبه ورسله واليوم الآخر» iman eden ve kalbin ve bedenin salih ameli ile dilin sözleri işleyen kimse için çok bağışlayıcı ve merhametliyim",
+     "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden ve iman eden — «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» — ve «kim Mümin olarak salih amel işlerse» diye buyrulan, kalbin ve bedenin amelleri ile dilin sözlerini yerine getiren kimse için çok bağışlayıcı ve merhametliyim",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "بالله وملائكته وكتبه ورسله واليوم الآخر",
-       "source": "quran:4:136"
+       "kind": "human",
+       "text": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü",
+       "source": "quran:4:136",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "kim Mümin olarak salih amel işlerse",
+       "source": "quran:16:97",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «بالله وملائكته وكتبه ورسله واليوم الآخر» (quran:4:136), «وعمل صالحا من» (quran:16:97) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-50.meaning.1",
@@ -13343,12 +13320,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Ghaffār çok bağışlayıcıdır «لمن تاب وآمن وعمل صالحًا ثم اهتدى».",
+     "tr": "Al-Ghaffār, «tevbe edeni ve iman edip salih amel işleyen sonra da hidayete erişen kimseyi» çok bağışlayandır.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لمن تاب وآمن وعمل صالحًا ثم اهتدى",
-       "source": "quran:20:82"
+       "kind": "human",
+       "text": "tevbe edeni ve iman edip salih amel işleyen sonra da hidayete erişen kimseyi",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -13364,12 +13343,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لمن تاب وآمن وعمل صالحًا ثم اهتدى» (quran:20:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -13591,24 +13565,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
-     "tr": "«والله هو الغني الحميد» yani: her yönden tam ganîlik sahibi olan; bu yüzden yaratılmışlarının muhtaç olduğu şeye muhtaç olmaz ve yaratılmışların muhtaç olduğu hiçbir şeye ihtiyaç duymaz",
+     "tr": "«Allah zengin ve övülmeye lâyık olandır» yani: her yönden tam ganîlik sahibi olan; bu yüzden yaratılmışlarının muhtaç olduğu şeye muhtaç olmaz ve yaratılmışların muhtaç olduğu hiçbir şeye ihtiyaç duymaz",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله هو الغني الحميد",
-       "source": "quran:35:15"
+       "kind": "human",
+       "text": "Allah zengin ve övülmeye lâyık olandır",
+       "source": "quran:35:15",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله هو الغني الحميد» (quran:35:15) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.easy.0",
@@ -13649,12 +13620,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve O'nun elindedir «خزائن السماوات والأرض» ve dünya ile âhiret.",
+     "tr": "Ve O'nun elindedir «göklerin ve yerin hazineleri» ve dünya ile âhiret.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "خزائن السماوات والأرض",
-       "source": "quran:63:7"
+       "kind": "human",
+       "text": "göklerin ve yerin hazineleri",
+       "source": "quran:63:7",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -13663,12 +13636,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص220",
       "url": "https://shamela.ws/book/10090/92#p2",
-      "tr": "O, elinde «خزائن السماوات والأرض» ve dünya ile âhiretin hazineleri bulunan Al-Ghaniyy'dir",
+      "tr": "O, elinde «göklerin ve yerin hazineleri» ve dünya ile âhiretin hazineleri bulunan Al-Ghaniyy'dir",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "خزائن السماوات والأرض",
-        "source": "quran:63:7"
+        "kind": "human",
+        "text": "göklerin ve yerin hazineleri",
+        "source": "quran:63:7",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -13676,12 +13651,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «خزائن السماوات والأرض» (quran:63:7) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «خزائن السماوات والأرض» (quran:63:7) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.easy.2",
@@ -13791,18 +13761,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p4",
-     "tr": "Ganîliğinin kemalindendir ki yoldaş, çocuk, mülkte ortak ve zillet sebebiyle bir dost edinmemiştir.",
-     "quotes": [],
+     "tr": "Ganîliğinin kemalindendir ki «O, eş ve çocuk edinmemiştir», «mülkünde ortağı olmayan ve düşkünlükten dolayı bir veliye de (ihtiyacı) bulunmayan».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O, eş ve çocuk edinmemiştir",
+       "source": "quran:72:3",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "mülkünde ortağı olmayan ve düşkünlükten dolayı bir veliye de (ihtiyacı) bulunmayan",
+       "source": "quran:17:111",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لم يتخذ صاحباً ولا ولداً» (quran:72:3), «ولا شريكاً في الملك، ولا ولياً من الذل» (quran:17:111) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.deep.5",
@@ -13885,24 +13865,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya26.html",
-     "tr": "«وهو الفتاح العليم» yani: işlerin hakikatlerini bilen âdil Hâkim",
+     "tr": "«O, hüküm veren, (her şeyi) hakkıyla bilendir» yani: işlerin hakikatlerini bilen âdil Hâkim",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو الفتاح العليم",
-       "source": "quran:34:26"
+       "kind": "human",
+       "text": "O, hüküm veren, (her şeyi) hakkıyla bilendir",
+       "source": "quran:34:26",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو الفتاح العليم» (quran:34:26) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-52.easy.0",
@@ -13972,12 +13949,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve «يفتح الله للناس من رحمة فلا» onu kimse tutamaz.",
+     "tr": "«Allah'ın insanlara açtığı rahmeti tutacak yoktur».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "يفتح الله للناس من رحمة فلا",
-       "source": "quran:35:2"
+       "kind": "human",
+       "text": "Allah'ın insanlara açtığı rahmeti tutacak yoktur",
+       "source": "quran:35:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -13986,12 +13965,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص221",
       "url": "https://shamela.ws/book/10090/93#p5",
-      "tr": "Yüce Allah şöyle buyurdu: «مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا»",
+      "tr": "Yüce Allah şöyle buyurdu: «Allah'ın insanlara açtığı rahmeti tutacak yoktur. O'nun tuttuğunu da ondan sonra salacak yoktur»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا",
-        "source": "quran:35:2"
+        "kind": "human",
+        "text": "Allah'ın insanlara açtığı rahmeti tutacak yoktur. O'nun tuttuğunu da ondan sonra salacak yoktur",
+        "source": "quran:35:2",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -13999,12 +13980,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وما يفتح الله للناس من رحمة فلا» (quran:35:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا» (quran:35:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-52.deep.1",
@@ -14205,17 +14181,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-      "tr": "Ancak rahmetinden biri olarak bu ümmetten «العذاب من فوقهم» taşlama ve çakıl yağdırma ve benzeriyle, «ومن تحت أرجلهم» yere batırmayla kaldırdı.",
+      "tr": "Ancak rahmetinden biri olarak bu ümmetten «Azap onları, üstlerinden» taşlama ve çakıl yağdırma ve benzeriyle, «ayakları altından» yere batırmayla kaldırdı.",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "العذاب من فوقهم",
-        "source": "quran:29:55"
+        "kind": "human",
+        "text": "Azap onları, üstlerinden",
+        "source": "quran:29:55",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        },
        {
-        "kind": "arabic",
-        "text": "ومن تحت أرجلهم",
-        "source": "quran:5:66"
+        "kind": "human",
+        "text": "ayakları altından",
+        "source": "quran:5:66",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -14223,12 +14203,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «العذاب من فوقهم» (quran:29:55), «ومن تحت أرجلهم» (quran:5:66) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-53.easy.2",
@@ -14319,24 +14294,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«انظر كيف نصرف الآيات» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
+     "tr": "«Ayetleri nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "انظر كيف نصرف الآيات",
-       "source": "quran:6:46"
+       "kind": "human",
+       "text": "Ayetleri nasıl açıkladığımıza bir bak",
+       "source": "quran:6:46",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «انظر كيف نصرف الآيات» (quran:6:46) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-53.deep.4",
@@ -14381,24 +14353,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده» bu yüzden onlardan hiçbiri O'nun meşieti olmadan tasarruf etmez, hareket etmez, durmaz",
+     "tr": "«O, kullarının üstünde kâhir/yegane tasarruf sahibidir» bu yüzden onlardan hiçbiri O'nun meşieti olmadan tasarruf etmez, hareket etmez, durmaz",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "O, kullarının üstünde kâhir/yegane tasarruf sahibidir",
+       "source": "quran:6:18",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القاهر فوق عباده» (quran:6:18) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.meaning.1",
@@ -14410,24 +14379,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده» yani: boyunların eğildiği, zorbaların zelil olduğu, yüzlerin eğildiği, her şeyi kahreden ve yaratılmışların boyun eğdiği Zât O'dur",
+     "tr": "«O, kullarının üstünde kâhir/yegane tasarruf sahibidir» yani: boyunların eğildiği, zorbaların zelil olduğu, yüzlerin eğildiği, her şeyi kahreden ve yaratılmışların boyun eğdiği Zât O'dur",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "O, kullarının üstünde kâhir/yegane tasarruf sahibidir",
+       "source": "quran:6:18",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القاهر فوق عباده» (quran:6:18) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.meaning.2",
@@ -14564,24 +14530,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص224",
      "url": "https://shamela.ws/book/10090/97#p1",
-     "tr": "Bütün yaratılmışlar Allah'a muhtaçtır, «لا يملكون لأنفسهم نفعاً، ولا ضراً» âciz; ne hayra ne şerre",
+     "tr": "Bütün yaratılmışlar Allah'a muhtaçtır, âciz: «kendilerine (bile) bir faydası ve zararı olmayan», ne hayra ne şerre",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا يملكون لأنفسهم نفعاً، ولا ضراً",
-       "source": "quran:13:16"
+       "kind": "human",
+       "text": "kendilerine (bile) bir faydası ve zararı olmayan",
+       "source": "quran:13:16",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يملكون لأنفسهم نفعاً، ولا ضراً» (quran:13:16) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.deep.3",
@@ -14922,24 +14885,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
-     "tr": "«إن الله على كل شيء قدير» bu yüzden hiçbir şey O'nu âciz bırakamaz; kudretinden biri de bir şeyi dilediğinde, engelleyen ve karşı çıkan olmaksızın yapmasıdır.",
+     "tr": "«Şüphesiz Allah her şeye gücü yetendir» bu yüzden hiçbir şey O'nu âciz bırakamaz; kudretinden biri de bir şeyi dilediğinde, engelleyen ve karşı çıkan olmaksızın yapmasıdır.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إن الله على كل شيء قدير",
-       "source": "quran:2:20"
+       "kind": "human",
+       "text": "Şüphesiz Allah her şeye gücü yetendir",
+       "source": "quran:2:20",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إن الله على كل شيء قدير» (quran:2:20) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-56.easy.0",
@@ -14980,20 +14940,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve bir şey dilediğinde ona: Ol, der ve olur.",
-     "quotes": [],
+     "tr": "Ve «Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir",
+       "source": "quran:36:82",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "الذي إذا أراد شيئاً قال له: كن فيكون",
       "scholar": "عبد الرحمن بن ناصر السعدي",
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص223",
       "url": "https://shamela.ws/book/10090/96#p4",
-      "tr": "«إذا أراد شيئاً» ona: Ol, der ve olur",
+      "tr": "Hakkında «Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir» diye buyrulan Zât",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "إذا أراد شيئاً",
-        "source": "quran:36:82"
+        "kind": "human",
+        "text": "Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir",
+        "source": "quran:36:82",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -15001,12 +14971,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئًا قال له: كن، فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئاً قال له: كن فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-56.easy.2",
@@ -15137,24 +15102,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya19.html",
-     "tr": "«وهو القوي العزيز» bütün kuvvet O'na ait olan Zât; bu yüzden yaratılmışlardan hiç kimsenin O'nsuz gücü ve kuvveti yoktur; her şey O'na boyun eğmiştir.",
+     "tr": "«Çok kuvvetli ve güçlü olan O’dur» bütün kuvvet O'na ait olan Zât; bu yüzden yaratılmışlardan hiç kimsenin O'nsuz gücü ve kuvveti yoktur; her şey O'na boyun eğmiştir.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القوي العزيز",
-       "source": "quran:42:19"
+       "kind": "human",
+       "text": "Çok kuvvetli ve güçlü olan O’dur",
+       "source": "quran:42:19",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القوي العزيز» (quran:42:19) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.meaning.1",
@@ -15291,24 +15253,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«ذو القوة المتين» yani: bütün kuvvet ve kudret O'na ait olan Zât; onunla aşağıdaki ve yukarıdaki büyük cisimleri var etti",
+     "tr": "«güç ve kuvvet sahibi olan» yani: bütün kuvvet ve kudret O'na ait olan Zât; onunla aşağıdaki ve yukarıdaki büyük cisimleri var etti",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ذو القوة المتين",
-       "source": "quran:51:58"
+       "kind": "human",
+       "text": "güç ve kuvvet sahibi olan",
+       "source": "quran:51:58",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ذو القوة المتين» (quran:51:58) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.deep.2",
@@ -15320,24 +15279,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص215",
      "url": "https://shamela.ws/book/10090/86#p1",
-     "tr": "Kuvvetinden ve gücünden biri de O'nun «خلق السماوات، والأرض، وما بينهما في ستة أيام» olmasıdır",
+     "tr": "Kuvvetinden ve gücünden biri de O'nun «Gökleri yeri ve bunların arasındakileri altı günde yaratan» olmasıdır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "خلق السماوات، والأرض، وما بينهما في ستة أيام",
-       "source": "quran:25:59"
+       "kind": "human",
+       "text": "Gökleri yeri ve bunların arasındakileri altı günde yaratan",
+       "source": "quran:25:59",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «خلق السماوات، والأرض، وما بينهما في ستة أيام» (quran:25:59) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.deep.3",
@@ -15564,24 +15520,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص224",
      "url": "https://shamela.ws/book/10090/97#p1",
-     "tr": "Bütün yaratılmışlar Allah'a muhtaçtır, «لا يملكون لأنفسهم نفعاً، ولا ضراً» âciz",
+     "tr": "Bütün yaratılmışlar Allah'a muhtaçtır, âciz: «kendilerine (bile) bir faydası ve zararı olmayan»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا يملكون لأنفسهم نفعاً، ولا ضراً",
-       "source": "quran:13:16"
+       "kind": "human",
+       "text": "kendilerine (bile) bir faydası ve zararı olmayan",
+       "source": "quran:13:16",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يملكون لأنفسهم نفعاً، ولا ضراً» (quran:13:16) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-58.deep.4",
@@ -15741,12 +15694,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Azametinden biri de yerin «جميعًا قبضته يوم القيامة» olmasıdır.",
+     "tr": "Azametinden biri de şudur: «Yer tümüyle onun avucundadır, kıyamet günü».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "جميعًا قبضته يوم القيامة",
-       "source": "quran:39:67"
+       "kind": "human",
+       "text": "Yer tümüyle onun avucundadır, kıyamet günü",
+       "source": "quran:39:67",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -15755,12 +15710,14 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-      "tr": "azametinden ve kibriyâsından biri yerin «قبضته يوم القيامة، والسماوات مطويات بيمينه» olması olan Zât",
+      "tr": "azametinden ve kibriyâsından biri şu olan Zât: «Yer tümüyle onun avucundadır, kıyamet günü gökler de sağ elinde dürülmüş olacaktır»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "قبضته يوم القيامة، والسماوات مطويات بيمينه",
-        "source": "quran:39:67"
+        "kind": "human",
+        "text": "Yer tümüyle onun avucundadır, kıyamet günü gökler de sağ elinde dürülmüş olacaktır",
+        "source": "quran:39:67",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -15768,12 +15725,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «جميعًا قبضته يوم القيامة» (quran:39:67) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «قبضته يوم القيامة، والسماوات مطويات بيمينه» (quran:39:67) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-59.deep.1",
@@ -15885,18 +15837,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "ve kibriyânın, O'ndan başkasının bilmediği hakikati",
-     "quotes": [],
+     "tr": "ve kibriyânın hakikati: «Onları, kendisinden başkası bilmez»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Onları, kendisinden başkası bilmez",
+       "source": "quran:6:59",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يعلمها إلا هو» (quran:6:59) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-59.deep.7",
@@ -16045,19 +16000,29 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
-      "tr": "Aksine bu âyetteki mânâ şudur: ey Âdemoğlu, Rabbin Al-Karīm hakkında seni ne aldattı, yani Azîm, ki O'na isyan etmeye cüret ettin ve O'na yakışmayanla karşılık verdin",
-      "quotes": []
+      "tr": "Aksine bu âyetteki mânâ şudur: ey Âdemoğlu, «O kerim Rabbine karşı» — yani Azîm'e — «seni aldatan nedir»; ki O'na isyan etmeye cüret ettin ve O'na yakışmayanla karşılık verdin",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "seni aldatan nedir",
+        "source": "quran:82:6",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
+       },
+       {
+        "kind": "human",
+        "text": "O kerim Rabbine karşı",
+        "source": "quran:82:6",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «ما غرك» (quran:82:6), «بربك الكريم» (quran:82:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-60.deep.1",
@@ -16877,24 +16842,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "«سبحان الله عما يشركون» ve bu, O'na ortak koşanların ve O'na inat edenlerin O'nu nitelediği her şeyden genel bir tenzihtir.",
+     "tr": "«Allah, onların ortak koştuklarından münezzehtir/uzaktır» ve bu, O'na ortak koşanların ve O'na inat edenlerin O'nu nitelediği her şeyden genel bir tenzihtir.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "سبحان الله عما يشركون",
-       "source": "quran:52:43"
+       "kind": "human",
+       "text": "Allah, onların ortak koştuklarından münezzehtir/uzaktır",
+       "source": "quran:52:43",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «سبحان الله عما يشركون» (quran:52:43) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-63.deep.3",
@@ -16958,24 +16920,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«ذو القوة المتين» yani: bütün kuvvet ve kudret O'na ait olan Zât; onunla aşağıdaki ve yukarıdaki büyük cisimleri var etti ve onunla zâhirlerde ve bâtınlarda tasarruf etti",
+     "tr": "«güç ve kuvvet sahibi olan» yani: bütün kuvvet ve kudret O'na ait olan Zât; onunla aşağıdaki ve yukarıdaki büyük cisimleri var etti ve onunla zâhirlerde ve bâtınlarda tasarruf etti",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ذو القوة المتين",
-       "source": "quran:51:58"
+       "kind": "human",
+       "text": "güç ve kuvvet sahibi olan",
+       "source": "quran:51:58",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ذو القوة المتين» (quran:51:58) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-64.meaning.1",
@@ -17112,24 +17071,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "Bu yüzden onlardan hiçbiri O'ndan kaçamaz ve O «ما تنقص الأرض منهم» bilir; öyleyse Al-Qawiyy, Al-Matīn'i tenzih ederim.",
+     "tr": "Bu yüzden onlardan hiçbiri O'ndan kaçamaz ve O «Yerin onlardan (cesetlerinden) ne eksilteceğini» bilir; öyleyse Al-Qawiyy, Al-Matīn'i tenzih ederim.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ما تنقص الأرض منهم",
-       "source": "quran:50:4"
+       "kind": "human",
+       "text": "Yerin onlardan (cesetlerinden) ne eksilteceğini",
+       "source": "quran:50:4",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ما تنقص الأرض منهم» (quran:50:4) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-64.deep.3",
@@ -17344,24 +17300,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص235",
      "url": "https://shamela.ws/book/10090/110#p8",
-     "tr": "Kendisine ibadet duası veya istek duasıyla dua eden herkese genel icabet. Yüce Allah şöyle buyurdu: «وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ»",
+     "tr": "Kendisine ibadet duası veya istek duasıyla dua eden herkese genel icabet. Yüce Allah şöyle buyurdu: «Rabbiniz şöyle dedi: \"Bana dua edin, size icabet edeyim»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
-       "source": "quran:40:60"
+       "kind": "human",
+       "text": "Rabbiniz şöyle dedi: \"Bana dua edin, size icabet edeyim",
+       "source": "quran:40:60",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ» (quran:40:60) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-65.deep.2",
@@ -17549,12 +17502,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Bu yüzden O'nun her sıfatı büyüktür: ilmi kâmildir, rahmeti «وسعت كل شيء», kudretini hiçbir şey âciz bırakamaz.",
+     "tr": "Bu yüzden O'nun her sıfatı büyüktür: ilmi kâmildir, «Rahmetim ise her şeyi kuşatmıştır», kudretini hiçbir şey âciz bırakamaz.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وسعت كل شيء",
-       "source": "quran:7:156"
+       "kind": "human",
+       "text": "Rahmetim ise her şeyi kuşatmıştır",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -17570,12 +17525,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-66.easy.2",
@@ -17616,24 +17566,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
-     "tr": "«إنه حميد مجيد» yani: sıfatları övülmüş, çünkü sıfatları kemal sıfatlarıdır; fiilleri övülmüş, çünkü fiilleri ihsan, cömertlik, iyilik, hikmet, adalet ve kıst'tır.",
+     "tr": "«Şüphesiz O, övülmeye lâyıktır, şanı yücedir» yani: sıfatları övülmüş, çünkü sıfatları kemal sıfatlarıdır; fiilleri övülmüş, çünkü fiilleri ihsan, cömertlik, iyilik, hikmet, adalet ve kıst'tır.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنه حميد مجيد",
-       "source": "quran:11:73"
+       "kind": "human",
+       "text": "Şüphesiz O, övülmeye lâyıktır, şanı yücedir",
+       "source": "quran:11:73",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنه حميد مجيد» (quran:11:73) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-66.deep.2",
@@ -17716,24 +17663,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p3",
-     "tr": "Al-Muhīt «بكل شيء علماً», kudret, rahmet ve kahır bakımından",
+     "tr": "Al-Muhīt: «Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını»; kudret, rahmet ve kahır bakımından",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "بكل شيء علماً",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+       "source": "quran:65:12",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «بكل شيء علماً» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.meaning.1",
@@ -17764,12 +17708,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Muhīt «أحاط بكل شيء علمًا» ve kudret, rahmet ve kahır bakımından.",
+     "tr": "Al-Muhīt: «Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını» ve kudret, rahmet ve kahır bakımından.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علمًا",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+       "source": "quran:65:12",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -17778,12 +17724,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p3",
-      "tr": "Al-Muhīt «بكل شيء علماً», kudret, rahmet ve kahır bakımından",
+      "tr": "Al-Muhīt: «Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını»; kudret, rahmet ve kahır bakımından",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "بكل شيء علماً",
-        "source": "quran:65:12"
+        "kind": "human",
+        "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+        "source": "quran:65:12",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -17791,12 +17739,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علمًا» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «بكل شيء علماً» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.easy.1",
@@ -17808,12 +17751,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "«ولله ما في السماوات وما في الأرض», hepsi O'nun mülkü ve kullarıdır.",
+     "tr": "«Göklerde ve yerde ne varsa Allah’ındır», hepsi O'nun mülkü ve kullarıdır.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ولله ما في السماوات وما في الأرض",
-       "source": "quran:3:109"
+       "kind": "human",
+       "text": "Göklerde ve yerde ne varsa Allah’ındır",
+       "source": "quran:3:109",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -17829,12 +17774,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولله ما في السماوات وما في الأرض» (quran:3:109) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.easy.2",
@@ -17894,24 +17834,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p3",
-     "tr": "ve O'ndan «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» gizli kalmaz ve O gaflet etmez, unutmaz",
+     "tr": "ve O'ndan «Ne yerde, ne de gökte zerre ağırlığınca, (hatta) bu zerreden daha küçük veya daha büyük olsun» gizli kalmaz ve O gaflet etmez, unutmaz",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر",
-       "source": "quran:10:61"
+       "kind": "human",
+       "text": "Ne yerde, ne de gökte zerre ağırlığınca, (hatta) bu zerreden daha küçük veya daha büyük olsun",
+       "source": "quran:10:61",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» (quran:10:61) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.deep.3",
@@ -18114,20 +18051,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve bir şey dilediğinde o, seçtiği suret üzerine olur.",
-     "quotes": [],
+     "tr": "Ve «Bir şeyi dilediği zaman», o, seçtiği suret üzerine olur.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Bir şeyi dilediği zaman",
+       "source": "quran:36:82",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "الذي إذا أراد شيئا قال له: كن، فيكون على الصفة التي يريد، والصورة التي يختار",
       "scholar": "ابن كثير",
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-      "tr": "«إذا أراد شيئا» ona: Ol, der ve o, dilediği vasıfta ve seçtiği suretle olur",
+      "tr": "Hakkında «Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir» diye buyrulan Zât, dilediği vasıfta ve seçtiği suretle",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "إذا أراد شيئا",
-        "source": "quran:36:82"
+        "kind": "human",
+        "text": "Bir şeyi dilediği zaman, O'nun emri yalnızca: 'Ol!' demesidir. O da hemen oluverir",
+        "source": "quran:36:82",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -18135,12 +18082,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وإذا أراد شيئًا» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئا قال له: كن، فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-68.deep.1",
@@ -18297,24 +18239,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«عند مليك مقتدر» yani: her şeyin yaratıcısı ve takdir edicisi olan büyük Melik'in yanında; ve O, onların istediklerinden dilediğini yapmaya kâdirdir",
+     "tr": "«Muktedir bir hükümdarın katında» yani: her şeyin yaratıcısı ve takdir edicisi olan büyük Melik'in yanında; ve O, onların istediklerinden dilediğini yapmaya kâdirdir",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عند مليك مقتدر",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "Muktedir bir hükümdarın katında",
+       "source": "quran:54:55",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عند مليك مقتدر» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.meaning.1",
@@ -18345,12 +18284,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Muqtadir'in kudreti kâmildir, «يفعل ما يشاء».",
+     "tr": "Al-Muqtadir'in kudreti kâmildir, «Allah dilediğini yapar».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "يفعل ما يشاء",
-       "source": "quran:3:40"
+       "kind": "human",
+       "text": "Allah dilediğini yapar",
+       "source": "quran:3:40",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -18366,12 +18307,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يفعل ما يشاء» (quran:3:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.easy.1",
@@ -18383,12 +18319,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve cennet ehli O'nun yanında «في مقعد صدق»; onlara ikramından ve cömertliğinden verir.",
+     "tr": "Ve cennet ehli O'nun yanında «doğruluk meclisindedirler»; onlara ikramından ve cömertliğinden verir.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "doğruluk meclisindedirler",
+       "source": "quran:54:55",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -18404,12 +18342,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.easy.2",
@@ -18450,24 +18383,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«في مقعد صدق» yani: Allah'ın ikramının, rızasının, fazlının, lütfunun, cömertliğinin ve ihsanının yurdunda",
+     "tr": "«doğruluk meclisindedirler» yani: Allah'ın ikramının, rızasının, fazlının, lütfunun, cömertliğinin ve ihsanının yurdunda",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "doğruluk meclisindedirler",
+       "source": "quran:54:55",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.deep.2",
@@ -18569,24 +18499,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
-     "tr": "«وكان الله على كل شيء مقيتا» yani: bu amellere şahit, koruyucu ve hesap sorucu; böylece herkese hak ettiğini öder.",
+     "tr": "«Allah her şeyin karşılığını vericidir» yani: bu amellere şahit, koruyucu ve hesap sorucu; böylece herkese hak ettiğini öder.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وكان الله على كل شيء مقيتا",
-       "source": "quran:4:85"
+       "kind": "human",
+       "text": "Allah her şeyin karşılığını vericidir",
+       "source": "quran:4:85",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكان الله على كل شيء مقيتا» (quran:4:85) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.meaning.2",
@@ -18714,29 +18641,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
-     "tr": "Bu yüzden bunda «على البر والتقوى» iş birliğine büyük bir teşvik ve «على الإثم والعدوان» iş birliğinden büyük bir sakındırma vardır",
+     "tr": "Bu yüzden bunda «İyilik ve takva hususunda» iş birliğine büyük bir teşvik ve «Günah ve düşmanlık hususunda» iş birliğinden büyük bir sakındırma vardır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على البر والتقوى",
-       "source": "quran:5:2"
+       "kind": "human",
+       "text": "İyilik ve takva hususunda",
+       "source": "quran:5:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "على الإثم والعدوان",
-       "source": "quran:5:2"
+       "kind": "human",
+       "text": "Günah ve düşmanlık hususunda",
+       "source": "quran:5:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على البر والتقوى» (quran:5:2), «على الإثم والعدوان» (quran:5:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.deep.2",
@@ -18786,24 +18712,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
-     "tr": "«من يشفع شفاعة حسنة يكن له نصيب منها» yani: bir işte çaba gösteren ve ondan bir hayır doğan kimse, ondan bir paya sahip olur",
+     "tr": "«Kim, güzel bir işe aracılık ederse, onun bu işte (sevapta ) bir nasibi olur» yani: bir işte çaba gösteren ve ondan bir hayır doğan kimse, ondan bir paya sahip olur",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من يشفع شفاعة حسنة يكن له نصيب منها",
-       "source": "quran:4:85"
+       "kind": "human",
+       "text": "Kim, güzel bir işe aracılık ederse, onun bu işte (sevapta ) bir nasibi olur",
+       "source": "quran:4:85",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من يشفع شفاعة حسنة يكن له نصيب منها» (quran:4:85) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.deep.5",
@@ -18891,24 +18814,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "«هو الله الذي لا إله إلا هو الملك» yani: her şeyin Mâliki, engelleyen ve savan olmaksızın onda tasarruf eden",
+     "tr": "«O Allah’tır ki ondan başka hiçbir ilah yoktur. Melik’tir» yani: her şeyin Mâliki, engelleyen ve savan olmaksızın onda tasarruf eden",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "هو الله الذي لا إله إلا هو الملك",
-       "source": "quran:59:23"
+       "kind": "human",
+       "text": "O Allah’tır ki ondan başka hiçbir ilah yoktur. Melik’tir",
+       "source": "quran:59:23",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «هو الله الذي لا إله إلا هو الملك» (quran:59:23) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-71.easy.0",
@@ -19083,24 +19003,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«عند مليك مقتدر» yani: her şeyin yaratıcısı ve takdir edicisi olan büyük Melik'in yanında",
+     "tr": "«Muktedir bir hükümdarın katında» yani: her şeyin yaratıcısı ve takdir edicisi olan büyük Melik'in yanında",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عند مليك مقتدر",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "Muktedir bir hükümdarın katında",
+       "source": "quran:54:55",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عند مليك مقتدر» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-72.meaning.1",
@@ -19165,12 +19082,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve müttakiler O'nun yanında «في مقعد صدق», ikramının ve rızasının yurdundadır.",
+     "tr": "Ve müttakiler O'nun yanında «doğruluk meclisindedirler», ikramının ve rızasının yurdundadır.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "doğruluk meclisindedirler",
+       "source": "quran:54:55",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -19179,12 +19098,14 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-      "tr": "«في مقعد صدق» yani: Allah'ın ikramının, rızasının, fazlının, lütfunun, cömertliğinin ve ihsanının yurdunda",
+      "tr": "«doğruluk meclisindedirler» yani: Allah'ın ikramının, rızasının, fazlının, lütfunun, cömertliğinin ve ihsanının yurdunda",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "في مقعد صدق",
-        "source": "quran:54:55"
+        "kind": "human",
+        "text": "doğruluk meclisindedirler",
+        "source": "quran:54:55",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -19192,12 +19113,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-72.easy.2",
@@ -19503,24 +19419,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص227",
      "url": "https://shamela.ws/book/10090/101#p2",
-     "tr": "Mü'min kullarına lütfundan biri de onları lütfuyla üstlenmesi ve onları «من الظلمات إلى النور» çıkarmasıdır",
+     "tr": "Mü'min kullarına lütfundan biri de onları lütfuyla üstlenmesi ve «onları karanlıklardan aydınlığa çıkarır»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من الظلمات إلى النور",
-       "source": "quran:2:257"
+       "kind": "human",
+       "text": "onları karanlıklardan aydınlığa çıkarır",
+       "source": "quran:2:257",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فيخرجهم من الظلمات إلى النور» (quran:2:257) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-73.deep.5",
@@ -19565,24 +19478,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص239",
      "url": "https://shamela.ws/book/10090/116#p6",
-     "tr": "Al-Muhaymin: gizli işlerden ve göğüslerin sırlarından haberdar olan, «أحاط بكل شيء علما» olan",
+     "tr": "Al-Muhaymin: gizli işlerden ve göğüslerin sırlarından haberdar olan, «Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını» bildiren",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علما",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+       "source": "quran:65:12",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علما» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.meaning.1",
@@ -19676,12 +19586,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve O «أحاط بكل شيء علمًا».",
+     "tr": "Ve O: «Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علمًا",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+       "source": "quran:65:12",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -19690,12 +19602,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص239",
       "url": "https://shamela.ws/book/10090/116#p6",
-      "tr": "«أحاط بكل شيء علما» olan",
+      "tr": "«Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını» bildiren",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "أحاط بكل شيء علما",
-        "source": "quran:65:12"
+        "kind": "human",
+        "text": "Allah'ın her şeye kadir olduğunu ve her şeyi ilmiyle kuşattığını",
+        "source": "quran:65:12",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -19703,12 +19617,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وقد أحاط بكل شيء علمًا» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علما» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.1",
@@ -19720,24 +19629,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "O'nun şu sözünde olduğu gibi: «والله على كل شيء شهيد»",
+     "tr": "O'nun şu sözünde olduğu gibi: «Allah, her şeye şahittir»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله على كل شيء شهيد",
-       "source": "quran:58:6"
+       "kind": "human",
+       "text": "Allah, her şeye şahittir",
+       "source": "quran:58:6",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله على كل شيء شهيد» (quran:58:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.2",
@@ -19749,24 +19655,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "ve O'nun şu sözü: «أفمن هو قائم على كل نفس بما كسبت»",
+     "tr": "ve O'nun şu sözü: «Herkesin kazandığını görüp gözeten Allah'a (ortak koşulur mu?)»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أفمن هو قائم على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "Herkesin kazandığını görüp gözeten Allah'a (ortak koşulur mu?)",
+       "source": "quran:13:33",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أفمن هو قائم على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.3",
@@ -19797,24 +19700,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص207",
      "url": "https://shamela.ws/book/10090/76#p7",
-     "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «على كل نفس بما كسبت» ayakta tutan Zât'tır",
+     "tr": "Ar-Raqīb ayrıca göğüslerin gizlediğinden haberdar olan, «Herkesin kazandığını görüp gözeten Allah'a» Zât'tır",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "Herkesin kazandığını görüp gözeten Allah'a",
+       "source": "quran:13:33",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.5",
@@ -20023,24 +19923,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-     "tr": "«وكفى بربك هاديا» seni hidayete erdirir ve böylece aradığına, din ve dünya maslahatlarına ulaşırsın.",
+     "tr": "«Yol gösterici ve yardım edici olarak Rabbin yeter» seni hidayete erdirir ve böylece aradığına, din ve dünya maslahatlarına ulaşırsın.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وكفى بربك هاديا",
-       "source": "quran:25:31"
+       "kind": "human",
+       "text": "Yol gösterici ve yardım edici olarak Rabbin yeter",
+       "source": "quran:25:31",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكفى بربك هاديا» (quran:25:31) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-75.deep.2",
@@ -20407,18 +20304,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-     "tr": "Ve Yüce Allah'ın yeryüzüne ve onun üzerindekilere vâris olduğunu ve onların O'na döneceğini bildirdi.",
-     "quotes": [],
+     "tr": "Ve Yüce Allah'ın «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler» diye bildirdi.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler",
+       "source": "quran:19:40",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يرث الأرض ومن عليها وإليه يرجعون» (quran:19:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.2",
@@ -20430,24 +20330,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya89.html",
-     "tr": "«وأنت خير الوارثين» yani: kalanların en hayırlısı ve benden sonra hayırla halef olanların en hayırlısı",
+     "tr": "«Sen varislerin en hayırlısısın» yani: kalanların en hayırlısı ve benden sonra hayırla halef olanların en hayırlısı",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت خير الوارثين",
-       "source": "quran:21:89"
+       "kind": "human",
+       "text": "Sen varislerin en hayırlısısın",
+       "source": "quran:21:89",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت خير الوارثين» (quran:21:89) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.0",
@@ -20467,19 +20364,22 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-      "tr": "Ve Yüce Allah'ın yeryüzüne ve onun üzerindekilere vâris olduğunu ve onların O'na döneceğini bildirdi.",
-      "quotes": []
+      "tr": "Ve Yüce Allah'ın «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler» diye bildirdi.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler",
+        "source": "quran:19:40",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «يرث الأرض ومن عليها وإليه يرجعون» (quran:19:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.1",
@@ -20499,12 +20399,20 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-      "tr": "yani: O «وحده لا شريك له» yaratılmışları, anılan bir şey bile değilken yokluktan diriltir ve onları takdir ettiği ecelleri için öldürür",
+      "tr": "yani: O, «yalnız O vardır; O'nun ortağı yoktur» diye vasıflanan Zât'tır; yaratılmışları, «anılır bir şey değilken (yaratılmamışken)» yokluktan diriltir ve onları takdir ettiği ecelleri için öldürür",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وحده لا شريك له",
-        "source": "hadith:3008"
+        "kind": "human",
+        "text": "yalnız O vardır; O'nun ortağı yoktur",
+        "source": "hadith:3008",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "anılır bir şey değilken (yaratılmamışken)",
+        "source": "quran:76:1",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -20512,12 +20420,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «لم يكونوا شيئا مذكورا» (quran:76:1) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.2",
@@ -20529,12 +20432,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve Zekeriya aleyhisselam O'na bu isimle dua etti: «وأنت خير الوارثين».",
+     "tr": "Ve Zekeriya aleyhisselam O'na bu isimle dua etti: «Sen varislerin en hayırlısısın».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت خير الوارثين",
-       "source": "quran:21:89"
+       "kind": "human",
+       "text": "Sen varislerin en hayırlısısın",
+       "source": "quran:21:89",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -20550,12 +20455,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت خير الوارثين» (quran:21:89) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.deep.1",
@@ -20787,18 +20687,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya130.html",
-     "tr": "Ve Allah Vâsî'dir, yani: fazlı çok, rahmeti geniş; rahmeti ve ihsanı ilminin ulaştığı yere kadar ulaşır.",
-     "quotes": [],
+     "tr": "«Allah’ın ihsanı geniştir, Hakîm'dir» yani: fazlı çok, rahmeti geniş; rahmeti ve ihsanı ilminin ulaştığı yere kadar ulaşır.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah’ın ihsanı geniştir, Hakîm'dir",
+       "source": "quran:4:130",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكان الله واسعا» (quran:4:130) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-78.deep.2",
@@ -21219,17 +21122,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
-      "tr": "«وهو الذي ينزل الغيث» yani: onunla beldeleri ve kulları kurtardığı bol yağmur, «من بعد ما قنطوا»",
+      "tr": "«yağmur indirip rahmetini yayan O’dur» yani: onunla beldeleri ve kulları kurtardığı bol yağmur, «umutlarını kestikten sonra»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وهو الذي ينزل الغيث",
-        "source": "quran:42:28"
+        "kind": "human",
+        "text": "yağmur indirip rahmetini yayan O’dur",
+        "source": "quran:42:28",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        },
        {
-        "kind": "arabic",
-        "text": "من بعد ما قنطوا",
-        "source": "quran:42:28"
+        "kind": "human",
+        "text": "umutlarını kestikten sonra",
+        "source": "quran:42:28",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -21237,12 +21144,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «وهو الذي ينزل الغيث» (quran:42:28), «من بعد ما قنطوا» (quran:42:28) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-80.deep.1",
@@ -21273,24 +21175,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص227",
      "url": "https://shamela.ws/book/10090/101#p2",
-     "tr": "Mü'min kullarına lütfundan biri de onları lütfuyla üstlenmesi ve onları «من الظلمات إلى النور» cehalet, küfür, bid'at ve günahların karanlıklarından ilim, iman ve itaat nuruna çıkarmasıdır",
+     "tr": "Mü'min kullarına lütfundan biri de onları lütfuyla üstlenmesi ve «onları karanlıklardan aydınlığa çıkarır» cehalet, küfür, bid'at ve günahların karanlıklarından ilim, iman ve itaat nuruna",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من الظلمات إلى النور",
-       "source": "quran:2:257"
+       "kind": "human",
+       "text": "onları karanlıklardan aydınlığa çıkarır",
+       "source": "quran:2:257",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فيخرجهم من الظلمات إلى النور» (quran:2:257) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-80.deep.3",
@@ -21354,24 +21253,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
+     "tr": "«Şüphesiz sen, bol bol bahşedensin» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "Şüphesiz sen, bol bol bahşedensin",
+       "source": "quran:3:8",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.meaning.1",
@@ -21460,12 +21356,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve O'ndan «الراسخون في العلم» onlara, hayra muvaffak kılan ve şerden koruyan bir rahmet bahşetmesini ister.",
+     "tr": "Ve «ilimde derinleşip» olanlar O'ndan, kendilerine hayra muvaffak kılan ve şerden koruyan bir rahmet bahşetmesini ister.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "الراسخون في العلم",
-       "source": "quran:4:162"
+       "kind": "human",
+       "text": "ilimde derinleşip",
+       "source": "quran:4:162",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "basis": {
@@ -21474,12 +21372,14 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-      "tr": "«وهب لنا من لدنك رحمة» yani: büyük; onunla bizi hayırlara muvaffak kılar ve münkerlerden korursun",
+      "tr": "«Bize katından rahmet bahşet» yani: büyük; onunla bizi hayırlara muvaffak kılar ve münkerlerden korursun",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وهب لنا من لدنك رحمة",
-        "source": "quran:3:8"
+        "kind": "human",
+        "text": "Bize katından rahmet bahşet",
+        "source": "quran:3:8",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -21487,12 +21387,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «الراسخون في العلم» (quran:4:162) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «وهب لنا من لدنك رحمة» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.deep.1",
@@ -21504,24 +21399,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«ربنا لا تزغ قلوبنا بعد إذ هديتنا» yani: bizim cehaletimiz ve inadımız yüzünden onları haktan çevirme, bilakis bizi dosdoğru, hidayet eden ve hidayete eren kıl",
+     "tr": "«Rabbimiz! Bizi doğru yola ilettikten sonra, kalplerimizi eğriltme» yani: bizim cehaletimiz ve inadımız yüzünden onları haktan çevirme, bilakis bizi dosdoğru, hidayet eden ve hidayete eren kıl",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ربنا لا تزغ قلوبنا بعد إذ هديتنا",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "Rabbimiz! Bizi doğru yola ilettikten sonra, kalplerimizi eğriltme",
+       "source": "quran:3:8",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ربنا لا تزغ قلوبنا بعد إذ هديتنا» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.deep.2",
@@ -22078,18 +21970,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص181",
      "url": "https://shamela.ws/book/10090/45#p5",
-     "tr": "Ayrıca Al-Jawād'dır; cömertliği gök ve yer halkını kuşatmıştır; bu yüzden kulların yanındaki her nimet O'ndandır, kendilerine zarar dokunduğunda O'na dönerler ve O'na yalvarırlar",
-     "quotes": [],
+     "tr": "Ayrıca Al-Jawād'dır; cömertliği gök ve yer halkını kuşatmıştır; bu yüzden «Size ulaşan her nimet Allah’tandır»; ve O, hakkında «Sonra size bir sıkıntı ve zarar dokunduğu zaman yalnız O’na yalvarır yakarırsınız» buyrulan Zât'tır; O'na dönerler ve O'na yalvarırlar",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Size ulaşan her nimet Allah’tandır",
+       "source": "quran:16:53",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Sonra size bir sıkıntı ve zarar dokunduğu zaman yalnız O’na yalvarır yakarırsınız",
+       "source": "quran:16:53",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من نعمة فمنه» (quran:16:53), «إذا مسهم الضر فإليه» (quran:16:53) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-83.deep.3",
@@ -22101,24 +22003,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
+     "tr": "«Şüphesiz sen, bol bol bahşedensin» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "Şüphesiz sen, bol bol bahşedensin",
+       "source": "quran:3:8",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-83.deep.4",
@@ -22187,24 +22086,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص185",
      "url": "https://shamela.ws/book/10090/49#p3",
-     "tr": "İsimlerinden biri Al-Hakam, Al-ʿAdl'dir: kulları arasında «في الدنيا، والآخرة» adaleti ve kıstasıyla hükmeder; zerre ağırlığınca zulmetmez ve kimseye başkasının vebalini yüklemez",
+     "tr": "İsimlerinden biri Al-Hakam, Al-ʿAdl'dir: kulları arasında dünyada ve âhirette adaleti ve kıstasıyla hükmeder; «Allah, zerre miktarı kadar bile haksızlık yapmaz» ve kimseye başkasının vebalini yüklemez",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في الدنيا، والآخرة",
-       "source": "quran:2:217"
+       "kind": "human",
+       "text": "Allah, zerre miktarı kadar bile haksızlık yapmaz",
+       "source": "quran:4:40",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فلايظلم مثقال ذرة» (quran:4:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.meaning.1",
@@ -22216,24 +22112,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya114.html",
-     "tr": "«أفغير الله أبتغي حكما» Ben hükmü O'na götürürüm ve O'nun emir ve yasaklarına bağlanırım. Zira Allah'tan başkası kendisi hakkında hükmedilendir, hâkim değildir.",
+     "tr": "«Allah’tan başka bir hakem mi arayayım» Ben hükmü O'na götürürüm ve O'nun emir ve yasaklarına bağlanırım. Zira Allah'tan başkası kendisi hakkında hükmedilendir, hâkim değildir.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أفغير الله أبتغي حكما",
-       "source": "quran:6:114"
+       "kind": "human",
+       "text": "Allah’tan başka bir hakem mi arayayım",
+       "source": "quran:6:114",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أفغير الله أبتغي حكما» (quran:6:114) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.easy.0",
@@ -22253,12 +22146,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص185",
       "url": "https://shamela.ws/book/10090/49#p3",
-      "tr": "Kulları arasında «في الدنيا، والآخرة» adaleti ve kıstasıyla hükmeden, zerre ağırlığınca zulmetmeyen",
+      "tr": "Kulları arasında dünyada ve âhirette adaleti ve kıstasıyla hükmeden, «Allah, zerre miktarı kadar bile haksızlık yapmaz»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "في الدنيا، والآخرة",
-        "source": "quran:2:217"
+        "kind": "human",
+        "text": "Allah, zerre miktarı kadar bile haksızlık yapmaz",
+        "source": "quran:4:40",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -22266,12 +22161,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «فلايظلم مثقال ذرة» (quran:4:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.easy.1",
@@ -22582,12 +22472,13 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve «يديه إليه أن يردّهما خائبتين» uzatandan hayâ eder.",
+     "tr": "Ve «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder» uzatandan hayâ eder.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "يديه إليه أن يردّهما خائبتين",
-       "source": "hadith:5499"
+       "kind": "human",
+       "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder",
+       "source": "hadith:5499",
+       "translator": "HadeethEnc"
       }
      ],
      "basis": {
@@ -22596,27 +22487,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص193",
       "url": "https://shamela.ws/book/10090/58#p3",
-      "tr": "Ve ellerini «يديه إليه أن يردهما صفراً» uzatandan; ve kullarını kendisine dua etmeye çağırır ve onlara icabet vaat eder.",
+      "tr": "Ve ellerini «Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder» uzatandan; ve kullarını kendisine dua etmeye çağırır ve onlara icabet vaat eder.",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "يديه إليه أن يردهما صفراً",
-        "source": "hadith:5499"
+        "kind": "human",
+        "text": "Bir kulu kendisine el açıp dua ettiğinde, o elleri boş çevirmekten hayâ eder",
+        "source": "hadith:5499",
+        "translator": "HadeethEnc"
        }
-      ],
-      "back": "And before the one who stretches out «يديه إليه أن يردهما صفراً» (Arabic kept); and He calls His servants to pray to Him and promises them an answer."
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And He is shy before the one who stretches out «يديه إليه أن يردّهما خائبتين» (Arabic kept).",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «خائبتين» had been dropped; HadeethEnc's Turkish words the hadith another way, so it stays Arabic"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-85.deep.1",
@@ -22895,7 +22780,12 @@
       {
        "kind": "arabic",
        "text": "سبحان ربي العظيم",
-       "source": "hadith:3727"
+       "source": "hadith:3727",
+       "en": {
+        "text": "Glory be to our Lord, the Most Great",
+        "source": "hadeethenc:3727",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "basis": {
@@ -22904,33 +22794,31 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10922",
       "url": "https://hadeethenc.com/ar/browse/hadith/10922",
-      "tr": "Ve onun şu sözü: «Rükûya gelince Rab -Azze ve Celle-'yi rükuda yüceltin»; yani: «سبحان ربي العظيم» deyin",
+      "tr": "Ve onun şu sözü: «Rab -Azze ve Celle-'yi rükuda yüceltin»; yani: «سبحان ربي العظيم» deyin",
       "quotes": [
        {
         "kind": "human",
-        "text": "Rükûya gelince Rab -Azze ve Celle-'yi rükuda yüceltin",
+        "text": "Rab -Azze ve Celle-'yi rükuda yüceltin",
         "source": "hadith:10922",
         "translator": "HadeethEnc"
        },
        {
         "kind": "arabic",
         "text": "سبحان ربي العظيم",
-        "source": "hadith:3727"
+        "source": "hadith:3727",
+        "en": {
+         "text": "Glory be to our Lord, the Most Great",
+         "source": "hadeethenc:3727",
+         "translator": "HadeethEnc"
+        }
        }
-      ],
-      "back": "And his saying: «As for bowing, exalt the Lord, the Mighty and Majestic, in bowing»; that is: say «سبحان ربي العظيم» (Arabic kept)"
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And Ar-Rabb is exalted in bowing by saying «سبحان ربي العظيم» (Arabic kept).",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr was translated by us; HadeethEnc's Turkish gives it only in Latin letters, so it stays Arabic (as the short meaning of 93) | basis: «O'nun» made it Allah's saying; 10922 in HadeethEnc's Turkish; the dhikr stays Arabic (Latin letters only in HadeethEnc's Turkish)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-86.deep.2",
@@ -23070,24 +22958,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5797",
      "url": "https://hadeethenc.com/ar/browse/hadith/5797",
-     "tr": "Ve Allah'ın kullarına karşı rıfk sahibi ve lütufkâr olduğu; onlar için «اليسر ولا يريد» onlara güçlük, bu yüzden onlara takatlerinin üstünde yük yüklemez",
+     "tr": "Ve Allah'ın kullarına karşı rıfk sahibi ve lütufkâr olduğu; «Allah sizin için kolaylık ister, zorluk istemez», bu yüzden onlara takatlerinin üstünde yük yüklemez",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "اليسر ولا يريد",
-       "source": "quran:2:185"
+       "kind": "human",
+       "text": "Allah sizin için kolaylık ister, zorluk istemez",
+       "source": "quran:2:185",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر ولا يريد بهم العسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-87.easy.0",
@@ -23099,20 +22984,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ar-Rafīq kullarına karşı yumuşaktır; onlar için kolaylık diler ve onlara güçlerinin üstünde yük yüklemez.",
-     "quotes": [],
+     "tr": "Ar-Rafīq kullarına karşı rıfk sahibidir; «Allah sizin için kolaylık ister» ve onlara takatlerinin üstünde yük yüklemez.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah sizin için kolaylık ister",
+       "source": "quran:2:185",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "يريد بهم اليسر ولا يريد بهم العسر، فلا يكلفهم فوق طاقتهم",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 5797",
       "url": "https://hadeethenc.com/ar/browse/hadith/5797",
-      "tr": "onlar için «اليسر ولا يريد» onlara güçlük, bu yüzden onlara takatlerinin üstünde yük yüklemez",
+      "tr": "«Allah sizin için kolaylık ister, zorluk istemez», bu yüzden onlara takatlerinin üstünde yük yüklemez",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "اليسر ولا يريد",
-        "source": "quran:2:185"
+        "kind": "human",
+        "text": "Allah sizin için kolaylık ister, zorluk istemez",
+        "source": "quran:2:185",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
        }
       ]
      },
@@ -23120,12 +23015,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر ولا يريد بهم العسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-87.easy.1",
@@ -23928,7 +23818,12 @@
       {
        "kind": "arabic",
        "text": "لا يقبل من العمل إلا ما كان خالصًا له",
-       "source": "hadith:65107"
+       "source": "hadith:65107",
+       "en": {
+        "text": "Allah does not accept any deed except what is done purely for Him",
+        "source": "hadeethenc:65107",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "basis": {
@@ -23938,20 +23833,13 @@
       "ref": "شرح الحديث 4316",
       "url": "https://hadeethenc.com/ar/browse/hadith/4316",
       "tr": "ancak güzel olanı; o da yalnız Allah için halis olan ve Peygamber sallallahu aleyhi ve sellem'in yoluna uygun olandır",
-      "quotes": [],
-      "back": "only what is good; that is what is purely for Allah and in accord with the way of the Prophet, peace and blessings be upon him"
+      "quotes": []
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And He «لا يقبل من العمل إلا ما كان خالصًا له» (Arabic kept), in agreement with the way of His Prophet.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the cut quote had been completed with our words; HadeethEnc's Turkish adds «seeking His pleasure», so it stays Arabic"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-90.easy.2",
@@ -24293,24 +24181,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya245.html",
-     "tr": "«والله يقبض ويبسط» yani: dilediğine rızkı genişletir, dilediğinden daraltır; bu yüzden bütün tasarruf O'nun elindedir ve işlerin dönüşü O'nadır; cimrilik rızkı genişletmez, infak da onu daraltmaz",
+     "tr": "«Rızkı daraltan da genişleten de Allah’tır» yani: dilediğine rızkı genişletir, dilediğinden daraltır; bu yüzden bütün tasarruf O'nun elindedir ve işlerin dönüşü O'nadır; cimrilik rızkı genişletmez, infak da onu daraltmaz",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله يقبض ويبسط",
-       "source": "quran:2:245"
+       "kind": "human",
+       "text": "Rızkı daraltan da genişleten de Allah’tır",
+       "source": "quran:2:245",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله يقبض ويبسط» (quran:2:245) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-91.deep.6",
@@ -24603,18 +24488,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5471",
      "url": "https://hadeethenc.com/ar/browse/hadith/5471",
-     "tr": "Allah subhânehû dilediğini yükseltir, dilediğini alçaltır ve yaptığından sorulmaz.",
-     "quotes": [],
+     "tr": "Allah subhânehû dilediğini yükseltir, dilediğini alçaltır, «O, yaptıklarından sorulmaz».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O, yaptıklarından sorulmaz",
+       "source": "quran:21:23",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولا يسأل سبحانه عما يفعل» (quran:21:23) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-92.deep.4",
@@ -24731,20 +24619,19 @@
       {
        "kind": "arabic",
        "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give and none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Al-Muʿtī, Al-Māniʿ: «لا مانع لما أعطى، ولا معطي لما منع» (Arabic kept); so all interests and benefits are sought from Him and He is the One desired for them; He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-93.meaning.1",
@@ -24799,7 +24686,12 @@
       {
        "kind": "arabic",
        "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give and none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "basis": {
@@ -24813,22 +24705,20 @@
        {
         "kind": "arabic",
         "text": "لا مانع لما أعطى، ولا معطي لما منع",
-        "source": "hadith:65102"
+        "source": "hadith:65102",
+        "en": {
+         "text": "none can withhold what You give and none can give what You withhold",
+         "source": "hadeethenc:65102",
+         "translator": "HadeethEnc"
+        }
        }
-      ],
-      "back": "«لا مانع لما أعطى، ولا معطي لما منع» (Arabic kept)"
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Al-Muʿtī: «لا مانع لما أعطى، ولا معطي لما منع» (Arabic kept).",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93) | basis: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-93.easy.1",
@@ -24903,25 +24793,29 @@
       {
        "kind": "arabic",
        "text": "لا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       },
       {
        "kind": "arabic",
        "text": "ولا مانع لما أعطى",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Allah the Exalted is Al-Māniʿ and Al-Muʿtī; so «لا معطي لما منع», «ولا مانع لما أعطى» (Arabic kept)",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-93.deep.1",
@@ -24981,24 +24875,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
+     "tr": "«Şüphesiz sen, bol bol bahşedensin» yani: bağışları ve hibeleri geniş, ihsanı çok, cömertliğin bütün yaratılmışları kuşatan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "Şüphesiz sen, bol bol bahşedensin",
+       "source": "quran:3:8",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-93.deep.4",
@@ -25278,18 +25169,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص190",
      "url": "https://shamela.ws/book/10090/55#p5",
-     "tr": "Kulların yanındaki her nimet Allah'tandır ve kötülükleri O'ndan başkası savmaz; bu yüzden onların her vakitte O'na hamd etmelerine lâyıktır",
-     "quotes": [],
+     "tr": "Kulların yanındaki her şey: «Size ulaşan her nimet Allah’tandır»; kötülükleri O'ndan başkası savmaz; bu yüzden onların her vakitte O'na hamd etmelerine lâyıktır",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Size ulaşan her nimet Allah’tandır",
+       "source": "quran:16:53",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من نعمة فمن الله» (quran:16:53) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-94.deep.4",
@@ -25867,24 +25761,21 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Her ne kadar (Al-Hafiyy)'yi dahil etmekte tereddüdümüz olsa da; çünkü o, Yüce Allah'ın İbrahim hakkındaki şu sözünde yalnız kayıtlı olarak gelmiştir: «إِنَّهُ كَانَ بِي حَفِيّاً»",
+     "tr": "Her ne kadar (Al-Hafiyy)'yi dahil etmekte tereddüdümüz olsa da; çünkü o, Yüce Allah'ın İbrahim hakkındaki şu sözünde yalnız kayıtlı olarak gelmiştir: «Zira o bana çok merhamet edip lütfeder»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إِنَّهُ كَانَ بِي حَفِيّاً",
-       "source": "quran:19:47"
+       "kind": "human",
+       "text": "Zira o bana çok merhamet edip lütfeder",
+       "source": "quran:19:47",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إِنَّهُ كَانَ بِي حَفِيّاً» (quran:19:47) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-97.meaning.1",
@@ -25896,24 +25787,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
-     "tr": "«إنه كان بي حفيا» yani: halime karşı merhametli ve şefkatli, bana ilgi gösteren",
+     "tr": "«Zira o bana çok merhamet edip lütfeder» yani: halime karşı merhametli ve şefkatli, bana ilgi gösteren",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنه كان بي حفيا",
-       "source": "quran:19:47"
+       "kind": "human",
+       "text": "Zira o bana çok merhamet edip lütfeder",
+       "source": "quran:19:47",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنه كان بي حفيا» (quran:19:47) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-97.easy.0",
@@ -26337,20 +26225,19 @@
       {
        "kind": "arabic",
        "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give and none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Al-Muʿtī, Al-Māniʿ: «لا مانع لما أعطى، ولا معطي لما منع» (Arabic kept); so all interests and benefits are sought from Him and He is the One desired for them; He gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-99.meaning.1",
@@ -26367,25 +26254,29 @@
       {
        "kind": "arabic",
        "text": "لا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       },
       {
        "kind": "arabic",
        "text": "ولا مانع لما أعطى",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Allah the Exalted is Al-Māniʿ and Al-Muʿtī; so «لا معطي لما منع», «ولا مانع لما أعطى» (Arabic kept)",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-99.meaning.2",
@@ -26402,20 +26293,19 @@
       {
        "kind": "arabic",
        "text": "لا مانع لما أعطى، ولا معطي لما منع",
-       "source": "hadith:65102"
+       "source": "hadith:65102",
+       "en": {
+        "text": "none can withhold what You give and none can give what You withhold",
+        "source": "hadeethenc:65102",
+        "translator": "HadeethEnc"
+       }
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Allah the Exalted informs that what He wills happens, what He does not will does not, and that «لا مانع لما أعطى، ولا معطي لما منع» (Arabic kept)",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-99.easy.0",
@@ -26469,27 +26359,30 @@
        {
         "kind": "arabic",
         "text": "لا معطي لما منع",
-        "source": "hadith:65102"
+        "source": "hadith:65102",
+        "en": {
+         "text": "none can give what You withhold",
+         "source": "hadeethenc:65102",
+         "translator": "HadeethEnc"
+        }
        },
        {
         "kind": "arabic",
         "text": "ولا مانع لما أعطى",
-        "source": "hadith:65102"
+        "source": "hadith:65102",
+        "en": {
+         "text": "none can withhold what You give",
+         "source": "hadeethenc:65102",
+         "translator": "HadeethEnc"
+        }
        }
-      ],
-      "back": "So «لا معطي لما منع», «ولا مانع لما أعطى» (Arabic kept)"
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And no one can give what Allah has withheld.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "basis: the dhikr's words (65102) were translated; HadeethEnc's Turkish gives the dhikr only in Latin letters, so it stays Arabic (as the short meaning of 93)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-99.easy.2",
@@ -26608,9 +26501,8 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "«ولا معطي لما منعت» (Arabic kept) that is: by Your wisdom and justice there is no one who will give to the one You wished to deprive of giving"
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-99.deep.4",
