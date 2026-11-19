@@ -2130,7 +2130,7 @@
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
   },
-  "adam": {
+  "name.adam": {
    "ar": "آدم",
    "translit": "Ādam",
    "render": "آدم",
@@ -2138,7 +2138,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ibrahim": {
+  "name.ibrahim": {
    "ar": "إبراهيم",
    "translit": "Ibrāhīm",
    "render": "ابراهیم",
@@ -2146,7 +2146,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ismail": {
+  "name.ismail": {
    "ar": "إسماعيل",
    "translit": "Ismāʿīl",
    "render": "اسماعیل",
@@ -2154,7 +2154,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "yaqub": {
+  "name.yaqub": {
    "ar": "يعقوب",
    "translit": "Yaʿqūb",
    "render": "یعقوب",
@@ -2162,7 +2162,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "zakariyya": {
+  "name.zakariyya": {
    "ar": "زكريا",
    "translit": "Zakariyyā",
    "render": "زکریا",
@@ -2170,7 +2170,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "wahbmunabbih": {
+  "name.wahbmunabbih": {
    "ar": "وهب بن منبه",
    "translit": "Wahb ibn Munabbih",
    "render": "وهب بن منبه",
@@ -2178,7 +2178,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "mujahidshort": {
+  "name.mujahidshort": {
    "ar": "مجاهد",
    "translit": "Mujāhid",
    "render": "مجاهد",
@@ -2186,7 +2186,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "dahhakshort": {
+  "name.dahhakshort": {
    "ar": "الضحاك",
    "translit": "al-Ḍaḥḥāk",
    "render": "الضحاک",
@@ -2194,7 +2194,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ibnzayd": {
+  "name.ibnzayd": {
    "ar": "ابن زيد",
    "translit": "Ibn Zayd",
    "render": "ابن زید",
@@ -2202,7 +2202,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ibnkathir": {
+  "name.ibnkathir": {
    "ar": "ابن كثير",
    "translit": "Ibn Kathīr",
    "render": "ابن کثیر",
@@ -2210,7 +2210,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ata": {
+  "name.ata": {
    "ar": "عطاء",
    "translit": "ʿAṭāʾ",
    "render": "عطاء",
@@ -2218,7 +2218,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "atiyyah": {
+  "name.atiyyah": {
    "ar": "عطية",
    "translit": "ʿAṭiyyah",
    "render": "عطیه",
@@ -2226,7 +2226,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "suddi": {
+  "name.suddi": {
    "ar": "السدي",
    "translit": "al-Suddī",
    "render": "السدی",
@@ -2234,7 +2234,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "matarwarraq": {
+  "name.matarwarraq": {
    "ar": "مطر الوراق",
    "translit": "Maṭar al-Warrāq",
    "render": "مطر الوراق",
@@ -2242,7 +2242,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "saidjubayr": {
+  "name.saidjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd ibn Jubayr",
    "render": "سعید بن جبیر",
@@ -2250,7 +2250,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ibnuthaymin": {
+  "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
    "translit": "Ibn ʿUthaymīn",
    "render": "ابن عثیمین",
@@ -2258,7 +2258,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "alibnabitalha": {
+  "name.alibnabitalha": {
    "ar": "علي بن أبي طلحة",
    "translit": "ʿAlī ibn Abī Ṭalḥah",
    "render": "علی بن ابی طلحه",
@@ -2266,7 +2266,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "alamash": {
+  "name.alamash": {
    "ar": "الأعمش",
    "translit": "al-Aʿmash",
    "render": "الاعمش",
@@ -2274,7 +2274,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "shaqiq": {
+  "name.shaqiq": {
    "ar": "شقيق",
    "translit": "Shaqīq",
    "render": "شقیق",
@@ -2282,7 +2282,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "abuwail": {
+  "name.abuwail": {
    "ar": "أبو وائل",
    "translit": "Abū Wāʾil",
    "render": "ابو وائل",
@@ -2293,7 +2293,7 @@
     "أبي وائل"
    ]
   },
-  "saadi": {
+  "name.saadi": {
    "ar": "السعدي",
    "translit": "al-Saʿdī",
    "render": "السعدی",
@@ -2301,7 +2301,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "tabarani": {
+  "name.tabarani": {
    "ar": "الطبراني",
    "translit": "al-Ṭabarānī",
    "render": "الطبرانی",
@@ -2309,7 +2309,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "ikrimah": {
+  "name.ikrimah": {
    "ar": "عكرمة",
    "translit": "ʿIkrimah",
    "render": "عکرمه",
@@ -2317,7 +2317,7 @@
    "how": "arabic-script",
    "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
   },
-  "shaykhalislam": {
+  "name.shaykhalislam": {
    "ar": "شيخ الإسلام",
    "translit": "Shaykh al-Islām",
    "render": "شیخ الاسلام",
