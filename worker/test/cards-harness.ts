@@ -51,7 +51,8 @@ export function faceKeyOf(font: string): string {
     .split(',')
     .map((x) => x.trim().replace(/^["']|["']$/g, ''))
     .find((x) => x && x !== 'Cards Salawat')
-  return `${fam ?? ''}|${weight}`
+  // Amiri's NR face (web/src/v2/cards/nr.ts, add-on 0072-add198 §2): Amiri's own files, measured as Amiri
+  return `${fam === 'Cards Amiri NR' ? 'Amiri Arabic' : (fam ?? '')}|${weight}`
 }
 /** A line's measures in a face: its advance, its ink over and under its baseline (as `baseline` places it), and, for a
  *  line measured exactly (./cards-face-metrics.json `lines`), how far its ink lies left and right of a centred point. */
@@ -521,11 +522,32 @@ class FakeCtx {
     return this.textAlign === 'start' ? (this.direction === 'rtl' ? 'right' : 'left') : this.textAlign === 'end' ? (this.direction === 'rtl' ? 'left' : 'right') : this.textAlign
   }
   fillText(t: string, x: number, y: number) {
+    // a line web/src/v2/cards/nr.ts draws as runs (Amiri's NR words among others): recorded once, whole, as given
+    const line = (this as unknown as { nrLine?: { text: string; x: number; y: number; align: string; font: string; done: boolean } }).nrLine
+    if (line) {
+      if (line.done) return
+      line.done = true
+      const [font, align] = [this.font, this.textAlign]
+      this.font = line.font
+      this.textAlign = line.align as typeof this.textAlign
+      try {
+        this.fillText0(line.text, line.x, line.y)
+      } finally {
+        this.font = font
+        this.textAlign = align
+      }
+      return
+    }
+    this.fillText0(t, x, y)
+  }
+  fillText0(t: string, x: number, y: number) {
     const s = Math.abs(this.m[3])
     const px = pxOf(this.font) * s
     const [X, Y] = apply(this.m, x, y)
     const align = this.alignOf()
-    const rec: Rec = { text: t, font: this.font, px, fill: String(this.fillStyle), alpha: this.globalAlpha, x: X, y: Y, align, baseline: this.textBaseline, w: advance(t, px) }
+    // a line drawn in Amiri's NR face (web/src/v2/cards/nr.ts, add-on 0072-add198 §2) recorded in the font it was given:
+    // the same files, its lam ligatures off, measured as Amiri
+    const rec: Rec = { text: t, font: this.font.replace('"Cards Amiri NR", ', ''), px, fill: String(this.fillStyle), alpha: this.globalAlpha, x: X, y: Y, align, baseline: this.textBaseline, w: advance(t, px) }
     if (canvasOptions.faceMetrics || canvasOptions.grounds) {
       const b = inkBoxOf(t, this.font, x, y, align, this.textBaseline)
       const [ax, ay] = apply(this.m, b.x0, b.y0)
@@ -787,7 +809,7 @@ export function leastFor(line: string, roles: { body: string[]; source: string[]
 export async function drawn(deck: Deck, shape: Shape, style: Style, opt?: CardOpts, chrome?: Partial<ReturnType<typeof optsOf>>) {
   const pages = draw.layoutFor(deck, shape, deck.sections, style, opt)
   const cs = (await draw.drawCards({ ...optsOf(deck, shape, style, pages, opt), ...chrome }, 1)) as unknown as FakeCanvas[]
-  return { pages, cards: cs.map((c, i) => ({ page: pages[i], star: c.dataset.star, emblem: c.dataset.emblem, wells: c.dataset.wells, canvas: c, recs: c.recs.filter((r) => r.text.trim() && (L.parseColor(r.fill)[3] * r.alpha >= 0.3)) })) }
+  return { pages, cards: cs.map((c, i) => ({ page: pages[i], star: c.dataset.star, emblem: c.dataset.emblem, wells: c.dataset.wells, inkLines: c.dataset.inkLines, canvas: c, recs: c.recs.filter((r) => r.text.trim() && (L.parseColor(r.fill)[3] * r.alpha >= 0.3)) })) }
 }
 
 /** The grounds a text of the three first designs may lie on (draw.ts: the lapis; the paper and its grain; a tone with
@@ -833,6 +855,8 @@ export function groundsFor(style: Style, page: Page, tone: Tone, r: Rec, deck: D
     if (page.kind === 'cover' && emblem && deck.shamsaName && squash(deck.shamsaName).includes(squash(r.text))) return [emblem.split('|')[1]]
     // a cover with no name: its kicker in the emblem's shape, in the name's ink (add-on 0072-add170, decision 61)
     if (page.kind === 'cover' && emblem && !deck.shamsaName && deck.kicker && r.fill === emblem.split('|')[0] && squash(deck.kicker).includes(squash(r.text))) return [emblem.split('|')[1]]
+    // a round's cover: its title in the emblem's shape, in the emblem's ink (add-ons 0072-add192 to 0072-add204)
+    if (page.kind === 'cover' && emblem && !deck.shamsaName && kit.look.round && r.fill === emblem.split('|')[0] && squash(deck.title).includes(squash(r.text))) return [emblem.split('|')[1]]
     if (kit.look.chip && r.fill === kit.look.chip.ink) return [kit.look.chip.fill]
     return page.kind === 'body' ? g.body : page.kind === 'cover' ? g.cover : g.closing
   }
@@ -862,8 +886,11 @@ export async function faultsOf(kind: Kind, lang: L5, style: Style, shape: Shape,
   const H = model.SIZES[shape].h
   const band = L.SAFE[shape]
   const ayahs = deck.sections.flatMap((s) => s.blocks.filter((b) => b.kind === 'ayah').map((b) => squash(b.text)))
-  cards.forEach(({ page, recs, star, emblem }, k) => {
+  cards.forEach(({ page, recs, star, emblem, inkLines }, k) => {
     const tone = page.kind === 'body' ? (page.section.tone ?? deck.tone) : deck.tone
+    // a large saying's lines (draw.ts heroPlan, the rounds of add-ons 0072-add184 to 0072-add204): set apart by their own
+    // ink, LINE_GAP of it at the least, measured on the card (inkSpacing), not by their face's least line height
+    const byInk = new Set((JSON.parse(inkLines ?? '[]') as [string, string][]).map(([a, b]) => `${a}\n${b}`))
     recs.forEach((r, j) => {
       lines++
       const at = `${kind} ${lang} ${style} ${shape} ${opt.size}/${opt.urdu} card ${k + 1} (${page.kind}) «${r.text.slice(0, 24)}»`
@@ -891,7 +918,7 @@ export async function faultsOf(kind: Kind, lang: L5, style: Style, shape: Shape,
       // two lines of one face, one under the other: never nearer than the face's least line height
       const next = recs[j + 1]
       const lh = leastLh(r.font)
-      if (next && lh && next.font === r.font && next.align === r.align && Math.abs(next.x - r.x) < 1 && next.y > r.y && next.y - r.y < r.px * 4) {
+      if (next && lh && !byInk.has(`${r.text}\n${next.text}`) && next.font === r.font && next.align === r.align && Math.abs(next.x - r.x) < 1 && next.y > r.y && next.y - r.y < r.px * 4) {
         if (next.y - r.y < lh * r.px - 0.6) bad.push(`${at}: lines ${(next.y - r.y).toFixed(1)} px apart < ${lh} × ${r.px}`)
       }
       // the Quran in the Complex's Hafs face, in every design
