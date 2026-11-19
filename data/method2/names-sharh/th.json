@@ -9157,7 +9157,8 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "translatorNote": "Basis quote carries the 15:86 span: Rowwad's span renders الخلاق (the intensive Khallaq) as «ผู้ทรงสร้าง», the same word as Al-Khaliq; the intensive form is not carried in the span (the scholar's «كثير الخلق» is stated beside it in other items). The Name is present, not lost; failed instead if the intensive counts as part of the attribute."
     },
     {
      "id": "name-34.easy.1",
