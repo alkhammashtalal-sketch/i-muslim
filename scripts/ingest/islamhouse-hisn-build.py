@@ -344,6 +344,8 @@ LANGS = {
     'so': {'kit': True, 'lex': 'so', 'item': 380108, 'file': 'so_Xisnul_Muslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': '<“"', 'num': None},
     'ms': {'kit': True, 'lex': 'ms', 'item': 1121, 'file': 'ms-invocations.pdf', 'pick': 'pdf-para', 'skeleton': True, 'num': None,
            'close': r'\(\d{1,2}\)\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
+    # decision 132: the Arabic by Vision OCR, matched with the number (scripts/ingest/vision-ocr.swift)
+    'de': {'item': 247027, 'file': 'de_Hisnul_ElMuslim.pdf', 'pick': 'ocr-numbered', 'num': None, 'by': 'Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
@@ -502,7 +504,93 @@ def clean(cfg, raw):
     return t
 
 
+def ocr_numbered(lang, cfg, E, dump=False):
+    """add-on 0072-add178 §2, decision 132: an edition whose Arabic is in the text layer only as glyph names (German
+    247027, «/fnnoon/kasrah2/inmeem»), numbered as the Arabic original. Its Arabic is read from macOS Vision's OCR of
+    the pages (<file>.ocr.txt, scripts/ingest/vision-ocr.swift, ar-SA): «55- (…))», each numbered block to the
+    transliteration «((…))» or the translation «(55)». A dhikr is taken when its number in the Arabic original
+    (AR_MAP) has an OCR'd block that matches it (exact or skeleton). The translation is the text layer's paragraph that
+    opens with «(55)» (or «(55)-k»), to its closing quotation mark, with PDFKit's word spacing; only the number,
+    the quotation marks and the footnote marks are left out."""
+    ocr = open(os.path.join(STAGE, lang, cfg['file'] + '.ocr.txt')).read().split('\n')
+    ar, cur = {}, None
+    for l in ocr:
+        t = l.strip()
+        m = re.match(r'^(\d{1,3})\s*-\s*(.*)$', t)
+        if m and re.search(r'[ء-ي]', m.group(2)):
+            cur = int(m.group(1)); ar[cur] = m.group(2); continue
+        if cur is not None and re.search(r'[ء-ي]', t) and len(re.findall(r'[A-Za-z]', t)) < 3:
+            ar[cur] += ' ' + t; continue
+        cur = None
+    nb = {n: {'n': norm(t), 's': skel(norm(t))} for n, t in ar.items()}
+    lines = open(os.path.join(STAGE, lang, cfg['file'] + '.txt')).read().split('\n')
+    starts = {}
+    for i, l in enumerate(lines):
+        m = re.match(r'^\s*\((\d{1,3})\)(-\d{1,2})?\s*["“„]', l)
+        if m:
+            starts.setdefault(int(m.group(1)), i)
+    rows, misses = {}, Counter()
+    for e in E:
+        nums = AR_MAP.get(e['key'])
+        if not nums:
+            misses['not in the Arabic original'] += 1
+            continue
+        en = norm(e['ar'])
+        ok = [n for n in nums if n in nb and (matches(en, nb[n]) or skel_matches(en, nb[n]))]
+        if len(ok) != 1:
+            misses['no OCR block of that number matches' if not ok else 'more than one block'] += 1
+            continue
+        n = ok[0]
+        if n not in starts:
+            misses['no translation paragraph'] += 1
+            continue
+        i, buf = starts[n], []
+        for l in lines[i:i + 30]:
+            if PAGE.match(l.strip()) or not l.strip() or '/righttoleftspace' in l:
+                break
+            buf.append(l.strip())
+            if re.search(r'["“”]\s*\d{0,2}\s*\.?\s*$', l.strip()) and len(buf) > (1 if l.strip().count('"') < 2 else 0):
+                break
+        raw = ' '.join(buf)
+        t = re.sub(r'^\(\d{1,3}\)(-\d{1,2})?\s*', '', raw).strip()
+        t = re.sub(r'["“”]\s*\d{0,2}\s*\.?\s*$', '', t).strip()
+        t = re.sub(r'^["“„]', '', t).strip()
+        t = respace(os.path.join(STAGE, lang, cfg['file']), t)
+        # a footnote mark inside the paragraph («eingetreten, 1 und»): a page's mark, not wording
+        t = re.sub(r'(?<=[,;.]) \d (?=\w)', ' ', t)
+        ratio = len(t) / max(1, len(e['ar']))
+        if not 0.4 <= ratio <= 5:
+            misses['not the translation (length)'] += 1
+            continue
+        # the text layer loses words where its Arabic glyph names run into a line («Ich bitte Allah gewaltigen
+        # Thrones»): taken only where it says what the OCR of the same page reads, letter for letter but for OCR's slips
+        oi = next((k for k, l in enumerate(ocr) if re.match(r'^\(%d\)(-\d{1,2})?\s*["“„]' % n, l.strip())), None)
+        if oi is None:
+            misses['no OCR of the translation to check it'] += 1
+            continue
+        ob = []
+        for l in ocr[oi:oi + 30]:
+            if l.startswith('[[page') or (ob and re.match(r'^\d{1,3}\s*-', l.strip())):
+                break
+            ob.append(l.strip())
+            if re.search(r'["“”]\s*\(?[^"“”]{0,20}\)?\s*\d{0,2}\s*\.?\s*$', l.strip()) and len(ob) > 1:
+                break
+        a_ = re.sub(r'[^\w]', '', t.lower()); b_ = re.sub(r'[^\w]', '', re.sub(r'^\(\d{1,3}\)(-\d{1,2})?', '', ' '.join(ob)).lower())
+        import difflib
+        if not a_ or difflib.SequenceMatcher(None, a_, b_[:len(a_) + 20], autojunk=False).ratio() < 0.9:
+            misses['the text layer differs from the page (OCR)'] += 1
+            if dump:
+                print('  DIFFERS', e['key'], n, t[:120], '|', ' '.join(ob)[:120])
+            continue
+        rows[e['key']] = {'text': t, 'hisn': n, 'line': i + 1, 'arLine': i + 1}
+        if dump:
+            print(f"== {e['key']} n={n}\n   AR: {e['ar'][:80]}\n   OCR: {ar[n][:80]}\n   TR: {t[:220]}")
+    return rows, misses
+
+
 def build(lang, cfg, E, dump=False):
+    if cfg.get('pick') == 'ocr-numbered':
+        return ocr_numbered(lang, cfg, E, dump)
     src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
     lines = open(src).read().split('\n')
     if cfg.get('reverse'):
