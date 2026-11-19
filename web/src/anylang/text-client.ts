@@ -3,6 +3,7 @@
 // and in the cache storage, so a second look asks nothing. Any failure (the route not there before the deploy, a cap,
 // no connection) is «none»: the screen keeps the Arabic and what it showed before, never an error.
 import { api } from '../api/base'
+import { afterMs } from './timeout'
 import { cacheStorage } from '../storage/device'
 
 export type AnyKind = 'muyassar' | 'passage' | 'salaf'
@@ -29,7 +30,7 @@ export async function askText(kind: AnyKind, id: string, lang: string, post: typ
   const kept = keptText(kind, id, lang)
   if (kept) return { status: 'stored', text: kept }
   try {
-    const r = await post(api('/api/anylang/text'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind, id, lang }), signal: AbortSignal.timeout(150_000) })
+    const r = await post(api('/api/anylang/text'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind, id, lang }), signal: afterMs(150_000) })
     if (!r.ok) return { status: 'none' }
     const j = (await r.json()) as AnyResult
     if (j.text && (j.status === 'stored' || j.status === 'made')) {

@@ -143,4 +143,7 @@ export const METHOD2_DRAFT_LANGS = ['am', 'yo', 'so', 'ta', 'ml', 'ha', 'ps', 'k
  *  each explanation before it is shown or kept (worker/src/explain.ts needsReview, as the world languages of
  *  shared/world-langs.ts). The web shows the button for these (web/src/trust/ExplainBox.tsx). */
 export const EXPLAIN_LANGS = ALL_LANGS as readonly Lang[]
+/** The 23 languages whose method-2 work is reviewed (all but Arabic and the eight drafts): the scope of the stored
+ *  method-2 sets (scripts/translate/sharh-scope.mjs), which EXPLAIN_LANGS was until add-on 0072-add178 §3.8. */
+export const METHOD2_REVIEWED_LANGS = ALL_LANGS.filter((l) => l !== 'ar' && !(METHOD2_DRAFT_LANGS as readonly string[]).includes(l)) as readonly Lang[]
 export const explainOffered = (code: string): boolean => (EXPLAIN_LANGS as readonly string[]).includes(code)

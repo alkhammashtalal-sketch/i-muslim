@@ -5,6 +5,7 @@
 // in for what has not arrived. A part the Worker could not make now (capped, failed, the route not there yet before
 // the deploy, no connection) is asked again at the next launch; nothing is ever shown as an error.
 import { api } from '../api/base'
+import { afterMs } from './timeout'
 import { registerPack, type Pack } from '../i18n/pack-core'
 import { cacheStorage } from '../storage/device'
 
@@ -82,7 +83,7 @@ export async function fetchParts(
       }
       let r: Part | null = null
       try {
-        const res = await get(api(`/api/anylang/ui?lang=${encodeURIComponent(code)}&part=${part}`), { signal: AbortSignal.timeout(150_000) })
+        const res = await get(api(`/api/anylang/ui?lang=${encodeURIComponent(code)}&part=${part}`), { signal: afterMs(150_000) })
         r = res.ok ? ((await res.json()) as Part) : null
       } catch {
         r = null
