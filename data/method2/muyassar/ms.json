@@ -1919,6 +1919,409 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:60",
+   "ar": "الحق الذي لا شك فيه في أمر عيسى هو الذي جاءك -أيها الرسول- من ربك، فدل على يقينك، وعلى ما أنت عليه من ترك الافتراء، ولا تكن من الشاكِّين، وفي هذا تثبيت وطمأنة لرسول الله صلى الله عليه وسلم.",
+   "sentences": [
+    "Kebenaran yang tiada keraguan padanya tentang urusan Isa ialah yang datang kepadamu – wahai Rasul – daripada Tuhanmu, maka ia menunjukkan keyakinanmu dan bahawa engkau telah meninggalkan pembohongan, dan janganlah engkau termasuk dalam kalangan orang-orang yang ragu-ragu; dan dalam ini terdapat peneguhan dan penenteraman bagi Rasulullah ﷺ."
+   ],
+   "text": "Kebenaran yang tiada keraguan padanya tentang urusan Isa ialah yang datang kepadamu – wahai Rasul – daripada Tuhanmu, maka ia menunjukkan keyakinanmu dan bahawa engkau telah meninggalkan pembohongan, dan janganlah engkau termasuk dalam kalangan orang-orang yang ragu-ragu; dan dalam ini terdapat peneguhan dan penenteraman bagi Rasulullah ﷺ.",
+   "backSentences": [
+    "The truth about which there is no doubt concerning Jesus is what came to you – O Messenger – from your Lord, so it points to your certainty and to your having abandoned fabrication, and do not be among the doubters; and in this is reassurance and calm for the Messenger of Allah ﷺ."
+   ],
+   "backTranslation": "The truth about which there is no doubt concerning Jesus is what came to you – O Messenger – from your Lord, so it points to your certainty and to your having abandoned fabrication, and do not be among the doubters; and in this is reassurance and calm for the Messenger of Allah ﷺ.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:61",
+   "ar": "فمَن جادلك -أيها الرسول- في المسيح عيسى ابن مريم من بعد ما جاءك من العلم في أمر عيسى عليه السلام، فقل لهم: تعالوا نُحْضِر أبناءنا وأبناءكم، ونساءنا ونساءكم، وأنفسنا وأنفسكم، ثم نتجه إلى الله بالدعاء أن يُنزل عقوبته ولعنته على الكاذبين في قولهم، المصرِّين على عنادهم.",
+   "sentences": [
+    "Maka sesiapa yang berdebat denganmu – wahai Rasul – tentang al-Masih Isa ibni Maryam (min ba'di ma ja'aka mina l-'ilmi) – selepas datang kepadamu ilmu – tentang urusan Isa alaihissalam, maka katakanlah kepada mereka: marilah kita hadirkan (abna'ana wa-abna'akum wa-nisa'ana wa-nisa'akum wa-anfusana wa-anfusakum) – anak-anak lelaki, wanita-wanita dan diri kami serta kamu –, kemudian kita menghadap Allah dengan doa agar Dia menurunkan hukuman-Nya dan laknat-Nya ke atas orang-orang yang berdusta dalam kata-kata mereka, yang berkeras atas kedegilan mereka."
+   ],
+   "text": "Maka sesiapa yang berdebat denganmu – wahai Rasul – tentang al-Masih Isa ibni Maryam (min ba'di ma ja'aka mina l-'ilmi) – selepas datang kepadamu ilmu – tentang urusan Isa alaihissalam, maka katakanlah kepada mereka: marilah kita hadirkan (abna'ana wa-abna'akum wa-nisa'ana wa-nisa'akum wa-anfusana wa-anfusakum) – anak-anak lelaki, wanita-wanita dan diri kami serta kamu –, kemudian kita menghadap Allah dengan doa agar Dia menurunkan hukuman-Nya dan laknat-Nya ke atas orang-orang yang berdusta dalam kata-kata mereka, yang berkeras atas kedegilan mereka.",
+   "backSentences": [
+    "So whoever argues with you – O Messenger – about al-Masih Isa ibn Maryam (min ba'di ma ja'aka mina l-'ilmi) – after knowledge has come to you – about the affair of Jesus, peace be upon him, say to them: come, let us bring (abna'ana wa-abna'akum wa-nisa'ana wa-nisa'akum wa-anfusana wa-anfusakum) – sons, women and selves, ours and yours –, then we turn to Allah in supplication that He send down His punishment and curse upon the liars in their words, who persist in their stubbornness."
+   ],
+   "backTranslation": "So whoever argues with you – O Messenger – about al-Masih Isa ibn Maryam (min ba'di ma ja'aka mina l-'ilmi) – after knowledge has come to you – about the affair of Jesus, peace be upon him, say to them: come, let us bring (abna'ana wa-abna'akum wa-nisa'ana wa-nisa'akum wa-anfusana wa-anfusakum) – sons, women and selves, ours and yours –, then we turn to Allah in supplication that He send down His punishment and curse upon the liars in their words, who persist in their stubbornness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:61",
+     "ar": "من بعد ما جاءك من العلم"
+    },
+    {
+     "ref": "3:61",
+     "ar": "أبناءنا وأبناءكم، ونساءنا ونساءكم، وأنفسنا وأنفسكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:62",
+   "ar": "إن هذا الذي أنبأتك به من أمر عيسى لهو النبأ الحق الذي لا شك فيه، وما من معبود يستحق العبادة إلا الله وحده، وإن الله لهو العزيز في ملكه، الحكيم في تدبيره وفعله.",
+   "sentences": [
+    "Sesungguhnya apa yang aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, dan tiada yang berhak menerima ibadah melainkan Allah semata-mata, dan sesungguhnya Allah, Dialah Yang Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan perbuatan-Nya."
+   ],
+   "text": "Sesungguhnya apa yang aku khabarkan kepadamu tentang urusan Isa itulah berita yang benar yang tiada keraguan padanya, dan tiada yang berhak menerima ibadah melainkan Allah semata-mata, dan sesungguhnya Allah, Dialah Yang Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan perbuatan-Nya.",
+   "backSentences": [
+    "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, and there is none entitled to worship except Allah alone, and indeed Allah, He is the Almighty in His kingdom, the Wise in His management and action."
+   ],
+   "backTranslation": "Indeed what I told you about the affair of Jesus is the true news in which there is no doubt, and there is none entitled to worship except Allah alone, and indeed Allah, He is the Almighty in His kingdom, the Wise in His management and action.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:63",
+   "ar": "فإن أعرضوا عن تصديقك واتباعك فهم المفسدون، والله عليم بهم، وسيجازيهم على ذلك.",
+   "sentences": [
+    "Maka jika mereka berpaling daripada membenarkanmu dan mengikutimu, maka merekalah perosak, dan Allah Maha Mengetahui akan mereka, dan Dia akan membalas mereka."
+   ],
+   "text": "Maka jika mereka berpaling daripada membenarkanmu dan mengikutimu, maka merekalah perosak, dan Allah Maha Mengetahui akan mereka, dan Dia akan membalas mereka.",
+   "backSentences": [
+    "So if they turn away from believing you and following you, they are the corrupters, and Allah is Knowing of them, and He will requite them."
+   ],
+   "backTranslation": "So if they turn away from believing you and following you, they are the corrupters, and Allah is Knowing of them, and He will requite them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:64",
+   "ar": "قل -أيها الرسول- لأهل الكتاب من اليهود والنصارى: تعالَوْا إلى كلمة عدل وحق نلتزم بها جميعًا: وهي أن نَخُص الله وحده بالعبادة، ولا نتخذ أي شريك معه، من وثن أو صنم أو صليب أو طاغوت أو غير ذلك، ولا يدين بعضنا لبعض بالطاعة من دون الله. فإن أعرضوا عن هذه الدعوة الطيبة فقولوا لهم - أيها المؤمنون -: اشهدوا علينا بأنا مسلمون منقادون لربنا بالعبودية والإخلاص. والدعوة إلى كلمة سواء، كما تُوجَّه إلى اليهود والنصارى، توجَّه إلى من جرى مجراهم.",
+   "sentences": [
+    "Katakanlah – wahai Rasul – kepada ahli Kitab daripada Yahudi dan Nasrani: marilah kepada satu kalimah yang adil dan benar yang kita semua berpegang kepadanya: iaitu kita mengkhususkan Allah semata-mata dengan ibadah, dan kita tidak menjadikan sebarang sekutu bersama-Nya, daripada berhala atau patung atau salib atau taghut atau selain itu, dan sebahagian kita tidak tunduk kepada sebahagian yang lain dengan ketaatan selain Allah.",
+    "Maka jika mereka berpaling daripada seruan yang baik ini, maka katakanlah kepada mereka – wahai orang-orang beriman –: saksikanlah ke atas kami bahawa kami orang-orang Muslim yang tunduk kepada Tuhan kami dengan penghambaan dan keikhlasan.",
+    "Dan seruan kepada kalimah yang sama, sebagaimana ia ditujukan kepada Yahudi dan Nasrani, ditujukan juga kepada sesiapa yang menempuh jalan mereka."
+   ],
+   "text": "Katakanlah – wahai Rasul – kepada ahli Kitab daripada Yahudi dan Nasrani: marilah kepada satu kalimah yang adil dan benar yang kita semua berpegang kepadanya: iaitu kita mengkhususkan Allah semata-mata dengan ibadah, dan kita tidak menjadikan sebarang sekutu bersama-Nya, daripada berhala atau patung atau salib atau taghut atau selain itu, dan sebahagian kita tidak tunduk kepada sebahagian yang lain dengan ketaatan selain Allah. Maka jika mereka berpaling daripada seruan yang baik ini, maka katakanlah kepada mereka – wahai orang-orang beriman –: saksikanlah ke atas kami bahawa kami orang-orang Muslim yang tunduk kepada Tuhan kami dengan penghambaan dan keikhlasan. Dan seruan kepada kalimah yang sama, sebagaimana ia ditujukan kepada Yahudi dan Nasrani, ditujukan juga kepada sesiapa yang menempuh jalan mereka.",
+   "backSentences": [
+    "Say – O Messenger – to the People of the Book, the Jews and Christians: come to a word of justice and truth that we all hold to: that we single out Allah alone for worship, and take no partner with Him, whether an idol or statue or cross or tyrant or other, and that some of us do not submit to others in obedience other than Allah.",
+    "So if they turn away from this good call, then say to them – O believers –: bear witness against us that we are Muslims submitting to our Lord in servitude and sincerity.",
+    "And the call to a common word, as it is directed to the Jews and Christians, is directed to whoever follows their course."
+   ],
+   "backTranslation": "Say – O Messenger – to the People of the Book, the Jews and Christians: come to a word of justice and truth that we all hold to: that we single out Allah alone for worship, and take no partner with Him, whether an idol or statue or cross or tyrant or other, and that some of us do not submit to others in obedience other than Allah. So if they turn away from this good call, then say to them – O believers –: bear witness against us that we are Muslims submitting to our Lord in servitude and sincerity. And the call to a common word, as it is directed to the Jews and Christians, is directed to whoever follows their course.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.muminun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:65",
+   "ar": "يا أصحاب الكتب المنزلة من اليهود والنصارى، كيف يجادل كل منكم في أن إبراهيم عليه السلام كان على ملَّته، وما أُنزلت التوراة والإنجيل إلا من بعده؟ أفلا تفقهون خطأ قولكم: إن إبراهيم كان يهودياً أو نصرانياً، وقد علمتم أن اليهودية والنصرانية حدثت بعد وفاته بحين؟",
+   "sentences": [
+    "Wahai pemilik kitab-kitab yang diturunkan daripada Yahudi dan Nasrani, bagaimanakah setiap seorang daripada kamu berdebat bahawa Ibrahim alaihissalam berada di atas agamanya, (wa-ma unzilati t-tawratu wa-l-injilu illa min ba'dihi)?",
+    "Tidakkah kamu memahami kesalahan kata-kata kamu: bahawa Ibrahim seorang Yahudi atau Nasrani, sedangkan kamu telah tahu bahawa agama Yahudi dan agama Nasrani wujud selepas wafatnya dengan tempoh masa?"
+   ],
+   "text": "Wahai pemilik kitab-kitab yang diturunkan daripada Yahudi dan Nasrani, bagaimanakah setiap seorang daripada kamu berdebat bahawa Ibrahim alaihissalam berada di atas agamanya, (wa-ma unzilati t-tawratu wa-l-injilu illa min ba'dihi)? Tidakkah kamu memahami kesalahan kata-kata kamu: bahawa Ibrahim seorang Yahudi atau Nasrani, sedangkan kamu telah tahu bahawa agama Yahudi dan agama Nasrani wujud selepas wafatnya dengan tempoh masa?",
+   "backSentences": [
+    "O owners of the revealed books, Jews and Christians, how does each of you argue that Abraham, peace be upon him, was on his religion, (wa-ma unzilati t-tawratu wa-l-injilu illa min ba'dihi)?",
+    "Do you not understand the error of your saying: that Abraham was a Jew or a Christian, when you know that Judaism and Christianity arose some time after his death?"
+   ],
+   "backTranslation": "O owners of the revealed books, Jews and Christians, how does each of you argue that Abraham, peace be upon him, was on his religion, (wa-ma unzilati t-tawratu wa-l-injilu illa min ba'dihi)? Do you not understand the error of your saying: that Abraham was a Jew or a Christian, when you know that Judaism and Christianity arose some time after his death?",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibrahim"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:65",
+     "ar": "وما أُنزلت التوراة والإنجيل إلا من بعده"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:66",
+   "ar": "ها أنتم يا هؤلاء جادلتم رسول الله محمدًا صلى الله عليه وسلم فيما لكم به علم مِن أمر دينكم، مما تعتقدون صحته في كتبكم، فلِمَ تجادلون فيما ليس لكم به علم من أمر إبراهيم؟ والله يعلم الأمور على خفائها، وأنتم لا تعلمون.",
+   "sentences": [
+    "Inilah kamu wahai mereka, kamu telah berdebat dengan Rasulullah Muhammad ﷺ tentang apa yang kamu mempunyai ilmu padanya daripada urusan agama kamu, daripada apa yang kamu yakini kebenarannya dalam kitab-kitab kamu, maka mengapa kamu berdebat tentang apa yang kamu tiada ilmu padanya daripada urusan Ibrahim?",
+    "Dan Allah mengetahui perkara-perkara walau tersembunyi, sedangkan kamu tidak mengetahui."
+   ],
+   "text": "Inilah kamu wahai mereka, kamu telah berdebat dengan Rasulullah Muhammad ﷺ tentang apa yang kamu mempunyai ilmu padanya daripada urusan agama kamu, daripada apa yang kamu yakini kebenarannya dalam kitab-kitab kamu, maka mengapa kamu berdebat tentang apa yang kamu tiada ilmu padanya daripada urusan Ibrahim? Dan Allah mengetahui perkara-perkara walau tersembunyi, sedangkan kamu tidak mengetahui.",
+   "backSentences": [
+    "Here you are, you people, you argued with the Messenger of Allah Muhammad ﷺ about what you have knowledge of from your religion, of what you believe true in your books, so why do you argue about what you have no knowledge of concerning Abraham?",
+    "And Allah knows matters despite their concealment, while you do not know."
+   ],
+   "backTranslation": "Here you are, you people, you argued with the Messenger of Allah Muhammad ﷺ about what you have knowledge of from your religion, of what you believe true in your books, so why do you argue about what you have no knowledge of concerning Abraham? And Allah knows matters despite their concealment, while you do not know.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:67",
+   "ar": "ما كان إبراهيم يهودياً ولا نصرانياً، فلم تكن اليهودية ولا النصرانية إلا من بعده، ولكن كان متبعًا لأمر الله وطاعته، مستسلمًا لربه، وما كان من المشركين.",
+   "sentences": [
+    "(ma kana ibrahimu yahudiyyan wa-la nasraniyyan) – Ibrahim bukan seorang Yahudi dan bukan seorang Nasrani –, kerana agama Yahudi dan agama Nasrani tidak wujud melainkan selepasnya, tetapi dia seorang yang mengikuti perintah Allah dan taat kepada-Nya, berserah diri kepada Tuhannya, dan dia bukan daripada kalangan orang-orang musyrik."
+   ],
+   "text": "(ma kana ibrahimu yahudiyyan wa-la nasraniyyan) – Ibrahim bukan seorang Yahudi dan bukan seorang Nasrani –, kerana agama Yahudi dan agama Nasrani tidak wujud melainkan selepasnya, tetapi dia seorang yang mengikuti perintah Allah dan taat kepada-Nya, berserah diri kepada Tuhannya, dan dia bukan daripada kalangan orang-orang musyrik.",
+   "backSentences": [
+    "(ma kana ibrahimu yahudiyyan wa-la nasraniyyan) – Abraham was not a Jew and not a Christian –, for Judaism and Christianity did not exist except after him, but he was a follower of Allah's command and obedient to Him, submitting to his Lord, and he was not among the polytheists."
+   ],
+   "backTranslation": "(ma kana ibrahimu yahudiyyan wa-la nasraniyyan) – Abraham was not a Jew and not a Christian –, for Judaism and Christianity did not exist except after him, but he was a follower of Allah's command and obedient to Him, submitting to his Lord, and he was not among the polytheists.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.mushrikun",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:67",
+     "ar": "ما كان إبراهيم يهودياً ولا نصرانياً"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:68",
+   "ar": "إنَّ أحق الناس بإبراهيم وأخصهم به، الذين آمنوا به وصدقوا برسالته واتبعوه على دينه، وهذا النبي محمد صلى الله عليه وسلم والذين آمنوا به. والله وليُّ المؤمنين به المتبعين شرعه.",
+   "sentences": [
+    "Sesungguhnya orang yang paling berhak kepada Ibrahim dan paling khusus dengannya ialah orang-orang yang beriman kepadanya, membenarkan risalahnya dan mengikutinya atas agamanya, dan Nabi ini Muhammad ﷺ dan orang-orang yang beriman kepadanya.",
+    "Dan Allah ialah wali bagi orang-orang beriman kepadanya yang mengikuti syariatnya."
+   ],
+   "text": "Sesungguhnya orang yang paling berhak kepada Ibrahim dan paling khusus dengannya ialah orang-orang yang beriman kepadanya, membenarkan risalahnya dan mengikutinya atas agamanya, dan Nabi ini Muhammad ﷺ dan orang-orang yang beriman kepadanya. Dan Allah ialah wali bagi orang-orang beriman kepadanya yang mengikuti syariatnya.",
+   "backSentences": [
+    "Indeed the people most entitled to Abraham and closest to him are those who believed in him, confirmed his message and followed him on his religion, and this Prophet Muhammad ﷺ and those who believed in him.",
+    "And Allah is the ally of the believers in him who follow his law."
+   ],
+   "backTranslation": "Indeed the people most entitled to Abraham and closest to him are those who believed in him, confirmed his message and followed him on his religion, and this Prophet Muhammad ﷺ and those who believed in him. And Allah is the ally of the believers in him who follow his law.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.muminun",
+    "m.nabi",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:69",
+   "ar": "تمنَّت جماعة من اليهود والنصارى لو يضلونكم - أيها المسلمون - عن الإسلام، وما يضلون إلا أنفسهم وأتباعهم، وما يدرون ذلك ولا يعلمونه.",
+   "sentences": [
+    "Segolongan daripada Yahudi dan Nasrani berhasrat sekiranya mereka dapat menyesatkan kamu – wahai orang-orang Muslim – daripada Islam, dan mereka tidak menyesatkan melainkan diri mereka sendiri dan pengikut mereka, dan mereka tidak menyedari yang demikian dan tidak mengetahuinya."
+   ],
+   "text": "Segolongan daripada Yahudi dan Nasrani berhasrat sekiranya mereka dapat menyesatkan kamu – wahai orang-orang Muslim – daripada Islam, dan mereka tidak menyesatkan melainkan diri mereka sendiri dan pengikut mereka, dan mereka tidak menyedari yang demikian dan tidak mengetahuinya.",
+   "backSentences": [
+    "A group of the Jews and Christians wish they could lead you astray – O Muslims – from Islam, and they lead astray none but themselves and their followers, and they do not perceive that nor know it."
+   ],
+   "backTranslation": "A group of the Jews and Christians wish they could lead you astray – O Muslims – from Islam, and they lead astray none but themselves and their followers, and they do not perceive that nor know it.",
+   "glossaryTerms": [
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:70",
+   "ar": "يا أهل التوراة والإنجيل لم تجحدون آيات الله التي أنزلها على رسله في كتبكم، وفيها أن محمدًا صلى الله عليه وسلم هو الرسول المنتظر، وأن ما جاءكم به هو الحق، وأنتم تشهدون بذلك؟ ولكنكم تنكرونه.",
+   "sentences": [
+    "Wahai ahli Taurat dan Injil, mengapa kamu mengingkari ayat-ayat Allah yang diturunkan-Nya kepada rasul-rasul-Nya dalam kitab-kitab kamu, yang di dalamnya bahawa Muhammad ﷺ ialah Rasul yang dinantikan, dan bahawa apa yang dibawanya kepada kamu ialah kebenaran, sedangkan kamu menyaksikan yang demikian?",
+    "Tetapi kamu mengingkarinya."
+   ],
+   "text": "Wahai ahli Taurat dan Injil, mengapa kamu mengingkari ayat-ayat Allah yang diturunkan-Nya kepada rasul-rasul-Nya dalam kitab-kitab kamu, yang di dalamnya bahawa Muhammad ﷺ ialah Rasul yang dinantikan, dan bahawa apa yang dibawanya kepada kamu ialah kebenaran, sedangkan kamu menyaksikan yang demikian? Tetapi kamu mengingkarinya.",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you reject Allah's verses that He sent down to His messengers in your books, in which Muhammad ﷺ is the awaited Messenger and what he brought you is the truth, while you bear witness to that?",
+    "But you deny it."
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you reject Allah's verses that He sent down to His messengers in your books, in which Muhammad ﷺ is the awaited Messenger and what he brought you is the truth, while you bear witness to that? But you deny it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:71",
+   "ar": "يا أهل التوراة والإنجيل لِمَ تخلطون الحق في كتبكم بما حرفتموه وكتبتموه من الباطل بأيديكم، وتُخْفون ما فيهما من صفة محمد صلى الله عليه وسلم، وأن دينه هو الحق، وأنتم تعلمون ذلك؟",
+   "sentences": [
+    "Wahai ahli Taurat dan Injil, mengapa kamu mencampuradukkan kebenaran dalam kitab-kitab kamu dengan kebatilan yang telah kamu selewengkan dan tulis dengan tangan-tangan kamu, dan kamu menyembunyikan apa yang ada di dalamnya tentang sifat Muhammad ﷺ dan bahawa agamanya ialah kebenaran, sedangkan kamu mengetahui yang demikian?"
+   ],
+   "text": "Wahai ahli Taurat dan Injil, mengapa kamu mencampuradukkan kebenaran dalam kitab-kitab kamu dengan kebatilan yang telah kamu selewengkan dan tulis dengan tangan-tangan kamu, dan kamu menyembunyikan apa yang ada di dalamnya tentang sifat Muhammad ﷺ dan bahawa agamanya ialah kebenaran, sedangkan kamu mengetahui yang demikian?",
+   "backSentences": [
+    "O people of the Torah and the Gospel, why do you mix the truth in your books with the falsehood you distorted and wrote with your own hands, and conceal what is in them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?"
+   ],
+   "backTranslation": "O people of the Torah and the Gospel, why do you mix the truth in your books with the falsehood you distorted and wrote with your own hands, and conceal what is in them of the description of Muhammad ﷺ and that his religion is the truth, while you know that?",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:72",
+   "ar": "وقالت جماعة من أهل الكتاب من اليهود: صدِّقوا بالذي أُنزل على الذين آمنوا أول النهار واكفروا آخره؛ لعلهم يتشككون في دينهم، ويرجعون عنه.",
+   "sentences": [
+    "Dan segolongan daripada ahli Kitab daripada Yahudi berkata: percayalah kepada apa yang diturunkan kepada orang-orang yang beriman pada awal siang dan kufurlah pada akhirnya;",
+    "mudah-mudahan mereka ragu-ragu tentang agama mereka dan kembali daripadanya."
+   ],
+   "text": "Dan segolongan daripada ahli Kitab daripada Yahudi berkata: percayalah kepada apa yang diturunkan kepada orang-orang yang beriman pada awal siang dan kufurlah pada akhirnya; mudah-mudahan mereka ragu-ragu tentang agama mereka dan kembali daripadanya.",
+   "backSentences": [
+    "And a group of the People of the Book among the Jews said: believe in what was sent down to those who believed at the start of the day and disbelieve at its end;",
+    "perhaps they will doubt their religion and return from it."
+   ],
+   "backTranslation": "And a group of the People of the Book among the Jews said: believe in what was sent down to those who believed at the start of the day and disbelieve at its end; perhaps they will doubt their religion and return from it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:73",
+   "ar": "ولا تصدِّقوا تصديقًا صحيحًا إلا لمَن تبع دينكم فكان يهودياً، قل لهم -أيها الرسول-: إن الهدى والتوفيق هدى الله وتوفيقه للإيمان الصحيح. وقالوا: لا تظهروا ما عندكم من العلم للمسلمين فيتعلمون منكم فيساووكم في العلم به، وتكون لهم الأفضلية عليكم، أو أن يتخذوه حجة عند ربكم يغلبونكم بها. قل لهم -أيها الرسول-: إن الفضل والعطاء والأمور كلها بيد الله وتحت تصرفه، يؤتيها من يشاء ممن آمن به وبرسوله. والله واسع عليم، يَسَعُ بعلمه وعطائه جميع مخلوقاته، ممن يستحق فضله ونعمه.",
+   "sentences": [
+    "Dan janganlah kamu membenarkan dengan pembenaran yang sahih melainkan kepada orang yang mengikuti agama kamu lalu dia seorang Yahudi; katakanlah kepada mereka – wahai Rasul –: sesungguhnya petunjuk dan taufik ialah petunjuk Allah dan taufik-Nya kepada iman yang sahih.",
+    "Dan mereka berkata: jangan kamu menzahirkan apa yang ada pada kamu daripada ilmu kepada orang-orang Muslim lalu mereka belajar daripada kamu dan menyamai kamu dalam ilmu itu, dan mereka mendapat keutamaan atas kamu, atau mereka menjadikannya hujah di sisi Tuhan kamu untuk mengalahkan kamu dengannya.",
+    "Katakanlah kepada mereka – wahai Rasul –: sesungguhnya kurnia, pemberian dan segala urusan di tangan Allah dan di bawah kuasa-Nya, Dia memberikannya kepada sesiapa yang Dia kehendaki daripada orang yang beriman kepada-Nya dan kepada Rasul-Nya.",
+    "Dan Allah Maha Luas lagi Maha Mengetahui, Dia meliputi dengan ilmu dan pemberian-Nya seluruh makhluk-Nya, daripada orang yang layak menerima kurnia dan nikmat-Nya."
+   ],
+   "text": "Dan janganlah kamu membenarkan dengan pembenaran yang sahih melainkan kepada orang yang mengikuti agama kamu lalu dia seorang Yahudi; katakanlah kepada mereka – wahai Rasul –: sesungguhnya petunjuk dan taufik ialah petunjuk Allah dan taufik-Nya kepada iman yang sahih. Dan mereka berkata: jangan kamu menzahirkan apa yang ada pada kamu daripada ilmu kepada orang-orang Muslim lalu mereka belajar daripada kamu dan menyamai kamu dalam ilmu itu, dan mereka mendapat keutamaan atas kamu, atau mereka menjadikannya hujah di sisi Tuhan kamu untuk mengalahkan kamu dengannya. Katakanlah kepada mereka – wahai Rasul –: sesungguhnya kurnia, pemberian dan segala urusan di tangan Allah dan di bawah kuasa-Nya, Dia memberikannya kepada sesiapa yang Dia kehendaki daripada orang yang beriman kepada-Nya dan kepada Rasul-Nya. Dan Allah Maha Luas lagi Maha Mengetahui, Dia meliputi dengan ilmu dan pemberian-Nya seluruh makhluk-Nya, daripada orang yang layak menerima kurnia dan nikmat-Nya.",
+   "backSentences": [
+    "And do not truly believe except one who follows your religion and is a Jew; say to them – O Messenger –: guidance and success is Allah's guidance and His success to sound faith.",
+    "And they said: do not reveal what you have of knowledge to the Muslims so that they learn from you and equal you in it, and gain superiority over you, or take it as a proof against you with your Lord to overcome you with it.",
+    "Say to them – O Messenger –: bounty, giving and all matters are in Allah's hand and under His disposal, He gives it to whom He wills of those who believe in Him and His Messenger.",
+    "And Allah is Vast and Knowing, He encompasses with His knowledge and giving all His creatures, of those who deserve His bounty and favours."
+   ],
+   "backTranslation": "And do not truly believe except one who follows your religion and is a Jew; say to them – O Messenger –: guidance and success is Allah's guidance and His success to sound faith. And they said: do not reveal what you have of knowledge to the Muslims so that they learn from you and equal you in it, and gain superiority over you, or take it as a proof against you with your Lord to overcome you with it. Say to them – O Messenger –: bounty, giving and all matters are in Allah's hand and under His disposal, He gives it to whom He wills of those who believe in Him and His Messenger. And Allah is Vast and Knowing, He encompasses with His knowledge and giving all His creatures, of those who deserve His bounty and favours.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:74",
+   "ar": "إن الله يختص مِن خلقه مَن يشاء بالنبوة والهداية إلى أكمل الشرائع، والله ذو الفضل العظيم.",
+   "sentences": [
+    "Sesungguhnya Allah mengkhususkan daripada makhluk-Nya sesiapa yang Dia kehendaki dengan kenabian dan petunjuk kepada syariat yang paling sempurna, dan Allah mempunyai kurnia yang besar."
+   ],
+   "text": "Sesungguhnya Allah mengkhususkan daripada makhluk-Nya sesiapa yang Dia kehendaki dengan kenabian dan petunjuk kepada syariat yang paling sempurna, dan Allah mempunyai kurnia yang besar.",
+   "backSentences": [
+    "Indeed Allah singles out of His creation whom He wills with prophethood and guidance to the most perfect laws, and Allah is the Possessor of great bounty."
+   ],
+   "backTranslation": "Indeed Allah singles out of His creation whom He wills with prophethood and guidance to the most perfect laws, and Allah is the Possessor of great bounty.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:75",
+   "ar": "ومن أهل الكتاب من اليهود مَن إنْ تأمنه على كثير من المال يؤدِّه إليك من غير خيانة، ومنهم مَن إنْ تأمنه على دينار واحد لا يؤدِّه اليك، إلا إذا بذلت غاية الجهد في مطالبته. وسبب ذلك عقيدة فاسدة تجعلهم يستحلُّون أموال العرب بالباطل، ويقولون: ليس علينا في أكل أموالهم إثم ولا حرج؛ لأن الله أحلَّها لنا. وهذا كذب على الله، يقولونه بألسنتهم، وهم يعلمون أنهم كاذبون.",
+   "sentences": [
+    "Dan antara ahli Kitab daripada Yahudi ada orang yang jika engkau mempercayainya dengan harta yang banyak dia menunaikannya kepadamu tanpa khianat, dan antara mereka ada orang yang jika engkau mempercayainya dengan satu dinar dia tidak menunaikannya kepadamu, melainkan jika engkau mengerahkan segala usaha dalam menuntutnya.",
+    "Dan sebabnya ialah iktikad yang rosak yang menjadikan mereka menghalalkan harta orang Arab secara batil, dan mereka berkata: tiada dosa atau kesempitan atas kami dalam memakan harta mereka;",
+    "kerana Allah telah menghalalkannya bagi kami.",
+    "Dan ini pendustaan terhadap Allah, mereka mengatakannya dengan lidah mereka, sedangkan mereka mengetahui bahawa mereka berdusta."
+   ],
+   "text": "Dan antara ahli Kitab daripada Yahudi ada orang yang jika engkau mempercayainya dengan harta yang banyak dia menunaikannya kepadamu tanpa khianat, dan antara mereka ada orang yang jika engkau mempercayainya dengan satu dinar dia tidak menunaikannya kepadamu, melainkan jika engkau mengerahkan segala usaha dalam menuntutnya. Dan sebabnya ialah iktikad yang rosak yang menjadikan mereka menghalalkan harta orang Arab secara batil, dan mereka berkata: tiada dosa atau kesempitan atas kami dalam memakan harta mereka; kerana Allah telah menghalalkannya bagi kami. Dan ini pendustaan terhadap Allah, mereka mengatakannya dengan lidah mereka, sedangkan mereka mengetahui bahawa mereka berdusta.",
+   "backSentences": [
+    "And among the People of the Book, the Jews, there is one who, if you entrust him with much wealth, returns it to you without betrayal, and among them is one who, if you entrust him with a single dinar, does not return it to you, unless you exert utmost effort in demanding it.",
+    "And the reason is a corrupt belief that makes them deem the wealth of the Arabs lawful falsely, and they say: there is no sin or blame on us in consuming their wealth;",
+    "because Allah made it lawful for us.",
+    "And this is a lie against Allah, they say it with their tongues, while they know they are lying."
+   ],
+   "backTranslation": "And among the People of the Book, the Jews, there is one who, if you entrust him with much wealth, returns it to you without betrayal, and among them is one who, if you entrust him with a single dinar, does not return it to you, unless you exert utmost effort in demanding it. And the reason is a corrupt belief that makes them deem the wealth of the Arabs lawful falsely, and they say: there is no sin or blame on us in consuming their wealth; because Allah made it lawful for us. And this is a lie against Allah, they say it with their tongues, while they know they are lying.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:76",
+   "ar": "ليس الأمر كما زعم هؤلاء الكاذبون، فإن المتقي حقاً هو من أوفى بما عاهد الله عليه من أداء الأمانة والإيمان به وبرسله والتزم هديه وشرعه، وخاف الله عز وجل فامتثل أمره وانتهى عما نهى عنه. والله يحب المتقين الذين يتقون الشرك والمعاصي.",
+   "sentences": [
+    "Perkara itu tidak seperti yang didakwa oleh para pendusta ini, kerana orang yang bertakwa dengan sebenarnya ialah orang yang menunaikan apa yang dia berjanji kepada Allah atasnya daripada menunaikan amanah dan beriman kepada-Nya dan rasul-rasul-Nya serta berpegang kepada petunjuk dan syariat-Nya, dan takut kepada Allah Yang Maha Perkasa lagi Maha Agung lalu dia mematuhi perintah-Nya dan berhenti daripada apa yang dilarang-Nya.",
+    "Dan Allah mencintai orang-orang yang bertakwa, iaitu mereka yang menjaga diri daripada syirik dan maksiat."
+   ],
+   "text": "Perkara itu tidak seperti yang didakwa oleh para pendusta ini, kerana orang yang bertakwa dengan sebenarnya ialah orang yang menunaikan apa yang dia berjanji kepada Allah atasnya daripada menunaikan amanah dan beriman kepada-Nya dan rasul-rasul-Nya serta berpegang kepada petunjuk dan syariat-Nya, dan takut kepada Allah Yang Maha Perkasa lagi Maha Agung lalu dia mematuhi perintah-Nya dan berhenti daripada apa yang dilarang-Nya. Dan Allah mencintai orang-orang yang bertakwa, iaitu mereka yang menjaga diri daripada syirik dan maksiat.",
+   "backSentences": [
+    "It is not as these liars claimed, for the truly God-fearing is the one who fulfils what he covenanted with Allah of discharging trusts and believing in Him and His messengers and holding to His guidance and law, and fears Allah, Mighty and Majestic, so he complies with His command and refrains from what He forbade.",
+    "And Allah loves the God-fearing, who guard against shirk and disobedience."
+   ],
+   "backTranslation": "It is not as these liars claimed, for the truly God-fearing is the one who fulfils what he covenanted with Allah of discharging trusts and believing in Him and His messengers and holding to His guidance and law, and fears Allah, Mighty and Majestic, so he complies with His command and refrains from what He forbade. And Allah loves the God-fearing, who guard against shirk and disobedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.shirk",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:97",
    "ar": "في هذا البيت دلالات ظاهرات أنه من بناء إبراهيم، وأن الله عظَّمه وشرَّفه، منها: مقام إبراهيم عليه السلام، وهو الحَجَر الذي كان يقف عليه حين كان يرفع القواعد من البيت هو وابنه إسماعيل، ومن دخل هذا البيت أَمِنَ على نفسه فلا يناله أحد بسوء. وقد أوجب الله على المستطيع من الناس في أي مكان قَصْدَ هذا البيت لأداء مناسك الحج. ومن جحد فريضة الحج فقد كفر، والله غني عنه وعن حجِّه وعمله، وعن سائر خَلْقه.",
    "sentences": [
