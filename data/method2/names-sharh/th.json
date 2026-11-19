@@ -824,7 +824,12 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "review": {
+      "status": "fail",
+      "reason": "In 12:100 the Thai span renders لطيف as «ทรงโปรดปราน», so the Name Latif is lost inside the span; a span that loses the card's Name fails.",
+      "reviewer": "th translator, pending the Opus review"
+     }
     },
     {
      "id": "name-3.deep.5",
