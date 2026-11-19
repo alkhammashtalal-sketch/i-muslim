@@ -253,14 +253,18 @@
    "id": "quran:37:82",
    "ar": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان، فلم تبق منهم عين تَطْرِف.",
    "sentences": [
-    "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, da ɗũfãna, har bã wani ido da ya ragu daga gare su yanã kiftawa."
+    "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, kuma Mun nutsar da su da ɗũfãna, har bã wani mai rai da ya ragu daga cikinsu."
    ],
-   "text": "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, da ɗũfãna, har bã wani ido da ya ragu daga gare su yanã kiftawa.",
+   "text": "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, kuma Mun nutsar da su da ɗũfãna, har bã wani mai rai da ya ragu daga cikinsu.",
    "backSentences": [
-    "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, with the flood, until no eye was left of them that blinks."
+    "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, and We drowned them with the flood, until no living one of them remained."
    ],
-   "backTranslation": "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, with the flood, until no eye was left of them that blinks.",
+   "backTranslation": "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, and We drowned them with the flood, until no living one of them remained.",
    "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
    "humanQuotes": [
     {
      "kind": "ayah",
@@ -271,11 +275,7 @@
      "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Sã'an nan Muka nutsar da waɗansunsu."
     }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
+   ]
   },
   {
    "id": "quran:37:83",
@@ -466,70 +466,103 @@
    "id": "quran:37:88",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
     "Wannan kuwa ishãra ce daga gare shi.",
     "Sai suka bar shi a bayansu."
    ],
-   "text": "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
    "backSentences": [
-    "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill.",
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
     "And this was an allusion from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
   },
   {
    "id": "quran:37:89",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
     "Wannan kuwa ishãra ce daga gare shi.",
     "Sai suka bar shi a bayansu."
    ],
-   "text": "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
    "backSentences": [
-    "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill.",
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
     "And this was an allusion from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
   },
   {
    "id": "quran:37:90",
    "ar": "فنظر إبراهيم نظرة في النجوم متفكرًا فيما يعتذر به عن الخروج معهم إلى أعيادهم، فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم.",
    "sentences": [
-    "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
+    "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne.",
     "Wannan kuwa ishãra ce daga gare shi.",
     "Sai suka bar shi a bayansu."
    ],
-   "text": "Sai Ibrãhĩm ya yi dũbi a cikin taurãri yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikin su, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
+   "text": "“Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri.” [Sũrar As-Saffat 37:88, ma'anar Alƙur'ãni ta Gummi] – shĩ ne Ibrãhĩm – yanã tunãni a kan abin da zai bãyar da shi uzuri a kai daga fita tãre da su zuwa bikinsu, sai ya ce musu: Nĩ mai rashin lãfiya ne. Wannan kuwa ishãra ce daga gare shi. Sai suka bar shi a bayansu.",
    "backSentences": [
-    "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill.",
+    "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill.",
     "And this was an allusion from him.",
     "So they left him behind their backs."
    ],
-   "backTranslation": "So Ibrahim looked a look at the stars, thinking about what would excuse him from going out with them to their festivals, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
+   "backTranslation": "“So he looked, a thorough look, at the stars.” [As-Saffat 37:88, Gummi's translation of the meanings] – he is Ibrahim – thinking about what he would give as an excuse from going out with them to their festival, so he said to them: I am ill. And this was an allusion from him. So they left him behind their backs.",
    "glossaryTerms": [
     "m.ibrahim"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:88",
+     "sura": 37,
+     "aya": 88,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai ya yi dũbi, dũba ta sõsai, a cikin taurãri."
+    }
+   ]
   },
   {
    "id": "quran:37:91",
@@ -761,15 +794,15 @@
    "id": "quran:37:102",
    "ar": "فلما كَبِر إسماعيل ومشى مع أبيه قال له أبوه: إني أرى في المنام أني أذبحك، فما رأيك؟ (ورؤيا الأنبياء حق) فقال إسماعيل مُرْضيًا ربه، بارًّا بوالده، معينًا له على طاعة الله: أمض ما أمرك الله به مِن ذبحي، ستجدني -إن شاء الله- صابرًا طائعًا محتسبًا.",
    "sentences": [
-    "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka) – Lalle nĩ, inã gani a cikin barci cẽwa inã yanka ka – to, mẽ ka gani?",
-    "(Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãmi ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda."
+    "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka), to, mẽ ka gani?",
+    "(Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãme ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda."
    ],
-   "text": "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka) – Lalle nĩ, inã gani a cikin barci cẽwa inã yanka ka – to, mẽ ka gani? (Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãmi ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda.",
+   "text": "To, a lõkacin da Isma'ĩla ya girma, kuma ya yi tafiya tãre da ubansa, ubansa ya ce masa: (inni ara fi l-manami anni adhbahuka), to, mẽ ka gani? (Kuma mafarkin annabãwa gaskiya ne) sai Isma'ĩla ya ce, yanã mai yardar da Ubangijinsa, mai biyayya ga ubansa, mai taimakonsa a kan biyayya ga Allah: Ka aikata abin da Allah Ya umurce ka da shi na yanka ni, zã ka sãme ni, in Allah Ya so, mai haƙuri, mai biyayya, mai neman lãda.",
    "backSentences": [
-    "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka) – Indeed I see in sleep that I am slaughtering you – so what is your opinion?",
+    "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka), so what is your opinion?",
     "(And the dream of the prophets is true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obedience to Allah: Do what Allah has commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient, seeking reward."
    ],
-   "backTranslation": "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka) – Indeed I see in sleep that I am slaughtering you – so what is your opinion? (And the dream of the prophets is true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obedience to Allah: Do what Allah has commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient, seeking reward.",
+   "backTranslation": "So when Ismail grew up and walked with his father, his father said to him: (inni ara fi l-manami anni adhbahuka), so what is your opinion? (And the dream of the prophets is true) so Ismail said, pleasing his Lord, dutiful to his father, helping him in obedience to Allah: Do what Allah has commanded you of slaughtering me, you will find me, if Allah wills, patient, obedient, seeking reward.",
    "glossaryTerms": [
     "m.allah",
     "m.nabi",
