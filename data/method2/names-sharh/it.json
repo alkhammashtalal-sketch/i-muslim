@@ -71,14 +71,29 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "Allah As-Samad, cioè: Colui al quale ci si rivolge in tutti i bisogni. Gli abitanti del mondo superiore e di quello inferiore hanno estremo bisogno di Lui: Gli chiedono i loro bisogni e rivolgono a Lui il loro desiderio nelle loro necessità importanti.",
-     "quotes": [],
-     "back": "Allah As-Samad, that is: the One to whom one turns in all needs. The inhabitants of the upper world and of the lower world are in utmost need of Him: they ask Him for their needs and turn their desire to Him in their weighty affairs.",
+     "tr": "«Allāh è l`Assoluto», cioè: Colui al quale ci si rivolge in tutti i bisogni. Gli abitanti del mondo superiore e di quello inferiore hanno estremo bisogno di Lui: Gli chiedono i loro bisogni e rivolgono a Lui il loro desiderio nelle loro necessità importanti.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allāh è l`Assoluto",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "«Allah is the Absolute», that is: the One to whom one turns in all needs. The inhabitants of the upper world and of the lower world are in utmost need of Him: they ask Him for their needs and turn their desire to Him in their weighty affairs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19"
+     "status": "draft",
+     "review": {
+      "status": "pending",
+      "fixed": false,
+      "note": "footnote (decision 164): 112:2 [110], the span «Allāh è l`Assoluto» stops before it",
+      "footnotes": [
+       "112:2 [110]"
+      ]
+     }
     },
     {
      "id": "name-1.meaning.3",
@@ -1622,14 +1637,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "Egli è perdonatore, cioè dei loro peccati, e riconoscente, cioè del poco delle loro opere",
-     "quotes": [],
-     "back": "He is forgiving, that is of their sins, and appreciative, that is of the little of their deeds",
+     "tr": "«in verità Lui è Perdonatore», cioè dei loro peccati, e riconoscente del poco delle loro opere",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "in verità Lui è Perdonatore",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "«truly He is Forgiving», that is of their sins, and appreciative of the little of their deeds",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19"
+     "status": "draft"
     },
     {
      "id": "name-6.easy.0",
@@ -4013,14 +4035,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Una divinità unica, cioè: unico e singolare nella Sua essenza, nei Suoi Nomi, nei Suoi attributi e nelle Sue azioni: non ha associato nella Sua essenza, né omonimo, né pari, né simile, né creatore né amministratore all'infuori di Lui.",
-     "quotes": [],
-     "back": "One god, that is: one and singular in His essence, His Names, His attributes and His actions: He has no partner in His essence, nor namesake, nor peer, nor like, nor any creator or manager other than Him.",
+     "tr": "«un Dio Unico», cioè: unico e singolare nella Sua essenza, nei Suoi Nomi, nei Suoi attributi e nelle Sue azioni: non ha associato nella Sua essenza, né omonimo, né pari, né simile, né creatore né amministratore all'infuori di Lui.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "un Dio Unico",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "«one God», that is: one and singular in His essence, His Names, His attributes and His actions: He has no partner in His essence, nor namesake, nor peer, nor like, nor any creator or manager other than Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19"
+     "status": "draft"
     },
     {
      "id": "name-14.meaning.2",
@@ -6645,8 +6674,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "Ǣdem ricevette, cioè: afferrò e apprese, e Allah gli ispirò «delle parole dal suo Dio», ed esse sono le sue parole: «Dio nostro, abbiamo fatto un torto a noi stessi», il versetto; così riconobbe il suo peccato e chiese ad Allah il Suo perdono.",
+     "tr": "«Ǣdem ( آدَم ) ricevette», cioè: afferrò e apprese, e Allah gli ispirò «delle parole dal suo Dio», ed esse sono le sue parole: «Dio nostro, abbiamo fatto un torto a noi stessi», il versetto; così riconobbe il suo peccato e chiese ad Allah il Suo perdono.",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Ǣdem ( آدَم ) ricevette",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "delle parole dal suo Dio",
@@ -6662,18 +6698,11 @@
        "span": true
       }
      ],
-     "back": "Ǣdem received, that is: grasped and learned, and Allah inspired him with «words from his Lord», and they are his words: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
+     "back": "«Ǣdem ( آدَم ) received», that is: he grasped and learned, and Allah inspired him with «some words from his Lord», and they are his words: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "Adam received, that is: grasped and learned, and Allah inspired him with what the verse says: «some words from his Lord», and they are His saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: our frame «ciò che il versetto dice:» removed; «وهي قوله» is Adam's saying, «le sue parole», not «la Sua parola» (Allah's) (#148 rule 3, as fr and de); «Ǣdem» is Rowwad's form (2:37), the glossary's"
-     }
+     "status": "draft"
     },
     {
      "id": "name-22.deep.5",
@@ -14143,6 +14172,13 @@
      "quotes": [
       {
        "kind": "human",
+       "text": "Sono in verità Perdonatore",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      },
+      {
+       "kind": "human",
        "text": "Allāh, e i Suoi angeli, e i Suoi Libri, e i Suoi profeti e l’ultimo Giorno",
        "source": "quran:4:136",
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
@@ -14153,20 +14189,7 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "And indeed He is Al-Ghaffar, that is: who forgives much and has much mercy toward whoever repents of disbelief, innovation and wickedness, and believes in «Allah, and His angels, and His Books, and His prophets and the last Day», and does a good deed, among the deeds of the heart and the body and the words of the tongue.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «وإني لغفار» is 20:82's own wording in Allah's «I»; the draft put our «Egli è Al-Ghaffār» in its place. Our words never speak as Allah, and an ayah's words are not ours to translate (decision 168): Rowwad's span «Sono in verità Perdonatore» after the frame «Allah dice:», which names the speaker of the first person. The quote's record waits for decision 168's FORCE ['وإني لغفار', 'quran:20:82'] (06def1237, names-sharh-force5), not on this branch; once merged the draft is «Allah dice: {1|Sono in verità Perdonatore}, cioè: …» with 4:136 as {2|…}. 4:136: Rowwad carries «ورسله» («i Suoi profeti»), so the Hindi fail of #161 does not arise"
-     },
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "result": "pass",
-      "note": "Rowwad spans verbatim: «Sono in verità Perdonatore» (20:82) and 4:136's «Allāh, e i Suoi angeli, e i Suoi Libri, e i Suoi profeti e l'ultimo Giorno» (carries «ورسله»). Frame «Allah dice:» names the speaker of the ayah's «I»; our words stay third person. Note: the 20:82 span is not yet in the quotes record (waits for the FORCE in names-sharh-force5, as the review note says)."
-     }
+     "status": "draft"
     },
     {
      "id": "name-50.meaning.1",
@@ -14214,20 +14237,21 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
       "tr": "Allah dice: «Sono in verità Perdonatore», cioè: Colui che perdona molto e ha molta misericordia verso chi si pente dell'incredulità, dell'innovazione e della perversione.",
-      "quotes": []
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Sono in verità Perdonatore",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+        "span": true
+       }
+      ]
      },
      "back": "Al-Ghaffār forgives much «towards whoever has repented and believed and done good, then followed the right path».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "Al-Ghaffar forgives much «with whoever has repented and believed and done good, then followed the right path».",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "basis: as 50.meaning.0 (decision 168; the record waits for the FORCE)"
-     }
+     "status": "draft"
     },
     {
      "id": "name-50.easy.1",
@@ -21769,6 +21793,13 @@
      "quotes": [
       {
        "kind": "human",
+       "text": "e siamo Noi gli Eredi",
+       "source": "quran:15:23",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      },
+      {
+       "kind": "human",
        "text": "In verità Noi erediteremo la terra e quelli che ci abitano, e torneranno a Noi.",
        "source": "quran:19:40",
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
@@ -21778,20 +21809,7 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "And He is the Inheritor, like His word: {1}",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «ونحن الوارثون» is 15:23's own wording in Allah's «We»; the draft's «E Lui è l'Erede» put our third person in its place. Our words never speak as Allah and an ayah's words are not ours to translate (decision 168): Rowwad's 15:23 span «e siamo Noi gli Eredi» after the frame «Allah dice:». Its record waits for decision 168's FORCE ['ونحن الوارثون', 'quran:15:23', 'ونحن الوارثون كقوله'] (06def1237, names-sharh-force5); once merged the draft is «Allah dice: {1|e siamo Noi gli Eredi}, come la Sua parola: {2}»"
-     },
-     "crossCheck": {
-      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
-      "at": "2026-11-20",
-      "result": "pass",
-      "note": "Rowwad spans verbatim: 15:23 «e siamo Noi gli Eredi» and the whole of 19:40. «come la Sua parola» renders «كقوله». Note: the 15:23 span is not yet in the quotes record (waits for names-sharh-force5)."
-     }
+     "status": "draft"
     },
     {
      "id": "name-77.meaning.1",
@@ -24433,20 +24451,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
-     "tr": "Il Signore dei mondi: Ar-Rabb è Colui che fa crescere tutti i mondi, ossia tutto ciò che è altro da Allah, creandoli, preparando per loro gli strumenti e colmandoli di grandi favori",
-     "quotes": [],
-     "back": "The Lord of the worlds: Ar-Rabb is the One who raises all the worlds, that is everything other than Allah, by creating them, preparing the means for them and filling them with great favours",
+     "tr": "«Dio dei Mondi»: Ar-Rabb è Colui che fa crescere tutti i mondi, ossia tutto ciò che è altro da Allah, creandoli, preparando per loro gli strumenti e colmandoli di grandi favori",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dio dei Mondi",
+       "source": "quran:1:2",
+       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "«Lord of the Worlds»: Ar-Rabb is the One who raises all the worlds, that is everything other than Allah, by creating them, preparing the means for them and filling them with great favours",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (it), 2026-11-19",
-     "translatorBack": "The Lord of the worlds: Ar-Rabb is the One who rears all the worlds, that is everything other than Allah, by creating them, preparing the faculties for them and bestowing great favors on them",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: «alleva» (as 86.meaning.0)"
-     }
+     "status": "draft"
     },
     {
      "id": "name-86.easy.0",

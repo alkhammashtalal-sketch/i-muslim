@@ -17,16 +17,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad: cioè il Signore perfetto e il Capo, il Grande, che non ha lasciato alcun attributo di perfezione senza esserne caratterizzato, descritto nel suo grado più alto e nella sua completezza."
     },
     "meaning.1": {
      "tr": "E As-Samad è Colui al quale tutte le creature si rivolgono in tutti i loro bisogni e nelle loro condizioni."
-    },
-    "meaning.2": {
-     "tr": "Allah As-Samad, cioè: Colui al quale ci si rivolge in tutti i bisogni. Gli abitanti del mondo superiore e di quello inferiore hanno estremo bisogno di Lui: Gli chiedono i loro bisogni e rivolgono a Lui il loro desiderio nelle loro necessità importanti."
     },
     "meaning.3": {
      "tr": "Ikrimah ha detto, riferendo da Ibn Abbas: significa Colui al quale le creature si rivolgono nei loro bisogni e nelle loro richieste."
@@ -393,7 +390,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Tra i Suoi nomi, l'Altissimo, ci sono Ash-Shākir e Ash-Shakūr: Colui che ricambia con gratitudine anche il poco di un'opera sincera, pura e utile, e perdona molte mancanze."
@@ -408,9 +405,6 @@
        "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Egli è perdonatore, cioè dei loro peccati, e riconoscente, cioè del poco delle loro opere"
     },
     "easy.0": {
      "tr": "Ash-Shakūr accetta il poco di un'opera sincera e perdona molte mancanze.",
@@ -1041,13 +1035,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh è Colui che riunisce tutti gli attributi di perfezione e le qualità di maestà, sicché in questo Nome sono entrati tutti i Nomi più belli."
-    },
-    "meaning.1": {
-     "tr": "Una divinità unica, cioè: unico e singolare nella Sua essenza, nei Suoi Nomi, nei Suoi attributi e nelle Sue azioni: non ha associato nella Sua essenza, né omonimo, né pari, né simile, né creatore né amministratore all'infuori di Lui."
     },
     "meaning.2": {
      "tr": "L'Altissimo informa della Sua unicità nella divinità, e che non ha associato né uguale."
@@ -1743,7 +1734,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb, che non ha mai cessato di volgersi con perdono ai penitenti e di perdonare i peccati di coloro che ritornano a Lui; chiunque torna «ad Allāh con sincero pentimento», Allah accoglie il suo pentimento.",
@@ -1804,23 +1795,6 @@
     },
     "deep.2": {
      "tr": "E il secondo: il Suo volgersi al Suo servo accogliendo il pentimento ed esaudendolo, e cancellando con esso i peccati, perché il pentimento sincero cancella ciò che lo precede."
-    },
-    "deep.3": {
-     "tr": "Ǣdem ricevette, cioè: afferrò e apprese, e Allah gli ispirò «delle parole dal suo Dio», ed esse sono le sue parole: «Dio nostro, abbiamo fatto un torto a noi stessi», il versetto; così riconobbe il suo peccato e chiese ad Allah il Suo perdono.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "delle parole dal suo Dio",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      },
-      {
-       "kind": "human",
-       "text": "Dio nostro, abbiamo fatto un torto a noi stessi",
-       "source": "quran:7:23",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "È raccomandato il frequente ricorso alla richiesta di perdono, e ciò perché il Profeta ﷺ, pur essendo certamente perdonato, chiedeva perdono in una sola riunione cento volte."
@@ -3727,35 +3701,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Allah dice: «Sono in verità Perdonatore», cioè: Colui che perdona molto e ha molta misericordia verso chi si pente dell'incredulità, dell'innovazione e della perversione, e crede in «Allāh, e i Suoi angeli, e i Suoi Libri, e i Suoi profeti e l’ultimo Giorno», e compie un'opera buona, tra le opere del cuore e del corpo e le parole della lingua.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allāh, e i Suoi angeli, e i Suoi Libri, e i Suoi profeti e l’ultimo Giorno",
-       "source": "quran:4:136",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Colui che non ha mai cessato, e non cessa, di essere noto per il perdono, ed è descritto dalla remissione dei peccati e dall'indulgenza verso i Suoi servi."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār perdona molto «con chi si è pentito e ha creduto e ha fatto il bene, poi ha seguito la retta via».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "con chi si è pentito e ha creduto e ha fatto il bene, poi ha seguito la retta via",
-       "source": "quran:20:82",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ],
-     "basis": {
-      "tr": "Allah dice: «Sono in verità Perdonatore», cioè: Colui che perdona molto e ha molta misericordia verso chi si pente dell'incredulità, dell'innovazione e della perversione."
-     }
     },
     "easy.1": {
      "tr": "E il pentimento è offerto al servo, qualunque peccato abbia commesso.",
@@ -5634,19 +5583,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Allah dice: «e siamo Noi gli Eredi», come la Sua parola: «In verità Noi erediteremo la terra e quelli che ci abitano, e torneranno a Noi.»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "In verità Noi erediteremo la terra e quelli che ci abitano, e torneranno a Noi.",
-       "source": "quran:19:40",
-       "translator": "Rowwad Translation Center (QuranEnc italian_rwwad 1.0.2)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "E Lui, l'Altissimo, ha informato dicendo: «Noi erediteremo la terra e quelli che ci abitano, e torneranno a Noi».",
      "quotes": [
@@ -6336,16 +6274,13 @@
    }
   },
   "86": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "E Ar-Rabb è Colui che fa crescere tutti i Suoi servi con il governo e le varie specie di favori."
     },
     "meaning.1": {
      "tr": "E più specifica di questa è la Sua cura dei Suoi eletti, rendendo retti i loro cuori, le loro anime e il loro carattere: per questo le loro invocazioni a Lui con questo Nome maestoso sono frequenti, perché chiedono a Lui questa cura specifica"
-    },
-    "meaning.2": {
-     "tr": "Il Signore dei mondi: Ar-Rabb è Colui che fa crescere tutti i mondi, ossia tutto ciò che è altro da Allah, creandoli, preparando per loro gli strumenti e colmandoli di grandi favori"
     },
     "easy.0": {
      "tr": "Ar-Rabb fa crescere i Suoi servi con il Suo governo e i Suoi favori.",
