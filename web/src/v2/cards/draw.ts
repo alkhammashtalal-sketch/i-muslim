@@ -41,7 +41,7 @@ import scheherazadeUrl from './fonts/ScheherazadeNew-Medium.ttf?url'
 import reemKufiUrl from './fonts/ReemKufi-Regular.ttf?url'
 import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 // The five of r7 register their drawings and sizes (./designs-r7.ts).
-import { BOUAZZI, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
+import { BOUAZZI, MP, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
 import { sepOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
 export { illShape } from './illuminated'
@@ -1991,7 +1991,12 @@ const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
 /** «تشجير»'s inks (add-on 0072-add186 §3): an ivory white with a faint dark shadow under its letters, the labels a light
  *  gold. */
 const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', shadow: 'rgba(28, 20, 0, 0.55)' }
+/** «النجمة المملوكية»'s inks, as its art writes them (./designs-r7.ts MP). */
+const MAMLUK_INK = { gold: MP.goldLight, ivory: MP.ivory }
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add187 §1: the kicker and the title in KufiTitle, much larger (the title about two and a half times), in
+  // the middle of the star; no number in the lower band («مسلم» stays there)
+  mamluk: { title: FACES.reemB, kick: FACES.reemB, titleMax: 118, lines: 2, kickPx: 44 },
   // add-on 0072-add186 §1: the title on two large lines (about two and a half times) in the middle of the shamsa, the
   // kicker over it and «مسلم» under it, all inside the shamsa clear of its top
   tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: 36, ink: TASHJIR.ink, small: TASHJIR.label, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
@@ -2314,6 +2319,10 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add187 §2-§4: three even lines a little larger («من» with «الخير»), the by-line and the source in Markazi
+  // bold, larger (the by-line about 1.5), the source on two lines, «مسلم» and the number under them; the block in the
+  // middle of the star, clear of the inner frame's two rules
+  mamluk: { max: 62, lines: [3, 4], fill: 1, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 16, gapBy: 0, gapSrc: 2, ink: { quote: MAMLUK_INK.gold, by: MAMLUK_INK.ivory, src: MAMLUK_INK.ivory }, head: { face: FACES.reemB, px: 40, ink: MAMLUK_INK.gold, gap: 8 }, foot: { face: FACES.markaziB, px: 34, ink: MAMLUK_INK.gold } },
   // add-on 0072-add186 §2, §3: three even lines about 1.5 of the size, the block in the middle of the shamsa, the source
   // on two lines, «مسلم» and the number under it
   tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: TASHJIR.ink, by: TASHJIR.ink, src: TASHJIR.ink }, head: { face: FACES.sheh, px: 40, ink: TASHJIR.label, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: 34, ink: TASHJIR.label } },
