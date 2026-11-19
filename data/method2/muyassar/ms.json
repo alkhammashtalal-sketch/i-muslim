@@ -766,6 +766,106 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:1",
+   "ar": "يا أيها الناس خافوا الله والتزموا أوامره، واجتنبوا نواهيه؛ فهو الذي خلقكم من نفس واحدة هي آدم عليه السلام، وخلق منها زوجها وهي حواء، ونشر منهما في أنحاء الأرض رجالا كثيرًا ونساء كثيرات، وراقبوا الله الذي يَسْأل به بعضكم بعضًا، واحذروا أن تقطعوا أرحامكم. إن الله مراقب لجميع أحوالكم.",
+   "sentences": [
+    "Wahai manusia, takutlah kepada Allah dan berpegang teguhlah pada perintah-Nya, serta jauhilah larangan-Nya;",
+    "Dialah yang menciptakan kamu daripada satu diri iaitu Adam alaihissalam, dan menciptakan daripadanya pasangannya iaitu Hawa, dan menyebarkan daripada keduanya di segenap penjuru bumi lelaki yang ramai dan perempuan yang ramai; dan berwaspadalah kepada Allah yang dengan nama-Nya sebahagian kamu meminta kepada sebahagian yang lain, dan berhati-hatilah supaya kamu tidak memutuskan hubungan kekeluargaan kamu.",
+    "Sesungguhnya Allah sentiasa memerhati segala keadaan kamu."
+   ],
+   "text": "Wahai manusia, takutlah kepada Allah dan berpegang teguhlah pada perintah-Nya, serta jauhilah larangan-Nya; Dialah yang menciptakan kamu daripada satu diri iaitu Adam alaihissalam, dan menciptakan daripadanya pasangannya iaitu Hawa, dan menyebarkan daripada keduanya di segenap penjuru bumi lelaki yang ramai dan perempuan yang ramai; dan berwaspadalah kepada Allah yang dengan nama-Nya sebahagian kamu meminta kepada sebahagian yang lain, dan berhati-hatilah supaya kamu tidak memutuskan hubungan kekeluargaan kamu. Sesungguhnya Allah sentiasa memerhati segala keadaan kamu.",
+   "backSentences": [
+    "O people, fear Allah and hold fast to His commands, and avoid His prohibitions;",
+    "He is the One who created you from a single soul, namely Adam, peace be upon him, and created from it its mate, namely Eve, and spread from the two of them over the regions of the earth many men and many women; and be mindful of Allah, by whom you ask one another, and beware of cutting your ties of kinship.",
+    "Indeed Allah is watchful over all your conditions."
+   ],
+   "backTranslation": "O people, fear Allah and hold fast to His commands, and avoid His prohibitions; He is the One who created you from a single soul, namely Adam, peace be upon him, and created from it its mate, namely Eve, and spread from the two of them over the regions of the earth many men and many women; and be mindful of Allah, by whom you ask one another, and beware of cutting your ties of kinship. Indeed Allah is watchful over all your conditions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:2",
+   "ar": "وأعطوا مَن مات آباؤهم وهم دون البلوغ، وكنتم عليهم أوصياء، أموالهم إذا وصلوا سن البلوغ، ورأيتم منهم قدرة على حفظ أموالهم، ولا تأخذوا الجيِّد من أموالهم، وتجعلوا مكانه الرديء من أموالكم، ولا تخلطوا أموالهم بأموالكم؛ لتحتالوا بذلك على أكل أموالهم. إن من تجرأ على ذلك فقد ارتكب إثمًا عظيمًا.",
+   "sentences": [
+    "Dan berikanlah kepada anak-anak yang bapa-bapa mereka telah meninggal dunia sedang mereka belum baligh, dan kamu menjadi penjaga mereka, harta-harta mereka apabila mereka telah sampai umur baligh dan kamu melihat pada mereka kemampuan menjaga harta mereka, dan janganlah kamu mengambil yang baik daripada harta mereka lalu meletakkan gantinya yang buruk daripada harta kamu, dan janganlah kamu mencampurkan harta mereka dengan harta kamu;",
+    "supaya kamu berdalih dengan itu untuk memakan harta mereka.",
+    "Sesungguhnya sesiapa yang berani melakukan yang demikian itu, sesungguhnya dia telah melakukan dosa yang besar."
+   ],
+   "text": "Dan berikanlah kepada anak-anak yang bapa-bapa mereka telah meninggal dunia sedang mereka belum baligh, dan kamu menjadi penjaga mereka, harta-harta mereka apabila mereka telah sampai umur baligh dan kamu melihat pada mereka kemampuan menjaga harta mereka, dan janganlah kamu mengambil yang baik daripada harta mereka lalu meletakkan gantinya yang buruk daripada harta kamu, dan janganlah kamu mencampurkan harta mereka dengan harta kamu; supaya kamu berdalih dengan itu untuk memakan harta mereka. Sesungguhnya sesiapa yang berani melakukan yang demikian itu, sesungguhnya dia telah melakukan dosa yang besar.",
+   "backSentences": [
+    "And give to those whose fathers have died while they were below puberty, and you were their guardians, their property when they reach the age of puberty and you see in them the ability to look after their property, and do not take the good from their property and put in its place the bad from your property, and do not mix their property with your property;",
+    "so that you devise a pretext by that to consume their property.",
+    "Indeed whoever dares to do that has committed a great sin."
+   ],
+   "backTranslation": "And give to those whose fathers have died while they were below puberty, and you were their guardians, their property when they reach the age of puberty and you see in them the ability to look after their property, and do not take the good from their property and put in its place the bad from your property, and do not mix their property with your property; so that you devise a pretext by that to consume their property. Indeed whoever dares to do that has committed a great sin.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:3",
+   "ar": "وإن خفتم ألا تعدلوا في يتامى النساء اللاتي تحت أيديكم بأن لا تعطوهن مهورهن كغيرهن، فاتركوهن وانكحوا ما طاب لكم من النساء من غيرهن: اثنتين أو ثلاثًا أو أربعًا، فإن خشيتم ألا تعدلوا بينهن فاكتفوا بواحدة، أو بما عندكم من الإماء. ذلك الذي شرعته لكم في اليتيمات والزواج من واحدة إلى أربع، أو الاقتصار على واحدة أو ملك اليمين، أقرب إلى عدم الجَوْرِ والتعدي.",
+   "sentences": [
+    "Dan jika kamu bimbang bahawa kamu tidak akan berlaku adil terhadap anak-anak yatim perempuan yang berada dalam jagaan kamu iaitu dengan tidak memberi mereka mas kahwin mereka sebagaimana orang lain, maka tinggalkanlah mereka dan kahwinilah wanita-wanita yang baik bagi kamu daripada selain mereka: dua, atau tiga, atau empat; dan jika kamu takut bahawa kamu tidak akan berlaku adil antara mereka maka cukuplah dengan seorang sahaja, atau dengan hamba perempuan yang kamu miliki.",
+    "Yang demikian itu, iaitu apa yang Aku syariatkan bagi kamu tentang anak-anak yatim perempuan dan berkahwin dengan seorang hingga empat, atau mencukupkan dengan seorang sahaja atau hamba yang dimiliki, adalah lebih dekat kepada tidak berlaku zalim dan melampaui batas."
+   ],
+   "text": "Dan jika kamu bimbang bahawa kamu tidak akan berlaku adil terhadap anak-anak yatim perempuan yang berada dalam jagaan kamu iaitu dengan tidak memberi mereka mas kahwin mereka sebagaimana orang lain, maka tinggalkanlah mereka dan kahwinilah wanita-wanita yang baik bagi kamu daripada selain mereka: dua, atau tiga, atau empat; dan jika kamu takut bahawa kamu tidak akan berlaku adil antara mereka maka cukuplah dengan seorang sahaja, atau dengan hamba perempuan yang kamu miliki. Yang demikian itu, iaitu apa yang Aku syariatkan bagi kamu tentang anak-anak yatim perempuan dan berkahwin dengan seorang hingga empat, atau mencukupkan dengan seorang sahaja atau hamba yang dimiliki, adalah lebih dekat kepada tidak berlaku zalim dan melampaui batas.",
+   "backSentences": [
+    "And if you fear that you will not be just with the orphan women who are under your care, by not giving them their dowries as you give others, then leave them and marry what is good for you of women other than them: two, or three, or four; and if you fear that you will not be just between them, then be content with one only, or with what you possess of slave women.",
+    "That, namely what I have legislated for you concerning the orphan women and marrying from one to four, or limiting oneself to one or to what the right hand possesses, is nearer to not committing injustice and transgression."
+   ],
+   "backTranslation": "And if you fear that you will not be just with the orphan women who are under your care, by not giving them their dowries as you give others, then leave them and marry what is good for you of women other than them: two, or three, or four; and if you fear that you will not be just between them, then be content with one only, or with what you possess of slave women. That, namely what I have legislated for you concerning the orphan women and marrying from one to four, or limiting oneself to one or to what the right hand possesses, is nearer to not committing injustice and transgression.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:4",
+   "ar": "وأعطوا النساء مهورهن، عطية واجبة وفريضة لازمة عن طيب نفس منكم. فإن طابت أنفسهن لكم عن شيء من المهر فوهَبْنه لكم فخذوه، وتصرَّفوا فيه، فهو حلال طيب.",
+   "sentences": [
+    "Dan berikanlah kepada wanita-wanita mas kahwin mereka sebagai pemberian yang wajib dan kefarduan yang mesti, dengan hati yang senang daripada kamu.",
+    "Maka jika hati mereka senang untuk kamu menerima sebahagian daripada mas kahwin lalu mereka menghadiahkannya kepada kamu, ambillah ia dan gunakanlah ia, maka ia halal lagi baik."
+   ],
+   "text": "Dan berikanlah kepada wanita-wanita mas kahwin mereka sebagai pemberian yang wajib dan kefarduan yang mesti, dengan hati yang senang daripada kamu. Maka jika hati mereka senang untuk kamu menerima sebahagian daripada mas kahwin lalu mereka menghadiahkannya kepada kamu, ambillah ia dan gunakanlah ia, maka ia halal lagi baik.",
+   "backSentences": [
+    "And give the women their dowries, as an obligatory gift and a binding duty, with a willing heart from you.",
+    "So if they are willing to let you have something of the dowry and give it to you as a gift, take it and make use of it, for it is lawful and good."
+   ],
+   "backTranslation": "And give the women their dowries, as an obligatory gift and a binding duty, with a willing heart from you. So if they are willing to let you have something of the dowry and give it to you as a gift, take it and make use of it, for it is lawful and good.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:5",
+   "ar": "ولا تؤتوا -أيها الأولياء- من يُبَذِّر من الرجال والنساء والصبيان أموالهم التي تحت أيديكم فيضعوها في غير وجهها، فهذه الأموال هي التي عليها قيام حياة الناس، وأنفقوا عليهم منها واكسوهم، وقولوا لهم قولا معروفًا من الكلام الطيب والخلق الحسن.",
+   "sentences": [
+    "Dan janganlah kamu menyerahkan – wahai para penjaga – kepada orang yang memboroskan, daripada lelaki, perempuan dan kanak-kanak, harta mereka yang berada dalam jagaan kamu lalu mereka meletakkannya bukan pada tempatnya, kerana harta-harta inilah yang menjadi tegaknya kehidupan manusia; dan belanjakanlah ke atas mereka daripadanya serta berilah mereka pakaian, dan katakanlah kepada mereka kata-kata yang baik daripada tutur kata yang elok dan akhlak yang baik."
+   ],
+   "text": "Dan janganlah kamu menyerahkan – wahai para penjaga – kepada orang yang memboroskan, daripada lelaki, perempuan dan kanak-kanak, harta mereka yang berada dalam jagaan kamu lalu mereka meletakkannya bukan pada tempatnya, kerana harta-harta inilah yang menjadi tegaknya kehidupan manusia; dan belanjakanlah ke atas mereka daripadanya serta berilah mereka pakaian, dan katakanlah kepada mereka kata-kata yang baik daripada tutur kata yang elok dan akhlak yang baik.",
+   "backSentences": [
+    "And do not hand over – O guardians – to the one who squanders, of men, women and children, their property which is in your care so that they put it in the wrong place, for these properties are what the life of people stands upon; and spend on them from it and clothe them, and say to them a kind word, of good speech and good character."
+   ],
+   "backTranslation": "And do not hand over – O guardians – to the one who squanders, of men, women and children, their property which is in your care so that they put it in the wrong place, for these properties are what the life of people stands upon; and spend on them from it and clothe them, and say to them a kind word, of good speech and good character.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:4:6",
    "ar": "واختبروا مَن تحت أيديكم من اليتامى لمعرفة قدرتهم على حسن التصرف في أموالهم، حتى إذا وصلوا إلى سن البلوغ، وعَلمتم منهم صلاحًا في دينهم، وقدرة على حفظ أموالهم، فسلِّموها لهم، ولا تعتدوا عليها بإنفاقها في غير موضعها إسرافًا ومبادرة لأكلها قبل أن يأخذوها منكم. ومَن كان صاحب مال منكم فليستعفف بغناه، ولا يأخذ من مال اليتيم شيئًا، ومن كان فقيرًا فليأخذ بقدر حاجته عند الضرورة. فإذا علمتم أنهم قادرون على حفظ أموالهم بعد بلوغهم الحُلُم وسلمتموها إليهم، فأَشْهِدوا عليهم؛ ضمانًا لوصول حقهم كاملا إليهم؛ لئلا ينكروا ذلك. ويكفيكم أن الله شاهد عليكم، ومحاسب لكم على ما فعلتم.",
    "sentences": [
@@ -788,6 +888,187 @@
    "backTranslation": "Test the orphans under your care to know their ability to manage their property well, until, when they reach puberty and you find in them soundness in their religion and ability to guard their property, hand it over to them; and do not transgress against it by spending it in the wrong place wastefully and in haste to consume it before they take it from you. Whoever of you is wealthy, let him restrain himself by his wealth and take nothing of the orphan's property; and whoever is poor, let him take according to his need in necessity. When you know that they are able to guard their property after reaching puberty and you have handed it over to them, take witnesses over them; as a guarantee that their right reaches them in full; so that they do not deny it. And it is enough for you that Allah is Witness over you and will call you to account for what you have done.",
    "glossaryTerms": [
     "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:7",
+   "ar": "للذكور -صغارًا أو كبارًا- نصيب شرعه الله فيما تركه الوالدان والأقربون من المال، قليلا كان أو كثيرًا، في أنصبة محددة واضحة فرضها الله عز وجل لهؤلاء، وللنساء كذلك.",
+   "sentences": [
+    "Bagi kaum lelaki – kecil atau besar – ada bahagian yang disyariatkan Allah daripada harta yang ditinggalkan oleh ibu bapa dan kaum kerabat, sedikit atau banyak, dalam bahagian-bahagian yang ditentukan lagi jelas yang difardukan Allah Yang Maha Agung lagi Maha Mulia untuk mereka ini, dan bagi kaum wanita juga demikian."
+   ],
+   "text": "Bagi kaum lelaki – kecil atau besar – ada bahagian yang disyariatkan Allah daripada harta yang ditinggalkan oleh ibu bapa dan kaum kerabat, sedikit atau banyak, dalam bahagian-bahagian yang ditentukan lagi jelas yang difardukan Allah Yang Maha Agung lagi Maha Mulia untuk mereka ini, dan bagi kaum wanita juga demikian.",
+   "backSentences": [
+    "For males – young or old – there is a share that Allah has legislated of the property left by the parents and the near relatives, whether little or much, in fixed and clear shares that Allah, the Mighty and Majestic, has made obligatory for these, and for women likewise."
+   ],
+   "backTranslation": "For males – young or old – there is a share that Allah has legislated of the property left by the parents and the near relatives, whether little or much, in fixed and clear shares that Allah, the Mighty and Majestic, has made obligatory for these, and for women likewise.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:8",
+   "ar": "وإذا حضر قسمةَ الميراث أقاربُ الميت ممن لا حقَّ لهم في التركة، أو حضرها من مات آباؤهم وهم صغار، أو مَن لا مال لهم فأعطوهم شيئًا من المال على وجه الاستحباب قبل تقسيم التركة على أصحابها، وقولوا لهم قولا حسنًا غير فاحش ولا قبيح.",
+   "sentences": [
+    "Dan apabila hadir pada pembahagian pusaka kaum kerabat si mati yang tidak berhak ke atas harta peninggalan, atau hadir padanya anak-anak yang bapa-bapa mereka telah meninggal sedang mereka masih kecil, atau orang-orang yang tidak mempunyai harta, maka berikanlah kepada mereka sedikit daripada harta secara sunat sebelum harta peninggalan itu dibahagikan kepada yang berhak, dan katakanlah kepada mereka kata-kata yang baik, tidak keji dan tidak buruk."
+   ],
+   "text": "Dan apabila hadir pada pembahagian pusaka kaum kerabat si mati yang tidak berhak ke atas harta peninggalan, atau hadir padanya anak-anak yang bapa-bapa mereka telah meninggal sedang mereka masih kecil, atau orang-orang yang tidak mempunyai harta, maka berikanlah kepada mereka sedikit daripada harta secara sunat sebelum harta peninggalan itu dibahagikan kepada yang berhak, dan katakanlah kepada mereka kata-kata yang baik, tidak keji dan tidak buruk.",
+   "backSentences": [
+    "And when there attend the division of the inheritance relatives of the deceased who have no right to the estate, or there attend it those whose fathers have died while they are young, or those who have no property, then give them something of the property as a recommended act before the estate is divided among its owners, and say to them a good word, neither indecent nor ugly."
+   ],
+   "backTranslation": "And when there attend the division of the inheritance relatives of the deceased who have no right to the estate, or there attend it those whose fathers have died while they are young, or those who have no property, then give them something of the property as a recommended act before the estate is divided among its owners, and say to them a good word, neither indecent nor ugly.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:9",
+   "ar": "ولْيَخَفِ الذين لو ماتوا وتركوا من خلفهم أبناء صغارًا ضعافًا خافوا عليهم الظلم والضياع، فليراقبوا الله فيمن تحت أيديهم من اليتامى وغيرهم، وذلك بحفظ أموالهم، وحسن تربيتهم، ودَفْع الأذى عنهم، وليقولوا لهم قولا موافقا للعدل والمعروف.",
+   "sentences": [
+    "Dan hendaklah takut orang-orang yang sekiranya mereka mati dan meninggalkan di belakang mereka anak-anak yang kecil lagi lemah, mereka bimbang atas anak-anak itu kezaliman dan kehilangan; maka hendaklah mereka berwaspada kepada Allah tentang orang-orang yang di bawah jagaan mereka daripada anak-anak yatim dan selain mereka, iaitu dengan menjaga harta mereka, mendidik mereka dengan baik, dan menolak gangguan daripada mereka, dan hendaklah mereka mengatakan kepada anak-anak itu kata-kata yang selaras dengan keadilan dan kebaikan."
+   ],
+   "text": "Dan hendaklah takut orang-orang yang sekiranya mereka mati dan meninggalkan di belakang mereka anak-anak yang kecil lagi lemah, mereka bimbang atas anak-anak itu kezaliman dan kehilangan; maka hendaklah mereka berwaspada kepada Allah tentang orang-orang yang di bawah jagaan mereka daripada anak-anak yatim dan selain mereka, iaitu dengan menjaga harta mereka, mendidik mereka dengan baik, dan menolak gangguan daripada mereka, dan hendaklah mereka mengatakan kepada anak-anak itu kata-kata yang selaras dengan keadilan dan kebaikan.",
+   "backSentences": [
+    "And let those fear who, if they were to die and leave behind them small, weak children, would fear for them injustice and loss; so let them be mindful of Allah regarding those under their care of orphans and others, by looking after their property, bringing them up well, and warding off harm from them, and let them say to them a word in accordance with justice and what is right."
+   ],
+   "backTranslation": "And let those fear who, if they were to die and leave behind them small, weak children, would fear for them injustice and loss; so let them be mindful of Allah regarding those under their care of orphans and others, by looking after their property, bringing them up well, and warding off harm from them, and let them say to them a word in accordance with justice and what is right.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:10",
+   "ar": "إن الذين يعْتَدون على أموال اليتامى، فيأخذونها بغير حق، إنما يأكلون نارًا تتأجّج في بطونهم يوم القيامة، وسيدخلون نارا يقاسون حرَّها.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang menceroboh harta anak-anak yatim lalu mengambilnya tanpa hak, sebenarnya mereka memakan api yang menyala-nyala dalam perut mereka pada Hari Kiamat, dan mereka akan masuk ke dalam neraka yang mereka rasai bahangnya."
+   ],
+   "text": "Sesungguhnya orang-orang yang menceroboh harta anak-anak yatim lalu mengambilnya tanpa hak, sebenarnya mereka memakan api yang menyala-nyala dalam perut mereka pada Hari Kiamat, dan mereka akan masuk ke dalam neraka yang mereka rasai bahangnya.",
+   "backSentences": [
+    "Indeed those who transgress against the property of orphans and take it without right are only eating a fire that blazes in their bellies on the Day of Resurrection, and they will enter a fire whose heat they will suffer."
+   ],
+   "backTranslation": "Indeed those who transgress against the property of orphans and take it without right are only eating a fire that blazes in their bellies on the Day of Resurrection, and they will enter a fire whose heat they will suffer.",
+   "glossaryTerms": [
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:11",
+   "ar": "يوصيكم الله ويأمركم في شأن أولادكم: إذا مات أحد منكم وترك أولادًا: ذكورًا وإناثًا، فميراثه كله لهم: للذكر مثل نصيب الأنثيين، إذا لم يكن هناك وارث غيرهم. فإن ترك بنات فقط فللبنتين فأكثر ثلثا ما ترك، وإن كانت ابنة واحدة، فلها النصف. ولوالِدَي الميت لكل واحد منهما السدس إن كان له ولد: ذكرًا كان أو أنثى، واحدًا أو أكثر. فإن لم يكن له ولد وورثه والداه فلأمه الثلث ولأبيه الباقي. فإن كان للميت إخوة اثنان فأكثر، ذكورًا كانوا أو إناثًا، فلأمه السدس، وللأب الباقي ولا شيء للإخوة. وهذا التقسيم للتركة إنما يكون بعد إخراج وصية الميت في حدود الثلث أو إخراج ما عليه من دَيْن. آباؤكم وأبْناؤكم الذين فُرِض لهم الإرث لا تعرفون أيهم أقرب لكم نفعًا في دنياكم وأخراكم، فلا تفضلوا واحدًا منهم على الآخر. هذا الذي أوصيتكم به مفروض عليكم من الله. إن الله كان عليمًا بخلقه، حكيمًا فيما شرعه لهم.",
+   "sentences": [
+    "Allah mewasiatkan kamu dan memerintahkan kamu tentang urusan anak-anak kamu: apabila seseorang daripada kamu meninggal dunia dan meninggalkan anak-anak: lelaki dan perempuan, maka pusakanya semuanya untuk mereka: bagi lelaki seumpama bahagian dua orang perempuan, jika tidak ada waris selain mereka.",
+    "Maka jika dia meninggalkan anak-anak perempuan sahaja, bagi dua orang anak perempuan atau lebih dua pertiga daripada apa yang ditinggalkannya, dan jika hanya seorang anak perempuan, maka dia mendapat separuh.",
+    "Dan bagi kedua ibu bapa si mati, bagi setiap seorang daripada keduanya satu perenam jika dia mempunyai anak: lelaki atau perempuan, seorang atau lebih.",
+    "(fa-in lam yakun lahu waladun wawarithahu) – jika dia tiada anak dan diwarisi oleh – kedua ibu bapanya, ibunya mendapat satu pertiga dan bapanya bakinya.",
+    "Maka jika si mati mempunyai saudara-saudara, dua orang atau lebih, lelaki atau perempuan, maka ibunya mendapat satu perenam, dan bapa mendapat bakinya dan tiada apa-apa untuk saudara-saudara.",
+    "Pembahagian harta peninggalan ini hanyalah dilakukan selepas ditunaikan wasiat si mati dalam had satu pertiga, atau ditunaikan apa yang menjadi hutangnya.",
+    "Bapa-bapa kamu dan anak-anak kamu yang telah difardukan pusaka bagi mereka, kamu tidak mengetahui siapa di antara mereka yang lebih dekat kepada kamu dari segi manfaat di dunia kamu dan akhirat kamu, maka janganlah kamu melebihkan seorang daripada mereka atas yang lain.",
+    "Inilah yang telah Aku wasiatkan kepada kamu, ia difardukan ke atas kamu daripada Allah.",
+    "Sesungguhnya Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam apa yang disyariatkan-Nya bagi mereka."
+   ],
+   "text": "Allah mewasiatkan kamu dan memerintahkan kamu tentang urusan anak-anak kamu: apabila seseorang daripada kamu meninggal dunia dan meninggalkan anak-anak: lelaki dan perempuan, maka pusakanya semuanya untuk mereka: bagi lelaki seumpama bahagian dua orang perempuan, jika tidak ada waris selain mereka. Maka jika dia meninggalkan anak-anak perempuan sahaja, bagi dua orang anak perempuan atau lebih dua pertiga daripada apa yang ditinggalkannya, dan jika hanya seorang anak perempuan, maka dia mendapat separuh. Dan bagi kedua ibu bapa si mati, bagi setiap seorang daripada keduanya satu perenam jika dia mempunyai anak: lelaki atau perempuan, seorang atau lebih. (fa-in lam yakun lahu waladun wawarithahu) – jika dia tiada anak dan diwarisi oleh – kedua ibu bapanya, ibunya mendapat satu pertiga dan bapanya bakinya. Maka jika si mati mempunyai saudara-saudara, dua orang atau lebih, lelaki atau perempuan, maka ibunya mendapat satu perenam, dan bapa mendapat bakinya dan tiada apa-apa untuk saudara-saudara. Pembahagian harta peninggalan ini hanyalah dilakukan selepas ditunaikan wasiat si mati dalam had satu pertiga, atau ditunaikan apa yang menjadi hutangnya. Bapa-bapa kamu dan anak-anak kamu yang telah difardukan pusaka bagi mereka, kamu tidak mengetahui siapa di antara mereka yang lebih dekat kepada kamu dari segi manfaat di dunia kamu dan akhirat kamu, maka janganlah kamu melebihkan seorang daripada mereka atas yang lain. Inilah yang telah Aku wasiatkan kepada kamu, ia difardukan ke atas kamu daripada Allah. Sesungguhnya Allah sentiasa Maha Mengetahui tentang makhluk-Nya, Maha Bijaksana dalam apa yang disyariatkan-Nya bagi mereka.",
+   "backSentences": [
+    "Allah enjoins you and commands you concerning your children: if one of you dies and leaves children, males and females, then his inheritance, all of it, is for them: for the male the like of the share of two females, if there is no heir other than them.",
+    "So if he leaves daughters only, then for two daughters or more two thirds of what he left, and if there is one daughter, she has the half.",
+    "And for the two parents of the deceased, for each one of them a sixth if he has a child, male or female, one or more.",
+    "(fa-in lam yakun lahu waladun wawarithahu) – if he has no child and is inherited by – his two parents, his mother has a third and his father the remainder.",
+    "So if the deceased has brothers and sisters, two or more, male or female, then his mother has a sixth, and the father the remainder, and nothing for the brothers and sisters.",
+    "This division of the estate takes place only after the deceased's bequest is carried out within the limit of a third, or what he owes of a debt is paid.",
+    "Your fathers and your sons for whom inheritance has been made obligatory, you do not know which of them is nearer to you in benefit in your life in this world and the next, so do not prefer one of them over the other.",
+    "This which I have enjoined upon you is made obligatory upon you from Allah.",
+    "Indeed Allah is ever All-Knowing of His creation, Wise in what He has legislated for them."
+   ],
+   "backTranslation": "Allah enjoins you and commands you concerning your children: if one of you dies and leaves children, males and females, then his inheritance, all of it, is for them: for the male the like of the share of two females, if there is no heir other than them. So if he leaves daughters only, then for two daughters or more two thirds of what he left, and if there is one daughter, she has the half. And for the two parents of the deceased, for each one of them a sixth if he has a child, male or female, one or more. (fa-in lam yakun lahu waladun wawarithahu) – if he has no child and is inherited by – his two parents, his mother has a third and his father the remainder. So if the deceased has brothers and sisters, two or more, male or female, then his mother has a sixth, and the father the remainder, and nothing for the brothers and sisters. This division of the estate takes place only after the deceased's bequest is carried out within the limit of a third, or what he owes of a debt is paid. Your fathers and your sons for whom inheritance has been made obligatory, you do not know which of them is nearer to you in benefit in your life in this world and the next, so do not prefer one of them over the other. This which I have enjoined upon you is made obligatory upon you from Allah. Indeed Allah is ever All-Knowing of His creation, Wise in what He has legislated for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:11",
+     "ar": "فإن لم يكن له ولد وورثه"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:12",
+   "ar": "ولكم -أيها الرجال- نصف ما ترك أزواجكم بعد وفاتهن إن لم يكن لهن ولد ذكرًا كان أو أنثى، فإن كان لهن ولد فلكم الربع مما تركن، ترثونه من بعد إنفاذ وصيتهن الجائزة، أو ما يكون عليهن من دَيْن لمستحقيه. ولأزواجكم - أيها الرجال - الربع مما تركتم، إن لم يكن لكم ابن أو ابنة منهن أو من غيرهن، فإن كان لكم ابن أو ابنة فلهن الثمن مما تركتم، يقسم الربع أو الثمن بينهن، فإن كانت زوجة واحدة كان هذا ميراثًا لها، من بعد إنفاذ ما كنتم أوصيتم به من الوصايا الجائزة، أو قضاء ما يكون عليكم من دَيْن. وإن مات رجل أو امراة وليس له أو لها ولد ولا والد، وله أو لها أخ أو أخت من أم فلكل واحد منهما السدس. فإن كان الإخوة أو الأخوات لأم أكثر من ذلك فهم شركاء في الثلث يقسم بينهم بالسوية لا فرق بين الذكر والأنثى، وهذا الذي فرضه الله للإخوة والأخوات لأم يأخذونه ميراثًا لهم من بعد قضاء ديون الميت، وإنفاذ وصيته إن كان قد أوصى بشيء لا ضرر فيه على الورثة. بهذا أوصاكم ربكم وصية نافعة لكم. والله عليم بما يصلح خلقه، حليم لا يعاجلهم بالعقوبة.",
+   "sentences": [
+    "Dan bagi kamu – wahai para suami – separuh daripada apa yang ditinggalkan oleh isteri-isteri kamu selepas kematian mereka jika mereka tidak mempunyai anak, lelaki atau perempuan, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – satu perempat – kamu mewarisinya selepas ditunaikan wasiat mereka yang dibenarkan, atau apa yang menjadi hutang mereka kepada orang yang berhak.",
+    "Dan bagi isteri-isteri kamu – wahai para suami – (ar-rub'u mimma tarakutum in lam yakun lakum) – satu perempat jika kamu tidak mempunyai – anak lelaki atau anak perempuan daripada mereka atau daripada selain mereka, maka jika kamu mempunyai anak lelaki atau anak perempuan maka bagi mereka satu perlapan daripada apa yang kamu tinggalkan, satu perempat atau satu perlapan itu dibahagikan antara mereka, dan jika isteri itu hanya seorang maka itulah pusaka baginya, selepas ditunaikan apa yang telah kamu wasiatkan daripada wasiat-wasiat yang dibenarkan, atau dilunaskan apa yang menjadi hutang kamu.",
+    "Dan jika seorang lelaki atau perempuan meninggal dunia dan dia tidak mempunyai anak dan tidak pula bapa, dan dia mempunyai seorang saudara lelaki atau saudara perempuan seibu, maka bagi setiap seorang daripada keduanya satu perenam.",
+    "Maka jika saudara-saudara lelaki atau saudara-saudara perempuan seibu itu (akthara min dhalika fahum shuraka'u fi th-thuluthi) – lebih ramai daripada itu –, maka satu pertiga itu dibahagikan antara mereka sama rata tanpa perbezaan antara lelaki dan perempuan, dan inilah yang telah Allah fardukan bagi saudara-saudara lelaki dan perempuan seibu, mereka mengambilnya sebagai pusaka selepas dilunaskan hutang si mati, dan ditunaikan wasiatnya jika dia telah berwasiat dengan sesuatu yang tidak memudaratkan para waris.",
+    "Dengan inilah Tuhan kamu mewasiatkan kamu suatu wasiat yang bermanfaat bagi kamu.",
+    "Dan Allah Maha Mengetahui apa yang memperbaiki makhluk-Nya, Maha Penyantun, tidak menyegerakan hukuman ke atas mereka."
+   ],
+   "text": "Dan bagi kamu – wahai para suami – separuh daripada apa yang ditinggalkan oleh isteri-isteri kamu selepas kematian mereka jika mereka tidak mempunyai anak, lelaki atau perempuan, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – satu perempat – kamu mewarisinya selepas ditunaikan wasiat mereka yang dibenarkan, atau apa yang menjadi hutang mereka kepada orang yang berhak. Dan bagi isteri-isteri kamu – wahai para suami – (ar-rub'u mimma tarakutum in lam yakun lakum) – satu perempat jika kamu tidak mempunyai – anak lelaki atau anak perempuan daripada mereka atau daripada selain mereka, maka jika kamu mempunyai anak lelaki atau anak perempuan maka bagi mereka satu perlapan daripada apa yang kamu tinggalkan, satu perempat atau satu perlapan itu dibahagikan antara mereka, dan jika isteri itu hanya seorang maka itulah pusaka baginya, selepas ditunaikan apa yang telah kamu wasiatkan daripada wasiat-wasiat yang dibenarkan, atau dilunaskan apa yang menjadi hutang kamu. Dan jika seorang lelaki atau perempuan meninggal dunia dan dia tidak mempunyai anak dan tidak pula bapa, dan dia mempunyai seorang saudara lelaki atau saudara perempuan seibu, maka bagi setiap seorang daripada keduanya satu perenam. Maka jika saudara-saudara lelaki atau saudara-saudara perempuan seibu itu (akthara min dhalika fahum shuraka'u fi th-thuluthi) – lebih ramai daripada itu –, maka satu pertiga itu dibahagikan antara mereka sama rata tanpa perbezaan antara lelaki dan perempuan, dan inilah yang telah Allah fardukan bagi saudara-saudara lelaki dan perempuan seibu, mereka mengambilnya sebagai pusaka selepas dilunaskan hutang si mati, dan ditunaikan wasiatnya jika dia telah berwasiat dengan sesuatu yang tidak memudaratkan para waris. Dengan inilah Tuhan kamu mewasiatkan kamu suatu wasiat yang bermanfaat bagi kamu. Dan Allah Maha Mengetahui apa yang memperbaiki makhluk-Nya, Maha Penyantun, tidak menyegerakan hukuman ke atas mereka.",
+   "backSentences": [
+    "And for you – O husbands – half of what your wives leave after their death if they have no child, male or female, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – a quarter – you inherit it after their permissible bequest is carried out, or what they owe of a debt to those entitled to it.",
+    "And for your wives – O husbands – (ar-rub'u mimma tarakutum in lam yakun lakum) – a quarter if you have no – son or daughter by them or by others, but if you have a son or daughter then for them an eighth of what you leave, the quarter or the eighth is divided among them, and if the wife is only one then this is an inheritance for her, after what you bequeathed of permissible bequests is carried out, or what you owe of a debt is settled.",
+    "And if a man or a woman dies and has no child and no father, and has a brother or sister from the mother, then for each one of them a sixth.",
+    "So if the brothers or sisters from the mother (akthara min dhalika fahum shuraka'u fi th-thuluthi) – are more than that –, then the third is divided among them equally with no difference between male and female, and this is what Allah has made obligatory for the brothers and sisters from the mother, they take it as their inheritance after the deceased's debts are settled and his bequest is carried out if he bequeathed something that does no harm to the heirs.",
+    "By this your Lord has enjoined upon you a bequest beneficial to you.",
+    "And Allah is All-Knowing of what sets right His creation, Forbearing, not hastening to punish them."
+   ],
+   "backTranslation": "And for you – O husbands – half of what your wives leave after their death if they have no child, male or female, (fa-in kana lahunna waladun fa-lakumu r-rub'u mimma tarakna) – a quarter – you inherit it after their permissible bequest is carried out, or what they owe of a debt to those entitled to it. And for your wives – O husbands – (ar-rub'u mimma tarakutum in lam yakun lakum) – a quarter if you have no – son or daughter by them or by others, but if you have a son or daughter then for them an eighth of what you leave, the quarter or the eighth is divided among them, and if the wife is only one then this is an inheritance for her, after what you bequeathed of permissible bequests is carried out, or what you owe of a debt is settled. And if a man or a woman dies and has no child and no father, and has a brother or sister from the mother, then for each one of them a sixth. So if the brothers or sisters from the mother (akthara min dhalika fahum shuraka'u fi th-thuluthi) – are more than that –, then the third is divided among them equally with no difference between male and female, and this is what Allah has made obligatory for the brothers and sisters from the mother, they take it as their inheritance after the deceased's debts are settled and his bequest is carried out if he bequeathed something that does no harm to the heirs. By this your Lord has enjoined upon you a bequest beneficial to you. And Allah is All-Knowing of what sets right His creation, Forbearing, not hastening to punish them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:12",
+     "ar": "فإن كان لهن ولد فلكم الربع مما تركن"
+    },
+    {
+     "ref": "4:12",
+     "ar": "الربع مما تركتم، إن لم يكن لكم"
+    },
+    {
+     "ref": "4:12",
+     "ar": "أكثر من ذلك فهم شركاء في الثلث"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:13",
+   "ar": "تلك الأحكام الإلهية التي شرعها الله في اليتامى والنساء والمواريث، شرائعه الدالة على أنها مِن عند الله العليم الحكيم. ومَن يطع الله ورسوله فيما شرع لعباده من هذه الأحكام وغيرها، يدخله جنات كثيرة الأشجار والقصور، تجري من تحتها الأنهار بمياهها العذبة، وهم باقون في هذا النعيم، لا يخرجون منه، وذلك الثواب هو الفلاح العظيم.",
+   "sentences": [
+    "Itulah hukum-hukum ilahi yang telah disyariatkan Allah tentang anak-anak yatim, wanita dan pusaka, syariat-syariat-Nya yang menunjukkan bahawa ia daripada Allah Yang Maha Mengetahui lagi Maha Bijaksana.",
+    "Dan sesiapa yang taat kepada Allah dan Rasul-Nya dalam apa yang disyariatkan-Nya untuk hamba-hamba-Nya daripada hukum-hukum ini dan selainnya, Dia akan memasukkannya ke dalam syurga-syurga yang banyak pokok dan istana, yang mengalir di bawahnya sungai-sungai dengan airnya yang tawar, dan mereka kekal dalam nikmat ini, tidak keluar daripadanya, dan pahala itulah kemenangan yang besar."
+   ],
+   "text": "Itulah hukum-hukum ilahi yang telah disyariatkan Allah tentang anak-anak yatim, wanita dan pusaka, syariat-syariat-Nya yang menunjukkan bahawa ia daripada Allah Yang Maha Mengetahui lagi Maha Bijaksana. Dan sesiapa yang taat kepada Allah dan Rasul-Nya dalam apa yang disyariatkan-Nya untuk hamba-hamba-Nya daripada hukum-hukum ini dan selainnya, Dia akan memasukkannya ke dalam syurga-syurga yang banyak pokok dan istana, yang mengalir di bawahnya sungai-sungai dengan airnya yang tawar, dan mereka kekal dalam nikmat ini, tidak keluar daripadanya, dan pahala itulah kemenangan yang besar.",
+   "backSentences": [
+    "Those are the divine rulings that Allah has legislated concerning orphans, women and inheritances, His laws indicating that they are from Allah, the All-Knowing, the Wise.",
+    "And whoever obeys Allah and His Messenger in what He has legislated for His servants of these rulings and others, He will admit him into gardens abundant in trees and palaces, beneath which rivers flow with their sweet water, and they will remain in this bliss, not leaving it, and that reward is the great success."
+   ],
+   "backTranslation": "Those are the divine rulings that Allah has legislated concerning orphans, women and inheritances, His laws indicating that they are from Allah, the All-Knowing, the Wise. And whoever obeys Allah and His Messenger in what He has legislated for His servants of these rulings and others, He will admit him into gardens abundant in trees and palaces, beneath which rivers flow with their sweet water, and they will remain in this bliss, not leaving it, and that reward is the great success.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
