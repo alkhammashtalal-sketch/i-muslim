@@ -10,6 +10,127 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:35:9",
+   "ar": "واللهُ هو الذي أرسل الرياح فتحرك سحابًا، فسقناه إلى بلد جدب، فينزل الماء فأحيينا به الأرض بعد يُبْسها فتخضر بالنبات، مثل ذلك الإحياء يحيي الله الموتى يوم القيامة.",
+   "sentences": [
+    "Allah Shĩ ne wanda Ya aiko iskõki, sai suka mõtsar da girgije, sai Muka kõra shi zuwa wani gari busasshe, sai ruwa ya sauka, sai Muka rãyar da ƙasã da shi a bayan bushewarta, sai ta yi kore da tsirrai. Kamar wannan rãyarwa, Allah Yanã rãyar da matattu a Ranar Ƙiyãma."
+   ],
+   "text": "Allah Shĩ ne wanda Ya aiko iskõki, sai suka mõtsar da girgije, sai Muka kõra shi zuwa wani gari busasshe, sai ruwa ya sauka, sai Muka rãyar da ƙasã da shi a bayan bushewarta, sai ta yi kore da tsirrai. Kamar wannan rãyarwa, Allah Yanã rãyar da matattu a Ranar Ƙiyãma.",
+   "backSentences": [
+    "Allah is the One who sent the winds, so they stirred up clouds, so We drove it to a barren land, so water came down, so We gave life to the earth with it after its dryness, so it became green with plants. Like this giving of life, Allah gives life to the dead on the Day of Resurrection."
+   ],
+   "backTranslation": "Allah is the One who sent the winds, so they stirred up clouds, so We drove it to a barren land, so water came down, so We gave life to the earth with it after its dryness, so it became green with plants. Like this giving of life, Allah gives life to the dead on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:10",
+   "ar": "من كان يطلب عزة في الدنيا أو الآخرة فليطلبها من الله، ولا تُنال إلا بطاعته، فلله العزة جميعًا، فمن اعتز بالمخلوق أذلَّه الله، ومن اعتز بالخالق أعزه الله، إليه سبحانه يصعد ذكره والعمل الصالح يرفعه. والذين يكتسبون السيئات لهم عذاب شديد، ومكر أولئك يَهْلك ويَفْسُد، ولا يفيدهم شيئًا.",
+   "sentences": [
+    "Wanda ya kasance yanã nẽman izza a cikin dũniya kõ a Lãhira, to, ya nẽme ta daga Allah, kuma bã a sãmun ta fãce da yi Masa ɗã'a, dõmin izza dukanta ta Allah ce, sabõda haka wanda ya nẽmi izza daga halitta, Allah Ya wulãƙanta shi, kuma wanda ya nẽmi izza daga Mahalicci, Allah Ya ɗaukaka shi, zuwa gare Shi – Mai tsarki – ne ambatonSa ke hawa, kuma aiki na ƙwarai Yanã ɗaukaka shi.",
+    "Kuma waɗanda ke aikata – mũnanan ayyuka – (as-sayyi'ati lahum 'adhabun shadidun wa-makru ula'ika) – sunã da azãba; mãkircin waɗannan – yanã halaka kuma yanã ɓaci, kuma bã ya amfãnar da su da kõme."
+   ],
+   "text": "Wanda ya kasance yanã nẽman izza a cikin dũniya kõ a Lãhira, to, ya nẽme ta daga Allah, kuma bã a sãmun ta fãce da yi Masa ɗã'a, dõmin izza dukanta ta Allah ce, sabõda haka wanda ya nẽmi izza daga halitta, Allah Ya wulãƙanta shi, kuma wanda ya nẽmi izza daga Mahalicci, Allah Ya ɗaukaka shi, zuwa gare Shi – Mai tsarki – ne ambatonSa ke hawa, kuma aiki na ƙwarai Yanã ɗaukaka shi. Kuma waɗanda ke aikata – mũnanan ayyuka – (as-sayyi'ati lahum 'adhabun shadidun wa-makru ula'ika) – sunã da azãba; mãkircin waɗannan – yanã halaka kuma yanã ɓaci, kuma bã ya amfãnar da su da kõme.",
+   "backSentences": [
+    "Whoever was seeking might in this world or the Hereafter, let him seek it from Allah, and it is not obtained except by obeying Him, for all might belongs to Allah, so whoever seeks might through the creature, Allah humbles him, and whoever seeks might through the Creator, Allah makes him mighty, to Him – the Glorified – ascends His mention, and the righteous deed He raises it.",
+    "And those who do – evil deeds – (as-sayyi'ati lahum 'adhabun shadidun wa-makru ula'ika) – have a punishment; the plotting of those – perishes and is corrupted, and does not benefit them at all."
+   ],
+   "backTranslation": "Whoever was seeking might in this world or the Hereafter, let him seek it from Allah, and it is not obtained except by obeying Him, for all might belongs to Allah, so whoever seeks might through the creature, Allah humbles him, and whoever seeks might through the Creator, Allah makes him mighty, to Him – the Glorified – ascends His mention, and the righteous deed He raises it. And those who do – evil deeds – (as-sayyi'ati lahum 'adhabun shadidun wa-makru ula'ika) – have a punishment; the plotting of those – perishes and is corrupted, and does not benefit them at all.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:10",
+     "ar": "السيئات لهم عذاب شديد، ومكر أولئك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:11",
+   "ar": "واللهُ خلق أباكم آدم من تراب، ثم جعل نسله من سلالة من ماء مهين، ثم جعلكم رجالا ونساءً. وما تحمل من أنثى ولا تضع إلا بعلمه، وما يعمَّر من مُعَمَّر، فيطول عمره، ولا يُنْقَص من عمره إلا في كتاب عنده، وهو اللوح المحفوظ، قبل أن تحمل به أمُّه وقبل أن تضعه. قد أحصى الله ذلك كله، وعلمه قبل أن يخلقه، لا يُزاد فيما كتب له ولا يُنْقَص. إن خَلْقكم وعِلْم أحوالكم وكتابتها في اللوح المحفوظ سهل يسير على الله.",
+   "sentences": [
+    "Kuma Allah Ya halitta ubanku Ãdamu daga turɓãya, “Sa'an nan Ya sanya ɗiyansa daga wani asali na wani ruwa wulãkantacce.” [Sũrar As-Sajda 32:8, ma'anar Alƙur'ãni ta Gummi] – sa'an nan Ya sanya ku maza da mãtã.",
+    "(wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin) – bã a rãyar da kõwa ba – har ransa ya yi tsawo, (wa-la yunqasu min 'umurihi illa fi kitabin) – Littãfi – a wurinSa, wato Allo tsararre, kafin uwarsa ta yi cikinsa kuma kafin ta haife shi.",
+    "Haƙĩƙa Allah Yã ƙididdige wannan dukansa, kuma Ya san shi kafin Ya halitta shi, bã a ƙãra abin da aka rubũta masa, kuma bã a rage shi.",
+    "Lalle halitta ku da sanin hãlinku da rubũta su a cikin Allo tsararre mai sauƙi ne ƙwarai ga Allah."
+   ],
+   "text": "Kuma Allah Ya halitta ubanku Ãdamu daga turɓãya, “Sa'an nan Ya sanya ɗiyansa daga wani asali na wani ruwa wulãkantacce.” [Sũrar As-Sajda 32:8, ma'anar Alƙur'ãni ta Gummi] – sa'an nan Ya sanya ku maza da mãtã. (wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin) – bã a rãyar da kõwa ba – har ransa ya yi tsawo, (wa-la yunqasu min 'umurihi illa fi kitabin) – Littãfi – a wurinSa, wato Allo tsararre, kafin uwarsa ta yi cikinsa kuma kafin ta haife shi. Haƙĩƙa Allah Yã ƙididdige wannan dukansa, kuma Ya san shi kafin Ya halitta shi, bã a ƙãra abin da aka rubũta masa, kuma bã a rage shi. Lalle halitta ku da sanin hãlinku da rubũta su a cikin Allo tsararre mai sauƙi ne ƙwarai ga Allah.",
+   "backSentences": [
+    "And Allah created your father Adam from dust, “Then He made his offspring from an extract of a despised water.” [Surah As-Sajda 32:8, Gummi's translation of the meanings] – then He made you men and women.",
+    "(wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin) – no one is given life – until his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) – a Book – with Him, namely the preserved Tablet, before his mother conceives him and before she gives birth to him.",
+    "Allah has counted all of that, and knew it before He created it, what is written for him is not increased and not decreased.",
+    "Indeed your creation, and the knowledge of your states, and writing them in the preserved Tablet is very easy for Allah."
+   ],
+   "backTranslation": "And Allah created your father Adam from dust, “Then He made his offspring from an extract of a despised water.” [Surah As-Sajda 32:8, Gummi's translation of the meanings] – then He made you men and women. (wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmihi wa-ma yu'ammaru min mu'ammarin) – no one is given life – until his life becomes long, (wa-la yunqasu min 'umurihi illa fi kitabin) – a Book – with Him, namely the preserved Tablet, before his mother conceives him and before she gives birth to him. Allah has counted all of that, and knew it before He created it, what is written for him is not increased and not decreased. Indeed your creation, and the knowledge of your states, and writing them in the preserved Tablet is very easy for Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "32:8",
+     "sura": 32,
+     "aya": 8,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sa'an nan Ya sanya ɗiyansa daga wani asali na wani ruwa wulãkantacce.",
+     "ar": "ثُمَّ جَعَلَ نَسْلَهُ مِن سُلَالَةٍ مِّن مَّاءٍ مَّهِينٍ"
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:11",
+     "ar": "وما تحمل من أنثى ولا تضع إلا بعلمه، وما يعمَّر من مُعَمَّر"
+    },
+    {
+     "ref": "35:11",
+     "ar": "ولا يُنْقَص من عمره إلا في كتاب"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:12",
+   "ar": "وما يستوي البحران: هذا عذب شديد العذوبة، سَهْلٌ مروره في الحلق يزيل العطش، وهذا ملح شديد الملوحة، ومن كل من البحرين تأكلون سمكًا طريًّا شهيَّ الطَّعم، وتستخرجون زينة هي اللؤلؤ والمَرْجان تَلْبَسونها، وترى السفن فيه شاقات المياه؛ لتبتغوا من فضله من التجارة وغيرها. وفي هذا دلالة على قدرة الله ووحدانيته؛ ولعلكم تشكرون لله على هذه النعم التي أنعم بها عليكم.",
+   "sentences": [
+    "Kuma kõguna biyu ba su daidaita: wannan mai dãɗi ne ƙwarai, mai zãƙi, mai sauƙin haɗiya, yanã kawar da ƙishirwa, kuma wannan mai gishiri ne ƙwarai, mai zartsi, kuma daga kõwane daga kõguna biyu kunã cin kifi sãbo mai daɗin ɗanɗano, kuma kunã fitar da kawa, wato lu'ulu'u da murjãni, kuna tufantarta, kuma kanã ganin jirãge a cikinsa sunã tsãge ruwa;",
+    "dõmin ku nẽmi daga falalarSa daga ciniki da waninsa.",
+    "Kuma a cikin wannan akwai dalĩli a kan ĩkon Allah da kadaituwarSa;",
+    "kuma tsammãninku zã ku gõde wa Allah a kan waɗannan ni'imõmi da Ya yi muku ni'ima da su."
+   ],
+   "text": "Kuma kõguna biyu ba su daidaita: wannan mai dãɗi ne ƙwarai, mai zãƙi, mai sauƙin haɗiya, yanã kawar da ƙishirwa, kuma wannan mai gishiri ne ƙwarai, mai zartsi, kuma daga kõwane daga kõguna biyu kunã cin kifi sãbo mai daɗin ɗanɗano, kuma kunã fitar da kawa, wato lu'ulu'u da murjãni, kuna tufantarta, kuma kanã ganin jirãge a cikinsa sunã tsãge ruwa; dõmin ku nẽmi daga falalarSa daga ciniki da waninsa. Kuma a cikin wannan akwai dalĩli a kan ĩkon Allah da kadaituwarSa; kuma tsammãninku zã ku gõde wa Allah a kan waɗannan ni'imõmi da Ya yi muku ni'ima da su.",
+   "backSentences": [
+    "And the two seas are not equal: this one is very sweet, fresh, easy to swallow, removing thirst, and this one is very salty, bitter, and from each of the two seas you eat fresh fish pleasant in taste, and you extract an adornment, namely pearls and coral, which you wear, and you see the ships in it cleaving the water;",
+    "so that you seek of His bounty, from trade and other than it.",
+    "And in this is an evidence of the power of Allah and His oneness;",
+    "and perhaps you will thank Allah for these favours with which He favoured you."
+   ],
+   "backTranslation": "And the two seas are not equal: this one is very sweet, fresh, easy to swallow, removing thirst, and this one is very salty, bitter, and from each of the two seas you eat fresh fish pleasant in taste, and you extract an adornment, namely pearls and coral, which you wear, and you see the ships in it cleaving the water; so that you seek of His bounty, from trade and other than it. And in this is an evidence of the power of Allah and His oneness; and perhaps you will thank Allah for these favours with which He favoured you.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:35:13",
    "ar": "واللهُ يدخل من ساعات الليل في النهار، فيزيد النهار بقَدْر ما نقص من الليل، ويُدخل من ساعات النهار في الليل، فيزيد الليل بقَدْر ما نقص من النهار، وذلل الشمس والقمر، يجريان لوقت معلوم، ذلكم الذي فعل هذا هو الله ربكم له الملك كله، والذين تعبدون من دون الله ما يملكون مِن قطمير، وهي القشرة الرقيقة البيضاء تكون على النَّواة.",
    "sentences": [
