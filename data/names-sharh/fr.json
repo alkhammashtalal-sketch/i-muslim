@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Parmi Ses noms, le Très-Haut, figurent Ash-Shākir et Ash-Shakūr : Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
@@ -403,20 +403,6 @@
     },
     "meaning.2": {
      "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
-    },
-    "easy.0": {
-     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, «se taisant sur nombre de vos dissimulations» en fait de fautes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "se taisant sur nombre de vos dissimulations",
-       "source": "quran:5:15",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
-     "basis": {
-      "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
-     }
     },
     "easy.1": {
      "tr": "«Nous ne laisserons jamais se perdre la récompense de ceux qui font le bien» ; bien plus, Il la multiplie de nombreuses fois.",

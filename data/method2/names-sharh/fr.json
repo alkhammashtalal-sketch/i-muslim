@@ -1585,16 +1585,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, «se taisant sur nombre de vos dissimulations» en fait de fautes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "se taisant sur nombre de vos dissimulations",
-       "source": "quran:5:15",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1602,20 +1594,14 @@
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
       "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes",
-      "quotes": [],
-      "back": "He is the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
+      "quotes": []
      },
+     "back": "Ash-Shakūr accepts the little of sincere work, and forgives many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "Ash-Shakūr accepts a little sincere work, «keeping silent over many of your concealments» as to faults.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: our frame around the span removed (no «comme dans le verset», «dont il est dit», «au sujet duquel»)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-6.easy.1",

@@ -1474,16 +1474,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas dan, seperti dalam ayat, «ia memaafkan kamu (dengan tidak mendedahkan) banyak perkara», iaitu daripada kesilapan.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "ia memaafkan kamu (dengan tidak mendedahkan) banyak perkara",
-       "source": "quran:5:15",
-       "translator": "Basmeih",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kesilapan.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1493,6 +1485,7 @@
       "tr": "Dialah yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kesilapan",
       "quotes": []
      },
+     "back": "Ash-Shakūr accepts a small sincere deed, and forgives many mistakes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",

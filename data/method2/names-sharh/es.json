@@ -1580,16 +1580,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr acepta la obra poca y sincera y, como dice el versículo, «facilitar muchos otros preceptos», es decir, perdona faltas.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "facilitar muchos otros preceptos",
-       "source": "quran:5:15",
-       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr acepta la obra poca y sincera, y perdona muchas faltas.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1599,16 +1591,12 @@
       "tr": "Él es Aquel que agradece la obra poca, sincera, pura y útil, y perdona muchas faltas",
       "quotes": []
      },
+     "back": "Ash-Shakūr accepts the small and sincere work, and forgives many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-      "reason": "item: the run «ويعفو عن كثير» is quoted from 5:15, the ayah the finder gives it, and Isa Garcia's 5:15 has no words for «pardons much» («facilitar muchos otros preceptos» is easing many other precepts): the draft's «como dice el versículo, … es decir, perdona faltas» frames another verse's meaning into the sentence. The plain sentence's «يعفو عن كثير» is its own words (an accidental match, #139), so it wants NOT_QUOTE in sharh-runs.mjs, which changes en, fr, id and tr too: for the coordinator"
-     }
+     "reviewer": null
     },
     {
      "id": "name-6.easy.1",

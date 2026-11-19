@@ -1584,16 +1584,8 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan «banyak (pula) yang dibiarkannya» dari kekeliruan.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "banyak (pula) yang dibiarkannya",
-       "source": "quran:5:15",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
-       "span": true
-      }
-     ],
+     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kekeliruan.",
+     "quotes": [],
      "basis": {
       "ar": "وهو الذي يشكر القليل من العمل الخالص النقي النافع، ويعفو عن الكثير من الزلل",
       "scholar": "عبد الرحمن بن ناصر السعدي",
@@ -1601,20 +1593,14 @@
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
       "tr": "Dialah yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan",
-      "quotes": [],
-      "back": "He is the One who values a small deed that is sincere, pure and beneficial, and pardons many slips"
+      "quotes": []
      },
+     "back": "Ash-Shakūr accepts a small sincere deed, and forgives many mistakes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Ash-Shakūr accepts a small sincere deed, and «much (too) He lets pass» of the slips.",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-6.easy.1",

@@ -144,6 +144,8 @@ export const NOT_QUOTE = new Set([
   // an adverbial of place and count (#114 «ظروف») around the scholar's own verb «كان يستغفر»: the Companion's count in 65925,
   // which has no translation in any language
   'في المجلس الواحد مائة مرة',
+  // decision 152 (the Spanish review, 6.easy.0): «ويعفو عن كثير» is the scholar's own words, matching 5:15 (and 42:30) by chance
+  'ويعفو عن كثير',
 ])
 /** The same words in another HadeethEnc hadith (the review of batch 2): where the run's own hadith has no translation of them in
  *  a language, or one that misleads out of its sentence, a span may come from one of these, written `{k|@<id>:<span>}`, and the
