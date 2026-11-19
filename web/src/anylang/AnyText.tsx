@@ -7,7 +7,6 @@ import { useI18n } from '../i18n'
 import { getExplainStatus } from '../quran/api'
 import { anyText } from './overlay'
 import { askText, keptText, type AnyKind } from './text-client'
-import './anylang.css'
 
 export function AnyText({ kind, id }: { kind: AnyKind; id: string }) {
   const { lang, world } = useI18n()

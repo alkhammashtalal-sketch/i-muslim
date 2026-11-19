@@ -10,7 +10,6 @@ import { worldLang } from '../../../shared/world-langs'
 import { sendSourceReport } from '../v2/sources/api'
 import { nativeName, SERVED } from '../v2/lang/served'
 import { anyText } from './overlay'
-import './anylang.css'
 
 export function WorldSettings({ world, content, onSupport }: { world: string; content: string; onSupport: (code: string) => void }) {
   const { t, lang } = useI18n()
