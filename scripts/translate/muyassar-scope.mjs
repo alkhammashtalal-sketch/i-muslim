@@ -26,7 +26,7 @@ const has = (f) => fs.existsSync(f)
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '' && v !== 'None'
 
-export const LANGS = ['ms', 'de', 'pt', 'ur']
+export const LANGS = ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am']
 const AMMA_FIRST = 78
 /** Batch 2, in the order it is translated: whole suras, so each juz' is a range of suras. */
 export const BATCH2 = [
