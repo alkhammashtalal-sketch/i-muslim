@@ -23815,14 +23815,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: As-Sayyid adalah Allah, maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya.",
-     "quotes": [],
+     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: «As-Sayyid sebenarnya adalah Allah», maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "As-Sayyid sebenarnya adalah Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "So the Prophet, peace and blessings be upon him, said to them: As-Sayyid is Allah, so to Him belongs complete leadership over His creation, and they are His servants."
+     "status": "draft",
+     "back": "So the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is in truth Allah», so to Him belongs complete leadership over His creation, and they are His servants.",
+     "translatorBack": "So the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is in truth Allah», so to Him belongs complete leadership over His creation, and they are His servants."
     },
     {
      "id": "name-89.meaning.1",

@@ -24429,15 +24429,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Entonces les dijo, la paz y las bendiciones sean con él: As-Sayyid es Al-lah, pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
-     "quotes": [],
-     "back": "Then he said to them, peace and blessings be upon him: As-Sayyid is Allah, for to Him belongs complete lordship over His creation, and they are His servants.",
+     "tr": "Entonces les dijo, la paz y las bendiciones sean con él: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "El Señor es Al-lah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "back": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "So he, peace and blessings be upon him, said to them: As-Sayyid is Allah, for to Him belongs complete lordship over His creation, and they are His servants."
+     "status": "draft",
+     "translatorBack": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants."
     },
     {
      "id": "name-89.meaning.1",

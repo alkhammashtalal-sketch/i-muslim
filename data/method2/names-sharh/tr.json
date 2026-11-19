@@ -24050,14 +24050,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: As-Sayyid Allah'tır; yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
-     "quotes": [],
+     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: «Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır», yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Upon this the Prophet, peace and blessings be upon him, said to them: As-Sayyid is Allah; complete mastery over His creatures is His, and they are His servants."
+     "status": "draft",
+     "back": "Upon this the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is Allah, Blessed and Exalted», complete mastery over His creatures is His, and they are His servants.",
+     "translatorBack": "Upon this the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is Allah, Blessed and Exalted», complete mastery over His creatures is His, and they are His servants."
     },
     {
      "id": "name-89.meaning.1",

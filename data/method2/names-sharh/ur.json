@@ -24387,15 +24387,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "تو نبی ﷺ نے ان سے فرمایا: السيد اللہ ہے، چنانچہ اس کی مخلوق پر اس کی کامل سرداری ہے اور وہ اس کے بندے ہیں۔",
-     "quotes": [],
+     "tr": "تو نبی ﷺ نے ان سے فرمایا: «سید تو اللہ ہے»، چنانچہ اس کی مخلوق پر اس کی کامل سرداری ہے اور وہ اس کے بندے ہیں۔",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "سید تو اللہ ہے",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "So the Prophet ﷺ said to them: As-Sayyid is Allah, so He has complete lordship over His creation, and they are His servants.",
-     "back": "So he, peace be upon him, said to them: As-Sayyid is Allah, so He has complete mastery over His creation, and they are His servants."
+     "status": "draft",
+     "translatorBack": "So the Prophet, peace be upon him, said to them: «The master is indeed Allah», so He has complete mastery over His creation, and they are His servants.",
+     "back": "So the Prophet, peace be upon him, said to them: «The master is indeed Allah», so He has complete mastery over His creation, and they are His servants."
     },
     {
      "id": "name-89.meaning.1",
