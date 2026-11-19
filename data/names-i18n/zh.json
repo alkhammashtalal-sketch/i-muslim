@@ -157,6 +157,33 @@
   "14": {
    "text": "阿勒·伊拉赫是唯一应受崇拜的主，因为祂的一切属性都是完美的。"
   },
+  "15": {
+   "text": "阿勒·阿瓦勒表明：除祂之外的一切都是被创造出来的，在不存在之后才存在。 «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); HadeethEnc has zh, but renders the supplication's clauses together, with no span for this phrase alone (rule A)"
+    }
+   ]
+  },
+  "16": {
+   "text": "阿勒·阿希尔表明：祂是最终的归宿，是受造物所趋向的阿斯·萨马德。 «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); HadeethEnc has zh, but renders the supplication's clauses together, with no span for this phrase alone (rule A)"
+    }
+   ]
+  },
+  "17": {
+   "text": "阿兹·扎希尔表明祂的属性之伟大，表明万物，无论是实体还是属性，在祂的伟大面前都归于消逝，也表明祂的崇高。 «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); HadeethEnc has zh, but renders the supplication's clauses together, with no span for this phrase alone (rule A)"
+    }
+   ]
+  },
   "18": {
    "text": "阿勒·巴廷是任何事物都瞒不过祂的主：祂知道心中所藏、隐秘之事及其细微之处。"
   },
@@ -357,6 +384,15 @@
   },
   "84": {
    "text": "阿勒·哈卡姆以公正在祂的仆人之间判决，不亏枉任何人，哪怕微尘之重。"
+  },
+  "85": {
+   "text": "阿勒·哈伊伊：主虽然不需要任何受造物，却因祂的慷慨，对揭露仆人、使他蒙羞、使惩罚降临到他身上心存羞怯；因此祂以祂赐予他的各种遮蔽之途遮蔽他，宽恕他，赦免他。祂的羞怯是与祂相称的属性，并不像受造物的羞怯。 «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); HadeethEnc has zh, but its «他喜欢谦逊的、知耻的人们» («loves modest, bashful people») drops «الستر» (rule A)"
+    }
+   ]
   },
   "86": {
    "text": "阿尔·拉卜以祂的安排和恩典养育祂的仆人。"

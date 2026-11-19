@@ -157,6 +157,33 @@
   "14": {
    "text": "アル・イラーフは、そのすべての属性において完全であるがゆえに、唯一崇拝に値する御方です。"
   },
+  "15": {
+   "text": "アル・アウワルは、御自身以外のすべてのものが、存在しなかった後に生じたものであることを示している。 «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ja human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "アル・アーヒルは、御自身が究極の目的であり、被造物が向かうアッ・サマドであることを示している。 «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ja human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "アッ・ザーヒルは、御自身の属性の偉大さと、あらゆるもの、すなわち存在も属性も、その偉大さの前では消え失せること、そして御自身の高さを示している。 «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ja human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "アル・バーティンは、何ものも隠れることのない御方であり、心の中にあるものや秘められた事柄とその細部を知っています。"
   },
@@ -357,6 +384,15 @@
   },
   "84": {
    "text": "アル・ハカムは、しもべたちの間を公正に裁き、微塵の重さほども誰にも不正をしません。"
+  },
+  "85": {
+   "text": "アル・ハイイ：主は、被造物のすべてを必要とされないにもかかわらず、その寛大さゆえに、僕を暴き、辱め、罰を下すことに恥じらいを持たれる。そこで、僕に注がれる覆いの手立てによって彼を覆い、許し、赦される。その恥じらいは主にふさわしい属性であり、被造物の恥じらいとは似ていない。 «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no ja human translation of it in the app's data"
+    }
+   ]
   },
   "86": {
    "text": "アッ・ラッブは、その采配と恵みによって、しもべたちを育みます。"

@@ -1594,17 +1594,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
      "kind": "evidence",
-     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); no tr human translation of it in the app's data"
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); HadeethEnc has tr, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Muti: All benefits are asked of Him and desire for them is turned to Him; it is He who gives them to whom He wills and withholds them from whom He wills, by His wisdom and mercy.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last; the source line now gives the true reason (HadeethEnc has the language, see `source`), not «no human translation in the app's data»",
+   "back": "Al-Mu'ti: All interests and benefits are asked of Him, the desire for them is directed to Him; He is the One who gives them to whom He wills and withholds them from whom He wills, and He does this by His wisdom and mercy. «evidence: the hadith's Arabic, HadeethEnc 65102»",
    "basis": [
     {
      "ar": "فجميع المصالح والمنافع منه تطلب، وإليه يرغب فيها، وهو الذي يعطيها لمن شاء ويمنعها من يشاء بحكمته ورحمته",
