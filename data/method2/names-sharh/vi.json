@@ -15521,7 +15521,12 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "review": {
+      "status": "fail",
+      "reviewer": "vi translator, pending the Opus review",
+      "reason": "vi 2:255 (Rowwad, QuranEnc vietnamese_rwwad 1.0.9) says «Kursi (Bệ gác chân)», not Throne, but its footnote on «Kursi» says Kursi is the Throne and the Footstool or means Allah's knowledge (Al-Qurtubi's choice), which restricts the meaning against the Muyassar and As-Sa'di; every span of «كرسيه وسع السماوات والأرض» holds that mark, and none can be cut before the marked word (decisions 162, 164)"
+     }
     },
     {
      "id": "name-59.deep.2",
