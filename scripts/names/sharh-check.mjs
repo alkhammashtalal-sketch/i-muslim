@@ -231,6 +231,18 @@ function namesSaid(arRest0, card) {
   return { own: own.filter((n) => word(n)), allah: word('الله') }
 }
 
+/** The glossary's person names (`name.*` terms of scripts/translate/glossary/<lang>.json): Arabic -> the language's rendering
+ *  (the review of batch 1: «ابن عباس» is «Ibn Abbas» as the glossary writes it, not a spelling of ours). */
+const personCache = new Map()
+export function persons(lang) {
+  if (!personCache.has(lang)) {
+    const f = P('scripts/translate/glossary', `${lang}.json`)
+    const t = fs.existsSync(f) ? readJson(f).terms ?? {} : {}
+    personCache.set(lang, Object.entries(t).filter(([k, v]) => k.startsWith('name.') && v.ar && v.render).map(([, v]) => [v.ar, v.render]))
+  }
+  return personCache.get(lang)
+}
+
 /** The faults of one translated text (an item or a basis): `unit` { ar, tr, quotes }, the card it belongs to. */
 export async function unitFaults(lang, id, unit, card) {
   const f = []
@@ -279,6 +291,10 @@ export async function unitFaults(lang, id, unit, card) {
     const a = allahIn(lang)
     if (a && !tr.includes(a)) f.push(`${id}: «الله» is not the glossary's «${a}»`)
     else if (a) rest = rest.split(a).join(' ')
+  }
+  for (const [ar, render] of persons(lang)) {
+    if (new RegExp(`(^|[^\\u0621-\\u064A])${ar}${ar === 'علي' ? ' بن ' : '([^\\u0621-\\u064A]|$)'}`).test(arRest) && !tr.includes(render)) f.push(`${id}: the person «${ar}» is not written «${render}» as the glossary writes it`)
+    else if (tr.includes(render)) rest = rest.split(render).join(' ')
   }
   if (!ARABIC_SCRIPT.has(lang)) {
     if ((rest.match(AR_LETTER) ?? []).length) f.push(`${id}: Arabic letters outside the quotes`)

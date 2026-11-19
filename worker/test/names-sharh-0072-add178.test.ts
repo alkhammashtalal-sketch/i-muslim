@@ -136,6 +136,34 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await itemFaults('en', { ...ok, status: 'reviewed', reviewer: null, back: 'b' }, i, c)).join()).toMatch(/reviewer/)
   })
 
+  it('decision 135 (ب): where a language has no human translation of a hadith run, the Arabic stays between « » and HadeethEnc’s English goes beside it, verbatim', async () => {
+    const ar = 'لا مانع لما أعطى، ولا معطي لما منع'
+    const runs = await runsFor(ar)
+    expect(runs.some((r: any) => r.kind === 'hadith' && r.id === '65102')).toBe(true)
+    const ok = await expand('tr', ar, '{1|en:none can withhold what You give and none can give what You withhold}')
+    expect(ok.faults).toEqual([])
+    expect(ok.quotes[0]).toMatchObject({ kind: 'arabic', source: 'hadith:65102', en: { text: 'none can withhold what You give and none can give what You withhold', source: 'hadeethenc:65102' } })
+    expect(ok.tr).toBe(`«${ar}»`)
+    const card = { n: 93, name: 'المعطي', items: [] }
+    expect((await unitFaults('tr', 'x', { ar, tr: ok.tr, quotes: ok.quotes }, card as any)).join()).not.toMatch(/English|verbatim/)
+    // not a span of the English text, English as the language itself, or a quote with no English where it cannot stand
+    expect((await expand('tr', ar, '{1|en:a sentence HadeethEnc does not have}')).faults.join()).toMatch(/not a verbatim span of HadeethEnc 65102 in English/)
+    expect((await expand('en', ar, '{1|en:none can give what You withhold}')).faults.join()).toMatch(/English is the language itself/)
+    const bad = { ...ok.quotes[0], en: { ...ok.quotes[0].en, text: 'none can give what You do not withhold' } }
+    expect((await unitFaults('tr', 'x', { ar, tr: ok.tr, quotes: [bad] }, card as any)).join()).toMatch(/not a verbatim span/)
+    // the builder carries it to the screen
+    const w = webOf('tr')!
+    const withEn = Object.values(w.names).flatMap((n: any) => Object.values(n.items) as any[]).flatMap((i: any) => [...(i.quotes ?? []), ...(i.basis?.quotes ?? [])]).filter((q: any) => q.en)
+    expect(withEn.every((q: any) => q.kind === 'arabic' && q.en.source.startsWith('hadeethenc:'))).toBe(true)
+  })
+
+  it('a person of the glossary is written as the glossary writes him (the review of batch 1: «ابن عباس» is «Ibn Abbas»)', async () => {
+    const c = card(1)
+    const u = (tr: string) => unitFaults('en', 'x', { ar: 'قال عكرمة، عن ابن عباس: يعني الذي يصمد الخلائق إليه', tr, quotes: [] }, c)
+    expect((await u('Ikrimah said, on the authority of Ibn ʿAbbās: it means the One turned to.')).join()).toMatch(/«ابن عباس» is not written «Ibn Abbas»/)
+    expect((await u('Ikrimah said, on the authority of Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/Ibn Abbas/)
+  })
+
   it('the builder writes reviewed items only, keyed by tier and position: no draft, no failed item', async () => {
     const files = await buildAll()
     for (const lang of ['en', 'id', 'tr']) {
