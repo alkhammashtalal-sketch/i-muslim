@@ -206,6 +206,8 @@ describe('GET /api/anylang/ui (ui.ts)', () => {
     const r = await getUi(env, `lang=${lang}&part=1`)
     expect(r.status).toBe(200)
     expect(r.body.status).toBe('failed')
+    // and the part waits hours before anyone pays for it again
+    expect((await getUi(env, `lang=${lang}&part=1`)).body.status).toBe('pending')
   })
   it.runIf(!!lang)('at the daily cap, or before migration 0019: 200 «capped», no model', async () => {
     const capped = envFor({ ai: stubModels(lang!), spent: cfg.dailyBudgetUsd })

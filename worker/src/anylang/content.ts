@@ -20,7 +20,7 @@ import { splitPassage } from '../../../web/src/trust/sacred'
 import { glossaryFor, translateReviewed } from './method2'
 import { runModel } from './models'
 import { translateContentMessages, itemsOf } from './prompts'
-import { dropPending, record, refusal, takePending } from './spend'
+import { dropPending, holdPending, record, refusal, takePending } from './spend'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
 
@@ -88,6 +88,12 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
 
   const key = `text:${kind}:${id}:${lang}`
   if (!(await takePending(env, key))) return json({ ...head, status: 'pending' })
+  let held = false
+  const failed = async () => {
+    held = true
+    await holdPending(env, key)
+    return json({ ...head, status: 'failed' })
+  }
   try {
     const src = await loadArabic(env, kind, id)
     if (!src || src.ar.length > cfg.contentMaxChars) return json({ ...head, status: 'unavailable' })
@@ -101,18 +107,18 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
     const ref = await runModel(env.AI, cfg.reviewModel, translateContentMessages({ code: 'en', english: 'English', script: 'Latn' }, [slots.masked]))
     await record(env, cfg.reviewModel, ref.usage)
     const refEn = ref.ok ? itemsOf(ref.raw, 1)?.[0] ?? null : null
-    if (!refEn) return json({ ...head, status: 'failed' })
+    if (!refEn) return failed()
     const glossary = await glossaryFor(env, target)
     const r = await translateReviewed(env, target, 'content', [slots.masked], [refEn], glossary)
     const out = r.out[0]
     const back = r.back[0] ?? ''
-    if (!out || (kind === 'muyassar' && carriesAyah(back, src.ayahEn))) return json({ ...head, status: 'failed' })
+    if (!out || (kind === 'muyassar' && carriesAyah(back, src.ayahEn))) return failed()
     const text = fillSlots(out, slots.quotes)
     await env.DB.prepare('INSERT OR REPLACE INTO anylang_text (kind, id, lang, text, back, score, model, reviewer, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
       .bind(kind, id, lang, text, back, r.score[0], cfg.translateModel, cfg.reviewModel, new Date().toISOString())
       .run()
     return json({ ...head, status: 'made', text })
   } finally {
-    await dropPending(env, key)
+    if (!held) await dropPending(env, key)
   }
 }

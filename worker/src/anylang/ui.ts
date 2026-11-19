@@ -8,7 +8,8 @@
 //           pending  another reader's request is making it (try again in a moment)
 //           capped   a cap is reached (the daily spend, the month's budget, the device's): nothing made; the app shows
 //                    the English, with no error
-//           failed   the models gave nothing usable this time (the English stays; a later request tries again)
+//           failed   the models gave nothing usable this time (the English stays; the part is tried again after
+//                    six hours, spend.ts holdPending, so a language they cannot make is not paid for at every launch)
 //   strings { "<table id>": { "<dotted key>": "<text>" } }, what passed the review; a missing key reads English.
 // 400 for a code that is not a listed world language; the 32 have their own packs.
 import cfg from '../config/anylang.json'
@@ -16,7 +17,7 @@ import source from '../config/anylang-ui-source.json'
 import type { Env } from '../index'
 import { isWorldLang, worldLang } from '../../../shared/world-langs'
 import { glossaryFor, translateReviewed } from './method2'
-import { dropPending, refusal, takePending } from './spend'
+import { dropPending, holdPending, refusal, takePending } from './spend'
 
 const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': status === 200 ? 'no-store' : 'no-store' } })
@@ -45,6 +46,7 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
 
   const key = `ui:${lang}:${UI_VERSION}:${part}`
   if (!(await takePending(env, key))) return json({ ...head, status: 'pending', strings: {} })
+  let held = false
   try {
     const refused = await refusal(env, request, 'anyui')
     if (refused) return json({ ...head, status: 'capped', why: refused, strings: {} })
@@ -59,13 +61,17 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
       if (text) (strings[x.t] ??= {})[x.k] = text
     })
     const ok = r.out.filter(Boolean).length
-    if (!ok) return json({ ...head, status: 'failed', why: r.failed, strings: {} })
+    if (!ok) {
+      held = true
+      await holdPending(env, key)
+      return json({ ...head, status: 'failed', why: r.failed, strings: {} })
+    }
     const stats = { asked: rows.length, ok, retried: r.retried, failed: rows.length - ok, ident: r.ident, tokens: r.usage, calls: r.calls }
     await env.DB.prepare('INSERT OR REPLACE INTO anylang_ui (lang, version, part, strings, stats, created) VALUES (?, ?, ?, ?, ?, ?)')
       .bind(lang, UI_VERSION, part, JSON.stringify(strings), JSON.stringify(stats), new Date().toISOString())
       .run()
     return json({ ...head, status: 'made', strings })
   } finally {
-    await dropPending(env, key)
+    if (!held) await dropPending(env, key)
   }
 }

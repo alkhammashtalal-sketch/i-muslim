@@ -85,6 +85,10 @@ export async function takePending(env: Env, key: string, now = Date.now()): Prom
     return false
   }
 }
+/** After a translation the models could not make: the same key waits `hours` before anyone pays for it again. */
+export async function holdPending(env: Env, key: string, hours = 6, now = Date.now()): Promise<void> {
+  await env.DB.prepare('INSERT OR REPLACE INTO anylang_pending (key, at) VALUES (?, ?)').bind(key, now + hours * 3600_000).run().catch(() => undefined)
+}
 export async function dropPending(env: Env, key: string): Promise<void> {
   await env.DB.prepare('DELETE FROM anylang_pending WHERE key = ?').bind(key).run().catch(() => undefined)
 }
