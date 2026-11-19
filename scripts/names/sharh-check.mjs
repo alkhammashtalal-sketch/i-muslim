@@ -391,9 +391,10 @@ export async function unitFaults(lang, id, unit, card) {
     else if (a) rest = rest.split(a).join(' ')
   }
   const notPerson = COMMON_PERSON.get(textId(unit.ar))
+  // a person right after «و», «ف» or «ب» is still the person («وعطاء», «فعكرمة», «بعطاء»): the optional one-letter prefix
   for (const [ar, render] of persons(lang)) {
     if (notPerson?.has(ar)) continue
-    if (new RegExp(`(^|[^\\u0621-\\u064A])${ar}${ar === 'علي' ? ' بن ' : '([^\\u0621-\\u064A]|$)'}`).test(arRest) && !tr.includes(render)) f.push(`${id}: the person «${ar}» is not written «${render}» as the glossary writes it`)
+    if (new RegExp(`(^|[^\\u0621-\\u064A])[وفب]?${ar}${ar === 'علي' ? ' بن ' : '([^\\u0621-\\u064A]|$)'}`).test(arRest) && !tr.includes(render)) f.push(`${id}: the person «${ar}» is not written «${render}» as the glossary writes it`)
     else if (tr.includes(render)) rest = rest.split(render).join(' ')
   }
   if (!ARABIC_SCRIPT.has(lang)) {

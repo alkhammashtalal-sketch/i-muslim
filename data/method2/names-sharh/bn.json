@@ -26363,15 +26363,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "আর তিনি বিতর (বেজোড়), অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-     "quotes": [],
-     "back": "And He is Witr (single), that is: Allah is One, with no partner; He loves the witr (odd), that is: He prefers it in deeds and in many acts of obedience.",
+     "tr": "«তিনি নিজে বিজোড়», অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; «বিজোড়কে তিনি পছন্দ করেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "তিনি নিজে বিজোড়",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "বিজোড়কে তিনি পছন্দ করেন",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He is witr (odd, single), that is: Allah is one, with no partner; He loves witr, meaning He gives it preference in deeds and many acts of obedience"
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«He Himself is odd», that is, Allah is one, He has no partner; «the odd He likes», that is, He gives it precedence in deeds and in many acts of worship",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26432,24 +26454,47 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "আর তিনি অনেক আমল ও ইবাদতে বিতর ভালোবাসেন।",
-     "quotes": [],
+     "tr": "আর অনেক আমল ও ইবাদতে «বিজোড়কে তিনি পছন্দ করেন»।",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "বিজোড়কে তিনি পছন্দ করেন",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-      "quotes": []
+      "tr": "«বিজোড়কে তিনি পছন্দ করেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "বিজোড়কে তিনি পছন্দ করেন",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And in many deeds and acts of worship «the odd He likes». (basis: «The odd He likes», that is, He gives it precedence in deeds and in many acts of worship)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",
