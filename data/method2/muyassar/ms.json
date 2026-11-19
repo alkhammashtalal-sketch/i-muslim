@@ -1214,20 +1214,25 @@
    "ar": "قل -أيها الرسول- لهؤلاء المشركين مع الله تعالى غيره: أغير الله تعالى أتخذ وليًّا ونصيرًا، وهو خالق السموات والأرض وما فيهن، وهو الذي يرزق خلقه ولا يرزقه أحد؟ قل -أيها الرسول-: إني أُمِرْتُ أن أكون أول مَن خضع وانقاد له بالعبودية من هذه الأمة، ونهيت أن أكون من المشركين معه غيره.",
    "sentences": [
     "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah Taala ini: Adakah selain Allah Taala yang aku ambil sebagai pelindung dan penolong, sedangkan Dia pencipta langit dan bumi serta apa yang ada di dalamnya, dan Dialah yang memberi rezeki kepada makhluk-Nya dan tiada siapa pun memberi rezeki kepada-Nya?",
-    "Katakanlah, wahai Rasul: (inni umirtu an akuna awwala man) tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya."
+    "(qul) – wahai Rasul – (inni umirtu an akuna awwala man) tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya."
    ],
-   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah Taala ini: Adakah selain Allah Taala yang aku ambil sebagai pelindung dan penolong, sedangkan Dia pencipta langit dan bumi serta apa yang ada di dalamnya, dan Dialah yang memberi rezeki kepada makhluk-Nya dan tiada siapa pun memberi rezeki kepada-Nya? Katakanlah, wahai Rasul: (inni umirtu an akuna awwala man) tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya.",
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah Taala ini: Adakah selain Allah Taala yang aku ambil sebagai pelindung dan penolong, sedangkan Dia pencipta langit dan bumi serta apa yang ada di dalamnya, dan Dialah yang memberi rezeki kepada makhluk-Nya dan tiada siapa pun memberi rezeki kepada-Nya? (qul) – wahai Rasul – (inni umirtu an akuna awwala man) tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya.",
    "backSentences": [
     "Say, O Messenger, to these polytheists who associate another with Allah the Exalted: Is it other than Allah the Exalted that I should take as a protector and helper, when He is the creator of the heavens and the earth and what is in them, and it is He who provides for His creation and no one provides for Him?",
-    "Say, O Messenger: (inni umirtu an akuna awwala man) submitted and yielded to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him."
+    "(qul) – O Messenger – (inni umirtu an akuna awwala man) submitted and yielded to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him."
    ],
-   "backTranslation": "Say, O Messenger, to these polytheists who associate another with Allah the Exalted: Is it other than Allah the Exalted that I should take as a protector and helper, when He is the creator of the heavens and the earth and what is in them, and it is He who provides for His creation and no one provides for Him? Say, O Messenger: (inni umirtu an akuna awwala man) submitted and yielded to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him.",
+   "backTranslation": "Say, O Messenger, to these polytheists who associate another with Allah the Exalted: Is it other than Allah the Exalted that I should take as a protector and helper, when He is the creator of the heavens and the earth and what is in them, and it is He who provides for His creation and no one provides for Him? (qul) – O Messenger – (inni umirtu an akuna awwala man) submitted and yielded to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him.",
    "glossaryTerms": [
     "m.allah",
     "m.mushrikun",
     "m.rasul"
    ],
    "partialQuotes": [
+    {
+     "ref": "6:14",
+     "ar": "قل",
+     "at": 2
+    },
     {
      "ref": "6:14",
      "ar": "إني أُمِرْتُ أن أكون أول مَن"
