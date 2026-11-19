@@ -9,27 +9,47 @@
    "id": "salaf.label.title",
    "ar": "من أقوال السلف",
    "tr": "د سلفو له ویناوو",
-   "glossaryTerms": ["label.title"],
+   "glossaryTerms": [
+    "label.title"
+   ],
    "backTranslation": "From the sayings of the Salaf",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "From the sayings of the Salaf",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf.label.shamela",
    "ar": "المكتبة الشاملة",
    "tr": "المکتبة الشاملة",
-   "glossaryTerms": ["label.shamela"],
+   "glossaryTerms": [
+    "label.shamela"
+   ],
    "backTranslation": "al-Maktabah al-Shamilah",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The Comprehensive Library",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf.label.proof",
    "ar": "ثبوت الإسناد",
    "tr": "سند ثابت دی",
-   "glossaryTerms": ["label.proof"],
+   "glossaryTerms": [
+    "label.proof"
+   ],
    "backTranslation": "The chain is established",
    "status": "draft",
    "reviewer": null,
@@ -39,97 +59,188 @@
    "id": "salaf.label.explain",
    "ar": "التوضيح",
    "tr": "وضاحت",
-   "glossaryTerms": ["label.explain"],
+   "glossaryTerms": [
+    "label.explain"
+   ],
    "backTranslation": "Explanation",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Clarification",
+    "chrf": 0.298,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-32.topic",
    "ar": "التوبة",
    "tr": "توبه",
-   "glossaryTerms": ["topic.tawbah"],
+   "glossaryTerms": [
+    "topic.tawbah"
+   ],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Repentance",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-32.text",
    "ar": "ما من ذنب إلا وأنا أعرف توبته، قال: قيل: يا أبا عبد الرحمن، وما توبته؟ قال: أن تتركه ثم لا تعود إليه",
    "tr": "«هېڅ ګناه نشته مګر دا چې زه يې توبه پېژنم.» ترې وپوښتل شول: «ای ابو عبدالرحمن، د هغې توبه څه ده؟» ویې ویل: «دا چې هغه پرېږدې، بیا یې هېڅکله بېرته ونه کړې.»",
-   "glossaryTerms": ["tpl.saidGrade"],
+   "glossaryTerms": [
+    "tpl.saidGrade"
+   ],
    "backTranslation": "“There is no sin except that I know its repentance.” He was asked: “O Abu Abd al-Rahman, what is its repentance?” He said: “That you leave it, then never do it again.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“There is no sin except that I know its repentance.” He was asked: “O Abu Abdulrahman, what is that repentance?” He said: “That you abandon it, and never do it again.”",
+    "chrf": 0.504,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-32.sayer",
    "ar": "قال عوف بن مالك",
    "tr": "عوف بن مالک ویلي دي",
-   "glossaryTerms": ["s.name.awf","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.awf",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Awf ibn Malik said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Uwaif ibn Malik said",
+    "chrf": 0.832,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-32.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص165",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 165",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 165",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“Al‑Zuhd”, Imam Ahmad ibn Hanbal, p. 165",
+    "chrf": 0.769,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-33.topic",
    "ar": "الدعاء",
    "tr": "دعا",
-   "glossaryTerms": ["topic.dua"],
+   "glossaryTerms": [
+    "topic.dua"
+   ],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Supplication",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-33.text",
    "ar": "إن دعاء الأخ لأخيه في الله عز وجل يستجاب",
    "tr": "د ورور هغه دعا چې د الله عزوجل لپاره یې د خپل ورور لپاره کوي، قبلېږي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "The prayer a brother makes for his brother for the sake of Allah, Mighty and Majestic, is accepted.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The brother's supplication that he makes for Allah the Almighty for his brother is accepted.",
+    "chrf": 0.495,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-33.sayer",
    "ar": "قال أبو بكر الصديق",
    "tr": "ابو بکر الصديق ویلي دي",
-   "glossaryTerms": ["s.name.abubakr","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.abubakr",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abu Bakr al-Siddiq said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu Bakr al‑Siddiq said",
+    "chrf": 0.788,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-33.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص92",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 92",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 92",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“Al‑Zuhd”, Imam Ahmad ibn Hanbal, p. 92",
+    "chrf": 0.761,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-35.topic",
    "ar": "اغتنام العمر",
    "tr": "د عمر غنیمت ګڼل",
-   "glossaryTerms": ["topic.umr"],
+   "glossaryTerms": [
+    "topic.umr"
+   ],
    "backTranslation": "Making the most of life",
    "status": "draft",
    "reviewer": null,
@@ -156,27 +267,51 @@
    "id": "salaf-35.sayer",
    "ar": "قال عبد الله بن عمر",
    "tr": "عبد الله بن عمر ویلي دي",
-   "glossaryTerms": ["s.name.ibnumar","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnumar",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abdullah ibn Umar said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abdullah ibn Umar said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-35.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص301",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 3، مخ 301",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 301",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“Halayat al‑Awliya”, Abu Naʿim Asbahani, volume 3, p. 301",
+    "chrf": 0.48,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-6.topic",
    "ar": "حسن الخلق",
    "tr": "ښه اخلاق",
-   "glossaryTerms": ["topic.khuluq"],
+   "glossaryTerms": [
+    "topic.khuluq"
+   ],
    "backTranslation": "Good character",
    "status": "draft",
    "reviewer": null,
@@ -188,75 +323,146 @@
    "tr": "ما هېڅکله په غوسه کې داسې خبره نه ده کړې چې له ارامېدو وروسته پرې پښېمانه شوی یم.",
    "glossaryTerms": [],
    "backTranslation": "I have never said in anger such a word that I became regretful of it after calming down.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I have never said anything in anger that I regretted after calming down.",
+    "chrf": 0.68,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-6.sayer",
    "ar": "قال مورق العجلي",
    "tr": "مورق العجلي ویلي دي",
-   "glossaryTerms": ["s.name.muwarriq","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.muwarriq",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Muwarriq al-'Ijli said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Muraq al‑Ajli said",
+    "chrf": 0.36,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-6.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص247",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 247",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 247",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“Al‑Zuhd”, Imam Ahmad ibn Hanbal, p. 247",
+    "chrf": 0.769,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-8.topic",
    "ar": "الشكر",
    "tr": "شکر",
-   "glossaryTerms": ["topic.shukr"],
+   "glossaryTerms": [
+    "topic.shukr"
+   ],
    "backTranslation": "Gratitude",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Gratitude",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-8.text",
    "ar": "إن حقوق الله تعالى أعظم من أن يقوم بها العباد، وإن نعم الله أكثر من أن تحصى، ولكن أصبحوا تائبين وأمسوا تائبين.",
    "tr": "د الله تعالی حقونه تر دې ډېر لوی دي چې بندګان یې پوره کړي، او د الله نعمتونه تر دې ډېر دي چې وشمېرل شي؛ خو تاسو سهار په توبه وکړئ او ماښام په توبه وکړئ.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "The rights of Allah the Exalted are much greater than that servants could fulfil them, and Allah's blessings are more than can be counted; but make your morning with repentance and your evening with repentance.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The rights of Allah the Exalted are so great that the servants can fulfill them, and the blessings of Allah are so many that they can be counted; but you should repent in the morning and repent in the evening.",
+    "chrf": 0.636,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-8.sayer",
    "ar": "قال طلق بن حبيب",
    "tr": "طلق بن حبيب ویلي دي",
-   "glossaryTerms": ["s.name.talq","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.talq",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Talq ibn Habib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Talq ibn Habib said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-8.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص65",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 3، مخ 65",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 65",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "“Halayat al‑Awliya”, Abu Naʿim Asbahani, volume 3, p. 65",
+    "chrf": 0.469,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-31.topic",
    "ar": "الزهد",
    "tr": "زهد",
-   "glossaryTerms": ["topic.zuhd"],
+   "glossaryTerms": [
+    "topic.zuhd"
+   ],
    "backTranslation": "Detachment from the world",
    "status": "draft",
    "reviewer": null,
@@ -266,52 +472,105 @@
    "id": "salaf-31.text",
    "ar": "يسير الدنيا يشغل عن كثير الآخرة",
    "tr": "د دنیا لږه برخه انسان د آخرت له ډېرې برخې څخه بوختوي.",
-   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "glossaryTerms": [
+    "w.akhirah",
+    "w.dunya"
+   ],
    "backTranslation": "A small part of the world keeps a person busy away from a large part of the hereafter.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The little portion of the world occupies a person more than the great portion of the Hereafter.",
+    "chrf": 0.441,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-31.sayer",
    "ar": "قال أبو حازم سلمة بن دينار",
    "tr": "ابو حازم سلمه بن دينار ویلي دي",
-   "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.abuhazim",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu Hazim Salma bin Dinar said",
+    "chrf": 0.689,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-31.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج3، ص230",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 3، مخ 230",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 3, p. 230",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Halieh al-Awliya\", Abu Na'im Asbahani, volume 3, page 230",
+    "chrf": 0.435,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-31.explain",
    "ar": "قال أبو حازم، في تمام قوله: «فإنك تجد الرجل يشغل نفسه بهم غيره؛ حتى لهو أشد اهتماما من صاحب الهم بهم نفسه»",
    "tr": "ابو حازم، د خپلې وینا په دوام کې ویلي دي: «ځکه چې ته به داسې څوک ومومې چې ځان د بل په اندېښنه بوخت کړي، تر دې چې د هغې اندېښنې له خاوند څخه هم ډېر پرې خواشینی وي.»",
    "quoteTr": "ځکه چې ته به داسې څوک ومومې چې ځان د بل په اندېښنه بوخت کړي، تر دې چې د هغې اندېښنې له خاوند څخه هم ډېر پرې خواشینی وي.",
-   "glossaryTerms": ["c.others","s.name.abuhazimcont","tpl.saidGrade","tpl.salafExplain"],
+   "glossaryTerms": [
+    "c.others",
+    "s.name.abuhazimcont",
+    "tpl.saidGrade",
+    "tpl.salafExplain"
+   ],
    "backTranslation": "Abu Hazim, continuing his words said: “Because you will find someone who busies himself with another's worry, so that he is even more troubled by it than the owner of that worry.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu Hazim, in the continuation of his speech, said: \"Since you will find such a person who occupies himself with another’s concern, so that his concern for her is even more sorrowful than that of the husband.\"",
+    "chrf": 0.403,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-10.topic",
    "ar": "حفظ اللسان",
    "tr": "د ژبې ساتنه",
-   "glossaryTerms": ["topic.lisan"],
+   "glossaryTerms": [
+    "topic.lisan"
+   ],
    "backTranslation": "Guarding the tongue",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Preservation of the language",
+    "chrf": 0.212,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-10.text",
@@ -319,35 +578,66 @@
    "tr": "ما شل کاله د چوپتیا تمرین وکړ، خو بیا هم مې په هغې کې هغه څه ترلاسه نه کړل چې غوښتل مې.",
    "glossaryTerms": [],
    "backTranslation": "I practised silence for twenty years, but still did not attain in it what I wanted.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I practiced silence for twenty years, but still I did not obtain in it what I wanted.",
+    "chrf": 0.569,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-10.sayer",
    "ar": "قال عبد الله بن أبي زكريا",
    "tr": "عبد الله بن ابي زکريا ویلي دي",
-   "glossaryTerms": ["s.name.ibnabizakariyya","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnabizakariyya",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abdullah ibn Abi Zakariyya said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abdullah bin Abi Zakaria said",
+    "chrf": 0.644,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-10.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج5، ص149",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 5، مخ 149",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 5, p. 149",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Halieh al-Awliya\", Abu Na'im Asbahani, volume 5, page 149",
+    "chrf": 0.435,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-11.topic",
    "ar": "اغتنام العمر",
    "tr": "د عمر غنیمت ګڼل",
-   "glossaryTerms": ["topic.umr"],
+   "glossaryTerms": [
+    "topic.umr"
+   ],
    "backTranslation": "Making the most of life",
    "status": "draft",
    "reviewer": null,
@@ -357,37 +647,71 @@
    "id": "salaf-11.text",
    "ar": "عافانا الله وإياك من السوء كله، يا أخي إن الدنيا غمها لا يفنى، وفرحها لا يدوم، وفكرها لا ينقضي، فاعمل لنفسك حتى تنجو ولا تتوان فتعطب، والسلام.",
    "tr": "الله دې موږ او تا له هر بد څخه وساتي. ای زما وروره، د دنیا غم نه ختمېږي، خوښي یې نه پاتې کېږي، او اندېښنې یې پای ته نه رسېږي. نو د ځان لپاره عمل وکړه چې نجات ومومې، او سستي مه کوه چې هلاک شې. والسلام.",
-   "glossaryTerms": ["w.allah","w.dunya"],
+   "glossaryTerms": [
+    "w.allah",
+    "w.dunya"
+   ],
    "backTranslation": "May Allah keep us and you from every evil. O my brother, the grief of the world does not end, its happiness does not remain, and its worries do not come to an end. So act for yourself so that you find salvation, and do not be lazy so that you perish. Peace.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "May Allah keep us and you from every evil. O my brother, the sorrows of the world never end, happiness does not remain, and worries never cease. So act for yourself to find salvation, and do not be lazy lest you be destroyed. Peace.",
+    "chrf": 0.524,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-11.sayer",
    "ar": "قال سفيان الثوري",
    "tr": "سفيان الثوري ویلي دي",
-   "glossaryTerms": ["s.name.thawri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.thawri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Sufyan al-Thawri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sufyan al-Thawri said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-11.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج7، ص5",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 7، مخ 5",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 7, p. 5",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Halieh al-Awliya\", Abu Na'im Asbahani, volume 7, page 5",
+    "chrf": 0.436,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-12.topic",
    "ar": "حسن الخلق",
    "tr": "ښه اخلاق",
-   "glossaryTerms": ["topic.khuluq"],
+   "glossaryTerms": [
+    "topic.khuluq"
+   ],
    "backTranslation": "Good character",
    "status": "draft",
    "reviewer": null,
@@ -399,39 +723,77 @@
    "tr": "ویل کېدل: د پیغمبرانو او د پاکو زړونو لرونکو غوره شویو نېکانو په اخلاقو کې درې ځانګړتیاوې دي: زغم، نه بېړه کول، او د شپې له لمانځه څخه برخه.",
    "glossaryTerms": [],
    "backTranslation": "It used to be said: among the morals of the prophets and the chosen righteous with pure hearts there are three traits: forbearance, not hurrying, and a share of the night prayer.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "It is said: In the morals of the prophets and the chosen righteous of pure hearts there are three characteristics: patience, not being hasty, and participation in the night prayer.",
+    "chrf": 0.421,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-12.sayer",
    "ar": "قال الفضيل بن عياض",
    "tr": "الفضيل بن عياض ویلي دي",
-   "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.fudayl",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al-Fudayl bin Iyad said",
+    "chrf": 0.747,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-12.source",
    "ar": "«حلية الأولياء» لأبي نعيم الأصبهاني، ج8، ص95",
    "tr": "«حليه الاولياء»، ابو نعیم اصبهاني، ټوک 8، مخ 95",
-   "glossaryTerms": ["s.author.abunuaym","s.book.hilyah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.abunuaym",
+    "s.book.hilyah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Hilyat al-Awliya'” by Abu Nu'aym al-Asbahani, vol. 8, p. 95",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Halieh al-Awliya\", Abu Na'im Asbahani, volume 8, page 95",
+    "chrf": 0.434,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-13.topic",
    "ar": "الصلاة",
    "tr": "لمونځ",
-   "glossaryTerms": ["topic.salah"],
+   "glossaryTerms": [
+    "topic.salah"
+   ],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Prayer",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-13.text",
@@ -439,35 +801,66 @@
    "tr": "تر څو چې په لمانځه کې یې، د پاچا دروازه ټکوې، او څوک چې د پاچا دروازه وټکوي، ورته پرانیستل کېږي.",
    "glossaryTerms": [],
    "backTranslation": "As long as you are in prayer, you are knocking on the King's door, and whoever knocks on the King's door, it is opened for him.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "As long as you knock the king's door in prayer, and whoever knocks the king's door, it will be opened for him.",
+    "chrf": 0.55,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-13.sayer",
    "ar": "قال عبد الله بن مسعود",
    "tr": "عبد الله بن مسعود ویلي دي",
-   "glossaryTerms": ["s.name.ibnmasud","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnmasud",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abdullah ibn Mas'ud said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abdullah bin Mas'ud said",
+    "chrf": 0.762,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-13.source",
    "ar": "«صفة الصفوة» لابن الجوزي، ج1، ص156",
    "tr": "«صفه الصفوه»، ابن الجوزي، ټوک 1، مخ 156",
-   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnjawzi",
+    "s.book.safwah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 156",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Safhat al-Safwah\", Ibn al-Jawzi, volume 1, page 156",
+    "chrf": 0.588,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-14.topic",
    "ar": "الهمة",
    "tr": "لوړ همت",
-   "glossaryTerms": ["topic.himmah"],
+   "glossaryTerms": [
+    "topic.himmah"
+   ],
    "backTranslation": "Resolve",
    "status": "draft",
    "reviewer": null,
@@ -477,121 +870,244 @@
    "id": "salaf-14.text",
    "ar": "إن الله عز وجل جعل الجنة ثمنا لأنفسكم فلا تبيعوها بغيرها.",
    "tr": "الله عزوجل جنت ستاسو د نفسونو بیه ګرځولې ده، نو هغه په بل څه مه پلورئ.",
-   "glossaryTerms": ["w.allah","w.jannah"],
+   "glossaryTerms": [
+    "w.allah",
+    "w.jannah"
+   ],
    "backTranslation": "Allah, Mighty and Majestic, has made Paradise the price of your souls, so do not sell them for anything else.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Allah Almighty has made Paradise the price of your souls, so do not sell it for anything else.",
+    "chrf": 0.739,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-14.sayer",
    "ar": "قال محمد بن الحنفية",
    "tr": "محمد بن الحنفيه ویلي دي",
-   "glossaryTerms": ["s.name.ibnhanafiyyah","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnhanafiyyah",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Muhammad ibn al-Hanafiyyah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Muhammad bin al-Hanafi said",
+    "chrf": 0.595,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-14.source",
    "ar": "«صفة الصفوة» لابن الجوزي، ج1، ص344",
    "tr": "«صفه الصفوه»، ابن الجوزي، ټوک 1، مخ 344",
-   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnjawzi",
+    "s.book.safwah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 1, p. 344",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Safhat al-Safwah\", Ibn al-Jawzi, volume 1, page 344",
+    "chrf": 0.588,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-15.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-15.text",
    "ar": "كل ما لا يبتغى به وجه الله عز وجل يضمحل.",
    "tr": "هر هغه څه چې د الله عزوجل د رضا لپاره ونه شي، له منځه ځي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "Everything that is not done for the pleasure of Allah, Mighty and Majestic, goes away.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Anything that is not done for the pleasure of Allah Almighty disappears.",
+    "chrf": 0.435,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-15.sayer",
    "ar": "قال الربيع بن خثيم",
    "tr": "الربيع بن خثيم ویلي دي",
-   "glossaryTerms": ["s.name.rabi","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.rabi",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Rabi' ibn Khuthaym said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al‑Rabiʿ ibn Kuthaym said",
+    "chrf": 0.54,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-15.source",
    "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص35",
    "tr": "«صفه الصفوه»، ابن الجوزي، ټوک 2، مخ 35",
-   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnjawzi",
+    "s.book.safwah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 35",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Safhat al‑Safwah\", Ibn al‑Jawzi, volume 2, page 35",
+    "chrf": 0.408,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-17.topic",
    "ar": "معرفة الله",
    "tr": "د الله پېژندنه",
-   "glossaryTerms": ["topic.marifah"],
+   "glossaryTerms": [
+    "topic.marifah"
+   ],
    "backTranslation": "Knowing Allah",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Knowing God",
+    "chrf": 0.476,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-17.text",
    "ar": "خرج أهل الدنيا من الدنيا ولم يذوقوا أطيب شيء فيها. قالوا: وما هو؟ قال: معرفة الله عز وجل.",
    "tr": "د دنیا خلک له دنیا څخه ووتل او په هغې کې یې تر ټولو خوږ شی ونه څکید. ویې ویل: «هغه څه دی؟» ویې ویل: «د الله عزوجل پېژندنه.»",
-   "glossaryTerms": ["topic.marifah","tpl.saidGrade","w.dunya"],
+   "glossaryTerms": [
+    "topic.marifah",
+    "tpl.saidGrade",
+    "w.dunya"
+   ],
    "backTranslation": "The people of the world left the world and did not taste the sweetest thing in it. They said: “What is it?” He said: “Knowing Allah, Mighty and Majestic.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The people of the world left the world and did not drink the sweetest thing in it. He said: “What is that?” He said: “The knowledge of Allah, the Exalted.”",
+    "chrf": 0.527,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-17.sayer",
    "ar": "قال مالك بن دينار",
    "tr": "مالک بن دينار ویلي دي",
-   "glossaryTerms": ["s.name.malikdinar","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.malikdinar",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Malik ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Malik ibn Dinar said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-17.source",
    "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص167",
    "tr": "«صفه الصفوه»، ابن الجوزي، ټوک 2، مخ 167",
-   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnjawzi",
+    "s.book.safwah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 167",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Safhat al‑Safwah\", Ibn al‑Jawzi, volume 2, page 167",
+    "chrf": 0.41,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-18.topic",
    "ar": "العمل بالعلم",
    "tr": "پر علم عمل",
-   "glossaryTerms": ["topic.amal"],
+   "glossaryTerms": [
+    "topic.amal"
+   ],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Act upon knowledge",
+    "chrf": 0.651,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-18.text",
@@ -599,45 +1115,85 @@
    "tr": "موږ خپلې خبرې د ګرامر له مخې سمې کړې نو تېروتنه نه کوو، خو په عملونو کې مو تېروتنه وکړه او هغه نه سموو.",
    "glossaryTerms": [],
    "backTranslation": "We made our speech correct according to grammar so we do not err, but in deeds we erred and do not correct them.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "We have corrected our words according to grammar so we do not make mistakes, but we made a mistake in actions and we do not correct it.",
+    "chrf": 0.423,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-18.sayer",
    "ar": "قال إبراهيم بن أدهم",
    "tr": "ابراهيم بن ادهم ویلي دي",
-   "glossaryTerms": ["s.name.ibrahimadham","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibrahimadham",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Ibrahim ibn Adham said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ibrahim ibn Adham said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-18.source",
    "ar": "«صفة الصفوة» لابن الجوزي، ج2، ص337",
    "tr": "«صفه الصفوه»، ابن الجوزي، ټوک 2، مخ 337",
-   "glossaryTerms": ["s.author.ibnjawzi","s.book.safwah","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnjawzi",
+    "s.book.safwah",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Sifat al-Safwah” by Ibn al-Jawzi, vol. 2, p. 337",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Safhat al‑Safwah\", Ibn al‑Jawzi, volume 2, page 337",
+    "chrf": 0.41,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-36.topic",
    "ar": "التحذير من العُجب",
    "tr": "له ځان خوښۍ څخه خبرداری",
-   "glossaryTerms": ["topic.ujb"],
+   "glossaryTerms": [
+    "topic.ujb"
+   ],
    "backTranslation": "A warning against self-admiration",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Warning against self‑pleasure",
+    "chrf": 0.586,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-36.text",
    "ar": "بحسب الرجل من العلم أن يخشى الله عز وجل، وبحسب الرجل من الجهل أن يُعجَب بعلمه",
    "tr": "د انسان د عالم کېدو لپاره همدومره بس دي چې له الله عزوجل څخه ووېرېږي، او د انسان د جاهل کېدو لپاره همدومره بس دي چې په خپل علم مغرور شي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "For a person's being a scholar it is enough that he fears Allah, Mighty and Majestic, and for a person's being ignorant it is enough that he is conceited about his own knowledge.",
    "status": "draft",
    "reviewer": null,
@@ -647,27 +1203,51 @@
    "id": "salaf-36.sayer",
    "ar": "قال مسروق بن الأجدع",
    "tr": "مسروق بن الاجدع ویلي دي",
-   "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.masruq",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Masruq ibn al‑Ajdaʿ said",
+    "chrf": 0.622,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-36.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص282",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 282",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 282",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al‑Zuhd\", Imam Ahmad ibn Hanbal, page 282",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-20.topic",
    "ar": "حسن الخلق",
    "tr": "ښه اخلاق",
-   "glossaryTerms": ["topic.khuluq"],
+   "glossaryTerms": [
+    "topic.khuluq"
+   ],
    "backTranslation": "Good character",
    "status": "draft",
    "reviewer": null,
@@ -677,41 +1257,81 @@
    "id": "salaf-20.text",
    "ar": "أما بعد، فإنه من أكثر ذكر الموت، رضي من الدنيا باليسير، ومن عد كلامه من عمله، قل كلامه إلا فيما ينفعه، والسلام.",
    "tr": "اما بعد: څوک چې مرګ ډېر یادوي، د دنیا په لږه برخه راضي کېږي، او څوک چې خپلې خبرې د خپل عمل برخه وګڼي، لږې خبرې کوي، پرته له هغه څه چې ګټه ورته رسوي. والسلام.",
-   "glossaryTerms": ["w.dunya"],
+   "glossaryTerms": [
+    "w.dunya"
+   ],
    "backTranslation": "As for what follows: whoever remembers death a lot becomes content with a small portion of the world, and whoever considers his speech part of his deeds speaks little, except for what brings him benefit. Peace.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Afterwards: Whoever remembers death often is satisfied with a small portion of the world, and whoever counts his words as part of his deeds speaks little, except that which benefits him. Peace.",
+    "chrf": 0.713,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-20.sayer",
    "ar": "قال عمر بن عبد العزيز",
    "tr": "عمر بن عبد العزيز ویلي دي",
-   "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.umarabdulaziz",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Umar ibn Abd al‑Aziz said",
+    "chrf": 0.801,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-20.source",
    "ar": "«سير أعلام النبلاء» للذهبي، ج5، ص133",
    "tr": "«سير اعلام النبلاء»، ذهبي، ټوک 5، مخ 133",
-   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.dhahabi",
+    "s.book.siyar",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 5, p. 133",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Sirat al‑ʿAlam al‑Nubala'\", Dhahabi, volume 5, page 133",
+    "chrf": 0.427,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-21.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-21.text",
@@ -719,39 +1339,77 @@
    "tr": "ډېر کوچني عملونه دي چې نیت یې لوی کوي، او ډېر لوی عملونه دي چې نیت یې کوچني کوي.",
    "glossaryTerms": [],
    "backTranslation": "There are many small deeds that the intention makes big, and many big deeds that the intention makes small.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "There are many small deeds that enlarge the intention, and many large deeds that diminish the intention.",
+    "chrf": 0.462,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-21.sayer",
    "ar": "قال عبد الله بن المبارك",
    "tr": "عبد الله بن المبارک ویلي دي",
-   "glossaryTerms": ["s.name.ibnmubarak","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnmubarak",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abdullah ibn al-Mubarak said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abdullah ibn al‑Mubarak said",
+    "chrf": 0.838,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-21.source",
    "ar": "«سير أعلام النبلاء» للذهبي، ج8، ص400",
    "tr": "«سير اعلام النبلاء»، ذهبي، ټوک 8، مخ 400",
-   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.dhahabi",
+    "s.book.siyar",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 8, p. 400",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Sirat al‑ʿAlam al‑Nubala'\", Dhahabi, volume 8, page 400",
+    "chrf": 0.427,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-24.topic",
    "ar": "الدعاء",
    "tr": "دعا",
-   "glossaryTerms": ["topic.dua"],
+   "glossaryTerms": [
+    "topic.dua"
+   ],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Supplication",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-24.text",
@@ -759,45 +1417,85 @@
    "tr": "د دعا قبلېدل ځنډني مه ګڼه، په داسې حال کې چې تا پخپله د هغې لاره په ګناهونو بنده کړې ده.",
    "glossaryTerms": [],
    "backTranslation": "Do not consider the acceptance of prayer delayed, while you yourself have closed its road with sins.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Do not count the acceptance of supplication as delayed, while you yourself have blocked its way with sins.",
+    "chrf": 0.492,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-24.sayer",
    "ar": "قال يحيى بن معاذ الرازي",
    "tr": "يحيی بن معاذ الرازي ویلي دي",
-   "glossaryTerms": ["s.name.yahyamuadh","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.yahyamuadh",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Yahya ibn Mu'adh al-Razi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Yahya ibn Muʿadh al‑Razi said",
+    "chrf": 0.675,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-24.source",
    "ar": "«سير أعلام النبلاء» للذهبي، ج13، ص15",
    "tr": "«سير اعلام النبلاء»، ذهبي، ټوک 13، مخ 15",
-   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.dhahabi",
+    "s.book.siyar",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 13, p. 15",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Siyar al-A'lam an-Nubala\", Dhahabi, volume 13, page 15",
+    "chrf": 0.516,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-37.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-37.text",
    "ar": "﴿وتبتل إليه تبتيلا﴾ [المزمل: ٨] قال: أخلص النية إخلاصا",
    "tr": "«وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا» [المزمل: 8]: ویې ویل: نیت بشپړ خالص کړه.",
-   "glossaryTerms": ["tpl.saidGrade"],
+   "glossaryTerms": [
+    "tpl.saidGrade"
+   ],
    "backTranslation": "“وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا” [Al-Muzzammil: 8]: he said: make the intention completely pure.",
    "partialAyahQuotes": [
     {
@@ -813,39 +1511,77 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"And turn to Him in complete devotion\" [Al-Muzzammil: 8]: He said: Make the intention completely pure.",
+    "chrf": 0.451,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-37.sayer",
    "ar": "قال مجاهد بن جبر",
    "tr": "مجاهد بن جبر ویلي دي",
-   "glossaryTerms": ["s.name.mujahid","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.mujahid",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Mujahid ibn Jabr said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mujahid ibn Jabr said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-37.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص176",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 176",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 176",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Zuhd\", Imam Ahmad ibn Hanbal, page 176",
+    "chrf": 0.698,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-25.topic",
    "ar": "الدعاء",
    "tr": "دعا",
-   "glossaryTerms": ["topic.dua"],
+   "glossaryTerms": [
+    "topic.dua"
+   ],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Supplication",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-25.text",
@@ -853,50 +1589,99 @@
    "tr": "ای الله، له موږ راضي شه؛ او که له موږ راضي نه یې، نو موږ ته بخښنه وکړه.",
    "glossaryTerms": [],
    "backTranslation": "O Allah, be pleased with us; and if You are not pleased with us, then grant us pardon.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "O Allah, be pleased with us; and if you are not pleased with us, then forgive us.",
+    "chrf": 0.872,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-25.sayer",
    "ar": "قال مطرف بن عبد الله",
    "tr": "مطرف بن عبد الله ویلي دي",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.mutarrif",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mutarrif ibn Abdullah said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-25.source",
    "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص206",
    "tr": "«لطائف المعارف»، ابن رجب حنبلي، مخ 206",
-   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnrajab",
+    "s.book.lataif",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 206",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Lata'if al-Ma'arif\", Ibn Rajab Hanbali, page 206",
+    "chrf": 0.652,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-25.explain",
    "ar": "قال ابن رجب: «من عظمت ذنوبه في نفسه لم يطمع في الرضا وكان غاية أمله أن يطمع في العفو ومن كملت معرفته لم ير نفسه إلا في هذه المنزلة»",
    "tr": "ابن رجب ویلي دي: «چا چې ګناهونه یې په خپله سترګه لوی وي، د رضا هیله نه کوي، د هیلې پوله یې بخښنه ده؛ او د چا چې (د الله) پېژندنه بشپړه وي، ځان پرته له دې مقام نه ویني.»",
    "quoteTr": "چا چې ګناهونه یې په خپله سترګه لوی وي، د رضا هیله نه کوي، د هیلې پوله یې بخښنه ده؛ او د چا چې (د الله) پېژندنه بشپړه وي، ځان پرته له دې مقام نه ویني.",
-   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "glossaryTerms": [
+    "s.name.ibnrajab",
+    "tpl.saidGrade",
+    "tpl.salafExplain"
+   ],
    "backTranslation": "Ibn Rajab said: “Whoever's sins are big in his own eye does not hope for pleasure, the limit of his hope is pardon; and whoever's knowing (of Allah) is complete does not see himself except at this station.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ibn Rajab said: \"Whoever's sins appear great in his own eyes, does not hope for satisfaction, his hope's limit is forgiveness; and whoever's (God's) knowledge is complete, does not see himself without this rank.\"",
+    "chrf": 0.512,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-23.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-23.text",
@@ -904,36 +1689,67 @@
    "tr": "ما غوښتل چې خلک دا علم —یعنې د هغه کتابونه— زده کړي او له هغې څخه هېڅ شی ما ته منسوب نه شي.",
    "glossaryTerms": [],
    "backTranslation": "I wanted people to learn this knowledge —that is, his books— and that nothing of it be attributed to me.",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
    "mark": "machine",
-   "glossTr": "—یعنې د هغه کتابونه—"
+   "glossTr": "—یعنې د هغه کتابونه—",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I wanted people to learn this knowledge — i.e., those books — and that nothing be attributed to me from it.",
+    "chrf": 0.505,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-23.sayer",
    "ar": "قال الشافعي",
    "tr": "الشافعي ویلي دي",
-   "glossaryTerms": ["s.name.shafii","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.shafii",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Shafi'i said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al-Shafi'i said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-23.source",
    "ar": "«سير أعلام النبلاء» للذهبي، ج10، ص29",
    "tr": "«سير اعلام النبلاء»، ذهبي، ټوک 10، مخ 29",
-   "glossaryTerms": ["s.author.dhahabi","s.book.siyar","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.dhahabi",
+    "s.book.siyar",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“Siyar A'lam al-Nubala'” by al-Dhahabi, vol. 10, p. 29",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Siyar al-A'lam an-Nubala\", Dhahabi, volume 10, page 29",
+    "chrf": 0.516,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-28.topic",
    "ar": "الهمة",
    "tr": "لوړ همت",
-   "glossaryTerms": ["topic.himmah"],
+   "glossaryTerms": [
+    "topic.himmah"
+   ],
    "backTranslation": "Resolve",
    "status": "draft",
    "reviewer": null,
@@ -943,7 +1759,9 @@
    "id": "salaf-28.text",
    "ar": "إن استطعت أن لا يسبقك إلى الله أحد فافعل",
    "tr": "که ته وکولی شې چې د الله پر لور په تګ کې هېڅوک له تا مخکې نه شي، نو داسې وکړه.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "If you can do it that no one gets ahead of you in going towards Allah, then do so.",
    "status": "draft",
    "reviewer": null,
@@ -953,31 +1771,62 @@
    "id": "salaf-28.sayer",
    "ar": "قال وهيب بن الورد",
    "tr": "وهيب بن الورد ویلي دي",
-   "glossaryTerms": ["s.name.wuhayb","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.wuhayb",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Wuhayb ibn al-Ward said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Wahb ibn al-Ward said",
+    "chrf": 0.754,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-28.source",
    "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص244",
    "tr": "«لطائف المعارف»، ابن رجب حنبلي، مخ 244",
-   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnrajab",
+    "s.book.lataif",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 244",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Lata'if al-Ma'arif\", Ibn Rajab Hanbali, page 244",
+    "chrf": 0.652,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-26.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-26.text",
@@ -985,50 +1834,99 @@
    "tr": "ما هغوی ولیدل چې په نېکو عملونو کې یې هڅې کولې، او کله چې به یې ترسره کړل، اندېښنه به پرې راغله: ایا له دوی به قبول شي که نه.",
    "glossaryTerms": [],
    "backTranslation": "I saw them striving in good deeds, and when they had performed them, worry would come upon them: will it be accepted from them or not.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I saw them who strived in good deeds, and when they performed them, anxiety came upon them: whether they would be accepted or not.",
+    "chrf": 0.52,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-26.sayer",
    "ar": "قال عبد العزيز بن أبي رواد",
    "tr": "عبد العزيز بن ابي رواد ویلي دي",
-   "glossaryTerms": ["s.name.ibnabirawwad","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnabirawwad",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abd al-Aziz ibn Abi Rawwad said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abdul Aziz ibn Abi Ruwad said",
+    "chrf": 0.601,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-26.source",
    "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص209",
    "tr": "«لطائف المعارف»، ابن رجب حنبلي، مخ 209",
-   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnrajab",
+    "s.book.lataif",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 209",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Lata'if al-Ma'arif\", Ibn Rajab Hanbali, page 209",
+    "chrf": 0.652,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-26.explain",
    "ar": "قال ابن رجب: «كان السلف الصالح يجتهدون في إتمام العمل وإكماله وإتقانه ثم يهتمون بعد ذلك بقبوله ويخافون من رده»",
    "tr": "ابن رجب ویلي دي: «نېکو سلفو هڅه کوله چې عمل بشپړ، کامل او ښه ترسره کړي، بیا به یې وروسته د هغه د قبلېدو اندېښنه کوله او له ردېدو یې وېرېدل.»",
    "quoteTr": "نېکو سلفو هڅه کوله چې عمل بشپړ، کامل او ښه ترسره کړي، بیا به یې وروسته د هغه د قبلېدو اندېښنه کوله او له ردېدو یې وېرېدل.",
-   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "glossaryTerms": [
+    "s.name.ibnrajab",
+    "tpl.saidGrade",
+    "tpl.salafExplain"
+   ],
    "backTranslation": "Ibn Rajab said: “The righteous predecessors strove to perform the deed completely, perfectly and well, then afterwards they would worry about its acceptance and fear its rejection.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ibn Rajab said: \"The good predecessors tried to perform the act completely, perfectly and well, then later they worried about its acceptance and feared rejection.\"",
+    "chrf": 0.484,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-29.topic",
    "ar": "الصلاة",
    "tr": "لمونځ",
-   "glossaryTerms": ["topic.salah"],
+   "glossaryTerms": [
+    "topic.salah"
+   ],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Prayer",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-29.text",
@@ -1044,42 +1942,86 @@
    "id": "salaf-29.sayer",
    "ar": "قال أبو سليمان الداراني",
    "tr": "ابو سليمان الداراني ویلي دي",
-   "glossaryTerms": ["s.name.darani","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.darani",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abu Sulayman al-Darani said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu Suleiman al-Darani said",
+    "chrf": 0.783,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-29.source",
    "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص324",
    "tr": "«لطائف المعارف»، ابن رجب حنبلي، مخ 324",
-   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnrajab",
+    "s.book.lataif",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 324",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Lataif al-Ma'arif’, Ibn Rajab Hanbali, p. 324",
+    "chrf": 0.649,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-29.explain",
    "ar": "قال ابن رجب: «فإن الله تعالى يعجل لأوليائه وأهل طاعته من نفحات نعيم الجنة وروحها ما يجدونه ويشهدونه بقلوبهم مما لا يحيط به عبارة ولا تحصره إشارة»",
    "tr": "ابن رجب ویلي دي: «ځکه چې الله تعالی خپلو دوستانو او خپلو اطاعت کوونکو ته د جنت د نعمتونو او ارامۍ نسیم مخکې ورکوي، چې هغه په خپلو زړونو مومي او ویني، هغه څه چې نه یې الفاظ احاطه کولی شي او نه یې اشاره محدودولی شي.»",
    "quoteTr": "ځکه چې الله تعالی خپلو دوستانو او خپلو اطاعت کوونکو ته د جنت د نعمتونو او ارامۍ نسیم مخکې ورکوي، چې هغه په خپلو زړونو مومي او ویني، هغه څه چې نه یې الفاظ احاطه کولی شي او نه یې اشاره محدودولی شي.",
-   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain","w.allah","w.jannah"],
+   "glossaryTerms": [
+    "s.name.ibnrajab",
+    "tpl.saidGrade",
+    "tpl.salafExplain",
+    "w.allah",
+    "w.jannah"
+   ],
    "backTranslation": "Ibn Rajab said: “Because Allah the Exalted gives in advance to His friends and those who obey Him a breeze of the blessings and comfort of Paradise, which they find and see with their hearts, something that neither words can encompass nor a sign limit.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ibn Rajab said: ‘Because Allah the Exalted gives in advance to His friends and His obedient ones the breeze of the blessings and tranquility of Paradise, which they find and see in their hearts, that which neither words can encompass nor can any indication limit.’",
+    "chrf": 0.559,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-30.topic",
    "ar": "العمل بالعلم",
    "tr": "پر علم عمل",
-   "glossaryTerms": ["topic.amal"],
+   "glossaryTerms": [
+    "topic.amal"
+   ],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "On knowledge, action",
+    "chrf": 0.685,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-30.text",
@@ -1087,90 +2029,179 @@
    "tr": "علماء ډېر دي، خو حکیمان لږ دي.",
    "glossaryTerms": [],
    "backTranslation": "Scholars are many, but the wise are few.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Scholars are many, but wise ones are few.",
+    "chrf": 0.486,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-30.sayer",
    "ar": "قال الفضيل بن عياض",
    "tr": "الفضيل بن عياض ویلي دي",
-   "glossaryTerms": ["s.name.fudayl","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.fudayl",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Fudayl ibn Iyad said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al-Fudayl ibn Iyad said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-30.source",
    "ar": "«لطائف المعارف» لابن رجب الحنبلي، ص84",
    "tr": "«لطائف المعارف»، ابن رجب حنبلي، مخ 84",
-   "glossaryTerms": ["s.author.ibnrajab","s.book.lataif","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnrajab",
+    "s.book.lataif",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“Lata'if al-Ma'arif” by Ibn Rajab al-Hanbali, p. 84",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Lataif al-Ma'arif’, Ibn Rajab Hanbali, p. 84",
+    "chrf": 0.64,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-30.explain",
    "ar": "قال ابن رجب: «فالحكمة هي العلم النافع الذي يتبعه العمل الصالح وهو نور يقذف في القلب يفهم بها معنى العلم المنزل من السماء ويحض على اتباعه والعمل به»",
    "tr": "ابن رجب ویلي دي: «حکمت هغه ګټور علم دی چې نېک عمل یې پسې راځي؛ دا یوه رڼا ده چې په زړه کې اچول کېږي، چې په هغې سره له اسمان څخه د نازل شوي علم مانا پوهېدل کېږي، او د هغې پیروي او پر هغې عمل ته هڅوي.»",
    "quoteTr": "حکمت هغه ګټور علم دی چې نېک عمل یې پسې راځي؛ دا یوه رڼا ده چې په زړه کې اچول کېږي، چې په هغې سره له اسمان څخه د نازل شوي علم مانا پوهېدل کېږي، او د هغې پیروي او پر هغې عمل ته هڅوي.",
-   "glossaryTerms": ["s.name.ibnrajab","tpl.saidGrade","tpl.salafExplain"],
+   "glossaryTerms": [
+    "s.name.ibnrajab",
+    "tpl.saidGrade",
+    "tpl.salafExplain"
+   ],
    "backTranslation": "Ibn Rajab said: “Wisdom is that beneficial knowledge after which good deeds come; it is a light that is placed in the heart, by which the meaning of the knowledge sent down from heaven is understood, and it encourages following it and acting on it.”",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ibn Rajab said: ‘Wisdom is that useful knowledge which is followed by good deeds; it is a light that is placed in the heart, through which the meaning of the revealed knowledge from the heavens is understood, and it encourages its follow-up and action upon it.’",
+    "chrf": 0.535,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-38.topic",
    "ar": "الأخوة",
    "tr": "ورورولي",
-   "glossaryTerms": ["topic.ukhuwwah"],
+   "glossaryTerms": [
+    "topic.ukhuwwah"
+   ],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Brotherhood",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-38.text",
    "ar": "أخ لك لقيك ذكرك حظك من الله خير لك من أخ كلما لقيك وضع في فيك دينارا",
    "tr": "هغه ورور چې درسره ووینې او د الله په وړاندې دې برخه در یاده کړي، ستا لپاره له هغه ورور څخه غوره دی چې هر ځل درسره وویني، په خوله کې دې یو دینار کېږدي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "The brother who meets you and reminds you of your share with Allah is better for you than the brother who, every time he sees you, puts a dinar in your mouth.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The brother who sees you and reminds you of your share before Allah is better for you than that brother who sees you every time and puts a dinar in your mouth.",
+    "chrf": 0.703,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-38.sayer",
    "ar": "قال بلال بن سعد",
    "tr": "بلال بن سعد ویلي دي",
-   "glossaryTerms": ["s.name.bilal","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.bilal",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Bilal ibn Sa'd said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Bilal ibn Sa'd said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-38.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص312",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 312",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 312",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd’, Imam Ahmad ibn Hanbal, p. 312",
+    "chrf": 0.802,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-39.topic",
    "ar": "العمل بالعلم",
    "tr": "پر علم عمل",
-   "glossaryTerms": ["topic.amal"],
+   "glossaryTerms": [
+    "topic.amal"
+   ],
    "backTranslation": "Acting on knowledge",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "On knowledge, action",
+    "chrf": 0.685,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-39.text",
@@ -1178,39 +2209,77 @@
    "tr": "کله چې د خیر کومه خبره واورې، پر هغې عمل وکړه، که څه هم یو ځل وي؛ د هغې له اهلو څخه به شې.",
    "glossaryTerms": [],
    "backTranslation": "When you hear some word of good, act on it, even if it is once; you will become one of its people.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "When you hear any word of good, act upon it, even if only once; you will become among its deserving ones.",
+    "chrf": 0.621,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-39.sayer",
    "ar": "قال عمرو بن قيس الملائي",
    "tr": "عمرو بن قیس الملائي ویلي دي",
-   "glossaryTerms": ["s.name.amrqays","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.amrqays",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Amr ibn Qays al-Mula'i said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Amr ibn Qays al-Malāʾī said",
+    "chrf": 0.648,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-39.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص223",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 223",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 223",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd’, Imam Ahmad ibn Hanbal, p. 223",
+    "chrf": 0.802,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-41.topic",
    "ar": "التواضع",
    "tr": "تواضع",
-   "glossaryTerms": ["topic.tawadu"],
+   "glossaryTerms": [
+    "topic.tawadu"
+   ],
    "backTranslation": "Humility",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Humility",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-41.text",
@@ -1218,39 +2287,77 @@
    "tr": "ما داسې خلک لیدلي چې له هغوی یو سړی به له خلکو سره کېناست او هغوی به ګڼل چې هغه له خبرو عاجز دی، حال دا چې په هغه کې هېڅ عجز نه و؛ هغه په رښتیا د دین ژوره پوهه لرونکی فقیه و.",
    "glossaryTerms": [],
    "backTranslation": "I have seen people of whom a man would sit with others and they would think he was unable to speak, while there was no inability in him; he truly was a faqih with deep understanding of the religion.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I have seen such people that among them a man would sit with the people and they would think that he was shy of speech, whereas there was no shyness in him; he was truly a jurist possessing deep knowledge of the religion.",
+    "chrf": 0.529,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-41.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri said",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-41.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص211",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 211",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 211",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd’, Imam Ahmad ibn Hanbal, p. 211",
+    "chrf": 0.802,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-44.topic",
    "ar": "الصلاة",
    "tr": "لمونځ",
-   "glossaryTerms": ["topic.salah"],
+   "glossaryTerms": [
+    "topic.salah"
+   ],
    "backTranslation": "Prayer",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Prayer",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-44.text",
@@ -1258,35 +2365,66 @@
    "tr": "دېرش کاله کېږي چې مؤذن اذان نه دی کړی مګر دا چې زه په جومات کې وم.",
    "glossaryTerms": [],
    "backTranslation": "For thirty years the muezzin has not called the adhan except that I was in the mosque.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "It has been thirty years since the muezzin has not called the adhan except when I was in the mosque.",
+    "chrf": 0.494,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-44.sayer",
    "ar": "قال سعيد بن المسيب",
    "tr": "سعید بن المسیب ویلي دي",
-   "glossaryTerms": ["s.name.ibnmusayyib","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnmusayyib",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Sa'id ibn al-Musayyib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sa'id ibn al-Musayyib said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-44.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص310",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 310",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 310",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd’, Imam Ahmad ibn Hanbal, p. 310",
+    "chrf": 0.802,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-43.topic",
    "ar": "السر والعلانية",
    "tr": "پټ او ښکاره",
-   "glossaryTerms": ["topic.sirr"],
+   "glossaryTerms": [
+    "topic.sirr"
+   ],
    "backTranslation": "The hidden and the open",
    "status": "draft",
    "reviewer": null,
@@ -1298,79 +2436,158 @@
    "tr": "ای د آدم زویه، ته خبرې او عملونه لرې، پټ او ښکاره لرې. ستا عمل ستا لپاره له خبرو څخه ډېر مهم دی، او ستا پټ ستا لپاره له ښکاره څخه ډېر مهم دی.",
    "glossaryTerms": [],
    "backTranslation": "O son of Adam, you have words and deeds, you have the hidden and the open. Your deeds are more important for you than your words, and your hidden is more important for you than your open.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "O son of Adam, you have words and deeds, hidden and apparent. Your deed is more important to you than words, and your hidden (thing) is more important to you than the apparent.",
+    "chrf": 0.488,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-43.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri said",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-43.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص228",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 228",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 228",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 228",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-46.topic",
    "ar": "التوكل",
    "tr": "توکل",
-   "glossaryTerms": ["topic.tawakkul"],
+   "glossaryTerms": [
+    "topic.tawakkul"
+   ],
    "backTranslation": "Reliance (on Allah)",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Reliance",
+    "chrf": 0.485,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-46.text",
    "ar": "التوكل على الله عز وجل جماع الإيمان",
    "tr": "پر الله عزوجل توکل د ټول ایمان راټولوونکی دی.",
-   "glossaryTerms": ["topic.tawakkul","w.allah"],
+   "glossaryTerms": [
+    "topic.tawakkul",
+    "w.allah"
+   ],
    "backTranslation": "Reliance on Allah the Mighty and Majestic is what gathers all of faith.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Reliance on Allah the Almighty is the gatherer of all faith.",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-46.sayer",
    "ar": "قال سعيد بن جبير",
    "tr": "سعید بن جبیر ویلي دي",
-   "glossaryTerms": ["s.name.ibnjubayr","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnjubayr",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Sa'id ibn Jubayr said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sa‘id ibn Jubayr said",
+    "chrf": 0.832,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-46.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص19",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 19",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 19",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 19",
+    "chrf": 0.631,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-47.topic",
    "ar": "الأخوة",
    "tr": "ورورولي",
-   "glossaryTerms": ["topic.ukhuwwah"],
+   "glossaryTerms": [
+    "topic.ukhuwwah"
+   ],
    "backTranslation": "Brotherhood",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Brotherhood",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-47.text",
@@ -1378,39 +2595,77 @@
    "tr": "خپل ورور ته په هغه څه درناوی مه کوه چې هغه یې نه خوښوي.",
    "glossaryTerms": [],
    "backTranslation": "Do not honor your brother with what he does not like.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Do not respect your brother for that which he does not like.",
+    "chrf": 0.434,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-47.sayer",
    "ar": "قال محمد بن سيرين",
    "tr": "محمد بن سیرین ویلي دي",
-   "glossaryTerms": ["s.name.ibnsirin","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.ibnsirin",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Muhammad ibn Sirin said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Muhammad ibn Sirin said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-47.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص248",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 248",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 248",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 248",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-48.topic",
    "ar": "النية",
    "tr": "نیت",
-   "glossaryTerms": ["topic.niyyah"],
+   "glossaryTerms": [
+    "topic.niyyah"
+   ],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Intention",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-48.text",
@@ -1426,27 +2681,51 @@
    "id": "salaf-48.sayer",
    "ar": "قال مطرف بن عبد الله",
    "tr": "مطرف بن عبد الله ویلي دي",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.mutarrif",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mutarrif ibn Abdullah said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-48.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص193",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 193",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 193",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 193",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-50.topic",
    "ar": "اغتنام العمر",
    "tr": "د عمر غنیمت ګڼل",
-   "glossaryTerms": ["topic.umr"],
+   "glossaryTerms": [
+    "topic.umr"
+   ],
    "backTranslation": "Making the most of life",
    "status": "draft",
    "reviewer": null,
@@ -1456,37 +2735,70 @@
    "id": "salaf-50.text",
    "ar": "لينزل أحدكم نفسه أنه قد حضره الموت فاستقال ربه فأقاله فليعمل بطاعة الله عز وجل",
    "tr": "ستاسو هر یو دې ځان داسې وګڼي چې مرګ ورته راغلی و، له خپل رب یې بل فرصت وغوښت او هغه ورکړ؛ نو اوس دې د الله عزوجل په اطاعت عمل وکړي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "Let each of you consider himself as if death had come to him, he asked his Lord for another chance and He gave it; so now let him act in obedience to Allah the Mighty and Majestic.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Each of you should consider yourself as if death has come to you, you asked your Lord for another chance and He gave it; so now you should act in obedience to Allah the Almighty.",
+    "chrf": 0.555,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-50.sayer",
    "ar": "قال العلاء بن زياد",
    "tr": "العلاء بن زیاد ویلي دي",
-   "glossaryTerms": ["s.name.alaziyad","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.alaziyad",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Ala' ibn Ziyad said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al‑‘Ala’ ibn Ziyad said",
+    "chrf": 0.645,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-50.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص207",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 207",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 207",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 207",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-52.topic",
    "ar": "الهمة",
    "tr": "لوړ همت",
-   "glossaryTerms": ["topic.himmah"],
+   "glossaryTerms": [
+    "topic.himmah"
+   ],
    "backTranslation": "Resolve",
    "status": "draft",
    "reviewer": null,
@@ -1496,117 +2808,232 @@
    "id": "salaf-52.text",
    "ar": "إذا رأيت الرجل ينافس في الدنيا فنافسه في الآخرة",
    "tr": "کله چې یو سړی وینې چې په دنیا کې سیالي کوي، نو ته ورسره په آخرت کې سیالي وکړه.",
-   "glossaryTerms": ["w.akhirah","w.dunya"],
+   "glossaryTerms": [
+    "w.akhirah",
+    "w.dunya"
+   ],
    "backTranslation": "When you see a man competing in this world, then compete with him in the hereafter.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "When a man sees that he competes in this world, then compete with him in the Hereafter.",
+    "chrf": 0.595,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-52.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri said",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-52.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص218",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 218",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 218",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al‑Zuhd’, Imam Ahmad ibn Hanbal, page 218",
+    "chrf": 0.626,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-53.topic",
    "ar": "الرحمة",
    "tr": "رحم",
-   "glossaryTerms": ["topic.rahmah"],
+   "glossaryTerms": [
+    "topic.rahmah"
+   ],
    "backTranslation": "Mercy",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mercy",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-53.text",
    "ar": "الله الله في يتاماكم، الله الله في أراملكم، الله الله فيمن لا أحد له إلا الله",
    "tr": "د خپلو یتیمانو په اړه له الله ووېرېږئ، له الله ووېرېږئ؛ د خپلو کونډو په اړه له الله ووېرېږئ، له الله ووېرېږئ؛ او د هغو کسانو په اړه له الله ووېرېږئ، له الله ووېرېږئ چې له الله پرته هېڅوک نه لري.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "Regarding your orphans, fear Allah, fear Allah; regarding your widows, fear Allah, fear Allah; and regarding those who have no one but Allah, fear Allah, fear Allah.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Fear Allah concerning your orphans, fear Allah; fear Allah concerning your widows, fear Allah; and fear Allah concerning those people, fear Allah, for they have no one besides Allah.",
+    "chrf": 0.75,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-53.sayer",
    "ar": "قال الضحاك بن عبد الرحمن",
    "tr": "الضحاک بن عبدالرحمن ویلي دي",
-   "glossaryTerms": ["s.name.dahhak","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.dahhak",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Dahhak ibn Abd al-Rahman said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Al-Dhahak bin Abdulrahman says",
+    "chrf": 0.411,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-53.source",
    "ar": "«الزهد» للإمام أحمد بن حنبل، ص313",
    "tr": "«الزهد»، امام احمد بن حنبل، مخ 313",
-   "glossaryTerms": ["s.author.ahmad","s.book.zuhd","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ahmad",
+    "s.book.zuhd",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd” by Imam Ahmad ibn Hanbal, p. 313",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd’, Imam Ahmad bin Hanbal, p. 313",
+    "chrf": 0.669,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-54.topic",
    "ar": "الدعاء",
    "tr": "دعا",
-   "glossaryTerms": ["topic.dua"],
+   "glossaryTerms": [
+    "topic.dua"
+   ],
    "backTranslation": "Supplication",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Supplication",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-54.text",
    "ar": "نظرت في بدء هذا الأمر ممن كان، فإذا هو من الله، ونظرت على من تمامه فإذا تمامه على الله، ونظرت ما ملاكه فإذا ملاكه الدعاء",
    "tr": "ما وکتل چې دا کار څنګه پیلېږي او له چا دی، نو وموندل چې دا له الله دی. ما وکتل چې بشپړېدل یې په چا ولاړ دی، نو وموندل چې بشپړېدل یې په الله ولاړ دی. او ما وکتل چې ملاتړ یې څه دی، نو وموندل چې ملاتړ یې دعا ده.",
-   "glossaryTerms": ["topic.dua","w.allah"],
+   "glossaryTerms": [
+    "topic.dua",
+    "w.allah"
+   ],
    "backTranslation": "I considered how this matter begins and from whom it comes, and found that it is from Allah. I considered upon whom its completion rests, and found that its completion rests on Allah. And I considered what its mainstay is, and found that its mainstay is supplication.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I looked at how this matter begins and from whom it is, and I found that it is from Allah. I looked at whose support its completion depends on, and I found that its completion depends on Allah. And I looked at what its support is, and I found that its support is supplication.",
+    "chrf": 0.618,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-54.sayer",
    "ar": "قال مطرف بن عبد الله",
    "tr": "مطرف بن عبد الله ویلي دي",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.mutarrif",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mutarrif bin Abdullah says",
+    "chrf": 0.688,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-54.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص179",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 7، مخ 179",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 179",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Musanif’, Ibn Abi Shaybah, volume 7, p. 179",
+    "chrf": 0.653,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-55.topic",
    "ar": "المداومة",
    "tr": "په عمل کې دوام",
-   "glossaryTerms": ["topic.mudawama"],
+   "glossaryTerms": [
+    "topic.mudawama"
+   ],
    "backTranslation": "Constancy in deeds",
    "status": "draft",
    "reviewer": null,
@@ -1616,81 +3043,162 @@
    "id": "salaf-55.text",
    "ar": "أي قوم، المداومة المداومة؛ فإن الله لم يجعل لعمل المؤمن أجلا دون الموت",
    "tr": "اې خلکو، دوام وکړئ، دوام وکړئ. الله د مومن عمل ته له مرګه پرته بل پای نه دی ټاکلی.",
-   "glossaryTerms": ["topic.mudawama","w.allah"],
+   "glossaryTerms": [
+    "topic.mudawama",
+    "w.allah"
+   ],
    "backTranslation": "O people, keep at it, keep at it. Allah has set no term for a believer's deeds other than death.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "O people, persist, persist. Allah has set no end to the believer's action except death.",
+    "chrf": 0.473,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-55.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri says",
+    "chrf": 0.412,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-55.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص7",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 7",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 7",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd wal-Raqa'iq’, Abdullah bin al-Mubarak, p. 7",
+    "chrf": 0.69,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-56.topic",
    "ar": "الإنصات",
    "tr": "په چوپتیا غوږ نیول",
-   "glossaryTerms": ["topic.insat"],
+   "glossaryTerms": [
+    "topic.insat"
+   ],
    "backTranslation": "Listening in silence",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Listening in silence",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-56.text",
    "ar": "إن المتكلم ينتظر الفتنة، والمنصت ينتظر الرحمة",
    "tr": "هغه څوک چې خبرې کوي د آزموینې په انتظار دی، او هغه څوک چې چوپ غوږ نیسي د رحمت په انتظار دی.",
-   "glossaryTerms": ["topic.rahmah"],
+   "glossaryTerms": [
+    "topic.rahmah"
+   ],
    "backTranslation": "The one who speaks is awaiting a trial, and the one who listens in silence is awaiting mercy.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "He who speaks is awaiting trial, and he who listens silently is awaiting mercy.",
+    "chrf": 0.687,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-56.sayer",
    "ar": "قال يزيد بن أبي حبيب",
    "tr": "یزید بن ابي حبیب ویلي دي",
-   "glossaryTerms": ["s.name.yazid","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.yazid",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Yazid ibn Abi Habib said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Yazid bin Abi Habib says",
+    "chrf": 0.632,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-56.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص18",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 18",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 18",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd wal-Raqa'iq’, Abdullah bin al-Mubarak, p. 18",
+    "chrf": 0.696,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-57.topic",
    "ar": "النية",
    "tr": "نیت",
-   "glossaryTerms": ["topic.niyyah"],
+   "glossaryTerms": [
+    "topic.niyyah"
+   ],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Intention",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-57.text",
@@ -1698,35 +3206,66 @@
    "tr": "زه خوشالېږم چې په هر کار کې مې نیت وي، تر دې چې په خوراک او ویده کېدو کې هم.",
    "glossaryTerms": [],
    "backTranslation": "It pleases me to have an intention in everything, even in eating and sleeping.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I am pleased that I have intention in every deed, even in eating and sleeping.",
+    "chrf": 0.682,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-57.sayer",
    "ar": "قال زبيد اليامي",
    "tr": "زبید الیامي ویلي دي",
-   "glossaryTerms": ["s.name.zubayd","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.zubayd",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Zubayd al-Yami said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Zubayd al-Yami says",
+    "chrf": 0.86,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-57.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص64",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 64",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 64",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Zuhd wal-Raqa'iq’, Abdullah bin al-Mubarak, p. 64",
+    "chrf": 0.696,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-58.topic",
    "ar": "محاسبة النفس",
    "tr": "د ځان محاسبه",
-   "glossaryTerms": ["topic.muhasabah"],
+   "glossaryTerms": [
+    "topic.muhasabah"
+   ],
    "backTranslation": "Holding oneself to account",
    "status": "draft",
    "reviewer": null,
@@ -1738,165 +3277,326 @@
    "tr": "بنده تر هغه مهاله په خیر کې پاتې کېږي چې پوه وي کوم شی یې عمل خرابوي.",
    "glossaryTerms": [],
    "backTranslation": "A servant remains in good so long as he knows what spoils his deeds.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "A servant remains in goodness as long as he knows what thing spoils his deed.",
+    "chrf": 0.811,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-58.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri says",
+    "chrf": 0.412,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-58.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 19، مخ 535",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Musanif’, Ibn Abi Shaybah, volume 19, p. 535",
+    "chrf": 0.662,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-59.topic",
    "ar": "تعظيم الله",
    "tr": "د الله تعظیم",
-   "glossaryTerms": ["topic.tazim"],
+   "glossaryTerms": [
+    "topic.tazim"
+   ],
    "backTranslation": "Revering Allah",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The greatness of Allah",
+    "chrf": 0.268,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-59.text",
    "ar": "ليعظم جلال الله في صدوركم، فلا تذكروه عند مثل هذا: قول أحدكم للكلب، اللهم أخزه، وللحمار والشاة",
    "tr": "د الله عظمت دې ستاسو په زړونو کې لوی وي، نو الله په داسې ځایونو کې مه یادوئ: ستاسو یو څوک سپي ته ووایي «ای الله، دا رسوا کړه»، یا خر او پسه ته.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "Let the majesty of Allah be great in your hearts, and do not mention Him in the like of this: one of you saying to a dog, “O Allah, disgrace it,” or to a donkey or a sheep.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "May the greatness of Allah be great in your hearts, so do not mention Allah in such places: if someone of yours says to a dog ‘O Allah, disgrace this’, or to a donkey and a sheep.",
+    "chrf": 0.584,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-59.sayer",
    "ar": "قال مطرف بن عبد الله",
    "tr": "مطرف بن عبد الله ویلي دي",
-   "glossaryTerms": ["s.name.mutarrif","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.mutarrif",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Mutarrif ibn Abdullah said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Mutarrif bin Abdullah says",
+    "chrf": 0.688,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-59.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص71",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 71",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 71",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Asceticism and Delicacies\", Abdullah ibn al-Mubarak, p. 71",
+    "chrf": 0.518,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-60.topic",
    "ar": "السجود",
    "tr": "سجده",
-   "glossaryTerms": ["topic.sujud"],
+   "glossaryTerms": [
+    "topic.sujud"
+   ],
    "backTranslation": "Prostration",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Prostration",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-60.text",
    "ar": "ما من الدنيا شيء آسى عليه إلا السجود لله",
    "tr": "پدې دنیا کې داسې هېڅ شی نشته چې زه پرې خپه شم، پرته له الله ته د سجدې.",
-   "glossaryTerms": ["topic.sujud","w.dunya"],
+   "glossaryTerms": [
+    "topic.sujud",
+    "w.dunya"
+   ],
    "backTranslation": "There is nothing in this world that I grieve over except prostration to Allah.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "In this world there is nothing that I am sad about, except prostration to God.",
+    "chrf": 0.661,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-60.sayer",
    "ar": "قال مسروق بن الأجدع",
    "tr": "مسروق بن الاجدع ویلي دي",
-   "glossaryTerms": ["s.name.masruq","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.masruq",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Masruq ibn al-Ajda' said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Masruq ibn al-Ajda' said",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-60.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص148",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 7، مخ 148",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 148",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Musanif\", Ibn Abi Shaybah, vol. 7, p. 148",
+    "chrf": 0.756,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-61.topic",
    "ar": "التوبة",
    "tr": "توبه",
-   "glossaryTerms": ["topic.tawbah"],
+   "glossaryTerms": [
+    "topic.tawbah"
+   ],
    "backTranslation": "Repentance",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Repentance",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-61.text",
    "ar": "إن الرجل ليذنب الذنب، فما يزال به كئيبا حتى يدخل الجنة",
    "tr": "یو سړی ګناه کوي، بیا دا ګناه هغه غمجن ساتي تر هغه چې جنت ته ننوځي.",
-   "glossaryTerms": ["w.jannah"],
+   "glossaryTerms": [
+    "w.jannah"
+   ],
    "backTranslation": "A man commits a sin, and it keeps him sorrowful until he enters Paradise.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "A man sins, then that sin keeps him sorrowful until he enters Paradise.",
+    "chrf": 0.704,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-61.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri said",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-61.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص53",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 53",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 53",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Zuhd wa al-Raqa'iq\", Abdullah ibn al-Mubarak, p. 53",
+    "chrf": 0.785,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-62.topic",
    "ar": "الإخلاص",
    "tr": "اخلاص",
-   "glossaryTerms": ["topic.ikhlas"],
+   "glossaryTerms": [
+    "topic.ikhlas"
+   ],
    "backTranslation": "Sincerity",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Sincerity",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-62.text",
    "ar": "عليك بالذي يبقى لك عند الله، فإن ما بقي عند الله بقي عند الناس، وما لم يبق عند الله لم يبق عند الناس",
    "tr": "هغه شی کلک ونیسه چې د الله په وړاندې درته پاتې کېږي، ځکه هغه چې د الله په وړاندې پاتې شي د خلکو په وړاندې هم پاتې کېږي، او هغه چې د الله په وړاندې پاتې نشي د خلکو په وړاندې هم پاتې نه شي.",
-   "glossaryTerms": ["w.allah"],
+   "glossaryTerms": [
+    "w.allah"
+   ],
    "backTranslation": "Hold to what lasts for you with Allah, for what lasts with Allah lasts with people, and what does not last with Allah does not last with people.",
    "status": "draft",
    "reviewer": null,
@@ -1906,31 +3606,62 @@
    "id": "salaf-62.sayer",
    "ar": "قال عمر بن عبد العزيز",
    "tr": "عمر بن عبد العزيز ویلي دي",
-   "glossaryTerms": ["s.name.umarabdulaziz","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.umarabdulaziz",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Umar ibn Abd al-Aziz said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Umar ibn Abdul Aziz said",
+    "chrf": 0.707,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-62.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص63",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 63",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Zuhd wa al-Raqa'iq\", Abdullah ibn al-Mubarak, p. 63",
+    "chrf": 0.785,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-63.topic",
    "ar": "النية",
    "tr": "نیت",
-   "glossaryTerms": ["topic.niyyah"],
+   "glossaryTerms": [
+    "topic.niyyah"
+   ],
    "backTranslation": "Intention",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Intention",
+    "chrf": 1,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-63.text",
@@ -1938,85 +3669,166 @@
    "tr": "د دې عملونو ملاتړ نیتونه دي، ځکه سړی په خپل نیت هغه ځای ته رسېږي چې په خپل عمل نه رسېږي.",
    "glossaryTerms": [],
    "backTranslation": "The mainstay of these deeds is intentions, for a man reaches by his intention what he does not reach by his deed.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "The support of these actions are intentions, because a person reaches by his intention the place that his action does not reach.",
+    "chrf": 0.534,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-63.sayer",
    "ar": "قال جعفر بن حيان أبو الأشهب",
    "tr": "جعفر بن حیان ابو الاشهب ویلي دي",
-   "glossaryTerms": ["s.name.jafar","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.jafar",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Ja'far ibn Hayyan Abu al-Ash'ab said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Ja'far ibn Hayyan Abu al-Ashhab said",
+    "chrf": 0.873,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-63.source",
    "ar": "«الزهد والرقائق» لعبد الله بن المبارك، ص63",
    "tr": "«الزهد والرقائق»، عبد الله بن المبارک، مخ 63",
-   "glossaryTerms": ["s.author.ibnmubarak","s.book.zuhdraqaiq","tpl.salafSource","tpl.page"],
+   "glossaryTerms": [
+    "s.author.ibnmubarak",
+    "s.book.zuhdraqaiq",
+    "tpl.salafSource",
+    "tpl.page"
+   ],
    "backTranslation": "“al-Zuhd wa-l-Raqa'iq” by Abdullah ibn al-Mubarak, p. 63",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Zuhd wa al-Raqa'iq\", Abdullah ibn al-Mubarak, p. 63",
+    "chrf": 0.785,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-64.topic",
    "ar": "الفقه",
    "tr": "د دین ژوره پوهه (فقه)",
-   "glossaryTerms": ["topic.fiqh"],
+   "glossaryTerms": [
+    "topic.fiqh"
+   ],
    "backTranslation": "Understanding the religion (fiqh)",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Deep knowledge of the religion (Fiqh)",
+    "chrf": 0.551,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-64.text",
    "ar": "إنما الفقيه الزاهد في الدنيا، البصير بدينه المداوم على عبادة ربه",
    "tr": "ریښتینی فقیه (په دین کې ژوره پوهه لرونکی) یوازې هغه دی چې له دنیا څخه بې رغبته وي، په خپل دین کې بصیرت ولري او د خپل رب په عبادت کې دوام وکړي.",
-   "glossaryTerms": ["w.dunya"],
+   "glossaryTerms": [
+    "w.dunya"
+   ],
    "backTranslation": "The one with true understanding of the religion (the faqih) is only the one who is detached from this world, has insight into his religion, and keeps up the worship of his Lord.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "A true jurist (one who has deep knowledge of the religion) is only he who is free from worldly desire, has insight in his religion and persists in worship of his Lord.",
+    "chrf": 0.5,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-64.sayer",
    "ar": "قال الحسن البصري",
    "tr": "حسن بصري ویلي دي",
-   "glossaryTerms": ["s.name.hasanbasri","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.hasanbasri",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "al-Hasan al-Basri said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Hasan Basri said",
+    "chrf": 0.536,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-64.source",
    "ar": "«المصنف» لابن أبي شيبة، ج19، ص535",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 19، مخ 535",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 19, p. 535",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Musanif\", Ibn Abi Shaybah, vol. 19, p. 535",
+    "chrf": 0.763,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-65.topic",
    "ar": "ذكر الله",
    "tr": "د الله یادونه",
-   "glossaryTerms": ["topic.dhikr"],
+   "glossaryTerms": [
+    "topic.dhikr"
+   ],
    "backTranslation": "Remembering Allah",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Remembrance of God",
+    "chrf": 0.299,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-65.text",
    "ar": "إني لأعلم حين يذكرني ربي، قالوا: وكيف ذاك؟ قال: إن الله يقول: ﴿فاذكروني أذكركم﴾ [البقرة: ١٥٢] فإذا ذكرت الله ذكرني",
    "tr": "زه پوهېږم چې زما رب ما کله یادوي. هغوی وویل: دا څنګه؟ هغه وویل: الله فرمایي: «فَاذْكُرُونِي أَذْكُرْكُمْ» [البقره: 152]. نو کله چې زه الله یادوم، هغه ما یادوي.",
-   "glossaryTerms": ["tpl.saidGrade","w.allah"],
+   "glossaryTerms": [
+    "tpl.saidGrade",
+    "w.allah"
+   ],
    "backTranslation": "I know when my Lord remembers me. They asked: How is that? He said: Allah says, “فَاذْكُرُونِي أَذْكُرْكُمْ” [al-Baqarah: 152]. So when I remember Allah, He remembers me.",
    "partialAyahQuotes": [
     {
@@ -2032,35 +3844,66 @@
      "rule": "decisions-1.3 #62: no cut of a human translation, no translation of the ayah"
     }
    ],
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "I know that my Lord remembers me. They said: How is that? He said: God says: \"So remember Me, I will remember you\" [Al-Baqarah: 152]. So when I remember God, He remembers me.",
+    "chrf": 0.627,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-65.sayer",
    "ar": "قال أبو عثمان النهدي",
    "tr": "ابو عثمان النهدي ویلي دي",
-   "glossaryTerms": ["s.name.abuuthman","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.abuuthman",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abu Uthman al-Nahdi said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu 'Uthman al-Nahdi said",
+    "chrf": 0.876,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-65.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص206",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 7، مخ 206",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 206",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "\"Al-Musanif\", Ibn Abi Shaybah, vol. 7, p. 206",
+    "chrf": 0.756,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-66.topic",
    "ar": "العمل الصالح",
    "tr": "نیک عمل",
-   "glossaryTerms": ["topic.amalsalih"],
+   "glossaryTerms": [
+    "topic.amalsalih"
+   ],
    "backTranslation": "Righteous deeds",
    "status": "draft",
    "reviewer": null,
@@ -2070,31 +3913,62 @@
    "id": "salaf-66.text",
    "ar": "انظر الذي تحب أن يكون معك في الآخرة فقدمه اليوم، وانظر الذي تكره أن يكون معك ثَمَّ فاتركه اليوم",
    "tr": "وګوره په آخرت کې څه غواړې چې ستا سره وي، هغه نن مخکې ولېږه؛ او وګوره هلته څه نه غواړې چې ستا سره وي، هغه نن پریږده.",
-   "glossaryTerms": ["w.akhirah"],
+   "glossaryTerms": [
+    "w.akhirah"
+   ],
    "backTranslation": "Consider what you would like to have with you in the Hereafter and send it ahead today, and consider what you would dislike to have with you there and leave it today.",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Look, what you want to be with you in the hereafter, send it today beforehand; and see, what you do not want to be with you there, leave it today.",
+    "chrf": 0.498,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-66.sayer",
    "ar": "قال أبو حازم سلمة بن دينار",
    "tr": "ابو حازم سلمه بن دينار ویلي دي",
-   "glossaryTerms": ["s.name.abuhazim","tpl.salafSaid"],
+   "glossaryTerms": [
+    "s.name.abuhazim",
+    "tpl.salafSaid"
+   ],
    "backTranslation": "Abu Hazim Salamah ibn Dinar said",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "Abu Hazim Salma bin Dinar has said",
+    "chrf": 0.585,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   },
   {
    "id": "salaf-66.source",
    "ar": "«المصنف» لابن أبي شيبة، ج7، ص193",
    "tr": "«المصنف»، ابن ابي شيبه، ټوک 7، مخ 193",
-   "glossaryTerms": ["s.author.ibnabishaybah","s.book.musannaf","tpl.salafSource","tpl.volPage"],
+   "glossaryTerms": [
+    "s.author.ibnabishaybah",
+    "s.book.musannaf",
+    "tpl.salafSource",
+    "tpl.volPage"
+   ],
    "backTranslation": "“al-Musannaf” by Ibn Abi Shaybah, vol. 7, p. 193",
-   "status": "draft",
-   "reviewer": null,
-   "mark": "machine"
+   "status": "reviewed",
+   "reviewer": "gpt-oss-independent",
+   "mark": "machine",
+   "review": {
+    "model": "@cf/openai/gpt-oss-120b",
+    "back": "‘Al-Musanif’, Ibn Abi Shaybah, volume 7, page 193",
+    "chrf": 0.583,
+    "against": "data/method2/salaf/en.json",
+    "on": "2026-11-19"
+   }
   }
  ]
 }

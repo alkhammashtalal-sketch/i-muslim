@@ -122,19 +122,21 @@ describe('decision 75: the review\'s fixes', () => {
     expect(draw.wrapText(ctx, src, 340)).toEqual(['موسوعة الأحاديث النبوية المترجمة', '✦ الإصدار 1.7.0'])
   })
 
-  it('the closing card\'s store line: «App Store» never parts, whatever the width (the second review: «App ✦ «مسلم»» over «Store»)', () => {
+  it('the closing card\'s store line: the store\'s name never parts, whatever the width (the second review: «App ✦ «مسلم»» over «Store»; the Play Store by its name, add-on 0072-add179 §3)', async () => {
     const ctx = { font: '10px test', direction: 'rtl', measureText: (t: string) => ({ width: [...t].length * 10 }) } as unknown as CanvasRenderingContext2D
+    // the later languages' names from their packs, as the app reads them once the language is chosen
+    const { registerPack } = await import('../../web/src/i18n/pack-core')
+    for (const l of ['vi', 'ru']) registerPack(l, JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${l}.json`), 'utf8')))
     let wrapped = 0
-    for (const line of ['«مسلم» ✦ App Store', 'Muslim · App Store', '«مسلم» ✦ Google Play', 'Muslim · Google Play'])
+    const names = ['App Store', 'Play Store', 'بلاي ستور', 'پلے اسٹور', 'Gedung Play', 'Cửa hàng Play', 'Play Маркет']
+    for (const line of ['«مسلم» ✦ App Store', 'Muslim · App Store', '«مسلم» ✦ بلاي ستور', 'Muslim · Play Store', 'مسلم · پلے اسٹور', 'Muslim · Gedung Play', 'Muslim · Cửa hàng Play', '«Муслим» · Play Маркет'])
       for (let w = 40; w <= 220; w += 10) {
         const lines = draw.wrapText(ctx, line, w)
         expect(lines.join(' ')).toBe(line)
         if (lines.length > 1) wrapped++
-        for (let i = 0; i + 1 < lines.length; i++) {
-          expect(/(^|\s)App$/.test(lines[i]) && /^Store/.test(lines[i + 1]), `${w}: ${JSON.stringify(lines)}`).toBe(false)
-          expect(/(^|\s)Google$/.test(lines[i]) && /^Play/.test(lines[i + 1]), `${w}: ${JSON.stringify(lines)}`).toBe(false)
-        }
-        for (const l of lines) expect(l.endsWith('App') || l.endsWith('Google') || l.endsWith('✦') || l.endsWith('·'), `${w}: ${JSON.stringify(lines)}`).toBe(false)
+        const name = names.find((n) => line.endsWith(n))!
+        expect(lines.some((l) => l.endsWith(name)), `${w}: ${JSON.stringify(lines)}`).toBe(true)
+        for (const l of lines) expect(l.endsWith('✦') || l.endsWith('·'), `${w}: ${JSON.stringify(lines)}`).toBe(false)
       }
     expect(wrapped).toBeGreaterThan(10)
   })

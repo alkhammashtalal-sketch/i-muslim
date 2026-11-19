@@ -1,12 +1,16 @@
-// Add-on 0072-add176 §٢: every complete muezzin × each of the five prayers, as the iPhone app does it (the web app with
+// Add-on 0072-add176 §٢, with add-on 0072-add178 §١ (1.3 is released with one complete muezzin, Doha; the second and
+// third wait for 1.3.1): every complete muezzin × each of the five prayers, as the iPhone app does it (the web app with
 // Capacitor's platform set to «ios» and the app's plugins answered here, as e2e/v2-0072-adhan-settings.spec.ts does):
 //   - the right file is fetched: Fajr the muezzin's own Fajr recording (with «الصلاة خير من النوم»), the four his ordinary
 //     one; «مطلع الأذان» its clip, «الأذان كاملًا» also its alarm file;
-//   - its fingerprint is the manifest's (the SHA-256 handed to AlertSounds.prepare, and the hash in the local name);
-//   - the prayer's notification carries that file and the prayer's own name.
+//   - its fingerprint is the manifest's (the SHA-256 handed to AlertSounds.prepare, and the hash in the local name), and
+//     the file the app serves at that path has that SHA-256;
+//   - the prayer's notification carries that file and the prayer's own name;
+//   - Egypt stays hidden (`approved: false`, add-on 0072-add178 §١): never offered, never fetched.
 // A complete muezzin is read from the server's manifest: approved clips and full files for all five prayers. Heavy (one
 // app load per pair): runs in the heavy slot, not by the light agents.
 //   BASE_URL=http://localhost:4141 npx playwright test e2e/v2-0072-add176-muezzins.spec.ts --project mobile
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
@@ -82,9 +86,52 @@ async function asIosApp(page: Page) {
 
 const calls = (page: Page) => page.evaluate(() => (window as unknown as { __calls: unknown[] }).__calls) as Promise<Call[]>
 
-test('two complete muezzins at least (add-on 0072-add176 §٢: 1.3 is not built with fewer)', () => {
-  expect(MUEZZINS.length).toBeGreaterThanOrEqual(2)
+// add-on 0072-add176 §٢ asked for two; add-on 0072-add178 §١ releases 1.3 with Doha alone
+test('one complete muezzin at least, Doha (add-on 0072-add178 §١)', () => {
+  expect(MUEZZINS.length).toBeGreaterThanOrEqual(1)
+  expect(MUEZZINS).toContain('doha')
 })
+
+// Doha's Fajr: its own recording with «الصلاة خير من النوم» twice after the second «حي على الفلاح» (117.9–140.4 s,
+// relay/w1/0072-review-queue/adhan-voices-1.3/report.md), the joined file kept as it is (add-on 0072-add178 §١): never
+// one of the four's files, and longer than each by the tathwib's two sentences. The clip («مطلع الأذان», the opening
+// takbirs before any of it) is the same recording for the five.
+test("Doha's Fajr full adhan and alarm are Fajr's own file, with the tathwib's length; the clip is the shared opening", () => {
+  for (const kind of [fullId, alarmId]) {
+    const fajr = entry(kind('fajr', 'doha'))!.files.ios!
+    for (const p of PRAYERS.filter((x) => x !== 'fajr')) {
+      const other = entry(kind(p, 'doha'))!.files.ios!
+      expect(fajr.sha256, `${kind('fajr', 'doha')} ≠ ${kind(p, 'doha')}`).not.toBe(other.sha256)
+      expect(fajr.seconds - other.seconds, `${kind('fajr', 'doha')} − ${kind(p, 'doha')}`).toBeGreaterThan(20)
+    }
+  }
+  expect(entry(shortId('fajr', 'doha'))!.files.ios!.sha256).toBe(entry(shortId('dhuhr', 'doha'))!.files.ios!.sha256)
+})
+
+test('Egypt stays hidden: every one of its files unapproved, so it is no complete muezzin (add-on 0072-add178 §١)', () => {
+  const egypt = MANIFEST.sounds.filter((s) => s.id.endsWith('--egypt'))
+  expect(egypt.length).toBeGreaterThan(0)
+  expect(egypt.filter((s) => s.approved).map((s) => s.id)).toEqual([])
+  expect(MUEZZINS).not.toContain('egypt')
+})
+
+for (const p of PRAYERS)
+  test(`${p}: Egypt is not offered, and none of its files is fetched`, async ({ page }) => {
+    await asIosApp(page)
+    await page.goto('/')
+    await page.getByRole('button', { name: 'الإعدادات' }).first().click()
+    const sec = page.getByTestId('adhan-settings')
+    await sec.getByTestId(`adhan-${p}`).click()
+    const panel = sec.getByTestId(`adhan-${p}-panel`)
+    for (const mode of ['short', 'full'] as const) {
+      await panel.getByTestId(`adhan-${p}-mode-${mode}`).click()
+      await expect(panel.getByTestId(`adhan-${p}-muezzin-doha`)).toBeVisible()
+      await expect(panel.getByTestId(`adhan-${p}-muezzin-egypt`)).toHaveCount(0)
+      await expect(panel.getByText(PLACE_AR.egypt, { exact: true })).toHaveCount(0)
+    }
+    const fetched = (await calls(page)).filter((c) => c.plugin === 'AlertSounds' && c.method === 'prepare').map((c) => c.options.id ?? '')
+    expect(fetched.filter((id) => id.endsWith('--egypt'))).toEqual([])
+  })
 
 for (const z of MUEZZINS) {
   for (const p of PRAYERS) {
@@ -109,6 +156,10 @@ for (const z of MUEZZINS) {
           await expect
             .poll(async () => (await calls(page)).filter((c) => c.plugin === 'AlertSounds' && c.method === 'prepare' && c.options.id === id).map((c) => [c.options.url?.endsWith(f.path), c.options.sha256, c.options.name]))
             .toContainEqual([true, f.sha256, localName(id, f)])
+          // the file served at that path is the one the manifest fingerprints
+          const served = await page.request.get(f.path)
+          expect(served.ok(), f.path).toBe(true)
+          expect(createHash('sha256').update(await served.body()).digest('hex'), f.path).toBe(f.sha256)
         }
         // Never another muezzin's file, and never the other kind (Fajr ↔ the four) for this prayer.
         const other = (await calls(page)).filter((c) => c.plugin === 'AlertSounds' && c.method === 'prepare').map((c) => c.options.id ?? '')
@@ -129,3 +180,26 @@ for (const z of MUEZZINS) {
     }
   }
 }
+
+// «المصادر والشكر» says what was done to Doha's Fajr (add-on 0072-add178 §١): its row ends with «أُصلح انقطاع في التكبيرة
+// الثالثة من تسجيل المؤذن نفسه», in Arabic and English as written, the eight from data/sources.json and the later
+// languages from their packs; the row wraps inside the screen.
+const SOURCES = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/sources.json'), 'utf8')) as { sources: { id: string; take: Record<string, string> }[] }
+const DOHA = SOURCES.sources.find((s) => s.id === 'adhan-doha')!.take
+const packTake = (l: string) => (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../src/i18n/packs/${l}.json`), 'utf8'))['data/sources.json'] as Record<string, string>)['sources.adhan-doha.take']
+const REPAIR: Record<string, string> = { ar: 'أُصلح انقطاع في التكبيرة الثالثة من تسجيل المؤذن نفسه', en: "A gap in the third takbir was repaired from the muezzin's own recording" }
+for (const [l, take] of [['ar', DOHA.ar], ['en', DOHA.en], ['ur', DOHA.ur], ['de', packTake('de')]] as const)
+  test(`«المصادر والشكر» in ${l}: the Doha row says its Fajr's third takbir was repaired from the muezzin's own recording`, async ({ page }) => {
+    if (REPAIR[l]) expect(take.endsWith(REPAIR[l])).toBe(true)
+    await page.goto(`/sources?lang=${l}&theme=light`)
+    const row = page.locator('.sr-row[data-source="adhan-doha"]')
+    await row.scrollIntoViewIfNeeded()
+    await expect(row.locator('.sr-row-sub')).toContainText(take)
+    const r = await row.evaluate((el) => {
+      const sub = el.querySelector('.sr-row-sub') as HTMLElement
+      return { over: sub.scrollWidth - sub.clientWidth, right: el.getBoundingClientRect().right, vw: innerWidth, page: document.documentElement.scrollWidth }
+    })
+    expect(r.over).toBeLessThanOrEqual(1)
+    expect(r.right).toBeLessThanOrEqual(r.vw)
+    expect(r.page).toBeLessThanOrEqual(r.vw)
+  })

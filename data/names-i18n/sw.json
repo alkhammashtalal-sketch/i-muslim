@@ -157,6 +157,33 @@
   "14": {
    "text": "Al-Ilāh ndiye peke yake anayestahiki kuabudiwa, kwa sababu ni mkamilifu katika sifa zake zote."
   },
+  "15": {
+   "text": "Al-Awwal inaonyesha kwamba kila kitu kisichokuwa Yeye kilianza kuwepo baada ya kuwa hakikuwepo. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no sw human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "Al-Ākhir inaonyesha kwamba Yeye ndiye lengo la mwisho, na As-Samad ambaye viumbe vinamwelekea. «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no sw human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir inaonyesha ukuu wa sifa Zake, na kutoweka kwa kila kitu, viumbe na sifa, mbele ya ukuu Wake, na kuwa juu Kwake. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no sw human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "Al-Bātin ndiye ambaye hakuna kinachofichika kwake: anajua yaliyomo nyoyoni na mambo yaliyofichika na undani wake."
   },
@@ -358,6 +385,15 @@
   "84": {
    "text": "Al-Hakam huhukumu kati ya waja wake kwa uadilifu, wala hamdhulumu yeyote hata uzito wa chembe."
   },
+  "85": {
+   "text": "Al-Hayiyy: Mola, ingawa hahitaji viumbe vyote, kwa ukarimu Wake ana haya ya kumfichua mja, kumwaibisha na kumshushia adhabu; kwa hiyo humsitiri kwa njia za usitiri anazomwagia, humsamehe na kumghufiria. Haya Yake ni sifa inayomstahiki Yeye, na haifanani na haya ya viumbe. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no sw human translation of it in the app's data"
+    }
+   ]
+  },
   "86": {
    "text": "Ar-Rabb huwalea waja wake kwa uendeshaji wake na neema zake."
   },
@@ -378,6 +414,15 @@
   },
   "92": {
    "text": "Al-Muqaddim na Al-Muʾakhkhir ni majina mawili yanayotajwa pamoja: Mwenyezi Mungu humtanguliza amtakaye na humchelewesha amtakaye kwa hekima yake."
+  },
+  "93": {
+   "text": "Al-Muʿtī: Faida na manufaa yote huombwa kutoka Kwake, na kwake ndiko hamu huelekezwa; Yeye ndiye anayevitoa kwa amtakaye na kuvizuia kwa amtakaye, kwa hekima na rehema Yake. «اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ»",
+   "evidence": [
+    {
+     "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); HadeethEnc has sw, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
+    }
+   ]
   },
   "94": {
    "text": "Al-Mannān ni mwenye wema wa kudumu, mwingi wa kutoa."

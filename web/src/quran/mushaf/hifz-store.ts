@@ -98,6 +98,10 @@ export function rate(page: number, grade: Grade, now = new Date()): Date {
   write({ ...data, cards: { ...data.cards, [String(page)]: fromCard(next) } })
   return next.due
 }
+/** One answer for the pages recited together: both pages of a spread (add-on 0072-add174 #11), each on its own card. */
+export function ratePages(pages: number[], grade: Grade, now = new Date()): Date[] {
+  return [...new Set(pages)].map((p) => rate(p, grade, now))
+}
 /** Pages memorised in «خطتي» (add-on 0072-add163 §٢): each page not yet in the plan enters it as recited well today,
  *  so its first review comes by FSRS; a page already there keeps its own schedule. */
 export function addPages(pages: number[], now = new Date()) {

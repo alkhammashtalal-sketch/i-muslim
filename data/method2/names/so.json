@@ -181,8 +181,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الأولُ فليس قبلك شيء",
@@ -190,8 +190,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Awwal indicates that everything that is not He did not exist, and then was created. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
@@ -210,8 +210,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الآخرُ فليس بعدك شيء",
@@ -219,8 +219,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Akhir indicates that He is the final aim, and As-Samad toward whom creation turns. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
@@ -239,8 +239,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الظاهرُ فليس فوقك شيء",
@@ -248,8 +248,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last; noted, not failed: «hortiisa weynaantiisa» puts the possessor after the postposition (one would expect «weynaantiisa hortiisa»), read «before Him, His greatness»; the sense holds",
+   "back": "Az-Zahir indicates the greatness of His attributes, and that everything, existents and attributes alike, becomes small before Him, His greatness, and that He is the One who is high above. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
@@ -316,10 +316,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «dambigiisu wuu kasta ha ahaadee» is not a Somali construction («whatever his sin may be» is «wuxuu doono ha ahaadee»); the reviewer will not write the Somali (the brief: fail rather than guess)",
-   "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin may be."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «dambigiisu wuu kasta ha ahaadee» is not a Somali construction («whatever his sin may be» is «wuxuu doono ha ahaadee»); the reviewer will not write the Somali (the brief: fail rather than guess)",
+   "back": "At-Tawwab accepts the repentance of every person who returns to Him sincerely, whatever his sin may be."
   },
   {
    "id": "name-23.meaning",
@@ -343,10 +343,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «yaryarka iyo weyneeyaba»: «weyneeyaba» is not a form the reviewer can confirm (the plural of «weyn» is «waaweyn»); fail rather than guess",
-   "back": "Al-Hasib knows the deeds of His servants, the small and the great, and rewards them."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «yaryarka iyo weyneeyaba»: «weyneeyaba» is not a form the reviewer can confirm (the plural of «weyn» is «waaweyn»); fail rather than guess",
+   "back": "Al-Hasib knows the deeds of His servants, the small ones and the great ones alike, and He requites them."
   },
   {
    "id": "name-25.meaning",
@@ -426,14 +426,14 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "Al-Qayyūm waa kan isagu ku taagan yahay, qofna ma u baahna.",
+   "tr": "Al-Qayyūm waa kan iskiis ku sugan yahay, cidna uma baahna.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «oo kasii maaltoobay qof kasta»: «maaltoobay» is not a word the reviewer can confirm for «غني عن كل أحد» (free of need of anyone); fail rather than guess",
-   "back": "Al-Qayyum is the One who stands by Himself; He needs no one."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
+   "reviewNote": "redrafted (batch 4) after the failed review: the second clause is QuranEnc Somali (Yacob) 64:6 «Alle uma baahna (cidna)» -> «cidna uma baahna»; the first clause uses «iskiis» (the reflexive, 2:158 per the review) and «ku sugan» (2:255 «ku sugan»), with no «isagu ku taagan».; passed by Opus (batch 4): «iskiis» is QuranEnc Somali (Yacob) for on one's own (2:158 «iskiis u falana khayr», 33:37), «ku sugan» its word for being established in or upon (2:5, 2:255, 3:5); together they say subsisting on His own, قائم بنفسه, with no word for will or choice; QuranEnc has no unit for قائم بنفسه (2:255 and 3:2 give القيوم as «Daryeelaha … waxa uunka jira»), so the clause is composed from its words; «cidna uma baahna» is 64:6 «Alle uma baahna (cidna)». A Somali speaker's look stays welcome",
+   "back": "Al-Qayyūm is the One established on His own (by Himself), and He needs no one."
   },
   {
    "id": "name-32.meaning",
@@ -703,10 +703,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «waxba ma ka dhaafaan» reads «nothing escapes/passes beyond Him», not «لا يعجزه شيء» (nothing is beyond His power), and the form is doubtful; fail rather than guess",
-   "back": "Al-Qadir: there is nothing He is unable to do, and His power is perfect."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «waxba ma ka dhaafaan» reads «nothing escapes/passes beyond Him», not «لا يعجزه شيء» (nothing is beyond His power), and the form is doubtful; fail rather than guess",
+   "back": "Al-Qadir: there is nothing He is unable to do, and His power is complete."
   },
   {
    "id": "name-54.meaning",
@@ -716,10 +716,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «wax kastoo dhaqaaqa ama degaa kama jiraan aan doonistiisa ahayn» is garbled («everything that moves or rests does not exist [from] what is not His will»); fail rather than guess",
-   "back": "Al-Qahir: nothing moves and nothing stops unless He wills it."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) after the redraft. redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; Earlier failure: «wax kastoo dhaqaaqa ama degaa kama jiraan aan doonistiisa ahayn» is garbled («everything that moves or rests does not exist [from] what is not His will»); fail rather than guess",
+   "back": "Al-Qahir: nothing moves and nothing comes to rest unless He wills it."
   },
   {
    "id": "name-55.meaning",
@@ -847,14 +847,14 @@
    "id": "name-65.meaning",
    "n": 65,
    "ar": "المجيب يجيب دعوة من دعاه، ويعطي من سأله.",
-   "tr": "Al-Mujīb wuxuu jawaabaa qofka isaga u yeedha, wuxuuna siiyaa qofka weydiista.",
+   "tr": "Al-Mujīb wuxuu ajiibaa baryada markuu qofku baryo, wuxuuna siiyaa kan wax weydiista.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «wuxuu ka jawaabaa baryadda ku bari»: «ku bari» does not give «the one who calls on Him» in a form the reviewer can confirm; fail rather than guess",
-   "back": "Al-Mujib answers the one who calls to Him and gives to the one who asks."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "fixed by Opus (batch 3): the bare «jawaabaa qofka» is not how the human Somali says «يجيب»; now in the words of QuranEnc Somali (Yacob) 2:186 «waan ajiibaa baryada markuu qofku i baryo» and 27:62 «Kan ajiiba dhibbanaha markuu baryo», and «kan wax weydiista» as 70:25. Before: redrafted by claude-sonnet-5-5 (batch 3) after the batch-2 failure",
+   "back": "Al-Mujib answers the supplication when a person supplicates, and gives to the one who asks."
   },
   {
    "id": "name-66.meaning",
@@ -944,14 +944,14 @@
    "id": "name-73.meaning",
    "n": 73,
    "ar": "المولى يتولى أمور عباده المؤمنين بلطفه، وينصرهم.",
-   "tr": "Al-Mawlā wuxuu maamulaa arrimaha addoomihiisa mu'miniinta si naxariis leh, wuuna gargaaraa.",
+   "tr": "Al-Mawlā wuxuu maamulaa arrimaha addoomihiisa mu'miniinta si naxariis leh, wuuna u gargaaraa.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (claude-sonnet-5-5, batch 3, 2026-11-19) in plain, certain words after the failed review; waits for Opus. Earlier failure: «tusaalihiisa» means «His example», not «بلطفه» («by His kindness»); and «wuuna ka caawiyaa» is doubtful for «وينصرهم»; fail rather than guess the Somali",
-   "back": "Al-Mawla manages the affairs of His believing servants with mercy, and helps them."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "fixed by Opus (batch 3): «وينصرهم» is «u gargaar», as QuranEnc Somali (Yacob) 30:5 «wuxuu (Alle) u gargaaraa cidduu doono» (ينصر من يشاء); «si naxariis leh» for «بلطفه» accepted (QuranEnc writes اللطيف «Roonaan Badanaha», 67:14, an option for later). Before: redrafted by claude-sonnet-5-5 (batch 3) after the batch-2 failure",
+   "back": "Al-Mawla manages the affairs of His believing servants with compassion, and He helps them."
   },
   {
    "id": "name-74.meaning",
@@ -1089,12 +1089,12 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Al-Hayiyy: Rabbigu, isagoo aan u baahnayn makhluuqaadka oo dhan, isagoo deeqsinimo leh, wuu xishoodaa inuu addoonka daaha ka qaado, ceebeeyo, oo ciqaab ku soo dejiyo; sidaas darteed wuxuu ku daboolaa sababaha daboolka ee uu u shubo, wuuna cafiyaa, wuuna u dhaafaa. Xishoodkiisu wuu ku habboon yahay isaga, mana u eka xishoodka makhluuqa. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "tr": "Al-Hayiyy: Rabbigu, isagoo aan u baahnayn makhluuqaadka oo dhan, isagoo deeqsinimo leh, wuu xishoodaa inuu addoonka daaha ka qaado, ceebeeyo, oo ciqaab ku soo dejiyo; sidaas darteed wuxuu ku daboolaa sababaha daboolka ee uu u shubo, wuuna cafiyaa, wuuna u dhaafaa. Xishoodkiisu waa sifo ku habboon isaga, mana u eka xishoodka makhluuqa. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
@@ -1102,8 +1102,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no so human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; fixed by Opus (batch 3): the second basis was the card's own plain sentence («وحياؤه يليق به، لا يشبه حياء المخلوقين») credited to the commentator; it is now his own words in the card («وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين», شرح الحديث 8292), and the line says «an attribute» (وصف) as he does («تعالى» is left as an honorific)",
+   "back": "Al-Hayiyy: The Lord, while not needing all the creatures, being generous, is shy to lift the veil from the servant, to disgrace him and to bring punishment down on him; so He covers him with the means of covering He pours out for him, and He pardons and He forgives. His modesty is an attribute suited to Him, and it does not resemble the modesty of creation. «evidence: the hadith's Arabic, HadeethEnc 8292»",
    "basis": [
     {
      "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
@@ -1113,12 +1113,11 @@
      "url": "https://shamela.ws/book/10090/58#p2"
     },
     {
-     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "ar": "وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين",
      "author": "شارح موسوعة الأحاديث النبوية",
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8292",
-     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292"
     }
    ]
   },

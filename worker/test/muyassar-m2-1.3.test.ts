@@ -22,7 +22,7 @@ import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translat
 // @ts-expect-error a plain .mjs script
 import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
-import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
+import { BACKLOG_144, batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 import { meaningOf } from '../../web/src/v2/cards/decks'
 
@@ -114,6 +114,18 @@ describe('A1 batch 1: the checker of the Muyassar drafts', () => {
     const c = ctxFor('ur', { 'quran:1:1': ar })
     expect(await errorsOf(row('ur', 'quran:1:1', ar, ['اور اللہ بخشنے والا، رحم والا ہے۔'], ['And Allah is forgiving, merciful.']), 'ur', c)).toEqual([])
     expect((await errorsOf(row('ur', 'quran:1:1', ar, ['اور Allah بخشنے والا، رحم والا ہے۔'], ['And Allah is forgiving, merciful.']), 'ur', c)).join()).toMatch(/Latin letters in Urdu/)
+  })
+
+  it('reads Amharic by its Ethiopic script: at least 80% of the letters, no Latin letter (add-on 0072-add178)', async () => {
+    const ar = 'وأن الله غفور رحيم.'
+    const c0 = ctxFor('am', { 'quran:1:1': ar })
+    const c = { ...c0, gl: { ...c0.gl, muyassar: { terms: { 'm.allah': { ar: 'الله', render: 'አላህ' } } } } }
+    const am = ['እንዲሁም አላህ መሐሪና አዛኝ ነው።']
+    const G = { glossaryTerms: ['m.allah'] }
+    const back = ['And Allah is forgiving and merciful.']
+    expect(await errorsOf(row('am', 'quran:1:1', ar, am, back, G), 'am', c)).toEqual([])
+    expect((await errorsOf(row('am', 'quran:1:1', ar, ['And Allah is forgiving and merciful.'], back, G), 'am', c)).join()).toMatch(/not_target_language: under 80% Ethiopic/)
+    expect((await errorsOf(row('am', 'quran:1:1', ar, ['እንዲሁም Allah መሐሪና አዛኝ ነው።'], back, G), 'am', c)).join()).toMatch(/Latin letters in Amharic/)
   })
 
   it('gives an ayah the Muyassar quotes by its human translation from our data, never translated', async () => {
@@ -406,6 +418,15 @@ describe('A1 batch 7 (decisions 48 and 62): part of an ayah the Muyassar quotes 
     expect(fold('داودي وسليمان', A)).toBeNull()
   })
 
+  it('decision 141: the name «اسرائيل» (Muyassar, no hamza, 5:32) and the ayah’s «إِسْرَائِيلَ» are one word at matching; the bytes returned are the ayah’s; other words stay different', () => {
+    const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
+    const A = 'مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ'
+    expect(fold('اسرائيل أنه من قتل نفسا بغير', A)).toBe('إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ نَفْسًا بِغَيْرِ')
+    expect(fold('إسرائيل أنه من قتل', A)).toBe('إِسْرَائِيلَ أَنَّهُ مَن قَتَلَ')
+    expect(fold('اسرائيلي أنه من قتل', A)).toBeNull()
+    expect(fold('سرائيل أنه من قتل', A)).toBeNull()
+  })
+
   it('decision 107: «أن لا» (two words) and «ألّا» (one word) are one word at matching, either way round; the bytes returned are the ayah’s; «إلا» and the opening «ألا» are not folded', () => {
     const fold = (span: string, ayah: string) => ayahWordsOf(span, ayah) as string | null
     // 11:26: the Muyassar's «ألا تعبدوا» for the ayah's «أَن لَّا تَعْبُدُوا»
@@ -662,6 +683,18 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       const done = new Set((read(`data/method2/muyassar/${lang}.json`) as { rows: Row[] }).rows.map((r) => r.id))
       const missing = ((await scopeOf(lang)) as { ids: string[] }).ids.filter((id) => batch3.has(id) && !done.has(id))
       expect(missing, lang).toEqual(lang === 'ms' || lang === 'de' ? ['quran:55:13'] : [])
+    }
+  })
+  it('decision 144 (ب): the named 1.2-era ayat of ms and ur are in the scope though a reviewed file or a shown tafsir stands, and no other language is named', async () => {
+    expect(Object.keys(BACKLOG_144)).toEqual(['ms', 'ur'])
+    expect([BACKLOG_144.ms.length, BACKLOG_144.ur.length]).toEqual([5, 6])
+    for (const lang of ['ms', 'ur']) {
+      const s = (await scopeOf(lang)) as { ids: string[]; tafsirShown: string[]; alreadyReviewed: string[] }
+      for (const id of BACKLOG_144[lang]) {
+        expect(s.ids, `${lang} ${id}`).toContain(id)
+        expect(s.tafsirShown).not.toContain(id)
+        expect(s.alreadyReviewed).not.toContain(id)
+      }
     }
   })
 })

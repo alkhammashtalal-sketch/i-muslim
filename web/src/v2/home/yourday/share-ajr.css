@@ -1,0 +1,185 @@
+/* «شاركهم الأجر» (add-on 0072-add179 §2, ./ShareAjrCard.tsx): three overlapping discs in the seal's lapis and gold, the
+ * title with its line under it, «شارك تطبيق مسلم» and «شارك العلم». Day only, as the app. Every target 44 px at least;
+ * the discs slide into their places in 180 ms, and not at all with reduced motion. */
+.sa-discs {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+}
+.sa-disc {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--yd-seal-ink);
+  /* the seal's own rings: ivory, then gold; the ivory ring parts each disc from the one it overlaps */
+  box-shadow:
+    0 0 0 2px var(--yd-ivory),
+    0 0 0 3.5px var(--gold);
+}
+.sa-disc + .sa-disc {
+  margin-inline-start: -8px;
+}
+/* the mosque in the middle, in front of the two beside it */
+.sa-disc:nth-child(2) {
+  z-index: 1;
+}
+
+/* In the folded card's header (Card.tsx HeaderCard): the three discs in the place of the one seal, the title and its
+ * line one under the other. */
+.yd-kc.is-line .yd-seal.sa-discs {
+  width: auto;
+  height: auto;
+  padding-inline-start: 4px;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.yd-kc.is-line .yd-seal.sa-discs .sa-disc {
+  width: 28px;
+  height: 28px;
+}
+.yd-kc.is-line .yd-seal.sa-discs .sa-disc + .sa-disc {
+  margin-inline-start: -7px;
+}
+.yd-kc.is-line .yd-seal.sa-discs svg {
+  width: 15px;
+  height: 15px;
+}
+/* (above .yd-kc.is-line .yd-tx of yourday.css, whichever of the two files comes first) */
+.yd-kc.is-line .yd-seal.sa-discs + .yd-tx {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* ---- the card (expanded, or opened under its header) */
+.sa-card {
+  --sa-dir: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+  margin-inline: auto;
+  padding: 20px 16px 16px;
+  border: 1px solid var(--yd-ivory-line);
+  border-radius: 22px;
+  background: var(--yd-ivory);
+  box-shadow:
+    0 1px 2px var(--sh1),
+    0 10px 26px var(--sh2);
+  color: var(--text);
+  text-align: center;
+}
+.sa-card .sa-discs {
+  padding: 4px 0;
+}
+.sa-card .sa-disc {
+  width: 48px;
+  height: 48px;
+  animation: sa-in 0.18s ease-out both;
+}
+.sa-card .sa-disc:nth-child(2) {
+  width: 54px;
+  height: 54px;
+}
+.sa-card .sa-disc + .sa-disc {
+  margin-inline-start: -12px;
+}
+.sa-card .sa-disc svg {
+  width: 24px;
+  height: 24px;
+}
+/* A light slide: the two outer discs come in from behind the middle one, which settles from a little smaller. In right
+ * to left the first disc stands on the right, so its way in is mirrored. */
+[dir='rtl'] .sa-card {
+  --sa-dir: -1;
+}
+.sa-card .sa-disc:first-child {
+  --sa-from: translateX(calc(var(--sa-dir) * 14px));
+}
+.sa-card .sa-disc:nth-child(2) {
+  --sa-from: scale(0.92);
+}
+.sa-card .sa-disc:last-child {
+  --sa-from: translateX(calc(var(--sa-dir) * -14px));
+}
+@keyframes sa-in {
+  from {
+    opacity: 0;
+    transform: var(--sa-from);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sa-card .sa-disc {
+    animation: none;
+  }
+}
+
+.sa-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sa-title {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.sa-sub {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+/* Opened under its header, the header already says both: kept for screen readers (the card is labelled by its
+ * title), not drawn twice. */
+.yd-body .sa-head {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.sa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+.sa-actions .yd-btn {
+  flex: 1 1 9.5rem;
+  padding: 8px 14px;
+  line-height: 1.4;
+}
+.sa-actions .yd-btn svg {
+  width: 18px;
+  height: 18px;
+}
+.sa-said {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+/* empty, it takes no room (out of the column's gaps), and stays in place for the screen reader's announcement */
+.sa-said:empty {
+  position: absolute;
+}

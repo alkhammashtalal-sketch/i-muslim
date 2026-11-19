@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/sw.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/sw/risala_sw_hisnulmuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846929, https://islamhouse.com/sw/books/2846929/.",
+ "lang": "sw",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/sw/risala_sw_hisnulmuslim.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Ewe Mwenyezi Mungu weka mbali kati yangu na kati ya makosa yangu kama ulivyoweka mbali kati ya mashariki na magharibi. Ewe Mwenyezi Mungu nisafishe kutokana na makosa yangu kama inavyosafishwa nguo nyeupe kutokana na uchafu. Ewe Mwenyezi Mungu nioshe mimi kutokana na makosa yangu kwa barafu na maji na baridi.",
+   "line": 668,
+   "arLine": 652
+  },
+  {
+   "key": "3104",
+   "text": "Ewe Mwenyezi Mungu weka mbali kati yangu na kati ya makosa yangu kama ulivyoweka mbali kati ya mashariki na magharibi. Ewe Mwenyezi Mungu nisafishe kutokana na makosa yangu kama inavyosafishwa nguo nyeupe kutokana na uchafu. Ewe Mwenyezi Mungu nioshe mimi kutokana na makosa yangu kwa barafu na maji na baridi.",
+   "line": 668,
+   "arLine": 652
+  },
+  {
+   "key": "3492",
+   "text": "Mwenyezi Mungu akupe ucha Mungu, na akusamehe dhambi zako na aifanye kheri kuwa nyepesi kwako mahala popote utakapokuwa",
+   "line": 3856,
+   "arLine": 3852
+  },
+  {
+   "key": "3518",
+   "text": "Ewe Mwenyezi Mungu, nisaidie katika kukutaja, na kukushukuru, na kukufanyia ibada kwa uzuri.",
+   "line": 1196,
+   "arLine": 1193
+  },
+  {
+   "key": "4828",
+   "text": "Sifa njema ni za Mwenyezi Mungu, sifa nyingi nzuri zenye baraka ndani yake, asiyekuwa [mwenye kutoshelezwa wala] mwenye kuachwa, wala kutohitajiwa, Mola wetu Mlezi.",
+   "line": 3409,
+   "arLine": 3404
+  },
+  {
+   "key": "4949",
+   "text": "Mwenyezi Mungu anatutosha, naye ni mbora wa kutegemewa.",
+   "line": 2649,
+   "arLine": 2647
+  },
+  {
+   "key": "5141",
+   "text": "Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mkuu, Mpole. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa Kiti Kikuu cha Enzi. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa mbingu na Mola Mlezi wa ardhi, na Mola Mlezi wa Kiti Kitukufu cha Enzi.",
+   "line": 2588,
+   "arLine": 2582
+  },
+  {
+   "key": "5431",
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyenilisha chakula hiki na akaniruzuku si kwa ujanja wangu wala si kwa nguvu yangu.",
+   "line": 3401,
+   "arLine": 3397
+  },
+  {
+   "key": "5473",
+   "text": "Ewe Mwenyezi Mungu hakika sisi tunakuweka wewe shingoni mwao, na tunajilinda kwako kutokana na shari zao.",
+   "line": 2634,
+   "arLine": 2622
+  },
+  {
+   "key": "5882",
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyetulisha na akatunywesha, na akatutosheleza na akatuhifadhi, kwani ni wangapi wasiokuwa na wa kuwatosheleza wala wa kuwahifadhi.",
+   "line": 2340,
+   "arLine": 2335
+  },
+  {
+   "key": "5884",
+   "text": "Ewe Mwenyezi Mungu nitosheleze kwa halali yako dhidi ya haramu yako, na unitajirishe kwa fadhila zako nisimuhitaji yeyote asiyekuwa Wewe.",
+   "line": 2765,
+   "arLine": 2761
+  },
+  {
+   "key": "5932",
+   "text": "Ninajikinga kwa maneno makamilifu ya Mwenyezi Mungu kutokana na shari ya vile alivyoviumba.",
+   "line": 2119,
+   "arLine": 2116
+  },
+  {
+   "key": "6015",
+   "text": "Sifa za hali ya juu, na utukufu wa hali ya juu, ni wa Mola Mlezi wa Malaika na roho (Jibrili).",
+   "line": 883,
+   "arLine": 881
+  },
+  {
+   "key": "65461",
+   "text": "Ewe Mwenyezi Mungu, hakika mimi nimeidhulumu nafsi yangu dhuluma nyingi, na hakuna anayesamehe madhambi isipokuwa Wewe, basi nisamehe msamaha utokao kwako na unirehemu, hakika Wewe ni Msamehevu, Mwingi wa kurehemu.",
+   "line": 1170,
+   "arLine": 1163
+  },
+  {
+   "key": "65511",
+   "text": "Kiu kimeondoka na mishipa imeloana, na malipo yamethibiti akipenda Mwenyezi Mungu.",
+   "line": 3349,
+   "arLine": 3346
+  },
+  {
+   "key": "65527",
+   "text": "Ewe Mwenyezi Mungu ijaalie mvua hiyo kuwa ni yenye manufaa.",
+   "line": 3304,
+   "arLine": 3302
+  },
+  {
+   "key": "65873",
+   "text": "Ewe Mola wetu wa haki tunyeshelezee mvua yenye msaada njema na yenye kubugujika, na iwe yenye kunufaisha na isiwe yenye kudhuru, utunyeshelezee kwa haraka na si kwa kuchelewa.",
+   "line": 3277,
+   "arLine": 3273
+  },
+  {
+   "key": "8294",
+   "text": "Ninajilinda kwa Mwenyezi Mungu Mtukufu, na kwa uso wake Mkarimu, na kwa ufalme wake wa enzi, kutokana na shetani aliyelaaniwa.",
+   "line": 548,
+   "arLine": 544
+  },
+  {
+   "key": "8956",
+   "text": "Ewe Mwenyezi Mungu, hakika mimi ninakuomba heri zake, na heri zilizomo ndani yake, na heri za kile ulichotumwa nacho, na ninajilinda kwako kutokana na shari zake, na shari zilizomo ndani yake, na shari za kile ulichotumwa nacho.",
+   "line": 3254,
+   "arLine": 3249
+  },
+  {
+   "key": "evening:66086",
+   "text": "Ninajikinga kwa maneno makamilifu ya Mwenyezi Mungu kutokana na shari ya vile alivyoviumba.",
+   "line": 2119,
+   "arLine": 2116
+  }
+ ]
+}

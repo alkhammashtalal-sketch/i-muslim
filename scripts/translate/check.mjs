@@ -335,10 +335,10 @@ export function withoutHumanQuotes(text, quotes) {
 //      "hadith", ar, source: "HadeethEnc", hadith, url }, the hadith in our data). That Arabic is the only Arabic a
 //      Latin-script row may carry (ﷺ aside); the script share and the glossary are read without it. A Muyassar that
 //      says «رواه البخاري / مسلم» with no hadithQuotes is an error.
-export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur']
+export const MUYASSAR_LANGS = ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am']
 export const MUYASSAR_DIR = 'data/method2/muyassar'
 /** The whole translation against the whole Arabic, in characters (Arabic is written without its vowels). */
-export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2] }
+export const MUYASSAR_RATIO = { ms: [0.8, 2.6], de: [0.8, 2.6], pt: [0.8, 2.6], ur: [0.7, 2.2], ha: [0.8, 2.6], so: [0.8, 2.6], yo: [0.8, 2.6], am: [0.5, 1.8] }
 /** al-Muyassar in sentences, as the app's guard splits it (worker/src/explain.ts splitSentences). */
 export const splitSentences = (text) => text.split(/(?<=[.؛؟!])\s+/u).map((s) => s.trim()).filter(Boolean)
 
@@ -426,7 +426,9 @@ export function ayahWordsOf(span, ayah) {
   // Review 18 (as decision 77: a spelling added by name after measurement): the name «داود» (the Muyassar) and the ayah's
   // «دَاوُودَ» (two waws) are one word, at matching only; the bytes returned stay the ayah's. Measured on the four files: it
   // brings out ms 6:84 alone (the six names «داود وسليمان وأيوب ويوسف وموسى وهارون»).
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود')
+  // Decision 141 §2 (as 77, a spelling added by name): the Muyassar's «اسرائيل» (5:32, no hamza) and the ayah's «إِسْرَائِيلَ» are one word,
+  // at matching only; the bytes returned stay the ayah's.
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود').replace(/[إا]سرائيل/g, 'اسرائيل')
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
@@ -665,6 +667,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
     const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in Urdu: ${latin.slice(0, 5).join(' ')}`)
     if (/[٪٬]/.test(text)) err('odd_marks U+066A/U+066C')
+  } else if (lang === 'am') {
+    // Amharic is written in Ethiopic script: at least 80% of the letters, the ayah's Arabic words kept in quotation
+    // marks or parentheses (decision 62, as Urdu) set aside, and no Latin letter at all
+    const own = (textOut.replace(/\p{Script=Arabic}+/gu, ' ').match(/\p{L}/gu) ?? []).length || 1
+    if ((textOut.match(/\p{Script=Ethiopic}/gu) ?? []).length / own < 0.8) err('not_target_language: under 80% Ethiopic script')
+    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    if (latin) err(`Latin letters in Amharic: ${latin.slice(0, 5).join(' ')}`)
   } else if (share(/\p{Script=Latin}/gu) < 0.8) err('not_target_language: under 80% Latin script')
   if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(text)) err('wrong_script')
   const ay = ctx.ayah?.(row.id)

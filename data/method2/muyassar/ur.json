@@ -7,7 +7,7 @@
  "label": "ترجمة آلية",
  "status": "draft",
  "reviewer": null,
- "planned": 1423,
+ "planned": 1428,
  "rows": [
   {
    "id": "quran:2:9",
@@ -712,13 +712,13 @@
    "id": "quran:2:123",
    "ar": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها.",
    "sentences": [
-    "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔"
+    "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ) – اللہ – (مِنْهَا) – قبول نہیں کرے گا – ایسا فدیہ جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔"
    ],
-   "text": "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ)، یعنی نہ اللہ اس سے ایسا فدیہ قبول کرے گا جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔",
+   "text": "اور حساب کے دن کی ہولناکیوں سے ڈرو، جب نہ کفایت کرے گی (نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ) – اللہ – (مِنْهَا) – قبول نہیں کرے گا – ایسا فدیہ جو اسے عذاب سے بچا لے، اور نہ اسے کوئی سفارش نفع دے گی، اور نہ کوئی اس کی مدد کرنے والا ہوگا۔",
    "backSentences": [
-    "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it."
+    "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu) – Allah – (minha) – will not accept – such a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it."
    ],
-   "backTranslation": "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu), meaning nor will Allah accept from it a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it.",
+   "backTranslation": "And fear the terrors of the Day of Reckoning, when there will not suffice (nafsun 'an nafsin shay'an wala yuqbalu) – Allah – (minha) – will not accept – such a ransom that saves it from the punishment, nor will any intercession benefit it, nor will anyone help it.",
    "glossaryTerms": [
     "m.allah",
     "m.hisab"
@@ -727,6 +727,10 @@
     {
      "ref": "2:123",
      "ar": "نفس عن نفس شيئًا، ولا يقبل"
+    },
+    {
+     "ref": "2:123",
+     "ar": "منها"
     }
    ],
    "mark": "machine",
@@ -1207,6 +1211,37 @@
    "glossaryTerms": [
     "m.allah",
     "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:255",
+   "ar": "الله الذي لا يستحق الألوهية والعبودية إلا هو، الحيُّ الذي له جميع معاني الحياة الكاملة كما يليق بجلاله، القائم على كل شيء، لا تأخذه سِنَة أي: نعاس، ولا نوم، كل ما في السماوات وما في الأرض ملك له، ولا يتجاسر أحد أن يشفع عنده إلا بإذنه، محيط علمه بجميع الكائنات ماضيها وحاضرها ومستقبلها، يعلم ما بين أيدي الخلائق من الأمور المستقبلة، وما خلفهم من الأمور الماضية، ولا يَطَّلعُ أحد من الخلق على شيء من علمه إلا بما أعلمه الله وأطلعه عليه. وسع كرسيه السماوات والأرض، والكرسي: هو موضع قدمي الرب -جل جلاله- ولا يعلم كيفيته إلا الله سبحانه، ولا يثقله سبحانه حفظهما، وهو العلي بذاته وصفاته على جميع مخلوقاته، الجامع لجميع صفات العظمة والكبرياء. وهذه الآية أعظم آية في القرآن، وتسمى: (آية الكرسي).",
+   "sentences": [
+    "اللہ، جس کے سوا کوئی الوہیت اور بندگی کا مستحق نہیں، وہ زندہ ہے جس کے لیے زندگی کے تمام کامل معانی ہیں جیسا کہ اس کے جلال کے لائق ہے، ہر چیز پر قائم ہے، اسے نہ اونگھ آتی ہے یعنی نیند کا جھونکا، اور نہ نیند، (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) – جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے – سب اسی کی ملکیت ہے، اور کسی کی جرأت نہیں کہ اس کے ہاں سفارش کرے مگر اس کی اجازت سے، اس کا علم تمام مخلوقات کو محیط ہے، ان کے ماضی، حال اور مستقبل کو، وہ جانتا ہے جو مخلوقات کے آگے ہے یعنی مستقبل کے معاملات، اور جو ان کے پیچھے ہے یعنی ماضی کے معاملات، اور مخلوق میں سے کوئی اس کے علم کی کسی چیز پر مطلع نہیں ہوتا مگر اسی قدر جس قدر اللہ نے اسے سکھایا اور اس پر ظاہر کیا۔",
+    "اس کی کرسی نے آسمانوں اور زمین کو گھیر رکھا ہے، اور کرسی وہ ہے جو رب جل جلالہ کے قدموں کی جگہ ہے، اور اس کی کیفیت کو اللہ سبحانہ کے سوا کوئی نہیں جانتا، اور ان دونوں کی حفاظت اسے بھاری نہیں کرتی، اور وہ اپنی ذات اور صفات کے ساتھ اپنی تمام مخلوقات پر بلند ہے، جو عظمت اور کبریائی کی تمام صفات کا جامع ہے۔",
+    "اور یہ آیت قرآن کی سب سے عظیم آیت ہے، اور اسے آیت الکرسی کہا جاتا ہے۔"
+   ],
+   "text": "اللہ، جس کے سوا کوئی الوہیت اور بندگی کا مستحق نہیں، وہ زندہ ہے جس کے لیے زندگی کے تمام کامل معانی ہیں جیسا کہ اس کے جلال کے لائق ہے، ہر چیز پر قائم ہے، اسے نہ اونگھ آتی ہے یعنی نیند کا جھونکا، اور نہ نیند، (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) – جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے – سب اسی کی ملکیت ہے، اور کسی کی جرأت نہیں کہ اس کے ہاں سفارش کرے مگر اس کی اجازت سے، اس کا علم تمام مخلوقات کو محیط ہے، ان کے ماضی، حال اور مستقبل کو، وہ جانتا ہے جو مخلوقات کے آگے ہے یعنی مستقبل کے معاملات، اور جو ان کے پیچھے ہے یعنی ماضی کے معاملات، اور مخلوق میں سے کوئی اس کے علم کی کسی چیز پر مطلع نہیں ہوتا مگر اسی قدر جس قدر اللہ نے اسے سکھایا اور اس پر ظاہر کیا۔ اس کی کرسی نے آسمانوں اور زمین کو گھیر رکھا ہے، اور کرسی وہ ہے جو رب جل جلالہ کے قدموں کی جگہ ہے، اور اس کی کیفیت کو اللہ سبحانہ کے سوا کوئی نہیں جانتا، اور ان دونوں کی حفاظت اسے بھاری نہیں کرتی، اور وہ اپنی ذات اور صفات کے ساتھ اپنی تمام مخلوقات پر بلند ہے، جو عظمت اور کبریائی کی تمام صفات کا جامع ہے۔ اور یہ آیت قرآن کی سب سے عظیم آیت ہے، اور اسے آیت الکرسی کہا جاتا ہے۔",
+   "backSentences": [
+    "Allah, besides whom none deserves divinity and worship, is the Living who has all the meanings of perfect life as befits His majesty, the One who stands over everything, drowsiness, that is a nod of sleep, does not seize Him, nor sleep, (ma fi s-samawati wa-ma fi l-ard) – whatever is in the heavens and whatever is on the earth – all belongs to Him, and none dares to intercede with Him except by His permission, His knowledge encompasses all creatures, their past, present and future, He knows what is before the creatures, that is the future matters, and what is behind them, that is the past matters, and none of the creation comes to know anything of His knowledge except as much as Allah taught him and made known to him.",
+    "His Kursi extends over the heavens and the earth, and the Kursi is the place of the feet of the Lord, majestic is His majesty, and its manner is known to none except Allah, glory be to Him, and guarding the two does not burden Him, and He is the Most High by His essence and attributes over all His creatures, the One who combines all the attributes of greatness and grandeur.",
+    "And this ayah is the greatest ayah in the Quran, and it is called Ayat al-Kursi."
+   ],
+   "backTranslation": "Allah, besides whom none deserves divinity and worship, is the Living who has all the meanings of perfect life as befits His majesty, the One who stands over everything, drowsiness, that is a nod of sleep, does not seize Him, nor sleep, (ma fi s-samawati wa-ma fi l-ard) – whatever is in the heavens and whatever is on the earth – all belongs to Him, and none dares to intercede with Him except by His permission, His knowledge encompasses all creatures, their past, present and future, He knows what is before the creatures, that is the future matters, and what is behind them, that is the past matters, and none of the creation comes to know anything of His knowledge except as much as Allah taught him and made known to him. His Kursi extends over the heavens and the earth, and the Kursi is the place of the feet of the Lord, majestic is His majesty, and its manner is known to none except Allah, glory be to Him, and guarding the two does not burden Him, and He is the Most High by His essence and attributes over all His creatures, the One who combines all the attributes of greatness and grandeur. And this ayah is the greatest ayah in the Quran, and it is called Ayat al-Kursi.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "2:255",
+     "ar": "ما في السماوات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -3157,20 +3192,24 @@
    "id": "quran:4:116",
    "ar": "إن الله تعالى لا يغفر أن يشرك به، ويغفر ما دون الشرك من الذنوب لمن يشاء من عباده. ومن يجعل لله تعالى الواحد الأحد شريكًا من خلقه، فقد بَعُدَ عن الحق بعدًا كبيرًا.",
    "sentences": [
-    "بے شک اللہ تعالیٰ (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ)، یعنی شرک سے کمتر گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔",
+    "(إِنَّ اللَّهَ) – تعالیٰ – (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ) – شرک سے کمتر – گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔",
     "اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔"
    ],
-   "text": "بے شک اللہ تعالیٰ (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ)، یعنی شرک سے کمتر گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔ اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔",
+   "text": "(إِنَّ اللَّهَ) – تعالیٰ – (لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ) – شرک سے کمتر – گناہ اپنے بندوں میں سے جس کے لیے چاہے بخش دیتا ہے۔ اور جو اللہ تعالیٰ کے لیے، جو ایک اکیلا یکتا ہے، اس کی مخلوق میں سے کوئی شریک ٹھہرائے تو وہ حق سے بہت دور جا پڑا۔",
    "backSentences": [
-    "Indeed Allah the Exalted (la yaghfiru an yushraka bihi wayaghfiru ma duna), that is, He forgives sins lesser than associating others with Him for whom He wills of His servants.",
+    "(inna llaha) – the Exalted – (la yaghfiru an yushraka bihi wayaghfiru ma duna) – lesser than associating others – sins that He forgives for whom He wills of His servants.",
     "And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance."
    ],
-   "backTranslation": "Indeed Allah the Exalted (la yaghfiru an yushraka bihi wayaghfiru ma duna), that is, He forgives sins lesser than associating others with Him for whom He wills of His servants. And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance.",
+   "backTranslation": "(inna llaha) – the Exalted – (la yaghfiru an yushraka bihi wayaghfiru ma duna) – lesser than associating others – sins that He forgives for whom He wills of His servants. And whoever makes for Allah the Exalted, the One, the Only, a partner from His creation has strayed far away from the truth, a great distance.",
    "glossaryTerms": [
     "m.allah",
     "m.shirk"
    ],
    "partialQuotes": [
+    {
+     "ref": "4:116",
+     "ar": "إن الله"
+    },
     {
      "ref": "4:116",
      "ar": "لا يغفر أن يشرك به، ويغفر ما دون"
@@ -14157,11 +14196,11 @@
    "id": "quran:26:12",
    "ar": "قال موسى: رب إني أخاف أن يكذبوني في الرسالة، ويملأ صدري الغمُّ لتكذيبهم إياي، ولا ينطلق لساني بالدعوة فأرسِلْ جبريل بالوحي إلى أخي هارون؛ ليعاونني. ولهم علي ذنب في قتل رجل منهم، وهو القبطي، فأخاف أن يقتلوني به.",
    "sentences": [
-    "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
+    "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ مجھے جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛",
     "تاکہ وہ میری مدد کریں۔",
     "اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔"
    ],
-   "text": "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
+   "text": "(قَالَ) – موسیٰ – (رَبِّ إِنِّي أَخَافُ أَن يُكَذِّبُونِ) – مجھے ڈر ہے کہ وہ مجھے جھٹلائیں گے – رسالت کے معاملے میں، اور ان کے جھٹلانے سے میرا سینہ غم سے بھر جائے گا، اور میری زبان دعوت کے لیے نہیں چلے گی، تو جبریل کو وحی کے ساتھ میرے بھائی ہارون کے پاس بھیج دے؛ تاکہ وہ میری مدد کریں۔ اور ان کا مجھ پر ایک الزام ہے، ان میں سے ایک آدمی، یعنی قبطی، کو قتل کرنے کا، تو مجھے ڈر ہے کہ وہ اس کے بدلے مجھے قتل کر دیں گے۔",
    "backSentences": [
     "(qala) – Musa – (rabbi inni akhafu an yukadhdhibuni) – I fear that they will deny me – in the message, and my chest will be filled with grief at their denying me, and my tongue will not move in the call, so send Jibril with revelation to my brother Harun;",
     "that he may help me.",
@@ -14289,26 +14328,30 @@
    "id": "quran:26:31",
    "ar": "قال فرعون: فأت به إن كنت من الصادقين في دعواك.",
    "sentences": [
-    "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔"
+    "(قَالَ) – فرعون – (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ) – اگر تم سچے ہو – اپنے دعوے میں۔"
    ],
-   "text": "فرعون نے کہا: (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ)، اپنے دعوے میں۔",
+   "text": "(قَالَ) – فرعون – (فَأْتِ بِهِ إِن كُنتَ مِنَ الصَّادِقِينَ) – اگر تم سچے ہو – اپنے دعوے میں۔",
    "backSentences": [
-    "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim."
+    "(qala) – Pharaoh – (fa'ti bihi in kunta mina s-sadiqina) – if you are truthful – in your claim."
    ],
-   "backTranslation": "Pharaoh said: (fa'ti bihi in kunta mina s-sadiqina), in your claim.",
+   "backTranslation": "(qala) – Pharaoh – (fa'ti bihi in kunta mina s-sadiqina) – if you are truthful – in your claim.",
    "glossaryTerms": [
     "m.firawn"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
+    {
+     "ref": "26:31",
+     "ar": "قال"
+    },
     {
      "ref": "26:31",
      "ar": "فأت به إن كنت من الصادقين"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:26:36",
@@ -14932,17 +14975,23 @@
    "id": "quran:26:117",
    "ar": "فلما سمع نوح قولهم هذا دعا ربه بقوله: رب إن قومي أصروا على تكذيـبي، فاحكم بيني وبينهم حكمًا تُهلك به مَن جحد توحيدك وكذَّب رسولك، ونجني ومَن معي من المؤمنين مما تعذب به الكافرين.",
    "sentences": [
-    "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: اے میرے رب، میری قوم میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔"
+    "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: (رَبِّ إِنَّ قَوْمِي) – میری قوم – میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔"
    ],
-   "text": "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: اے میرے رب، میری قوم میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔",
+   "text": "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: (رَبِّ إِنَّ قَوْمِي) – میری قوم – میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔",
    "backSentences": [
-    "When Nuh heard this saying of theirs, he called on his Lord, saying: my Lord, my people have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with."
+    "When Nuh heard this saying of theirs, he called on his Lord, saying: (rabbi inna qawmi) – my people – have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with."
    ],
-   "backTranslation": "When Nuh heard this saying of theirs, he called on his Lord, saying: my Lord, my people have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with.",
+   "backTranslation": "When Nuh heard this saying of theirs, he called on his Lord, saying: (rabbi inna qawmi) – my people – have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with.",
    "glossaryTerms": [
     "m.kuffar",
     "m.muminun",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:117",
+     "ar": "رب إن قومي"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -14953,17 +15002,23 @@
    "id": "quran:26:118",
    "ar": "فلما سمع نوح قولهم هذا دعا ربه بقوله: رب إن قومي أصروا على تكذيـبي، فاحكم بيني وبينهم حكمًا تُهلك به مَن جحد توحيدك وكذَّب رسولك، ونجني ومَن معي من المؤمنين مما تعذب به الكافرين.",
    "sentences": [
-    "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: اے میرے رب، میری قوم میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔"
+    "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: (رَبِّ إِنَّ قَوْمِي) – میری قوم – میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔"
    ],
-   "text": "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: اے میرے رب، میری قوم میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔",
+   "text": "پھر جب نوح نے ان کی یہ بات سنی تو انہوں نے اپنے رب سے یہ کہہ کر دعا کی: (رَبِّ إِنَّ قَوْمِي) – میری قوم – میری تکذیب پر اڑی ہوئی ہے، تو میرے اور ان کے درمیان ایسا فیصلہ کر دے جس سے تو انہیں ہلاک کر دے جنہوں نے تیری توحید کا انکار کیا اور تیرے رسول کو جھٹلایا، اور مجھے اور میرے ساتھ کے مومنوں کو اس عذاب سے نجات دے جس سے تو کافروں کو عذاب دیتا ہے۔",
    "backSentences": [
-    "When Nuh heard this saying of theirs, he called on his Lord, saying: my Lord, my people have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with."
+    "When Nuh heard this saying of theirs, he called on his Lord, saying: (rabbi inna qawmi) – my people – have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with."
    ],
-   "backTranslation": "When Nuh heard this saying of theirs, he called on his Lord, saying: my Lord, my people have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with.",
+   "backTranslation": "When Nuh heard this saying of theirs, he called on his Lord, saying: (rabbi inna qawmi) – my people – have persisted in denying me, so judge between me and them with a judgement by which You destroy whoever rejected Your oneness and denied Your messenger, and save me and the believers with me from what You punish the disbelievers with.",
    "glossaryTerms": [
     "m.kuffar",
     "m.muminun",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "26:117",
+     "ar": "رب إن قومي"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -18654,6 +18709,35 @@
    "reviewer": null
   },
   {
+   "id": "quran:37:35",
+   "ar": "إن أولئك المشركين كانوا في الدنيا إذا قيل لهم: لا إله إلا الله، ودعوا إليها، وأُمروا بترك ما ينافيها، يستكبرون عنها وعلى من جاء بها.",
+   "sentences": [
+    "بے شک وہ مشرک لوگ دنیا میں (إِذَا قِيلَ لَهُمْ لَا إِلَٰهَ إِلَّا اللَّهُ) – جب ان سے یہ کہا جاتا –، اور انہیں اس کلمے کی طرف بلایا جاتا، اور اس کے منافی چیزیں چھوڑنے کا حکم دیا جاتا، تو وہ اس سے اور اس کے لانے والے پر تکبر کرتے تھے۔"
+   ],
+   "text": "بے شک وہ مشرک لوگ دنیا میں (إِذَا قِيلَ لَهُمْ لَا إِلَٰهَ إِلَّا اللَّهُ) – جب ان سے یہ کہا جاتا –، اور انہیں اس کلمے کی طرف بلایا جاتا، اور اس کے منافی چیزیں چھوڑنے کا حکم دیا جاتا، تو وہ اس سے اور اس کے لانے والے پر تکبر کرتے تھے۔",
+   "backSentences": [
+    "Indeed those polytheists in the world (idha qila lahum la ilaha illa llah) – when this was said to them –, and they were called to that word, and commanded to abandon what contradicts it, they would be arrogant toward it and toward the one who brought it."
+   ],
+   "backTranslation": "Indeed those polytheists in the world (idha qila lahum la ilaha illa llah) – when this was said to them –, and they were called to that word, and commanded to abandon what contradicts it, they would be arrogant toward it and toward the one who brought it.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in Arabic (decision 62), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "37:35",
+     "ar": "إذا قيل لهم: لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:38",
    "ar": "إنكم -أيها المشركون- بقولكم وكفركم وتكذيبكم لذائقو العذاب الأليم الموجع.",
    "sentences": [
@@ -21373,6 +21457,43 @@
    ]
   },
   {
+   "id": "quran:42:13",
+   "ar": "شرع الله لكم- أيها الناس- من الدِّين الذي أوحيناه إليك -أيها الرسول، وهو الإسلام- ما وصَّى به نوحًا أن يعمله ويبلغه، وما وصينا به إبراهيم وموسى وعيسى (هؤلاء الخمسة هم أولو العزم من الرسل على المشهور) أن أقيموا الدين بالتوحيد وطاعة الله وعبادته دون مَن سواه، ولا تختلفوا في الدين الذي أمرتكم به، عَظُمَ على المشركين ما تدعوهم إليه من توحيد الله وإخلاص العبادة له، الله يصطفي للتوحيد مَن يشاء مِن خلقه، ويوفِّق للعمل بطاعته مَن يرجع إليه.",
+   "sentences": [
+    "اللہ نے تمہارے لیے، اے لوگو، اس دین میں سے مقرر کیا جو ہم نے آپ کی طرف وحی کیا، اے رسول، یعنی اسلام، وہی جس کی وصیت نوح کو کی کہ وہ اس پر عمل کریں اور اسے پہنچائیں، اور (وَمَا وَصَّيْنَا بِهِ إِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَىٰ) – جس کی ہم نے وصیت کی ابراہیم، موسیٰ اور عیسیٰ کو – (یہ پانچوں مشہور قول کے مطابق رسولوں میں اولوالعزم ہیں) (أَنْ أَقِيمُوا الدِّينَ) – یعنی دین کو قائم کرو – توحید اور اللہ کی اطاعت اور صرف اسی کی عبادت کے ساتھ، اس کے سوا کسی اور کی نہیں، اور اس دین میں اختلاف نہ کرو جس کا میں نے تمہیں حکم دیا؛ مشرکوں پر بھاری ہے وہ جس کی طرف آپ انہیں بلاتے ہیں، یعنی اللہ کی توحید اور اس کے لیے عبادت کا اخلاص۔ اللہ توحید کے لیے اپنی مخلوق میں سے جسے چاہتا ہے چن لیتا ہے، اور جو اس کی طرف رجوع کرے اسے اپنی اطاعت کے عمل کی توفیق دیتا ہے۔"
+   ],
+   "text": "اللہ نے تمہارے لیے، اے لوگو، اس دین میں سے مقرر کیا جو ہم نے آپ کی طرف وحی کیا، اے رسول، یعنی اسلام، وہی جس کی وصیت نوح کو کی کہ وہ اس پر عمل کریں اور اسے پہنچائیں، اور (وَمَا وَصَّيْنَا بِهِ إِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَىٰ) – جس کی ہم نے وصیت کی ابراہیم، موسیٰ اور عیسیٰ کو – (یہ پانچوں مشہور قول کے مطابق رسولوں میں اولوالعزم ہیں) (أَنْ أَقِيمُوا الدِّينَ) – یعنی دین کو قائم کرو – توحید اور اللہ کی اطاعت اور صرف اسی کی عبادت کے ساتھ، اس کے سوا کسی اور کی نہیں، اور اس دین میں اختلاف نہ کرو جس کا میں نے تمہیں حکم دیا؛ مشرکوں پر بھاری ہے وہ جس کی طرف آپ انہیں بلاتے ہیں، یعنی اللہ کی توحید اور اس کے لیے عبادت کا اخلاص۔ اللہ توحید کے لیے اپنی مخلوق میں سے جسے چاہتا ہے چن لیتا ہے، اور جو اس کی طرف رجوع کرے اسے اپنی اطاعت کے عمل کی توفیق دیتا ہے۔",
+   "backSentences": [
+    "Allah has legislated for you, O people, from the religion which We revealed to you, O Messenger, which is Islam, that which He enjoined upon Nuh that he act upon it and convey it, and (wa-ma wassayna bihi ibrahima wa-musa wa-isa) – that which We enjoined upon Ibrahim, Musa and Isa – (these five are, by the well-known view, the Ulu al-Azm among the messengers) (an aqimu d-din) – that is: establish the religion – with tawhid and obedience to Allah and worship of Him alone, none other, and do not differ in the religion which I commanded you; heavy upon the polytheists is that to which you call them, that is the tawhid of Allah and sincerity of worship for Him. Allah chooses for tawhid whom He wills of His creation, and grants success in acting in obedience to Him to whoever returns to Him."
+   ],
+   "backTranslation": "Allah has legislated for you, O people, from the religion which We revealed to you, O Messenger, which is Islam, that which He enjoined upon Nuh that he act upon it and convey it, and (wa-ma wassayna bihi ibrahima wa-musa wa-isa) – that which We enjoined upon Ibrahim, Musa and Isa – (these five are, by the well-known view, the Ulu al-Azm among the messengers) (an aqimu d-din) – that is: establish the religion – with tawhid and obedience to Allah and worship of Him alone, none other, and do not differ in the religion which I commanded you; heavy upon the polytheists is that to which you call them, that is the tawhid of Allah and sincerity of worship for Him. Allah chooses for tawhid whom He wills of His creation, and grants success in acting in obedience to Him to whoever returns to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.islam",
+    "m.musa",
+    "m.mushrikun",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:13",
+     "ar": "وما وصينا به إبراهيم وموسى وعيسى"
+    },
+    {
+     "ref": "42:13",
+     "ar": "أن أقيموا الدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:42:19",
    "ar": "الله لطيف بعباده، يوسِّع الرزق على مَن يشاء، ويضيِّقه على مَن يشاء وَفْق حكمته سبحانه، وهو القوي الذي له القوة كلها، العزيز في انتقامه من أهل معاصيه.",
    "sentences": [
@@ -21526,6 +21647,46 @@
     "m.jannah",
     "m.kuffar",
     "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:42:53",
+   "ar": "وكما أوحينا إلى الأنبياء من قبلك -أيها النبي- أوحينا إليك قرآنًا من عندنا، ما كنت تدري قبله ما الكتب السابقة ولا الإيمان ولا الشرائع الإلهية؟ ولكن جعلنا القرآن ضياء للناس نهدي به مَن نشاء مِن عبادنا إلى الصراط المستقيم. وإنك -أيها الرسول- لَتَدُلُّ وَتُرْشِدُ بإذن الله إلى صراط مستقيم- وهو الإسلام- صراط الله الذي له ملك جميع ما في السموات وما في الأرض، لا شريك له في ذلك. ألا إلى الله- أيها الناس- ترجع جميع أموركم من الخير والشر، فيجازي كلا بعمله: إن خيرًا فخير، وإن شرًا فشر.",
+   "sentences": [
+    "اور جیسے ہم نے آپ سے پہلے انبیاء کی طرف وحی کی، اے نبی، ویسے ہی ہم نے آپ کی طرف اپنی طرف سے قرآن کی وحی کی، آپ اس سے پہلے نہیں جانتے تھے کہ پہلی کتابیں کیا ہیں اور نہ ایمان کیا ہے اور نہ الٰہی شریعتیں۔",
+    "لیکن ہم نے قرآن کو لوگوں کے لیے روشنی بنایا، (نَّهْدِي بِهِ مَن نَّشَاءُ مِنْ عِبَادِنَا) – ہم اس کے ذریعے ہدایت دیتے ہیں جسے چاہیں اپنے بندوں میں سے – سیدھے راستے کی طرف۔",
+    "اور بے شک آپ، اے رسول، اللہ کے اذن سے سیدھے راستے کی طرف رہنمائی اور ہدایت کرتے ہیں – اور وہ اسلام ہے – اس اللہ کا راستہ جس کی ملکیت میں (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) – جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے – سب کچھ ہے، اس میں اس کا کوئی شریک نہیں۔",
+    "خبردار، اے لوگو، اللہ ہی کی طرف تمہارے تمام معاملات لوٹتے ہیں خیر کے بھی اور شر کے بھی، پھر وہ ہر ایک کو اس کے عمل کی جزا دیتا ہے: اگر خیر ہو تو خیر، اور اگر شر ہو تو شر۔"
+   ],
+   "text": "اور جیسے ہم نے آپ سے پہلے انبیاء کی طرف وحی کی، اے نبی، ویسے ہی ہم نے آپ کی طرف اپنی طرف سے قرآن کی وحی کی، آپ اس سے پہلے نہیں جانتے تھے کہ پہلی کتابیں کیا ہیں اور نہ ایمان کیا ہے اور نہ الٰہی شریعتیں۔ لیکن ہم نے قرآن کو لوگوں کے لیے روشنی بنایا، (نَّهْدِي بِهِ مَن نَّشَاءُ مِنْ عِبَادِنَا) – ہم اس کے ذریعے ہدایت دیتے ہیں جسے چاہیں اپنے بندوں میں سے – سیدھے راستے کی طرف۔ اور بے شک آپ، اے رسول، اللہ کے اذن سے سیدھے راستے کی طرف رہنمائی اور ہدایت کرتے ہیں – اور وہ اسلام ہے – اس اللہ کا راستہ جس کی ملکیت میں (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) – جو کچھ آسمانوں میں اور جو کچھ زمین میں ہے – سب کچھ ہے، اس میں اس کا کوئی شریک نہیں۔ خبردار، اے لوگو، اللہ ہی کی طرف تمہارے تمام معاملات لوٹتے ہیں خیر کے بھی اور شر کے بھی، پھر وہ ہر ایک کو اس کے عمل کی جزا دیتا ہے: اگر خیر ہو تو خیر، اور اگر شر ہو تو شر۔",
+   "backSentences": [
+    "And as We revealed to the prophets before you, O Prophet, so We revealed to you a Quran from Us, you did not know before it what the earlier books were, nor faith, nor the divine laws.",
+    "But We made the Quran a light for the people, (nahdi bihi man nasha'u min 'ibadina) – We guide by it whom We will of Our servants – to the straight path.",
+    "And indeed you, O Messenger, by Allah's permission guide and direct to a straight path – and it is Islam – the path of that Allah to whom belongs (ma fi s-samawati wa-ma fi l-ard) – whatever is in the heavens and whatever is on the earth – all of it, He has no partner in that.",
+    "Beware, O people, to Allah alone return all your affairs of good and evil, then He recompenses each according to his deed: if good, then good, and if evil, then evil."
+   ],
+   "backTranslation": "And as We revealed to the prophets before you, O Prophet, so We revealed to you a Quran from Us, you did not know before it what the earlier books were, nor faith, nor the divine laws. But We made the Quran a light for the people, (nahdi bihi man nasha'u min 'ibadina) – We guide by it whom We will of Our servants – to the straight path. And indeed you, O Messenger, by Allah's permission guide and direct to a straight path – and it is Islam – the path of that Allah to whom belongs (ma fi s-samawati wa-ma fi l-ard) – whatever is in the heavens and whatever is on the earth – all of it, He has no partner in that. Beware, O people, to Allah alone return all your affairs of good and evil, then He recompenses each according to his deed: if good, then good, and if evil, then evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.quran",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:52",
+     "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -24291,20 +24452,30 @@
    "id": "quran:53:51",
    "ar": "وأنه سبحانه وتعالى أهلك عادًا الأولى، وهم قوم هود، وأهلك ثمود، وهم قوم صالح، فلم يُبْقِ منهم أحدًا، وأهلك قوم نوح قبلُ. هؤلاء كانوا أشد تمردًا وأعظم كفرًا من الذين جاؤوا من بعدهم. ومدائن قوم لوط قلبها الله عليهم، وجعل عاليها سافلها، فألبسها ما ألبسها من الحجارة.",
    "sentences": [
-    "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
+    "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
     "یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔",
     "اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔"
    ],
-   "text": "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
+   "text": "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
    "backSentences": [
-    "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
+    "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
     "These were more rebellious and greater in disbelief than those who came after them.",
     "And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones."
    ],
-   "backTranslation": "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
+   "backTranslation": "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
    "glossaryTerms": [
     "m.allah",
     "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "53:50",
+     "ar": "وأنه"
+    },
+    {
+     "ref": "53:50",
+     "ar": "أهلك عادًا الأولى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -24315,20 +24486,30 @@
    "id": "quran:53:52",
    "ar": "وأنه سبحانه وتعالى أهلك عادًا الأولى، وهم قوم هود، وأهلك ثمود، وهم قوم صالح، فلم يُبْقِ منهم أحدًا، وأهلك قوم نوح قبلُ. هؤلاء كانوا أشد تمردًا وأعظم كفرًا من الذين جاؤوا من بعدهم. ومدائن قوم لوط قلبها الله عليهم، وجعل عاليها سافلها، فألبسها ما ألبسها من الحجارة.",
    "sentences": [
-    "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
+    "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔",
     "یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔",
     "اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔"
    ],
-   "text": "اور یہ کہ اسی پاک و برتر ذات نے پہلی قوم عاد کو ہلاک کیا، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
+   "text": "(وَأَنَّهُ) – پاک و برتر – (أَهْلَكَ عَادًا الْأُولَىٰ) – عاد –، جو ہود کی قوم تھی، اور ثمود کو ہلاک کیا، جو صالح کی قوم تھی، پھر ان میں سے کسی کو باقی نہ چھوڑا، اور اس سے پہلے نوح کی قوم کو ہلاک کیا۔ یہ لوگ اپنے بعد آنے والوں سے زیادہ سرکش اور کفر میں زیادہ بڑھے ہوئے تھے۔ اور لوط کی قوم کی بستیوں کو اللہ نے ان پر الٹ دیا، اور ان کا اوپر کا حصہ نیچے کر دیا، پھر انہیں ان پتھروں سے ڈھانپ دیا جن سے ڈھانپا۔",
    "backSentences": [
-    "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
+    "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before.",
     "These were more rebellious and greater in disbelief than those who came after them.",
     "And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones."
    ],
-   "backTranslation": "And that He, glorified and exalted is He, destroyed the first 'Ad, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
+   "backTranslation": "(wa-annahu) – the Glorified, the Exalted – (ahlaka 'adan al-ula) – 'Ad –, who are the people of Hud, and destroyed Thamud, who are the people of Salih, and left none of them; and He destroyed the people of Nuh before. These were more rebellious and greater in disbelief than those who came after them. And the cities of the people of Lut, Allah overturned them upon them and made their highest part their lowest, and covered them with what He covered them with of stones.",
    "glossaryTerms": [
     "m.allah",
     "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "53:50",
+     "ar": "وأنه"
+    },
+    {
+     "ref": "53:50",
+     "ar": "أهلك عادًا الأولى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -26514,6 +26695,58 @@
    "reviewer": null
   },
   {
+   "id": "quran:59:23",
+   "ar": "هو الله المعبود بحق، الذي لا إله إلا هو، الملك لجميع الأشياء، المتصرف فيها بلا ممانعة ولا مدافعة، المنزَّه عن كل نقص، الذي سلِم من كل عيب، المصدِّق رسله وأنبياءه بما أرسلهم به من الآيات البينات، الرقيب على كل خلقه في أعمالهم، العزيز الذي لا يغالَب، الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، المتكبِّر الذي له الكبرياء والعظمة. تنزَّه الله تعالى عن كل ما يشركونه به في عبادته.",
+   "sentences": [
+    "وہی اللہ ہے جو حق کے ساتھ معبود ہے، (الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ) – بادشاہ – تمام چیزوں کا، ان میں بغیر کسی رکاوٹ اور مزاحمت کے تصرف کرنے والا، ہر نقص سے پاک، ہر عیب سے سلامت، اپنے رسولوں اور نبیوں کی تصدیق کرنے والا ان واضح نشانیوں کے ساتھ جو دے کر انہیں بھیجا، اپنی تمام مخلوق پر ان کے اعمال میں نگران، غالب جسے مغلوب نہیں کیا جا سکتا، جبار جس نے تمام بندوں کو مسخر کر رکھا ہے اور ساری مخلوق اس کے آگے جھک گئی ہے، بڑائی والا جس کے لیے کبریائی اور عظمت ہے۔",
+    "اللہ تعالیٰ ہر اس چیز سے پاک ہے جسے وہ اس کی عبادت میں اس کا شریک ٹھہراتے ہیں۔"
+   ],
+   "text": "وہی اللہ ہے جو حق کے ساتھ معبود ہے، (الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ) – بادشاہ – تمام چیزوں کا، ان میں بغیر کسی رکاوٹ اور مزاحمت کے تصرف کرنے والا، ہر نقص سے پاک، ہر عیب سے سلامت، اپنے رسولوں اور نبیوں کی تصدیق کرنے والا ان واضح نشانیوں کے ساتھ جو دے کر انہیں بھیجا، اپنی تمام مخلوق پر ان کے اعمال میں نگران، غالب جسے مغلوب نہیں کیا جا سکتا، جبار جس نے تمام بندوں کو مسخر کر رکھا ہے اور ساری مخلوق اس کے آگے جھک گئی ہے، بڑائی والا جس کے لیے کبریائی اور عظمت ہے۔ اللہ تعالیٰ ہر اس چیز سے پاک ہے جسے وہ اس کی عبادت میں اس کا شریک ٹھہراتے ہیں۔",
+   "backSentences": [
+    "He is Allah who is worshipped in truth, (alladhi la ilaha illa huwa l-malik) – the King – of all things, who disposes in them without hindrance or defence, free of every deficiency, safe from every fault, who confirms His messengers and prophets with the clear signs with which He sent them, who watches over all His creation in their deeds, the Almighty who is not overcome, the Compeller who has subdued all servants and to whom all creation submits, the Supremely Great who has grandeur and majesty.",
+    "Allah the Exalted is far above everything that they associate with Him in His worship."
+   ],
+   "backTranslation": "He is Allah who is worshipped in truth, (alladhi la ilaha illa huwa l-malik) – the King – of all things, who disposes in them without hindrance or defence, free of every deficiency, safe from every fault, who confirms His messengers and prophets with the clear signs with which He sent them, who watches over all His creation in their deeds, the Almighty who is not overcome, the Compeller who has subdued all servants and to whom all creation submits, the Supremely Great who has grandeur and majesty. Allah the Exalted is far above everything that they associate with Him in His worship.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:23",
+     "ar": "الذي لا إله إلا هو، الملك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:24",
+   "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
+   "sentences": [
+    "وہی اللہ سبحانہ و تعالیٰ ہے، پیدا کرنے والا جو مخلوق کا اندازہ مقرر کرتا ہے، بنانے والا، اپنی حکمت کے تقاضے کے مطابق انہیں وجود میں لانے والا، اپنی مخلوق کی جیسی چاہے صورت گری کرنے والا، اس سبحانہ کے لیے سب سے اچھے نام اور بلند صفات ہیں، اس کی تسبیح کرتی ہے ہر وہ چیز جو (مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ) – آسمانوں اور زمین میں ہے، اور وہی غالب ہے – اپنے دشمنوں سے سخت انتقام لینے والا، اپنی مخلوق کے امور کی تدبیر میں حکمت والا۔"
+   ],
+   "text": "وہی اللہ سبحانہ و تعالیٰ ہے، پیدا کرنے والا جو مخلوق کا اندازہ مقرر کرتا ہے، بنانے والا، اپنی حکمت کے تقاضے کے مطابق انہیں وجود میں لانے والا، اپنی مخلوق کی جیسی چاہے صورت گری کرنے والا، اس سبحانہ کے لیے سب سے اچھے نام اور بلند صفات ہیں، اس کی تسبیح کرتی ہے ہر وہ چیز جو (مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ) – آسمانوں اور زمین میں ہے، اور وہی غالب ہے – اپنے دشمنوں سے سخت انتقام لینے والا، اپنی مخلوق کے امور کی تدبیر میں حکمت والا۔",
+   "backSentences": [
+    "He is Allah, glory be to Him the Exalted, the Creator who determines the measure of creation, the Maker, who brings them into being according to the requirement of His wisdom, the Fashioner of His creation as He wills, to Him, glory be to Him, belong the best names and lofty attributes, glorifies Him everything that (ma fi s-samawati wal-ard wa-huwa l-aziz) – is in the heavens and the earth, and He is the Almighty – severe in punishment of His enemies, Wise in managing the affairs of His creation."
+   ],
+   "backTranslation": "He is Allah, glory be to Him the Exalted, the Creator who determines the measure of creation, the Maker, who brings them into being according to the requirement of His wisdom, the Fashioner of His creation as He wills, to Him, glory be to Him, belong the best names and lofty attributes, glorifies Him everything that (ma fi s-samawati wal-ard wa-huwa l-aziz) – is in the heavens and the earth, and He is the Almighty – severe in punishment of His enemies, Wise in managing the affairs of His creation.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:61:1",
    "ar": "نزَّه الله عن كل ما لا يليق به كلُّ ما في السموات وما في الأرض، وهو العزيز الذي لا يغالَب، الحكيم في أقواله وأفعاله.",
    "sentences": [
@@ -27403,13 +27636,13 @@
    "id": "quran:70:2",
    "ar": "دعا داع من المشركين على نفسه وقومه بنزول العذاب عليهم، وهو واقع بهم يوم القيامة لا محالة، ليس له مانع يمنعه من الله ذي العلو والجلال، تصعد الملائكة وجبريل إليه تعالى في يوم كان مقداره خمسين ألف سنة من سني الدنيا، وهو على المؤمن مثل صلاة مكتوبة.",
    "sentences": [
-    "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل اس کی طرف چڑھتے ہیں (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) دنیا کے سالوں میں سے، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔"
+    "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل چڑھتے ہیں (إِلَيْهِ) – تعالیٰ – (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) – سال – دنیا کے سالوں کے مطابق، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔"
    ],
-   "text": "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل اس کی طرف چڑھتے ہیں (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) دنیا کے سالوں میں سے، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔",
+   "text": "مشرکوں میں سے ایک مانگنے والے نے اپنے اوپر اور اپنی قوم پر عذاب نازل ہونے کی بددعا کی، اور وہ عذاب قیامت کے دن ان پر لازماً واقع ہونے والا ہے، اللہ کی طرف سے، جو بلندی اور جلال والا ہے، اسے کوئی روکنے والا نہیں، فرشتے اور جبریل چڑھتے ہیں (إِلَيْهِ) – تعالیٰ – (فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ) – سال – دنیا کے سالوں کے مطابق، اور مومن کے لیے وہ ایک فرض نماز کی طرح ہو گا۔",
    "backSentences": [
-    "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend to Him (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of the world, and for the believer it will be like one obligatory prayer."
+    "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend (ilayhi) – the Exalted – (fi yawmin kana miqdaruhu khamsina alfa sanatin) – years – according to the years of the world, and for the believer it will be like one obligatory prayer."
    ],
-   "backTranslation": "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend to Him (fi yawmin kana miqdaruhu khamsina alfa sanatin) of the years of the world, and for the believer it will be like one obligatory prayer.",
+   "backTranslation": "A caller among the idolaters invoked against himself and his people that punishment be sent down upon them, and that punishment is bound to befall them on the Day of Resurrection; from Allah, who is possessor of highness and majesty, there is none to hold it back; the angels and Gabriel ascend (ilayhi) – the Exalted – (fi yawmin kana miqdaruhu khamsina alfa sanatin) – years – according to the years of the world, and for the believer it will be like one obligatory prayer.",
    "glossaryTerms": [
     "m.allah",
     "m.dunya",
@@ -27418,16 +27651,20 @@
     "m.mushrikun",
     "m.qiyamah"
    ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null,
    "partialQuotes": [
     {
      "ref": "70:4",
      "ar": "في يوم كان مقداره خمسين ألف سنة"
+    },
+    {
+     "ref": "70:4",
+     "ar": "إليه"
     }
-   ]
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
   },
   {
    "id": "quran:70:5",

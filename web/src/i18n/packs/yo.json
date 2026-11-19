@@ -114,7 +114,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -672,6 +673,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Lati ohun elo Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Tẹti si i",
@@ -2247,7 +2251,12 @@
   "stepByStep": "Igbesẹ kọọkan",
   "lessonSub": "Igbesẹ kọọkan pẹlu ọrọ ati itọkasi rẹ",
   "fastingOpen": "Awọn ọjọ aawẹ pẹlu ẹri wọn, ninu kalẹnda",
-  "qiblaDeg": "{deg} lati ariwa"
+  "qiblaDeg": "{deg} lati ariwa",
+  "shareTitle": "Ẹ jẹ́ kí wọ́n pín nínú ẹ̀san",
+  "shareSub": "Ẹ pín oore pẹ̀lú àwọn tí ẹ fẹ́ràn",
+  "shareApp": "Ẹ pín ohun elo Muslim",
+  "shareInvite": "Ohun elo Muslim: Al-Kuraani, Hadiisi àti Awọn iranti, pẹ̀lú ọ̀rọ̀ àti orísun wọn.",
+  "copied": "A ti daakọ rẹ̀, pẹ̀lú ìjápọ̀ náà"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ede",
@@ -2282,7 +2291,17 @@
   "requestLimited": "Awọn ibeere oni ti de opin wọn. Ẹ le beere lọla.",
   "requestFailed": "Ibeere naa ko de. Ẹ jọwọ ẹ tun gbiyanju.",
   "requestLetters": "Ẹ kọ orukọ ede naa ni lẹta nikan, lati 2 si 40.",
-  "untilThen": "Titi di igba naa"
+  "untilThen": "Titi di igba naa",
+  "worldLangs": "Àwọn èdè míràn",
+  "tierReviewed": "Ti ṣàyẹ̀wò",
+  "tierA": "Pípé",
+  "tierB": "Al-Kurani àti àwọn ìpìlẹ̀",
+  "tierC": "Èdè èyíkéyìí",
+  "legendTiers": "Àwọn ìpele",
+  "legendReviewed": "Ti ṣàyẹ̀wò: ojú-ìwé ètò àti àkóónú jẹ́ iṣẹ́ wa tí a ti ṣàyẹ̀wò.",
+  "legendA": "Pípé: Al-Kurani àti àwọn hadiisi pẹ̀lú àlàyé wọn ní ìtumọ̀ ènìyàn; ojú-ìwé ètò ní ìtumọ̀ ẹ̀rọ.",
+  "legendB": "Al-Kurani àti àwọn ìpìlẹ̀: ìtumọ̀ Al-Kurani ní ìtumọ̀ ènìyàn; ìyókù ní ìtumọ̀ ẹ̀rọ.",
+  "legendC": "Èdè èyíkéyìí: ojú-ìwé ètò àti àwọn àlàyé ní ìtumọ̀ ẹ̀rọ; aaya àti hadiisi ní èdè Lárúbáwá lẹ́gbẹ̀ẹ́ ìtumọ̀ ènìyàn."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2355,7 +2374,7 @@
   "sources.alifta.take": "A n tọ awọn ibeere fatwa ati awọn ọrọ ti ara ẹni lọ si ọdọ rẹ, a ko si fa ọrọ kankan yọ lati ibẹ",
   "sources.mp3quran.take": "Awọn kika ni ohun awọn oluka, ati akoko awọn aaya",
   "sources.mp3quran.terms": "Lati API gbangba wọn; ohun naa n dun lati awọn olupin wọn nigba ti ẹ ba tẹ ẹ, a ki i gbalejo rẹ rara.",
-  "sources.adhan-doha.take": "Àwọn àkọsílẹ̀ ìpè ìrun láti Doha fún ìrun márààrún, pẹ̀lú ìpè ìrun Àfẹ̀mọ́júmọ́ tirẹ̀",
+  "sources.adhan-doha.take": "Àwọn àkọsílẹ̀ ìpè ìrun láti Doha fún ìrun márààrún, pẹ̀lú ìpè ìrun Àfẹ̀mọ́júmọ́ tirẹ̀. A tún ìdádúró kan ṣe nínú takbir kẹta láti inú àkọsílẹ̀ olùpè ìrun náà fúnra rẹ̀",
   "sources.photo-alqatami.name": "Aworan Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Aworan rẹ lori oju-iwe awọn oluka, ninu abala igbọran ati ninu eto, ti a ge ku si ori ati ejika ti a si fi si ori ẹhin funfun",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2444,7 +2463,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Aworan gidi labẹ awọn igbesẹ «Iforikanlẹ» ninu ẹkọ irun, ti a ge ku si ọkunrin ti o n forikanlẹ",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, nipasẹ Wikimedia Commons",
-  "sources.islamhouse.take": "Hisnul Muslim ní èdè rẹ, tí àwọn ènìyàn túmọ̀: ìtumọ̀ àdúà kọ̀ọ̀kan lábẹ́ ọ̀rọ̀ Lárúbáwá rẹ̀, níbi tí ọ̀rọ̀ rẹ̀ bá bá tiwa mu",
+  "sources.islamhouse.take": "Hisnul Muslim, Hadiisi ogoji ti Nawawi ati Riyadus Salihin ní èdè rẹ, tí àwọn ènìyàn túmọ̀: ìtumọ̀ àdúà àti hadiisi kọ̀ọ̀kan lábẹ́ ọ̀rọ̀ Lárúbáwá rẹ̀, níbi tí nọ́mbà rẹ̀ àti ọ̀rọ̀ Lárúbáwá rẹ̀ bá bá tiwa mu",
   "sources.islamhouse.terms": "Ìlànà wọn tí wọ́n kọ sílẹ̀ fàyè gba títẹ̀jáde lẹ́ẹ̀kan sí i, títí kan nínú àwọn áàpù, láìsí ìyọ̀ǹda ṣáájú, pẹ̀lú àwọn májẹ̀mú, lára wọn: a kò ní yí ọ̀rọ̀ náà padà; a ó dárúkọ orísun pẹ̀lú olùtúmọ̀ tàbí olùtẹ̀jáde; a ó pa ẹ̀dà mọ́, a ó sì máa ṣe ìmúdójúìwọ̀n rẹ̀; kò sì ní sí ìpolówó tí kò yẹ lẹ́gbẹ̀ẹ́ Al-Ƙur’ān àti hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2958,7 +2977,11 @@
   "fatiha": "Sūrah al-Fātihah nínú Mushaf",
   "stepsHead": "Àwọn ìgbésẹ̀",
   "opened": "ti ṣí",
-  "current": "O wà níbí"
+  "current": "O wà níbí",
+  "ihHead": "Láti IslamHouse ní èdè rẹ",
+  "ihMatters": "Àwọn ọ̀rọ̀ Mùsùlùmí tuntun",
+  "ihEmbrace": "Bí a ṣe ń gba Islam",
+  "ihNote": "Àwọn ìwé àti ohun èlò ní ìtumọ̀ ènìyàn, tí ó ń ṣí lórí ojú-ìwé wọn."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Mùsùlùmí tuntun: àwọn ìgbésẹ̀ kúkúrú àti ètò fún ọjọ́ {n} àkọ́kọ́"

@@ -69,7 +69,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -628,6 +629,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Waxaa laga soo diray barnaamijka Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Dhegeyso",
@@ -2214,7 +2218,12 @@
   "stepByStep": "Tallaabo tallaabo",
   "lessonSub": "Tallaabo kasta oo leh qoraalkeeda iyo tixraaceeda",
   "fastingOpen": "Maalmaha soonka iyo daliilkooda, jadwalka taariikhda",
-  "qiblaDeg": "{deg} waqooyiga laga bilaabo"
+  "qiblaDeg": "{deg} waqooyiga laga bilaabo",
+  "shareTitle": "La wadaag ajarka",
+  "shareSub": "Khayrka la wadaag kuwa aad jeceshahay",
+  "shareApp": "La wadaag barnaamijka Muslim",
+  "shareInvite": "Barnaamijka Muslim: Quraanka, Xadiiska iyo Adkaarta, oo wata qoraalladooda iyo tixraacyadooda.",
+  "copied": "Waa la koobiyeeyay, iyo xiriirka"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Luqadda",
@@ -2250,7 +2259,17 @@
   "requestLimited": "Codsiyada maanta waxay gaareen xadkooda. Berri ayaad codsan kartaa.",
   "requestFailed": "Codsigu ma iman. Fadlan mar kale isku day.",
   "requestLetters": "Qor magaca luqadda xarfo oo keliya, 2 ilaa 40 xaraf.",
-  "untilThen": "Ilaa markaas"
+  "untilThen": "Ilaa markaas",
+  "worldLangs": "Luqado kale",
+  "tierReviewed": "La hubiyey",
+  "tierA": "Dhammaystiran",
+  "tierB": "Qur'aanka iyo aasaaska",
+  "tierC": "Luqad kasta",
+  "legendTiers": "Heerarka",
+  "legendReviewed": "La hubiyey: shaashadda iyo nuxurka waa shaqadayada la hubiyey.",
+  "legendA": "Dhammaystiran: Qur'aanka iyo xadiisyada iyo sharaxaaddooda turjumaad bini'aadam; shaashadda tarjumad mashiin.",
+  "legendB": "Qur'aanka iyo aasaaska: macnayaasha Qur'aanka turjumaad bini'aadam; inta kale tarjumad mashiin.",
+  "legendC": "Luqad kasta: shaashadda iyo sharaxaadaha tarjumad mashiin; aayadda iyo xadiiska Carabi ahaan, oo ay garab taal turjumaad bini'aadam."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2323,7 +2342,7 @@
   "sources.alifta.take": "Waxaan u gudbinnaa su'aalaha fatwada iyo xaaladaha gaarka ah, qoraalna kama soo xigano",
   "sources.mp3quran.take": "Akhrisyada codadka akhristayaasha, iyo waqtiyada aayadaha",
   "sources.mp3quran.terms": "API-gooda dadweynaha; codku wuxuu ka shidmaa adeegayaashooda markaad riixdo, marnaba ma marti-gelinno.",
-  "sources.adhan-doha.take": "Duubista addimada Doha ee shanta salaadood, oo ay ku jirto addimada gaarka ah ee Subax",
+  "sources.adhan-doha.take": "Duubista addimada Doha ee shanta salaadood, oo ay ku jirto addimada gaarka ah ee Subax. Go'itaan ku jiray takbiirta saddexaad waxaa lagu saxay duubista mu'addinka laftiisa",
   "sources.photo-alqatami.name": "Sawirka Sheekh Naasir al-Qadaami",
   "sources.photo-alqatami.take": "Sawirkiisa bogga akhristayaasha, qaybta dhegeysiga iyo dejinta, oo la jaray ilaa madaxa iyo garbaha lana dul dhigay asal cad",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2412,7 +2431,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Sawir dhab ah oo ku hoos jira tallaabooyinka «Sujuud» ee casharka salaadda, oo la jaray ilaa qofka sujuudaya",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, iyadoo loo marayo Wikimedia Commons",
-  "sources.islamhouse.take": "Xisnul Muslim oo luqaddaada ah, oo dad tarjumeen: macnaha dikri kasta oo hoos yimaada qoraalkiisa Carabiga, meesha erayadiisu ay la mid yihiin kuwayaga",
+  "sources.islamhouse.take": "Xisnul Muslim, Afartanka Xadiis ee Nawawi iyo Riyaadu Saalixiin oo luqaddaada ah, oo dad tarjumeen: macnaha dikri iyo xadiis kasta oo hoos yimaada qoraalkiisa Carabiga, meesha lambarkiisa iyo qoraalkiisa Carabigu ay la mid yihiin kuwayaga",
   "sources.islamhouse.terms": "Siyaasaddooda qoran waxay oggolaanaysaa dib-u-daabacaad, xataa barnaamijyada, iyada oo aan oggolaansho hore loo baahnayn, shuruudo la socda, oo ay ka mid yihiin: qoraalka lama beddelo; isha waxaa lagu xusaa turjumaha ama daabacaha; nuqulka waa la ilaaliyaa oo la cusboonaysiiyaa; xayaysiis aan habboonayna laguma dhejiyo Qur’aanka iyo xadiiska agtooda."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {
@@ -2927,7 +2946,11 @@
   "fatiha": "Suuratul Faatixa ee Mus-xafka",
   "stepsHead": "Tallaabooyinka",
   "opened": "la furay",
-  "current": "Halkan ayaad joogtaa"
+  "current": "Halkan ayaad joogtaa",
+  "ihHead": "Ka IslamHouse luqaddaada",
+  "ihMatters": "Arrimaha Muslimka cusub",
+  "ihEmbrace": "Sida loo galo Islaamka",
+  "ihNote": "Buugaag iyo agab turjumaad bini'aadam ah, waxay ka furmaan boggooda."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muslinka cusub: tallaabooyin gaagaaban iyo qorshe {n}-ka maalmood ee ugu horreeya"

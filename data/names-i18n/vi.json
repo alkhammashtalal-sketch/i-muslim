@@ -157,6 +157,33 @@
   "14": {
    "text": "Al-Ilāh là Đấng duy nhất xứng đáng được thờ phượng, vì Ngài hoàn hảo trong mọi thuộc tính của Ngài."
   },
+  "15": {
+   "text": "Al-Awwal chỉ ra rằng mọi thứ ngoài Ngài đều được tạo ra, hiện hữu sau khi chưa từng có. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "Al-Ākhir chỉ ra rằng Ngài là đích đến cuối cùng, và là As-Samad mà muôn loài hướng về. «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir chỉ ra sự vĩ đại của các thuộc tính của Ngài, sự tan biến của mọi thứ, cả bản thể lẫn thuộc tính, trước sự vĩ đại của Ngài, và sự tối cao của Ngài. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "Al-Bātin là Đấng không có gì giấu được Ngài: Ngài biết những gì trong lòng người, những điều kín đáo và những chi tiết nhỏ nhặt của chúng."
   },
@@ -358,6 +385,15 @@
   "84": {
    "text": "Al-Hakam phân xử giữa các bề tôi của Ngài bằng công lý, và không bất công với ai dù chỉ bằng sức nặng của một hạt bụi."
   },
+  "85": {
+   "text": "Al-Hayiyy: Đấng Chúa Tể, dù không cần đến toàn thể tạo vật, vì lòng quảng đại của Ngài mà e thẹn trước việc vạch trần người bề tôi, làm nhục y và giáng hình phạt lên y; nên Ngài che đậy y bằng những phương tiện che đậy Ngài ban cho y, tha thứ và xá tội cho y. Sự e thẹn của Ngài là một thuộc tính xứng với Ngài và không giống sự e thẹn của tạo vật. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no vi human translation of it in the app's data"
+    }
+   ]
+  },
   "86": {
    "text": "Ar-Rabb nuôi dưỡng bề tôi của Ngài bằng sự điều hành và ân huệ của Ngài."
   },
@@ -378,6 +414,15 @@
   },
   "92": {
    "text": "Al-Muqaddim và Al-Muʾakhkhir là hai danh xưng được nhắc đến cùng nhau: Allah đưa lên trước người Ngài muốn và để lại sau người Ngài muốn, bằng sự anh minh của Ngài."
+  },
+  "93": {
+   "text": "Al-Muʿtī: Mọi lợi ích và điều có ích đều được cầu xin nơi Ngài, và người ta hướng lòng mong muốn về Ngài để có chúng; chính Ngài ban chúng cho ai Ngài muốn và giữ chúng lại với ai Ngài muốn, bằng sự khôn ngoan và lòng thương xót của Ngài. «اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ»",
+   "evidence": [
+    {
+     "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); HadeethEnc has vi, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
+    }
+   ]
   },
   "94": {
    "text": "Al-Mannān luôn ban điều tốt lành, ban phát dồi dào."

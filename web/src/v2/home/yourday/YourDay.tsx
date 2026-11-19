@@ -26,6 +26,7 @@ import { AyahOfDay, HadithOfDay } from '../DayCard'
 import { CardViewCtx, type CardView } from './Card'
 import { knownCards, setOn, setSize, TOOL_CARDS, type CardId, type Entry } from './model'
 import { FastingCard, LessonCard, NextPrayerCard, QiblaCard, WeatherCard } from './NewCards'
+import { ShareAjrCard } from './ShareAjrCard'
 import { setLayout, useLayout } from './store'
 import { HOME_CARDS } from './strings'
 import { cardAvailable, cardName } from './names'
@@ -82,6 +83,8 @@ function renderCard(id: CardId): ReactNode {
       return <NameOfDay />
     case 'salaf':
       return <SalafCard />
+    case 'shareAjr':
+      return <ShareAjrCard />
     case 'nextPrayer':
       return <NextPrayerCard />
     case 'prayerLesson':

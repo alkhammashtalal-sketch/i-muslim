@@ -26,7 +26,7 @@ import { batchIds, inAyahRange, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const fileOf = (lang) => path.join(ROOT, MUYASSAR_DIR, `${lang}.json`)
-const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu' }
+const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu', ha: 'Hausa', so: 'Somali', yo: 'Yoruba', am: 'Amharic' }
 
 export function header(lang, planned) {
   return {

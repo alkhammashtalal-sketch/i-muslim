@@ -1,6 +1,6 @@
 {
  "about": "The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.",
- "checked": "2026-11-15",
+ "checked": "2026-11-19",
  "held": {
   "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/nastaleeq-reading, which answers 404.",
   "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/ten-readings, which answers 404.",
@@ -7947,6 +7947,10 @@
    "ok": true,
    "final": "https://islamhouse.com/ar"
   },
+  "https://islamhouse.com/am/books/2846941/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/ar/books/5271/": {
    "status": 200,
    "ok": true
@@ -7956,6 +7960,18 @@
    "ok": true
   },
   "https://islamhouse.com/bs/books/47933/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/de/books/247027/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/en/books/2846907/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/es/books/2846934/": {
    "status": 200,
    "ok": true
   },
@@ -7971,7 +7987,27 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/hi/books/2842335/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/id/books/2846946/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/it/books/2829400/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ja/books/45218/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ms/books/1121/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/pt/books/344717/": {
    "status": 200,
    "ok": true
   },
@@ -7979,7 +8015,19 @@
    "status": 200,
    "ok": true
   },
+  "https://islamhouse.com/so/books/380108/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/sw/books/2846929/": {
+   "status": 200,
+   "ok": true
+  },
   "https://islamhouse.com/th/books/2791322/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/tl/books/2846945/": {
    "status": 200,
    "ok": true
   },
@@ -7988,6 +8036,10 @@
    "ok": true
   },
   "https://islamhouse.com/uz/books/2809940/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/zh/books/2846954/": {
    "status": 200,
    "ok": true
   },

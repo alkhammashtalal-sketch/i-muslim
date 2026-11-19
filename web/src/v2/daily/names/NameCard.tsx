@@ -805,8 +805,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
             )}
             {/* A matter of more than one view on the name (add-on 0072-add157 §2), once the section shows all it has. */}
             {data.khilaf && !trimmed && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
-            {/* Outside Arabic, the name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2). */}
-            {outside && n('meaning') === meaningItems.length && <NameBooks n={e.n} open={!home} />}
+            {/* Outside Arabic, the name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2), folded under its title (NameBooks.tsx). Only on the name's page: the home card keeps no «معنى الاسم» outside Arabic (`trimmed`). */}
+            {outside && n('meaning') === meaningItems.length && <NameBooks n={e.n} open={false} />}
           </Section>
         )}
         {n('salaf') > 0 && (

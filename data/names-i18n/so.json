@@ -157,6 +157,33 @@
   "14": {
    "text": "Al-Ilāh waa kan oo keliya istaahila in la caabudo, maxaa yeelay wuu kaamil yahay sifooyinkiisa oo dhan."
   },
+  "15": {
+   "text": "Al-Awwal wuxuu tilmaamayaa in wax kasta oo aan isaga ahayn aanay jirin, kadibna la abuuray. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "Al-Ākhir wuxuu tilmaamayaa in isagu yahay ujeedada ugu dambeysa, iyo As-Samad oo uu khalqigu u soo jeedo. «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir wuxuu tilmaamayaa weynaanta sifooyinkiisa, iyo in wax walba, jiritaan iyo sifooyinba, ay yaraadaan hortiisa weynaantiisa, iyo inuu isagu yahay kan sarreeya. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no so human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "Al-Bātin waa kan aan waxba ka qarsoonayn: wuxuu og yahay waxa ku jira qalbiyada iyo waxyaabaha qarsoon iyo yaryaradooda."
   },
@@ -169,8 +196,14 @@
   "21": {
    "text": "Al-Basīr wuxuu arkaa wax kasta, haba yaraadaan ama qarsoonaadaan, dhulka iyo samooyinka."
   },
+  "22": {
+   "text": "At-Tawwāb wuxuu aqbalaa towbadda qof kasta oo si daacad ah isaga u soo noqda, dambigiisu wuxuu doono ha ahaadee."
+  },
   "23": {
    "text": "Al-Hāfiz wuxuu addoomihiisa ka ilaaliyaa wax kasta oo ay nacaan."
+  },
+  "24": {
+   "text": "Al-Hasīb wuu og yahay falalka addoomihiisa, kuwa yaryar iyo kuwa waaweynba, wuuna abaal marinayaa."
   },
   "25": {
    "text": "Allaah waa Al-Haqq, kaas oo ah Xaqa: mid jira oo aan baaba'in, kaamil ah sifooyinkiisa, waxna ma jiro Isaga la'aantiis."
@@ -189,6 +222,9 @@
   },
   "30": {
    "text": "Al-Hayy noloshiisu waa kaamil, nuqsaan ma gaadho."
+  },
+  "31": {
+   "text": "Al-Qayyūm waa kan iskiis ku sugan yahay, cidna uma baahna."
   },
   "32": {
    "text": "Al-Khabīr wuu og yahay muuqaalka iyo qarsoonaanta, waagii hore, hadda iyo mustaqbalka, markaas wax kama qarsoona."
@@ -253,6 +289,12 @@
   "52": {
    "text": "Al-Fattāh wuxuu u xukumaa addoomihiisa xaqa."
   },
+  "53": {
+   "text": "Al-Qādir wax uusan awoodin ma jiro, awooddiisuna waa kaamil."
+  },
+  "54": {
+   "text": "Al-Qāhir waxba ma dhaqaaqo, waxbana ma joogsado haddii uusan isagu doonin."
+  },
   "55": {
    "text": "Al-Quddūs waa ka nuqsaan kasta nadiif ah, waana la ammaanaa sifooyinkiisa iyo weynaantiisa."
   },
@@ -283,6 +325,9 @@
   "64": {
    "text": "Al-Matīn aad buu u xoog badan yahay, wuxuuna leeyahay xoog iyo awood dhan."
   },
+  "65": {
+   "text": "Al-Mujīb wuxuu ajiibaa baryada markuu qofku baryo, wuxuuna siiyaa kan wax weydiista."
+  },
   "66": {
    "text": "Al-Majīd wuxuu leeyahay sharaf weyn, kaas oo ah weynaanta sifooyinkiisa iyo ballaarkooda."
   },
@@ -303,6 +348,9 @@
   },
   "72": {
    "text": "Al-Malīk waa Boqorka weyn, abuuraha waxyaabaha oo dhan iyo qaddaraha."
+  },
+  "73": {
+   "text": "Al-Mawlā wuxuu maamulaa arrimaha addoomihiisa mu'miniinta si naxariis leh, wuuna u gargaaraa."
   },
   "74": {
    "text": "Al-Muhaymin wuu ogyahay arrimaha qarsoon iyo waxa laabtu qarisay."
@@ -336,6 +384,15 @@
   },
   "84": {
    "text": "Al-Hakam wuxuu u xukumaa addoomihiisa caddaalad, markaas qofna sida xabbad u culus uma dulmiyo."
+  },
+  "85": {
+   "text": "Al-Hayiyy: Rabbigu, isagoo aan u baahnayn makhluuqaadka oo dhan, isagoo deeqsinimo leh, wuu xishoodaa inuu addoonka daaha ka qaado, ceebeeyo, oo ciqaab ku soo dejiyo; sidaas darteed wuxuu ku daboolaa sababaha daboolka ee uu u shubo, wuuna cafiyaa, wuuna u dhaafaa. Xishoodkiisu waa sifo ku habboon isaga, mana u eka xishoodka makhluuqa. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no so human translation of it in the app's data"
+    }
+   ]
   },
   "86": {
    "text": "Ar-Rabb wuxuu barbaariyaa addoomihiisa maamulkiisa iyo nimcooyinkiisa."

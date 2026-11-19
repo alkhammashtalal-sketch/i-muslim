@@ -1,0 +1,92 @@
+{
+ "about": "scripts/anylang/measure-cost.ts",
+ "at": "2026-11-19T11:31:01.679Z",
+ "models": {
+  "translate": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "review": "@cf/openai/gpt-oss-120b"
+ },
+ "uiPart": {
+  "wo": {
+   "chars": 1751,
+   "translate": {
+    "in": 729,
+    "out": 784
+   },
+   "review": {
+    "in": 998,
+    "out": 690
+   },
+   "ok": true,
+   "ms": [
+    11353,
+    9147
+   ]
+  },
+  "km": {
+   "chars": 1751,
+   "translate": {
+    "in": 730,
+    "out": 2189
+   },
+   "review": {
+    "in": 1410,
+    "out": 598
+   },
+   "ok": true,
+   "ms": [
+    13866,
+    15668
+   ]
+  },
+  "ti": {
+   "chars": 1751,
+   "translate": {
+    "in": 741,
+    "out": 1941
+   },
+   "review": {
+    "in": 2192,
+    "out": 1174
+   },
+   "ok": true,
+   "ms": [
+    15607,
+    26739
+   ]
+  }
+ },
+ "content": {
+  "wo": {
+   "texts": 2,
+   "chars": 229,
+   "reference": {
+    "in": 356,
+    "out": 275
+   },
+   "translate": {
+    "in": 305,
+    "out": 148
+   },
+   "review": {
+    "in": 316,
+    "out": 573
+   }
+  },
+  "km": {
+   "texts": 2,
+   "chars": 229,
+   "reference": {
+    "in": 356,
+    "out": 244
+   },
+   "translate": {
+    "in": 306,
+    "out": 558
+   },
+   "review": {
+    "in": 449,
+    "out": 545
+   }
+  }
+ }
+}

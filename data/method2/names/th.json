@@ -25,9 +25,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Hafiz guards what He created, and His knowledge encompasses everything He brought into being."
   },
   {
    "id": "name-3.meaning",
@@ -37,9 +38,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Latif knows the most hidden things, even what is in the hearts and the seeds in the earth."
   },
   {
    "id": "name-4.meaning",
@@ -157,9 +159,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Akram has abundant generosity and goodness; He has vast grace."
   },
   {
    "id": "name-14.meaning",
@@ -181,8 +184,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الأولُ فليس قبلك شيء",
@@ -190,7 +193,7 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no th human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
    "basis": [
     {
      "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
@@ -200,7 +203,7 @@
      "url": "https://shamela.ws/book/10090/26#p5"
     }
    ],
-   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not."
+   "back": "Al-Awwal indicates that everything other than Him is newly originated, that is, it came to be after it had never been. «evidence: the hadith's Arabic, HadeethEnc 6335»"
   },
   {
    "id": "name-16.meaning",
@@ -210,8 +213,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الآخرُ فليس بعدك شيء",
@@ -219,8 +222,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no th human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Al-Akhir indicates that He is the final goal, and is As-Samad whom all things seek. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
@@ -239,8 +242,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الظاهرُ فليس فوقك شيء",
@@ -248,8 +251,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no th human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; passed by Opus (batch 3): basis in the card by its scholar, no three-word run with the full HadeethEnc text, evidence verbatim from HadeethEnc and last",
+   "back": "Az-Zahir indicates the greatness of His attributes, the fading away of everything, both beings and attributes, before His greatness, and His loftiness. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
@@ -316,9 +319,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin may be."
   },
   {
    "id": "name-23.meaning",
@@ -328,9 +332,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Hafiz guards His servants from everything they hate."
   },
   {
    "id": "name-24.meaning",
@@ -420,13 +425,14 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "อัล-ก็อยยูม ทรงดำรงอยู่ด้วยพระองค์เอง ไม่ทรงต้องการผู้ใด",
+   "tr": "อัล-ก็อยยูม ทรงดำรงอยู่ด้วยพระองค์เอง ไม่ทรงต้องการการพึ่งพา",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "back": "Al-Qayyūm subsists by Himself, and needs no one."
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
+   "back": "Al-Qayyūm subsists by Himself and has no need of support.",
+   "reviewNote": "redrafted (batch 4): «ไม่ทรงต้องการผู้ใด» replaced by «ไม่ทรงต้องการการพึ่งพา» as QuranEnc Thai (Rwwad) 3:97 «ทรงมั่งคั่งไม่ต้องการการพึ่งพา».; passed by Opus (batch 4): «ทรงดำรงอยู่ด้วยพระองค์เอง» is قائم بنفسه; «ไม่ทรงต้องการการพึ่งพา» is QuranEnc Thai (Rwwad) 3:97 for «غني عن العالمين», which carries «عن كل أحد» as the general need of nothing"
   },
   {
    "id": "name-32.meaning",
@@ -472,9 +478,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Ar-Ra'uf is exceedingly merciful to His servants; He completes for them the favour He began."
   },
   {
    "id": "name-36.meaning",
@@ -508,9 +515,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Ar-Razzaq provides sustenance to all created things, so there is no created thing that does not live by His provision."
   },
   {
    "id": "name-39.meaning",
@@ -592,9 +600,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Aziz has all might and honour: a power that cannot be overcome, victory over everything, and a protection by which no one can harm Him."
   },
   {
    "id": "name-46.meaning",
@@ -720,9 +729,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Quddus is pure of every deficiency, revered in His attributes and His majesty."
   },
   {
    "id": "name-56.meaning",
@@ -864,9 +874,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Muhit encompasses everything with knowledge, power, mercy and overpowering victory."
   },
   {
    "id": "name-68.meaning",
@@ -876,9 +887,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Musawwir gives each created thing the form He willed for it."
   },
   {
    "id": "name-69.meaning",
@@ -936,9 +948,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Mawla takes care of the affairs of His believing servants with kindness, and helps them."
   },
   {
    "id": "name-74.meaning",
@@ -984,9 +997,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Warith is the One who remains after the creation has perished; the earth and those on it return to Him."
   },
   {
    "id": "name-78.meaning",
@@ -1076,12 +1090,12 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "อัล-หะยิย: พระผู้อภิบาล แม้ไม่ทรงต้องการสรรพสิ่งที่ถูกสร้างเลย ด้วยความเอื้อเฟื้อของพระองค์ ทรงมีความละอายที่จะเปิดโปงบ่าว ทำให้เขาอัปยศ และให้การลงโทษตกแก่เขา ดังนั้นพระองค์จึงทรงปกปิดเขาด้วยสาเหตุแห่งการปกปิดที่ทรงหลั่งให้แก่เขา ทรงอภัยโทษให้เขาและทรงให้อภัยเขา ความละอายของพระองค์คู่ควรกับพระองค์ และไม่เหมือนความละอายของสิ่งที่ถูกสร้าง «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "tr": "อัล-หะยิย: พระผู้อภิบาล แม้ไม่ทรงต้องการการพึ่งพาสรรพสิ่งที่ถูกสร้างเลย ด้วยความเอื้อเฟื้อของพระองค์ ทรงมีความละอายที่จะเปิดโปงบ่าว ทำให้เขาอัปยศ และให้การลงโทษตกแก่เขา ดังนั้นพระองค์จึงทรงปกปิดเขาด้วยสาเหตุแห่งการปกปิดที่ทรงหลั่งให้แก่เขา ทรงอภัยโทษให้เขาและทรงให้อภัยเขา ความละอายของพระองค์เป็นคุณลักษณะที่คู่ควรกับพระองค์ และไม่เหมือนความละอายของสิ่งที่ถูกสร้าง «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
    "quotes": [
     {
      "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
@@ -1089,8 +1103,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no th human translation of it in the app's data"
     }
    ],
-   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
-   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "reviewNote": "decision 135 (ج): the meaning line is the card scholar sentence in `basis`, translated by method 2 (no three words of the hadith), the hadith's Arabic last as evidence with its reference; fixed by Opus (batch 3): the second basis was the card's own plain sentence («وحياؤه يليق به، لا يشبه حياء المخلوقين») credited to the commentator; it is now his own words in the card («وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين», شرح الحديث 8292), and the line says «an attribute» (وصف) as he does («تعالى» is left as an honorific); and «ไม่ทรงต้องการ» (can read «does not want») is «ไม่ทรงต้องการการพึ่งพา», as QuranEnc Thai 3:97 «ไม่ต้องการการพึ่งพา (สิ่งใด) จากสากลโลก» for «غني عن العالمين»",
+   "back": "Al-Hayiyy: The Lord, though He has no need to rely on created things at all, out of His generosity is shy to expose the servant, to disgrace him and to let punishment fall on him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty is an attribute that befits Him, and is not like the modesty of created things. «evidence: the hadith's Arabic, HadeethEnc 8292»",
    "basis": [
     {
      "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
@@ -1100,12 +1114,11 @@
      "url": "https://shamela.ws/book/10090/58#p2"
     },
     {
-     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "ar": "وحياؤه تعالى وصف يليق به، ليس كحياء المخلوقين",
      "author": "شارح موسوعة الأحاديث النبوية",
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8292",
-     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
-     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292"
     }
    ]
   },
@@ -1117,9 +1130,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Ar-Rabb nurtures His servants with His management and His favours."
   },
   {
    "id": "name-87.meaning",
@@ -1163,13 +1177,14 @@
    "id": "name-90.meaning",
    "n": 90,
    "ar": "الطيب منزه عن كل نقص وعيب، متصف بالكمال.",
-   "tr": "อัฏ-ฏ็อยยิบ ทรงบริสุทธิ์จากทุกข้อบกพร่องและความบกพร่อง ทรงประกอบด้วยความสมบูรณ์",
+   "tr": "อัฏ-ฏ็อยยิบ ทรงบริสุทธิ์จากทุกข้อบกพร่องและตำหนิ ทรงประกอบด้วยความสมบูรณ์",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "fixed by Opus (batch 3): «ข้อบกพร่องและความบกพร่อง» said «deficiency and deficiency» for «نقص وعيب»; now «ข้อบกพร่องและตำหนิ» (deficiency and blemish)",
+   "back": "At-Tayyib is pure of every deficiency and blemish, endowed with perfection."
   },
   {
    "id": "name-91.meaning",
@@ -1179,9 +1194,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "respelled by the fixed Thai scheme (pron.mjs, 2026-11-19, claude-sonnet-5-5); draft until re-reviewed with the Thai column"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 3), 2026-11-19",
+   "reviewNote": "passed by Opus (batch 3) with the fixed Thai scheme (the name as the Thai column now writes it)",
+   "back": "Al-Qabid and Al-Basit are two names mentioned together, because perfection lies in the combination of the two attributes."
   },
   {
    "id": "name-92.meaning",

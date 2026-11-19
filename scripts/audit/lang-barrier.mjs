@@ -33,6 +33,9 @@ import path from 'node:path'
 import readline from 'node:readline'
 import { spawnSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
+// The Worker's own highlight rule (kept free of imports for Node's type stripping, as scripts/daily/adhkar-review.mjs
+// reads it): a dhikr of the other categories shows its Hisn al-Muslim meaning only under its highlighted box.
+import { highlightFor } from '../../worker/src/adhkar-rules.ts'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 // PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
@@ -240,7 +243,8 @@ export async function audit(opts = {}) {
   const HADITH = P('data/processed/hadith.jsonl')
   const HADITH_WEAK = P('data/processed/hadith_weak.jsonl')
   const hd = has(HADITH) && has(HADITH_WEAK)
-  const arRows = new Map() // id → { cats, explanation, hints, grade, attribution, reference, words, weak }
+  const arRows = new Map() // id → { cats, explanation, hints, grade, attribution, reference, words, weak, highlit }
+  const HIGHLIGHTS = new Map(readJson(P('data/adhkar-highlights.json')).highlights.map((h) => [String(h.id), h]))
   const trRows = Object.fromEntries(LANGS.map((l) => [l, new Map()])) // lang → id → { text, explanation, hints, grade, attribution }
   if (hd) {
     for (const [file, weak] of [
@@ -261,6 +265,8 @@ export async function audit(opts = {}) {
             reference: nonEmpty(r.reference),
             words: nonEmptyList(r.words_meanings),
             weak: weak || ['weak', 'mawdu', 'mixed'].includes(r.class), // web/src/v2/hadith/api.ts isWeak
+            // its box as the Worker sends it (worker/src/adhkar.ts): no box while its highlight waits for review
+            highlit: highlightFor(typeof r.hadeeth === 'string' ? r.hadeeth : '', HIGHLIGHTS.get(id)).segments.length > 0,
           })
         } else if (trRows[r.lang]) {
           trRows[r.lang].set(id, {
@@ -514,7 +520,9 @@ export async function audit(opts = {}) {
     )
     const split = readJson(P('data/adhkar-split.json'))
     const boxes = new Map(split.items.filter((x) => !x.quran).map((x) => [x.id, x.parts.map((p) => `${p}:${x.id}`)]))
-    const hisnHas = (l, id) => l !== 'ar' && (!!hisn[l][id] || (boxes.has(id) && boxes.get(id).every((k) => !!hisn[l][k])))
+    // A dhikr of the other categories by its id only where the app shows it: under its box (Adhkar.tsx shows the meaning
+    // only with the Worker's highlight; a row whose highlight still waits for the coordinator's review is not on screen).
+    const hisnHas = (l, id) => l !== 'ar' && ((!!hisn[l][id] && !!arRows.get(id)?.highlit) || (boxes.has(id) && boxes.get(id).every((k) => !!hisn[l][k])))
     const dhikr = [...arRows].filter(([, a]) => a.cats.some((c) => CATS.has(c)) && !a.weak).map(([id]) => id)
     for (const id of dhikr) {
       each('adhkar', 'meaning', 1, (l) => (hasTr(l, id) || hisnHas(l, id) ? 'human' : 'arabicOnly'))
@@ -574,8 +582,9 @@ export async function audit(opts = {}) {
 
   // == salaf: «من أقوال السلف» on the home (web/src/v2/daily/salaf/salaf-model.ts salafShown): in Arabic, and in each
   // language whose method 2 rows are reviewed (data/method2/web/index.json), the Arabic saying with its meaning under
-  // it: HadeethEnc's own words where it has them (human), else ours, marked (machine); a card whose saying is not
-  // reviewed yet shows its Arabic alone. Elsewhere the card is not shown (absent).
+  // it: HadeethEnc's own words where it has them (human), else ours, marked (machine). A card whose saying is not
+  // reviewed yet is never the day's card in that language (salafOfDayIn, add-on 0072-add177 §2: «never one without
+  // it»), so it is not shown there (absent), never its Arabic alone. Where no card is wired, none is shown (absent).
   {
     const salaf = readJson(P('data/salaf-daily.json'))
     const shownIn = salaf.show_when_interface_lang
@@ -587,7 +596,7 @@ export async function audit(opts = {}) {
         }
         const w = M2[l].salaf
         const m = w?.cards?.[String(c.n)]
-        T.add(l, 'salaf', 'card', !w ? 'absent' : !m ? 'arabicOnly' : m.human ? 'human' : 'machine')
+        T.add(l, 'salaf', 'card', !w || !m ? 'absent' : m.human ? 'human' : 'machine')
       }
   }
 

@@ -157,6 +157,33 @@
   "14": {
    "text": "Al-Ilāh ist Derjenige, der allein die Anbetung verdient, weil Er in all Seinen Eigenschaften vollkommen ist."
   },
+  "15": {
+   "text": "Al-Awwal weist darauf hin, dass alles außer Ihm entstanden ist, nachdem es nicht gewesen war. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no de human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "Al-Ākhir weist darauf hin, dass Er das letzte Ziel ist und As-Samad, dem sich die Geschöpfe zuwenden. «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no de human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir weist hin auf die Größe Seiner Eigenschaften, auf das Schwinden von allem, von Wesen und Eigenschaften, vor Seiner Größe und auf Seine Höhe. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no de human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "Al-Bātin ist Derjenige, dem nichts verborgen ist: Er weiß, was in den Herzen ist, und die verborgenen Dinge mit ihren feinsten Einzelheiten."
   },
@@ -357,6 +384,15 @@
   },
   "84": {
    "text": "Al-Hakam richtet zwischen Seinen Dienern mit Gerechtigkeit und tut niemandem Unrecht, nicht einmal im Gewicht eines Stäubchens."
+  },
+  "85": {
+   "text": "Al-Hayiyy: Der Herr, obwohl Er die gesamte Schöpfung nicht braucht, scheut sich aus Seiner Großzügigkeit, den Diener bloßzustellen, ihn zu beschämen und Strafe über ihn kommen zu lassen; darum bedeckt Er ihn mit den Mitteln der Bedeckung, die Er ihm zufließen lässt, verzeiht ihm und vergibt ihm. Seine Scheu ist eine Eigenschaft, die Seiner würdig ist, und gleicht nicht der Scheu der Geschöpfe. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no de human translation of it in the app's data"
+    }
+   ]
   },
   "86": {
    "text": "Ar-Rabb zieht Seine Diener heran durch Seine Lenkung und Seine Gaben."

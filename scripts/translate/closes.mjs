@@ -101,7 +101,9 @@ export async function estimate() {
     const w = fs.existsSync(wf) ? readJson(wf).salaf : null
     const cards = salafCards()
     const wiredCards = w ? cards.filter((x) => w.cards[String(x.n)]).length : 0
-    c['salaf.card'] = { absent: w ? 0 : cards.length, machine: w ? cards.filter((x) => w.cards[String(x.n)] && !w.cards[String(x.n)].human).length : 0, human: w ? cards.filter((x) => w.cards[String(x.n)]?.human).length : 0, arabicOnly: w ? cards.length - wiredCards : 0, closes: w ? 0 : cards.length }
+    // a card with no reviewed saying is never the day's card in the language (salafOfDayIn, add-on 0072-add177 §2):
+    // absent, as the audit counts it, never its Arabic alone
+    c['salaf.card'] = { absent: w ? cards.length - wiredCards : cards.length, machine: w ? cards.filter((x) => w.cards[String(x.n)] && !w.cards[String(x.n)].human).length : 0, human: w ? cards.filter((x) => w.cards[String(x.n)]?.human).length : 0, arabicOnly: 0, closes: w ? 0 : cards.length }
     out[l] = c
   }
   return out

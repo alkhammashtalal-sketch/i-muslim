@@ -11,7 +11,8 @@ import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import { loadPack } from './i18n/pack-load'
 import { isNative } from './native/platform'
-import { initialLang } from './settings'
+import { initialLang, initialWorld } from './settings'
+import { activateWorld } from './anylang/overlay'
 import './styles/amiri-text.css'
 // Bengali and Devanagari shipped with the app, first in the interface stack of bn and hi (add-on 0072-add58 §2).
 import './styles/fonts-bnhi.css'
@@ -38,4 +39,8 @@ if (import.meta.env.VITE_SKY_TEST) void import('./sky-test').then((m) => m.apply
 // And the calendar's shots (reply 0062; VITE_CAL_TEST=1; cal-test.ts).
 else if (import.meta.env.VITE_CAL_TEST) void import('./cal-test').then((m) => m.applyCalTest()).finally(start)
 // A later language's strings before the first screen (a file of the app; web/src/i18n/pack-load.ts).
-else void loadPack(initialLang()).finally(start)
+// A world language (add-on 0072-add179 §1): its stored interface at once, from the device (no network).
+else {
+  activateWorld(initialWorld())
+  void loadPack(initialLang()).finally(start)
+}
