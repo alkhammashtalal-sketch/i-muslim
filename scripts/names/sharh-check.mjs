@@ -198,6 +198,9 @@ export const COMMON_NOUN = new Map([
   [textId('يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات'), new Set([95])],
   [textId('الوتر وهو العدد المفرد، مفضَّل في الأعمال وكثير من الطاعات.'), new Set([95])],
   [textId('لأن الحكم لله وحده، فهو الذي يأمر وينهى، ويشرع الشرائع، ويسن الأحكام'), new Set([84])],
+  // the review of batch 1: «بصفة الملك»، «معنى الملك»: kingship (al-mulk), the attribute, not the Name
+  [textId('الملك وهي صفات العظمة والكبرياء، والقهر، والتدبير، الذي له التصرف المطلق، في الخلق والأمر والجزاء'), new Set([71])],
+  [textId('وله من معنى الملك ما يستحقه من الأسماء الحسنى كالعزيز الجبار المتكبر، الحكم، العدل'), new Set([71])],
   // the review of batch 1: «يحب العفو» is pardoning, the act He loves, not the Name
   [textId('وهو تعالى عفو يحب العفو عن عباده، ويحب منهم أن يسعوا بالأسباب التي ينالون بها عفوه من السعي في مرضاته، والإحسان إلى خلقه.'), new Set([47])],
   // the review of batch 1: «ودينه هو الحق»، «وعبادته … هي الحق»: the truth, said of His religion and His worship, not the Name
