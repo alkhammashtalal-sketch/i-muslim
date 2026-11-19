@@ -158,6 +158,11 @@ export const ALSO = new Map([
   ['ولا مانع لما أعطى', ['10924']],
   ['ولا معطي لما منعت', ['10924']],
   ['وحده لا شريك له', ['6203', '6112']],
+  // the Urdu review (batch 3): HadeethEnc's Urdu of 3095 and 3504 keeps these words Arabic; 65101 translates «سمع الله لمن
+  // حمده» and 6203 the hawqala, so Urdu quotes them in Urdu, not Arabic with the English beside (decision 135 (ب) is the
+  // last resort, CLAUDE.md §1)
+  ['سمع الله لمن حمده', ['65101']],
+  ['ولا حول ولا قوة إلا به', ['6203']],
 ])
 const SENTENCE_END = /[.؟!]$/
 
