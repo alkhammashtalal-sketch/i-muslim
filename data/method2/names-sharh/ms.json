@@ -24426,15 +24426,31 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Lalu baginda ﷺ bersabda kepada mereka: As-Sayyid ialah Allah; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya.",
-     "quotes": [],
+     "tr": "Lalu Nabi ﷺ bersabda kepada mereka: «السيدُ الله»; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "السيدُ الله",
+       "source": "hadith:3389",
+       "en": {
+        "text": "The Master is Allah",
+        "source": "hadeethenc:3389",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
+     "back": "Then the Prophet ﷺ said to them: «السيدُ الله»; so His is complete mastery over His creation, and they are His servants.",
+     "translatorBack": "Then he ﷺ said to them: «السيدُ الله» (The Master is Allah); so His is complete mastery over His creation, and they are His servants.",
      "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "Then he ﷺ said to them: As-Sayyid is Allah; so His is complete mastery over His creation, and they are His servants.",
-     "translatorBack": "So he ﷺ said to them: As-Sayyid is Allah; so to Him belongs perfect leadership over His creation and they are His servants."
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 161 with decision 135 (b): HadeethEnc has no Malay of 3389, so the Arabic stays with HadeethEnc's English «The Master is Allah» in the quote's en field; fixed: the English typed in parentheses inside the Malay removed (no other ms item types it; the screen shows the en field), and «baginda» became «Nabi» so the line names him"
+     }
     },
     {
      "id": "name-89.meaning.1",

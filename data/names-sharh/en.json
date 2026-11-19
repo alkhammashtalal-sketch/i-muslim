@@ -6515,7 +6515,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "So the Prophet, peace and blessings be upon him, said to them: As-Sayyid is Allah, so to Him belongs complete lordship over His creation, and they are His servants."
+     "tr": "So the Prophet, peace and blessings be upon him, said to them: «The Master is Allah», so to Him belongs complete lordship over His creation, and they are His servants.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "The Master is Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad means the perfect Lord and master, the Great, who lacks no attribute of perfection but has it"

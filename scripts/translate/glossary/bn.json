@@ -1998,6 +1998,177 @@
    "back": "Ibn Abi Shaybah",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "আদম",
+   "back": "Adam",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan (source أ) writes him"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "ইব্রাহীম",
+   "back": "Ibrahim",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan (source أ) writes him"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "যাকারিয়া",
+   "back": "Zakariyya",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan writes him"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "ইয়াকুব",
+   "back": "Yaqub",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan writes him"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "ইবনে যায়েদ",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "ইবনে উসাইমীন",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "ইবনে কাসীর",
+   "back": "Ibn Kathir",
+   "how": "transliteration"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "আল-আ‘মাশ",
+   "back": "al-A'mash",
+   "how": "transliteration"
+  },
+  "name.sadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "আস-সা‘দী",
+   "back": "as-Sa'di",
+   "how": "transliteration"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "aḍ-Ḍaḥḥāk",
+   "render": "দাহহাক",
+   "back": "ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "আত-তাবারানী",
+   "back": "at-Tabarani",
+   "how": "transliteration"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "সাঈদ ইবনে জুবাইর",
+   "back": "Said ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "শাকীক",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "a person, the Arabic word is also an ordinary word elsewhere"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "আতা",
+   "back": "Ata",
+   "how": "transliteration",
+   "note": "a person; the Arabic «عطاء» is also the common noun (giving, 99.deep.4), which COMMON_PERSON of sharh-check.mjs exempts"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "ইকরিমা",
+   "back": "Ikrimah",
+   "how": "transliteration"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "আলী ইবনে আবী তালহা",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "মুজাহিদ",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "ওয়াহব ইবনে মুনাব্বিহ",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "মাতার আল-ওয়াররাক",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "আস-সুদ্দী",
+   "back": "as-Suddi",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "আবূ ওয়াইল",
+   "back": "Abu Wa'il",
+   "how": "transliteration",
+   "arForms": [
+    "أبي وائل"
+   ]
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "আতিয়্যাহ",
+   "back": "Atiyyah",
+   "how": "transliteration"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "ইসমাঈল",
+   "back": "Ismail",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan writes him"
   }
  },
  "templates": {

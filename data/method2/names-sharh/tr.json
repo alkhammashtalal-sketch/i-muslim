@@ -24050,14 +24050,27 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: As-Sayyid Allah'tır; yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
-     "quotes": [],
+     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: «Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır», yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Upon this the Prophet, peace and blessings be upon him, said to them: As-Sayyid is Allah; complete mastery over His creatures is His, and they are His servants."
+     "back": "Upon this the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is Allah, Blessed and Exalted is He», complete mastery over His creatures is His, and they are His servants.",
+     "translatorBack": "Upon this the Prophet, peace and blessings be upon him, said to them: «As-Sayyid is Allah, Blessed and Exalted», complete mastery over His creatures is His, and they are His servants.",
+     "reviewer": "claude-opus-5-5, independent review (tr), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "decision 161: HadeethEnc's Turkish of 3389 «Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır»; the only shorter span, «Es-Seyyid Allah», would stop at the interjection and drop the predicate's copula «'dır», which we may not complete (decision 152); «-Tebâreke ve Teâlâ-» is the translator's praise of Allah between dashes (decisions 101, 115 b), not a claim, so it adds nothing the scholar did not say (decision 114)"
+     }
     },
     {
      "id": "name-89.meaning.1",
