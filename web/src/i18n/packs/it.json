@@ -1914,7 +1914,8 @@
   "shareLabel": "Condividi «{name}»",
   "navLabel": "I Nomi di Allah",
   "pairedBy": "Al-Saʿdi accosta i due nomi",
-  "pairOpen": "Vai a «{name}»"
+  "pairOpen": "Vai a «{name}»",
+  "sharhInArabic": "La spiegazione in arabo"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar del digiuno",
@@ -2180,7 +2181,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Questo hadith non è stato trovato nella fonte.",
   "loading": "Recupero dell’hadith…",
-  "networkError": "Impossibile connettersi. Riprova."
+  "networkError": "Impossibile connettersi. Riprova.",
+  "untranslatedFold": "Hadith nel loro testo arabo, non ancora tradotti nella tua lingua ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "L’aspetto della tua giornata",
@@ -2425,6 +2427,7 @@
   "sources.alifta.take": "Le rimandiamo le domande di fatwa e i casi personali, e non citiamo alcun testo da essa",
   "sources.mp3quran.take": "Recitazioni con le voci dei recitatori, e i tempi dei versetti",
   "sources.mp3quran.terms": "Dalla loro API pubblica; l’audio viene riprodotto dai loro server quando premi, e non lo ospitiamo mai.",
+  "sources.adhan-doha.take": "Le registrazioni dell'adhan da Doha per le cinque preghiere, tra cui quello proprio del Fajr",
   "sources.photo-alqatami.name": "Foto dello Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "La sua foto nella pagina dei recitatori, nella sezione di ascolto e nelle impostazioni, ritagliata a testa e spalle e posta su uno sfondo bianco",
   "sources.photo-alqatami.published": "Wikimedia Commons",

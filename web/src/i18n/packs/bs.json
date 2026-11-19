@@ -1807,7 +1807,8 @@
   "shareLabel": "Podijeli „{name}“",
   "navLabel": "Allahova imena",
   "pairedBy": "Es-Sa‘di ova dva imena spominje zajedno",
-  "pairOpen": "Idi na „{name}“"
+  "pairOpen": "Idi na „{name}“",
+  "sharhInArabic": "Objašnjenje na arapskom"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikrovi posta",
@@ -2073,7 +2074,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Ovaj hadis nije pronađen u izvoru.",
   "loading": "Preuzima se hadis…",
-  "networkError": "Povezivanje nije uspjelo. Pokušajte ponovo."
+  "networkError": "Povezivanje nije uspjelo. Pokušajte ponovo.",
+  "untranslatedFold": "Hadisi u arapskom tekstu, još nisu prevedeni na vaš jezik ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Izgled vašeg dana",
@@ -2318,6 +2320,7 @@
   "sources.alifta.take": "Njemu upućujemo pitanja o fetvama i lične slučajeve i ne citiramo iz njega nikakav tekst",
   "sources.mp3quran.take": "Učenja glasovima učača i vremena ajeta",
   "sources.mp3quran.terms": "Iz njihovog javnog sučelja; zvuk se pušta s njihovih servera na vaš pritisak, a mi ga nikada ne hostujemo.",
+  "sources.adhan-doha.take": "Snimci ezana iz Dohe za pet namaza, među njima i sabahski ezan",
   "sources.photo-alqatami.name": "Fotografija šejha Nasira el-Katamija",
   "sources.photo-alqatami.take": "Njegova fotografija na stranici učača, u dijelu za slušanje i u postavkama, izrezana na glavu i ramena i postavljena na bijelu pozadinu",
   "sources.photo-alqatami.published": "Wikimedia Commons",

@@ -632,6 +632,27 @@
    "site": "https://www.mp3quran.net/"
   },
   {
+   "id": "adhan-doha",
+   "group": "recitation",
+   "name": "Adhan Recordings from Doha, Qatar",
+   "take": {
+    "ar": "تسجيلات الأذان من الدوحة للصلوات الخمس، ومنها أذان الفجر",
+    "en": "The adhan recordings from Doha for the five prayers, Fajr's own among them",
+    "ur": "دوحہ سے پانچوں نمازوں کی اذان کی ریکارڈنگز، جن میں فجر کی اپنی اذان بھی ہے",
+    "id": "Rekaman azan dari Doha untuk lima waktu salat, termasuk azan Subuh tersendiri",
+    "ms": "Rakaman azan dari Doha untuk lima waktu solat, termasuk azan Subuh tersendiri",
+    "tr": "Beş vakit için Doha'dan ezan kayıtları, sabah ezanı da aralarında",
+    "fr": "Les enregistrements de l'adhan de Doha pour les cinq prières, dont celui propre au Fajr",
+    "es": "Las grabaciones del adhan de Doha para las cinco oraciones, entre ellas la propia del Fajr",
+    "bn": "দোহা থেকে পাঁচ ওয়াক্ত নামাজের আজানের রেকর্ডিং, ফজরের নিজস্ব আজানসহ",
+    "hi": "दोहा से पाँचों नमाज़ों की अज़ान की रिकॉर्डिंग, फ़ज्र की अपनी अज़ान समेत"
+   },
+   "licence": { "name": "Public Domain Mark 1.0", "url": "https://creativecommons.org/publicdomain/mark/1.0/" },
+   "tail": "Public Domain Mark 1.0",
+   "tailLabel": "licence",
+   "site": "https://archive.org/details/adhan.recordings.from.doha.qatar"
+  },
+  {
    "id": "photo-alqatami",
    "group": "recitation",
    "name": { "ar": "صورة الشيخ ناصر القطامي", "en": "Photo of Sheikh Nasser Alqatami", "ur": "شیخ ناصر القطامی کی تصویر", "id": "Foto Syekh Nasser Alqatami", "ms": "Foto Syeikh Nasser Alqatami", "tr": "Şeyh Nâsır el-Katâmî'nin fotoğrafı", "fr": "Photo du cheikh Nasser Alqatami", "es": "Foto del jeque Nasser Alqatami", "bn": "শাইখ নাসের আল-কাতামির ছবি", "hi": "शैख़ नासिर अल-क़तामी की तस्वीर" },

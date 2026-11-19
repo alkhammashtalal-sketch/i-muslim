@@ -17,7 +17,7 @@ import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 import dayConfig from '../src/config/hadith-day.json'
-import { dayIndex } from '../src/hadith'
+import { dayEligible, dayIndex, daySeq, daySeqIn } from '../src/hadith'
 import { ftsIndexText } from '../src/lib/normalize'
 import worker, { type Env } from '../src/index'
 
@@ -111,6 +111,18 @@ function buildDb(): D1 {
     const vals: Val[] = [h.id, h.lang, h.title, h.hadeeth, h.hadeeth_intro, h.attribution, h.grade, h.explanation, JSON.stringify(h.hints ?? []), JSON.stringify(h.words_meanings ?? []), h.reference, JSON.stringify(h.categories ?? []), h.class, h.tier, h.version, day].map((v) => (v ?? null) as Val)
     hins.run(...vals, ...(hcols.includes('mawquf') ? [h.mawquf ? 1 : 0] : []))
     if (h.lang === 'ar') for (const c of (h.categories as string[]) ?? []) cat.run(c, h.id as string, h.tier as string)
+  }
+  // Outside Arabic the day's seq is the language's own (add-on 0072-add177 §2, worker/src/hadith.ts daySeqIn): a sample
+  // hadith with its English row, other than Arabic's of the fixed day, takes English's seq of the fixed day.
+  const enSeq = daySeqIn('en', FIXED_NOW)
+  const withEn = (
+    db
+      .prepare("SELECT a.id, a.tier, a.grade, a.categories, a.seq FROM hadiths a JOIN hadiths e ON e.id = a.id AND e.lang = 'en' WHERE a.lang = 'ar' ORDER BY a.id")
+      .all() as { id: string; tier: string; grade: string; categories: string; seq: number | null }[]
+  ).find((r) => r.seq !== daySeq(FIXED_NOW) && dayEligible({ ...r, mawquf: null }))
+  if (enSeq !== null && withEn) {
+    db.prepare("UPDATE hadiths SET seq = NULL WHERE lang = 'ar' AND seq = ?").run(enSeq)
+    db.prepare("UPDATE hadiths SET seq = ? WHERE id = ? AND lang = 'ar'").run(enSeq, withEn.id)
   }
   // The grade search (hadith_grade_fts) over every Arabic row, as /api/admin/hadith-grade-index fills it
   // (worker/src/hadith-index.ts), so «هل حديث كذا صحيح؟» finds a sample hadith and answers with its grade.

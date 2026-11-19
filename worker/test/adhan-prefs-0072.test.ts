@@ -26,7 +26,7 @@ import {
   withMuezzin,
   type AdhanPrefs,
 } from '../../web/src/native/adhan-prefs'
-import { alarmId, entrySound, fullId, muezzinsFor, prayerChannelSpecs, shortId, SILENCE_IOS, spokenId } from '../../web/src/native/adhan-sound'
+import { alarmId, entrySound, fullId, isComplete, muezzinsFor, prayerChannelSpecs, shortId, SILENCE_IOS, spokenId } from '../../web/src/native/adhan-sound'
 import { ADHAN_TEXT, spokenText } from '../../web/src/native/adhan-strings'
 import { offeredModes, voiceLabels } from '../../web/src/native/AdhanSettings'
 import { registerPack } from '../../web/src/i18n/pack-core'
@@ -212,6 +212,39 @@ describe('the recordings in the manifest, by muezzin', () => {
     }
     // Fajr's list never takes a muezzin that has no Fajr recording (the tathwib).
     for (const os of ['ios', 'android'] as const) for (const z of muezzinsFor(manifest, 'fajr', os)) expect(manifest.sounds.some((s) => s.id === fullId('fajr', z) || s.id === shortId('fajr', z))).toBe(true)
+  })
+})
+
+describe('a complete muezzin only (add-on 0072-add176 §٢)', () => {
+  const file = (ext: string, seconds: number) => ({ path: `/sounds/x.${ext}`, sha256: 'a'.repeat(64), bytes: 1000, seconds })
+  const e = (id: string, approved = true) => ({ id, approved, files: { ios: id.includes('full') ? file('m4a', 200) : file('caf', id.includes('short') ? 14 : 200), android: file('m4a', id.includes('short') ? 14 : 200) }, credit: { source: 's', url: 'https://archive.org/details/x', license: 'Public Domain Mark 1.0' } })
+  const ids = (z: 'egypt', fajr: boolean) => PRAYERS.filter((p) => fajr || p !== 'fajr').flatMap((p) => [shortId(p, z), fullId(p, z), alarmId(p, z)])
+  const doha = PRAYERS.flatMap((p) => [shortId(p, 'doha'), fullId(p, 'doha'), alarmId(p, 'doha')])
+  const man = (list: string[], approved = true) => parseManifest({ v: 1, sounds: [...new Set(list)].map((id) => e(id, approved || !id.endsWith('--egypt'))) })
+  it('a muezzin without his own Fajr recording is offered for no prayer, even approved', () => {
+    const m = man([...doha, ...ids('egypt', false)])
+    for (const os of ['ios', 'android'] as const) {
+      expect(isComplete(m, 'egypt', os)).toBe(false)
+      for (const p of PRAYERS) expect(muezzinsFor(m, p, os)).toEqual(['doha'])
+    }
+  })
+  it('with his Fajr recording and the four, clips and full files: offered for all five; Fajr rings his Fajr ids', () => {
+    const m = man([...doha, ...ids('egypt', true)])
+    for (const os of ['ios', 'android'] as const) {
+      expect(isComplete(m, 'egypt', os)).toBe(true)
+      for (const p of PRAYERS) expect(muezzinsFor(m, p, os)).toEqual(['doha', 'egypt'])
+    }
+    expect([shortId('fajr', 'egypt'), fullId('fajr', 'egypt'), alarmId('fajr', 'egypt')]).toEqual(['adhan-fajr-short--egypt', 'adhan-fajr-full--egypt', 'adhan-fajr-alarm--egypt'])
+  })
+  it('not approved: not offered; the iPhone needs the alarm files too', () => {
+    expect(muezzinsFor(man([...doha, ...ids('egypt', true)], false), 'asr', 'ios')).toEqual(['doha'])
+    const noAlarm = man([...doha, ...ids('egypt', true).filter((id) => !id.includes('alarm'))])
+    expect(isComplete(noAlarm, 'egypt', 'ios')).toBe(false)
+    expect(isComplete(noAlarm, 'egypt', 'android')).toBe(true)
+  })
+  it('the shipped manifest: Doha is the one muezzin offered, for every prayer', () => {
+    const shipped = parseManifest(JSON.parse(fs.readFileSync(path.join(ROOT, 'web/public/sounds/manifest.json'), 'utf8')))
+    for (const os of ['ios', 'android'] as const) for (const p of PRAYERS) expect(muezzinsFor(shipped, p, os)).toEqual(['doha'])
   })
 })
 

@@ -406,6 +406,29 @@
   font-size: 0.8125rem;
 }
 
+/* «الشرح بالعربية» outside Arabic (add-on 0072-add177 §2): the scholars' Arabic words one link away, on the name's page. */
+.nc-ar-link-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 14px 0 4px;
+}
+.nc-ar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 8px;
+  color: #163a7c;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.nc-ar-link:focus-visible {
+  outline: 3px solid var(--azure);
+  outline-offset: 3px;
+}
+
 /* «أكمل القراءة»: the sky's lapis with a gold edge, the rest in place. */
 .nc-more-wrap {
   display: flex;

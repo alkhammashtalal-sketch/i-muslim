@@ -8,8 +8,9 @@ import { useAyahWbw, useSplitAgrees, WBW_LANGS } from './tajweed'
 //     web/public/qul/wbw/<lang>, built by scripts/ingest/qul-tajweed.mjs; the resources in its WBW_RESOURCES);
 //  2. Persian and Tamil from Quran Foundation, through our Worker only (GET /api/qf/wbw/<lang>/<sura>,
 //     worker/src/qf-wbw.ts, behind QF_WBW), for the ayat whose word split is QF's and QUL's (the Complex's);
-//  3. any other language but Arabic: QUL's English word, said to be English, with the ayah's human meaning in the
-//     reader's language beside it (the word sheet shows it).
+//  3. English: QUL's English word. Any other language with no source of its own shows no word meanings at all (add-on
+//     0072-add177 §2, Talal 15 November 20:44: «الكلمة بكلمة تُخفى في اللغات التي لا مصدر لها، ولا تظهر بالعربية أو
+//     الإنجليزية بدلًا منها»), in place of decisions 9 and 24's English standing in.
 // QF's answer is kept in this page's memory only (its own cache headers keep it six days at most: three at the edge,
 // three in the browser); nothing is written to the app's storage.
 
@@ -71,7 +72,7 @@ function useQfSura(lang: string, sura: number, on: boolean): QfSura | null | und
  *  source has the ayah). `count`: the Complex's words in the ayah; a list of another length is never shown. */
 export function useWordMeanings(sura: number, aya: number, lang: string, count: number | null, open = true): WordMeanings | null | undefined {
   const own = useAyahWbw(sura, aya, lang === 'ar' ? '' : lang)
-  const enWords = useAyahWbw(sura, aya, lang === 'ar' ? '' : 'en')
+  const enWords = useAyahWbw(sura, aya, lang === 'en' ? 'en' : '')
   const split = useSplitAgrees(sura, aya, open && isQfLang(lang))
   const qf = useQfSura(lang, sura, open && isQfLang(lang) && split)
   if (lang === 'ar' || count === null) return null
@@ -85,6 +86,8 @@ export function useWordMeanings(sura: number, aya: number, lang: string, count: 
     const w = qf?.a[String(aya)]
     if (fits(w)) return { words: w, lang, by: 'qf', english: false }
   }
+  // no source in the reader's language: none (never English or Arabic in its place, add-on 0072-add177 §2)
+  if (lang !== 'en') return null
   if (enWords === undefined) return undefined
-  return fits(enWords) ? { words: enWords, lang: 'en', by: 'qul', english: lang !== 'en' } : null
+  return fits(enWords) ? { words: enWords, lang: 'en', by: 'qul', english: false } : null
 }

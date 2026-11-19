@@ -237,3 +237,94 @@ export function checkClip(words: Word[], pairs: 1 | 2 = 2): Check {
   if (!diffs.length) return { verdict: 'pass', fajr: false, reasons: [], noise: [], got, diffs, reading }
   return { verdict: got.length && got.length < exp.length ? 'borderline' : 'reject', fajr: false, reasons: [`${got.length} «الله أكبر» heard of ${exp.length}`], noise: [], got, diffs, reading }
 }
+
+// ---------------------------------------------------------------------------------------------------------------------
+// The segment-by-segment check (add-ons 0072-add175 §١, 0072-add176 §٢): the recording cut at its pauses into its
+// sentences (scripts/adhan/segment.py), each sentence written down by Whisper on its own twice, at temperature 0 and at
+// 0.4 (scripts/adhan/transcribe_segments.py), and each reading compared with the sentence the adhan has there.
+
+/** What a recording is checked as: Fajr (with its tathwib), one of the other four, or the opening clip of the
+ *  notification (`clip2` the four «الله أكبر», `clip1` the first breath's two where the four take over 30 s). */
+export type SegmentKind = 'fajr' | 'other' | 'clip2' | 'clip1'
+export type SegmentReading = { start: number; end: number; t0: string; t04: string }
+export type SegmentResult = 'match' | 'borderline' | 'mismatch'
+export type SegmentRow = {
+  start: number
+  end: number
+  /** The sentence(s) the adhan has at this segment: one, or a pair of «الله أكبر» said in one breath with no stop. */
+  expected: Label[]
+  got: [Label[], Label[]]
+  /** Words in a reading that are no sentence of the adhan (a mishearing, a hallucination, an announcer). */
+  unread: [string[], string[]]
+  ties: string[]
+  result: SegmentResult
+  why: string[]
+}
+export type SegmentCheck = { verdict: Verdict; kind: SegmentKind; rows: SegmentRow[]; reasons: string[] }
+
+/** The expected sentences of a recording, grouped by segment: each «الله أكبر» pair (two in the opening, one before
+ *  the closing «لا إله إلا الله») is either cut in two at a stop or said in one breath; every other sentence is its own
+ *  segment. All the groupings with `n` segments (several when n is between the extremes). */
+export function sentenceGroups(n: number, kind: SegmentKind): Label[][][] {
+  const opening = kind === 'clip1' ? 1 : 2
+  const body: Label[][] = kind === 'fajr' || kind === 'other' ? [['S1'], ['S1'], ['S2'], ['S2'], ['HS'], ['HS'], ['HF'], ['HF'], ...(kind === 'fajr' ? [['TW'], ['TW']] as Label[][] : [])] : []
+  const closing = kind === 'fajr' || kind === 'other'
+  const pairs = opening + (closing ? 1 : 0)
+  const out: Label[][][] = []
+  for (let mask = 0; mask < 1 << pairs; mask++) {
+    const pair = (i: number): Label[][] => ((mask >> i) & 1 ? [['T'], ['T']] : [['T', 'T']])
+    const g: Label[][] = []
+    for (let i = 0; i < opening; i++) g.push(...pair(i))
+    g.push(...body)
+    if (closing) g.push(...pair(opening), ['L'])
+    if (g.length === n) out.push(g)
+  }
+  return out
+}
+
+function readSegment(text: string): { labels: Label[]; unread: string[]; ties: string[] } {
+  const r = readPhrases(text.split(/\s+/).filter(Boolean).map((w) => ({ w })))
+  return { labels: r.phrases.map((p) => p.label), unread: [...r.leading, ...r.noise, ...r.trailing], ties: r.phrases.filter((p) => p.tie).map((p) => `«${p.text}»: as like «${p.tie!.map((l) => LABEL_TEXT[l]).join('», «')}» as «${LABEL_TEXT[p.label]}»`) }
+}
+
+function rowsFor(segs: SegmentReading[], groups: Label[][]): SegmentRow[] {
+  return segs.map((s, i) => {
+    const expectedL = groups[i]
+    const a = readSegment(s.t0)
+    const b = readSegment(s.t04)
+    const ok = (x: { labels: Label[] }) => x.labels.join() === expectedL.join()
+    const clean = (x: { unread: string[]; ties: string[] }) => !x.unread.length && !x.ties.length
+    const why: string[] = []
+    ;[a, b].forEach((x, k) => {
+      const t = k ? 'T=0.4' : 'T=0'
+      if (!ok(x)) why.push(`${t}: read ${x.labels.map((l) => `«${LABEL_TEXT[l]}»`).join(' ') || '(nothing)'}`)
+      if (x.unread.length) why.push(`${t}: unread «${x.unread.join(' ')}»`)
+      for (const tie of x.ties) why.push(`${t}: ${tie}`)
+    })
+    const result: SegmentResult = ok(a) && ok(b) && clean(a) && clean(b) ? 'match' : ok(a) || ok(b) ? 'borderline' : 'mismatch'
+    return { start: s.start, end: s.end, expected: expectedL, got: [a.labels, b.labels], unread: [a.unread, b.unread], ties: [...a.ties, ...b.ties], result, why }
+  })
+}
+
+/**
+ * The verdict on a recording read segment by segment. pass: every segment's two readings are exactly its sentence(s),
+ * nothing unread, so the fifteen sentences (seventeen in Fajr, the tathwib after the second «حي على الفلاح»; the four
+ * «الله أكبر» of the opening) are there in their order and count. borderline: no segment wrong in both readings, but
+ * one not clean in both (shown hidden until heard). reject: an addition in any reading, a segment wrong in both
+ * readings, or segments that cannot be the adhan's sentences. Where the segments allow several groupings of the
+ * «الله أكبر» pairs, the one with the most matching segments is taken (they differ only in where a pair is cut).
+ */
+export function checkSegments(segs: SegmentReading[], kind: SegmentKind): SegmentCheck {
+  const groupings = sentenceGroups(segs.length, kind)
+  const forbidden = segs.flatMap((s) => [s.t0, s.t04]).flatMap((t) => readSegment(t).labels.filter((l) => FORBIDDEN.includes(l)))
+  if (!groupings.length) return { verdict: 'reject', kind, rows: [], reasons: [`${segs.length} segments cannot be the sentences of ${kind === 'fajr' ? 'the Fajr adhan' : kind === 'other' ? 'the adhan' : 'the opening'}`] }
+  const scored = groupings.map((g) => rowsFor(segs, g)).map((rows) => ({ rows, score: rows.filter((r) => r.result === 'match').length }))
+  scored.sort((x, y) => y.score - x.score)
+  const rows = scored[0].rows
+  const reasons: string[] = [...new Set(forbidden)].map((l) => `addition: «${LABEL_TEXT[l]}»`)
+  rows.forEach((r, i) => {
+    if (r.result !== 'match') reasons.push(`segment ${i + 1} (${r.start}–${r.end} s, «${r.expected.map((l) => LABEL_TEXT[l]).join(' ')}»): ${r.result}; ${r.why.join('; ')}`)
+  })
+  const verdict: Verdict = forbidden.length || rows.some((r) => r.result === 'mismatch') ? 'reject' : rows.every((r) => r.result === 'match') ? 'pass' : 'borderline'
+  return { verdict, kind, rows, reasons }
+}

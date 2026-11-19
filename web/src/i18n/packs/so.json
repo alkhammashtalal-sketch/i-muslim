@@ -1814,7 +1814,8 @@
   "shareLabel": "La wadaag «{name}»",
   "navLabel": "Magacyada Alle",
   "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
-  "pairOpen": "U gudub «{name}»"
+  "pairOpen": "U gudub «{name}»",
+  "sharhInArabic": "Sharaxaadda Carabiga"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",
@@ -2077,7 +2078,8 @@
   "dorarName": "Dorar.net",
   "notFound": "Xadiiskan isha laguma helin.",
   "loading": "Xadiiska ayaa la keenayaa…",
-  "networkError": "Lama xiriirin karo. Mar kale isku day."
+  "networkError": "Lama xiriirin karo. Mar kale isku day.",
+  "untranslatedFold": "Axaadiis qoraalkoodii Carabiga ah, aan weli loo turjumin luqaddaada ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "Muuqaalka maalintaada",
@@ -2319,6 +2321,7 @@
   "sources.alifta.take": "Waxaan u gudbinnaa su'aalaha fatwada iyo xaaladaha gaarka ah, qoraalna kama soo xigano",
   "sources.mp3quran.take": "Akhrisyada codadka akhristayaasha, iyo waqtiyada aayadaha",
   "sources.mp3quran.terms": "API-gooda dadweynaha; codku wuxuu ka shidmaa adeegayaashooda markaad riixdo, marnaba ma marti-gelinno.",
+  "sources.adhan-doha.take": "Duubista addimada Doha ee shanta salaadood, oo ay ku jirto addimada gaarka ah ee Subax",
   "sources.photo-alqatami.name": "Sawirka Sheekh Naasir al-Qadaami",
   "sources.photo-alqatami.take": "Sawirkiisa bogga akhristayaasha, qaybta dhegeysiga iyo dejinta, oo la jaray ilaa madaxa iyo garbaha lana dul dhigay asal cad",
   "sources.photo-alqatami.published": "Wikimedia Commons",

@@ -1770,7 +1770,8 @@
   "shareLabel": "«{name}»ን አጋራ",
   "navLabel": "የአላህ ስሞች",
   "pairedBy": "አስ-ሰዕዲ ሁለቱን ስሞች አጣምሮ ይጠቅሳቸዋል",
-  "pairOpen": "ወደ «{name}» ይሂዱ"
+  "pairOpen": "ወደ «{name}» ይሂዱ",
+  "sharhInArabic": "ማብራሪያው በዐረብኛ"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "የጾም አዝካር",
@@ -2033,7 +2034,8 @@
   "dorarName": "Dorar.net",
   "notFound": "ይህ ሐዲሥ በምንጩ ውስጥ አልተገኘም።",
   "loading": "ሐዲሡን በማምጣት ላይ…",
-  "networkError": "መገናኘት አልተቻለም። እንደገና ይሞክሩ።"
+  "networkError": "መገናኘት አልተቻለም። እንደገና ይሞክሩ።",
+  "untranslatedFold": "በዐረብኛ ጽሑፋቸው ያሉ ሐዲሦች፤ ገና ወደ ቋንቋዎ አልተተረጎሙም ({n})"
  },
  "web/src/v2/home/sky/strings.ts#SKY_TEXT": {
   "section": "የቀንዎ ገጽታ",
@@ -2275,6 +2277,7 @@
   "sources.alifta.take": "የፈትዋ ጥያቄዎችንና የግል ጉዳዮችን ወደዚህ አካል እንመራለን፤ ከእሱም ምንም ጽሑፍ አንጠቅስም",
   "sources.mp3quran.take": "የቃሪኦች የድምፅ ቂርኣትና የአንቀጾች ሰዓታት",
   "sources.mp3quran.terms": "ከሕዝባዊ የፕሮግራም በይነገጻቸው፤ ሲጫኑ ድምፁ ከአገልጋዮቻቸው ይጫወታል፤ እኛ ፈጽሞ አናስተናግደውም",
+  "sources.adhan-doha.take": "ከዶሃ የአዛን ቅጂዎች ለአምስቱ ሶላቶች፣ የፈጅር የራሱ አዛን ጭምር",
   "sources.photo-alqatami.name": "የሸይኽ ናሲር አል-ቀጧሚ ምስል",
   "sources.photo-alqatami.take": "ምስላቸው በቃሪኡ ገጽ፣ በማዳመጫው ክፍልና በቅንብሮች ውስጥ፣ እስከ ራስና ትከሻ ተቆርጦ በነጭ ጀርባ ላይ",
   "sources.photo-alqatami.published": "Wikimedia Commons",

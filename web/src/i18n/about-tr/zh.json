@@ -35,9 +35,9 @@
   "wbw": {
    "human": 0,
    "machine": 0,
-   "englishOnly": 6236,
+   "englishOnly": 0,
    "arabicOnly": 0,
-   "absent": 0
+   "absent": 6236
   },
   "tafsir": {
    "human": 6236,

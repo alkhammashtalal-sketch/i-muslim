@@ -49,12 +49,14 @@ const ids = (l: Layout) => l.cards.map((c) => c.id)
 const shown = (l: Layout) => knownCards(l).filter((c) => c.on).map((c) => c.id)
 
 describe('the default is the page as it was (add-on 0072-add163 §1.1–§1.2)', () => {
-  it('the sections in today’s order, expanded; «وِردي اليوم» first after the date card; the six new cards hidden and compact', () => {
+  it('the sections in today’s order, every one compact (add-on 0072-add177 §0); «وِردي اليوم» first after the date card; the six new cards hidden', () => {
     const d = defaultLayout()
     // Home.tsx before: the grid under the date card, «آية اليوم», «حديث اليوم», then TodayGrid: «أذكار المواقف»,
     // «رمضان», «اسم من أسماء الله», «من أقوال السلف».
     expect(shown(d)).toEqual(['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf'])
-    for (const c of d.cards.filter((c) => c.on && c.id !== 'wird')) expect(c.size).toBe('expanded')
+    // Talal's decision of 15 November 20:44 (add-on 0072-add177 §0): every card of «يومك» compact by default
+    for (const c of d.cards) expect(c.size).toBe('compact')
+    expect(d.v).toBe(2)
     expect(NEW_CARDS).toEqual(['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather'])
     for (const id of NEW_CARDS) expect(d.cards.find((c) => c.id === id)).toEqual({ id, on: false, size: 'compact' })
     expect(d.tilesOff).toEqual([])
@@ -188,7 +190,8 @@ describe('cards of another build', () => {
     const l = normalizeLayout(later)
     // the absent «وِردي اليوم» and the grid at their default places, then the later build's card in its place
     expect(ids(l).slice(0, 4)).toEqual(['wird', 'shortcuts', 'hifzTest', 'salaf'])
-    expect(l.cards.find((c) => c.id === 'salaf')).toEqual({ id: 'salaf', on: false, size: 'expanded' })
+    // stored by an earlier build (no `v`): its sizes give way to compact (add-on 0072-add177 §0)
+    expect(l.cards.find((c) => c.id === 'salaf')).toEqual({ id: 'salaf', on: false, size: 'compact' })
     expect(knownCards(l).map((c) => c.id)).not.toContain('hifzTest')
     expect(l.tilesOff).toEqual(['quran', 'newTile'])
     // every card this build knows is there once
