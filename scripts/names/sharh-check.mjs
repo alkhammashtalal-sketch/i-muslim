@@ -235,6 +235,13 @@ export const COMMON_NOUN = new Map([
   // the review of batch 1: «الوكيل» here is any trustee, the rule the scholar then applies to Allah
   [textId('والوكالة التامة لا بد فيها من علم الوكيل، بما كان وكيلا عليه، وإحاطته بتفاصيله، ومن قدرة تامة على ما هو وكيل عليه'), new Set([5])],
 ])
+/** Texts where a glossary person's Arabic is an ordinary word, not the person (add178 decision 157: «عطاء» is Ata, the
+ *  scholar, but «من عطاء أو منع» is giving; likewise عطية, شقيق, مجاهد, الخليل): the person check skips that word there.
+ *  text id -> the Arabic person entries (`ar` of the glossary) that do not apply in it. */
+export const COMMON_PERSON = new Map([
+  [textId('وما قدره الله من عطاء أو منع لا راد له'), new Set(['عطاء'])], // 99: giving, not Ata
+  [textId('فأجابه الخليل جواب عباد الرحمن عند خطاب الجاهلين، ولم يشتمه، بل صبر، ولم يقابل أباه بما يكره'), new Set(['الخليل'])], // 97: the epithet of Ibrahim, not a scholar's name
+])
 const FORMULAS = /صلى الله عليه وسلم|رضي الله عنه(?:ا|م|ما)?|صلى الله عليه وآله وسلم|عليه الصلاة والسلام|رحمه الله/g
 function namesSaid(arRest0, card) {
   const arRest = arRest0.replace(FORMULAS, ' ') // a pious formula is not a mention of the name «الله»
@@ -305,7 +312,9 @@ export async function unitFaults(lang, id, unit, card) {
     if (a && !tr.includes(a)) f.push(`${id}: «الله» is not the glossary's «${a}»`)
     else if (a) rest = rest.split(a).join(' ')
   }
+  const notPerson = COMMON_PERSON.get(textId(unit.ar))
   for (const [ar, render] of persons(lang)) {
+    if (notPerson?.has(ar)) continue
     if (new RegExp(`(^|[^\\u0621-\\u064A])${ar}${ar === 'علي' ? ' بن ' : '([^\\u0621-\\u064A]|$)'}`).test(arRest) && !tr.includes(render)) f.push(`${id}: the person «${ar}» is not written «${render}» as the glossary writes it`)
     else if (tr.includes(render)) rest = rest.split(render).join(' ')
   }

@@ -1,7 +1,7 @@
 // Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
 import { describe, expect, it } from 'vitest'
-import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, LANGS } from '../../scripts/names/sharh-check.mjs'
+import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
 import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, showable, webOf } from '../../scripts/names/sharh-build.mjs'
 
@@ -195,6 +195,19 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     const u = (tr: string) => unitFaults('en', 'x', { ar: 'قال عكرمة، عن ابن عباس: يعني الذي يصمد الخلائق إليه', tr, quotes: [] }, c)
     expect((await u('Ikrimah said, on the authority of Ibn ʿAbbās: it means the One turned to.')).join()).toMatch(/«ابن عباس» is not written «Ibn Abbas»/)
     expect((await u('Ikrimah said, on the authority of Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/Ibn Abbas/)
+  })
+
+  it('a person name that is also an ordinary word does not fire where the word is the common noun (decision 157: «عطاء» is Ata, but «من عطاء أو منع» is giving)', async () => {
+    const c = card(99)
+    const common = 'وما قدره الله من عطاء أو منع لا راد له'
+    const u = (ar: string, tr: string) => unitFaults('bn', 'x', { ar, tr, quotes: [] }, c)
+    // the common noun: no person spelling is forced
+    expect((await u(common, 'আল্লাহ যা দান করেন বা আটকে রাখেন, তা ফেরানোর কেউ নেই')).join()).not.toMatch(/the person/)
+    // the same word as the scholar: the glossary's spelling is forced
+    expect((await u('وقال عطاء: أي المبارك', 'বলেছেন: অর্থাৎ বরকতময়')).join()).toMatch(/the person «عطاء» is not written «আতা»/)
+    expect((await u('وقال عطاء: أي المبارك', 'আতা বলেছেন: অর্থাৎ বরকতময়')).join()).not.toMatch(/the person/)
+    // only the listed texts are exempt
+    expect(COMMON_PERSON.get(textId(common))?.has('عطاء')).toBe(true)
   })
 
   it('the builder writes reviewed items only, keyed by tier and position: no draft, no failed item', async () => {

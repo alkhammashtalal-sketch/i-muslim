@@ -6515,7 +6515,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: As-Sayyid adalah Allah, maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya."
+     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: «As-Sayyid sebenarnya adalah Allah», maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "As-Sayyid sebenarnya adalah Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad berarti Rabb yang sempurna dan tuan yang agung, yang tidak ada satu pun sifat kesempurnaan melainkan Dia sandang"
