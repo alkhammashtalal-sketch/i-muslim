@@ -1120,6 +1120,20 @@
    "back": "Prophet Ishmael",
    "how": "transliteration"
   },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb bin Munabbih",
+   "back": "Wahb bin Munabbih",
+   "how": "transliteration"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
   "topic.tawbah": {
    "ar": "التوبة",
    "translit": "al-tawbah",
