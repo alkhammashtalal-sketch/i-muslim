@@ -1197,6 +1197,13 @@
    "back": "Nabi Zakaria",
    "how": "transliteration"
   },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn ʿUthaymīn",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration"
+  },
   "topic.tawbah": {
    "ar": "التوبة",
    "translit": "al-tawbah",
