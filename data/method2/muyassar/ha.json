@@ -10,6 +10,221 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:40",
+   "ar": "إلا عباد الله تعالى الذين أخلصوا له في عبادته، فأخلصهم واختصهم برحمته؛ فإنهم ناجون من العذاب الأليم.",
+   "sentences": [
+    "Fãce bãyin Allah Maɗaukaki waɗanda suka tsarkake bautarsu ga Shi, sai Ya tsarkake su, kuma Ya keɓe su da rahamarSa;",
+    "to, lalle sũ, mãsu tsĩra ne daga azãba mai raɗaɗi."
+   ],
+   "text": "Fãce bãyin Allah Maɗaukaki waɗanda suka tsarkake bautarsu ga Shi, sai Ya tsarkake su, kuma Ya keɓe su da rahamarSa; to, lalle sũ, mãsu tsĩra ne daga azãba mai raɗaɗi.",
+   "backSentences": [
+    "Except the servants of Allah the Exalted who were sincere to Him in their worship, so He purified them and singled them out with His mercy;",
+    "for indeed they are ones saved from the painful torment."
+   ],
+   "backTranslation": "Except the servants of Allah the Exalted who were sincere to Him in their worship, so He purified them and singled them out with His mercy; for indeed they are ones saved from the painful torment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:41",
+   "ar": "أولئك المخلصون لهم في الجنة رزق معلوم لا ينقطع.",
+   "sentences": [
+    "Waɗannan mãsu tsarkake bautarsu suna da abinci sananne a Aljanna, bã ya yankẽwa."
+   ],
+   "text": "Waɗannan mãsu tsarkake bautarsu suna da abinci sananne a Aljanna, bã ya yankẽwa.",
+   "backSentences": [
+    "Those sincere ones have in Paradise a known provision that does not cease."
+   ],
+   "backTranslation": "Those sincere ones have in Paradise a known provision that does not cease.",
+   "glossaryTerms": [
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:42",
+   "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
+   "sentences": [
+    "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama."
+   ],
+   "text": "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama.",
+   "backSentences": [
+    "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss."
+   ],
+   "backTranslation": "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:43",
+     "sura": 37,
+     "aya": 43,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A cikin gidãjen Aljannar ni'ima."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:43",
+   "ar": "ذلك الرزق فواكه متنوعة، وهم مكرمون بكرامة الله لهم في جنات النعيم الدائم.",
+   "sentences": [
+    "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama."
+   ],
+   "text": "Wancan arziki 'ya'yan itãcen marmari iri daban-daban ne, sunã waɗanda ake girmamãwa da girmamãwar Allah “A cikin gidãjen Aljannar ni'ima.” [Sũrar As-Saffat 37:43, ma'anar Alƙur'ãni ta Gummi] Ni'ima mai dawwama.",
+   "backSentences": [
+    "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss."
+   ],
+   "backTranslation": "That provision is various fruits, they are honoured with Allah's honour “In the gardens of bliss.” [As-Saffat 37:43, Gummi's translation of the meanings] Everlasting bliss.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:43",
+     "sura": 37,
+     "aya": 43,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A cikin gidãjen Aljannar ni'ima."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:44",
+   "ar": "ومن كرامتهم عند ربهم وإكرام بعضهم بعضًا أنهم على سرر متقابلين فيما بينهم.",
+   "sentences": [
+    "Kuma daga girmamãwa a gare su a wurin Ubangijinsu, da girmama sãshensu ga sãshe, a tsakãninsu, cẽwa: “A kan karagu, sunã mãsu fuskantar jũna.” [Sũrar As-Saffat 37:44, ma'anar Alƙur'ãni ta Gummi]"
+   ],
+   "text": "Kuma daga girmamãwa a gare su a wurin Ubangijinsu, da girmama sãshensu ga sãshe, a tsakãninsu, cẽwa: “A kan karagu, sunã mãsu fuskantar jũna.” [Sũrar As-Saffat 37:44, ma'anar Alƙur'ãni ta Gummi]",
+   "backSentences": [
+    "And of their honour with their Lord, and their honouring one another, among themselves, that: “On couches, facing one another.” [As-Saffat 37:44, Gummi's translation of the meanings]"
+   ],
+   "backTranslation": "And of their honour with their Lord, and their honouring one another, among themselves, that: “On couches, facing one another.” [As-Saffat 37:44, Gummi's translation of the meanings]",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:44",
+     "sura": 37,
+     "aya": 44,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "A kan karagu, sunã mãsu fuskantar jũna."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:45",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:46",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:47",
+   "ar": "يدار عليهم في مجالسهم بكؤوس خمر من أنهار جارية، لا يخافون انقطاعها، بيضاء في لونها، لذيذة في شربها، ليس فيها أذى للجسم ولا للعقل.",
+   "sentences": [
+    "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba."
+   ],
+   "text": "Anã kẽwayãwa a kansu a cikin majalisai da hinjãlan giya daga kõguna mãsu gudãna, bã sa jin tsõron ta ƙãre, farã a launinta, mai dãɗi a shansa, bãbu wata cũta a cikinta ga jiki, kuma bã ga hankali ba.",
+   "backSentences": [
+    "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind."
+   ],
+   "backTranslation": "It is passed around among them in their gatherings, with cups of wine from flowing rivers, they do not fear its being cut off, white in its colour, delicious in its drinking, there is no harm in it for the body, nor for the mind.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:48",
+   "ar": "وعندهم في مجالسهم نساء عفيفات، لا ينظرن إلى غير أزواجهن حسان الأعين، كأنهن بَيْض مصون لم تمسه الأيدي.",
+   "sentences": [
+    "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba."
+   ],
+   "text": "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba.",
+   "backSentences": [
+    "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched."
+   ],
+   "backTranslation": "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:49",
+   "ar": "وعندهم في مجالسهم نساء عفيفات، لا ينظرن إلى غير أزواجهن حسان الأعين، كأنهن بَيْض مصون لم تمسه الأيدي.",
+   "sentences": [
+    "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba."
+   ],
+   "text": "Kuma a wurinsu, a cikin majalisai, akwai mãtan aure mãsu kãme kansu, bã sa kallon wanin mazansu, mãsu kyawun idãnu, kamar dai su ƙwai ne ɓõyayyu, waɗanda hannãye ba su taɓa shi ba.",
+   "backSentences": [
+    "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched."
+   ],
+   "backTranslation": "And with them, in their gatherings, there are chaste women, who look at none but their husbands, beautiful of eyes, as if they were hidden eggs that hands have not touched.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:50",
    "ar": "فأقبل بعضهم على بعض يتساءلون عن أحوالهم في الدنيا وما كانوا يعانون فيها، وما أنعم الله به عليهم في الجنة، وهذا من تمام الأنس.",
    "sentences": [
