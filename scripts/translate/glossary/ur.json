@@ -2124,6 +2124,41 @@
    "render": "ابن کثیر",
    "back": "Ibn Kathir",
    "how": "arabic-script"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "عطاء",
+   "back": "Ata",
+   "how": "arabic-script"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "عطیہ",
+   "back": "Atiyyah",
+   "how": "arabic-script"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "السدی",
+   "back": "as-Suddi",
+   "how": "arabic-script"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "مطر الوراق",
+   "back": "Matar al-Warraq",
+   "how": "arabic-script"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "سعید بن جبیر",
+   "back": "Sa'id ibn Jubayr",
+   "how": "arabic-script"
   }
  },
  "templates": {
