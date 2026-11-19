@@ -26261,25 +26261,40 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Dan Dia witr (ganjil), iaitu: Allah itu esa tiada sekutu bagi-Nya, Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
+     "tr": "«وهو وتر», iaitu: Allah itu esa tiada sekutu bagi-Nya; Dia «يحب الوتر», bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan",
      "quotes": [
       {
        "kind": "arabic",
-       "text": "يحب الوتر",
-       "source": "hadith:11271",
+       "text": "وهو وتر",
+       "source": "hadith:10416",
        "en": {
-        "text": "loves what is Witr (single, odd)",
-        "source": "hadeethenc:11271",
+        "text": "He is One",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
         "translator": "HadeethEnc"
        }
       }
      ],
-     "back": "He is Witr, that is: Allah is one, with no partner; He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«وهو وتر» (HadeethEnc's English beside it: He is One), that is: Allah is one, with no partner; He «يحب الوتر» (beside it: He loves odd numbers), meaning: He gives it priority in deeds and many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person; no Malay HadeethEnc text of 10416 or 11271, so both runs stay Arabic with 10416's English beside (#135 (ب))"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26340,8 +26355,19 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Dia menyukai yang ganjil (al-witr) dalam banyak amalan dan ketaatan.",
-     "quotes": [],
+     "tr": "Dan Dia «يحب الوتر» dalam banyak amalan dan ketaatan.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
@@ -26353,21 +26379,26 @@
        {
         "kind": "arabic",
         "text": "يحب الوتر",
-        "source": "hadith:11271",
+        "source": "hadith:10416",
         "en": {
-         "text": "loves what is Witr (single, odd)",
-         "source": "hadeethenc:11271",
+         "text": "He loves odd numbers",
+         "source": "hadeethenc:10416",
          "translator": "HadeethEnc"
         }
        }
       ]
      },
-     "back": "And He loves the odd (al-witr) in many deeds and acts of obedience. (basis: He «يحب الوتر» (HadeethEnc English beside it: loves what is Witr (single, odd)), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And He «يحب الوتر» (beside it: He loves odd numbers) in many deeds and acts of obedience. (basis: He «يحب الوتر» (beside it: He loves odd numbers), meaning: He gives it priority in deeds and many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language; no Malay HadeethEnc text of 10416 or 11271, so both runs stay Arabic with 10416's English beside (#135 (ب))"
+     }
     },
     {
      "id": "name-95.easy.2",

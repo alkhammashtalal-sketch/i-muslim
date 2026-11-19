@@ -6998,8 +6998,25 @@
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«Allah tektir», yani: Allah birdir, ortağı yoktur; «tek olanı sever», yani onu amellerde ve birçok itaatte tercih eder",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah tektir",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7007,6 +7024,28 @@
      "tr": "Al-Witr, ortağı olmayan Zât'tır.",
      "basis": {
       "tr": "yani: Allah birdir, ortağı yoktur"
+     }
+    },
+    "easy.1": {
+     "tr": "Ve birçok amelde ve itaatte «tek olanı sever».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "«tek olanı sever»; yani onu amellerde ve birçok itaatte tercih eder",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "tek olanı sever",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

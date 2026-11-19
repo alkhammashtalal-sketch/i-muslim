@@ -6999,8 +6999,25 @@
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«He is One», that is: Allah is one, with no partner; He «loves odd numbers», meaning: He prefers the odd in deeds and in many acts of obedience",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is One",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "loves odd numbers",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7008,6 +7025,28 @@
      "tr": "Al-Witr is the One who has no partner.",
      "basis": {
       "tr": "that is: Allah is one, with no partner"
+     }
+    },
+    "easy.1": {
+     "tr": "And He «loves odd numbers» in many deeds and acts of obedience.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "loves odd numbers",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "He «loves odd numbers», meaning: He prefers the odd in deeds and in many acts of obedience",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "loves odd numbers",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

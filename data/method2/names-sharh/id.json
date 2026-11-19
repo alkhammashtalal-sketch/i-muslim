@@ -25717,21 +25717,32 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Dia Witr, yaitu: Allah itu esa, tidak ada sekutu bagi-Nya, dan Dia «menyukai angka ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+     "tr": "«Allah itu ganjil», yaitu: Allah itu esa, tidak ada sekutu bagi-Nya; Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
      "quotes": [
       {
        "kind": "human",
-       "text": "menyukai angka ganjil",
-       "source": "hadith:11271",
+       "text": "Allah itu ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
        "translator": "HadeethEnc"
       }
      ],
-     "back": "He is Witr, that is: Allah is one, with no partner; He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«Allah is odd (single)», that is: Allah is one, He has no partner; He «likes what is odd», meaning: He gives it preference in deeds and many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -25791,30 +25802,42 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Dia mencintai bilangan ganjil dalam banyak amal dan ketaatan.",
-     "quotes": [],
+     "tr": "Dan Dia «menyukai yang ganjil» dalam banyak amal dan ketaatan.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Dia «menyukai angka ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+      "tr": "Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
       "quotes": [
        {
         "kind": "human",
-        "text": "menyukai angka ganjil",
-        "source": "hadith:11271",
+        "text": "menyukai yang ganjil",
+        "source": "hadith:10416",
         "translator": "HadeethEnc"
        }
       ]
      },
-     "back": "And He loves the odd number in many deeds and acts of obedience. (basis: He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And He «likes what is odd» in many deeds and acts of obedience. (basis: He «likes what is odd», meaning: He gives it preference in deeds and many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     }
     },
     {
      "id": "name-95.easy.2",
