@@ -6967,11 +6967,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Et Il est Witr, c’est-à-dire : Allah est unique, sans associé ; Il aime l’impair, c’est-à-dire qu’Il le préfère dans les œuvres et beaucoup d’actes d’obéissance"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -6979,12 +6976,6 @@
      "tr": "Al-Witr est l’Unique qui n’a pas d’associé.",
      "basis": {
       "tr": "c’est-à-dire : Allah est unique, sans associé"
-     }
-    },
-    "easy.1": {
-     "tr": "Et Il aime l’impair dans beaucoup d’œuvres et d’actes d’obéissance.",
-     "basis": {
-      "tr": "Il aime l’impair, c’est-à-dire qu’Il le préfère dans les œuvres et beaucoup d’actes d’obéissance"
      }
     },
     "easy.2": {

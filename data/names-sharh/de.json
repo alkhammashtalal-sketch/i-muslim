@@ -728,7 +728,7 @@
    }
   },
   "10": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Allah: Er ist der Angebetete, dem die Göttlichkeit zukommt und dem die Dienerschaft aller Seiner Geschöpfe gebührt, weil Er die Eigenschaften der Göttlichkeit besitzt, die die Eigenschaften der Vollkommenheit sind"
@@ -778,21 +778,6 @@
     },
     "deep.2": {
      "tr": "Dann hob Er das Gebet besonders hervor, obwohl es in der Anbetung enthalten ist, wegen seines Vorzugs und seiner Würde und weil es die Dienerschaft des Herzens, der Zunge und der Glieder einschließt."
-    },
-    "deep.3": {
-     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «لا إله إلا الله، وحده لا شريك له»",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "لا إله إلا الله، وحده لا شريك له",
-       "source": "hadith:3008",
-       "en": {
-        "text": "There is no god but Allah, alone without any partner",
-        "source": "hadeethenc:3008",
-        "translator": "HadeethEnc"
-       }
-      }
-     ]
     },
     "deep.4": {
      "tr": "Allah: Denn dies ist der Name, der die Bedeutungen der Göttlichkeit insgesamt umfasst, und das sind alle Eigenschaften der Vollkommenheit"
@@ -7074,11 +7059,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7086,12 +7068,6 @@
      "tr": "Al-Witr ist der Eine, der keinen Teilhaber hat.",
      "basis": {
       "tr": "das heißt: Allah ist einer, ohne Teilhaber"
-     }
-    },
-    "easy.1": {
-     "tr": "Und Er liebt das Ungerade bei vielen Taten und Gehorsamswerken.",
-     "basis": {
-      "tr": "Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
      }
     },
     "easy.2": {

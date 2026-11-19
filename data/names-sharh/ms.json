@@ -7057,11 +7057,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Dan Dia witr (ganjil), iaitu: Allah itu esa tiada sekutu bagi-Nya, Dia menyukai yang ganjil (al-witr), bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7069,12 +7066,6 @@
      "tr": "Al-Witr ialah Yang Esa yang tiada sekutu bagi-Nya.",
      "basis": {
       "tr": "iaitu: Allah itu esa tiada sekutu bagi-Nya"
-     }
-    },
-    "easy.1": {
-     "tr": "Dan Dia menyukai yang ganjil (al-witr) dalam banyak amalan dan ketaatan.",
-     "basis": {
-      "tr": "Dia menyukai yang ganjil (al-witr), bermaksud: Dia mengutamakannya dalam amalan dan banyak ketaatan"
      }
     },
     "easy.2": {

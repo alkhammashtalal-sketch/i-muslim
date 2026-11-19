@@ -6977,11 +6977,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Dia Witr, yaitu: Allah itu esa, tidak ada sekutu bagi-Nya, dan Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -6989,12 +6986,6 @@
      "tr": "Al-Witr adalah Dzat yang tidak ada sekutu bagi-Nya.",
      "basis": {
       "tr": "yaitu: Allah itu esa, tidak ada sekutu bagi-Nya"
-     }
-    },
-    "easy.1": {
-     "tr": "Dan Dia mencintai bilangan ganjil dalam banyak amal dan ketaatan.",
-     "basis": {
-      "tr": "Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan"
      }
     },
     "easy.2": {

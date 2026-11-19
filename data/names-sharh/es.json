@@ -7003,11 +7003,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Y Él es Witr, es decir: Al-lah es uno, sin asociado; ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7015,12 +7012,6 @@
      "tr": "Al-Witr es el Uno que no tiene asociado.",
      "basis": {
       "tr": "es decir: Al-lah es uno, sin asociado"
-     }
-    },
-    "easy.1": {
-     "tr": "Y ama lo impar (witr) en muchas obras y actos de obediencia.",
-     "basis": {
-      "tr": "Ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
      }
     },
     "easy.2": {
