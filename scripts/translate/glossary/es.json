@@ -2166,6 +2166,20 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adán",
+   "back": "Adam",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Jacob",
+   "back": "Jacob",
+   "how": "transliteration"
   }
  },
  "templates": {
