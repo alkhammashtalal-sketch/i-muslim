@@ -3,7 +3,7 @@
 //     prices), in spend_daily by the Riyadh day, read by its key;
 //   - the alert line (alertAt of the cap): crossed once a day, it is written on the day's row (`alerted`) and logged as
 //     {"evt":"anylang_spend_alert"} in Workers Logs; nothing is sent anywhere from here (how it reaches Talal is his
-//     decision: relay/w1/0072-review-queue/anylang-1.3/README.md §5);
+//     decision: relay/w1/0072-review-queue/anylang-1.3/final-1.3-anylang.md «التنبيه»);
 //   - the per-device caps (the daily HMAC of limits.ts bump, scopes «anyui» and «anytext»);
 //   - every call also counts in usage_monthly, so the monthly budget of limits.json bounds the layer as well.
 // A table missing (the migration not applied yet) makes the guard refuse a new call, never fail the request.

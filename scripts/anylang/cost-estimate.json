@@ -1,0 +1,56 @@
+{
+ "ui": {
+  "latin": 0.12541587417475727,
+  "khmer": 0.23396627453169616,
+  "ethiopic": 0.2593183237549971
+ },
+ "uiAvg": 0.17996776541062248,
+ "item": {
+  "latin": 0.0005701500000000001,
+  "khmer": 0.00081745
+ },
+ "itemAvg": 0.0006814350000000001,
+ "explain": 0.0009915,
+ "chars": 93829,
+ "parts": 46,
+ "assume": {
+  "worldShare": "readers who choose a world language beyond the 32: 15%",
+  "languages": "distinct world languages chosen: 8 for 100 users, 30 for 1,000, 80 for 10,000 (of the listed ones)",
+  "content": "new texts a world-language reader asks to see in the language (al-Muyassar, a saying, a passage): 10 a month; of them new to the store (not yet made for another reader of the language): 100% at 100 users, 80% at 1,000, 60% at 10,000",
+  "explain": "«اشرح لي بلغتي» in a world language: 5 a month a reader, new to the cache in the same shares",
+  "mix": "55% of the languages in Latin letters, 45% in another script (measured on Wolof, Khmer and Tigrinya)",
+  "ask": "«اسأل» costs what it costs in any language (its one call, limits.json monthly budget): not counted here"
+ },
+ "rows": [
+  {
+   "users": 100,
+   "worldReaders": 15,
+   "languages": 8,
+   "uiOnce": 1.4397421232849799,
+   "content": 0.10221525000000001,
+   "explain": 0.0743625,
+   "firstMonth": 1.6163198732849797,
+   "laterMonth": 0.17657775
+  },
+  {
+   "users": 1000,
+   "worldReaders": 150,
+   "languages": 30,
+   "uiOnce": 5.399032962318675,
+   "content": 0.8177220000000001,
+   "explain": 0.5949,
+   "firstMonth": 6.811654962318674,
+   "laterMonth": 1.412622
+  },
+  {
+   "users": 10000,
+   "worldReaders": 1500,
+   "languages": 80,
+   "uiOnce": 14.397421232849798,
+   "content": 6.132915000000001,
+   "explain": 4.46175,
+   "firstMonth": 24.9920862328498,
+   "laterMonth": 10.594665
+  }
+ ]
+}
