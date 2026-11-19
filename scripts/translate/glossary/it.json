@@ -2005,9 +2005,10 @@
   "name.yaqub": {
    "ar": "يعقوب",
    "translit": "Yaʿqūb",
-   "render": "Ya'qub",
-   "back": "Ya'qub",
-   "how": "transliteration"
+   "render": "Ya’qub",
+   "back": "Ya’qub",
+   "how": "transliteration",
+   "note": "Rowwad's own form, with his ’ (14 times): «Ya’qub» (the Opus review of names-sharh it, rule 2 of decision 148)"
   },
   "name.ibrahim": {
    "ar": "إبراهيم",
@@ -2019,9 +2020,10 @@
   "name.ismail": {
    "ar": "إسماعيل",
    "translit": "Ismāʿīl",
-   "render": "Isma'īl",
-   "back": "Isma'īl",
-   "how": "transliteration"
+   "render": "Ismā’īl",
+   "back": "Ismā’īl",
+   "how": "transliteration",
+   "note": "Rowwad writes «Ismā’īl» (14:39, 2:125 and others) and «Isma’īl»; the form with ā matches his «Ibrāhīm» (the Opus review of names-sharh it, rule 2 of decision 148)"
   },
   "name.wahbmunabbih": {
    "ar": "وهب بن منبه",
@@ -2096,9 +2098,10 @@
   "name.zakariyya": {
    "ar": "زكريا",
    "translit": "Zakariyyā",
-   "render": "Zekeryē",
-   "back": "Zekeryē",
-   "how": "transliteration"
+   "render": "Zakeryē",
+   "back": "Zakeryē",
+   "how": "transliteration",
+   "note": "Rowwad writes «Zakeryē» four times (3:37, 3:38, 6:85, 21:89) and «Zekeryē» twice (19:2, 19:7); card 77 cites 21:89, so his form there (the Opus review of names-sharh it, rule 2 of decision 148)"
   },
   "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
