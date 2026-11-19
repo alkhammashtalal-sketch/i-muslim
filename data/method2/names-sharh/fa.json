@@ -7270,7 +7270,13 @@
       "fixed": true,
       "note": "the translator's fail («66:8 «إلى الله توبة نصوحا»: the only Persian span (QuranEnc persian_ih) is an imperative to the believers («توبه کنید»), while the scholar says «whoever repented»; it does not say what the run says inside the sentence, so the quote is kept Arabic») reversed by the review | item: 66:8 «إلى الله توبة نصوحا» (point 1): the only Persian span is the ayah's command; our «چنان توبه کند که آیه فرمان داده است:» (repents as the ayah commands) makes it say inside the sentence what the run says, the repenting to Allah with sincere repentance, as de and en set the span in their own clause; the translator's fail is reversed"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "All spans verbatim in QuranEnc persian_ih 66:8. The span carries the imperative «توبه کنید», which our frame «چنان توبه کند که آیه فرمان داده است» covers; the run is not translated by us. Third person kept; back fair."
+     }
     },
     {
      "id": "name-22.meaning.1",
@@ -7346,7 +7352,13 @@
       "fixed": true,
       "note": "the translator's fail («basis: 66:8 «إلى الله توبة نصوحا»: the only Persian span (QuranEnc persian_ih) is an imperative to the believers («توبه کنید»), while the scholar says «whoever repented»; it does not say what the run says inside the sentence, so the quote is kept Arabic») reversed by the review | basis: as 22.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Plain sentence follows the Arabic with no run of ours; basis span as in 22.meaning.0. Back fair."
+     }
     },
     {
      "id": "name-22.easy.1",
@@ -12290,7 +12302,13 @@
       "fixed": true,
       "note": "the translator's fail («51:58 «إن الله هو الرزاق»: the only Persian span («الله است که روزی‌رسانِ نیرومند و برقرار است») carries «نیرومند و برقرار» (dhu al-quwwa al-matin), which the run does not say; the quote is kept Arabic») reversed by the review | item: 51:58 «إن الله هو الرزاق» (point 1): the span «الله است که روزی‌رسان» ends at the whole word before the ezafe that leads to Rowwad's «نیرومند و برقرار» (dhu al-quwwa al-matin, which the scholar does not say), so it says the run and no more, standing as the lemma before «یعنی» as ur, de and en quote it; 11:6's two spans had no frame after «کسی که»: «دربارهٔ او آمده است:» (of whom it is said) carries them, as de's «von Ihm gilt:»; 11:6's brackets «[اینكه‌]» and «[او]» are grammar and add nothing (point 3); the translator's fail is reversed"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Spans verbatim (51:58 cut before the ezafe, so no «نیرومند و برقرار»; 11:6 twice). Frame «کسی که دربارهٔ او آمده است:» is third person and adds nothing; «و نه در آسمان» is the scholar's own words. Brackets are Rowwad's grammar. Back fair."
+     }
     },
     {
      "id": "name-38.easy.0",
@@ -15678,7 +15696,13 @@
       "fixed": true,
       "note": "the translator's fail («20:82 «وإني لغفار»: the only Persian span («من آمرزندۀ كسى هستم كه …») runs on into the condition and puts «كسى» before «هستم», so it cannot be cut to the run; the quote is kept Arabic») reversed by the review | item: «وإني لغفار» (20:82, FORCE; point 1): Rowwad's «و یقیناً من آمرزندۀ كسى هستم» is a whole clause with its verb, cut before «كه»; its one word beyond the run, «كسى» (one), is the ayah's «لمن», which the scholar says next («لمن تاب»), so it adds no claim; the colon frame «سخن او:» (His words) keeps our words in the third person, as en, de and ur; 4:136 holds «ورسله» (پیامبرانش), unlike hi and pt (decisions 161, 171); the translator's fail is reversed"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Spans verbatim (20:82, 4:136). The one extra word «كسى» is the ayah's «لمن», said next by the scholar. Frame «سخن او:» is third person. Minor: the 20:82 span ends hanging at «هستم» before «که», acceptable as the shortest span. Back fair."
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -15752,7 +15776,13 @@
       "fixed": true,
       "note": "the translator's fail («basis: 20:82 «وإني لغفار»: the only Persian span («من آمرزندۀ كسى هستم كه …») runs on into the condition and puts «كسى» before «هستم», so it cannot be cut to the run; the quote is kept Arabic») reversed by the review | item: 20:82 (point 3): Rowwad's bracket «[خود باقى]» renders «ثم اهتدى» as remaining on guidance, the known explanation of it; the run is the whole of its clause, and the gloss adds no claim | basis: 20:82, as 50.meaning.0"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim (20:82). Rowwad's bracket «[خود باقى]» is a gloss of «ثم اهتدى» inside the quote, the human text as is; the clause is the shortest that says the run. Back fair."
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -18913,7 +18943,13 @@
       "fixed": true,
       "note": "the translator's fail («basis: 82:6 «ما غرك» and «بربك الكريم»: the scholar splits the ayah into two runs around «يا ابن آدم», but the Persian puts the two in one clause («چه چیزی تو را [نسبت] به پروردگار بزرگوارت مغرور ساخته است») with the verb last, so no span says the first run alone and no span says the second alone; the quotes are kept Arabic») reversed by the review | basis: 82:6 «ما غرك … بربك الكريم» (point 1): Persian puts the verb last, so the clause «چه چیزی تو را [نسبت] به پروردگار بزرگوارت مغرور ساخته است» is the shortest span that says «ما غرك»; the words in it beyond that run are the scholar's second run, said right after, so it adds no claim, and «به پروردگار بزرگوارت» stands again for the second run with the scholar's gloss «أي العظيم» after it (as ur quotes «من ربه كلمات» twice in 22.deep.3); «[نسبت]» is grammar; the translator's fail is reversed"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Our sentence follows the Arabic and quotes nothing. Basis spans verbatim (82:6); the first span also holds «به پروردگار بزرگوارت», the scholar's second run said right after, so no new claim. Back fair."
+     }
     },
     {
      "id": "name-60.deep.1",
@@ -24940,7 +24976,13 @@
       "fixed": true,
       "note": "the translator's fail («basis: 42:28 «وهو الذي ينزل الغيث» and «من بعد ما قنطوا»: the scholar quotes the ayah in two runs, but the Persian puts the second inside the first («او ذاتی است كه باران را پس از نومیدى [مردم] مى‌فرستد») with the verb last, so no span says the first run alone and none says the second alone; the quotes are kept Arabic») reversed by the review | basis: 42:28 «وهو الذي ينزل الغيث … من بعد ما قنطوا» (point 1): Persian puts the second run inside the first, so the clause «او ذاتی است كه باران را پس از نومیدى [مردم] مى‌فرستد» is the shortest span that says the first; the words in it beyond that run are the scholar's own second run, so it adds no claim, and «پس از نومیدى» stands again for the second, ending before Rowwad's «[مردم]» (as 60.easy.2 and ur's 22.deep.3); the translator's fail is reversed"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Our sentence follows the Arabic and quotes nothing. Basis spans verbatim (42:28), the first holding the second run's words which the scholar says next. Minor: back renders «ولایت» as «care» (the translator's back says «guardianship»); not wrong enough to fail."
+     }
     },
     {
      "id": "name-80.deep.1",
@@ -25947,7 +25989,13 @@
       "fixed": true,
       "note": "item: «فما بالعباد من نعمة فمنه» is «whatever blessing the servants have is from Him», not «پس حال بندگان چیست» (what is the matter with the servants); after the second 16:53 span («you») our verbs take its person (decision 152, as ur); the span stops where the run stops, before Rowwad's «ناله و زاری می‌کنید» (تجأرون), as en, de and ru cut it"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans verbatim (16:53), the second cut before «ناله و زاری». Our verbs after the spans take the span's second person («بازمی‌گردید», «زاری می‌کنید») by decision 152, though the scholar writes third person and «او همان است که «…» بازمی‌گردید» reads a little stiff in Persian. Accepted under 152; Talal or the reviewer may prefer a smoother frame. Back fair."
+     }
     },
     {
      "id": "name-83.deep.3",
