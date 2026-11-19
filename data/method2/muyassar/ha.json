@@ -10,6 +10,274 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:69",
+   "ar": "إنهم وجدوا آباءهم على الشرك والضلال، فسارعوا إلى متابعتهم على ذلك.",
+   "sentences": [
+    "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan."
+   ],
+   "text": "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan.",
+   "backSentences": [
+    "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that."
+   ],
+   "backTranslation": "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:70",
+   "ar": "إنهم وجدوا آباءهم على الشرك والضلال، فسارعوا إلى متابعتهم على ذلك.",
+   "sentences": [
+    "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan."
+   ],
+   "text": "Lalle sũ, sun sãmi ubanninsu a kan shirki da ɓata, sai suka yi gaggãwar bin su a kan hakan.",
+   "backSentences": [
+    "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that."
+   ],
+   "backTranslation": "Indeed they found their fathers on polytheism and misguidance, so they hastened to follow them in that.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:71",
+   "ar": "ولقد ضلَّ عن الحق قبل قومك -أيها الرسول- أكثر الأمم السابقة.",
+   "sentences": [
+    "Kuma haƙĩƙa, a gabãnin mutãnenka – kai Manzo – mafi yawan al'ummai na farko sun ɓace daga gaskiya."
+   ],
+   "text": "Kuma haƙĩƙa, a gabãnin mutãnenka – kai Manzo – mafi yawan al'ummai na farko sun ɓace daga gaskiya.",
+   "backSentences": [
+    "And indeed, before your people – O Messenger – most of the earlier nations went astray from the truth."
+   ],
+   "backTranslation": "And indeed, before your people – O Messenger – most of the earlier nations went astray from the truth.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:72",
+   "ar": "ولقد أرسلنا في تلك الأمم مرسلين أنذروهم بالعذاب فكفروا.",
+   "sentences": [
+    "Kuma haƙĩƙa Mun aika a cikin waɗancan al'ummai manzanni, suka yi musu gargaɗi da azãba, sai suka kãfirta."
+   ],
+   "text": "Kuma haƙĩƙa Mun aika a cikin waɗancan al'ummai manzanni, suka yi musu gargaɗi da azãba, sai suka kãfirta.",
+   "backSentences": [
+    "And indeed We sent among those nations messengers, who warned them of the punishment, and they disbelieved."
+   ],
+   "backTranslation": "And indeed We sent among those nations messengers, who warned them of the punishment, and they disbelieved.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:73",
+   "ar": "فتأمَّل كيف كانت نهاية تلك الأمم التي أنذرت، فكفرت؟ فقد عُذِّبت، وصارت للناس عبرة.",
+   "sentences": [
+    "Sai ka yi tunãni yadda ƙarshen waɗancan al'ummai da aka yi musu gargaɗi, sai suka kãfirta, ya kasance?",
+    "Lalle an azabtar da su, kuma suka zama wa'azi ga mutãne."
+   ],
+   "text": "Sai ka yi tunãni yadda ƙarshen waɗancan al'ummai da aka yi musu gargaɗi, sai suka kãfirta, ya kasance? Lalle an azabtar da su, kuma suka zama wa'azi ga mutãne.",
+   "backSentences": [
+    "So reflect how the end was of those nations that were warned, and then disbelieved?",
+    "Indeed they were punished, and became a lesson for people."
+   ],
+   "backTranslation": "So reflect how the end was of those nations that were warned, and then disbelieved? Indeed they were punished, and became a lesson for people.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:74",
+   "ar": "إلا عباد الله الذين أخلصهم الله، وخصَّهم برحمته لإخلاصهم له.",
+   "sentences": [
+    "Fãce bãyin Allah waɗanda Allah Ya tsarkake, kuma Ya keɓe su da rahamarSa sabõda tsarkakewa da suka yi gare Shi."
+   ],
+   "text": "Fãce bãyin Allah waɗanda Allah Ya tsarkake, kuma Ya keɓe su da rahamarSa sabõda tsarkakewa da suka yi gare Shi.",
+   "backSentences": [
+    "Except the servants of Allah whom Allah purified, and whom He singled out with His mercy because of their sincerity to Him."
+   ],
+   "backTranslation": "Except the servants of Allah whom Allah purified, and whom He singled out with His mercy because of their sincerity to Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:75",
+   "ar": "ولقد نادانا نبينا نوح؛ لننصره على قومه، فلنعم المجيبون له نحن.",
+   "sentences": [
+    "Kuma haƙĩƙa annabinMu Nũhu ya kira Mu;",
+    "dõmin Mu taimake shi a kan mutãnensa, sai madalla da mãsu karɓãwa masa, Mu."
+   ],
+   "text": "Kuma haƙĩƙa annabinMu Nũhu ya kira Mu; dõmin Mu taimake shi a kan mutãnensa, sai madalla da mãsu karɓãwa masa, Mu.",
+   "backSentences": [
+    "And indeed Our prophet Nuh called upon Us;",
+    "so that We help him against his people, and how excellent are We, the ones who answer him."
+   ],
+   "backTranslation": "And indeed Our prophet Nuh called upon Us; so that We help him against his people, and how excellent are We, the ones who answer him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:76",
+   "ar": "ونجيناه وأهله والمؤمنين معه مِن أذى المشركين، ومن الغرق بالطوفان العظيم.",
+   "sentences": [
+    "Kuma Muka tsĩrar da shi da mutãnensa da mũminai tãre da shi daga cũtarwar mushirikai, da daga nutsewa a cikin ɗũfãna babba."
+   ],
+   "text": "Kuma Muka tsĩrar da shi da mutãnensa da mũminai tãre da shi daga cũtarwar mushirikai, da daga nutsewa a cikin ɗũfãna babba.",
+   "backSentences": [
+    "And We saved him and his family and the believers with him from the harm of the polytheists, and from drowning in the great flood."
+   ],
+   "backTranslation": "And We saved him and his family and the believers with him from the harm of the polytheists, and from drowning in the great flood.",
+   "glossaryTerms": [
+    "m.muminun",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:77",
+   "ar": "وجعلنا ذرية نوح هم الباقين بعد غرق قومه.",
+   "sentences": [
+    "Kuma Muka sanya zurriyar Nũhu sũ ne mãsu wanzuwa bayan mutãnensa sun nutse."
+   ],
+   "text": "Kuma Muka sanya zurriyar Nũhu sũ ne mãsu wanzuwa bayan mutãnensa sun nutse.",
+   "backSentences": [
+    "And We made the offspring of Nuh the ones who remained after his people drowned."
+   ],
+   "backTranslation": "And We made the offspring of Nuh the ones who remained after his people drowned.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:78",
+   "ar": "وأبقينا له ذِكْرًا جميلا وثناءً حسنًا فيمن جاء بعده من الناس يذكرونه به.",
+   "sentences": [
+    "Kuma Muka bar masa ambato mai kyau da yabo mai kyau a cikin waɗanda suka zo bayansa daga mutãne, sunã ambatonsa da shi."
+   ],
+   "text": "Kuma Muka bar masa ambato mai kyau da yabo mai kyau a cikin waɗanda suka zo bayansa daga mutãne, sunã ambatonsa da shi.",
+   "backSentences": [
+    "And We left for him a good mention and good praise among those of the people who came after him, mentioning him with it."
+   ],
+   "backTranslation": "And We left for him a good mention and good praise among those of the people who came after him, mentioning him with it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:79",
+   "ar": "أمان لنوح وسلامة له من أن يُذْكر بسوء في الآخِرين، بل تُثني عليه الأجيال من بعده.",
+   "sentences": [
+    "Aminci ga Nũhu da tsĩra gare shi daga a ambace shi da mummuna a cikin waɗanda suka zo bayansa, sai dai ƙarnõni da suka zo bayansa sunã yabonsa."
+   ],
+   "text": "Aminci ga Nũhu da tsĩra gare shi daga a ambace shi da mummuna a cikin waɗanda suka zo bayansa, sai dai ƙarnõni da suka zo bayansa sunã yabonsa.",
+   "backSentences": [
+    "Peace for Nuh and safety for him from being mentioned with evil among those who came after him, rather the generations who came after him praise him."
+   ],
+   "backTranslation": "Peace for Nuh and safety for him from being mentioned with evil among those who came after him, rather the generations who came after him praise him.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:80",
+   "ar": "مثل جزاء نوح نجزي كلَّ مَن أحسن من العباد في طاعة الله.",
+   "sentences": [
+    "Kamar sakamakon Nũhu, Munã sãka wa dukan wanda ya kyautata daga bãyi a cikin biyayya ga Allah."
+   ],
+   "text": "Kamar sakamakon Nũhu, Munã sãka wa dukan wanda ya kyautata daga bãyi a cikin biyayya ga Allah.",
+   "backSentences": [
+    "Like the reward of Nuh, We reward everyone who does good among the servants in obedience to Allah."
+   ],
+   "backTranslation": "Like the reward of Nuh, We reward everyone who does good among the servants in obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:81",
+   "ar": "إن نوحًا من عبادنا المصدقين المخلصين العاملين بأوامر الله.",
+   "sentences": [
+    "Lalle Nũhu yanã daga bãyinMu mãsu gaskatãwa, mãsu tsarkakewa, mãsu aiki da umurnin Allah."
+   ],
+   "text": "Lalle Nũhu yanã daga bãyinMu mãsu gaskatãwa, mãsu tsarkakewa, mãsu aiki da umurnin Allah.",
+   "backSentences": [
+    "Indeed Nuh is among Our servants who believe, who are sincere, who act by the commands of Allah."
+   ],
+   "backTranslation": "Indeed Nuh is among Our servants who believe, who are sincere, who act by the commands of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:82",
+   "ar": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان، فلم تبق منهم عين تَطْرِف.",
+   "sentences": [
+    "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, da ɗũfãna, har bã wani ido da ya ragu daga gare su yanã kiftawa."
+   ],
+   "text": "“Sã'an nan Muka nutsar da waɗansunsu.” [Sũrar As-Saffat 37:82, ma'anar Alƙur'ãni ta Gummi] Sũ ne mãsu ƙaryatãwa daga mutãnensa, da ɗũfãna, har bã wani ido da ya ragu daga gare su yanã kiftawa.",
+   "backSentences": [
+    "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, with the flood, until no eye was left of them that blinks."
+   ],
+   "backTranslation": "“Then We drowned the others.” [As-Saffat 37:82, Gummi's translation of the meanings] They are the deniers from his people, with the flood, until no eye was left of them that blinks.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:82",
+     "sura": 37,
+     "aya": 82,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sã'an nan Muka nutsar da waɗansunsu."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:83",
    "ar": "وإنَّ من أشياع نوح على منهاجه وملَّته نبيَّ الله إبراهيم، حين جاء ربه بقلب بريء من كل اعتقاد باطل وخُلُق ذميم، حين قال لأبيه وقومه منكرًا عليهم: ما الذي تعبدونه من دون الله؟ أتريدون آلهة مختلَقَة تعبدونها، وتتركون عبادة الله المستحق للعبادة وحده؟ فما ظنكم برب العالمين أنه فاعل بكم إذا أشركتم به وعبدتم معه غيره؟",
    "sentences": [
