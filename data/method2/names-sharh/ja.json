@@ -6862,7 +6862,8 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "translatorNote": "Run {1} «وحده لا شريك له» (hadith 3008): 3008 has no Japanese; the span is from 6203 (ALSO), «唯一で並ぶ者無きお方», the Japanese parenthesis of «وحده لا شريك له»."
     },
     {
      "id": "name-25.meaning.2",
@@ -8823,7 +8824,12 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "translatorNote": "Run 2:151 «علمهم ما لم يكونوا يعلمون» kept Arabic on purpose: QuranEnc ja (Saeed Sato) renders the ayah with the Messenger as the one who teaches (「あなた方に教示するのだ」), while the scholar says Allah taught them, so no span says the run without changing the teacher."
+     "translatorNote": "Run 2:151 «علمهم ما لم يكونوا يعلمون» kept Arabic on purpose: QuranEnc ja (Saeed Sato) renders the ayah with the Messenger as the one who teaches (「あなた方に教示するのだ」), while the scholar says Allah taught them, so no span says the run without changing the teacher.",
+     "review": {
+      "status": "fail",
+      "reviewer": "ja translator, pending the Opus review",
+      "reason": "ja 2:151: the run «علمهم ما لم يكونوا يعلمون» is left in Arabic alone, and QuranEnc's Japanese of the ayah makes the Messenger the teacher (「あなた方に教示する」) while the scholar says Allah taught them; no span says the run without changing the teacher"
+     }
     },
     {
      "id": "name-32.deep.2",
@@ -10215,7 +10221,12 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "translatorNote": "Run {2} 11:6 «ما من دابة في الأرض» kept Arabic: the ja ayah is one negative sentence whose span {3} already says it («その糧がアッラー*に委ねられていないものはない»), and a split would lose «ما من». Decision 164: {3} holds footnote mark [1], a cross-reference on 「定住地と収容地」 (6:98 note); it agrees with the ayah."
+     "translatorNote": "Run {2} 11:6 «ما من دابة في الأرض» kept Arabic: the ja ayah is one negative sentence whose span {3} already says it («その糧がアッラー*に委ねられていないものはない»), and a split would lose «ما من». Decision 164: {3} holds footnote mark [1], a cross-reference on 「定住地と収容地」 (6:98 note); it agrees with the ayah.",
+     "review": {
+      "status": "fail",
+      "reviewer": "ja translator, pending the Opus review",
+      "reason": "ja 11:6: run {2} «ما من دابة في الأرض» is left in Arabic alone with nothing beside it (decision 145); the ja ayah is one negative sentence, and a span for the run alone would lose «ما من»"
+     }
     },
     {
      "id": "name-38.easy.0",
@@ -13025,7 +13036,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "translatorNote": "Run 20:82 «وإني لغفار»: the only contiguous Japanese span without the conditions (悔悟し…) is «実に赦し深い者なのである», which loses «إني» (the pronoun «われは», Allah's «I»); kept out on purpose (decision 168, no «I» in our words). Run 4:136 span is the list of the five articles (the ayah itself negates them); the sentence supplies «信じ»."
+     "translatorNote": "Run 20:82 «وإني لغفار» (decision 168): the only Japanese span that carries «إني» (Allah's «I», «われは») is the whole of «本当にわれは、悔悟し、信仰し、正しい行い*に励み、そして導かれた者に対し、実に赦し深い者なのである», which brings the conditions (悔悟し…に対し) the scholar did not say at this point; so the current span «実に赦し深い者なのである», which says «لغفار» but loses «إني», is kept and «إني» is not carried, with no word of ours standing for it. Run 4:136 span is the list of the five articles (the ayah itself negates them); the sentence supplies «信じ»."
     },
     {
      "id": "name-50.meaning.1",
@@ -13088,7 +13099,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "translatorNote": "Run 20:82 «لمن تاب وآمن وعمل صالحًا ثم اهتدى»: the span ends with «に対し», part of the Japanese clause."
+     "translatorNote": "Run 20:82 «لمن تاب وآمن وعمل صالحًا ثم اهتدى»: the span ends with «に対し», part of the Japanese clause. The basis quote's run 20:82 «وإني لغفار»: same as 50.meaning.0, the span «実に赦し深い者なのである» loses «إني», and the only span with «われは» carries the conditions (悔悟し…に対し)."
     },
     {
      "id": "name-50.easy.1",
