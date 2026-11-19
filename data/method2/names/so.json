@@ -426,13 +426,13 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "Al-Qayyūm waa kan isagu ku taagan yahay, qofna ma u baahna.",
+   "tr": "Al-Qayyūm waa kan iskiis ku sugan yahay, cidna uma baahna.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed review (claude-opus-5-5, batch 3, 2026-11-19): the first clause «waa kan isagu ku taagan yahay» has no object: «ku taagan» takes one in QuranEnc Somali («ku taagan Jidka Toosan», 20:135) and «isagu» is the subject pronoun, not the reflexive («iskiis», 2:158), so «قائم بنفسه» (stands by Himself) is not said in a form the reviewer can confirm; the second clause is right in sense, but QuranEnc Somali 64:6 writes «Alle uma baahna (cidna)», so «qofna ma u baahna» should be «cidna uma baahna». Fail rather than guess",
+   "reviewNote": "redrafted (batch 4) after the failed review: the second clause is QuranEnc Somali (Yacob) 64:6 «Alle uma baahna (cidna)» -> «cidna uma baahna»; the first clause uses «iskiis» (the reflexive, 2:158 per the review) and «ku sugan» (2:255 «ku sugan»), with no «isagu ku taagan». Awaiting Opus review",
    "back": "Al-Qayyum is the One who stands by Himself; He needs no one."
   },
   {

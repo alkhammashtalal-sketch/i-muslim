@@ -208,7 +208,7 @@
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Al-Ākhir fi hàn pé Òun ni ibi ìkẹyìn àti As-Samad tí àwọn ẹ̀dá ń lọ sọ́dọ̀ Rẹ̀. «أنت الآخرُ فليس بعدك شيء»",
+   "tr": "Al-Ākhir fi hàn pé Òun ni òpin àti As-Samad tí àwọn ẹ̀dá ń lọ sọ́dọ̀ Rẹ̀. «أنت الآخرُ فليس بعدك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -221,7 +221,7 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "failed review (claude-opus-5-5, batch 3, 2026-11-19): «Òun ni ibi ìkẹyìn» reads «He is the last place», a word of place for «الغاية» (the ultimate end and aim); QuranEnc Yoruba (Mikail) 53:42 says «ọ̀dọ̀ Olúwa rẹ ni òpin» for «وأن إلى ربك المنتهى»; the reviewer will not write the Yoruba for «He is the ultimate aim». The basis, the evidence and the rest of the line pass. Fail rather than guess",
+   "reviewNote": "redrafted (batch 4) after the failed review: «ibi ìkẹyìn» (the last place) replaced by «òpin» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin» says for «المنتهى». Awaiting Opus review",
    "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
    "basis": [
     {

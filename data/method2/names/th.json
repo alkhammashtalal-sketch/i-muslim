@@ -425,13 +425,14 @@
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "อัล-ก็อยยูม ทรงดำรงอยู่ด้วยพระองค์เอง ไม่ทรงต้องการผู้ใด",
+   "tr": "อัล-ก็อยยูม ทรงดำรงอยู่ด้วยพระองค์เอง ไม่ทรงต้องการการพึ่งพา",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-   "back": "Al-Qayyūm subsists by Himself, and needs no one."
+   "status": "draft",
+   "reviewer": null,
+   "back": "Al-Qayyūm subsists by Himself and has no need of reliance.",
+   "reviewNote": "redrafted (batch 4): «ไม่ทรงต้องการผู้ใด» replaced by «ไม่ทรงต้องการการพึ่งพา» as QuranEnc Thai (Rwwad) 3:97 «ทรงมั่งคั่งไม่ต้องการการพึ่งพา». Awaiting Opus review"
   },
   {
    "id": "name-32.meaning",
