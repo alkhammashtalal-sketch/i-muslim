@@ -16359,7 +16359,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض» with its subject first (#114, #115 (ب)); the run finder now forces it (sharh-runs FORCE), so Rowwad's span stands for our «Его Курси (подножие Трона) объемлет»"
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض» with its subject first (#114, #115 (ب)); the run finder now forces it (sharh-runs FORCE), so Rowwad's span stands for our «Его Курси (подножие Трона) объемлет» | footnote (decision 164 (ج)): item 2:255 [20] (inside the span): an explanation that agrees with the span, al-Kursi is often rendered «throne» and confused with al-Arsh; per reports from Ibn Abbas a great creation of its own (with references)",
+      "footnotes": [
+       "2:255 [20]"
+      ]
      }
     },
     {
