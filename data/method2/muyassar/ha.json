@@ -10,6 +10,400 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:34:20",
+   "ar": "ولقد ظن إبليس ظنًا غير يقين أنه سيضل بني آدم، وأنهم سيطيعونه في معصية الله، فصدَّق ظنه عليهم، فأطاعوه وعصوا ربهم إلا فريقًا من المؤمنين بالله، فإنهم ثبتوا على طاعة الله.",
+   "sentences": [
+    "Kuma lalle Iblĩs ya yi zato, zato wanda bã yaƙini ba, cẽwa zai ɓatar da 'ya'yan Ãdamu, kuma cẽwa zã su yi masa ɗã'a a cikin sãɓa wa Allah, sai ya gaskata zatonsa a kansu, sai suka yi masa ɗã'a, kuma suka sãɓa wa Ubangijinsu, fãce wani ɓangare na mũminai da Allah, dõmin sũ, sun tsaya a kan ɗã'ar Allah."
+   ],
+   "text": "Kuma lalle Iblĩs ya yi zato, zato wanda bã yaƙini ba, cẽwa zai ɓatar da 'ya'yan Ãdamu, kuma cẽwa zã su yi masa ɗã'a a cikin sãɓa wa Allah, sai ya gaskata zatonsa a kansu, sai suka yi masa ɗã'a, kuma suka sãɓa wa Ubangijinsu, fãce wani ɓangare na mũminai da Allah, dõmin sũ, sun tsaya a kan ɗã'ar Allah.",
+   "backSentences": [
+    "And indeed Iblis thought, a thought that was not certainty, that he would misguide the children of Adam, and that they would obey him in disobeying Allah, so his thought proved true against them, so they obeyed him and disobeyed their Lord, except a group of the believers in Allah, for they stood firm in obedience to Allah."
+   ],
+   "backTranslation": "And indeed Iblis thought, a thought that was not certainty, that he would misguide the children of Adam, and that they would obey him in disobeying Allah, so his thought proved true against them, so they obeyed him and disobeyed their Lord, except a group of the believers in Allah, for they stood firm in obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:21",
+   "ar": "وما كان لإبليس على هؤلاء الكفار مِن قهر على الكفر، ولكن حكمة الله اقتضت تسويله لبني آدم؛ ليظهر ما علمه سبحانه في الأزل؛ لنميز مَن يصدِّق بالبعث والثواب والعقاب ممن هو في شك من ذلك. وربك على كل شيء حفيظ، يحفظه ويجازي عليه.",
+   "sentences": [
+    "Kuma Iblĩs bai kasance yanã da wani ƙarfi a kan waɗannan kãfirai a kan kãfirci ba, sai dai hikimar Allah ta nẽmi ya ƙawata musu ga 'ya'yan Ãdamu;",
+    "dõmin abin da Ya sani tun dã ya bayyana;",
+    "dõmin Mu rarrabe wanda ke gaskata tãyar da matattu da lãda da azãba daga wanda yake a cikin shakka daga haka.",
+    "Kuma Ubangijinka Mai tsaro ne a kan kõme, Yanã tsare shi kuma Yanã sãka masa."
+   ],
+   "text": "Kuma Iblĩs bai kasance yanã da wani ƙarfi a kan waɗannan kãfirai a kan kãfirci ba, sai dai hikimar Allah ta nẽmi ya ƙawata musu ga 'ya'yan Ãdamu; dõmin abin da Ya sani tun dã ya bayyana; dõmin Mu rarrabe wanda ke gaskata tãyar da matattu da lãda da azãba daga wanda yake a cikin shakka daga haka. Kuma Ubangijinka Mai tsaro ne a kan kõme, Yanã tsare shi kuma Yanã sãka masa.",
+   "backSentences": [
+    "And Iblis did not have any power over these disbelievers to force them to disbelief, but the wisdom of Allah required that he adorn it for the children of Adam;",
+    "so that what He knew from eternity may appear;",
+    "so that We distinguish the one who believes in the resurrection and reward and punishment from the one who is in doubt about that.",
+    "And your Lord is Guardian over everything, He preserves it and recompenses for it."
+   ],
+   "backTranslation": "And Iblis did not have any power over these disbelievers to force them to disbelief, but the wisdom of Allah required that he adorn it for the children of Adam; so that what He knew from eternity may appear; so that We distinguish the one who believes in the resurrection and reward and punishment from the one who is in doubt about that. And your Lord is Guardian over everything, He preserves it and recompenses for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.kuffar",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:22",
+   "ar": "قل -أيها الرسول- للمشركين: ادعوا الذين زعمتموهم شركاء لله فعبدتموهم من دونه من الأصنام والملائكة والبشر، واقصدوهم في حوائجكم، فإنهم لن يجيبوكم، فهم لا يملكون وزن نملة صغيرة في السموات ولا في الأرض، وليس لهم شِرْكة فيهما، وليس لله من هؤلاء المشركين معين على خلق شيء، بل الله -سبحانه وتعالى- هو المتفرد بالإيجاد، فهو الذي يُعْبَدُ وحده، ولا يستحق العبادة أحد سواه.",
+   "sentences": [
+    "Ka ce wa mushirikai – yã kai Manzo –: Ku kirãyi waɗanda kuka riya su abõkan tãrayya ga Allah, sai kuka bauta musu baicinSa daga gumãka da mala'iku da mutãne, kuma ku nufe su a cikin bukãtunku, to, lalle bã zã su amsa muku ba, sabõda haka bã su mallakar nauyin ƙaramar tururuwa a cikin sammai bã kuma a cikin ƙasa ba, kuma bã su da wani rabo a cikinsu biyun, kuma Allah bã Shi da wani mataimaki daga waɗannan mushirikai a kan halittar kõme, a'a, Allah – Mai tsarki, Maɗaukaki – Shĩ ne Mai halittawa shi kaɗai, sabõda haka Shĩ ne wanda ake bauta Masa shi kaɗai, kuma bãbu wanda ya cancanci bauta fãce Shi."
+   ],
+   "text": "Ka ce wa mushirikai – yã kai Manzo –: Ku kirãyi waɗanda kuka riya su abõkan tãrayya ga Allah, sai kuka bauta musu baicinSa daga gumãka da mala'iku da mutãne, kuma ku nufe su a cikin bukãtunku, to, lalle bã zã su amsa muku ba, sabõda haka bã su mallakar nauyin ƙaramar tururuwa a cikin sammai bã kuma a cikin ƙasa ba, kuma bã su da wani rabo a cikinsu biyun, kuma Allah bã Shi da wani mataimaki daga waɗannan mushirikai a kan halittar kõme, a'a, Allah – Mai tsarki, Maɗaukaki – Shĩ ne Mai halittawa shi kaɗai, sabõda haka Shĩ ne wanda ake bauta Masa shi kaɗai, kuma bãbu wanda ya cancanci bauta fãce Shi.",
+   "backSentences": [
+    "Say to the polytheists – O Messenger –: Call those whom you claimed to be partners of Allah, and worshipped besides Him, of idols and angels and humans, and aim at them in your needs, for they will not answer you, so they do not possess the weight of a small ant in the heavens nor in the earth, and they have no share in the two of them, and Allah has no helper among these polytheists in creating anything, no, Allah – the Glorified, the Exalted – is the One who alone creates, so He is the One worshipped alone, and no one deserves worship except Him."
+   ],
+   "backTranslation": "Say to the polytheists – O Messenger –: Call those whom you claimed to be partners of Allah, and worshipped besides Him, of idols and angels and humans, and aim at them in your needs, for they will not answer you, so they do not possess the weight of a small ant in the heavens nor in the earth, and they have no share in the two of them, and Allah has no helper among these polytheists in creating anything, no, Allah – the Glorified, the Exalted – is the One who alone creates, so He is the One worshipped alone, and no one deserves worship except Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.malaikah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:24",
+   "ar": "قل -أيها الرسول- للمشركين: مَن يرزقكم من السماوات بالمطر، ومن الأرض بالنبات والمعادن وغير ذلك؟ فإنهم لا بدَّ أن يُقِرُّوا بأنه الله، وإن لم يُقِرُّوا بذلك فقل لهم: الله هو الرزاق، وإنَّ أحد الفريقين منا ومنكم لعلى هدى متمكن منه، أو في ضلال بيِّن منغمس فيه.",
+   "sentences": [
+    "Ka ce wa mushirikai – yã kai Manzo –: Wãne ne yake azurta ku daga sammai da ruwan sama, kuma daga ƙasã da tsirrai da ma'adanai da waninsu?",
+    "Sabõda haka lalle sunã gaskata cẽwa shi ne Allah, kuma idan ba su yarda da haka ba, to, ka ce musu: Allah Shĩ ne Mai azurtawa, kuma lalle ɗaya daga ƙungiyõyin biyu daga cikinmu da cikinku yanã a kan shiriya yanã dãgẽwa a kanta, kõ kuwa yanã a cikin ɓata bayyananniya yanã nutsuwa a cikinta."
+   ],
+   "text": "Ka ce wa mushirikai – yã kai Manzo –: Wãne ne yake azurta ku daga sammai da ruwan sama, kuma daga ƙasã da tsirrai da ma'adanai da waninsu? Sabõda haka lalle sunã gaskata cẽwa shi ne Allah, kuma idan ba su yarda da haka ba, to, ka ce musu: Allah Shĩ ne Mai azurtawa, kuma lalle ɗaya daga ƙungiyõyin biyu daga cikinmu da cikinku yanã a kan shiriya yanã dãgẽwa a kanta, kõ kuwa yanã a cikin ɓata bayyananniya yanã nutsuwa a cikinta.",
+   "backSentences": [
+    "Say to the polytheists – O Messenger –: Who provides for you from the heavens with rain, and from the earth with plants and minerals and other than that?",
+    "So they will surely acknowledge that He is Allah, and if they do not acknowledge that, then say to them: Allah is the Provider, and indeed one of the two groups, among us and among you, is on guidance firmly holding it, or in clear misguidance immersed in it."
+   ],
+   "backTranslation": "Say to the polytheists – O Messenger –: Who provides for you from the heavens with rain, and from the earth with plants and minerals and other than that? So they will surely acknowledge that He is Allah, and if they do not acknowledge that, then say to them: Allah is the Provider, and indeed one of the two groups, among us and among you, is on guidance firmly holding it, or in clear misguidance immersed in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:25",
+   "ar": "قل: لا تُسألون عن ذنوبنا، ولا نُسأل عن أعمالكم؛ لأننا بريئون منكم ومِن كفركم.",
+   "sentences": [
+    "Ka ce: Bã zã a tambaye ku ba game da zunubanmu, kuma bã zã a tambaye mu ba game da aikinku;",
+    "dõmin mũ mun barranta daga gare ku da daga kãfircinku."
+   ],
+   "text": "Ka ce: Bã zã a tambaye ku ba game da zunubanmu, kuma bã zã a tambaye mu ba game da aikinku; dõmin mũ mun barranta daga gare ku da daga kãfircinku.",
+   "backSentences": [
+    "Say: You will not be asked about our sins, and we will not be asked about your deeds;",
+    "because we are free of you and of your disbelief."
+   ],
+   "backTranslation": "Say: You will not be asked about our sins, and we will not be asked about your deeds; because we are free of you and of your disbelief.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:26",
+   "ar": "قل: ربنا يجمع بيننا وبينكم يوم القيامة، ثم يقضي بيننا بالعدل، وهو الفتَّاح الحاكم بين خلقه، العليم بما ينبغي أن يُقْضى به، وبأحوال خلقه، لا تخفى عليه خافية.",
+   "sentences": [
+    "Ka ce: Ubangijinmu zai tãra tsakãninmu da ku a Rãnar Ƙiyãma, sa'an nan Ya yi hukunci a tsakãninmu da adalci, kuma Shĩ ne Mahukunci wanda yake yin hukunci a tsakãnin halittunSa, Masani ga abin da ya kamata a yi hukunci da shi, da hãlin halittunSa, bãbu wani abu ɓõyayye da ke ɓõyuwa gare Shi."
+   ],
+   "text": "Ka ce: Ubangijinmu zai tãra tsakãninmu da ku a Rãnar Ƙiyãma, sa'an nan Ya yi hukunci a tsakãninmu da adalci, kuma Shĩ ne Mahukunci wanda yake yin hukunci a tsakãnin halittunSa, Masani ga abin da ya kamata a yi hukunci da shi, da hãlin halittunSa, bãbu wani abu ɓõyayye da ke ɓõyuwa gare Shi.",
+   "backSentences": [
+    "Say: Our Lord will gather between us and you on the Day of Resurrection, then He will judge between us with justice, and He is the Judge who judges between His creatures, the Knower of what should be judged by, and of the states of His creatures, nothing hidden is hidden from Him."
+   ],
+   "backTranslation": "Say: Our Lord will gather between us and you on the Day of Resurrection, then He will judge between us with justice, and He is the Judge who judges between His creatures, the Knower of what should be judged by, and of the states of His creatures, nothing hidden is hidden from Him.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:27",
+   "ar": "قل: أروني بالحجة والدليل الذين ألحقتموهم بالله وجعلتموهم شركاء له في العبادة، هل خلقوا شيئًا؟ ليس الأمر كما وصفوا، بل هو المعبود بحق الذي لا شريك له، العزيز في انتقامه ممن أشرك به، الحكيم في أقواله وأفعاله وتدبير أمور خلقه.",
+   "sentences": [
+    "Ka ce: Ku nũna mini da hujja da dalĩli waɗanda kuka riskar da su da Allah kuma kuka sanya su abõkan tãrayya a gare Shi a cikin bauta, shin, sun halitta wani abu?",
+    "Al'amarin bã haka yake ba kamar yadda suka siffanta, a'a, Shĩ ne abin bautãwa da gaskiya wanda bã Shi da abõkin tãrayya, Mabuwãyi a cikin azãbar rãmuwarSa ga wanda ya yi shirki da Shi, Mai hikima a cikin maganganunSa da aikatawarSa da tsarin al'amuran halittunSa."
+   ],
+   "text": "Ka ce: Ku nũna mini da hujja da dalĩli waɗanda kuka riskar da su da Allah kuma kuka sanya su abõkan tãrayya a gare Shi a cikin bauta, shin, sun halitta wani abu? Al'amarin bã haka yake ba kamar yadda suka siffanta, a'a, Shĩ ne abin bautãwa da gaskiya wanda bã Shi da abõkin tãrayya, Mabuwãyi a cikin azãbar rãmuwarSa ga wanda ya yi shirki da Shi, Mai hikima a cikin maganganunSa da aikatawarSa da tsarin al'amuran halittunSa.",
+   "backSentences": [
+    "Say: Show me with proof and evidence those whom you attached to Allah and made partners with Him in worship, did they create anything?",
+    "The matter is not as they described, no, He is the One truly worshipped who has no partner, Mighty in His punitive retribution against the one who associated others with Him, Wise in His sayings and His actions and His ordering of the affairs of His creatures."
+   ],
+   "backTranslation": "Say: Show me with proof and evidence those whom you attached to Allah and made partners with Him in worship, did they create anything? The matter is not as they described, no, He is the One truly worshipped who has no partner, Mighty in His punitive retribution against the one who associated others with Him, Wise in His sayings and His actions and His ordering of the affairs of His creatures.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:28",
+   "ar": "وما أرسلناك -أيها الرسول- إلا للناس أجمعين مبشرًا بثواب الله، ومنذرًا عقابه، ولكن أكثر الناس لا يعلمون الحق، فهم معرضون عنه.",
+   "sentences": [
+    "Kuma Mu ba Mu aika ka ba – yã kai Manzo – fãce ga dukan mutãne, kanã mai bãyar da bushãra da lãdar Allah, kuma mai gargaɗi da uƙũbarSa, amma mafi yawan mutãne ba su san gaskiya ba, sabõda haka sũ mãsu bijirẽwa ne daga gare ta."
+   ],
+   "text": "Kuma Mu ba Mu aika ka ba – yã kai Manzo – fãce ga dukan mutãne, kanã mai bãyar da bushãra da lãdar Allah, kuma mai gargaɗi da uƙũbarSa, amma mafi yawan mutãne ba su san gaskiya ba, sabõda haka sũ mãsu bijirẽwa ne daga gare ta.",
+   "backSentences": [
+    "And We did not send you – O Messenger – except to all people, as a bearer of good news of Allah's reward, and a warner of His punishment, but most people do not know the truth, so they turn away from it."
+   ],
+   "backTranslation": "And We did not send you – O Messenger – except to all people, as a bearer of good news of Allah's reward, and a warner of His punishment, but most people do not know the truth, so they turn away from it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:29",
+   "ar": "ويقول هؤلاء المشركون مستهزئين: متى هذا الوعد الذي تَعِدوننا أن يجمعنا الله فيه، ثم يقضي بيننا، إن كنتم صادقين فيما تعدوننا به؟",
+   "sentences": [
+    "Kuma waɗannan mushirikai sunã cẽwa sunã yin izgili: Yaushe ne wannan wa'adi wanda kuke yi mana wa'adi cẽwa Allah zai tãra mu a cikinsa, sa'an nan Ya yi hukunci a tsakãninmu, idan kun kasance mãsu gaskiya a cikin abin da kuke yi mana wa'adi da shi?"
+   ],
+   "text": "Kuma waɗannan mushirikai sunã cẽwa sunã yin izgili: Yaushe ne wannan wa'adi wanda kuke yi mana wa'adi cẽwa Allah zai tãra mu a cikinsa, sa'an nan Ya yi hukunci a tsakãninmu, idan kun kasance mãsu gaskiya a cikin abin da kuke yi mana wa'adi da shi?",
+   "backSentences": [
+    "And these polytheists say, mocking: When is this promise that you promise us, that Allah will gather us in it, then judge between us, if you are truthful in what you promise us?"
+   ],
+   "backTranslation": "And these polytheists say, mocking: When is this promise that you promise us, that Allah will gather us in it, then judge between us, if you are truthful in what you promise us?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:30",
+   "ar": "قل لهم -أيها الرسول-: لكم ميعاد هو آتيكم لا محالة، وهو ميعاد يوم القيامة، لا تستأخرون عنه ساعة للتوبة، ولا تستقدمون ساعةً قبله للعذاب. فاحذروا ذلك اليوم، وأَعِدُّوا له عدته.",
+   "sentences": [
+    "Ka ce musu – yã kai Manzo –: Kunã da mi'ãdin wani yini wanda zai zo muku bãbu makawa, shi ne Rãnar Ƙiyãma, bã zã ku jinkirta daga gare shi ba kõ da sa'a ɗaya dõmin tũba, kuma bã zã ku gabãtar da kõ sa'a ɗaya a gabãninsa dõmin azãba.",
+    "Sabõda haka ku ji tsõron wannan yini kuma ku yi masa shiri."
+   ],
+   "text": "Ka ce musu – yã kai Manzo –: Kunã da mi'ãdin wani yini wanda zai zo muku bãbu makawa, shi ne Rãnar Ƙiyãma, bã zã ku jinkirta daga gare shi ba kõ da sa'a ɗaya dõmin tũba, kuma bã zã ku gabãtar da kõ sa'a ɗaya a gabãninsa dõmin azãba. Sabõda haka ku ji tsõron wannan yini kuma ku yi masa shiri.",
+   "backSentences": [
+    "Say to them – O Messenger –: You have an appointment that will come to you without fail, it is the appointment of the Day of Resurrection, you will not delay from it by an hour for repentance, and you will not advance by an hour before it for punishment.",
+    "So fear that day and prepare for it."
+   ],
+   "backTranslation": "Say to them – O Messenger –: You have an appointment that will come to you without fail, it is the appointment of the Day of Resurrection, you will not delay from it by an hour for repentance, and you will not advance by an hour before it for punishment. So fear that day and prepare for it.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:31",
+   "ar": "وقال الذين كفروا: لن نصدِّق بهذا القرآن ولا بالذي تَقَدَّمَه من التوراة والإنجيل والزبور، فقد كذَّبوا بجميع كتب الله. ولو ترى -أيها الرسول- إذ الظالمون محبوسون عند ربهم للحساب، يتراجعون الكلام فيما بينهم، كل يُلْقي بالعتاب على الآخر، لرأيت شيئًا فظيعا، يقول المستضعفون للذين استكبروا -وهم القادة والرؤساء الضالون المضلون-: لولا أنتم أضللتمونا عن الهدى لكنا مؤمنين بالله ورسوله.",
+   "sentences": [
+    "Kuma waɗanda suka kãfirta suka ce: Bã zã mu gaskata da wannan Alƙur'ãni ba, kuma bã zã mu gaskata da abin da ya gabãce shi daga Attaura da Linjĩla da Zabũra ba, dõmin lalle sun ƙaryata dukan littattafan Allah.",
+    "Kuma dã kanã ganin – yã kai Manzo – a lõkacin da azzãlumai ake tsayar da su a wurin Ubangijinsu dõmin lissafi, sunã mayar wa jũna magana a tsakãninsu, kõwanensu yanã jẽfa wa ɗaya zargi, dã kã ga wani abu mai ban tsõro, maraunana sunã cẽwa wa makangara – sũ ne shũgabanni da manyan ɓatattu mãsu ɓatarwa –: Dã bã dõminku ba, kun ɓatar da mu daga shiriya, dã mun kasance mũminai da Allah da ManzonSa."
+   ],
+   "text": "Kuma waɗanda suka kãfirta suka ce: Bã zã mu gaskata da wannan Alƙur'ãni ba, kuma bã zã mu gaskata da abin da ya gabãce shi daga Attaura da Linjĩla da Zabũra ba, dõmin lalle sun ƙaryata dukan littattafan Allah. Kuma dã kanã ganin – yã kai Manzo – a lõkacin da azzãlumai ake tsayar da su a wurin Ubangijinsu dõmin lissafi, sunã mayar wa jũna magana a tsakãninsu, kõwanensu yanã jẽfa wa ɗaya zargi, dã kã ga wani abu mai ban tsõro, maraunana sunã cẽwa wa makangara – sũ ne shũgabanni da manyan ɓatattu mãsu ɓatarwa –: Dã bã dõminku ba, kun ɓatar da mu daga shiriya, dã mun kasance mũminai da Allah da ManzonSa.",
+   "backSentences": [
+    "And those who disbelieved said: We will not believe in this Quran, nor in what preceded it of the Torah and the Gospel and the Psalms, for they denied all the books of Allah.",
+    "And if you could see – O Messenger – when the wrongdoers are made to stand before their Lord for the reckoning, they exchange speech among themselves, each casting blame on the other, you would see a dreadful thing, the weak say to those who were arrogant – they are the leaders and the misguided misguiding chiefs –: If it were not for you, we would have been believers in Allah and His Messenger."
+   ],
+   "backTranslation": "And those who disbelieved said: We will not believe in this Quran, nor in what preceded it of the Torah and the Gospel and the Psalms, for they denied all the books of Allah. And if you could see – O Messenger – when the wrongdoers are made to stand before their Lord for the reckoning, they exchange speech among themselves, each casting blame on the other, you would see a dreadful thing, the weak say to those who were arrogant – they are the leaders and the misguided misguiding chiefs –: If it were not for you, we would have been believers in Allah and His Messenger.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.huda",
+    "m.quran",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:32",
+   "ar": "قال الرؤساء للذين استُضعِفوا: أنحن منعناكم من الهدى بعد إذ جاءكم؟ بل كنتم مجرمين إذ دخلتم في الكفر بإرادتكم مختارين.",
+   "sentences": [
+    "Shũgabanni suka ce wa waɗanda aka raunana: Ashe, mũ ne muka kange ku (al-huda ba'da idh ja'akum) – daga shiriya?",
+    "(bal kuntum mujrimin) – ã'a, kun kasance mãsu laifi – sabõda kun shiga cikin kãfirci da nufinku, kunã zãɓi."
+   ],
+   "text": "Shũgabanni suka ce wa waɗanda aka raunana: Ashe, mũ ne muka kange ku (al-huda ba'da idh ja'akum) – daga shiriya? (bal kuntum mujrimin) – ã'a, kun kasance mãsu laifi – sabõda kun shiga cikin kãfirci da nufinku, kunã zãɓi.",
+   "backSentences": [
+    "The leaders said to those who were weak: Is it we who prevented you (al-huda ba'da idh ja'akum) – from guidance?",
+    "(bal kuntum mujrimin) – no, you were criminals – because you entered disbelief by your own will, choosing it."
+   ],
+   "backTranslation": "The leaders said to those who were weak: Is it we who prevented you (al-huda ba'da idh ja'akum) – from guidance? (bal kuntum mujrimin) – no, you were criminals – because you entered disbelief by your own will, choosing it.",
+   "glossaryTerms": [
+    "m.huda"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "34:32",
+     "ar": "الهدى بعد إذ جاءكم؟ بل كنتم مجرمين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:33",
+   "ar": "وقال المستضعفون لرؤسائهم في الضلال: بل تدبيركم الشر لنا في الليل والنهار هو الذي أوقعنا في التهلكة، فكنتم تطلبون منا أن نكفر بالله، ونجعل له شركاء في العبادة، وأسرَّ كُلٌّ من الفريقين الحسرة حين رأوا العذاب الذي أُعدَّ لهم، وجعلنا الأغلال في أعناق الذين كفروا، لا يعاقَبون بهذا العقاب إلا بسبب كفرهم بالله وعملهم السيئات في الدنيا. وفي الآية تحذير شديد من متابعة دعاة الضلال وأئمة الطغيان.",
+   "sentences": [
+    "Kuma maraunana suka ce wa shũgabanninsu a cikin ɓata: A'a, shirin ku na mugunta a gare mu a dare da rãna shi ne ya sanya mu a cikin hallaka, dõmin kun kasance kunã nẽman daga gare mu mu kãfirta da Allah kuma mu sanya Masa abõkan tãrayya a cikin bauta, kuma kõwane daga ƙungiyõyin biyu ya assirtar da nadãma a lõkacin da suka ga azãbar da aka yi musu tattali, (wa-ja'alna l-aghlala fi a'naqi lladhina kafaru) – waɗanda suka kãfirta –, bã a yi musu uƙũba da wannan uƙũba ba fãce sabõda kãfircinsu da Allah da aikinsu na mũnanan ayyuka a cikin dũniya.",
+    "A cikin ãyar akwai gargaɗi mai tsanani daga bin mãsu kira zuwa ɓata da shũgabannin ƙẽtare iyãka."
+   ],
+   "text": "Kuma maraunana suka ce wa shũgabanninsu a cikin ɓata: A'a, shirin ku na mugunta a gare mu a dare da rãna shi ne ya sanya mu a cikin hallaka, dõmin kun kasance kunã nẽman daga gare mu mu kãfirta da Allah kuma mu sanya Masa abõkan tãrayya a cikin bauta, kuma kõwane daga ƙungiyõyin biyu ya assirtar da nadãma a lõkacin da suka ga azãbar da aka yi musu tattali, (wa-ja'alna l-aghlala fi a'naqi lladhina kafaru) – waɗanda suka kãfirta –, bã a yi musu uƙũba da wannan uƙũba ba fãce sabõda kãfircinsu da Allah da aikinsu na mũnanan ayyuka a cikin dũniya. A cikin ãyar akwai gargaɗi mai tsanani daga bin mãsu kira zuwa ɓata da shũgabannin ƙẽtare iyãka.",
+   "backSentences": [
+    "And the weak said to their leaders in misguidance: No, your scheming of evil against us by night and by day is what put us into destruction, for you used to ask us to disbelieve in Allah and to set up partners for Him in worship, and each of the two groups concealed regret when they saw the punishment prepared for them, (wa-ja'alna l-aghlala fi a'naqi lladhina kafaru) – those who disbelieved –, they are not punished with this punishment except because of their disbelief in Allah and their evil deeds in the world.",
+    "In the verse there is a severe warning against following the callers to misguidance and the leaders of transgression."
+   ],
+   "backTranslation": "And the weak said to their leaders in misguidance: No, your scheming of evil against us by night and by day is what put us into destruction, for you used to ask us to disbelieve in Allah and to set up partners for Him in worship, and each of the two groups concealed regret when they saw the punishment prepared for them, (wa-ja'alna l-aghlala fi a'naqi lladhina kafaru) – those who disbelieved –, they are not punished with this punishment except because of their disbelief in Allah and their evil deeds in the world. In the verse there is a severe warning against following the callers to misguidance and the leaders of transgression.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.ibadah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "34:33",
+     "ar": "وجعلنا الأغلال في أعناق الذين كفروا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:34",
+   "ar": "وما أرسلنا في قرية من رسول يدعو الى توحيد الله وإفراده بالعبادة، إلا قال المنغمسون في اللذات والشهوات من أهلها: إنَّا بالذي جئتم به -أيها الرسل- جاحدون.",
+   "sentences": [
+    "Kuma Mu ba Mu aika a cikin wata alƙarya wani manzo wanda yake kira zuwa ga tauhidi da kaɗaita Allah da bauta ba, fãce mãsu nutsuwa a cikin dãɗi da sha'awõwi daga mutãnenta sun ce: Lalle mũ, game da abin da kuka zo da shi – yã kũ Manzanni – mãsu kãfirta ne."
+   ],
+   "text": "Kuma Mu ba Mu aika a cikin wata alƙarya wani manzo wanda yake kira zuwa ga tauhidi da kaɗaita Allah da bauta ba, fãce mãsu nutsuwa a cikin dãɗi da sha'awõwi daga mutãnenta sun ce: Lalle mũ, game da abin da kuka zo da shi – yã kũ Manzanni – mãsu kãfirta ne.",
+   "backSentences": [
+    "And We did not send in any town a messenger who calls to the oneness of Allah and singling Him out with worship, except that those immersed in pleasures and desires from its people said: Indeed we, regarding what you came with – O Messengers – are disbelievers."
+   ],
+   "backTranslation": "And We did not send in any town a messenger who calls to the oneness of Allah and singling Him out with worship, except that those immersed in pleasures and desires from its people said: Indeed we, regarding what you came with – O Messengers – are disbelievers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:35",
+   "ar": "وقالوا: نحن أكثر منكم أموالا وأولادًا، والله لم يعطنا هذه النعم إلا لرضاه عنا، وما نحن بمعذَّبين في الدنيا ولا في الآخرة.",
+   "sentences": [
+    "Kuma suka ce: Mũ mun fi ku yawan dũkiya da ɗiya, kuma Allah bai ba mu waɗannan ni'imõmi ba fãce sabõda yardarSa a gare mu, kuma mũ bã mu zama waɗanda ake yi wa azãba ba a dũniya kuma bã a Lãhira ba."
+   ],
+   "text": "Kuma suka ce: Mũ mun fi ku yawan dũkiya da ɗiya, kuma Allah bai ba mu waɗannan ni'imõmi ba fãce sabõda yardarSa a gare mu, kuma mũ bã mu zama waɗanda ake yi wa azãba ba a dũniya kuma bã a Lãhira ba.",
+   "backSentences": [
+    "And they said: We have more wealth and children than you, and Allah did not give us these favours except because of His pleasure with us, and we are not those who are punished in this world nor in the Hereafter."
+   ],
+   "backTranslation": "And they said: We have more wealth and children than you, and Allah did not give us these favours except because of His pleasure with us, and we are not those who are punished in this world nor in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:36",
+   "ar": "قل لهم -أيها الرسول-: إن ربي يوسِّع الرزق في الدنيا لمن يشاء مِن عباده، ويضيِّق على مَن يشاء، لا لمحبة ولا لبغض، ولكن يفعل ذلك اختبارًا، ولكن أكثر الناس لا يعلمون أن ذلك اختبار لعباده؛ لأنهم لا يتأملون.",
+   "sentences": [
+    "Ka ce musu – yã kai Manzo –: Lalle Ubangijĩna Yanã yalwata arziki a dũniya ga wanda Ya so daga bãyinSa, kuma Yanã ƙuntata ga wanda Ya so, bã dõmin so ba, bã kuma dõmin ƙiyayya ba, sai dai Yanã yin haka ne dõmin jarrabãwa, amma mafi yawan mutãne ba su san cẽwa wannan jarrabãwa ce ga bãyinSa ba;",
+    "dõmin sũ bã su yin tunãni."
+   ],
+   "text": "Ka ce musu – yã kai Manzo –: Lalle Ubangijĩna Yanã yalwata arziki a dũniya ga wanda Ya so daga bãyinSa, kuma Yanã ƙuntata ga wanda Ya so, bã dõmin so ba, bã kuma dõmin ƙiyayya ba, sai dai Yanã yin haka ne dõmin jarrabãwa, amma mafi yawan mutãne ba su san cẽwa wannan jarrabãwa ce ga bãyinSa ba; dõmin sũ bã su yin tunãni.",
+   "backSentences": [
+    "Say to them – O Messenger –: Indeed my Lord expands provision in this world for whom He wills of His servants, and restricts it for whom He wills, not out of love and not out of hatred, but He does that as a test, but most people do not know that this is a test for His servants;",
+    "because they do not reflect."
+   ],
+   "backTranslation": "Say to them – O Messenger –: Indeed my Lord expands provision in this world for whom He wills of His servants, and restricts it for whom He wills, not out of love and not out of hatred, but He does that as a test, but most people do not know that this is a test for His servants; because they do not reflect.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rasul"
+   ],
+   "termExceptions": {
+    "m.rabb": "«Ubangijĩna» (my Lord), the inflected first-person form that Gummi writes in 34:36 itself, not the bare «Ubangiji»"
+   },
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:34:37",
+   "ar": "وليست أموالكم ولا أولادكم بالتي تقربكم عندنا قربى، وترفع درجاتكم، لكن مَن آمن بالله وعمل صالحًا فهؤلاء لهم ثواب الضعف من الحسنات، فالحسنة بعشر أمثالها إلى ما يشاء الله من الزيادة، وهم في أعالي الجنة آمنون من العذاب والموت والأحزان.",
+   "sentences": [
+    "Kuma (amwalukum wa-la awladukum bi-llati tuqarribukum 'indana) – bã dũkiyarku ba, bã kuma ɗiyanku ba su ne abin da ke kusantar da ku –, kusanci a wurinMu, kuma sunã ɗaukaka dãrajõjinku, sai dai wanda ya yi ĩmãni da Allah kuma ya aikata aikin ƙwarai, to, waɗannan sunã da lãdar ninkawa daga ayyukan alhẽri, dõmin aikin alhẽri sau goma ne misãlinsa har zuwa abin da Allah Yake so na ƙãri, kuma sũ, a cikin mafi ɗaukakar Aljanna, sunã amintattu daga azãba da mutuwa da baƙin ciki."
+   ],
+   "text": "Kuma (amwalukum wa-la awladukum bi-llati tuqarribukum 'indana) – bã dũkiyarku ba, bã kuma ɗiyanku ba su ne abin da ke kusantar da ku –, kusanci a wurinMu, kuma sunã ɗaukaka dãrajõjinku, sai dai wanda ya yi ĩmãni da Allah kuma ya aikata aikin ƙwarai, to, waɗannan sunã da lãdar ninkawa daga ayyukan alhẽri, dõmin aikin alhẽri sau goma ne misãlinsa har zuwa abin da Allah Yake so na ƙãri, kuma sũ, a cikin mafi ɗaukakar Aljanna, sunã amintattu daga azãba da mutuwa da baƙin ciki.",
+   "backSentences": [
+    "And (amwalukum wa-la awladukum bi-llati tuqarribukum 'indana) – not your wealth, and not your children, are what brings you near –, nearness with Us, and they raise your ranks, but whoever believed in Allah and did righteous deeds, those have the reward of multiplication of good deeds, for a good deed is ten times its like up to what Allah wills of increase, and they, in the highest parts of Paradise, are secure from punishment and death and sorrows."
+   ],
+   "backTranslation": "And (amwalukum wa-la awladukum bi-llati tuqarribukum 'indana) – not your wealth, and not your children, are what brings you near –, nearness with Us, and they raise your ranks, but whoever believed in Allah and did righteous deeds, those have the reward of multiplication of good deeds, for a good deed is ten times its like up to what Allah wills of increase, and they, in the highest parts of Paradise, are secure from punishment and death and sorrows.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "34:37",
+     "ar": "أموالكم ولا أولادكم بالتي تقربكم عندنا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:34:38",
    "ar": "والذين يسعون في إبطال حججنا، ويصدون عن سبيل الله مشاقين مغالبين، هؤلاء في عذاب جهنم يوم القيامة، تحضرهم الزبانية، فلا يخرجون منها.",
    "sentences": [
@@ -322,9 +716,9 @@
    "id": "quran:34:51",
    "ar": "ولو ترى -أيها الرسول- إذ فَزِعَ الكفار حين معاينتهم عذاب الله، لرأيت أمرًا عظيمًا، فلا نجاة لهم ولا مهرب، وأُخذوا إلى النار من موضع قريب التناول.",
    "sentences": [
-    "Kuma dã kanã ganin – yã kai Manzo – a lõkacin da kãfirai suka firgita a lõkacin da suka ga azãbar Allah, dã kã ga wani al'amari mai girma, bãbu kuɓuta a gare su, bãbu kuma wurin gudu, kuma aka kãma su aka kai su zuwa wutã daga wani wuri kusa da za a kai ga shi."
+    "Kuma dã kanã ganin – yã kai Manzo – a lõkacin da kãfirai suka firgita a lõkacin da suka ga azãbar Allah, dã kã ga wani al'amari mai girma, bãbu kuɓuta a gare su, bãbu kuma wurin gudu, kuma aka kãma su aka kai su zuwa wutã daga wani wuri kusa da za a kai gare shi."
    ],
-   "text": "Kuma dã kanã ganin – yã kai Manzo – a lõkacin da kãfirai suka firgita a lõkacin da suka ga azãbar Allah, dã kã ga wani al'amari mai girma, bãbu kuɓuta a gare su, bãbu kuma wurin gudu, kuma aka kãma su aka kai su zuwa wutã daga wani wuri kusa da za a kai ga shi.",
+   "text": "Kuma dã kanã ganin – yã kai Manzo – a lõkacin da kãfirai suka firgita a lõkacin da suka ga azãbar Allah, dã kã ga wani al'amari mai girma, bãbu kuɓuta a gare su, bãbu kuma wurin gudu, kuma aka kãma su aka kai su zuwa wutã daga wani wuri kusa da za a kai gare shi.",
    "backSentences": [
     "And if you could see – O Messenger – when the disbelievers were terrified at the time they saw the punishment of Allah, you would see a tremendous matter, there is no escape for them and no place to flee, and they were seized and taken to the Fire from a place near to reach."
    ],
