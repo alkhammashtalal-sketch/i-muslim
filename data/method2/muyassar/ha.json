@@ -10,6 +10,112 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:35:41",
+   "ar": "إن الله يمسك السماوات والأرض أن تزولا عن مكانهما، ولئن زالت السماوات والأرض عن مكانهما ما يمسكهما من أحد من بعده. إن الله كان حليمًا في تأخير العقوبة عن الكافرين والعصاة، غفورًا لمن تاب من ذنبه ورجع إليه.",
+   "sentences": [
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) daga wurinsu, kuma lalle idan sammai da ƙasa suka gushe daga wurinsu, bãbu wani da zai riƙe su bãyan Shi.",
+    "Lalle Allah Yã kasance Mai haƙuri a cikin jinkirta uƙũba daga kãfirai da mãsu sãɓã, Mai gãfara ga wanda ya tũba daga zunubinsa kuma ya kõma zuwa gare Shi."
+   ],
+   "text": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) daga wurinsu, kuma lalle idan sammai da ƙasa suka gushe daga wurinsu, bãbu wani da zai riƙe su bãyan Shi. Lalle Allah Yã kasance Mai haƙuri a cikin jinkirta uƙũba daga kãfirai da mãsu sãɓã, Mai gãfara ga wanda ya tũba daga zunubinsa kuma ya kõma zuwa gare Shi.",
+   "backSentences": [
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to vanish from their place, none could hold them after Him.",
+    "Indeed Allah is Forbearing in delaying the punishment from the disbelievers and the disobedient, Forgiving to the one who repented of his sin and returned to Him."
+   ],
+   "backTranslation": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to vanish from their place, none could hold them after Him. Indeed Allah is Forbearing in delaying the punishment from the disbelievers and the disobedient, Forgiving to the one who repented of his sin and returned to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:41",
+     "ar": "إن الله يمسك السماوات والأرض أن تزولا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:43",
+   "ar": "ليس إقسامهم لقَصْد حسن وطلبًا للحق، وإنما هو استكبار في الأرض على الخلق، يريدون به المكر السيِّئ والخداع والباطل، ولا يحيق المكر السيِّئ إلا بأهله، فهل ينتظر المستكبرون الماكرون إلا العذاب الذي نزل بأمثالهم الذين سبقوهم، فلن تجد لطريقة الله تبديلا ولا تحويلا فلا يستطيع أحد أن يُبَدِّل، ولا أن يُحَوِّل العذاب عن نفسه أو غيره.",
+   "sentences": [
+    "Rantsuwarsu ba dõmin kyakkyawan nufi ba ne, kuma bã dõmin nẽman gaskiya ba, kuma wannan girman kai ne a cikin ƙasa a kan halitta, sunã nufin mãkircin cũta da rũɗi da ƙarya da shi, (wa-la yahiqu l-makru s-sayyi'u illa bi-ahlihi fa-hal) shin, mãsu girman kai mãsu mãkirci sunã jiran kõme fãce azãbar da ta sauka a kan irinsu waɗanda suka riga su, sabõda haka bã zã ka sãmi musanya ba ga hanyar Allah, kuma bã jũyarwa ba, sabõda haka bãbu wani da yake iya musanya, kuma bãbu wanda yake iya jũyar da azãba daga kansa kõ daga waninsa."
+   ],
+   "text": "Rantsuwarsu ba dõmin kyakkyawan nufi ba ne, kuma bã dõmin nẽman gaskiya ba, kuma wannan girman kai ne a cikin ƙasa a kan halitta, sunã nufin mãkircin cũta da rũɗi da ƙarya da shi, (wa-la yahiqu l-makru s-sayyi'u illa bi-ahlihi fa-hal) shin, mãsu girman kai mãsu mãkirci sunã jiran kõme fãce azãbar da ta sauka a kan irinsu waɗanda suka riga su, sabõda haka bã zã ka sãmi musanya ba ga hanyar Allah, kuma bã jũyarwa ba, sabõda haka bãbu wani da yake iya musanya, kuma bãbu wanda yake iya jũyar da azãba daga kansa kõ daga waninsa.",
+   "backSentences": [
+    "Their swearing is not for a good purpose and not seeking the truth, and this is arrogance in the earth over creation, by it they intend evil plotting and deceit and falsehood, (wa-la yahiqu l-makru s-sayyi'u illa bi-ahlihi fa-hal) so are the arrogant plotters waiting for anything but the punishment that came down on the likes of them who preceded them, so you will not find any substitution in Allah's way, nor any turning aside, so no one can substitute, and no one can turn the punishment from himself or another."
+   ],
+   "backTranslation": "Their swearing is not for a good purpose and not seeking the truth, and this is arrogance in the earth over creation, by it they intend evil plotting and deceit and falsehood, (wa-la yahiqu l-makru s-sayyi'u illa bi-ahlihi fa-hal) so are the arrogant plotters waiting for anything but the punishment that came down on the likes of them who preceded them, so you will not find any substitution in Allah's way, nor any turning aside, so no one can substitute, and no one can turn the punishment from himself or another.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:43",
+     "ar": "ولا يحيق المكر السيِّئ إلا بأهله، فهل"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:44",
+   "ar": "أولم يَسِرْ كفار \"مكة\" في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم كعاد وثمود وأمثالهم، وما حلَّ بهم من الدمار، وبديارهم من الخراب، حين كذبوا الرسل، وكان أولئك الكفرة أشد قوة وبطشًا من كفار \"مكة\"؟ وما كان الله تعالى ليعجزه ويفوته من شيء في السماوات ولا في الأرض، إنه كان عليمًا بأفعالهم، قديرًا على إهلاكهم.",
+   "sentences": [
+    "Shin, kãfiran Makka ba su yi tafiya ba (fi l-ardi fa-yanzuru kayfa kana 'aqibatu lladhina min qablihim) wato kamar Ãdãwa da Samũdãwa da irinsu, da abin da ya sãmu su na halaka, da abin da ya sãmi gidãjensu na ɓarna, a lõkacin da suka ƙaryata manzanni, kuma waɗancan kãfirai sun kasance mafi ƙarfi da kãmu daga kãfiran Makka?",
+    "Kuma Allah Maɗaukaki bai kasance wani abu zai iya rinjãyar da Shi kõ ya kuɓuce masa ba (min shay'in fi s-samawati wa-la fi l-ardi innahu kana 'aliman) game da ayyukansu, Mai ĩkon yi a kan halakar da su."
+   ],
+   "text": "Shin, kãfiran Makka ba su yi tafiya ba (fi l-ardi fa-yanzuru kayfa kana 'aqibatu lladhina min qablihim) wato kamar Ãdãwa da Samũdãwa da irinsu, da abin da ya sãmu su na halaka, da abin da ya sãmi gidãjensu na ɓarna, a lõkacin da suka ƙaryata manzanni, kuma waɗancan kãfirai sun kasance mafi ƙarfi da kãmu daga kãfiran Makka? Kuma Allah Maɗaukaki bai kasance wani abu zai iya rinjãyar da Shi kõ ya kuɓuce masa ba (min shay'in fi s-samawati wa-la fi l-ardi innahu kana 'aliman) game da ayyukansu, Mai ĩkon yi a kan halakar da su.",
+   "backSentences": [
+    "Have the disbelievers of Makkah not travelled (fi l-ardi fa-yanzuru kayfa kana 'aqibatu lladhina min qablihim) like Ad and Thamud and their likes, and what befell them of destruction, and what befell their homes of ruin, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah?",
+    "And Allah the Exalted is not such that anything could overpower Him or escape Him (min shay'in fi s-samawati wa-la fi l-ardi innahu kana 'aliman) concerning their deeds, Able to destroy them."
+   ],
+   "backTranslation": "Have the disbelievers of Makkah not travelled (fi l-ardi fa-yanzuru kayfa kana 'aqibatu lladhina min qablihim) like Ad and Thamud and their likes, and what befell them of destruction, and what befell their homes of ruin, when they denied the messengers, and those disbelievers were stronger and mightier than the disbelievers of Makkah? And Allah the Exalted is not such that anything could overpower Him or escape Him (min shay'in fi s-samawati wa-la fi l-ardi innahu kana 'aliman) concerning their deeds, Able to destroy them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.makkah",
+    "m.rasul",
+    "m.thamud"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "35:44",
+     "ar": "في الأرض، فينظروا كيف كان عاقبة الذين من قبلهم"
+    },
+    {
+     "ref": "35:44",
+     "ar": "من شيء في السماوات ولا في الأرض، إنه كان عليمًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:45",
+   "ar": "ولو يعاقب الله الناس بما عملوا من الذنوب والمعاصي ما ترك على ظهر الأرض من دابة تَدِبُّ عليها، ولكن يُمْهلهم ويؤخر عقابهم إلى وقت معلوم عنده، فإذا جاء وقت عقابهم فإن الله كان بعباده بصيرًا، لا يخفى عليه أحد منهم، ولا يعزب عنه علم شيء من أمورهم، وسيجازيهم بما عملوا من خير أو شر.",
+   "sentences": [
+    "Kuma dã Allah Yanã kãma mutãne da abin da suka aikata na zunubai da sãɓã, dã bai bar wata dabba a kan ƙasa wadda take tafiya a kanta ba, amma Yanã jinkirta musu, kuma Yanã jinkirta uƙũbarsu zuwa ga wani lõkaci sananne a wurinSa, sai idan lõkacin uƙũbarsu ya zo, to, lalle Allah Yã kasance Mai gani ga bãyinSa, bãbu wani daga cikinsu da yake ɓõyẽwa daga gare Shi, kuma bãbu ilmin wani abu daga al'amuransu da yake ɓacẽwa daga gare Shi, kuma zai sãka musu da abin da suka aikata na alheri kõ sharri."
+   ],
+   "text": "Kuma dã Allah Yanã kãma mutãne da abin da suka aikata na zunubai da sãɓã, dã bai bar wata dabba a kan ƙasa wadda take tafiya a kanta ba, amma Yanã jinkirta musu, kuma Yanã jinkirta uƙũbarsu zuwa ga wani lõkaci sananne a wurinSa, sai idan lõkacin uƙũbarsu ya zo, to, lalle Allah Yã kasance Mai gani ga bãyinSa, bãbu wani daga cikinsu da yake ɓõyẽwa daga gare Shi, kuma bãbu ilmin wani abu daga al'amuransu da yake ɓacẽwa daga gare Shi, kuma zai sãka musu da abin da suka aikata na alheri kõ sharri.",
+   "backSentences": [
+    "And if Allah were to seize people for what they did of sins and disobedience, He would not have left on the earth any creature that walks upon it, but He delays them, and He delays their punishment to a known time with Him, so when the time of their punishment comes, then Allah is ever Seeing of His servants, none of them is hidden from Him, and no knowledge of any matter of theirs escapes Him, and He will recompense them for what they did of good or evil."
+   ],
+   "backTranslation": "And if Allah were to seize people for what they did of sins and disobedience, He would not have left on the earth any creature that walks upon it, but He delays them, and He delays their punishment to a known time with Him, so when the time of their punishment comes, then Allah is ever Seeing of His servants, none of them is hidden from Him, and no knowledge of any matter of theirs escapes Him, and He will recompense them for what they did of good or evil.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:36:1",
    "ar": "(يس) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
    "sentences": [
