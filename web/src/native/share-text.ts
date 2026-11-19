@@ -11,15 +11,38 @@ import type { BaseLang } from '../../../shared/langs'
  *  link is decided then; until that, the app shares this one on both. */
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6822315551'
 
-/** The Android app's page on Google Play (add-on 0072-add26 §3): none yet. When the Android app is published there, its
- *  address goes here, and the Android app's share images then carry «Google Play» and this link; iOS never uses it. */
+/** The Android app's page on the Play Store (add-on 0072-add26 §3): none yet. When the Android app is published there,
+ *  its address goes here, and the Android app's share images then carry «بلاي ستور» and this link; iOS never uses it. */
 export const PLAY_STORE_URL: string | null = null
 
-/** The store a share image points to: the App Store, and in the Android app (isAndroid(), store-mark.ts) Google Play
- *  once PLAY_STORE_URL exists; until then the App Store on both. */
-export type StoreLink = { url: string; store: 'App Store' | 'Google Play' }
+/** The store a share image points to: the App Store, and in the Android app (isAndroid(), store-mark.ts) the Play Store
+ *  once PLAY_STORE_URL exists; until then the App Store on both. `store` names which; the name shown is storeName's. */
+export type StoreLink = { url: string; store: 'App Store' | 'Play Store' }
 export const storeLink = (android: boolean, play: string | null = PLAY_STORE_URL): StoreLink =>
-  android && play ? { url: play, store: 'Google Play' } : { url: APP_STORE_URL, store: 'App Store' }
+  android && play ? { url: play, store: 'Play Store' } : { url: APP_STORE_URL, store: 'App Store' }
+
+/** Google's store by the name its readers know it (add-on 0072-add179 §3, Talal 17 November 10:42): «بلاي ستور» in
+ *  Arabic and «Play Store» in English, and in each language its own established name, in its own script where it is
+ *  not written in Latin letters (Google's own label where it gives one: «Gedung Play», «Cửa hàng Play»). Never
+ *  «Google Play» or «جوجل بلاي» on a screen, a share image or the site (worker/test/play-store-0072-add179.test.ts). */
+const PLAY_STORE_NAME_BASE: Record<BaseLang, string> = {
+  ar: 'بلاي ستور',
+  en: 'Play Store',
+  ur: 'پلے اسٹور',
+  id: 'Play Store',
+  ms: 'Gedung Play',
+  tr: 'Play Store',
+  fr: 'Play Store',
+  es: 'Play Store',
+  bn: 'প্লে স্টোর',
+  hi: 'प्ले स्टोर',
+}
+export const PLAY_STORE_NAME: Record<Lang, string> = withPacks<string>('web/src/native/share-text.ts#PLAY_STORE_NAME', PLAY_STORE_NAME_BASE)
+
+/** A store's name as a reader of `lang` sees it: «App Store» as Apple writes it in every language (as the share images
+ *  carried it before), the Play Store by PLAY_STORE_NAME. */
+export const storeName = (store: StoreLink['store'], lang: string): string =>
+  store === 'App Store' ? 'App Store' : (PLAY_STORE_NAME[lang as Lang] ?? PLAY_STORE_NAME.ar)
 
 /**
  * The line before the App Store link, one per interface language: the app's name as the interface writes it, without

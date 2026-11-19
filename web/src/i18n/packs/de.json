@@ -136,7 +136,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
-   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq"
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -695,6 +696,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Aus der App „Muslim“"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Anhören",

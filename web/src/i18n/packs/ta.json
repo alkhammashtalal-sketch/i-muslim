@@ -593,6 +593,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "«முஸ்லிம்» செயலியிலிருந்து"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "பிளே ஸ்டோர்"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "கேளுங்கள்",
   "listenAyah": "வசனத்தைக் கேளுங்கள்",

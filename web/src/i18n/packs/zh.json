@@ -570,6 +570,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "来自“穆斯林”应用"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play 商店"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "收听",
   "listenAyah": "收听这节经文",

@@ -586,6 +586,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "لە ئەپی «مسلم»ـەوە"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "پلەی ستۆر"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "گوێگرتن",
   "listenAyah": "گوێ لە ئایەتەکە بگرە",
