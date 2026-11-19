@@ -1,0 +1,595 @@
+{
+ "about": "IslamHouse item 51273 (es), the Beautiful Names' explanation translated by people (add-on 0072-add177 §3د, tier 2), built by scripts/names/books-build.mjs from the book's own DOC file. `entries`: card n → the book's sections that explain it, each section's paragraphs letter for letter (`t`), an ayah the book quotes in Arabic as its reference only (`ayah`, shown from our Mushaf text), another paragraph wholly in Arabic as `arabic` with no text; `basis` the card's own quotes of al-Saʿdi that the section is his words for. Shown as it is, with the book, its author and translator and its link; never edited, never machine-translated.",
+ "book": {
+  "item": 51273,
+  "lang": "es",
+  "title": "La explicación de los bellos y perfectos nombres de Alá",
+  "original": "تفسير الأسماء الحسنى، من «تيسير الكريم الرحمن» للشيخ عبد الرحمن بن ناصر السعدي",
+  "author": [
+   "Abdurrahman ibn Nassir As-Sadi"
+  ],
+  "translator": [
+   "Muhammad Isa Garcia"
+  ],
+  "publisher": [
+   "Oficina de Dawa en Rabwah - Riyadh"
+  ],
+  "url": "https://islamhouse.com/es/books/51273/",
+  "file": "https://d1.islamhouse.com/data/es/ih_books/single/es_tafseer_names_of_Allah.doc",
+  "sha256": "6e46f7b3aaf47f4f0fcc903c6b8b8585e381a45e08f941d490692e4f55533168",
+  "licence": "IslamHouse's written reuse terms (sources-terms): republishing and app use without prior permission, the text unchanged, the source named with its author, translator or publisher, the version kept and updated"
+ },
+ "cards": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  24
+ ],
+ "entries": {
+  "1": [
+   {
+    "section": "As-Sámad",
+    "heading": "As-Sámad (El Autosuficiente)",
+    "paras": [
+     {
+      "t": "Él es en Quien toda la creación confía sus necesidades y súplicas. Esto se debe a Su irrestricta perfección con respecto a Su esencia, Sus nombres, Sus atributos y Sus actos."
+     },
+     {
+      "t": "“Di [¡Oh, Muhámmad!]: Él es Alá, la única divinidad. Alá es el Autosuficiente [de Quien todos necesitan, y Él no necesita de nadie]”. (112:1-2)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/83#p3",
+     "https://shamela.ws/book/10090/83#p5",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
+     "https://shamela.ws/book/10090/83#p4",
+     "https://shamela.ws/book/10090/84#p2",
+     "https://shamela.ws/book/10090/84#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "section": "Al-Hafídh",
+    "heading": "Al-Hafídh (El Preservador)",
+    "paras": [
+     {
+      "t": "Él es el que protege y conserva todo lo que ha creado y cuyo conocimiento abarca todo a lo que le dio existencia. Es el que preserva a Sus amigos evitando que caigan en el pecado y asuntos destructivos. Es el que es Bondadoso con ellos durante los períodos de actividad y descanso. Es el que computa las acciones y recompensas de sus siervos."
+     },
+     {
+      "t": "“Así se confirmó lo que Iblîs pensaba de ellos [que si les seducía le seguirían]; y lo siguieron, excepto un grupo de creyentes. Y no tenía poder sobre ellos, sino [que les susurró] para que se distinguiera quién creía en la otra vida y quién de ellos tenía dudas. Y tu Señor es Preservador”. (34:2-21)"
+     },
+     {
+      "t": "“Y quienes adoraron a otros en vez de Él, deben saber que Alá tiene registradas todas sus obras; y tú [¡Oh, Muhámmad!] no eres responsable de lo que ellos hagan”. (42:6)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/46#p7",
+     "https://shamela.ws/book/10090/46#p8",
+     "https://shamela.ws/book/10090/47#p1",
+     "https://shamela.ws/book/10090/47#p3",
+     "https://shamela.ws/book/10090/47#p2",
+     "https://shamela.ws/book/10090/48#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya57.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "section": "Al-Latíf",
+    "heading": "Al-Latíf (el Sutil, el Bondadoso)",
+    "paras": [
+     {
+      "t": "Él es Aquel cuyo conocimiento abarca todo lo secreto y oculto, que está al tanto de todo lo oculto (en lo más profundo de los cielos y la tierra) y conoce hasta el más mínimo y pequeño detalle. Él es Bondadoso con sus siervos guiándolos hacia lo que los beneficia y ayuda por donde menos lo esperan, todo a través de Su bondad y beneficencia. También incluye el significado de al-Yábir y ar-Ra’uf."
+     },
+     {
+      "t": "“No puede ser visto [en esta vida], pero Él sí puede ver [a Sus siervos]; y Él es Sutil y está informado de cuánto hacéis”. (6:103)"
+     },
+     {
+      "t": "“¿No reparas [¡Oh, Muhámmad!] que Alá envía agua del cielo y con ella la tierra se reverdece? Alá es Sutil, Informadísimo”. (22:63)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/99#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya19.html",
+     "https://shamela.ws/book/10090/100#p1",
+     "https://shamela.ws/book/10090/100#p3",
+     "https://shamela.ws/book/10090/101#p3",
+     "https://shamela.ws/book/10090/105#p4",
+     "https://shamela.ws/book/10090/101#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "section": "Al-Wakil",
+    "heading": "Al-Wakil (el Protector y Amparador, el Confiable)",
+    "paras": [
+     {
+      "t": "Él es quien dispone de los asuntos de la creación según Su conocimiento, Su perfecto poder y su extensa sabiduría. Es quien protege y ampara a Sus amigos y les hace las cosas fáciles, los protege del mal y satisface todos sus asuntos. Por lo tanto, quien busque su protección y amparo estará satisfecho."
+     },
+     {
+      "t": "“Alá es el Protector de los creyentes, les extrae de las tinieblas hacia la luz”. (2:257)"
+     },
+     {
+      "t": "“¡Ése es Alá, vuestro Señor! No hay más divinidad que Él, Creador de todas las cosas. Adoradle, pues. Él es el Protector de todas las cosas”. (6:102)"
+     },
+     {
+      "t": "“Alá es el Creador de todas las cosas, y Él es su Amparador”. (39:62)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/122#p2",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya62.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "section": "Ash-Shaakir",
+    "heading": "Ash-Shaakir (El Que Reconoce y Recompensa el bien), Ash-Shakur (El Que Aprecia)",
+    "paras": [
+     {
+      "t": "Él es Quien reconoce y recompensa aún el acto más pequeño, y perdona los pecados aunque sean enormes. Él es Quien multiplica las recompensas de Sus siervos sinceros sin medida. Él es Quien reconoce y recompensa a quienes Le agradecen y recuerda a quienes Lo recuerdan. Quien busque acercarse a Él haciendo buenas acciones, Alá lo acercará aún más."
+     },
+     {
+      "t": "“[El recorrido entre las dos colinas de] As Safa y Al Maruah es un rito establecido por Alá, así pues, quien haga la peregrinación [Hayy] a La Casa [La Meca] o la ‘Umrah [visita ritual a La Meca] sepa que no incurre en falta por realizar el recorrido ritual entre ambas [a pesar de que los paganos lo realizaban invocando a sus ídolos]. Y quien realice una obra de bien voluntariamente sepa que Alá es Retribuyente, Omnisciente”. (2:158)"
+     },
+     {
+      "t": "“Por cierto que quienes recitan el Libro de Alá, practican la oración y hacen caridades de aquello que les proveemos, en público o en secreto, aguardan mediante ello lo que no les defraudará [la complacencia divina]. Alá les retribuirá por sus obras, y les concederá aún más de Sus gracias porque Él es Absolvedor, Agraciador”. (35:29-30)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/80#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya30.html",
+     "https://shamela.ws/book/10090/80#p5",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya34.html",
+     "https://shamela.ws/book/10090/80#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "section": "Al-Yab-báar",
+    "heading": "Al-Yab-báar (el Dominador)",
+    "paras": [
+     {
+      "t": "Este nombre incluye los significados de al-Alí y al-A’lás, de al-Qah-hár, y de ar-Ra’uf. Él es quien domina los corazones desanimados, el débil e impotente, llevándolo a ser un corazón que acude y busca refugio en Él."
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/38#p6",
+     "https://shamela.ws/book/10090/39#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
+     "https://shamela.ws/book/10090/39#p2",
+     "https://shamela.ws/book/10090/39#p3",
+     "https://shamela.ws/book/10090/39#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "section": "Al-‘Afuw",
+    "heading": "Al-‘Afuw (el Absolvedor), al-Ghafur (el Perdonador), al-Ghaffáar (el Que Todo Perdona)",
+    "paras": [
+     {
+      "t": "Él es el que fue y es conocido con el atributo del perdón. El que brinda perdón y compasión. Todos necesitan desesperadamente Su perdón tanto como Su misericordia y bondad. Alá le ha prometido perdón a quien cumpla con sus condiciones. Dice Alá:"
+     },
+     {
+      "t": "“Ciertamente Yo soy Remisorio con quienes se arrepienten, creen, obran correctamente y perseveran en el sendero recto”. (20:82)"
+     },
+     {
+      "t": "“Pero quienes crean en Alá y en Sus Mensajeros sin hacer distingos [de fe] entre ellos, Él les concederá su recompensa. Alá es Absolvedor, Misericordioso”. (4:152)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/91#p2",
+     "https://shamela.ws/book/10090/90#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
+     "https://shamela.ws/book/10090/91#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "section": "Al-Qaríb",
+    "heading": "Al-Qaríb (El Cercano), Al-Muyíb (El Que Responde)",
+    "paras": [
+     {
+      "t": "Él, Exaltado sea, está cerca de todos, siendo esta cercanía de dos tipos:"
+     },
+     {
+      "t": "La cercanía general que significa que Su ser está cerca de todos con respecto a Su Conocimiento, Atención, Omnividencia y Omnioyencia."
+     },
+     {
+      "t": "La cercanía específica a Sus siervos creyentes, aquellos que Le piden y Lo aman. La realidad de este tipo de cercanía no puede se comprendida; lo único que vemos son sus efectos resultantes – la bondad hacia Sus siervos, el cuidado que tiene hacia ellos y Su firme guía por el camino correcto."
+     },
+     {
+      "t": "Algunas de las manifestaciones de esta cercanía son Su respuesta a quienes Le suplican y el hecho de que les otorga la capacidad de ser penitentes. Él es quien responde, en sentido general, a quienes Le suplican, sin importar quiénes sean, dónde se encuentren, ni en qué condición estén, tal como les ha prometido. Él es quien responde, en sentido específico, a quienes Lo aman y siguen legislación. Él es también quien responde a quien está en extrema necesidad y a quien ha perdido la esperanza de obtener respuestas de los seres creados por lo que se ha fortalecido su conexión con Él en términos de amor, esperanza y temor."
+     },
+     {
+      "t": "“Y si Mis siervos te preguntan por Mí [¡Oh, Muhámmad!, diles] ciertamente estoy cerca de ellos. Respondo la súplica de quien Me invoca. Que me obedezcan pues, y crean en Mí que así se encaminarán”. (2:186)"
+     },
+     {
+      "t": "“Y al pueblo llamado Zamûd le enviamos a su hermano Sâlih [como Profeta], quien les dijo: ¡Oh, pueblo mío! Adorad a Alá, pues no existe otra divinidad excepto Él. Él os creó de la tierra y os hizo vivir en ella. Implorad Su perdón y arrepentíos, ciertamente mi Señor está próximo y responde vuestras súplicas”. (11:61)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/95#p7",
+     "https://shamela.ws/book/10090/95#p8",
+     "https://shamela.ws/book/10090/95#p9",
+     "https://shamela.ws/book/10090/96#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "section": "Alá",
+    "heading": "Alá",
+    "paras": [
+     {
+      "t": "Él es la Única Deidad, El que es adorado y El que merece ser adorado por toda Su creación, debido a los perfectos atributos divinos con los que se Lo describe."
+     },
+     {
+      "t": "“¡Alá! No existe nada ni nadie con derecho a ser adorado excepto Él, El Viviente, se basta a Sí mismo y se ocupa de toda la creación. No Lo toma somnolencia ni sueño. Suyo es cuanto hay en los cielos y la tierra. ¿Quién podrá interceder ante Él sino con Su anuencia? Conoce el pasado y el futuro; y nadie abarca de Su conocimiento salvo lo que Él quiere. Su Trono se extiende en los cielos y en la tierra, y la custodia de ambos no Le agobia. Y Él es Sublime, Grandioso”. (2:255)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/19#p2",
+     "https://shamela.ws/book/10090/19#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya14.html",
+     "https://shamela.ws/book/10090/20#p1",
+     "https://shamela.ws/book/10090/20#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "section": "Al-Wáhid, al-Áhad",
+    "heading": "Al-Wáhid, al-Áhad (El Único)",
+    "paras": [
+     {
+      "t": "Él es el Único que se destaca en todos los aspectos de la perfección de tal manera que nadie más comparte dichos aspectos con Él. Es deber creer sólo en Él, tanto de palabra como en actos, reconociendo Su irrestricta perfección, Su carácter único, y haciendo de Él el Único a quien se dirige todo tipo de veneración y culto."
+     },
+     {
+      "t": "“¡Oh, mis dos compañeros de cárcel! ¿Acaso los diversos ídolos [que adoráis] pueden equipararse a Alá, Único, Victorioso?” (12:39)"
+     },
+     {
+      "t": "“Diles [¡Oh, Muhámmad!]: Por cierto que soy un amonestador, y sabed que no existe nada ni nadie con derecho a ser adorado salvo Alá, Único, Victorioso”. (38:65)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/23#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "section": "Al-‘Alíi",
+    "heading": "Al-‘Alíi (el Sublime), al-A’lá (el Altísimo)",
+    "paras": [
+     {
+      "t": "A Él pertenece la alteza en todos sus aspectos, alteza de Su esencia, alteza de Sus atributos y nombres, alteza de fuerza y poder. Él es el que se ha establecido sobre Su trono y tiene el dominio total. Él es el Único en Quien todos los atributos de grandeza, magnificencia y belleza encuentran perfección y plenitud."
+     },
+     {
+      "t": "“A Él pertenece cuanto hay en los cielos y en la tierra; Él es Sublime, Grandioso”. (42:4)"
+     },
+     {
+      "t": "“Glorifica a tu Señor, el Altísimo”. (87:1)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/24#p2",
+     "https://shamela.ws/book/10090/24#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura87-aya1.html",
+     "https://shamela.ws/book/10090/24#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "section": "Al-Áwwal",
+    "heading": "Al-Áwwal (El Primero), Al-Áajir (El Último), Adh-Dhaahír (El Manifiesto), Al-Baatín (El Oculto)",
+    "paras": [
+     {
+      "t": "El Profeta explicó estos nombres de manera clara y concisa al dirigirse a su Señor:"
+     },
+     {
+      "t": "“Tú eres el Primero, no hubo nadie antes de Ti. Tú eres el Último, nadie vendrá después de Ti. Tú eres el Manifiesto, no existe nadie por encima de Ti. Tú eres el Oculto, nada está cerca de Ti”."
+     },
+     {
+      "t": "“Él es el Primero y el Último, el Manifiesto y el Oculto. Y conoce bien todas las cosas”. (57:3)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/26#p2",
+     "https://shamela.ws/book/10090/26#p5",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "https://shamela.ws/book/10090/26#p3",
+     "https://shamela.ws/book/10090/26#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "section": "Al-Áwwal",
+    "heading": "Al-Áwwal (El Primero), Al-Áajir (El Último), Adh-Dhaahír (El Manifiesto), Al-Baatín (El Oculto)",
+    "paras": [
+     {
+      "t": "El Profeta explicó estos nombres de manera clara y concisa al dirigirse a su Señor:"
+     },
+     {
+      "t": "“Tú eres el Primero, no hubo nadie antes de Ti. Tú eres el Último, nadie vendrá después de Ti. Tú eres el Manifiesto, no existe nadie por encima de Ti. Tú eres el Oculto, nada está cerca de Ti”."
+     },
+     {
+      "t": "“Él es el Primero y el Último, el Manifiesto y el Oculto. Y conoce bien todas las cosas”. (57:3)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/26#p2",
+     "https://shamela.ws/book/10090/26#p6",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya27.html",
+     "https://shamela.ws/book/10090/26#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura55-aya26.html",
+     "https://shamela.ws/book/10090/26#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "section": "Al-Áwwal",
+    "heading": "Al-Áwwal (El Primero), Al-Áajir (El Último), Adh-Dhaahír (El Manifiesto), Al-Baatín (El Oculto)",
+    "paras": [
+     {
+      "t": "El Profeta explicó estos nombres de manera clara y concisa al dirigirse a su Señor:"
+     },
+     {
+      "t": "“Tú eres el Primero, no hubo nadie antes de Ti. Tú eres el Último, nadie vendrá después de Ti. Tú eres el Manifiesto, no existe nadie por encima de Ti. Tú eres el Oculto, nada está cerca de Ti”."
+     },
+     {
+      "t": "“Él es el Primero y el Último, el Manifiesto y el Oculto. Y conoce bien todas las cosas”. (57:3)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/26#p2",
+     "https://shamela.ws/book/10090/27#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "https://shamela.ws/book/10090/27#p2",
+     "https://shamela.ws/book/10090/24#p3",
+     "https://shamela.ws/book/10090/24#p5",
+     "https://shamela.ws/book/10090/26#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "section": "Al-Áwwal",
+    "heading": "Al-Áwwal (El Primero), Al-Áajir (El Último), Adh-Dhaahír (El Manifiesto), Al-Baatín (El Oculto)",
+    "paras": [
+     {
+      "t": "El Profeta explicó estos nombres de manera clara y concisa al dirigirse a su Señor:"
+     },
+     {
+      "t": "“Tú eres el Primero, no hubo nadie antes de Ti. Tú eres el Último, nadie vendrá después de Ti. Tú eres el Manifiesto, no existe nadie por encima de Ti. Tú eres el Oculto, nada está cerca de Ti”."
+     },
+     {
+      "t": "“Él es el Primero y el Último, el Manifiesto y el Oculto. Y conoce bien todas las cosas”. (57:3)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/26#p2",
+     "https://shamela.ws/book/10090/27#p2",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
+     "https://shamela.ws/book/10090/26#p3",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "section": "Al-Jaaliq",
+    "heading": "Al-Jaaliq (el Creador), al-Baari (el Originador), al-Musáwwir (el Formador)",
+    "paras": [
+     {
+      "t": "Él es el que creó todo lo que existe, hizo que todo sea correcto y puso todo en su lugar según Su sabiduría. Quien le dio forma según Su sabiduría y conocimiento. Así lo hace continuamente."
+     },
+     {
+      "t": "“Él es Alá, Creador, Iniciador y Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la tierra Le glorifica. Él es Poderoso, Sabio”. (59:24)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/28#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "section": "Ar-Rahmán",
+    "heading": "Ar-Rahmán (El Clemente), ar-Rahím (El Misericordioso), al-Bárr (El Generoso), al-Karím (el Bondadoso), al-Yaw-wáad (El que concede el Bien), ar-Ra’úf (el Bondadoso), al-Wahháab (El Que Otorga)",
+    "paras": [
+     {
+      "t": "Todos estos nombres tienen significados similares, y todos ellos apuntan a describir al Señor con misericordia, Generosidad, bondad y al vasto alcance de Su misericordia y generosidad que engloba todo lo que existe, y que se otorga según lo que dicte Su sabiduría. Los que hacen el bien son quienes más se benefician de estos atributos y nombres de Alá:"
+     },
+     {
+      "t": "“No corrompáis en la tierra después de que se haya establecido en ella el orden, e invocadle con temor y esperanza. Por cierto que los benefactores están más cerca de la misericordia de Alá.”. (7:56)"
+     },
+     {
+      "t": "Por lo tanto las bendiciones y el bien son efectos de Su misericordia, generosidad y bondad tal como toda la bondad de este mundo y del más allá son también efectos de Su misericordia."
+     },
+     {
+      "t": "“Y Le invocábamos, pues Él es Bondadoso, Misericordioso”. (52:28)"
+     },
+     {
+      "t": "“¡Oh, hombres! ¿Qué os sedujo para que os apartáseis de vuestro Generoso Señor?”. (82:6)"
+     },
+     {
+      "t": "“Y si no fuese por la gracia de Alá y Su misericordia sobre vosotros, y porque Él es Compasivo Misericordioso no seríais tolerados [luego de los pecados que cometísteis]”. (24:20)"
+     },
+     {
+      "t": "“¡Señor nuestro! No hagas que nuestros corazones se desvíen, después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso”. (3:8)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/33#p2",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura52-aya28.html",
+     "https://shamela.ws/book/10090/33#p4",
+     "https://shamela.ws/book/10090/33#p5",
+     "https://shamela.ws/book/10090/34#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "section": "Al-Basír",
+    "heading": "Al-Basír (el Omnividente)",
+    "paras": [
+     {
+      "t": "Él es el que ve todas las cosas por más pequeñas e insignificantes que sean. Él puede ver una hormiga negra sobre una roca negra en una noche oscura. Puede ver lo que está debajo del séptimo mundo y por encima del séptimo cielo. Además, oye y ve a quienes merecen recompensa según lo que dicta Su sabiduría."
+     },
+     {
+      "t": "“Di: ¿Queréis que os informe sobre algo mejor que eso? Aquellos que teman a Alá encontrarán junto a su Señor jardines por donde corren los ríos, allí vivirán eternamente con esposas purificadas y obtendrán la complacencia de Alá. Alá está atento a lo que hacen Sus siervos”. (3:15)"
+     },
+     {
+      "t": "“En nada os beneficiarán vuestros parientes ni vuestros hijos el Día del Juicio, Alá juzgará entre vosotros; Él sabe cuánto hacéis”. (60:3)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/35#p4",
+     "https://shamela.ws/book/10090/36#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
+     "https://shamela.ws/book/10090/36#p2",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "section": "At-Taw-wáab",
+    "heading": "At-Taw-wáab (El que Se vuelve al arrepentido)",
+    "paras": [
+     {
+      "t": "Él es el que devuelve constantemente (a través del perdón) a quienes acuden a Él (a través del arrepentimiento), el que perdona los pecados del penitente. Cuando alguien acude con sinceridad a Alá, Alá se vuelve a él otorgándole primero la capacidad de arrepentirse y retornar hacia Él su corazón, y luego vuelve a ellos aceptando su arrepentimiento y perdonando sus errores."
+     },
+     {
+      "t": "“Sabed que Alá acepta el arrepentimiento de Sus siervos y sus caridades. Él es Indulgente, Misericordioso”. (9:104)"
+     },
+     {
+      "t": "“¡Oh, creyentes! Evitad sospechar demasiado [de la actitud de los demás], pues ciertamente algunas sospechas son un pecado; y no os espiéis, ni habléis mal del ausente, pues ello es tan repulsivo como comer la carne de un hermano muerto ¿Acaso alguno de vosotros desearía hacerlo? Por supuesto que os repugnaría. Y temed a Alá; ciertamente Alá es Indulgente, Misericordioso”. (49:12)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/37#p1",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
+     "https://shamela.ws/book/10090/37#p3",
+     "https://shamela.ws/book/10090/37#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "section": "Al-Hasíb",
+    "heading": "Al-Hasíb (el que Computa todas las cosas)",
+    "paras": [
+     {
+      "t": "Él es el que conoce todo de Sus siervos y provee a los que confían en Él. Es el que recompensa a sus siervos con el bien o el mal según Su sabiduría y Su conocimiento de las más pequeñas y grandes de sus acciones."
+     },
+     {
+      "t": "“Si os saludan responded con un saludo aún mejor o igual. Alá computa todas las cosas”. (4:86)"
+     },
+     {
+      "t": "“Quienes transmiten el Mensaje de Alá y Le temen, sin temer a nadie salvo a Él, sepan que Alá es suficiente para computar las obras”. (33:39)"
+     }
+    ],
+    "basis": [
+     "https://shamela.ws/book/10090/46#p3",
+     "https://shamela.ws/book/10090/46#p4",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya86.html",
+     "https://shamela.ws/book/10090/46#p5",
+     "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html"
+    ]
+   }
+  ]
+ },
+ "unmatched": [
+  {
+   "section": "Dhul Yalaali wal Ikrám",
+   "heading": "Dhul Yalaali wal Ikrám (El Poseedor de la majestad y generosidad)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Yaami’un Nás",
+   "heading": "Yaami’un Nás (El Reunidor de  la Humanidad)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "An-Nur",
+   "heading": "An-Nur (La Luz)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Badi’us Samáawaati wal Ard",
+   "heading": "Badi’us Samáawaati wal Ard (Originador de los cielos y la tierra)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Al-Mubdi’",
+   "heading": "Al-Mubdi’ (El Originador), Al-Mu’id (El que repite, el que reproduce la creación)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Al-Fa’aal-ul-Limaa iuríd",
+   "heading": "Al-Fa’aal-ul-Limaa iuríd (El que hace lo que Desea)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Al-Kaafí",
+   "heading": "Al-Kaafí (El Suficiente)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  },
+  {
+   "section": "Al-Haadi",
+   "heading": "Al-Haadi (El Director), Ar-Rashíd (El Guía)",
+   "why": "no card of the app’s 99 (another name, or a cross-reference to another section)"
+  }
+ ],
+ "arabicParas": [],
+ "sample": "the first 20 cards of data/processed/names-books (scripts/names/books-build.mjs)"
+}

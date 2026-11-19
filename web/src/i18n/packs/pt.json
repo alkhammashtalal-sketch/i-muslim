@@ -2441,7 +2441,7 @@
   "sources.alifta.take": "Encaminhamos a ela as perguntas de fatwa e os casos pessoais, e não citamos nenhum texto dela",
   "sources.mp3quran.take": "Recitações nas vozes dos recitadores, e os tempos dos versículos",
   "sources.mp3quran.terms": "Da API pública deles; o áudio toca dos servidores deles quando você toca, e nunca o hospedamos.",
-  "sources.adhan-doha.take": "As gravações do adhan de Doha para as cinco orações, entre elas a própria do Fajr",
+  "sources.adhan-doha.take": "As gravações do adhan de Doha para as cinco orações, entre elas a própria do Fajr. Um corte no terceiro takbir foi reparado a partir da gravação do próprio muezim",
   "sources.photo-alqatami.name": "Foto do Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "A sua foto na página dos recitadores, na seção de escuta e nas configurações, recortada na cabeça e nos ombros e colocada sobre um fundo branco",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2530,7 +2530,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Uma foto real sob os passos «Prostração» na lição da oração, recortada no homem que se prostra",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, via Wikimedia Commons",
-  "sources.islamhouse.take": "A fortificação do muçulmano na sua língua, traduzida por pessoas: o significado de cada dhikr sob o seu texto árabe, onde as suas palavras coincidem com as nossas",
+  "sources.islamhouse.take": "A fortificação do muçulmano, os Quarenta hadices de an-Nawawi e Riyad as-Salihin na sua língua, traduzidos por pessoas: o significado de cada dhikr e de cada hadith sob o seu texto árabe, onde o seu número e o seu texto árabe coincidem com os nossos",
   "sources.islamhouse.terms": "A sua política escrita permite republicar, também em aplicações, sem permissão prévia, sob condições, entre elas: o texto inalterado; a fonte citada com o tradutor ou o editor; a versão mantida e atualizada; e nenhum anúncio inadequado junto do Alcorão e do hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

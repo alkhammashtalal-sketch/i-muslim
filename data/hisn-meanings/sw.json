@@ -1,0 +1,163 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846929, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "sw",
+ "source": {
+  "item": 2846929,
+  "url": "https://islamhouse.com/sw/books/2846929/",
+  "title": "Hisnu Al-Muslim Kutoka Katika Nyiradi Za Kitabu Na Sunna",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_sw_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/sw/ih_books/single/risala_sw_hisnulmuslim.pdf",
+  "version": "sw24v5.0 - 11/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "Ewe Mwenyezi Mungu weka mbali kati yangu na kati ya makosa yangu kama ulivyoweka mbali kati ya mashariki na magharibi. Ewe Mwenyezi Mungu nisafishe kutokana na makosa yangu kama inavyosafishwa nguo nyeupe kutokana na uchafu. Ewe Mwenyezi Mungu nioshe mimi kutokana na makosa yangu kwa barafu na maji na baridi."
+  },
+  "3104": {
+   "text": "Ewe Mwenyezi Mungu weka mbali kati yangu na kati ya makosa yangu kama ulivyoweka mbali kati ya mashariki na magharibi. Ewe Mwenyezi Mungu nisafishe kutokana na makosa yangu kama inavyosafishwa nguo nyeupe kutokana na uchafu. Ewe Mwenyezi Mungu nioshe mimi kutokana na makosa yangu kwa barafu na maji na baridi."
+  },
+  "3492": {
+   "text": "Mwenyezi Mungu akupe ucha Mungu, na akusamehe dhambi zako na aifanye kheri kuwa nyepesi kwako mahala popote utakapokuwa"
+  },
+  "3518": {
+   "text": "Ewe Mwenyezi Mungu, nisaidie katika kukutaja, na kukushukuru, na kukufanyia ibada kwa uzuri."
+  },
+  "4828": {
+   "text": "Sifa njema ni za Mwenyezi Mungu, sifa nyingi nzuri zenye baraka ndani yake, asiyekuwa [mwenye kutoshelezwa wala] mwenye kuachwa, wala kutohitajiwa, Mola wetu Mlezi."
+  },
+  "4949": {
+   "text": "Mwenyezi Mungu anatutosha, naye ni mbora wa kutegemewa."
+  },
+  "5141": {
+   "text": "Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mkuu, Mpole. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa Kiti Kikuu cha Enzi. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa mbingu na Mola Mlezi wa ardhi, na Mola Mlezi wa Kiti Kitukufu cha Enzi."
+  },
+  "5431": {
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyenilisha chakula hiki na akaniruzuku si kwa ujanja wangu wala si kwa nguvu yangu."
+  },
+  "5473": {
+   "text": "Ewe Mwenyezi Mungu hakika sisi tunakuweka wewe shingoni mwao, na tunajilinda kwako kutokana na shari zao."
+  },
+  "5882": {
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyetulisha na akatunywesha, na akatutosheleza na akatuhifadhi, kwani ni wangapi wasiokuwa na wa kuwatosheleza wala wa kuwahifadhi."
+  },
+  "5884": {
+   "text": "Ewe Mwenyezi Mungu nitosheleze kwa halali yako dhidi ya haramu yako, na unitajirishe kwa fadhila zako nisimuhitaji yeyote asiyekuwa Wewe."
+  },
+  "5932": {
+   "text": "Ninajikinga kwa maneno makamilifu ya Mwenyezi Mungu kutokana na shari ya vile alivyoviumba."
+  },
+  "6015": {
+   "text": "Sifa za hali ya juu, na utukufu wa hali ya juu, ni wa Mola Mlezi wa Malaika na roho (Jibrili)."
+  },
+  "65461": {
+   "text": "Ewe Mwenyezi Mungu, hakika mimi nimeidhulumu nafsi yangu dhuluma nyingi, na hakuna anayesamehe madhambi isipokuwa Wewe, basi nisamehe msamaha utokao kwako na unirehemu, hakika Wewe ni Msamehevu, Mwingi wa kurehemu."
+  },
+  "65511": {
+   "text": "Kiu kimeondoka na mishipa imeloana, na malipo yamethibiti akipenda Mwenyezi Mungu."
+  },
+  "65527": {
+   "text": "Ewe Mwenyezi Mungu ijaalie mvua hiyo kuwa ni yenye manufaa."
+  },
+  "65873": {
+   "text": "Ewe Mola wetu wa haki tunyeshelezee mvua yenye msaada njema na yenye kubugujika, na iwe yenye kunufaisha na isiwe yenye kudhuru, utunyeshelezee kwa haraka na si kwa kuchelewa."
+  },
+  "8294": {
+   "text": "Ninajilinda kwa Mwenyezi Mungu Mtukufu, na kwa uso wake Mkarimu, na kwa ufalme wake wa enzi, kutokana na shetani aliyelaaniwa."
+  },
+  "8956": {
+   "text": "Ewe Mwenyezi Mungu, hakika mimi ninakuomba heri zake, na heri zilizomo ndani yake, na heri za kile ulichotumwa nacho, na ninajilinda kwako kutokana na shari zake, na shari zilizomo ndani yake, na shari za kile ulichotumwa nacho."
+  },
+  "evening:66086": {
+   "text": "Ninajikinga kwa maneno makamilifu ya Mwenyezi Mungu kutokana na shari ya vile alivyoviumba."
+  },
+  "morning:5490": {
+   "text": "Ewe Mwenyezi Mungu kwako tumeamka, na kwako tumeshinda, na kwako tunakuwa hai, na kwako tunakufa na kwako tutafufuliwa"
+  },
+  "morning:5508": {
+   "text": "Ametakasika Mwenyezi Mungu na sifa zote ni zake: kwa idadi ya viumbe vyake, na ridhaa ya nafsi yake, na uzito wa Kiti chake cha Enzi, na wino wa maneno yake."
+  },
+  "mq:adhan-0": {
+   "text": "Na mimi ninashuhudia kuwa hapana Mola apasaye kuabudiwa kwa haki ila Mwenyezi Mungu peke yake, hana mshirika, na kuwa Muhammad ni mja wake na ni Mtume wake, nimeridhia Mwenyezi Mungu kuwa Mola Mlezi, na Muhammad kuwa Mtume, na Uislamu kuwa dini."
+  },
+  "mq:calamity-0": {
+   "text": "Hakika sisi sote ni wa Mwenyezi Mungu na hakika kwake tutarejea. Ewe Mwenyezi Mungu nipe malipo katika msiba wangu na unipe badala bora kuliko hilo"
+  },
+  "mq:debt-0": {
+   "text": "Ewe Mwenyezi Mungu nitosheleze kwa halali yako dhidi ya haramu yako, na unitajirishe kwa fadhila zako nisimuhitaji yeyote asiyekuwa Wewe."
+  },
+  "mq:distress-0": {
+   "text": "Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mkuu, Mpole. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa Kiti Kikuu cha Enzi. Hapana mungu apasaye kuabudiwa kwa haki isipokuwa Mwenyezi Mungu, Mola Mlezi wa mbingu na Mola Mlezi wa ardhi, na Mola Mlezi wa Kiti Kitukufu cha Enzi."
+  },
+  "mq:distress-1": {
+   "text": "Hakuna mungu ila Wewe, umetakasika. Hakika mimi nilikuwa katika madhalimu."
+  },
+  "mq:fasting-2": {
+   "text": "Kiu kimeondoka na mishipa imeloana, na malipo yamethibiti akipenda Mwenyezi Mungu."
+  },
+  "mq:fasting-3": {
+   "text": "Wamefuturu kwenu wafungaji, na wamekula chakula chenu watu wema, na Malaika wamekuombeeni rehema."
+  },
+  "mq:fear-0": {
+   "text": "Ewe Mwenyezi Mungu hakika sisi tunakuweka wewe shingoni mwao, na tunajilinda kwako kutokana na shari zao."
+  },
+  "mq:food-2": {
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyenilisha chakula hiki na akaniruzuku si kwa ujanja wangu wala si kwa nguvu yangu."
+  },
+  "mq:food-3": {
+   "text": "Sifa njema ni za Mwenyezi Mungu, sifa nyingi nzuri zenye baraka ndani yake, asiyekuwa [mwenye kutoshelezwa wala] mwenye kuachwa, wala kutohitajiwa, Mola wetu Mlezi."
+  },
+  "mq:food-6": {
+   "text": "Ewe Mwenyezi Mungu tubarikie ndani yake na tuzidishie kutoka humo."
+  },
+  "mq:food-7": {
+   "text": "Ewe Mwenyezi Mungu wabariki katika vile ulivyowaruzuku, na uwasamehe na uwarehemu."
+  },
+  "mq:iftar-0": {
+   "text": "Kiu kimeondoka na mishipa imeloana, na malipo yamethibiti akipenda Mwenyezi Mungu."
+  },
+  "mq:marriage-0": {
+   "text": "Mwenyezi Mungu akubariki, na atie baraka juu yako, na awakusanye katika kheri."
+  },
+  "mq:mosque-0": {
+   "text": "Ewe Mola nifungulie milango ya rehema zako."
+  },
+  "mq:mosque-1": {
+   "text": "Ninajilinda kwa Mwenyezi Mungu Mtukufu, na kwa uso wake Mkarimu, na kwa ufalme wake wa enzi, kutokana na shetani aliyelaaniwa."
+  },
+  "mq:pain-1": {
+   "text": "Ninajikinga kwa Mwenyezi Mungu na uwezo wake kutokana na shari ya ninachokipata na kukihofia."
+  },
+  "mq:rain-0": {
+   "text": "Ewe Mwenyezi Mungu ijaalie mvua hiyo kuwa ni yenye manufaa."
+  },
+  "mq:rain-1": {
+   "text": "Tumenyeshelezewa kwa fadhila za Mwenyezi Mungu na rehema zake."
+  },
+  "mq:sick-0": {
+   "text": "Namuomba Mwenyezi Mungu Mtukufu, Mola wa Arshi Tukufu kwamba akuponye."
+  },
+  "mq:sleep-0": {
+   "text": "Kwa jina lako Mola wangu ninakufa, na ninakuwa hai."
+  },
+  "mq:sleep-5": {
+   "text": "Ewe Mwenyezi Mungu, hakika Wewe umeumba nafsi yangu na Wewe unaifisha. Kwako ni kifo chake na uhai wake, ukiipa uhai, basi ihifadhi, na ukiifisha, basi isamehe. Ewe Mwenyezi Mungu, hakika mimi ninakuomba salama."
+  },
+  "mq:sleep-6": {
+   "text": "Kila sifa njema ni za Mwenyezi Mungu aliyetulisha na akatunywesha, na akatutosheleza na akatuhifadhi, kwani ni wangapi wasiokuwa na wa kuwatosheleza wala wa kuwahifadhi."
+  },
+  "mq:travel-10": {
+   "text": "Tunarejea, tunatubia, tunamuabudu Mwenyezi Mungu na tunamsifu Mola wetu Mlezi."
+  },
+  "mq:travel-7": {
+   "text": "Ninajikinga kwa maneno makamilifu ya Mwenyezi Mungu kutokana na shari ya vile alivyoviumba."
+  },
+  "mq:travel-8": {
+   "text": "Ninamkabidhi Mwenyezi Mungu dini yako, na amana yako, na mwisho wa matendo yako"
+  },
+  "mq:wind-0": {
+   "text": "Ewe Mwenyezi Mungu, hakika mimi ninakuomba heri zake, na heri zilizomo ndani yake, na heri za kile ulichotumwa nacho, na ninajilinda kwako kutokana na shari zake, na shari zilizomo ndani yake, na shari za kile ulichotumwa nacho."
+  }
+ }
+}

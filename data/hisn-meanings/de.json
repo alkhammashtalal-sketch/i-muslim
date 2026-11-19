@@ -1,0 +1,68 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 247027, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "de",
+ "source": {
+  "item": 247027,
+  "url": "https://islamhouse.com/de/books/247027/",
+  "title": "Hisnul Muslim – Bittgebete aus dem Qur’an und der Sunnah",
+  "by": "Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung",
+  "file": "de_Hisnul_ElMuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/de/ih_books/single/de_Hisnul_ElMuslim.pdf",
+  "version": "2019-02-05",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "4828": {
+   "text": "Lob gebührt Allah, viel gutes und segenvolles Lob, ohne es zurückzuweisen, noch abzulehnen, noch für unnötig zu erklären, o unser Herr.",
+   "hisn": 181
+  },
+  "5502": {
+   "text": "Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes, und bewahre uns vor der Strafe des (Höllen)feuers!",
+   "hisn": 235
+  },
+  "5932": {
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "hisn": 216
+  },
+  "65873": {
+   "text": "O Allah, sende uns einen helfenden, wohlbekömmlichen und fruchtbaren Regen, nützlich und nicht schädlich, alsbald und nicht verzögert.",
+   "hisn": 169
+  },
+  "66257": {
+   "text": "Preis sei Dir, o Allah, und Lob sei Dir. Ich bezeuge, dass es keine Gottheit gibt außer Dir. Ich bitte Dich um Vergebung und ich bereue bei Dir.",
+   "hisn": 196
+  },
+  "evening:66086": {
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "hisn": 216
+  },
+  "mq:calamity-0": {
+   "text": "Gewiss, wir gehören Allah und zu Ihm kehren wir zurück. O Allah, belohne mich für mein Unglück und ersetze es mir durch etwas Besseres.",
+   "hisn": 154
+  },
+  "mq:fasting-3": {
+   "text": "Mögen die Fastenden bei euch das Fasten brechen, die Rechtschaffenen eure Speisen zu sich nehmen und die Engel für euch beten.",
+   "hisn": 184
+  },
+  "mq:food-3": {
+   "text": "Lob gebührt Allah, viel gutes und segenvolles Lob, ohne es zurückzuweisen, noch abzulehnen, noch für unnötig zu erklären, o unser Herr.",
+   "hisn": 181
+  },
+  "mq:majlis-0": {
+   "text": "Preis sei Dir, o Allah, und Lob sei Dir. Ich bezeuge, dass es keine Gottheit gibt außer Dir. Ich bitte Dich um Vergebung und ich bereue bei Dir.",
+   "hisn": 196
+  },
+  "mq:marriage-0": {
+   "text": "Möge Allah für dich segnen (deine Gattin), und möge Allah dich segnen und euch im Guten vereinen.",
+   "hisn": 190
+  },
+  "mq:travel-7": {
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "hisn": 216
+  },
+  "mq:travel-8": {
+   "text": "Ich vertraue deine Religion, dein anvertrautes Gut und deine abschließenden Taten Allah an.",
+   "hisn": 212
+  }
+ }
+}
