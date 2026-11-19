@@ -1710,7 +1710,8 @@ function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, 
   const num = cornerOf(lang, o.corner, at, n)
   text(ctx, heading, rtl ? W - d.band - 60 : d.band + 60, d.headY, mf(heading, 34), '#ffffff', rtl ? 'right' : 'left', dir)
   text(ctx, num, rtl ? Math.max(90, d.safe.side + 10) : W - Math.max(90, d.safe.side + 10), d.headY, mf(num, 32), '#ffffff', rtl ? 'left' : 'right', dir)
-  text(ctx, o.appName, rtl ? W - d.band - 70 : d.band + 70, d.footY, mf(o.appName, 32), '#ffffff', rtl ? 'right' : 'left', dir)
+  // «مسلم» in the middle of the text's field, beside the band (add-on 0072-add199 §3)
+  text(ctx, o.appName, rtl ? (W - d.band) / 2 : (W + d.band) / 2, d.footY, mf(o.appName, SIGN_PX), '#ffffff', 'center', dir)
 }
 
 /** The head and the foot of a design of ./styles: «col» the number over the heading in the middle, «row» the heading at
@@ -1742,7 +1743,7 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   }
   // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
   const mid = look.align === 'center' || (!!look.round && !look.signSide)
-  const sp = look.round ? SIGN_PX : 32
+  const sp = SIGN_PX
   if (!closing) text(ctx, o.appName, mid ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, sp), dir, L.footY, band.lo, band.hi), mf(o.appName, sp), P.app, mid ? 'center' : rtl ? 'right' : 'left', dir)
 }
 
@@ -1827,11 +1828,11 @@ function inkText(ctx: CanvasRenderingContext2D, role: string, t: string, x: numb
 
 /** A short line in a slot of the cartouche (its crown, its foot), as large as `px` or smaller to fit its width, never
  *  under the chrome's least size (31 px, add-on 0072-add162 §1; it was 27). */
-function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: string, slot: { cx: number; y0: number; y1: number; w: number }, px: number, dir: 'rtl' | 'ltr') {
+function slotText(ctx: CanvasRenderingContext2D, d: Spec, role: string, t: string, slot: { cx: number; y0: number; y1: number; w: number }, px: number, dir: 'rtl' | 'ltr', floor = 0) {
   /** The largest size from `px` down to the face's least at which the line's ink fits the slot. */
   const fit = (f: Face) => {
     // the least of the labels, larger for a decorative face with small letters (add-on 0072-add170 §٢)
-    const least = leastPx('chrome', fontOf(f, 10))
+    const least = Math.max(floor, leastPx('chrome', fontOf(f, 10)))
     let size = Math.max(px, least)
     let m: TextMetrics
     for (; ; size -= 1) {
@@ -1873,7 +1874,8 @@ function chromeIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   // on a text card the short lines at 32 (add-on 0072-add163 §٤), in the art's own slots at its size
   const px = d.text ? 32 : z.chrome
   if (corner) slotText(ctx, d, 'corner', `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`, ill.crown, px, o.deck.dir)
-  if (foot) slotText(ctx, d, 'app', o.appName, ill.foot, px, o.deck.dir)
+  // «مسلم» at 44 where its slot holds it, smaller to its width, never under 40 (add-on 0072-add199 §1)
+  if (foot) slotText(ctx, d, 'app', o.appName, ill.foot, Math.max(px, SIGN_PX), o.deck.dir, 40)
 }
 
 /** The rows of a piece in the cartouche: centred on its axis (trial 1) or from the reading side (trial 3). */
@@ -2021,7 +2023,13 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
 }
 
 /** The same frame with «مسلم»'s slot in the middle of its band (add-on 0072-add188 §1: «زليج»'s lower band). */
-const midFoot = (d: Spec): Spec => ({ ...d, ill: { ...d.ill!, foot: { ...d.ill!.foot, cx: d.W / 2 } } })
+const midFoot = (d: Spec): Spec => {
+  // in the middle of the card, its slot 56 px tall at the least (it lies in the plaster: «مسلم» at 40, add-on 0072-add199)
+  const f = d.ill!.foot
+  const m = (f.y0 + f.y1) / 2
+  const h = Math.max(f.y1 - f.y0, 56)
+  return { ...d, ill: { ...d.ill!, foot: { ...f, cx: d.W / 2, y0: m - h / 2, y1: m + h / 2 } } }
+}
 
 /** A cover of the art designs as a round made it: the title's face and largest size, its lines, the kicker's face and
  *  size, «مسلم»'s face and size in the block (none: in the foot), the inks and halo, and the block's own place. */
@@ -2154,7 +2162,7 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   kufic: { title: FACES.reem, kick: FACES.markaziB, titleMax: 128, lines: 2, kickPx: 42, ink: KUFIC_INK.ink, small: KUFIC_INK.gold, under: { h: 60, draw: kuficSep } },
   // add-on 0072-add189 §1: a small rosette over the kicker, the title on two large lines (about two and a half times),
   // the separator, «مسلم»; no number
-  iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: 36, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
+  iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: SIGN_PX, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
   // add-on 0072-add188 §1, §4-§6: the kicker and the title in the same Maghribi face, larger (the title about twice),
   // in the middle of the arch's opening; a small zellige star over the kicker, the separator under the title; «مسلم»
   // in the middle of the lower band, no number
@@ -2168,13 +2176,13 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   mamluk: { title: FACES.reemB, kick: FACES.reemB, titleMax: 118, lines: 2, kickPx: 44 },
   // add-on 0072-add186 §1: the title on two large lines (about two and a half times) in the middle of the shamsa, the
   // kicker over it and «مسلم» under it, all inside the shamsa clear of its top
-  tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: 36, ink: TASHJIR.ink, small: TASHJIR.label, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
+  tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: SIGN_PX, ink: TASHJIR.ink, small: TASHJIR.label, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
   // add-on 0072-add185 §1: the block in the middle of the gold the cartouche shows (it runs past the card's edge, so not the
   // card's middle), the kicker over the title, the title about two and a half times larger in Amiri bold, «مسلم» under it
-  goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: 40, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
+  goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
   // add-on 0072-add184 §1: no number in the cartouche; the title about two and a half times larger, in Amiri bold;
   // «من أقوال السلف» and «مسلم» larger and bold; a darker ink with a faint gold halo (§3)
-  tadhhib: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: 40, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO },
+  tadhhib: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO },
 }
 
 /** The closing card in the cartouche: the code on a tile of the gold's own light at the end of the reading, and at its
@@ -2532,23 +2540,23 @@ const HERO: Partial<Record<Style, HeroCfg>> = {
   kufic: { max: 66, lines: [3, 4], fill: 1, lh: 1.6, qFace: FACES.reem, wordSpacing: 0.28, byPx: 44, srcPx: 34, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 58, gapBy: 0, gapSrc: 4, ink: { quote: KUFIC_INK.ink, by: KUFIC_INK.ink, src: KUFIC_INK.ink }, sep: kuficSep, head: { face: FACES.markaziB, px: 38, ink: KUFIC_INK.gold, gap: 8 } },
   // add-on 0072-add189 §2, §3: three even lines («من» with «الخير»), the rosette's separator, the by-line, the source on
   // two lines in a light blue, «مسلم» and the number under them
-  iznik: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznikSep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: 34, ink: IZNIK_INK.turq } },
+  iznik: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznikSep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: SIGN_PX, ink: IZNIK_INK.turq } },
   // add-on 0072-add188 §2, §5-§7: three even lines a little larger, the separator between the saying and its source, the
   // by-line and the source in the wide naskh (bold for the by-line) with room between them, the foot in the middle of
   // the arch's foot
-  zellige: { max: 60, lines: [3, 4], fill: 1, lh: 1.6, byPx: 42, srcPx: 34, byFace: FACES.wideB, srcFace: FACES.wide, sepH: 56, gapBy: 0, gapSrc: 14, ink: { quote: ZELLIGE.ink, by: ZELLIGE.ink, src: ZELLIGE.ink }, sep: zelligeSep, head: { face: FACES.bouazzi, px: 38, ink: ZELLIGE.teal, gap: 8 }, foot: { face: FACES.wide, px: 34, ink: ZELLIGE.teal, slot: true } },
+  zellige: { max: 60, lines: [3, 4], fill: 1, lh: 1.6, byPx: 42, srcPx: 34, byFace: FACES.wideB, srcFace: FACES.wide, sepH: 56, gapBy: 0, gapSrc: 14, ink: { quote: ZELLIGE.ink, by: ZELLIGE.ink, src: ZELLIGE.ink }, sep: zelligeSep, head: { face: FACES.bouazzi, px: 38, ink: ZELLIGE.teal, gap: 8 }, foot: { face: FACES.wide, px: SIGN_PX, ink: ZELLIGE.teal, slot: true } },
   // add-on 0072-add187 §2-§4: three even lines a little larger («من» with «الخير»), the by-line and the source in Markazi
   // bold, larger (the by-line about 1.5), the source on two lines, «مسلم» and the number under them; the block in the
   // middle of the star, clear of the inner frame's two rules
-  mamluk: { max: 62, lines: [3, 4], fill: 1, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 16, gapBy: 0, gapSrc: 2, ink: { quote: MAMLUK_INK.gold, by: MAMLUK_INK.ivory, src: MAMLUK_INK.ivory }, head: { face: FACES.reemB, px: 40, ink: MAMLUK_INK.gold, gap: 8 }, foot: { face: FACES.markaziB, px: 34, ink: MAMLUK_INK.gold } },
+  mamluk: { max: 62, lines: [3, 4], fill: 1, lh: 1.6, byPx: 46, srcPx: 36, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 16, gapBy: 0, gapSrc: 2, ink: { quote: MAMLUK_INK.gold, by: MAMLUK_INK.ivory, src: MAMLUK_INK.ivory }, head: { face: FACES.reemB, px: 40, ink: MAMLUK_INK.gold, gap: 8 }, foot: { face: FACES.markaziB, px: SIGN_PX, ink: MAMLUK_INK.gold } },
   // add-on 0072-add186 §2, §3: three even lines about 1.5 of the size, the block in the middle of the shamsa, the source
   // on two lines, «مسلم» and the number under it
-  tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: TASHJIR.ink, by: TASHJIR.ink, src: TASHJIR.ink }, head: { face: FACES.sheh, px: 40, ink: TASHJIR.label, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: 34, ink: TASHJIR.label } },
+  tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: TASHJIR.ink, by: TASHJIR.ink, src: TASHJIR.ink }, head: { face: FACES.sheh, px: 40, ink: TASHJIR.label, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: SIGN_PX, ink: TASHJIR.label } },
   // add-on 0072-add185 §2, §3: every line in the middle of the cartouche, as «تذهيب»
-  goldleaf: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: 34, ink: TADHHIB_INK } },
+  goldleaf: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: SIGN_PX, ink: TADHHIB_INK } },
   // add-on 0072-add184 §2: three even lines about 1.5 of the size before, the by-line bold on one line, the source on
   // two with no star, «مسلم» and the number under them (the cartouche and its art as they are)
-  tadhhib: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: 34, ink: TADHHIB_INK } },
+  tadhhib: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: SIGN_PX, ink: TADHHIB_INK } },
   // add-on 0072-add180 §٢: about half the frame's height, the lines even, the by-line and the source two lines under a
   // gold separator
   manuscript: { max: 84, lines: [1, 3], fill: 0.5, lh: 1.7, byPx: 40, srcPx: 34, sepH: 76, gapBy: 8, gapSrc: 4, ink: { quote: '#f3e7c8', by: '#f3e7c8', src: '#d6c497' }, sep: (ctx, cx, y) => goldStarRule(ctx, cx, y) },
@@ -3142,8 +3150,8 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   text(ctx, num, cx, inkWithin(ctx, num, MF(num, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(num, cpx(32)), P.num, 'center', deck.dir)
   const partY = L.headY + Math.max(48, faceLh(MF(part, cpx(32))) * pxIn(MF(part, cpx(32))))
   if (part) text(ctx, part, cx, partY, MF(part, cpx(32)), P.kicker, 'center', deck.dir)
-  const footY = inkWithin(ctx, o.appName, MF(o.appName, cpx(32)), deck.dir, L.footY, band.lo, band.hi)
-  text(ctx, o.appName, cx, footY, MF(o.appName, cpx(32)), P.app, 'center', deck.dir)
+  const footY = inkWithin(ctx, o.appName, MF(o.appName, SIGN_PX), deck.dir, L.footY, band.lo, band.hi)
+  text(ctx, o.appName, cx, footY, MF(o.appName, SIGN_PX), P.app, 'center', deck.dir)
   const top = (part ? partY : L.headY) + 70
   const bottom = Math.min(L.footY, footY) - 50
   const room = bottom - top
@@ -3265,14 +3273,18 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const reach = (sz: number) => R.reach?.(sz) ?? sz / 2
   if (tFit) {
     const blockH = () => kickH + 2 * reach(size) + 30 + tFit!.lines.length * tLh()
-    // a design whose emblem is its ground's (the sun of «الصحراء» and «الفجر») keeps it where it is
+    // a design whose emblem is its ground's (the sun of «الصحراء» and «الفجر») keeps it where it is: the title under it
+    // over «مسلم»
+    const over = () => (R.fixed ? cy + reach(size) + 30 + tFit!.lines.length * tLh() - bottom : blockH() - (bottom - top))
     while (!R.fixed && blockH() > bottom - top && size > R.size(fr) * 0.6) size -= 20
-    while (blockH() > bottom - top && tFit.px > CHROME) {
+    while (over() > 0 && tFit.px > CHROME) {
       const next = fitTitle(ctx, deck.title, (px) => MF(deck.title, px), tFit.px - 2, CHROME, L.x1 - L.x0, 4)
       if (next.px >= tFit.px) break
       tFit = next
     }
     if (!R.fixed) cy = top + (bottom - top - blockH()) / 2 + kickH + reach(size)
+    // none held: the cover of the looks before the rounds
+    else if (over() > 0) return false
   }
   const e = look.emblem(ctx, cx - size / 2, cy - size / 2, size, fr, !!name)
   const cv = ctx.canvas as HTMLCanvasElement
