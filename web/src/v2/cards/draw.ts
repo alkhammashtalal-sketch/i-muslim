@@ -1936,13 +1936,15 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
     if (titleLine) lines.push({ role: 'subtitle', text: titleLine, font: face(titleLine, cpx(z.ref)), dir: dirOfText(titleLine) })
     // «مسلم» under the title, in the block (add-on 0072-add184 §1)
     if (cv?.appPx) lines.push({ role: 'app', text: o.appName, font: face(o.appName, cv.appPx), dir: deck.dir })
+    const sepH = big.length <= 32 ? (cv?.under?.h ?? 0) : 0
     const out: Item[] = []
     let y = 0
     for (const l of lines) {
       const at0 = inkBox(ctx, l.text, xOf(l.dir), 0, l.font, alignOf(l.dir), l.dir)
       if (out.length) {
         const prev = out[out.length - 1]
-        y = prev.box.y1 + LINE_GAP + 4 - at0.y0
+        // a round's separator between the title and «مسلم» (add-on 0072-add189 §1)
+        y = prev.box.y1 + LINE_GAP + 4 - at0.y0 + (l.role === 'app' && prev.role !== 'app' ? sepH : 0)
         // two lines of one face never nearer than its least line height (./styles/kit.ts Face.lh); a round's title by its
         // own ink, LINE_GAP of it and more (the rounds' two large lines, add-ons 0072-add184 to 0072-add190)
         if (prev.font === l.font && !cv) y = Math.max(y, prev.y + faceLh(l.font) * parseFloat(/(\d+(?:\.\d+)?)px/.exec(l.font)?.[1] ?? '0'))
@@ -1951,7 +1953,12 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
     }
     return out
   }
-  const holds = (its: Item[]) => its[its.length - 1].box.y1 - its[0].box.y0 <= b.bottom - b.top - 4
+  // the round's ornament over the kicker, and its separator under the title when «مسلم» is not in the block: over a
+  // short title only (a long hadith's title takes the frame's room)
+  const orned = big.length <= 32
+  const ornH = orned ? (cv?.top?.h ?? 0) : 0
+  const tailH = orned && cv?.under && !cv.appPx ? cv.under.h : 0
+  const holds = (its: Item[]) => its[its.length - 1].box.y1 - its[0].box.y0 + ornH + tailH <= b.bottom - b.top - 4
   const top = deck.shamsaName ? 120 : (cv?.titleMax ?? 76)
   const sized = () => {
     let its = place(top)
@@ -1964,7 +1971,7 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
     const plain = sized()
     if (holds(plain)) items = plain
   }
-  const off = b.top + (b.bottom - b.top - (items[items.length - 1].box.y1 - items[0].box.y0)) / 2 - items[0].box.y0
+  const off = b.top + (b.bottom - b.top - (items[items.length - 1].box.y1 - items[0].box.y0) - ornH - tailH) / 2 + ornH - items[0].box.y0
   // each line centred across by its ink too, in a frame that centres (add-on 0072-add170 §١); the block in the
   // frame's middle, for the checks
   const across = (it: Item) => (centred ? (b.x0 + b.x1) / 2 - (it.box.x0 + it.box.x1) / 2 : 0)
@@ -1973,17 +1980,76 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
   for (const it of items) inkText(ctx, it.role, it.text, xOf(it.dir) + across(it), it.y + off, it.font, alignOf(it.dir), it.dir, 'middle', it.role === 'title' ? cv?.ink : (cv?.small ?? curIll?.srcInk))
   inkHalo = null
   inkShadow = null
-  if (centred) wells.push({ kind: 'rect', cx: (b.x0 + b.x1) / 2, cy: (b.top + b.bottom) / 2, r: 0, w: b.x1 - b.x0, h: b.bottom - b.top, lines: items.map((it) => it.text), fonts: items.map((it) => it.font), role: 'title' })
+  {
+    const cx = (b.x0 + b.x1) / 2
+    if (cv?.top && ornH) cv.top.draw(ctx, cx, items[0].box.y0 + off - ornH / 2)
+    const lastTitle = [...items].reverse().find((it) => it.role === 'title')
+    const app = items.find((it) => it.role === 'app')
+    if (cv?.under && orned && lastTitle) cv.under.draw(ctx, cx, app ? (lastTitle.box.y1 + app.box.y0) / 2 + off : lastTitle.box.y1 + off + cv.under.h / 2)
+  }
+  // the words centred in the frame less the round's ornament over them and its separator under them
+  if (centred) wells.push({ kind: 'rect', cx: (b.x0 + b.x1) / 2, cy: (b.top + ornH + b.bottom - tailH) / 2, r: 0, w: b.x1 - b.x0, h: b.bottom - b.top - ornH - tailH, lines: items.map((it) => it.text), fonts: items.map((it) => it.font), role: 'title' })
   // for the checks: a round's lines of one face set apart by their ink (worker/test/cards-harness.ts)
   const cvs = ctx.canvas as HTMLCanvasElement
   if (cv && cvs?.dataset) cvs.dataset.inkLines = JSON.stringify(items.slice(1).filter((it, j) => it.font === items[j].font).map((it) => [items[items.indexOf(it) - 1].text, it.text]))
   // no number on a round's cover (add-ons 0072-add184 §1 …); «مسلم» in the block, or in the foot as before
-  chromeIll(ctx, o, d, i, !cv?.appPx, !cv)
+  chromeIll(ctx, o, cv?.appMid ? midFoot(d) : d, i, !cv?.appPx, !cv)
 }
+
+/** The same frame with «مسلم»'s slot in the middle of its band (add-on 0072-add188 §1: «زليج»'s lower band). */
+const midFoot = (d: Spec): Spec => ({ ...d, ill: { ...d.ill!, foot: { ...d.ill!.foot, cx: d.W / 2 } } })
 
 /** A cover of the art designs as a round made it: the title's face and largest size, its lines, the kicker's face and
  *  size, «مسلم»'s face and size in the block (none: in the foot), the inks and halo, and the block's own place. */
-type CoverIll = { title?: Face; kick?: Face; app?: Face; titleMax: number; lines?: number; kickPx?: number; appPx?: number; ink?: string; small?: string; halo?: string; shadow?: string; center?: boolean; box?: (d: Spec) => { x0: number; x1: number; top: number; bottom: number } }
+type CoverIll = { appMid?: boolean; title?: Face; kick?: Face; app?: Face; titleMax: number; lines?: number; kickPx?: number; appPx?: number; ink?: string; small?: string; halo?: string; shadow?: string; center?: boolean; box?: (d: Spec) => { x0: number; x1: number; top: number; bottom: number }; top?: Orn; under?: Orn }
+/** A small ornament of a round, `h` px tall, drawn about its middle (cx, cy). */
+type Orn = { h: number; draw: (ctx: CanvasRenderingContext2D, cx: number, cy: number) => void }
+// MARK: - The rounds' small ornaments (add-ons 0072-add188 to 0072-add190)
+
+/** Two rules fading away from the middle, `half` long each side, a gap of `gap` about the middle for an ornament. */
+function fadeRules(ctx: CanvasRenderingContext2D, cx: number, y: number, half: number, gap: number, color: string, width = 1.6) {
+  ctx.save()
+  for (const s of [-1, 1]) {
+    const x0 = cx + s * gap
+    const x1 = cx + s * (gap + half)
+    const g = ctx.createLinearGradient(x0, 0, x1, 0)
+    g.addColorStop(0, color)
+    g.addColorStop(1, 'rgba(0,0,0,0)')
+    ctx.fillStyle = g
+    ctx.fillRect(Math.min(x0, x1), y - width / 2, Math.abs(x1 - x0), width)
+  }
+  ctx.restore()
+}
+/** A small zellige star of eight points (add-on 0072-add188 §4): the frieze's yellow, its dark green edge, a teal heart. */
+function zelligeStar(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number) {
+  const pts = (rr: number) => {
+    const out: [number, number][] = []
+    for (let k = 0; k < 16; k++) {
+      const a = -Math.PI / 2 + (k * Math.PI) / 8
+      const q = k % 2 ? rr * 0.7654 : rr
+      out.push([cx + q * Math.cos(a), cy + q * Math.sin(a)])
+    }
+    return out
+  }
+  ctx.save()
+  ctx.beginPath()
+  pts(r).forEach(([x, y], k) => (k ? ctx.lineTo(x, y) : ctx.moveTo(x, y)))
+  ctx.closePath()
+  ctx.fillStyle = '#e6a42b'
+  ctx.fill()
+  ctx.lineWidth = Math.max(1.5, r * 0.12)
+  ctx.strokeStyle = '#0e3b26'
+  ctx.lineJoin = 'miter'
+  ctx.stroke()
+  ctx.beginPath()
+  ctx.arc(cx, cy, r * 0.34, 0, Math.PI * 2)
+  ctx.fillStyle = '#2b8c8a'
+  ctx.fill()
+  ctx.lineWidth = Math.max(1, r * 0.08)
+  ctx.stroke()
+  ctx.restore()
+}
+
 /** «تذهيب»'s ink and halo (add-on 0072-add184 §3): a darker ink, and round its letters a light gold halo so faint it is
  *  not seen as a shadow, parting them from the gold leaf's grain. */
 const TADHHIB_INK = '#1c1206'
@@ -1993,7 +2059,22 @@ const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
 const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', shadow: 'rgba(28, 20, 0, 0.55)' }
 /** «النجمة المملوكية»'s inks, as its art writes them (./designs-r7.ts MP). */
 const MAMLUK_INK = { gold: MP.goldLight, ivory: MP.ivory }
+/** «زليج»'s inks (add-on 0072-add188 §6): the text a dark green, the kicker and the foot a turquoise of the zellige. */
+const ZELLIGE = { ink: '#0e3b26', teal: '#1f6f6b', rule: '#2b8c8a' }
+/** The zellige separator: two turquoise rules fading out and a small zellige star between (add-on 0072-add188 §5). */
+const zelligeSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
+  fadeRules(ctx, cx, y, 120, 26, ZELLIGE.rule)
+  zelligeStar(ctx, cx, y, 13)
+}
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add188 §1, §4-§6: the kicker and the title in the same Maghribi face, larger (the title about twice),
+  // in the middle of the arch's opening; a small zellige star over the kicker, the separator under the title; «مسلم»
+  // in the middle of the lower band, no number
+  zellige: { appMid: true, titleMax: 104, lines: 2, kickPx: 44, ink: ZELLIGE.ink, small: ZELLIGE.teal, top: { h: 76, draw: (ctx, cx, cy) => zelligeStar(ctx, cx, cy, 24) }, under: { h: 56, draw: zelligeSep }, box: (d) => {
+    // the opening's middle, between the arch's crown and its foot (the frame's rectangle sat low in it)
+    const h = d.box.bottom - d.box.top
+    return { x0: d.box.x0, x1: d.box.x1, top: d.box.top - 0.13 * h, bottom: d.box.bottom - 0.165 * h }
+  } },
   // add-on 0072-add187 §1: the kicker and the title in KufiTitle, much larger (the title about two and a half times), in
   // the middle of the star; no number in the lower band («مسلم» stays there)
   mamluk: { title: FACES.reemB, kick: FACES.reemB, titleMax: 118, lines: 2, kickPx: 44 },
@@ -2226,8 +2307,9 @@ export type HeroCfg = {
   shadow?: string
   /** the space between words, a part of the size (Reem Kufi's own is narrow: add-on 0072-add190 §٢) */
   wordSpacing?: number
-  /** the foot («مسلم» and the card's number side by side) under the source, in the design's foot slot */
-  foot?: { face: Face; px: number; ink: string }
+  /** the foot («مسلم» and the card's number side by side) under the source; `slot`: in the window's own foot slot (the
+   *  arch's foot, add-on 0072-add188 §7) */
+  foot?: { face: Face; px: number; ink: string; slot?: boolean }
 }
 type HeroPlan = { qFont: string; q: string[]; qLh: number; byFont: string; by: string[]; byLh: number; srcFont: string; src: string[]; srcLh: number; h: number; cfg: HeroCfg; gapBy: number; gapSrc: number }
 
@@ -2319,6 +2401,10 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add188 §2, §5-§7: three even lines a little larger, the separator between the saying and its source, the
+  // by-line and the source in the wide naskh (bold for the by-line) with room between them, the foot in the middle of
+  // the arch's foot
+  zellige: { max: 60, lines: [3, 4], fill: 1, lh: 1.6, byPx: 42, srcPx: 34, byFace: FACES.wideB, srcFace: FACES.wide, sepH: 56, gapBy: 0, gapSrc: 14, ink: { quote: ZELLIGE.ink, by: ZELLIGE.ink, src: ZELLIGE.ink }, sep: zelligeSep, head: { face: FACES.bouazzi, px: 38, ink: ZELLIGE.teal, gap: 8 }, foot: { face: FACES.wide, px: 34, ink: ZELLIGE.teal, slot: true } },
   // add-on 0072-add187 §2-§4: three even lines a little larger («من» with «الخير»), the by-line and the source in Markazi
   // bold, larger (the by-line about 1.5), the source on two lines, «مسلم» and the number under them; the block in the
   // middle of the star, clear of the inner frame's two rules
@@ -2352,7 +2438,7 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
   // the foot right under the source, in the block (add-ons 0072-add184 §2, 0072-add185 §2: under the by-line and the
   // source, not in the crown)
   const foot = cfg.foot
-  const footH = foot ? foot.px * k * 1.5 + 16 * k : 0
+  const footH = foot && !foot.slot ? foot.px * k * 1.5 + 16 * k : 0
   const top = box.top
   const bottom = box.bottom
   const room = bottom - top
@@ -2375,7 +2461,7 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
   if (foot) {
     const { i: at, n } = numberIn(o.pages, i)
     const num = `${digitsOf(o.deck.lang, at)} / ${digitsOf(o.deck.lang, n)}`
-    footPair(ctx, o, d, { cx, y0: end + 16 * k, y1: end + footH, w: width }, num, foot, k)
+    footPair(ctx, o, d, foot.slot ? d.ill!.foot : { cx, y0: end + 16 * k, y1: end + footH, w: width }, num, foot, k)
   } else chromeIll(ctx, o, d, i)
   return true
 }
@@ -3106,8 +3192,9 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
     const own = (x: IllShape) => [x.body, sl(x.crown), sl(x.foot)]
     // the text cards' window (add-on 0072-add171) and the art's own frame (the cover, the closing card)
     // and a round's own place for the cover's block (COVER_ILL box)
-    const cv = COVER_ILL[style]?.box
-    return { rects: [...own(d.ill), ...(d.illCover && d.text ? own(d.illCover) : []), ...(cv ? [cv(artSpec(d))] : [])] }
+    const cv = COVER_ILL[style]
+    const cs = artSpec(d)
+    return { rects: [...own(d.ill), ...(d.illCover && d.text ? own(d.illCover) : []), ...(cv?.box ? [cv.box(cs)] : []), ...(cv?.appMid ? [sl(midFoot(cs).ill!.foot)] : [])] }
   }
   // a design of ./styles: inside the page's 40 px margin
   // «الورق»: 72 px, its corner diamonds in from the edge outside it (add-on 0072-add182 §2)
