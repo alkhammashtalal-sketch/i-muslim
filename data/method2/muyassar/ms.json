@@ -47765,6 +47765,36 @@
    "reviewer": null
   },
   {
+   "id": "quran:24:27",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تدخلوا بيوتًا غير بيوتكم حتى تستأذنوا أهلها في الدخول وتسلموا عليهم وصيغة ذلك من السنة: السلام عليكم أأدخل؟ ذلكم الاستئذان خير لكم؛ لعلكم تتذكرون- بفعلكم له- أوامر الله، فتطيعوه.",
+   "sentences": [
+    "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, (la tadkhulu buyutan ghayra buyutikum hatta) – hingga – kamu meminta izin kepada penghuninya untuk masuk dan memberi salam kepada mereka, dan rumusannya daripada sunnah ialah: Assalamualaikum, bolehkah aku masuk?",
+    "Meminta izin itu lebih baik bagi kamu;",
+    "supaya kamu mengingati, dengan melakukannya, perintah-perintah Allah lalu kamu mentaati-Nya."
+   ],
+   "text": "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, (la tadkhulu buyutan ghayra buyutikum hatta) – hingga – kamu meminta izin kepada penghuninya untuk masuk dan memberi salam kepada mereka, dan rumusannya daripada sunnah ialah: Assalamualaikum, bolehkah aku masuk? Meminta izin itu lebih baik bagi kamu; supaya kamu mengingati, dengan melakukannya, perintah-perintah Allah lalu kamu mentaati-Nya.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and act by His law, (la tadkhulu buyutan ghayra buyutikum hatta) – until – you ask permission of its people to enter and greet them, and its formula from the sunnah is: Peace be upon you, may I enter?",
+    "That asking permission is better for you;",
+    "so that you remember, by doing it, the commands of Allah and so obey Him."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and act by His law, (la tadkhulu buyutan ghayra buyutikum hatta) – until – you ask permission of its people to enter and greet them, and its formula from the sunnah is: Peace be upon you, may I enter? That asking permission is better for you; so that you remember, by doing it, the commands of Allah and so obey Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:27",
+     "ar": "لا تدخلوا بيوتًا غير بيوتكم حتى"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:24:28",
    "ar": "فإن لم تجدوا في بيوت الآخرين أحدًا فلا تدخلوها حتى يوجد مَن يأذن لكم، فإن لم يأذن، بل قال لكم: ارجعوا فارجعوا، ولا تُلحُّوا، فإن الرجوع عندئذ أطهر لكم؛ لأن للإنسان أحوالا يكره اطلاع أحد عليها. والله بما تعملون عليم، فيجازي كل عامل بعمله.",
    "sentences": [

@@ -9427,6 +9427,68 @@
    "reviewer": null
   },
   {
+   "id": "quran:16:126",
+   "ar": "وإن أردتم -أيها المؤمنون- القصاص ممن اعتدوا عليكم، فلا تزيدوا عما فعلوه بكم، ولئن صبرتم لهو خير لكم في الدنيا بالنصر، وفي الآخرة بالأجر العظيم.",
+   "sentences": [
+    "Und wenn ihr, ihr Gläubigen, Vergeltung an denen üben wollt, die euch angegriffen haben, so geht nicht über das hinaus, was sie euch getan haben; und wenn ihr geduldig seid, ist es wahrlich besser für euch im Diesseits durch den Sieg und im Jenseits durch den gewaltigen Lohn."
+   ],
+   "text": "Und wenn ihr, ihr Gläubigen, Vergeltung an denen üben wollt, die euch angegriffen haben, so geht nicht über das hinaus, was sie euch getan haben; und wenn ihr geduldig seid, ist es wahrlich besser für euch im Diesseits durch den Sieg und im Jenseits durch den gewaltigen Lohn.",
+   "backSentences": [
+    "And if you, O believers, want retaliation against those who attacked you, do not go beyond what they did to you; and if you are patient, it is truly better for you in this world through victory and in the Hereafter through the great reward."
+   ],
+   "backTranslation": "And if you, O believers, want retaliation against those who attacked you, do not go beyond what they did to you; and if you are patient, it is truly better for you in this world through victory and in the Hereafter through the great reward.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:16:127",
+   "ar": "واصبر -أيها الرسول- على ما أصابك مِن أذى في الله حتى يأتيك الفرج، وما صبرك إلا بالله، فهو الذي يعينك عليه ويثبتك، ولا تحزن على مَن خالفك ولم يستجب لدعوتك، ولا تغتم مِن مكرهم وكيدهم؛ فإن ذلك عائد عليهم بالشر والوبال.",
+   "sentences": [
+    "Und sei geduldig, o Gesandter, bei dem, was dich an Schaden auf dem Weg Allahs trifft, bis die Erleichterung zu dir kommt; und deine Geduld ist nur durch Allah, denn Er ist es, der dir dabei hilft und dich festigt; und sei nicht traurig über den, der dir zuwiderhandelt und deinem Ruf nicht folgt, und sei nicht bekümmert über ihre List und ihre Ränke;",
+    "denn das fällt auf sie zurück, zu ihrem Übel und Verderben."
+   ],
+   "text": "Und sei geduldig, o Gesandter, bei dem, was dich an Schaden auf dem Weg Allahs trifft, bis die Erleichterung zu dir kommt; und deine Geduld ist nur durch Allah, denn Er ist es, der dir dabei hilft und dich festigt; und sei nicht traurig über den, der dir zuwiderhandelt und deinem Ruf nicht folgt, und sei nicht bekümmert über ihre List und ihre Ränke; denn das fällt auf sie zurück, zu ihrem Übel und Verderben.",
+   "backSentences": [
+    "And be patient, O Messenger, over the harm that befalls you in the cause of Allah until relief comes to you; and your patience is only through Allah, for it is He who helps you in it and makes you firm; and do not grieve over the one who opposes you and does not respond to your call, and do not be distressed by their scheming and their plots;",
+    "for that returns upon them, to their evil and ruin."
+   ],
+   "backTranslation": "And be patient, O Messenger, over the harm that befalls you in the cause of Allah until relief comes to you; and your patience is only through Allah, for it is He who helps you in it and makes you firm; and do not grieve over the one who opposes you and does not respond to your call, and do not be distressed by their scheming and their plots; for that returns upon them, to their evil and ruin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:16:128",
+   "ar": "إن الله سبحانه وتعالى مع الذين اتقوه بامتثال ما أمر واجتناب ما نهى بالنصر والتأييد، ومع الذين يحسنون أداء فرائضه والقيام بحقوقه ولزوم طاعته، بعونه وتوفيقه ونصره.",
+   "sentences": [
+    "Allah, der Gepriesene, der Erhabene, ist mit denen, die Ihn fürchten, indem sie ausführen, was Er befohlen hat, und meiden, was Er verboten hat, mit Sieg und Unterstützung, und mit denen, die ihre Pflichten gut erfüllen, Seine Rechte wahren und bei Seinem Gehorsam bleiben, mit Seiner Hilfe, Seinem Gelingen und Seinem Beistand."
+   ],
+   "text": "Allah, der Gepriesene, der Erhabene, ist mit denen, die Ihn fürchten, indem sie ausführen, was Er befohlen hat, und meiden, was Er verboten hat, mit Sieg und Unterstützung, und mit denen, die ihre Pflichten gut erfüllen, Seine Rechte wahren und bei Seinem Gehorsam bleiben, mit Seiner Hilfe, Seinem Gelingen und Seinem Beistand.",
+   "backSentences": [
+    "Allah, glorified and exalted, is with those who fear Him by carrying out what He commanded and avoiding what He forbade, with victory and support, and with those who perform His obligations well, uphold His rights and keep to obeying Him, with His help, His enabling and His aid."
+   ],
+   "backTranslation": "Allah, glorified and exalted, is with those who fear Him by carrying out what He commanded and avoiding what He forbade, with victory and support, and with those who perform His obligations well, uphold His rights and keep to obeying Him, with His help, His enabling and His aid.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:17:1",
    "ar": "يمجِّد الله نفسه ويعظم شأنه، لقدرته على ما لا يقدر عليه أحد سواه، لا إله غيره، ولا رب سواه، فهو الذي أسرى بعبده محمد صلى الله عليه وسلم زمنًا من الليل بجسده وروحه، يقظة لا منامًا، من المسجد الحرام بـ \"مكة\" إلى المسجد الأقصى بـ \"بيت المقدس\" الذي بارك الله حوله في الزروع والثمار وغير ذلك، وجعله محلا لكثير من الأنبياء؛ ليشاهد عجائب قدرة الله وأدلة وحدانيته. إن الله سبحانه وتعالى هو السميع لجميع الأصوات، البصير بكل مُبْصَر، فيعطي كُلا ما يستحقه في الدنيا والآخرة.",
    "sentences": [
@@ -26696,6 +26758,36 @@
    "glossaryTerms": [
     "m.allah",
     "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:24:27",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تدخلوا بيوتًا غير بيوتكم حتى تستأذنوا أهلها في الدخول وتسلموا عليهم وصيغة ذلك من السنة: السلام عليكم أأدخل؟ ذلكم الاستئذان خير لكم؛ لعلكم تتذكرون- بفعلكم له- أوامر الله، فتطيعوه.",
+   "sentences": [
+    "O ihr, die ihr Allah und Seinem Gesandten glaubt und nach Seinem Gesetz handelt, (la tadkhulu buyutan ghayra buyutikum hatta) – bis – ihr die Bewohner um Erlaubnis zum Eintreten gebeten und sie gegrüßt habt; die Formel dafür aus der Sunna lautet: Friede sei auf euch, darf ich eintreten?",
+    "Dieses Um-Erlaubnis-Bitten ist besser für euch;",
+    "damit ihr durch euer Tun daran die Gebote Allahs bedenkt und Ihm gehorcht."
+   ],
+   "text": "O ihr, die ihr Allah und Seinem Gesandten glaubt und nach Seinem Gesetz handelt, (la tadkhulu buyutan ghayra buyutikum hatta) – bis – ihr die Bewohner um Erlaubnis zum Eintreten gebeten und sie gegrüßt habt; die Formel dafür aus der Sunna lautet: Friede sei auf euch, darf ich eintreten? Dieses Um-Erlaubnis-Bitten ist besser für euch; damit ihr durch euer Tun daran die Gebote Allahs bedenkt und Ihm gehorcht.",
+   "backSentences": [
+    "O you who believe in Allah and His Messenger and act by His law, (la tadkhulu buyutan ghayra buyutikum hatta) – until – you have asked its people permission to enter and greeted them; the formula for that from the sunnah is: Peace be upon you, may I enter?",
+    "This asking of permission is better for you;",
+    "so that you, by doing it, bear in mind the commands of Allah and obey Him."
+   ],
+   "backTranslation": "O you who believe in Allah and His Messenger and act by His law, (la tadkhulu buyutan ghayra buyutikum hatta) – until – you have asked its people permission to enter and greeted them; the formula for that from the sunnah is: Peace be upon you, may I enter? This asking of permission is better for you; so that you, by doing it, bear in mind the commands of Allah and obey Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "24:27",
+     "ar": "لا تدخلوا بيوتًا غير بيوتكم حتى"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
