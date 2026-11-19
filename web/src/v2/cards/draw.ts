@@ -2321,7 +2321,7 @@ const sampleOf = (deck: Deck, chrome: string) =>
  *  the kit's title and short-line faces only for its cover (`cover`), every face for its cards. */
 function facesOf(style: Style, deck: Deck, opt: CardOpts, cover = false): Face[] {
   const k = kitOf(style)
-  const out: Face[] = cover ? [k.title, k.meta, k.latinTitle] : [k.title, k.body, k.bold, k.meta, k.latin, k.latinTitle]
+  const out: Face[] = [...(cover ? [k.title, k.meta, k.latinTitle] : [k.title, k.body, k.bold, k.meta, k.latin, k.latinTitle]), ...(k.extra ?? [])]
   if (opt.urdu === 'nastaliq' && (deck.lang === 'ur' || deck.sections.some((s) => s.blocks.some((b) => (b.kind === 'ayah' ? b.meaning?.lang === 'ur' : b.lang === 'ur'))))) out.push(FACES.nastaliq, FACES.nastaliqB)
   return out
 }
@@ -2551,7 +2551,15 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   const tf = (px: number) => (name ? MF(deck.title, px) : TF(deck.title, px))
   const fitT = (from: number) => (name ? fitTitle(ctx, deck.title, tf, from, CHROME, W - 180, 2) : fitTitle(ctx, deck.title, tf, from, CHROME, W - 180, 3))
   const kick = !name && deck.kicker ? 56 : 0
-  const underOf = (x: { px: number; lines: string[] }) => kick + x.lines.length * clearLh(tf(x.px), x.lines, x.px * Math.max(name ? 1.4 : 1.5, faceLh(tf(x.px))), 'center') + 40
+  // add-on 0072-add183 §1: the title in the khatam (two squares, the upright and the one turned 45°), in KufiTitle in
+  // the tone's red, on two lines; «من أقوال السلف» under it where the title was; the old title line gone. Where the
+  // khatam does not hold the title, as before (a small star in it, the title under it).
+  const kf = (px: number) => fontIn(katibehFor(deck.title) ? FACES.reemB : faceFor(d, 'title', deck.title), px, 'chrome')
+  const khatamR = (sz: number) => (Math.min(sz, 0.77 * W) / Math.SQRT2) * 0.5
+  const inKhatam = !name && wellText(ctx, deck.title, { kind: 'circle', cx: W / 2, cy: 0, r: khatamR(size0) }, kf, Math.round(khatamR(size0) * 0.5), tone, tdir, 'title', true, true).fits
+  const kickPx = 44
+  const underOf = (x: { px: number; lines: string[] }) =>
+    inKhatam ? (deck.kicker ? 40 + faceLh(MF(deck.kicker, kickPx)) * kickPx : 40) : kick + x.lines.length * clearLh(tf(x.px), x.lines, x.px * Math.max(name ? 1.4 : 1.5, faceLh(tf(x.px))), 'center') + 40
   let t = fitT(name ? 46 : H <= 1080 ? 56 : 66)
   // the title under the smallest star between it and the foot (a long Urdu title in Nastaliq passed a story's band)
   while (top + 320 + underOf(t) > low && t.px > CHROME) {
@@ -2567,12 +2575,33 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
   // where the star lies, for the checks (worker/test/cards-legible-0072-add162.test.ts)
   const cv = ctx.canvas as HTMLCanvasElement
   if (cv.dataset) cv.dataset.star = `${sx},${top},${size}`
-  const s = starPath(ctx, sx, top, size)
-  ctx.fillStyle = '#f2c14e'
-  ctx.fill(s.p)
-  s.done()
   const cy = top + size / 2
-  if (name) {
+  if (inKhatam) {
+    // the two squares, as large as 77% of the card and no larger than the star was, on its centre
+    const q = Math.min(size, 0.77 * W) / Math.SQRT2
+    ctx.save()
+    ctx.fillStyle = '#f2c14e'
+    ctx.beginPath()
+    for (const rot of [0, Math.PI / 4])
+      for (let k = 0; k < 4; k++) {
+        const a = rot + Math.PI / 4 + (k * Math.PI) / 2
+        const r = q / Math.SQRT2
+        if (k) ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a))
+        else ctx.moveTo(cx + r * Math.cos(a), cy + r * Math.sin(a))
+        if (k === 3) ctx.closePath()
+      }
+    ctx.fill('nonzero')
+    ctx.restore()
+  } else {
+    const s = starPath(ctx, sx, top, size)
+    ctx.fillStyle = '#f2c14e'
+    ctx.fill(s.p)
+    s.done()
+  }
+  if (inKhatam) {
+    wellText(ctx, deck.title, { kind: 'circle', cx, cy, r: khatamR(size) }, kf, Math.round(khatamR(size) * 0.5), tone, tdir, 'title', false, true)
+    if (deck.kicker) text(ctx, deck.kicker, cx, Math.min(low - 30, cy + Math.min(size, 0.77 * W) / 2 + 40 + (faceLh(MF(deck.kicker, kickPx)) * kickPx) / 2), MF(deck.kicker, kickPx), '#ffffff', 'center', dirOfText(deck.kicker))
+  } else if (name) {
     // the name in the star, centred on its centre by its ink, inside the circle through its eight notches (add-on
     // 0072-add170 §١; it was 2% of the star over its centre, by its line box)
     wellText(ctx, name, { kind: 'circle', cx, cy, r: STAR_NOTCH * size }, (px) => TF(name, px), Math.round(size * 0.222), tone, 'rtl', 'name')

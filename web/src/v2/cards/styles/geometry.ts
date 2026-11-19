@@ -3,4 +3,5 @@
 // Montserrat for the other scripts.
 import { FACES, type Kit } from './kit'
 
-export const geometry: Kit = { style: 'geometry', title: FACES.kufamB, body: FACES.naskh, bold: FACES.naskhB, meta: FACES.kufamB, latin: FACES.mont, latinTitle: FACES.montB }
+// The cover's title in the khatam: KufiTitle (Reem Kufi 700), add-on 0072-add183 §1.
+export const geometry: Kit = { style: 'geometry', title: FACES.kufamB, body: FACES.naskh, bold: FACES.naskhB, meta: FACES.kufamB, latin: FACES.mont, latinTitle: FACES.montB, extra: [FACES.reemB] }

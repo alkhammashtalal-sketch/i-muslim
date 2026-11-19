@@ -129,4 +129,7 @@ export type Kit = {
   latinTitle: Face
   /** the ten drawn here */
   look?: Look
+  /** faces a design's own lines take beside its roles (a cover's title in a face of its own, the rounds of add-ons
+   *  0072-add183 to 0072-add204), loaded with the kit */
+  extra?: Face[]
 }
