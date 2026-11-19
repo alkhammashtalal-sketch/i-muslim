@@ -10,6 +10,191 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:33:47",
+   "ar": "وبَشِّر -أيها النبي- أهل الإيمان بأن لهم من الله ثوابًا عظيمًا، وهو روضات الجنات.",
+   "sentences": [
+    "Kuma ka yi bushãra – yã kai Annabi – ga ma'abũta ĩmãni cẽwa sunã da sakamako mai girma daga Allah, shĩ ne lambunan Aljanna."
+   ],
+   "text": "Kuma ka yi bushãra – yã kai Annabi – ga ma'abũta ĩmãni cẽwa sunã da sakamako mai girma daga Allah, shĩ ne lambunan Aljanna.",
+   "backSentences": [
+    "And give glad tidings – O Prophet – to the people of faith that they have a great reward from Allah, which is the gardens of Paradise."
+   ],
+   "backTranslation": "And give glad tidings – O Prophet – to the people of faith that they have a great reward from Allah, which is the gardens of Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:48",
+   "ar": "ولا تطع -أيها الرسول- قول كافر أو منافق واترك أذاهم، ولا يمنعك ذلك من تبليغ الرسالة، وثق بالله في كل أمورك واعتمد عليه؛ فإنه يكفيك ما أهمَّك من كل أمور الدنيا والآخرة.",
+   "sentences": [
+    "Kuma kada ka yi ɗã'a – yã kai Manzo – ga maganar kãfiri kõ munãfuki, kuma ka bar cũtarsu, kuma wannan bã ya hana ka iyar da saƙo, kuma ka amince da Allah a cikin dukan al'amarinka ka dõgara a kanSa;",
+    "dõmin Shi Yanã isar maka abin da ya dãmu ka daga dukan al'amarin dũniya da Lãhira."
+   ],
+   "text": "Kuma kada ka yi ɗã'a – yã kai Manzo – ga maganar kãfiri kõ munãfuki, kuma ka bar cũtarsu, kuma wannan bã ya hana ka iyar da saƙo, kuma ka amince da Allah a cikin dukan al'amarinka ka dõgara a kanSa; dõmin Shi Yanã isar maka abin da ya dãmu ka daga dukan al'amarin dũniya da Lãhira.",
+   "backSentences": [
+    "And do not obey – O Messenger – the word of a disbeliever or a hypocrite, and leave their harm, and that does not prevent you from conveying the message, and trust Allah in all your affairs and rely on Him;",
+    "for He suffices you for what concerns you of all the affairs of this world and the Hereafter."
+   ],
+   "backTranslation": "And do not obey – O Messenger – the word of a disbeliever or a hypocrite, and leave their harm, and that does not prevent you from conveying the message, and trust Allah in all your affairs and rely on Him; for He suffices you for what concerns you of all the affairs of this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:50",
+   "ar": "يا أيها النبي إنَّا أبَحْنا لك أزواجك اللاتي أعطيتهن مهورهن، وأبَحْنا لك ما مَلَكَتْ يمينك من الإماء، مما أنعم الله به عليك، وأبحنا لك الزواج من بنات عمك وبنات عماتك وبنات خالك وبنات خالاتك اللاتي هاجرن معك، وأبحنا لك امرأة مؤمنة مَنَحَتْ نفسها لك من غير مهر، إن كنت تريد الزواج منها خالصة لك، وليس لغيرك أن يتزوج امرأة بالهِبَة. قد علمنا ما أوجبنا على المؤمنين في أزواجهم وإمائهم بألا يتزوجوا إلا أربع نسوة، وما شاؤوا من الإماء، واشتراط الوليِّ والمهر والشهود عليهم، ولكنا رخصنا لك في ذلك، ووسَّعْنا عليك ما لم يُوسَّع على غيرك؛ لئلا يضيق صدرك في نكاح مَن نكحت مِن هؤلاء الأصناف. وكان الله غفورًا لذنوب عباده المؤمنين، رحيمًا بالتوسعة عليهم.",
+   "sentences": [
+    "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga 'yã'yan ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, kẽɓaɓɓiya gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta.",
+    "Lalle Mun san abin da Muka wajabta a kan mũminai game da mãtansu da abin da hannayensu suka mallaka daga kuyangi, na kada su auri fãce mãtã huɗu, da abin da suka so na kuyangi, da sharaɗin majiɓinci da sadaki da shaidu a kansu, amma Mun ba ka sauƙi a game da haka, kuma Mun yalwata maka abin da ba a yalwata wa waninka ba;",
+    "dõmin kada ƙirjinka ya yi ƙunci a cikin auren wadda ka aura daga waɗannan iri.",
+    "Kuma Allah Yã kasance Mai gãfara ga zunuban bãyinSa mũminai, Mai jin ƙai da yalwata musu."
+   ],
+   "text": "Yã kai Annabi, lalle Mũ, Mun halatta maka mãtanka waɗanda ka bai wa sadãkõkinsu, kuma Mun halatta maka abin da hannun dãmanka ya mallaka daga kuyangi, daga abin da Allah Ya ni'imta ka da shi, kuma Mun halatta maka aure daga 'yã'yan ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – baffanka da 'yã'yan goggonninka da 'yã'yan kãwunka da 'yã'yan innõninka waɗanda suka yi hijira tãre da kai –, kuma Mun halatta maka wata mace mũmina wadda ta bã ka kanta bã tare da sadaki ba, idan kanã nufin ka aure ta, kẽɓaɓɓiya gare ka, kuma bã ya halatta ga waninka ya auri mace da kyauta. Lalle Mun san abin da Muka wajabta a kan mũminai game da mãtansu da abin da hannayensu suka mallaka daga kuyangi, na kada su auri fãce mãtã huɗu, da abin da suka so na kuyangi, da sharaɗin majiɓinci da sadaki da shaidu a kansu, amma Mun ba ka sauƙi a game da haka, kuma Mun yalwata maka abin da ba a yalwata wa waninka ba; dõmin kada ƙirjinka ya yi ƙunci a cikin auren wadda ka aura daga waɗannan iri. Kuma Allah Yã kasance Mai gãfara ga zunuban bãyinSa mũminai, Mai jin ƙai da yalwata musu.",
+   "backSentences": [
+    "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from the daughters of ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, exclusively for you, and it is not lawful for anyone other than you to marry a woman by gift.",
+    "Indeed We know what We obligated upon the believers concerning their wives and what their right hands possess of slave women, that they not marry except four women, and what they wish of slave women, and the condition of a guardian and dowry and witnesses upon them, but We gave you ease in that, and We widened for you what was not widened for anyone other than you;",
+    "so that your chest does not become constricted in marrying one whom you married of these kinds.",
+    "And Allah was Forgiving of the sins of His believing servants, Merciful by widening for them."
+   ],
+   "backTranslation": "O Prophet, indeed We, We have made lawful for you your wives to whom you gave their dowries, and We have made lawful for you what your right hand possesses of slave women, of what Allah has bestowed upon you, and We have made lawful for you marriage from the daughters of ('ammika wa-banati 'ammatika wa-banati khalika wa-banati khalatika llati hajarna ma'aka) – your paternal uncle and the daughters of your paternal aunts and the daughters of your maternal uncle and the daughters of your maternal aunts who emigrated with you –, and We have made lawful for you a believing woman who gave herself to you without a dowry, if you wish to marry her, exclusively for you, and it is not lawful for anyone other than you to marry a woman by gift. Indeed We know what We obligated upon the believers concerning their wives and what their right hands possess of slave women, that they not marry except four women, and what they wish of slave women, and the condition of a guardian and dowry and witnesses upon them, but We gave you ease in that, and We widened for you what was not widened for anyone other than you; so that your chest does not become constricted in marrying one whom you married of these kinds. And Allah was Forgiving of the sins of His believing servants, Merciful by widening for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:52",
+   "ar": "لا يباح لك النساء من بعد نسائك اللاتي فى عصمتك، واللاتي أبحناهنَّ لك (وهنَّ المذكورات في الآية السابقة رقم [50] من هذه السورة)، ومن كانت في عصمتك من النساء المذكورات لا يحل لك أن تطلِّقها مستقبَلا وتأتي بغيرها بدلا منها، ولو أعجبك جمالها، وأما الزيادة على زوجاتك من غير تطليق إحداهن فلا حرج عليك، وأما ما ملكت يمينك من الإماء، فحلال لك منهن من شئت. وكان الله على كل شيء رقيبًا، لا يغيب عنه علم شيء.",
+   "sentences": [
+    "Bã a halatta maka mãtã daga bãyan mãtanka waɗanda ke a cikin aurenka, da waɗanda Muka halatta maka su (sũ ne waɗanda aka ambata a cikin ãyar da ta gabãta, lamba [50] daga wannan sũra), kuma wadda take a cikin aurenka daga mãtan da aka ambata bã ya halatta ka sake ta a nan gaba ka kãwo wata a madadinta, kõ da kyaunta yã bã ka sha'awa, amma ƙãrin mãtã a kan mãtanka bã tare da ka sake ɗayarsu ba, to, bãbu laifi a kanka, kuma abin da hannun dãmanka ya mallaka daga kuyangi, to, halal ne a gare ka daga cikinsu wadda ka so.",
+    "(wa-kana llahu 'ala kulli shay'in raqiba) – Allah Mai tsaro ne ga kõme –, ilmin kõme bã ya ɓõyuwa gare Shi."
+   ],
+   "text": "Bã a halatta maka mãtã daga bãyan mãtanka waɗanda ke a cikin aurenka, da waɗanda Muka halatta maka su (sũ ne waɗanda aka ambata a cikin ãyar da ta gabãta, lamba [50] daga wannan sũra), kuma wadda take a cikin aurenka daga mãtan da aka ambata bã ya halatta ka sake ta a nan gaba ka kãwo wata a madadinta, kõ da kyaunta yã bã ka sha'awa, amma ƙãrin mãtã a kan mãtanka bã tare da ka sake ɗayarsu ba, to, bãbu laifi a kanka, kuma abin da hannun dãmanka ya mallaka daga kuyangi, to, halal ne a gare ka daga cikinsu wadda ka so. (wa-kana llahu 'ala kulli shay'in raqiba) – Allah Mai tsaro ne ga kõme –, ilmin kõme bã ya ɓõyuwa gare Shi.",
+   "backSentences": [
+    "Women are not made lawful for you after your wives who are in your marriage, and those whom We made lawful for you (they are those mentioned in the preceding ayah, number [50] of this surah), and whoever is in your marriage of the mentioned women, it is not lawful for you to divorce her in the future and bring another in her place, even if her beauty pleases you, but adding to your wives without divorcing one of them, then there is no blame on you, and what your right hand possesses of slave women, it is lawful for you, of them whomever you wish.",
+    "(wa-kana llahu 'ala kulli shay'in raqiba) – Allah is Guardian over everything –, the knowledge of anything is not hidden from Him."
+   ],
+   "backTranslation": "Women are not made lawful for you after your wives who are in your marriage, and those whom We made lawful for you (they are those mentioned in the preceding ayah, number [50] of this surah), and whoever is in your marriage of the mentioned women, it is not lawful for you to divorce her in the future and bring another in her place, even if her beauty pleases you, but adding to your wives without divorcing one of them, then there is no blame on you, and what your right hand possesses of slave women, it is lawful for you, of them whomever you wish. (wa-kana llahu 'ala kulli shay'in raqiba) – Allah is Guardian over everything –, the knowledge of anything is not hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.surah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:52",
+     "ar": "وكان الله على كل شيء رقيبًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:53",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه لا تدخلوا بيوت النبي إلا بإذنه لتناول طعام غير منتظرين نضجه، ولكن إذا دعيتم فادخلوا، فإذا أكلتم فانصرفوا غير مستأنسين لحديث بينكم؛ فإن انتظاركم واستئناسكم يؤذي النبي، فيستحيي من إخراجكم من البيوت مع أن ذلك حق له، والله لا يستحيي من بيان الحق وإظهاره. وإذا سألتم نساء رسول الله صلى الله عليه وسلم حاجة من أواني البيت ونحوها فاسألوهن من وراء ستر؛ ذلكم أطهر لقلوبكم وقلوبهن من الخواطر التي تعرض للرجال في أمر النساء، وللنساء في أمر الرجال؛ فالرؤية سبب الفتنة، وما ينبغي لكم أن تؤذوا رسول الله، ولا أن تتزوجوا أزواجه من بعد موته أبدًا؛ لأنهن أمهاتكم، ولا يحلُّ للرجل أن يتزوج أمَّه، إنَّ أذاكم رسول الله صلى الله عليه وسلم ونكاحكم أزواجه من بعده إثم عظيم عند الله. (وقد امتثلت هذه الأمة هذا الأمر، واجتنبت ما نهى الله عنه منه).",
+   "sentences": [
+    "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, kada ku shiga gidãjen Annabi fãce da izninsa dõmin cin abinci bã tare da kun tsaya jiran nunarsa ba, amma idan an kira ku, to, ku shiga, to, idan kun ci, to, ku wãtse bã tare da kun tsaya kunã hĩra da maganar tsakãninku ba;",
+    "dõmin tsayuwarku kunã hĩra yanã cũtar Annabi, sai ya ji kunyar fitar da ku daga gidãje, alhãli kuwa wannan haƙƙinsa ne, kuma Allah bã Ya jin kunya daga bayãnin gaskiya da bayyana ta.",
+    "Kuma idan kun tambayi mãtan Manzon Allah ﷺ wata bukãta daga kãyan gida da makamantansu, to, ku tambaye su daga bãyan shãmaki;",
+    "wannan ya fi tsarki ga zukãtanku da zukãtansu daga tunãnin da ke zuwa wa maza game da al'amarin mãtã, kuma ga mãtã game da al'amarin maza;",
+    "dõmin gani shĩ ne dalilin fitina, kuma bã ya kamata a gare ku ku cũci Manzon Allah, kuma bã ya kamata ku auri mãtansa a bãyan mutuwarsa har abada;",
+    "dõmin sũ uwãyenku ne, kuma bã ya halatta ga namiji ya auri uwarsa, lalle cũtar da kuke yi wa Manzon Allah ﷺ da auren ku mãtansa a bãyansa zunubi ne mai girma a wurin Allah.",
+    "(Kuma wannan al'umma ta yi biyayya ga wannan umurni, kuma ta nisanci abin da Allah Ya hana daga gare shi)."
+   ],
+   "text": "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, kada ku shiga gidãjen Annabi fãce da izninsa dõmin cin abinci bã tare da kun tsaya jiran nunarsa ba, amma idan an kira ku, to, ku shiga, to, idan kun ci, to, ku wãtse bã tare da kun tsaya kunã hĩra da maganar tsakãninku ba; dõmin tsayuwarku kunã hĩra yanã cũtar Annabi, sai ya ji kunyar fitar da ku daga gidãje, alhãli kuwa wannan haƙƙinsa ne, kuma Allah bã Ya jin kunya daga bayãnin gaskiya da bayyana ta. Kuma idan kun tambayi mãtan Manzon Allah ﷺ wata bukãta daga kãyan gida da makamantansu, to, ku tambaye su daga bãyan shãmaki; wannan ya fi tsarki ga zukãtanku da zukãtansu daga tunãnin da ke zuwa wa maza game da al'amarin mãtã, kuma ga mãtã game da al'amarin maza; dõmin gani shĩ ne dalilin fitina, kuma bã ya kamata a gare ku ku cũci Manzon Allah, kuma bã ya kamata ku auri mãtansa a bãyan mutuwarsa har abada; dõmin sũ uwãyenku ne, kuma bã ya halatta ga namiji ya auri uwarsa, lalle cũtar da kuke yi wa Manzon Allah ﷺ da auren ku mãtansa a bãyansa zunubi ne mai girma a wurin Allah. (Kuma wannan al'umma ta yi biyayya ga wannan umurni, kuma ta nisanci abin da Allah Ya hana daga gare shi).",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and acted by His law, do not enter the houses of the Prophet except with his permission for a meal, without waiting for its readiness, but when you are invited, then enter, and when you have eaten, then disperse without lingering to chat about conversation among yourselves;",
+    "for your waiting and your chatting harms the Prophet, so he is shy of expelling you from the houses although that is his right, and Allah is not shy of explaining the truth and showing it.",
+    "And when you ask the wives of the Messenger of Allah ﷺ for a need from household utensils and the like, then ask them from behind a screen;",
+    "that is purer for your hearts and their hearts from the thoughts that come to men about women, and to women about men;",
+    "for seeing is the cause of temptation, and it is not fitting for you to harm the Messenger of Allah, and it is not fitting for you to marry his wives after his death ever;",
+    "because they are your mothers, and it is not lawful for a man to marry his mother, indeed your harming the Messenger of Allah ﷺ and your marrying his wives after him is a great sin with Allah.",
+    "(And this nation has complied with this command, and has avoided what Allah forbade of it)."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and acted by His law, do not enter the houses of the Prophet except with his permission for a meal, without waiting for its readiness, but when you are invited, then enter, and when you have eaten, then disperse without lingering to chat about conversation among yourselves; for your waiting and your chatting harms the Prophet, so he is shy of expelling you from the houses although that is his right, and Allah is not shy of explaining the truth and showing it. And when you ask the wives of the Messenger of Allah ﷺ for a need from household utensils and the like, then ask them from behind a screen; that is purer for your hearts and their hearts from the thoughts that come to men about women, and to women about men; for seeing is the cause of temptation, and it is not fitting for you to harm the Messenger of Allah, and it is not fitting for you to marry his wives after his death ever; because they are your mothers, and it is not lawful for a man to marry his mother, indeed your harming the Messenger of Allah ﷺ and your marrying his wives after him is a great sin with Allah. (And this nation has complied with this command, and has avoided what Allah forbade of it).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:54",
+   "ar": "إن تُظْهِروا شيئًا على ألسنتكم -أيها الناس- مما يؤذي رسول الله مما نهاكم الله عنه، أو تخفوه في نفوسكم، فإن الله تعالى يعلم ما في قلوبكم وما أظهرتموه، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Idan kun bayyana wani abu a kan harsunanku – yã ku mutãne – daga abin da ke cũtar Manzon Allah daga abin da Allah Ya hane ku daga gare shi, kõ kuma kuka ɓõye shi a cikin rãyukanku, to, lalle Allah Maɗaukaki Yanã sanin abin da ke a cikin zukãtanku da abin da kuka bayyana, kuma zai sãka muku a kan haka."
+   ],
+   "text": "Idan kun bayyana wani abu a kan harsunanku – yã ku mutãne – daga abin da ke cũtar Manzon Allah daga abin da Allah Ya hane ku daga gare shi, kõ kuma kuka ɓõye shi a cikin rãyukanku, to, lalle Allah Maɗaukaki Yanã sanin abin da ke a cikin zukãtanku da abin da kuka bayyana, kuma zai sãka muku a kan haka.",
+   "backSentences": [
+    "If you show something with your tongues – O people – of what harms the Messenger of Allah of what Allah has forbidden you, or hide it in yourselves, then indeed Allah, the Exalted, knows what is in your hearts and what you showed, and He will recompense you for that."
+   ],
+   "backTranslation": "If you show something with your tongues – O people – of what harms the Messenger of Allah of what Allah has forbidden you, or hide it in yourselves, then indeed Allah, the Exalted, knows what is in your hearts and what you showed, and He will recompense you for that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:55",
+   "ar": "لا إثم على النساء في عدم الاحتجاب من آبائهن وأبنائهن وإخوانهن وأبناء إخوانهن وأبناء أخواتهن والنساء المؤمنات والعبيد المملوكين لهن؛ لشدة الحاجة إليهم في الخدمة. وخفن الله -أيتها النساء- أن تتعدَّيْن ما حَدَّ لكنَّ، فتبدين من زينتكن ما ليس لكُنَّ أن تبدينه، أو تتركن الحجاب أمام مَن يجب عليكن الاحتجاب منه. إن الله كان على كل شيء شهيدًا، يشهد أعمال العباد ظاهرها وباطنها، وسيجزيهم عليها.",
+   "sentences": [
+    "Bãbu laifi a kan mãtã game da rashin yin shãmaki daga ubanninsu da ɗiyansu da 'yan'uwansu maza da ɗiyan 'yan'uwansu maza da ɗiyan 'yan'uwansu mãtã da mũminai mãtã da bãyin da suke a mallakarsu;",
+    "sabõda tsananin bukãtarsu a cikin hidima.",
+    "Kuma ku ji tsõron Allah – yã ku mãtã – kada ku ƙẽtare haddin da Ya ƙayyade muku, sai ku bayyana daga ƙawarku abin da bã ya halatta a gare ku ku bayyana shi, kõ kuma ku bar shãmaki a gaban wanda ya wajaba a kanku ku yi shãmaki daga gare shi.",
+    "(inna llaha kana 'ala kulli shay'in shahida) – Allah Mahalarci ne a kan kõme –, yanã halartar ayyukan bãyi, bayyanarsu da ɓõyewarsu, kuma zai sãka musu a kansu."
+   ],
+   "text": "Bãbu laifi a kan mãtã game da rashin yin shãmaki daga ubanninsu da ɗiyansu da 'yan'uwansu maza da ɗiyan 'yan'uwansu maza da ɗiyan 'yan'uwansu mãtã da mũminai mãtã da bãyin da suke a mallakarsu; sabõda tsananin bukãtarsu a cikin hidima. Kuma ku ji tsõron Allah – yã ku mãtã – kada ku ƙẽtare haddin da Ya ƙayyade muku, sai ku bayyana daga ƙawarku abin da bã ya halatta a gare ku ku bayyana shi, kõ kuma ku bar shãmaki a gaban wanda ya wajaba a kanku ku yi shãmaki daga gare shi. (inna llaha kana 'ala kulli shay'in shahida) – Allah Mahalarci ne a kan kõme –, yanã halartar ayyukan bãyi, bayyanarsu da ɓõyewarsu, kuma zai sãka musu a kansu.",
+   "backSentences": [
+    "There is no sin on women regarding not veiling from their fathers and their sons and their brothers and their brothers' sons and their sisters' sons and the believing women and the slaves whom they own;",
+    "because of the great need for them in service.",
+    "And fear Allah – O women – lest you transgress the limit He set for you, so that you show of your adornment what it is not for you to show, or leave the veil before one from whom you must veil.",
+    "(inna llaha kana 'ala kulli shay'in shahida) – Allah is Witness over everything –, He witnesses the deeds of the servants, their apparent and hidden, and He will recompense them for them."
+   ],
+   "backTranslation": "There is no sin on women regarding not veiling from their fathers and their sons and their brothers and their brothers' sons and their sisters' sons and the believing women and the slaves whom they own; because of the great need for them in service. And fear Allah – O women – lest you transgress the limit He set for you, so that you show of your adornment what it is not for you to show, or leave the veil before one from whom you must veil. (inna llaha kana 'ala kulli shay'in shahida) – Allah is Witness over everything –, He witnesses the deeds of the servants, their apparent and hidden, and He will recompense them for them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "33:55",
+     "ar": "إن الله كان على كل شيء شهيدًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:33:57",
    "ar": "إن الذين يؤذون الله بالشرك أو غيره من المعاصي، ويؤذون رسول الله بالأقوال أو الأفعال، أبعدهم الله وطردهم مِن كل خير في الدنيا والآخرة، وأعدَّ لهم في الآخرة عذابًا يذلهم ويهينهم.",
    "sentences": [
