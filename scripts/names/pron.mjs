@@ -426,8 +426,12 @@ const MLYM_SIGN = { a: ['', 'ാ'], i: ['ി', 'ീ'], u: ['ു', 'ൂ'] }
 const MLYM_CHILLU = { n: 'ൻ', r: 'ർ', l: 'ൽ' }
 export function mlym(ph) {
   let s = ''
-  for (const x of walk(ph)) {
+  const steps = walk(ph)
+  for (let i = 0; i < steps.length; i++) {
+    const x = steps[i]
     if (x.kind === 'sep') s += x.sep
+    // a doubled consonant that ends the word is written once («അൽ-ബർ»)
+    else if (x.kind === 'coda' && x.gem && steps[i + 1]?.end) continue
     else if (x.kind === 'v') s += MLYM_IND[x.v][+x.long]
     else if (x.c === 'ʾ' || x.c === 'ʿ') s += x.kind === 'cv' ? MLYM_IND[x.v][+x.long] : ''
     else if (x.kind === 'cv') s += MLYM[x.c] + MLYM_SIGN[x.v][+x.long]
