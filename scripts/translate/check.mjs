@@ -396,6 +396,16 @@ export const FOOTNOTE_MARK = /\[\d+\]/
  *  translator's own words in parentheses stay. A text with no mark is returned as it is. */
 export const shownMeaning = (t) => String(t ?? '').replace(/\s*\[\d+\]\s*(?=[،,.۔])/g, '').replace(/\s*\[\d+\]/g, '')
 
+/** Decision 160: a part of a human translation that carries footnote marks is accepted when the span has no mark in it
+ *  and does not stop at one (in the raw text the span is followed by a mark, the spaces before it aside): it says what the
+ *  ayah says there, and the mark refers to a footnote, not to the ayah's text. The whole of the shown form is accepted
+ *  as before (decision 74); a span cut right before a mark, or with a mark inside, is refused. */
+export function partOfMarked(raw, span) {
+  if (!span || FOOTNOTE_MARK.test(span)) return false
+  for (let at = raw.indexOf(span); at >= 0; at = raw.indexOf(span, at + 1)) if (!/^\s*\[\d+\]/.test(raw.slice(at + span.length))) return true
+  return false
+}
+
 /** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
  *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
  *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
@@ -768,7 +778,7 @@ export async function checkMuyassarRow(row, lang, ctx) {
       const raw = meaning(lang, q)
       const shown = shownMeaning(raw)
       if (FOOTNOTE_MARK.test(q.text)) err(`the human translation of ${q.ref} keeps a footnote mark «[n]»: it is quoted as the app shows it, the mark off (decision 74)`)
-      else if (FOOTNOTE_MARK.test(raw) && q.text !== shown) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
+      else if (FOOTNOTE_MARK.test(raw) && q.text !== shown && !partOfMarked(raw, q.text)) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
       else if (!shown.includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
     }
   }
