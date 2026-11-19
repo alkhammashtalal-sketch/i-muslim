@@ -17314,7 +17314,13 @@
       "fixed": true,
       "note": "item: «ومشيئته» belongs with «لقدرته» (yielded to His power and will), and «مواد وعناصر العالم» is the subject of «دانت»; the draft made His will a third thing in a list («và ý muốn của Ngài, các vật liệu …»)"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "No ayah or hadith run in the Arabic (sharh-runs lists none), so no quote is right. Our Vietnamese follows the scholar's third person, names no 'I' or 'We'. Opus's reading is faithful: «ومشيئته» goes with «لقدرته» and «مواد وعناصر» is the subject of «دانت». «hay nói cách khác» for «أو» is a light gloss, not added meaning. The back is fair."
+     }
     },
     {
      "id": "name-54.deep.5",
@@ -26132,7 +26138,13 @@
       "fixed": true,
       "note": "item: «vậy còn các bầy tôi thì: «…»» doubled the first 16:53 clause (as 14.deep.3); and «Ngài là Đấng mà: «…», họ quay về, và …» left «họ quay về» hanging; the colon now leads the scholar's «يرجعون، وبه يتضرعون». The second span carries «khóc than cầu cứu» (تجأرون) where the scholar says «يرجعون»; his «وبه يتضرعون» says the same imploring, so it adds no other meaning"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans are verbatim from Rowwad vietnamese_rwwad 1.0.9, 16:53, in data/processed/meanings.jsonl: «Mọi ân huệ … do Allah ban cho» for «ما بالعباد من نعمة فمنه», and «khi nghịch cảnh … với Ngài» for «إذا مسهم الضر فإليه». We translate no run ourselves; «Al-Jawād là Đấng đã bao trùm …», «nên», «họ quay về với Ngài và khẩn cầu nơi Ngài» are the scholar's own words in third person. Caveat, accepted: the second span says «khóc than cầu cứu» (تجأرون) where the scholar has «يرجعون»; his «وبه يتضرعون» carries the same imploring, so nothing is added. The back is fair."
+     }
     },
     {
      "id": "name-83.deep.3",
