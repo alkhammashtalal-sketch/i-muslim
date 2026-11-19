@@ -1391,6 +1391,373 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:37",
+   "ar": "فاستجاب الله دعاءها وقبل منها نَذْرها أحسن قَبول، وتولَّى ابنتها مريم بالرعاية فأنبتها نباتًا حسنًا، ويسَّر الله لها زكريا عليه السلام كافلا فأسكنها في مكان عبادته، وكان كلَّما دخل عليها هذا المكان وجد عندها رزقًا هنيئًا معدّاً قال: يا مريم من أين لكِ هذا الرزق الطيب؟ قالت: هو رزق من عند الله. إن الله -بفضله- يرزق مَن يشاء مِن خلقه بغير حساب.",
+   "sentences": [
+    "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini dia mendapati di sisinya rezeki yang lazat yang telah tersedia, dia berkata: wahai Maryam, dari manakah engkau memperoleh rezeki yang baik ini?",
+    "Maryam menjawab: ia rezeki daripada sisi Allah.",
+    "Sesungguhnya Allah – dengan kurnia-Nya – memberi rezeki kepada sesiapa yang Dia kehendaki daripada makhluk-Nya tanpa hisab."
+   ],
+   "text": "Maka Allah memperkenankan doanya dan menerima nazarnya dengan penerimaan yang sebaik-baiknya, dan menguruskan puterinya Maryam dengan penjagaan lalu menumbuhkannya dengan pertumbuhan yang baik, dan Allah memudahkan baginya Zakaria alaihissalam sebagai penjaga lalu dia menempatkannya di tempat ibadatnya, dan setiap kali dia masuk menemuinya di tempat ini dia mendapati di sisinya rezeki yang lazat yang telah tersedia, dia berkata: wahai Maryam, dari manakah engkau memperoleh rezeki yang baik ini? Maryam menjawab: ia rezeki daripada sisi Allah. Sesungguhnya Allah – dengan kurnia-Nya – memberi rezeki kepada sesiapa yang Dia kehendaki daripada makhluk-Nya tanpa hisab.",
+   "backSentences": [
+    "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place he found with her pleasant provision ready, he said: O Maryam, from where do you get this good provision?",
+    "Maryam replied: it is provision from Allah.",
+    "Indeed Allah – by His bounty – provides for whom He wills of His creation without reckoning."
+   ],
+   "backTranslation": "So Allah answered her prayer and accepted her vow in the best acceptance, and took her daughter Maryam in care and made her grow in a good growth, and Allah made it easy for her that Zechariah, peace be upon him, be her guardian and he lodged her in his place of worship, and whenever he entered upon her in this place he found with her pleasant provision ready, he said: O Maryam, from where do you get this good provision? Maryam replied: it is provision from Allah. Indeed Allah – by His bounty – provides for whom He wills of His creation without reckoning.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as"
+   ],
+   "hadithExceptions": [
+    {
+     "run": "من أين لك هذا",
+     "reason": "Zechariah's question to Maryam in the Muyassar's own words (the ayah's «أنى لك هذا»); an ordinary phrase found in a hadith by coincidence, not the Prophet's wording quoted"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:38",
+   "ar": "عندما رأى زكريا ما أكرم الله به مريم مِن رزقه وفضله توجه إلى ربه قائلا يا ربِّ أعطني من عندك ولدًا صالحًا مباركًا، إنك سميع الدعاء لمن دعاك.",
+   "sentences": [
+    "Apabila Zakaria melihat apa yang Allah muliakan Maryam dengannya daripada rezeki dan kurnia-Nya, dia menghadap kepada Tuhannya sambil berkata: wahai Tuhanku, kurniakanlah kepadaku daripada sisi-Mu seorang anak yang soleh lagi diberkati, sesungguhnya Engkau Maha Mendengar doa orang yang berdoa kepada-Mu."
+   ],
+   "text": "Apabila Zakaria melihat apa yang Allah muliakan Maryam dengannya daripada rezeki dan kurnia-Nya, dia menghadap kepada Tuhannya sambil berkata: wahai Tuhanku, kurniakanlah kepadaku daripada sisi-Mu seorang anak yang soleh lagi diberkati, sesungguhnya Engkau Maha Mendengar doa orang yang berdoa kepada-Mu.",
+   "backSentences": [
+    "When Zechariah saw what Allah honoured Maryam with of His provision and bounty, he turned to his Lord saying: my Lord, grant me from Yourself a righteous, blessed child, indeed You are the Hearer of the supplication of whoever supplicates to You."
+   ],
+   "backTranslation": "When Zechariah saw what Allah honoured Maryam with of His provision and bounty, he turned to his Lord saying: my Lord, grant me from Yourself a righteous, blessed child, indeed You are the Hearer of the supplication of whoever supplicates to You.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:39",
+   "ar": "فنادته الملائكة وهو واقف بين يدي الله في مكان صلاته يدعوه: أن الله يخبرك بخبر يسرُّك، وهو أنك سترزق بولد اسمه يحيى، يُصَدِّق بكلمة من الله -وهو عيسى ابن مريم عليه السلام-، ويكون يحيى سيدًا في قومه، له المكانة والمنزلة العالية، وحصورًا لا يأتي الذنوب والشهوات الضارة، ويكون نبيّاً من الصالحين الذين بلغوا في الصَّلاح ذروته.",
+   "sentences": [
+    "Maka malaikat menyeru kepadanya ketika dia berdiri di hadapan Allah di tempat solatnya sambil berdoa kepada-Nya: bahawa Allah mengkhabarkan kepadamu satu khabar yang menggembirakanmu, iaitu bahawa engkau akan dikurniakan seorang anak bernama Yahya, yang membenarkan sebuah kalimah daripada Allah – iaitu Isa putera Maryam alaihissalam –, dan Yahya akan menjadi pemimpin dalam kaumnya, mempunyai kedudukan dan martabat yang tinggi, dan seorang yang menahan diri yang tidak mendekati dosa dan syahwat yang memudaratkan, dan dia akan menjadi seorang nabi daripada orang-orang soleh yang telah mencapai puncak kesolehan."
+   ],
+   "text": "Maka malaikat menyeru kepadanya ketika dia berdiri di hadapan Allah di tempat solatnya sambil berdoa kepada-Nya: bahawa Allah mengkhabarkan kepadamu satu khabar yang menggembirakanmu, iaitu bahawa engkau akan dikurniakan seorang anak bernama Yahya, yang membenarkan sebuah kalimah daripada Allah – iaitu Isa putera Maryam alaihissalam –, dan Yahya akan menjadi pemimpin dalam kaumnya, mempunyai kedudukan dan martabat yang tinggi, dan seorang yang menahan diri yang tidak mendekati dosa dan syahwat yang memudaratkan, dan dia akan menjadi seorang nabi daripada orang-orang soleh yang telah mencapai puncak kesolehan.",
+   "backSentences": [
+    "So the angels called out to him while he stood before Allah in his place of prayer supplicating to Him: that Allah gives you news that pleases you, namely that you will be granted a son named Yahya, who confirms a word from Allah – that is Jesus son of Maryam, peace be upon him –, and Yahya will be a leader among his people, with high standing and rank, and one who restrains himself, not approaching sins and harmful desires, and he will be a prophet from among the righteous who reached the peak of righteousness."
+   ],
+   "backTranslation": "So the angels called out to him while he stood before Allah in his place of prayer supplicating to Him: that Allah gives you news that pleases you, namely that you will be granted a son named Yahya, who confirms a word from Allah – that is Jesus son of Maryam, peace be upon him –, and Yahya will be a leader among his people, with high standing and rank, and one who restrains himself, not approaching sins and harmful desires, and he will be a prophet from among the righteous who reached the peak of righteousness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:40",
+   "ar": "قال زكريا فرحًا متعجبًا: ربِّ أنَّى يكون لي غلام مع أن الشيخوخة قد بلغت مني مبلغها، وامرأتي عقيم لا تلد؟ قال: كذلك يفعل الله ما يشاء من الأفعال العجيبة المخالفة للعادة.",
+   "sentences": [
+    "Zakaria berkata dengan gembira dan hairan: Tuhanku, bagaimanakah aku akan mendapat seorang anak lelaki sedangkan usia tua telah sampai kepadaku di tahapnya, dan isteriku mandul tidak melahirkan anak?",
+    "Dia berkata: demikianlah Allah melakukan apa yang Dia kehendaki daripada perbuatan yang menakjubkan yang bertentangan dengan kebiasaan."
+   ],
+   "text": "Zakaria berkata dengan gembira dan hairan: Tuhanku, bagaimanakah aku akan mendapat seorang anak lelaki sedangkan usia tua telah sampai kepadaku di tahapnya, dan isteriku mandul tidak melahirkan anak? Dia berkata: demikianlah Allah melakukan apa yang Dia kehendaki daripada perbuatan yang menakjubkan yang bertentangan dengan kebiasaan.",
+   "backSentences": [
+    "Zechariah said, joyful and astonished: my Lord, how shall I have a boy when old age has reached me to its limit, and my wife is barren and bears no children?",
+    "He said: thus Allah does what He wills of wondrous acts contrary to custom."
+   ],
+   "backTranslation": "Zechariah said, joyful and astonished: my Lord, how shall I have a boy when old age has reached me to its limit, and my wife is barren and bears no children? He said: thus Allah does what He wills of wondrous acts contrary to custom.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:41",
+   "ar": "قال زكريَّا: رب اجعل لي علامةً أستدلُّ بها على وجود الولد مني؛ ليحصل لي السرور والاستبشار، قال: علامتك التي طلبتها: ألا تستطيع التحدث إلى الناس ثلاثة أيام إلا بإشارة إليهم، مع أنك سويٌّ صحيح، وفي هذه المدة أكثِرْ من ذكر ربك، وصلِّ له أواخر النهار وأوائله.",
+   "sentences": [
+    "Zakaria berkata: Tuhanku, jadikanlah bagiku suatu tanda yang dengannya aku mengetahui adanya anak daripadaku;",
+    "supaya aku mendapat kegembiraan dan khabar baik, Dia berkata: tandamu yang engkau minta: engkau tidak dapat bercakap dengan manusia selama tiga hari melainkan dengan isyarat kepada mereka, sedangkan engkau sihat lagi sempurna, dan dalam tempoh ini perbanyakkanlah mengingati Tuhanmu, dan bersolatlah kepada-Nya pada penghujung siang dan awalnya."
+   ],
+   "text": "Zakaria berkata: Tuhanku, jadikanlah bagiku suatu tanda yang dengannya aku mengetahui adanya anak daripadaku; supaya aku mendapat kegembiraan dan khabar baik, Dia berkata: tandamu yang engkau minta: engkau tidak dapat bercakap dengan manusia selama tiga hari melainkan dengan isyarat kepada mereka, sedangkan engkau sihat lagi sempurna, dan dalam tempoh ini perbanyakkanlah mengingati Tuhanmu, dan bersolatlah kepada-Nya pada penghujung siang dan awalnya.",
+   "backSentences": [
+    "Zechariah said: my Lord, make for me a sign by which I know there will be a child from me;",
+    "so that I may have joy and glad tidings, He said: your sign that you asked for: you will not be able to speak to people for three days except by gesturing to them, though you are sound and healthy, and in this period remember your Lord much, and pray to Him at the end of the day and its beginning."
+   ],
+   "backTranslation": "Zechariah said: my Lord, make for me a sign by which I know there will be a child from me; so that I may have joy and glad tidings, He said: your sign that you asked for: you will not be able to speak to people for three days except by gesturing to them, though you are sound and healthy, and in this period remember your Lord much, and pray to Him at the end of the day and its beginning.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:42",
+   "ar": "واذكر -أيها الرسول- حين قالت الملائكة: يا مريم إن الله اختاركِ لطاعته وطهَّركِ من الأخلاق الرذيلة، واختاركِ على نساء العالمين في زمانك.",
+   "sentences": [
+    "Dan ingatlah – wahai Rasul – ketika (qalati l-mala'ikatu ya maryamu inna llaha) – malaikat berkata: wahai Maryam, sesungguhnya Allah – telah memilihmu untuk ketaatan kepada-Nya dan mensucikanmu daripada akhlak-akhlak yang hina, dan memilihmu atas wanita-wanita sedunia pada zamanmu."
+   ],
+   "text": "Dan ingatlah – wahai Rasul – ketika (qalati l-mala'ikatu ya maryamu inna llaha) – malaikat berkata: wahai Maryam, sesungguhnya Allah – telah memilihmu untuk ketaatan kepada-Nya dan mensucikanmu daripada akhlak-akhlak yang hina, dan memilihmu atas wanita-wanita sedunia pada zamanmu.",
+   "backSentences": [
+    "And remember – O Messenger – when (qalati l-mala'ikatu ya maryamu inna llaha) – the angels said: O Maryam, indeed Allah – chose you for obedience to Him and purified you from base character, and chose you above the women of the worlds in your time."
+   ],
+   "backTranslation": "And remember – O Messenger – when (qalati l-mala'ikatu ya maryamu inna llaha) – the angels said: O Maryam, indeed Allah – chose you for obedience to Him and purified you from base character, and chose you above the women of the worlds in your time.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:42",
+     "ar": "قالت الملائكة: يا مريم إن الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:43",
+   "ar": "يا مريم داومي على الطاعة لربك، وقومي في خشوع وتواضع، واسجدي واركعي مع الراكعين؛ شكرًا لله على ما أولاكِ من نعمه.",
+   "sentences": [
+    "Wahai Maryam, tetaplah dalam ketaatan kepada Tuhanmu, dan berdirilah dengan khusyuk dan merendah diri, dan sujudlah dan rukuklah bersama orang-orang yang rukuk;",
+    "sebagai tanda syukur kepada Allah atas nikmat-nikmat yang Dia anugerahkan kepadamu."
+   ],
+   "text": "Wahai Maryam, tetaplah dalam ketaatan kepada Tuhanmu, dan berdirilah dengan khusyuk dan merendah diri, dan sujudlah dan rukuklah bersama orang-orang yang rukuk; sebagai tanda syukur kepada Allah atas nikmat-nikmat yang Dia anugerahkan kepadamu.",
+   "backSentences": [
+    "O Maryam, persist in obedience to your Lord, and stand in humility and lowliness, and prostrate and bow with those who bow;",
+    "in gratitude to Allah for the favours He bestowed upon you."
+   ],
+   "backTranslation": "O Maryam, persist in obedience to your Lord, and stand in humility and lowliness, and prostrate and bow with those who bow; in gratitude to Allah for the favours He bestowed upon you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:44",
+   "ar": "ذلك الذي قصصناه عليك -أيها الرسول- من أخبار الغيب التي أوحاها الله إليك، إذ لم تكن معهم حين اختلفوا في كفالة مريم أيُّهم أحق بها وأولى، ووقع بينهم الخصام، فأجْرَوْا القرعة لإلقاء أقلامهم، ففاز زكريا عليه السلام بكفالتها.",
+   "sentences": [
+    "Itulah yang telah Kami ceritakan kepadamu – wahai Rasul – daripada khabar-khabar ghaib yang Allah wahyukan kepadamu, kerana engkau tidak bersama mereka ketika mereka berselisih tentang penjagaan Maryam, siapakah antara mereka yang lebih berhak dan lebih utama, dan berlaku pertengkaran antara mereka, lalu mereka mengadakan undian dengan melemparkan pena-pena mereka, maka Zakaria alaihissalam berjaya menjaganya."
+   ],
+   "text": "Itulah yang telah Kami ceritakan kepadamu – wahai Rasul – daripada khabar-khabar ghaib yang Allah wahyukan kepadamu, kerana engkau tidak bersama mereka ketika mereka berselisih tentang penjagaan Maryam, siapakah antara mereka yang lebih berhak dan lebih utama, dan berlaku pertengkaran antara mereka, lalu mereka mengadakan undian dengan melemparkan pena-pena mereka, maka Zakaria alaihissalam berjaya menjaganya.",
+   "backSentences": [
+    "That which We have related to you – O Messenger – of the unseen news that Allah revealed to you, for you were not with them when they disputed over the guardianship of Maryam, which of them was more entitled and more deserving, and quarrelling occurred among them, so they cast lots by throwing their pens, and Zechariah, peace be upon him, won her guardianship."
+   ],
+   "backTranslation": "That which We have related to you – O Messenger – of the unseen news that Allah revealed to you, for you were not with them when they disputed over the guardianship of Maryam, which of them was more entitled and more deserving, and quarrelling occurred among them, so they cast lots by throwing their pens, and Zechariah, peace be upon him, won her guardianship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:45",
+   "ar": "وما كنت - يا نبي الله - هناك حين قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ بولد يكون وجوده بكلمة من الله، أي يقول له: \"كن\"، فيكون، اسمه المسيح عيسى ابن مريم، له الجاه العظيم في الدنيا والآخرة، ومن المقربين عند الله يوم القيامة.",
+   "sentences": [
+    "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: \"Jadilah\", maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat."
+   ],
+   "text": "Dan engkau tidak berada di sana – wahai Nabi Allah – ketika (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – malaikat berkata: wahai Maryam, sesungguhnya Allah memberi khabar gembira kepadamu – dengan seorang anak yang kewujudannya dengan satu kalimah daripada Allah, iaitu Dia berfirman kepadanya: \"Jadilah\", maka jadilah dia, namanya al-Masih Isa ibni Maryam, yang mempunyai kedudukan yang agung di dunia dan akhirat, dan termasuk golongan yang didekatkan di sisi Allah pada Hari Kiamat.",
+   "backSentences": [
+    "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: \"Be\", and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection."
+   ],
+   "backTranslation": "And you were not there – O Prophet of Allah – when (qalati l-mala'ikatu ya maryamu inna llaha yubashshiruki) – the angels said: O Maryam, indeed Allah gives you glad tidings – of a son whose coming to be is by a word from Allah, that is He says to it: \"Be\", and it is, his name is al-Masih Isa ibn Maryam, who has great standing in the world and the hereafter, and is among those brought near with Allah on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.isa",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "3:45",
+     "ar": "قالت الملائكة: يا مريم إن الله يُبَشِّرْكِ"
+    }
+   ],
+   "hadithExceptions": [
+    {
+     "run": "عند الله يوم القيامة",
+     "reason": "the Muyassar's own closing phrase («with Allah on the Day of Resurrection»), ordinary Arabic found in a hadith by coincidence, not the Prophet's wording quoted"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:46",
+   "ar": "ويكلم الناس في المهد بعد ولادته، وكذلك يكلمهم في حال كهولته بما أوحاه الله إليه. وهذا تكليم النبوَّة والدعوة والإرشاد، وهو معدود من أهل الصلاح والفضل في قوله وعمله.",
+   "sentences": [
+    "Dan dia akan berbicara kepada manusia semasa dalam buaian selepas kelahirannya, dan demikian juga dia akan berbicara kepada mereka ketika dewasa dengan apa yang Allah wahyukan kepadanya.",
+    "Dan ini ialah percakapan kenabian, dakwah dan bimbingan, dan dia dikira termasuk golongan yang soleh lagi berkelebihan dalam perkataan dan perbuatannya."
+   ],
+   "text": "Dan dia akan berbicara kepada manusia semasa dalam buaian selepas kelahirannya, dan demikian juga dia akan berbicara kepada mereka ketika dewasa dengan apa yang Allah wahyukan kepadanya. Dan ini ialah percakapan kenabian, dakwah dan bimbingan, dan dia dikira termasuk golongan yang soleh lagi berkelebihan dalam perkataan dan perbuatannya.",
+   "backSentences": [
+    "And he will speak to people in the cradle after his birth, and likewise he will speak to them in his maturity with what Allah revealed to him.",
+    "And this is the speech of prophethood, calling and guidance, and he is counted among the righteous and virtuous in his words and deeds."
+   ],
+   "backTranslation": "And he will speak to people in the cradle after his birth, and likewise he will speak to them in his maturity with what Allah revealed to him. And this is the speech of prophethood, calling and guidance, and he is counted among the righteous and virtuous in his words and deeds.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:47",
+   "ar": "قالت مريم متعجبة من هذا الأمر: أنَّى يكون لي ولد وأنا لست بذات زوج ولا بَغِيٍّ؟ قال لها المَلَك: هذا الذي يحدث لكِ ليس بمستبعد على الإله القادر، الذي يوجِد ما يشاء من العدم، فإذا أراد إيجاد شيء فإنما يقول له: \"كُن\" فيكون.",
+   "sentences": [
+    "Maryam berkata dengan hairan akan perkara ini: bagaimanakah aku akan mempunyai anak sedangkan aku tidak mempunyai suami dan bukan pula seorang perempuan jalang?",
+    "Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: \"Jadilah\", lalu jadilah ia."
+   ],
+   "text": "Maryam berkata dengan hairan akan perkara ini: bagaimanakah aku akan mempunyai anak sedangkan aku tidak mempunyai suami dan bukan pula seorang perempuan jalang? Malaikat berkata kepadanya: apa yang berlaku kepadamu ini bukanlah sesuatu yang jauh bagi Tuhan Yang Maha Berkuasa, yang mengadakan apa yang Dia kehendaki daripada tiada, maka apabila Dia mahu mengadakan sesuatu, Dia hanya berfirman kepadanya: \"Jadilah\", lalu jadilah ia.",
+   "backSentences": [
+    "Maryam said, astonished at this matter: how shall I have a child when I have no husband and am not unchaste?",
+    "The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: \"Be\", and it is."
+   ],
+   "backTranslation": "Maryam said, astonished at this matter: how shall I have a child when I have no husband and am not unchaste? The angel said to her: what happens to you is not far-fetched for the Almighty God, who brings into being what He wills from nothing, so when He wants to bring something into being, He only says to it: \"Be\", and it is.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:48",
+   "ar": "ويعلمه الكتابة، والسداد في القول والفعل، والتوراة التي أوحاها الله إلى موسى عليه السلام، والإنجيل الذي أنزل الله عليه.",
+   "sentences": [
+    "Dan Dia mengajarnya tulisan, dan ketepatan dalam perkataan dan perbuatan, dan Taurat yang Allah wahyukan kepada Musa alaihissalam, dan Injil yang Allah turunkan kepadanya."
+   ],
+   "text": "Dan Dia mengajarnya tulisan, dan ketepatan dalam perkataan dan perbuatan, dan Taurat yang Allah wahyukan kepada Musa alaihissalam, dan Injil yang Allah turunkan kepadanya.",
+   "backSentences": [
+    "And He teaches him writing, and soundness in word and deed, and the Torah that Allah revealed to Moses, peace be upon him, and the Gospel that Allah sent down to him."
+   ],
+   "backTranslation": "And He teaches him writing, and soundness in word and deed, and the Torah that Allah revealed to Moses, peace be upon him, and the Gospel that Allah sent down to him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:49",
+   "ar": "ويجعله رسولا إلى بني إسرائيل، ويقول لهم: إني قد جئتكم بعلامة من ربكم تدلُّ على أني مرسل من الله، وهي أني أصنع لكم من الطين مثل شكل الطير، فأنفخ فيه فيكون طيرًا حقيقيا بإذن الله، وأَشفي مَن وُلِد أعمى، ومَن به برص، وأُحيي من كان ميتًا بإذن الله، وأخبركم بما تأكلون وتدَّخرون في بيوتكم من طعامكم. إن في هذه الأمور العظيمة التي ليست في قدرة البشر لدليلا على أني نبي الله ورسوله، إن كنتم مصدِّقين حجج الله وآياته، مقرِّين بتوحيده.",
+   "sentences": [
+    "Dan Dia menjadikannya seorang rasul kepada Bani Israel, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat seperti bentuk burung, lalu aku meniupnya maka ia menjadi burung yang sebenar dengan izin Allah, dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu.",
+    "Sesungguhnya dalam perkara-perkara besar ini yang bukan dalam kemampuan manusia terdapat bukti bahawa aku nabi Allah dan Rasul-Nya, jika kamu membenarkan hujah-hujah Allah dan ayat-ayat-Nya, mengakui keesaan-Nya."
+   ],
+   "text": "Dan Dia menjadikannya seorang rasul kepada Bani Israel, dan dia berkata kepada mereka: sesungguhnya aku telah datang kepada kamu dengan satu tanda daripada Tuhan kamu yang menunjukkan bahawa aku diutus oleh Allah, iaitu aku membuat untuk kamu daripada tanah liat seperti bentuk burung, lalu aku meniupnya maka ia menjadi burung yang sebenar dengan izin Allah, dan aku menyembuhkan orang yang dilahirkan buta dan orang yang berpenyakit sopak, dan aku menghidupkan orang yang telah mati dengan izin Allah, dan aku memberitahu kamu apa yang kamu makan dan simpan di rumah-rumah kamu daripada makanan kamu. Sesungguhnya dalam perkara-perkara besar ini yang bukan dalam kemampuan manusia terdapat bukti bahawa aku nabi Allah dan Rasul-Nya, jika kamu membenarkan hujah-hujah Allah dan ayat-ayat-Nya, mengakui keesaan-Nya.",
+   "backSentences": [
+    "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay the likeness of a bird, then I breathe into it and it becomes a real bird by Allah's permission, and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food.",
+    "Indeed in these great matters that are not within human power is proof that I am Allah's prophet and His messenger, if you believe Allah's proofs and His verses, acknowledging His oneness."
+   ],
+   "backTranslation": "And He makes him a messenger to the Children of Israel, and he says to them: I have come to you with a sign from your Lord showing that I am sent by Allah, namely that I make for you from clay the likeness of a bird, then I breathe into it and it becomes a real bird by Allah's permission, and I heal the one born blind and the leper, and I bring to life the one who was dead by Allah's permission, and I tell you what you eat and store in your houses of your food. Indeed in these great matters that are not within human power is proof that I am Allah's prophet and His messenger, if you believe Allah's proofs and His verses, acknowledging His oneness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:50",
+   "ar": "وجئتكم مصدقًا بما في التوراة، ولأحلَّ لكم بوحي من الله بعض ما حرَّمه الله عليكم تخفيفًا من الله ورحمة، وجئتكم بحجة من ربكم على صدق ما أقول لكم، فاتقوا الله ولا تخالفوا أمره، وأطيعوني فيما أبلغكم به عن الله.",
+   "sentences": [
+    "Dan aku datang membenarkan apa yang ada dalam Taurat, dan supaya aku menghalalkan bagi kamu dengan wahyu daripada Allah sebahagian apa yang Allah haramkan ke atas kamu sebagai keringanan daripada Allah dan rahmat, dan aku datang kepada kamu dengan hujah daripada Tuhan kamu atas kebenaran apa yang aku katakan kepada kamu, maka bertakwalah kepada Allah dan jangan menyalahi perintah-Nya, dan taatlah kepadaku dalam apa yang aku sampaikan kepada kamu daripada Allah."
+   ],
+   "text": "Dan aku datang membenarkan apa yang ada dalam Taurat, dan supaya aku menghalalkan bagi kamu dengan wahyu daripada Allah sebahagian apa yang Allah haramkan ke atas kamu sebagai keringanan daripada Allah dan rahmat, dan aku datang kepada kamu dengan hujah daripada Tuhan kamu atas kebenaran apa yang aku katakan kepada kamu, maka bertakwalah kepada Allah dan jangan menyalahi perintah-Nya, dan taatlah kepadaku dalam apa yang aku sampaikan kepada kamu daripada Allah.",
+   "backSentences": [
+    "And I have come confirming what is in the Torah, and to make lawful for you by revelation from Allah some of what Allah forbade you as a lightening and mercy from Allah, and I have come to you with a proof from your Lord of the truth of what I say to you, so fear Allah and do not oppose His command, and obey me in what I convey to you from Allah."
+   ],
+   "backTranslation": "And I have come confirming what is in the Torah, and to make lawful for you by revelation from Allah some of what Allah forbade you as a lightening and mercy from Allah, and I have come to you with a proof from your Lord of the truth of what I say to you, so fear Allah and do not oppose His command, and obey me in what I convey to you from Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:51",
+   "ar": "إن الله الذي أدعوكم إليه هو وحده ربي وربكم فاعبدوه، فأنا وأنتم سواء في العبودية والخضوع له، وهذا هو الطريق الذي لا اعوجاج فيه.",
+   "sentences": [
+    "Sesungguhnya Allah yang aku seru kamu kepada-Nya, Dialah semata-mata Tuhanku dan Tuhan kamu, maka sembahlah Dia; aku dan kamu sama sahaja dalam penghambaan dan ketundukan kepada-Nya, dan inilah jalan yang tiada kebengkokan padanya."
+   ],
+   "text": "Sesungguhnya Allah yang aku seru kamu kepada-Nya, Dialah semata-mata Tuhanku dan Tuhan kamu, maka sembahlah Dia; aku dan kamu sama sahaja dalam penghambaan dan ketundukan kepada-Nya, dan inilah jalan yang tiada kebengkokan padanya.",
+   "backSentences": [
+    "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him, and this is the way in which there is no crookedness."
+   ],
+   "backTranslation": "Indeed Allah, to whom I call you, He alone is my Lord and your Lord, so worship Him; I and you are equal in servitude and submission to Him, and this is the way in which there is no crookedness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:52",
+   "ar": "فلما استشعر عيسى منهم التصميم على الكفر نادى في أصحابه الخُلَّص: مَن يكون معي في نصرة دين الله؟ قال أصفياء عيسى: نحن أنصار دين الله والداعون إليه، صدَّقنا بالله واتبعناك، واشهد أنت يا عيسى بأنا مستسلمون لله بالتوحيد والطاعة.",
+   "sentences": [
+    "Maka apabila Isa merasai daripada mereka tekad untuk kekal dalam kekufuran, dia menyeru para sahabatnya yang ikhlas: siapakah yang akan bersamaku dalam membela agama Allah?",
+    "Pengikut-pengikut pilihan Isa berkata: kami penolong agama Allah dan penyeru kepadanya, kami telah membenarkan Allah dan mengikutimu, dan saksikanlah wahai Isa bahawa kami berserah diri kepada Allah dengan tauhid dan ketaatan."
+   ],
+   "text": "Maka apabila Isa merasai daripada mereka tekad untuk kekal dalam kekufuran, dia menyeru para sahabatnya yang ikhlas: siapakah yang akan bersamaku dalam membela agama Allah? Pengikut-pengikut pilihan Isa berkata: kami penolong agama Allah dan penyeru kepadanya, kami telah membenarkan Allah dan mengikutimu, dan saksikanlah wahai Isa bahawa kami berserah diri kepada Allah dengan tauhid dan ketaatan.",
+   "backSentences": [
+    "So when Jesus sensed from them a determination in disbelief, he called to his sincere companions: who will be with me in supporting Allah's religion?",
+    "The chosen followers of Jesus said: we are the helpers of Allah's religion and those who call to it, we have believed in Allah and followed you, and bear witness, O Jesus, that we submit to Allah in monotheism and obedience."
+   ],
+   "backTranslation": "So when Jesus sensed from them a determination in disbelief, he called to his sincere companions: who will be with me in supporting Allah's religion? The chosen followers of Jesus said: we are the helpers of Allah's religion and those who call to it, we have believed in Allah and followed you, and bear witness, O Jesus, that we submit to Allah in monotheism and obedience.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:53",
    "ar": "ربنا صدَّقنا بما أنزلت من الإنجيل، واتبعنا رسولك عيسى عليه السلام، فاجعلنا ممن شهدوا لك بالوحدانية ولأنبيائك بالرسالة، وهم أمة محمد صلى الله عليه وسلم الذين يشهدون للرسل بأنهم بلَّغوا أممهم.",
    "sentences": [
@@ -1407,6 +1774,144 @@
     "m.rabb",
     "m.rasul",
     "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:54",
+   "ar": "ومكر الذين كفروا من بني إسرائيل بعيسى عليه السلام، بأن وكَّلوا به من يقتله غِيْلة، فألقى الله شَبَه عيسى على رجل دلَّهم عليه فأمسكوا به، وقتلوه وصلبوه ظناً منهم أنه عيسى عليه السلام، والله خير الماكرين. وفي هذا إثبات صفة المكر لله -تعالى- على ما يليق بجلاله وكماله؛ لأنه مكر بحق، وفي مقابلة مكر الماكرين.",
+   "sentences": [
+    "Dan orang-orang yang kafir daripada Bani Israel membuat tipu daya terhadap Isa alaihissalam, dengan melantik orang untuk membunuhnya secara senyap, lalu Allah meletakkan rupa Isa pada seorang lelaki yang menunjukkan mereka kepadanya, maka mereka menangkapnya, dan membunuhnya serta menyalibnya kerana menyangka dia ialah Isa alaihissalam, dan Allah sebaik-baik pembalas tipu daya.",
+    "Dan dalam ini terdapat penetapan sifat tipu daya (makar) bagi Allah – Taala – sebagaimana yang layak dengan keagungan dan kesempurnaan-Nya;",
+    "kerana ia tipu daya yang benar, sebagai balasan terhadap tipu daya orang-orang yang membuat tipu daya."
+   ],
+   "text": "Dan orang-orang yang kafir daripada Bani Israel membuat tipu daya terhadap Isa alaihissalam, dengan melantik orang untuk membunuhnya secara senyap, lalu Allah meletakkan rupa Isa pada seorang lelaki yang menunjukkan mereka kepadanya, maka mereka menangkapnya, dan membunuhnya serta menyalibnya kerana menyangka dia ialah Isa alaihissalam, dan Allah sebaik-baik pembalas tipu daya. Dan dalam ini terdapat penetapan sifat tipu daya (makar) bagi Allah – Taala – sebagaimana yang layak dengan keagungan dan kesempurnaan-Nya; kerana ia tipu daya yang benar, sebagai balasan terhadap tipu daya orang-orang yang membuat tipu daya.",
+   "backSentences": [
+    "And those who disbelieved among the Children of Israel plotted against Jesus, peace be upon him, by appointing someone to kill him by stealth, so Allah cast Jesus's likeness upon a man who guided them to him, so they seized him, and killed him and crucified him thinking he was Jesus, peace be upon him, and Allah is the best of plotters.",
+    "And in this is an affirmation of the attribute of plotting (makr) for Allah – the Exalted – as befits His majesty and perfection;",
+    "because it is a righteous plot, in response to the plot of the plotters."
+   ],
+   "backTranslation": "And those who disbelieved among the Children of Israel plotted against Jesus, peace be upon him, by appointing someone to kill him by stealth, so Allah cast Jesus's likeness upon a man who guided them to him, so they seized him, and killed him and crucified him thinking he was Jesus, peace be upon him, and Allah is the best of plotters. And in this is an affirmation of the attribute of plotting (makr) for Allah – the Exalted – as befits His majesty and perfection; because it is a righteous plot, in response to the plot of the plotters.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:55",
+   "ar": "ومكر الله بهم حين قال الله لعيسى: إني قابضك من الأرض من غير أن ينالك سوء، ورافعك إليَّ ببدنك وروحك، ومخلصك من الذين كفروا بك، وجاعل الذين اتبعوك أي على دينك وما جئت به عن الله من الدين والبشارة بمحمد صلى الله عليه وسلم وآمَنوا بمحمد صلى الله عليه وسلم، بعد بعثته، والتزموا شريعته ظاهرين على الذين جحدوا نبوتك إلى يوم القيامة، ثم إليّ مصيركم جميعًا يوم الحساب، فأفصِل بينكم فيما كنتم فيه تختلفون من أمر عيسى عليه السلام.",
+   "sentences": [
+    "Dan Allah membalas tipu daya mereka apabila Allah berfirman kepada Isa: sesungguhnya Aku akan mengambilmu dari bumi tanpa engkau ditimpa sebarang keburukan, dan mengangkatmu kepada-Ku dengan jasad dan rohmu, dan menyelamatkanmu daripada orang-orang yang kufur kepadamu, dan menjadikan orang-orang yang mengikutimu iaitu yang berada di atas agamamu dan apa yang engkau bawa daripada Allah berupa agama dan khabar gembira tentang Muhammad ﷺ dan beriman kepada Muhammad ﷺ selepas pengutusannya, dan berpegang kepada syariatnya, menang ke atas orang-orang yang mengingkari kenabianmu hingga Hari Kiamat, kemudian kepada-Ku tempat kembali kamu semua pada Hari Hisab, lalu Aku memutuskan antara kamu dalam apa yang kamu berselisih padanya tentang urusan Isa alaihissalam."
+   ],
+   "text": "Dan Allah membalas tipu daya mereka apabila Allah berfirman kepada Isa: sesungguhnya Aku akan mengambilmu dari bumi tanpa engkau ditimpa sebarang keburukan, dan mengangkatmu kepada-Ku dengan jasad dan rohmu, dan menyelamatkanmu daripada orang-orang yang kufur kepadamu, dan menjadikan orang-orang yang mengikutimu iaitu yang berada di atas agamamu dan apa yang engkau bawa daripada Allah berupa agama dan khabar gembira tentang Muhammad ﷺ dan beriman kepada Muhammad ﷺ selepas pengutusannya, dan berpegang kepada syariatnya, menang ke atas orang-orang yang mengingkari kenabianmu hingga Hari Kiamat, kemudian kepada-Ku tempat kembali kamu semua pada Hari Hisab, lalu Aku memutuskan antara kamu dalam apa yang kamu berselisih padanya tentang urusan Isa alaihissalam.",
+   "backSentences": [
+    "And Allah repaid their plotting when Allah said to Jesus: I will take you from the earth without any harm reaching you, and raise you to Me with your body and soul, and deliver you from those who disbelieved in you, and make those who follow you, that is, who are on your religion and what you brought from Allah of religion and the good news of Muhammad ﷺ and believe in Muhammad ﷺ after his mission, and hold to his law, prevail over those who denied your prophethood until the Day of Resurrection, then to Me is the return of you all on the Day of Reckoning, and I will judge between you in what you differed over concerning Jesus, peace be upon him."
+   ],
+   "backTranslation": "And Allah repaid their plotting when Allah said to Jesus: I will take you from the earth without any harm reaching you, and raise you to Me with your body and soul, and deliver you from those who disbelieved in you, and make those who follow you, that is, who are on your religion and what you brought from Allah of religion and the good news of Muhammad ﷺ and believe in Muhammad ﷺ after his mission, and hold to his law, prevail over those who denied your prophethood until the Day of Resurrection, then to Me is the return of you all on the Day of Reckoning, and I will judge between you in what you differed over concerning Jesus, peace be upon him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.hisab",
+    "m.isa",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:56",
+   "ar": "فأمَّا الذين كفروا بالمسيح من اليهود أو غَلَوا فيه من النصارى، فأعذبهم عذابًا شديدًا في الدنيا: بالقتل وسلْبِ الأموال وإزالة الملك، وفي الآخرة بالنار، وما لهم مِن ناصر ينصرهم ويدفع عنهم عذاب الله.",
+   "sentences": [
+    "Adapun orang-orang yang kufur terhadap al-Masih daripada kalangan Yahudi, atau yang berlebih-lebihan tentangnya daripada kalangan Nasrani, maka Aku akan mengazab mereka dengan azab yang berat di dunia: dengan pembunuhan, perampasan harta dan hilangnya kerajaan, dan di akhirat dengan neraka, dan mereka tidak mempunyai penolong yang menolong mereka dan menahan azab Allah daripada mereka."
+   ],
+   "text": "Adapun orang-orang yang kufur terhadap al-Masih daripada kalangan Yahudi, atau yang berlebih-lebihan tentangnya daripada kalangan Nasrani, maka Aku akan mengazab mereka dengan azab yang berat di dunia: dengan pembunuhan, perampasan harta dan hilangnya kerajaan, dan di akhirat dengan neraka, dan mereka tidak mempunyai penolong yang menolong mereka dan menahan azab Allah daripada mereka.",
+   "backSentences": [
+    "As for those who disbelieved in the Messiah among the Jews, or exaggerated about him among the Christians, I will punish them with a severe punishment in the world: by killing, seizure of wealth and loss of kingdom, and in the hereafter by the Fire, and they have no helper to help them and ward off Allah's punishment from them."
+   ],
+   "backTranslation": "As for those who disbelieved in the Messiah among the Jews, or exaggerated about him among the Christians, I will punish them with a severe punishment in the world: by killing, seizure of wealth and loss of kingdom, and in the hereafter by the Fire, and they have no helper to help them and ward off Allah's punishment from them.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:57",
+   "ar": "وأما الذين آمنوا بالله ورسله وعملوا الأعمال الصالحة، فيعطيهم الله ثواب أعمالهم كاملا غير منقوص. والله لا يحب الظالمين بالشرك والكفر.",
+   "sentences": [
+    "Dan adapun orang-orang yang beriman kepada Allah dan rasul-rasul-Nya serta melakukan amalan-amalan soleh, maka Allah memberi mereka pahala amalan mereka dengan sempurna tanpa dikurangkan.",
+    "Dan Allah tidak mencintai orang-orang yang zalim dengan syirik dan kufur."
+   ],
+   "text": "Dan adapun orang-orang yang beriman kepada Allah dan rasul-rasul-Nya serta melakukan amalan-amalan soleh, maka Allah memberi mereka pahala amalan mereka dengan sempurna tanpa dikurangkan. Dan Allah tidak mencintai orang-orang yang zalim dengan syirik dan kufur.",
+   "backSentences": [
+    "And as for those who believed in Allah and His messengers and did righteous deeds, Allah gives them the reward of their deeds in full without diminution.",
+    "And Allah does not love the wrongdoers through shirk and disbelief."
+   ],
+   "backTranslation": "And as for those who believed in Allah and His messengers and did righteous deeds, Allah gives them the reward of their deeds in full without diminution. And Allah does not love the wrongdoers through shirk and disbelief.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:58",
+   "ar": "ذلك الذي نقصُّه عليك في شأن عيسى، من الدلائل الواضحة على صحة رسالتك، وصحة القرآن الحكيم الذي يفصل بين الحق والباطل، فلا شك فيه ولا امتراء.",
+   "sentences": [
+    "Itulah yang Kami ceritakan kepadamu tentang urusan Isa, daripada dalil-dalil yang jelas atas kebenaran risalahmu, dan kebenaran al-Quran yang bijaksana yang membezakan antara yang benar dengan yang batil, maka tiada keraguan padanya dan tiada pertikaian."
+   ],
+   "text": "Itulah yang Kami ceritakan kepadamu tentang urusan Isa, daripada dalil-dalil yang jelas atas kebenaran risalahmu, dan kebenaran al-Quran yang bijaksana yang membezakan antara yang benar dengan yang batil, maka tiada keraguan padanya dan tiada pertikaian.",
+   "backSentences": [
+    "That which We relate to you about the affair of Jesus is of the clear proofs of the truth of your message, and of the truth of the wise Quran which distinguishes between the true and the false, so there is no doubt in it and no dispute."
+   ],
+   "backTranslation": "That which We relate to you about the affair of Jesus is of the clear proofs of the truth of your message, and of the truth of the wise Quran which distinguishes between the true and the false, so there is no doubt in it and no dispute.",
+   "glossaryTerms": [
+    "m.isa",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:59",
+   "ar": "إنَّ خَلْقَ الله لعيسى من غير أب مثَلُه كمثل خلق الله لآدم من غير أب ولا أم، إذ خلقه من تراب الأرض، ثم قال له: \"كن بشرًا\" فكان. فدعوى إلهية عيسى لكونه خلق من غير أب دعوى باطلة؛ فآدم عليه السلام خلق من غير أب ولا أم، واتفق الجميع على أنه عَبْد من عباد الله.",
+   "sentences": [
+    "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila Dia menciptakannya daripada tanah bumi, kemudian berfirman kepadanya: \"Jadilah manusia\", maka jadilah dia.",
+    "Maka dakwaan ketuhanan Isa kerana dia dicipta tanpa bapa ialah dakwaan yang batil;",
+    "kerana Adam alaihissalam dicipta tanpa bapa dan tanpa ibu, dan semua bersepakat bahawa dia salah seorang hamba daripada hamba-hamba Allah."
+   ],
+   "text": "Sesungguhnya penciptaan Allah akan Isa tanpa bapa, perumpamaannya seperti penciptaan Allah akan Adam tanpa bapa dan tanpa ibu, apabila Dia menciptakannya daripada tanah bumi, kemudian berfirman kepadanya: \"Jadilah manusia\", maka jadilah dia. Maka dakwaan ketuhanan Isa kerana dia dicipta tanpa bapa ialah dakwaan yang batil; kerana Adam alaihissalam dicipta tanpa bapa dan tanpa ibu, dan semua bersepakat bahawa dia salah seorang hamba daripada hamba-hamba Allah.",
+   "backSentences": [
+    "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when He created him from the dust of the earth, then said to him: \"Be a human\", and he was.",
+    "So the claim of Jesus's divinity because he was created without a father is a false claim;",
+    "for Adam, peace be upon him, was created without father or mother, and all agree that he is one of Allah's servants."
+   ],
+   "backTranslation": "Indeed Allah's creation of Jesus without a father is like Allah's creation of Adam without father or mother, when He created him from the dust of the earth, then said to him: \"Be a human\", and he was. So the claim of Jesus's divinity because he was created without a father is a false claim; for Adam, peace be upon him, was created without father or mother, and all agree that he is one of Allah's servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.isa"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
