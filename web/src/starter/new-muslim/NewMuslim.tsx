@@ -7,8 +7,8 @@
 // then its links into the lessons and the starting path; the questions only behind ./flag.ts.
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../shared/api'
-import { langEntry } from '../../../../shared/langs'
-import { useI18n } from '../../i18n'
+import { islamHouseLinks } from './islamhouse'
+import { machineUi, useI18n } from '../../i18n'
 import { MeaningBlock } from '../../quran/Meaning'
 import { hadithPath, navigate, quranPath, starterPath } from '../../quran/route'
 import { contentDir } from '../../v2/lang/served'
@@ -187,7 +187,7 @@ function Ours({ children, lang }: { children: ReactNode; lang: Lang }) {
   return (
     <>
       {children}
-      {!langEntry(lang)?.reviewed && <p className="nm-mt">{t.badgeMT}</p>}
+      {machineUi(lang) && <p className="nm-mt">{t.badgeMT}</p>}
     </>
   )
 }
@@ -406,8 +406,37 @@ function IndexPage({ lang }: { lang: Lang }) {
           </ol>
         </section>
         <PlanCard lang={lang} />
+        <IslamHouseCard lang={lang} />
       </div>
     </Screen>
+  )
+}
+
+/** IslamHouse's pages for the new Muslim in the reader's language (add-on 0072-add181 §4; ./islamhouse.ts): the world
+ *  language's own, or the interface's, else the support language's; nothing where IslamHouse has none. */
+function IslamHouseCard({ lang }: { lang: Lang }) {
+  const { world, content } = useI18n()
+  const S = NM[lang]
+  const links = islamHouseLinks(world ?? lang, content)
+  if (!links.length) return null
+  return (
+    <section className="dt-card dt-pad" aria-labelledby="nm-ih-h" data-testid="nm-islamhouse">
+      <h2 id="nm-ih-h" className="nm-h2">
+        {S.ihHead}
+      </h2>
+      <ul className="nm-links">
+        {links.map((l) => (
+          <li key={l.key}>
+            <a className="nm-link" href={l.href} target="_blank" rel="noopener noreferrer" data-item={l.key} hrefLang={l.lang}>
+              <span className="nm-link-text">
+                <span className="nm-link-title">{S[l.key]}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="dt-note">{S.ihNote}</p>
+    </section>
   )
 }
 

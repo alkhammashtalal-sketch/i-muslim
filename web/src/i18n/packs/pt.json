@@ -2372,7 +2372,17 @@
   "requestLimited": "Os pedidos de hoje atingiram o limite. Você pode pedir amanhã.",
   "requestFailed": "O pedido não chegou. Tente novamente, por favor.",
   "requestLetters": "Escreva o nome do idioma apenas com letras, de 2 a 40.",
-  "untilThen": "Até lá"
+  "untilThen": "Até lá",
+  "worldLangs": "Mais idiomas",
+  "tierReviewed": "Revisto",
+  "tierA": "Completo",
+  "tierB": "Alcorão e o essencial",
+  "tierC": "Qualquer idioma",
+  "legendTiers": "Os níveis",
+  "legendReviewed": "Revisto: a interface e o conteúdo são o nosso trabalho revisto.",
+  "legendA": "Completo: o Alcorão e os hadiths com a sua explicação em tradução humana; a interface em tradução automática.",
+  "legendB": "Alcorão e o essencial: o significado do Alcorão em tradução humana; o resto em tradução automática.",
+  "legendC": "Qualquer idioma: a interface e as explicações em tradução automática; o versículo e o hadith em árabe ao lado de uma tradução humana."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -3050,7 +3060,11 @@
   "fatiha": "A surata al-Fatiha no Mushaf",
   "stepsHead": "Os passos",
   "opened": "aberto",
-  "current": "Você está aqui"
+  "current": "Você está aqui",
+  "ihHead": "Do IslamHouse no seu idioma",
+  "ihMatters": "Questões do novo muçulmano",
+  "ihEmbrace": "Como abraçar o Islão",
+  "ihNote": "Livros e materiais em tradução humana, abertos no site deles."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "O novo muçulmano: passos curtos e um plano para os primeiros {n} dias"

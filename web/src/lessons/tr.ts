@@ -7,6 +7,8 @@
 // an ayah: those come from their sources by id.
 // Loaded with the lesson's own chunk, one language's file at a time.
 import { langEntry } from '../../../shared/langs'
+import { worldLang } from '../../../shared/world-langs'
+import { overlayLang, packTable } from '../i18n/pack-core'
 import SOURCE from './tr/source.json'
 
 export type LessonTr = {
@@ -50,7 +52,7 @@ export function makeLessonTr(lang: string, file: Record<string, string>): Lesson
   }
   const tr: LessonTr = {
     lang,
-    dir: langEntry(lang)?.dir ?? 'ltr',
+    dir: langEntry(lang)?.dir ?? worldLang(lang)?.dir ?? 'ltr',
     t,
     fill: (en, v) => fillIn(t(en), v),
     note: t(NOTE_EN),
@@ -71,8 +73,14 @@ export function makeLessonTr(lang: string, file: Record<string, string>): Lesson
   return tr
 }
 
-/** The reader's language's lesson words, or null (Arabic and English, or no file yet). */
+/** The reader's language's lesson words, or null (Arabic and English, or no file yet). A world language of the
+ *  any-language layer (its interface on English's, web/src/anylang/overlay.ts): its pack's lesson lines, translated by
+ *  method 2 with the rest of its interface (scripts/anylang/ui-source-lib.ts), English where a line has not arrived. */
 export async function loadLessonTr(lang: string): Promise<LessonTr | null> {
+  const world = lang === 'en' ? overlayLang() : null
+  if (world) {
+    return makeLessonTr(world, packTable(world, 'web/src/lessons/tr/source.json') ?? {})
+  }
   if (lang === 'ar' || lang === 'en') return null
   const f = FILES[`./tr/${lang}.json`]
   if (!f) return null

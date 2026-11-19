@@ -26,7 +26,7 @@ import { batchIds, inAyahRange, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const fileOf = (lang) => path.join(ROOT, MUYASSAR_DIR, `${lang}.json`)
-const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu', bn: 'Bengali', en: 'English', es: 'Spanish', fr: 'French', hi: 'Hindi', id: 'Indonesian', tr: 'Turkish' }
+const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu', ha: 'Hausa', so: 'Somali', yo: 'Yoruba', am: 'Amharic', bn: 'Bengali', en: 'English', es: 'Spanish', fr: 'French', hi: 'Hindi', id: 'Indonesian', tr: 'Turkish' }
 
 export function header(lang, planned) {
   // decision 147: the seven languages of the 1.2 era hold only the rows of the ayat BACKLOG_144 names for them

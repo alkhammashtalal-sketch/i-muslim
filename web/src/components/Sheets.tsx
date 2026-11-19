@@ -1,4 +1,6 @@
 import { useEffect, useId, useState } from 'react'
+import { WorldSettings } from '../anylang/WorldSettings'
+import { worldLang } from '../../../shared/world-langs'
 import type { PassageResponse, Quote, ReportReason } from '../../../shared/api'
 import { getPassage, sendReport, type DemoKind } from '../api/client'
 import { useI18n } from '../i18n'
@@ -133,13 +135,16 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
           <button type="button" className="v2-set-row" onClick={onLanguage} data-testid="settings-language">
             <span className="v2-set-label">{t.language}</span>
             <span className="v2-set-value">
-              <bdi lang={settings.content}>{nativeName(settings.content)}</bdi>
+              {settings.world ? <bdi lang={worldLang(settings.world)?.tag ?? settings.world}>{worldLang(settings.world)?.native ?? settings.world}</bdi> : <bdi lang={settings.content}>{nativeName(settings.content)}</bdi>}
             </span>
             <span className="v2-set-end">
               <IconChevronEnd />
             </span>
           </button>
         </div>
+        {/* A world language (add-on 0072-add179 §1): its support language, the line on the ayah and the hadith, and
+            «ترجمة آلية — بلّغنا عن خطأ». Nothing of it in the 32. */}
+        {settings.world && <WorldSettings world={settings.world} content={settings.content} onSupport={(content) => update({ content })} />}
       </section>
       {/* «مظهر يومك» (sky options, improvement 6): «الأصلي» or one of the three «سماء» instruments. */}
       <LookSettings lang={lang} value={homeLookOf(settings.look)} onChange={(look) => update({ look })} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} />

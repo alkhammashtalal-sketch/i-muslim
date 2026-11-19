@@ -52,6 +52,8 @@ import '../v2/lang/lang.css'
 import './amiri-text.css'
 import './fonts-bnhi.css'
 import './fonts-add60.css'
+// A world language's font and line-break rules (add-on 0072-add181 §3; anylang/layout.ts), under its root marks alone.
+import '../anylang/anylang.css'
 import './tokens.css'
 import './app.css'
 import './v2-shell.css'

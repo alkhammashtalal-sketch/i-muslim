@@ -98,7 +98,8 @@ describe('«عن التطبيق»: what the app offers (reply 0072 §10)', () =>
     const about = fs.readFileSync(path.join(WEB, 'src/components/About.tsx'), 'utf8')
     expect(about).toContain("ABOUT_FEATURES.filter((k) => k !== 'app' || isNative())")
     expect(about).toContain("const noMukhtasar = content !== 'ar' && !hasMukhtasar(content)")
-    expect(about).toContain("lang !== 'ar' && lang !== 'en' && (")
+    // the machine mark outside the two reviewed languages, and on a world language's interface (add-on 0072-add179 §1)
+    expect(about).toContain('{machineUi(lang) && (')
     // The order of the page: the title, the list, then how «اسأل» answers, the levels, the languages, privacy, licences.
     const at = (s: string) => about.indexOf(s)
     expect(at('a.featuresTitle')).toBeGreaterThan(at('t.aboutTitle'))

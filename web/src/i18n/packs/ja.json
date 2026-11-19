@@ -2198,7 +2198,17 @@
   "requestLimited": "本日のリクエストは上限に達しました。明日リクエストできます。",
   "requestFailed": "リクエストが届きませんでした。もう一度お試しください。",
   "requestLetters": "言語名は文字だけで、2 〜 40 文字で入力してください。",
-  "untilThen": "それまでは"
+  "untilThen": "それまでは",
+  "worldLangs": "その他の言語",
+  "tierReviewed": "確認済み",
+  "tierA": "完全",
+  "tierB": "クルアーンと基本",
+  "tierC": "どの言語でも",
+  "legendTiers": "レベル",
+  "legendReviewed": "確認済み：画面と内容は私たちが確認した仕事です。",
+  "legendA": "完全：クルアーンとハディースが解説とともに人による翻訳で、画面は機械翻訳です。",
+  "legendB": "クルアーンと基本：クルアーンの意味が人による翻訳で、ほかは機械翻訳です。",
+  "legendC": "どの言語でも：画面と解説は機械翻訳で、アーヤとハディースはアラビア語のまま人による翻訳と並べて示します。"
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "ムスリム"
@@ -2874,7 +2884,11 @@
   "fatiha": "ムスハフの開端章",
   "stepsHead": "ステップ",
   "opened": "開いた",
-  "current": "現在地"
+  "current": "現在地",
+  "ihHead": "イスラームハウスからあなたの言語で",
+  "ihMatters": "新しいムスリムの事柄",
+  "ihEmbrace": "イスラームへの入信のしかた",
+  "ihNote": "人による翻訳の本と資料で、彼らのサイトで開きます。"
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "新しいムスリム：短いステップと最初の{n}日間のプラン"

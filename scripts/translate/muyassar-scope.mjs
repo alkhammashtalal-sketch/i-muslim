@@ -26,7 +26,7 @@ const has = (f) => fs.existsSync(f)
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '' && v !== 'None'
 
-export const LANGS = ['ms', 'de', 'pt', 'ur']
+export const LANGS = ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am']
 /** Decision 147: the seven languages of the 1.2 era, reached only for the ayat BACKLOG_144 names (a named list, never a batch). */
 export const BACKLOG_ONLY_LANGS = ['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']
 const AMMA_FIRST = 78

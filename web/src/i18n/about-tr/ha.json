@@ -18,7 +18,7 @@
   "version": null
  },
  "wbw": null,
- "muyassarMt": 0,
+ "muyassarMt": 899,
  "audit": {
   "meaning": {
    "human": 6236,
@@ -36,8 +36,8 @@
   },
   "tafsir": {
    "human": 1076,
-   "machine": 0,
-   "englishOnly": 5160,
+   "machine": 899,
+   "englishOnly": 4261,
    "arabicOnly": 0,
    "absent": 0
   },
@@ -70,11 +70,11 @@
    "absent": 0
   },
   "salaf": {
-   "human": 0,
-   "machine": 0,
+   "human": 1,
+   "machine": 40,
    "englishOnly": 0,
    "arabicOnly": 0,
-   "absent": 49
+   "absent": 8
   },
   "lessons": {
    "human": 0,

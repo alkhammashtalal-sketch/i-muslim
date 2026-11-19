@@ -1,6 +1,6 @@
 // Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49 (ب)): which hadiths get «معناه», HadeethEnc's Arabic
 // explanation (الشرح) and benefits (الفوائد) translated by method 2 (CLAUDE.md §1, rule 2), in the 23 reviewed
-// languages (shared/langs.ts EXPLAIN_LANGS but Arabic; never the eight drafts of decision 8).
+// languages (shared/langs.ts METHOD2_REVIEWED_LANGS; never the eight drafts of decision 8).
 //
 //   node scripts/translate/sharh-scope.mjs [--json]
 //
@@ -43,10 +43,12 @@ export const CLASSES = new Set(['sahih', 'hasan', 'accepted'])
 /** The set names, in the order the table prints them. */
 export const SETS = ['daily', 'wird', 'lessons', 'starter', 'newMuslim', 'adhkar', 'mawaqif', 'seasons', 'fasting', 'reminders']
 
-/** The 23 reviewed languages of method 2: the explain languages of shared/langs.ts but Arabic (decisions 8 and 29). */
+/** The 23 reviewed languages of method 2 (decisions 8 and 29; shared/langs.ts METHOD2_REVIEWED_LANGS). */
 export async function sharhLangs() {
-  const { EXPLAIN_LANGS } = await import(pathToFileURL(P('shared/langs.ts')).href)
-  return EXPLAIN_LANGS.filter((l) => l !== 'ar')
+  // the 23 reviewed (METHOD2_REVIEWED_LANGS, what EXPLAIN_LANGS but Arabic was until add-on 0072-add178 §3.8 opened
+  // «اشرح لي بلغتي» to the 32)
+  const { METHOD2_REVIEWED_LANGS } = await import(pathToFileURL(P('shared/langs.ts')).href)
+  return [...METHOD2_REVIEWED_LANGS]
 }
 
 /** The Arabic rows and each language's row, as the scope needs them. Cached. */

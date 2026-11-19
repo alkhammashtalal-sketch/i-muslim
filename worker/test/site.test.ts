@@ -120,7 +120,8 @@ describe('site/wrangler.jsonc', () => {
 
 describe('the pages', () => {
   it('are the six pages, the two download pages and two not-found pages, at the URLs the static assets give them', () => {
-    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/index.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'privacy.html', 'support.html', ...MACHINE.map((p) => p.file)].sort())
+    // and the languages page in Arabic and English (add-on 0072-add181 §6; site/scripts/languages-page.mjs)
+    expect(HTML.sort()).toEqual(['404.html', 'en/404.html', 'en/get.html', 'en/index.html', 'en/languages.html', 'en/privacy.html', 'en/support.html', 'get.html', 'index.html', 'languages.html', 'privacy.html', 'support.html', ...MACHINE.map((p) => p.file)].sort())
     // The download pages, as site/src/get.js fetches them from env.ASSETS.
     expect(resolve('/get')).toEqual({ file: path.join(PUBLIC, 'get.html') })
     expect(resolve('/en/get')).toEqual({ file: path.join(PUBLIC, 'en/get.html') })

@@ -64,9 +64,26 @@ export const numberingSystem = (lang: string): string => {
   }
 }
 
+// A world language of the any-language layer (web/src/anylang/overlay.ts): the app's `lang` stays 'en', and its numbers
+// and dates take the world language's own tag, where this engine writes dates in it (else English's), and its own
+// digits (shared/world-langs.json `numbering`, CLDR's default for it). Null: English is English.
+let world: { tag: string; numbering: string } | null = null
+/** The world language whose digits and dates 'en' takes now (null: English's own). */
+export function setWorldDigits(w: { tag: string; numbering: string } | null) {
+  if (w?.tag === world?.tag && w?.numbering === world?.numbering) return
+  world = w
+  perDigit.clear()
+}
+
 /** The locale for a number or a date in the interface language: 'ar-u-nu-arab', 'ur-u-nu-arabext', 'bn-u-nu-beng',
  *  'en'. `ca` adds a calendar (the extension keys in BCP 47 order: ca before nu), `region` a region subtag (ar-SA). */
 export function numberLocale(lang: string, opts: { ca?: string; region?: string } = {}): string {
+  if (world && lang.split('-')[0] === 'en') {
+    const own = hasDates(world.tag) ? world.tag : 'en'
+    const tag = opts.region ? `${own.split('-')[0]}-${opts.region}` : own
+    const keys = [opts.ca ? `ca-${opts.ca}` : '', world.numbering !== 'latn' ? `nu-${world.numbering}` : ''].filter(Boolean)
+    return keys.length ? `${tag}-u-${keys.join('-')}` : tag
+  }
   const base = SCRIPT_TAG[lang] ?? lang.split('-u-')[0]
   const own = (opts.ca?.startsWith('islamic') && HIJRI_NEAREST[base]) || (NEAREST[base] && !POLYFILLED.has(base) && !hasDates(base) ? NEAREST[base] : base)
   const tag = opts.region ? `${own.split('-')[0]}-${opts.region}` : own

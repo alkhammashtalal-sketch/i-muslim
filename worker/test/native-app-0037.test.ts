@@ -122,7 +122,7 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     for (const p of ['/api/config/hijri.json', '/api/config/other', '/api/reviewed/ar/2/255', '/api/reviewed/ru/2/255', '/api/reviewed/en/0/1', '/api/reviewed/en/115/1', '/api/reviewed/en/2/287', '/api/reviewed/en/02/255', '/api/reviewed/en/2/255.json', '/api/reviewed/en/..%2F..%2Fx/1', '/api/reviewed/en/2', '/api/explain']) {
       expect(appFileOf(p), p).toBeNull()
     }
-    expect([...REVIEWED_LANGS].sort()).toEqual([...LANGS.filter((l) => l !== 'ar'), 'de', 'pt'].sort())
+    expect([...REVIEWED_LANGS].sort()).toEqual([...LANGS.filter((l) => l !== 'ar'), 'de', 'pt', 'ha'].sort()) // ha: decision 146
     // Every published file has its route.
     for (const [l, f] of published()) {
       const [s, a] = f.replace('.json', '').split('_')

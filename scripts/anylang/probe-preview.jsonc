@@ -1,0 +1,18 @@
+{
+  // The model quality test's preview (add-on 0072-add179 §1; scripts/anylang/quality-test.mjs): run from worker/ as
+  //   ../scripts/wr.sh dev --remote --env v11 -c ../scripts/anylang/probe-preview.jsonc --ip 127.0.0.1 --port <p>
+  //     --var ANYLANG_PROBE:on --var ANYLANG_PROBE_TOKEN:<one-time>
+  // Never deployed. The Worker's own code with the AI binding alone (Workers AI on the existing plan): no D1, no
+  // Vectorize, no Durable Object, no crons, no assets, so nothing of v11's data is read or written. env v11, not next
+  // (next is frozen, FREEZE_NEXT; scripts/wr.sh). ANYLANG_PROBE is off here until --var turns it on for the run.
+  "name": "i-muslim-v11-anylang-probe",
+  "main": "../../worker/src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "env": {
+    "v11": {
+      "name": "i-muslim-v11-anylang-probe",
+      "ai": { "binding": "AI" },
+      "vars": { "ADMIN_ENABLED": "false", "LLM_MODE": "live", "ANYLANG_PROBE": "off" }
+    }
+  }
+}
