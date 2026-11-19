@@ -1134,6 +1134,27 @@
    "back": "Mujahid",
    "how": "transliteration"
   },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "Ad-Dahhak",
+   "back": "Ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathīr",
+   "back": "Ibn Kathir",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zaid",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
   "topic.tawbah": {
    "ar": "التوبة",
    "translit": "al-tawbah",
