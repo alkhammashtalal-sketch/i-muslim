@@ -113,3 +113,42 @@ describe('the screens that ask (only in a world language)', () => {
     expect(s).toContain("anyText('mark', lang)")
   })
 })
+
+describe('the picker: the tier «كاملة» and the content badge «كامل» told apart (decision 143 of 1.3)', () => {
+  const css = read('web/src/v2/lang/lang.css')
+  const tokens = read('web/src/styles/tokens.css')
+  const token = (name: string) => tokens.match(new RegExp(`${name}:\\s*([^;]+);`))?.[1].trim()
+  it('Talal’s tier words as add181 §2 has them, and the first list’s badge as it was', async () => {
+    const { LANG_PICKER } = await import('../../web/src/v2/lang/strings')
+    expect(LANG_PICKER.ar).toMatchObject({ tierA: 'كاملة', tierB: 'القرآن والأساسيات', tierC: 'أي لغة', badgeFull: 'كامل' })
+  })
+  it('the legend names the content badge as the content’s, in every language, apart from the tier’s line', async () => {
+    const { LANG_PICKER } = await import('../../web/src/v2/lang/strings')
+    expect(LANG_PICKER.ar.legendFull.startsWith('محتوى كامل:')).toBe(true)
+    expect(LANG_PICKER.en.legendFull.startsWith('Complete content:')).toBe(true)
+    for (const [l, s] of Object.entries(LANG_PICKER as Record<string, { legendFull: string; legendA: string; legendLabel: string; legendTiers: string }>)) {
+      expect(s.legendFull, l).not.toBe(s.legendA)
+      expect(s.legendLabel, l).not.toBe(s.legendTiers)
+      expect(s.legendFull.split(/[:：፦]/)[0].length, `${l}: the content's own word first`).toBeLessThan(30)
+    }
+  })
+  it('each its own colour token: the content badge keeps the green (the locked first list unchanged), the tier the azure', () => {
+    expect(token('--lp-content-full')).toBe('var(--green)')
+    expect(token('--lp-content-full-bg')).toBe('var(--green-bg)')
+    expect(token('--lp-tier-full')).toBe('var(--azure)')
+    expect(css).toMatch(/\.lp-badge\.is-full \{[^}]*color: var\(--lp-content-full, var\(--green\)\)/)
+    expect(css).toMatch(/\.lp-badge\.lp-tier\.is-tier-reviewed \{[^}]*color: var\(--lp-tier-full, var\(--azure\)\)/)
+  })
+  it('AA: each pill’s text on its own tint over the card, 4.5:1 or more', () => {
+    const lin = (c: number) => ((c /= 255) <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)
+    const lum = (rgb: number[]) => 0.2126 * lin(rgb[0]) + 0.7152 * lin(rgb[1]) + 0.0722 * lin(rgb[2])
+    const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
+    const over = (fg: number[], a: number) => fg.map((f) => a * f + (1 - a) * 255)
+    const ratio = (a: number[], b: number[]) => (Math.max(lum(a), lum(b)) + 0.05) / (Math.min(lum(a), lum(b)) + 0.05)
+    const azure = hex(token('--azure')!)
+    const green = hex(token('--green')!)
+    const alpha = (v: string) => Number(v.match(/,\s*([\d.]+)\)$/)![1])
+    expect(ratio(azure, over(azure, alpha(token('--lp-tier-full-bg')!)))).toBeGreaterThanOrEqual(4.5)
+    expect(ratio(green, over(green, alpha(token('--green-bg')!)))).toBeGreaterThanOrEqual(4.5)
+  })
+})
