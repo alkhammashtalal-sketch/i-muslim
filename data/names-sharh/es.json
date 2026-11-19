@@ -6628,6 +6628,708 @@
      ]
     }
    }
+  },
+  "91": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Estos nombres nobles son de los nombres opuestos con los que no conviene alabar a Al-lah sino con cada uno junto al otro, porque la perfección absoluta está en la reunión de los dos atributos: Él es Al-Qābid de los sustentos, los espíritus y las almas, y Al-Bāsit de los sustentos, la misericordia y los corazones"
+    },
+    "meaning.1": {
+     "tr": "es decir: Al-lah, el Altísimo, es Quien abarata las cosas y las encarece, y Quien restringe el sustento a quien quiere y lo amplía a quien quiere"
+    },
+    "easy.0": {
+     "tr": "Al-Qābid y Al-Bāsit son dos nombres que se mencionan juntos, porque la perfección está en la reunión de los dos atributos.",
+     "basis": {
+      "tr": "con los que no conviene alabar a Al-lah sino con cada uno junto al otro, porque la perfección absoluta está en la reunión de los dos atributos"
+     }
+    },
+    "easy.1": {
+     "tr": "Así, Al-lah restringe el sustento a quien quiere y lo amplía a quien quiere, con Su sabiduría.",
+     "basis": {
+      "tr": "y Él es Quien restringe el sustento a quien quiere y lo amplía a quien quiere"
+     }
+    },
+    "easy.2": {
+     "tr": "Así, cuando lo amplía para ti, agradécele con tu lengua, tu corazón y tu obra, y cuando lo restringe, sabe que en ello hay una sabiduría Suya.",
+     "basis": {
+      "tr": "Así, el siervo debe reconocer la sabiduría de Al-lah, como debe reconocer Su favor y agradecerle con su lengua, su corazón y sus miembros."
+     }
+    },
+    "deep.1": {
+     "tr": "Y todos estos asuntos son consecuencia de Su justicia, Su sabiduría y Su alabanza"
+    },
+    "deep.2": {
+     "tr": "Y esto obliga al siervo a cumplir el monoteísmo de Al-lah, a apoyarse en su Señor para conseguir lo que ama, y a esforzarse en hacer las causas útiles, pues son el lugar de la sabiduría de Al-lah"
+    },
+    "deep.3": {
+     "tr": "Al-Bāsit y Ar-Razzāq están entre los nombres de Al-lah, el Altísimo, y a Al-lah se Le describe con la restricción y la expansión."
+    },
+    "deep.5": {
+     "tr": "«Dios restringe y acrecienta [el sustento]» es decir: amplía el sustento a quien quiere y lo restringe a quien quiere; toda disposición está en Sus manos y el eje de los asuntos remite a Él; así que retener no amplía el sustento, y gastar no lo restringe",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dios restringe y acrecienta [el sustento]",
+       "source": "quran:2:245",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.6": {
+     "tr": "Así, quien gasta en el camino de Al-lah no teme la pobreza: retener no amplía el sustento, y gastar no lo restringe.",
+     "basis": {
+      "tr": "Retener no amplía el sustento, y gastar no lo restringe, y aun así lo gastado no se pierde para su gente"
+     }
+    },
+    "deep.7": {
+     "tr": "Y el siervo toma las causas útiles y se apoya en su Señor para su sustento.",
+     "basis": {
+      "tr": "y apoyarse en su Señor para conseguir lo que ama, y esforzarse en hacer las causas útiles, pues son el lugar de la sabiduría de Al-lah"
+     }
+    },
+    "deep.8": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "92": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muqaddim y Al-Muʾakhkhir están entre Sus nombres más bellos, pareados y opuestos, de los que no se aplica uno solo a Al-lah sino unido al otro, pues la perfección está en su reunión: Él, el Altísimo, es Al-Muqaddim de quien quiere y Al-Muʾakhkhir de quien quiere, con Su sabiduría"
+    },
+    "meaning.1": {
+     "tr": "«Tú eres el Muqadimu (quien adelanta las cosas) y tú eres el Muajiru»: haces avanzar a quien quieres de Tu creación hacia Tu misericordia concediéndole la asistencia divina para lo que Te complace, y haces retroceder a quien quieres de eso abandonándolo, de modo que no hay quien adelante lo que Tú retrasas ni quien retrase lo que Tú adelantas de los asuntos",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tú eres el Muqadimu (quien adelanta las cosas) y tú eres el Muajiru",
+       "source": "hadith:5471",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Muqaddim y Al-Muʾakhkhir son dos nombres que se mencionan juntos: Al-lah adelanta a quien quiere y retrasa a quien quiere con Su sabiduría.",
+     "basis": {
+      "tr": "Así, Él, el Altísimo, es Al-Muqaddim de quien quiere y Al-Muʾakhkhir de quien quiere, con Su sabiduría"
+     }
+    },
+    "easy.1": {
+     "tr": "Y de lo que es adelantar está lo que ocurre en la creación, como adelantar las causas a sus resultados.",
+     "basis": {
+      "tr": "Y este adelantar es del orden de la creación (kawnī), como adelantar a unas criaturas sobre otras y retrasar a otras, y como adelantar las causas a sus efectos"
+     }
+    },
+    "easy.2": {
+     "tr": "Y de ello está lo que ocurre en la religión, como la preferencia de los profetas, y adelantar a unos siervos en conocimiento, fe y obra.",
+     "basis": {
+      "tr": "Y es del orden de la ley religiosa (sharʿī), como prefirió a los profetas sobre la creación, y prefirió a unos de ellos sobre otros, y prefirió a unos de Sus siervos sobre otros, y los adelantó en conocimiento, fe, obras y carácter"
+     }
+    },
+    "deep.1": {
+     "tr": "Y todo esto es consecuencia de Su sabiduría"
+    },
+    "deep.2": {
+     "tr": "Pedir perdón tras la obediencia señala que el siervo debe estar con Al-lah y no con su obra, de modo que no se deje engañar por lo que hizo."
+    },
+    "deep.3": {
+     "tr": "Al-lah, glorificado sea, eleva a quien quiere y humilla a quien quiere, «Él no es interrogado por lo que hace».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él no es interrogado por lo que hace",
+       "source": "quran:21:23",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Al-lah, el Altísimo, conoce al ser humano mejor que él mismo, así que debe encomendar su asunto a Al-lah, porque puede equivocarse sin saberlo."
+    },
+    "deep.5": {
+     "tr": "Así, cuando se te retrase un bien, pide a Al-lah y encomiéndale tu asunto, pues Él te conoce mejor que tú mismo.",
+     "basis": {
+      "tr": "Al-lah, el Altísimo, conoce al ser humano mejor que él mismo, así que debe encomendar su asunto a Al-lah"
+     }
+    },
+    "deep.7": {
+     "tr": "Es recomendable acercarse a Al-lah con esta súplica entre el tashahhud y el taslim."
+    },
+    "deep.8": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "93": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Así, Él es Al-Muʿtī, Al-Māniʿ: «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas», de modo que todos los intereses y beneficios se piden a Él, y a Él se aspira por ellos, y Él es Quien los da a quien quiere y los retiene a quien quiere con Su sabiduría y Su misericordia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Al-Muʿtī, Al-Māniʿ son de los nombres opuestos con los que no conviene alabar a Al-lah sino con cada uno junto al otro, porque la perfección absoluta está en la reunión de los dos atributos"
+    },
+    "meaning.2": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "easy.0": {
+     "tr": "Al-Muʿtī: «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "«nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "Así, todos los beneficios se piden a Él, y a Él se aspira por ellos.",
+     "basis": {
+      "tr": "así que todos los intereses y beneficios se piden a Él, y a Él se aspira por ellos"
+     }
+    },
+    "easy.2": {
+     "tr": "Y da a quien quiere y retiene a quien quiere con Su sabiduría y Su misericordia.",
+     "basis": {
+      "tr": "y Él es Quien los da a quien quiere y los retiene a quien quiere con Su sabiduría y Su misericordia"
+     }
+    },
+    "deep.0": {
+     "tr": "Y Él, el Altísimo, es Al-Māniʿ, Al-Muʿtī: «nadie puede dar lo que Tú niegas» y «nadie puede impedir lo que Tú das»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.1": {
+     "tr": "Y As-Saʿdī menciona que Al-Muʿtī y Al-Māniʿ son de los nombres opuestos, y la perfección está en su reunión.",
+     "basis": {
+      "tr": "Al-Muʿtī, Al-Māniʿ son de los nombres opuestos con los que no conviene alabar a Al-lah sino con cada uno junto al otro, porque la perfección absoluta está en la reunión de los dos atributos"
+     }
+    },
+    "deep.2": {
+     "tr": "Así, el siervo debe reconocer la sabiduría de Al-lah, como debe reconocer Su favor y agradecerle con su lengua, su corazón y sus miembros."
+    },
+    "deep.3": {
+     "tr": "«Tú eres el Dadivoso» es decir: de dones y regalos amplios, de mucha bondad, Tú, cuya generosidad abarcó a todas las criaturas.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tú eres el Dadivoso",
+       "source": "quran:3:8",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Y de la perfección de Su suficiencia y Su generosidad es que ordena a Sus siervos que Lo invoquen, les promete responder a sus súplicas y satisfacer todos sus deseos, y les da de Su favor lo que pidieron y lo que no pidieron"
+    },
+    "deep.5": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "94": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "meaning.1": {
+     "tr": "Así, Él es Quien otorga el bien, de constante beneficencia y de dones amplios"
+    },
+    "meaning.2": {
+     "tr": "Su atributo es la bondad, y los efectos de este atributo son todas las gracias, manifiestas y ocultas"
+    },
+    "easy.0": {
+     "tr": "Al-Mannān es de constante beneficencia, abundante en dar.",
+     "basis": {
+      "tr": "Así, Él es Quien otorga el bien, de constante beneficencia y de dones amplios"
+     }
+    },
+    "easy.1": {
+     "tr": "Y toda gracia que los siervos tienen es de Su favor, y nadie puede prescindir de Su benevolencia.",
+     "basis": {
+      "tr": "así que ninguna criatura puede prescindir de Su benevolencia y Su bondad ni un parpadeo"
+     }
+    },
+    "easy.2": {
+     "tr": "E Ibn ʿUthaymīn lo contó entre los nombres establecidos por la Sunna.",
+     "basis": {
+      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+     }
+    },
+    "deep.0": {
+     "tr": "y de lo más grande con lo que fue generoso con ellos es darse a conocer a ellos por Sus nombres más bellos y Sus atributos más elevados"
+    },
+    "deep.1": {
+     "tr": "Y esta misericordia especial que piden los profetas y sus seguidores requiere la asistencia divina para la fe, el conocimiento, la obra y la rectitud de todas las circunstancias"
+    },
+    "deep.2": {
+     "tr": "y les da de Su favor lo que pidieron y lo que no pidieron"
+    },
+    "deep.3": {
+     "tr": "Así, en cuanto a los siervos, todas «las gracias que tienen provienen de Dios», y nadie aparta los males sino Él, de modo que merece que Lo alaben en todo momento",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "las gracias que tienen provienen de Dios",
+       "source": "quran:16:53",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "95": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Y Él es Witr, es decir: Al-lah es uno, sin asociado; ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
+    },
+    "meaning.1": {
+     "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
+    },
+    "easy.0": {
+     "tr": "Al-Witr es el Uno que no tiene asociado.",
+     "basis": {
+      "tr": "es decir: Al-lah es uno, sin asociado"
+     }
+    },
+    "easy.1": {
+     "tr": "Y ama lo impar (witr) en muchas obras y actos de obediencia.",
+     "basis": {
+      "tr": "Ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
+     }
+    },
+    "easy.2": {
+     "tr": "Y Al-lah tiene muchos nombres además de los noventa y nueve, y el hadiz no niega lo que se añada a ellos.",
+     "basis": {
+      "tr": "Y en este hadiz hay afirmación de estos nombres, y no hay en él negación de lo que se añada a ellos"
+     }
+    },
+    "deep.1": {
+     "tr": "Y lo que se pretende con memorizar es recitar de memoria, y se dijo: su sentido es creer en ellos, obrar según ellos, obedecer según el significado de cada nombre de ellos e invocar a Al-lah, el Altísimo, con ellos"
+    },
+    "deep.2": {
+     "tr": "Así, los siervos deben afirmar Su unicidad con el credo, la palabra y la obra, reconociendo Su perfección absoluta y Su singularidad en la unicidad, y dedicando a Él solo todas las formas de adoración"
+    },
+    "deep.3": {
+     "tr": "El witr, que es el número impar, es preferido en las obras y en muchos actos de obediencia."
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "96": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "es decir: entre los nombres de Al-lah, el Altísimo, están Al-Hayiyy, As-Sittīr, así que Él, glorificado sea, «ama el pudor y la discreción»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ama el pudor y la discreción",
+       "source": "hadith:8292",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Él es Al-Hayiyy, As-Sittīr: ama a la gente del pudor y el encubrimiento, y «A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra",
+       "source": "hadith:4801",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "As-Sittīr encubre a Sus siervos y ama el encubrimiento.",
+     "basis": {
+      "tr": "así lo encubre con las causas de encubrimiento que le concede, lo indulta y lo perdona"
+     }
+    },
+    "easy.1": {
+     "tr": "«A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra",
+       "source": "hadith:4801",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "y «A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "A quien cubra las faltas de un musulmán, Al-lah le cubrirá las suyas en esta vida y en la otra",
+        "source": "hadith:4801",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Así, cuando el musulmán se equivoca, se arrepiente ante Al-lah en lo que hay entre él y Él, y no se desenmascara a sí mismo.",
+     "basis": {
+      "tr": "Por eso Le desagrada que Su siervo, cuando comete un pecado, lo divulgue; más bien se arrepiente ante Él en lo que hay entre él y Él y no lo muestra a la gente."
+     }
+    },
+    "deep.1": {
+     "tr": "Así, no conviene a un musulmán descubrir sus partes íntimas ante la gente cuando se lava; más bien debe cubrirse."
+    },
+    "deep.2": {
+     "tr": "Y entre los más aborrecidos para Él está quien pasa la noche desobedeciendo mientras Al-lah lo encubre, y «él reveló por la mañana lo que Al-lah había ocultado»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "él reveló por la mañana lo que Al-lah había ocultado",
+       "source": "hadith:3756",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Al-Hayiyy y As-Sittīr están entre los nombres más bellos."
+    },
+    "deep.4": {
+     "tr": "Esto es lo que elegimos por rastreo: ochenta y un nombres en el Libro de Al-lah, el Altísimo, y dieciocho nombres en la Sunna del Mensajero de Al-lah, la paz y las bendiciones sean con él"
+    },
+    "deep.5": {
+     "tr": "Y As-Sittīr no está en la lista de Ibn ʿUthaymīn que contó, y se estableció por el hadiz auténtico.",
+     "basis": {
+      "tr": "Esto es lo que elegimos por rastreo: ochenta y un nombres en el Libro de Al-lah, el Altísimo, y dieciocho nombres en la Sunna del Mensajero de Al-lah, la paz y las bendiciones sean con él"
+     }
+    },
+    "deep.6": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "97": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Aunque tenemos duda en incluir (Al-Hafiyy), porque solo vino de forma restringida en Su dicho, el Altísimo, sobre Abraham: «Él ha sido generoso conmigo»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él ha sido generoso conmigo",
+       "source": "quran:19:47",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Él ha sido generoso conmigo» es decir: misericordioso y compasivo con mi situación, atento a mí",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él ha sido generoso conmigo",
+       "source": "quran:19:47",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hafiyy es el Misericordioso y Compasivo con Su siervo, que lo atiende.",
+     "basis": {
+      "tr": "es decir: misericordioso y compasivo con mi situación, atento a mí"
+     }
+    },
+    "easy.1": {
+     "tr": "Lo dijo Abraham, la paz sea con él, mientras prometía a su padre invocar a Al-lah para que lo guiara y lo perdonara.",
+     "basis": {
+      "tr": "es decir: seguiré invocando a Al-lah por ti para que te guíe y te perdone, guiándote al islam, con el que se alcanza el perdón"
+     }
+    },
+    "easy.2": {
+     "tr": "E Ibn ʿUthaymīn lo contó entre los nombres con duda, porque vino de forma restringida en este versículo.",
+     "basis": {
+      "tr": "Aunque tenemos duda en incluir (Al-Hafiyy), porque solo vino de forma restringida"
+     }
+    },
+    "deep.1": {
+     "tr": "Así, el Amigo íntimo (Al-Jalil) le respondió con la respuesta de los siervos de Ar-Rahmān cuando les hablan los ignorantes: no lo insultó, sino que tuvo paciencia, y no se enfrentó a su padre con lo que le desagrada"
+    },
+    "deep.2": {
+     "tr": "Y Al-lah nos ordenó seguir la religión de Abraham, y de seguir su religión es tomar su camino en la llamada a Al-lah, por la vía del conocimiento, la sabiduría, la suavidad y la facilidad"
+    },
+    "deep.3": {
+     "tr": "Así, de los efectos de este nombre es que el creyente responda al daño de la gente con paciencia y perdón, más aún, con bondad en palabra y obra.",
+     "basis": {
+      "tr": "y la paciencia ante el daño que recibe quien llama de parte de la gente en palabra y obra, respondiendo a ello con indulgencia y perdón, más aún, con bondad en palabra y obra"
+     }
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "98": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Entre Sus nombres, el Altísimo, está Al-Muhsin, es decir: el Generoso, el Dispensador de gracias, Ar-Rahīm, Ar-Raʾūf, pues Él, glorificado sea, ama el favor, la gracia, la misericordia y la compasión en todo"
+    },
+    "meaning.1": {
+     "tr": "Y asimismo (Al-Muhsin), porque no hallamos a sus transmisores en At-Tabarani, y el Sheij del Islam lo mencionó entre los nombres"
+    },
+    "easy.0": {
+     "tr": "Al-Muhsin es el Generoso, el que agracia a Su creación, Ar-Rahīm con ellos.",
+     "basis": {
+      "tr": "Entre Sus nombres, el Altísimo, está Al-Muhsin, es decir: el Generoso, el Dispensador de gracias, Ar-Rahīm, Ar-Raʾūf"
+     }
+    },
+    "easy.1": {
+     "tr": "Y Él, glorificado sea, ama la excelencia (ihsan) en todo, hasta al sacrificar al animal: dándole comodidad y afilando el cuchillo.",
+     "basis": {
+      "tr": "Asimismo, cuando sacrifiquen a los animales deben hacerlo bien, dando comodidad al animal y afilando el cuchillo."
+     }
+    },
+    "easy.2": {
+     "tr": "Así, el musulmán hace el bien a la gente, es suave con ella y realiza su trabajo con excelencia.",
+     "basis": {
+      "tr": "Conviene hacer el bien a toda la creación, ser suave con ella y compadecerse de ella."
+     }
+    },
+    "deep.1": {
+     "tr": "Al-Muhsin es uno de los nombres más bellos."
+    },
+    "deep.2": {
+     "tr": "La excelencia es necesaria en todas las obras, pero cada una según su medida."
+    },
+    "deep.3": {
+     "tr": "Conviene hacer el bien a toda la creación, ser suave con ella y compadecerse de ella."
+    },
+    "deep.4": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
+  },
+  "99": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Así, Él es Al-Muʿtī, Al-Māniʿ: «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas», de modo que todos los intereses y beneficios se piden a Él, y a Él se aspira por ellos, y Él es Quien los da a quien quiere y los retiene a quien quiere con Su sabiduría y Su misericordia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Y Él, el Altísimo, es Al-Māniʿ, Al-Muʿtī: «nadie puede dar lo que Tú niegas» y «nadie puede impedir lo que Tú das»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Informa el Altísimo de que lo que Él quiere, es, y lo que no quiere, no es, y de que «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Māniʿ retiene a quien quiere con Su sabiduría y Su misericordia, como da a quien quiere.",
+     "basis": {
+      "tr": "y Él es Quien los da a quien quiere y los retiene a quien quiere con Su sabiduría y Su misericordia"
+     }
+    },
+    "easy.1": {
+     "tr": "Y lo que Al-lah retuvo, nadie puede darlo.",
+     "basis": {
+      "tr": "Así: «nadie puede dar lo que Tú niegas» y «nadie puede impedir lo que Tú das»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "nadie puede dar lo que Tú niegas",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "nadie puede impedir lo que Tú das",
+        "source": "hadith:65102",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Así, el corazón se apega solo a Al-lah, de modo que nadie es invocado, ni esperado, ni temido sino Él.",
+     "basis": {
+      "tr": "Esto obliga a apegarse a Al-lah, el Altísimo, y a necesitarLo en todo aspecto, y a que nadie sea invocado sino Él, ni temido ni esperado sino Él"
+     }
+    },
+    "deep.0": {
+     "tr": "Luego mencionó Su singularidad, el Altísimo, en la gestión, el dar y el retener"
+    },
+    "deep.1": {
+     "tr": "Y As-Saʿdī menciona que Al-Muʿtī y Al-Māniʿ son de los nombres opuestos, y la perfección está en su reunión.",
+     "basis": {
+      "tr": "Al-Muʿtī, Al-Māniʿ son de los nombres opuestos con los que no conviene alabar a Al-lah sino con cada uno junto al otro, porque la perfección absoluta está en la reunión de los dos atributos"
+     }
+    },
+    "deep.2": {
+     "tr": "Y todos estos asuntos son consecuencia de Su justicia, Su sabiduría y Su alabanza, pues Él tiene sabiduría en rebajar a quien rebaja, humillarlo y privarlo, y nadie tiene argumento contra Al-lah, así como tiene un favor oculto sobre aquel a quien elevó, dio y extiende los bienes."
+    },
+    "deep.3": {
+     "tr": "«nadie puede dar lo que Tú niegas» es decir: no hay quien dé a quien quisiste privar de la dádiva, con Tu sabiduría y Tu justicia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nadie puede dar lo que Tú niegas",
+       "source": "hadith:65102",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Y lo que Al-lah decretó de dar o retener no tiene quien lo revoque."
+    },
+    "deep.5": {
+     "tr": "Así, el siervo debe reconocer la sabiduría de Al-lah, como debe reconocer Su favor y agradecerle con su lengua, su corazón y sus miembros."
+    },
+    "deep.6": {
+     "tr": "Y esto obliga al siervo a cumplir el monoteísmo de Al-lah, a apoyarse en su Señor para conseguir lo que ama, y a esforzarse en hacer las causas útiles, pues son el lugar de la sabiduría de Al-lah"
+    },
+    "deep.7": {
+     "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invócalo a través de ellos",
+       "source": "quran:7:180",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    }
+   }
   }
  }
 }
