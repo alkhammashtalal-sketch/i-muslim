@@ -2440,9 +2440,12 @@
    "m.tawhid": {
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
-    "render": "একত্ববাদ",
+    "render": "তাওহীদ",
+    "forms": [
+     "একত্ববাদ"
+    ],
     "back": "the oneness of Allah (tawhid)",
-    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: একত্ববাদ: Q1 H0"
+    "evidence": "displayed translation (QuranEnc/KSU Bengali (bn, the displayed translation)) / HadeethEnc bn, whole-corpus counts: তাওহীদ: H97 (and the render of the glossary's s.tawhid, 56 of 64); একত্ববাদ: Q1 H2"
    }
   }
  },
