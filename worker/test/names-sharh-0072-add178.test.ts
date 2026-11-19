@@ -63,6 +63,13 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect(w.map((r: any) => [r.text, r.id])).toEqual([['وهو وتر', '10416'], ['يحب الوتر', '10416']])
     expect(w[1].also).toEqual(['11271'])
     expect((await runsOf('ويحب الوتر في كثير من الأعمال والطاعات.')).map((r: any) => [r.text, r.id])).toEqual([['يحب الوتر', '10416']])
+    // decision 168 (the Opus review of force5): an ayah's words under the minimum that the scholar sets as his lemma are forced,
+    // «رب العالمين» (1:2) heading as-Saʿdī's tafsir included; the same words as his own epithet inside a sentence, and a Name he
+    // builds into his sentence, are not
+    expect((await runsOf('وإني لغفار أي: كثير المغفرة')).map((r: any) => [r.text, r.id])).toEqual([['وإني لغفار', 'quran:20:82']])
+    expect((await runsOf('رب العالمين الرب، هو المربي جميع العالمين')).map((r: any) => [r.text, r.id])).toEqual([['رب العالمين', 'quran:1:2']])
+    expect((await runsOf('وذلك مستلزم لجميع الأفعال التي اتصف بها رب العالمين من فعله ما يشاء')).filter((r: any) => r.id === 'quran:1:2')).toEqual([])
+    expect(await runsOf('وهو السميع لجميع الأصوات، باختلاف اللغات')).toEqual([])
     // every forced run and every exception still stands in a card's text
     const all =[...scope().texts.values()].map((t: any) => t.ar)
     for (const f of FORCE) expect(all.some((ar: string) => ar.includes(f.ctx)), f.text).toBe(true)
