@@ -1,0 +1,79 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 45218, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "ja",
+ "source": {
+  "item": 45218,
+  "url": "https://islamhouse.com/ja/books/45218/",
+  "title": "ムスリムの砦",
+  "by": "サイード佐藤",
+  "file": "ja_Hisn_Almuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf",
+  "version": "2019-02-05",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "3504": {
+   "text": "アッラーの御名において。私はアッラーにこの身を委ねます。至高至大のアッラーの他にいかなる威力も強大なるものもありません。"
+  },
+  "4949": {
+   "text": "私たちにはアッラーがいれば十分です。アッラーこそ最高の庇護者です。"
+  },
+  "5141": {
+   "text": "偉大かつ寛大なアッラー以外に真に崇拝すべきものはなく、偉大なる玉座の主であるアッラー以外に真に崇拝すべきものはなく、天地の主・貴い玉座の主アッラーの他に真に崇拝すべきものはありません。"
+  },
+  "5473": {
+   "text": "アッラーよ、私たちはあなたを彼らに対する護りとし、あなたに彼らの諸悪からのご加護を求めます。"
+  },
+  "5884": {
+   "text": "アッラーよ、私をハラームのものではなくあなたのハラールのもので充分として下さい①。そしてあなたの恩恵によって、私をあなただけで足る者として下さい。"
+  },
+  "65527": {
+   "text": "アッラーよ、有益な雨を降らせて下さい。"
+  },
+  "mq:debt-0": {
+   "text": "アッラーよ、私をハラームのものではなくあなたのハラールのもので充分として下さい①。そしてあなたの恩恵によって、私をあなただけで足る者として下さい。"
+  },
+  "mq:distress-0": {
+   "text": "偉大かつ寛大なアッラー以外に真に崇拝すべきものはなく、偉大なる玉座の主であるアッラー以外に真に崇拝すべきものはなく、天地の主・貴い玉座の主アッラーの他に真に崇拝すべきものはありません。"
+  },
+  "mq:distress-1": {
+   "text": "あなた以外に真に崇拝すべきものはありません。あなたに称えあれ。私は本当に罪悪者の類でした。"
+  },
+  "mq:fear-0": {
+   "text": "アッラーよ、私たちはあなたを彼らに対する護りとし、あなたに彼らの諸悪からのご加護を求めます。"
+  },
+  "mq:food-7": {
+   "text": "アッラーよ、あなたが彼らに御恵みになったものにおいて、彼らを祝福して下さい。そして彼らを赦し、彼らにご慈悲をおかけ下さい。"
+  },
+  "mq:home-1": {
+   "text": "アッラーの御名において。私はアッラーにこの身を委ねます。至高至大のアッラーの他にいかなる威力も強大なるものもありません。"
+  },
+  "mq:marriage-0": {
+   "text": "アッラーが（あなたの結婚において）あなたに祝福を授け、そしてあなたの上に祝福を下してくださいますよう。そしてあなた方二人をよきものにおいて、縁結びして下さいますように。"
+  },
+  "mq:pain-1": {
+   "text": "体の痛みを感じたところに手を置き、こう言いなさい：ビスミッラー（×3回）。『アッラーの御名において。』そして次のように7回言いなさい：アウーズビッラーヒワクドゥラティヒミンシャッリマーアジドゥワウハーズィル。『私はアッラーとかれの力において、私が見出し、警戒するところの悪からのご加護を求めます。』"
+  },
+  "mq:rain-0": {
+   "text": "アッラーよ、有益な雨を降らせて下さい。"
+  },
+  "mq:rain-1": {
+   "text": "アッラーの恩恵と慈悲によって、私たちは雨に恵まれました。"
+  },
+  "mq:sick-0": {
+   "text": "私は、偉大なるアッラー、偉大なる玉座の主にあなたを癒して下さることを祈ります。"
+  },
+  "mq:sleep-0": {
+   "text": "アッラーよ、あなたの御名において私は死に、そして生きます。"
+  },
+  "mq:toilet-0": {
+   "text": "アッラーの御名において。アッラーよ、私は男女の悪魔からあなたにご加護を求めます。"
+  },
+  "mq:toilet-2": {
+   "text": "あなたにお赦しを求めます。①"
+  },
+  "mq:waking-0": {
+   "text": "私たちを死なせた後に生き返らせ、また死後、かれの御許に私たちを復活させるお方アッラーに称えあれ。"
+  }
+ }
+}

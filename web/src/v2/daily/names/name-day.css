@@ -329,3 +329,54 @@ a.nd-all {
 .nm-book {
   margin-top: 6px;
 }
+
+/* Under the name in the list and the book's sheet, outside Arabic (add-on 0072-add177 §3د; NameGloss.tsx): the
+ * pronunciation in the page's ink, the meaning muted under it, each line with its own room. */
+.nm-list a {
+  grid-template-areas: 'n name' 'n gloss' 'n ref';
+}
+.nm-list .ng {
+  grid-area: gloss;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-block: 2px;
+}
+.ng-list .ng-pron,
+.ng-sheet .ng-pron {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--text);
+}
+.ng-list .ng-pron:lang(ar),
+.ng-sheet .ng-pron:lang(ar) {
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  line-height: 2;
+}
+.ng-list .ng-mean,
+.ng-sheet .ng-mean {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ng-sheet {
+  margin: 4px 0 12px;
+  text-align: center;
+}
+.ng-sheet .ng-pron,
+.ng-sheet .ng-mean {
+  margin: 0;
+}
+.ng-src {
+  margin-inline-start: 6px;
+  font-size: 0.8125rem;
+  color: var(--primary);
+}
+.names-grid .ng-pron {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--text);
+}

@@ -1,0 +1,554 @@
+{
+ "lang": "ms",
+ "tag": "ms",
+ "script": "Latn",
+ "pron": {
+  "الصمد": "As-Samad",
+  "الحفيظ": "Al-Hafīz",
+  "اللطيف": "Al-Latīf",
+  "الشافي": "Ash-Shāfī",
+  "الوكيل": "Al-Wakīl",
+  "الشكور": "Ash-Shakūr",
+  "الجبار": "Al-Jabbār",
+  "الغفور": "Al-Ghafūr",
+  "القريب": "Al-Qarīb",
+  "الله": "Allāh",
+  "الأحد": "Al-Ahad",
+  "الأعلى": "Al-Aʿlā",
+  "الأكرم": "Al-Akram",
+  "الإله": "Al-Ilāh",
+  "الأول": "Al-Awwal",
+  "الآخر": "Al-Ākhir",
+  "الظاهر": "Az-Zāhir",
+  "الباطن": "Al-Bātin",
+  "البارئ": "Al-Bāriʾ",
+  "البر": "Al-Barr",
+  "البصير": "Al-Basīr",
+  "التواب": "At-Tawwāb",
+  "الحافظ": "Al-Hāfiz",
+  "الحسيب": "Al-Hasīb",
+  "الحق": "Al-Haqq",
+  "المبين": "Al-Mubīn",
+  "الحكيم": "Al-Hakīm",
+  "الحليم": "Al-Halīm",
+  "الحميد": "Al-Hamīd",
+  "الحي": "Al-Hayy",
+  "القيوم": "Al-Qayyūm",
+  "الخبير": "Al-Khabīr",
+  "الخالق": "Al-Khāliq",
+  "الخلاق": "Al-Khallāq",
+  "الرؤوف": "Ar-Raʾūf",
+  "الرحمن": "Ar-Rahmān",
+  "الرحيم": "Ar-Rahīm",
+  "الرزاق": "Ar-Razzāq",
+  "الرقيب": "Ar-Raqīb",
+  "السلام": "As-Salām",
+  "السميع": "As-Samīʿ",
+  "الشاكر": "Ash-Shākir",
+  "الشهيد": "Ash-Shahīd",
+  "العالم": "Al-ʿĀlim",
+  "العزيز": "Al-ʿAzīz",
+  "العظيم": "Al-ʿAzīm",
+  "العفو": "Al-ʿAfuww",
+  "العليم": "Al-ʿAlīm",
+  "العلي": "Al-ʿAliyy",
+  "الغفار": "Al-Ghaffār",
+  "الغني": "Al-Ghaniyy",
+  "الفتاح": "Al-Fattāh",
+  "القادر": "Al-Qādir",
+  "القاهر": "Al-Qāhir",
+  "القدوس": "Al-Quddūs",
+  "القدير": "Al-Qadīr",
+  "القوي": "Al-Qawiyy",
+  "القهار": "Al-Qahhār",
+  "الكبير": "Al-Kabīr",
+  "الكريم": "Al-Karīm",
+  "المؤمن": "Al-Muʾmin",
+  "المتعال": "Al-Mutaʿāl",
+  "المتعالي": "Al-Mutaʿālī",
+  "المتكبر": "Al-Mutakabbir",
+  "المتين": "Al-Matīn",
+  "المجيب": "Al-Mujīb",
+  "المجيد": "Al-Majīd",
+  "المحيط": "Al-Muhīt",
+  "المصور": "Al-Musawwir",
+  "المقتدر": "Al-Muqtadir",
+  "المقيت": "Al-Muqīt",
+  "الملك": "Al-Malik",
+  "المليك": "Al-Malīk",
+  "المولى": "Al-Mawlā",
+  "المهيمن": "Al-Muhaymin",
+  "النصير": "An-Nasīr",
+  "الواحد": "Al-Wāhid",
+  "الوارث": "Al-Wārith",
+  "الواسع": "Al-Wāsiʿ",
+  "الودود": "Al-Wadūd",
+  "الولي": "Al-Waliyy",
+  "الوهاب": "Al-Wahhāb",
+  "الجميل": "Al-Jamīl",
+  "الجواد": "Al-Jawād",
+  "الحكم": "Al-Hakam",
+  "الحيي": "Al-Hayiyy",
+  "الحييُ": "Al-Hayiyy",
+  "الرب": "Ar-Rabb",
+  "الرفيق": "Ar-Rafīq",
+  "السبوح": "As-Subbūh",
+  "السُّبوح": "As-Subbūh",
+  "السيد": "As-Sayyid",
+  "الطيب": "At-Tayyib",
+  "القابض": "Al-Qābid",
+  "الباسط": "Al-Bāsit",
+  "القابض الباسط": "Al-Qābid al-Bāsit",
+  "المقدم": "Al-Muqaddim",
+  "المؤخر": "Al-Muʾakhkhir",
+  "المقدم المؤخر": "Al-Muqaddim al-Muʾakhkhir",
+  "المعطي": "Al-Muʿtī",
+  "المنان": "Al-Mannān",
+  "الوتر": "Al-Witr",
+  "الستير": "As-Sittīr",
+  "الحفي": "Al-Hafiyy",
+  "المحسن": "Al-Muhsin",
+  "المانع": "Al-Māniʿ",
+  "الهادي": "Al-Hādī",
+  "المسعر": "Al-Musaʿʿir",
+  "مالك الملك": "Mālik al-Mulk",
+  "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
+ },
+ "meaning": {
+  "1": {
+   "text": "As-Samad ialah Zat yang dituju oleh seluruh makhluk dalam segala keperluan mereka."
+  },
+  "2": {
+   "text": "Al-Hafīz memelihara apa yang Dia ciptakan, dan ilmu-Nya meliputi segala yang Dia wujudkan."
+  },
+  "3": {
+   "text": "Al-Latīf mengetahui perkara yang paling tersembunyi, hingga apa yang ada di dalam hati dan benih-benih di dalam bumi."
+  },
+  "4": {
+   "text": "Ash-Shāfī ialah Allah semata-mata; tiada kesembuhan melainkan kesembuhan daripada-Nya."
+  },
+  "5": {
+   "text": "Al-Wakīl mentadbir urusan makhluk-Nya dengan ilmu, kekuasaan dan hikmah-Nya."
+  },
+  "6": {
+   "text": "Ash-Shakūr menerima amalan yang sedikit tetapi ikhlas, dan memaafkan banyak kesilapan."
+  },
+  "7": {
+   "text": "Al-Jabbār memulihkan hati yang hancur, mencukupkan orang fakir, dan memudahkan orang yang dalam kesusahan."
+  },
+  "8": {
+   "text": "Al-Ghafūr mengampunkan dosa, dan menerima taubat setiap orang yang bertaubat."
+  },
+  "9": {
+   "text": "Al-Qarīb dekat dengan setiap orang dengan ilmu-Nya dan pengetahuan-Nya yang meliputi segala sesuatu."
+  },
+  "10": {
+   "text": "Allah ialah Zat yang disembah, yang dicintai dan disembah oleh hati kerana kesempurnaan-Nya."
+  },
+  "11": {
+   "text": "Al-Ahad ialah Zat yang tunggal dalam kesempurnaan, tiada yang menyerupai-Nya dan tiada yang setanding dengan-Nya."
+  },
+  "12": {
+   "text": "Al-Aʿlā memiliki segala ketinggian: ketinggian Zat-Nya, ketinggian kedudukan-Nya, dan ketinggian kekuasaan-Nya ke atas segala sesuatu."
+  },
+  "13": {
+   "text": "Al-Akram sangat banyak kemurahan dan kebaikan-Nya, luas pemberian-Nya."
+  },
+  "14": {
+   "text": "Al-Ilāh ialah Zat yang berhak disembah semata-mata, kerana Dia sempurna dalam segala sifat-Nya."
+  },
+  "15": {
+   "text": "Al-Awwal menunjukkan bahawa segala yang selain-Nya adalah baharu, wujud setelah sebelumnya tidak ada. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ms human translation of it in the app's data"
+    }
+   ]
+  },
+  "16": {
+   "text": "Al-Ākhir menunjukkan bahawa Dialah matlamat terakhir, dan As-Samad yang kepada-Nya makhluk menuju. «أنت الآخرُ فليس بعدك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ms human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir menunjukkan keagungan sifat-sifat-Nya, lenyapnya segala sesuatu, baik zat mahupun sifat, di hadapan keagungan-Nya, dan ketinggian-Nya. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no ms human translation of it in the app's data"
+    }
+   ]
+  },
+  "18": {
+   "text": "Al-Bātin ialah Zat yang tiada sesuatu pun tersembunyi daripada-Nya: Dia mengetahui apa yang ada di dalam hati serta perkara-perkara yang tersembunyi dan butirannya yang halus."
+  },
+  "19": {
+   "text": "Al-Bāriʾ ialah Zat yang mewujudkan apa yang telah Dia takdirkan, lalu makhluk itu wujud setelah sebelumnya tiada."
+  },
+  "20": {
+   "text": "Al-Barr ialah Zat yang kebaikan-Nya meliputi seluruh makhluk; setiap nikmat yang zahir atau tersembunyi adalah kesan daripada kebaikan-Nya."
+  },
+  "21": {
+   "text": "Al-Basīr melihat segala sesuatu, walau sekecil atau setersembunyi mana pun, di bumi dan di langit."
+  },
+  "22": {
+   "text": "At-Tawwāb menerima taubat setiap orang yang kembali kepada-Nya dengan tulus, walau apa pun dosanya."
+  },
+  "23": {
+   "text": "Al-Hāfiz memelihara hamba-hamba-Nya daripada segala yang mereka benci."
+  },
+  "24": {
+   "text": "Al-Hasīb mengetahui amalan hamba-hamba-Nya, yang kecil dan yang besar, dan membalasnya."
+  },
+  "25": {
+   "text": "Allah ialah Al-Haqq: wujud dan tidak akan lenyap, sempurna pada sifat-sifat-Nya, dan tiada sesuatu pun yang wujud melainkan dengan-Nya."
+  },
+  "26": {
+   "text": "Al-Mubīn ialah kebenaran yang nyata; pada hari kiamat Dia menzahirkan kepada manusia hakikat apa yang Dia janjikan kepada mereka."
+  },
+  "27": {
+   "text": "Al-Hakīm tidak menciptakan sesuatu dengan sia-sia, dan tidak mensyariatkan hukum tanpa faedah."
+  },
+  "28": {
+   "text": "Al-Halīm tidak menyegerakan hukuman ke atas orang yang derhaka, bahkan memberi mereka tempoh supaya mereka bertaubat."
+  },
+  "29": {
+   "text": "Al-Hamīd ialah Zat yang terpuji pada Zat, nama-nama, sifat-sifat dan perbuatan-perbuatan-Nya."
+  },
+  "30": {
+   "text": "Al-Hayy: kehidupan-Nya sempurna, tidak disentuh oleh sebarang kekurangan."
+  },
+  "31": {
+   "text": "Al-Qayyūm berdiri dengan sendiri-Nya, tidak memerlukan sesiapa pun."
+  },
+  "32": {
+   "text": "Al-Khabīr mengetahui yang zahir dan yang tersembunyi, yang lalu, yang kini dan yang akan datang; tiada sesuatu pun yang tersembunyi daripada-Nya."
+  },
+  "33": {
+   "text": "Al-Khāliq ialah Zat yang menciptakan segala yang wujud, dan menyempurnakannya dengan hikmah-Nya."
+  },
+  "34": {
+   "text": "Al-Khallāq ialah Pencipta setiap makhluk, yang banyak mencipta."
+  },
+  "35": {
+   "text": "Ar-Raʾūf sangat belas kasihan kepada hamba-hamba-Nya; Dia menyempurnakan untuk mereka nikmat yang telah Dia mulakan."
+  },
+  "36": {
+   "text": "Ar-Rahmān: rahmat-Nya luas, meliputi setiap makhluk."
+  },
+  "37": {
+   "text": "Ar-Rahīm mengasihi hamba-hamba-Nya, dan menetapkan rahmat yang sempurna bagi orang yang bertakwa kepada-Nya dan mengikut rasul-rasul-Nya."
+  },
+  "38": {
+   "text": "Ar-Razzāq memberi rezeki kepada seluruh makhluk; tiada makhluk melainkan ia hidup daripada rezeki-Nya."
+  },
+  "39": {
+   "text": "Ar-Raqīb mengetahui apa yang ada di dalam hati, dan segala yang dilakukan oleh manusia."
+  },
+  "40": {
+   "text": "As-Salām ialah Zat yang bebas daripada setiap keaiban dan kekurangan."
+  },
+  "41": {
+   "text": "As-Samīʿ mendengar semua suara, dalam semua bahasa, walau betapa berbezanya keperluan manusia."
+  },
+  "42": {
+   "text": "Ash-Shākir menerima amalan yang sedikit tetapi ikhlas, dan memberi ganjaran yang banyak ke atasnya."
+  },
+  "43": {
+   "text": "Ash-Shahīd menyaksikan segala sesuatu: Dia mendengar setiap suara dan melihat setiap yang wujud."
+  },
+  "44": {
+   "text": "Al-ʿĀlim mengetahui yang ghaib dan yang nyata: apa yang tersembunyi daripada manusia dan apa yang mereka lihat."
+  },
+  "45": {
+   "text": "Al-ʿAzīz memiliki segala kemuliaan: kekuatan yang tidak dapat dikalahkan, keperkasaan ke atas segala sesuatu, dan tidak dapat dicapai, maka tiada sesiapa yang dapat memudaratkan-Nya."
+  },
+  "46": {
+   "text": "Al-ʿAzīm memiliki segala sifat keagungan, kebesaran dan kemuliaan."
+  },
+  "47": {
+   "text": "Al-ʿAfuww sentiasa memaafkan hamba-hamba-Nya dan mengampunkan kesalahan mereka."
+  },
+  "48": {
+   "text": "Al-ʿAlīm mengetahui segala sesuatu, di setiap tempat dan setiap masa."
+  },
+  "49": {
+   "text": "Al-ʿAliyy Maha Tinggi Zat-Nya di atas ʿArasy-Nya, Maha Tinggi kekuasaan-Nya ke atas seluruh makhluk, dan Maha Tinggi kedudukan-Nya kerana kesempurnaan sifat-sifat-Nya."
+  },
+  "50": {
+   "text": "Al-Ghaffār amat banyak mengampuni «orang-orang yang bertaubat serta beriman dan beramal soleh, kemudian ia tetap teguh menurut petunjuk yang diberikan kepadanya»."
+  },
+  "51": {
+   "text": "Al-Ghaniyy tidak memerlukan sesiapa pun dalam apa jua perkara, dan kekayaan-Nya sempurna dari segala segi."
+  },
+  "52": {
+   "text": "Al-Fattāh menghakimi antara hamba-hamba-Nya dengan kebenaran."
+  },
+  "53": {
+   "text": "Al-Qādir: tiada sesuatu pun yang dapat melemahkan-Nya, dan kekuasaan-Nya sempurna."
+  },
+  "54": {
+   "text": "Al-Qāhir: tiada sesuatu pun yang bergerak atau diam melainkan dengan kehendak-Nya."
+  },
+  "55": {
+   "text": "Al-Quddūs Maha Suci daripada setiap kekurangan, diagungkan pada sifat-sifat dan keagungan-Nya."
+  },
+  "56": {
+   "text": "Al-Qadīr sempurna kekuasaan-Nya: dengannya Dia mewujudkan seluruh makhluk dan mentadbir mereka."
+  },
+  "57": {
+   "text": "Al-Qawiyy memiliki segala kekuatan, dan tiada kekuatan bagi sesiapa pun melainkan dengan-Nya."
+  },
+  "58": {
+   "text": "Al-Qahhār menundukkan segala sesuatu, maka seluruh makhluk tunduk kepada-Nya."
+  },
+  "59": {
+   "text": "Al-Kabīr memiliki kebesaran pada Zat dan sifat-sifat-Nya."
+  },
+  "60": {
+   "text": "Al-Karīm sangat banyak kebaikan-Nya, yang meliputi orang yang bersyukur dan orang kafir."
+  },
+  "61": {
+   "text": "Al-Muʾmin ialah Zat yang membenarkan rasul-rasul-Nya dengan tanda-tanda dan bukti-bukti yang nyata."
+  },
+  "62": {
+   "text": "Al-Mutaʿāl Maha Tinggi di atas seluruh makhluk-Nya dengan Zat, kekuasaan dan keperkasaan-Nya."
+  },
+  "63": {
+   "text": "Al-Mutakabbir Maha Suci daripada setiap keburukan, kekurangan dan keaiban, kerana keagungan dan kebesaran-Nya."
+  },
+  "64": {
+   "text": "Al-Matīn sangat kuat; segala kekuatan dan kekuasaan adalah milik-Nya."
+  },
+  "65": {
+   "text": "Al-Mujīb memperkenankan doa orang yang berdoa kepada-Nya, dan memberi orang yang meminta kepada-Nya."
+  },
+  "66": {
+   "text": "Al-Majīd memiliki kemuliaan yang agung, iaitu keagungan dan keluasan sifat-sifat-Nya."
+  },
+  "67": {
+   "text": "Al-Muhīt meliputi segala sesuatu dengan ilmu, kekuasaan, rahmat dan keperkasaan-Nya."
+  },
+  "68": {
+   "text": "Al-Musawwir memberi setiap makhluk rupa bentuk yang Dia kehendaki baginya."
+  },
+  "69": {
+   "text": "Al-Muqtadir sempurna kekuasaan-Nya; Dia melakukan apa yang Dia kehendaki."
+  },
+  "70": {
+   "text": "Al-Muqīt menyampaikan kepada setiap makhluk makanan dan rezekinya."
+  },
+  "71": {
+   "text": "Al-Malik memiliki segala kerajaan; Dia mentadbir makhluk dan urusan-Nya sebagaimana yang Dia kehendaki."
+  },
+  "72": {
+   "text": "Al-Malīk ialah Raja yang agung, Pencipta segala sesuatu dan yang menetapkan kadarnya."
+  },
+  "73": {
+   "text": "Al-Mawlā mengurus urusan hamba-hamba-Nya yang beriman dengan kelembutan-Nya, dan menolong mereka."
+  },
+  "74": {
+   "text": "Al-Muhaymin mengetahui perkara-perkara yang tersembunyi dan apa yang disembunyikan oleh dada."
+  },
+  "75": {
+   "text": "An-Nasīr menolong hamba-hamba-Nya menentang musuh-musuh mereka, dan menolak daripada mereka segala yang dibenci."
+  },
+  "76": {
+   "text": "Al-Wāhid tunggal pada Zat, sifat-sifat dan perbuatan-perbuatan-Nya; tiada sekutu bagi-Nya."
+  },
+  "77": {
+   "text": "Al-Wārith ialah Zat yang kekal setelah binasanya makhluk; bumi dan segala yang ada di atasnya kembali kepada-Nya."
+  },
+  "78": {
+   "text": "Al-Wāsiʿ: sifat-sifat-Nya luas; tiada sesiapa yang mampu menghitung pujian ke atas-Nya."
+  },
+  "79": {
+   "text": "Al-Wadūd mengasihi para nabi dan wali-Nya, dan mereka mengasihi-Nya melebihi segala sesuatu."
+  },
+  "80": {
+   "text": "Al-Waliyy mengurus urusan hamba-hamba-Nya, dan menjaga kemaslahatan agama dan dunia mereka."
+  },
+  "81": {
+   "text": "Al-Wahhāb luas pemberian-Nya, banyak kurniaan-Nya."
+  },
+  "82": {
+   "text": "Al-Jamīl indah pada Zat, nama-nama, sifat-sifat dan perbuatan-perbuatan-Nya."
+  },
+  "83": {
+   "text": "Al-Jawād: kemurahan-Nya meliputi seluruh makhluk, dan Dia memenuhi mereka dengan kurniaan dan nikmat-Nya."
+  },
+  "84": {
+   "text": "Al-Hakam menghakimi antara hamba-hamba-Nya dengan adil; Dia tidak menzalimi sesiapa pun walau seberat zarah."
+  },
+  "85": {
+   "text": "Al-Hayiyy: Tuhan, walaupun tidak berhajat kepada seluruh makhluk, kerana kemurahan-Nya malu untuk mendedahkan hamba itu, memalukannya dan menimpakan hukuman ke atasnya; maka Dia menutupinya dengan jalan-jalan penutup yang Dia limpahkan kepadanya, memaafkannya dan mengampuninya. Rasa malu-Nya ialah sifat yang layak bagi-Nya dan tidak serupa dengan rasa malu makhluk. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no ms human translation of it in the app's data"
+    }
+   ]
+  },
+  "86": {
+   "text": "Ar-Rabb memelihara hamba-hamba-Nya dengan pentadbiran dan nikmat-nikmat-Nya."
+  },
+  "87": {
+   "text": "Ar-Rafīq lembut terhadap hamba-hamba-Nya; Dia menghendaki kemudahan bagi mereka, dan tidak membebankan mereka melebihi kemampuan mereka."
+  },
+  "88": {
+   "text": "As-Subbūh ialah Zat yang ditasbihkan dan disucikan daripada setiap kekurangan."
+  },
+  "89": {
+   "text": "As-Sayyid ialah Allah; Dia memiliki ketuanan yang sempurna ke atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya."
+  },
+  "90": {
+   "text": "At-Tayyib Maha Suci daripada setiap kekurangan dan keaiban, bersifat dengan kesempurnaan."
+  },
+  "91": {
+   "text": "Al-Qābid dan Al-Bāsit ialah dua nama yang disebut bersama, kerana kesempurnaan terletak pada terhimpunnya kedua-dua sifat itu."
+  },
+  "92": {
+   "text": "Al-Muqaddim dan Al-Muʾakhkhir ialah dua nama yang disebut bersama: Allah mendahulukan sesiapa yang Dia kehendaki dan mengakhirkan sesiapa yang Dia kehendaki dengan hikmah-Nya."
+  },
+  "93": {
+   "text": "Al-Muʿtī: Segala kepentingan dan manfaat dipinta daripada-Nya dan kepada-Nya dihadapkan keinginan terhadapnya; Dialah yang memberikannya kepada sesiapa yang Dia kehendaki dan menahannya daripada sesiapa yang Dia kehendaki, dengan hikmah dan rahmat-Nya. «اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ»",
+   "evidence": [
+    {
+     "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); no ms human translation of it in the app's data"
+    }
+   ]
+  },
+  "94": {
+   "text": "Al-Mannān sentiasa berbuat kebaikan, banyak pemberian-Nya."
+  },
+  "95": {
+   "text": "Al-Witr ialah Yang Maha Esa, yang tiada sekutu bagi-Nya."
+  },
+  "96": {
+   "text": "As-Sittīr menutup keaiban hamba-hamba-Nya, dan mengasihi sikap menutup keaiban."
+  },
+  "97": {
+   "text": "Al-Hafiyy ialah Yang Maha Penyayang lagi Maha Belas Kasihan kepada hamba-Nya, yang memberi perhatian kepadanya."
+  },
+  "98": {
+   "text": "Al-Muhsin ialah Yang mengurniakan kelebihan dan nikmat kepada makhluk-Nya, yang mengasihani mereka."
+  },
+  "99": {
+   "text": "Al-Māniʿ menahan daripada sesiapa yang Dia kehendaki dengan hikmah dan rahmat-Nya, sebagaimana Dia memberi kepada sesiapa yang Dia kehendaki."
+  }
+ },
+ "cardOf": {
+  "الصمد": 1,
+  "الحفيظ": 2,
+  "اللطيف": 3,
+  "الشافي": 4,
+  "الوكيل": 5,
+  "الشكور": 6,
+  "الجبار": 7,
+  "الغفور": 8,
+  "القريب": 9,
+  "الله": 10,
+  "الأحد": 11,
+  "الأعلى": 12,
+  "الأكرم": 13,
+  "الإله": 14,
+  "الأول": 15,
+  "الآخر": 16,
+  "الظاهر": 17,
+  "الباطن": 18,
+  "البارئ": 19,
+  "البر": 20,
+  "البصير": 21,
+  "التواب": 22,
+  "الحافظ": 23,
+  "الحسيب": 24,
+  "الحق": 25,
+  "المبين": 26,
+  "الحكيم": 27,
+  "الحليم": 28,
+  "الحميد": 29,
+  "الحي": 30,
+  "القيوم": 31,
+  "الخبير": 32,
+  "الخالق": 33,
+  "الخلاق": 34,
+  "الرؤوف": 35,
+  "الرحمن": 36,
+  "الرحيم": 37,
+  "الرزاق": 38,
+  "الرقيب": 39,
+  "السلام": 40,
+  "السميع": 41,
+  "الشاكر": 42,
+  "الشهيد": 43,
+  "العالم": 44,
+  "العزيز": 45,
+  "العظيم": 46,
+  "العفو": 47,
+  "العليم": 48,
+  "العلي": 49,
+  "الغفار": 50,
+  "الغني": 51,
+  "الفتاح": 52,
+  "القادر": 53,
+  "القاهر": 54,
+  "القدوس": 55,
+  "القدير": 56,
+  "القوي": 57,
+  "القهار": 58,
+  "الكبير": 59,
+  "الكريم": 60,
+  "المؤمن": 61,
+  "المتعال": 62,
+  "المتعالي": 62,
+  "المتكبر": 63,
+  "المتين": 64,
+  "المجيب": 65,
+  "المجيد": 66,
+  "المحيط": 67,
+  "المصور": 68,
+  "المقتدر": 69,
+  "المقيت": 70,
+  "الملك": 71,
+  "المليك": 72,
+  "المولى": 73,
+  "المهيمن": 74,
+  "النصير": 75,
+  "الواحد": 76,
+  "الوارث": 77,
+  "الواسع": 78,
+  "الودود": 79,
+  "الولي": 80,
+  "الوهاب": 81,
+  "الجميل": 82,
+  "الجواد": 83,
+  "الحكم": 84,
+  "الحيي": 85,
+  "الحييُ": 85,
+  "الرب": 86,
+  "الرفيق": 87,
+  "السبوح": 88,
+  "السُّبوح": 88,
+  "السيد": 89,
+  "الطيب": 90,
+  "القابض الباسط": 91,
+  "القابض": 91,
+  "الباسط": 91,
+  "المقدم المؤخر": 92,
+  "المقدم": 92,
+  "المؤخر": 92,
+  "المعطي": 93,
+  "المنان": 94,
+  "الوتر": 95,
+  "الستير": 96,
+  "الحفي": 97,
+  "المحسن": 98,
+  "المانع": 99
+ }
+}

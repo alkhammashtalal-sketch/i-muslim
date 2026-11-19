@@ -19,9 +19,11 @@ import { loadForty, trFor, type FortyItem } from './hadiths'
 import { PENDING } from './pending'
 import { sahihLine } from './sahih'
 import { WIRD_PLAN } from './strings-plan'
+import { FortyMeaning, useFortyMeanings } from './forty-meanings'
+import type { FortyFile } from './forty-meanings-model'
 import './wird.css'
 
-function Item({ h }: { h: FortyItem }) {
+function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const m = MORE[lang]
@@ -68,6 +70,8 @@ function Item({ h }: { h: FortyItem }) {
           <blockquote className={`dt-hadith-text wd-hadith-text${hidden ? ' is-hidden' : ''}`} lang="ar" dir="rtl" aria-hidden={hidden}>
             {h.text}
           </blockquote>
+          {/* add-on 0072-add178 §2: the same hadith in the reader's language from IslamHouse's book, under the Arabic */}
+          {!hidden && <FortyMeaning file={book} id={h.id} />}
           <div className="wd-btn-row">
             <button type="button" className="dt-btn" aria-pressed={hidden} onClick={() => setHidden(!hidden)}>
               {hidden ? P.showText : P.hideText}
@@ -124,6 +128,7 @@ export function Forty() {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const [list, setList] = useState<FortyItem[] | null>(null)
+  const book = useFortyMeanings()
   useEffect(() => {
     let alive = true
     loadForty().then((x) => alive && setList(x))
@@ -146,7 +151,7 @@ export function Forty() {
               </div>
               <ol className="wd-forty">
                 {agreed.map((h) => (
-                  <Item key={h.id} h={h} />
+                  <Item key={h.id} h={h} book={book} />
                 ))}
               </ol>
             </section>
@@ -157,7 +162,7 @@ export function Forty() {
               <p className="dt-row-sub">{P.othersNote}</p>
               <ol className="wd-forty">
                 {others.map((h) => (
-                  <Item key={h.id} h={h} />
+                  <Item key={h.id} h={h} book={book} />
                 ))}
               </ol>
             </section>

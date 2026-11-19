@@ -2362,7 +2362,7 @@
   "sources.alifta.take": "A n tọ awọn ibeere fatwa ati awọn ọrọ ti ara ẹni lọ si ọdọ rẹ, a ko si fa ọrọ kankan yọ lati ibẹ",
   "sources.mp3quran.take": "Awọn kika ni ohun awọn oluka, ati akoko awọn aaya",
   "sources.mp3quran.terms": "Lati API gbangba wọn; ohun naa n dun lati awọn olupin wọn nigba ti ẹ ba tẹ ẹ, a ki i gbalejo rẹ rara.",
-  "sources.adhan-doha.take": "Àwọn àkọsílẹ̀ ìpè ìrun láti Doha fún ìrun márààrún, pẹ̀lú ìpè ìrun Àfẹ̀mọ́júmọ́ tirẹ̀",
+  "sources.adhan-doha.take": "Àwọn àkọsílẹ̀ ìpè ìrun láti Doha fún ìrun márààrún, pẹ̀lú ìpè ìrun Àfẹ̀mọ́júmọ́ tirẹ̀. A tún ìdádúró kan ṣe nínú takbir kẹta láti inú àkọsílẹ̀ olùpè ìrun náà fúnra rẹ̀",
   "sources.photo-alqatami.name": "Aworan Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Aworan rẹ lori oju-iwe awọn oluka, ninu abala igbọran ati ninu eto, ti a ge ku si ori ati ejika ti a si fi si ori ẹhin funfun",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2451,7 +2451,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Aworan gidi labẹ awọn igbesẹ «Iforikanlẹ» ninu ẹkọ irun, ti a ge ku si ọkunrin ti o n forikanlẹ",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, nipasẹ Wikimedia Commons",
-  "sources.islamhouse.take": "Hisnul Muslim ní èdè rẹ, tí àwọn ènìyàn túmọ̀: ìtumọ̀ àdúà kọ̀ọ̀kan lábẹ́ ọ̀rọ̀ Lárúbáwá rẹ̀, níbi tí ọ̀rọ̀ rẹ̀ bá bá tiwa mu",
+  "sources.islamhouse.take": "Hisnul Muslim, Hadiisi ogoji ti Nawawi ati Riyadus Salihin ní èdè rẹ, tí àwọn ènìyàn túmọ̀: ìtumọ̀ àdúà àti hadiisi kọ̀ọ̀kan lábẹ́ ọ̀rọ̀ Lárúbáwá rẹ̀, níbi tí nọ́mbà rẹ̀ àti ọ̀rọ̀ Lárúbáwá rẹ̀ bá bá tiwa mu",
   "sources.islamhouse.terms": "Ìlànà wọn tí wọ́n kọ sílẹ̀ fàyè gba títẹ̀jáde lẹ́ẹ̀kan sí i, títí kan nínú àwọn áàpù, láìsí ìyọ̀ǹda ṣáájú, pẹ̀lú àwọn májẹ̀mú, lára wọn: a kò ní yí ọ̀rọ̀ náà padà; a ó dárúkọ orísun pẹ̀lú olùtúmọ̀ tàbí olùtẹ̀jáde; a ó pa ẹ̀dà mọ́, a ó sì máa ṣe ìmúdójúìwọ̀n rẹ̀; kò sì ní sí ìpolówó tí kò yẹ lẹ́gbẹ̀ẹ́ Al-Ƙur’ān àti hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

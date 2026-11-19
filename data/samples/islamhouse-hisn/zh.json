@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/zh.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/zh/risala_zh-hisnul_muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846954, https://islamhouse.com/zh/books/2846954/.",
+ "lang": "zh",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/zh/risala_zh-hisnul_muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "愿安拉赐予你敬畏，赦宥你的过失，无论你处于何地，都为你便利善事。",
+   "line": 4487,
+   "arLine": 4491
+  },
+  {
+   "key": "3504",
+   "text": "奉主之名，我托靠安拉，无法无力，唯凭安拉。",
+   "line": 487,
+   "arLine": 491
+  },
+  {
+   "key": "3566",
+   "text": "安拉啊！我以你的喜悦求你护佑我免于你的愤怒；以你的宽恕求你护佑我免于你的惩罚；我求你护佑我免于你自己。我无法完全赞颂你，你正如你对自己所赞颂的那样。",
+   "line": 1163,
+   "arLine": 1169
+  },
+  {
+   "key": "4949",
+   "text": "安拉足以满足我们，他是优美的监护者。",
+   "line": 3048,
+   "arLine": 3052
+  },
+  {
+   "key": "5431",
+   "text": "一切赞颂全归安拉，他赐予我此食物，并供养给我，我毫无能力与力量。",
+   "line": 3940,
+   "arLine": 3944
+  },
+  {
+   "key": "5473",
+   "text": "安拉啊！我们祈求你把他们（从喉咙）赶走，我们祈求你使我们免遭他们的伤害。",
+   "line": 3016,
+   "arLine": 3020
+  },
+  {
+   "key": "8294",
+   "text": "我向伟大的安拉祈求护佑，依仗其尊容和恒久的权柄，免遭恶魔的侵害",
+   "line": 606,
+   "arLine": 630
+  },
+  {
+   "key": "8956",
+   "text": "安拉啊！我向你祈求它的福利，它包含的福利和它带来的福利；祈求你护佑，免遭它的灾患，它包含的灾患和它带来的灾患。",
+   "line": 3741,
+   "arLine": 3758
+  },
+  {
+   "key": "morning:5490",
+   "text": "安拉啊！凭借你，我们迎来清晨；凭借你，我们进入夜晚；凭借你，我们生存；凭借你，我们死亡；复活归于你。",
+   "line": 1927,
+   "arLine": 1932
+  },
+  {
+   "key": "mq:clothes-0",
+   "text": "主啊！赞颂归你，是你赐我穿戴。求你赐我衣帽的好处及其吉祥，求你让我免遭其坏处及其不祥。",
+   "line": 357,
+   "arLine": 362
+  },
+  {
+   "key": "mq:fear-0",
+   "text": "安拉啊！我们祈求你把他们（从喉咙）赶走，我们祈求你使我们免遭他们的伤害。",
+   "line": 3016,
+   "arLine": 3020
+  },
+  {
+   "key": "mq:food-2",
+   "text": "一切赞颂全归安拉，他赐予我此食物，并供养给我，我毫无能力与力量。",
+   "line": 3940,
+   "arLine": 3944
+  },
+  {
+   "key": "mq:food-6",
+   "text": "安拉啊！求你在其中赐福我们，并从中增加我们的福分。",
+   "line": 3921,
+   "arLine": 3937
+  },
+  {
+   "key": "mq:home-1",
+   "text": "奉主之名，我托靠安拉，无法无力，唯凭安拉。",
+   "line": 487,
+   "arLine": 491
+  },
+  {
+   "key": "mq:mosque-0",
+   "text": "主啊！求你为我开启你的仁慈之门。",
+   "line": 643,
+   "arLine": 646
+  },
+  {
+   "key": "mq:mosque-1",
+   "text": "我向伟大的安拉祈求护佑，依仗其尊容和恒久的权柄，免遭恶魔的侵害",
+   "line": 606,
+   "arLine": 630
+  },
+  {
+   "key": "mq:pain-1",
+   "text": "以安拉及其大能求护免遭我所感到和防备的伤害",
+   "line": 4922,
+   "arLine": 4939
+  },
+  {
+   "key": "mq:rain-1",
+   "text": "以安拉的恩惠和慈悯给我们降了雨。",
+   "line": 3829,
+   "arLine": 3832
+  },
+  {
+   "key": "mq:sick-0",
+   "text": "我祈求伟大的安拉——宝座之主，使你痊愈",
+   "line": 3366,
+   "arLine": 3377
+  },
+  {
+   "key": "mq:toilet-2",
+   "text": "祈求你的饶恕！",
+   "line": 422,
+   "arLine": 425
+  }
+ ]
+}

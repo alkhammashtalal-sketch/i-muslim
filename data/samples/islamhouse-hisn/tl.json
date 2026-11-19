@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/tl.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/tl/risala_tl_hisnulmuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846945, https://islamhouse.com/tl/books/2846945/.",
+ "lang": "tl",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/tl/risala_tl_hisnulmuslim.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "O Allāh, magpalayo Ka sa pagitan ko at ng mga kamalian ko kung paanong nagpalayo Ka sa pagitan ng silangan at kanluran. O Allāh, magdalisay Ka sa akin mula sa mga kamalian ko kung paanong dinadalisay ang puting kasuutan mula sa karumihan. O Allāh, maghugas Ka sa akin ng mga kamalian ko ng niyebe, tubig, at namuong yelo.",
+   "line": 740,
+   "arLine": 732
+  },
+  {
+   "key": "3104",
+   "text": "O Allāh, magpalayo Ka sa pagitan ko at ng mga kamalian ko kung paanong nagpalayo Ka sa pagitan ng silangan at kanluran. O Allāh, magdalisay Ka sa akin mula sa mga kamalian ko kung paanong dinadalisay ang puting kasuutan mula sa karumihan. O Allāh, maghugas Ka sa akin ng mga kamalian ko ng niyebe, tubig, at namuong yelo.",
+   "line": 740,
+   "arLine": 732
+  },
+  {
+   "key": "3492",
+   "text": "Magpabaon sa iyo si Allāh ng pangingilag magkasala, magpatawad Siya ng pagkakasala mo, at magpadali Siya para sa iyo ng kabutihan saan ka man naroon.",
+   "line": 4204,
+   "arLine": 4201
+  },
+  {
+   "key": "3504",
+   "text": "Sa ngalan ni Allāh, nanalig ako kay Allāh. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh.",
+   "line": 510,
+   "arLine": 507
+  },
+  {
+   "key": "3518",
+   "text": "O Allāh, tulungan Mo ako sa pag-aalaala sa Iyo, pagpapasalamat sa Iyo, at pagpapaganda sa pagsamba sa Iyo.",
+   "line": 1310,
+   "arLine": 1307
+  },
+  {
+   "key": "3566",
+   "text": "O Allāh, tunay na ako ay nagpapakupkop sa pagkalugod Mo laban sa pagkainis Mo at sa pagpapaigi Mo laban sa pagpaparusa Mo at nagpapakupkop sa Iyo laban sa Iyo. Hindi ako nakabibilang ng pagbubunyi sa Iyo. Ikaw ay kung paanong nagbunyi Ka sa sarili Mo.",
+   "line": 1107,
+   "arLine": 1101
+  },
+  {
+   "key": "4949",
+   "text": "Kasapatan sa amin si Allāh at kay inam ang Pinananaligan.",
+   "line": 2854,
+   "arLine": 2852
+  },
+  {
+   "key": "5141",
+   "text": "Walang Diyos kundi si Allāh, ang Sukdulan, ang Matimpiin. Walang Diyos kundi si Allāh, ang Panginoon ng tronong sukdulan sa laki. Walang Diyos kundi si Allāh, ang Panginoon ng mga langit at lupa at ang Panginoon ng tronong marangal.",
+   "line": 2788,
+   "arLine": 2783
+  },
+  {
+   "key": "5431",
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa akin nito at nagtustos sa akin nito nang walang kapangyarihan mula sa akin ni lakas.",
+   "line": 3684,
+   "arLine": 3681
+  },
+  {
+   "key": "5473",
+   "text": "O Allāh, tunay na kami ay naglalagay sa Iyo sa mga leeg nila at nagpapakupkop sa Iyo laban sa mga kasamaan nila.",
+   "line": 2827,
+   "arLine": 2824
+  },
+  {
+   "key": "5882",
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa atin, nagpainom sa atin, nagpasapat sa atin, at nagkanlong sa atin sapagkat kay rami ng walang tagpagpasapat sa kanya at walang tagapagkanlong.",
+   "line": 2523,
+   "arLine": 2518
+  },
+  {
+   "key": "5884",
+   "text": "O Allāh, magbigay-kasapatan Ka sa akin sa pamamagitan ng ipinahintulot Mo sa halip ng ipinagbawal Mo at magpayaman Ka sa akin sa pamamagitan ng kabutihang-loob Mo sa halip ng sinumang iba pa sa Iyo.",
+   "line": 2972,
+   "arLine": 2969
+  },
+  {
+   "key": "5932",
+   "text": "Nagpapakupkop ako sa mga ganap na salita ni Allāh laban sa kasamaan ng nilikha Niya.",
+   "line": 2267,
+   "arLine": 2264
+  },
+  {
+   "key": "6015",
+   "text": "Kaluwa-luwalhatian, kabanal-banalan, Panginoon ng mga anghel at Espiritu.",
+   "line": 976,
+   "arLine": 974
+  },
+  {
+   "key": "6203",
+   "text": "Walang Diyos kundi si Allāh – tanging Siya: walang katambal sa Kanya. Ukol sa Kanya ang paghahari at ukol sa Kanya ang papuri. Siya sa bawat bagay ay May-kakayahan. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh. Walang Diyos kundi si Allāh at wala tayong sinasamba kundi Siya. Ukol sa Kanya ang pagbibiyaya, ukol sa Kanya ang pagmamabuting-loob, at ukol sa Kanya ang magandang pagbubunyi. Walang Diyos kundi si Allāh, habang mga nagpapakawagas [tayo] sa Kanya sa relihiyon, kahit pa man masuklam ang mga tagatangging-sumampalataya.",
+   "line": 1498,
+   "arLine": 1489
+  },
+  {
+   "key": "65511",
+   "text": "Lumisan ang uhaw, nabasa ang mga ugat, at napagtibay ang pabuya, kung niloob ni Allāh.",
+   "line": 3636,
+   "arLine": 3625
+  },
+  {
+   "key": "65527",
+   "text": "O Allāh, bilang isang ulan na tagapagpakinabang.",
+   "line": 3582,
+   "arLine": 3580
+  },
+  {
+   "key": "65873",
+   "text": "O Allāh, magpatubig Ka sa amin ng isang ulan, na tagasaklolo, na kasiya-siya, na mabunga, na tagapagpakinabang, na hindi tagapinsala, sa madalian hindi sa matagalan.",
+   "line": 3553,
+   "arLine": 3550
+  },
+  {
+   "key": "66257",
+   "text": "Kaluwalhatian sa Iyo, O Allāh at kalakip ng papuri sa Iyo. Sumasaksi ako na walang Diyos kundi Ikaw. Humihingi ako ng tawad sa Iyo at nagbabalik-loob ako sa Iyo.",
+   "line": 495,
+   "arLine": 492
+  },
+  {
+   "key": "8281",
+   "text": "Kaluwalhatian sa may kapangyarihan, paghahari, pagkamapagmalaki, at kadakilaan.",
+   "line": 991,
+   "arLine": 988
+  }
+ ]
+}

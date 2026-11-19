@@ -1,0 +1,202 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846945, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "tl",
+ "source": {
+  "item": 2846945,
+  "url": "https://islamhouse.com/tl/books/2846945/",
+  "title": "Ang Muog ng Muslim Mula sa mga Dhikr ng Qur'ān at Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_tl_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/tl/ih_books/single/risala_tl_hisnulmuslim.pdf",
+  "version": "tl24v5.0 - 11/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "O Allāh, magpalayo Ka sa pagitan ko at ng mga kamalian ko kung paanong nagpalayo Ka sa pagitan ng silangan at kanluran. O Allāh, magdalisay Ka sa akin mula sa mga kamalian ko kung paanong dinadalisay ang puting kasuutan mula sa karumihan. O Allāh, maghugas Ka sa akin ng mga kamalian ko ng niyebe, tubig, at namuong yelo."
+  },
+  "3104": {
+   "text": "O Allāh, magpalayo Ka sa pagitan ko at ng mga kamalian ko kung paanong nagpalayo Ka sa pagitan ng silangan at kanluran. O Allāh, magdalisay Ka sa akin mula sa mga kamalian ko kung paanong dinadalisay ang puting kasuutan mula sa karumihan. O Allāh, maghugas Ka sa akin ng mga kamalian ko ng niyebe, tubig, at namuong yelo."
+  },
+  "3492": {
+   "text": "Magpabaon sa iyo si Allāh ng pangingilag magkasala, magpatawad Siya ng pagkakasala mo, at magpadali Siya para sa iyo ng kabutihan saan ka man naroon."
+  },
+  "3504": {
+   "text": "Sa ngalan ni Allāh, nanalig ako kay Allāh. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh."
+  },
+  "3518": {
+   "text": "O Allāh, tulungan Mo ako sa pag-aalaala sa Iyo, pagpapasalamat sa Iyo, at pagpapaganda sa pagsamba sa Iyo."
+  },
+  "3566": {
+   "text": "O Allāh, tunay na ako ay nagpapakupkop sa pagkalugod Mo laban sa pagkainis Mo at sa pagpapaigi Mo laban sa pagpaparusa Mo at nagpapakupkop sa Iyo laban sa Iyo. Hindi ako nakabibilang ng pagbubunyi sa Iyo. Ikaw ay kung paanong nagbunyi Ka sa sarili Mo."
+  },
+  "4949": {
+   "text": "Kasapatan sa amin si Allāh at kay inam ang Pinananaligan."
+  },
+  "5141": {
+   "text": "Walang Diyos kundi si Allāh, ang Sukdulan, ang Matimpiin. Walang Diyos kundi si Allāh, ang Panginoon ng tronong sukdulan sa laki. Walang Diyos kundi si Allāh, ang Panginoon ng mga langit at lupa at ang Panginoon ng tronong marangal."
+  },
+  "5431": {
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa akin nito at nagtustos sa akin nito nang walang kapangyarihan mula sa akin ni lakas."
+  },
+  "5473": {
+   "text": "O Allāh, tunay na kami ay naglalagay sa Iyo sa mga leeg nila at nagpapakupkop sa Iyo laban sa mga kasamaan nila."
+  },
+  "5882": {
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa atin, nagpainom sa atin, nagpasapat sa atin, at nagkanlong sa atin sapagkat kay rami ng walang tagpagpasapat sa kanya at walang tagapagkanlong."
+  },
+  "5884": {
+   "text": "O Allāh, magbigay-kasapatan Ka sa akin sa pamamagitan ng ipinahintulot Mo sa halip ng ipinagbawal Mo at magpayaman Ka sa akin sa pamamagitan ng kabutihang-loob Mo sa halip ng sinumang iba pa sa Iyo."
+  },
+  "5932": {
+   "text": "Nagpapakupkop ako sa mga ganap na salita ni Allāh laban sa kasamaan ng nilikha Niya."
+  },
+  "6015": {
+   "text": "Kaluwa-luwalhatian, kabanal-banalan, Panginoon ng mga anghel at Espiritu."
+  },
+  "6203": {
+   "text": "Walang Diyos kundi si Allāh – tanging Siya: walang katambal sa Kanya. Ukol sa Kanya ang paghahari at ukol sa Kanya ang papuri. Siya sa bawat bagay ay May-kakayahan. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh. Walang Diyos kundi si Allāh at wala tayong sinasamba kundi Siya. Ukol sa Kanya ang pagbibiyaya, ukol sa Kanya ang pagmamabuting-loob, at ukol sa Kanya ang magandang pagbubunyi. Walang Diyos kundi si Allāh, habang mga nagpapakawagas [tayo] sa Kanya sa relihiyon, kahit pa man masuklam ang mga tagatangging-sumampalataya."
+  },
+  "65511": {
+   "text": "Lumisan ang uhaw, nabasa ang mga ugat, at napagtibay ang pabuya, kung niloob ni Allāh."
+  },
+  "65527": {
+   "text": "O Allāh, bilang isang ulan na tagapagpakinabang."
+  },
+  "65873": {
+   "text": "O Allāh, magpatubig Ka sa amin ng isang ulan, na tagasaklolo, na kasiya-siya, na mabunga, na tagapagpakinabang, na hindi tagapinsala, sa madalian hindi sa matagalan."
+  },
+  "66257": {
+   "text": "Kaluwalhatian sa Iyo, O Allāh at kalakip ng papuri sa Iyo. Sumasaksi ako na walang Diyos kundi Ikaw. Humihingi ako ng tawad sa Iyo at nagbabalik-loob ako sa Iyo."
+  },
+  "8281": {
+   "text": "Kaluwalhatian sa may kapangyarihan, paghahari, pagkamapagmalaki, at kadakilaan."
+  },
+  "8294": {
+   "text": "Nagpapakupkop ako kay Allāh, ang Sukdulan, sa mukha Niyang marangal, at sa kapamahalaan Niyang namamalagi, laban sa Demonyong kasumpa-sumpa."
+  },
+  "8311": {
+   "text": "O Allāh, Panginoon nina Jibrā'īl, Mīkā'īl at Isrāfīl, Tagapaglalang ng mga langit at lupa, na Tagaalam sa Nakalingid at Nasasaksihan, Ikaw ay hahatol sa mga lingkod Mo hinggil sa anumang sila noon kaugnay rito ay nagkakaiba-iba. Magpatnubay Ka sa akin sa ipinagkakaiba nila kaugnay roon na totoo, ayon sa pahintulot Mo; tunay na Ikaw ay nagpapatnubay sa sinumang niloloob Mo tungo sa isang landasing tuwid."
+  },
+  "8956": {
+   "text": "O Allāh, tunay na ako ay humihingi sa Iyo ng kabutihan nito, kabutihan ng nasa loob nito, at kabutihan ng bagay na ipinadala kalakip nito; at nagpapakupkop sa Iyo laban sa kasamaan nito, kasamaan ng nasa loob nito, at kasamaan ng bagay na ipinadala kalakip nito."
+  },
+  "evening:3008": {
+   "text": "Ginabi tayo at ginabi ang paghahari ukol kay Allāh. Ang papuri ay ukol kay Allāh. Walang Diyos kundi si Allāh — tanging Siya: walang katambal sa Kanya. Ukol sa Kanya ang paghahari at ukol sa Kanya ang papuri. Siya sa lahat ng bagay ay May-kakayahan. Panginoon ko, humihiling ako sa Iyo ng kabutihan ng gabing ito at kabutihan ng matapos nito at nagpapakupkop ako sa Iyo laban sa kasagwaan ng gabing ito at kasagwaan ng matapos nito. Panginoon ko, nagpapakupkop ako sa Iyo laban sa katamaran at kasagwaan ng katandaan. Panginoon ko, nagpapakupkop ako sa Iyo laban sa isang pagdurusa sa Apoy at isang pagdurusa sa libingan."
+  },
+  "evening:6093": {
+   "text": "Sa ngalan ni Allāh na walang makapipinsala sa pangalan Niya na anuman sa lupa ni sa langit. Siya ay ang Madinigin, ang Maalam."
+  },
+  "evening:66086": {
+   "text": "Nagpapakupkop ako sa mga ganap na salita ni Allāh laban sa kasamaan ng nilikha Niya."
+  },
+  "morning:3008": {
+   "text": "Inumaga tayo at inumaga ang paghahari ukol kay Allāh. Ang papuri ay ukol kay Allāh. Walang Diyos kundi si Allāh — tanging Siya: walang katambal sa Kanya. Ukol sa Kanya ang paghahari at ukol sa Kanya ang papuri. Siya sa lahat ng bagay ay May-kakayahan. Panginoon ko, humihiling ako sa Iyo ng kabutihan ng araw na ito at kabutihan ng matapos nito at nagpapakupkop ako sa Iyo laban sa kasagwaan ng araw na ito at kasagwaan ng matapos nito. Panginoon ko, nagpapakupkop ako sa Iyo laban sa katamaran at kasagwaan ng katandaan. Panginoon ko, nagpapakupkop ako sa Iyo laban sa isang pagdurusa sa Apoy at isang pagdurusa sa libingan."
+  },
+  "morning:5490": {
+   "text": "O Allāh, sa pamamagitan Mo inumaga kami, sa pamamagitan Mo ginabi kami, sa pamamagitan Mo nabubuhay kami, sa pamamagitan Mo mamamatay kami, at patungo sa Iyo ang pagbuhay."
+  },
+  "morning:5508": {
+   "text": "Kaluwalhatian kay Allāh at kalakip ng papuri sa Kanya ayon sa bilang ng nilikha Niya, ayon sa pagkalugod ng sarili Niya, ayon sa timbang ng Trono Niya, at ayon sa [dami ng] tinta [ng pagsulat] ng mga salita Niya."
+  },
+  "morning:6093": {
+   "text": "Sa ngalan ni Allāh na walang makapipinsala sa pangalan Niya na anuman sa lupa ni sa langit. Siya ay ang Madinigin, ang Maalam."
+  },
+  "mq:adhan-0": {
+   "text": "At ako ay sumasaksi na walang Diyos kundi si Allāh — tanging Siya: walang katambal sa Kanya – at na si Muḥammad ay Lingkod Niya at Sugo Niya. Nasiyahan ako kay Allāh bilang Panginoon, kay Muḥammad bilang Sugo, at sa Islām bilang Relihiyon."
+  },
+  "mq:calamity-0": {
+   "text": "Tunay na tayo ay kay Allāh at tunay na tayo ay sa Kanya magbabalik. O Allāh, pabuyaan Mo ako dahil sa kasawian ko at palitan Mo ako ng mainam kaysa rito."
+  },
+  "mq:clothes-0": {
+   "text": "O Allāh, ukol sa Iyo ang papuri; Ikaw ay nagpadamit sa akin nito. Humihingi ako sa Iyo ng kabutihan nito at kabutihan ng pagkayari nito. Nagpapakupkop ako sa Iyo laban sa kasamaan nito at kasamaan ng pagkayari nito."
+  },
+  "mq:debt-0": {
+   "text": "O Allāh, magbigay-kasapatan Ka sa akin sa pamamagitan ng ipinahintulot Mo sa halip ng ipinagbawal Mo at magpayaman Ka sa akin sa pamamagitan ng kabutihang-loob Mo sa halip ng sinumang iba pa sa Iyo."
+  },
+  "mq:distress-0": {
+   "text": "Walang Diyos kundi si Allāh, ang Sukdulan, ang Matimpiin. Walang Diyos kundi si Allāh, ang Panginoon ng tronong sukdulan sa laki. Walang Diyos kundi si Allāh, ang Panginoon ng mga langit at lupa at ang Panginoon ng tronong marangal."
+  },
+  "mq:fasting-2": {
+   "text": "Lumisan ang uhaw, nabasa ang mga ugat, at napagtibay ang pabuya, kung niloob ni Allāh."
+  },
+  "mq:fasting-3": {
+   "text": "Tumigil-ayuno sa piling ninyo ang mga tagapag-ayuno, kumain ng pagkain ninyo ang mga mabuting-loob, at dumalangin ng basbas sa inyo ang mga anghel."
+  },
+  "mq:fear-0": {
+   "text": "O Allāh, tunay na kami ay naglalagay sa Iyo sa mga leeg nila at nagpapakupkop sa Iyo laban sa mga kasamaan nila."
+  },
+  "mq:food-2": {
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa akin nito at nagtustos sa akin nito nang walang kapangyarihan mula sa akin ni lakas."
+  },
+  "mq:food-6": {
+   "text": "O Allāh, pagpalain Mo kami rito at dagdagan Mo kami mula rito."
+  },
+  "mq:food-7": {
+   "text": "O Allāh, pagpalain Mo sila sa anumang itinustos Mo sa kanila, patawarin Mo sila, at kaawaan Mo sila."
+  },
+  "mq:home-1": {
+   "text": "Sa ngalan ni Allāh, nanalig ako kay Allāh. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh."
+  },
+  "mq:iftar-0": {
+   "text": "Lumisan ang uhaw, nabasa ang mga ugat, at napagtibay ang pabuya, kung niloob ni Allāh."
+  },
+  "mq:majlis-0": {
+   "text": "Kaluwalhatian sa Iyo, O Allāh at kalakip ng papuri sa Iyo. Sumasaksi ako na walang Diyos kundi Ikaw. Humihingi ako ng tawad sa Iyo at nagbabalik-loob ako sa Iyo."
+  },
+  "mq:marriage-0": {
+   "text": "Magkaloob nawa ng pagpapala si Allāh sa iyo, magpanatili nawa Siya ng pagpapala sa iyo, at magbuklod nawa Siya sa inyong dalawa sa kabutihan."
+  },
+  "mq:mosque-0": {
+   "text": "O Allāh, magbukas Ka para sa akin ng mga pintuan ng awa Mo."
+  },
+  "mq:mosque-1": {
+   "text": "Nagpapakupkop ako kay Allāh, ang Sukdulan, sa mukha Niyang marangal, at sa kapamahalaan Niyang namamalagi, laban sa Demonyong kasumpa-sumpa."
+  },
+  "mq:pain-1": {
+   "text": "Nagpapakupkop ako kay Allāh at sa kakayahan Niya laban sa kasamaan ng anumang nararamdaman ko at pinangingilagan ko."
+  },
+  "mq:rain-0": {
+   "text": "O Allāh, bilang isang ulan na tagapagpakinabang."
+  },
+  "mq:rain-1": {
+   "text": "Inulan tayo dahil sa kabutihang-loob ni Allāh at awa Niya."
+  },
+  "mq:sick-0": {
+   "text": "Humihiling ako kay Allāh, ang Sukdulan, ang Panginoon ng tronong sukdulan sa laki, na magpagaling nawa Siya sa iyo."
+  },
+  "mq:sleep-0": {
+   "text": "Sa ngalan Mo, O Allāh, mamamatay ako at mabubuhay ako."
+  },
+  "mq:sleep-6": {
+   "text": "Ang papuri ay ukol kay Allāh na nagpakain sa atin, nagpainom sa atin, nagpasapat sa atin, at nagkanlong sa atin sapagkat kay rami ng walang tagpagpasapat sa kanya at walang tagapagkanlong."
+  },
+  "mq:sneeze-1": {
+   "text": "Patnubayan kayo ni Allāh at isaayos Niya ang lagay ninyo."
+  },
+  "mq:toilet-0": {
+   "text": "[Sa ngalan ni Allāh] O Allāh, tunay na ako ay nagpapakupkop sa Iyo laban sa mga lalaking demonyo at mga babaing demonyo."
+  },
+  "mq:toilet-2": {
+   "text": "[Hinihingi ko] ang kapatawaran Mo."
+  },
+  "mq:travel-0": {
+   "text": "Sa ngalan ni Allāh."
+  },
+  "mq:travel-10": {
+   "text": "[Tayo ay] mga umuuwi, na mga nagbabalik-loob, na mga sumasamba, na sa Panginoon natin ay mga nagpupuri."
+  },
+  "mq:travel-7": {
+   "text": "Nagpapakupkop ako sa mga ganap na salita ni Allāh laban sa kasamaan ng nilikha Niya."
+  },
+  "mq:travel-8": {
+   "text": "Naglalagak ako kay Allāh ng relihiyon mo, ipinagkatiwala mo, at mga pangwakas ng gawain mo."
+  },
+  "mq:waking-0": {
+   "text": "Ang papuri ay ukol kay Allāh na nagbigay-buhay sa atin matapos nagbigay-kamatayan sa atin at tungo sa Kanya ang pagkabuhay."
+  },
+  "mq:wind-0": {
+   "text": "O Allāh, tunay na ako ay humihingi sa Iyo ng kabutihan nito, kabutihan ng nasa loob nito, at kabutihan ng bagay na ipinadala kalakip nito; at nagpapakupkop sa Iyo laban sa kasamaan nito, kasamaan ng nasa loob nito, at kasamaan ng bagay na ipinadala kalakip nito."
+  }
+ }
+}

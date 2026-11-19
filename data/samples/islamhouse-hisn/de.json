@@ -1,0 +1,85 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/de.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/de/de_Hisnul_ElMuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 247027, https://islamhouse.com/de/books/247027/.",
+ "lang": "de",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/de/de_Hisnul_ElMuslim.pdf.txt",
+ "rows": [
+  {
+   "key": "4828",
+   "text": "Lob gebührt Allah, viel gutes und segenvolles Lob, ohne es zurückzuweisen, noch abzulehnen, noch für unnötig zu erklären, o unser Herr.",
+   "line": 3812,
+   "arLine": 3812
+  },
+  {
+   "key": "5502",
+   "text": "Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes, und bewahre uns vor der Strafe des (Höllen)feuers!",
+   "line": 4687,
+   "arLine": 4687
+  },
+  {
+   "key": "5932",
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "line": 4425,
+   "arLine": 4425
+  },
+  {
+   "key": "65873",
+   "text": "O Allah, sende uns einen helfenden, wohlbekömmlichen und fruchtbaren Regen, nützlich und nicht schädlich, alsbald und nicht verzögert.",
+   "line": 3618,
+   "arLine": 3618
+  },
+  {
+   "key": "66257",
+   "text": "Preis sei Dir, o Allah, und Lob sei Dir. Ich bezeuge, dass es keine Gottheit gibt außer Dir. Ich bitte Dich um Vergebung und ich bereue bei Dir.",
+   "line": 4026,
+   "arLine": 4026
+  },
+  {
+   "key": "evening:66086",
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "line": 4425,
+   "arLine": 4425
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "Gewiss, wir gehören Allah und zu Ihm kehren wir zurück. O Allah, belohne mich für mein Unglück und ersetze es mir durch etwas Besseres.",
+   "line": 3296,
+   "arLine": 3296
+  },
+  {
+   "key": "mq:fasting-3",
+   "text": "Mögen die Fastenden bei euch das Fasten brechen, die Rechtschaffenen eure Speisen zu sich nehmen und die Engel für euch beten.",
+   "line": 3847,
+   "arLine": 3847
+  },
+  {
+   "key": "mq:food-3",
+   "text": "Lob gebührt Allah, viel gutes und segenvolles Lob, ohne es zurückzuweisen, noch abzulehnen, noch für unnötig zu erklären, o unser Herr.",
+   "line": 3812,
+   "arLine": 3812
+  },
+  {
+   "key": "mq:majlis-0",
+   "text": "Preis sei Dir, o Allah, und Lob sei Dir. Ich bezeuge, dass es keine Gottheit gibt außer Dir. Ich bitte Dich um Vergebung und ich bereue bei Dir.",
+   "line": 4026,
+   "arLine": 4026
+  },
+  {
+   "key": "mq:marriage-0",
+   "text": "Möge Allah für dich segnen (deine Gattin), und möge Allah dich segnen und euch im Guten vereinen.",
+   "line": 3937,
+   "arLine": 3937
+  },
+  {
+   "key": "mq:travel-7",
+   "text": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+   "line": 4425,
+   "arLine": 4425
+  },
+  {
+   "key": "mq:travel-8",
+   "text": "Ich vertraue deine Religion, dein anvertrautes Gut und deine abschließenden Taten Allah an.",
+   "line": 4370,
+   "arLine": 4370
+  }
+ ]
+}
