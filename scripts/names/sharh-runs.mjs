@@ -121,6 +121,13 @@ export const FORCE = [
   ['الراسخون في العلم', 'quran:3:7', 'ويسأله الراسخون في العلم'],
   // Saleh's «فاستغفروه ثم توبوا إليه إن ربي قريب مجيب» (11:61, card 9's verse), not Hud's 11:3, which has no «then» in English
   ['ثم توبوا إليه', 'quran:11:61', 'وأقلعوا عنها، ثم توبوا إليه'],
+  // decisions-1.3 #114 and #158 (45.easy.1's basis): as-Saʿdī tells HadeethEnc 4810's «إنكم لن تبلغوا ضري فتضروني، ولن تبلغوا نفعي
+  // فتنفعوني» in the third person («ولا يبلغ العباد ضره فيضرونه، ولا نفعه فينفعونه»). A change of person does not cut a run (#114),
+  // but the finder misses it as the verbs' forms differ: the clause is the hadith's words, quoted in HadeethEnc's human text
+  ['ولا يبلغ العباد ضرة فيضرونه، ولا نفعه فينفعونه', 'hadith:4810'],
+  // decisions-1.3 #158 (53.deep.3): as-Saʿdī's «انظر كيف نصرف الآيات» is on 6:65 (the item's link); the finder takes the first ayah
+  // with these words, 6:46, whose human text says it in other words
+  ['انظر كيف نصرف الآيات', 'quran:6:65'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
