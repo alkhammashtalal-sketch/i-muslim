@@ -2202,6 +2202,27 @@
    "render": "इब्ने उसैमीन",
    "back": "Ibn Uthaymin",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the scholar, as named inside the card's text"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "अल-अअमश",
+   "back": "al-A'mash",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii narrator, in the isnad of the card of as-Samad"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "शक़ीक़",
+   "back": "Shaqiq",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii Shaqiq ibn Salamah, in the same isnad"
+  },
+  "name.abuwail": {
+   "ar": "أبي وائل",
+   "translit": "Abī Wāʾil",
+   "render": "अबू वाइल",
+   "back": "Abu Wail",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the same isnad; the genitive form as the card writes it"
   }
  },
  "templates": {
