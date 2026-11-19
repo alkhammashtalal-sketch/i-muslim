@@ -21573,7 +21573,12 @@
      "label": "ترجمة آلية",
      "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
-     "reviewer": null
+     "reviewer": null,
+     "review": {
+      "footnotes": [
+       "15:23 [1]"
+      ]
+     }
     },
     {
      "id": "name-77.meaning.1",

@@ -6546,7 +6546,12 @@
      "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
      "reviewer": null,
-     "back": "«Adam received», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness"
+     "back": "«Adam received», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
+     "review": {
+      "footnotes": [
+       "2:37 [20]"
+      ]
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -20712,7 +20717,12 @@
      "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
      "reviewer": null,
-     "back": "His words: «and We are the ones who inherit», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»"
+     "back": "His words: «and We are the ones who inherit», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "review": {
+      "footnotes": [
+       "19:40 [503]"
+      ]
+     }
     },
     {
      "id": "name-77.meaning.1",

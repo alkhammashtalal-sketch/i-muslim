@@ -14551,7 +14551,12 @@
      "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
      "status": "draft",
      "reviewer": null,
-     "back": "Al-Ghaffar is of much forgiveness for those «who repent, believe, do good deeds and keep to the right way»."
+     "back": "Al-Ghaffar is of much forgiveness for those «who repent, believe, do good deeds and keep to the right way».",
+     "review": {
+      "footnotes": [
+       "20:82 [1]"
+      ]
+     }
     },
     {
      "id": "name-50.easy.1",
