@@ -42,6 +42,12 @@ describe('the names’ full explanation on the screen (add-on 0072-add178 §3.4)
     expect(sharhPieces({ tr: 'no quotes', quotes: [] })).toEqual([{ text: 'no quotes' }])
   })
 
+  it('a quote that holds « » of its own is not cut inside', () => {
+    const q = { kind: 'human' as const, text: 'Il dit : « Sois ! »', source: 'quran:36:82', translator: 'T' }
+    const p = sharhPieces({ tr: 'il lui dit «Il dit : « Sois ! »» et c’est', quotes: [q] })
+    expect(p).toEqual([{ text: 'il lui dit ' }, { quote: q }, { text: ' et c’est' }])
+  })
+
   it('every item of every built language is cut into pieces whose quotes are all its quotes', () => {
     for (const l of NAMES_SHARH_LANGS) {
       const f = read(l)

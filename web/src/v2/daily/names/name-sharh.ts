@@ -45,13 +45,15 @@ export function sharhPieces(u: SharhUnit): SharhPiece[] {
   const pool = [...(u.quotes ?? [])]
   const out: SharhPiece[] = []
   let at = 0
-  for (const m of u.tr.matchAll(/«([^»]*)»/g)) {
-    const q = pool.find((x) => x.text === m[1])
+  // a quote may hold « » of its own (the French «« Sois ! »»): it is matched by its whole words at each «, not by the next »
+  for (let i = u.tr.indexOf('«'); i >= 0; i = u.tr.indexOf('«', i + 1)) {
+    if (i < at) continue
+    const q = pool.filter((x) => u.tr.startsWith(`${x.text}»`, i + 1)).sort((x, y) => y.text.length - x.text.length)[0]
     if (!q) continue
     pool.splice(pool.indexOf(q), 1)
-    if (m.index! > at) out.push({ text: u.tr.slice(at, m.index) })
+    if (i > at) out.push({ text: u.tr.slice(at, i) })
     out.push({ quote: q })
-    at = m.index! + m[0].length
+    at = i + q.text.length + 2
   }
   if (at < u.tr.length) out.push({ text: u.tr.slice(at) })
   return out
