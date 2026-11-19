@@ -10,6 +10,283 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:35:30",
+   "ar": "إن الذين يقرؤون القرآن، ويعملون به، وداوموا على الصلاة في أوقاتها، وأنفقوا مما رزقناهم من أنواع النفقات الواجبة والمستحبة سرًّا وجهرًا، هؤلاء يرجون بذلك تجارة لن تكسد ولن تهلك، ألا وهي رضا ربهم، والفوز بجزيل ثوابه؛ ليوفيهم الله تعالى ثواب أعمالهم كاملا غير منقوص، ويضاعف لهم الحسنات من فضله، إن الله غفور لسيئاتهم، شكور لحسناتهم، يثيبهم عليها الجزيل من الثواب.",
+   "sentences": [
+    "Lalle waɗanda suke karãtun Alƙur'ãni, kuma suke aiki da shi, kuma suka dawwama a kan salla a lõkutanta, kuma suka ciyar daga abin da Muka azurta su da shi daga kõwane irin ciyarwa wadda ta wajaba da wadda ba ta wajaba ba a asirce da bayyane, waɗannan sunã fatan wani fatauci da shi wanda bã zai yi tasgaro ba, kuma bã zai halaka ba, shi ne yardar Ubangijinsu da cin nasara da sakamakonSa mai yawa;",
+    "dõmin Allah Maɗaukaki Ya cika musu sakamakon ayyukansu cikakke bã a rage shi ba, kuma Ya ninka musu ayyukan alhẽri daga falalarSa; lalle Allah Mai gãfara ne ga mũnanan ayyukansu, Mai gõdiya ne ga ayyukansu na alhẽri, Yanã sãka musu a kansu da sakamako mai yawa."
+   ],
+   "text": "Lalle waɗanda suke karãtun Alƙur'ãni, kuma suke aiki da shi, kuma suka dawwama a kan salla a lõkutanta, kuma suka ciyar daga abin da Muka azurta su da shi daga kõwane irin ciyarwa wadda ta wajaba da wadda ba ta wajaba ba a asirce da bayyane, waɗannan sunã fatan wani fatauci da shi wanda bã zai yi tasgaro ba, kuma bã zai halaka ba, shi ne yardar Ubangijinsu da cin nasara da sakamakonSa mai yawa; dõmin Allah Maɗaukaki Ya cika musu sakamakon ayyukansu cikakke bã a rage shi ba, kuma Ya ninka musu ayyukan alhẽri daga falalarSa; lalle Allah Mai gãfara ne ga mũnanan ayyukansu, Mai gõdiya ne ga ayyukansu na alhẽri, Yanã sãka musu a kansu da sakamako mai yawa.",
+   "backSentences": [
+    "Indeed those who recite the Quran, and act by it, and persist in the prayer at its times, and spend from what We provided them of every kind of spending, obligatory and voluntary, secretly and openly, these hope by that for a trade that will not fail and will not perish, which is the pleasure of their Lord and winning His abundant reward;",
+    "so that Allah the Exalted may pay them in full the reward of their deeds, not diminished, and multiply for them the good deeds out of His bounty; indeed Allah is Forgiving of their sins, Appreciative of their good deeds, He rewards them for them with abundant reward."
+   ],
+   "backTranslation": "Indeed those who recite the Quran, and act by it, and persist in the prayer at its times, and spend from what We provided them of every kind of spending, obligatory and voluntary, secretly and openly, these hope by that for a trade that will not fail and will not perish, which is the pleasure of their Lord and winning His abundant reward; so that Allah the Exalted may pay them in full the reward of their deeds, not diminished, and multiply for them the good deeds out of His bounty; indeed Allah is Forgiving of their sins, Appreciative of their good deeds, He rewards them for them with abundant reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:31",
+   "ar": "والذي أنزلناه إليك -أيها الرسول- من القرآن هو الحق المصدِّق للكتب التي أنزلها الله على رسله قبلك. إن الله لخبير بشؤون عباده، بصير بأعمالهم، وسيجازيهم عليها.",
+   "sentences": [
+    "Kuma abin da Muka saukar zuwa gare ka – yã kai Manzo – daga Alƙur'ãni, shi ne gaskiya, mai gaskata littattafan da Allah Ya saukar a kan manzanninSa a gabãninka.",
+    "Lalle Allah haƙĩƙa Mai sani ne game da al'amuran bãyinSa, Mai gani ga ayyukansu, kuma zai sãka musu a kansu."
+   ],
+   "text": "Kuma abin da Muka saukar zuwa gare ka – yã kai Manzo – daga Alƙur'ãni, shi ne gaskiya, mai gaskata littattafan da Allah Ya saukar a kan manzanninSa a gabãninka. Lalle Allah haƙĩƙa Mai sani ne game da al'amuran bãyinSa, Mai gani ga ayyukansu, kuma zai sãka musu a kansu.",
+   "backSentences": [
+    "And what We sent down to you – O Messenger – of the Quran is the truth, confirming the books that Allah sent down upon His messengers before you.",
+    "Indeed Allah is truly All-Aware of the affairs of His servants, Seeing of their deeds, and He will recompense them for them."
+   ],
+   "backTranslation": "And what We sent down to you – O Messenger – of the Quran is the truth, confirming the books that Allah sent down upon His messengers before you. Indeed Allah is truly All-Aware of the affairs of His servants, Seeing of their deeds, and He will recompense them for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:32",
+   "ar": "ثم أعطينا -بعد هلاك الأمم- القرآن مَن اخترناهم من أمة محمد صلى الله عليه وسلم: فمنهم ظالم لنفسه بفعل بعض المعاصي، ومنهم مقتصد، وهو المؤدي للواجبات المجتنب للمحرمات، ومنهم سابق بالخيرات بإذن الله، أي مسارع مجتهد في الأعمال الصالحة، فَرْضِها ونفلها، ذلك الإعطاء للكتاب واصطفاء هذه الأمة هو الفضل الكبير.",
+   "sentences": [
+    "Sa'an nan Muka ba da Alƙur'ãni – bãyan halakar al'ummõmi – ga waɗanda Muka zãɓa daga al'ummar Muhammadu ﷺ: daga cikinsu akwai mai zãlunci ga kansa ta hanyar aikata wasu laifuffuka, kuma daga cikinsu akwai mai tsakaitãwa, wato mai aikata abin da aka wajabta, mai nisantar abin da aka haramta, kuma daga cikinsu akwai mai tsẽrẽwa da ayyukan alhẽri da iznin Allah, wato mai gaggãwa mai himma a cikin ayyuka na ƙwarai, waɗanda aka wajabta da waɗanda ba a wajabta ba; wannan bãyarwa ta Littãfin da zãɓin wannan al'umma, shĩ ne falala mai girma."
+   ],
+   "text": "Sa'an nan Muka ba da Alƙur'ãni – bãyan halakar al'ummõmi – ga waɗanda Muka zãɓa daga al'ummar Muhammadu ﷺ: daga cikinsu akwai mai zãlunci ga kansa ta hanyar aikata wasu laifuffuka, kuma daga cikinsu akwai mai tsakaitãwa, wato mai aikata abin da aka wajabta, mai nisantar abin da aka haramta, kuma daga cikinsu akwai mai tsẽrẽwa da ayyukan alhẽri da iznin Allah, wato mai gaggãwa mai himma a cikin ayyuka na ƙwarai, waɗanda aka wajabta da waɗanda ba a wajabta ba; wannan bãyarwa ta Littãfin da zãɓin wannan al'umma, shĩ ne falala mai girma.",
+   "backSentences": [
+    "Then We gave the Quran – after the destruction of the nations – to those We chose from the nation of Muhammad ﷺ: among them is one who wrongs himself by doing some sins, and among them is one who is moderate, that is, the one who does what was obligated and avoids what was forbidden, and among them is one who is foremost in good deeds by Allah's permission, that is, the one who hastens and strives in righteous deeds, those that were obligated and those that were not; this giving of the Book and the choosing of this nation is the great bounty."
+   ],
+   "backTranslation": "Then We gave the Quran – after the destruction of the nations – to those We chose from the nation of Muhammad ﷺ: among them is one who wrongs himself by doing some sins, and among them is one who is moderate, that is, the one who does what was obligated and avoids what was forbidden, and among them is one who is foremost in good deeds by Allah's permission, that is, the one who hastens and strives in righteous deeds, those that were obligated and those that were not; this giving of the Book and the choosing of this nation is the great bounty.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:33",
+   "ar": "جنات إقامة دائمة للذين أورثهم الله كتابه يُحلَّون فيها الأساور من الذهب واللؤلؤ، ولباسهم المعتاد في الجنة حرير أي: ثياب رقيقة. وقالوا حين دخلوا الجنة: الحمد لله الذي أذهب عنا كل حَزَن، إن ربنا لغفور؛ حيث غفر لنا الزلات، شكور؛ حيث قبل منا الحسنات وضاعفها. وهو الذي أنزلَنا دار الجنة من فضله، لا يمسنا فيها تعب ولا إعياء.",
+   "sentences": [
+    "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri.",
+    "Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne;",
+    "dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne;",
+    "dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su.",
+    "Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya."
+   ],
+   "text": "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri. Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne; dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne; dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su. Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya.",
+   "backSentences": [
+    "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments.",
+    "And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving;",
+    "for He forgave us our sins, and He is Appreciative;",
+    "for He accepted good deeds from us, and multiplied them.",
+    "And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it."
+   ],
+   "backTranslation": "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments. And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving; for He forgave us our sins, and He is Appreciative; for He accepted good deeds from us, and multiplied them. And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:34",
+   "ar": "جنات إقامة دائمة للذين أورثهم الله كتابه يُحلَّون فيها الأساور من الذهب واللؤلؤ، ولباسهم المعتاد في الجنة حرير أي: ثياب رقيقة. وقالوا حين دخلوا الجنة: الحمد لله الذي أذهب عنا كل حَزَن، إن ربنا لغفور؛ حيث غفر لنا الزلات، شكور؛ حيث قبل منا الحسنات وضاعفها. وهو الذي أنزلَنا دار الجنة من فضله، لا يمسنا فيها تعب ولا إعياء.",
+   "sentences": [
+    "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri.",
+    "Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne;",
+    "dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne;",
+    "dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su.",
+    "Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya."
+   ],
+   "text": "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri. Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne; dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne; dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su. Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya.",
+   "backSentences": [
+    "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments.",
+    "And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving;",
+    "for He forgave us our sins, and He is Appreciative;",
+    "for He accepted good deeds from us, and multiplied them.",
+    "And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it."
+   ],
+   "backTranslation": "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments. And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving; for He forgave us our sins, and He is Appreciative; for He accepted good deeds from us, and multiplied them. And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:35",
+   "ar": "جنات إقامة دائمة للذين أورثهم الله كتابه يُحلَّون فيها الأساور من الذهب واللؤلؤ، ولباسهم المعتاد في الجنة حرير أي: ثياب رقيقة. وقالوا حين دخلوا الجنة: الحمد لله الذي أذهب عنا كل حَزَن، إن ربنا لغفور؛ حيث غفر لنا الزلات، شكور؛ حيث قبل منا الحسنات وضاعفها. وهو الذي أنزلَنا دار الجنة من فضله، لا يمسنا فيها تعب ولا إعياء.",
+   "sentences": [
+    "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri.",
+    "Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne;",
+    "dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne;",
+    "dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su.",
+    "Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya."
+   ],
+   "text": "Gidãjen Aljannar zamã na dawwama ga waɗanda Allah Ya gãdar musu da LittãfinSa, anã ƙawãta su a cikinsu da mundãye na zinariya da lu'ulu'u, kuma tufãfinsu da suka saba a cikin Aljanna alharĩni ne, wato tufãfi siriri. Kuma suka ce a lõkacin da suka shiga Aljanna: Gõdiya ga Allah wanda Ya kawar da kõwane baƙin ciki daga gare mu, lalle Ubangijinmu haƙĩƙa Mai gãfara ne; dõmin Ya gãfarta mana zunubanmu, kuma Mai gõdiya ne; dõmin Ya karɓa daga gare mu ayyukan alhẽri, kuma Ya ninka su. Kuma Shĩ ne Wanda Ya saukar da mu a gidan Aljannar zamã daga falalarSa, bã ta shãfar mu a cikinta wahala kõ gajiya.",
+   "backSentences": [
+    "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments.",
+    "And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving;",
+    "for He forgave us our sins, and He is Appreciative;",
+    "for He accepted good deeds from us, and multiplied them.",
+    "And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it."
+   ],
+   "backTranslation": "Gardens of everlasting residence for those to whom Allah gave His Book as inheritance, they are adorned in them with bracelets of gold and pearls, and their usual clothing in Paradise is silk, that is, fine garments. And they said when they entered Paradise: Praise be to Allah who removed every sorrow from us, indeed our Lord is truly Forgiving; for He forgave us our sins, and He is Appreciative; for He accepted good deeds from us, and multiplied them. And He is the One who settled us in the home of Paradise of residence out of His bounty, neither hardship nor weariness touches us in it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:36",
+   "ar": "والذين كفروا بالله ورسوله لهم نار جهنم الموقدة، لا يُقْضى عليهم بالموت، فيموتوا ويستريحوا، ولا يُخَفَّف عنهم مِن عذابها، ومثل ذلك الجزاء يجزي الله كلَّ متمادٍ في الكفر مُصِرٍّ عليه.",
+   "sentences": [
+    "Kuma waɗanda suka kãfirta da Allah da ManzonSa sunã da wutar Jahannama wadda aka hura, bã a yi musu hukunci da mutuwa har su mutu su huta, kuma bã a sauƙaƙa musu daga azãbarta; kuma kamar wannan sakamakon Allah Yanã sãka wa kõwane mai ci gaba da kãfirci mai dagewa a kansa."
+   ],
+   "text": "Kuma waɗanda suka kãfirta da Allah da ManzonSa sunã da wutar Jahannama wadda aka hura, bã a yi musu hukunci da mutuwa har su mutu su huta, kuma bã a sauƙaƙa musu daga azãbarta; kuma kamar wannan sakamakon Allah Yanã sãka wa kõwane mai ci gaba da kãfirci mai dagewa a kansa.",
+   "backSentences": [
+    "And those who disbelieved in Allah and His Messenger have the blazing Fire of Jahannam, they are not sentenced to death so that they die and find rest, nor is any of its punishment lightened for them; and like that recompense Allah recompenses every one who persists in disbelief, insisting upon it."
+   ],
+   "backTranslation": "And those who disbelieved in Allah and His Messenger have the blazing Fire of Jahannam, they are not sentenced to death so that they die and find rest, nor is any of its punishment lightened for them; and like that recompense Allah recompenses every one who persists in disbelief, insisting upon it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:37",
+   "ar": "وهؤلاء الكفار يَصْرُخون من شدة العذاب في نار جهنم مستغيثين: ربنا أخرجنا من نار جهنم، وردَّنا إلى الدنيا نعمل صالحًا غير الذي كنا نعمله في حياتنا الدنيا، فنؤمن بدل الكفر، فيقول لهم: أولم نُمْهلكم في الحياة قَدْرًا وافيًا من العُمُر، يتعظ فيه من اتعظ، وجاءكم النبي صلى الله عليه وسلم، ومع ذلك لم تتذكروا ولم تتعظوا؟ فذوقوا عذاب جهنم، فليس للكافرين من ناصر ينصرهم من عذاب الله.",
+   "sentences": [
+    "Kuma waɗannan kãfirai sunã hargõwa sabõda tsananin azãba a cikin wutar Jahannama, sunã nẽman ãgaji: Yã Ubangijinmu, Ka fitar da mu daga wutar Jahannama, kuma Ka mayar da mu zuwa dũniya, mu aikata aiki na ƙwarai wanin wanda muka kasance munã aikatãwa a cikin rãyuwarmu ta dũniya, sai mu yi ĩmãni a maimakon kãfirci; sai Ya ce musu: Ashe, ba Mu ba ku rãyuwa tsawon rai wadatacce ba, wanda mai wa'azantuwa zai iya wa'azantuwa a cikinsa, kuma Annabi ﷺ yã jẽ muku, kuma duk da haka ba ku tuna ba, kuma ba ku wa'azantu ba?",
+    "To, ku ɗanɗana azãbar Jahannama, sabõda haka bãbu wani mataimaki ga kãfirai wanda zai taimake su daga azãbar Allah."
+   ],
+   "text": "Kuma waɗannan kãfirai sunã hargõwa sabõda tsananin azãba a cikin wutar Jahannama, sunã nẽman ãgaji: Yã Ubangijinmu, Ka fitar da mu daga wutar Jahannama, kuma Ka mayar da mu zuwa dũniya, mu aikata aiki na ƙwarai wanin wanda muka kasance munã aikatãwa a cikin rãyuwarmu ta dũniya, sai mu yi ĩmãni a maimakon kãfirci; sai Ya ce musu: Ashe, ba Mu ba ku rãyuwa tsawon rai wadatacce ba, wanda mai wa'azantuwa zai iya wa'azantuwa a cikinsa, kuma Annabi ﷺ yã jẽ muku, kuma duk da haka ba ku tuna ba, kuma ba ku wa'azantu ba? To, ku ɗanɗana azãbar Jahannama, sabõda haka bãbu wani mataimaki ga kãfirai wanda zai taimake su daga azãbar Allah.",
+   "backSentences": [
+    "And these disbelievers cry out from the severity of the punishment in the Fire of Jahannam, seeking relief: Our Lord, bring us out of the Fire of Jahannam, and return us to the world, so that we do righteous work other than what we used to do in our worldly life, so that we believe instead of disbelief; so He says to them: Did We not give you a life of sufficient length, in which whoever would take admonition could take admonition, and the Prophet ﷺ came to you, and yet you did not remember and you did not take admonition?",
+    "So taste the punishment of Jahannam, for there is no helper for the disbelievers who could help them against the punishment of Allah."
+   ],
+   "backTranslation": "And these disbelievers cry out from the severity of the punishment in the Fire of Jahannam, seeking relief: Our Lord, bring us out of the Fire of Jahannam, and return us to the world, so that we do righteous work other than what we used to do in our worldly life, so that we believe instead of disbelief; so He says to them: Did We not give you a life of sufficient length, in which whoever would take admonition could take admonition, and the Prophet ﷺ came to you, and yet you did not remember and you did not take admonition? So taste the punishment of Jahannam, for there is no helper for the disbelievers who could help them against the punishment of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.kuffar",
+    "m.nabi",
+    "m.rabb",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:38",
+   "ar": "إن الله مطَّلع على كل غائب في السماوات والأرض، وإنه عليم بخفايا الصدور، فاتقوه أن يطَّلع عليكم، وأنتم تُضْمِرون الشك أو الشرك في وحدانيته، أو في نبوة محمد صلى الله عليه وسلم، أو أن تَعْصوه بما دون ذلك.",
+   "sentences": [
+    "Lalle Allah Yanã sane da kõwane abin gaibi a cikin sammai da ƙasã, kuma Shĩ Masani ne ga abin da yake cikin zukata, sabõda haka ku ji tsõron Shi, kada Ya bayyana a kanku alhãli kunã ɓõye shakka kõ shirki a cikin kadaituwar Allah, kõ a cikin annabcin Muhammadu ﷺ, kõ ku sãɓa masa da abin da yake ƙasa da wancan."
+   ],
+   "text": "Lalle Allah Yanã sane da kõwane abin gaibi a cikin sammai da ƙasã, kuma Shĩ Masani ne ga abin da yake cikin zukata, sabõda haka ku ji tsõron Shi, kada Ya bayyana a kanku alhãli kunã ɓõye shakka kõ shirki a cikin kadaituwar Allah, kõ a cikin annabcin Muhammadu ﷺ, kõ ku sãɓa masa da abin da yake ƙasa da wancan.",
+   "backSentences": [
+    "Indeed Allah knows every unseen thing in the heavens and the earth, and He is Knowing of what is in the hearts, so fear Him, lest He look upon you while you conceal doubt or associating others with Him concerning His oneness, or concerning the prophethood of Muhammad ﷺ, or that you disobey Him in what is less than that."
+   ],
+   "backTranslation": "Indeed Allah knows every unseen thing in the heavens and the earth, and He is Knowing of what is in the hearts, so fear Him, lest He look upon you while you conceal doubt or associating others with Him concerning His oneness, or concerning the prophethood of Muhammad ﷺ, or that you disobey Him in what is less than that.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.saw",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:39",
+   "ar": "الله هو الذي جعلكم -أيها الناس- يَخْلُف بعضكم بعضًا في الأرض، فمن جحد وحدانية الله منكم فعلى نفسه ضرره وكفره ولا يزيد الكافرين كفرهم عند ربهم إلا بغضًا وغضبًا، ولا يزيدهم كفرهم بالله إلا ضلالا وهلاكًا.",
+   "sentences": [
+    "Allah Shĩ ne Wanda Ya sanya ku – yã ku mutãne – mãsu maye wa junã a cikin ƙasã, sabõda haka wanda ya musunta kadaituwar Allah daga cikinku, to, cũtarsa da kãfircinsa a kansa yake (wa-la yazidu l-kafirina kufruhum 'inda rabbihim illa) – bã ya kãra musu kõme fãce – baƙin jini da fushi, kuma kãfircinsu da Allah bã ya kãra musu kõme fãce ɓata da halaka."
+   ],
+   "text": "Allah Shĩ ne Wanda Ya sanya ku – yã ku mutãne – mãsu maye wa junã a cikin ƙasã, sabõda haka wanda ya musunta kadaituwar Allah daga cikinku, to, cũtarsa da kãfircinsa a kansa yake (wa-la yazidu l-kafirina kufruhum 'inda rabbihim illa) – bã ya kãra musu kõme fãce – baƙin jini da fushi, kuma kãfircinsu da Allah bã ya kãra musu kõme fãce ɓata da halaka.",
+   "backSentences": [
+    "Allah is the One who made you – O people – successors one to another in the earth, so whoever denied the oneness of Allah among you, his harm and his disbelief are upon himself (wa-la yazidu l-kafirina kufruhum 'inda rabbihim illa) – it does not increase them in anything except – hatred and anger, and their disbelief in Allah does not increase them in anything except misguidance and destruction."
+   ],
+   "backTranslation": "Allah is the One who made you – O people – successors one to another in the earth, so whoever denied the oneness of Allah among you, his harm and his disbelief are upon himself (wa-la yazidu l-kafirina kufruhum 'inda rabbihim illa) – it does not increase them in anything except – hatred and anger, and their disbelief in Allah does not increase them in anything except misguidance and destruction.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "termExceptions": {
+    "m.kuffar": "inside the ayah words kept in transliteration (decision 48), not translated",
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "35:39",
+     "ar": "ولا يزيد الكافرين كفرهم عند ربهم إلا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:40",
+   "ar": "قل -أيها الرسول- للمشركين: أخبروني أيَّ شيء خَلَق شركاؤكم من الأرض، أم أن لشركائكم الذين تعبدونهم من دون الله شركًا مع الله في خلق السماوات، أم أعطيناهم كتابًا فهم على حجة منه؟ بل ما يَعِدُ الكافرون بعضهم بعضًا إلا غرورًا وخداعًا.",
+   "sentences": [
+    "Ka ce – ya kai Manzo – ga mushirikai: Ku nũna mini wane abu abũbuwan shirkinku suka halitta daga ƙasã, kõ kuma abũbuwan shirkinku waɗanda kuke bauta musu wanin Allah, sunã da tãrayya tãre da Allah a cikin halittar sammai, kõ kuma Mun ba su wani littãfi ne sabõda haka sunã a kan wata hujja daga gare shi?",
+    "Ã'a, kãfirai bã su yin wa'adi sãshensu ga sãshe fãce rũɗi da mãkirci."
+   ],
+   "text": "Ka ce – ya kai Manzo – ga mushirikai: Ku nũna mini wane abu abũbuwan shirkinku suka halitta daga ƙasã, kõ kuma abũbuwan shirkinku waɗanda kuke bauta musu wanin Allah, sunã da tãrayya tãre da Allah a cikin halittar sammai, kõ kuma Mun ba su wani littãfi ne sabõda haka sunã a kan wata hujja daga gare shi? Ã'a, kãfirai bã su yin wa'adi sãshensu ga sãshe fãce rũɗi da mãkirci.",
+   "backSentences": [
+    "Say – O Messenger – to the polytheists: Show me what thing your objects of association created from the earth, or do those you associate, whom you worship besides Allah, have a partnership with Allah in the creation of the heavens, or did We give them a book so that they stand upon a proof from it?",
+    "Rather, the disbelievers do not promise one another anything except deception and scheming."
+   ],
+   "backTranslation": "Say – O Messenger – to the polytheists: Show me what thing your objects of association created from the earth, or do those you associate, whom you worship besides Allah, have a partnership with Allah in the creation of the heavens, or did We give them a book so that they stand upon a proof from it? Rather, the disbelievers do not promise one another anything except deception and scheming.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:35:41",
    "ar": "إن الله يمسك السماوات والأرض أن تزولا عن مكانهما، ولئن زالت السماوات والأرض عن مكانهما ما يمسكهما من أحد من بعده. إن الله كان حليمًا في تأخير العقوبة عن الكافرين والعصاة، غفورًا لمن تاب من ذنبه ورجع إليه.",
    "sentences": [
