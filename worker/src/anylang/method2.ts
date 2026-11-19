@@ -107,11 +107,14 @@ export async function glossaryFor(env: Env, t: Target, call: Call = caller(env))
   }
   const tr = await call(cfg.translateModel, glossaryMessages(t))
   const forms = tr.ok ? itemsOf(tr.raw, BASE_TERMS.length) : null
-  if (!forms) return []
-  const rv = await call(cfg.reviewModel, backMessages(forms))
-  const backs = rv.ok ? itemsOf(rv.raw, forms.length) : null
-  if (!backs) return []
+  const rv = forms ? await call(cfg.reviewModel, backMessages(forms)) : null
+  const backs = forms && rv?.ok ? itemsOf(rv.raw, forms.length) : null
   const terms: GlossaryTerm[] = []
+  // nothing usable: kept empty, so the language's next parts do not pay for it again (the translations go on without it)
+  if (!forms || !backs) {
+    await env.DB.prepare('INSERT OR REPLACE INTO anylang_glossary (lang, terms, created) VALUES (?, ?, ?)').bind(t.code, '[]', new Date().toISOString()).run().catch(() => undefined)
+    return terms
+  }
   BASE_TERMS.forEach((b, i) => {
     const head = b.term.replace(/\s*\(.*\)$/, '').toLowerCase()
     const inner = b.term.match(/\((.*)\)/)?.[1]?.toLowerCase()
