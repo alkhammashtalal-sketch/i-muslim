@@ -194,7 +194,7 @@ describe(`every card legible, every name and number centred (add-on 0072-add170)
     expect(L.inWell({ x0: 440, x1: 560, y0: 470, y1: 530 }, disc)).toBe(true)
     expect(L.inWell({ x0: 420, x1: 580, y0: 450, y1: 550 }, disc)).toBe(false)
   })
-  for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus'] as Style[])
+  for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'] as Style[])
     it(`«${style}»: no text under its least size, under its contrast, out of its frame or in an app's band; every name and number centred in its shape`, async () => {
       const before = faults.length
       for (const f of forms()) {

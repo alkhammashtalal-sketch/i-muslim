@@ -14,8 +14,8 @@ test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
 // the ayah's panel from the rows D1 is loaded from (as v2-0072-cards-illuminated), so the picker runs on vite dev too
 test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura']))
 const NAMES = {
-  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق', 'الأندلس'],
-  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq', 'Andalus'],
+  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق', 'الأندلس', 'المسجد النبوي'],
+  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq', 'Andalus', "The Prophet's Mosque"],
 }
 
 async function open(page: Page, lang: 'ar' | 'en') {

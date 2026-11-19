@@ -1677,6 +1677,7 @@
   "oasis": "Oasi",
   "nastaliq": "Nastaliq",
   "andalus": "Al-Andalus",
+  "madinah": "La Moschea del Profeta",
   "snap": "Snapchat",
   "fontSize": "Dimensione del testo delle schede",
   "sizeNormal": "Normale",
@@ -1718,7 +1719,8 @@
   "about.dawn": "I colori sereni dell’alba",
   "about.oasis": "Palme e verde",
   "about.nastaliq": "Per chi legge urdu e persiano",
-  "about.andalus": "Un arco andaluso polilobato"
+  "about.andalus": "Un arco andaluso polilobato",
+  "about.madinah": "Sotto gli ombrelli della Moschea del Profeta"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Viaggio",

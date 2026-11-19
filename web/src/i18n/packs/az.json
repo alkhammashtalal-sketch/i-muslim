@@ -1555,6 +1555,7 @@
   "oasis": "Vaha",
   "nastaliq": "Nəstəliq",
   "andalus": "Əndəlüs",
+  "madinah": "Məscidi-Nəbəvi",
   "snap": "Snapchat",
   "fontSize": "Kartlarda yazı ölçüsü",
   "sizeNormal": "Adi",
@@ -1596,7 +1597,8 @@
   "about.dawn": "Sübhün sakit rəngləri",
   "about.oasis": "Xurma ağacları və yaşıllıq",
   "about.nastaliq": "Urdu və fars dilində oxuyanlar üçün",
-  "about.andalus": "Dilimli Əndəlüs tağı"
+  "about.andalus": "Dilimli Əndəlüs tağı",
+  "about.madinah": "Məscidi-Nəbəvinin çətirləri altında"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Səfər",

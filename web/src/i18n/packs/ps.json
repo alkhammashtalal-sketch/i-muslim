@@ -1533,6 +1533,7 @@
   "oasis": "واحه",
   "nastaliq": "نستعلیق",
   "andalus": "اندلس",
+  "madinah": "مسجد نبوي",
   "snap": "سنیپ چټ",
   "fontSize": "په کارتونو کې د لیک اندازه",
   "sizeNormal": "عادي",
@@ -1574,7 +1575,8 @@
   "about.dawn": "د سهار ارام رنګونه",
   "about.oasis": "خرما او شنه بوټي",
   "about.nastaliq": "د اردو او فارسي لوستونکو لپاره",
-  "about.andalus": "اندلسي محراب"
+  "about.andalus": "اندلسي محراب",
+  "about.madinah": "د مسجد نبوي د چترونو لاندې"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "سفر",

@@ -1644,6 +1644,7 @@
   "oasis": "Oase",
   "nastaliq": "Nastaliq",
   "andalus": "Al-Andalus",
+  "madinah": "Die Prophetenmoschee",
   "snap": "Snapchat",
   "fontSize": "Textgröße der Karten",
   "sizeNormal": "Normal",
@@ -1685,7 +1686,8 @@
   "about.dawn": "Die ruhigen Farben der Morgendämmerung",
   "about.oasis": "Palmen und Grün",
   "about.nastaliq": "Für Leser des Urdu und Persischen",
-  "about.andalus": "Ein andalusischer Vielpassbogen"
+  "about.andalus": "Ein andalusischer Vielpassbogen",
+  "about.madinah": "Unter den Schirmen der Prophetenmoschee"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Reise",

@@ -1115,6 +1115,7 @@ const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
 const ON_GOLD: Style[] = ['night']
 /** A design's own pictures, by name (the rounds' vectors from their generators, add-ons 0072-add196 to 0072-add204). */
 const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
+  madinah: { madinahCoverPost: '/art/cards/madinah-cover-post.svg', madinahCoverStory: '/art/cards/madinah-cover-story.svg', madinahCoverSquare: '/art/cards/madinah-cover-square.svg', madinahPlainPost: '/art/cards/madinah-plain-post.svg', madinahPlainStory: '/art/cards/madinah-plain-story.svg', madinahPlainSquare: '/art/cards/madinah-plain-square.svg', madinahSep: '/art/cards/madinah-sep.svg' },
   andalus: { andalusPost: '/art/cards/andalus-frame-post.svg', andalusStory: '/art/cards/andalus-frame-story.svg', andalusSquare: '/art/cards/andalus-frame-square.svg', andalusSep: '/art/cards/andalus-sep.svg' },
   roshan: { roshanPost: '/art/cards/roshan-frame-post.svg', roshanStory: '/art/cards/roshan-frame-story.svg', roshanSquare: '/art/cards/roshan-frame-square.svg', roshanShutter: '/art/cards/roshan-shutter.svg', roshanSep: '/art/cards/roshan-sep.svg' },
   desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
@@ -2524,6 +2525,10 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add204 §12-§14: «٢ من ٣» (its ink's top at y 366), the heading at 44, three lines of Amiri bold at 78
+  // with a line of 1.55 in the green #1C5641, the brass crown with its petals between two rules, the by-line at 48, the
+  // source on two lines at 36 20 px under it
+  madinah: { max: 78, lines: [3, 4], fill: 0.62, lh: 1.55, byPx: 48, srcPx: 36, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 96, gapBy: 0, gapSrc: 20, ink: { quote: '#1c5641', by: '#2b3a33', src: '#3e4a44' } },
   // add-on 0072-add203 §12-§15: «٢ من ٣», the heading, three lines of Amiri bold at 72 with a line of 1.6 in the arch's
   // opening (620 wide at the most), three of its voussoirs between two rules, the by-line at 48, the source on two
   // lines in the blue #2B4E74
@@ -3278,7 +3283,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const kick = deck.kicker && !name ? deck.kicker : ''
   // the kicker on one line as large as the round's size, smaller to fit the card's width (a long one, «موسوعة الأحاديث
   // النبوية المترجمة» in English)
-  const kickFit = kick ? fitTitle(ctx, kick, (px) => KF(kick, px), R.kick.px, CHROME, L.x1 - L.x0, 2) : null
+  const kickFit = kick ? fitTitle(ctx, kick, (px) => KF(kick, px), R.kick.px, CHROME, R.kick.w?.(fr) ?? L.x1 - L.x0, 2) : null
   const kickFont = kick ? KF(kick, kickFit!.px) : ''
   const kickH = kick ? R.kick.px * 1.5 + R.kick.gap : 0
   // the emblem's middle: the round's, or the block's in the middle between the top band and «مسلم»

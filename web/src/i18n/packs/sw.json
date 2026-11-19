@@ -1585,6 +1585,7 @@
   "oasis": "Oasisi",
   "nastaliq": "Nastaliq",
   "andalus": "Andalus",
+  "madinah": "Msikiti wa Mtume",
   "snap": "Snapchat",
   "fontSize": "Ukubwa wa maandishi ya kadi",
   "sizeNormal": "Kawaida",
@@ -1626,7 +1627,8 @@
   "about.dawn": "Rangi tulivu za alfajiri",
   "about.oasis": "Mitende na kijani",
   "about.nastaliq": "Kwa wasomaji wa Kiurdu na Kiajemi",
-  "about.andalus": "Tao la Andalus lenye pindo"
+  "about.andalus": "Tao la Andalus lenye pindo",
+  "about.madinah": "Chini ya miavuli ya Msikiti wa Mtume"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safari",

@@ -112,10 +112,11 @@ describe('nothing left out (add-ons 0072-add162 §2, 0072-add163 §٤)', () => {
     // Ayat al-Kursi in the square, 10108 in the post). Before §٤: the six as above, the rest 12 at the most.
     // And a whole ayah stays the card's largest text (CLAUDE.md §11): in a design whose short lines are drawn larger by
     // their letters it is held whole only at its least, 64 px, else the set goes to «المخطوطة» (Ayat al-Kursi).
+    // «المسجد النبوي» (add-on 0072-add204) 27: its text under the umbrellas' row (and on the square under its canopy).
     // «الأندلس» (add-on 0072-add203) 55: its text in the arch's opening, 606 px between its jambs by the round's frame.
     // «الروشان» (add-on 0072-add202) 25: its text in the shutter's panel, 676 px wide by the round's frame (the longest
     // ayah, hadith and saying, and the square's sets, go to «المخطوطة»)
-    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 45, marble: 30, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25, roshan: 25, andalus: 55 }
+    const WINDOW: Partial<Record<Style, number>> = { tadhhib: 76, goldleaf: 71, tashjir: 80, mamluk: 60, zellige: 79, iznik: 84, night: 45, marble: 30, manuscript: 19, kufic: 19, mihrab: 26, desert: 17, oasis: 25, roshan: 25, andalus: 55, madinah: 27 }
     for (const style of model.STYLES) expect(count[style] ?? 0, style).toBeLessThanOrEqual(WINDOW[style] ?? 12)
   }, 600_000)
 })

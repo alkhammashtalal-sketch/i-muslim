@@ -1539,6 +1539,7 @@
   "oasis": "Воҳа",
   "nastaliq": "Настаълиқ",
   "andalus": "Андалус",
+  "madinah": "Масжиди Набавий",
   "snap": "Снэпчат",
   "fontSize": "Карталардаги ёзув ўлчами",
   "sizeNormal": "Оддий",
@@ -1580,7 +1581,8 @@
   "about.dawn": "Тонгнинг сокин ранглари",
   "about.oasis": "Хурмо дарахтлари ва яшиллик",
   "about.nastaliq": "Урду ва форс тилида ўқувчилар учун",
-  "about.andalus": "Андалус пештоқи"
+  "about.andalus": "Андалус пештоқи",
+  "about.madinah": "Масжиди Набавий соябонлари остида"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Сафар",

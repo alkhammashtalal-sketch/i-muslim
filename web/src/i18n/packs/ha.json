@@ -1594,6 +1594,7 @@
   "oasis": "Ƙorama",
   "nastaliq": "Nastaliq",
   "andalus": "Andalus",
+  "madinah": "Masallacin Annabi",
   "snap": "Snapchat",
   "fontSize": "Girman rubutu a katunan",
   "sizeNormal": "Na yau da kullum",
@@ -1635,7 +1636,8 @@
   "about.dawn": "Launuka masu natsuwa na alfijir",
   "about.oasis": "Dabino da ciyayi",
   "about.nastaliq": "Don masu karatun Urdu da Farisanci",
-  "about.andalus": "Baka mai lanƙwasa na Andalus"
+  "about.andalus": "Baka mai lanƙwasa na Andalus",
+  "about.madinah": "Ƙarƙashin laimomin Masallacin Annabi"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Tafiya",

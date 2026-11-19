@@ -1686,6 +1686,7 @@
   "oasis": "Oásis",
   "nastaliq": "Nastaliq",
   "andalus": "Al-Andalus",
+  "madinah": "A Mesquita do Profeta",
   "snap": "Snapchat",
   "fontSize": "Tamanho do texto dos cartões",
   "sizeNormal": "Normal",
@@ -1727,7 +1728,8 @@
   "about.dawn": "As cores serenas da aurora",
   "about.oasis": "Palmeiras e verde",
   "about.nastaliq": "Para leitores de urdu e persa",
-  "about.andalus": "Um arco andaluz polilobado"
+  "about.andalus": "Um arco andaluz polilobado",
+  "about.madinah": "Sob os guarda-sóis da Mesquita do Profeta"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Viagem",

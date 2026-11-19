@@ -1512,6 +1512,7 @@
   "oasis": "绿洲",
   "nastaliq": "波斯体",
   "andalus": "安达卢斯",
+  "madinah": "先知寺",
   "snap": "色拉布",
   "fontSize": "卡片文字大小",
   "sizeNormal": "标准",
@@ -1553,7 +1554,8 @@
   "about.dawn": "黎明的宁静色彩",
   "about.oasis": "椰枣树与绿意",
   "about.nastaliq": "为乌尔都语和波斯语读者而设",
-  "about.andalus": "安达卢斯多瓣拱门"
+  "about.andalus": "安达卢斯多瓣拱门",
+  "about.madinah": "在先知寺的伞下"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅行",

@@ -1532,6 +1532,7 @@
   "oasis": "واحه",
   "nastaliq": "نستعلیق",
   "andalus": "اندلس",
+  "madinah": "مسجدالنبی",
   "snap": "اسنپ‌چت",
   "fontSize": "اندازهٔ نوشته در کارت‌ها",
   "sizeNormal": "معمولی",
@@ -1573,7 +1574,8 @@
   "about.dawn": "رنگ‌های آرام سپیده‌دم",
   "about.oasis": "نخل و سبزه",
   "about.nastaliq": "برای خوانندگان اردو و فارسی",
-  "about.andalus": "طاق کنگره‌دار اندلسی"
+  "about.andalus": "طاق کنگره‌دار اندلسی",
+  "about.madinah": "زیر چترهای مسجدالنبی"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "سفر",

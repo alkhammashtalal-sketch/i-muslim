@@ -1615,6 +1615,7 @@
   "oasis": "Ibi omi ní aṣálẹ̀",
   "nastaliq": "Nastaliq",
   "andalus": "Andalus",
+  "madinah": "Mọ́sálásí Ànábì",
   "snap": "Snapchat",
   "fontSize": "Ìwọ̀n ọ̀rọ̀ lórí káàdì",
   "sizeNormal": "Déédé",
@@ -1656,7 +1657,8 @@
   "about.dawn": "Àwọ̀ ìdákẹ́jẹ́ ti àfẹ̀mọ́jú",
   "about.oasis": "Igi ọ̀pẹ àti ewéko",
   "about.nastaliq": "Fún àwọn tó ń ka Urdu àti Persia",
-  "about.andalus": "Ìgọ̀ Andalus"
+  "about.andalus": "Ìgọ̀ Andalus",
+  "about.madinah": "Lábẹ́ agbòrùn Mọ́sálásí Ànábì"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Irin-ajo",

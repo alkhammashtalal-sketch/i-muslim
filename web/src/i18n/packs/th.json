@@ -1530,6 +1530,7 @@
   "oasis": "โอเอซิส",
   "nastaliq": "นัสตะลีก",
   "andalus": "อันดะลุส",
+  "madinah": "มัสยิดท่านนบี",
   "snap": "สแนปแชท",
   "fontSize": "ขนาดตัวอักษรในการ์ด",
   "sizeNormal": "ปกติ",
@@ -1571,7 +1572,8 @@
   "about.dawn": "สีสันสงบของรุ่งอรุณ",
   "about.oasis": "ต้นอินทผลัมและความเขียวขจี",
   "about.nastaliq": "สำหรับผู้อ่านภาษาอูรดูและเปอร์เซีย",
-  "about.andalus": "ซุ้มโค้งแบบอันดะลุส"
+  "about.andalus": "ซุ้มโค้งแบบอันดะลุส",
+  "about.madinah": "ใต้ร่มของมัสยิดท่านนบี"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "การเดินทาง",

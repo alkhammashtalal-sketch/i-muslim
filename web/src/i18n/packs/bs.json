@@ -1570,6 +1570,7 @@
   "oasis": "Oaza",
   "nastaliq": "Nastalik",
   "andalus": "Andaluzija",
+  "madinah": "Poslanikova džamija",
   "snap": "Snapchat",
   "fontSize": "Veličina teksta na karticama",
   "sizeNormal": "Obično",
@@ -1611,7 +1612,8 @@
   "about.dawn": "Mirne boje zore",
   "about.oasis": "Palme i zelenilo",
   "about.nastaliq": "Za čitaoce urdua i perzijskog",
-  "about.andalus": "Andaluzijski luk s lukovima"
+  "about.andalus": "Andaluzijski luk s lukovima",
+  "about.madinah": "Pod suncobranima Poslanikove džamije"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Putovanje",

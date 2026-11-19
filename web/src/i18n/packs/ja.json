@@ -1525,6 +1525,7 @@
   "oasis": "オアシス",
   "nastaliq": "ナスタアリーク体",
   "andalus": "アンダルス",
+  "madinah": "預言者のモスク",
   "snap": "スナップチャット",
   "fontSize": "カードの文字サイズ",
   "sizeNormal": "標準",
@@ -1566,7 +1567,8 @@
   "about.dawn": "夜明けの穏やかな色",
   "about.oasis": "ナツメヤシと緑",
   "about.nastaliq": "ウルドゥー語とペルシア語の読者に",
-  "about.andalus": "アンダルスの多弁アーチ"
+  "about.andalus": "アンダルスの多弁アーチ",
+  "about.madinah": "預言者のモスクの傘の下で"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "旅",

@@ -1533,6 +1533,7 @@
   "oasis": "የበረሃ ምንጭ",
   "nastaliq": "ናስታሊቅ",
   "andalus": "አንዳሉስ",
+  "madinah": "የነቢዩ መስጊድ",
   "snap": "ስናፕቻት",
   "fontSize": "በካርዶች ላይ የጽሑፍ መጠን",
   "sizeNormal": "መደበኛ",
@@ -1574,7 +1575,8 @@
   "about.dawn": "የንጋት የተረጋጉ ቀለሞች",
   "about.oasis": "የተምር ዛፎች እና ልምላሜ",
   "about.nastaliq": "ለኡርዱ እና ለፋርስኛ አንባቢዎች",
-  "about.andalus": "የአንዳሉስ ባለ ቅጠል ቅስት"
+  "about.andalus": "የአንዳሉስ ባለ ቅጠል ቅስት",
+  "about.madinah": "በነቢዩ መስጊድ ጥላዎች ሥር"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "ጉዞ",

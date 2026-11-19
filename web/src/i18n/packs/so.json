@@ -1577,6 +1577,7 @@
   "oasis": "Doox",
   "nastaliq": "Nastaliq",
   "andalus": "Andalus",
+  "madinah": "Masjidka Nabiga",
   "snap": "Snapchat",
   "fontSize": "Cabbirka qoraalka kaararka",
   "sizeNormal": "Caadi",
@@ -1618,7 +1619,8 @@
   "about.dawn": "Midabbada degganaanta waaberiga",
   "about.oasis": "Timir iyo cagaar",
   "about.nastaliq": "Akhristayaasha Urduuga iyo Faarisiga",
-  "about.andalus": "Qaanso Andalus ah"
+  "about.andalus": "Qaanso Andalus ah",
+  "about.madinah": "Hoos dalladaha Masjidka Nabiga"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Safarka",

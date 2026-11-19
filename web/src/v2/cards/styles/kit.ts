@@ -151,7 +151,7 @@ export type Look = {
 export type LookRound = {
   size: (f: Frame) => number
   cy?: (f: Frame) => number
-  kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
+  kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number; /** its width where it lies in the emblem */ w?: (f: Frame) => number }
   title: { from: (size: number) => number; face?: Face; ink?: string; /** on one line where it fits */ one?: boolean; /** on two lines where it has two words */ two?: boolean; /** another face for a title
    *  the design's own would mislead in (Bouazzi's final «ف» has no dot: add-on 0072-add203 §7) */ faceOf?: (t: string) => Face | undefined }
   /** the emblem is the ground's (drawn by the scene): it stays at its place and size */

@@ -73,6 +73,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'نخيل وخضرة',
       nastaliq: 'لقرّاء الأردية والفارسية',
       andalus: 'قوس أندلسي مفصّص',
+      madinah: 'تحت مظلات المسجد النبوي',
     },
   },
   en: {
@@ -109,6 +110,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Palms and greenery',
       nastaliq: 'For readers of Urdu and Persian',
       andalus: 'A lobed Andalusian arch',
+      madinah: 'Under the Prophet\'s Mosque\'s umbrellas',
     },
   },
   ur: {
@@ -145,6 +147,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'کھجوریں اور ہریالی',
       nastaliq: 'اردو اور فارسی پڑھنے والوں کے لیے',
       andalus: 'اندلس کی کنگورے دار محراب',
+      madinah: 'مسجدِ نبوی کی چھتریوں تلے',
     },
   },
   id: {
@@ -181,6 +184,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Persia',
       andalus: 'Lengkung Andalusia berlekuk',
+      madinah: 'Di bawah payung Masjid Nabawi',
     },
   },
   ms: {
@@ -217,6 +221,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Parsi',
       andalus: 'Gerbang Andalus berlekuk',
+      madinah: 'Di bawah payung Masjid Nabawi',
     },
   },
   tr: {
@@ -253,6 +258,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Hurma ağaçları ve yeşillik',
       nastaliq: 'Urduca ve Farsça okuyanlar için',
       andalus: 'Dilimli bir Endülüs kemeri',
+      madinah: 'Mescid-i Nebevî’nin şemsiyeleri altında',
     },
   },
   fr: {
@@ -289,6 +295,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Palmiers et verdure',
       nastaliq: 'Pour les lecteurs d’ourdou et de persan',
       andalus: 'Un arc andalou polylobé',
+      madinah: 'Sous les ombrelles de la Mosquée du Prophète',
     },
   },
   es: {
@@ -325,6 +332,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'Palmeras y verdor',
       nastaliq: 'Para lectores de urdu y persa',
       andalus: 'Un arco andalusí lobulado',
+      madinah: 'Bajo las sombrillas de la Mezquita del Profeta',
     },
   },
   bn: {
@@ -361,6 +369,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'খেজুর গাছ ও সবুজ',
       nastaliq: 'উর্দু ও ফারসি পাঠকদের জন্য',
       andalus: 'আন্দালুসের খাঁজকাটা খিলান',
+      madinah: 'মসজিদে নববীর ছাতার নিচে',
     },
   },
   hi: {
@@ -397,6 +406,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       oasis: 'खजूर के पेड़ और हरियाली',
       nastaliq: 'उर्दू और फ़ारसी पाठकों के लिए',
       andalus: 'अंदलुस की कंगूरेदार मेहराब',
+      madinah: 'मस्जिद-ए-नबवी की छतरियों के नीचे',
     },
   },
 }

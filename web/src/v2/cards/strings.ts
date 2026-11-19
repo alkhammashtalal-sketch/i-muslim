@@ -97,6 +97,7 @@ export type CardsStrings = {
   oasis: string
   nastaliq: string
   andalus: string
+  madinah: string
   /** The fourth shape (add-on 0072-add163 §٤ الوضوح 2): «سناب», beside «قصة إنستغرام» (`story`). */
   snap: string
   /** «حجم الخط في الكروت: عادي / كبير / أكبر» (add-on 0072-add163 §٤ الخطوط 7). */
@@ -172,6 +173,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'الواحة',
     nastaliq: 'النستعليق',
     andalus: 'الأندلس',
+    madinah: 'المسجد النبوي',
     snap: 'سناب',
     fontSize: 'حجم الخط في الكروت',
     sizeNormal: 'عادي',
@@ -242,6 +244,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
     andalus: 'Andalus',
+    madinah: 'The Prophet\'s Mosque',
     snap: 'Snapchat',
     fontSize: 'Card text size',
     sizeNormal: 'Normal',
@@ -312,6 +315,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'نخلستان',
     nastaliq: 'نستعلیق',
     andalus: 'اندلس',
+    madinah: 'مسجدِ نبوی',
     snap: 'اسنیپ چیٹ',
     fontSize: 'کارڈز میں حروف کا سائز',
     sizeNormal: 'عام',
@@ -382,6 +386,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Oase',
     nastaliq: 'Nastaʿliq',
     andalus: 'Andalusia',
+    madinah: 'Masjid Nabawi',
     snap: 'Snapchat',
     fontSize: 'Ukuran teks kartu',
     sizeNormal: 'Normal',
@@ -452,6 +457,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Oasis',
     nastaliq: 'Nastaʿliq',
     andalus: 'Andalus',
+    madinah: 'Masjid Nabawi',
     snap: 'Snapchat',
     fontSize: 'Saiz teks kad',
     sizeNormal: 'Biasa',
@@ -522,6 +528,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Vaha',
     nastaliq: 'Talik',
     andalus: 'Endülüs',
+    madinah: 'Mescid-i Nebevî',
     snap: 'Snapchat',
     fontSize: 'Kartlarda yazı boyutu',
     sizeNormal: 'Normal',
@@ -592,6 +599,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
     andalus: 'Al-Andalus',
+    madinah: 'La Mosquée du Prophète',
     snap: 'Snapchat',
     fontSize: 'Taille du texte des cartes',
     sizeNormal: 'Normale',
@@ -662,6 +670,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'Oasis',
     nastaliq: 'Nastaliq',
     andalus: 'Al-Ándalus',
+    madinah: 'La Mezquita del Profeta',
     snap: 'Snapchat',
     fontSize: 'Tamaño del texto de las tarjetas',
     sizeNormal: 'Normal',
@@ -732,6 +741,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'মরূদ্যান',
     nastaliq: 'নাস্তালিক',
     andalus: 'আন্দালুস',
+    madinah: 'মসজিদে নববী',
     snap: 'স্ন্যাপচ্যাট',
     fontSize: 'কার্ডে লেখার আকার',
     sizeNormal: 'সাধারণ',
@@ -802,6 +812,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     oasis: 'नख़लिस्तान',
     nastaliq: 'नस्तालीक़',
     andalus: 'अंदलुस',
+    madinah: 'मस्जिद-ए-नबवी',
     snap: 'स्नैपचैट',
     fontSize: 'कार्ड में अक्षरों का आकार',
     sizeNormal: 'सामान्य',

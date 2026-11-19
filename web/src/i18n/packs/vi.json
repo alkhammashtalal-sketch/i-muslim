@@ -1640,6 +1640,7 @@
   "oasis": "Ốc đảo",
   "nastaliq": "Nastaliq",
   "andalus": "Andalus",
+  "madinah": "Thánh đường của Nabi",
   "snap": "Snapchat",
   "fontSize": "Cỡ chữ trên thẻ",
   "sizeNormal": "Bình thường",
@@ -1681,7 +1682,8 @@
   "about.dawn": "Sắc màu êm dịu của bình minh",
   "about.oasis": "Cây chà là và màu xanh",
   "about.nastaliq": "Dành cho người đọc tiếng Urdu và Ba Tư",
-  "about.andalus": "Vòm cung nhiều thùy kiểu Andalus"
+  "about.andalus": "Vòm cung nhiều thùy kiểu Andalus",
+  "about.madinah": "Dưới những chiếc ô của Thánh đường Nabi"
  },
  "data/mawaqif.json": {
   "situations.travel.name": "Đi xa",
