@@ -12,7 +12,8 @@ import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
 import { IcCheck, IcClear, IcGlobe, IcHand, IcInfo, IcLock, IcSearch } from './icons'
 import { highlightOrWhole, searchLangs, type Hit } from './search'
-import { deviceLang, isServed, MEANINGS_ONLY, servedRows, shownBadges, type Badge, type LangRow } from './served'
+import { deviceLang, isServed, MEANINGS_ONLY, servedRows, servedTier, shownBadges, worldRows, type Badge, type LangRow } from './served'
+import { isWorldLang, type WorldTier } from '../../../../shared/world-langs'
 import { alreadyRequested, previousChoice, requestLang, requestTextOf, type RequestResult } from './store'
 import { countText, fill, LANG_PICKER, NAMES_TYPED, type LangStrings } from './strings'
 import './lang.css'
@@ -57,7 +58,25 @@ function BadgeTags({ badges, s }: { badges: readonly Badge[]; s: LangStrings }) 
   )
 }
 
+// Each tier's text (add-on 0072-add181 §2, §6): a row of the any-language layer shows its tier as it is.
+const TIER_TEXT: Record<WorldTier, (s: LangStrings) => [tag: string, legend: string]> = {
+  reviewed: (s) => [s.tierReviewed, s.legendReviewed],
+  A: (s) => [s.tierA, s.legendA],
+  B: (s) => [s.tierB, s.legendB],
+  C: (s) => [s.tierC, s.legendC],
+}
+const TIERS: WorldTier[] = ['reviewed', 'A', 'B', 'C']
+
+function TierTag({ tier, s }: { tier: WorldTier; s: LangStrings }) {
+  return (
+    <span className={`lp-badge lp-tier is-tier-${tier}`} data-tier={tier}>
+      {TIER_TEXT[tier](s)[0]}
+    </span>
+  )
+}
+
 function LangButton({ row, sub, selected, onPick, s, name, subParts }: { row: LangRow; sub?: string; selected: boolean; onPick: (code: string) => void; s: LangStrings; name?: Part[]; subParts?: Part[] }) {
+  const tier = row.tier ?? servedTier(row.code)
   return (
     <button type="button" className="lp-row" aria-pressed={selected} onClick={() => onPick(row.code)}>
       <span className="lp-text">
@@ -67,6 +86,7 @@ function LangButton({ row, sub, selected, onPick, s, name, subParts }: { row: La
         {(sub || subParts) && <span className="lp-sub">{subParts ? <Marked parts={subParts} /> : sub}</span>}
       </span>
       <BadgeTags badges={row.badges} s={s} />
+      {tier && <TierTag tier={tier} s={s} />}
       <span className="lp-check" aria-hidden="true">
         {selected && <IcCheck />}
       </span>
@@ -81,14 +101,16 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
   const rows = useMemo(() => servedRows(lang), [lang])
   const main = useMemo(() => rows.filter((r) => !MEANINGS_ONLY.has(r.code)), [rows])
   const meaningsOnly = useMemo(() => rows.filter((r) => MEANINGS_ONLY.has(r.code)), [rows])
+  // The world languages of the any-language layer the app serves no content in (add-on 0072-add179 §1), last.
+  const world = useMemo(() => worldRows(lang), [lang])
   // One line under the list for each badge the list shows (reply 0033-add2 §2).
   const legend = useMemo(() => shownBadges(rows), [rows])
-  const byCode = useMemo(() => new Map(rows.map((r) => [r.code, r])), [rows])
+  const byCode = useMemo(() => new Map([...rows, ...world].map((r) => [r.code, r])), [rows, world])
   const [q, setQ] = useState('')
   const input = useRef<HTMLInputElement>(null)
   const device = useMemo(() => deviceLang(), [])
   const prev = useMemo(() => previousChoice(), [])
-  const last = prev && isServed(prev) && prev !== device ? prev : null
+  const last = prev && (isServed(prev) || isWorldLang(prev)) && prev !== device ? prev : null
   const hits = useMemo(() => (q.trim() ? searchLangs(q, lang) : null), [q, lang])
   const num = useMemo(() => {
     const f = new Intl.NumberFormat(numberLocale(lang))
@@ -172,6 +194,28 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
               </section>
             </>
           )}
+          {world.length > 0 && (
+            <>
+              <div className="lp-head">
+                <h2 id="lp-world">{s.worldLangs}</h2>
+                <span className="lp-count">{countText(s, world.length, lang, num)}</span>
+              </div>
+              <section className="lp-card" aria-labelledby="lp-world" data-testid="lp-world">
+                {world.map((r) => (
+                  <LangButton key={r.code} row={r} sub={subOf(r)} selected={r.code === content} onPick={onPick} s={s} />
+                ))}
+              </section>
+            </>
+          )}
+          {/* The four tiers (add-on 0072-add181 §2): the 32 of the first list are «مراجَعة», each row below shows its own. */}
+          <section className="lp-card lp-legend" aria-label={s.legendTiers} data-testid="lp-tiers">
+            {TIERS.map((tier) => (
+              <div key={tier} className="lp-legend-row">
+                <TierTag tier={tier} s={s} />
+                <span>{TIER_TEXT[tier](s)[1]}</span>
+              </div>
+            ))}
+          </section>
           {legend.length > 0 && (
             <section className="lp-card lp-legend" aria-label={s.legendLabel}>
               {legend.map((b) => (

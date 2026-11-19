@@ -2177,7 +2177,17 @@
   "requestLimited": "今天的申请已达上限。您可以明天再申请。",
   "requestFailed": "申请未能送达。请重试。",
   "requestLetters": "请只用字母书写语言名称，2 到 40 个字母。",
-  "untilThen": "在此之前"
+  "untilThen": "在此之前",
+  "worldLangs": "更多语言",
+  "tierReviewed": "已审校",
+  "tierA": "完整",
+  "tierB": "古兰经与基础",
+  "tierC": "任何语言",
+  "legendTiers": "等级",
+  "legendReviewed": "已审校：界面和内容均为我们审校过的成果。",
+  "legendA": "完整：古兰经与圣训及其解释为人工翻译；界面为机器翻译。",
+  "legendB": "古兰经与基础：古兰经的意思为人工翻译；其余为机器翻译。",
+  "legendC": "任何语言：界面和解释为机器翻译；经文与圣训以阿拉伯语显示，旁附人工翻译。"
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "穆斯林"

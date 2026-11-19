@@ -20,6 +20,18 @@ export type Pack = { _meta?: Record<string, unknown> } & Record<string, PackTabl
 
 const PACKS = new Map<string, Pack>()
 let generation = 0
+// A world language of the any-language layer (shared/world-langs.ts; web/src/anylang/overlay.ts): its interface rides
+// on English's (the app's `lang` stays 'en' for every typed table), and English's tables read its pack's strings, its
+// English where the pack has none yet. Null: English is English, as before.
+let overlay: string | null = null
+/** The world language whose pack English's tables read now, or null. */
+export const overlayLang = () => overlay
+/** Makes English's tables read a world language's pack (null: English again). */
+export function setOverlay(code: string | null) {
+  if (code === overlay) return
+  overlay = code
+  generation++
+}
 
 /** Makes a language's pack the one its tables read (a later call replaces it). */
 export function registerPack(code: string, pack: Pack) {
@@ -29,6 +41,8 @@ export function registerPack(code: string, pack: Pack) {
 export const hasPack = (code: string) => PACKS.has(code)
 export const packGeneration = () => generation
 const tableOf = (code: string, id: string) => PACKS.get(code)?.[id] as PackTable | undefined
+/** A language's pack table by its id (the any-language layer's own strings, web/src/anylang/overlay.ts). */
+export const packTable = tableOf
 
 /** Every table that took packs, by its id: its Arabic and English (the shape a pack fills) and the eight beside them,
  *  for the completeness check and the review pages. */
@@ -72,6 +86,19 @@ export function withPacks<T>(id: string, base: Record<BaseLang, T>): Record<Lang
   TABLES.set(id, { id, kind: 'table', base })
   const out = { ...base } as Record<Lang, T>
   const cache = new Map<string, { gen: number; value: T }>()
+  // English: itself, or the world language's strings in its shape while one is chosen (setOverlay)
+  Object.defineProperty(out, 'en', {
+    enumerable: true,
+    configurable: false,
+    get() {
+      if (!overlay) return base.en
+      const hit = cache.get('~overlay')
+      if (hit && hit.gen === generation) return hit.value
+      const value = translate(base.en, tableOf(overlay, id), '') as T
+      cache.set('~overlay', { gen: generation, value })
+      return value
+    },
+  })
   for (const code of PACK_LANGS)
     Object.defineProperty(out, code, {
       enumerable: false,
@@ -121,9 +148,13 @@ export function localizeData<D>(id: string, data: D, skip: readonly string[] = [
   const base: Partial<Record<BaseLang, unknown>> = {}
   for (const l of BASE_LANGS) base[l] = Object.fromEntries([...texts].map(([p, t]) => [p, t.node[l]]))
   TABLES.set(id, { id, kind: 'data', base })
-  for (const [path, { node }] of texts)
+  for (const [path, { node }] of texts) {
+    // English: itself, or the world language's text while one is chosen (setOverlay)
+    const en = node.en
+    Object.defineProperty(node, 'en', { enumerable: true, configurable: false, get: () => (overlay ? (tableOf(overlay, id)?.[path] ?? en) : en) })
     for (const code of PACK_LANGS)
       if (!(code in node))
-        Object.defineProperty(node, code, { enumerable: false, configurable: false, get: () => tableOf(code, id)?.[path] ?? node.en })
+        Object.defineProperty(node, code, { enumerable: false, configurable: false, get: () => tableOf(code, id)?.[path] ?? en })
+  }
   return data
 }

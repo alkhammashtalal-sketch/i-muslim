@@ -31,7 +31,9 @@ export const isLang = (v: unknown): v is Lang => isInterfaceLang(v)
 /** `lang` is the interface language; `content` the language of the sources' translations (the ayat's meanings,
  *  al-Mukhtasar, HadeethEnc), the same as `lang` or any other served language with the English interface (reply 0033
  *  §أ1). Generated explanations and answers stay in `lang`. */
-export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string; packGen?: number }>({ lang: 'ar', t: ar, content: 'ar' })
+/** `world`: a world language of the any-language layer while it is the interface (web/src/anylang/overlay.ts): `lang`
+ *  is then 'en', whose tables read the world language's strings, and `content` the reader's support language. */
+export const I18nContext = createContext<{ lang: Lang; t: Strings; content: string; packGen?: number; world?: string | null }>({ lang: 'ar', t: ar, content: 'ar' })
 export const useI18n = () => useContext(I18nContext)
 
 export const levelLabel = (t: Strings, level: 'A' | 'B' | 'C' | 'D') =>

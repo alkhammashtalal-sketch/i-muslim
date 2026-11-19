@@ -2265,7 +2265,17 @@
   "requestLimited": "Buƙatun yau sun kai iyakarsu. Za ka iya nema gobe.",
   "requestFailed": "Buƙatar ba ta iso ba. Don Allah ka sake gwadawa.",
   "requestLetters": "Rubuta sunan harshen da haruffa kaɗai, daga 2 zuwa 40.",
-  "untilThen": "Har zuwa lokacin"
+  "untilThen": "Har zuwa lokacin",
+  "worldLangs": "Ƙarin harsuna",
+  "tierReviewed": "An duba",
+  "tierA": "Cikakke",
+  "tierB": "Alƙur'ani da muhimman abubuwa",
+  "tierC": "Kowane harshe",
+  "legendTiers": "Matakai",
+  "legendReviewed": "An duba: fuskar manhaja da abin ciki aikinmu ne da aka duba.",
+  "legendA": "Cikakke: Alƙur'ani da hadisai tare da sharhinsu a fassarar mutum; fuskar manhaja a fassarar na'ura.",
+  "legendB": "Alƙur'ani da muhimman abubuwa: ma'anonin Alƙur'ani a fassarar mutum; sauran a fassarar na'ura.",
+  "legendC": "Kowane harshe: fuskar manhaja da sharhohi a fassarar na'ura; aya da hadisi da Larabci tare da fassarar mutum."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"

@@ -1,0 +1,1210 @@
+{
+ "about": "scripts/anylang/quality-test.ts (add-on 0072-add179 §1): the fixed 20-string sample (scripts/anylang/quality-sample.json) translated by the runtime model and back-translated by another model in a fresh call; PASS as `threshold`. `controls`: languages of the 32, run to show the line means something. Raw replies in data/raw/anylang-quality/<day>/ (outside git).",
+ "threshold": {
+  "meanChrf": 0.5,
+  "itemChrf": 0.4,
+  "itemsAbove": 15,
+  "checksOk": 18,
+  "ident": true
+ },
+ "models": {
+  "translate": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "review": "@cf/openai/gpt-oss-120b",
+  "prices": {
+   "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+    "input": 0.3,
+    "output": 1.2
+   },
+   "@cf/openai/gpt-oss-120b": {
+    "input": 0.35,
+    "output": 0.75
+   },
+   "@cf/google/gemma-4-26b-a4b-it": {
+    "input": 0.1,
+    "output": 0.3
+   },
+   "@cf/meta/llama-4-scout-17b-16e-instruct": {
+    "input": 0.27,
+    "output": 0.85
+   }
+  }
+ },
+ "ran": {
+  "last": "2026-11-19T11:21:04.204Z",
+  "firstOfThisRun": "2026-11-19T11:08:05.757Z",
+  "pacePerMinuteMax": 6,
+  "requestsThisRun": 56
+ },
+ "totals": {
+  "tested": 19,
+  "passed": 6,
+  "failed": 13,
+  "tokens": {
+   "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+    "in": 22677,
+    "out": 28150
+   },
+   "@cf/openai/gpt-oss-120b": {
+    "in": 23871,
+    "out": 39666
+   }
+  },
+  "costUsd": 0.0787
+ },
+ "controls": {
+  "id": {
+   "pass": true,
+   "score": 0.673,
+   "why": null,
+   "ident": "id",
+   "checksOk": 20,
+   "above": 20,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 497
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 649,
+     "out": 447
+    }
+   },
+   "costUsd": 0.001395,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:00:24.170Z",
+   "sample": [
+    {
+     "out": "Pilih bahasa Anda",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "Jadwal salat untuk {city}",
+     "back": "Prayer schedule for {city}",
+     "chrf": 0.556
+    },
+    {
+     "out": "Katakanlah -wahai Rasul-: Dialah Allah yang tunggal dalam ketuhanan, rububiyah, nama-nama, dan sifat-sifat, tidak ada yang bersekutu dengan-Nya dalam hal itu.",
+     "back": "Say – O Messenger –: He is the One Allah in divinity, lordship, names, and attributes, none is associated with Him in that.",
+     "chrf": 0.617
+    }
+   ]
+  },
+  "tr": {
+   "pass": true,
+   "score": 0.665,
+   "why": null,
+   "ident": "tr",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 602
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 651,
+     "out": 433
+    }
+   },
+   "costUsd": 0.001511,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:00:50.042Z",
+   "sample": [
+    {
+     "out": "Dilinizi seçin",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "{city} için namaz vakitleri",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "De ki -ey Resûl-: O, ulûhiyet, rubûbiyet, isimler ve sıfatlarda tek olan Allah'tır; bunlarda O'na hiçbir şey ortak olmaz.",
+     "back": "Say -O Messenger-: He is the One who is unique in divinity, lordship, names and attributes; nothing is associated with Him in these.",
+     "chrf": 0.655
+    }
+   ]
+  },
+  "fr": {
+   "pass": true,
+   "score": 0.726,
+   "why": null,
+   "ident": "fr",
+   "checksOk": 20,
+   "above": 20,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 499
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 634,
+     "out": 441
+    }
+   },
+   "costUsd": 0.001388,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:01:22.141Z",
+   "sample": [
+    {
+     "out": "Choisissez votre langue",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Horaires de prière pour {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Dis - ô Messager - : Il est Allah, l'Unique en divinité, en seigneurie, en noms et en attributs, nul ne Lui est associé en cela.",
+     "back": "Say – O Messenger –: He is Allah, the Unique in divinity, in lordship, in names and attributes, none is associated with Him in that.",
+     "chrf": 0.611
+    }
+   ]
+  },
+  "sw": {
+   "pass": true,
+   "score": 0.653,
+   "why": null,
+   "ident": "sw",
+   "checksOk": 20,
+   "above": 18,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 808,
+     "out": 607
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 663,
+     "out": 1436
+    }
+   },
+   "costUsd": 0.00228,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:01:59.220Z",
+   "sample": [
+    {
+     "out": "Chagua lugha yako",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Nyakati za swala kwa {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Sema -ewe Mtume-: Yeye ni Allah aliye pekee katika uungu, ubwana, majina na sifa; hakuna anayeshirikiana naye katika hayo.",
+     "back": "Say -O Prophet-: He is Allah who is unique in divinity, lordship, names and attributes; no one shares with Him in those.",
+     "chrf": 0.738
+    }
+   ]
+  },
+  "ha": {
+   "pass": true,
+   "score": 0.624,
+   "why": null,
+   "ident": "ha",
+   "checksOk": 20,
+   "above": 18,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 605
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 680,
+     "out": 1264
+    }
+   },
+   "costUsd": 0.002151,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:02:42.533Z",
+   "sample": [
+    {
+     "out": "Zaɓi yarenka",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Lokutan salla a {city}",
+     "back": "Prayer times in {city}",
+     "chrf": 0.681
+    },
+    {
+     "out": "Ka ce -ya kai Manzo-: Shi ne Allah wanda ya keɓanta da uluhiyya da rububiyya da sunaye da sifofi, babu wanda yake tarayya da shi a cikinsu.",
+     "back": "Say -O Prophet-: He is Allah who is distinct in divinity and lordship and names and attributes, none shares in Him in them.",
+     "chrf": 0.491
+    }
+   ]
+  },
+  "ps": {
+   "pass": true,
+   "score": 0.675,
+   "why": null,
+   "ident": "ps",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 801
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 710,
+     "out": 1287
+    }
+   },
+   "costUsd": 0.002414,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:03:23.983Z",
+   "sample": [
+    {
+     "out": "خپله ژبه وټاکئ",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "د {city} لپاره د لمانځه وختونه",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "وایه -ای رسوله-: هغه الله دی چې په الوهیت او ربوبیت او نومونو او صفتونو کې یوازې دی، په دغو کې څوک ورسره شریک نه دی.",
+     "back": "Say, O Messenger: He is Allah who is alone in divinity, lordship, names and attributes, and no one shares Him in these.",
+     "chrf": 0.711
+    }
+   ]
+  },
+  "so": {
+   "pass": true,
+   "score": 0.616,
+   "why": null,
+   "ident": "so",
+   "checksOk": 20,
+   "above": 17,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 663
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 735,
+     "out": 1487
+    }
+   },
+   "costUsd": 0.002405,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:04:16.064Z",
+   "sample": [
+    {
+     "out": "Dooro luqaddaada",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Waqtiyada salaadda ee {city}",
+     "back": "Prayer times of {city}",
+     "chrf": 0.698
+    },
+    {
+     "out": "Waxaad tidhaahdaa -ay Rasuul-: Waa Allah, Kan keli ku ah Rabbaanimada iyo Ilaahnimada iyo Magacyada iyo Sifooyinka, cidna kuma wadaagto wax ka mid ah.",
+     "back": "You say -the Prophet-: It is Allah, the One alone in divinity and godliness and the Names and Attributes, no one shares any of them.",
+     "chrf": 0.46
+    }
+   ]
+  },
+  "am": {
+   "pass": false,
+   "score": 0.517,
+   "why": "13/20 strings at chrF ≥ 0.4",
+   "ident": "am",
+   "checksOk": 20,
+   "above": 13,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 822,
+     "out": 1606
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 1748,
+     "out": 2442
+    }
+   },
+   "costUsd": 0.004617,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:05:00.479Z",
+   "sample": [
+    {
+     "out": "ቋንቋዎን ይምረጡ",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "የ{city} የጸሎት ሰዓቶች",
+     "back": "Prayer times of {city}",
+     "chrf": 0.698
+    },
+    {
+     "out": "በል -አንተ መልእክተኛው-፡ እርሱ አልላህ በመለኮትና በጌትነት በስሞችና በባህሪያት ብቻውን የሆነ ነው፣ በእነዚህ አንድም አይጋራውም።",
+     "back": "Say – you the messenger –: He is God only in divinity and glory, in names and in attributes, and he shares none of these.",
+     "chrf": 0.426
+    }
+   ]
+  },
+  "yo": {
+   "pass": false,
+   "score": 0,
+   "why": "translate failed: ai_error: 8004: Internal server error",
+   "ident": null,
+   "checksOk": 12,
+   "above": 0,
+   "calls": 2,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 333,
+     "out": 296
+    }
+   },
+   "costUsd": 0.000455,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:05:16.367Z",
+   "sample": [
+    {
+     "out": "Yan èdè rẹ",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "Àwọn àkókò ìrun fún {city}",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": null,
+     "back": null,
+     "chrf": 0
+    }
+   ]
+  },
+  "ta": {
+   "pass": true,
+   "score": 0.637,
+   "why": null,
+   "ident": "ta",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 935
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 793,
+     "out": 1457
+    }
+   },
+   "costUsd": 0.002729,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:06:33.399Z",
+   "sample": [
+    {
+     "out": "உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "{city} நகரத்திற்கான தொழுகை நேரங்கள்",
+     "back": "{city} city prayer times",
+     "chrf": 0.665
+    },
+    {
+     "out": "கூறுவீராக - அல்லாஹ்வின் தூதரே -: அவன் அல்லாஹ், இறைத்தன்மை, இறைவனாதிக்கம், பெயர்கள் மற்றும் பண்புகளில் தனித்தவன்; அவற்றில் எவரும் அவனுடன் கூட்டாக இல்லை.",
+     "back": "Say - O Messenger of Allah -: He is Allah, unique in divinity, lordship, names and attributes; none of them are associated with Him.",
+     "chrf": 0.659
+    }
+   ]
+  }
+ },
+ "langs": {
+  "aa": {
+   "pass": false,
+   "score": 0.124,
+   "why": "reviewer named so",
+   "ident": "so",
+   "checksOk": 20,
+   "above": 0,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 594
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 703,
+     "out": 646
+    }
+   },
+   "costUsd": 0.001683,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:08:35.589Z",
+   "sample": [
+    {
+     "out": "Ku afa dooro",
+     "back": "Ku afa dooro",
+     "chrf": 0.093
+    },
+    {
+     "out": "Salat afoomih wakti {city}h",
+     "back": "Salat afoomih wakti {city}h",
+     "chrf": 0.257
+    },
+    {
+     "out": "Ixxic - kee farmoytaay -: usuk Allah isi dubuk Yallih tuxxiqee kee Rabbik tuxxiqee kee migooqaa kee weeloola dibuk-le, num teetih kaa ma-catta.",
+     "back": "Ixxic - kee farmoytaay -: usuk Allah isi dubuk Yallih tuxxiqee kee Rabbik tuxxiqee kee migooqaa kee weeloola dibuk-le, num teetih kaa ma-catta.",
+     "chrf": 0.155
+    }
+   ]
+  },
+  "af": {
+   "pass": true,
+   "score": 0.761,
+   "why": null,
+   "ident": "af",
+   "checksOk": 20,
+   "above": 18,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 566
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 691,
+     "out": 1410
+    }
+   },
+   "costUsd": 0.002218,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:09:03.692Z",
+   "sample": [
+    {
+     "out": "Kies jou taal",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Gebedstye vir {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Sê – o Boodskapper –: Hy is Allah, die Enige in Godheid en Heerskappy en Name en Eienskappe; niemand deel met Hom daarin nie.",
+     "back": "Say – O Messenger –: He is Allah, the One in Divinity and Sovereignty and Names and Attributes; no one shares with Him in that.",
+     "chrf": 0.621
+    }
+   ]
+  },
+  "ak": {
+   "pass": false,
+   "score": 0.471,
+   "why": "mean chrF 0.471",
+   "ident": "ak",
+   "checksOk": 20,
+   "above": 12,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 739
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 817,
+     "out": 1630
+    }
+   },
+   "costUsd": 0.002635,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:09:49.203Z",
+   "sample": [
+    {
+     "out": "Paw wo kasa",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Berɛ a wɔbɔ mpaeɛ ma {city}",
+     "back": "Time that they pray for {city}",
+     "chrf": 0.521
+    },
+    {
+     "out": "Kae -sɛ ɔsomafoɔ no -: Ɔne Allah, Ɔno nko ara na ɔwɔ bosom som ne awuranne ne din ne su, obiara nka ne ho wɔ eyinom mu.",
+     "back": "Remember -as the messenger-: He is with Allah, He alone is the one who has worship, his lordship, his name and his authority, no one mentions him in these",
+     "chrf": 0.37
+    }
+   ]
+  },
+  "as": {
+   "pass": true,
+   "score": 0.607,
+   "why": null,
+   "ident": "as",
+   "checksOk": 20,
+   "above": 18,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 802,
+     "out": 899
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 825,
+     "out": 1587
+    }
+   },
+   "costUsd": 0.002798,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:10:30.145Z",
+   "sample": [
+    {
+     "out": "আপোনাৰ ভাষা বাছনি কৰক",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "{city}ৰ বাবে নামাজৰ সময়সূচী",
+     "back": "Prayer schedule for {city}",
+     "chrf": 0.556
+    },
+    {
+     "out": "কোৱা — হে ৰাছুল — তেওঁ আল্লাহ, যি উপাস্যতা, প্ৰভুত্ব, নাম আৰু গুণসমূহত অদ্বিতীয়; তাত কোনোৱে তেওঁৰ অংশীদাৰ নহয়।",
+     "back": "Say — O Messenger — He is Allah, who is unique in worship, lordship, name and attributes; none has any share in Him.",
+     "chrf": 0.606
+    }
+   ]
+  },
+  "av": {
+   "pass": false,
+   "score": 0,
+   "why": "review: wrong item count",
+   "ident": "kbd",
+   "checksOk": 8,
+   "above": 0,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 802,
+     "out": 2962
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 3069,
+     "out": 2053
+    }
+   },
+   "costUsd": 0.006409,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:11:14.714Z",
+   "sample": [
+    {
+     "out": "МатӀуцалъул мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "Гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал, гьаб мацӀалъул гӀадамал",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "Ай, элча! Аби: Гьав Аллагь вукIун вуго ЦIакъаб Аллагьлъиялда ва Рабблъиялда ва цIаралда ва сифатазда Циндаго вокьулев, гьезул цоялданиги гьесда кIварчи вукъуларо.",
+     "back": null,
+     "chrf": 0
+    }
+   ]
+  },
+  "ay": {
+   "pass": false,
+   "score": 0.229,
+   "why": "mean chrF 0.229",
+   "ident": "ay",
+   "checksOk": 20,
+   "above": 1,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 808,
+     "out": 740
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 851,
+     "out": 1344
+    }
+   },
+   "costUsd": 0.002436,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:11:53.826Z",
+   "sample": [
+    {
+     "out": "Aruñataki ajllitam",
+     "back": "Read for prayer",
+     "chrf": 0.069
+    },
+    {
+     "out": "{city} uksan sarnaqawi pachanakapa",
+     "back": "{city} after walking tomorrow",
+     "chrf": 0.275
+    },
+    {
+     "out": "Sawsaña — ¡tatitu qillqiri! — jupawa Allah, mäki Dios ukhamawa, mäki Tatitu ukhamawa, sutinakapasa ukanakapasa, janiy khitis juparuw kikipki.",
+     "back": "Sawsaña — “tatitu writer!” — it is Allah, that God, that Father, names and titles, not a false god will be worshiped",
+     "chrf": 0.232
+    }
+   ]
+  },
+  "bal": {
+   "pass": false,
+   "score": 0.504,
+   "why": "reviewer named fa",
+   "ident": "fa",
+   "checksOk": 20,
+   "above": 14,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 615
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 736,
+     "out": 1769
+    }
+   },
+   "costUsd": 0.002562,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:12:40.289Z",
+   "sample": [
+    {
+     "out": "زبانِ خُودءِ اِنتخاب کُت",
+     "back": "Choose your own language.",
+     "chrf": 0.784
+    },
+    {
+     "out": "نمازِ وَقت {city} پہ",
+     "back": "Prayer time in {city}.",
+     "chrf": 0.622
+    },
+    {
+     "out": "بگو -ای پیغمبر-: او الله است که تنها در الوهیت و ربوبیت و نامها و صفتها یگانه است، هیچکس در آنها با او شریک نیست.",
+     "back": "Say, O Prophet: He is Allah, who alone is unique in divinity, lordship, names, and attributes; no one shares with Him in them.",
+     "chrf": 0.791
+    }
+   ]
+  },
+  "bas": {
+   "pass": false,
+   "score": 0,
+   "why": "translate failed: bad_json",
+   "ident": null,
+   "checksOk": 8,
+   "above": 0,
+   "calls": 2,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 6456
+    }
+   },
+   "costUsd": 0.007987,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:13:19.837Z",
+   "sample": [
+    {
+     "out": null,
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": null,
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "Kalate - ee mut a tila -: Nye nde Allah, a si boŋ ibaŋ i nyoo i lɔŋ ni i jɔl ni i minloñ ni i matomb, a si boŋ mut nu u ñɔɔs nye i moŋ.",
+     "back": null,
+     "chrf": 0
+    }
+   ]
+  },
+  "bem": {
+   "pass": false,
+   "score": 0.316,
+   "why": "reviewer named kg",
+   "ident": "kg",
+   "checksOk": 20,
+   "above": 3,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 808,
+     "out": 598
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 718,
+     "out": 1669
+    }
+   },
+   "costUsd": 0.002463,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:14:18.664Z",
+   "sample": [
+    {
+     "out": "Sala ululimi lwenu",
+     "back": "Make your language.",
+     "chrf": 0.682
+    },
+    {
+     "out": "Inshita sha kupepa ku {city}",
+     "back": "News of writing to {city}.",
+     "chrf": 0.254
+    },
+    {
+     "out": "Loba - ee Mutumwa -: Ye Allah uebela yeka mu bwa-Lesa no bwa-Mfumu no mu mashina no mu mibele, takuli umbi uesangana nankwe mu ifi.",
+     "back": "Write - oh Messenger -: Yes Allah created everything in the realm of Lesa and of the King and in machines and in the earth, there is nothing that meets you in this.",
+     "chrf": 0.274
+    }
+   ]
+  },
+  "ber": {
+   "pass": false,
+   "score": 0.228,
+   "why": "checks 0/20 (script)",
+   "ident": "tzm",
+   "checksOk": 0,
+   "above": 0,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 798,
+     "out": 1347
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 1527,
+     "out": 625
+    }
+   },
+   "costUsd": 0.002859,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:14:49.990Z",
+   "sample": [
+    {
+     "out": "ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ ⵏⵏⴽ",
+     "back": "My love for you",
+     "chrf": 0.112
+    },
+    {
+     "out": "ⵉⵙⴰⵖⵓⵍⵏ ⵏ ⵜⵥⴰⵍⵍⵉⵜ ⵉ {city}",
+     "back": "The people of the city {city}",
+     "chrf": 0.248
+    },
+    {
+     "out": "Ini - a yAmazan -: Neppa d Allah i Ifrḍen deg Uluhiyya d Ṛbubiyya d Ismawen d Ṣifat, ur yeṭṭif ara yiwen deg-sen.",
+     "back": "Ini - a yAmazan -: He is Allah who created the universe and the heavens and the names and the attributes, he does not give any of them to anyone.",
+     "chrf": 0.335
+    }
+   ]
+  },
+  "bg": {
+   "pass": true,
+   "score": 0.67,
+   "why": null,
+   "ident": "bg",
+   "checksOk": 19,
+   "above": 17,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 792,
+     "out": 617
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 734,
+     "out": 1375
+    }
+   },
+   "costUsd": 0.002266,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:15:20.227Z",
+   "sample": [
+    {
+     "out": "Изберете своя език",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Времена за молитва за {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Кажи - о, Пратенико -: Той е Allah, Единственият по божественост, господство, имена и качества, никой не Му е съдружник в това.",
+     "back": "Say - O Messenger -: He is Allah, the Only in divinity, lordship, names and attributes, no one is a partner to Him in this.",
+     "chrf": 0.582
+    }
+   ]
+  },
+  "bm": {
+   "pass": false,
+   "score": 0.181,
+   "why": "mean chrF 0.181",
+   "ident": "bm",
+   "checksOk": 20,
+   "above": 0,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 800,
+     "out": 628
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 768,
+     "out": 1355
+    }
+   },
+   "costUsd": 0.002279,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:15:53.716Z",
+   "sample": [
+    {
+     "out": "Aw bɛ aw ka kan kɛ",
+     "back": "You are you that go.",
+     "chrf": 0.187
+    },
+    {
+     "out": "Waati siɲɛ {city}",
+     "back": "Time {city}.",
+     "chrf": 0.311
+    },
+    {
+     "out": "I ni ke -e Ala ciraw, Aw ye Ala ye, a kelen ye ka bo a la ka taa a la, a ye mara kelen ye, a tɛ jɔyɔrɔ min na, a tɛ fɔ a la ka taa a la.",
+     "back": "I and you pray to God, you are God, the only one who is with you to go to you, he is the only one, he is the one who gives you what you need, he is the one who makes you go, he is the one who gives you the path, he is the one who makes you go, he is the one who gives you the way, he is the one who makes you go.",
+     "chrf": 0.195
+    }
+   ]
+  },
+  "brh": {
+   "pass": false,
+   "score": 0.527,
+   "why": "reviewer named ps",
+   "ident": "ps",
+   "checksOk": 20,
+   "above": 16,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 790,
+     "out": 613
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 704,
+     "out": 1532
+    }
+   },
+   "costUsd": 0.002368,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:16:29.104Z",
+   "sample": [
+    {
+     "out": "خپل زبان ٹھوک",
+     "back": "Hit your own tongue.",
+     "chrf": 0.196
+    },
+    {
+     "out": "نماز ءِ وقت {city} ءِ واستہ",
+     "back": "Prayer time for {city}.",
+     "chrf": 0.788
+    },
+    {
+     "out": "بگو -ای پیامبر-: او الله است که در الوهیت و ربوبیت و نام‌ها و صفات یگانه است، هیچ‌کس در آن‌ها با او شریک نیست.",
+     "back": "Say, O Prophet: He is Allah who is unique in divinity and lordship and names and attributes, no one shares with Him in them.",
+     "chrf": 0.658
+    }
+   ]
+  },
+  "ce": {
+   "pass": false,
+   "score": 0,
+   "why": "review failed: bad_json",
+   "ident": null,
+   "checksOk": 20,
+   "above": 0,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 802,
+     "out": 815
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 991,
+     "out": 6000
+    }
+   },
+   "costUsd": 0.006065,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:18:02.051Z",
+   "sample": [
+    {
+     "out": "Шайн мотт харжа",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "{city} гӀалин ламазан хенаш",
+     "back": null,
+     "chrf": 0
+    },
+    {
+     "out": "Ахь ала — эй Делан Элча —: Иза ву АллахӀ, Цхьалхаверг ву Иза Ӏуллакхаллин а, кхоллараллин а, цӀерийн а, сифатийн а аг1ор, Цуьнца цхьа а декъашверг вац.",
+     "back": null,
+     "chrf": 0
+    }
+   ]
+  },
+  "ceb": {
+   "pass": true,
+   "score": 0.693,
+   "why": null,
+   "ident": "ceb",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 810,
+     "out": 648
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 770,
+     "out": 1503
+    }
+   },
+   "costUsd": 0.002417,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:18:45.513Z",
+   "sample": [
+    {
+     "out": "Pilia ang imong pinulongan",
+     "back": "Choose your language",
+     "chrf": 1
+    },
+    {
+     "out": "Mga oras sa pag-ampo alang sa {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Ingna -O Sugo sa Allah-: Siya si Allah nga nag-inusara sa pagka-Diyos, sa pagka-Ginoo, sa mga ngalan ug sa mga hiyas; walay lain nga makaambit Kaniya niini.",
+     "back": "Say -O Command of Allah-: He is Allah who is unique in divinity, in lordship, in names and in attributes; no one else can share Him in this.",
+     "chrf": 0.574
+    }
+   ]
+  },
+  "cja": {
+   "pass": false,
+   "score": 0.522,
+   "why": "reviewer named id",
+   "ident": "id",
+   "checksOk": 8,
+   "above": 17,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 780,
+     "out": 430
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 598,
+     "out": 1280
+    }
+   },
+   "costUsd": 0.001919,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:19:27.014Z",
+   "sample": [
+    {
+     "out": "Pilih bahsa oh",
+     "back": "Choose language oh",
+     "chrf": 0.587
+    },
+    {
+     "out": "Waktu sembahyang di {city}",
+     "back": "Prayer time in {city}",
+     "chrf": 0.63
+    },
+    {
+     "out": "قلا -ايها الرسول-: هو الله المتفرد بالالوهية والربوبية والاسماء والصفات، لا يشاركه احد فيها.",
+     "back": "He said - O Prophet -: He is Allah, unique in divinity and lordship, names and attributes; no one shares Him in them.",
+     "chrf": 0.612
+    }
+   ]
+  },
+  "crh": {
+   "pass": false,
+   "score": 0.559,
+   "why": "reviewer named ug",
+   "ident": "ug",
+   "checksOk": 20,
+   "above": 17,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 820,
+     "out": 670
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 734,
+     "out": 435
+    }
+   },
+   "costUsd": 0.001633,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:19:50.815Z",
+   "sample": [
+    {
+     "out": "Tiliñizni saylañız",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "{city} içün namaz vaqıtları",
+     "back": "{city} prayer times",
+     "chrf": 0.697
+    },
+    {
+     "out": "Ay, ey Resul, de: O - Allah, ilâhlıqta, Rabblıqta, isimlerde ve sıfatlarda yalnız Özü bar olğan, oña kimse şerik olmağan Zattır.",
+     "back": "Say, O Messenger: He is Allah, the One who alone exists in divinity, lordship, names and attributes, and no one is associated with Him.",
+     "chrf": 0.662
+    }
+   ]
+  },
+  "cs": {
+   "pass": true,
+   "score": 0.681,
+   "why": null,
+   "ident": "cs",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 568
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 718,
+     "out": 1357
+    }
+   },
+   "costUsd": 0.002187,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:20:25.080Z",
+   "sample": [
+    {
+     "out": "Vyberte si jazyk",
+     "back": "Choose a language",
+     "chrf": 0.585
+    },
+    {
+     "out": "Časy modliteb pro {city}",
+     "back": "Prayer times for {city}",
+     "chrf": 1
+    },
+    {
+     "out": "Řekni – ó Posle –: On je Allah, jediný v božství, panství, jménech a vlastnostech, nikdo se s Ním v tom nepodílí.",
+     "back": "Say – O Listener –: He is Allah, the only one in divinity, lordship, names and attributes, no one shares Him in that.",
+     "chrf": 0.598
+    }
+   ]
+  },
+  "da": {
+   "pass": true,
+   "score": 0.687,
+   "why": null,
+   "ident": "da",
+   "checksOk": 20,
+   "above": 19,
+   "calls": 3,
+   "tokens": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+     "in": 788,
+     "out": 534
+    },
+    "@cf/openai/gpt-oss-120b": {
+     "in": 654,
+     "out": 1402
+    }
+   },
+   "costUsd": 0.002158,
+   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+   "reviewer": "@cf/openai/gpt-oss-120b",
+   "at": "2026-11-19T11:21:04.203Z",
+   "sample": [
+    {
+     "out": "Vælg dit sprog",
+     "back": "Select your language",
+     "chrf": 0.646
+    },
+    {
+     "out": "Bønnesteder for {city}",
+     "back": "Prayer places for {city}",
+     "chrf": 0.665
+    },
+    {
+     "out": "Sig – o Sendebud –: Han er Allah, den eneste, der ejer guddommelighed, herredømme, navne og egenskaber; ingen deler dette med Ham.",
+     "back": "Say – O Messenger –: He is Allah, the only one who possesses divinity, dominion, names and attributes; none shares this with Him.",
+     "chrf": 0.558
+    }
+   ]
+  }
+ }
+}

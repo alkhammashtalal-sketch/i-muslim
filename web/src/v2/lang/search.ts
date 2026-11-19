@@ -11,7 +11,8 @@
 import type { Lang } from '../../../../shared/api'
 import { foldText, normalizeName, searchWord, typedArticle } from '../../../../shared/lang-norm'
 import aliasData from '../../../../data/lang-aliases.json'
-import { servedRows, uiName, type LangRow } from './served'
+import { servedRows, uiName, worldRows, type LangRow } from './served'
+import { worldLang } from '../../../../shared/world-langs'
 
 const ALIASES = aliasData.aliases as Record<string, string[]>
 
@@ -30,12 +31,13 @@ const wordsOf = (s: string): Words => {
 
 /** One searchable record per language: every field (each alias on its own) as normalised words. */
 function records(uiLang: Lang): Rec[] {
-  return servedRows(uiLang).map((row) => ({
+  // the served languages, then the world languages of the any-language layer (add-on 0072-add179 §1: «وبحث في القائمة»)
+  return [...servedRows(uiLang), ...worldRows(uiLang)].map((row) => ({
     row,
     fields: [
       { f: 'native' as Field, ...wordsOf(row.native) },
       { f: 'ui' as Field, ...wordsOf(row.ui) },
-      { f: 'ar' as Field, ...wordsOf(uiName(row.code, 'ar')) },
+      { f: 'ar' as Field, ...wordsOf(row.tier && !row.badges.length && worldLang(row.code) ? worldLang(row.code)!.ar : uiName(row.code, 'ar')) },
       { f: 'en' as Field, ...wordsOf(row.en) },
       { f: 'code' as Field, words: [row.code], raw: [row.code] },
       ...(row.namesAs ? [{ f: 'code' as Field, words: [row.namesAs], raw: [row.namesAs] }] : []),

@@ -2280,7 +2280,17 @@
   "requestLimited": "Awọn ibeere oni ti de opin wọn. Ẹ le beere lọla.",
   "requestFailed": "Ibeere naa ko de. Ẹ jọwọ ẹ tun gbiyanju.",
   "requestLetters": "Ẹ kọ orukọ ede naa ni lẹta nikan, lati 2 si 40.",
-  "untilThen": "Titi di igba naa"
+  "untilThen": "Titi di igba naa",
+  "worldLangs": "Àwọn èdè míràn",
+  "tierReviewed": "Ti ṣàyẹ̀wò",
+  "tierA": "Pípé",
+  "tierB": "Al-Kurani àti àwọn ìpìlẹ̀",
+  "tierC": "Èdè èyíkéyìí",
+  "legendTiers": "Àwọn ìpele",
+  "legendReviewed": "Ti ṣàyẹ̀wò: ojú-ìwé ètò àti àkóónú jẹ́ iṣẹ́ wa tí a ti ṣàyẹ̀wò.",
+  "legendA": "Pípé: Al-Kurani àti àwọn hadiisi pẹ̀lú àlàyé wọn ní ìtumọ̀ ènìyàn; ojú-ìwé ètò ní ìtumọ̀ ẹ̀rọ.",
+  "legendB": "Al-Kurani àti àwọn ìpìlẹ̀: ìtumọ̀ Al-Kurani ní ìtumọ̀ ènìyàn; ìyókù ní ìtumọ̀ ẹ̀rọ.",
+  "legendC": "Èdè èyíkéyìí: ojú-ìwé ètò àti àwọn àlàyé ní ìtumọ̀ ẹ̀rọ; aaya àti hadiisi ní èdè Lárúbáwá lẹ́gbẹ̀ẹ́ ìtumọ̀ ènìyàn."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"

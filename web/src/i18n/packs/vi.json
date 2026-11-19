@@ -2305,7 +2305,17 @@
   "requestLimited": "Số yêu cầu hôm nay đã đạt giới hạn. Bạn có thể yêu cầu vào ngày mai.",
   "requestFailed": "Yêu cầu chưa đến. Vui lòng thử lại.",
   "requestLetters": "Viết tên ngôn ngữ chỉ bằng chữ cái, từ 2 đến 40 chữ.",
-  "untilThen": "Trong lúc chờ đợi"
+  "untilThen": "Trong lúc chờ đợi",
+  "worldLangs": "Ngôn ngữ khác",
+  "tierReviewed": "Đã duyệt",
+  "tierA": "Đầy đủ",
+  "tierB": "Kinh Qur'an và điều cơ bản",
+  "tierC": "Bất kỳ ngôn ngữ nào",
+  "legendTiers": "Các mức",
+  "legendReviewed": "Đã duyệt: giao diện và nội dung là công sức đã được chúng tôi duyệt.",
+  "legendA": "Đầy đủ: Kinh Qur'an và các Hadith cùng lời giải thích do con người dịch; giao diện do máy dịch.",
+  "legendB": "Kinh Qur'an và điều cơ bản: ý nghĩa Kinh Qur'an do con người dịch; phần còn lại do máy dịch.",
+  "legendC": "Bất kỳ ngôn ngữ nào: giao diện và lời giải thích do máy dịch; câu Kinh và Hadith bằng tiếng Ả Rập bên cạnh bản dịch của con người."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"

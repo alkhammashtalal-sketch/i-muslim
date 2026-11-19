@@ -2248,7 +2248,17 @@
   "requestLimited": "Codsiyada maanta waxay gaareen xadkooda. Berri ayaad codsan kartaa.",
   "requestFailed": "Codsigu ma iman. Fadlan mar kale isku day.",
   "requestLetters": "Qor magaca luqadda xarfo oo keliya, 2 ilaa 40 xaraf.",
-  "untilThen": "Ilaa markaas"
+  "untilThen": "Ilaa markaas",
+  "worldLangs": "Luqado kale",
+  "tierReviewed": "La hubiyey",
+  "tierA": "Dhammaystiran",
+  "tierB": "Qur'aanka iyo aasaaska",
+  "tierC": "Luqad kasta",
+  "legendTiers": "Heerarka",
+  "legendReviewed": "La hubiyey: shaashadda iyo nuxurka waa shaqadayada la hubiyey.",
+  "legendA": "Dhammaystiran: Qur'aanka iyo xadiisyada iyo sharaxaaddooda turjumaad bini'aadam; shaashadda tarjumad mashiin.",
+  "legendB": "Qur'aanka iyo aasaaska: macnayaasha Qur'aanka turjumaad bini'aadam; inta kale tarjumad mashiin.",
+  "legendC": "Luqad kasta: shaashadda iyo sharaxaadaha tarjumad mashiin; aayadda iyo xadiiska Carabi ahaan, oo ay garab taal turjumaad bini'aadam."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"

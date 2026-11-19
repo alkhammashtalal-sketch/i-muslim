@@ -30,8 +30,12 @@ import offlineSearch from './config/offline-search.json'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
+import { activateWorld, applyRoot } from './anylang/overlay'
+import { dropOthers, fetchParts } from './anylang/ui-pack'
+import { isWorldLang, LISTED_WORLD, supportOf, worldLang } from '../../shared/world-langs'
+import './anylang/anylang.css'
 import { IcGlobeSmall } from './v2/lang/icons'
-import { shortNativeName, uiLangFor } from './v2/lang/served'
+import { isServed, shortNativeName, uiLangFor } from './v2/lang/served'
 import { rememberChoice } from './v2/lang/store'
 import type { ReportLoc } from './v2/sources/place'
 import { SOURCES_PATH } from './v2/sources/paths'
@@ -119,6 +123,10 @@ export default function App() {
   const [settings, update] = useSettings()
   const look = homeLookOf(settings.look)
   const { lang, content } = settings
+  // A world language as the interface (add-on 0072-add179 §1; anylang/overlay.ts), made so before this render reads a
+  // table: English's tables then read its strings. Null for the 32, as before.
+  const world = settings.world ?? null
+  const layout = useMemo(() => activateWorld(world), [world])
   // The recitation's lock-screen controls (Media Session), reading the interface language at each change.
   const langRef = useRef(lang)
   useEffect(() => {
@@ -161,9 +169,19 @@ export default function App() {
       live = false
     }
   }, [lang])
+  // Its interface from the Worker, part by part, after the first screen (never waited for); each part drawn as it comes.
+  useEffect(() => {
+    if (!world) return
+    let live = true
+    dropOthers(world, LISTED_WORLD.map((l) => l.code))
+    void fetchParts(world, () => !live, { onPart: () => live && setPackGen(packGeneration()) })
+    return () => {
+      live = false
+    }
+  }, [world])
   const t = STRINGS[lang]
-  const dir = langMeta(lang).dir
-  const i18n = useMemo(() => ({ lang, t, content, packGen }), [lang, t, content, packGen])
+  const dir = layout?.dir ?? langMeta(lang).dir
+  const i18n = useMemo(() => ({ lang, t, content, packGen, world }), [lang, t, content, packGen, world])
 
   const [turns, setTurns] = useState<Turn[]>([])
   // The conversation as it stands, for a follow-up's earlier question (add-on 0072-add157 §4.3; prevTurnOf).
@@ -232,11 +250,10 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement
     // the tag that names the script where the code alone does not (zh-Hans, uz-Cyrl: shared/langs.ts)
-    root.lang = langTag(lang)
-    root.dir = dir
+    applyRoot(root, layout, { tag: langTag(lang), dir })
     root.dataset.font = settings.fontSize
     document.title = t.appName
-  }, [lang, dir, settings.fontSize, t.appName])
+  }, [lang, dir, layout, settings.fontSize, t.appName])
 
   const run = useCallback(
     async (id: number, q: string, demo?: DemoKind) => {
@@ -376,8 +393,14 @@ export default function App() {
       markWelcomeSeen()
       rememberChoice(content, code)
       // a later language's strings first (a file of the app, at once), so the page comes back whole in it
+      // a world language (add-on 0072-add179 §1): English's frame with its strings, its support language as content
+      if (isWorldLang(code)) {
+        update({ lang: 'en', world: code, content: isServed(code) ? code : supportOf(code) })
+        goBack()
+        return
+      }
       void loadPack(uiLangFor(code)).then(() => {
-        update({ lang: uiLangFor(code), content: code })
+        update({ lang: uiLangFor(code), content: code, world: undefined })
         goBack()
       })
     },
@@ -510,9 +533,9 @@ export default function App() {
             )}
             {/* The language button between «مسلم» and the settings (reply 0045 ب, Talal: «شيله من تحت وحطه فوق»): the
                 globe and the content language by its own name; it opens the same picker as the settings' «اللغة» row. */}
-            <button type="button" className="v2-lang-pill" onClick={openLang} aria-label={`${t.language}: ${shortNativeName(content)}`}>
+            <button type="button" className="v2-lang-pill" onClick={openLang} aria-label={`${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`}>
               <IcGlobeSmall />
-              <bdi lang={content}>{shortNativeName(content)}</bdi>
+              {world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>}
             </button>
             <div className="v2-actions">
               {view === 'chat' && !inLibrary && !inVerify && turns.length > 0 && (
@@ -543,7 +566,7 @@ export default function App() {
               <ToolsView tool={route.tool} />
             </Suspense>
           ) : inLang ? (
-            <LangPicker content={content} onPick={pickLang} />
+            <LangPicker content={world ?? content} onPick={pickLang} />
           ) : inToday && route.view === 'today' ? (
             <Suspense fallback={null}>
               <TodayView tool={route.tool} />

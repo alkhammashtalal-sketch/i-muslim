@@ -2315,7 +2315,17 @@
   "requestLimited": "Die Anfragen für heute haben ihr Limit erreicht. Sie können sie morgen anfordern.",
   "requestFailed": "Die Anfrage ist nicht angekommen. Bitte versuchen Sie es erneut.",
   "requestLetters": "Schreiben Sie den Namen der Sprache nur mit Buchstaben, 2 bis 40.",
-  "untilThen": "Bis dahin"
+  "untilThen": "Bis dahin",
+  "worldLangs": "Weitere Sprachen",
+  "tierReviewed": "Geprüft",
+  "tierA": "Vollständig",
+  "tierB": "Koran und Grundlagen",
+  "tierC": "Jede Sprache",
+  "legendTiers": "Die Stufen",
+  "legendReviewed": "Geprüft: Oberfläche und Inhalt sind unsere geprüfte Arbeit.",
+  "legendA": "Vollständig: der Koran und die Hadithe mit ihrer Erläuterung in menschlicher Übersetzung; die Oberfläche in maschineller Übersetzung.",
+  "legendB": "Koran und Grundlagen: die Bedeutungen des Korans in menschlicher Übersetzung; der Rest in maschineller Übersetzung.",
+  "legendC": "Jede Sprache: Oberfläche und Erläuterungen in maschineller Übersetzung; der Vers und der Hadith auf Arabisch neben einer menschlichen Übersetzung."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"

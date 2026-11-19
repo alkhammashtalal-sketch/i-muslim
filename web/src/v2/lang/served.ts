@@ -6,6 +6,7 @@ import type { Lang } from '../../../../shared/api'
 import data from '../../../../data/served-langs.json'
 import { isLang } from '../../i18n'
 import { BASE_LANGS } from '../../../../shared/langs'
+import { isWorldLang, LISTED_WORLD, tierOf, type WorldTier } from '../../../../shared/world-langs'
 
 /** The badges, in the order they are shown (reply 0033-add2 §2; scripts/daily/served-langs-rule.mjs): they say what
  *  is missing, and «كامل» when nothing is. */
@@ -96,7 +97,8 @@ export const englishName = (code: string) => capital(nameIn('en', code) ?? code,
 const SHORT_NATIVE: Record<string, string> = { ku: 'کوردی' }
 export const shortNativeName = (code: string) => SHORT_NATIVE[code] ?? nativeName(code)
 
-export type LangRow = { code: string; native: string; ui: string; en: string; badges: Badge[]; dir: 'rtl' | 'ltr'; namesAs?: string }
+/** `tier`: a language of the any-language layer (shared/world-langs.ts) shows its tier (add-on 0072-add181 §2, §6). */
+export type LangRow = { code: string; native: string; ui: string; en: string; badges: Badge[]; dir: 'rtl' | 'ltr'; namesAs?: string; tier?: WorldTier }
 
 /** Every served language with its names, ordered by its name in the interface language (Intl.Collator). */
 export function servedRows(uiLang: Lang): LangRow[] {
@@ -105,6 +107,22 @@ export function servedRows(uiLang: Lang): LangRow[] {
     (a, b) => coll.compare(a.ui, b.ui) || a.code.localeCompare(b.code),
   )
 }
+
+/** The listed world languages the app serves no content in (add-on 0072-add179 §1): their own names (the sources' and
+ *  ours, shared/world-langs.json), their tier, in the list's order. */
+export function worldRows(uiLang: Lang): LangRow[] {
+  return LISTED_WORLD.filter((w) => !BY_CODE.has(w.code)).map((w) => ({
+    code: w.code,
+    native: w.native,
+    ui: uiLang === 'ar' ? w.ar : w.english,
+    en: w.english,
+    badges: [],
+    dir: w.dir,
+    tier: w.tier,
+  }))
+}
+/** The tier a served language beyond the 32 shows, when the any-language layer lists it. */
+export const servedTier = (code: string): WorldTier | undefined => (isWorldLang(code) ? tierOf(code) : undefined)
 
 /** The badges that some row of the list carries, in their order: one line under the list for each (reply 0033-add2 §2). */
 export const shownBadges = (rows: readonly { badges: readonly Badge[] }[]): Badge[] => BADGES.filter((b) => rows.some((r) => r.badges.includes(b)))

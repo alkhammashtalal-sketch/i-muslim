@@ -2297,7 +2297,17 @@
   "requestLimited": "Naabot na ng mga hiling ngayong araw ang limitasyon. Maaari mo itong hilingin bukas.",
   "requestFailed": "Hindi dumating ang hiling. Pakisubukang muli.",
   "requestLetters": "Isulat ang pangalan ng wika gamit ang mga titik lamang, 2 hanggang 40.",
-  "untilThen": "Hanggang sa panahong iyon"
+  "untilThen": "Hanggang sa panahong iyon",
+  "worldLangs": "Iba pang wika",
+  "tierReviewed": "Nasuri",
+  "tierA": "Buo",
+  "tierB": "Qur'an at mga saligan",
+  "tierC": "Anumang wika",
+  "legendTiers": "Mga antas",
+  "legendReviewed": "Nasuri: ang interface at ang nilalaman ay aming nasuring gawa.",
+  "legendA": "Buo: ang Qur'an at ang mga ḥadīth kasama ang paliwanag nito sa salin ng tao; ang interface sa salin ng makina.",
+  "legendB": "Qur'an at mga saligan: ang mga kahulugan ng Qur'an sa salin ng tao; ang iba pa sa salin ng makina.",
+  "legendC": "Anumang wika: ang interface at ang mga paliwanag sa salin ng makina; ang talata at ang ḥadīth sa Arabe katabi ng salin ng tao."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
