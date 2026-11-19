@@ -2076,6 +2076,20 @@
    "back": "Ibn Abi Shaybah",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "इक्रिमा",
+   "back": "Ikrimah",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, the student of Ibn Abbas"
+  },
+  "name.alibntalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "अली बिन अबी तलहा",
+   "back": "Ali ibn Abi Talhah",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii narrator from Ibn Abbas"
   }
  },
  "templates": {
