@@ -157,6 +157,24 @@
   "14": {
    "text": "Al-Ilāh ni Ẹni tí ó yẹ fún ìjọ́sìn nìkan, nítorí pé Ó pé nínú gbogbo ìwà Rẹ̀."
   },
+  "15": {
+   "text": "Al-Awwal fi hàn pé gbogbo ohun tí ó yàtọ̀ sí Rẹ̀ bẹ̀rẹ̀ sí wà lẹ́yìn tí kò tíì sí. «أنت الأولُ فليس قبلك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
+    }
+   ]
+  },
+  "17": {
+   "text": "Az-Zāhir fi hàn bí àwọn ànímọ́ Rẹ̀ ti tóbi tó, bí ohun gbogbo, ẹ̀dá àti ànímọ́, ṣe di asán níwájú ọlá ńlá Rẹ̀, àti bí Ó ti ga tó. «أنت الظاهرُ فليس فوقك شيء»",
+   "evidence": [
+    {
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
+    }
+   ]
+  },
   "18": {
    "text": "Al-Bātin ni Ẹni tí kò sí ohun tí ó pamọ́ fún: Ó mọ ohun tí ó wà nínú ọkàn àti àwọn ọ̀rọ̀ tí ó pamọ́ pẹ̀lú àwọn ìkékeré wọn."
   },
@@ -319,6 +337,9 @@
   "71": {
    "text": "Al-Malik ní gbogbo ìjọba, ó ń ṣe ohun tí Ó bá fẹ́ nínú ẹ̀dá Rẹ̀ àti àṣẹ Rẹ̀."
   },
+  "72": {
+   "text": "Al-Malīk ni Ọba ńlá, Ẹlẹ́dàá ohun gbogbo àti Ẹni tí Ó pinnu ìwọ̀n wọn."
+  },
   "73": {
    "text": "Al-Mawlā ń bójú tó ọ̀rọ̀ àwọn ẹrú Rẹ̀ onígbàgbọ́ pẹ̀lú àánú Rẹ̀, ó sì ń ràn wọ́n lọ́wọ́."
   },
@@ -355,6 +376,15 @@
   "84": {
    "text": "Al-Hakam ń ṣe ìdájọ́ láàrin àwọn ẹrú Rẹ̀ pẹ̀lú ìdájọ́ òdodo, nítorí náà kì í ṣe àìṣèdájọ́ sí ẹnikẹ́ni ní ìwọ̀n àtọ́mù."
   },
+  "85": {
+   "text": "Al-Hayiyy: Olúwa, ẹni tí kò nílò ẹ̀dá kankan, nítorí ọ̀làwọ́ Rẹ̀ ń tijú láti tú ẹrú sí gbangba, láti dójú tì í àti láti mú ìjìyà bá a; nítorí náà Ó ń bò ó mọ́lẹ̀ pẹ̀lú àwọn ọ̀nà ìbòmọ́lẹ̀ tí Ó ń fún un, Ó ń dárí jì í, Ó sì ń foríjì í. Ìtìjú Rẹ̀ jẹ́ ànímọ́ tí ó bá Òun mu, kò sì dà bí ìtìjú àwọn ẹ̀dá. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
+   "evidence": [
+    {
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no yo human translation of it in the app's data"
+    }
+   ]
+  },
   "86": {
    "text": "Ar-Rabb ń tọ́jú àwọn ẹrú Rẹ̀ pẹ̀lú ìṣètò àti ìgbádùn Rẹ̀."
   },
@@ -376,6 +406,15 @@
   "92": {
    "text": "Al-Muqaddim àti Al-Muʾakhkhir jẹ́ orúkọ méjì tí a ń dárúkọ papọ̀: Ọlọ́hun ń fi ẹni tí Ó bá fẹ́ síwájú, ó sì ń fi ẹni tí Ó bá fẹ́ sẹ́yìn pẹ̀lú ọgbọ́n Rẹ̀."
   },
+  "93": {
+   "text": "Al-Muʿtī: Gbogbo àǹfààní ni a ń béèrè lọ́dọ̀ Rẹ̀, sí ọ̀dọ̀ Rẹ̀ sì ni a ń yí ìfẹ́ sí; Òun ni ẹni tí ń fún ẹni tí Ó bá fẹ́, tí kì í sì í fún ẹni tí Ó bá fẹ́, pẹ̀lú ọgbọ́n àti àánú Rẹ̀. «اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ»",
+   "evidence": [
+    {
+     "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); HadeethEnc has yo, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
+    }
+   ]
+  },
   "94": {
    "text": "Al-Mannān ń ṣe oore nígbà gbogbo, ó ń fúnni lọ́pọ̀lọpọ̀."
   },
@@ -390,6 +429,9 @@
   },
   "98": {
    "text": "Al-Muhsin ni Ẹni tí ó ń ṣe ojú rere àti oore fún ẹ̀dá Rẹ̀, ó ń ṣàánú wọn."
+  },
+  "99": {
+   "text": "Al-Māniʿ kì í fún ẹni tí Ó bá fẹ́ ní nǹkan, pẹ̀lú ọgbọ́n àti àánú Rẹ̀, bí Ó ṣe ń fún ẹni tí Ó bá fẹ́ ní nǹkan."
   }
  },
  "cardOf": {
