@@ -3075,17 +3075,13 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura20-aya14.html",
-     "tr": "Este é o primeiro dever dos responsáveis: saber que «لا إله إلا الله، وحده لا شريك له»",
+     "tr": "Este é o primeiro dever dos responsáveis: saber que «Não há divindade exceto ALLAH, o Único que não tem parceiros»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا إله إلا الله، وحده لا شريك له",
-       "source": "hadith:3008",
-       "en": {
-        "text": "There is no god but Allah, alone without any partner",
-        "source": "hadeethenc:3008",
-        "translator": "HadeethEnc"
-       }
+       "kind": "human",
+       "text": "Não há divindade exceto ALLAH, o Único que não tem parceiros",
+       "source": "hadith:6203",
+       "translator": "HadeethEnc"
       }
      ],
      "mark": "machine",
@@ -3093,11 +3089,11 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (pt), 2026-11-19",
-     "back": "This is the first duty of those held responsible: to know that «لا إله إلا الله، وحده لا شريك له» (There is no god but Allah, alone without any partner)",
+     "back": "This is the first duty of those held responsible: to know that «There is no god but ALLAH, the One who has no partners»",
      "review": {
       "status": "pass",
-      "fixed": false,
-      "note": "item: HadeethEnc has no Portuguese of 3008, and the run is the whole formula, not the ALSO key «وحده لا شريك له» (6203 carries only that part), so the Arabic with HadeethEnc's English (decision 135 (ب)) stands"
+      "fixed": true,
+      "note": "item: decision 166 (2): HadeethEnc has no Portuguese of 3008; the formula takes ALSO 6203's Portuguese («Não há divindade exceto ALLAH, o Único que não tem parceiros»), verbatim, in place of the Arabic with the English beside it"
      }
     },
     {
@@ -26758,7 +26754,14 @@
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
      "tr": "«Ele é impar», isto é: ALLAH é Único, sem associado; «gosta do Witr», isto é: prefere-o nas obras e em muitos atos de obediência",
-     "quotes": [],
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "gosta do Witr",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "back": "«He is odd (One)», that is: ALLAH is One, without partner; «He loves the Witr», that is: He prefers it in deeds and in many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
@@ -26769,7 +26772,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: decision 166 (1): «وهو وتر» and «يحب الوتر» are the wording of the item's own hadith (HadeethEnc 10416, «وهو وِترٌ يحبُّ الوِتر»), which we never translate (decision 161): both now HadeethEnc's Portuguese of 10416, «e Ele é impar e gosta do Witr», as two spans, checked verbatim (its «impar» without the accent and «Witr» in Latin letters are HadeethEnc's own; the scholar's «يعني: يفضله» right after gives the meaning). Two words each, under the finder's three, so not yet in `quotes`: when the FORCE entry for «يحب الوتر» lands, «gosta do Witr» becomes { kind: human, source: hadith:10416, translator: HadeethEnc } here and in 95.easy.1 (item and basis)"
+      "note": "item: decision 166 (1): «يحب الوتر» (FORCE, hadith 11271, ALSO 10416) is the hadith's wording, which we never translate: HadeethEnc has no Portuguese of 11271, so 10416's Portuguese «e Ele é impar e gosta do Witr» (the hadith the card cites), span «gosta do Witr»; «وهو وتر» is the same hadith's wording too, so it is HadeethEnc's «Ele é impar» between « » (two words, under the finder's three, not in `quotes`, checked verbatim); its «impar» without the accent and «Witr» in Latin letters are HadeethEnc's own, and the scholar's «يعني: يفضله» right after gives the meaning"
      }
     },
     {
@@ -26831,7 +26834,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "E Ele «gosta do Witr» em muitas obras e atos de obediência.",
+     "tr": "E Ele ama o ímpar em muitas obras e atos de obediência.",
      "quotes": [],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
@@ -26840,9 +26843,16 @@
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
       "tr": "Ele «gosta do Witr», isto é: prefere-o nas obras e em muitos atos de obediência",
-      "quotes": []
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "gosta do Witr",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
-     "back": "And He «loves the Witr» in many deeds and acts of obedience.",
+     "back": "And He loves the odd in many deeds and acts of obedience.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -26852,7 +26862,7 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item and basis: as 95.meaning.0 (decision 166 (1)): «يحب الوتر» in HadeethEnc's Portuguese of 10416"
+      "note": "basis: decision 166 (1): «يحب الوتر يعني» is the scholar's gloss of the hadith (FORCE, 11271, ALSO 10416): HadeethEnc's Portuguese of 10416 «gosta do Witr»; the item itself, «ويحب الوتر في كثير من الأعمال», is the app's plain sentence, which the FORCE does not reach (its ctx), so it stays our translation, as en, es, fr"
      }
     },
     {

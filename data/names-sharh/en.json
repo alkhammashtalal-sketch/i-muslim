@@ -6999,11 +6999,8 @@
    }
   },
   "95": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience"
-    },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
     },
@@ -7011,12 +7008,6 @@
      "tr": "Al-Witr is the One who has no partner.",
      "basis": {
       "tr": "that is: Allah is one, with no partner"
-     }
-    },
-    "easy.1": {
-     "tr": "And He loves the odd number in many deeds and acts of obedience.",
-     "basis": {
-      "tr": "He loves the odd number, meaning: He prefers it in deeds and many acts of obedience"
      }
     },
     "easy.2": {

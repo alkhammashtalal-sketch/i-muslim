@@ -3,47 +3,51 @@
  "langs": {
   "en": {
    "names": 99,
-   "complete": 99
+   "complete": 98
   },
   "id": {
    "names": 99,
-   "complete": 98
+   "complete": 97
   },
   "ms": {
    "names": 99,
-   "complete": 95
+   "complete": 94
   },
   "tr": {
    "names": 99,
-   "complete": 97
+   "complete": 96
   },
   "fr": {
    "names": 99,
-   "complete": 97
+   "complete": 96
   },
   "es": {
    "names": 99,
-   "complete": 99
+   "complete": 98
   },
   "de": {
    "names": 99,
-   "complete": 98
+   "complete": 96
+  },
+  "pt": {
+   "names": 99,
+   "complete": 95
   },
   "ru": {
    "names": 99,
-   "complete": 98
+   "complete": 97
   },
   "hi": {
    "names": 99,
-   "complete": 98
+   "complete": 97
   },
   "bn": {
    "names": 99,
-   "complete": 89
+   "complete": 88
   },
   "ur": {
    "names": 99,
-   "complete": 99
+   "complete": 98
   }
  }
 }
