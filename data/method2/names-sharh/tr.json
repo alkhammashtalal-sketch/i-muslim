@@ -1610,12 +1610,13 @@
       "tr": "O, halis, temiz ve faydalı amelin azını takdir eden ve çok kusuru affeden Zât'tır",
       "quotes": []
      },
-     "back": "Ash-Shakūr accepts the little of a sincere deed and forgives many faults.",
+     "back": "Ash-Shakur accepts the little of a sincere deed and forgives many faults.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (tr), 2026-11-19",
+     "translatorBack": "Ash-Shakūr accepts the little of a sincere deed and forgives many faults."
     },
     {
      "id": "name-6.easy.1",

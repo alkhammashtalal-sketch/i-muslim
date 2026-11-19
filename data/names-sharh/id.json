@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Di antara nama-Nya Ta'ala adalah Ash-Shākir dan Ash-Shakūr: Dzat yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan"
@@ -403,6 +403,12 @@
     },
     "meaning.2": {
      "tr": "Dia Maha Pengampun, yaitu atas dosa-dosa mereka, dan menghargai amal mereka yang sedikit"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kekeliruan.",
+     "basis": {
+      "tr": "Dialah yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan"
+     }
     },
     "easy.1": {
      "tr": "«Kami benar-benar tidak akan menyia-nyiakan pahala orang yang mengerjakan perbuatan yang baik itu», bahkan Dia melipatgandakannya berkali-kali lipat.",

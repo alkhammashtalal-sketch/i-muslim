@@ -385,7 +385,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Entre Sus nombres, el Altísimo, están Ash-Shākir y Ash-Shakūr: Aquel que agradece la obra poca, sincera, pura y útil, y perdona muchas faltas"
@@ -403,6 +403,12 @@
     },
     "meaning.2": {
      "tr": "Él es Perdonador, es decir, de sus pecados, y Agradecido de lo poco de sus obras"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr acepta la poca obra sincera y perdona muchas faltas.",
+     "basis": {
+      "tr": "Él es Aquel que agradece la poca obra sincera, pura y útil, y perdona muchas faltas"
+     }
     },
     "easy.1": {
      "tr": "«recompensaré todas sus obras»; más aún, Él multiplica esa recompensa muchas veces.",
