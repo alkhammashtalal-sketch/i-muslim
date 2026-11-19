@@ -2021,6 +2021,20 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.alibnabitalhah": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "Ali ibn Abi Talhah",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "Ikrimah",
+   "back": "Ikrimah",
+   "how": "transliteration"
   }
  },
  "templates": {
