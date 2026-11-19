@@ -38098,15 +38098,15 @@
    "id": "quran:35:41",
    "ar": "إن الله يمسك السماوات والأرض أن تزولا عن مكانهما، ولئن زالت السماوات والأرض عن مكانهما ما يمسكهما من أحد من بعده. إن الله كان حليمًا في تأخير العقوبة عن الكافرين والعصاة، غفورًا لمن تاب من ذنبه ورجع إليه.",
    "sentences": [
-    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) do seu lugar, e se os céus e a terra se deslocassem do seu lugar, ninguém os sustentaria depois d'Ele.",
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – isto é, impedir que se desloquem do seu lugar, e se os céus e a terra se deslocassem do seu lugar, ninguém os sustentaria depois d'Ele.",
     "Allah é Clemente ao adiar o castigo dos descrentes e pecadores, Perdoador a quem se arrepende do seu pecado e regressa a Ele."
    ],
-   "text": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) do seu lugar, e se os céus e a terra se deslocassem do seu lugar, ninguém os sustentaria depois d'Ele. Allah é Clemente ao adiar o castigo dos descrentes e pecadores, Perdoador a quem se arrepende do seu pecado e regressa a Ele.",
+   "text": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – isto é, impedir que se desloquem do seu lugar, e se os céus e a terra se deslocassem do seu lugar, ninguém os sustentaria depois d'Ele. Allah é Clemente ao adiar o castigo dos descrentes e pecadores, Perdoador a quem se arrepende do seu pecado e regressa a Ele.",
    "backSentences": [
-    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him.",
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – that is, to prevent them from moving from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him.",
     "Allah is Clement in postponing the punishment of the disbelievers and sinners, Forgiver to the one who turns from his sin and returns to Him."
    ],
-   "backTranslation": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him. Allah is Clement in postponing the punishment of the disbelievers and sinners, Forgiver to the one who turns from his sin and returns to Him.",
+   "backTranslation": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – that is, to prevent them from moving from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him. Allah is Clement in postponing the punishment of the disbelievers and sinners, Forgiver to the one who turns from his sin and returns to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.ghafur",
@@ -38339,16 +38339,26 @@
    "id": "quran:36:16",
    "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
    "sentences": [
-    "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou, sabe que somos certamente enviados a vós, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah."
+    "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – Ele o sabe, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah."
    ],
-   "text": "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou, sabe que somos certamente enviados a vós, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah.",
+   "text": "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – Ele o sabe, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah.",
    "backSentences": [
-    "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
    ],
-   "backTranslation": "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -38359,16 +38369,26 @@
    "id": "quran:36:17",
    "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
    "sentences": [
-    "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou, sabe que somos certamente enviados a vós, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah."
+    "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – Ele o sabe, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah."
    ],
-   "text": "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou, sabe que somos certamente enviados a vós, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah.",
+   "text": "Os Mensageiros disseram, afirmando: O nosso Senhor, que nos enviou (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – Ele o sabe, e a nós cabe apenas a clara transmissão da mensagem, e não temos poder de vos guiar, pois a orientação está só na mão de Allah.",
    "backSentences": [
-    "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
    ],
-   "backTranslation": "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
