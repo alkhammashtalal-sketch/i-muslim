@@ -3388,7 +3388,15 @@
     "easy.1": {
      "tr": "Y Él es autosuficiente por Sí mismo: nadie Le perjudica y nadie Le beneficia.",
      "basis": {
-      "tr": "Y el poderío de la inaccesibilidad: Él es autosuficiente por Sí mismo, así que no necesita a nadie, y los siervos no alcanzan a perjudicarLo ni a beneficiarLo"
+      "tr": "Y el poderío de la inaccesibilidad: Él es autosuficiente por Sí mismo, así que no necesita a nadie, como les dice a Sus siervos: «no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3954,12 +3962,12 @@
      "tr": "Y de los efectos de Su poder está lo que mencionó en Su Libro de Su auxilio a Sus allegados, pocos en número y en equipo, frente a sus enemigos"
     },
     "deep.3": {
-     "tr": "«Observa cómo les evidencio los signos» es decir: los vario y los presento de muchas formas, y todas ellas indican la verdad.",
+     "tr": "«Observa cómo evidencio los signos» es decir: los vario y los presento de muchas formas, y todas ellas indican la verdad.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Observa cómo les evidencio los signos",
-       "source": "quran:6:46",
+       "text": "Observa cómo evidencio los signos",
+       "source": "quran:6:65",
        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
       }
      ]

@@ -12647,16 +12647,27 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص215",
       "url": "https://shamela.ws/book/10090/86#p1",
-      "tr": "اور ناقابلِ رسائی ہونے کی عزت: کیونکہ وہ اپنی ذات سے بے نیاز ہے، چنانچہ وہ کسی کا محتاج نہیں، اور بندے اس کو نقصان پہنچانے تک نہیں پہنچ سکتے کہ اسے نقصان دیں، اور نہ اس کو نفع پہنچانے تک کہ اسے نفع دیں",
-      "quotes": []
+      "tr": "اور ناقابلِ رسائی ہونے کی عزت: کیونکہ وہ اپنی ذات سے بے نیاز ہے، چنانچہ وہ کسی کا محتاج نہیں، جیسا کہ وہ اپنے بندوں سے فرماتا ہے: «تم سب کی رسائی مجھے نقصان پہنچانے تک نہیں ہو سکتی کہ تم مجھے نقصان پہنچاؤ اور نہ تمہاری رسائی مجھے نفع پہنچانے تک ہو سکتی ہے کہ تم مجھے نفع پہنچاؤ»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "تم سب کی رسائی مجھے نقصان پہنچانے تک نہیں ہو سکتی کہ تم مجھے نقصان پہنچاؤ اور نہ تمہاری رسائی مجھے نفع پہنچانے تک ہو سکتی ہے کہ تم مجھے نفع پہنچاؤ",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "And the might of being beyond reach: for He is free of need by His own Self, so He depends on no one, as He says to His servants: «your reach cannot extend to harming Me so that you harm Me, nor can your reach extend to benefiting Me so that you benefit Me»"
      },
+     "back": "He is free of need by Himself; no one can harm Him and no one can benefit Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "He is self-sufficient by Himself; no one can harm Him and no one can benefit Him.",
-     "back": "He is free of need by Himself; no one can harm Him and no one can benefit Him."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14835,23 +14846,27 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«آپ دیکھئے تو ہم کس طرح دﻻئل کو مختلف پہلوؤں سے پیش کر رہے ہیں» یعنی: ہم انہیں طرح طرح سے بیان کرتے ہیں اور بہت سے طریقوں سے لاتے ہیں، اور وہ سب حق پر دلالت کرتے ہیں۔",
+     "tr": "«آپ دیکھیے تو سہی ہم کس طرح دﻻئل مختلف پہلوؤں سے بیان کرتے ہیں» یعنی: ہم انہیں طرح طرح سے بیان کرتے ہیں اور بہت سے طریقوں سے لاتے ہیں، اور وہ سب حق پر دلالت کرتے ہیں۔",
      "quotes": [
       {
        "kind": "human",
-       "text": "آپ دیکھئے تو ہم کس طرح دﻻئل کو مختلف پہلوؤں سے پیش کر رہے ہیں",
-       "source": "quran:6:46",
+       "text": "آپ دیکھیے تو سہی ہم کس طرح دﻻئل مختلف پہلوؤں سے بیان کرتے ہیں",
+       "source": "quran:6:65",
        "translator": "Muhammad Junagarhi (QuranEnc urdu_junagarhi 1.1.3)",
        "span": true
       }
      ],
+     "back": "«Just see how We set out the proofs from different angles», that is: We set them out in varied ways and bring them by many methods, and all of them point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "«See how we present the proofs from different angles», that is: We vary them and bring them in many forms, and all of them point to the truth.",
-     "back": "«See how We present the signs from many sides», that is: We vary them and bring them in many ways, and all of them point to the truth."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "See for yourself how We explain the proofs from various angles, that is: We explain them in many ways and bring them by many methods, and all of them point to the truth.",
+     "review": {
+      "status": "pass",
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+     }
     },
     {
      "id": "name-53.deep.4",
