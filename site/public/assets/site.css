@@ -630,3 +630,70 @@ figure.feature-shot img {
   border: 1px solid var(--border);
   box-shadow: 0 1px 2px var(--sh1), 0 8px 24px var(--sh2);
 }
+
+/* The languages page (site/scripts/languages-page.mjs; add-on 0072-add181 §6): each tier, then its languages. */
+.lg-total {
+  color: var(--muted, inherit);
+  margin: 0 0 18px;
+}
+.lg-tier {
+  margin: 0 0 22px;
+}
+.lg-tier h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  margin: 0 0 6px;
+}
+.lg-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-weight: 600;
+}
+.lg-badge.lg-reviewed,
+.lg-badge.lg-A {
+  border-color: transparent;
+  background: #e7f2ea;
+  color: #1d5b33;
+}
+.lg-count,
+.lg-about {
+  color: var(--muted, inherit);
+  font-weight: 400;
+}
+.lg-about {
+  margin: 0 0 8px;
+}
+.lg-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15em), 1fr));
+  gap: 6px;
+}
+.lg-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.lg-native {
+  font-weight: 600;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+.lg-name,
+.lg-code {
+  color: var(--muted, inherit);
+  font-size: 0.9rem;
+}

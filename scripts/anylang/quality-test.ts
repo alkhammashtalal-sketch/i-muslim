@@ -36,7 +36,11 @@ const flag = (k: string) => process.argv.includes(k)
 const DAY = new Date().toISOString().slice(0, 10)
 const RAW = path.join(ROOT, 'data/raw/anylang-quality', DAY)
 fs.mkdirSync(RAW, { recursive: true })
-const RESULTS = path.join(ROOT, 'scripts/anylang/quality-results.json')
+// --part k/n: this run takes every n-th language from the k-th (two runs side by side, each at its own share of the pace,
+// their sum within it), into quality-results.part<k>.json; merged by --merge into quality-results.json.
+const PART = arg('--part')?.split('/').map(Number) ?? null
+const RESULTS_MAIN = path.join(ROOT, 'scripts/anylang/quality-results.json')
+const RESULTS = PART ? path.join(ROOT, `scripts/anylang/quality-results.part${PART[0]}.json`) : RESULTS_MAIN
 const PER_MIN = Number(arg('--max-per-min', '6'))
 const GAP_MS = Math.ceil(60_000 / Math.min(6, Math.max(1, PER_MIN)))
 
@@ -149,9 +153,11 @@ function judge(l: Lang, ui: Call, content: Call, back: Call | null): LangResult 
 
 async function main() {
   const only = arg('--only')?.split(',')
-  const pool = world.langs.filter((l) => (flag('--controls') ? CONTROLS.includes(l.code) : only ? only.includes(l.code) : l.tier !== 'reviewed'))
+  if (flag('--merge')) return merge()
+  const pool = world.langs.filter((l) => (flag('--controls') ? CONTROLS.includes(l.code) : only ? only.includes(l.code) : l.tier !== 'reviewed')).filter((_, i) => !PART || i % PART[1] === PART[0])
   const prev = fs.existsSync(RESULTS) ? JSON.parse(fs.readFileSync(RESULTS, 'utf8')) : { langs: {}, controls: {} }
-  const done = new Set(flag('--resume') ? Object.keys({ ...prev.langs, ...prev.controls }) : [])
+  const main = fs.existsSync(RESULTS_MAIN) ? JSON.parse(fs.readFileSync(RESULTS_MAIN, 'utf8')) : { langs: {}, controls: {} }
+  const done = new Set(flag('--resume') ? Object.keys({ ...prev.langs, ...prev.controls, ...main.langs, ...main.controls }) : [])
   let base = arg('--url')
   let token = arg('--token') ?? ''
   let child: ChildProcess | null = null
@@ -185,6 +191,20 @@ async function main() {
   } finally {
     child?.kill()
   }
+}
+
+/** The part files into quality-results.json (a language in two files: the later run). */
+function merge() {
+  const main = fs.existsSync(RESULTS_MAIN) ? JSON.parse(fs.readFileSync(RESULTS_MAIN, 'utf8')) : { langs: {}, controls: {} }
+  for (const f of fs.readdirSync(path.dirname(RESULTS_MAIN)).filter((x) => /^quality-results\.part\d+\.json$/.test(x))) {
+    const p = JSON.parse(fs.readFileSync(path.join(path.dirname(RESULTS_MAIN), f), 'utf8'))
+    Object.assign(main.langs, p.langs ?? {})
+    Object.assign((main.controls ??= {}), p.controls ?? {})
+    main.ran = { ...(main.ran ?? {}), [`requests_${f}`]: p.ran?.requestsThisRun ?? null }
+    fs.rmSync(path.join(path.dirname(RESULTS_MAIN), f))
+  }
+  fs.writeFileSync(RESULTS_MAIN, JSON.stringify(withTotals(main, main.ran?.firstOfThisRun ?? new Date().toISOString()), null, 1) + '\n')
+  console.log(JSON.stringify(withTotals(main, '').totals))
 }
 
 function withTotals(cur: Record<string, unknown> & { langs: Record<string, LangResult>; controls?: Record<string, LangResult> }, t0: string) {
