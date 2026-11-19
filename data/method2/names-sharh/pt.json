@@ -13027,6 +13027,253 @@
      "reviewer": null
     }
    ]
+  },
+  {
+   "id": "name-50.sharh",
+   "n": 50,
+   "name": "الغفار",
+   "items": [
+    {
+     "id": "name-50.meaning.0",
+     "tier": "meaning",
+     "i": 0,
+     "kind": "quote",
+     "ar": "وإني لغفار أي: كثير المغفرة والرحمة، لمن تاب من الكفر والبدعة والفسوق، وآمن بالله وملائكته وكتبه ورسله واليوم الآخر، وعمل صالحا من أعمال القلب والبدن، وأقوال اللسان",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
+     "tr": "E sou muito Perdoador, isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão, e creu «بالله وملائكته وكتبه ورسله واليوم الآخر», e praticou o bem das obras do coração e do corpo e das palavras da língua",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "بالله وملائكته وكتبه ورسله واليوم الآخر",
+       "source": "quran:4:136"
+      }
+     ],
+     "back": "And I am Most Forgiving, that is: of much forgiveness and mercy, for whoever repented of disbelief, innovation and transgression, and believed «بالله وملائكته وكتبه ورسله واليوم الآخر», and did good of the works of the heart and the body and the words of the tongue",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null,
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (hi, same item), applied by the pt translator on the coordinator's instruction, 2026-11-19",
+      "reason": "Nasr 4:136 gives the run only negated; no span says it (as hi)"
+     }
+    },
+    {
+     "id": "name-50.meaning.1",
+     "tier": "meaning",
+     "i": 1,
+     "kind": "quote",
+     "ar": "العفو الغفور الغفار: الذي لم يزل، ولا يزال بالعفو معروفاً، وبالغفران، والصفح عن عباده موصوفاً.",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص218",
+     "url": "https://shamela.ws/book/10090/90#p3",
+     "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Aquele que sempre foi e continua sendo conhecido pelo perdão, e descrito pelo perdão e pela indulgência para com os Seus servos.",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.easy.0",
+     "tier": "easy",
+     "i": 0,
+     "kind": "simple",
+     "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "Al-Ghaffār é o de muito perdão «de quem se volta arrependido e crê e faz o bem, em seguida, se guia».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "de quem se volta arrependido e crê e faz o bem, em seguida, se guia",
+       "source": "quran:20:82",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      }
+     ],
+     "basis": {
+      "ar": "وإني لغفار أي: كثير المغفرة والرحمة، لمن تاب من الكفر والبدعة والفسوق",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
+      "tr": "E sou muito Perdoador, isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão",
+      "quotes": []
+     },
+     "back": "Al-Ghaffar is the one of much forgiveness «of whoever turns repentant and believes and does good, then is guided».",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.easy.1",
+     "tier": "easy",
+     "i": 1,
+     "kind": "simple",
+     "ar": "والتوبة معروضة على العبد مهما عمل من المعاصي.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "E o arrependimento é oferecido ao servo, por mais pecados que tenha cometido.",
+     "quotes": [],
+     "basis": {
+      "ar": "ومع هذا، فالتوبة معروضة، ولو عمل العبد ما عمل من المعاصي",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
+      "tr": "E, apesar disso, o arrependimento é oferecido, ainda que o servo tenha cometido quantos pecados tenha cometido",
+      "quotes": []
+     },
+     "back": "And repentance is offered to the servant, however many sins he has committed.",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.easy.2",
+     "tier": "easy",
+     "i": 2,
+     "kind": "simple",
+     "ar": "ومن طرق المغفرة: تعلّم العلم، وتدبر القرآن والحديث، والدعوة إلى الخير.",
+     "scholar": "",
+     "book": "",
+     "ref": "",
+     "url": "",
+     "tr": "E dos caminhos do perdão: aprender conhecimento, refletir sobre o Alcorão e o hadith, e chamar ao bem.",
+     "quotes": [],
+     "basis": {
+      "ar": "وسلوك طرق الهداية بجميع أنواعها، من تعلم علم، وتدبر آية أو حديث، حتى يتبين له معنى من المعاني يهتدي به، ودعوة إلى دين الحق",
+      "scholar": "عبد الرحمن بن ناصر السعدي",
+      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+      "ref": "",
+      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
+      "tr": "E seguir os caminhos da orientação de todos os tipos: aprender um conhecimento, refletir sobre um versículo ou um hadith, até que lhe fique claro algum sentido pelo qual se guie, e chamar à religião da verdade",
+      "quotes": []
+     },
+     "back": "And among the ways of forgiveness: learning knowledge, reflecting on the Quran and the hadith, and calling to good.",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.deep.1",
+     "tier": "deep",
+     "i": 1,
+     "kind": "quote",
+     "ar": "فإن التوبة تجب ما قبلها، والإيمان والإسلام يهدم ما قبله، والعمل الصالح الذي هو الحسنات، يذهب السيئات",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
+     "tr": "Pois o arrependimento anula o que o precedeu, a fé e o Islã demolem o que os precedeu, e a boa obra, que são as boas ações, apaga as más",
+     "quotes": [],
+     "back": "For repentance cancels what came before it, faith and Islam demolish what came before them, and the righteous deed, which is the good deeds, erases the bad ones",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.deep.2",
+     "tier": "deep",
+     "i": 2,
+     "kind": "quote",
+     "ar": "كل أحد مضطر إلى عفوه، ومغفرته كما هو مضطر إلى رحمته، وكرمه",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص218",
+     "url": "https://shamela.ws/book/10090/90#p4",
+     "tr": "Todos estão compelidos ao Seu indulto e ao Seu perdão, como estão compelidos à Sua misericórdia e à Sua generosidade",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.deep.3",
+     "tier": "deep",
+     "i": 3,
+     "kind": "quote",
+     "ar": "وقد فتح الله الأسباب لنيل مغفرته بالتوبة، والاستغفار، والإيمان، والعمل الصالح، والإحسان إلى عباد الله، والعفو عنهم",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص219",
+     "url": "https://shamela.ws/book/10090/91#p4",
+     "tr": "E ALLAH abriu as causas para se obter o Seu perdão: o arrependimento, o pedido de perdão, a fé, a boa obra, a benevolência para com os servos de ALLAH e o perdão a eles",
+     "quotes": [],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.deep.4",
+     "tier": "deep",
+     "i": 4,
+     "kind": "quote",
+     "ar": "فيقول الداعي مثلا اللّهم اغفر لي وارحمني، إنك أنت الغفور الرحيم، وتب عَلَيَّ يا تواب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "O suplicante diz, por exemplo: Ó ALLAH, perdoa-me e tem misericórdia de mim, pois Tu és Al-Ghafūr, Ar-Rahīm, e volta-Te para mim, ó At-Tawwāb",
+     "quotes": [],
+     "back": "The supplicant says, for example: O ALLAH, forgive me and have mercy on me, for You are Al-Ghafur, Ar-Rahim, and turn to me, O At-Tawwab",
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    },
+    {
+     "id": "name-50.deep.5",
+     "tier": "deep",
+     "i": 5,
+     "kind": "quote",
+     "ar": "ومن تمام كونها حسنى أنه لا يدعى إلا بها، ولذلك قال: فَادْعُوهُ بِهَا وهذا شامل لدعاء العبادة، ودعاء المسألة، فيدعى في كل مطلوب بما يناسب ذلك المطلوب",
+     "scholar": "عبد الرحمن بن ناصر السعدي",
+     "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
+     "ref": "",
+     "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura7-aya180.html",
+     "tr": "E faz parte da perfeição de serem os mais belos que só se invoca por eles; por isso Ele disse: «invocai-O com eles». Isto abrange a súplica de adoração e a súplica de pedido: em cada pedido invoca-se com o nome que convém a esse pedido.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "invocai-O com eles",
+       "source": "quran:7:180",
+       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)",
+       "span": true
+      }
+     ],
+     "mark": "machine",
+     "label": "ترجمة آلية",
+     "translator": "Claude Sonnet 5.5",
+     "status": "draft",
+     "reviewer": null
+    }
+   ]
   }
  ]
 }
