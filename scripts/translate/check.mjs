@@ -399,10 +399,21 @@ export const shownMeaning = (t) => String(t ?? '').replace(/\s*\[\d+\]\s*(?=[،,
 /** Decision 160: a part of a human translation that carries footnote marks is accepted when the span has no mark in it
  *  and does not stop at one (in the raw text the span is followed by a mark, the spaces before it aside): it says what the
  *  ayah says there, and the mark refers to a footnote, not to the ayah's text. The whole of the shown form is accepted
- *  as before (decision 74); a span cut right before a mark, or with a mark inside, is refused. */
+ *  as before (decision 74); a span cut right before a mark, or with a mark inside, is refused.
+ *  Review 20–21 (the edge cases of the rule, measured on Gummi's 1,123 marks): a span also stops at a mark when only
+ *  punctuation or quote marks stand between («laushi,[1]», «zãmani.[1]», «jinkiri."[1]»: 105, 66 and 21 of Gummi's
+ *  marks stand after such a sign); it starts at one when the mark is written against the word the span begins with
+ *  («gani [1]daga», 49 marks); and a span cut inside a word («daidait» of «daidaita[1]») is no part of the text. */
+const STOPS_AT_MARK = /^[\s"'“”‘’«»،,.;:!?؟۔]*\[\d+\]/u
 export function partOfMarked(raw, span) {
   if (!span || FOOTNOTE_MARK.test(span)) return false
-  for (let at = raw.indexOf(span); at >= 0; at = raw.indexOf(span, at + 1)) if (!/^\s*\[\d+\]/.test(raw.slice(at + span.length))) return true
+  for (let at = raw.indexOf(span); at >= 0; at = raw.indexOf(span, at + 1)) {
+    const before = raw.slice(0, at)
+    const after = raw.slice(at + span.length)
+    if (STOPS_AT_MARK.test(after) || /\[\d+\]$/.test(before)) continue
+    if (/[\p{L}\p{M}\p{N}]$/u.test(before) || /^[\p{L}\p{M}\p{N}]/u.test(after) || /^'\p{L}/u.test(after)) continue
+    return true
+  }
   return false
 }
 
