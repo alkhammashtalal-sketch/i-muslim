@@ -141,6 +141,16 @@ export const FORCE = [
   ['وسعت رحمته كل شيء', 'quran:7:156'],
   // the same review (59.deep.1): «أن كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض», its subject before the verb
   ['كرسيه وسع السماوات والأرض', 'quran:2:255'],
+  // decision 166 (the German review, 95.meaning.0 and 95.easy.1's basis): «يحب الوتر» is two words of the hadith «إن الله وتر يحب
+  // الوتر» (HadeethEnc 11271, Ali; the same words close 10416, the hadith of the Names that the card cites), which the scholar of
+  // the Encyclopedia of Hadith gives as the hadith's own with his gloss («يحب الوتر يعني: يفضله في الأعمال»). The two words are
+  // under RUN_MIN and HADITH_MIN, but a hadith's words are never translated by us, short or not (decisions 161 and 166, CLAUDE.md
+  // §1, §4). The ctx «يحب الوتر يعني» fires it only where the scholar says the words and then glosses them, in 95.meaning.0 and in
+  // the basis of 95.easy.1, not on the plain sentence «ويحب الوتر في كثير من الأعمال والطاعات.»: that is the app's own wording of
+  // the scholar's gloss («يفضله في الأعمال»), a sentence about preference in deeds, not the hadith's words said again; the quote
+  // shown beside it carries the hadith's words in their human text. «إن الله وتر» is not on card 95 (the scholar's «وهو وتر أي:»
+  // is 10416's «وهو وتر», two words, left to the numbers)
+  ['يحب الوتر', 'hadith:11271', 'يحب الوتر يعني'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
@@ -178,6 +188,11 @@ export const ALSO = new Map([
   ['ولا مانع لما أعطى', ['10924']],
   ['ولا معطي لما منعت', ['10924']],
   ['وحده لا شريك له', ['6203', '6112']],
+  // decision 166 (10.deep.3): the scholar's «لا إله إلا الله، وحده لا شريك له» is the whole of 3008's words and of every hadith
+  // below, whose human text in a language may translate it where 3008's does not (6203 first: the one decision 166 names)
+  ['لا إله إلا الله، وحده لا شريك له', ['6203', '6112', '3417', '5517', '6003', '6272', '6273', '10622', '10948', '65102', '65725']],
+  // the same, the hadith 11271's «يحب الوتر» whose words close 10416
+  ['يحب الوتر', ['10416']],
   // the Urdu review (batch 3): HadeethEnc's Urdu of 3095 and 3504 keeps these words Arabic; 65101 translates «سمع الله لمن
   // حمده» and 6203 the hawqala, so Urdu quotes them in Urdu, not Arabic with the English beside (decision 135 (ب) is the
   // last resort, CLAUDE.md §1)
