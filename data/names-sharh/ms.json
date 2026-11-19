@@ -6552,7 +6552,19 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Lalu baginda ﷺ bersabda kepada mereka: As-Sayyid ialah Allah; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya."
+     "tr": "Lalu Nabi ﷺ bersabda kepada mereka: «السيدُ الله»; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "السيدُ الله",
+       "source": "hadith:3389",
+       "en": {
+        "text": "The Master is Allah",
+        "source": "hadeethenc:3389",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad, iaitu Tuhan yang sempurna dan tuan (As-Sayyid) yang agung, yang tiada satu pun sifat kesempurnaan yang tinggal melainkan Dia disifatkan dengannya"

@@ -128,6 +128,12 @@ export const FORCE = [
   // decisions-1.3 #158 (53.deep.3): as-Saʿdī's «انظر كيف نصرف الآيات» is on 6:65 (the item's link); the finder takes the first ayah
   // with these words, 6:46, whose human text says it in other words
   ['انظر كيف نصرف الآيات', 'quran:6:65'],
+  // the Hindi review (flag 8, card 89): «السيدُ الله» is the Prophet's whole answer in HadeethEnc 3389 («فقال: «السيد الله»»),
+  // quoted as his speech («فقال لهم ﷺ:»). Two words are under RUN_MIN and HADITH_MIN, so the finder misses it, but it is the
+  // hadith's own wording, not a shared collocation, and a hadith's words are never translated by us (CLAUDE.md §1, §4). Every
+  // language's 89.meaning.0 quotes HadeethEnc's human text of 3389 (en «The Master is Allah»), or keeps the Arabic with the
+  // English beside it where the language has no row (decision 135 (ب))
+  ['السيدُ الله', 'hadith:3389', 'فقال لهم صلى الله عليه وسلم: السيدُ الله'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
@@ -170,6 +176,9 @@ export const ALSO = new Map([
   // last resort, CLAUDE.md §1)
   ['سمع الله لمن حمده', ['65101']],
   ['ولا حول ولا قوة إلا به', ['6203']],
+  // the Bengali review: HadeethEnc's Bengali of 5471 gives «তুমি আদি, তুমিই অন্ত» (You are the First, the Last) for «أنت المقدم
+  // وأنت المؤخر», another meaning; 8280 (the same supplication of Ali, Muslim) and 5483 (Abu Musa) translate the words
+  ['أنت المقدم وأنت المؤخر', ['8280', '5483']],
 ])
 const SENTENCE_END = /[.؟!]$/
 

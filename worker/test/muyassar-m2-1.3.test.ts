@@ -310,6 +310,20 @@ describe('decision 160: a part of a human translation with a footnote mark is ac
     expect(partOfMarked(raw, 'nada disto')).toBe(false)
   })
 
+  it('review 20–21: a span stops at a mark across punctuation or quote marks, starts at one written against its word, or cuts a word', () => {
+    // made-up text in the shapes of Gummi's marks («laushi,[1]», «zãmani.[1]», «jinkiri."[1]», «gani [1]daga», «daidaita[1]»)
+    const t = 'Uma frase de prova,[1] outra frase. Diz: "fim da fala."[2] Depois vem [3]isto aqui e palavra[4] final do texto.'
+    expect(partOfMarked(t, 'Uma frase de prova')).toBe(false) // only «,» between it and [1]
+    expect(partOfMarked(t, 'Diz: "fim da fala.')).toBe(false) // only «"» between it and [2]
+    expect(partOfMarked(t, 'fim da fala')).toBe(false) // «."» between it and [2]
+    expect(partOfMarked(t, 'isto aqui')).toBe(false) // [3] is written against «isto»
+    expect(partOfMarked(t, 'e palavr')).toBe(false) // cut inside «palavra»
+    expect(partOfMarked(t, 'rase de prova,')).toBe(false) // cut inside «frase» (and stops at [1])
+    expect(partOfMarked(t, 'outra frase.')).toBe(true) // after «[1] », the space between
+    expect(partOfMarked(t, 'final do texto.')).toBe(true)
+    expect(partOfMarked(t, 'Depois vem')).toBe(false) // a mark with a space before and none after: refused on both sides
+  })
+
   it('the checker passes such a part, and still refuses a span that holds a mark or stops at one', async () => {
     expect(await errorsOf(mk('Primeira parte do texto de prova,'), 'pt', c)).toEqual([])
     expect(await errorsOf(mk('terceira parte do'), 'pt', c)).toEqual([])

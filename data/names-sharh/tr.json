@@ -6514,7 +6514,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: As-Sayyid Allah'tır; yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır."
+     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: «Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır», yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad, kâmil Rab ve ulu efendi demektir; kemal sıfatlarından hiçbirini eksik bırakmaz, hepsiyle vasıflanmıştır"

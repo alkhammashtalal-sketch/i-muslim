@@ -6523,7 +6523,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Et il leur a dit, paix et bénédictions sur lui : As-Sayyid est Allah ; à Lui revient donc la seigneurie complète sur Sa création, et ils sont Ses serviteurs."
+     "tr": "Et le Prophète, paix et bénédictions sur lui, leur a dit : «Le Maître est Allah», à Lui revient donc la seigneurie complète sur Sa création, et ils sont Ses serviteurs.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Le Maître est Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad : c’est-à-dire le Seigneur parfait et le maître, le Grand, qui n’a laissé aucun attribut de perfection sans le posséder"
