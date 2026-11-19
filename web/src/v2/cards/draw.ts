@@ -1735,11 +1735,12 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
     const hy = headY + Math.max(62, (faceLh(mf(num, 32)) * pxIn(mf(num, 32)) + faceLh(mf(heading, 34)) * pxIn(mf(heading, 34))) / 2)
     if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir)
   } else {
-    if (heading && !closing) chipText(ctx, d, heading, rtl ? L.x1 : L.x0, L.headY, mf(heading, 34), P.label, rtl ? 'right' : 'left', dir)
+    const head = closing && look.closeHead ? (o.deck.kicker ?? '') : heading
+    if (head && (!closing || look.closeHead)) chipText(ctx, d, head, rtl ? L.x1 : L.x0, L.headY, mf(head, 34), P.label, rtl ? 'right' : 'left', dir)
     text(ctx, num, rtl ? L.x0 : L.x1, headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
   }
   // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
-  const mid = look.align === 'center' || !!look.round
+  const mid = look.align === 'center' || (!!look.round && !look.signSide)
   const sp = look.round ? SIGN_PX : 32
   if (!closing) text(ctx, o.appName, mid ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, sp), dir, L.footY, band.lo, band.hi), mf(o.appName, sp), P.app, mid ? 'center' : rtl ? 'right' : 'left', dir)
 }
@@ -2395,6 +2396,9 @@ export type HeroCfg = {
    *  the by-line and the source too (Amiri's narrow space in «الليل», add-on 0072-add193 §5) */
   wordSpacing?: number
   spaceAll?: boolean
+  /** from the reading side, the block from the box's top (add-on 0072-add197 §2: «البسيط»'s identity) */
+  side?: boolean
+  atTop?: boolean
   /** the foot («مسلم» and the card's number side by side) under the source; `slot`: in the window's own foot slot (the
    *  arch's foot, add-on 0072-add188 §7) */
   foot?: { face: Face; px: number; ink: string; slot?: boolean }
@@ -2500,6 +2504,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add197 §2: from the reading side, three lines at 96 from y 360, the emerald bar, the by-line 600, the
+  // source on two lines at 40 in #4D4D4D
+  simple: { max: 96, lines: [3, 4], fill: 0.62, lh: 1.5, byPx: 46, srcPx: 40, byFace: FACES.plexSemi, srcFace: FACES.plex, qFace: FACES.plexB, sepH: 74, gapBy: 6, gapSrc: 8, side: true, atTop: true, ink: { quote: '#141414', by: '#141414', src: '#4d4d4d' } },
   // add-on 0072-add196 §5: three lines of Amiri at 96, the small sun between two fading rules, the by-line, the source on
   // two lines at 38; the words 0.18 of the size apart
   desert: { max: 96, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 46, srcPx: 38, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 96, gapBy: 0, gapSrc: 8, wordSpacing: 0.18, spaceAll: true, ink: { quote: '#4a2412', by: '#8a4a22', src: '#6b4a33' } },
@@ -2630,12 +2637,13 @@ function heroCard(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Extrac
   const own = d.look?.heroSep
   const plan = heroPlan(ctx, d, b, width, room, frameH, own && !cfg.sep ? { ...cfg, sep: (c, x, y) => own(c, x, y, frameOf(d, 'body', 'ayah', o.deck.dir === 'rtl')) } : cfg, head)
   if (!plan) return false
-  let y = box.top + (room - plan.h) / 2
+  let y = cfg.atTop ? box.top : box.top + (room - plan.h) / 2
   if (d.headInFlow) {
     text(ctx, p.section.heading, d.W / 2, y + cpx(d.label) * 0.7, metaFont(d, p.section.heading, cpx(d.label), o.deck.lang), '#e8c97c', 'center', o.deck.dir)
     y += head
   }
-  const end = drawHero(ctx, plan, d.W / 2, y, 'center')
+  // the saying is Arabic: from the right
+  const end = cfg.side ? drawHero(ctx, plan, box.x1, y, 'right', box.x1) : drawHero(ctx, plan, d.W / 2, y, 'center')
   // the design's ornament round the block, clear of its ink (add-on 0072-add193 §6: «الليل»'s stars)
   if (d.look?.around) {
     const wide = (font: string, ls: string[]) => {
@@ -3242,7 +3250,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   // the emblem drawn on the measures' canvas first: whether its shape holds the title
   const probe = look.emblem(measureCtx(), cx - size / 2, cy - size / 2, size, fr, !!name).well
   if (!probe) return false
-  const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name).fits
+  const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name && !R.title.one).fits
   // a title its shape does not hold (a long hadith's): under the emblem and all it draws round it (its reach), the
   // emblem smaller to make the room, a star in its heart, as the covers before the rounds
   if (!fits && name) return false
@@ -3275,7 +3283,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
     inkY1 = cy + reach(size) + 30 + tFit.lines.length * lh
     ctx.font = MF(deck.title, tFit.px)
     inkW = Math.max(inkW, ...tFit.lines.map((l) => nrWidth(ctx, l)))
-  } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name)
+  } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name && !R.title.one)
   const kickY = R.kick.y && (!tFit || R.fixed) ? R.kick.y(fr) : cy - reach(size) - Math.max(0, R.kick.gap - (reach(size) - size / 2)) - (R.kick.px * 1.5) / 2
   if (kick && kickFit) {
     const klh = clearLh(kickFont, kickFit.lines, kickFit.px * Math.max(1.4, faceLh(kickFont)), 'center')

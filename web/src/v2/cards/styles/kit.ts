@@ -37,6 +37,10 @@ export const FACES = {
   kufam: F('Cards Kufam', 400, 1.9, 'Kufam'),
   kufamB: F('Cards Kufam', 700, 1.9, 'Kufam 700'),
   messiriB: F('Cards Messiri', 700, 1.68, 'El Messiri 700'),
+  // the app's own face (styles: @fontsource IBM Plex Sans Arabic, loaded with the app), «البسيط»'s since add-on 0072-add197
+  plex: F('"IBM Plex Sans Arabic"', 400, 1.75, 'IBM Plex Sans Arabic', false, true),
+  plexSemi: F('"IBM Plex Sans Arabic"', 600, 1.75, 'IBM Plex Sans Arabic 600', false, true),
+  plexB: F('"IBM Plex Sans Arabic"', 700, 1.75, 'IBM Plex Sans Arabic 700', false, true),
   alex: F('Cards Alexandria', 400, 2.0, 'Alexandria'),
   alexB: F('Cards Alexandria', 700, 2.0, 'Alexandria 700'),
   nastaliq: F('Cards Nastaliq', 400, 3.35, 'Noto Nastaliq Urdu'),
@@ -129,6 +133,10 @@ export type Look = {
   numSlash?: boolean
   /** the colour of the two lower corner diamonds, where the foot's ground is dark */
   diamondFoot?: string
+  /** «مسلم» at the text's side on the text cards (its cover's in the middle) */
+  signSide?: boolean
+  /** the closing card's head as a text card's, the set's kicker for its heading */
+  closeHead?: boolean
   /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
   around?: (ctx: CanvasRenderingContext2D, f: Frame, ink: { x0: number; x1: number; y0: number; y1: number }) => void
 }
@@ -140,7 +148,7 @@ export type LookRound = {
   size: (f: Frame) => number
   cy?: (f: Frame) => number
   kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
-  title: { from: (size: number) => number; face?: Face; ink?: string }
+  title: { from: (size: number) => number; face?: Face; ink?: string; /** on one line where it fits */ one?: boolean }
   /** the emblem is the ground's (drawn by the scene): it stays at its place and size */
   fixed?: boolean
   /** the highest the cover's block may begin (under an arch's apex) */
