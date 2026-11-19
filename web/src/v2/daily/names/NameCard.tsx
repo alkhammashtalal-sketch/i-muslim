@@ -57,6 +57,7 @@ import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { SharhTr, useNamesSharh } from './NameSharh'
+import { AnyRich } from '../../../anylang/AnyRich'
 import { sharhOf, type NamesSharhFile } from './name-sharh'
 import { NameBooks } from './NameBooks'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
@@ -457,6 +458,7 @@ function QuotedPart({ label, items, part, n, sharh }: { label: string; items: Qu
             <Fragment key={`${i}-${k}`}>
               <Quote q={q} />
               {k === 0 && <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} q={q} />}
+              {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}`} />}
             </Fragment>
           ))
         ) : it.kind === 'simple' ? (
@@ -465,10 +467,12 @@ function QuotedPart({ label, items, part, n, sharh }: { label: string; items: Qu
               {it.text}
             </p>
             <SharhTr unit={tr(i)} file={sharh.file} lang={sharh.lang} />
+            <AnyRich route="names" id={`${n}.${part}.${i}`} />
             {it.quotes.map((q, k) => (
               <Fragment key={k}>
                 <Quote q={q} />
                 {k === 0 && <SharhTr unit={tr(i)?.basis ?? null} file={sharh.file} lang={sharh.lang} q={q} />}
+                {k === 0 && <AnyRich route="names" id={`${n}.${part}.${i}.basis`} />}
               </Fragment>
             ))}
           </div>

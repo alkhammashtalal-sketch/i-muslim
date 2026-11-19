@@ -12,8 +12,9 @@
 //                                           of «قراءة ميسرة» and the quote each simplifies, `basis`). Its Arabic is the
 //                                           card's (data/names-quoted.json, which the Worker already holds), so only its
 //                                           hash is kept here: a changed card is refused until this file is rebuilt.
-//   lesson  binbaz:<fatwa>:<start>-<end>    a scholar's words the lessons show in Arabic (the excerpts of Ibn Baz's fatwas
-//           binothaimeen:<id>:<start>-<end> and Ibn Uthaymeen's lessons in web/src/lessons/*.json, prayer/*.json), and
+//   lesson  binbaz:<fatwa>:<start>-<end>    a scholar's words the lessons show in Arabic (the excerpts of Ibn Baz's fatwas,
+//           binothaimeen:<id>:<start>-<end> and Ibn Uthaymeen's lessons in web/src/lessons/*.json, prayer/*.json, but «what to
+//                                           say», a formula's wording), and
 //           view:<key>:<i>:ruling|quote     each view of a «فيها أكثر من قول» box (data/disputed-views.json; <key> the
 //                                           FNV-1a hash of the box's Arabic topic).
 //   dhikr   mq:<situation>-<index>:note     the note under a dhikr of «أذكار المواقف» (data/mawaqif.json), the scholars'
@@ -89,7 +90,9 @@ export function lessonTexts() {
     if (Array.isArray(o)) return o.forEach(walk)
     if (!o || typeof o !== 'object') return
     if ((o.src === 'binbaz' || o.src === 'binothaimeen') && typeof o.text === 'string' && o.text.trim() && o.id != null) out.set(`${o.src}:${o.id}:${o.start}-${o.end}`, o.text)
-    for (const v of Object.values(o)) if (v && typeof v === 'object') walk(v)
+    // not «what to say» (a step's `say`): Ibn Baz's wording of a formula of the prayer, the prophetic words themselves,
+    // whose meaning the lesson gives from HadeethEnc
+    for (const [k, v] of Object.entries(o)) if (k !== 'say' && v && typeof v === 'object') walk(v)
   }
   for (const f of LESSON_FILES) walk(readJson(f))
   for (const p of readJson('data/disputed-views.json').places)
