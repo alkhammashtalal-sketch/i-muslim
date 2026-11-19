@@ -344,8 +344,45 @@ LANGS = {
     'so': {'kit': True, 'lex': 'so', 'item': 380108, 'file': 'so_Xisnul_Muslim.pdf', 'pick': 'pdf-para', 'skeleton': True, 'open': '<“"', 'num': None},
     'ms': {'kit': True, 'lex': 'ms', 'item': 1121, 'file': 'ms-invocations.pdf', 'pick': 'pdf-para', 'skeleton': True, 'num': None,
            'close': r'\(\d{1,2}\)\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
+    'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
+
+
+def quote_before(lines, b, blocks):
+    """add-on 0072-add178 §2: the Chinese «Message of The Two Holy Mosques» edition sets each dhikr's translation in
+    “…” before its Arabic (inside the lead-in, «并念：“…”»), and the transliteration after it. The last whole “…”
+    between the previous Arabic block and this one, a page's footnotes (from a blank line to the page mark), its
+    number and the lone footnote marks left out; the lines joined with nothing (Chinese has no spaces)."""
+    prev = max((x['end'] for x in blocks if x['end'] < b['start']), default=-1)
+    keep, skip, start = [], False, None
+    for j in range(prev + 1, b['start']):
+        l = lines[j].strip()
+        if PAGE.match(l):
+            skip = False
+            continue
+        if skip:
+            continue
+        if not l:
+            skip = True
+            continue
+        if PNUM.match(l):
+            continue
+        keep.append((j, l))
+    text = ''.join(l for _, l in keep)
+    # “…”, or 《…》 as the edition sets some (a book's title in 《》 is short, and the length check leaves it out)
+    qs = [m for m in re.finditer(r'“([^“”]+)”|《([^《》]{6,})》', text)]
+    if not qs:
+        return None
+    q = qs[-1]
+    # the line the quotation opens on
+    pos, at = 0, keep[0][0]
+    for j, l in keep:
+        if pos + len(l) > q.start():
+            at = j
+            break
+        pos += len(l)
+    return at, q.group(1) or q.group(2)
 
 
 def pick_translation(cfg, after):
@@ -490,6 +527,8 @@ def build(lang, cfg, E, dump=False):
         for b in hits:
             if cfg['pick'] == 'pdf-para':
                 t = pdf_para(cfg, lines, b, starts, cfg.get('limit', 40))
+            elif cfg['pick'] == 'quote-before':
+                t = quote_before(lines, b, blocks)
             else:
                 t = pick_translation(cfg, following(lines, b, starts, limit=cfg.get('limit', 12)))
             got.append((b, t))
