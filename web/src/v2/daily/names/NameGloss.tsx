@@ -25,6 +25,22 @@ export function useNamesI18n(): { lang: string; file: NamesI18nFile | null } {
 
 type Place = 'head' | 'list' | 'sheet'
 
+/** A quote left in Arabic inside a left-to-right meaning (decision 133: the words of an ayah or hadith with no human
+ *  translation in the language stay Arabic between «»): set apart right to left, so its words and its marks keep their
+ *  order across a line break. In a right-to-left language (fa, ur, ps, ku) the line is already right to left, and a
+ *  quote there may be the language's own words. */
+const ARABIC_QUOTE = /(«[^«»]*[\u0600-\u06ff][^«»]*»)/
+const withArabicQuotes = (text: string) =>
+  text.split(ARABIC_QUOTE).map((part, i) =>
+    i % 2 ? (
+      <bdi key={i} lang="ar" dir="rtl" data-testid="name-meaning-ar">
+        {part}
+      </bdi>
+    ) : (
+      part
+    ),
+  )
+
 /** `pronOnly`: the pronunciation alone (the book's small grid; the meaning is in the name's sheet). */
 export function NameGloss({ name, n, place, file, lang, pronOnly = false }: { name: string; n?: number; place: Place; file: NamesI18nFile | null; lang: string; pronOnly?: boolean }) {
   const { s, num } = useTools()
@@ -34,6 +50,19 @@ export function NameGloss({ name, n, place, file, lang, pronOnly = false }: { na
   const dir = glossDir(lang)
   const Tag = place === 'list' ? 'span' : 'div'
   const Line = place === 'list' ? 'span' : 'p'
+  // In the list the row is itself the link to the name's page: no link inside a link (an <a> in an <a> is invalid, and
+  // the screen reader and the tap reach only one), so the credit and the evidence's reference are its text there; the
+  // name's page carries their links.
+  const src = (href: string, text: string, key?: string, testId?: string) =>
+    place === 'list' ? (
+      <span key={key} className="ng-src" data-testid={testId}>
+        {text}
+      </span>
+    ) : (
+      <a key={key} className="ng-src" href={href} target="_blank" rel="noopener noreferrer" data-testid={testId}>
+        {text} ↗
+      </a>
+    )
   return (
     <Tag className={`ng ng-${place}`} data-testid="name-gloss" data-place={place}>
       {g.pron && (
@@ -43,18 +72,10 @@ export function NameGloss({ name, n, place, file, lang, pronOnly = false }: { na
       )}
       {g.meaning && (
         <Line className="ng-mean" lang={g.tag} dir={dir} data-testid="name-meaning" data-machine={g.machine ? 'true' : undefined}>
-          {g.meaning}
+          {dir === 'ltr' ? withArabicQuotes(g.meaning) : g.meaning}
           {g.machine && <M2Mark />}
-          {g.human && (
-            <a className="ng-src" href={g.human.url} target="_blank" rel="noopener noreferrer">
-              {[g.human.book, g.human.translator].filter(Boolean).join(' · ')} ↗
-            </a>
-          )}
-          {g.refs?.map((r) => (
-            <a key={r.id} className="ng-src" href={r.url} target="_blank" rel="noopener noreferrer" data-testid="name-evidence-ref">
-              {s.hadithSource} · {fill(s.hadithNo, { n: num(Number(r.id)) })} ↗
-            </a>
-          ))}
+          {g.human && src(g.human.url, [g.human.book, g.human.translator].filter(Boolean).join(' · '))}
+          {g.refs?.map((r) => src(r.url, `${s.hadithSource} · ${fill(s.hadithNo, { n: num(Number(r.id)) })}`, r.id, 'name-evidence-ref'))}
         </Line>
       )}
     </Tag>
