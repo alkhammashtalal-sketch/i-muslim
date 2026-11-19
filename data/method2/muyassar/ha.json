@@ -8551,14 +8551,14 @@
    "ar": "أفأنت -أيها الرسول- تُسمع مَن أصمَّه الله عن سماع الحق، أو تهدي إلى طريق الهدى مَن أعمى قلبه عن إبصاره، أو تهدي مَن كان في ضلال عن الحق بيِّن واضح؟ ليس ذلك إليك، إنما عليك البلاغ، وليس عليك هداهم، ولكن الله يهدي مَن يشاء، ويضلُّ مَن يشاء.",
    "sentences": [
     "Shin, kai – yã kai Manzo – kanã jiyar da wanda Allah Ya kurumtar da shi daga jin gaskiya, kõ kanã shiryar da wanda Ya makantar da zũciyarsa daga ganinsa zuwa hanyar shiriya, kõ kuwa kanã shiryar da wanda ya kasance a cikin ɓata daga gaskiya bayyananna mai ƙarara?",
-    "Wannan bã a gare ka yake ba, abin da ke a kanka isar da saƙo ne kawai, kuma bã a kanka shiryar da su, amma Allah Yanã shiryar da wanda Ya so, kuma Yanã ɓatar da wanda Ya so."
+    "Wannan bã a gare ka yake ba, abin da ke a kanka isar da saƙo ne kawai, kuma “Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so” [Sũrar Al-Baqara 2:272, ma'anar Alƙur'ãni ta Gummi], kuma Yanã ɓatar da wanda Ya so."
    ],
-   "text": "Shin, kai – yã kai Manzo – kanã jiyar da wanda Allah Ya kurumtar da shi daga jin gaskiya, kõ kanã shiryar da wanda Ya makantar da zũciyarsa daga ganinsa zuwa hanyar shiriya, kõ kuwa kanã shiryar da wanda ya kasance a cikin ɓata daga gaskiya bayyananna mai ƙarara? Wannan bã a gare ka yake ba, abin da ke a kanka isar da saƙo ne kawai, kuma bã a kanka shiryar da su, amma Allah Yanã shiryar da wanda Ya so, kuma Yanã ɓatar da wanda Ya so.",
+   "text": "Shin, kai – yã kai Manzo – kanã jiyar da wanda Allah Ya kurumtar da shi daga jin gaskiya, kõ kanã shiryar da wanda Ya makantar da zũciyarsa daga ganinsa zuwa hanyar shiriya, kõ kuwa kanã shiryar da wanda ya kasance a cikin ɓata daga gaskiya bayyananna mai ƙarara? Wannan bã a gare ka yake ba, abin da ke a kanka isar da saƙo ne kawai, kuma “Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so” [Sũrar Al-Baqara 2:272, ma'anar Alƙur'ãni ta Gummi], kuma Yanã ɓatar da wanda Ya so.",
    "backSentences": [
     "Will you – O Messenger – make hear one whom God made deaf to hearing the truth, or guide to the path of guidance one whose heart He blinded to seeing it, or guide one who is in clear, evident misguidance from the truth?",
-    "That is not up to you, upon you is only the conveying, and it is not upon you to guide them, but God guides whom He wills and leaves astray whom He wills."
+    "That is not up to you, upon you is only the conveying, and “Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so” [Al-Baqara 2:272, Gummi's translation of the meanings], and leaves astray whom He wills."
    ],
-   "backTranslation": "Will you – O Messenger – make hear one whom God made deaf to hearing the truth, or guide to the path of guidance one whose heart He blinded to seeing it, or guide one who is in clear, evident misguidance from the truth? That is not up to you, upon you is only the conveying, and it is not upon you to guide them, but God guides whom He wills and leaves astray whom He wills.",
+   "backTranslation": "Will you – O Messenger – make hear one whom God made deaf to hearing the truth, or guide to the path of guidance one whose heart He blinded to seeing it, or guide one who is in clear, evident misguidance from the truth? That is not up to you, upon you is only the conveying, and “Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so” [Al-Baqara 2:272, Gummi's translation of the meanings], and leaves astray whom He wills.",
    "glossaryTerms": [
     "m.allah",
     "m.huda",
@@ -8567,7 +8567,18 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:272",
+     "sura": 2,
+     "aya": 272,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shiryar da su bã ya a kanka, kuma amma Allah Shi ne Yake shiryar da wanda Yake so"
+    }
+   ]
   },
   {
    "id": "quran:43:42",
