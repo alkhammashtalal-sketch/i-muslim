@@ -137,7 +137,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
         const l = (await b.locator('.yd-k2').boundingBox())!
         expect(l.y).toBeGreaterThanOrEqual(t.y + t.height - 2)
         expect(await lowContrast(page, '.yd-frame[data-card="shareAjr"]')).toEqual([])
-        if (SHOTS) await b.screenshot({ path: path.join(SHOTS, `share-ajr-${lang}-${width}-folded.png`) })
+        if (SHOTS) await b.screenshot({ path: path.join(SHOTS, `share-ajr-${lang}-${width}-folded.png`), animations: 'disabled' })
 
         await b.click()
         await expect(b).toHaveAttribute('aria-expanded', 'true')
@@ -159,7 +159,8 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
         expect(await lowContrast(page, '.yd-frame[data-card="shareAjr"]')).toEqual([])
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
         await page.clock.runFor(300)
-        if (SHOTS) await page.locator('.yd-frame[data-card="shareAjr"]').screenshot({ path: path.join(SHOTS, `share-ajr-${lang}-${width}-open.png`) })
+        // the discs at rest (their 180 ms slide finished), not caught half faded
+        if (SHOTS) await page.locator('.yd-frame[data-card="shareAjr"]').screenshot({ path: path.join(SHOTS, `share-ajr-${lang}-${width}-open.png`), animations: 'disabled' })
 
         await b.click()
         await expect(b).toHaveAttribute('aria-expanded', 'false')
