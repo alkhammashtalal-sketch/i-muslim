@@ -4653,6 +4653,198 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:166",
+   "ar": "إن يكفر بك اليهود وغيرهم -أيها الرسول- فالله يشهد لك بأنك رسوله الذي أَنْزَلَ عليه القرآن العظيم، أنزله بعلمه، وكذلك الملائكة يشهدون بصدق ما أوحي إليك، وشهادة الله وحدها كافية.",
+   "sentences": [
+    "Jika orang-orang Yahudi dan lain-lain mengkufuri engkau – wahai Rasul – maka Allah menyaksikan bagimu bahawa engkau Rasul-Nya yang kepadanya diturunkan al-Quran yang agung, Dia menurunkannya dengan ilmu-Nya, dan demikian juga para malaikat menyaksikan kebenaran apa yang diwahyukan kepadamu, dan kesaksian Allah sahaja sudah mencukupi."
+   ],
+   "text": "Jika orang-orang Yahudi dan lain-lain mengkufuri engkau – wahai Rasul – maka Allah menyaksikan bagimu bahawa engkau Rasul-Nya yang kepadanya diturunkan al-Quran yang agung, Dia menurunkannya dengan ilmu-Nya, dan demikian juga para malaikat menyaksikan kebenaran apa yang diwahyukan kepadamu, dan kesaksian Allah sahaja sudah mencukupi.",
+   "backSentences": [
+    "If the Jews and others disbelieve in you – O Messenger – then Allah testifies for you that you are His Messenger to whom the great Quran was sent down, He sent it down with His knowledge, and likewise the angels testify to the truth of what was revealed to you, and Allah's testimony alone suffices."
+   ],
+   "backTranslation": "If the Jews and others disbelieve in you – O Messenger – then Allah testifies for you that you are His Messenger to whom the great Quran was sent down, He sent it down with His knowledge, and likewise the angels testify to the truth of what was revealed to you, and Allah's testimony alone suffices.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:167",
+   "ar": "إن الذين جحدوا نُبُوَّتك، وصدوا الناس عن الإسلام، قد بَعُدوا عن طريق الحق بُعْدًا شديدًا.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang mengingkari kenabianmu dan menghalang manusia daripada Islam, mereka telah jauh menyimpang daripada jalan kebenaran dengan penyimpangan yang amat jauh."
+   ],
+   "text": "Sesungguhnya orang-orang yang mengingkari kenabianmu dan menghalang manusia daripada Islam, mereka telah jauh menyimpang daripada jalan kebenaran dengan penyimpangan yang amat jauh.",
+   "backSentences": [
+    "Indeed those who denied your prophethood and barred people from Islam have strayed far from the path of truth, a very great distance."
+   ],
+   "backTranslation": "Indeed those who denied your prophethood and barred people from Islam have strayed far from the path of truth, a very great distance.",
+   "glossaryTerms": [
+    "m.islam"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:168",
+   "ar": "إن الذين كفروا بالله وبرسوله، وظلموا باستمرارهم على الكفر، لم يكن الله ليغفر ذنوبهم، ولا ليدلهم على طريق ينجيهم.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang kufur kepada Allah dan Rasul-Nya, dan menzalimi dengan berterusan atas kekufuran, Allah tidak akan mengampuni dosa-dosa mereka, dan tidak akan menunjukkan mereka kepada jalan yang menyelamatkan mereka."
+   ],
+   "text": "Sesungguhnya orang-orang yang kufur kepada Allah dan Rasul-Nya, dan menzalimi dengan berterusan atas kekufuran, Allah tidak akan mengampuni dosa-dosa mereka, dan tidak akan menunjukkan mereka kepada jalan yang menyelamatkan mereka.",
+   "backSentences": [
+    "Indeed those who disbelieved in Allah and His Messenger, and wronged by persisting in disbelief, Allah would not forgive their sins, nor guide them to a path that saves them."
+   ],
+   "backTranslation": "Indeed those who disbelieved in Allah and His Messenger, and wronged by persisting in disbelief, Allah would not forgive their sins, nor guide them to a path that saves them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:169",
+   "ar": "إلا طريق جهنم ماكثين فيها أبدًا، وكان ذلك على الله يسيرًا، فلا يعجزه شيء.",
+   "sentences": [
+    "Melainkan jalan Jahanam, mereka menetap (fiha abadan wa-kana dhalika 'ala llahi yasiran), maka tiada sesuatu pun yang melemahkan-Nya."
+   ],
+   "text": "Melainkan jalan Jahanam, mereka menetap (fiha abadan wa-kana dhalika 'ala llahi yasiran), maka tiada sesuatu pun yang melemahkan-Nya.",
+   "backSentences": [
+    "Except the path of Jahannam, they remain (fiha abadan wa-kana dhalika 'ala llahi yasiran), so nothing incapacitates Him."
+   ],
+   "backTranslation": "Except the path of Jahannam, they remain (fiha abadan wa-kana dhalika 'ala llahi yasiran), so nothing incapacitates Him.",
+   "glossaryTerms": [
+    "m.jahannam"
+   ],
+   "termExceptions": {
+    "m.allah": "«الله» stands only inside the ayah's words kept in transliteration, (… 'ala llahi yasiran)"
+   },
+   "partialQuotes": [
+    {
+     "ref": "4:169",
+     "ar": "فيها أبدًا، وكان ذلك على الله يسيرًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:170",
+   "ar": "يا أيها الناس قد جاءكم رسولنا محمد صلى الله عليه وسلم بالإسلام دين الحق من ربكم، فَصَدِّقوه واتبعوه، فإن الإيمان به خيرلكم، وإن تُصرُّوا على كفركم فإن الله غني عنكم وعن إيمانكم؛ لأنه مالك ما في السموات والأرض. وكان الله عليمًا بأقوالكم وأفعالكم، حكيمًا في تشريعه وأمره. فإذا كانت السموات والأرض قد خضعتا لله تعالى كونًا وقدرًا خضوع سائر ملكه، فأولى بكم أن تؤمنوا بالله وبرسوله محمد صلى الله عليه وسلم، وبالقرآن الذي أنزله عليه، وأن تنقادوا لذلك شرعًا حتى يكون الكون كلُّه خاضعًا لله قدرًا وشرعًا. وفي الآية دليل على عموم رسالة نبي الله ورسوله محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Wahai manusia, telah datang kepada kamu Rasul kami Muhammad ﷺ dengan Islam agama kebenaran daripada Tuhan kamu, maka bertasdiqlah kepadanya dan ikutilah dia, kerana beriman kepadanya adalah lebih baik bagi kamu, dan jika kamu berdegil atas kekufuran kamu, maka sesungguhnya Allah tidak berhajat kepada kamu dan kepada iman kamu;",
+    "kerana Dia pemilik apa yang ada di langit dan di bumi.",
+    "Dan Allah sentiasa Maha Mengetahui perkataan dan perbuatan kamu, Maha Bijaksana dalam penetapan syariat dan perintah-Nya.",
+    "Maka apabila langit dan bumi telah tunduk kepada Allah Taala secara kauni dan takdir sebagaimana tunduknya segala kepunyaan-Nya, maka lebih utama bagi kamu supaya beriman kepada Allah dan kepada Rasul-Nya Muhammad ﷺ, dan kepada al-Quran yang diturunkan kepadanya, dan supaya tunduk kepada itu secara syariat sehingga seluruh alam ini tunduk kepada Allah secara takdir dan syariat.",
+    "Dan dalam ayat ini ada dalil atas keumuman risalah Nabi Allah dan Rasul-Nya Muhammad ﷺ."
+   ],
+   "text": "Wahai manusia, telah datang kepada kamu Rasul kami Muhammad ﷺ dengan Islam agama kebenaran daripada Tuhan kamu, maka bertasdiqlah kepadanya dan ikutilah dia, kerana beriman kepadanya adalah lebih baik bagi kamu, dan jika kamu berdegil atas kekufuran kamu, maka sesungguhnya Allah tidak berhajat kepada kamu dan kepada iman kamu; kerana Dia pemilik apa yang ada di langit dan di bumi. Dan Allah sentiasa Maha Mengetahui perkataan dan perbuatan kamu, Maha Bijaksana dalam penetapan syariat dan perintah-Nya. Maka apabila langit dan bumi telah tunduk kepada Allah Taala secara kauni dan takdir sebagaimana tunduknya segala kepunyaan-Nya, maka lebih utama bagi kamu supaya beriman kepada Allah dan kepada Rasul-Nya Muhammad ﷺ, dan kepada al-Quran yang diturunkan kepadanya, dan supaya tunduk kepada itu secara syariat sehingga seluruh alam ini tunduk kepada Allah secara takdir dan syariat. Dan dalam ayat ini ada dalil atas keumuman risalah Nabi Allah dan Rasul-Nya Muhammad ﷺ.",
+   "backSentences": [
+    "O people, there has come to you our Messenger Muhammad ﷺ with Islam, the religion of truth, from your Lord, so believe him and follow him, for faith in him is better for you, and if you persist in your disbelief, then Allah is independent of you and of your faith;",
+    "because He is the owner of what is in the heavens and the earth.",
+    "And Allah has always been Knowing of your words and deeds, Wise in His legislation and command.",
+    "So if the heavens and earth have submitted to Allah the Exalted by creation and decree as all His property submits, then it is more fitting for you to believe in Allah and in His Messenger Muhammad ﷺ, and in the Quran sent down to him, and to submit to that by law until the whole universe is submissive to Allah by decree and law.",
+    "And in the ayah is evidence for the universality of the message of Allah's Prophet and Messenger Muhammad ﷺ."
+   ],
+   "backTranslation": "O people, there has come to you our Messenger Muhammad ﷺ with Islam, the religion of truth, from your Lord, so believe him and follow him, for faith in him is better for you, and if you persist in your disbelief, then Allah is independent of you and of your faith; because He is the owner of what is in the heavens and the earth. And Allah has always been Knowing of your words and deeds, Wise in His legislation and command. So if the heavens and earth have submitted to Allah the Exalted by creation and decree as all His property submits, then it is more fitting for you to believe in Allah and in His Messenger Muhammad ﷺ, and in the Quran sent down to him, and to submit to that by law until the whole universe is submissive to Allah by decree and law. And in the ayah is evidence for the universality of the message of Allah's Prophet and Messenger Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:171",
+   "ar": "يا أهل الإنجيل لا تتجاوزوا الاعتقاد الحق في دينكم، ولا تقولوا على الله إلا الحق، فلا تجعلوا له صاحبةً ولا ولدًا. إنما المسيح عيسى ابن مريم رسول الله أرسله الله بالحق، وخَلَقَه بالكلمة التي أرسل بها جبريل إلى مريم، وهي قوله: \"كن\"، فكان، وهي نفخة من الله تعالى نفخها جبريل بأمر ربه، فَصدِّقوا بأن الله واحد وأسلموا له، وصدِّقوا رسله فيما جاؤوكم به من عند الله واعملوا به، ولا تجعلوا عيسى وأمه مع الله شريكين. انتهوا عن هذه المقالة خيرًا لكم مما أنتم عليه، إنما الله إله واحد سبحانه. ما في السموات والأرض مُلْكُه، فكيف يكون له منهم صاحبة أو ولد؟ وكفى بالله وكيلا على تدبير خلقه وتصريف معاشهم، فتوكَّلوا عليه وحده فهو كافيكم.",
+   "sentences": [
+    "Wahai ahli Injil, janganlah kamu melampaui iktikad yang benar (fi dinikum wa-la taqulu 'ala llahi illa l-haqqa), maka janganlah kamu menjadikan bagi-Nya isteri mahupun anak.",
+    "(innama l-masihu 'isa bnu maryama rasulu llahi), Allah mengutuskannya dengan kebenaran, dan menciptakannya dengan kalimah yang Jibril diutus membawanya kepada Maryam, iaitu firman-Nya: (kun), maka dia pun jadi, dan ia adalah tiupan daripada Allah Taala yang ditiup oleh Jibril dengan perintah Tuhannya; maka bertasdiqlah bahawa Allah itu Esa dan berserahlah kepada-Nya, dan benarkanlah rasul-rasul-Nya dalam apa yang mereka bawa kepada kamu daripada Allah dan beramallah dengannya, dan janganlah kamu menjadikan Isa dan ibunya bersama Allah sebagai dua sekutu.",
+    "Berhentilah daripada ucapan ini, itu lebih baik bagi kamu daripada apa yang kamu berada di atasnya; sesungguhnya Allah ialah Tuhan Yang Esa, Maha Suci Dia.",
+    "Apa yang ada di langit dan di bumi adalah milik-Nya, maka bagaimana mungkin Dia mempunyai isteri atau anak daripada mereka?",
+    "Dan cukuplah Allah sebagai pelindung atas pentadbiran makhluk-Nya dan pengurusan kehidupan mereka, maka bertawakallah kepada-Nya sahaja, kerana Dialah yang mencukupi kamu."
+   ],
+   "text": "Wahai ahli Injil, janganlah kamu melampaui iktikad yang benar (fi dinikum wa-la taqulu 'ala llahi illa l-haqqa), maka janganlah kamu menjadikan bagi-Nya isteri mahupun anak. (innama l-masihu 'isa bnu maryama rasulu llahi), Allah mengutuskannya dengan kebenaran, dan menciptakannya dengan kalimah yang Jibril diutus membawanya kepada Maryam, iaitu firman-Nya: (kun), maka dia pun jadi, dan ia adalah tiupan daripada Allah Taala yang ditiup oleh Jibril dengan perintah Tuhannya; maka bertasdiqlah bahawa Allah itu Esa dan berserahlah kepada-Nya, dan benarkanlah rasul-rasul-Nya dalam apa yang mereka bawa kepada kamu daripada Allah dan beramallah dengannya, dan janganlah kamu menjadikan Isa dan ibunya bersama Allah sebagai dua sekutu. Berhentilah daripada ucapan ini, itu lebih baik bagi kamu daripada apa yang kamu berada di atasnya; sesungguhnya Allah ialah Tuhan Yang Esa, Maha Suci Dia. Apa yang ada di langit dan di bumi adalah milik-Nya, maka bagaimana mungkin Dia mempunyai isteri atau anak daripada mereka? Dan cukuplah Allah sebagai pelindung atas pentadbiran makhluk-Nya dan pengurusan kehidupan mereka, maka bertawakallah kepada-Nya sahaja, kerana Dialah yang mencukupi kamu.",
+   "backSentences": [
+    "O people of the Injil, do not go beyond the true belief (fi dinikum wa-la taqulu 'ala llahi illa l-haqqa), so do not make for Him a consort or a child.",
+    "(innama l-masihu 'isa bnu maryama rasulu llahi), Allah sent him with the truth, and created him by the word with which Jibril was sent to Maryam, which is His saying: (kun), and he was, and it is a breath from Allah the Exalted that Jibril blew by the command of his Lord; so believe that Allah is One and submit to Him, and believe His messengers in what they brought you from Allah and act by it, and do not make Isa and his mother two partners with Allah.",
+    "Stop this saying, it is better for you than what you are on; indeed Allah is One God, glorified is He.",
+    "What is in the heavens and the earth is His property, so how could He have a consort or child among them?",
+    "And Allah suffices as a guardian over the management of His creation and the ordering of their livelihood, so rely on Him alone, for He is sufficient for you."
+   ],
+   "backTranslation": "O people of the Injil, do not go beyond the true belief (fi dinikum wa-la taqulu 'ala llahi illa l-haqqa), so do not make for Him a consort or a child. (innama l-masihu 'isa bnu maryama rasulu llahi), Allah sent him with the truth, and created him by the word with which Jibril was sent to Maryam, which is His saying: (kun), and he was, and it is a breath from Allah the Exalted that Jibril blew by the command of his Lord; so believe that Allah is One and submit to Him, and believe His messengers in what they brought you from Allah and act by it, and do not make Isa and his mother two partners with Allah. Stop this saying, it is better for you than what you are on; indeed Allah is One God, glorified is He. What is in the heavens and the earth is His property, so how could He have a consort or child among them? And Allah suffices as a guardian over the management of His creation and the ordering of their livelihood, so rely on Him alone, for He is sufficient for you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa",
+    "m.jibril",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:171",
+     "ar": "في دينكم، ولا تقولوا على الله إلا الحق"
+    },
+    {
+     "ref": "4:171",
+     "ar": "إنما المسيح عيسى ابن مريم رسول الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:172",
+   "ar": "لن يَأْنف ولن يمتنع المسيح أن يكون عبدًا لله، وكذلك لن يأنَفَ الملائكة المُقَرَّبون من الإقرار بالعبودية لله تعالى. ومن يأنف عن الانقياد والخضوع ويستكبر فسيحشرهم كلهم إليه يوم القيامة، ويفصلُ بينهم بحكمه العادل، ويجازي كلا بما يستحق.",
+   "sentences": [
+    "Tidak akan enggan dan tidak akan menolak (al-masihu an yakuna 'abdan li-llahi), dan demikian juga para malaikat yang didekatkan tidak akan enggan daripada mengakui penghambaan kepada Allah Taala.",
+    "Dan sesiapa yang enggan daripada tunduk dan patuh serta bersikap sombong, maka Dia akan mengumpulkan mereka semuanya kepada-Nya pada Hari Kiamat, dan memutuskan di antara mereka dengan hukum-Nya yang adil, dan membalas setiap seorang menurut apa yang layak baginya."
+   ],
+   "text": "Tidak akan enggan dan tidak akan menolak (al-masihu an yakuna 'abdan li-llahi), dan demikian juga para malaikat yang didekatkan tidak akan enggan daripada mengakui penghambaan kepada Allah Taala. Dan sesiapa yang enggan daripada tunduk dan patuh serta bersikap sombong, maka Dia akan mengumpulkan mereka semuanya kepada-Nya pada Hari Kiamat, dan memutuskan di antara mereka dengan hukum-Nya yang adil, dan membalas setiap seorang menurut apa yang layak baginya.",
+   "backSentences": [
+    "He will not disdain and will not refuse (al-masihu an yakuna 'abdan li-llahi), and likewise the angels brought near will not disdain acknowledging servitude to Allah the Exalted.",
+    "And whoever disdains submission and obedience and is arrogant, He will gather them all to Him on the Day of Resurrection, and judge between them by His just ruling, and repay each as he deserves."
+   ],
+   "backTranslation": "He will not disdain and will not refuse (al-masihu an yakuna 'abdan li-llahi), and likewise the angels brought near will not disdain acknowledging servitude to Allah the Exalted. And whoever disdains submission and obedience and is arrogant, He will gather them all to Him on the Day of Resurrection, and judge between them by His just ruling, and repay each as he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.qiyamah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:172",
+     "ar": "المسيح أن يكون عبدًا لله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:1",
    "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، أتِمُّوا عهود الله الموثقة، من الإيمان بشرائع الدين، والانقياد لها، وأَدُّوا العهود لبعضكم على بعض من الأمانات، والبيوع وغيرها، مما لم يخالف كتاب الله، وسنة رسوله محمد صلى الله عليه وسلم. وقد أحَلَّ الله لكم البهيمة من الأنعام، وهي الإبلُ والبقر والغنم، إلا ما بيَّنه لكم من تحريم الميتة والدم وغير ذلك، ومن تحريم الصيد وأنتم محرمون. إن الله يحكم ما يشاء وَفْق حكمته وعدله.",
    "sentences": [
