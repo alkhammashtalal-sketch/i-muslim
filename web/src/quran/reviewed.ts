@@ -8,7 +8,22 @@
 import type { Lang } from '../../../shared/api'
 import { API_BASE, api } from '../api/base'
 
-export type Reviewed = { id: string; lang: Lang; text: string; sentences: string[]; label: 'reviewed-mt'; reviewed_at: string; reviewer: string }
+/** Decision 155 (ب): HadeethEnc's human translation of a hadith the explanation keeps in Arabic, its matching span verbatim,
+ *  shown beside the Arabic wording with its reference (published only where HadeethEnc has the hadith in this language). */
+export type HadithHuman = { hadith: string; lang: string; ar: string; text: string; source: 'HadeethEnc'; url: string }
+
+export type Reviewed = { id: string; lang: Lang; text: string; sentences: string[]; hadithHuman?: HadithHuman[]; label: 'reviewed-mt'; reviewed_at: string; reviewer: string }
+
+/** The well-formed human hadith translations of a published file: the Arabic wording, its human span, HadeethEnc's page
+ *  in the language. Anything else in the field is dropped, never shown. */
+export function hadithHumanOf(r: Pick<Reviewed, 'hadithHuman'> | null | undefined): HadithHuman[] {
+  const list: unknown = r?.hadithHuman
+  if (!Array.isArray(list)) return []
+  return list.filter(
+    (h): h is HadithHuman =>
+      !!h && typeof h.ar === 'string' && !!h.ar && typeof h.text === 'string' && !!h.text.trim() && h.source === 'HadeethEnc' && typeof h.hadith === 'string' && /^\d+$/.test(h.hadith) && typeof h.lang === 'string' && h.url === `https://hadeethenc.com/${h.lang}/browse/hadith/${h.hadith}`,
+  )
+}
 
 const memo = new Map<string, Promise<Reviewed | null>>()
 

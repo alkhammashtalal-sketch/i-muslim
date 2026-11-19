@@ -103,6 +103,20 @@
 .explain-title {
   margin: 0;
 }
+/* A kept hadith with HadeethEnc's human translation beside it (decision 155): the Arabic wording, then the translation. */
+.hadith-human {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 8px 12px;
+  border-inline-start: 2px solid var(--gold-line);
+}
+.hadith-human-ar {
+  margin: 0;
+  font-family: var(--font-quran, var(--font-text));
+  line-height: 2;
+}
 /* The translator's footnotes in the tafsir's place (add-on 0072-add160 §أ1): QuranEnc gives one footnote per line. */
 .translator-notes .explanation {
   white-space: pre-line;

@@ -536,7 +536,7 @@
    }
   },
   "8": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ghafūr adalah Dzat yang senantiasa mengampuni dosa dan menerima tobat setiap orang yang bertobat"
@@ -587,17 +587,6 @@
       "tr": "Allah telah membuka sebab-sebab untuk memperoleh ampunan-Nya, yaitu tobat, istigfar, iman, amal saleh, berbuat baik kepada hamba-hamba Allah, dan memaafkan mereka"
      }
     },
-    "deep.1": {
-     "tr": "Ayat yang mulia ini adalah seruan kepada seluruh pelaku maksiat, baik orang kafir maupun lainnya, untuk bertobat dan kembali, dan pemberitaan bahwa «Allah mengampuni dosa-dosa semuanya» bagi siapa yang bertobat darinya dan meninggalkannya",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah mengampuni dosa-dosa semuanya",
-       "source": "quran:39:53",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
-    },
     "deep.2": {
      "tr": "kuatnya harapan pada karunia Allah, berbaik sangka kepada Allah, dan hal-hal lain yang Allah jadikan sebagai pendekat kepada ampunan-Nya"
     },
@@ -606,17 +595,6 @@
     },
     "deep.4": {
      "tr": "dan pengaruh keduanya senantiasa mengalir dalam wujud, memenuhi segala yang ada"
-    },
-    "deep.5": {
-     "tr": "Tetapi kenalilah Rabb kalian dengan nama-nama-Nya yang menunjukkan kemurahan dan kedermawanan-Nya, dan ketahuilah bahwa «Allah mengampuni dosa-dosa semuanya»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah mengampuni dosa-dosa semuanya",
-       "source": "quran:39:53",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
     },
     "deep.7": {
      "tr": "Maka orang yang berdoa berkata, misalnya: Ya Allah, ampunilah aku dan rahmatilah aku, sesungguhnya Engkaulah Al-Ghafūr, Ar-Rahīm"

@@ -2254,7 +2254,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: our «gardez à l’esprit :» removed"
+      "note": "basis: our «gardez à l’esprit :» removed | footnote (decision 164 (ج)): basis 2:195 [101] (the span ends at it): an explanation that agrees with the span, «notably by refusing to fight and to spend for Allah's cause»: an example of ruin («notamment»), not a limit; the scholar's despair is still ruin",
+      "footnotes": [
+       "2:195 [101]"
+      ]
      }
     },
     {
@@ -3792,7 +3795,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: «Il est «apprenant…»» was not French: the span’s participle as a gerund | basis: the verses’ trailing commas left out of the spans"
+      "note": "item: «Il est «apprenant…»» was not French: the span’s participle as a gerund | basis: the verses’ trailing commas left out of the spans | footnote (decision 164 (ج)): basis 96:4 [2] (the span ends at it): an explanation that agrees with the span, «Writing»: what the pen taught",
+      "footnotes": [
+       "96:4 [2]"
+      ]
      }
     },
     {
@@ -6092,7 +6098,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: the verse’s trailing comma left out of the first span"
+      "note": "item: the verse’s trailing comma left out of the first span | footnote (decision 164 (ج)): item 26:218 [17] (the span ends at it): an explanation that agrees with the span, «alone, say some exegetes; at night, add others», as the Muyassar says",
+      "footnotes": [
+       "26:218 [17]"
+      ]
      }
     },
     {
@@ -15984,7 +15993,10 @@
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Rachid Maach (QuranEnc french_rashid 1.0.3)’s span «Son Koursi embrasse les cieux et la terre» says the run; it stops before «dont Il assure la pérennité», Maach’s own clause"
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Rachid Maach (QuranEnc french_rashid 1.0.3)’s span «Son Koursi embrasse les cieux et la terre» says the run; it stops before «dont Il assure la pérennité», Maach’s own clause | footnote (decision 164 (ج)): item 2:255 [158] (inside the span): an explanation that agrees with the span, «His footstool per many exegetes, His Throne per others»",
+      "footnotes": [
+       "2:255 [158]"
+      ]
      }
     },
     {
@@ -16262,7 +16274,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "And it is not right for a person to be deceived by the generosity of his Lord and disobey Him."
+     "back": "And it is not right for a person to be deceived by the generosity of his Lord and disobey Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): basis 82:6 [3] (the span ends at it): an explanation that agrees with the span, «to disobey Him»",
+      "footnotes": [
+       "82:6 [3]"
+      ]
+     }
     },
     {
      "id": "name-60.deep.1",
@@ -20645,7 +20665,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "«you are the best of inheritors» that is: the best of those who remain, and the best of those who succeed me in good"
+     "back": "«you are the best of inheritors» that is: the best of those who remain, and the best of those who succeed me in good",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 21:89 [19] (the span ends at it): an explanation that agrees with the span, «the most able to keep Your religion after me», the scholar's «خير من خلفني بخير»",
+      "footnotes": [
+       "21:89 [19]"
+      ]
+     }
     },
     {
      "id": "name-77.easy.0",
@@ -20772,7 +20800,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "And Zakariyya, peace be upon him, called upon Him by this name: «you are the best of inheritors»."
+     "back": "And Zakariyya, peace be upon him, called upon Him by this name: «you are the best of inheritors».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 21:89 [19] (the span ends at it): an explanation that agrees with the span, «the most able to keep Your religion after me», the scholar's «خير من خلفني بخير»",
+      "footnotes": [
+       "21:89 [19]"
+      ]
+     }
     },
     {
      "id": "name-77.deep.1",
@@ -21724,7 +21760,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: the span stopped before its object («de Tes faveurs»), leaving «grande» with nothing to qualify"
+      "note": "basis: the span stopped before its object («de Tes faveurs»), leaving «grande» with nothing to qualify | footnote (decision 164 (ج)): item 3:7 [4] (the span ends at it): an explanation that agrees with the span, some exegetes pause here, so that the firmly grounded know its interpretation too; the pause is after the phrase, whose sense (those firmly grounded) is the same on both readings, and the item is about their prayer",
+      "footnotes": [
+       "3:7 [4]"
+      ]
      }
     },
     {
@@ -22477,7 +22516,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "«is it other than Allah I should seek as judge» I take my judgment to Him, and hold to His commands and prohibitions. For everyone other than Allah is judged, not a judge."
+     "back": "«is it other than Allah I should seek as judge» I take my judgment to Him, and hold to His commands and prohibitions. For everyone other than Allah is judged, not a judge.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 6:114 [34] (the span ends at it): an explanation that agrees with the span, «to judge our dispute»",
+      "footnotes": [
+       "6:114 [34]"
+      ]
+     }
     },
     {
      "id": "name-84.easy.0",
@@ -24568,7 +24615,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "«it is Allah who withholds and grants abundance» that is: He widens provision for whom He wills and restricts it from whom He wills, so all disposal is in His hands and the course of matters goes back to Him; withholding does not widen provision, and spending does not restrict it"
+     "back": "«it is Allah who withholds and grants abundance» that is: He widens provision for whom He wills and restricts it from whom He wills, so all disposal is in His hands and the course of matters goes back to Him; withholding does not widen provision, and spending does not restrict it",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 2:245 [150] (the span ends at it): an explanation that agrees with the span, «so spend in Allah's cause, unafraid of the future»",
+      "footnotes": [
+       "2:245 [150]"
+      ]
+     }
     },
     {
      "id": "name-91.deep.6",
