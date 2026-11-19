@@ -3,35 +3,31 @@
  "langs": {
   "en": {
    "names": 99,
-   "complete": 99
+   "complete": 97
   },
   "id": {
    "names": 99,
-   "complete": 99
-  },
-  "ms": {
-   "names": 1,
-   "complete": 0
+   "complete": 97
   },
   "ms": {
    "names": 99,
-   "complete": 94
+   "complete": 93
   },
   "tr": {
    "names": 99,
-   "complete": 97
+   "complete": 95
   },
   "fr": {
    "names": 99,
-   "complete": 99
+   "complete": 97
   },
   "es": {
    "names": 99,
-   "complete": 99
+   "complete": 97
   },
   "ur": {
    "names": 99,
-   "complete": 99
+   "complete": 97
   }
  }
 }
