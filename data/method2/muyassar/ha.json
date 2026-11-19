@@ -10,12 +10,33 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:22",
+   "ar": "ويقال للملائكة: اجمَعُوا الذين كفروا بالله ونظراءهم وآلهتهم التي كانوا يعبدونها من دون الله، فسوقوهم سوقًا عنيفًا إلى جهنم.",
+   "sentences": [
+    "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da takwarorinsu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõra zuwa Jahannama."
+   ],
+   "text": "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da takwarorinsu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõra zuwa Jahannama.",
+   "backSentences": [
+    "And it is said to the angels: Gather those who disbelieved in Allah, and their peers, and their gods that they used to worship besides Allah, and drive them with a harsh driving to Jahannam."
+   ],
+   "backTranslation": "And it is said to the angels: Gather those who disbelieved in Allah, and their peers, and their gods that they used to worship besides Allah, and drive them with a harsh driving to Jahannam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahannam",
+    "m.malaikah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:23",
    "ar": "ويقال للملائكة: اجمَعُوا الذين كفروا بالله ونظراءهم وآلهتهم التي كانوا يعبدونها من دون الله، فسوقوهم سوقًا عنيفًا إلى جهنم.",
    "sentences": [
-    "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da makwabtansu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõri zuwa Jahannama."
+    "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da takwarorinsu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõra zuwa Jahannama."
    ],
-   "text": "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da makwabtansu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõri zuwa Jahannama.",
+   "text": "Kuma anã cẽwa ga mala'iku: Ku tãra waɗanda suka kãfirta da Allah, da takwarorinsu, da gumãkansu waɗanda suka kasance sunã bautãwa baicin Allah, sai ku kõra su da tsananin kõra zuwa Jahannama.",
    "backSentences": [
     "And it is said to the angels: Gather those who disbelieved in Allah, and their peers, and their gods that they used to worship besides Allah, and drive them with a harsh driving to Jahannam."
    ],
