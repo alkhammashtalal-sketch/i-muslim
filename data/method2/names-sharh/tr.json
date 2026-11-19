@@ -71,14 +71,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "Allah, As-Samad, yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler.",
-     "quotes": [],
+     "tr": "«Allah Samed'dir», yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah Samed'dir",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Allah, As-Samad, that is, the One turned to in all needs. The people of the upper and the lower world are in utmost need of Him; they ask their needs of Him and turn to Him in their important affairs."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Allah is the Samad», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "back": "«Allah is Samad», that is, the One sought in all needs. The people of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in their important matters",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «الله الصمد» (112:2, FORCE) is the whole ayah, quoted whole from the language's human text, verbatim; the gloss after it in the third person"
+     }
     },
     {
      "id": "name-1.meaning.3",
@@ -1594,14 +1608,28 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "O, bağışlayıcıdır; yani günahlarını; ve amellerinin azını takdir edicidir",
-     "quotes": [],
+     "tr": "«O; çok bağışlayan»; yani günahlarını; ve amellerinin azını takdir edicidir",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O; çok bağışlayan",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Forgiving, that is, of their sins; and Appreciative of the little of their deeds"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«He; the much-forgiving», that is, of their sins, and Appreciative of the little they do",
+     "back": "«He; much-forgiving», that is, of their sins, and appreciative of the little of their deeds",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إنه غفور» (35:30, FORCE, Ibn Kathir's lemma before «أي») is a verbatim span of the human text, the shortest that says the run (an adjacent rendering of «إنّ» may stand in it or not; it changes nothing said); «شكور» is the Name, ours"
+     }
     },
     {
      "id": "name-6.easy.0",
@@ -3978,14 +4006,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Bir tek ilâh, yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur",
-     "quotes": [],
+     "tr": "«tek bir ilahtır», yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tek bir ilahtır",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "One God, that is: single and unique in His Self, His names, His attributes and His acts. He has no partner in His Self, no namesake, no equal, no like, no peer, and no creator or manager other than Him"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«one single god», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "back": "«is one single god», that is: unique and alone in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or disposer other than Him",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إله واحد» (2:163, FORCE) is a verbatim span of the human text, the shortest that says the run; the gloss is ours in the third person"
+     }
     },
     {
      "id": "name-14.meaning.2",
@@ -6536,8 +6578,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "Âdem aldı, yani kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
+     "tr": "«Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı», yani: kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Rabbinden birtakım kelimeler",
@@ -6555,10 +6604,16 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Adam received, that is, grasped and learned; Allah inspired him with «some words from his Lord», which is His saying: «Our Lord! We have wronged ourselves», the verse; so he admitted his sin and asked Allah for forgiveness"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Adam received from his Lord some words (by revelation)», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
+     "back": "«Adam received (by revelation) some words from his Lord», that is: grasped and learned; Allah inspired him with «some words from his Lord», which is His saying: «Our Lord! We have wronged ourselves», the verse; so he admitted his sin and asked Allah for forgiveness",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «فتلقى آدم» (2:37, FORCE) is a verbatim span; «من ربه كلمات» and 7:23 as before | 2:37's whole clause: the Turkish puts the verb after its object («Âdem … Rabbinden birtakım kelimeler aldı»), so the shortest span that says «فتلقى آدم» is the clause; it adds only the ayah's own next words, which the scholar quotes right after, so nothing is ours and the repeated words are faithful to his two quotes"
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -13616,8 +13671,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametliyim",
+     "tr": "O'nun sözü: «bağışlarım», yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametli olandır",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "bağışlarım",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü",
@@ -13628,14 +13690,15 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "And I am indeed the Oft-Forgiving, that is: very forgiving and merciful toward one who repents of disbelief, innovation and wickedness, who affirms «Allah, His angels, His books, His messengers and the Last Day», and who does righteous deeds among the deeds of the heart and body and the words of the tongue",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «I forgive», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "back": "His word: «I forgive», that is: for whoever repents of disbelief, innovation and depravity, affirms «Allah, His angels, His books, His prophets and the Last Day», and does righteous deeds of the heart and the body and words of the tongue, He is the One much forgiving and merciful",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: NOT_QUOTE (16:97); the span’s accusative takes «tasdik eden» («iman eden» takes the dative)"
+      "fixed": false,
+      "note": "item: «وإني لغفار» (20:82, FORCE) is the translator's own words between « » after the colon frame («His words:»), the shortest span that says the run, and our gloss stays in the third person; 4:136 as reviewed before | «bağışlarım» alone: Turkish holds the ayah's «elbette» only at the head of the whole ayah, which would quote the conditions the scholar's gloss gives; the gloss supplies the intensity («çok bağışlayıcı»)"
      }
     },
     {
@@ -13683,16 +13746,30 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden kimse için çok bağışlayıcı ve merhametliyim",
-      "quotes": [],
-      "back": "And I am truly Ghaffār, that is: very forgiving and merciful to whoever repents of disbelief, innovation and wickedness"
+      "tr": "O'nun sözü: «bağışlarım», yani: küfürden, bid'attan ve fısktan tövbe eden kimse için çok bağışlayıcı ve merhametli olandır",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "bağışlarım",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+        "span": true
+       }
+      ],
+      "back": "His words: «I forgive», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Al-Ghaffār greatly forgives «the one who repents and believes and does righteous deeds and then attains guidance»."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Al-Ghaffār greatly forgives «the one who repents and believes and does righteous deeds and then attains guidance».",
+     "back": "Al-Ghaffār is the One who greatly forgives «whoever repents, believes, does righteous deeds and then attains guidance». (basis: His word: «I forgive», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity)",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وإني لغفار» (20:82, FORCE) between « » after the colon frame, the same span as 50.meaning.0, our gloss in the third person; the plain sentence as reviewed before"
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -15042,18 +15119,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Qatadah dedi ki: yani Mübârek",
+     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Katâde dedi ki: yani Mübârek",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Al-Quddūs: Wahb ibn Munabbih said: that is, the Pure. Mujahid and Qatadah said: that is, the Blessed",
+     "back": "Al-Quddūs: Wahb ibn Munabbih said: that is, the Pure. Mujahid and Katâde said: that is, the Blessed",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: Mujahid and Qatadah as the tr glossary writes them"
+      "note": "item: Mujahid and Katâde as the tr glossary writes them"
      }
     },
     {
@@ -19006,18 +19083,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
-     "tr": "İbn Abbâs, Atâ, Atiyye, Qatadah ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit",
+     "tr": "İbn Abbâs, Atâ, Atiyye, Katâde ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqit means: guardian. And Mujahid said: witness",
+     "back": "Ibn Abbas, Ata, Atiyyah, Katâde and Matar al-Warraq said: muqit means: guardian. And Mujahid said: witness",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: İbn Abbâs, Qatadah, Mujahid as the tr glossary writes them"
+      "note": "item: İbn Abbâs, Katâde, Mujahid as the tr glossary writes them"
      }
     },
     {
@@ -20795,8 +20872,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "ve Biz mirasçıyız, O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
+     "tr": "O'nun sözü: «Hepsinin sonrasında (herşeye )varis olanlar da bizleriz», O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Hepsinin sonrasında (herşeye )varis olanlar da bizleriz",
+       "source": "quran:15:23",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.",
@@ -20806,14 +20890,15 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "and We are the Inheritors, as in His saying: «We will surely inherit the earth and all upon it, and to Us alone they will be returned.»",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «it is we who are the heirs after all», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "back": "His word: «after them all, the heirs (to everything) are also We», as in His saying: «Surely We inherit the earth and those on it, and to Us alone they are returned.»",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: 19:40 in the text the app shows (QuranEnc, Rowwad), not Diyanet's"
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE) is the translator's own words between « » after the colon frame, the shortest span that says it; «كقوله» and 19:40 as before"
      }
     },
     {
@@ -23298,14 +23383,33 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
-     "tr": "Âlemlerin Rabbi: Ar-Rabb, bütün âlemleri, yani Allah'tan başka her şeyi, onları yaratmasıyla, onlara aletleri hazırlamasıyla ve büyük nimetler vermesiyle terbiye eden Zât'tır",
-     "quotes": [],
+     "tr": "«âlemlerin Rabbi»: Ar-Rabb, bütün âlemleri, yani Allah'tan başka her şeyi, onları yaratmasıyla, onlara aletleri hazırlamasıyla ve büyük nimetler vermesiyle terbiye eden Zât'tır",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "âlemlerin Rabbi",
+       "source": "quran:1:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Lord of the worlds: Ar-Rabb is the Being who nurtures all the worlds, that is, all other than Allah, by creating them, preparing faculties for them and giving them great blessings"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "back": "«the Lord of the worlds»: Ar-Rabb is the Being who nurtures all the worlds, that is, all other than Allah, by creating them, preparing faculties for them and giving them great blessings",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 168 as ruled in the Opus review of force5: «رب العالمين» is 1:2's words that as-Saʿdī sets as the lemma of his tafsir, outside his sentence (FORCE, ctx «رب العالمين الرب»); our «Âlemlerin Rabbi» becomes the language's human text of 1:2, verbatim, the shortest span that says the two words; the rest of the item as reviewed before"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim in the language's human text of 1:2 and the whole of its phrase for «رب العالمين»; our words are faithful to the Arabic (nurtures/educates all the worlds = all besides Allah, by creating them, preparing the means, bestowing great blessings), third person, nothing added, the run is not translated by us; back fair."
+     }
     },
     {
      "id": "name-86.easy.0",
@@ -25866,14 +25970,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "O Vitr'dir, yani: Allah birdir, ortağı yoktur ve tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder",
-     "quotes": [],
+     "tr": "«Allah tektir», yani: Allah birdir, ortağı yoktur; «tek olanı sever», yani onu amellerde ve birçok itaatte tercih eder",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah tektir",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Witr, that is: Allah is one, He has no partner, and He loves the odd number; that is, He prefers it in deeds and many acts of obedience"
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«Allah is single», that is: Allah is one, He has no partner; «He loves what is single», that is, He prefers it in deeds and in many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -25933,24 +26060,47 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ve birçok amelde ve itaatte tek sayıyı sever.",
-     "quotes": [],
+     "tr": "Ve birçok amelde ve itaatte «tek olanı sever».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder",
-      "quotes": [],
-      "back": "He loves the odd number; that is, He prefers it in deeds and many acts of obedience"
+      "tr": "«tek olanı sever»; yani onu amellerde ve birçok itaatte tercih eder",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "tek olanı sever",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And He loves the odd number in many deeds and acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And in many deeds and acts of obedience «He loves what is single». (basis: «He loves what is single»; that is, He prefers it in deeds and in many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

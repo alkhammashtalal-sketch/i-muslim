@@ -26,7 +26,15 @@
      "tr": "As-Samad, bütün yaratılmışların her ihtiyacında ve her halinde kendisine yöneldiği Zât'tır."
     },
     "meaning.2": {
-     "tr": "Allah, As-Samad, yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler."
+     "tr": "«Allah Samed'dir», yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah Samed'dir",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "İkrime, İbn Abbâs'tan şöyle dedi: yani yaratılmışların ihtiyaçlarında ve isteklerinde kendisine yöneldiği Zât demektir."
@@ -410,7 +418,15 @@
      ]
     },
     "meaning.2": {
-     "tr": "O, bağışlayıcıdır; yani günahlarını; ve amellerinin azını takdir edicidir"
+     "tr": "«O; çok bağışlayan»; yani günahlarını; ve amellerinin azını takdir edicidir",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O; çok bağışlayan",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shakūr halis amelin azını kabul eder ve çok kusuru affeder.",
@@ -1047,7 +1063,15 @@
      "tr": "Al-Ilāh, bütün kemal sıfatlarını ve celâl vasıflarını toplayandır; bu isme bütün güzel isimler dahil olmuştur"
     },
     "meaning.1": {
-     "tr": "Bir tek ilâh, yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur"
+     "tr": "«tek bir ilahtır», yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tek bir ilahtır",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Yüce Allah, ilâhlıkta tek olduğunu, ortağı ve dengi bulunmadığını bildirir"
@@ -1762,8 +1786,14 @@
      "tr": "İkincisi: kulunun tövbesini kabul etmesi, ona icabet etmesi ve onunla günahları silmesidir; zira samimi tövbe, ondan öncekini keser"
     },
     "deep.3": {
-     "tr": "Âdem aldı, yani kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
+     "tr": "«Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı», yani: kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Âdem (vahy yoluyla) Rabbinden birtakım kelimeler aldı",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      },
       {
        "kind": "human",
        "text": "Rabbinden birtakım kelimeler",
@@ -3684,8 +3714,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametliyim",
+     "tr": "O'nun sözü: «bağışlarım», yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametli olandır",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "bağışlarım",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      },
       {
        "kind": "human",
        "text": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü",
@@ -3708,7 +3744,15 @@
       }
      ],
      "basis": {
-      "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden kimse için çok bağışlayıcı ve merhametliyim"
+      "tr": "O'nun sözü: «bağışlarım», yani: küfürden, bid'attan ve fısktan tövbe eden kimse için çok bağışlayıcı ve merhametli olandır",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "bağışlarım",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -4082,7 +4126,7 @@
      "tr": "Çünkü Al-Quddūs, her noksandan tenzihe ve Allah'ın sıfatlarında ve celâlinde yüceltilmesine delâlet eder."
     },
     "meaning.2": {
-     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Qatadah dedi ki: yani Mübârek"
+     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Katâde dedi ki: yani Mübârek"
     },
     "easy.0": {
      "tr": "Al-Quddūs her eksiklikten münezzehtir; sıfatlarında ve celalinde yücedir.",
@@ -5143,7 +5187,7 @@
      ]
     },
     "meaning.2": {
-     "tr": "İbn Abbâs, Atâ, Atiyye, Qatadah ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit"
+     "tr": "İbn Abbâs, Atâ, Atiyye, Katâde ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit"
     },
     "easy.0": {
      "tr": "Al-Muqīt her yaratılmışa gıdasını ve rızkını ulaştırmıştır.",
@@ -5624,8 +5668,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "ve Biz mirasçıyız, O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
+     "tr": "O'nun sözü: «Hepsinin sonrasında (herşeye )varis olanlar da bizleriz», O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Hepsinin sonrasında (herşeye )varis olanlar da bizleriz",
+       "source": "quran:15:23",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      },
       {
        "kind": "human",
        "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.",
@@ -6312,7 +6362,15 @@
      "tr": "Bundan daha özel olan, seçkin kullarını kalplerini, ruhlarını ve ahlâklarını ıslah ederek terbiye etmesidir; bu yüzden bu celîl isimle O'na çok dua ederler; çünkü O'ndan bu özel terbiyeyi isterler"
     },
     "meaning.2": {
-     "tr": "Âlemlerin Rabbi: Ar-Rabb, bütün âlemleri, yani Allah'tan başka her şeyi, onları yaratmasıyla, onlara aletleri hazırlamasıyla ve büyük nimetler vermesiyle terbiye eden Zât'tır"
+     "tr": "«âlemlerin Rabbi»: Ar-Rabb, bütün âlemleri, yani Allah'tan başka her şeyi, onları yaratmasıyla, onlara aletleri hazırlamasıyla ve büyük nimetler vermesiyle terbiye eden Zât'tır",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "âlemlerin Rabbi",
+       "source": "quran:1:2",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb kullarını idaresi ve nimetleriyle terbiye eder.",
@@ -7001,7 +7059,21 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "O Vitr'dir, yani: Allah birdir, ortağı yoktur ve tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder"
+     "tr": "«Allah tektir», yani: Allah birdir, ortağı yoktur; «tek olanı sever», yani onu amellerde ve birçok itaatte tercih eder",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah tektir",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -7013,9 +7085,25 @@
      }
     },
     "easy.1": {
-     "tr": "Ve birçok amelde ve itaatte tek sayıyı sever.",
+     "tr": "Ve birçok amelde ve itaatte «tek olanı sever».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tek olanı sever",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder"
+      "tr": "«tek olanı sever»; yani onu amellerde ve birçok itaatte tercih eder",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "tek olanı sever",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

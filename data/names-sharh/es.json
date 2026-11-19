@@ -26,7 +26,15 @@
      "tr": "As-Samad es Aquel hacia quien se vuelven todas las criaturas en todas sus necesidades y condiciones."
     },
     "meaning.2": {
-     "tr": "Al-lah, As-Samad, es decir, Aquel a quien se recurre en todas las necesidades. La gente del mundo de arriba y del mundo de abajo tiene una necesidad extrema de Él; le piden lo que necesitan y se vuelven hacia Él en sus asuntos importantes."
+     "tr": "«Al-lah es el Absoluto», es decir, Aquel a quien se recurre en todas las necesidades. La gente del mundo de arriba y del mundo de abajo tiene una necesidad extrema de Él; le piden lo que necesitan y se vuelven hacia Él en sus asuntos importantes.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Al-lah es el Absoluto",
+       "source": "quran:112:2",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrima dijo, de Ibn Abbas: significa Aquel hacia quien las criaturas se vuelven en sus necesidades y peticiones."
@@ -410,7 +418,15 @@
      ]
     },
     "meaning.2": {
-     "tr": "Él es Perdonador, es decir, de sus pecados, y Agradecido de lo poco de sus obras"
+     "tr": "«Él es Absolvedor», es decir, de sus pecados, y Agradecido de lo poco de sus obras",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es Absolvedor",
+       "source": "quran:35:30",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shakūr acepta la poca obra sincera y perdona muchas faltas.",
@@ -1047,7 +1063,15 @@
      "tr": "Y Al-Ilāh es el que reúne todos los atributos de perfección y las cualidades de majestad, de modo que en este nombre están incluidos todos los nombres más bellos"
     },
     "meaning.1": {
-     "tr": "Una única divinidad, es decir: único y singular en Su esencia, Sus nombres, Sus atributos y Sus actos; no tiene asociado en Su esencia, ni homónimo, ni equivalente, ni semejante, ni par, ni otro creador ni administrador fuera de Él"
+     "tr": "«un Dios Único», es decir: único y singular en Su esencia, Sus nombres, Sus atributos y Sus actos; no tiene asociado en Su esencia, ni homónimo, ni equivalente, ni semejante, ni par, ni otro creador ni administrador fuera de Él",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "un Dios Único",
+       "source": "quran:2:163",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "El Altísimo informa de Su singularidad en la divinidad y de que no tiene asociado ni igual"
@@ -1762,8 +1786,14 @@
      "tr": "La segunda: Su aceptación del arrepentimiento de Su siervo, aceptándolo y respondiéndolo y borrando con él los pecados, pues el arrepentimiento sincero borra lo que hubo antes de él"
     },
     "deep.3": {
-     "tr": "Y Adán recibió, es decir: captó y le fue enseñado, y Al-lah le inspiró «unas palabras de su Señor», que son Su dicho: «¡Señor nuestro! Hemos sido injustos con nosotros mismos», el versículo; entonces reconoció su pecado y pidió a Al-lah Su perdón",
+     "tr": "«le fueron inspiradas a Adán», es decir: captó y le fue enseñado, y Al-lah le inspiró «unas palabras de su Señor», que son su dicho: «¡Señor nuestro! Hemos sido injustos con nosotros mismos», el versículo; entonces reconoció su pecado y pidió a Al-lah Su perdón",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "le fueron inspiradas a Adán",
+       "source": "quran:2:37",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
       {
        "kind": "human",
        "text": "unas palabras de su Señor",
@@ -3684,8 +3714,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Y ciertamente Yo soy Perdonador, es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad, y cree «en Dios, en Sus ángeles, en Sus Libros, en Sus Mensajeros y en el Día del Juicio», y hace obras buenas de las obras del corazón y del cuerpo y de las palabras de la lengua",
+     "tr": "Su dicho: «Yo soy Perdonador», es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad, y cree «en Dios, en Sus ángeles, en Sus Libros, en Sus Mensajeros y en el Día del Juicio», y hace obras buenas de las obras del corazón y del cuerpo y de las palabras de la lengua",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Yo soy Perdonador",
+       "source": "quran:20:82",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
       {
        "kind": "human",
        "text": "en Dios, en Sus ángeles, en Sus Libros, en Sus Mensajeros y en el Día del Juicio",
@@ -3708,7 +3744,15 @@
       }
      ],
      "basis": {
-      "tr": "Y ciertamente Yo soy Perdonador, es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad"
+      "tr": "Su dicho: «Yo soy Perdonador», es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Yo soy Perdonador",
+        "source": "quran:20:82",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -5633,8 +5677,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Y Yo soy el Heredero, como en Su dicho: «Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán»",
+     "tr": "Su dicho: «Yo soy el heredero», como en Su dicho: «Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Yo soy el heredero",
+       "source": "quran:15:23",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
       {
        "kind": "human",
        "text": "Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán",
@@ -6321,7 +6371,15 @@
      "tr": "Y más particular que esto es Su crianza de Sus elegidos, enderezando sus corazones, sus almas y su carácter, y por eso es frecuente su invocación a Él con este nombre majestuoso, porque Le piden esta crianza especial"
     },
     "meaning.2": {
-     "tr": "Señor de los mundos: Ar-Rabb es Aquel que cría a todos los mundos —y son todo lo que no es Al-lah— creándolos, dotándolos de las facultades y agraciándolos con grandes gracias"
+     "tr": "«Señor de todo cuanto existe»: Ar-Rabb es Aquel que cría a todos los mundos —y son todo lo que no es Al-lah— creándolos, dotándolos de las facultades y agraciándolos con grandes gracias",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Señor de todo cuanto existe",
+       "source": "quran:1:2",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb cría a Sus siervos con Su gestión y Sus gracias.",
@@ -7006,7 +7064,21 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Y Él es Witr, es decir: Al-lah es uno, sin asociado; ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
+     "tr": "Y «Él es impar», es decir: Al-lah es uno, sin asociado; y a Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "le gusta lo impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -7018,9 +7090,25 @@
      }
     },
     "easy.1": {
-     "tr": "Y ama lo impar (witr) en muchas obras y actos de obediencia.",
+     "tr": "Y a Él «le gusta lo impar» en muchas obras y actos de obediencia.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "le gusta lo impar",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Ama lo impar (witr), es decir: lo prefiere en las obras y en muchos actos de obediencia"
+      "tr": "A Él «le gusta lo impar», es decir: lo prefiere en las obras y en muchos actos de obediencia",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "le gusta lo impar",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

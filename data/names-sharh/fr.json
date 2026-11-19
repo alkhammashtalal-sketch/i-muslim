@@ -26,7 +26,15 @@
      "tr": "As-Samad est Celui vers lequel se tournent toutes les créatures dans tous leurs besoins et toutes leurs situations."
     },
     "meaning.2": {
-     "tr": "Allah, As-Samad, c’est-à-dire Celui que l’on recherche dans tous les besoins. Les habitants du monde d’en haut et du monde d’en bas ont un besoin extrême de Lui ; ils Lui demandent ce dont ils ont besoin et se tournent vers Lui dans leurs affaires importantes."
+     "tr": "«Allah est le Maître dont nul ne peut se passer», c’est-à-dire Celui que l’on recherche dans tous les besoins. Les habitants du monde d’en haut et du monde d’en bas ont un besoin extrême de Lui ; ils Lui demandent ce dont ils ont besoin et se tournent vers Lui dans leurs affaires importantes.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah est le Maître dont nul ne peut se passer",
+       "source": "quran:112:2",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrima a dit, d’après Ibn Abbas : cela signifie Celui vers lequel les créatures se tournent dans leurs besoins et leurs demandes."
@@ -399,7 +407,15 @@
      ]
     },
     "meaning.2": {
-     "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
+     "tr": "«Il est Très Clément», c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Il est Très Clément",
+       "source": "quran:35:30",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
@@ -1036,7 +1052,15 @@
      "tr": "Al-Ilāh est Celui qui rassemble tous les attributs de perfection et les qualités de majesté ; tous les plus beaux noms sont donc inclus dans ce nom"
     },
     "meaning.1": {
-     "tr": "Un Dieu unique, c’est-à-dire : seul et unique en Son Essence, Ses noms, Ses attributs et Ses actes. Il n’a pas d’associé dans Son Essence, ni homonyme, ni égal, ni pareil, ni semblable, et il n’y a ni créateur ni gérant en dehors de Lui"
+     "tr": "«un dieu unique», c’est-à-dire : seul et unique en Son Essence, Ses noms, Ses attributs et Ses actes. Il n’a pas d’associé dans Son Essence, ni homonyme, ni égal, ni pareil, ni semblable, et il n’y a ni créateur ni gérant en dehors de Lui",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "un dieu unique",
+       "source": "quran:2:163",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Le Très-Haut annonce qu’Il est seul dans la divinité, et qu’Il n’a ni associé ni égal"
@@ -1751,8 +1775,14 @@
      "tr": "Le second : Son accueil du repentir de Son serviteur en l’acceptant et en y répondant, et l’effacement des péchés par lui, car le repentir sincère efface ce qui le précède"
     },
     "deep.3": {
-     "tr": "Adam a donc reçu, c’est-à-dire : saisi et appris, et Allah lui a inspiré «certaines paroles inspirées par son Seigneur», à savoir sa parole : «Seigneur ! Nous avons été injustes envers nous-mêmes.» le verset ; il a reconnu son péché et a demandé à Allah Son pardon",
+     "tr": "«Adam prononça alors certaines paroles inspirées par son Seigneur», c’est-à-dire qu’il les a saisies et apprises, et Allah lui a inspiré «certaines paroles inspirées par son Seigneur», à savoir sa parole : «Seigneur ! Nous avons été injustes envers nous-mêmes.» le verset ; il a reconnu son péché et a demandé à Allah Son pardon",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Adam prononça alors certaines paroles inspirées par son Seigneur",
+       "source": "quran:2:37",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      },
       {
        "kind": "human",
        "text": "certaines paroles inspirées par son Seigneur",
@@ -3673,8 +3703,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Et Je suis assurément Pardonneur, c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité, et croit en «Allah, Ses anges, Ses Livres, Ses Messagers et le Jour dernier», et fait le bien parmi les œuvres du cœur et du corps et les paroles de la langue",
+     "tr": "Sa parole : «Je suis, en vérité, infiniment Clément», c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité, et croit en «Allah, Ses anges, Ses Livres, Ses Messagers et le Jour dernier», et fait le bien parmi les œuvres du cœur et du corps et les paroles de la langue",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Je suis, en vérité, infiniment Clément",
+       "source": "quran:20:82",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      },
       {
        "kind": "human",
        "text": "Allah, Ses anges, Ses Livres, Ses Messagers et le Jour dernier",
@@ -3697,7 +3733,15 @@
       }
      ],
      "basis": {
-      "tr": "Et Je suis assurément Pardonneur, c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité"
+      "tr": "Sa parole : «Je suis, en vérité, infiniment Clément», c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Je suis, en vérité, infiniment Clément",
+        "source": "quran:20:82",
+        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -5589,8 +5633,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "et Nous sommes les Héritiers, comme dans Sa parole : «C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés.»",
+     "tr": "Sa parole : «et c’est Nous qui hériterons de la Création», comme dans Sa parole : «C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "et c’est Nous qui hériterons de la Création",
+       "source": "quran:15:23",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      },
       {
        "kind": "human",
        "text": "C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés.",
@@ -6285,7 +6335,15 @@
      "tr": "Et plus particulier encore : Son éducation de Ses élus par la réforme de leurs cœurs, de leurs âmes et de leur caractère, et c’est pourquoi ils L’invoquent souvent par ce nom majestueux, car ils Lui demandent cette éducation particulière"
     },
     "meaning.2": {
-     "tr": "Seigneur des mondes : Ar-Rabb est Celui qui éduque tous les mondes, c’est-à-dire tout ce qui est autre qu’Allah, par Sa création d’eux, Sa préparation pour eux des facultés et Ses bienfaits immenses envers eux"
+     "tr": "«Seigneur de la Création» : Ar-Rabb est Celui qui éduque tous les mondes, c’est-à-dire tout ce qui est autre qu’Allah, par Sa création d’eux, Sa préparation pour eux des facultés et Ses bienfaits immenses envers eux",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Seigneur de la Création",
+       "source": "quran:1:2",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb éduque Ses serviteurs par Sa gestion et Ses bienfaits.",
@@ -6970,7 +7028,21 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Et Il est Witr, c’est-à-dire : Allah est unique, sans associé ; Il aime l’impair, c’est-à-dire qu’Il le préfère dans les œuvres et beaucoup d’actes d’obéissance"
+     "tr": "Et «Il est Unique», c’est-à-dire : Allah est unique, sans associé ; Il «aime ce qui est impair», c’est-à-dire qu’Il le préfère dans les œuvres et dans beaucoup d’actes d’obéissance",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Il est Unique",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "aime ce qui est impair",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -6982,9 +7054,25 @@
      }
     },
     "easy.1": {
-     "tr": "Et Il aime l’impair dans beaucoup d’œuvres et d’actes d’obéissance.",
+     "tr": "Et Il «aime ce qui est impair» dans beaucoup d’œuvres et d’actes d’obéissance.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "aime ce qui est impair",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Il aime l’impair, c’est-à-dire qu’Il le préfère dans les œuvres et beaucoup d’actes d’obéissance"
+      "tr": "Il «aime ce qui est impair», c’est-à-dire qu’Il le préfère dans les œuvres et dans beaucoup d’actes d’obéissance",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "aime ce qui est impair",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

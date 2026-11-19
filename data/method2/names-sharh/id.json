@@ -71,14 +71,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "Allah, As-Samad, yaitu yang dituju dalam segala kebutuhan. Penghuni alam atas dan alam bawah sangat membutuhkan-Nya; mereka memohon kebutuhan mereka kepada-Nya dan berharap kepada-Nya dalam urusan-urusan penting mereka.",
-     "quotes": [],
+     "tr": "«Allah tempat meminta segala sesuatu», yaitu yang dituju dalam segala kebutuhan. Penghuni alam atas dan alam bawah sangat membutuhkan-Nya; mereka memohon kebutuhan mereka kepada-Nya dan berharap kepada-Nya dalam urusan-urusan penting mereka.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah tempat meminta segala sesuatu",
+       "source": "quran:112:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Allah, As-Samad, that is, the One sought in all needs. The dwellers of the upper and lower worlds are in utmost need of Him; they ask Him for their needs and hope in Him in their important affairs."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Allah is the One of whom all things are asked», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "back": "«Allah, the One of whom everything is asked», that is, the One sought in all needs. The people of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in their important matters",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «الله الصمد» (112:2, FORCE) is the whole ayah, quoted whole from the language's human text, verbatim; the gloss after it in the third person"
+     }
     },
     {
      "id": "name-1.meaning.3",
@@ -1587,14 +1601,28 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "Dia Maha Pengampun, yaitu atas dosa-dosa mereka, dan menghargai amal mereka yang sedikit",
-     "quotes": [],
+     "tr": "«Allah Maha Pengampun», yaitu atas dosa-dosa mereka, dan menghargai amal mereka yang sedikit",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah Maha Pengampun",
+       "source": "quran:35:30",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Most Forgiving, that is, of their sins, and values the little of their deeds"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Allah is Most Forgiving», that is, of their sins, and Appreciative of the little they do",
+     "back": "«Allah is Most Forgiving», that is, of their sins, and appreciative of the little of their deeds",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إنه غفور» (35:30, FORCE, Ibn Kathir's lemma before «أي») is a verbatim span of the human text, the shortest that says the run (an adjacent rendering of «إنّ» may stand in it or not; it changes nothing said); «شكور» is the Name, ours"
+     }
     },
     {
      "id": "name-6.easy.0",
@@ -3952,14 +3980,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "Tuhan yang satu, yaitu: tunggal dan esa dalam Dzat, nama, sifat dan perbuatan-Nya. Tidak ada sekutu bagi-Nya dalam Dzat-Nya, tidak ada yang sama nama, tidak ada yang setara, tidak ada yang serupa, tidak ada yang sepadan, dan tidak ada pencipta maupun pengatur selain Dia",
-     "quotes": [],
+     "tr": "«Tuhan Yang Maha Esa», yaitu: tunggal dan esa dalam Dzat, nama, sifat dan perbuatan-Nya. Tidak ada sekutu bagi-Nya dalam Dzat-Nya, tidak ada yang sama nama, tidak ada yang setara, tidak ada yang serupa, tidak ada yang sepadan, dan tidak ada pencipta maupun pengatur selain Dia",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tuhan Yang Maha Esa",
+       "source": "quran:2:163",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "One God, that is: single and one in His Self, names, attributes and acts. He has no partner in His Self, no namesake, no equal, no like, no peer, and no creator or manager other than Him"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«the One God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "back": "«God the One», that is: unique and alone in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or disposer other than Him",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إله واحد» (2:163, FORCE) is a verbatim span of the human text, the shortest that says the run; the gloss is ours in the third person"
+     }
     },
     {
      "id": "name-14.meaning.2",
@@ -6493,8 +6535,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "Maka Adam menerima, yaitu menangkap dan diajari, dan Allah mengilhamkan kepadanya «beberapa kalimat dari Tuhannya» yaitu firman-Nya: «Ya Tuhan kami, kami telah menzalimi diri kami sendiri» ayat itu, lalu ia mengakui dosanya dan memohon ampunan kepada Allah",
+     "tr": "Maka «Adam menerima», yaitu menangkap dan diajari, dan Allah mengilhamkan kepadanya «beberapa kalimat dari Tuhannya» yaitu firman-Nya: «Ya Tuhan kami, kami telah menzalimi diri kami sendiri» ayat itu, lalu ia mengakui dosanya dan memohon ampunan kepada Allah",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Adam menerima",
+       "source": "quran:2:37",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "beberapa kalimat dari Tuhannya",
@@ -6512,18 +6561,19 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "So Adam received, that is, grasped and was taught, and Allah inspired him with «some words from his Lord», which is His saying: «Our Lord, we have wronged ourselves», the verse, then he acknowledged his sin and asked Allah for forgiveness",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
      "review": {
       "status": "pass",
       "fixed": false,
-      "note": "footnote (decision 164 (ج)): item 2:37 [20] (inside the span): an explanation that agrees with the span, the words were, per some exegetes, words asking forgiveness",
+      "note": "item: «فتلقى آدم» (2:37, FORCE) is a verbatim span; «من ربه كلمات» and 7:23 as before",
       "footnotes": [
        "2:37 [20]"
       ]
-     }
+     },
+     "translatorBack": "«Adam received», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
+     "back": "So «Adam received», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», namely His word: «Our Lord, we have wronged ourselves», that verse; then he acknowledged his sin and asked Allah for forgiveness"
     },
     {
      "id": "name-22.deep.5",
@@ -13547,8 +13597,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
+     "tr": "Firman-Nya: «sungguh, Aku Maha Pengampun», yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "sungguh, Aku Maha Pengampun",
+       "source": "quran:20:82",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian",
@@ -13559,14 +13616,15 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "And indeed I am Most Forgiving, that is: abundant in forgiveness and mercy, for whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteous deeds of the heart and body and words of the tongue",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «indeed, I am Most Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "back": "His words: «indeed, I am Most Forgiving», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity, and believes «Allah, His angels, His books, His messengers, and the Last Day», and does righteous deeds of the heart and the body and the sayings of the tongue",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: NOT_QUOTE (16:97’s «من» is «whoever»)"
+      "fixed": false,
+      "note": "item: «وإني لغفار» (20:82, FORCE) is the translator's own words between « » after the colon frame («His words:»), the shortest span that says the run, and our gloss stays in the third person; 4:136 as reviewed before"
      }
     },
     {
@@ -13614,16 +13672,30 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan",
-      "quotes": [],
-      "back": "And surely I am Most Forgiving, that is: abundant in forgiveness and mercy, to whoever repents of disbelief, innovation and wickedness"
+      "tr": "Firman-Nya: «sungguh, Aku Maha Pengampun», yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "sungguh, Aku Maha Pengampun",
+        "source": "quran:20:82",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ],
+      "back": "His words: «indeed, I am Most Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Al-Ghaffār is abundant in forgiveness «for whoever repents, believes and does good, then remains on guidance»."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Al-Ghaffār is abundant in forgiveness «for whoever repents, believes and does good, then remains on guidance».",
+     "back": "Al-Ghaffār's forgiveness is abundant «for whoever repents, believes and does good, then stays in guidance». (basis: His words: «indeed, I am Most Forgiving», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity)",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وإني لغفار» (20:82, FORCE) between « » after the colon frame, the same span as 50.meaning.0, our gloss in the third person; the plain sentence as reviewed before"
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -20658,8 +20730,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "dan Kamilah Pewaris, seperti firman-Nya: «Sesungguhnya Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan.»",
+     "tr": "Firman-Nya: «dan Kami (pulalah) yang mewarisi», seperti dalam firman-Nya: «Sesungguhnya Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "dan Kami (pulalah) yang mewarisi",
+       "source": "quran:15:23",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "Sesungguhnya Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan.",
@@ -20669,18 +20748,19 @@
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "and We are the Inheritors, as in His saying: «Indeed it is We who inherit the earth and all that is on it, and to Us alone they will be returned.»",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: 19:40 in the text the app shows (QuranEnc, Ministry 1.0.1) | footnote (decision 164 (ج)): item 19:40 [503] (inside the span): an explanation that agrees with the span, after all the world perishes, Allah alone remains",
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE) is the translator's own words between « » after the colon frame, the shortest span that says it; «كقوله» and 19:40 as before",
       "footnotes": [
        "19:40 [503]"
       ]
-     }
+     },
+     "translatorBack": "His words: «and We are the ones who inherit», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "back": "His words: «and We (too) are the ones who inherit», as in His saying: «Indeed it is We who inherit the earth and all that is on it, and to Us alone they are returned.»"
     },
     {
      "id": "name-77.meaning.1",
@@ -23177,14 +23257,33 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
-     "tr": "Rabb semesta alam: Ar-Rabb adalah Dzat yang mendidik seluruh alam, yaitu selain Allah, dengan menciptakan mereka, menyiapkan bagi mereka perangkat, dan melimpahkan nikmat-nikmat yang besar kepada mereka",
-     "quotes": [],
+     "tr": "«Tuhan seluruh alam»: Ar-Rabb adalah Dzat yang mendidik seluruh alam, yaitu selain Allah, dengan menciptakan mereka, menyiapkan bagi mereka perangkat, dan melimpahkan nikmat-nikmat yang besar kepada mereka",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Tuhan seluruh alam",
+       "source": "quran:1:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Lord of the worlds: Ar-Rabb is the Being who nurtures all the worlds, that is, all other than Allah, by creating them, preparing faculties for them, and bestowing great blessings on them"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "back": "«Lord of the whole universe»: Ar-Rabb is the Being who nurtures all the worlds, that is, all other than Allah, by creating them, preparing faculties for them, and bestowing great blessings on them",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 168 as ruled in the Opus review of force5: «رب العالمين» is 1:2's words that as-Saʿdī sets as the lemma of his tafsir, outside his sentence (FORCE, ctx «رب العالمين الرب»); our «Rabb semesta alam» becomes the language's human text of 1:2, verbatim, the shortest span that says the two words; the rest of the item as reviewed before"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim in the language's human text of 1:2 and the whole of its phrase for «رب العالمين»; our words are faithful to the Arabic (nurtures/educates all the worlds = all besides Allah, by creating them, preparing the means, bestowing great blessings), third person, nothing added, the run is not translated by us; back fair."
+     }
     },
     {
      "id": "name-86.easy.0",
@@ -25717,14 +25816,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "Dia Witr, yaitu: Allah itu esa, tidak ada sekutu bagi-Nya, dan Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
-     "quotes": [],
+     "tr": "«Allah itu ganjil», yaitu: Allah itu esa, tidak ada sekutu bagi-Nya; Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah itu ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience"
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«Allah is odd (single)», that is: Allah is one, He has no partner; He «likes what is odd», meaning: He gives it preference in deeds and many acts of obedience",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -25784,24 +25906,47 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Dia mencintai bilangan ganjil dalam banyak amal dan ketaatan.",
-     "quotes": [],
+     "tr": "Dan Dia «menyukai yang ganjil» dalam banyak amal dan ketaatan.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
-      "quotes": [],
-      "back": "He loves the odd number, meaning: He prefers it in deeds and many acts of obedience"
+      "tr": "Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "menyukai yang ganjil",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And He loves the odd number in many deeds and acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And He «likes what is odd» in many deeds and acts of obedience. (basis: He «likes what is odd», meaning: He gives it preference in deeds and many acts of obedience)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

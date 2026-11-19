@@ -73,15 +73,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "আল্লাহ, আস-সামাদ, অর্থাৎ সব প্রয়োজনে যাঁর কাছে যাওয়া হয়। ঊর্ধ্ব জগৎ ও নিম্ন জগতের অধিবাসীরা চরমভাবে তাঁর মুখাপেক্ষী; তারা তাঁর কাছে নিজেদের প্রয়োজন চায় এবং নিজেদের গুরুত্বপূর্ণ বিষয়ে তাঁর প্রতি আগ্রহ রাখে।",
-     "quotes": [],
-     "back": "Allah, As-Samad, that is: the One sought in all needs. The dwellers of the upper and the lower world are utterly in need of Him; they ask Him for their needs and turn to Him in longing in their weighty affairs.",
+     "tr": "«আল্লাহ অমুখাপেক্ষী», অর্থাৎ সব প্রয়োজনে যাঁর কাছে যাওয়া হয়। ঊর্ধ্ব জগৎ ও নিম্ন জগতের অধিবাসীরা চরমভাবে তাঁর মুখাপেক্ষী; তারা তাঁর কাছে নিজেদের প্রয়োজন চায় এবং নিজেদের গুরুত্বপূর্ণ বিষয়ে তাঁর প্রতি আগ্রহ রাখে।",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "আল্লাহ অমুখাপেক্ষী",
+       "source": "quran:112:2",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Allah, As-Samad, that is, the One to whom one goes in all needs. The people of the upper world and the lower world are utterly dependent on Him; they ask Him for their needs and turn to Him with longing in their important affairs."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Allah is free of need», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "back": "«Allah is free of need», that is, the One sought in all needs. The people of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in their important matters",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «الله الصمد» (112:2, FORCE) is the whole ayah, quoted whole from the language's human text, verbatim; the gloss after it in the third person"
+     }
     },
     {
      "id": "name-1.meaning.3",
@@ -1593,15 +1606,28 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
-     "tr": "তিনি ক্ষমাশীল, অর্থাৎ তাদের গোনাহের জন্য, এবং গুণগ্রাহী তাদের অল্প আমলের জন্য",
-     "quotes": [],
-     "back": "He is Forgiving, that is, of their sins, and Appreciative of their few deeds.",
+     "tr": "«নিশ্চয় তিনি ক্ষমাশীল», অর্থাৎ তাদের গোনাহের জন্য, এবং গুণগ্রাহী তাদের অল্প আমলের জন্য",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "নিশ্চয় তিনি ক্ষমাশীল",
+       "source": "quran:35:30",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "He is Forgiving, that is, of their sins, and Appreciative of their few deeds"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Indeed He is Forgiving», that is, of their sins, and Appreciative of the little they do",
+     "back": "«Surely He is forgiving», that is, of their sins, and appreciative of the little of their deeds",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إنه غفور» (35:30, FORCE, Ibn Kathir's lemma before «أي») is a verbatim span of the human text, the shortest that says the run (an adjacent rendering of «إنّ» may stand in it or not; it changes nothing said); «شكور» is the Name, ours"
+     }
     },
     {
      "id": "name-6.easy.0",
@@ -4038,15 +4064,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
-     "tr": "এক উপাস্য, অর্থাৎ তিনি তাঁর সত্তা, নাম, গুণ ও কর্মে একক ও অদ্বিতীয়; তাই তাঁর সত্তায় কোনো শরীক নেই, কোনো সমনামধারী নেই, কোনো সমকক্ষ নেই, কোনো সদৃশ নেই, কোনো তুল্য নেই, এবং তিনি ছাড়া কোনো স্রষ্টা বা পরিচালক নেই",
-     "quotes": [],
-     "back": "One God, that is: alone and unique in His Essence, names, attributes and acts; He has no partner in His Essence, no namesake, no peer, no like, no equal, and there is no creator and no manager besides Him.",
+     "tr": "«একইমাত্র উপাস্য», অর্থাৎ তিনি তাঁর সত্তা, নাম, গুণ ও কর্মে একক ও অদ্বিতীয়; তাই তাঁর সত্তায় কোনো শরীক নেই, কোনো সমনামধারী নেই, কোনো সমকক্ষ নেই, কোনো সদৃশ নেই, কোনো তুল্য নেই, এবং তিনি ছাড়া কোনো স্রষ্টা বা পরিচালক নেই",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "একইমাত্র উপাস্য",
+       "source": "quran:2:163",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "One god, that is: He is unique and alone in His essence, names, attributes and acts; so He has no partner in His essence, no namesake, no equal, no like, no match, and no creator or manager besides Him"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«one single object of worship», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "back": "«the one and only object of worship», that is: unique and alone in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or disposer other than Him",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إله واحد» (2:163, FORCE) is a verbatim span of the human text, the shortest that says the run; the gloss is ours in the third person"
+     }
     },
     {
      "id": "name-14.meaning.2",
@@ -6624,8 +6663,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "তখন আদম গ্রহণ করলেন, অর্থাৎ বুঝে নিলেন ও শিখে নিলেন, এবং আল্লাহ তাঁর অন্তরে ইলহাম করলেন «স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা», আর তা হলো তাঁর বাণী: «হে আমাদের পালনকর্তা আমরা নিজেদের প্রতি জুলম করেছি», আয়াতটি; ফলে তিনি নিজের গোনাহ স্বীকার করলেন এবং আল্লাহর কাছে ক্ষমা চাইলেন",
+     "tr": "তখন «হযরত আদম (আঃ) স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা শিখে নিলেন», অর্থাৎ বুঝে নিলেন ও শিখে নিলেন, এবং আল্লাহ তাঁর অন্তরে ইলহাম করলেন «স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা», আর তা হলো তাঁর বাণী: «হে আমাদের পালনকর্তা আমরা নিজেদের প্রতি জুলম করেছি», আয়াতটি; ফলে তিনি নিজের গোনাহ স্বীকার করলেন এবং আল্লাহর কাছে ক্ষমা চাইলেন",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "হযরত আদম (আঃ) স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা শিখে নিলেন",
+       "source": "quran:2:37",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "স্বীয় পালনকর্তার কাছ থেকে কয়েকটি কথা",
@@ -6641,13 +6687,18 @@
        "span": true
       }
      ],
-     "back": "Then Adam received, that is, grasped and learned, and Allah inspired in him «from his Lord some words», which are His saying: «Our Lord, we have wronged ourselves», the verse; so he admitted his sin and asked Allah for His forgiveness.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "So Adam received, that is, grasped and learned, and Allah inspired him with «some words from his Lord», which is His saying: «our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for forgiveness"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Adam learned some words from his Lord», that is: grasped and was taught, and Allah inspired him with «some words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
+     "back": "Then «Hazrat Adam (peace be on him) learned some words from his Lord», that is, he understood and learned, and Allah inspired in his heart «some words from his Lord», and that is his saying: «O our Lord, we have wronged ourselves», the verse; so he admitted his sin and asked Allah for forgiveness",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «فتلقى آدم» (2:37, FORCE) is a verbatim span; «من ربه كلمات» and 7:23 as before | 2:37's whole clause: Bengali puts the verb last, so the clause is the shortest span that says the run; nothing in it is ours"
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -13857,8 +13908,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "আর আমি অবশ্যই বহু ক্ষমাশীল, অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে এবং ঈমান আনে «আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর», আর অন্তর ও দেহের আমল এবং জিহ্বার কথার মধ্য থেকে নেক আমল করে",
+     "tr": "তাঁর বাণী: «আমি তার প্রতি অবশ্যই ক্ষমাশীল», অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে এবং ঈমান আনে «আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর», আর অন্তর ও দেহের আমল এবং জিহ্বার কথার মধ্য থেকে নেক আমল করে",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "আমি তার প্রতি অবশ্যই ক্ষমাশীল",
+       "source": "quran:20:82",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাব সমূহের উপর এবং রসূলগণের উপর ও কিয়ামতদিনের উপর",
@@ -13867,13 +13925,18 @@
        "span": true
       }
      ],
-     "back": "«And I am indeed Most Forgiving», that is: abundant in forgiveness and mercy, to whoever repents of disbelief, innovation and sin, believes «in Allah, His angels, His Books, His messengers and the Last Day», and does good deeds of the heart and the body and words of the tongue.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And I am most forgiving, that is: abundantly forgiving and merciful toward whoever repents of disbelief, innovation and wickedness and believes «in Allah, His angels, His books, the messengers and the Day of Resurrection», and does righteous deeds among the deeds of the heart and body and the words of the tongue"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «I am surely forgiving toward him», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "back": "His words: «I am surely forgiving toward him», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity, and believes «in Allah, in His angels, in His books and in the messengers and in the Day of Resurrection», and does righteous deeds of the heart and the body and the sayings of the tongue",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وإني لغفار» (20:82, FORCE) is the translator's own words between « » after the colon frame («His words:»), the shortest span that says the run, and our gloss stays in the third person; 4:136 as reviewed before"
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -13920,16 +13983,30 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-      "tr": "আর আমি অবশ্যই বহু ক্ষমাশীল, অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে",
-      "quotes": []
+      "tr": "তাঁর বাণী: «আমি তার প্রতি অবশ্যই ক্ষমাশীল», অর্থাৎ: প্রচুর ক্ষমাশীল ও দয়ালু তার প্রতি, যে কুফর, বিদআত ও পাপাচার থেকে তাওবা করে",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "আমি তার প্রতি অবশ্যই ক্ষমাশীল",
+        "source": "quran:20:82",
+        "translator": "Muhiuddin Khan",
+        "span": true
+       }
+      ],
+      "back": "His words: «I am surely forgiving toward him», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
-     "back": "Al-Ghaffar is abundant in forgiveness to him «who repents, believes, does good deeds, and then stays on guidance».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Al-Ghaffar is abundantly forgiving toward the one «who repents, believes and does righteous deeds and then remains firm on the right path»."
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Al-Ghaffar is abundant in forgiveness to him «who repents, believes, does good deeds, and then stays on guidance».",
+     "back": "Al-Ghaffar is abundantly forgiving toward him «who repents, believes and does good deeds, then stays firm on the right path». (basis: His word: «I am surely forgiving toward him», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity)",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وإني لغفار» (20:82, FORCE) between « » after the colon frame, the same span as 50.meaning.0, our gloss in the third person; the plain sentence as reviewed before"
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -21229,8 +21306,15 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-     "tr": "আর আমিই ওয়ারিস, যেমন তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।»",
+     "tr": "তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী», যেমন তাঁর বাণী: «আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "আমিই চুড়ান্ত মালিকানার অধিকারী",
+       "source": "quran:15:23",
+       "translator": "Muhiuddin Khan",
+       "span": true
+      },
       {
        "kind": "human",
        "text": "আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।",
@@ -21238,13 +21322,18 @@
        "translator": "Muhiuddin Khan"
       }
      ],
-     "back": "«And We are the Inheritors», as His saying: «It is I who will inherit the earth and whoever is on it, and to Me they will be returned».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force5 translator (Claude Sonnet 5.5)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And I am the Inheritor, as in His saying: «I will be the ultimate owner of the earth and of all who are on it, and to Me they will return»"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «I am the ultimate owner», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "back": "His word: «I alone am the possessor of final ownership», as in His saying: «I alone will be the final owner of the earth and of those on it, and to Me alone they will be returned.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE) is the translator's own words between « » after the colon frame, the shortest span that says it; «كقوله» and 19:40 as before"
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -23782,15 +23871,34 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
-     "tr": "রব্বুল আলামীন: আর-রাব্ব হলেন তিনি, যিনি সমস্ত জগতের, অর্থাৎ আল্লাহ ছাড়া যা কিছু আছে তার, লালন-পালনকারী, তাদের সৃষ্টি করে, তাদের জন্য যন্ত্র ও উপকরণ প্রস্তুত করে এবং তাদের ওপর মহান নিয়ামত দান করে",
-     "quotes": [],
-     "back": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, all besides Allah, by creating them, preparing for them the means, and bestowing great blessings on them.",
+     "tr": "«সকল সৃষ্টি জগতের পালনকর্তা»: আর-রাব্ব হলেন তিনি, যিনি সমস্ত জগতের, অর্থাৎ আল্লাহ ছাড়া যা কিছু আছে তার, লালন-পালনকারী, তাদের সৃষ্টি করে, তাদের জন্য যন্ত্র ও উপকরণ প্রস্তুত করে এবং তাদের ওপর মহান নিয়ামত দান করে",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "সকল সৃষ্টি জগতের পালনকর্তা",
+       "source": "quran:1:2",
+       "translator": "Muhiuddin Khan"
+      }
+     ],
+     "back": "«the Sustainer of all the created worlds»: Ar-Rabb is the One who nurtures all the worlds, all besides Allah, by creating them, preparing for them the means, and bestowing great blessings on them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by creating them, preparing the faculties for them and bestowing great blessings upon them"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by creating them, preparing the faculties for them and bestowing great blessings upon them",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 168 as ruled in the Opus review of force5: «رب العالمين» is 1:2's words that as-Saʿdī sets as the lemma of his tafsir, outside his sentence (FORCE, ctx «رب العالمين الرب»); our «রব্বুল আলামীন» becomes the language's human text of 1:2, verbatim, the shortest span that says the two words; the rest of the item as reviewed before"
+     },
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span verbatim in the language's human text of 1:2 and the whole of its phrase for «رب العالمين»; our words are faithful to the Arabic (nurtures/educates all the worlds = all besides Allah, by creating them, preparing the means, bestowing great blessings), third person, nothing added, the run is not translated by us; back fair."
+     }
     },
     {
      "id": "name-86.easy.0",
@@ -26363,15 +26471,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "আর তিনি বিতর (বেজোড়), অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-     "quotes": [],
-     "back": "And He is Witr (single), that is: Allah is One, with no partner; He loves the witr (odd), that is: He prefers it in deeds and in many acts of obedience.",
+     "tr": "«তিনি নিজে বিজোড়», অর্থাৎ আল্লাহ এক, তাঁর কোনো শরীক নেই; «বিজোড়কে তিনি পছন্দ করেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "তিনি নিজে বিজোড়",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "বিজোড়কে তিনি পছন্দ করেন",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He is witr (odd, single), that is: Allah is one, with no partner; He loves witr, meaning He gives it preference in deeds and many acts of obedience"
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«He Himself is odd», that is, Allah is one, He has no partner; «the odd He likes», that is, He gives it precedence in deeds and in many acts of worship",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -26432,24 +26562,47 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "আর তিনি অনেক আমল ও ইবাদতে বিতর ভালোবাসেন।",
-     "quotes": [],
+     "tr": "আর অনেক আমল ও ইবাদতে «বিজোড়কে তিনি পছন্দ করেন»।",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "বিজোড়কে তিনি পছন্দ করেন",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "তিনি বিতর ভালোবাসেন, অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
-      "quotes": []
+      "tr": "«বিজোড়কে তিনি পছন্দ করেন», অর্থাৎ আমল ও অনেক ইবাদতে তাকে প্রাধান্য দেন",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "বিজোড়কে তিনি পছন্দ করেন",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
-     "back": "And He loves the odd in many deeds and acts of obedience.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5 (method 2)",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And in many deeds and acts of worship «the odd He likes». (basis: «The odd He likes», that is, He gives it precedence in deeds and in many acts of worship)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

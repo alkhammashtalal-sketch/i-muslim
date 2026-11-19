@@ -141,6 +141,44 @@ export const FORCE = [
   ['وسعت رحمته كل شيء', 'quran:7:156'],
   // the same review (59.deep.1): «أن كرسيه وسع السماوات والأرض» is 2:255's «وسع كرسيه السماوات والأرض», its subject before the verb
   ['كرسيه وسع السماوات والأرض', 'quran:2:255'],
+  // decision 166 (the German review, 95.meaning.0 and 95.easy.1): «وهو وتر يحب الوتر» closes the hadith of the Names (HadeethEnc
+  // 10416, Abu Hurayrah), the hadith whose explanation card 95 quotes («شرح الحديث 10416»; data/names.json maps the card to 10416
+  // by these words). Its scholar quotes the two clauses one by one, each with his gloss: «وهو وتر» أي: … «يحب الوتر» يعني: ….
+  // Each is two words, under RUN_MIN and HADITH_MIN, but a hadith's words are never translated by us, short or not (decisions
+  // 161 and 166, CLAUDE.md §1, §4), so both are forced, from 10416 (the Opus review of force4: 11271's «فإن الله وتر، يحب الوتر»
+  // is the witr-prayer hadith, another one, kept as ALSO for «يحب الوتر» alone). The ctxs fire where the scholar quotes and
+  // glosses each clause (95.meaning.0 and 95.easy.1's basis) and on the plain sentence of 95.easy.1, «ويحب الوتر في
+  // كثير من الأعمال والطاعات.»: it says the hadith's own verb and object of Allah again («يحب»), not the scholar's gloss
+  // («يفضله»), so it is the hadith's clause re-said with the gloss's scope after it (#114: no frame, no follow-up takes it out)
+  ['وهو وتر', 'hadith:10416', 'وهو وتر أي'],
+  ['يحب الوتر', 'hadith:10416', 'يحب الوتر يعني'],
+  ['يحب الوتر', 'hadith:10416', 'ويحب الوتر في كثير'],
+  // decision 168 (the scan of data/names-quoted.json for ayah wording under the finder's minimum that the scholar presents as an
+  // ayah): as-Saʿdī and Ibn Kathir open a tafsir with the ayah's own words, then «أي:» and their gloss. Two or three words are
+  // under RUN_MIN or CONTENT_MIN, but they are the ayah's words, and an ayah's words are never translated by us, short or not,
+  // nor said in the first person by us (CLAUDE.md §1, §4; decisions 114, 161, 166, 168). Each ctx fires the entry only where
+  // the scholar says the words and glosses them (or, 15:23, quotes the ayah that explains them), not where the same words are
+  // common speech elsewhere. The Names themselves (a list or a single Name lemma: «الجبار المتكبر», «القدوس السلام»,
+  // «الحي القيوم», «الرحمن الرحيم») stay names, written as the pronunciation column writes them (#114, first case); so does
+  // a Name the scholar builds into his own sentence with no gloss marker («وهو السميع لجميع الأصوات», «وهو العلي بذاته»: #114,
+  // third case)
+  // 20:82, card 50: «وإني لغفار» (Taha 82, the ayah speaks as «I»; 50.meaning.0 and the basis of 50.easy.0)
+  ['وإني لغفار', 'quran:20:82', 'وإني لغفار أي'],
+  // 15:23, card 77: «ونحن الوارثون» (al-Hijr 23, the ayah speaks as «We»; 77.meaning.0, followed by the scholar's «كقوله» ayah)
+  ['ونحن الوارثون', 'quran:15:23', 'ونحن الوارثون كقوله'],
+  // 112:2, card 1 (1.meaning.2): the whole ayah «الله الصمد», one content word
+  ['الله الصمد', 'quran:112:2', 'الله الصمد أي'],
+  // 35:30, card 6 (6.meaning.2, Ibn Kathir): «إنه غفور» of «إنه غفور شكور», cut where he glosses each Name
+  ['إنه غفور', 'quran:35:30', 'إنه غفور أي'],
+  // 2:163, card 14 (14.meaning.1): «إله واحد» of «وإلهكم إله واحد»
+  ['إله واحد', 'quran:2:163', 'إله واحد أي'],
+  // 2:37, card 22 (22.deep.3): «فتلقى آدم» of «فتلقى آدم من ربه كلمات», whose second half is already a run
+  ['فتلقى آدم', 'quran:2:37', 'فتلقى آدم أي'],
+  // 1:2, card 86 (86.meaning.2, the Opus review of force5): as-Saʿdī's «رب العالمين» heads his tafsir of al-Fatiha 2 and stands
+  // outside his sentence («الرب، هو المربي…» is whole without it), as «إله واحد أي:» does: the ayah's words as a lemma. It is
+  // not one of the Names (the card's Name is «الرب», the word his gloss opens with), so the Names exception does not reach it.
+  // The ctx leaves 31.deep.2's «اتصف بها رب العالمين», the scholar's own epithet inside his sentence
+  ['رب العالمين', 'quran:1:2', 'رب العالمين الرب'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
@@ -178,6 +216,11 @@ export const ALSO = new Map([
   ['ولا مانع لما أعطى', ['10924']],
   ['ولا معطي لما منعت', ['10924']],
   ['وحده لا شريك له', ['6203', '6112']],
+  // decision 166 (10.deep.3): the scholar's «لا إله إلا الله، وحده لا شريك له» is the whole of 3008's words and of every hadith
+  // below, whose human text in a language may translate it where 3008's does not (6203 first: the one decision 166 names)
+  ['لا إله إلا الله، وحده لا شريك له', ['6203', '6112', '3417', '5517', '6003', '6272', '6273', '10622', '10948', '65102', '65725']],
+  // decision 166: 10416's «يحب الوتر» (card 95) is also the close of 11271, «فإن الله وتر، يحب الوتر»
+  ['يحب الوتر', ['11271']],
   // the Urdu review (batch 3): HadeethEnc's Urdu of 3095 and 3504 keeps these words Arabic; 65101 translates «سمع الله لمن
   // حمده» and 6203 the hawqala, so Urdu quotes them in Urdu, not Arabic with the English beside (decision 135 (ب) is the
   // last resort, CLAUDE.md §1)

@@ -26,7 +26,15 @@
      "tr": "Und As-Samad ist Der, an den sich die gesamte Schöpfung in allen ihren Anliegen und Lagen wendet"
     },
     "meaning.2": {
-     "tr": "Allah, As-Samad, das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn"
+     "tr": "«Allah, der Überlegene», das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah, der Überlegene",
+       "source": "quran:112:2",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrima sagte, überliefert von Ibn Abbas: Gemeint ist Der, zu dem sich die Geschöpfe in ihren Anliegen und Fragen hinwenden"
@@ -410,7 +418,15 @@
      ]
     },
     "meaning.2": {
-     "tr": "Er ist allvergebend, das heißt: für ihre Sünden, und dankbar für das Wenige an ihren Werken"
+     "tr": "«Wahrlich, Er ist allvergebend», das heißt: für ihre Sünden, und dankbar für das Wenige an ihren Werken",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Wahrlich, Er ist allvergebend",
+       "source": "quran:35:30",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shakūr nimmt das Wenige an reinem Werk an und verzeiht viel Straucheln.",
@@ -520,7 +536,7 @@
      "tr": "Al-Jabbār, Al-Mutakabbir, das heißt: Der, dem allein die Übergewalt zukommt und dem allein das Hochsein gemäß Seiner Größe zukommt"
     },
     "deep.6": {
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
     },
     "deep.7": {
      "tr": "Zur Vollkommenheit ihres Schönstseins gehört, dass Er nur mit ihnen angerufen wird; deshalb sagte Er: «so ruft Ihn damit an». Das umfasst die Anrufung der Anbetung und die Anrufung der Bitte: In jedem Anliegen wird Er mit dem angerufen, was zu diesem Anliegen passt.",
@@ -780,17 +796,13 @@
      "tr": "Dann hob Er das Gebet besonders hervor, obwohl es in der Anbetung enthalten ist, wegen seines Vorzugs und seiner Würde und weil es die Dienerschaft des Herzens, der Zunge und der Glieder einschließt."
     },
     "deep.3": {
-     "tr": "Dies ist die erste Pflicht der Mündigen: zu wissen, dass «لا إله إلا الله، وحده لا شريك له»",
+     "tr": "Dies ist die erste Pflicht der Mündigen, nämlich zu wissen: «Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا إله إلا الله، وحده لا شريك له",
-       "source": "hadith:3008",
-       "en": {
-        "text": "There is no god but Allah, alone without any partner",
-        "source": "hadeethenc:3008",
-        "translator": "HadeethEnc"
-       }
+       "kind": "human",
+       "text": "Es gibt keinen anbetungswürdigen Gott außer Allah, Ihm allein, keinen Partner hat Er",
+       "source": "hadith:6203",
+       "translator": "HadeethEnc"
       }
      ]
     },
@@ -1051,7 +1063,15 @@
      "tr": "Und Al-Ilāh ist Der, der alle Eigenschaften der Vollkommenheit und die Beschreibungen der Majestät in Sich vereint; so sind in diesen Namen alle schönsten Namen eingegangen"
     },
     "meaning.1": {
-     "tr": "Ein einziger Gott, das heißt: Er ist einzig und alleinig in Seinem Wesen, Seinen Namen, Seinen Eigenschaften und Seinen Taten; Er hat keinen Teilhaber an Seinem Wesen, keinen Namensgleichen, keinen Ebenbürtigen, keinen Gleichen und keinen Entsprechenden, und es gibt keinen Schöpfer und keinen Lenker außer Ihm"
+     "tr": "«ein einziger Anbetungswürdiger», das heißt: Er ist einzig und alleinig in Seinem Wesen, Seinen Namen, Seinen Eigenschaften und Seinen Taten; Er hat keinen Teilhaber an Seinem Wesen, keinen Namensgleichen, keinen Ebenbürtigen, keinen Gleichen und keinen Entsprechenden, und es gibt keinen Schöpfer und keinen Lenker außer Ihm",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ein einziger Anbetungswürdiger",
+       "source": "quran:2:163",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Er, der Erhabene, teilt mit, dass Er allein die Göttlichkeit hat und dass Er keinen Teilhaber und keinen Gleichen hat"
@@ -1810,8 +1830,14 @@
      "tr": "Und das zweite: Seine Zuwendung zu Seinem Diener, indem Er seine Reue annimmt und erhört und die Sünden durch sie tilgt; denn die aufrichtige Reue löscht, was vor ihr war"
     },
     "deep.3": {
-     "tr": "Da empfing Adam, das heißt: er nahm es auf und lernte es, und Allah gab ihm ein: «von seinem Herrn Worte»; und das ist sein Wort: «Unser Herr, wir haben uns selbst Unrecht zugefügt», der Vers; so bekannte er seine Schuld und bat Allah um Seine Vergebung",
+     "tr": "«Da empfing Adam», das heißt: er nahm es auf und lernte es, und Allah gab ihm ein: «von seinem Herrn Worte»; und das ist sein Wort: «Unser Herr, wir haben uns selbst Unrecht zugefügt», der Vers; so bekannte er seine Schuld und bat Allah um Seine Vergebung",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Da empfing Adam",
+       "source": "quran:2:37",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      },
       {
        "kind": "human",
        "text": "von seinem Herrn Worte",
@@ -3723,8 +3749,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt und an «Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag» glaubt und Rechtschaffenes tut an Werken des Herzens und des Körpers und an Worten der Zunge",
+     "tr": "Sein Wort: «Und Ich bin wahrlich ein Allvergebender», das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt und an «Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag» glaubt und Rechtschaffenes tut an Werken des Herzens und des Körpers und an Worten der Zunge",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Und Ich bin wahrlich ein Allvergebender",
+       "source": "quran:20:82",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      },
       {
        "kind": "human",
        "text": "Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag",
@@ -3747,7 +3779,15 @@
       }
      ],
      "basis": {
-      "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt"
+      "tr": "Sein Wort: «Und Ich bin wahrlich ein Allvergebender», das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Und Ich bin wahrlich ein Allvergebender",
+        "source": "quran:20:82",
+        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -4645,7 +4685,7 @@
      "tr": "Al-Mutakabbir, erhaben über das Übel, den Mangel und die Fehler wegen Seiner Größe und Seiner Hoheit"
     },
     "meaning.1": {
-     "tr": "Al-Mutakabbir: Der, dem die Erhabenheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
+     "tr": "Al-Mutakabbir: Der, dem die Hoheit und die Größe gehören, der über alle Mängel, Unrecht und Ungerechtigkeit erhaben ist."
     },
     "meaning.2": {
      "tr": "Al-Jabbār, Al-Mutakabbir, das heißt: Der, dem allein die Übergewalt zukommt und dem allein das Hochsein gemäß Seiner Größe zukommt"
@@ -5672,11 +5712,17 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "und: Wir sind die Erben – wie Sein Wort: «Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht»",
+     "tr": "Sein Wort: «und Wir sind die (alles) Erbenden» – wie Sein Wort: «Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht.»",
      "quotes": [
       {
        "kind": "human",
-       "text": "Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht",
+       "text": "und Wir sind die (alles) Erbenden",
+       "source": "quran:15:23",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      },
+      {
+       "kind": "human",
+       "text": "Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht.",
        "source": "quran:19:40",
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
       }
@@ -6372,7 +6418,15 @@
      "tr": "Spezieller als dies ist Seine Erziehung Seiner Auserwählten, indem Er ihre Herzen, ihre Seelen und ihren Charakter in Ordnung bringt; und deshalb rufen sie Ihn so oft mit diesem erhabenen Namen an, weil sie von Ihm diese besondere Erziehung erbitten"
     },
     "meaning.2": {
-     "tr": "Herr der Welten: Ar-Rabb ist der, der alle Welten – das ist alles außer Allah – heranzieht, indem Er sie erschaffen, ihnen die Werkzeuge bereitet und sie mit großen Wohltaten begnadet hat"
+     "tr": "Zu «dem Herrn der Welten(bewohner)»: Ar-Rabb ist der, der alle Welten – das ist alles außer Allah – heranzieht, indem Er sie erschaffen, ihnen die Werkzeuge bereitet und sie mit großen Wohltaten begnadet hat",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "dem Herrn der Welten(bewohner)",
+       "source": "quran:1:2",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb zieht Seine Diener durch Seine Lenkung und Seine Gaben heran.",
@@ -7077,7 +7131,29 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Er ist Witr, das heißt: Allah ist einer, ohne Teilhaber. Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
+     "tr": "«وهو وتر», das heißt: Allah ist einer, ohne Teilhaber. Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "وهو وتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He is One",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      },
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -7089,9 +7165,33 @@
      }
     },
     "easy.1": {
-     "tr": "Und Er liebt das Ungerade bei vielen Taten und Gehorsamswerken.",
+     "tr": "Und Er «يحب الوتر» bei vielen Taten und Gehorsamswerken.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "يحب الوتر",
+       "source": "hadith:10416",
+       "en": {
+        "text": "He loves odd numbers",
+        "source": "hadeethenc:10416",
+        "translator": "HadeethEnc"
+       }
+      }
+     ],
      "basis": {
-      "tr": "Er liebt das Ungerade, das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken"
+      "tr": "Er «يحب الوتر», das heißt: Er bevorzugt es bei den Taten und vielen Gehorsamswerken",
+      "quotes": [
+       {
+        "kind": "arabic",
+        "text": "يحب الوتر",
+        "source": "hadith:10416",
+        "en": {
+         "text": "He loves odd numbers",
+         "source": "hadeethenc:10416",
+         "translator": "HadeethEnc"
+        }
+       }
+      ]
      }
     },
     "easy.2": {
