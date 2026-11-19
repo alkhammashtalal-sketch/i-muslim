@@ -10,7 +10,9 @@
 //                                                                  "b": [English back-translation, one per sentence],
 //                                                                  "x": { "<term key>": "why the term is not rendered" },
 //                                                                  "h": [a hadith kept in Arabic: { kind, ar, source,
-//                                                                  hadith, url }] (decisions-1.3 #31) } }
+//                                                                  hadith, url }] (decisions-1.3 #31),
+//                                                                  "he": [{ run, reason }] ordinary Arabic that a hadith also has,
+//                                                                  named so the hadith-wording scan (decision 154) lets it pass } }
 //   node scripts/translate/muyassar-m2.mjs status
 //
 // `add` takes the Arabic from data/processed/quran.jsonl itself (byte for byte, by id), builds each row and checks it
@@ -90,6 +92,7 @@ export function buildRow(id, ar, entry, gl) {
     ...(entry.q?.length ? { humanQuotes: entry.q } : {}),
     ...(hq.length ? { hadithQuotes: hq } : {}),
     ...(entry.partialQuotes?.length ? { partialQuotes: entry.partialQuotes } : {}),
+    ...(entry.he?.length ? { hadithExceptions: entry.he } : {}),
     mark: 'machine',
     label: 'ترجمة آلية',
     status: 'draft',
