@@ -197,6 +197,16 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     expect((await u('Ikrimah said, on the authority of Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/Ibn Abbas/)
   })
 
+  it('a person of the glossary right after «و», «ف» or «ب» is still checked (decision 166: «وابن عباس»)', async () => {
+    const c = card(1)
+    const u = (ar: string, tr: string) => unitFaults('en', 'x', { ar, tr, quotes: [] }, c)
+    for (const pre of ['و', 'ف', 'ب']) {
+      const ar = `قال عكرمة، ${pre}ابن عباس: يعني الذي يصمد الخلائق إليه`
+      expect((await u(ar, 'Ikrimah said, and Ibn ʿAbbās: it means the One turned to.')).join()).toMatch(/the person «ابن عباس» is not written «Ibn Abbas»/)
+    }
+    expect((await u('قال عكرمة، وابن عباس: يعني الذي يصمد الخلائق إليه', 'Ikrimah said, and Ibn Abbas: it means the One turned to.')).join()).not.toMatch(/the person/)
+  })
+
   it('a person name that is also an ordinary word does not fire where the word is the common noun (decision 157: «عطاء» is Ata, but «من عطاء أو منع» is giving)', async () => {
     const c = card(99)
     const common = 'وما قدره الله من عطاء أو منع لا راد له'

@@ -15042,18 +15042,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Qatadah dedi ki: yani Mübârek",
+     "tr": "Al-Quddūs: Vehb b. Münebbih dedi ki: yani Tâhir. Mujahid ve Katâde dedi ki: yani Mübârek",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Al-Quddūs: Wahb ibn Munabbih said: that is, the Pure. Mujahid and Qatadah said: that is, the Blessed",
+     "back": "Al-Quddūs: Wahb ibn Munabbih said: that is, the Pure. Mujahid and Katâde said: that is, the Blessed",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: Mujahid and Qatadah as the tr glossary writes them"
+      "note": "item: Mujahid and Katâde as the tr glossary writes them"
      }
     },
     {
@@ -19006,18 +19006,18 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
-     "tr": "İbn Abbâs, Atâ, Atiyye, Qatadah ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit",
+     "tr": "İbn Abbâs, Atâ, Atiyye, Katâde ve Matar el-Verrâk dedi ki: mukît yani: koruyucu. Mujahid ise dedi ki: şahit",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqit means: guardian. And Mujahid said: witness",
+     "back": "Ibn Abbas, Ata, Atiyyah, Katâde and Matar al-Warraq said: muqit means: guardian. And Mujahid said: witness",
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: İbn Abbâs, Qatadah, Mujahid as the tr glossary writes them"
+      "note": "item: İbn Abbâs, Katâde, Mujahid as the tr glossary writes them"
      }
     },
     {
@@ -25866,14 +25866,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "O Vitr'dir, yani: Allah birdir, ortağı yoktur ve tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder",
-     "quotes": [],
+     "tr": "O Vitr'dir, yani: Allah birdir, ortağı yoktur ve «vitri sever»; yani onu amellerde ve birçok itaatte tercih eder",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "vitri sever",
+       "source": "hadith:11271",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "back": "He is Witr, that is: Allah is one, with no partner; He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is Witr, that is: Allah is one, He has no partner, and He loves the odd number; that is, He prefers it in deeds and many acts of obedience"
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.meaning.1",
@@ -25941,16 +25948,22 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "Tek sayıyı sever; yani onu amellerde ve birçok itaatte tercih eder",
-      "quotes": [],
-      "back": "He loves the odd number; that is, He prefers it in deeds and many acts of obedience"
+      "tr": "«vitri sever»; yani onu amellerde ve birçok itaatte tercih eder",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "vitri sever",
+        "source": "hadith:11271",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
+     "back": "And He loves the odd number in many deeds and acts of obedience. (basis: He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And He loves the odd number in many deeds and acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.easy.2",

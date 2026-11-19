@@ -27417,15 +27417,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "وہ وتر ہے، یعنی: اللہ ایک ہے، اس کا کوئی شریک نہیں، وہ طاق کو پسند کرتا ہے، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
-     "quotes": [],
+     "tr": "وہ وتر ہے، یعنی: اللہ ایک ہے، اس کا کوئی شریک نہیں، وہ «وتر کو پسند فرماتا ہے»، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "وتر کو پسند فرماتا ہے",
+       "source": "hadith:11271",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "back": "He is Witr, that is: Allah is one, with no partner; He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience",
-     "back": "He is Witr, that is: Allah is One, with no partner; He loves the odd, that is: He prefers it in deeds and in many acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.meaning.1",
@@ -27494,16 +27500,22 @@
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "وہ طاق کو پسند کرتا ہے، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
-      "quotes": []
+      "tr": "«وتر کو پسند فرماتا ہے»، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "وتر کو پسند فرماتا ہے",
+        "source": "hadith:11271",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
+     "back": "And He loves the odd in many deeds and acts of obedience. (basis: He «loves what is Witr (single, odd)» (HadeethEnc 11271 in the language), meaning: He prefers it in deeds and many acts of obedience.)",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience.",
-     "back": "And He loves the odd in many deeds and acts of obedience."
+     "translator": "force4 translator (Claude Sonnet 5.5), pending the Opus review",
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-95.easy.2",
