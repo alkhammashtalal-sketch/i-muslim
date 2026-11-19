@@ -285,8 +285,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -343,7 +344,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya57.html",
-     "tr": "Dia saksi dan penjaga atas ucapan dan perbuatan hamba-hamba-Nya dan akan membalas mereka atasnya, kebaikan dengan kebaikan, keburukan dengan keburukan; seperti dalam ayat: «Sesungguhnya Tuhanku Maha Pemelihara segala sesuatu»",
+     "tr": "«Sesungguhnya Tuhanku Maha Pemelihara segala sesuatu» yaitu: Dia saksi dan penjaga atas ucapan dan perbuatan hamba-hamba-Nya dan akan membalas mereka atasnya, kebaikan dengan kebaikan, keburukan dengan keburukan",
      "quotes": [
       {
        "kind": "human",
@@ -356,8 +357,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed my Lord is the Preserver of all things» that is: He is witness and keeper over the words and deeds of His servants and will repay them for them, good with good, evil with evil",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the quote first; «seperti dalam ayat» removed"
+     }
     },
     {
      "id": "name-2.easy.0",
@@ -579,8 +586,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -631,8 +639,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Subtlety as His attribute means: the One who reaches what is in the hearts and the secrets, who brings His servants, especially the believers, to what is good for them «in ways they do not know», and without their reckoning."
     },
     {
      "id": "name-3.easy.0",
@@ -698,13 +707,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One who brings His servants, especially the believers, to what is good for them «in ways they do not know», and without their reckoning."
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And He brings good to His servants «from a direction they do not realize»."
     },
     {
      "id": "name-3.easy.2",
@@ -820,8 +831,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He acknowledged this blessing and said: «Indeed my Lord is Most Subtle toward what He wills. Indeed He is the All-Knowing, the All-Wise»"
     },
     {
      "id": "name-3.deep.5",
@@ -865,8 +877,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -1173,8 +1186,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -1336,8 +1350,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that Allah the Exalted informed about His noble Self that He is the creator of the whole world, upper and lower, and that «He is the Guardian of all things»"
     },
     {
      "id": "name-5.deep.2",
@@ -1381,8 +1396,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "His informing that «He is the Guardian of all things» shows that His knowledge encompasses all things, His power to manage them is perfect, His management is perfect, and His wisdom by which He puts everything in its place is perfect"
     },
     {
      "id": "name-5.deep.4",
@@ -1407,8 +1423,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Whoever finds something heavy, let him say: «Sufficient for us is Allah (as helper), and He is the best protector»."
     },
     {
      "id": "name-5.deep.5",
@@ -1481,8 +1498,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -1533,8 +1551,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah is Most Forgiving, Most Appreciative»: He forgave their bad deeds and accepted from them their few good deeds."
     },
     {
      "id": "name-6.meaning.2",
@@ -1565,7 +1584,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas dan, seperti dalam ayat, «banyak (pula) yang dibiarkannya», yaitu dari kekeliruan.",
+     "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan «banyak (pula) yang dibiarkannya» dari kekeliruan.",
      "quotes": [
       {
        "kind": "human",
@@ -1582,13 +1601,20 @@
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
       "tr": "Dialah yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan",
-      "quotes": []
+      "quotes": [],
+      "back": "He is the One who values a small deed that is sincere, pure and beneficial, and pardons many slips"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ash-Shakūr accepts a small sincere deed, and «much (too) He lets pass» of the slips.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-6.easy.1",
@@ -1625,13 +1651,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«We will surely not waste the reward of those who do good deeds», rather He multiplies it manifold, without count or limit"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«We will surely not waste the reward of those who do good deeds», rather He multiplies it many times over."
     },
     {
      "id": "name-6.easy.2",
@@ -1780,8 +1808,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -2071,8 +2100,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -2142,8 +2172,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed He is the Most Forgiving, Most Merciful» that is: forgiveness and mercy are His attributes, two attributes attached to His Self, never apart from His Self"
     },
     {
      "id": "name-8.easy.0",
@@ -2192,7 +2223,7 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura39-aya53.html",
-      "tr": "«Janganlah kamu berputus asa dari rahmat Allah» yaitu: janganlah kalian berputus asa darinya, dan ingatlah: «janganlah kamu jatuhkan (diri sendiri) ke dalam kebinasaan dengan tangan sendiri»",
+      "tr": "«Janganlah kamu berputus asa dari rahmat Allah» yaitu: janganlah kalian berputus asa darinya, dan «janganlah kamu jatuhkan (diri sendiri) ke dalam kebinasaan dengan tangan sendiri»",
       "quotes": [
        {
         "kind": "human",
@@ -2208,13 +2239,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«Do not despair of the mercy of Allah» that is: do not despair of it, and «do not cast (yourselves) into destruction with your own hands»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So let no one despair of Allah's mercy, however many his sins.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: our «dan ingatlah:» removed"
+     }
     },
     {
      "id": "name-8.easy.2",
@@ -2268,8 +2306,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "This noble verse is a call to all sinners, disbelievers and others, to repent and return, and an announcement that «Allah forgives all sins» for whoever repents of them and leaves them"
     },
     {
      "id": "name-8.deep.2",
@@ -2351,8 +2390,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "But know your Lord by His names that point to His generosity and munificence, and know that «Allah forgives all sins»"
     },
     {
      "id": "name-8.deep.7",
@@ -2401,8 +2441,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -2453,8 +2494,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "A general nearness to everyone through His knowledge, awareness, watching, witnessing and encompassing, and He is nearer to man «than his jugular vein»."
     },
     {
      "id": "name-9.meaning.2",
@@ -2585,8 +2627,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed my Lord is very near (in His mercy) and responsive (to His servant’s prayer)» that is: near to the one who calls upon Him, whether a prayer of asking or of worship; He answers him by giving him what he asks and accepting his worship"
     },
     {
      "id": "name-9.deep.2",
@@ -2617,12 +2660,12 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
-     "tr": "Maka mohonlah ampun kepada-Nya atas apa yang terjadi dari kalian, berupa kekafiran, kesyirikan dan maksiat, dan tinggalkanlah, «bertobat kepada-Nya» yaitu: kembalilah kepada-Nya dengan tobat yang tulus dan inabah",
+     "tr": "Maka mohonlah ampun kepada-Nya atas apa yang terjadi dari kalian, berupa kekafiran, kesyirikan dan maksiat, dan tinggalkanlah, «kemudian bertobatlah kepada-Nya» yaitu: kembalilah kepada-Nya dengan tobat yang tulus dan inabah",
      "quotes": [
       {
        "kind": "human",
-       "text": "bertobat kepada-Nya",
-       "source": "quran:11:3",
+       "text": "kemudian bertobatlah kepada-Nya",
+       "source": "quran:11:61",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
       }
@@ -2630,8 +2673,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So ask forgiveness of Him for what came from you of disbelief, polytheism and sins, and leave them, «then repent to Him» that is: return to Him with sincere repentance and turning",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the run is 11:61 (FORCE)"
+     }
     },
     {
      "id": "name-9.deep.4",
@@ -2663,8 +2712,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed my Lord is very near (in His mercy) and responsive (to His servant’s prayer)», as the Exalted said: «And when My servants ask you (Muhammad) about Me, indeed I am near. I answer the request of the one who prays when he prays to Me»"
     },
     {
      "id": "name-9.deep.5",
@@ -2689,8 +2739,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -2760,8 +2811,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed I am Allah; there is no god but Me» that is: Allah, who deserves divinity and is described by it, because He is perfect in His names and attributes and unique in His acts"
     },
     {
      "id": "name-10.easy.0",
@@ -2836,7 +2888,7 @@
       {
        "kind": "human",
        "text": "mendatangkan manfaat maupun menolak mudarat",
-       "source": "quran:7:188",
+       "source": "quran:13:16",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
       }
@@ -2848,13 +2900,20 @@
       "ref": "ص165",
       "url": "https://shamela.ws/book/10090/20#p1",
       "tr": "Apabila telah tertanam pada dirinya bahwa Allah semata yang disembah, maka wajib baginya menggantungkan cinta, takut dan harapnya kepada Rabbnya",
-      "quotes": []
+      "quotes": [],
+      "back": "When it is settled in him that Allah alone is the One worshipped, it becomes obligatory for him to attach his love, fear and hope to his Lord"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And no one other than Him has power «to bring benefit or to ward off harm», so love, fear and hope are tied to Him alone.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the run is 13:16, not 7:188"
+     }
     },
     {
      "id": "name-10.deep.1",
@@ -2967,8 +3026,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -3006,7 +3066,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya1.html",
-     "tr": "«Dialah Allah, Yang Maha Esa» yaitu: keesaan terbatas pada-Nya, maka Dialah Al-Ahad, tunggal dalam kesempurnaan, yang «yang mempunyai nama-nama yang terbaik», dan sifat-sifat yang sempurna lagi tertinggi serta perbuatan-perbuatan yang suci, yang tidak ada bagi-Nya yang setara dan serupa.",
+     "tr": "«Dialah Allah, Yang Maha Esa» yaitu: keesaan terbatas pada-Nya, maka Dialah Al-Ahad, tunggal dalam kesempurnaan, «yang mempunyai nama-nama yang terbaik», dan sifat-sifat yang sempurna lagi tertinggi serta perbuatan-perbuatan yang suci, yang tidak ada bagi-Nya yang setara dan serupa.",
      "quotes": [
       {
        "kind": "human",
@@ -3026,8 +3086,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is Allah, the One» that is: oneness is confined to Him, so He is Al-Ahad, unique in perfection, «who has the best names», and the perfect and highest attributes and holy acts, with none equal to or like Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the doubled «yang» removed"
+     }
     },
     {
      "id": "name-11.meaning.2",
@@ -3075,13 +3141,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "He is Al-Ahad, unique in perfection, «who has the best names», and the perfect and highest attributes and holy acts, with none equal to or like Him."
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Ahad is the Being alone in perfection; nothing is like Him and nothing is equal to Him."
     },
     {
      "id": "name-11.easy.1",
@@ -3240,8 +3308,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«who has the best names», and the perfect and highest attributes and the holy acts"
     },
     {
      "id": "name-11.deep.7",
@@ -3266,8 +3335,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -3538,8 +3608,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -3707,13 +3778,15 @@
         "source": "quran:96:5",
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
        }
-      ]
+      ],
+      "back": "«Read, and your Lord is the Most Noble.» «Who taught (man) by the pen.» «He taught man what he did not know.»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of His generosity is «He taught man what he did not know»."
     },
     {
      "id": "name-13.deep.1",
@@ -3814,8 +3887,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -4029,8 +4103,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "When it is known that «all favor that is on you (comes) from Allah», and that no one of creation benefits another"
     },
     {
      "id": "name-14.deep.5",
@@ -4055,8 +4130,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -4339,8 +4415,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -4385,18 +4462,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص169",
      "url": "https://shamela.ws/book/10090/26#p6",
-     "tr": "Al-Ākhir menunjukkan bahwa Dia adalah tujuan akhir, dan As-Samad yang dituju oleh makhluk dengan kesiapan, harapan, ketakutan dan seluruh kebutuhan mereka.",
+     "tr": "Al-Ākhir menunjukkan bahwa Dia adalah tujuan akhir, dan As-Samad yang dituju oleh makhluk dengan peribadahan, harapan, ketakutan dan seluruh kebutuhan mereka.",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
      "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "the card's Arabic «بتأهلها» reads as a typo of «بتألهها» (their adoration); «kesiapan» translates the typo. Check the card's Arabic against the book, then translate"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «بتألهها»: see reviewNote"
+     },
+     "back": "Al-Ākhir shows that He is the final goal, and As-Samad to whom creatures turn with their worship, longing, fear and all their needs.",
+     "reviewNote": "Card 16, «بتأهلها»: the source reads so (shamela 10090, p. 169: «والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات بتأهلها، ورغبتها، ورهبتها، وجميع مطالبها.»), so the Arabic stays as printed. «تأهّل» (becoming fit, qualified) gives no sound sense with «تصمد إليه» (they turn to Him through their becoming qualified); the words beside it, their longing, their fear and all their needs, are the heart’s turnings to Him, of which «تألّه» (devotion in worship) is the first. The two differ by the order of ه and ل, a common slip. So the translation renders the evident reading «بتألهها», their worship, and adds nothing the sentence does not carry. Opus review of batch 2, 19 Nov."
     },
     {
      "id": "name-16.meaning.2",
@@ -4463,13 +4542,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "and there remains forever «Allah, the Living, who does not die»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Ākhir: «there is nothing after You». He remains, and everything perishes."
     },
     {
      "id": "name-16.easy.1",
@@ -4489,19 +4570,22 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص169",
       "url": "https://shamela.ws/book/10090/26#p6",
-      "tr": "Al-Ākhir menunjukkan bahwa Dia adalah tujuan akhir, dan As-Samad yang dituju oleh makhluk dengan kesiapan, harapan, ketakutan dan seluruh kebutuhan mereka.",
-      "quotes": []
+      "tr": "Al-Ākhir menunjukkan bahwa Dia adalah tujuan akhir, dan As-Samad yang dituju oleh makhluk dengan peribadahan, harapan, ketakutan dan seluruh kebutuhan mereka.",
+      "quotes": [],
+      "back": "Al-Ākhir shows that He is the final goal, and As-Samad to whom creatures turn with their worship, longing, fear and all their needs."
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null,
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
      "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: the card's Arabic «بتأهلها» reads as a typo of «بتألهها» (their adoration); «kesiapan» translates the typo. Check the card's Arabic against the book, then translate"
-     }
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «بتألهها»: see reviewNote"
+     },
+     "back": "He is the goal toward which creatures turn with their hope, fear and all their needs.",
+     "reviewNote": "Card 16, «بتأهلها»: the source reads so (shamela 10090, p. 169: «والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات بتأهلها، ورغبتها، ورهبتها، وجميع مطالبها.»), so the Arabic stays as printed. «تأهّل» (becoming fit, qualified) gives no sound sense with «تصمد إليه» (they turn to Him through their becoming qualified); the words beside it, their longing, their fear and all their needs, are the heart’s turnings to Him, of which «تألّه» (devotion in worship) is the first. The two differ by the order of ه and ل, a common slip. So the translation renders the evident reading «بتألهها», their worship, and adds nothing the sentence does not carry. Opus review of batch 2, 19 Nov."
     },
     {
      "id": "name-16.easy.2",
@@ -4574,8 +4658,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«who has majesty and honor» that is: the possessor of greatness, grandeur and glory, for whose sake He is magnified, glorified and honored"
     },
     {
      "id": "name-16.deep.5",
@@ -4681,8 +4766,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -4864,13 +4950,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «there is nothing like Him», in all attributes, so He is the Most High in His nearness, the Most Near in His height"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "There is no contradiction between His names Az-Zāhir and Al-Bātin: He is the Most High in His nearness, the Most Near in His highness."
     },
     {
      "id": "name-17.deep.2",
@@ -4944,7 +5032,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص168",
      "url": "https://shamela.ws/book/10090/24#p5",
-     "tr": "Maka Dialah yang tentang-Nya dikatakan: «yang bersemayam di atas Arasy», dan menguasai kerajaan, dan disifati dengan seluruh sifat keagungan, kebesaran, kemuliaan dan keindahan serta puncak kesempurnaan",
+     "tr": "Maka Dialah «yang bersemayam di atas Arasy», yang menguasai kerajaan, dan disifati dengan seluruh sifat keagungan, kebesaran, kemuliaan dan keindahan serta puncak kesempurnaan",
      "quotes": [
       {
        "kind": "human",
@@ -4957,8 +5045,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So He is «the One who rose over the Throne», who holds the dominion, and is described with all the attributes of greatness, grandeur, glory and beauty and the peak of perfection",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-17.deep.6",
@@ -5002,8 +5096,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «there is nothing like Him», in all attributes, so He is the Most High in His nearness, the Most Near in His height"
     },
     {
      "id": "name-17.deep.9",
@@ -5028,8 +5123,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -5098,17 +5194,17 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura57-aya3.html",
-     "tr": "dan Al-Bātin, yang tentang-Nya hadis berkata: «maka tidak sesuatupun yang tersembunyi bagi-Mu». «dan Dia Maha Mengetahui segala sesuatu»: ilmu-Nya telah meliputi yang lahir dan yang batin, rahasia dan yang tersembunyi, perkara yang terdahulu dan yang kemudian",
+     "tr": "dan Al-Bātin: «tidak sesuatupun yang tersembunyi bagi-Mu». «Dia Maha Mengetahui segala sesuatu»: ilmu-Nya telah meliputi yang lahir dan yang batin, rahasia dan yang tersembunyi, perkara yang terdahulu dan yang kemudian",
      "quotes": [
       {
        "kind": "human",
-       "text": "maka tidak sesuatupun yang tersembunyi bagi-Mu",
+       "text": "tidak sesuatupun yang tersembunyi bagi-Mu",
        "source": "hadith:6335",
        "translator": "HadeethEnc"
       },
       {
        "kind": "human",
-       "text": "dan Dia Maha Mengetahui segala sesuatu",
+       "text": "Dia Maha Mengetahui segala sesuatu",
        "source": "quran:57:3",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -5117,8 +5213,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "and Al-Bātin: «nothing is hidden from You». «He is All-Knowing of everything»: His knowledge has encompassed the outward and the inward, the secret and the hidden, earlier matters and later ones",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-18.easy.0",
@@ -5130,11 +5232,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Bātin adalah Dzat yang tentang-Nya dikatakan: «Bagi Allah tidak ada sesuatu pun yang tersembunyi di bumi dan di langit»: Dia mengetahui apa yang ada di dalam hati dan perkara-perkara yang tersembunyi beserta perinciannya.",
+     "tr": "Al-Bātin adalah Dzat yang bagi-Nya «tidak ada sesuatu pun yang tersembunyi»: Dia mengetahui apa yang ada di dalam hati dan perkara-perkara yang tersembunyi beserta perinciannya.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Bagi Allah tidak ada sesuatu pun yang tersembunyi di bumi dan di langit",
+       "text": "tidak ada sesuatu pun yang tersembunyi",
        "source": "quran:3:5",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -5147,13 +5249,20 @@
       "ref": "ص170",
       "url": "https://shamela.ws/book/10090/27#p2",
       "tr": "Al-Bātin menunjukkan bahwa Dia mengetahui rahasia, isi hati, yang terselubung dan tersembunyi, dan perincian halus segala sesuatu",
-      "quotes": []
+      "quotes": [],
+      "back": "Al-Bātin shows that He knows the secrets, the inner thoughts, the concealed and the hidden, and the fine details of all things"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Bātin is the One for whom «there is nothing hidden»: He knows what is in the hearts and hidden matters with their details.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-18.easy.1",
@@ -5182,13 +5291,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «there is nothing like Him», in all attributes, so He is the Most High in His nearness, the Most Near in His height"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Though Most High, He is near to His servants, so there is no contradiction between His name Az-Zāhir and His name Al-Bātin."
     },
     {
      "id": "name-18.deep.2",
@@ -5280,8 +5391,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -5343,7 +5455,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
-     "tr": "«Dialah Allah Yang Menciptakan» bagi seluruh makhluk, Al-Bāriʾ bagi yang diadakan, Pembentuk bagi yang dibentuk; nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
+     "tr": "«Dialah Allah Yang Menciptakan» bagi seluruh makhluk, Al-Bāriʾ bagi yang diadakan, Al-Musawwir bagi yang dibentuk; nama-nama ini berkaitan dengan penciptaan, pengaturan dan penentuan, dan semua itu hanya milik Allah, tidak ada yang menyekutui-Nya",
      "quotes": [
       {
        "kind": "human",
@@ -5356,8 +5468,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is Allah, the Creator» for all creatures, Al-Bāriʾ for what is brought into being, Al-Musawwir for what is shaped; these names relate to creation, management and decreeing, and all of that belongs to Allah alone, with none sharing it with Him",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: المصور written as pronounced"
+     }
     },
     {
      "id": "name-19.easy.0",
@@ -5507,8 +5625,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that «what is in the heavens and on earth» are all constantly in need of Him, glorifying Him with praise and asking Him for their needs, then He gives them of His bounty and generosity what His mercy and wisdom require"
     },
     {
      "id": "name-19.deep.4",
@@ -5533,8 +5652,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -5614,8 +5734,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is the Bestower of Goodness, the Most Merciful» So out of His goodness and mercy toward us, He gave us His pleasure and Paradise, and protected us from His anger and the Fire"
     },
     {
      "id": "name-20.easy.0",
@@ -5832,8 +5953,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -5903,8 +6025,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«There is nothing like Him» that is: none of His creation resembles or equals Him the Exalted, neither in His Self, His names, His attributes nor His acts"
     },
     {
      "id": "name-21.easy.0",
@@ -5991,13 +6114,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
       "tr": "tidak ada satu pun makhluk-Nya yang menyerupai atau menyamai Dia Ta'ala, baik dalam Dzat-Nya, nama-nama-Nya, sifat-sifat-Nya maupun perbuatan-Nya",
-      "quotes": []
+      "quotes": [],
+      "back": "none of His creatures resembles or equals Him, the Exalted, whether in His Self, His names, His attributes or His acts"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "His sight does not resemble the sight of creatures: «There is nothing like Him»."
     },
     {
      "id": "name-21.deep.1",
@@ -6103,8 +6228,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -6136,8 +6262,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "At-Tawwāb is the One who always accepts the repentance of the repentant and forgives the sins of those who return to Him, so everyone who repents «to Allah with the purest repentance», Allah accepts his repentance"
     },
     {
      "id": "name-22.meaning.1",
@@ -6162,8 +6289,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah is the Accepter of repentance» for whoever repents to Him and returns. His acceptance of repentance is of two kinds: first, granting success to repent; second, accepting repentance when its conditions are fulfilled"
     },
     {
      "id": "name-22.easy.0",
@@ -6192,13 +6320,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "So everyone who repents «to Allah with the purest repentance», Allah accepts his repentance"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "At-Tawwāb accepts the repentance of everyone who returns to Him sincerely, whatever his sin."
     },
     {
      "id": "name-22.easy.1",
@@ -6355,8 +6485,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So Adam received, that is, grasped and was taught, and Allah inspired him with «some words from his Lord», which is His saying: «Our Lord, we have wronged ourselves», the verse, then he acknowledged his sin and asked Allah for forgiveness"
     },
     {
      "id": "name-22.deep.5",
@@ -6368,20 +6499,19 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 65925",
      "url": "https://hadeethenc.com/ar/browse/hadith/65925",
-     "tr": "Dianjurkan memperbanyak istigfar, karena Nabi shallallahu 'alaihi wa sallam, meski pasti diampuni, beristigfar «في المجلس الواحد مائة مرة»",
-     "quotes": [
-      {
-       "kind": "arabic",
-       "text": "في المجلس الواحد مائة مرة",
-       "source": "hadith:65925"
-      }
-     ],
+     "tr": "Dianjurkan memperbanyak istigfar, karena Nabi shallallahu 'alaihi wa sallam, meski pasti diampuni, beristigfar seratus kali dalam satu majelis",
+     "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "It is recommended to seek forgiveness much, because the Prophet, peace and blessings be upon him, though certainly forgiven, sought forgiveness «في المجلس الواحد مائة مرة»"
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "It is recommended to seek forgiveness much, because the Prophet, peace and blessings be upon him, though certainly forgiven, sought forgiveness a hundred times in one sitting",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the adverbial (#114) translated: NOT_QUOTE"
+     }
     },
     {
      "id": "name-22.deep.6",
@@ -6406,8 +6536,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -6458,8 +6589,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«So Allah is the best Guardian and He is the Most Merciful of the merciful» that is: He knows my state, and I hope He will have mercy on me, so that He keeps him and returns him to me"
     },
     {
      "id": "name-23.easy.0",
@@ -6546,13 +6678,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "He has assigned over man noble guardian angels; «They guard him by the command of Allah», that is, they repel from him everything that harms him"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of His guarding of creation is that He made for man angels who repel from him what harms him."
     },
     {
      "id": "name-23.deep.1",
@@ -6577,8 +6711,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is the Most Merciful of the merciful» that is: He is the Most Merciful of the merciful toward me, and He will have mercy on my old age, my weakness and my longing for my son, and I hope Allah will return him to me and gather my family with him"
     },
     {
      "id": "name-23.deep.2",
@@ -6603,8 +6738,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He is the One who preserves «the heavens and the earth lest they vanish», and preserves creatures with His blessings"
     },
     {
      "id": "name-23.deep.3",
@@ -6648,8 +6784,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -6719,8 +6856,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah takes account of all things» so He records the deeds of the servants, good and bad, small and great, then repays them as His bounty, justice and praiseworthy judgment require"
     },
     {
      "id": "name-24.easy.0",
@@ -6807,13 +6945,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "More specifically than that, He is Al-Hasīb for those who rely on Him: «And whoever relies upon Allah, Allah will suffice (his needs)» that is, He suffices him in the affairs of his religion and his world"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Whoever relies on Allah, He suffices him in the affairs of his religion and his world."
     },
     {
      "id": "name-24.deep.1",
@@ -6857,8 +6997,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Then the Most High gave threat and warning about doing good and bad deeds with His saying: «Indeed Allah takes account of all things»"
     },
     {
      "id": "name-24.deep.3",
@@ -6912,8 +7053,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -6987,7 +7129,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "«Allah, Dialah yang hak» yaitu: Yang Tetap, yang tidak pernah dan tidak akan hilang, Al-Awwal, yang tentang-Nya: «maka tidak ada sesuatu pun yang mendahului-Mu», Al-Ākhir, yang tentang-Nya: «maka tidak ada sesuatu setelah-Mu», sempurna nama dan sifat-Nya, benar janji-Nya",
+     "tr": "«Allah, Dialah yang hak» yaitu: Yang Tetap, yang tidak pernah dan tidak akan hilang, Al-Awwal: «tidak ada sesuatu pun yang mendahului-Mu», Al-Ākhir: «tidak ada sesuatu setelah-Mu», sempurna nama dan sifat-Nya, benar janji-Nya",
      "quotes": [
       {
        "kind": "human",
@@ -6998,13 +7140,13 @@
       },
       {
        "kind": "human",
-       "text": "maka tidak ada sesuatu pun yang mendahului-Mu",
+       "text": "tidak ada sesuatu pun yang mendahului-Mu",
        "source": "hadith:6335",
        "translator": "HadeethEnc"
       },
       {
        "kind": "human",
-       "text": "maka tidak ada sesuatu setelah-Mu",
+       "text": "tidak ada sesuatu setelah-Mu",
        "source": "hadith:6335",
        "translator": "HadeethEnc"
       }
@@ -7012,8 +7154,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Allah, He is the Truth» that is: the Constant, who never ceased and never will cease, Al-Awwal: «there is nothing that precedes You», Al-Ākhir: «there is nothing after You», perfect in His names and attributes, true to His promise",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the hadith’s «maka» (فـ) left out of the span"
+     }
     },
     {
      "id": "name-25.easy.0",
@@ -7113,13 +7261,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Everything worshipped besides Him the Exalted is false, because it «cannot cause you harm nor (give) benefit»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And everything worshipped besides Him is false, because it «cannot cause you harm nor (give) benefit»."
     },
     {
      "id": "name-25.deep.1",
@@ -7163,8 +7313,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Your word is Al-Haqq: what You said is true, upright and just, «falsehood will not come to it from before nor from behind»"
     },
     {
      "id": "name-25.deep.3",
@@ -7208,8 +7359,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -7228,11 +7380,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura24-aya25.html",
-     "tr": "Dan pada saat berdiri yang agung itu mereka mengetahui, «mereka tahu bahwa Allah Mahabenar, Maha Menjelaskan», maka mereka mengetahui bahwa kebenaran yang nyata, Al-Mubīn, terbatas pada Allah Ta'ala.",
+     "tr": "Dan pada saat berdiri yang agung itu mereka mengetahui «bahwa Allah Mahabenar, Maha Menjelaskan», maka mereka mengetahui bahwa kebenaran yang nyata, Al-Mubīn, terbatas pada Allah Ta'ala.",
      "quotes": [
       {
        "kind": "human",
-       "text": "mereka tahu bahwa Allah Mahabenar, Maha Menjelaskan",
+       "text": "bahwa Allah Mahabenar, Maha Menjelaskan",
        "source": "quran:24:25",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -7241,8 +7393,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And at that great standing they know «that Allah is the Truth, the One who makes clear», so they know that the manifest truth, Al-Mubīn, is confined to Allah the Exalted.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «mereka mengetahui, mereka tahu» doubled: the span cut to the run (أن …)"
+     }
     },
     {
      "id": "name-26.meaning.1",
@@ -7267,8 +7425,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "On that day they know «that Allah is the Truth, the One who makes clear», who makes clear to them the reality of the punishment He used to promise them in the world"
     },
     {
      "id": "name-26.meaning.2",
@@ -7293,8 +7452,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«they know that Allah is the Truth, the One who makes clear» that is: His promise, His threat and His reckoning are justice with no injustice in it"
     },
     {
      "id": "name-26.easy.0",
@@ -7323,13 +7483,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«that Allah is the Truth, the One who makes clear», who makes clear to them the reality of the punishment He used to promise them in the world"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Mubīn is the evident truth; on the Day of Resurrection He shows people the reality of what He promised them."
     },
     {
      "id": "name-26.easy.1",
@@ -7479,8 +7641,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -7512,8 +7675,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Hakīm is the One who has the highest wisdom in His creation and command: «Who made beautiful everything He created»"
     },
     {
      "id": "name-27.meaning.1",
@@ -7778,8 +7942,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -7811,8 +7976,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Halīm is the One of perfect forbearance, whose forbearance covers the people of «disbelief, wickedness and disobedience», and who holds back His punishment from swiftly falling on the wrongdoers: He gives them respite to repent, and does not leave them if they persist"
     },
     {
      "id": "name-28.meaning.1",
@@ -8024,8 +8190,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -8182,8 +8349,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Everything that the servants have: «all favor that is on you (comes) from Allah», and none repels evils but He, so He deserves to be praised by them at every time, extolled, and thanked as many times as the seconds."
     },
     {
      "id": "name-29.deep.2",
@@ -8246,8 +8414,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -8398,13 +8567,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Part of the perfection of His life and self-sufficiency is that «He neither dozes nor sleeps», drowsiness being light sleepiness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Neither drowsiness nor sleep overtakes Him."
     },
     {
      "id": "name-30.deep.1",
@@ -8542,8 +8713,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -8776,8 +8948,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -8796,11 +8969,11 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص194",
      "url": "https://shamela.ws/book/10090/60#p4",
-     "tr": "Al-Khabīr, Al-ʿAlīm adalah Dzat yang ilmu-Nya meliputi yang lahir dan yang batin, yang rahasia dan yang terang-terangan, yang wajib, yang mustahil dan yang mungkin, alam atas dan alam bawah, masa lalu, sekarang dan yang akan datang, maka «tidak ada sesuatu pun yang tersembunyi di bumi dan di langit» dari segala sesuatu",
+     "tr": "Al-Khabīr, Al-ʿAlīm adalah Dzat yang ilmu-Nya meliputi yang lahir dan yang batin, yang rahasia dan yang terang-terangan, yang wajib, yang mustahil dan yang mungkin, alam atas dan alam bawah, masa lalu, sekarang dan yang akan datang, maka dari segala sesuatu, «Bagi Allah tidak ada sesuatu pun yang tersembunyi»",
      "quotes": [
       {
        "kind": "human",
-       "text": "tidak ada sesuatu pun yang tersembunyi di bumi dan di langit",
+       "text": "Bagi Allah tidak ada sesuatu pun yang tersembunyi",
        "source": "quran:3:5",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -8809,8 +8982,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Khabīr, Al-ʿAlīm is the One whose knowledge encompasses the outward and inward, the secret and the open, the necessary, the impossible and the possible, the upper and lower world, the past, present and future, so of all things, «for Allah nothing is hidden»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-32.meaning.1",
@@ -8835,8 +9014,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is the Most Subtle, the Most Thorough» the One whose knowledge and awareness are so fine that they reach secrets, inner thoughts and hidden things"
     },
     {
      "id": "name-32.easy.0",
@@ -8848,11 +9028,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Khabīr mengetahui yang tampak dan yang tersembunyi, masa lalu, sekarang dan yang akan datang, maka «tidak ada sesuatu pun yang tersembunyi di bumi dan di langit».",
+     "tr": "Al-Khabīr mengetahui yang tampak dan yang tersembunyi, masa lalu, sekarang dan yang akan datang, maka «Bagi Allah tidak ada sesuatu pun yang tersembunyi».",
      "quotes": [
       {
        "kind": "human",
-       "text": "tidak ada sesuatu pun yang tersembunyi di bumi dan di langit",
+       "text": "Bagi Allah tidak ada sesuatu pun yang tersembunyi",
        "source": "quran:3:5",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -8864,22 +9044,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص194",
       "url": "https://shamela.ws/book/10090/60#p4",
-      "tr": "dan masa lalu, sekarang dan yang akan datang, maka «tidak ada sesuatu pun yang tersembunyi di bumi dan di langit» dari segala sesuatu",
+      "tr": "dan masa lalu, sekarang dan yang akan datang, maka dari segala sesuatu, «Bagi Allah tidak ada sesuatu pun yang tersembunyi»",
       "quotes": [
        {
         "kind": "human",
-        "text": "tidak ada sesuatu pun yang tersembunyi di bumi dan di langit",
+        "text": "Bagi Allah tidak ada sesuatu pun yang tersembunyi",
         "source": "quran:3:5",
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "and the past, present and future, so of all things, «for Allah nothing is hidden»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Khabīr knows the visible and the hidden, the past, present and future, so «for Allah nothing is hidden».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say) | basis: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-32.easy.1",
@@ -8962,8 +9149,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He is the One who «teaches what you did not yet know» and enabled them to do what they previously could not."
     },
     {
      "id": "name-32.deep.2",
@@ -9026,8 +9214,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -9102,8 +9291,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is Allah, the Creator» for all creatures"
     },
     {
      "id": "name-33.easy.0",
@@ -9240,7 +9430,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "yaitu: Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
+     "tr": "yaitu: Dzat yang «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
      "quotes": [
       {
        "kind": "human",
@@ -9253,8 +9443,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that is: the One who, «when He wills something, He only says to it, \"Be!\" And so it is», in the form He wills and the shape He chooses",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-33.deep.4",
@@ -9279,8 +9475,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that «what is in the heavens and on earth» are all constantly in need of Him, glorifying Him with praise and asking Him for their needs, then He gives them of His bounty and generosity what His mercy and wisdom require"
     },
     {
      "id": "name-33.deep.5",
@@ -9324,8 +9521,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -9344,11 +9542,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya86.html",
-     "tr": "«Sungguh, Tuhanmu, Dialah Yang Maha Pencipta, Maha Mengetahui» bagi setiap makhluk, Maha Mengetahui segala sesuatu, maka tidak ada seorang pun yang luput dari-Nya di antara semua yang diliputi ilmu-Nya dan berlaku atasnya ciptaan-Nya, yaitu seluruh yang ada",
+     "tr": "«Sungguh, Tuhanmu, Dialah Yang Maha Pencipta» bagi setiap makhluk, Maha Mengetahui segala sesuatu, maka tidak ada seorang pun yang luput dari-Nya di antara semua yang diliputi ilmu-Nya dan berlaku atasnya ciptaan-Nya, yaitu seluruh yang ada",
      "quotes": [
       {
        "kind": "human",
-       "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta, Maha Mengetahui",
+       "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta",
        "source": "quran:15:86",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -9357,8 +9555,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed your Lord, He is the Creator» of every creature, All-Knowing of everything, so no one escapes Him of all that His knowledge encompasses and His creation has come upon, that is, all that exists",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say) (العليم comes after, in the scholar’s words)"
+     }
     },
     {
      "id": "name-34.meaning.1",
@@ -9397,22 +9601,29 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya86.html",
-      "tr": "«Sungguh, Tuhanmu, Dialah Yang Maha Pencipta, Maha Mengetahui» bagi setiap makhluk",
+      "tr": "«Sungguh, Tuhanmu, Dialah Yang Maha Pencipta» bagi setiap makhluk",
       "quotes": [
        {
         "kind": "human",
-        "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta, Maha Mengetahui",
+        "text": "Sungguh, Tuhanmu, Dialah Yang Maha Pencipta",
         "source": "quran:15:86",
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«Indeed your Lord, He is the Creator» of every creature"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Khallāq is the Creator of every creature, who creates much.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-34.easy.1",
@@ -9511,7 +9722,7 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-     "tr": "yaitu: Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
+     "tr": "yaitu: Dzat yang «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
      "quotes": [
       {
        "kind": "human",
@@ -9524,8 +9735,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that is: the One who, «when He wills something, He only says to it, \"Be!\" And so it is», in the form He wills and the shape He chooses",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-34.deep.2",
@@ -9569,8 +9786,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "that «what is in the heavens and on earth» all constantly need Him, glorifying Him with praise and asking Him their needs"
     },
     {
      "id": "name-34.deep.4",
@@ -9595,8 +9813,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -9647,8 +9866,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Allah is Most Compassionate, Most Merciful to mankind» that is: very and greatly merciful to them. Of His compassion and mercy to them is that He completes the blessing He began for them"
     },
     {
      "id": "name-35.easy.0",
@@ -9817,8 +10037,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -9837,11 +10058,11 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص200",
      "url": "https://shamela.ws/book/10090/68#p3",
-     "tr": "Ar-Rahmān, Ar-Rahīm: dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «rahmat-Ku meliputi segala sesuatu», dan meliputi setiap makhluk",
+     "tr": "Ar-Rahmān, Ar-Rahīm: dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «meliputi segala sesuatu», dan meliputi setiap makhluk",
      "quotes": [
       {
        "kind": "human",
-       "text": "rahmat-Ku meliputi segala sesuatu",
+       "text": "meliputi segala sesuatu",
        "source": "quran:7:156",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -9850,8 +10071,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Rahmān, Ar-Rahīm: two names showing that He the Exalted has vast and great mercy that «encompasses all things», and covers every creature",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-36.meaning.1",
@@ -9863,11 +10090,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya3.html",
-     "tr": "Ar-Rahmān, Ar-Rahīm adalah dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «rahmat-Ku meliputi segala sesuatu», dan meliputi setiap yang hidup, serta Dia tetapkan bagi orang-orang bertakwa yang mengikuti para nabi dan rasul-Nya",
+     "tr": "Ar-Rahmān, Ar-Rahīm adalah dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «meliputi segala sesuatu», dan meliputi setiap yang hidup, serta Dia tetapkan bagi orang-orang bertakwa yang mengikuti para nabi dan rasul-Nya",
      "quotes": [
       {
        "kind": "human",
-       "text": "rahmat-Ku meliputi segala sesuatu",
+       "text": "meliputi segala sesuatu",
        "source": "quran:7:156",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -9876,8 +10103,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Rahmān, Ar-Rahīm are two names showing that He the Exalted has vast, great mercy that «encompasses all things», covers every living being, and which He decreed for the God-fearing who follow His prophets and messengers",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-36.easy.0",
@@ -9897,22 +10130,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص200",
       "url": "https://shamela.ws/book/10090/68#p3",
-      "tr": "pemilik rahmat yang luas lagi agung yang «rahmat-Ku meliputi segala sesuatu», dan meliputi setiap makhluk",
+      "tr": "pemilik rahmat yang luas lagi agung yang «meliputi segala sesuatu», dan meliputi setiap makhluk",
       "quotes": [
        {
         "kind": "human",
-        "text": "rahmat-Ku meliputi segala sesuatu",
+        "text": "meliputi segala sesuatu",
         "source": "quran:7:156",
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "the possessor of vast, great mercy that «encompasses all things», and covers every creature"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Rahmān: His mercy is vast, covering every creature.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-36.easy.1",
@@ -10071,8 +10311,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -10305,8 +10546,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -10344,7 +10586,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«Sungguh Allah, Dialah Pemberi rezeki» yaitu: yang banyak rezeki-Nya, yang tentang-Nya: «tidak satu pun makhluk bergerak (bernyawa) di bumi», dan tidak pula di langit, «semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya»",
+     "tr": "«Sungguh Allah, Dialah Pemberi rezeki» yaitu: yang banyak rezeki-Nya; «tidak satu pun makhluk bergerak (bernyawa) di bumi», dan tidak pula di langit, «melainkan semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya»",
      "quotes": [
       {
        "kind": "human",
@@ -10362,7 +10604,7 @@
       },
       {
        "kind": "human",
-       "text": "semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya",
+       "text": "melainkan semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya",
        "source": "quran:11:6",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -10371,8 +10613,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah, He is the Provider» that is: abundant in His provision; «there is not a single moving (living) creature on earth», nor in the sky, «but its provision is guaranteed by Allah. He knows its dwelling place and its place of storage»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the third span takes the verse’s «melainkan» (إلا), the run’s first word"
+     }
     },
     {
      "id": "name-38.easy.0",
@@ -10560,8 +10808,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -10612,8 +10861,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Raqīb is also the One who knows what the breasts conceal, namely «the One who guards every soul over what it does», who preserves creatures and runs them in the best order and most perfect management"
     },
     {
      "id": "name-39.meaning.2",
@@ -10661,13 +10911,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Ar-Raqīb is also the One who knows what the breasts conceal, namely «the One who guards every soul over what it does»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Raqīb knows what is in the hearts and everything people do."
     },
     {
      "id": "name-39.easy.1",
@@ -10817,8 +11069,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -11061,8 +11314,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -11244,8 +11498,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And of it is His saying, the Exalted: «Indeed my Lord truly hears (answers) prayer» and the saying of the one praying «Allah hears the one who praises Him», that is: He answered"
     },
     {
      "id": "name-41.deep.3",
@@ -11289,8 +11544,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -11322,8 +11578,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Among His names the Exalted are Ash-Shākir and Ash-Shakūr: the One who values a small deed that is sincere, pure and beneficial, and pardons many slips, «We will surely not waste the reward of those who do good deeds», rather He multiplies it many times without count or limit"
     },
     {
      "id": "name-42.meaning.1",
@@ -11530,8 +11787,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -11582,8 +11840,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And Allah is Witness over all things» in knowledge, hearing and sight"
     },
     {
      "id": "name-43.easy.0",
@@ -11733,8 +11992,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And You are the Witness over all things» in knowledge, hearing and sight: Your knowledge encompasses what is known, Your hearing what is heard, and Your sight what is seen"
     },
     {
      "id": "name-43.deep.5",
@@ -11759,8 +12019,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -11917,8 +12178,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So He informed that He is Allah, the worshipped, «there is no god but Him», and that is because of His great perfection, His comprehensive kindness, and His general management"
     },
     {
      "id": "name-44.deep.2",
@@ -11981,8 +12243,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -12195,11 +12458,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura60-aya5.html",
-     "tr": "«Sesungguhnya Engkau Żat Yang Mahaperkasa» Al-Qāhir atas segala sesuatu",
+     "tr": "«ya Tuhan kami. Sesungguhnya Engkau Żat Yang Mahaperkasa» Al-Qāhir atas segala sesuatu",
      "quotes": [
       {
        "kind": "human",
-       "text": "Sesungguhnya Engkau Żat Yang Mahaperkasa",
+       "text": "ya Tuhan kami. Sesungguhnya Engkau Żat Yang Mahaperkasa",
        "source": "quran:60:5",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -12208,8 +12471,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«our Lord. Indeed You are the Almighty» Al-Qāhir over all things",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span takes «ya Tuhan kami» (ربنا, the run’s first word)"
+     }
     },
     {
      "id": "name-45.deep.5",
@@ -12234,8 +12503,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -12473,8 +12743,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -12525,8 +12796,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«then those, may Allah pardon them» that is: He pardons them by permitting them not to emigrate, and the word 'asa from Allah is binding"
     },
     {
      "id": "name-47.easy.0",
@@ -12705,8 +12977,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -12792,7 +13065,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dia tidak lalai dan tidak lupa, dan, seperti dalam ayat: «Tidak ada yang tersembunyi bagi-Nya sekalipun seberat zarah».",
+     "tr": "Dia tidak lalai dan tidak lupa, dan «Tidak ada yang tersembunyi bagi-Nya sekalipun seberat zarah».",
      "quotes": [
       {
        "kind": "human",
@@ -12817,13 +13090,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "and that nothing escapes Him «the weight of an atom, whether on earth or in the heaven. Nothing smaller or greater than that», and that He is not heedless and does not forget"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He is not heedless and does not forget, and «nothing is hidden from Him, even the weight of an atom».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-48.easy.2",
@@ -12934,8 +13214,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -13192,8 +13473,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -13212,7 +13494,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan, seperti dalam ayat, «Barangsiapa mengerjakan kebajikan», berupa amalan hati dan badan serta ucapan lisan",
+     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
      "quotes": [
       {
        "kind": "human",
@@ -13220,20 +13502,19 @@
        "source": "quran:4:136",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
-      },
-      {
-       "kind": "human",
-       "text": "Barangsiapa mengerjakan kebajikan",
-       "source": "quran:16:97",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
-       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And indeed I am Most Forgiving, that is: abundant in forgiveness and mercy, for whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteous deeds of the heart and body and words of the tongue",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: NOT_QUOTE (16:97’s «من» is «whoever»)"
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -13281,13 +13562,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
       "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan",
-      "quotes": []
+      "quotes": [],
+      "back": "And surely I am Most Forgiving, that is: abundant in forgiveness and mercy, to whoever repents of disbelief, innovation and wickedness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Ghaffār is abundant in forgiveness «for whoever repents, believes and does good, then remains on guidance»."
     },
     {
      "id": "name-50.easy.1",
@@ -13451,8 +13734,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -13509,7 +13793,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
-     "tr": "«dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji» yaitu: Dzat yang memiliki kekayaan sempurna dari segala sisi, sehingga tidak membutuhkan apa yang dibutuhkan makhluk-Nya, dan tidak kekurangan sesuatu pun yang dikurang makhluk",
+     "tr": "«dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji» yaitu: Dzat yang memiliki kekayaan sempurna dari segala sisi, sehingga tidak membutuhkan apa yang dibutuhkan makhluk-Nya, dan tidak berhajat kepada sesuatu pun yang menjadi hajat makhluk",
      "quotes": [
       {
        "kind": "human",
@@ -13522,8 +13806,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«and Allah, He is the Rich (needing nothing), the Praiseworthy» that is: the One with perfect richness in every respect, so He does not need what His creation needs, and is not in want of anything creation wants",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «dikurang» is not a word"
+     }
     },
     {
      "id": "name-51.easy.0",
@@ -13589,13 +13879,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "He is Al-Ghaniyy in whose hand are «the treasures of the heavens and the earth», and the treasures of this world and the Hereafter"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And in His hand are «the treasures of the heavens and the earth», and this world and the Hereafter."
     },
     {
      "id": "name-51.easy.2",
@@ -13725,8 +14017,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Of the perfection of His richness is that «He has no wife and no child», «and has no partner in His dominion and does not need a helper out of humiliation»."
     },
     {
      "id": "name-51.deep.5",
@@ -13751,8 +14044,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -13822,8 +14116,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And He is the Giver of judgment, the All-Knowing» that is: the just Judge who knows the realities of matters"
     },
     {
      "id": "name-52.easy.0",
@@ -13918,13 +14213,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Allah the Exalted said: «Whatever of Allah’s mercy is bestowed on people, none can withhold it; and whatever He withholds, none can release it after that»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Whatever of Allah’s mercy is bestowed on people, none can withhold it»."
     },
     {
      "id": "name-52.deep.1",
@@ -14006,8 +14303,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -14120,29 +14418,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-      "tr": "Tetapi di antara rahmat-Nya, Dia mengangkat dari umat ini «azab menutup mereka dari atas» dengan lemparan batu dan hujan kerikil dan semisalnya, «dari bawah kaki mereka» dengan ditenggelamkan ke bumi.",
-      "quotes": [
-       {
-        "kind": "human",
-        "text": "azab menutup mereka dari atas",
-        "source": "quran:29:55",
-        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
-        "span": true
-       },
-       {
-        "kind": "human",
-        "text": "dari bawah kaki mereka",
-        "source": "quran:5:66",
-        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
-        "span": true
-       }
-      ]
+      "tr": "Tetapi di antara rahmat-Nya, Dia mengangkat dari umat ini azab dari atas mereka, dengan lemparan batu, hujan kerikil dan semisalnya, dan dari bawah kaki mereka, dengan ditenggelamkan ke bumi.",
+      "quotes": [],
+      "back": "But of His mercy, He lifted from this community the punishment from above them, by stone-throwing, raining pebbles and the like, and from beneath their feet, by being swallowed into the earth."
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of His mercy is that He lifted from this community the punishment of annihilation although He is able to bring it.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: NOT_QUOTE (the scholar’s wording)"
+     }
     },
     {
      "id": "name-53.easy.2",
@@ -14246,8 +14536,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Look how We explain repeatedly (to them) the signs of (Our) power» that is: We vary them and bring them in many forms, all pointing to the truth."
     },
     {
      "id": "name-53.deep.4",
@@ -14272,8 +14563,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -14305,8 +14597,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And He is the One who has power over His servants» so none of them acts, moves or stays still except by His will"
     },
     {
      "id": "name-54.meaning.1",
@@ -14331,8 +14624,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And He is the One who has power over His servants» that is: He is the One to whom necks submit, tyrants are humbled and faces bow; He subdues everything and creation obeys Him"
     },
     {
      "id": "name-54.meaning.2",
@@ -14482,8 +14776,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "All creatures need Allah, powerless: «unable to bring benefit or ward off harm for themselves», neither for good nor for evil"
     },
     {
      "id": "name-54.deep.3",
@@ -14551,8 +14846,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -14785,8 +15081,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -14837,8 +15134,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah is All-Powerful over all things» so nothing weakens Him, and part of His power is that when He wills something, He does it with none to prevent or oppose."
     },
     {
      "id": "name-56.easy.0",
@@ -14895,7 +15193,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص223",
       "url": "https://shamela.ws/book/10090/96#p4",
-      "tr": "Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu»",
+      "tr": "Dzat yang «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu»",
       "quotes": [
        {
         "kind": "human",
@@ -14904,13 +15202,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One who «when He wills something, He only says to it, \"Be!\" And so it is»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And «when He wills something, He only says to it, \"Be!\" And so it is».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-56.easy.2",
@@ -15021,8 +15326,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -15054,8 +15360,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«and He is the Most Strong, the Almighty» the One who has all strength, so no creature has any might or power except through Him, to whom all things submit."
     },
     {
      "id": "name-57.meaning.1",
@@ -15205,8 +15512,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«who has power and is very firm» that is: the One who has all power and might, by which He brought into being the great bodies, lower and upper"
     },
     {
      "id": "name-57.deep.2",
@@ -15231,8 +15539,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So of His strength and ability is that He «created the heavens and the earth and what is between them in six periods»"
     },
     {
      "id": "name-57.deep.3",
@@ -15276,8 +15585,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -15472,8 +15782,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "All creatures need Allah, powerless: «unable to bring benefit or ward off harm for themselves»"
     },
     {
      "id": "name-58.deep.4",
@@ -15498,8 +15809,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -15649,22 +15961,29 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-      "tr": "Dzat yang di antara keagungan dan kebesaran-Nya adalah bahwa bumi «genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya»",
+      "tr": "Dzat yang di antara keagungan dan kebesaran-Nya adalah bahwa bumi «dalam genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya»",
       "quotes": [
        {
         "kind": "human",
-        "text": "genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya",
+        "text": "dalam genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya",
         "source": "quran:39:67",
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One of whose greatness and grandeur is that the earth «is in His grip on the Day of Resurrection and the heavens are rolled up in His right hand»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Of His greatness is that the earth «entirely is in His grip on the Day of Resurrection».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «bumi genggaman-Nya» had no preposition: the span starts at «dalam»"
+     }
     },
     {
      "id": "name-59.deep.1",
@@ -15789,8 +16108,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "and the reality of grandeur: «no one knows it but He»"
     },
     {
      "id": "name-59.deep.7",
@@ -15815,8 +16135,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -15955,13 +16276,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Rather the meaning in this verse is: «What has deceived you», O son of Adam, «concerning your Lord, the Most Generous», that is, the Most Great, so that you dared to disobey Him and met Him with what is not fitting"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And it is not right for a person to be deceived by his Lord's generosity and then disobey Him."
     },
     {
      "id": "name-60.deep.1",
@@ -16081,8 +16404,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -16315,8 +16639,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -16568,8 +16893,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -16764,8 +17090,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Glory be to Allah above what they associate» and this is a general declaration of His transcendence above all that those who associate partners with Him and oppose Him ascribe to Him."
     },
     {
      "id": "name-63.deep.3",
@@ -16809,8 +17136,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -16842,8 +17170,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«who has power and is very firm» that is: the One who has all power and might, by which He brought into being the great bodies, lower and upper, and by which He governs the outward and the inward"
     },
     {
      "id": "name-64.meaning.1",
@@ -16993,8 +17322,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So none of them escapes Him, and He knows «what the earth consumes of (their bodies)», so glory be to Al-Qawiyy, Al-Matīn."
     },
     {
      "id": "name-64.deep.3",
@@ -17057,8 +17387,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -17109,8 +17440,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed my Lord is very near (in His mercy) and responsive (to His servant’s prayer)» that is: near to the one who calls upon Him, whether a prayer of asking or of worship; He answers him by giving him what he asks and accepting his worship"
     },
     {
      "id": "name-65.easy.0",
@@ -17222,8 +17554,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "A general answering for everyone who prays to Him, a prayer of worship or of asking. Allah the Exalted said: «And your Lord said, \"Pray to Me, I will surely answer you»"
     },
     {
      "id": "name-65.deep.2",
@@ -17305,8 +17638,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -17411,11 +17745,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Maka setiap sifat-Nya agung: ilmu-Nya sempurna, dan «rahmat-Ku meliputi segala sesuatu», dan kekuasaan-Nya tidak dapat dilemahkan oleh apa pun.",
+     "tr": "Maka setiap sifat-Nya agung: ilmu-Nya sempurna, rahmat-Nya «meliputi segala sesuatu», dan kekuasaan-Nya tidak dapat dilemahkan oleh apa pun.",
      "quotes": [
       {
        "kind": "human",
-       "text": "rahmat-Ku meliputi segala sesuatu",
+       "text": "meliputi segala sesuatu",
        "source": "quran:7:156",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -17428,13 +17762,20 @@
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
       "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya",
-      "quotes": []
+      "quotes": [],
+      "back": "He is Al-ʿAlīm, perfect in knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing can frustrate"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and His power cannot be weakened by anything.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -17488,8 +17829,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed Allah is Most Praiseworthy, Most Compassionate» that is: praiseworthy in His attributes, because His attributes are attributes of perfection, praiseworthy in His acts, because His acts are kindness, generosity, goodness, wisdom, justice and fairness."
     },
     {
      "id": "name-66.deep.2",
@@ -17552,8 +17894,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -17585,8 +17928,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Muhīt: «Allah’s knowledge truly encompasses all things», in power, mercy and subjugation"
     },
     {
      "id": "name-67.meaning.1",
@@ -17642,13 +17986,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "Al-Muhīt: «Allah’s knowledge truly encompasses all things», in power, mercy and subjugation"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Muhīt: «Allah’s knowledge truly encompasses all things» and in power, mercy and subjugation."
     },
     {
      "id": "name-67.easy.1",
@@ -17677,13 +18023,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
       "tr": "yaitu: semuanya milik-Nya dan hamba-hamba-Nya; merekalah yang dimiliki dan Dia Sang Pemilik yang tunggal dalam mengatur mereka",
-      "quotes": []
+      "quotes": [],
+      "back": "that is: all are His possession and His servants; they are the owned and He is the Owner, alone in managing them"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«To Allah belongs what is in the heavens and what is on earth», all of them His possession and His servants."
     },
     {
      "id": "name-67.easy.2",
@@ -17756,8 +18104,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "and that nothing escapes Him «the weight of an atom, whether on earth or in the heaven. Nothing smaller or greater than that», and that He is not heedless and does not forget"
     },
     {
      "id": "name-67.deep.3",
@@ -17820,8 +18169,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -17976,7 +18326,7 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-      "tr": "Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
+      "tr": "Dzat yang «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
       "quotes": [
        {
         "kind": "human",
@@ -17985,13 +18335,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One who «when He wills something, He only says to it, \"Be!\" And so it is», in the form He wills and the shape He chooses"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And «when He wills something», it comes to be in the form He chooses.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+     }
     },
     {
      "id": "name-68.deep.1",
@@ -18123,8 +18480,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -18156,8 +18514,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«in the presence of the All-Powerful Lord» that is: in the presence of the Most Great King, Creator of all things and their Determiner, and He is able to do what He wills of what they ask and desire"
     },
     {
      "id": "name-69.meaning.1",
@@ -18205,13 +18564,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
       "tr": "dan Dia mampu atas apa yang Dia kehendaki dari apa yang mereka minta dan inginkan",
-      "quotes": []
+      "quotes": [],
+      "back": "and He is able to do what He wills of what they ask and want"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Muqtadir is perfect in His power, «Allah does what He wills»."
     },
     {
      "id": "name-69.easy.1",
@@ -18240,13 +18601,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya55.html",
       "tr": "Maka setelah ini janganlah bertanya tentang apa yang Rabb mereka berikan kepada mereka dari kemuliaan dan kedermawanan-Nya, dan yang Dia limpahkan kepada mereka dari kebaikan dan anugerah-Nya",
-      "quotes": []
+      "quotes": [],
+      "back": "So after this, do not ask about what their Lord gives them of His honor and generosity, and bestows on them of His kindness and favor"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And the people of Paradise are with Him «in a pleasing place», He gives them of His honor and generosity."
     },
     {
      "id": "name-69.easy.2",
@@ -18300,8 +18663,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«in a pleasing place» that is: in the abode of Allah’s honor, His pleasure, His bounty, His favor, His generosity and His kindness"
     },
     {
      "id": "name-69.deep.2",
@@ -18364,8 +18728,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -18416,8 +18781,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Allah is All-Powerful over all things» that is: a witness, keeper and reckoner over these deeds, so He repays each according to his due."
     },
     {
      "id": "name-70.meaning.2",
@@ -18560,8 +18926,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "So in this is a great encouragement to cooperate «in (doing) righteousness and piety», and a strong warning against cooperating «in sin and enmity»"
     },
     {
      "id": "name-70.deep.2",
@@ -18624,8 +18991,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Whoever gives a good intercession will obtain a share (of reward) of it» that is: whoever strives in a matter from which good results gets a share of it"
     },
     {
      "id": "name-70.deep.5",
@@ -18650,8 +19018,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -18726,8 +19095,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«He is Allah, there is no god (worthy of worship) but Him. The King» that is: the Owner of all things who manages everything with none to prevent or oppose"
     },
     {
      "id": "name-71.easy.0",
@@ -18882,8 +19252,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -18915,8 +19286,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«in the presence of the All-Powerful Lord» that is: in the presence of the Most Great King, Creator of all things and their Determiner"
     },
     {
      "id": "name-72.meaning.1",
@@ -19006,13 +19378,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«in a pleasing place» that is: in the abode of Allah’s honor, His pleasure, His bounty, His favor, His generosity and His kindness"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And the God-fearing are with Him «in a pleasing place», in the abode of His honor and pleasure."
     },
     {
      "id": "name-72.easy.2",
@@ -19123,8 +19497,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -19331,8 +19706,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Of His gentleness toward His believing servants is that He takes care of them with His gentleness and «He brings them out of darkness into the light (of faith)»"
     },
     {
      "id": "name-73.deep.5",
@@ -19357,8 +19733,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -19377,7 +19754,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص239",
      "url": "https://shamela.ws/book/10090/116#p6",
-     "tr": "Al-Muhaymin: Dzat yang mengetahui perkara tersembunyi dan rahasia dada, yang «ilmu Allah benar-benar meliputi segala sesuatu»",
+     "tr": "Al-Muhaymin: Dzat yang mengetahui perkara tersembunyi dan rahasia dada; «ilmu Allah benar-benar meliputi segala sesuatu»",
      "quotes": [
       {
        "kind": "human",
@@ -19390,8 +19767,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Muhaymin: the One who knows hidden matters and the secrets of the breasts; «Allah’s knowledge truly encompasses all things»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span’s own subject: «yang» before it removed"
+     }
     },
     {
      "id": "name-74.meaning.1",
@@ -19480,7 +19863,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Dia telah: «ilmu Allah benar-benar meliputi segala sesuatu».",
+     "tr": "Dan «ilmu Allah benar-benar meliputi segala sesuatu».",
      "quotes": [
       {
        "kind": "human",
@@ -19505,13 +19888,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One who: «Allah’s knowledge truly encompasses all things»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And «Allah’s knowledge truly encompasses all things».",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Dan Dia telah:» before the span removed"
+     }
     },
     {
      "id": "name-74.deep.1",
@@ -19536,8 +19926,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "as His saying: «And Allah is Witness over all things»"
     },
     {
      "id": "name-74.deep.2",
@@ -19562,8 +19953,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "and His saying: «Is then the Lord who guards every soul over what it does (like any other)»"
     },
     {
      "id": "name-74.deep.3",
@@ -19607,8 +19999,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Raqīb is also the One who knows what the breasts conceal, namely «the One who guards every soul over what it does»"
     },
     {
      "id": "name-74.deep.5",
@@ -19652,8 +20045,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -19807,11 +20201,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-     "tr": "«cukuplah Tuhanmu menjadi pemberi petunjuk dan penolong» Dia memberimu petunjuk sehingga engkau memperoleh apa yang diinginkan dan kemaslahatan agama dan duniamu.",
+     "tr": "«cukuplah Tuhanmu menjadi pemberi petunjuk»: Dia memberimu petunjuk sehingga engkau memperoleh apa yang diinginkan dan kemaslahatan agama dan duniamu.",
      "quotes": [
       {
        "kind": "human",
-       "text": "cukuplah Tuhanmu menjadi pemberi petunjuk dan penolong",
+       "text": "cukuplah Tuhanmu menjadi pemberi petunjuk",
        "source": "quran:25:31",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -19820,8 +20214,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Sufficient is your Lord as a guide»: He guides you so that you obtain what you want and the benefits of your religion and your world.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «dan penolong» cut from the span"
+     }
     },
     {
      "id": "name-75.deep.2",
@@ -19903,8 +20303,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -20137,8 +20538,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -20201,8 +20603,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And He the Exalted informed that «it is We who inherit the earth and all that is on it, and to Us alone they will be returned»."
     },
     {
      "id": "name-77.meaning.2",
@@ -20227,8 +20630,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«You are the best of heirs» that is: the best of those who remain, and the best successor after me in good"
     },
     {
      "id": "name-77.easy.0",
@@ -20257,13 +20661,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "And He the Exalted informed that «it is We who inherit the earth and all that is on it, and to Us alone they will be returned»."
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Wārith is the Being who remains after creation perishes; the earth and all on it return to Him."
     },
     {
      "id": "name-77.easy.1",
@@ -20283,11 +20689,11 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-      "tr": "yaitu: Dialah Dzat yang «tidak ada sekutu bagi-Nya» yang menghidupkan makhluk dari ketiadaan setelah mereka «belum merupakan sesuatu yang dapat disebut», dan mematikan mereka pada ajal yang Dia tentukan",
+      "tr": "yaitu: Dialah Dzat «Yang Maha Esa tidak ada sekutu bagi-Nya» yang menghidupkan makhluk dari ketiadaan setelah mereka «belum merupakan sesuatu yang dapat disebut», dan mematikan mereka pada ajal yang Dia tentukan",
       "quotes": [
        {
         "kind": "human",
-        "text": "tidak ada sekutu bagi-Nya",
+        "text": "Yang Maha Esa tidak ada sekutu bagi-Nya",
         "source": "hadith:3008",
         "translator": "HadeethEnc"
        },
@@ -20298,13 +20704,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "that is: He is the One, «the One, with no partner», who gives life to creation from nothingness after they «were not yet anything to be mentioned», and causes them to die at the terms He decreed"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He is the One who gives life to creatures and causes them to die.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: the span takes «Yang Maha Esa» (وحده)"
+     }
     },
     {
      "id": "name-77.easy.2",
@@ -20333,13 +20746,15 @@
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya89.html",
       "tr": "yaitu: sebaik-baik yang kekal, dan sebaik-baik pengganti setelahku dalam kebaikan, dan Engkau lebih penyayang kepada hamba-hamba-Mu daripada aku",
-      "quotes": []
+      "quotes": [],
+      "back": "that is: the best of those who remain, the best successor after me in good, and You are more merciful to Your servants than I"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And Zakariyya, peace be upon him, called upon Him by this name: «You are the best of heirs»."
     },
     {
      "id": "name-77.deep.1",
@@ -20426,8 +20841,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -20571,11 +20987,11 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya130.html",
-     "tr": "«Dan Allah Maha luas (karunia-Nya), Mahabijaksana» yaitu: banyak karunia-Nya dan luas rahmat-Nya; rahmat dan kebaikan-Nya sampai ke mana pun ilmu-Nya sampai.",
+     "tr": "«Dan Allah Maha luas (karunia-Nya)» yaitu: banyak karunia-Nya dan luas rahmat-Nya; rahmat dan kebaikan-Nya sampai ke mana pun ilmu-Nya sampai.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Dan Allah Maha luas (karunia-Nya), Mahabijaksana",
+       "text": "Dan Allah Maha luas (karunia-Nya)",
        "source": "quran:4:130",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -20584,8 +21000,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«And Allah is All-Encompassing (in His bounty)» that is: abundant in bounty and vast in mercy; His mercy and kindness reach wherever His knowledge reaches.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span cut to the run’s words (it carried words the scholar did not say) («Mahabijaksana»)"
+     }
     },
     {
      "id": "name-78.deep.2",
@@ -20648,8 +21070,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -20882,8 +21305,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -21022,13 +21446,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«He is the One who sends down rain» that is: the heavy rain by which He relieves lands and servants, «after they had despaired»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of His guardianship is that He sends down rain after people have despaired."
     },
     {
      "id": "name-80.deep.1",
@@ -21072,8 +21498,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Of His gentleness toward His believing servants is that He takes care of them with His gentleness and «He brings them out of darkness into the light (of faith)», from the darkness of ignorance, disbelief, innovation and sin to the light of knowledge, faith and obedience"
     },
     {
      "id": "name-80.deep.3",
@@ -21117,8 +21544,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -21150,8 +21578,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed You are the Bestower» that is: vast in gifts and grants, abundant in kindness, the One whose generosity (Yours) covers all creatures."
     },
     {
      "id": "name-81.meaning.1",
@@ -21245,7 +21674,7 @@
       {
        "kind": "human",
        "text": "orang-orang yang ilmunya mendalam",
-       "source": "quran:4:162",
+       "source": "quran:3:7",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
       }
@@ -21265,13 +21694,20 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«grant us mercy from Yourself» that is: great, by which You grant us success in good and protect us from wrongs"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And «those whose knowledge is deep» ask Him to give them mercy that grants them success in doing good and protects them from evil.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the run is 3:7’s: FORCE"
+     }
     },
     {
      "id": "name-81.deep.1",
@@ -21296,8 +21732,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Our Lord, do not make our hearts incline to misguidance after You have guided us» that is: do not turn our hearts from the truth because of our ignorance and stubbornness, but make us upright, guiding and guided"
     },
     {
      "id": "name-81.deep.2",
@@ -21403,8 +21840,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -21656,8 +22094,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -21849,7 +22288,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص181",
      "url": "https://shamela.ws/book/10090/45#p5",
-     "tr": "Dia juga Al-Jawād yang kedermawanan-Nya meliputi penghuni langit dan bumi, maka «segala nikmat yang ada padamu (datangnya) dari Allah», dan Dialah yang tentang-Nya: «apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah kamu meminta pertolongan», kepada-Nya mereka kembali dan kepada-Nya mereka merendahkan diri",
+     "tr": "Dia juga Al-Jawād yang kedermawanan-Nya meliputi penghuni langit dan bumi, maka «segala nikmat yang ada padamu (datangnya) dari Allah», dan Dialah yang, «apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah» mereka kembali, dan kepada-Nya mereka merendahkan diri",
      "quotes": [
       {
        "kind": "human",
@@ -21860,7 +22299,7 @@
       },
       {
        "kind": "human",
-       "text": "apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah kamu meminta pertolongan",
+       "text": "apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah",
        "source": "quran:16:53",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
        "span": true
@@ -21869,8 +22308,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "He is also Al-Jawād whose generosity covers the people of the heavens and earth, so «all favor that is on you (comes) from Allah», and He is the One to whom, «when you are struck by hardship, then to Him alone», they return, and before Him they humble themselves",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the span cut to the run’s words (it carried words the scholar did not say)"
+     }
     },
     {
      "id": "name-83.deep.3",
@@ -21895,8 +22340,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed You are the Bestower» that is: vast in gifts and grants, abundant in kindness, the One whose generosity (Yours) covers all creatures."
     },
     {
      "id": "name-83.deep.4",
@@ -21940,8 +22386,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -21973,8 +22420,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Among His names are Al-Hakam, Al-ʿAdl, who judges between His servants in this world and the Hereafter with His justice and fairness, «Allah will not wrong anyone even the weight of an atom», and does not load the sin of one onto another"
     },
     {
      "id": "name-84.meaning.1",
@@ -21999,8 +22447,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Shall I seek a judge other than Allah» I bring my case to Him and bind myself to His commands and prohibitions. For other than Allah is the one judged, not the one who judges."
     },
     {
      "id": "name-84.easy.0",
@@ -22029,13 +22478,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "The One who judges between His servants in this world and the Hereafter with His justice and fairness, «Allah will not wrong anyone even the weight of an atom»"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Al-Hakam judges between His servants with justice; He wrongs no one even by the weight of an atom."
     },
     {
      "id": "name-84.easy.1",
@@ -22194,8 +22645,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -22516,8 +22968,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -22775,8 +23228,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -22846,8 +23300,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "And that Allah is gentle and kind to His servants, «Allah wants ease for you, and does not want hardship for you», so He does not burden them beyond their capacity"
     },
     {
      "id": "name-87.easy.0",
@@ -22884,13 +23339,15 @@
         "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
         "span": true
        }
-      ]
+      ],
+      "back": "«Allah wants ease for you, and does not want hardship for you», so He does not burden them beyond their capacity"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Ar-Rafīq is gentle with His servants, «Allah wants ease for you», and does not burden them beyond their capacity."
     },
     {
      "id": "name-87.easy.1",
@@ -23030,8 +23487,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -23333,8 +23791,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -23567,8 +24026,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -23837,8 +24297,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -24057,8 +24518,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Allah withholds and extends (provision)» that is: He extends provision for whom He wills and restricts it from whom He wills, so all management is in His hand and matters return to Him; withholding does not extend provision, and spending does not restrict it"
     },
     {
      "id": "name-91.deep.6",
@@ -24141,8 +24603,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -24359,8 +24822,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Allah, Glorified, raises whom He wills and lowers whom He wills, «He (Allah) is not asked about what He does»."
     },
     {
      "id": "name-92.deep.4",
@@ -24452,8 +24916,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -24745,8 +25210,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed You are the Bestower» that is: vast in gifts and grants, abundant in kindness, the One whose generosity (Yours) covers all creatures."
     },
     {
      "id": "name-93.deep.4",
@@ -24790,8 +25256,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -25039,8 +25506,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Everything that the servants have: «all favor that is on you (comes) from Allah», and none repels evils but He, so He deserves to be praised by them at every time"
     },
     {
      "id": "name-94.deep.4",
@@ -25065,8 +25533,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -25280,8 +25749,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -25598,8 +26068,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -25631,8 +26102,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Although we hesitate to include (Al-Hafiyy), because it came only in a restricted form in the saying of Allah the Exalted about Ibrahim: «Indeed He is very kind to me»"
     },
     {
      "id": "name-97.meaning.1",
@@ -25657,8 +26129,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "«Indeed He is very kind to me» that is: merciful and compassionate toward my state, caring for me"
     },
     {
      "id": "name-97.easy.0",
@@ -25837,8 +26310,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -26052,8 +26526,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   },
@@ -26444,8 +26919,9 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+     "back": "Part of the perfection of those names being the most beautiful is that He is called only by them; so He said: «so call upon Him by mentioning those Most Beautiful Names». This covers the prayer of worship and the prayer of asking: in every request He is called by the name that suits it."
     }
    ]
   }
