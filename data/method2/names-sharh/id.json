@@ -9863,24 +9863,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya3.html",
-     "tr": "Ar-Rahmān, Ar-Rahīm adalah dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «وسعت كل شيء», dan meliputi setiap yang hidup, serta Dia tetapkan bagi orang-orang bertakwa yang mengikuti para nabi dan rasul-Nya",
+     "tr": "Ar-Rahmān, Ar-Rahīm adalah dua nama yang menunjukkan bahwa Dia Ta'ala memiliki rahmat yang luas lagi agung yang «rahmat-Ku meliputi segala sesuatu», dan meliputi setiap yang hidup, serta Dia tetapkan bagi orang-orang bertakwa yang mengikuti para nabi dan rasul-Nya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وسعت كل شيء",
-       "source": "quran:7:156"
+       "kind": "human",
+       "text": "rahmat-Ku meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-36.easy.0",
@@ -9900,12 +9897,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص200",
       "url": "https://shamela.ws/book/10090/68#p3",
-      "tr": "pemilik rahmat yang luas lagi agung yang «وسعت كل شيء», dan meliputi setiap makhluk",
+      "tr": "pemilik rahmat yang luas lagi agung yang «rahmat-Ku meliputi segala sesuatu», dan meliputi setiap makhluk",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وسعت كل شيء",
-        "source": "quran:7:156"
+        "kind": "human",
+        "text": "rahmat-Ku meliputi segala sesuatu",
+        "source": "quran:7:156",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -9913,12 +9912,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-36.easy.1",
@@ -10350,29 +10344,35 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "Allah adalah Ar-Razzāq, yaitu: yang banyak rezeki-Nya, sehingga tidak ada «من دابة في الأرض ولا» di langit «إلا على الله رزقها، ويعلم مستقرها ومستودعها»",
+     "tr": "«Sungguh Allah, Dialah Pemberi rezeki» yaitu: yang banyak rezeki-Nya, yang tentang-Nya: «tidak satu pun makhluk bergerak (bernyawa) di bumi», dan tidak pula di langit, «semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من دابة في الأرض ولا",
-       "source": "quran:6:38"
+       "kind": "human",
+       "text": "Sungguh Allah, Dialah Pemberi rezeki",
+       "source": "quran:51:58",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "إلا على الله رزقها، ويعلم مستقرها ومستودعها",
-       "source": "quran:11:6"
+       "kind": "human",
+       "text": "tidak satu pun makhluk bergerak (bernyawa) di bumi",
+       "source": "quran:11:6",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "semuanya dijamin Allah rezekinya. Dia mengetahui tempat kediamannya dan tempat penyimpanannya",
+       "source": "quran:11:6",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إن الله هو الرزاق» (quran:51:58), «ما من دابة في الأرض» (quran:11:6), «إلا على الله رزقها، ويعلم مستقرها ومستودعها» (quran:11:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-38.easy.0",
@@ -10599,24 +10599,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص207",
      "url": "https://shamela.ws/book/10090/76#p7",
-     "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yang menegakkan «على كل نفس بما كسبت», yang menjaga makhluk dan menjalankannya dengan tatanan terbaik dan pengaturan paling sempurna",
+     "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yaitu «yang menjaga setiap jiwa terhadap apa yang diperbuatnya», yang menjaga makhluk dan menjalankannya dengan tatanan terbaik dan pengaturan paling sempurna",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "yang menjaga setiap jiwa terhadap apa yang diperbuatnya",
+       "source": "quran:13:33",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-39.meaning.2",
@@ -10655,12 +10652,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص207",
       "url": "https://shamela.ws/book/10090/76#p7",
-      "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yang menegakkan «على كل نفس بما كسبت»",
+      "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yaitu «yang menjaga setiap jiwa terhadap apa yang diperbuatnya»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "على كل نفس بما كسبت",
-        "source": "quran:13:33"
+        "kind": "human",
+        "text": "yang menjaga setiap jiwa terhadap apa yang diperbuatnya",
+        "source": "quran:13:33",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -10668,12 +10667,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-39.easy.1",
@@ -11231,29 +11225,27 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص210",
      "url": "https://shamela.ws/book/10090/80#p1",
-     "tr": "Dan di antaranya firman-Nya Ta'ala: «إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ» dan ucapan orang yang salat «سمع الله لمن حمده» yaitu: Dia menjawab",
+     "tr": "Dan di antaranya firman-Nya Ta'ala: «Sungguh, Tuhanku, benar-benar Maha Mendengar (memperkenankan) doa» dan ucapan orang yang salat «Allah mendengar orang yang memuji-Nya» yaitu: Dia menjawab",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ",
-       "source": "quran:14:39"
+       "kind": "human",
+       "text": "Sungguh, Tuhanku, benar-benar Maha Mendengar (memperkenankan) doa",
+       "source": "quran:14:39",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "سمع الله لمن حمده",
-       "source": "hadith:3095"
+       "kind": "human",
+       "text": "Allah mendengar orang yang memuji-Nya",
+       "source": "hadith:3095",
+       "translator": "HadeethEnc"
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ» (quran:14:39) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-41.deep.3",
@@ -11317,24 +11309,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص210",
      "url": "https://shamela.ws/book/10090/80#p3",
-     "tr": "Di antara nama-Nya Ta'ala adalah Ash-Shākir dan Ash-Shakūr: Dzat yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan, dan tidak menyia-nyiakan «أجر من أحسن عملا», bahkan melipatgandakannya berlipat-lipat tanpa hitungan dan batas",
+     "tr": "Di antara nama-Nya Ta'ala adalah Ash-Shākir dan Ash-Shakūr: Dzat yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan, «Kami benar-benar tidak akan menyia-nyiakan pahala orang yang mengerjakan perbuatan yang baik itu», bahkan melipatgandakannya berlipat-lipat tanpa hitungan dan batas",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أجر من أحسن عملا",
-       "source": "quran:18:30"
+       "kind": "human",
+       "text": "Kami benar-benar tidak akan menyia-nyiakan pahala orang yang mengerjakan perbuatan yang baik itu",
+       "source": "quran:18:30",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولا يضيع أجر من أحسن عملا» (quran:18:30) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-42.meaning.1",
@@ -11580,24 +11569,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya9.html",
-     "tr": "«والله على كل شيء شهيد» dalam ilmu, pendengaran dan penglihatan",
+     "tr": "«Dan Allah Maha Menyaksikan segala sesuatu» dalam ilmu, pendengaran dan penglihatan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله على كل شيء شهيد",
-       "source": "quran:58:6"
+       "kind": "human",
+       "text": "Dan Allah Maha Menyaksikan segala sesuatu",
+       "source": "quran:58:6",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله على كل شيء شهيد» (quran:58:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-43.easy.0",
@@ -11734,24 +11720,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura5-aya117.html",
-     "tr": "«وأنت على كل شيء شهيد» dalam ilmu, pendengaran dan penglihatan: ilmu-Mu meliputi yang diketahui, pendengaran-Mu meliputi yang didengar, dan penglihatan-Mu meliputi yang dilihat",
+     "tr": "«Dan Engkaulah Yang Maha Menyaksikan atas segala sesuatu» dalam ilmu, pendengaran dan penglihatan: ilmu-Mu meliputi yang diketahui, pendengaran-Mu meliputi yang didengar, dan penglihatan-Mu meliputi yang dilihat",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت على كل شيء شهيد",
-       "source": "quran:5:117"
+       "kind": "human",
+       "text": "Dan Engkaulah Yang Maha Menyaksikan atas segala sesuatu",
+       "source": "quran:5:117",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت على كل شيء شهيد» (quran:5:117) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-43.deep.5",
@@ -11921,18 +11904,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya22.html",
-     "tr": "Maka Dia memberitakan bahwa Dia adalah Allah, yang disembah, tidak ada tuhan selain Dia, dan itu karena kesempurnaan-Nya yang agung, kebaikan-Nya yang menyeluruh, dan pengaturan-Nya yang umum",
-     "quotes": [],
+     "tr": "Maka Dia memberitakan bahwa Dia adalah Allah, yang disembah, «tidak ada tuhan selain Dia», dan itu karena kesempurnaan-Nya yang agung, kebaikan-Nya yang menyeluruh, dan pengaturan-Nya yang umum",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tidak ada tuhan selain Dia",
+       "source": "quran:59:22",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «الذي لا إله إلا هو» (quran:59:22) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-44.deep.2",
@@ -12209,24 +12195,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura60-aya5.html",
-     "tr": "«ربنا إنك أنت العزيز» Al-Qāhir atas segala sesuatu",
+     "tr": "«Sesungguhnya Engkau Żat Yang Mahaperkasa» Al-Qāhir atas segala sesuatu",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ربنا إنك أنت العزيز",
-       "source": "quran:60:5"
+       "kind": "human",
+       "text": "Sesungguhnya Engkau Żat Yang Mahaperkasa",
+       "source": "quran:60:5",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ربنا إنك أنت العزيز» (quran:60:5) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-45.deep.5",
@@ -12529,24 +12512,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya99.html",
-     "tr": "«فأولئك عسى الله أن يعفو عنهم» yaitu: Dia memaafkan mereka dengan membolehkan tidak berhijrah, dan kata asa dari Allah adalah mengikat",
+     "tr": "«maka mereka itu, mudah-mudahan Allah memaafkannya» yaitu: Dia memaafkan mereka dengan membolehkan tidak berhijrah, dan kata asa dari Allah adalah mengikat",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "فأولئك عسى الله أن يعفو عنهم",
-       "source": "quran:4:99"
+       "kind": "human",
+       "text": "maka mereka itu, mudah-mudahan Allah memaafkannya",
+       "source": "quran:4:99",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فأولئك عسى الله أن يعفو عنهم» (quran:4:99) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-47.easy.0",
@@ -12812,12 +12792,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dia tidak lalai dan tidak lupa, dan tidak ada yang luput dari-Nya «عنه مثقال ذرة».",
+     "tr": "Dia tidak lalai dan tidak lupa, dan, seperti dalam ayat: «Tidak ada yang tersembunyi bagi-Nya sekalipun seberat zarah».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عنه مثقال ذرة",
-       "source": "quran:34:3"
+       "kind": "human",
+       "text": "Tidak ada yang tersembunyi bagi-Nya sekalipun seberat zarah",
+       "source": "quran:34:3",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -12826,12 +12808,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص195",
       "url": "https://shamela.ws/book/10090/61#p3",
-      "tr": "dan bahwa tidak ada yang tersembunyi dari-Nya «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر», dan bahwa Dia tidak lalai dan tidak lupa",
+      "tr": "dan bahwa tidak ada yang luput dari-Nya «sebesar zarrah, baik di bumi ataupun di langit. Tidak ada sesuatu yang lebih kecil dan yang lebih besar daripada itu», dan bahwa Dia tidak lalai dan tidak lupa",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر",
-        "source": "quran:10:61"
+        "kind": "human",
+        "text": "sebesar zarrah, baik di bumi ataupun di langit. Tidak ada sesuatu yang lebih kecil dan yang lebih besar daripada itu",
+        "source": "quran:10:61",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -12839,12 +12823,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عنه مثقال ذرة» (quran:34:3) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» (quran:10:61) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-48.easy.2",
@@ -13233,24 +13212,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya82.html",
-     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman «بالله وملائكته وكتبه ورسله واليوم الآخر», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
+     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan, seperti dalam ayat, «Barangsiapa mengerjakan kebajikan», berupa amalan hati dan badan serta ucapan lisan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "بالله وملائكته وكتبه ورسله واليوم الآخر",
-       "source": "quran:4:136"
+       "kind": "human",
+       "text": "Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian",
+       "source": "quran:4:136",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "Barangsiapa mengerjakan kebajikan",
+       "source": "quran:16:97",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «بالله وملائكته وكتبه ورسله واليوم الآخر» (quran:4:136), «وعمل صالحا من» (quran:16:97) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-50.meaning.1",
@@ -13281,12 +13264,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Ghaffār banyak ampunan-Nya «لمن تاب وآمن وعمل صالحًا ثم اهتدى».",
+     "tr": "Al-Ghaffār banyak ampunan-Nya «bagi yang bertobat, beriman dan berbuat kebajikan, kemudian tetap dalam petunjuk».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لمن تاب وآمن وعمل صالحًا ثم اهتدى",
-       "source": "quran:20:82"
+       "kind": "human",
+       "text": "bagi yang bertobat, beriman dan berbuat kebajikan, kemudian tetap dalam petunjuk",
+       "source": "quran:20:82",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -13302,12 +13287,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لمن تاب وآمن وعمل صالحًا ثم اهتدى» (quran:20:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-50.easy.1",
@@ -13529,24 +13509,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya15.html",
-     "tr": "«والله هو الغني الحميد» yaitu: Dzat yang memiliki kekayaan sempurna dari segala sisi, sehingga tidak membutuhkan apa yang dibutuhkan makhluk-Nya, dan tidak kekurangan sesuatu pun yang dikurang makhluk",
+     "tr": "«dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji» yaitu: Dzat yang memiliki kekayaan sempurna dari segala sisi, sehingga tidak membutuhkan apa yang dibutuhkan makhluk-Nya, dan tidak kekurangan sesuatu pun yang dikurang makhluk",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله هو الغني الحميد",
-       "source": "quran:35:15"
+       "kind": "human",
+       "text": "dan Allah Dialah Yang Mahakaya (tidak memerlukan apa pun), Maha Terpuji",
+       "source": "quran:35:15",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله هو الغني الحميد» (quran:35:15) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.easy.0",
@@ -13587,12 +13564,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan di tangan-Nya ada «خزائن السماوات والأرض», serta dunia dan akhirat.",
+     "tr": "Dan di tangan-Nya ada «perbendaharaan langit dan bumi», serta dunia dan akhirat.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "خزائن السماوات والأرض",
-       "source": "quran:63:7"
+       "kind": "human",
+       "text": "perbendaharaan langit dan bumi",
+       "source": "quran:63:7",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -13601,12 +13580,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص220",
       "url": "https://shamela.ws/book/10090/92#p2",
-      "tr": "Dialah Al-Ghaniyy yang di tangan-Nya ada «خزائن السماوات والأرض», dan perbendaharaan dunia dan akhirat",
+      "tr": "Dialah Al-Ghaniyy yang di tangan-Nya ada «perbendaharaan langit dan bumi», dan perbendaharaan dunia dan akhirat",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "خزائن السماوات والأرض",
-        "source": "quran:63:7"
+        "kind": "human",
+        "text": "perbendaharaan langit dan bumi",
+        "source": "quran:63:7",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -13614,12 +13595,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «خزائن السماوات والأرض» (quran:63:7) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «خزائن السماوات والأرض» (quran:63:7) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.easy.2",
@@ -13729,18 +13705,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص220",
      "url": "https://shamela.ws/book/10090/92#p4",
-     "tr": "Di antara kesempurnaan kekayaan-Nya adalah Dia tidak mengambil teman, anak, sekutu dalam kerajaan, maupun pelindung karena kehinaan.",
-     "quotes": [],
+     "tr": "Di antara kesempurnaan kekayaan-Nya adalah bahwa «Dia tidak beristri dan tidak beranak», «dan tidak (pula) mempunyai sekutu dalam kerajaan-Nya dan Dia tidak memerlukan penolong dari kehinaan».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dia tidak beristri dan tidak beranak",
+       "source": "quran:72:3",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "dan tidak (pula) mempunyai sekutu dalam kerajaan-Nya dan Dia tidak memerlukan penolong dari kehinaan",
+       "source": "quran:17:111",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لم يتخذ صاحباً ولا ولداً» (quran:72:3), «ولا شريكاً في الملك، ولا ولياً من الذل» (quran:17:111) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-51.deep.5",
@@ -13823,24 +13809,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura34-aya26.html",
-     "tr": "«وهو الفتاح العليم» yaitu: Hakim yang adil lagi mengetahui hakikat segala urusan",
+     "tr": "«Dan Dia Yang Maha Pemberi keputusan, Maha Mengetahui» yaitu: Hakim yang adil lagi mengetahui hakikat segala urusan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو الفتاح العليم",
-       "source": "quran:34:26"
+       "kind": "human",
+       "text": "Dan Dia Yang Maha Pemberi keputusan, Maha Mengetahui",
+       "source": "quran:34:26",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو الفتاح العليم» (quran:34:26) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-52.easy.0",
@@ -13910,12 +13893,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan apa yang «يفتح الله للناس من رحمة فلا» tidak ada yang dapat menahannya.",
+     "tr": "«Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "يفتح الله للناس من رحمة فلا",
-       "source": "quran:35:2"
+       "kind": "human",
+       "text": "Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya",
+       "source": "quran:35:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -13924,12 +13909,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص221",
       "url": "https://shamela.ws/book/10090/93#p5",
-      "tr": "Allah Ta'ala berfirman: «مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا»",
+      "tr": "Allah Ta'ala berfirman: «Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya; dan apa saja yang ditahan-Nya maka tidak ada yang sanggup untuk melepaskannya setelah itu»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا",
-        "source": "quran:35:2"
+        "kind": "human",
+        "text": "Apa saja di antara rahmat Allah yang dianugerahkan kepada manusia, maka tidak ada yang dapat menahannya; dan apa saja yang ditahan-Nya maka tidak ada yang sanggup untuk melepaskannya setelah itu",
+        "source": "quran:35:2",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -13937,12 +13924,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وما يفتح الله للناس من رحمة فلا» (quran:35:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلا مُمْسِكَ لَهَا» (quran:35:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-52.deep.1",
@@ -14138,17 +14120,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-      "tr": "Tetapi di antara rahmat-Nya, Dia mengangkat dari umat ini «العذاب من فوقهم» dengan lemparan batu dan hujan kerikil dan semisalnya, «ومن تحت أرجلهم» dengan ditenggelamkan ke bumi.",
+      "tr": "Tetapi di antara rahmat-Nya, Dia mengangkat dari umat ini «azab menutup mereka dari atas» dengan lemparan batu dan hujan kerikil dan semisalnya, «dari bawah kaki mereka» dengan ditenggelamkan ke bumi.",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "العذاب من فوقهم",
-        "source": "quran:29:55"
+        "kind": "human",
+        "text": "azab menutup mereka dari atas",
+        "source": "quran:29:55",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        },
        {
-        "kind": "arabic",
-        "text": "ومن تحت أرجلهم",
-        "source": "quran:5:66"
+        "kind": "human",
+        "text": "dari bawah kaki mereka",
+        "source": "quran:5:66",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -14156,12 +14142,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «العذاب من فوقهم» (quran:29:55), «ومن تحت أرجلهم» (quran:5:66) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-53.easy.2",
@@ -14252,24 +14233,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«انظر كيف نصرف الآيات» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
+     "tr": "«Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "انظر كيف نصرف الآيات",
-       "source": "quran:6:46"
+       "kind": "human",
+       "text": "Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)",
+       "source": "quran:6:46",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «انظر كيف نصرف الآيات» (quran:6:46) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-53.deep.4",
@@ -14314,24 +14292,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده» maka tidak ada di antara mereka yang bertindak, bergerak atau diam kecuali dengan kehendak-Nya",
+     "tr": "«Dan Dialah yang berkuasa atas hamba-hamba-Nya» maka tidak ada di antara mereka yang bertindak, bergerak atau diam kecuali dengan kehendak-Nya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "Dan Dialah yang berkuasa atas hamba-hamba-Nya",
+       "source": "quran:6:18",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القاهر فوق عباده» (quran:6:18) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.meaning.1",
@@ -14343,24 +14318,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura6-aya18.html",
-     "tr": "«وهو القاهر فوق عباده» yaitu: Dialah yang kepada-Nya leher-leher tunduk, para penguasa lalim hina, dan wajah-wajah merunduk; Dia menundukkan segala sesuatu dan makhluk patuh kepada-Nya",
+     "tr": "«Dan Dialah yang berkuasa atas hamba-hamba-Nya» yaitu: Dialah yang kepada-Nya leher-leher tunduk, para penguasa lalim hina, dan wajah-wajah merunduk; Dia menundukkan segala sesuatu dan makhluk patuh kepada-Nya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القاهر فوق عباده",
-       "source": "quran:6:18"
+       "kind": "human",
+       "text": "Dan Dialah yang berkuasa atas hamba-hamba-Nya",
+       "source": "quran:6:18",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القاهر فوق عباده» (quran:6:18) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.meaning.2",
@@ -14497,24 +14469,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص224",
      "url": "https://shamela.ws/book/10090/97#p1",
-     "tr": "Seluruh makhluk membutuhkan Allah, tidak berdaya «لا يملكون لأنفسهم نفعاً، ولا ضراً», tidak untuk kebaikan dan tidak untuk keburukan",
+     "tr": "Seluruh makhluk membutuhkan Allah, tidak berdaya: «tidak kuasa mendatangkan manfaat maupun menolak mudarat bagi dirinya sendiri», tidak untuk kebaikan dan tidak untuk keburukan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا يملكون لأنفسهم نفعاً، ولا ضراً",
-       "source": "quran:13:16"
+       "kind": "human",
+       "text": "tidak kuasa mendatangkan manfaat maupun menolak mudarat bagi dirinya sendiri",
+       "source": "quran:13:16",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يملكون لأنفسهم نفعاً، ولا ضراً» (quran:13:16) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-54.deep.3",
@@ -14855,24 +14824,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
-     "tr": "«إن الله على كل شيء قدير» maka tidak ada yang melemahkan-Nya, dan di antara kekuasaan-Nya adalah apabila Dia menghendaki sesuatu, Dia melakukannya tanpa ada yang menghalangi dan menentang.",
+     "tr": "«Sungguh, Allah Mahakuasa atas segala sesuatu» maka tidak ada yang melemahkan-Nya, dan di antara kekuasaan-Nya adalah apabila Dia menghendaki sesuatu, Dia melakukannya tanpa ada yang menghalangi dan menentang.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إن الله على كل شيء قدير",
-       "source": "quran:2:20"
+       "kind": "human",
+       "text": "Sungguh, Allah Mahakuasa atas segala sesuatu",
+       "source": "quran:2:20",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إن الله على كل شيء قدير» (quran:2:20) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-56.easy.0",
@@ -14913,20 +14879,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan apabila Dia menghendaki sesuatu, Dia berfirman kepadanya: Jadilah, maka jadilah ia.",
-     "quotes": [],
+     "tr": "Dan «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu",
+       "source": "quran:36:82",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "الذي إذا أراد شيئاً قال له: كن فيكون",
       "scholar": "عبد الرحمن بن ناصر السعدي",
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص223",
       "url": "https://shamela.ws/book/10090/96#p4",
-      "tr": "Dzat yang «إذا أراد شيئاً» berfirman kepadanya: Jadilah, maka jadilah ia",
+      "tr": "Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "إذا أراد شيئاً",
-        "source": "quran:36:82"
+        "kind": "human",
+        "text": "apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu",
+        "source": "quran:36:82",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -14934,12 +14910,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئًا قال له: كن، فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئاً قال له: كن فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-56.easy.2",
@@ -15070,24 +15041,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya19.html",
-     "tr": "«وهو القوي العزيز» Dzat yang memiliki seluruh kekuatan, maka tidak ada daya dan kekuatan bagi seorang pun dari makhluk kecuali dengan-Nya, yang kepada-Nya segala sesuatu tunduk.",
+     "tr": "«dan Dia Mahakuat, Mahaperkasa» Dzat yang memiliki seluruh kekuatan, maka tidak ada daya dan kekuatan bagi seorang pun dari makhluk kecuali dengan-Nya, yang kepada-Nya segala sesuatu tunduk.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وهو القوي العزيز",
-       "source": "quran:42:19"
+       "kind": "human",
+       "text": "dan Dia Mahakuat, Mahaperkasa",
+       "source": "quran:42:19",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وهو القوي العزيز» (quran:42:19) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.meaning.1",
@@ -15224,24 +15192,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«ذو القوة المتين» yaitu: Dzat yang memiliki seluruh kekuatan dan kekuasaan, yang dengannya Dia mengadakan benda-benda yang besar, yang bawah dan yang atas",
+     "tr": "«yang mempunyai kekuatan lagi sangat kokoh» yaitu: Dzat yang memiliki seluruh kekuatan dan kekuasaan, yang dengannya Dia mengadakan benda-benda yang besar, yang bawah dan yang atas",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ذو القوة المتين",
-       "source": "quran:51:58"
+       "kind": "human",
+       "text": "yang mempunyai kekuatan lagi sangat kokoh",
+       "source": "quran:51:58",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ذو القوة المتين» (quran:51:58) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.deep.2",
@@ -15253,24 +15218,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص215",
      "url": "https://shamela.ws/book/10090/86#p1",
-     "tr": "Maka di antara kekuatan dan kemampuan-Nya adalah bahwa Dia «خلق السماوات، والأرض، وما بينهما في ستة أيام»",
+     "tr": "Maka di antara kekuatan dan kemampuan-Nya adalah bahwa Dia «menciptakan langit dan bumi dan apa yang ada di antara keduanya dalam enam masa»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "خلق السماوات، والأرض، وما بينهما في ستة أيام",
-       "source": "quran:25:59"
+       "kind": "human",
+       "text": "menciptakan langit dan bumi dan apa yang ada di antara keduanya dalam enam masa",
+       "source": "quran:25:59",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «خلق السماوات، والأرض، وما بينهما في ستة أيام» (quran:25:59) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-57.deep.3",
@@ -15497,24 +15459,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص224",
      "url": "https://shamela.ws/book/10090/97#p1",
-     "tr": "Seluruh makhluk membutuhkan Allah, tidak berdaya «لا يملكون لأنفسهم نفعاً، ولا ضراً»",
+     "tr": "Seluruh makhluk membutuhkan Allah, tidak berdaya: «tidak kuasa mendatangkan manfaat maupun menolak mudarat bagi dirinya sendiri»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا يملكون لأنفسهم نفعاً، ولا ضراً",
-       "source": "quran:13:16"
+       "kind": "human",
+       "text": "tidak kuasa mendatangkan manfaat maupun menolak mudarat bagi dirinya sendiri",
+       "source": "quran:13:16",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يملكون لأنفسهم نفعاً، ولا ضراً» (quran:13:16) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-58.deep.4",
@@ -15674,12 +15633,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Di antara keagungan-Nya adalah bahwa bumi «جميعًا قبضته يوم القيامة».",
+     "tr": "Di antara keagungan-Nya adalah bahwa bumi «seluruhnya dalam genggaman-Nya pada hari Kiamat».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "جميعًا قبضته يوم القيامة",
-       "source": "quran:39:67"
+       "kind": "human",
+       "text": "seluruhnya dalam genggaman-Nya pada hari Kiamat",
+       "source": "quran:39:67",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -15688,12 +15649,14 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-      "tr": "Dzat yang di antara keagungan dan kebesaran-Nya adalah bahwa bumi «قبضته يوم القيامة، والسماوات مطويات بيمينه»",
+      "tr": "Dzat yang di antara keagungan dan kebesaran-Nya adalah bahwa bumi «genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "قبضته يوم القيامة، والسماوات مطويات بيمينه",
-        "source": "quran:39:67"
+        "kind": "human",
+        "text": "genggaman-Nya pada hari Kiamat dan langit digulung dengan tangan kanan-Nya",
+        "source": "quran:39:67",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -15701,12 +15664,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «جميعًا قبضته يوم القيامة» (quran:39:67) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «قبضته يوم القيامة، والسماوات مطويات بيمينه» (quran:39:67) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-59.deep.1",
@@ -15818,18 +15776,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "dan hakikat kebesaran yang tidak diketahui kecuali oleh-Nya",
-     "quotes": [],
+     "tr": "dan hakikat kebesaran: «tidak ada yang mengetahuinya selain Dia»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tidak ada yang mengetahuinya selain Dia",
+       "source": "quran:6:59",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «لا يعلمها إلا هو» (quran:6:59) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-59.deep.7",
@@ -15978,19 +15939,29 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura82-aya6.html",
-      "tr": "Bahkan makna dalam ayat ini adalah: apa yang menipumu wahai anak Adam terhadap Rabbmu, Al-Karīm, yaitu Yang Mahaagung, sehingga engkau berani bermaksiat kepada-Nya dan membalas-Nya dengan sesuatu yang tidak pantas",
-      "quotes": []
+      "tr": "Bahkan makna dalam ayat ini adalah: «Apakah yang telah memperdayakan kamu» wahai anak Adam, «terhadap Tuhanmu Yang Maha Pengasih», yaitu Yang Mahaagung, sehingga engkau berani bermaksiat kepada-Nya dan membalas-Nya dengan sesuatu yang tidak pantas",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Apakah yang telah memperdayakan kamu",
+        "source": "quran:82:6",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       },
+       {
+        "kind": "human",
+        "text": "terhadap Tuhanmu Yang Maha Pengasih",
+        "source": "quran:82:6",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «ما غرك» (quran:82:6), «بربك الكريم» (quran:82:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-60.deep.1",
@@ -16780,24 +16751,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
-     "tr": "«سبحان الله عما يشركون» dan ini adalah penyucian umum dari segala yang disifatkan kepada-Nya oleh orang-orang yang menyekutukan dan menentang-Nya.",
+     "tr": "«Mahasuci Allah dari apa yang mereka persekutukan» dan ini adalah penyucian umum dari segala yang disifatkan kepada-Nya oleh orang-orang yang menyekutukan dan menentang-Nya.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "سبحان الله عما يشركون",
-       "source": "quran:52:43"
+       "kind": "human",
+       "text": "Mahasuci Allah dari apa yang mereka persekutukan",
+       "source": "quran:52:43",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «سبحان الله عما يشركون» (quran:52:43) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-63.deep.3",
@@ -16861,24 +16829,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "«ذو القوة المتين» yaitu: Dzat yang memiliki seluruh kekuatan dan kekuasaan, yang dengannya Dia mengadakan benda-benda yang besar, yang bawah dan yang atas, dan dengannya Dia mengatur yang lahir dan yang batin",
+     "tr": "«yang mempunyai kekuatan lagi sangat kokoh» yaitu: Dzat yang memiliki seluruh kekuatan dan kekuasaan, yang dengannya Dia mengadakan benda-benda yang besar, yang bawah dan yang atas, dan dengannya Dia mengatur yang lahir dan yang batin",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ذو القوة المتين",
-       "source": "quran:51:58"
+       "kind": "human",
+       "text": "yang mempunyai kekuatan lagi sangat kokoh",
+       "source": "quran:51:58",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ذو القوة المتين» (quran:51:58) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-64.meaning.1",
@@ -17015,24 +16980,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura51-aya58.html",
-     "tr": "Maka tidak ada seorang pun dari mereka yang luput dari-Nya, dan Dia mengetahui «ما تنقص الأرض منهم», maka Mahasuci Al-Qawiyy, Al-Matīn.",
+     "tr": "Maka tidak ada seorang pun dari mereka yang luput dari-Nya, dan Dia mengetahui «apa yang ditelan bumi dari (tubuh) mereka», maka Mahasuci Al-Qawiyy, Al-Matīn.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ما تنقص الأرض منهم",
-       "source": "quran:50:4"
+       "kind": "human",
+       "text": "apa yang ditelan bumi dari (tubuh) mereka",
+       "source": "quran:50:4",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ما تنقص الأرض منهم» (quran:50:4) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-64.deep.3",
@@ -17247,24 +17209,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص235",
      "url": "https://shamela.ws/book/10090/110#p8",
-     "tr": "Pengabulan yang umum bagi setiap orang yang berdoa kepada-Nya, doa ibadah maupun doa permohonan. Allah Ta'ala berfirman: «وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ»",
+     "tr": "Pengabulan yang umum bagi setiap orang yang berdoa kepada-Nya, doa ibadah maupun doa permohonan. Allah Ta'ala berfirman: «Dan Tuhanmu berfirman, \"Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
-       "source": "quran:40:60"
+       "kind": "human",
+       "text": "Dan Tuhanmu berfirman, \"Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu",
+       "source": "quran:40:60",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ» (quran:40:60) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-65.deep.2",
@@ -17452,12 +17411,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Maka setiap sifat-Nya agung: ilmu-Nya sempurna, rahmat-Nya «وسعت كل شيء», dan kekuasaan-Nya tidak dapat dilemahkan oleh apa pun.",
+     "tr": "Maka setiap sifat-Nya agung: ilmu-Nya sempurna, dan «rahmat-Ku meliputi segala sesuatu», dan kekuasaan-Nya tidak dapat dilemahkan oleh apa pun.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وسعت كل شيء",
-       "source": "quran:7:156"
+       "kind": "human",
+       "text": "rahmat-Ku meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -17473,12 +17434,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وسعت كل شيء» (quran:7:156) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-66.easy.2",
@@ -17519,24 +17475,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
-     "tr": "«إنه حميد مجيد» yaitu: terpuji sifat-sifat-Nya, karena sifat-sifat-Nya adalah sifat kesempurnaan, terpuji perbuatan-Nya, karena perbuatan-Nya adalah kebaikan, kedermawanan, kebajikan, hikmah, keadilan dan kejujuran.",
+     "tr": "«Sesungguhnya Allah Maha Terpuji, Maha Pengasih» yaitu: terpuji sifat-sifat-Nya, karena sifat-sifat-Nya adalah sifat kesempurnaan, terpuji perbuatan-Nya, karena perbuatan-Nya adalah kebaikan, kedermawanan, kebajikan, hikmah, keadilan dan kejujuran.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنه حميد مجيد",
-       "source": "quran:11:73"
+       "kind": "human",
+       "text": "Sesungguhnya Allah Maha Terpuji, Maha Pengasih",
+       "source": "quran:11:73",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنه حميد مجيد» (quran:11:73) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-66.deep.2",
@@ -17619,24 +17572,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p3",
-     "tr": "Al-Muhīt «بكل شيء علماً», dalam kekuasaan, rahmat dan penundukan",
+     "tr": "Al-Muhīt: «ilmu Allah benar-benar meliputi segala sesuatu», dalam kekuasaan, rahmat dan penundukan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "بكل شيء علماً",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+       "source": "quran:65:12",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «بكل شيء علماً» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.meaning.1",
@@ -17667,12 +17617,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Muhīt «أحاط بكل شيء علمًا» dan dalam kekuasaan, rahmat dan penundukan.",
+     "tr": "Al-Muhīt: «ilmu Allah benar-benar meliputi segala sesuatu» dan dalam kekuasaan, rahmat dan penundukan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علمًا",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+       "source": "quran:65:12",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -17681,12 +17633,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p3",
-      "tr": "Al-Muhīt «بكل شيء علماً», dalam kekuasaan, rahmat dan penundukan",
+      "tr": "Al-Muhīt: «ilmu Allah benar-benar meliputi segala sesuatu», dalam kekuasaan, rahmat dan penundukan",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "بكل شيء علماً",
-        "source": "quran:65:12"
+        "kind": "human",
+        "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+        "source": "quran:65:12",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -17694,12 +17648,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علمًا» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «بكل شيء علماً» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.easy.1",
@@ -17711,12 +17660,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "«ولله ما في السماوات وما في الأرض», semuanya milik-Nya dan hamba-hamba-Nya.",
+     "tr": "«milik Allahlah apa yang ada di langit dan apa yang ada di bumi», semuanya milik-Nya dan hamba-hamba-Nya.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ولله ما في السماوات وما في الأرض",
-       "source": "quran:3:109"
+       "kind": "human",
+       "text": "milik Allahlah apa yang ada di langit dan apa yang ada di bumi",
+       "source": "quran:3:109",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -17732,12 +17683,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولله ما في السماوات وما في الأرض» (quran:3:109) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.easy.2",
@@ -17797,24 +17743,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص195",
      "url": "https://shamela.ws/book/10090/61#p3",
-     "tr": "dan bahwa tidak ada yang tersembunyi dari-Nya «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر», dan bahwa Dia tidak lalai dan tidak lupa",
+     "tr": "dan bahwa tidak ada yang luput dari-Nya «sebesar zarrah, baik di bumi ataupun di langit. Tidak ada sesuatu yang lebih kecil dan yang lebih besar daripada itu», dan bahwa Dia tidak lalai dan tidak lupa",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر",
-       "source": "quran:10:61"
+       "kind": "human",
+       "text": "sebesar zarrah, baik di bumi ataupun di langit. Tidak ada sesuatu yang lebih kecil dan yang lebih besar daripada itu",
+       "source": "quran:10:61",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «مثقال ذرة في الأرض، ولا في السماء، ولا أصغر من ذلك، ولا أكبر» (quran:10:61) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-67.deep.3",
@@ -18017,20 +17960,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan apabila Dia menghendaki sesuatu, jadilah ia dengan bentuk yang Dia pilih.",
-     "quotes": [],
+     "tr": "Dan «apabila Dia menghendaki sesuatu», jadilah ia dengan bentuk yang Dia pilih.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "apabila Dia menghendaki sesuatu",
+       "source": "quran:36:82",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "الذي إذا أراد شيئا قال له: كن، فيكون على الصفة التي يريد، والصورة التي يختار",
       "scholar": "ابن كثير",
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
-      "tr": "Dzat yang «إذا أراد شيئا» berfirman kepadanya: Jadilah, maka jadilah ia dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
+      "tr": "Dzat yang tentang-Nya: «apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu», dalam bentuk yang Dia kehendaki dan rupa yang Dia pilih",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "إذا أراد شيئا",
-        "source": "quran:36:82"
+        "kind": "human",
+        "text": "apabila Dia menghendaki sesuatu Dia hanya berkata kepadanya, \"Jadilah!\" Maka jadilah sesuatu itu",
+        "source": "quran:36:82",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -18038,12 +17991,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وإذا أراد شيئًا» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «إذا أراد شيئا قال له: كن، فيكون» (quran:36:82) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-68.deep.1",
@@ -18195,24 +18143,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«عند مليك مقتدر» yaitu: di sisi Raja Yang Maha Agung, Pencipta segala sesuatu dan Penentu ukurannya, dan Dia mampu atas apa yang Dia kehendaki dari apa yang mereka minta dan inginkan",
+     "tr": "«di sisi Tuhan Yang Mahakuasa» yaitu: di sisi Raja Yang Maha Agung, Pencipta segala sesuatu dan Penentu ukurannya, dan Dia mampu atas apa yang Dia kehendaki dari apa yang mereka minta dan inginkan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عند مليك مقتدر",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "di sisi Tuhan Yang Mahakuasa",
+       "source": "quran:54:55",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عند مليك مقتدر» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.meaning.1",
@@ -18243,12 +18188,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Muqtadir sempurna kekuasaan-Nya, «يفعل ما يشاء».",
+     "tr": "Al-Muqtadir sempurna kekuasaan-Nya, «Allah berbuat apa yang Dia kehendaki».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "يفعل ما يشاء",
-       "source": "quran:3:40"
+       "kind": "human",
+       "text": "Allah berbuat apa yang Dia kehendaki",
+       "source": "quran:3:40",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -18264,12 +18211,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يفعل ما يشاء» (quran:3:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.easy.1",
@@ -18281,12 +18223,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan penghuni surga di sisi-Nya «في مقعد صدق», Dia memberi mereka dari kemuliaan dan kedermawanan-Nya.",
+     "tr": "Dan penghuni surga di sisi-Nya «di tempat yang disenangi», Dia memberi mereka dari kemuliaan dan kedermawanan-Nya.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "di tempat yang disenangi",
+       "source": "quran:54:55",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -18302,12 +18246,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.easy.2",
@@ -18348,24 +18287,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«في مقعد صدق» yaitu: di negeri kemuliaan Allah, keridaan-Nya, karunia-Nya, anugerah-Nya, kedermawanan-Nya dan kebaikan-Nya",
+     "tr": "«di tempat yang disenangi» yaitu: di negeri kemuliaan Allah, keridaan-Nya, karunia-Nya, anugerah-Nya, kedermawanan-Nya dan kebaikan-Nya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "di tempat yang disenangi",
+       "source": "quran:54:55",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-69.deep.2",
@@ -18467,24 +18403,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
-     "tr": "«وكان الله على كل شيء مقيتا» yaitu: saksi, penjaga dan penghisab atas amal-amal ini, maka Dia membalas masing-masing sesuai haknya.",
+     "tr": "«Allah Maha Kuasa atas segala sesuatu» yaitu: saksi, penjaga dan penghisab atas amal-amal ini, maka Dia membalas masing-masing sesuai haknya.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وكان الله على كل شيء مقيتا",
-       "source": "quran:4:85"
+       "kind": "human",
+       "text": "Allah Maha Kuasa atas segala sesuatu",
+       "source": "quran:4:85",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكان الله على كل شيء مقيتا» (quran:4:85) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.meaning.2",
@@ -18607,29 +18540,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya85.html",
-     "tr": "Maka dalam hal ini ada dorongan besar untuk bekerja sama «على البر والتقوى», dan peringatan keras dari bekerja sama «على الإثم والعدوان»",
+     "tr": "Maka dalam hal ini ada dorongan besar untuk bekerja sama «dalam (mengerjakan) kebajikan dan takwa», dan peringatan keras dari bekerja sama «dalam berbuat dosa dan permusuhan»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على البر والتقوى",
-       "source": "quran:5:2"
+       "kind": "human",
+       "text": "dalam (mengerjakan) kebajikan dan takwa",
+       "source": "quran:5:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "على الإثم والعدوان",
-       "source": "quran:5:2"
+       "kind": "human",
+       "text": "dalam berbuat dosa dan permusuhan",
+       "source": "quran:5:2",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على البر والتقوى» (quran:5:2), «على الإثم والعدوان» (quran:5:2) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.deep.2",
@@ -18679,24 +18611,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
-     "tr": "«من يشفع شفاعة حسنة يكن له نصيب منها» yaitu: siapa yang berusaha dalam suatu urusan lalu terjadi kebaikan karenanya, ia mendapat bagian dari itu",
+     "tr": "«Barang siapa memberi pertolongan dengan pertolongan yang baik, niscaya dia akan memperoleh bagian (pahala)-nya» yaitu: siapa yang berusaha dalam suatu urusan lalu terjadi kebaikan karenanya, ia mendapat bagian dari itu",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من يشفع شفاعة حسنة يكن له نصيب منها",
-       "source": "quran:4:85"
+       "kind": "human",
+       "text": "Barang siapa memberi pertolongan dengan pertolongan yang baik, niscaya dia akan memperoleh bagian (pahala)-nya",
+       "source": "quran:4:85",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من يشفع شفاعة حسنة يكن له نصيب منها» (quran:4:85) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-70.deep.5",
@@ -18784,24 +18713,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "«هو الله الذي لا إله إلا هو الملك» yaitu: Pemilik segala sesuatu yang mengatur segala sesuatu tanpa ada yang menghalangi dan menentang",
+     "tr": "«Dialah Allah, tidak ada tuhan (yang berhak disembah) selain Dia. Maha Raja» yaitu: Pemilik segala sesuatu yang mengatur segala sesuatu tanpa ada yang menghalangi dan menentang",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "هو الله الذي لا إله إلا هو الملك",
-       "source": "quran:59:23"
+       "kind": "human",
+       "text": "Dialah Allah, tidak ada tuhan (yang berhak disembah) selain Dia. Maha Raja",
+       "source": "quran:59:23",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «هو الله الذي لا إله إلا هو الملك» (quran:59:23) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-71.easy.0",
@@ -18976,24 +18902,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-     "tr": "«عند مليك مقتدر» yaitu: di sisi Raja Yang Maha Agung, Pencipta segala sesuatu dan Penentu ukurannya",
+     "tr": "«di sisi Tuhan Yang Mahakuasa» yaitu: di sisi Raja Yang Maha Agung, Pencipta segala sesuatu dan Penentu ukurannya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "عند مليك مقتدر",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "di sisi Tuhan Yang Mahakuasa",
+       "source": "quran:54:55",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «عند مليك مقتدر» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-72.meaning.1",
@@ -19058,12 +18981,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan orang-orang bertakwa di sisi-Nya «في مقعد صدق», di negeri kemuliaan dan keridaan-Nya.",
+     "tr": "Dan orang-orang bertakwa di sisi-Nya «di tempat yang disenangi», di negeri kemuliaan dan keridaan-Nya.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في مقعد صدق",
-       "source": "quran:54:55"
+       "kind": "human",
+       "text": "di tempat yang disenangi",
+       "source": "quran:54:55",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -19072,12 +18997,14 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya55.html",
-      "tr": "«في مقعد صدق» yaitu: di negeri kemuliaan Allah, keridaan-Nya, karunia-Nya, anugerah-Nya, kedermawanan-Nya dan kebaikan-Nya",
+      "tr": "«di tempat yang disenangi» yaitu: di negeri kemuliaan Allah, keridaan-Nya, karunia-Nya, anugerah-Nya, kedermawanan-Nya dan kebaikan-Nya",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "في مقعد صدق",
-        "source": "quran:54:55"
+        "kind": "human",
+        "text": "di tempat yang disenangi",
+        "source": "quran:54:55",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -19085,12 +19012,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «في مقعد صدق» (quran:54:55) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-72.easy.2",
@@ -19396,24 +19318,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص227",
      "url": "https://shamela.ws/book/10090/101#p2",
-     "tr": "Di antara kelembutan-Nya kepada hamba-hamba-Nya yang beriman adalah Dia mengurus mereka dengan kelembutan-Nya lalu mengeluarkan mereka «من الظلمات إلى النور»",
+     "tr": "Di antara kelembutan-Nya kepada hamba-hamba-Nya yang beriman adalah Dia mengurus mereka dengan kelembutan-Nya dan «Dia mengeluarkan mereka dari kegelapan kepada cahaya (iman)»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من الظلمات إلى النور",
-       "source": "quran:2:257"
+       "kind": "human",
+       "text": "Dia mengeluarkan mereka dari kegelapan kepada cahaya (iman)",
+       "source": "quran:2:257",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فيخرجهم من الظلمات إلى النور» (quran:2:257) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-73.deep.5",
@@ -19458,24 +19377,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص239",
      "url": "https://shamela.ws/book/10090/116#p6",
-     "tr": "Al-Muhaymin: Dzat yang mengetahui perkara tersembunyi dan rahasia dada, yang «أحاط بكل شيء علما»",
+     "tr": "Al-Muhaymin: Dzat yang mengetahui perkara tersembunyi dan rahasia dada, yang «ilmu Allah benar-benar meliputi segala sesuatu»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علما",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+       "source": "quran:65:12",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علما» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.meaning.1",
@@ -19564,12 +19480,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Dia telah «أحاط بكل شيء علمًا».",
+     "tr": "Dan Dia telah: «ilmu Allah benar-benar meliputi segala sesuatu».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أحاط بكل شيء علمًا",
-       "source": "quran:65:12"
+       "kind": "human",
+       "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+       "source": "quran:65:12",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -19578,12 +19496,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص239",
       "url": "https://shamela.ws/book/10090/116#p6",
-      "tr": "Dzat yang «أحاط بكل شيء علما»",
+      "tr": "Dzat yang «ilmu Allah benar-benar meliputi segala sesuatu»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "أحاط بكل شيء علما",
-        "source": "quran:65:12"
+        "kind": "human",
+        "text": "ilmu Allah benar-benar meliputi segala sesuatu",
+        "source": "quran:65:12",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -19591,12 +19511,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وقد أحاط بكل شيء علمًا» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «أحاط بكل شيء علما» (quran:65:12) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.1",
@@ -19608,24 +19523,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "seperti firman-Nya: «والله على كل شيء شهيد»",
+     "tr": "seperti firman-Nya: «Dan Allah Maha Menyaksikan segala sesuatu»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله على كل شيء شهيد",
-       "source": "quran:58:6"
+       "kind": "human",
+       "text": "Dan Allah Maha Menyaksikan segala sesuatu",
+       "source": "quran:58:6",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله على كل شيء شهيد» (quran:58:6) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.2",
@@ -19637,24 +19549,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "dan firman-Nya: «أفمن هو قائم على كل نفس بما كسبت»",
+     "tr": "dan firman-Nya: «Maka apakah Tuhan yang menjaga setiap jiwa terhadap apa yang diperbuatnya (sama dengan yang lain)»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أفمن هو قائم على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "Maka apakah Tuhan yang menjaga setiap jiwa terhadap apa yang diperbuatnya (sama dengan yang lain)",
+       "source": "quran:13:33",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أفمن هو قائم على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.3",
@@ -19685,24 +19594,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص207",
      "url": "https://shamela.ws/book/10090/76#p7",
-     "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yang menegakkan «على كل نفس بما كسبت»",
+     "tr": "Ar-Raqīb juga adalah Dzat yang mengetahui apa yang disembunyikan dada, yaitu «yang menjaga setiap jiwa terhadap apa yang diperbuatnya»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على كل نفس بما كسبت",
-       "source": "quran:13:33"
+       "kind": "human",
+       "text": "yang menjaga setiap jiwa terhadap apa yang diperbuatnya",
+       "source": "quran:13:33",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «على كل نفس بما كسبت» (quran:13:33) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-74.deep.5",
@@ -19901,24 +19807,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-     "tr": "«وكفى بربك هاديا» Dia memberimu petunjuk sehingga engkau memperoleh apa yang diinginkan dan kemaslahatan agama dan duniamu.",
+     "tr": "«cukuplah Tuhanmu menjadi pemberi petunjuk dan penolong» Dia memberimu petunjuk sehingga engkau memperoleh apa yang diinginkan dan kemaslahatan agama dan duniamu.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وكفى بربك هاديا",
-       "source": "quran:25:31"
+       "kind": "human",
+       "text": "cukuplah Tuhanmu menjadi pemberi petunjuk dan penolong",
+       "source": "quran:25:31",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكفى بربك هاديا» (quran:25:31) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-75.deep.2",
@@ -20285,18 +20188,21 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-     "tr": "Dan Dia Ta'ala memberitakan bahwa Dia mewarisi bumi dan siapa yang ada di atasnya, dan kepada-Nya mereka dikembalikan.",
-     "quotes": [],
+     "tr": "Dan Dia Ta'ala memberitakan bahwa «Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan",
+       "source": "quran:19:40",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يرث الأرض ومن عليها وإليه يرجعون» (quran:19:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.meaning.2",
@@ -20308,24 +20214,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya89.html",
-     "tr": "«وأنت خير الوارثين» yaitu: sebaik-baik yang kekal, dan sebaik-baik pengganti setelahku dalam kebaikan",
+     "tr": "«Engkaulah ahli waris yang terbaik» yaitu: sebaik-baik yang kekal, dan sebaik-baik pengganti setelahku dalam kebaikan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت خير الوارثين",
-       "source": "quran:21:89"
+       "kind": "human",
+       "text": "Engkaulah ahli waris yang terbaik",
+       "source": "quran:21:89",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت خير الوارثين» (quran:21:89) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.0",
@@ -20345,19 +20248,22 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
-      "tr": "Dan Dia Ta'ala memberitakan bahwa Dia mewarisi bumi dan siapa yang ada di atasnya, dan kepada-Nya mereka dikembalikan.",
-      "quotes": []
+      "tr": "Dan Dia Ta'ala memberitakan bahwa «Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan».",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan",
+        "source": "quran:19:40",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «يرث الأرض ومن عليها وإليه يرجعون» (quran:19:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.1",
@@ -20377,12 +20283,20 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
-      "tr": "yaitu: Dialah «وحده لا شريك له» yang menghidupkan makhluk dari ketiadaan setelah mereka bukan sesuatu yang disebut, dan mematikan mereka pada ajal yang Dia tentukan",
+      "tr": "yaitu: Dialah Dzat yang «tidak ada sekutu bagi-Nya» yang menghidupkan makhluk dari ketiadaan setelah mereka «belum merupakan sesuatu yang dapat disebut», dan mematikan mereka pada ajal yang Dia tentukan",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وحده لا شريك له",
-        "source": "hadith:3008"
+        "kind": "human",
+        "text": "tidak ada sekutu bagi-Nya",
+        "source": "hadith:3008",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "belum merupakan sesuatu yang dapat disebut",
+        "source": "quran:76:1",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -20390,12 +20304,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «لم يكونوا شيئا مذكورا» (quran:76:1) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.easy.2",
@@ -20407,12 +20316,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan Zakaria 'alaihissalam menyeru-Nya dengan nama ini: «وأنت خير الوارثين».",
+     "tr": "Dan Zakaria 'alaihissalam menyeru-Nya dengan nama ini: «Engkaulah ahli waris yang terbaik».",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "وأنت خير الوارثين",
-       "source": "quran:21:89"
+       "kind": "human",
+       "text": "Engkaulah ahli waris yang terbaik",
+       "source": "quran:21:89",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -20428,12 +20339,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وأنت خير الوارثين» (quran:21:89) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-77.deep.1",
@@ -20665,18 +20571,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya130.html",
-     "tr": "Dan Allah Maha Luas, yaitu: banyak karunia-Nya dan luas rahmat-Nya; rahmat dan kebaikan-Nya sampai ke mana pun ilmu-Nya sampai.",
-     "quotes": [],
+     "tr": "«Dan Allah Maha luas (karunia-Nya), Mahabijaksana» yaitu: banyak karunia-Nya dan luas rahmat-Nya; rahmat dan kebaikan-Nya sampai ke mana pun ilmu-Nya sampai.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dan Allah Maha luas (karunia-Nya), Mahabijaksana",
+       "source": "quran:4:130",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «وكان الله واسعا» (quran:4:130) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-78.deep.2",
@@ -21097,17 +21006,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
-      "tr": "«وهو الذي ينزل الغيث» yaitu: hujan lebat yang dengannya Dia menolong negeri dan hamba, «من بعد ما قنطوا»",
+      "tr": "«Dialah yang menurunkan hujan» yaitu: hujan lebat yang dengannya Dia menolong negeri dan hamba, «setelah mereka berputus asa»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وهو الذي ينزل الغيث",
-        "source": "quran:42:28"
+        "kind": "human",
+        "text": "Dialah yang menurunkan hujan",
+        "source": "quran:42:28",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        },
        {
-        "kind": "arabic",
-        "text": "من بعد ما قنطوا",
-        "source": "quran:42:28"
+        "kind": "human",
+        "text": "setelah mereka berputus asa",
+        "source": "quran:42:28",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -21115,12 +21028,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «وهو الذي ينزل الغيث» (quran:42:28), «من بعد ما قنطوا» (quran:42:28) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-80.deep.1",
@@ -21151,24 +21059,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص227",
      "url": "https://shamela.ws/book/10090/101#p2",
-     "tr": "Di antara kelembutan-Nya kepada hamba-hamba-Nya yang beriman adalah Dia mengurus mereka dengan kelembutan-Nya lalu mengeluarkan mereka «من الظلمات إلى النور» dari kegelapan kebodohan, kekafiran, bid'ah dan maksiat menuju cahaya ilmu, iman dan ketaatan",
+     "tr": "Di antara kelembutan-Nya kepada hamba-hamba-Nya yang beriman adalah Dia mengurus mereka dengan kelembutan-Nya dan «Dia mengeluarkan mereka dari kegelapan kepada cahaya (iman)», dari kegelapan kebodohan, kekafiran, bid'ah dan maksiat menuju cahaya ilmu, iman dan ketaatan",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "من الظلمات إلى النور",
-       "source": "quran:2:257"
+       "kind": "human",
+       "text": "Dia mengeluarkan mereka dari kegelapan kepada cahaya (iman)",
+       "source": "quran:2:257",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فيخرجهم من الظلمات إلى النور» (quran:2:257) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-80.deep.3",
@@ -21232,24 +21137,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
+     "tr": "«sesungguhnya Engkau Maha Pemberi» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "sesungguhnya Engkau Maha Pemberi",
+       "source": "quran:3:8",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.meaning.1",
@@ -21338,12 +21240,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Dan ia memohon kepada-Nya «الراسخون في العلم» agar memberi mereka rahmat yang memberi mereka taufik untuk berbuat baik dan menjaga mereka dari keburukan.",
+     "tr": "Dan «orang-orang yang ilmunya mendalam» memohon kepada-Nya agar memberi mereka rahmat yang memberi mereka taufik untuk berbuat baik dan menjaga mereka dari keburukan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "الراسخون في العلم",
-       "source": "quran:4:162"
+       "kind": "human",
+       "text": "orang-orang yang ilmunya mendalam",
+       "source": "quran:4:162",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "basis": {
@@ -21352,12 +21256,14 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-      "tr": "«وهب لنا من لدنك رحمة» yaitu: agung, yang dengannya Engkau memberi kami taufik untuk kebaikan dan menjaga kami dari kemungkaran",
+      "tr": "«karuniakanlah kepada kami rahmat dari sisi-Mu» yaitu: agung, yang dengannya Engkau memberi kami taufik untuk kebaikan dan menjaga kami dari kemungkaran",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "وهب لنا من لدنك رحمة",
-        "source": "quran:3:8"
+        "kind": "human",
+        "text": "karuniakanlah kepada kami rahmat dari sisi-Mu",
+        "source": "quran:3:8",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -21365,12 +21271,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «الراسخون في العلم» (quran:4:162) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «وهب لنا من لدنك رحمة» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.deep.1",
@@ -21382,24 +21283,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«ربنا لا تزغ قلوبنا بعد إذ هديتنا» yaitu: janganlah Engkau memalingkan hati kami dari kebenaran karena kebodohan dan keras kepala kami, tetapi jadikanlah kami lurus, memberi petunjuk dan mendapat petunjuk",
+     "tr": "«Ya Tuhan kami, janganlah Engkau condongkan hati kami kepada kesesatan setelah Engkau berikan petunjuk kepada kami» yaitu: janganlah Engkau memalingkan hati kami dari kebenaran karena kebodohan dan keras kepala kami, tetapi jadikanlah kami lurus, memberi petunjuk dan mendapat petunjuk",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ربنا لا تزغ قلوبنا بعد إذ هديتنا",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "Ya Tuhan kami, janganlah Engkau condongkan hati kami kepada kesesatan setelah Engkau berikan petunjuk kepada kami",
+       "source": "quran:3:8",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ربنا لا تزغ قلوبنا بعد إذ هديتنا» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-81.deep.2",
@@ -21951,18 +21849,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص181",
      "url": "https://shamela.ws/book/10090/45#p5",
-     "tr": "Dia juga Al-Jawād yang kedermawanan-Nya meliputi penghuni langit dan bumi, maka setiap nikmat yang ada pada hamba berasal dari-Nya, dan kepada-Nya mereka kembali ketika mudarat menimpa mereka, dan kepada-Nya mereka merendahkan diri",
-     "quotes": [],
+     "tr": "Dia juga Al-Jawād yang kedermawanan-Nya meliputi penghuni langit dan bumi, maka «segala nikmat yang ada padamu (datangnya) dari Allah», dan Dialah yang tentang-Nya: «apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah kamu meminta pertolongan», kepada-Nya mereka kembali dan kepada-Nya mereka merendahkan diri",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "segala nikmat yang ada padamu (datangnya) dari Allah",
+       "source": "quran:16:53",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      },
+      {
+       "kind": "human",
+       "text": "apabila kamu ditimpa kesengsaraan, maka kepada-Nyalah kamu meminta pertolongan",
+       "source": "quran:16:53",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من نعمة فمنه» (quran:16:53), «إذا مسهم الضر فإليه» (quran:16:53) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-83.deep.3",
@@ -21974,24 +21882,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
+     "tr": "«sesungguhnya Engkau Maha Pemberi» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "sesungguhnya Engkau Maha Pemberi",
+       "source": "quran:3:8",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-83.deep.4",
@@ -22055,24 +21960,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص185",
      "url": "https://shamela.ws/book/10090/49#p3",
-     "tr": "Di antara nama-Nya adalah Al-Hakam, Al-ʿAdl, yang memutuskan perkara di antara hamba-hamba-Nya «في الدنيا، والآخرة» dengan keadilan dan kejujuran-Nya, tidak menzalimi seberat zarah pun, dan tidak membebankan dosa seseorang kepada orang lain",
+     "tr": "Di antara nama-Nya adalah Al-Hakam, Al-ʿAdl, yang memutuskan perkara di antara hamba-hamba-Nya di dunia dan akhirat dengan keadilan dan kejujuran-Nya, «Allah tidak akan menzalimi seseorang walaupun sebesar zarah», dan tidak membebankan dosa seseorang kepada orang lain",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في الدنيا، والآخرة",
-       "source": "quran:2:217"
+       "kind": "human",
+       "text": "Allah tidak akan menzalimi seseorang walaupun sebesar zarah",
+       "source": "quran:4:40",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «فلايظلم مثقال ذرة» (quran:4:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.meaning.1",
@@ -22084,24 +21986,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya114.html",
-     "tr": "«أفغير الله أبتغي حكما» Aku mengadukan perkara kepada-Nya, dan terikat pada perintah dan larangan-Nya. Karena selain Allah adalah yang diputuskan atasnya, bukan yang memutuskan.",
+     "tr": "«Pantaskah aku mencari hakim selain Allah» Aku mengadukan perkara kepada-Nya, dan terikat pada perintah dan larangan-Nya. Karena selain Allah adalah yang diputuskan atasnya, bukan yang memutuskan.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أفغير الله أبتغي حكما",
-       "source": "quran:6:114"
+       "kind": "human",
+       "text": "Pantaskah aku mencari hakim selain Allah",
+       "source": "quran:6:114",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «أفغير الله أبتغي حكما» (quran:6:114) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.easy.0",
@@ -22121,12 +22020,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص185",
       "url": "https://shamela.ws/book/10090/49#p3",
-      "tr": "Dzat yang memutuskan perkara di antara hamba-hamba-Nya «في الدنيا، والآخرة» dengan keadilan dan kejujuran-Nya, tidak menzalimi seberat zarah pun",
+      "tr": "Dzat yang memutuskan perkara di antara hamba-hamba-Nya di dunia dan akhirat dengan keadilan dan kejujuran-Nya, «Allah tidak akan menzalimi seseorang walaupun sebesar zarah»",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "في الدنيا، والآخرة",
-        "source": "quran:2:217"
+        "kind": "human",
+        "text": "Allah tidak akan menzalimi seseorang walaupun sebesar zarah",
+        "source": "quran:4:40",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -22134,12 +22035,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "basis: rule A (decisions-1.3 #133 (ب)): «فلايظلم مثقال ذرة» (quran:4:40) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-84.easy.1",
@@ -22937,24 +22833,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5797",
      "url": "https://hadeethenc.com/ar/browse/hadith/5797",
-     "tr": "Dan bahwa Allah lemah lembut dan penyantun kepada hamba-hamba-Nya, menghendaki bagi mereka «اليسر ولا يريد» kesulitan bagi mereka, maka Dia tidak membebani mereka di atas kemampuan mereka",
+     "tr": "Dan bahwa Allah lemah lembut dan penyantun kepada hamba-hamba-Nya, «Allah menghendaki kemudahan bagimu, dan tidak menghendaki kesukaran bagimu», maka Dia tidak membebani mereka di atas kemampuan mereka",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "اليسر ولا يريد",
-       "source": "quran:2:185"
+       "kind": "human",
+       "text": "Allah menghendaki kemudahan bagimu, dan tidak menghendaki kesukaran bagimu",
+       "source": "quran:2:185",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر ولا يريد بهم العسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-87.easy.0",
@@ -22966,20 +22859,30 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Ar-Rafīq lembut kepada hamba-hamba-Nya; Dia menghendaki kemudahan bagi mereka, dan tidak membebani mereka di luar kemampuan mereka.",
-     "quotes": [],
+     "tr": "Ar-Rafīq lemah lembut kepada hamba-hamba-Nya, «Allah menghendaki kemudahan bagimu», dan tidak membebani mereka di atas kemampuan mereka.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah menghendaki kemudahan bagimu",
+       "source": "quran:2:185",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "basis": {
       "ar": "يريد بهم اليسر ولا يريد بهم العسر، فلا يكلفهم فوق طاقتهم",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 5797",
       "url": "https://hadeethenc.com/ar/browse/hadith/5797",
-      "tr": "menghendaki bagi mereka «اليسر ولا يريد» kesulitan bagi mereka, maka Dia tidak membebani mereka di atas kemampuan mereka",
+      "tr": "«Allah menghendaki kemudahan bagimu, dan tidak menghendaki kesukaran bagimu», maka Dia tidak membebani mereka di atas kemampuan mereka",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "اليسر ولا يريد",
-        "source": "quran:2:185"
+        "kind": "human",
+        "text": "Allah menghendaki kemudahan bagimu, dan tidak menghendaki kesukaran bagimu",
+        "source": "quran:2:185",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
        }
       ]
      },
@@ -22987,12 +22890,7 @@
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken | basis: rule A (decisions-1.3 #133 (ب)): «يريد بهم اليسر ولا يريد بهم العسر» (quran:2:185) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-87.easy.1",
@@ -24146,24 +24044,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya245.html",
-     "tr": "«والله يقبض ويبسط» yaitu: Dia melapangkan rezeki bagi siapa yang Dia kehendaki dan menyempitkannya dari siapa yang Dia kehendaki, maka seluruh pengaturan ada di tangan-Nya dan perkara-perkara kembali kepada-Nya; menahan tidak melapangkan rezeki, dan berinfak tidak menyempitkannya",
+     "tr": "«Allah menahan dan melapangkan (rezeki)» yaitu: Dia melapangkan rezeki bagi siapa yang Dia kehendaki dan menyempitkannya dari siapa yang Dia kehendaki, maka seluruh pengaturan ada di tangan-Nya dan perkara-perkara kembali kepada-Nya; menahan tidak melapangkan rezeki, dan berinfak tidak menyempitkannya",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "والله يقبض ويبسط",
-       "source": "quran:2:245"
+       "kind": "human",
+       "text": "Allah menahan dan melapangkan (rezeki)",
+       "source": "quran:2:245",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «والله يقبض ويبسط» (quran:2:245) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-91.deep.6",
@@ -24451,18 +24346,21 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 5471",
      "url": "https://hadeethenc.com/ar/browse/hadith/5471",
-     "tr": "Allah Subhanahu mengangkat siapa yang Dia kehendaki dan merendahkan siapa yang Dia kehendaki, dan Dia tidak ditanya tentang apa yang Dia lakukan.",
-     "quotes": [],
+     "tr": "Allah Subhanahu mengangkat siapa yang Dia kehendaki dan merendahkan siapa yang Dia kehendaki, «Dia (Allah) tidak ditanya tentang apa yang dikerjakan».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dia (Allah) tidak ditanya tentang apa yang dikerjakan",
+       "source": "quran:21:23",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «ولا يسأل سبحانه عما يفعل» (quran:21:23) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-92.deep.4",
@@ -24834,24 +24732,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
-     "tr": "«إنك أنت الوهاب» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
+     "tr": "«sesungguhnya Engkau Maha Pemberi» yaitu: luas pemberian dan hibah-Nya, banyak kebaikan-Nya, yang kedermawanan-Mu meliputi seluruh makhluk.",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنك أنت الوهاب",
-       "source": "quran:3:8"
+       "kind": "human",
+       "text": "sesungguhnya Engkau Maha Pemberi",
+       "source": "quran:3:8",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنك أنت الوهاب» (quran:3:8) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-93.deep.4",
@@ -25131,18 +25026,21 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص190",
      "url": "https://shamela.ws/book/10090/55#p5",
-     "tr": "Setiap nikmat yang ada pada hamba berasal dari Allah, dan tidak ada yang menolak keburukan kecuali Dia, maka Dia berhak dipuji oleh mereka di setiap waktu",
-     "quotes": [],
+     "tr": "Setiap yang ada pada hamba: «segala nikmat yang ada padamu (datangnya) dari Allah», dan tidak ada yang menolak keburukan kecuali Dia, maka Dia berhak dipuji oleh mereka di setiap waktu",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "segala nikmat yang ada padamu (datangnya) dari Allah",
+       "source": "quran:16:53",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «من نعمة فمن الله» (quran:16:53) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-94.deep.4",
@@ -25720,24 +25618,21 @@
      "book": "القواعد المثلى في صفات الله وأسمائه الحسنى",
      "ref": "ص16",
      "url": "https://shamela.ws/book/8874/20#p3",
-     "tr": "Meskipun kami ragu memasukkan (Al-Hafiyy), karena ia hanya datang dalam bentuk terikat dalam firman Allah Ta'ala tentang Ibrahim: «إِنَّهُ كَانَ بِي حَفِيّاً»",
+     "tr": "Meskipun kami ragu memasukkan (Al-Hafiyy), karena ia hanya datang dalam bentuk terikat dalam firman Allah Ta'ala tentang Ibrahim: «Sesungguhnya Dia sangat baik kepadaku»",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إِنَّهُ كَانَ بِي حَفِيّاً",
-       "source": "quran:19:47"
+       "kind": "human",
+       "text": "Sesungguhnya Dia sangat baik kepadaku",
+       "source": "quran:19:47",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إِنَّهُ كَانَ بِي حَفِيّاً» (quran:19:47) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-97.meaning.1",
@@ -25749,24 +25644,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura19-aya47.html",
-     "tr": "«إنه كان بي حفيا» yaitu: penyayang lagi penuh kasih terhadap keadaanku, memperhatikanku",
+     "tr": "«Sesungguhnya Dia sangat baik kepadaku» yaitu: penyayang lagi penuh kasih terhadap keadaanku, memperhatikanku",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إنه كان بي حفيا",
-       "source": "quran:19:47"
+       "kind": "human",
+       "text": "Sesungguhnya Dia sangat baik kepadaku",
+       "source": "quran:19:47",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
       }
      ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
-     "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-      "reason": "rule A (decisions-1.3 #133 (ب)): «إنه كان بي حفيا» (quran:19:47) is ayah wording, to be quoted in the ayah's human translation in the language, a verbatim span ({k|span}, which the checker now takes for an ayah run), and the sentence redrafted around it with nothing added or dropped; left Arabic inside our sentence it carries no meaning for the reader (add178 §3), and the sentence around it is often broken"
-     }
+     "reviewer": null
     },
     {
      "id": "name-97.easy.0",
