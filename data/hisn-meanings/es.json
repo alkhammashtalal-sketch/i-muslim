@@ -1,0 +1,193 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846934, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "es",
+ "source": {
+  "item": 2846934,
+  "url": "https://islamhouse.com/es/books/2846934/",
+  "title": "La fortaleza del musulmán: súplicas del Corán y la Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_es_hisnul_muslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/es/ih_books/single/risala_es_hisnul_muslim.pdf",
+  "version": "es24v5.0 - 10/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "¡Oh Al-láh! Aléjame de mis faltas como alejaste entre el oriente y el occidente. ¡Oh Al-láh! Purifícame de mis faltas como se purifica la prenda blanca de la suciedad. ¡Oh Al-láh! Lávame de mis faltas con nieve, agua y granizo"
+  },
+  "3104": {
+   "text": "¡Oh Al-láh! Aléjame de mis faltas como alejaste entre el oriente y el occidente. ¡Oh Al-láh! Purifícame de mis faltas como se purifica la prenda blanca de la suciedad. ¡Oh Al-láh! Lávame de mis faltas con nieve, agua y granizo"
+  },
+  "3492": {
+   "text": "Que Al-láh te provea de piedad, borre tus pecados y te facilite el bien dondequiera que estés"
+  },
+  "3504": {
+   "text": "En el nombre de Al-láh, me encomiendo en Al-láh, no hay fuerza ni poder salvo en Al-láh"
+  },
+  "3518": {
+   "text": "¡Oh Señor ayúdame a recordarte, agradecerte y adorarte de la mejor manera!"
+  },
+  "3566": {
+   "text": "¡Oh, Al-lah! Busco refugio en Tu complacencia de Tu ira, en Tu perdón de Tu castigo, y busco refugio en Ti de Ti. No puedo enumerar Tus alabanzas, Tú eres como Te has alabado a Ti mismo"
+  },
+  "4949": {
+   "text": "Al-láh nos basta y Él es el mejor protector"
+  },
+  "5141": {
+   "text": "No hay divinidad excepto Al-láh el Grandioso Afable, no hay divinidad excepto Al-láh Señor del Trono grandioso, no hay divinidad excepto Al-láh Señor de los cielos, Señor de la tierra y Señor del noble Trono"
+  },
+  "5431": {
+   "text": "Alabado sea Al-láh, que me alimentó con esto y me lo proporcionó sin poder ni fuerza de mi parte"
+  },
+  "5473": {
+   "text": "¡Al-lah! te ponemos al frente de sus pechos (en contra de ellos) y nos refugiamos en Ti de su mal"
+  },
+  "5882": {
+   "text": "¡Las alabanzas para Al-láh, Aquel que nos ha dado de comer y de beber, y nos ha dado lo necesario y nos ha dado refugio! ¡¿Pues, cuántos hay que no tienen quien cubra sus necesidades ni les dé refugio?!"
+  },
+  "5884": {
+   "text": "¡Oh Al-láh! Hazme suficiente con lo lícito para prescindir de lo ilícito, y enriquéceme con Tu favor por encima de cualquier otro"
+  },
+  "5932": {
+   "text": "Me refugio en las perfectas palabras de Al-láh del mal que ha creado"
+  },
+  "6203": {
+   "text": "Nada ni nadie merece ser adorado salvo Al-láh, Único y sin copartícipes, Suya es la soberanía y Suya es la alabanza, y Él tiene poder sobre todas las cosas. No hay fuerza ni poder alguno que no provenga de Al-láh. Nada ni nadie merece ser adorado salvo Al-láh, y no adoramos sino a Él. Suya es la gracia y la merced, y Suyo es el buen elogio. Nada ni nadie merece ser adorado salvo Al-láh, por cierto, que somos sinceros en Su adoración, aunque esto disguste a los incrédulos"
+  },
+  "65461": {
+   "text": "¡Oh Al-láh! Yo he oprimido mi alma excesivamente y no hay quien perdone los pecados excepto Tú, absuélveme con tu Perdón. Ten misericordia de mí, pues ciertamente Tú eres Perdonador y Misericordiosísimo"
+  },
+  "65511": {
+   "text": "La sed ha desaparecido y las venas han quedado saciadas, y será aceptada la recompensa si Al-láh quiere"
+  },
+  "65527": {
+   "text": "¡Oh Al-láh! Que sea propicia y beneficiosa"
+  },
+  "65873": {
+   "text": "¡Oh Al-láh! Concédenos una lluvia que nos auxilie, grata y fecunda; beneficiosa y no perjudicial; inmediata y no tardía"
+  },
+  "66257": {
+   "text": "Glorificado seas Al-láh y alabado, atestiguo que no hay divinidad digna de ser adorada salvo Ti, pido Tu perdón y me arrepiento ante Ti"
+  },
+  "8294": {
+   "text": "Me refugio en Al-láh Todopoderoso, en Su Generoso Rostro y en Su Ancestral Reino de Satán el lapidado"
+  },
+  "8311": {
+   "text": "¡Oh, Al-lah! Señor de Gabriel, Miguel e Israfil, Originador de los cielos y la Tierra, Conocedor de lo oculto y lo manifiesto. Tú juzgas entre Tus siervos en aquello en lo que discrepaban. Guíame a la verdad en lo que se discrepa con Tu permiso. Ciertamente Tú guías a quien quieres a un camino recto"
+  },
+  "8956": {
+   "text": "¡Oh Al-láh! Te pido su bien, el beneficio que tiene y el bien que Has enviado con él, y me refugio en Ti de su mal, el mal que encierra y el mal que has enviado con él"
+  },
+  "evening:6093": {
+   "text": "En el Nombre de Quien por Su Nombre no hace daño nada en la Tierra y el cielo; Él es el que todo lo escucha y todo lo ve"
+  },
+  "evening:66086": {
+   "text": "Me refugio en las perfectas palabras de Al-láh del mal que ha creado"
+  },
+  "morning:3008": {
+   "text": "Amanecimos y la soberanía es de Al-láh. Alabado sea Al-láh. No hay dios sino Al-láh el único sin copartícipes. Suya es la soberanía y suya es la alabanza y es Todopoderoso. Señor, te pido el bien que tiene este día y el bien que viene después, y busco protección en ti del mal que este día encierra y el mal de lo que viene después. Señor, busco protección en ti de la pereza y los males de la vejez. Señor, pido tu protección contra el castigo del fuego y el castigo de la tumba"
+  },
+  "morning:5490": {
+   "text": "¡Oh, Al-láh! Por ti amanecimos y anochecimos, por ti vivimos y morimos y ante ti compareceremos"
+  },
+  "morning:5508": {
+   "text": "Alabado sea Al-láh por Su gloria. Glorificado sea Al-láh tantas veces como el número de Sus criaturas. Glorificado sea Al-láh como a Él le complace. Glorificado sea Al-láh tanto como el peso de Su Trono. Glorificado sea Al-láh tanto como la tinta con la que se escriben Sus Palabras"
+  },
+  "morning:6093": {
+   "text": "En el Nombre de Quien por Su Nombre no hace daño nada en la Tierra y el cielo; Él es el que todo lo escucha y todo lo ve"
+  },
+  "mq:adhan-0": {
+   "text": "Atestiguo que no existe dios verdadero excepto Al-láh, Quien no tiene asociados, y que Muhámmad es Su siervo y mensajero; estoy complacido con Al-láh como Señor, con Muhámmad como mensajero y con el Islam como religión"
+  },
+  "mq:calamity-0": {
+   "text": "Pertenecemos a Al-láh y a Él volvemos; Oh Al-láh, recompénsame por mi aflicción y dame a cambio algo mejor que eso"
+  },
+  "mq:clothes-0": {
+   "text": "¡Oh Al-láh! Para Ti es la alabanza, Tú me has vestido esto. Te pido su bien y lo bueno para lo que fue hecha y me refugio en Ti de su mal y del mal para lo que fuera hecha"
+  },
+  "mq:debt-0": {
+   "text": "¡Oh Al-láh! Hazme suficiente con lo lícito para prescindir de lo ilícito, y enriquéceme con Tu favor por encima de cualquier otro"
+  },
+  "mq:distress-0": {
+   "text": "No hay divinidad excepto Al-láh el Grandioso Afable, no hay divinidad excepto Al-láh Señor del Trono grandioso, no hay divinidad excepto Al-láh Señor de los cielos, Señor de la tierra y Señor del noble Trono"
+  },
+  "mq:fasting-2": {
+   "text": "La sed ha desaparecido y las venas han quedado saciadas, y será aceptada la recompensa si Al-láh quiere"
+  },
+  "mq:fasting-3": {
+   "text": "En su hogar los ayunantes han interrumpido el ayuno y los virtuosos han comido su alimento, y sobre ustedes rezan los ángeles"
+  },
+  "mq:fear-0": {
+   "text": "¡Al-lah! te ponemos al frente de sus pechos (en contra de ellos) y nos refugiamos en Ti de su mal"
+  },
+  "mq:food-2": {
+   "text": "Alabado sea Al-láh, que me alimentó con esto y me lo proporcionó sin poder ni fuerza de mi parte"
+  },
+  "mq:food-6": {
+   "text": "¡Oh Al-láh! Concédenos Tus bendiciones en ello y auméntanos de ello"
+  },
+  "mq:food-7": {
+   "text": "¡Oh, Al-láh!, bendícelos con lo que les has proporcionado, y perdónalos y ten misericordia de ellos"
+  },
+  "mq:home-1": {
+   "text": "En el nombre de Al-láh, me encomiendo en Al-láh, no hay fuerza ni poder salvo en Al-láh"
+  },
+  "mq:iftar-0": {
+   "text": "La sed ha desaparecido y las venas han quedado saciadas, y será aceptada la recompensa si Al-láh quiere"
+  },
+  "mq:majlis-0": {
+   "text": "Glorificado seas Al-láh y alabado, atestiguo que no hay divinidad digna de ser adorada salvo Ti, pido Tu perdón y me arrepiento ante Ti"
+  },
+  "mq:marriage-0": {
+   "text": "Que Al-láh te bendiga, derrame Sus bendiciones sobre ti, y os reúna en el bien"
+  },
+  "mq:mosque-0": {
+   "text": "¡Oh Al-láh, ábreme las puertas de Tu misericordia!"
+  },
+  "mq:mosque-1": {
+   "text": "Me refugio en Al-láh Todopoderoso, en Su Generoso Rostro y en Su Ancestral Reino de Satán el lapidado"
+  },
+  "mq:pain-1": {
+   "text": "Me refugio en Al-láh y en Su poder del mal que tengo y me aqueja"
+  },
+  "mq:rain-0": {
+   "text": "¡Oh Al-láh! Que sea propicia y beneficiosa"
+  },
+  "mq:rain-1": {
+   "text": "Ha llovido por la gracia y misericordia de Al-láh"
+  },
+  "mq:sick-0": {
+   "text": "Le pido a Al-láh el Grandioso, Dueño del trono grandioso que te cure"
+  },
+  "mq:sleep-0": {
+   "text": "En tu nombre, ¡Oh Al-láh! Muero y revivo"
+  },
+  "mq:sleep-5": {
+   "text": "¡Oh, Al-láh! Me creaste, me haces, en Tus Manos está el hacerme morir o vivir. Si me devuelves la vida [al despertarme en la mañana] protégeme y si decides hacerme morir, perdóname. ¡Oh, Al-láh! te pido que me libres de todo mal"
+  },
+  "mq:sleep-6": {
+   "text": "¡Las alabanzas para Al-láh, Aquel que nos ha dado de comer y de beber, y nos ha dado lo necesario y nos ha dado refugio! ¡¿Pues, cuántos hay que no tienen quien cubra sus necesidades ni les dé refugio?!"
+  },
+  "mq:sneeze-1": {
+   "text": "Que Al-lah los guíe y los rectifique"
+  },
+  "mq:toilet-0": {
+   "text": "¡Oh Al-láh! Ciertamente, me refugio en Ti de los malvados y malvadas"
+  },
+  "mq:toilet-2": {
+   "text": "Tu perdón"
+  },
+  "mq:travel-10": {
+   "text": "Volvemos arrepentidos, adorando a nuestro Señor y alabándolo"
+  },
+  "mq:travel-7": {
+   "text": "Me refugio en las perfectas palabras de Al-láh del mal que ha creado"
+  },
+  "mq:travel-8": {
+   "text": "Que Al-lah preserve tu religión, tus asuntos y tus obras finales."
+  },
+  "mq:wind-0": {
+   "text": "¡Oh Al-láh! Te pido su bien, el beneficio que tiene y el bien que Has enviado con él, y me refugio en Ti de su mal, el mal que encierra y el mal que has enviado con él"
+  }
+ }
+}

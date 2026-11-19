@@ -2352,7 +2352,7 @@
   "sources.photo-lesson-prayer-sujud.take": "礼拝のレッスンの「平伏」のステップの下にある実際の写真。平伏している人の部分に切り抜き",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih、CC BY-SA 4.0、Wikimedia Commons 経由",
-  "sources.islamhouse.take": "あなたの言語の『ムスリムの砦』、人による翻訳：文言が私たちのものと一致するズィクルごとに、そのアラビア語の下に意味を",
+  "sources.islamhouse.take": "あなたの言語の『ムスリムの砦』、ナワウィーの『40のハディース』、『リヤード・サーリヒーン』、人による翻訳：番号とアラビア語の本文が私たちのものと一致するズィクルとハディースごとに、そのアラビア語の下に意味を",
   "sources.islamhouse.terms": "書面の方針により、事前の許可なく、アプリでの利用も含めて再公開が認められています。条件には、本文を変えないこと、翻訳者または発行者とともに出典を明記すること、版を保持し更新すること、クルアーンとハディースの横にふさわしくない広告を置かないことがあります。"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

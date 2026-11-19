@@ -1,0 +1,166 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 344717, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "pt",
+ "source": {
+  "item": 344717,
+  "url": "https://islamhouse.com/pt/books/344717/",
+  "title": "Fortaleza do Muçulmano",
+  "by": "Ali muhammad abduni, Luís emílio bulssona",
+  "file": "pt-fortificac-o-do-muculmano.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/pt/ih_books/single/pt-fortificac-o-do-muculmano.pdf",
+  "version": "2023-02-20",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "Ó Allah, distancia-me de meus pecados, assim como Tu distanciaste o nascente do poente, ó Allah purifica-me de meus pecados como a roupa branca é purificada da sujeira, ó Allah lava-me de meus pecados com a neve, a água e o granizo"
+  },
+  "3104": {
+   "text": "Ó Allah, distancia-me de meus pecados, assim como Tu distanciaste o nascente do poente, ó Allah purifica-me de meus pecados como a roupa branca é purificada da sujeira, ó Allah lava-me de meus pecados com a neve, a água e o granizo"
+  },
+  "3492": {
+   "text": "Possa Allah te prover a temência, e perdoar a seu pecado, e facilitar a você todo o bem onde quer que esteja"
+  },
+  "3504": {
+   "text": "Em nome de Allah, eu entrego-me a Allah, não há mudança nem poder a não ser por Allah"
+  },
+  "3518": {
+   "text": "Ó Allah, ajuda-me a lembrar-me de Ti, a sempre agradecer a Ti, e a adorar a Ti da melhor forma"
+  },
+  "3578": {
+   "text": "Eu me amparo em Allah contra o maldito Satanás"
+  },
+  "4828": {
+   "text": "Louvado seja Allah com um louvor abundante, agradável, abençoado nele, sem fim, interminável, e indispensável. Ó nosso Senhor"
+  },
+  "5141": {
+   "text": "Não há divindade real a não ser Allah, o Poderoso, o Tolerante. Não há divindade real a não ser Allah, o Senhor do trono poderoso, não há divindade real a não ser Allah, Senhor dos céus e Senhor da terra, Senhor do trono generoso"
+  },
+  "5431": {
+   "text": "Todos os louvores são para Allah, que me alimentou com isto, e me proveu isto, sem eu possuir nenhuma força ou poder"
+  },
+  "5473": {
+   "text": "O Allah, nós colocamos-te na frente de seus peitos, e nos protegemos em Ti de suas maldades"
+  },
+  "5882": {
+   "text": "Todos os louvores pertencem a Allah, Que nos deu de comer e beber, que nos deu suficiência e o refúgio. Pois quantos são os que não possuem alguém que os satisfaça ou lhes refugie"
+  },
+  "5884": {
+   "text": "Ó Allah, me faça suficiente com Teu lícito contra Teu ilícito, e me enriquece através de Teu favor sobre todos além de Ti"
+  },
+  "6203": {
+   "text": "Não há divindade real além de Allah, o Único que não possui sócio, Ele é o Possuidor de toda soberania e louvores, Ele é quem possui poder sobre todas as coisas, não há mudança nem poder a não ser por Allah, não adoramos a não ser Ele, a Ele pertencem a graça, o favor, e a virtude do louvor, não há divindade real a não ser Allah, somos sinceros na Sua crença e devoção, mesmo que isso desgoste os incrédulos"
+  },
+  "65102": {
+   "text": "Não há divindade real além de Allah, o Único que não possui sócio, Ele é o Possuidor de toda soberania e louvores, Ele é quem possui poder sobre todas as coisas. Ó Allah, ninguém recebe se Tu impedes. E ninguém pode beneficiar-se com o esforço, pois Tu és o distribuidor do esforço"
+  },
+  "65461": {
+   "text": "Ó Allah eu tenho oprimido minha alma excessivamente, e não há ninguém que possa perdoar os pecados não ser Ti. Então me perdoa, pois o perdão vem de Ti, e tenha misericórdia de mim, pois em verdade Tu és o Perdoador, o Misericordioso"
+  },
+  "65511": {
+   "text": "A sede se foi, as veias foram umedecidas, e a recompensa foi confirmada, se Allah assim permitir"
+  },
+  "65527": {
+   "text": "Ó Allah, faça esta chuva ser benéfica"
+  },
+  "65873": {
+   "text": "Ó Allah envia-nos uma chuva abundante, irrigadora, produtiva, benéfica e que não cause dano, apressadamente e sem demora"
+  },
+  "8311": {
+   "text": "Ó Allah, Senhor de Gabriel, de Miguel, de Israfil, Criador dos céus e da terra. Conhecedor do que está oculto e do que está evidente, Tu julgarás Teus servos entre tudo que eles se divergiram. Guia-me à Verdade que as pessoas divergiram, com sua permissão. (Em verdade, Tu guias a quem Tu queres à senda reta)"
+  },
+  "8956": {
+   "text": "Ó Allah eu imploro pelo seu bem, e pelo bem que nele está, e pelo bem que foi enviado com ele, eu protejo-me em Ti de seu mal, do mal que está nele, e do que foi enviado nele"
+  },
+  "evening:6093": {
+   "text": "“Em nome de Allah, Aquele com qual o nome não prejudica nada da terra nem nos céus, Ele é quem tudo ouve e tudo sabe”. Repetir três vezes."
+  },
+  "morning:5490": {
+   "text": "Ó Allah, por Tua permissão alcançamos a manhã e por Tua permissão alcançamos a tarde, e por tua permissão viveremos e morreremos, e a Ti ressuscitaremos"
+  },
+  "morning:5508": {
+   "text": "“Quão perfeito é Allah, e os louvores são para Ele, pelo número de todas as Suas criaturas, e pela satisfação em Si mesmo, e pelo peso de Seu trono e a tinta de Suas palavras”. Repetir três vezes."
+  },
+  "morning:6093": {
+   "text": "“Em nome de Allah, Aquele com qual o nome não prejudica nada da terra nem nos céus, Ele é quem tudo ouve e tudo sabe”. Repetir três vezes."
+  },
+  "mq:anger-0": {
+   "text": "Eu me amparo em Allah contra o maldito Satanás"
+  },
+  "mq:calamity-0": {
+   "text": "Nós pertencemos a Allah, e a Ele retornaremos, ó Allah recompensa-me por minha aflição, e troca-a para mim por algo melhor"
+  },
+  "mq:clothes-0": {
+   "text": "Ó Allah, seus são os louvores, o Senhor vestiu-me com ela, imploro a Ti pelo bem que esta roupa possa conter, e pelo bem que ela possa me trazer, e me protejo em Ti do mal que ela possa conter e do mal que ela possa me trazer"
+  },
+  "mq:debt-0": {
+   "text": "Ó Allah, me faça suficiente com Teu lícito contra Teu ilícito, e me enriquece através de Teu favor sobre todos além de Ti"
+  },
+  "mq:distress-0": {
+   "text": "Não há divindade real a não ser Allah, o Poderoso, o Tolerante. Não há divindade real a não ser Allah, o Senhor do trono poderoso, não há divindade real a não ser Allah, Senhor dos céus e Senhor da terra, Senhor do trono generoso"
+  },
+  "mq:distress-1": {
+   "text": "Não há divindade real a não ser Ti, quão perfeito és Tu, considerava-me entre os injustos"
+  },
+  "mq:fasting-2": {
+   "text": "A sede se foi, as veias foram umedecidas, e a recompensa foi confirmada, se Allah assim permitir"
+  },
+  "mq:fasting-3": {
+   "text": "Possam os jejuadores quebrarem o jejum com vocês, e possam comer de seus alimentos os virtuosos, e que possam as bênçãos dos anjos estarem sobre vocês"
+  },
+  "mq:fear-0": {
+   "text": "O Allah, nós colocamos-te na frente de seus peitos, e nos protegemos em Ti de suas maldades"
+  },
+  "mq:food-2": {
+   "text": "Todos os louvores são para Allah, que me alimentou com isto, e me proveu isto, sem eu possuir nenhuma força ou poder"
+  },
+  "mq:food-3": {
+   "text": "Louvado seja Allah com um louvor abundante, agradável, abençoado nele, sem fim, interminável, e indispensável. Ó nosso Senhor"
+  },
+  "mq:food-7": {
+   "text": "Ó Allah, abençoa-os no que Tu lhes tem provido, e perdoa-os e tem misericórdia deles"
+  },
+  "mq:home-1": {
+   "text": "Em nome de Allah, eu entrego-me a Allah, não há mudança nem poder a não ser por Allah"
+  },
+  "mq:iftar-0": {
+   "text": "A sede se foi, as veias foram umedecidas, e a recompensa foi confirmada, se Allah assim permitir"
+  },
+  "mq:marriage-0": {
+   "text": "Que Allah te dê a benção, e que Allah te abençoe, e que possa Ele unir a ambos no que é melhor"
+  },
+  "mq:rain-0": {
+   "text": "Ó Allah, faça esta chuva ser benéfica"
+  },
+  "mq:rain-1": {
+   "text": "Nossa chuva, pela graça e misericórdia de Allah"
+  },
+  "mq:sleep-0": {
+   "text": "Em Teu nome, ó Allah, eu morro e vivo"
+  },
+  "mq:sleep-5": {
+   "text": "Ó Allah, Tu criaste minha alma, e tu a tomarás de volta, a Ti pertence a sua morte (da alma) e a sua vida. Se permitis que viva, preserve-a, e se a levares perdoa-a. Ó Allah, eu peço ao Senhor uma boa saúde"
+  },
+  "mq:sleep-6": {
+   "text": "Todos os louvores pertencem a Allah, Que nos deu de comer e beber, que nos deu suficiência e o refúgio. Pois quantos são os que não possuem alguém que os satisfaça ou lhes refugie"
+  },
+  "mq:toilet-0": {
+   "text": "[Em nome de Allah] Ó Allah eu protejo-me em Ti de todo os males e de seus causadores"
+  },
+  "mq:toilet-2": {
+   "text": "Eu peço a Ti (Allah) por perdão"
+  },
+  "mq:travel-0": {
+   "text": "Em nome de Allah"
+  },
+  "mq:travel-8": {
+   "text": "Eu confio a Allah sua religião, sua confiança e o fim de seus atos"
+  },
+  "mq:waking-0": {
+   "text": "Louvado seja Allah que nos dá a vida depois de nos Ter feito morrer, e o retorno será a Ele"
+  },
+  "mq:wind-0": {
+   "text": "Ó Allah eu imploro pelo seu bem, e pelo bem que nele está, e pelo bem que foi enviado com ele, eu protejo-me em Ti de seu mal, do mal que está nele, e do que foi enviado nele"
+  }
+ }
+}

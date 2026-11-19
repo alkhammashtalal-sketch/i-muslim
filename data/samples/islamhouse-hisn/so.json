@@ -1,0 +1,73 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/so.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/so/so_Xisnul_Muslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 380108, https://islamhouse.com/so/books/380108/.",
+ "lang": "so",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/so/so_Xisnul_Muslim.pdf.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "ilaahay sahay ha kaaga yeelo cabsidiisa, hana kuu kordhiyo taqwo",
+   "line": 3254,
+   "arLine": 3249
+  },
+  {
+   "key": "65527",
+   "text": "allow ka dhig roob shubma, oo wax anfaca",
+   "line": 2788,
+   "arLine": 2786
+  },
+  {
+   "key": "8281",
+   "text": "waxaa hufan (xumaan ka hufan) eebaha leh awooda, boqortinimada, kibirka iyo weynaantaba",
+   "line": 936,
+   "arLine": 933
+  },
+  {
+   "key": "morning:5490",
+   "text": "allow sababtaada ayaan ku waabariisanay, sababtaadaana ku galabaysanay, sababtaadaana ku noolnahay sababtaadaana ku dhimanaynaa, xagaaguuna ahaaday soobixitaanku",
+   "line": 1566,
+   "arLine": 1563
+  },
+  {
+   "key": "mq:calamity-0",
+   "text": "ilaahay ayaan u sugnaanay(ilaahy baa na leh) , anaguna xaggiisaan u noqonaynaa, allow iga ajir sii dhibaatadayda, iiguna badal wax ka khayr badan",
+   "line": 2531,
+   "arLine": 2525
+  },
+  {
+   "key": "mq:distress-1",
+   "text": "“ilaah xaq lagu caabudo majiroadiga mooyee, waxaanad ka hufantahay xumaan, anigu waxaan kamid ahaa kuwa daalimiinta(dambiilayaasha) ah (ee ii dambi dhaaf)” .",
+   "line": 2218,
+   "arLine": 2213
+  },
+  {
+   "key": "mq:food-7",
+   "text": "allow u barakee waxa aad ku irsaaqday, una dambi dhaaf una naxariiso",
+   "line": 2890,
+   "arLine": 2887
+  },
+  {
+   "key": "mq:rain-0",
+   "text": "allow ka dhig roob shubma, oo wax anfaca",
+   "line": 2788,
+   "arLine": 2786
+  },
+  {
+   "key": "mq:sick-0",
+   "text": "waxaan weydiisanayaa ilaahayga weyn, ee ah rabiga carshiga weyn in uu ku shaafiyo",
+   "line": 2459,
+   "arLine": 2453
+  },
+  {
+   "key": "mq:toilet-0",
+   "text": "magaca ilaahay,ayaan ku galayaa, allow waxaan kaa magan galayaa shaydaanka kiisa lab iyo kiisa dhadigba",
+   "line": 527,
+   "arLine": 522
+  },
+  {
+   "key": "mq:travel-8",
+   "text": "waxaan ilaahay kaaga dalbayaa am-maangalin diintaada iyo amaanadaada iyo khaatumada camalkaaga",
+   "line": 3246,
+   "arLine": 3242
+  }
+ ]
+}
