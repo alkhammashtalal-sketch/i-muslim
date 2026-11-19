@@ -151,6 +151,25 @@ export const FORCE = [
   // shown beside it carries the hadith's words in their human text. «إن الله وتر» is not on card 95 (the scholar's «وهو وتر أي:»
   // is 10416's «وهو وتر», two words, left to the numbers)
   ['يحب الوتر', 'hadith:11271', 'يحب الوتر يعني'],
+  // decision 168 (the scan of data/names-quoted.json for ayah wording under the finder's minimum that the scholar presents as an
+  // ayah): as-Saʿdī and Ibn Kathir open a tafsir with the ayah's own words, then «أي:» and their gloss. Two or three words are
+  // under RUN_MIN or CONTENT_MIN, but they are the ayah's words, and an ayah's words are never translated by us, short or not,
+  // nor said in the first person by us (CLAUDE.md §1, §4; decisions 114, 161, 166, 168). Each ctx fires the entry only where
+  // the scholar says the words and glosses them (or, 15:23, quotes the ayah that explains them), not where the same words are
+  // common speech elsewhere. The Names themselves (a list or a single Name lemma: «الجبار المتكبر», «القدوس السلام»,
+  // «الحي القيوم», «الرحمن الرحيم», «رب العالمين») stay names, written as the pronunciation column writes them (#114, first case)
+  // 20:82, card 50: «وإني لغفار» (Taha 82, the ayah speaks as «I»; 50.meaning.0 and the basis of 50.easy.0)
+  ['وإني لغفار', 'quran:20:82', 'وإني لغفار أي'],
+  // 15:23, card 77: «ونحن الوارثون» (al-Hijr 23, the ayah speaks as «We»; 77.meaning.0, followed by the scholar's «كقوله» ayah)
+  ['ونحن الوارثون', 'quran:15:23', 'ونحن الوارثون كقوله'],
+  // 112:2, card 1 (1.meaning.2): the whole ayah «الله الصمد», one content word
+  ['الله الصمد', 'quran:112:2', 'الله الصمد أي'],
+  // 35:30, card 6 (6.meaning.2, Ibn Kathir): «إنه غفور» of «إنه غفور شكور», cut where he glosses each Name
+  ['إنه غفور', 'quran:35:30', 'إنه غفور أي'],
+  // 2:163, card 14 (14.meaning.1): «إله واحد» of «وإلهكم إله واحد»
+  ['إله واحد', 'quran:2:163', 'إله واحد أي'],
+  // 2:37, card 22 (22.deep.3): «فتلقى آدم» of «فتلقى آدم من ربه كلمات», whose second half is already a run
+  ['فتلقى آدم', 'quran:2:37', 'فتلقى آدم أي'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
