@@ -205,6 +205,7 @@ LEX = {
     'sw': r'na|ya|wa|kwa|Mwenyezi|Mungu|Ewe|mimi|katika|kutoka|ni|za|la|yangu|yako|Wewe|zote',
     'pt': r'de|que|e|o|a|os|as|do|da|em|por|com|para|é|meu|me|nos|Te|Tua|Teu|Ó|um|uma|Ti',
     'so': r'iyo|waxaan|ee|ku|ka|oo|Ilaahow|Eebe|baan|aan|ay|u|kaa|kuu|leh|waa',
+    'yo': r'ni|ti|mo|fun|Ọlọhun|Iwọ|ati|si|mi|o|O|ẹ|rẹ|awọn|ninu|lati|kan|ki|mọ|wa',
     'ms': r'dan|yang|aku|Engkau|daripada|kepada|kami|dengan|tidak|ada|Ya|ini|itu|untuk|dalam|segala|bagi|Allah',
 }
 
@@ -358,6 +359,12 @@ LANGS = {
     # decision 134: the Arabic by Vision, the translation by tesseract.js (tessdata_best), set together by their place on
     # the page (scripts/ingest/ocr-merge.py); a translation with a line tesseract was unsure of is left out
     'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
+    # the Yoruba edition (1087's PDF, pages of images): the translation opens with its bracket, read by OCR as «c», and
+    # closes with the hadith's source («Muslim l'o gbe e jade»), which is the book's reference, not the meaning
+    'yo': {'item': 1087, 'file': 'yo-bn-hisn754.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'lex': 'yo', 'num': None, 'ocr': True,
+           'foot': OCR_FOOT, 'numPrefix': r'^[c(]\s+', 'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'by': 'Sharafuddeen Gbadebọ Raji'},
+    # bn: the risala edition by OCR (ben)
+    'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'numPrefix': r'^[০-৯\d]{1,3}\s*-\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }

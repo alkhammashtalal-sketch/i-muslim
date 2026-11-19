@@ -7,15 +7,22 @@
 # written «।», as the page shows it. Writes <file>.ocrm.txt («[[page N]]» and the page's lines top to bottom) and <file>.ocrm.conf.json (for
 # each line of it, [lowest word confidence, mean] from tesseract, or null for a Vision line), so a build can leave out
 # a translation any of whose lines tesseract was not sure of.
-#   python3 -I scripts/ingest/ocr-merge.py <book.pdf path>
+#   python3 -I scripts/ingest/ocr-merge.py <book.pdf path> [--voweled]
 import json, re, sys
 
 AR = re.compile(r'[ء-ي]')
 LET = re.compile(r'[^\W\d_]')
 
 
+DIA = re.compile(r'[\u064b-\u0652]')
+# Urdu and Pashto are written in Arabic letters: there the dhikr's Arabic is the voweled line (--voweled)
+VOWELED = '--voweled' in sys.argv
+
+
 def arabic(t):
     a = len(AR.findall(t)); n = len(LET.findall(t))
+    if VOWELED:
+        return n > 0 and a / n >= 0.5 and len(DIA.findall(t)) >= 0.25 * a
     return n > 0 and a / n >= 0.5
 
 
