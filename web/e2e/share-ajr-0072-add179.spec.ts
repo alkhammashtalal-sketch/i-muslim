@@ -22,6 +22,9 @@ test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
 const SHOTS = process.env.SHOTS ?? ''
+// 44 px to touch (.yd-btn min-height): a box at a fractional place reads 43.99997 in floating point (0.00003 px, far under
+// the 1/64 px the layout counts in), so the measure allows that and no more.
+const MIN_TAP = 44 - 0.01
 const DAY = new Date('2026-10-25T10:00:00+03:00')
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
@@ -126,7 +129,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
         const date = (await page.locator('.day-date').boundingBox())!
         const hb = (await b.boundingBox())!
         expect(hb.y).toBeGreaterThan(date.y + date.height)
-        expect(hb.height).toBeGreaterThanOrEqual(44)
+        expect(hb.height).toBeGreaterThanOrEqual(MIN_TAP)
         expect(hb.x).toBeGreaterThanOrEqual(0)
         expect(hb.x + hb.width).toBeLessThanOrEqual(width)
         // the title and its line one under the other
@@ -147,7 +150,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
         await expect(know).toHaveText(cardsStrings(lang).make)
         for (const x of [app, know]) {
           const r = (await x.boundingBox())!
-          expect(r.height).toBeGreaterThanOrEqual(44)
+          expect(r.height).toBeGreaterThanOrEqual(MIN_TAP)
           expect(r.x).toBeGreaterThanOrEqual(0)
           expect(r.x + r.width).toBeLessThanOrEqual(width)
         }
