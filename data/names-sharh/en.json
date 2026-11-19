@@ -26,7 +26,15 @@
      "tr": "As-Samad is the One to whom all creation turns in all their needs and conditions."
     },
     "meaning.2": {
-     "tr": "Allah, As-Samad, that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them."
+     "tr": "«Allah, the Eternal Refuge», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah, the Eternal Refuge",
+       "source": "quran:112:2",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrimah said, on the authority of Ibn Abbas: it means the One to whom creation turns in their needs and requests."
@@ -410,7 +418,15 @@
      ]
     },
     "meaning.2": {
-     "tr": "He is Forgiving, that is, of their sins, and Appreciative of the little they do"
+     "tr": "«Indeed, He is Forgiving», that is, of their sins, and Appreciative of the little they do",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is Forgiving",
+       "source": "quran:35:30",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shakūr accepts a small sincere deed, and pardons many slips.",
@@ -1047,7 +1063,15 @@
      "tr": "Al-Ilāh is the One who gathers all attributes of perfection and qualities of majesty, so all the most beautiful names are included in this name"
     },
     "meaning.1": {
-     "tr": "One God, that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him"
+     "tr": "«one God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "one God",
+       "source": "quran:2:163",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "The Exalted informs of His uniqueness in divinity, and that He has no partner and no equal"
@@ -1762,8 +1786,14 @@
      "tr": "The second: His accepting His servant's repentance, answering it, and wiping out the sins by it, for sincere repentance cuts off what came before it"
     },
     "deep.3": {
-     "tr": "So Adam received, that is: grasped and was taught, and Allah inspired him with «from his Lord [some] words» which is His statement: «Our Lord, we have wronged ourselves» the verse, and he acknowledged his sin and asked Allah for His forgiveness",
+     "tr": "«Then Adam received», that is: grasped and was taught, and Allah inspired him with «from his Lord [some] words» which is His statement: «Our Lord, we have wronged ourselves» the verse, and he acknowledged his sin and asked Allah for His forgiveness",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "Then Adam received",
+       "source": "quran:2:37",
+       "translator": "Sahih International"
+      },
       {
        "kind": "human",
        "text": "from his Lord [some] words",
@@ -3684,8 +3714,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "And I am surely Forgiving, that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers, and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "tr": "His words: «indeed, I am the Perpetual Forgiver», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers, and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "indeed, I am the Perpetual Forgiver",
+       "source": "quran:20:82",
+       "translator": "Sahih International"
+      },
       {
        "kind": "human",
        "text": "Allah, His angels, His books, His messengers, and the Last Day",
@@ -3708,7 +3744,15 @@
       }
      ],
      "basis": {
-      "tr": "And I am surely Forgiving, that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
+      "tr": "His words: «indeed, I am the Perpetual Forgiver», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "indeed, I am the Perpetual Forgiver",
+        "source": "quran:20:82",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.1": {
@@ -5633,8 +5677,14 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "and We are the Inheritors, as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "tr": "His words: «and We are the Inheritor», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "quotes": [
+      {
+       "kind": "human",
+       "text": "and We are the Inheritor",
+       "source": "quran:15:23",
+       "translator": "Sahih International"
+      },
       {
        "kind": "human",
        "text": "Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.",
@@ -6321,7 +6371,15 @@
      "tr": "More special than this is His nurturing of His chosen ones by setting right their hearts, their spirits and their character, and that is why they often call upon Him by this majestic name, because they ask Him for this special nurturing"
     },
     "meaning.2": {
-     "tr": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings"
+     "tr": "«Lord of the worlds»: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lord of the worlds",
+       "source": "quran:1:2",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb nurtures His servants through His care and His blessings.",
