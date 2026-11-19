@@ -1127,13 +1127,6 @@
    "back": "Wahb bin Munabbih",
    "how": "transliteration"
   },
-  "name.mujahid": {
-   "ar": "مجاهد",
-   "translit": "Mujāhid",
-   "render": "Mujahid",
-   "back": "Mujahid",
-   "how": "transliteration"
-  },
   "name.dahhak": {
    "ar": "الضحاك",
    "translit": "al-Ḍaḥḥāk",
@@ -1153,20 +1146,6 @@
    "translit": "Ibn Zayd",
    "render": "Ibn Zaid",
    "back": "Ibn Zayd",
-   "how": "transliteration"
-  },
-  "name.ata": {
-   "ar": "عطاء",
-   "translit": "ʿAṭāʾ",
-   "render": "Ata'",
-   "back": "Ata'",
-   "how": "transliteration"
-  },
-  "name.atiyyah": {
-   "ar": "عطية",
-   "translit": "ʿAṭiyyah",
-   "render": "Atiyyah",
-   "back": "Atiyyah",
    "how": "transliteration"
   },
   "name.matar": {
@@ -1202,6 +1181,34 @@
    "translit": "Ibn ʿUthaymīn",
    "render": "Ibn ʿUthaymīn",
    "back": "Ibn Uthaymin",
+   "how": "transliteration"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "As-Saʿdī",
+   "back": "As-Saʿdī",
+   "how": "transliteration"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "Al-A'mash",
+   "back": "Al-A'mash",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Syaikhul Islam",
+   "back": "Syaikhul Islam",
    "how": "transliteration"
   },
   "topic.tawbah": {
