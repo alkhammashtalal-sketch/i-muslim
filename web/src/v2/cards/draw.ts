@@ -391,15 +391,30 @@ export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: num
         return ws
       }, [])
     let line = ''
-    for (const w of words) {
-      const next = line ? `${line} ${w}` : w
-      if (line && widthOf(ctx, next) > width) {
-        out.push(line)
-        line = w
-      } else line = next
-    }
+    for (const w of words)
+      // a word of a script written without spaces (Thai, Lao, Khmer, Burmese, Chinese, Japanese) broken between its own
+      // words where it is longer than the line (the «هو الله» meaning in Thai ran past the frame)
+      piecesOf(w).forEach((p, k) => {
+        const next = line ? `${line}${k ? '' : ' '}${p}` : p
+        if (line && widthOf(ctx, next) > width) {
+          out.push(line)
+          line = p
+        } else line = next
+      })
     if (line) out.push(line)
   }
+  return out
+}
+
+const NO_SPACES = /[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff]/
+const WORDS = typeof Intl !== 'undefined' && 'Segmenter' in Intl ? new Intl.Segmenter(undefined, { granularity: 'word' }) : null
+/** A word as the pieces a line may break between: its own words where its script has no spaces, else itself. */
+const piecesOf = (w: string): string[] => {
+  if (!WORDS || !NO_SPACES.test(w)) return [w]
+  const out: string[] = []
+  // a mark or a stop stays with the word before it
+  for (const x of WORDS.segment(w)) if (out.length && !x.isWordLike && !/^[\s]+$/.test(x.segment)) out[out.length - 1] += x.segment
+    else out.push(x.segment)
   return out
 }
 

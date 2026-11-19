@@ -27,7 +27,7 @@ describe('the least sizes (add-on 0072-add162 §1)', () => {
     expect([L.minPx('body'), L.minPx('source'), L.minPx('chrome')]).toEqual([45, 34, 31])
     for (const r of ['body', 'source', 'chrome'] as const) expect((L.minPx(r) * 390) / 1080).toBeGreaterThanOrEqual(L.MIN_PT[r])
     expect(L.floorPx('source', 17)).toBe(34)
-    expect(model.STYLES.length).toBe(20)
+    expect(model.STYLES.length).toBe(22) // «السدو» out, «الروشان», «الأندلس», «المسجد النبوي» in (add-ons 0072-add202 to 0072-add204)
     for (const st of model.STYLES)
       for (const sh of model.SHAPES)
         for (const size of ['normal', 'large', 'larger'] as const) {

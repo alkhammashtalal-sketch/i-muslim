@@ -56,6 +56,7 @@ import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
+import { glossOf } from './name-i18n'
 import { NameBooks } from './NameBooks'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
@@ -626,7 +627,7 @@ function Footer({ entry, count, prev, next, home, onCards }: { entry: NameEntry;
 }
 
 export function NameCard({ mode, data, parts, day, pending = false }: Props) {
-  const { lang } = useI18n()
+  const { lang, t } = useI18n()
   const c = NAME_CARD[lang] ?? NAME_CARD.ar
   const d = NAME_DAY[lang] ?? NAME_DAY.ar
   const num = numFmt(lang)
@@ -640,7 +641,12 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const [cards, setCards] = useState(false)
   const gloss = useNamesI18n()
   // The set of cards from what the card shows (its sections in order), made once per opening.
-  const deck = useMemo(() => (cards ? nameDeck(data, parts, lang, !!day) : null), [cards, data, parts, lang, day])
+  // outside Arabic, the name's pronunciation and meaning under it on the cards too, as on the card (NameGloss)
+  const deck = useMemo(() => {
+    if (!cards) return null
+    const g = gloss.lang === lang ? glossOf(gloss.file, lang, data.entry.name, data.entry.n) : null
+    return nameDeck(data, parts, lang, !!day, g ? { ...g, mark: t.badgeMT } : null)
+  }, [cards, data, parts, lang, day, gloss.file, gloss.lang, t.badgeMT])
   const moreId = useId()
 
   // «اسم الله اليوم» outside Arabic (add-on 0072-add177 §2, Talal 15 November 20:44): on the home the card shows only what
