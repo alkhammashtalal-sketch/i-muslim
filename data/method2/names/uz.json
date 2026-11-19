@@ -30,9 +30,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hafīz preserves what He created; His knowledge encompasses everything He brought into existence."
   },
   {
    "id": "name-3.meaning",
@@ -131,9 +132,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Ghafūr forgives sins and accepts the repentance of everyone who repents."
   },
   {
    "id": "name-9.meaning",
@@ -143,9 +145,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qarīb is near to every person by His knowledge and His encompassing all things."
   },
   {
    "id": "name-10.meaning",
@@ -172,9 +175,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Ahad is the One unique in perfection; He has neither likeness nor equal."
   },
   {
    "id": "name-12.meaning",
@@ -220,9 +224,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Ilāh is the One alone worthy of worship, because He is perfect in all His attributes."
   },
   {
    "id": "name-15.meaning",
@@ -232,8 +237,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس قبله شيء",
@@ -241,7 +246,8 @@
      "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: [Arabic kept: \"nothing is before Him\"]. Everything other than Him came into being after not having existed."
   },
   {
    "id": "name-16.meaning",
@@ -251,8 +257,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس بعده شيء",
@@ -260,7 +266,8 @@
      "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: [Arabic kept: \"nothing is after Him\"]. He is everlasting; everything is perishable."
   },
   {
    "id": "name-17.meaning",
@@ -270,8 +277,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس فوقه شيء",
@@ -279,7 +286,8 @@
      "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: [Arabic kept: \"nothing is above Him\"]. He is the Exalted One above everything."
   },
   {
    "id": "name-18.meaning",
@@ -379,9 +387,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hāfiz protects His servants from everything they dislike."
   },
   {
    "id": "name-24.meaning",
@@ -391,21 +400,24 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hasīb knows the small and great deeds of His servants and gives them reward accordingly."
   },
   {
    "id": "name-25.meaning",
    "n": 25,
    "ar": "الله هو الحق: موجود لا يزول، كامل في صفاته، ولا يوجد شيء إلا به.",
-   "tr": "Аллоҳ Ал-Ҳаққ-дир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса фақат У билан мавжуддир.",
+   "tr": "Аллоҳ Ал-Ҳаққдир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса Усиз мавжуд бўлмайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "fixed in review (claude-opus-5-5, batch 2, 2026-11-19): «ҳеч нарса фақат У билан мавжуддир» (a garbled negation: \"nothing exists only with Him\") now «ҳеч нарса Усиз мавжуд бўлмайди» for «ولا يوجد شيء إلا به»; «Ал-Ҳаққ-дир» joined as «Ал-Ҳаққдир»",
+   "trBefore": "Аллоҳ Ал-Ҳаққ-дир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса фақат У билан мавжуддир.",
+   "back": "Allah is Al-Haqq: existent and never ceasing to be, perfect in His attributes, and nothing exists without Him."
   },
   {
    "id": "name-26.meaning",
@@ -433,9 +445,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hakīm creates nothing in vain and lays down no ruling without benefit."
   },
   {
    "id": "name-28.meaning",
@@ -445,9 +458,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Halīm does not hasten punishment upon the disobedient, but gives them respite so that they may repent."
   },
   {
    "id": "name-29.meaning",
@@ -457,9 +471,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hamīd is the One praised in His Essence, His names, His attributes and His actions."
   },
   {
    "id": "name-30.meaning",
@@ -469,9 +484,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hayy: His life is perfect; no deficiency reaches it."
   },
   {
    "id": "name-31.meaning",
@@ -481,9 +497,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qayyūm is self-subsisting; He needs no one."
   },
   {
    "id": "name-32.meaning",
@@ -511,9 +528,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Khāliq is the One who created all beings and set them in order with His wisdom."
   },
   {
    "id": "name-34.meaning",
@@ -523,9 +541,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Khallāq is the Creator of every created thing, the One who creates much."
   },
   {
    "id": "name-35.meaning",
@@ -553,9 +572,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ar-Rahmān: His mercy is vast; it has embraced every creature."
   },
   {
    "id": "name-37.meaning",
@@ -565,9 +585,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ar-Rahīm is merciful to His servants and has written complete mercy for those who are mindful of Him and follow His messengers."
   },
   {
    "id": "name-38.meaning",
@@ -577,9 +598,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ar-Razzāq gives provision to all creatures; there is no creature that does not live by His provision."
   },
   {
    "id": "name-39.meaning",
@@ -589,9 +611,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ar-Raqīb is aware of what is in hearts and of everything people do."
   },
   {
    "id": "name-40.meaning",
@@ -655,9 +678,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ash-Shahīd is witness to everything: He hears every voice and sees everything that exists."
   },
   {
    "id": "name-44.meaning",
@@ -775,8 +799,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "тавба қилган, иймон келтирган, солиҳ амал қилган, кейин эса ҳидоят йўлидан борганларни",
@@ -784,7 +808,8 @@
      "source": "QuranEnc Rowwad Translation Center v1.0.4 (uzbek_rwwad), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār is the One who greatly forgives «those who repented, believed, did righteous deeds and then went on the path of guidance»."
   },
   {
    "id": "name-51.meaning",
@@ -794,9 +819,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Ghaniyy needs no one in anything; His richness is complete in every respect."
   },
   {
    "id": "name-52.meaning",
@@ -806,9 +832,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Fattāh judges between His servants with the truth."
   },
   {
    "id": "name-53.meaning",
@@ -818,9 +845,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qādir: nothing can render Him incapable; His power is perfect."
   },
   {
    "id": "name-54.meaning",
@@ -830,9 +858,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qāhir: without His will nothing moves and nothing rests."
   },
   {
    "id": "name-55.meaning",
@@ -842,9 +871,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Quddūs is pure of every deficiency, magnified in His attributes and His majesty."
   },
   {
    "id": "name-56.meaning",
@@ -854,9 +884,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qadīr is the One perfect in power: by it He brought creation into being and He governs it."
   },
   {
    "id": "name-57.meaning",
@@ -866,9 +897,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qawiyy possesses all strength; without Him no one has strength."
   },
   {
    "id": "name-58.meaning",
@@ -878,9 +910,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qahhār has overcome everything; all creation has submitted to Him."
   },
   {
    "id": "name-59.meaning",
@@ -1034,9 +1067,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muhīt has encompassed everything with His knowledge, power, mercy and dominance."
   },
   {
    "id": "name-68.meaning",
@@ -1064,9 +1098,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muqtadir is the One perfect in power; He does what He wills."
   },
   {
    "id": "name-70.meaning",
@@ -1076,9 +1111,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muqīt has brought to every creature its nourishment and its provision."
   },
   {
    "id": "name-71.meaning",
@@ -1142,9 +1178,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muhaymin is aware of the hidden sides of matters and of what breasts conceal."
   },
   {
    "id": "name-75.meaning",
@@ -1172,9 +1209,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Wāhid is unique in His Essence, His attributes and His actions; He has no partner."
   },
   {
    "id": "name-77.meaning",
@@ -1256,9 +1294,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Wahhāb is the One whose giving is vast and whose gifts are many."
   },
   {
    "id": "name-82.meaning",
@@ -1304,9 +1343,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hakam judges between His servants with justice and does not wrong anyone even by the weight of a particle."
   },
   {
    "id": "name-85.meaning",
@@ -1316,8 +1356,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "يحب الحياء والستر",
@@ -1325,7 +1365,8 @@
      "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #8292)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: [Arabic kept: \"He loves modesty and covering\"]."
   },
   {
    "id": "name-86.meaning",
@@ -1352,9 +1393,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Ar-Rafīq is gentle with His servants; He wills ease for them and does not load them beyond their capacity."
   },
   {
    "id": "name-88.meaning",
@@ -1364,9 +1406,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "As-Subbūh is the One glorified and remembered as pure of every deficiency."
   },
   {
    "id": "name-89.meaning",
@@ -1410,9 +1453,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection lies in the two attributes being together."
   },
   {
    "id": "name-92.meaning",
@@ -1422,9 +1466,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allah, by His wisdom, brings forward whom He wills and holds back whom He wills."
   },
   {
    "id": "name-93.meaning",
@@ -1434,8 +1479,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "Сен берган нарсани манъ қилувчи йўқ. Сен манъ қилган нарсани берувчи йўқ",
@@ -1443,7 +1488,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), uz text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «there is none who withholds what You have given; there is none who gives what You have withheld»."
   },
   {
    "id": "name-94.meaning",
@@ -1507,9 +1553,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Hafiyy is the One merciful and kind to His servant and caring for him."
   },
   {
    "id": "name-98.meaning",
@@ -1519,9 +1566,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
+   "back": "Al-Muhsin is the One who shows favour to His creation, gives blessings, and is merciful to them."
   },
   {
    "id": "name-99.meaning",

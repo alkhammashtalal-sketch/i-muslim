@@ -149,9 +149,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Qarīb is near to each one through His knowledge and His encompassing of everything.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qarīb is near to every one by His knowledge and by His encompassing everything.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -252,8 +252,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "तुझसे पूर्व कुछ नहीं था",
@@ -261,7 +261,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), hi text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «before You there was nothing». Everything other than Him came into existence after not being."
   },
   {
    "id": "name-16.meaning",
@@ -271,8 +272,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "तेरे पश्चात कुछ नहीं होगा",
@@ -280,7 +281,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), hi text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «after You there will be nothing». He remains, and everything is destroyed."
   },
   {
    "id": "name-17.meaning",
@@ -290,8 +292,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "तेरे ऊपर कुछ नहीं है",
@@ -299,7 +301,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), hi text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: «there is nothing above You». He is above everything, the Most High."
   },
   {
    "id": "name-18.meaning",
@@ -853,8 +856,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "जो तौबा करे और ईमान लाए और अच्छा कर्म करे, फिर सीधे मार्ग पर चले",
@@ -862,7 +865,8 @@
      "source": "QuranEnc अज़ीज़ुल हक़ उमरी v1.1.5 (hindi_omari), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār is greatly forgiving to him «who repents and believes and does good deeds, then walks the straight path»."
   },
   {
    "id": "name-51.meaning",
@@ -974,9 +978,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Qawiyy is the Owner of all strength, and no one has any strength except through Him.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Qawiyy is the Owner of all strength, and without Him no one has any strength.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -1043,9 +1047,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Muʾmin is the One who confirmed His messengers with signs and clear proofs.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Muʾmin is He who confirmed His messengers with clear signs and proofs.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -1452,8 +1456,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "जो हया तथा परदा करने को पसंद करता है",
@@ -1461,7 +1465,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), hi text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «who loves modesty and covering»."
   },
   {
    "id": "name-86.meaning",
@@ -1590,8 +1595,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "तू जो कुछ दे, उसे कोई रोकने वाला नहीं और जो रोक ले, उसे कोई देने वाला नहीं",
@@ -1599,7 +1604,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), hi text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «whatever You give, none can withhold it, and whatever You withhold, none can give it»."
   },
   {
    "id": "name-94.meaning",

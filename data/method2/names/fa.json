@@ -252,8 +252,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "قبل از تو چيزى وجود ندارد",
@@ -261,7 +261,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «nothing exists before You». Everything other than Him came into being after not being."
   },
   {
    "id": "name-16.meaning",
@@ -271,8 +272,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "بعد از تو چيزى نيست",
@@ -280,18 +281,19 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «there is nothing after You». He is lasting, and everything perishes."
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "الظاهر: «چيزی بالاتر از تو نيست». او برتر از همه چیز است.",
+   "tr": "الظاهر: «چيزی بالاتر از تو نيست». او والاست و بالای همه چیز است.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "چيزی بالاتر از تو نيست",
@@ -299,7 +301,9 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "fixed in review (claude-opus-5-5, batch 2, 2026-11-19): our words «او برتر از همه چیز است» («superior to everything», which reads as rank alone) now «او والاست و بالای همه چیز است», keeping «فوق كل شيء» as «above everything» (no taʾwil of al-ʿuluww); the quote is unchanged",
+   "trBefore": "الظاهر: «چيزی بالاتر از تو نيست». او برتر از همه چیز است.",
+   "back": "Az-Zāhir: «nothing is higher than You». He is exalted, and He is above everything."
   },
   {
    "id": "name-18.meaning",
@@ -853,8 +857,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "كه توبه كند و ایمان آورد و كاری شایسته کند و آنگاه بر هدایت [خود باقى] بماند",
@@ -862,7 +866,8 @@
      "source": "QuranEnc Rowwad Translation Center v1.1.3 (persian_ih), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār is greatly forgiving to one «who repents, believes, does a righteous deed, and then remains on [his] guidance»."
   },
   {
    "id": "name-51.meaning",
@@ -1450,8 +1455,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "حيا و پرده پوشی را دوست می دارد",
@@ -1459,7 +1464,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), fa text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «He loves modesty and covering (faults)»."
   },
   {
    "id": "name-86.meaning",
@@ -1588,8 +1594,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "برای آنچه تو عطا کنی بازدارنده‌‌ای نیست و برای آنچه تو مانع شوی عطا کننده‌ای نیست",
@@ -1597,7 +1603,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), fa text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «there is no preventer for what You give, and no giver for what You prevent»."
   },
   {
    "id": "name-94.meaning",

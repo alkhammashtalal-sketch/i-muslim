@@ -115,9 +115,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Jabbar comforts (mends) broken hearts, makes the poor sufficient, and brings ease to those in hardship.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Jabbār soothes broken hearts, makes the poor rich, and gives ease to those in hard circumstances.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -252,16 +252,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس قبله شيء",
      "kind": "arabic",
-     "source": "kept in Arabic: no zh text of the hadith in the app's data (HadeethEnc #6335)"
+     "source": "kept in Arabic: HadeethEnc #6335 has zh, but it renders the supplication's clauses together («你是前所未有，后无来者的主…»), with no span for this phrase alone (rule A)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: [Arabic kept: \"nothing is before Him\"]. Everything other than Him came to exist only after not existing."
   },
   {
    "id": "name-16.meaning",
@@ -271,16 +272,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس بعده شيء",
      "kind": "arabic",
-     "source": "kept in Arabic: no zh text of the hadith in the app's data (HadeethEnc #6335)"
+     "source": "kept in Arabic: HadeethEnc #6335 has zh, but it renders the supplication's clauses together («你是前所未有，后无来者的主…»), with no span for this phrase alone (rule A)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: [Arabic kept: \"nothing is after Him\"]. He endures forever; all things perish."
   },
   {
    "id": "name-17.meaning",
@@ -290,16 +292,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ليس فوقه شيء",
      "kind": "arabic",
-     "source": "kept in Arabic: no zh text of the hadith in the app's data (HadeethEnc #6335)"
+     "source": "kept in Arabic: HadeethEnc #6335 has zh, but it renders the supplication's clauses together («你是明显的主，至高无上»), with no span for this phrase alone (rule A)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: [Arabic kept: \"nothing is above Him\"]. He is supremely high, above all things."
   },
   {
    "id": "name-18.meaning",
@@ -581,9 +584,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Khallaq is the Creator of all created things, the Lord who creates much.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Al-Khallāq is the Creator of all created things, creating much.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -854,8 +857,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "悔罪信道，并且力行善功，永循正道者",
@@ -863,7 +866,8 @@
      "source": "QuranEnc Muhammad Makeen v1.0.2 (chinese_makin), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār greatly forgives «those who repent and believe, strive in good deeds, and forever follow the right path»."
   },
   {
    "id": "name-51.meaning",
@@ -1452,16 +1456,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "يحب الحياء والستر",
      "kind": "arabic",
-     "source": "kept in Arabic: no zh text of the hadith in the app's data (HadeethEnc #8292)"
+     "source": "kept in Arabic: HadeethEnc #8292 has zh, but renders the phrase «他喜欢谦逊的、知耻的人们» («loves modest, bashful people»), which drops «الستر»; quoting it would misstate the card (rule A)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: [Arabic kept: \"He loves modesty and covering\"]."
   },
   {
    "id": "name-86.meaning",
@@ -1488,9 +1493,9 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Ar-Rafiq is gentle to His servants; He wills ease for them, and does not make them bear what is beyond their power.",
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "back": "Ar-Rafīq is gentle with His servants; He wills ease and facility for them, and does not burden them with what is beyond their power.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
@@ -1591,8 +1596,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "你所赏赐的，无人能够阻止；你所阻止的，无人能够给予",
@@ -1600,7 +1605,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), zh text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «what You bestow, none can prevent; what You prevent, none can give»."
   },
   {
    "id": "name-94.meaning",
