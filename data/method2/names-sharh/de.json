@@ -35,7 +35,6 @@
      "url": "https://shamela.ws/book/10090/83#p3",
      "tr": "As-Samad: das heißt der vollkommene Herr und Gebieter, der Große, der keine Eigenschaft der Vollkommenheit ausgelassen hat, ohne dass Er mit ihr beschrieben ist, und der mit ihrem äußersten Maß und ihrer Vollkommenheit beschrieben ist",
      "quotes": [],
-     "back": "As-Samad: that is, the perfect Lord and master, the Great, who has left out no attribute of perfection without being described by it, and who is described with its utmost measure and its perfection",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -54,7 +53,6 @@
      "url": "https://shamela.ws/book/10090/83#p5",
      "tr": "Und As-Samad ist Der, an den sich die gesamte Schöpfung in allen ihren Anliegen und Lagen wendet",
      "quotes": [],
-     "back": "And As-Samad is the One to whom the whole creation turns in all its concerns and conditions",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -73,7 +71,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
      "tr": "Allah, As-Samad, das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn",
      "quotes": [],
-     "back": "Allah, As-Samad, that is: the One to whom one turns in all concerns. The inhabitants of the upper and lower world depend on Him to the utmost; they ask Him for their needs and direct their desire to Him in their important affairs",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -92,7 +89,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
      "tr": "Ikrima sagte, überliefert von Ibn Abbas: Gemeint ist Der, zu dem sich die Geschöpfe in ihren Anliegen und Fragen hinwenden",
      "quotes": [],
-     "back": "Ikrima said, reported from Ibn Abbas: what is meant is the One to whom creatures turn in their concerns and questions",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -120,7 +116,6 @@
       "tr": "Und As-Samad ist Der, an den sich die gesamte Schöpfung in allen ihren Anliegen und Lagen wendet",
       "quotes": []
      },
-     "back": "As-Samad is the One to whom the whole creation turns in its needs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -148,7 +143,6 @@
       "tr": "sodass die Geschöpfe manche dieser Eigenschaften mit ihren Herzen nicht umfassen und ihre Zungen sie nicht ausdrücken können",
       "quotes": []
      },
-     "back": "He is perfect in all His attributes, so that hearts cannot encompass His attributes and tongues cannot describe them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -176,7 +170,6 @@
       "tr": "Er ist durch Sich Selbst der Selbstgenügende, und alle Geschöpfe sind von ihrem Wesen her auf Ihn angewiesen",
       "quotes": []
      },
-     "back": "He is, by Himself, the Self-Sufficient, and the whole creation depends on Him in every state.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -195,7 +188,6 @@
      "url": "https://shamela.ws/book/10090/84#p2",
      "tr": "Er ist As-Samad, an den man sich wendet, das heißt: Alle Geschöpfe richten sich an Ihn in Demut, Bedürftigkeit und Angewiesenheit.",
      "quotes": [],
-     "back": "He is As-Samad, to whom one turns, that is: all creatures direct themselves to Him in humility, neediness and dependence.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -212,9 +204,17 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "weil Er in Seinen Eigenschaften vollkommen ist: Al-ʿAlīm, der in Seinem Wissen vollkommen ist, Al-Halīm, der in Seiner Nachsicht vollkommen ist, Ar-Rahīm, der in Seiner Barmherzigkeit vollkommen ist, deren Barmherzigkeit alles umfasst",
-     "quotes": [],
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, who is perfect in His knowledge, Al-Halīm, who is perfect in His forbearance, Ar-Rahīm, who is perfect in His mercy, whose mercy encompasses everything",
+     "tr": "weil Er in Seinen Eigenschaften vollkommen ist: Al-ʿAlīm, der in Seinem Wissen vollkommen ist, Al-Halīm, der in Seiner Nachsicht vollkommen ist, Ar-Rahīm, der in Seiner Barmherzigkeit vollkommen ist, von dem gilt: «Meine Barmherzigkeit umfasst alles»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Meine Barmherzigkeit umfasst alles",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)",
+       "span": true
+      }
+     ],
+     "back": "because He is perfect in His attributes: Al-ʿAlim, who is perfect in His knowledge, Al-Halim, who is perfect in His forbearance, Ar-Rahim, who is perfect in His mercy, of whom it holds: «My mercy encompasses everything»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -233,7 +233,6 @@
      "url": "https://shamela.ws/book/10090/84#p3",
      "tr": "und die ganze Welt nimmt Zuflucht zu Ihm; Er ist Der, der in Seinem Wissen, Seiner Weisheit, Seiner Nachsicht, Seiner Macht, Seiner Größe, Seiner Barmherzigkeit und allen Seinen übrigen Eigenschaften vollkommen ist",
      "quotes": [],
-     "back": "and the whole world takes refuge in Him; He is the One who is perfect in His knowledge, His wisdom, His forbearance, His power, His greatness, His mercy and all His other attributes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -252,7 +251,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura112-aya2.html",
      "tr": "Ali ibn Abi Talha sagte, überliefert von Ibn Abbas: Er ist der Gebieter, der in seiner Gebieterwürde vollkommen ist, der Edle, der in seiner Edelmut vollkommen ist, und der Große, der in seiner Größe vollkommen ist",
      "quotes": [],
-     "back": "Ali ibn Abi Talha said, reported from Ibn Abbas: He is the master who is perfect in his mastery, the noble who is perfect in his nobility, and the great who is perfect in his greatness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
@@ -279,7 +277,6 @@
        "span": true
       }
      ],
-     "back": "Part of the perfection of their being the most beautiful is that He is called only by them; therefore He said: «so call upon Him by them». This covers the invocation of worship and the invocation of asking: in every request He is called by what suits that request.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
