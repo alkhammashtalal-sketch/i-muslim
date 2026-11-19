@@ -247,61 +247,88 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Al-Awwal: «ليس قبله شيء». Mọi thứ khác ngoài Ngài đều hiện hữu sau khi chưa từng có.",
+   "tr": "Al-Awwal chỉ ra rằng mọi thứ ngoài Ngài đều được tạo ra, hiện hữu sau khi chưa từng có. «أنت الأولُ فليس قبلك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس قبله شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no vi text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Awwal: [Arabic kept: \"nothing is before Him\"]. Everything other than Him exists after having never been."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not.",
+   "basis": [
+    {
+     "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p5"
+    }
+   ]
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Al-Ākhir: «ليس بعده شيء». Ngài tồn tại mãi mãi, còn mọi thứ đều diệt vong.",
+   "tr": "Al-Ākhir chỉ ra rằng Ngài là đích đến cuối cùng, và là As-Samad mà muôn loài hướng về. «أنت الآخرُ فليس بعدك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس بعده شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no vi text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Ākhir: [Arabic kept: \"nothing is after Him\"]. He endures forever, while everything perishes."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "basis": [
+    {
+     "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p6"
+    }
+   ]
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Az-Zāhir: «ليس فوقه شيء». Ngài là Đấng Tối Cao, ở trên mọi thứ.",
+   "tr": "Az-Zāhir chỉ ra sự vĩ đại của các thuộc tính của Ngài, sự tan biến của mọi thứ, cả bản thể lẫn thuộc tính, trước sự vĩ đại của Ngài, và sự tối cao của Ngài. «أنت الظاهرُ فليس فوقك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس فوقه شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no vi text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no vi human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Az-Zāhir: [Arabic kept: \"nothing is above Him\"]. He is the Most High, above everything."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "basis": [
+    {
+     "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p1"
+    }
+   ]
   },
   {
    "id": "name-18.meaning",
@@ -1449,21 +1476,38 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Al-Hayiyy: «يحب الحياء والستر».",
+   "tr": "Al-Hayiyy: Đấng Chúa Tể, dù không cần đến toàn thể tạo vật, vì lòng quảng đại của Ngài mà e thẹn trước việc vạch trần người bề tôi, làm nhục y và giáng hình phạt lên y; nên Ngài che chở y bằng những phương tiện che chở Ngài ban cho y, tha thứ và xá tội cho y. Sự e thẹn của Ngài xứng với Ngài và không giống sự e thẹn của tạo vật. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "يحب الحياء والستر",
-     "kind": "arabic",
-     "source": "kept in Arabic: no vi text of the hadith in the app's data (HadeethEnc #8292)"
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no vi human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Hayiyy: [Arabic kept: \"He loves modesty and covering\"]."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "basis": [
+    {
+     "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص193",
+     "url": "https://shamela.ws/book/10090/58#p2"
+    },
+    {
+     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "author": "شارح موسوعة الأحاديث النبوية",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 8292",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
+     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+    }
+   ]
   },
   {
    "id": "name-86.meaning",
@@ -1588,21 +1632,30 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "Al-Muʿtī: «لا مانع لما أعطى، ولا معطي لما منع».",
+   "tr": "Al-Muʿtī: Mọi lợi ích và điều có ích đều được cầu xin nơi Ngài, và người ta hướng lòng mong muốn về Ngài để có chúng; chính Ngài ban chúng cho ai Ngài muốn và giữ chúng lại với ai Ngài muốn, bằng sự khôn ngoan và lòng thương xót của Ngài. «اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "لا مانع لما أعطى، ولا معطي لما منع",
-     "kind": "arabic",
-     "source": "kept in Arabic: HadeethEnc #65102 has vi, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
+     "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 65102 (al-Bukhari and Muslim); no vi human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Muʿtī: [Arabic kept: \"none withholds what He gave, and none gives what He withheld\"]."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Muti: All benefits are asked of Him and desire for them is turned to Him; it is He who gives them to whom He wills and withholds them from whom He wills, by His wisdom and mercy.",
+   "basis": [
+    {
+     "ar": "فجميع المصالح والمنافع منه تطلب، وإليه يرغب فيها، وهو الذي يعطيها لمن شاء ويمنعها من يشاء بحكمته ورحمته",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص234",
+     "url": "https://shamela.ws/book/10090/109#p5"
+    }
+   ]
   },
   {
    "id": "name-94.meaning",

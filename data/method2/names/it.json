@@ -247,61 +247,88 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Al-Awwal: «ليس قبله شيء». Tutto ciò che è altro da Lui è venuto all’esistenza dopo non essere stato.",
+   "tr": "Al-Awwal indica che tutto ciò che è altro da Lui è stato originato, venendo all'esistenza dopo non essere stato. «أنت الأولُ فليس قبلك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس قبله شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no it text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الأولُ فليس قبلك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Awwal: [Arabic kept: \"nothing is before Him\"]. Everything other than Him came into existence after not having been."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Awwal indicates that everything other than Him is originated, having come into being after it was not.",
+   "basis": [
+    {
+     "ar": "فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p5"
+    }
+   ]
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Al-Ākhir: «ليس بعده شيء». Egli rimane e ogni cosa perisce.",
+   "tr": "Al-Ākhir indica che Egli è il fine ultimo e As-Samad, verso cui si volgono le creature. «أنت الآخرُ فليس بعدك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس بعده شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no it text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الآخرُ فليس بعدك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Ākhir: [Arabic kept: \"nothing is after Him\"]. He remains and every thing perishes."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "basis": [
+    {
+     "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص169",
+     "url": "https://shamela.ws/book/10090/26#p6"
+    }
+   ]
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Az-Zāhir: «ليس فوقه شيء». Egli è l’Altissimo, al di sopra di ogni cosa.",
+   "tr": "Az-Zāhir indica la grandezza dei Suoi attributi, il dileguarsi di ogni cosa, esseri e attributi, davanti alla Sua grandezza, e la Sua altezza. «أنت الظاهرُ فليس فوقك شيء»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "ليس فوقه شيء",
-     "kind": "arabic",
-     "source": "kept in Arabic: no it text of the hadith in the app's data (HadeethEnc #6335)"
+     "text": "أنت الظاهرُ فليس فوقك شيء",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no it human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Az-Zāhir: [Arabic kept: \"nothing is above Him\"]. He is the Most High, above every thing."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Az-Zahir indicates the greatness of His attributes, the dwindling away of everything, beings and attributes alike, before His greatness, and His highness.",
+   "basis": [
+    {
+     "ar": "والظاهر: يدل على عظمة صفاته، واضمحلال كل شيء عند عظمته من ذوات وصفات وعلى علوه.",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص170",
+     "url": "https://shamela.ws/book/10090/27#p1"
+    }
+   ]
   },
   {
    "id": "name-18.meaning",
@@ -1449,21 +1476,38 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Al-Hayiyy: «يحب الحياء والستر».",
+   "tr": "Al-Hayiyy: Il Signore, pur non avendo bisogno di tutta la creazione, per generosità prova pudore nell'esporre il servo, nello svergognarlo e nel far scendere su di lui il castigo; perciò lo copre con i mezzi di protezione che gli concede, lo grazia e lo perdona. Il Suo pudore Gli si addice e non somiglia al pudore delle creature. «إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر»",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "quotes": [
     {
-     "text": "يحب الحياء والستر",
-     "kind": "arabic",
-     "source": "kept in Arabic: no it text of the hadith in the app's data (HadeethEnc #8292)"
+     "text": "إنَّ اللهَ عزَّ وجلَّ حَيِيٌّ سَتِيرٌ، يحب الحياءَ والسَّتر",
+     "kind": "evidence",
+     "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i); no it human translation of it in the app's data"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
-   "back": "Al-Hayiyy: [Arabic kept: \"He loves modesty and covering\"]."
+   "reviewNote": "decision 135 (ج), batch 3 (2026-11-19, claude-sonnet-5-5): the meaning line is the card's scholar sentence in `basis`, translated by method 2 (it quotes no three words of the hadith); the hadith's Arabic follows as evidence with its reference. Waits for Opus review.",
+   "back": "Al-Hayiyy: The Lord, though He has no need of all creation, out of His generosity has modesty before exposing the servant, disgracing him and bringing punishment upon him; so He conceals him with the means of concealment He pours out for him, pardons him and forgives him. His modesty befits Him and does not resemble the modesty of created beings.",
+   "basis": [
+    {
+     "ar": "والرب مع كمال غناه عن الخلق كلهم من كرمه يستحي من هتكه، وفضيحته، وإحلال العقوبة به، فيستره بما يفيض له من أسباب الستر، ويعفو عنه، ويغفر له",
+     "author": "عبد الرحمن بن ناصر السعدي",
+     "book": "تفسير أسماء الله الحسنى",
+     "ref": "ص193",
+     "url": "https://shamela.ws/book/10090/58#p2"
+    },
+    {
+     "ar": "وحياؤه يليق به، لا يشبه حياء المخلوقين.",
+     "author": "شارح موسوعة الأحاديث النبوية",
+     "book": "موسوعة الأحاديث النبوية",
+     "ref": "شرح الحديث 8292",
+     "url": "https://hadeethenc.com/ar/browse/hadith/8292",
+     "card": "the card's own plain sentence («قراءة ميسرة»), anchored to the quoted line"
+    }
+   ]
   },
   {
    "id": "name-86.meaning",

@@ -51,6 +51,30 @@ export function scope() {
   })
 }
 
+/** Arabic with no vowel marks, split into words (to compare a sentence with a hadith's wording). */
+const bareWords = (t) => t.normalize('NFD').replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u200B-\u200F]/g, '').replace(/[^\u0621-\u064A\s]/g, ' ').split(/\s+/).filter(Boolean)
+/** True when the two texts share three words or more in a row. */
+export function shareRun(a, b, n = 3) {
+  const A = bareWords(a)
+  const B = bareWords(b)
+  const grams = new Set()
+  for (let i = 0; i + n <= B.length; i++) grams.add(B.slice(i, i + n).join(' '))
+  for (let i = 0; i + n <= A.length; i++) if (grams.has(A.slice(i, i + n).join(' '))) return true
+  return false
+}
+/** The Arabic sentences a card's data holds (names-quoted.json): every quote text and every plain sentence of its three tiers. */
+let quotedCache = null
+export function cardSentences(n) {
+  quotedCache ??= readJson(P('data/names-quoted.json')).entries
+  const e = quotedCache[String(n)] ?? {}
+  const out = []
+  for (const tier of ['meaning', 'easy', 'deep']) for (const it of e[tier] ?? []) {
+    if (typeof it.text === 'string' && it.text.trim()) out.push({ text: it.text, tier, plain: true })
+    for (const q of it.quotes ?? []) if (typeof q.text === 'string') out.push({ text: q.text, tier, author: q.author ?? q.by, book: q.book, ref: q.ref })
+  }
+  return out
+}
+
 const BY_AR = new Map(NAMES.map((e) => [e.ar, e]))
 /** The name as the language's script pronounces it (the Arabic as written in Arabic script). */
 export const nameIn = (lang, ar) => (ARABIC_SCRIPT.has(lang) ? ar : BY_AR.get(ar) ? pronIn(BY_AR.get(ar), SCRIPT_OF[lang]) : null)
@@ -89,8 +113,27 @@ export function rowFaults(lang, row, card) {
   // translation (`kind: "human"`, with its source), or kept in Arabic (`kind: "arabic"`, a part of the Arabic sentence),
   // between quotation marks; only the words around it are ours. The quoted text is not checked as our words.
   const quotes = Array.isArray(row.quotes) ? row.quotes : []
+  // Decision 135 (ج): where a language has no human translation of the hadith, the meaning line is a scholar's sentence of the
+  // card itself, translated by method 2 (`basis`: the sentence, its scholar and book; it shares no three words in a row with
+  // the hadith), and the hadith's Arabic follows it as evidence (`kind: "evidence"`, with its reference in `source`), last in
+  // the line, never part of the meaning.
+  const evidence = quotes.filter((q) => q?.kind === 'evidence')
+  if (evidence.length) {
+    const basis = Array.isArray(row.basis) ? row.basis : []
+    const known = cardSentences(row.n)
+    if (evidence.length !== 1) f.push(`${row.id}: one evidence quote only`)
+    if (!basis.length) f.push(`${row.id}: an evidence quote needs the scholar's sentence it stands after (basis)`)
+    for (const b of basis) {
+      if (!(b && typeof b.ar === 'string' && b.ar.trim() && b.author && b.book)) f.push(`${row.id}: a basis sentence needs its Arabic, its scholar and its book`)
+      else if (!known.some((k) => k.text.includes(b.ar))) f.push(`${row.id}: a basis sentence is not in the card's data`)
+      else if (evidence.some((q) => shareRun(b.ar, q.text))) f.push(`${row.id}: a basis sentence quotes the hadith's wording`)
+    }
+    const last = evidence[0]
+    if (!/hadeethenc/i.test(last.source ?? '')) f.push(`${row.id}: the evidence quote names its HadeethEnc reference`)
+    if (!tr.trimEnd().endsWith(`«${last.text}»`)) f.push(`${row.id}: the evidence quote ends the line, between « »`)
+  }
   for (const q of quotes) {
-    if (!(q && typeof q.text === 'string' && q.text.trim() && (q.kind === 'human' || q.kind === 'arabic') && typeof q.source === 'string' && q.source.trim())) f.push(`${row.id}: a quote needs its text, its kind (human or arabic) and its source`)
+    if (!(q && typeof q.text === 'string' && q.text.trim() && (q.kind === 'human' || q.kind === 'arabic' || q.kind === 'evidence') && typeof q.source === 'string' && q.source.trim())) f.push(`${row.id}: a quote needs its text, its kind (human, arabic or evidence) and its source`)
     else if (!tr.includes(q.text)) f.push(`${row.id}: the quote is not in the translation`)
     else if (q.kind === 'arabic' && !card.ar.includes(q.text)) f.push(`${row.id}: an Arabic quote is not a part of the Arabic sentence`)
     else rest = rest.split(q.text).join(' ')

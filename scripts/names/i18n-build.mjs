@@ -47,7 +47,10 @@ export function webOf(lang, pronFile = readJson(P('data/names-pron.json'))) {
   for (const r of readFile(lang)?.rows ?? []) {
     if (cards.get(r.n)?.ar !== r.ar) continue
     if (r.mark === 'human') meaning[r.n] = { text: r.tr, human: { book: r.source.book, translator: r.source.translator ?? null, url: r.source.url } }
-    else if (r.status === 'reviewed') meaning[r.n] = { text: r.tr }
+    else if (r.status === 'reviewed') {
+      const ev = (r.quotes ?? []).filter((q) => q.kind === 'evidence')
+      meaning[r.n] = { text: r.tr, ...(ev.length ? { evidence: ev.map((q) => ({ text: q.text, source: q.source })) } : {}) }
+    }
   }
   if (!pron && !Object.keys(meaning).length) return null
   return { lang, tag: TAG[lang] ?? lang, script, pron, meaning, cardOf: cardOf() }

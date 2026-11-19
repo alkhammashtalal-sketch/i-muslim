@@ -37,6 +37,26 @@ describe('the names’ meaning outside Arabic (add-on 0072-add177 §3د)', () =>
     expect(rowFaults('en', { ...row('en', 'As-Samad is the One whom all creation turns to.'), status: 'reviewed', reviewer: 'x' }, c).join()).toMatch(/back-translation/)
   })
 
+  it('decision 135 (ج): an evidence quote needs a scholar’s sentence of the card that quotes no three words of the hadith, and ends the line', () => {
+    const c = scope().find((x: { n: number }) => x.n === 15)!
+    const ev = 'أنت الأولُ فليس قبلك شيء'
+    const basis = { ar: 'فالأول: يدل على أن كل ما سواه حادث كائن بعد أن لم يكن', author: 'عبد الرحمن بن ناصر السعدي', book: 'تفسير أسماء الله الحسنى' }
+    const quote = { text: ev, kind: 'evidence', source: 'evidence: HadeethEnc hadith 6335 (Muslim 2713)' }
+    const row = (over: Record<string, unknown> = {}) => ({ id: 'name-15.meaning', n: 15, ar: c.ar, tr: `Al-Awwal indicates what the scholar says. «${ev}»`, mark: 'machine', label: 'ترجمة آلية', status: 'draft', reviewer: null, quotes: [quote], basis: [basis], ...over })
+    expect(rowFaults('en', row(), c)).toEqual([])
+    expect(rowFaults('en', row({ basis: undefined }), c).join()).toMatch(/needs the scholar's sentence/)
+    expect(rowFaults('en', row({ basis: [{ ...basis, ar: 'جملة ليست في البطاقة' }] }), c).join()).toMatch(/not in the card's data/)
+    expect(rowFaults('en', row({ basis: [{ ...basis, ar: 'أنت الأول فليس قبلك شيء' }] }), c).join()).toMatch(/not in the card's data|quotes the hadith/)
+    expect(rowFaults('en', row({ tr: `«${ev}» Al-Awwal indicates what the scholar says.` }), c).join()).toMatch(/ends the line/)
+    expect(rowFaults('en', row({ quotes: [{ ...quote, source: 'a book' }] }), c).join()).toMatch(/HadeethEnc reference/)
+    // the six rows of the rule: every built evidence row of a reviewed language keeps its reference for the screen
+    for (const lang of LANGS) {
+      for (const r of (webOf(lang)?.meaning ? Object.values(webOf(lang)!.meaning) : []) as Array<{ evidence?: Array<{ source: string }> }>) {
+        for (const e of r.evidence ?? []) expect(e.source).toMatch(/HadeethEnc/)
+      }
+    }
+  })
+
   it('the built files are what the sources give now (run node scripts/names/i18n-build.mjs)', () => {
     const files = buildAll()
     const dir = path.join(ROOT, 'data/names-i18n')
