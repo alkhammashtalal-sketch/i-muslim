@@ -114,6 +114,24 @@ export type Look = {
   /** For the checks (worker/test/cards-legible-0072-add162.test.ts): every colour a text of each kind of card may lie
    *  on, the gradients' ends and the ornament's under the text frame. */
   grounds: { body: string[]; cover: string[]; closing: string[] }
+  /** A round's cover (add-ons 0072-add192 to 0072-add204): no number, the kicker over the emblem, the title in it. */
+  round?: LookRound
+  /** the face of the card's number, where the design's own face would mislead (Aref Ruqaa's «١» reads as an alif) */
+  numFace?: Face
+  /** the separator between a large saying and its source (draw.ts HERO), the design's own ornament */
+  heroSep?: (ctx: CanvasRenderingContext2D, cx: number, y: number) => void
+}
+
+/** A round's cover: the emblem's side and the middle of the emblem (its box's top + side / 2) at a size, the kicker's
+ *  size, face and ink and its distance over the emblem, the title's largest size in the emblem, its face and ink; with
+ *  no `cy` the block (the kicker and the emblem) in the middle between the top and «مسلم». */
+export type LookRound = {
+  size: (f: Frame) => number
+  cy?: (f: Frame) => number
+  kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
+  title: { from: (size: number) => number; face?: Face; ink?: string }
+  /** «مسلم»'s middle on the cover (else the layout's foot) */
+  signY?: (f: Frame) => number
 }
 
 export type Kit = {

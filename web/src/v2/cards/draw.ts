@@ -28,7 +28,7 @@ import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 import { textShape, type TextShape } from './templates'
 import { kitOf, KITS } from './styles'
-import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look } from './styles/kit'
+import { FACES, familiesOf, type Face, type Frame, type Kit, type Layout, type Look, type LookRound } from './styles/kit'
 import { loadFamilies } from './styles/fonts'
 import { fillNr, loadNr, NR_FAMILY, nrWidth } from './nr'
 // The Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the reader's own copy (CLAUDE.md §8, add-on 0072-add62 §4): it draws
@@ -1706,7 +1706,9 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
   const dir = o.deck.dir
   const P = look.pal
   const num = cornerOf(lang, o.corner, at, n)
-  const mf = (t: string, px: number) => metaFont(d, t, cpx(px), lang)
+  const mf0 = (t: string, px: number) => metaFont(d, t, cpx(px), lang)
+  // the number in the design's face for numbers where it has one (add-on 0072-add192 §2)
+  const mf = (t: string, px: number) => (t === num && look.numFace && katibehFor(t) ? fontIn(look.numFace, cpx(px), 'chrome') : mf0(t, px))
   const cx = (L.x0 + L.x1) / 2
   const band = lookBand(d)
   const headY = inkWithin(ctx, num, mf(num, 32), dir, L.headY, band.lo, band.hi)
@@ -1719,7 +1721,10 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
     if (heading && !closing) chipText(ctx, d, heading, rtl ? L.x1 : L.x0, L.headY, mf(heading, 34), P.label, rtl ? 'right' : 'left', dir)
     text(ctx, num, rtl ? L.x0 : L.x1, headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
   }
-  if (!closing) text(ctx, o.appName, look.align === 'center' ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, 32), dir, L.footY, band.lo, band.hi), mf(o.appName, 32), P.app, look.align === 'center' ? 'center' : rtl ? 'right' : 'left', dir)
+  // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
+  const mid = look.align === 'center' || !!look.round
+  const sp = look.round ? SIGN_PX : 32
+  if (!closing) text(ctx, o.appName, mid ? cx : rtl ? L.x1 : L.x0, inkWithin(ctx, o.appName, mf(o.appName, sp), dir, L.footY, band.lo, band.hi), mf(o.appName, sp), P.app, mid ? 'center' : rtl ? 'right' : 'left', dir)
 }
 
 /** A heading on the look's chip (a lapis cartouche in «النستعليق»), or as a plain line. The chip as large as the
@@ -2472,6 +2477,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add192 §3: the head as it is; three even lines in the middle (it was from the side); the red rosette from
+  // the card's corner a separator between two fine rules; the by-line in Ruqaa, the source on two lines in Amiri bold
+  ruqaa: { max: 70, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 44, srcPx: 34, byFace: FACES.ruqaaB, srcFace: FACES.amiriB, sepH: 76, gapBy: 0, gapSrc: 6, ink: { quote: '#3d2716', by: '#3d2716', src: '#644629' } },
   // add-on 0072-add190 §2-§4: three even lines in Reem Kufi with its words further apart (0.28 of the size), the
   // rosette's separator, the by-line and the source in Markazi bold, larger, the source on two lines; the head as it is
   kufic: { max: 66, lines: [3, 4], fill: 1, lh: 1.6, qFace: FACES.reem, wordSpacing: 0.28, byPx: 44, srcPx: 34, byFace: FACES.markaziB, srcFace: FACES.markaziB, sepH: 58, gapBy: 0, gapSrc: 4, ink: { quote: KUFIC_INK.ink, by: KUFIC_INK.ink, src: KUFIC_INK.ink }, sep: kuficSep, head: { face: FACES.markaziB, px: 38, ink: KUFIC_INK.gold, gap: 8 } },
@@ -2582,7 +2590,8 @@ function heroCard(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Extrac
   const room = box.bottom - box.top
   const head = headHeight(d)
   const frameH = d.H - 2 * writingFrame(d.style, d.shape).rects[0].top
-  const plan = heroPlan(ctx, d, b, width, room, frameH, cfg, head)
+  // the design's own separator where the round names none
+  const plan = heroPlan(ctx, d, b, width, room, frameH, d.look?.heroSep && !cfg.sep ? { ...cfg, sep: d.look.heroSep } : cfg, head)
   if (!plan) return false
   let y = box.top + (room - plan.h) / 2
   if (d.headInFlow) {
@@ -3045,6 +3054,7 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
 /** The cover of a design of ./styles: the number at the head, the kicker, the emblem (the name of Allah in it, in the
  *  title's face) and the title under it, the block in the middle of the card, the app's name at the foot. */
 function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number) {
+  if (d.look!.round && lookCoverRound(ctx, o, d, i, d.look!.round)) return
   const look = d.look!
   const L = d.lay!
   const P = look.pal
@@ -3139,6 +3149,54 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
   else if (!look.nameK) star(ctx, well.cx, well.cy, size * 0.13, e.color)
   y += size + 40
   textLines(ctx, t.lines, cx, y + tlh / 2, tlh, tf(t.px), P.title, 'center', dirOfText(deck.title))
+}
+
+/** A round's cover of a design of ./styles (LookRound): «مسلم» at the foot, the kicker over the emblem, the title (a
+ *  name's set: the name) in the emblem's shape, centred by its ink; no number. false where the title does not fit the
+ *  shape (a long hadith's title): the cover as before, its number left out. */
+function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, R: LookRound): boolean {
+  const look = d.look!
+  const L = d.lay!
+  const P = look.pal
+  const deck = o.deck
+  const name = deck.shamsaName
+  const fr = frameOf(d, 'cover', deck.tone, deck.dir === 'rtl')
+  const cx = (L.x0 + L.x1) / 2
+  const MF = (t: string, px: number) => metaFont(d, t, px, deck.lang)
+  const TF = (t: string, px: number) => (R.title.face && katibehFor(t) ? fontIn(R.title.face, px, 'chrome') : titleFont(d, t, px, deck.lang))
+  const KF = (t: string, px: number) => (R.kick.face && katibehFor(t) ? fontIn(R.kick.face, px, 'chrome') : MF(t, px))
+  const big = name ?? deck.title
+  const size = R.size(fr)
+  const band = lookBand(d, true)
+  const signFont = MF(o.appName, SIGN_PX)
+  const signY = inkWithin(ctx, o.appName, signFont, deck.dir, R.signY?.(fr) ?? L.footY, band.lo, band.hi)
+  const kick = deck.kicker && !name ? deck.kicker : ''
+  const kickFont = kick ? KF(kick, R.kick.px) : ''
+  const kickH = kick ? R.kick.px * 1.5 + R.kick.gap : 0
+  // the emblem's middle: the round's, or the block's in the middle between the top band and «مسلم»
+  const top = isStory(d.shape) ? d.safe.top + 20 : 60
+  const bottom = signY - SIGN_PX
+  const cy = R.cy?.(fr) ?? top + (bottom - top - size - kickH) / 2 + kickH + size / 2
+  // the emblem drawn on the measures' canvas first: whether its shape holds the title
+  const probe = look.emblem(measureCtx(), cx - size / 2, cy - size / 2, size, fr, !!name).well
+  if (!probe) return false
+  const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name).fits
+  if (!fits) return false
+  const e = look.emblem(ctx, cx - size / 2, cy - size / 2, size, fr, !!name)
+  const cv = ctx.canvas as HTMLCanvasElement
+  if (cv.dataset) cv.dataset.emblem = `${R.title.ink ?? e.color}|${e.ground}`
+  wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name)
+  if (kick) text(ctx, kick, cx, R.kick.y?.(fr) ?? cy - size / 2 - R.kick.gap - (R.kick.px * 1.5) / 2, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
+  // a name's set: its title under the emblem as before
+  if (name) {
+    const t = fitTitle(ctx, deck.title, (px) => MF(deck.title, px), 52, CHROME, L.x1 - L.x0, 2)
+    const lh = clearLh(MF(deck.title, t.px), t.lines, t.px * Math.max(1.4, faceLh(MF(deck.title, t.px))), 'center')
+    textLines(ctx, t.lines, cx, cy + size / 2 + 40 + lh / 2, lh, MF(deck.title, t.px), P.title, 'center', dirOfText(deck.title))
+  }
+  const part = partLine(o, o.pages[i] ?? { kind: 'cover' })
+  if (part) text(ctx, part, cx, inkWithin(ctx, part, MF(part, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(part, cpx(32)), P.kicker, 'center', deck.dir)
+  text(ctx, o.appName, cx, signY, signFont, P.app, 'center', deck.dir)
+  return true
 }
 
 /** A design drawn from the art at its own frame (its cartouche, shamsa, arch): its cover and its closing card. */
