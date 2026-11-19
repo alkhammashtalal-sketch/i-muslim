@@ -20,16 +20,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad significa o Senhor perfeito e o Soberano, o Grandioso, que reúne todos os atributos de perfeição, descritos em seu grau mais elevado e em sua plenitude."
     },
     "meaning.1": {
      "tr": "E As-Samad é Aquele a quem todas as criaturas recorrem em todas as suas necessidades e situações."
-    },
-    "meaning.2": {
-     "tr": "ALLAH é As-Samad, isto é, Aquele a quem se recorre em todas as necessidades. Os habitantes do mundo superior e do inferior dependem dEle ao extremo: pedem-Lhe as suas necessidades e dirigem-Lhe o desejo nos seus assuntos importantes."
     },
     "meaning.3": {
      "tr": "Ikrimah disse, transmitindo de Ibn Abbas: quer dizer Aquele a quem as criaturas recorrem em suas necessidades e petições."
@@ -396,7 +393,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "E dos Seus nomes, o Altíssimo, Ash-Shākir e Ash-Shakūr: Aquele que agradece o pouco de obra sincera, pura e benéfica, e perdoa muitas faltas"
@@ -411,9 +408,6 @@
        "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Por certo, Ele é perdoador, isto é, dos pecados deles, e agradecido pelo pouco das obras deles"
     },
     "easy.0": {
      "tr": "Ash-Shakūr aceita o pouco de obra sincera e perdoa muitas faltas.",
@@ -1044,13 +1038,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "E Al-Ilāh é Aquele que reúne todos os atributos de perfeição e os qualificativos de majestade; assim, todos os mais belos nomes entram neste nome."
-    },
-    "meaning.1": {
-     "tr": "Um só Deus, isto é: único e singular em Sua essência, nos Seus nomes, nos Seus atributos e nos Seus atos; não tem associado em Sua essência, nem homônimo, nem par, nem igual, nem semelhante, nem criador, nem governante senão Ele."
     },
     "meaning.2": {
      "tr": "O Altíssimo informa que Se singulariza na divindade, e que não tem associado nem igual."
@@ -1746,7 +1737,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb é Aquele que sempre Se volta para os que se arrependem e perdoa os pecados dos que se voltam a Ele; assim, todo aquele que se arrependeu «para Allah, com arrependimento sincero», ALLAH Se voltou para ele.",
@@ -1807,23 +1798,6 @@
     },
     "deep.2": {
      "tr": "E o segundo: o Seu voltar-Se para o Seu servo, aceitando e atendendo o arrependimento e apagando com ele os pecados, pois o arrependimento sincero cancela o que o precedeu"
-    },
-    "deep.3": {
-     "tr": "E Adão recebeu, isto é: apreendeu e aprendeu, e ALLAH lhe inspirou «palavras de seu Senhor», que são o seu dito: «Senhor nosso! Fomos injustos com nós mesmos», o versículo; então ele reconheceu o seu pecado e pediu a ALLAH o Seu perdão",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "palavras de seu Senhor",
-       "source": "quran:2:37",
-       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
-      },
-      {
-       "kind": "human",
-       "text": "Senhor nosso! Fomos injustos com nós mesmos",
-       "source": "quran:7:23",
-       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "É recomendável multiplicar o pedido de perdão, porque o Profeta (que a paz e as bênçãos de ALLAH estejam com ele), embora lhe fosse perdoado com certeza, pedia perdão cem vezes numa só reunião"
@@ -3732,20 +3706,6 @@
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Aquele que sempre foi e continua sendo conhecido pelo perdão, e descrito pelo perdão e pela indulgência para com os Seus servos."
     },
-    "easy.0": {
-     "tr": "Al-Ghaffār é muito Perdoador «de quem se volta arrependido e crê e faz o bem, em seguida, se guia».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "de quem se volta arrependido e crê e faz o bem, em seguida, se guia",
-       "source": "quran:20:82",
-       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
-      }
-     ],
-     "basis": {
-      "tr": "«E, por certo, sou Perdoador», isto é: de muito perdão e misericórdia, para quem se arrependeu da descrença, da inovação e da transgressão"
-     }
-    },
     "easy.1": {
      "tr": "E o arrependimento é oferecido ao servo, por mais pecados que tenha cometido.",
      "basis": {
@@ -5643,19 +5603,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "E Ele disse: «Nós somos O Herdeiro», como na Sua palavra: «Por certo, somos Nós Que herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados.»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Por certo, somos Nós Que herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados.",
-       "source": "quran:19:40",
-       "translator": "Helmi Nasr (QuranEnc portuguese_nasr 1.4.1)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "E o Altíssimo informou: «herdaremos a terra e quem sobre ela existe. E a Nós eles serão retornados».",
      "quotes": [

@@ -25,9 +25,6 @@
     "meaning.1": {
      "tr": "As-Samad est Celui vers lequel se tournent toutes les créatures dans tous leurs besoins et toutes leurs situations."
     },
-    "meaning.2": {
-     "tr": "Allah, As-Samad, c’est-à-dire Celui que l’on recherche dans tous les besoins. Les habitants du monde d’en haut et du monde d’en bas ont un besoin extrême de Lui ; ils Lui demandent ce dont ils ont besoin et se tournent vers Lui dans leurs affaires importantes."
-    },
     "meaning.3": {
      "tr": "Ikrima a dit, d’après Ibn Abbas : cela signifie Celui vers lequel les créatures se tournent dans leurs besoins et leurs demandes."
     },
@@ -382,7 +379,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Parmi Ses noms, le Très-Haut, figurent Ash-Shākir et Ash-Shakūr : Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
@@ -397,9 +394,6 @@
        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
     },
     "easy.0": {
      "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
@@ -1030,13 +1024,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh est Celui qui rassemble tous les attributs de perfection et les qualités de majesté ; tous les plus beaux noms sont donc inclus dans ce nom"
-    },
-    "meaning.1": {
-     "tr": "Un Dieu unique, c’est-à-dire : seul et unique en Son Essence, Ses noms, Ses attributs et Ses actes. Il n’a pas d’associé dans Son Essence, ni homonyme, ni égal, ni pareil, ni semblable, et il n’y a ni créateur ni gérant en dehors de Lui"
     },
     "meaning.2": {
      "tr": "Le Très-Haut annonce qu’Il est seul dans la divinité, et qu’Il n’a ni associé ni égal"
@@ -1688,7 +1679,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb est Celui qui n’a cessé d’accueillir le repentir de ceux qui se repentent et de pardonner les péchés de ceux qui reviennent à Lui ; ainsi quiconque se repent en suivant l’ordre «Revenez à Allah en vous repentant sincèrement», Allah accueille son repentir",
@@ -1749,23 +1740,6 @@
     },
     "deep.2": {
      "tr": "Le second : Son accueil du repentir de Son serviteur en l’acceptant et en y répondant, et l’effacement des péchés par lui, car le repentir sincère efface ce qui le précède"
-    },
-    "deep.3": {
-     "tr": "Adam a donc reçu, c’est-à-dire : saisi et appris, et Allah lui a inspiré «certaines paroles inspirées par son Seigneur», à savoir sa parole : «Seigneur ! Nous avons été injustes envers nous-mêmes.» le verset ; il a reconnu son péché et a demandé à Allah Son pardon",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "certaines paroles inspirées par son Seigneur",
-       "source": "quran:2:37",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      },
-      {
-       "kind": "human",
-       "text": "Seigneur ! Nous avons été injustes envers nous-mêmes.",
-       "source": "quran:7:23",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "Il est recommandé de demander souvent pardon, car le Prophète, paix et bénédictions sur lui, bien que certainement pardonné, demandait pardon cent fois dans une seule assemblée"
@@ -3670,35 +3644,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Et Je suis assurément Pardonneur, c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité, et croit en «Allah, Ses anges, Ses Livres, Ses Messagers et le Jour dernier», et fait le bien parmi les œuvres du cœur et du corps et les paroles de la langue",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah, Ses anges, Ses Livres, Ses Messagers et le Jour dernier",
-       "source": "quran:4:136",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār : Celui qui a toujours été et sera toujours connu pour le pardon et décrit par l’indulgence et le fait de passer sur les fautes de Ses serviteurs."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār est abondant en pardon envers «quiconque se repent, préserve sa foi et fait le bien sans jamais dévier du droit chemin».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "quiconque se repent, préserve sa foi et fait le bien sans jamais dévier du droit chemin",
-       "source": "quran:20:82",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
-     "basis": {
-      "tr": "Et Je suis assurément Pardonneur, c’est-à-dire : abondant en pardon et en miséricorde, pour qui se repent de la mécréance, de l’innovation et de la perversité"
-     }
     },
     "easy.1": {
      "tr": "Et le repentir est offert au serviteur, quels que soient les péchés qu’il ait commis.",
@@ -5586,19 +5535,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "et Nous sommes les Héritiers, comme dans Sa parole : «C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés.»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés.",
-       "source": "quran:19:40",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Et le Très-Haut a informé ceci : «C’est Nous qui hériterons de la terre et de ceux qui la peuplent, c’est à Nous qu’ils seront tous ramenés».",
      "quotes": [

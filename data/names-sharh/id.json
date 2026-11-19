@@ -17,16 +17,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad berarti Rabb yang sempurna dan tuan yang agung, yang tidak ada satu pun sifat kesempurnaan melainkan Dia sandang, dan disifati dengan puncak dan kesempurnaannya."
     },
     "meaning.1": {
      "tr": "As-Samad adalah Dzat yang dituju oleh seluruh makhluk dalam segala kebutuhan dan keadaan mereka."
-    },
-    "meaning.2": {
-     "tr": "Allah, As-Samad, yaitu yang dituju dalam segala kebutuhan. Penghuni alam atas dan alam bawah sangat membutuhkan-Nya; mereka memohon kebutuhan mereka kepada-Nya dan berharap kepada-Nya dalam urusan-urusan penting mereka."
     },
     "meaning.3": {
      "tr": "Ikrimah berkata, dari Ibnu Abbas: maksudnya Dzat yang dituju oleh makhluk dalam kebutuhan dan permohonan mereka."
@@ -393,7 +390,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Di antara nama-Nya Ta'ala adalah Ash-Shākir dan Ash-Shakūr: Dzat yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kekeliruan"
@@ -408,9 +405,6 @@
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Dia Maha Pengampun, yaitu atas dosa-dosa mereka, dan menghargai amal mereka yang sedikit"
     },
     "easy.0": {
      "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kekeliruan.",
@@ -1019,13 +1013,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh adalah Dzat yang menghimpun seluruh sifat kesempurnaan dan sifat keagungan, maka seluruh nama yang terindah termasuk dalam nama ini"
-    },
-    "meaning.1": {
-     "tr": "Tuhan yang satu, yaitu: tunggal dan esa dalam Dzat, nama, sifat dan perbuatan-Nya. Tidak ada sekutu bagi-Nya dalam Dzat-Nya, tidak ada yang sama nama, tidak ada yang setara, tidak ada yang serupa, tidak ada yang sepadan, dan tidak ada pencipta maupun pengatur selain Dia"
     },
     "meaning.2": {
      "tr": "Yang Mahatinggi memberitakan tentang kesendirian-Nya dalam uluhiyah, dan bahwa tidak ada sekutu dan tandingan bagi-Nya"
@@ -1677,7 +1668,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb adalah Dzat yang senantiasa menerima tobat orang-orang yang bertobat dan mengampuni dosa orang-orang yang kembali kepada-Nya, maka setiap orang yang bertobat «kepada Allah dengan tobat yang semurni-murninya», Allah menerima tobatnya",
@@ -1738,23 +1729,6 @@
     },
     "deep.2": {
      "tr": "Kedua: Dia menerima tobat hamba-Nya, mengabulkannya, dan menghapus dosa-dosa dengannya, karena tobat nasuha menghapus apa yang sebelumnya"
-    },
-    "deep.3": {
-     "tr": "Maka Adam menerima, yaitu menangkap dan diajari, dan Allah mengilhamkan kepadanya «beberapa kalimat dari Tuhannya» yaitu firman-Nya: «Ya Tuhan kami, kami telah menzalimi diri kami sendiri» ayat itu, lalu ia mengakui dosanya dan memohon ampunan kepada Allah",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "beberapa kalimat dari Tuhannya",
-       "source": "quran:2:37",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      },
-      {
-       "kind": "human",
-       "text": "Ya Tuhan kami, kami telah menzalimi diri kami sendiri",
-       "source": "quran:7:23",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "Dianjurkan memperbanyak istigfar, karena Nabi shallallahu 'alaihi wa sallam, meski pasti diampuni, beristigfar seratus kali dalam satu majelis"
@@ -3659,35 +3633,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan, dan beriman kepada «Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian», dan beramal saleh berupa amalan hati dan badan serta ucapan lisan",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, dan hari kemudian",
-       "source": "quran:4:136",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Dzat yang senantiasa dikenal dengan pemaafan dan disifati dengan ampunan serta kelapangan terhadap hamba-hamba-Nya."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār banyak ampunan-Nya «bagi yang bertobat, beriman dan berbuat kebajikan, kemudian tetap dalam petunjuk».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "bagi yang bertobat, beriman dan berbuat kebajikan, kemudian tetap dalam petunjuk",
-       "source": "quran:20:82",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ],
-     "basis": {
-      "tr": "Dan sungguh Aku Maha Pengampun, yaitu: banyak ampunan dan rahmat-Nya, bagi siapa yang bertobat dari kekafiran, bid'ah dan kefasikan"
-     }
     },
     "easy.1": {
      "tr": "Tobat terbuka bagi hamba, sebanyak apa pun maksiat yang ia lakukan.",
@@ -5608,19 +5557,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "dan Kamilah Pewaris, seperti firman-Nya: «Sesungguhnya Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan.»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Sesungguhnya Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan.",
-       "source": "quran:19:40",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Dan Dia Ta'ala memberitakan bahwa «Kamilah yang mewarisi bumi dan semua yang ada di atasnya, dan hanya kepada Kami mereka dikembalikan».",
      "quotes": [

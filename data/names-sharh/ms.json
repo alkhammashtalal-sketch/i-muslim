@@ -17,16 +17,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad bermaksud Tuhan yang sempurna dan tuan yang agung, yang tiada satu pun sifat kesempurnaan melainkan Dia memilikinya, disifatkan dengan kemuncaknya dan kesempurnaannya."
     },
     "meaning.1": {
      "tr": "As-Samad ialah Zat yang dituju oleh seluruh makhluk dalam segala keperluan dan keadaan mereka."
-    },
-    "meaning.2": {
-     "tr": "Allah, As-Samad, iaitu yang dituju dalam segala keperluan. Penghuni alam atas dan alam bawah amat memerlukan-Nya; mereka memohon keperluan mereka kepada-Nya dan berharap kepada-Nya dalam urusan penting mereka."
     },
     "meaning.3": {
      "tr": "Ikrimah berkata, daripada Ibn Abbas: maksudnya Zat yang dituju oleh makhluk dalam keperluan dan permohonan mereka."
@@ -382,7 +379,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Antara nama-Nya Taala ialah Ash-Shākir dan Ash-Shakūr: Zat yang menghargai amal yang sedikit yang ikhlas, bersih dan bermanfaat, dan memaafkan banyak kesilapan"
@@ -397,9 +394,6 @@
        "translator": "Basmeih"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Dia Maha Pengampun, iaitu atas dosa-dosa mereka, dan menghargai amal mereka yang sedikit"
     },
     "easy.0": {
      "tr": "Ash-Shakūr menerima amal yang sedikit yang ikhlas, dan memaafkan banyak kesilapan.",
@@ -1034,13 +1028,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh ialah yang menghimpunkan semua sifat kesempurnaan dan ciri-ciri keluhuran, maka telah termasuk dalam nama ini semua nama yang terindah"
-    },
-    "meaning.1": {
-     "tr": "Tuhan yang satu, iaitu esa lagi bersendirian pada Zat-Nya, nama-nama-Nya, sifat-sifat-Nya dan perbuatan-perbuatan-Nya; maka tiada sekutu bagi-Nya pada Zat-Nya, tiada yang senama dengan-Nya, tiada yang setanding, tiada yang serupa, tiada yang sebanding, tiada pencipta dan tiada pentadbir selain-Nya"
     },
     "meaning.2": {
      "tr": "Dia Taala memberitahu tentang kesendirian-Nya dalam ketuhanan, dan bahawa tiada sekutu bagi-Nya dan tiada yang setara bagi-Nya"
@@ -1736,7 +1727,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb ialah Zat yang sentiasa menerima taubat orang yang bertaubat dan mengampunkan dosa orang yang kembali kepada-Nya; maka sesiapa yang bertaubat «kepada Allah dengan \" Taubat Nasuha\"», Allah menerima taubatnya",
@@ -1797,23 +1788,6 @@
     },
     "deep.2": {
      "tr": "Dan yang kedua: taubat-Nya kepada hamba-Nya dengan menerimanya dan memperkenankannya serta menghapuskan dosa dengannya, kerana taubat nasuha menghapuskan apa yang sebelumnya"
-    },
-    "deep.3": {
-     "tr": "Maka Nabi Adam menerima, iaitu menangkap dan mempelajari, dan Allah mengilhamkan kepadanya «dari Tuhannya beberapa kalimah», iaitu ucapannya: «Wahai Tuhan kami, kami telah menganiaya diri kami sendiri» dan seterusnya; lalu dia mengakui dosanya dan memohon kepada Allah ampunan-Nya",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "dari Tuhannya beberapa kalimah",
-       "source": "quran:2:37",
-       "translator": "Basmeih"
-      },
-      {
-       "kind": "human",
-       "text": "Wahai Tuhan kami, kami telah menganiaya diri kami sendiri",
-       "source": "quran:7:23",
-       "translator": "Basmeih"
-      }
-     ]
     },
     "deep.5": {
      "tr": "Disunatkan memperbanyak istighfar, kerana baginda ﷺ, walaupun pasti telah diampuni, beristighfar seratus kali dalam satu majlis"
@@ -3699,35 +3673,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Dan sesungguhnya Aku benar-benar Al-Ghaffār, iaitu: yang banyak pengampunan dan rahmat, bagi sesiapa yang bertaubat daripada kekufuran, bidaah dan kefasikan, dan beriman «kepada Allah, dan Malaikat-malaikatNya, dan Kitab-kitabNya, dan Rasul-rasulNya dan juga Hari Akhirat», dan beramal soleh daripada amalan hati dan badan serta ucapan lidah",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "kepada Allah, dan Malaikat-malaikatNya, dan Kitab-kitabNya, dan Rasul-rasulNya dan juga Hari Akhirat",
-       "source": "quran:4:136",
-       "translator": "Basmeih"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Zat yang sentiasa dikenali dengan pemaafan dan disifatkan dengan ampunan serta kelapangan terhadap hamba-hamba-Nya."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār ialah yang banyak pengampunan-Nya «kepada orang-orang yang bertaubat serta beriman dan beramal soleh, kemudian ia tetap teguh menurut petunjuk yang diberikan kepadanya».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "kepada orang-orang yang bertaubat serta beriman dan beramal soleh, kemudian ia tetap teguh menurut petunjuk yang diberikan kepadanya",
-       "source": "quran:20:82",
-       "translator": "Basmeih"
-      }
-     ],
-     "basis": {
-      "tr": "Dan sesungguhnya Aku benar-benar Al-Ghaffār, iaitu: yang banyak pengampunan dan rahmat, bagi sesiapa yang bertaubat daripada kekufuran, bidaah dan kefasikan"
-     }
     },
     "easy.1": {
      "tr": "Dan taubat ditawarkan kepada hamba, apa pun maksiat yang dilakukannya.",
@@ -5608,19 +5557,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Dan Kamilah yang mewarisi (al-wārithūn), seperti firman-Nya: «Sesungguhnya Kamilah yang mewarisi bumi dan segala makhluk yang ada di atasnya; dan kepada Kamilah mereka akan dikembalikan»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Sesungguhnya Kamilah yang mewarisi bumi dan segala makhluk yang ada di atasnya; dan kepada Kamilah mereka akan dikembalikan",
-       "source": "quran:19:40",
-       "translator": "Basmeih"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Dan Dia Taala memberitahu: «Kamilah yang mewarisi bumi dan segala makhluk yang ada di atasnya; dan kepada Kamilah mereka akan dikembalikan».",
      "quotes": [

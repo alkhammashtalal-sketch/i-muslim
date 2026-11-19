@@ -17,16 +17,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad: das heißt der vollkommene Herr und Gebieter, der Große, der keine Eigenschaft der Vollkommenheit ausgelassen hat, ohne dass Er mit ihr beschrieben ist, und der mit ihrem äußersten Maß und ihrer Vollkommenheit beschrieben ist"
     },
     "meaning.1": {
      "tr": "Und As-Samad ist Der, an den sich die gesamte Schöpfung in allen ihren Anliegen und Lagen wendet"
-    },
-    "meaning.2": {
-     "tr": "Allah, As-Samad, das heißt: Der, an den man sich in allen Anliegen wendet. Die Bewohner der oberen und der unteren Welt sind aufs Äußerste auf Ihn angewiesen; sie bitten Ihn um ihre Anliegen und richten in ihren wichtigen Angelegenheiten ihr Verlangen auf Ihn"
     },
     "meaning.3": {
      "tr": "Ikrima sagte, überliefert von Ibn Abbas: Gemeint ist Der, zu dem sich die Geschöpfe in ihren Anliegen und Fragen hinwenden"
@@ -393,7 +390,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Und zu Seinen Namen – erhaben ist Er – gehören Ash-Shākir und Ash-Shakūr: Der, der das Wenige an reinem, lauterem, nützlichem Werk dankend anerkennt und das viele Straucheln verzeiht"
@@ -408,9 +405,6 @@
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "Er ist allvergebend, das heißt: für ihre Sünden, und dankbar für das Wenige an ihren Werken"
     },
     "easy.0": {
      "tr": "Ash-Shakūr nimmt das Wenige an reinem Werk an und verzeiht viel Straucheln.",
@@ -1030,13 +1024,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Und Al-Ilāh ist Der, der alle Eigenschaften der Vollkommenheit und die Beschreibungen der Majestät in Sich vereint; so sind in diesen Namen alle schönsten Namen eingegangen"
-    },
-    "meaning.1": {
-     "tr": "Ein einziger Gott, das heißt: Er ist einzig und alleinig in Seinem Wesen, Seinen Namen, Seinen Eigenschaften und Seinen Taten; Er hat keinen Teilhaber an Seinem Wesen, keinen Namensgleichen, keinen Ebenbürtigen, keinen Gleichen und keinen Entsprechenden, und es gibt keinen Schöpfer und keinen Lenker außer Ihm"
     },
     "meaning.2": {
      "tr": "Er, der Erhabene, teilt mit, dass Er allein die Göttlichkeit hat und dass Er keinen Teilhaber und keinen Gleichen hat"
@@ -1732,7 +1723,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb: Der, der Sich von jeher den Reuigen zuwendet und die Sünden der sich Zuwendenden vergibt; wendet sich jemand «in aufrichtiger Reue Allah zu», so wendet Allah Sich ihm zu",
@@ -1793,23 +1784,6 @@
     },
     "deep.2": {
      "tr": "Und das zweite: Seine Zuwendung zu Seinem Diener, indem Er seine Reue annimmt und erhört und die Sünden durch sie tilgt; denn die aufrichtige Reue löscht, was vor ihr war"
-    },
-    "deep.3": {
-     "tr": "Da empfing Adam, das heißt: er nahm es auf und lernte es, und Allah gab ihm ein: «von seinem Herrn Worte»; und das ist sein Wort: «Unser Herr, wir haben uns selbst Unrecht zugefügt», der Vers; so bekannte er seine Schuld und bat Allah um Seine Vergebung",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "von seinem Herrn Worte",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
-      },
-      {
-       "kind": "human",
-       "text": "Unser Herr, wir haben uns selbst Unrecht zugefügt",
-       "source": "quran:7:23",
-       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "Die Empfehlung, viel um Vergebung zu bitten; denn er, Allahs Segen und Friede auf ihm, bat, obwohl ihm gewiss vergeben war, in einer einzigen Sitzung hundertmal um Vergebung"
@@ -3705,35 +3679,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt und an «Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag» glaubt und Rechtschaffenes tut an Werken des Herzens und des Körpers und an Worten der Zunge",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah, Seine Engel, Seine Schriften, Seine Gesandten und den Jüngsten Tag",
-       "source": "quran:4:136",
-       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Der, der von jeher und fortwährend durch Verzeihung bekannt und durch Vergebung und Nachsicht gegenüber Seinen Dienern beschrieben ist."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār ist reich an Vergebung «für denjenigen, der bereut und glaubt und rechtschaffen handelt und sich hierauf rechtleiten lässt».",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "für denjenigen, der bereut und glaubt und rechtschaffen handelt und sich hierauf rechtleiten lässt",
-       "source": "quran:20:82",
-       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
-      }
-     ],
-     "basis": {
-      "tr": "Und „Ich bin wahrlich ein Allvergebender“, das heißt: reich an Vergebung und Barmherzigkeit für den, der vom Unglauben, von der Neuerung und von der Frevelhaftigkeit umkehrt"
-     }
     },
     "easy.1": {
      "tr": "Und die Umkehr wird dem Diener angeboten, welche Sünden er auch begangen hat.",
@@ -5654,19 +5603,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "und: Wir sind die Erben – wie Sein Wort: «Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Wahrlich, Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht",
-       "source": "quran:19:40",
-       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Und Er, der Erhabene, hat verkündet: «Wir sind es, die Wir die Erde und (all die,) die auf ihr sind, erben werden. Und zu Uns werden sie zurückgebracht»",
      "quotes": [

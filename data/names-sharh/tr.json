@@ -17,16 +17,13 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad, kâmil Rab ve ulu efendi demektir; kemal sıfatlarından hiçbirini eksik bırakmaz, hepsiyle vasıflanmıştır ve onları en yüksek derecesiyle, tamlığıyla taşır."
     },
     "meaning.1": {
      "tr": "As-Samad, bütün yaratılmışların her ihtiyacında ve her halinde kendisine yöneldiği Zât'tır."
-    },
-    "meaning.2": {
-     "tr": "Allah, As-Samad, yani bütün ihtiyaçlarda kendisine yönelinen. Yukarı âlemin ve aşağı âlemin halkı O'na son derece muhtaçtır; ihtiyaçlarını O'ndan isterler ve önemli işlerinde O'na yönelirler."
     },
     "meaning.3": {
      "tr": "İkrime, İbn Abbâs'tan şöyle dedi: yani yaratılmışların ihtiyaçlarında ve isteklerinde kendisine yöneldiği Zât demektir."
@@ -393,7 +390,7 @@
    }
   },
   "6": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Yüce Allah'ın isimlerinden biri de Ash-Shākir ve Ash-Shakūr'dur: halis, temiz ve faydalı amelin azını takdir eden, çok kusuru affeden Zât"
@@ -408,9 +405,6 @@
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
       }
      ]
-    },
-    "meaning.2": {
-     "tr": "O, bağışlayıcıdır; yani günahlarını; ve amellerinin azını takdir edicidir"
     },
     "easy.0": {
      "tr": "Ash-Shakūr halis amelin azını kabul eder ve çok kusuru affeder.",
@@ -1041,13 +1035,10 @@
    }
   },
   "14": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh, bütün kemal sıfatlarını ve celâl vasıflarını toplayandır; bu isme bütün güzel isimler dahil olmuştur"
-    },
-    "meaning.1": {
-     "tr": "Bir tek ilâh, yani: zâtında, isimlerinde, sıfatlarında ve fiillerinde tek ve biricik. Zâtında ortağı, adaşı, dengi, misli, benzeri, ve kendisinden başka yaratıcısı ve idarecisi yoktur"
     },
     "meaning.2": {
      "tr": "Yüce Allah, ilâhlıkta tek olduğunu, ortağı ve dengi bulunmadığını bildirir"
@@ -1699,7 +1690,7 @@
    }
   },
   "22": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb, tövbe edenlerin tövbesini hep kabul eden ve kendisine dönenlerin günahlarını bağışlayan Zât'tır; bu yüzden «Allah’a içtenlikle (nasuh) tevbe» eden herkesin tövbesini Allah kabul eder",
@@ -1760,23 +1751,6 @@
     },
     "deep.2": {
      "tr": "İkincisi: kulunun tövbesini kabul etmesi, ona icabet etmesi ve onunla günahları silmesidir; zira samimi tövbe, ondan öncekini keser"
-    },
-    "deep.3": {
-     "tr": "Âdem aldı, yani kavradı ve öğrendi; Allah ona «Rabbinden birtakım kelimeler» ilham etti ki o, O'nun şu sözüdür: «Rabbimiz! Biz kendimize zulmettik» âyet; böylece günahını itiraf etti ve Allah'tan mağfiret diledi",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Rabbinden birtakım kelimeler",
-       "source": "quran:2:37",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      },
-      {
-       "kind": "human",
-       "text": "Rabbimiz! Biz kendimize zulmettik",
-       "source": "quran:7:23",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      }
-     ]
     },
     "deep.5": {
      "tr": "Çok istiğfar etmenin müstehap olması; çünkü Peygamber sallallahu aleyhi ve sellem, kesin olarak bağışlanmış olmasına rağmen bir mecliste yüz defa istiğfar ederdi"
@@ -3681,35 +3655,10 @@
    }
   },
   "50": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden, «Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü» tasdik eden ve kalbin ve bedenin amellerinden ve dilin sözlerinden salih amel işleyen kimse için çok bağışlayıcı ve merhametliyim",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Allah’ı, meleklerini, kitaplarını, peygamberlerini ve ahiret gününü",
-       "source": "quran:4:136",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: hep af ile bilinen, kullarını bağışlamak ve hoş görmekle vasıflanan Zât."
-    },
-    "easy.0": {
-     "tr": "Al-Ghaffār, «tevbe edeni ve iman edip salih amel işleyen sonra da hidayete erişen kimseyi» çok bağışlayandır.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "tevbe edeni ve iman edip salih amel işleyen sonra da hidayete erişen kimseyi",
-       "source": "quran:20:82",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      }
-     ],
-     "basis": {
-      "tr": "Ve ben gerçekten Gaffârım, yani: küfürden, bid'attan ve fısktan tövbe eden kimse için çok bağışlayıcı ve merhametliyim"
-     }
     },
     "easy.1": {
      "tr": "Kul ne kadar günah işlemiş olursa olsun tövbe ona açıktır.",
@@ -5621,19 +5570,8 @@
    }
   },
   "77": {
-   "complete": true,
+   "complete": false,
    "items": {
-    "meaning.0": {
-     "tr": "ve Biz mirasçıyız, O'nun şu sözünde olduğu gibi: «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.»",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler.",
-       "source": "quran:19:40",
-       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
-      }
-     ]
-    },
     "meaning.1": {
      "tr": "Ve Yüce Allah, «Arza ve üzerindekilere elbet biz mirasçı oluruz ve yalnız bize döndürülürler» diye bildirdi.",
      "quotes": [
