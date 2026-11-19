@@ -1894,6 +1894,24 @@
    "back": "Ibn Abi Shaybah",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl); render set to the glossary's own c.ibnabishaybah"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "อิกริมะฮ์",
+   "back": "Ikrimah"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥah",
+   "render": "อะลีย์ บิน อบีเฏาะลหะฮ์",
+   "back": "Ali ibn Abi Talhah"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "อิบรอฮีม",
+   "back": "Ibrahim"
   }
  },
  "templates": {
