@@ -2154,13 +2154,6 @@
    "back": "Ibn Kathir",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete, as the scholar's sources name him"
   },
-  "name.ata": {
-   "ar": "عطاء",
-   "translit": "ʿAṭāʾ",
-   "render": "अता",
-   "back": "Ata",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete (the person; not the common noun ʿaṭāʾ, gift)"
-  },
   "name.atiyyah": {
    "ar": "عطية",
    "translit": "ʿAṭiyyah",
@@ -2223,6 +2216,13 @@
    "render": "अबू वाइल",
    "back": "Abu Wail",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the same isnad; the genitive form as the card writes it"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "अता",
+   "back": "Ata",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete (the person; not the common noun ʿaṭāʾ, gift)"
   }
  },
  "templates": {
