@@ -1836,7 +1836,9 @@
   "navLabel": "Sunayen Allah",
   "pairedBy": "Al-Sa'di yana ambaton sunayen biyu tare",
   "pairOpen": "Je zuwa «{name}»",
-  "sharhInArabic": "Bayanin da Larabci"
+  "sharhInArabic": "Bayanin da Larabci",
+  "sharhEnglish": "Fassarar Turanci (HadeethEnc)",
+  "sharhBy": "Fassara: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikiran azumi",

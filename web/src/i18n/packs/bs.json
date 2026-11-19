@@ -1812,7 +1812,9 @@
   "navLabel": "Allahova imena",
   "pairedBy": "Es-Sa‘di ova dva imena spominje zajedno",
   "pairOpen": "Idi na „{name}“",
-  "sharhInArabic": "Objašnjenje na arapskom"
+  "sharhInArabic": "Objašnjenje na arapskom",
+  "sharhEnglish": "Engleski prijevod (HadeethEnc)",
+  "sharhBy": "Prijevod: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikrovi posta",

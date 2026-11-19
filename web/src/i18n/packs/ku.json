@@ -1775,7 +1775,9 @@
   "navLabel": "ناوەکانی خوا",
   "pairedBy": "سەعدی ئەم دوو ناوە پێکەوە دەهێنێت",
   "pairOpen": "بڕۆ بۆ «{name}»",
-  "sharhInArabic": "ڕوونکردنەوەکە بە عەرەبی"
+  "sharhInArabic": "ڕوونکردنەوەکە بە عەرەبی",
+  "sharhEnglish": "وەرگێڕانی ئینگلیزی (HadeethEnc)",
+  "sharhBy": "وەرگێڕان: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "زیکرەکانی ڕۆژوو",

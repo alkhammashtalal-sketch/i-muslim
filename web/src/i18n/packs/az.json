@@ -1797,7 +1797,9 @@
   "navLabel": "Allahın adları",
   "pairedBy": "əs-Sədi bu iki adı birlikdə zikr edir",
   "pairOpen": "«{name}» adına keçin",
-  "sharhInArabic": "Ərəbcə izah"
+  "sharhInArabic": "Ərəbcə izah",
+  "sharhEnglish": "İngilis dilinə tərcümə (HadeethEnc)",
+  "sharhBy": "Tərcümə: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Oruc zikrləri",

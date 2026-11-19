@@ -1753,7 +1753,9 @@
   "navLabel": "安拉的尊名",
   "pairedBy": "赛阿迪将这两个尊名并提",
   "pairOpen": "前往“{name}”",
-  "sharhInArabic": "阿拉伯语解释"
+  "sharhInArabic": "阿拉伯语解释",
+  "sharhEnglish": "英文译文（HadeethEnc）",
+  "sharhBy": "译文：{who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斋戒记念词",

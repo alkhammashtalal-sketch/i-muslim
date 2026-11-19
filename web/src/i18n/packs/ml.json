@@ -1782,7 +1782,9 @@
   "navLabel": "അല്ലാഹുവിന്റെ നാമങ്ങൾ",
   "pairedBy": "സഅ്ദി ഈ രണ്ട് നാമങ്ങളെയും ഒരുമിച്ച് പറയുന്നു",
   "pairOpen": "«{name}» എന്നതിലേക്ക് പോകുക",
-  "sharhInArabic": "അറബിയിലുള്ള വിശദീകരണം"
+  "sharhInArabic": "അറബിയിലുള്ള വിശദീകരണം",
+  "sharhEnglish": "ഇംഗ്ലീഷ് പരിഭാഷ (HadeethEnc)",
+  "sharhBy": "പരിഭാഷ: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "നോമ്പിന്റെ അദ്കാർ",
