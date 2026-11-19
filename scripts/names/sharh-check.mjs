@@ -472,6 +472,19 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
         console.log(`${x.tid}\t${marked(x.ar, runs)}${runs.length ? `\t[${runs.map((r, k) => `${k + 1}=${r.kind}${r.whole ? ' WHOLE' : ''}`).join(' ')}]` : ''}`)
       }
     }
+  } else if (cmd === 'missing') {
+    // the texts of cards from..to that the language's file does not hold yet, with the pivot's runs marked
+    const [lang, from, to] = [args[0], Number(args[1]), Number(args[2])]
+    const sc = scope()
+    const have = new Set()
+    for (const r of readFile(lang)?.rows ?? []) for (const it of r.items) { have.add(textId(it.ar)); if (it.basis) have.add(textId(it.basis.ar)) }
+    const seen = new Set()
+    for (const c of sc.names.filter((x) => x.n >= from && x.n <= to)) for (const it of c.items) for (const x of [it, it.basis]) {
+      if (!x || have.has(x.tid) || seen.has(x.tid)) continue
+      seen.add(x.tid)
+      const runs = await runsFor(x.ar)
+      console.log(`${x.tid}\tc${c.n}\t${marked(x.ar, runs)}`)
+    }
   } else if (cmd === 'prefill') {
     console.log(JSON.stringify(await prefillFor(args[0]), null, 1))
   } else if (cmd === 'add') {
