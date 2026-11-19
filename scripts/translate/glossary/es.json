@@ -2215,6 +2215,34 @@
    "render": "Ibn Zayd",
    "back": "Ibn Zayd",
    "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zacarías",
+   "back": "Zechariah",
+   "how": "transliteration"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "As-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration"
   }
  },
  "templates": {
