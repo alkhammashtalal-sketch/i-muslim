@@ -1,7 +1,8 @@
 // «الرخام» (add-on 0072-add195, after the cards' council): white marble with directional veins after Perlin's marble,
 // generated once (art/cards/marble.webp, 1080 × 1920, by the round's own method) and drawn at its own scale, never at the
 // card's time; a sharp double gold frame with diamonds at its corners; on the cover a fine gold star of twelve points
-// round a light disc. Amiri for the Arabic, Cormorant Garamond for other scripts.
+// round a light disc. Amiri for the saying, the title and the short lines, Noto Naskh for long texts, Cormorant
+// Garamond for other scripts.
 import { FACES, type Kit } from './kit'
 import { circle, fillPoly, frameRect, starPts, strokePoly } from './paint'
 
@@ -17,7 +18,9 @@ function star12(ctx: CanvasRenderingContext2D, cx: number, cy: number, R: number
 export const marble: Kit = {
   style: 'marble',
   title: FACES.amiriB,
-  body: FACES.amiri,
+  // the long texts in the naskh as before (Amiri's taller line left three more sets to «المخطوطة»), the saying, the
+  // title and the short lines in Amiri (add-on 0072-add195 §4)
+  body: FACES.naskh,
   bold: FACES.amiriB,
   meta: FACES.amiriB,
   latin: FACES.corm,
