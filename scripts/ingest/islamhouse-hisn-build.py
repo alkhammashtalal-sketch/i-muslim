@@ -318,6 +318,11 @@ def strip_wrap(t):
     return t
 
 
+# a page's footnote in OCR: its superscript mark read as «!», «*», «%», «$», «#», «&» or a digit
+OCR_FOOT = r'^([!*%$#&¹²³]|\d{1,2}\s)\s*\S'
+# an OCR'd translation closes at its closing quotation mark, whatever footnote mark OCR read after it
+OCR_CLOSE = r'[»”"]\s*[?*\'!%$#&¹²³\d]{0,3}\s*$'
+
 # Each language: the edition (IslamHouse item and file) and how its translation paragraph sits after the Arabic.
 #   pick 'after-translit': the first line after the block that is not a transliteration and not a short lead-in;
 #   pick 'paren': the first line in brackets; pick 'prefix:<re>': the first line that starts so.
@@ -352,7 +357,7 @@ LANGS = {
     'de': {'item': 247027, 'file': 'de_Hisnul_ElMuslim.pdf', 'pick': 'ocr-numbered', 'num': None, 'by': 'Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung'},
     # decision 134: the Arabic by Vision, the translation by tesseract.js (tessdata_best), set together by their place on
     # the page (scripts/ingest/ocr-merge.py); a translation with a line tesseract was unsure of is left out
-    'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'by': 'Message of The Two Holy Mosques'},
+    'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
@@ -502,7 +507,8 @@ def clean(cfg, raw):
             t = re.sub(r'^<>\s*|\s*>>\s*\.?$', '', t).strip()
         if cfg.get('ocr'):
             # a footnote mark OCR read as «?», «*», «!» or «%» after the closing quotation mark
-            t = re.sub(r'(?<=[»”"])\s*[?*!%$¹²³]+\s*$', '', t).strip()
+            t = re.sub(r'(?<=[»”"])\s*[?*\'!%$#&¹²³\d]+\s*$', '', t).strip()
+            t = re.sub(r'(?<=[।.!])\s*[?*\'%$#&¹²³]+\s*$', '', t).strip()
         # a paragraph the edition sets in brackets or quotation marks as a whole, with the full stop after them
         m = re.fullmatch(r'[(«“"]([^()«»“”"]*)[)»”"]+\s*[.,]?', t)
         if m:
@@ -598,6 +604,14 @@ def ocr_numbered(lang, cfg, E, dump=False):
     return rows, misses
 
 
+def page_of(lines, j):
+    for k in range(j, -1, -1):
+        m = re.match(r'^\f?\[\[page (\d+)\]\]$', lines[k].strip())
+        if m:
+            return int(m.group(1))
+    return None
+
+
 def build(lang, cfg, E, dump=False):
     if cfg.get('pick') == 'ocr-numbered':
         return ocr_numbered(lang, cfg, E, dump)
@@ -644,10 +658,11 @@ def build(lang, cfg, E, dump=False):
         b, (j, raw) = got[0]
         text = clean(cfg, raw)
         if conf is not None:
-            # decision 134: OCR by tesseract.js; a translation any of whose lines it was not sure of is left out
+            # decision 134: OCR by tesseract.js; a translation any of whose lines it was not sure of (a word ending in a letter
+    # under 50, or the line's mean under 85) is left out
             idx = USED.get(j, [j])
             cs = [conf[i] for i in idx if i < len(conf) and conf[i]]
-            if not cs or any(c[0] < 65 or c[1] < 85 for c in cs):
+            if not cs or any(c[0] < 50 or c[1] < 85 for c in cs):
                 misses['OCR not sure of a line'] += 1
                 if dump:
                     print('  UNSURE', e['key'], [c for c in cs], raw[:120])
@@ -692,7 +707,7 @@ def build(lang, cfg, E, dump=False):
             if dump:
                 print('  INTRUSION', e['key'], text[:200])
             continue
-        rows[e['key']] = {'text': text, 'hisn': n, 'line': j + 1, 'arLine': b['start'] + 1}
+        rows[e['key']] = {'text': text, 'hisn': n, 'line': j + 1, 'arLine': b['start'] + 1, 'page': page_of(lines, j)}
         if dump:
             print(f"== {e['key']} [{e['where']}] block {b['start'] + 1}–{b['end'] + 1} n={n} → line {j + 1}")
             print('   AR:', e['ar'][:90])
@@ -743,7 +758,17 @@ if __name__ == '__main__':
             # IslamHouse's version mark: the edition's own (risala «fr24v5.0 - 04/10/2026»), else the file's update date
             'version': mark.group(1) if mark else f['updated_at'][:10],
             'fetched': manifest['fetched'],
+            **({'ocr': 'tesseract.js (tessdata_best) and macOS Vision, decision 134'} if cfg.get('ocr') else {}),
         }
+        if cfg.get('ocr'):
+            # decision 134: each OCR'd row for a person to check against the book's page
+            rv = [f'# {lang}: OCR rows of Hisn al-Muslim for review (IslamHouse {it["id"]}, {cfg["file"]})', '',
+                  'Each row as the app shows it, with the page of the book to read it against. Wrong in any letter: say so, and the row is removed.', '']
+            ar_of = {e['key']: e['ar'] for e in E}
+            for k, v in sorted(rows.items()):
+                rv += [f'## {k} — page {v["page"]}', '', f'> {ar_of[k]}', '', v['text'], '']
+            os.makedirs(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3'), exist_ok=True)
+            open(os.path.join(ROOT, 'relay/w1/0072-review-queue/hisn-1.3', f'ocr-review-{lang}.md'), 'w').write('\n'.join(rv))
         out = {
             '_about': f'Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item {it["id"]}, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr\'s number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.',
             'lang': lang,

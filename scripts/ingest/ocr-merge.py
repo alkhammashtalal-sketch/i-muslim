@@ -40,7 +40,11 @@ for l in open(base + '.tess.jsonl'):
         t = INDIC.sub('।', x['text'].strip())
         if not t or arabic(t) or any(abs(x['top'] - a) < 0.018 for a in tops) or x['mean'] < 20:
             continue
-        pages.setdefault(d['page'], []).append((x['top'], t, [round(x['min'], 1), round(x['mean'], 1)]))
+        # the lowest confidence of a word that ends in a letter: a word carrying a quotation or footnote mark is
+        # judged by the line's mean (tesseract is unsure of the mark, not the word)
+        ws = [c for w, c in x.get('words', []) if re.search(r'[^\W\d_]$|[\u0900-\u0dff\u0e00-\u0e7f]$', w)]
+        mn = min(ws) if ws else x['min']
+        pages.setdefault(d['page'], []).append((x['top'], t, [round(mn, 1), round(x['mean'], 1)]))
 out, conf = [], []
 for p in sorted(pages):
     out.append(f'[[page {p}]]'); conf.append(None)

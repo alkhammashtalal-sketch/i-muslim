@@ -112,7 +112,8 @@ describe('Hisn al-Muslim from IslamHouse (decision 15 of 1.3)', () => {
       const s = SAMPLE(f.lang)
       expect(s.rows.length, f.lang).toBeGreaterThan(0)
       expect(s.rows.length, f.lang).toBeLessThanOrEqual(20)
-      expect(s.staged).toBe(`data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.txt`)
+      // the book's text, or (decision 134) its OCR merged from tesseract.js and Vision
+      expect([`data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.txt`, `data/raw/staging-1.3/islamhouse-hisn/${f.lang}/${f.source.file}.ocrm.txt`]).toContain(s.staged)
       for (const r of s.rows) expect(f.rows[r.key]?.text, `${f.lang} ${r.key}`).toBe(r.text)
       if (!fs.existsSync(P(s.staged))) continue
       staged++
