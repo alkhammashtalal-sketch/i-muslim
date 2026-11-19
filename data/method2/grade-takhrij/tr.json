@@ -15,7 +15,7 @@
  },
  "counts": {
   "rows": 124,
-  "reviewed": 122,
+  "reviewed": 124,
   "freeNotes": 3,
   "untranslated": 0,
   "humanGrade": 2149,
@@ -698,15 +698,16 @@
    "id": "grade:30696beb5f48",
    "field": "grade",
    "ar": "الآثار صحيحة.\nتنبيه:\nأثر عمر صححه الألباني -رحمه الله-.\nوأما أثر حفصة؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-.\nوأما أثر جُنْدُب؛ فصححه الإمام محمد بن عبد الوهاب -رحمه الله-، والألباني",
-   "tr": "Bu eserler sahihtir.\nUyarı:\nÖmer'in eserini Elbânî (Allah ona rahmet etsin) sahih saymıştır.\nHafsa'nın eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) sahih saymıştır.\nCündüb'un eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) ve Elbânî sahih saymıştır",
+   "tr": "Bu eserler sahihtir.\nUyarı:\nÖmer'in eserini Elbânî (Allah ona rahmet etsin) sahih saymıştır.\nHafsa'nın eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) sahih saymıştır.\nCündüb'ün eserini İmam Muhammed b. Abdülvehhâb (Allah ona rahmet etsin) ve Elbânî sahih saymıştır",
    "glossaryTerms": ["g.atharSahih","grader.albani","name.hafsah","name.jundub","name.umar","tpl.gradedBy"],
    "backTranslation": "The reports are authentic (sahih).\nNote:\nThe report of Umar was graded authentic by al-Albani (may Allah have mercy on him).\nThe report of Hafsah was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him).\nThe report of Jundub was graded authentic by Imam Muhammad ibn Abd al-Wahhab (may Allah have mercy on him) and by al-Albani",
    "keptArabic": [],
    "how": "free-note",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine",
-   "uses": 1
+   "uses": 1,
+   "reviewNote": "Opus review, 19 Nov: «Cündüb» is a HadeethEnc Turkish form (6 rows; «Cündeb» in 11) and follows the vowelled «جُنْدُب»; its genitive takes the front vowel, «Cündüb’ün», not «Cündüb’un» (scripts/translate/notes/tr.json fixed); the rest as reviewed before"
   },
   {
    "id": "grade:90ef705fd602",
@@ -812,11 +813,11 @@
    "tr": "Ömer eseri: Ebû Dâvûd ve Ahmed rivayet etmiştir\nHafsa eseri: Mâlik (al-Muwatta adlı eserinde) (belağ yoluyla, senetsiz) rivayet etmiştir; Beyhakî bunu muttasıl senedle rivayet etmiştir\nCündüb eseri: Buhârî (al-Tarikh al-Kabir adlı eserinde) rivayet etmiştir",
    "glossaryTerms": ["book.muwatta","book.tarikh","c.abudawud","c.ahmad","c.bayhaqi","c.bukhari","c.malik","mod.balagh","name.hafsah","name.jundub","name.umar","tpl.clauseSep","tpl.connectedBy","tpl.inBook","tpl.labelAtharOf","tpl.labelled","tpl.listLast","tpl.listSep","tpl.modSep","tpl.narrated","tpl.withMods"],
    "backTranslation": "The report of Umar: Narrated by Abu Dawud and Ahmad\nThe report of Hafsah: Narrated by Malik in al-Muwatta (as a report without a chain (balagh)); al-Bayhaqi narrated it with a connected chain\nThe report of Jundub: Narrated by al-Bukhari in al-Tarikh al-Kabir",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "opus-independent",
    "mark": "machine",
    "uses": 1,
-   "changedAfterReview": true
+   "reviewNote": "Opus review, 19 Nov: only «Cündüb eseri» changed with the glossary (bare compound, as «Ömer eseri», «Hafsa eseri»); the rest as reviewed before"
   },
   {
    "id": "takhrij:f3079d360b3e",
