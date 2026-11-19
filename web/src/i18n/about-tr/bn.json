@@ -105,9 +105,9 @@
   },
   "cards": {
    "human": 1923,
-   "machine": 1648,
+   "machine": 1747,
    "englishOnly": 0,
-   "arabicOnly": 99,
+   "arabicOnly": 0,
    "absent": 0
   },
   "extras": {
