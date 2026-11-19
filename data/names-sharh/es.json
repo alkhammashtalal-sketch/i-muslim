@@ -17,13 +17,24 @@
  },
  "names": {
   "1": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "As-Samad significa el Señor perfecto y el amo, el Grande, que no dejó atributo de perfección sin poseerlo, descrito en su grado más alto y en su plenitud."
     },
     "meaning.1": {
      "tr": "As-Samad es Aquel hacia quien se vuelven todas las criaturas en todas sus necesidades y condiciones."
+    },
+    "meaning.2": {
+     "tr": "«Al-lah es el Absoluto», es decir, Aquel a quien se recurre en todas las necesidades. La gente del mundo de arriba y del mundo de abajo tiene una necesidad extrema de Él; le piden lo que necesitan y se vuelven hacia Él en sus asuntos importantes.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Al-lah es el Absoluto",
+       "source": "quran:112:2",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrima dijo, de Ibn Abbas: significa Aquel hacia quien las criaturas se vuelven en sus necesidades y peticiones."
@@ -390,7 +401,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Entre Sus nombres, el Altísimo, están Ash-Shākir y Ash-Shakūr: Aquel que agradece la obra poca, sincera, pura y útil, y perdona muchas faltas"
@@ -401,6 +412,17 @@
       {
        "kind": "human",
        "text": "Él es Absolvedor, Recompensador",
+       "source": "quran:35:30",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«Él es Absolvedor», es decir, de sus pecados, y Agradecido de lo poco de sus obras",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Él es Absolvedor",
        "source": "quran:35:30",
        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
       }
@@ -1035,10 +1057,21 @@
    }
   },
   "14": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Y Al-Ilāh es el que reúne todos los atributos de perfección y las cualidades de majestad, de modo que en este nombre están incluidos todos los nombres más bellos"
+    },
+    "meaning.1": {
+     "tr": "«un Dios Único», es decir: único y singular en Su esencia, Sus nombres, Sus atributos y Sus actos; no tiene asociado en Su esencia, ni homónimo, ni equivalente, ni semejante, ni par, ni otro creador ni administrador fuera de Él",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "un Dios Único",
+       "source": "quran:2:163",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "El Altísimo informa de Su singularidad en la divinidad y de que no tiene asociado ni igual"
@@ -1690,7 +1723,7 @@
    }
   },
   "22": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb es Aquel que siempre ha aceptado el arrepentimiento de quienes se arrepienten y perdona los pecados de quienes se vuelven a Él, así que todo el que se arrepiente «sinceramente ante Dios», Al-lah acepta su arrepentimiento",
@@ -1751,6 +1784,29 @@
     },
     "deep.2": {
      "tr": "La segunda: Su aceptación del arrepentimiento de Su siervo, aceptándolo y respondiéndolo y borrando con él los pecados, pues el arrepentimiento sincero borra lo que hubo antes de él"
+    },
+    "deep.3": {
+     "tr": "«le fueron inspiradas a Adán», es decir: captó y le fue enseñado, y Al-lah le inspiró «unas palabras de su Señor», que son su dicho: «¡Señor nuestro! Hemos sido injustos con nosotros mismos», el versículo; entonces reconoció su pecado y pidió a Al-lah Su perdón",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "le fueron inspiradas a Adán",
+       "source": "quran:2:37",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "unas palabras de su Señor",
+       "source": "quran:2:37",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "¡Señor nuestro! Hemos sido injustos con nosotros mismos",
+       "source": "quran:7:23",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "deep.5": {
      "tr": "Es recomendable pedir perdón con frecuencia, porque el Profeta, la paz y las bendiciones sean con él, aunque sin duda estaba perdonado, pedía perdón cien veces en una sola reunión"
@@ -3655,10 +3711,49 @@
    }
   },
   "50": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Su dicho: «Yo soy Perdonador», es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad, y cree «en Dios, en Sus ángeles, en Sus Libros, en Sus Mensajeros y en el Día del Juicio», y hace obras buenas de las obras del corazón y del cuerpo y de las palabras de la lengua",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yo soy Perdonador",
+       "source": "quran:20:82",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "en Dios, en Sus ángeles, en Sus Libros, en Sus Mensajeros y en el Día del Juicio",
+       "source": "quran:4:136",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: Aquel que siempre ha sido y siempre será conocido por el perdón y descrito por la indulgencia y el pasar por alto las faltas de Sus siervos."
+    },
+    "easy.0": {
+     "tr": "Al-Ghaffār es de mucho perdón «con quienes se arrepienten, creen, obran rectamente y se encaminan».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "con quienes se arrepienten, creen, obran rectamente y se encaminan",
+       "source": "quran:20:82",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ],
+     "basis": {
+      "tr": "Su dicho: «Yo soy Perdonador», es decir: de mucho perdón y misericordia, para quien se arrepiente de la incredulidad, la innovación religiosa y la perversidad",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Yo soy Perdonador",
+        "source": "quran:20:82",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "Y el arrepentimiento se ofrece al siervo por muchos pecados que haya cometido.",
@@ -5579,8 +5674,25 @@
    }
   },
   "77": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Su dicho: «Yo soy el heredero», como en Su dicho: «Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yo soy el heredero",
+       "source": "quran:15:23",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      },
+      {
+       "kind": "human",
+       "text": "Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán",
+       "source": "quran:19:40",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Y el Altísimo informó: «Yo heredaré la Tierra y a quienes están sobre ella. Ante mí regresarán».",
      "quotes": [
@@ -6259,7 +6371,15 @@
      "tr": "Y más particular que esto es Su crianza de Sus elegidos, enderezando sus corazones, sus almas y su carácter, y por eso es frecuente su invocación a Él con este nombre majestuoso, porque Le piden esta crianza especial"
     },
     "meaning.2": {
-     "tr": "Señor de los mundos: Ar-Rabb es Aquel que cría a todos los mundos —y son todo lo que no es Al-lah— creándolos, dotándolos de las facultades y agraciándolos con grandes gracias"
+     "tr": "«Señor de todo cuanto existe»: Ar-Rabb es Aquel que cría a todos los mundos —y son todo lo que no es Al-lah— creándolos, dotándolos de las facultades y agraciándolos con grandes gracias",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Señor de todo cuanto existe",
+       "source": "quran:1:2",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb cría a Sus siervos con Su gestión y Sus gracias.",

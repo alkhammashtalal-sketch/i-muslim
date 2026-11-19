@@ -81,12 +81,18 @@
        "span": true
       }
      ],
-     "back": "«Allah, the Superior», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Allah, the Superior», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "back": "«Allah, the Superior», that is, the One sought in all needs. The people of the upper and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in their important matters",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «الله الصمد» (112:2, FORCE) is the whole ayah, quoted whole from the language's human text, verbatim; the gloss after it in the third person"
+     }
     },
     {
      "id": "name-1.meaning.3",
@@ -1666,12 +1672,18 @@
        "span": true
       }
      ],
-     "back": "«Truly, He is All-Forgiving», that is, of their sins, and Appreciative of the little they do",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Truly, He is All-Forgiving», that is, of their sins, and Appreciative of the little they do",
+     "back": "«Truly, He is all-forgiving», that is, of their sins, and appreciative of the little of their deeds",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إنه غفور» (35:30, FORCE, Ibn Kathir's lemma before «أي») is a verbatim span of the human text, the shortest that says the run (an adjacent rendering of «إنّ» may stand in it or not; it changes nothing said); «شكور» is the Name, ours"
+     }
     },
     {
      "id": "name-6.easy.0",
@@ -4149,12 +4161,18 @@
        "span": true
       }
      ],
-     "back": "«a single One-worthy-of-worship», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«a single One-worthy-of-worship», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "back": "«a single One worthy of worship», that is: unique and alone in His essence, His names, His attributes and His acts; He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or disposer other than Him",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «إله واحد» (2:163, FORCE) is a verbatim span of the human text, the shortest that says the run; the gloss is ours in the third person"
+     }
     },
     {
      "id": "name-14.meaning.2",
@@ -6859,12 +6877,18 @@
        "span": true
       }
      ],
-     "back": "«Then Adam received», that is: grasped and was taught, and Allah inspired him with «words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "«Then Adam received», that is: grasped and was taught, and Allah inspired him with «words from his Lord», which is his saying: «Our Lord, we have wronged ourselves», the verse; so he acknowledged his sin and asked Allah for His forgiveness",
+     "back": "«Then Adam received», that is: he took it in and learned it, and Allah inspired him: «from his Lord words»; and that is his word: «Our Lord, we have wronged ourselves», the verse; so he confessed his guilt and asked Allah for His forgiveness",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «فتلقى آدم» (2:37, FORCE) is a verbatim span; «من ربه كلمات» and 7:23 as before"
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -14350,12 +14374,18 @@
        "span": true
       }
      ],
-     "back": "His words: «And I am truly All-Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «And I am truly All-Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "back": "His words: «And I am truly an All-Forgiving One», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity, and believes «Allah, His angels, His Scriptures, His messengers and the Last Day», and does righteous deeds of the heart and the body and the sayings of the tongue",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وإني لغفار» (20:82, FORCE) is the translator's own words between « » after the colon frame («His words:»), the shortest span that says the run, and our gloss stays in the third person; 4:136 as reviewed before"
+     }
     },
     {
      "id": "name-50.meaning.1",
@@ -14414,12 +14444,18 @@
       ],
       "back": "His words: «And I am truly All-Forgiving», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
      },
-     "back": "Al-Ghaffār is abundant in forgiveness «for whoever repents and believes and acts righteously and then lets himself be guided».",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Al-Ghaffār is abundant in forgiveness «for whoever repents and believes and acts righteously and then lets himself be guided».",
+     "back": "Al-Ghaffār is rich in forgiveness «for the one who repents and believes and acts righteously and then lets himself be guided». (basis: His word: «And I am truly an All-Forgiving One», that is: of much forgiveness and mercy, for whoever repents of disbelief, innovation and depravity)",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وإني لغفار» (20:82, FORCE) between « » after the colon frame, the same span as 50.meaning.0, our gloss in the third person; the plain sentence as reviewed before"
+     }
     },
     {
      "id": "name-50.easy.1",
@@ -21966,12 +22002,18 @@
        "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
       }
      ],
-     "back": "His words: «and We are the (all-)Inheriting», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "force5 translator (Claude Sonnet 5.5), pending the Opus review",
-     "status": "draft",
-     "reviewer": null
+     "translator": "force5 translator (Claude Sonnet 5.5)",
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "His words: «and We are the (all-)Inheriting», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "back": "His word: «and We are the (all-)Inheriting», as in His saying: «Truly, it is We who will inherit the earth and (all) who are on it. And to Us they will be brought back.»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE) is the translator's own words between « » after the colon frame, the shortest span that says it; «كقوله» and 19:40 as before"
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -24636,15 +24678,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya2.html",
-     "tr": "Herr der Welten: Ar-Rabb ist der, der alle Welten – das ist alles außer Allah – heranzieht, indem Er sie erschaffen, ihnen die Werkzeuge bereitet und sie mit großen Wohltaten begnadet hat",
-     "quotes": [],
-     "back": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds – that is, everything besides Allah – by creating them, preparing the means for them and bestowing great favours on them",
+     "tr": "Zu «dem Herrn der Welten(bewohner)»: Ar-Rabb ist der, der alle Welten – das ist alles außer Allah – heranzieht, indem Er sie erschaffen, ihnen die Werkzeuge bereitet und sie mit großen Wohltaten begnadet hat",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "dem Herrn der Welten(bewohner)",
+       "source": "quran:1:2",
+       "translator": "Rowwad Translation Center (QuranEnc german_rwwad 1.0.16)"
+      }
+     ],
+     "back": "On «the Lord of the world(s inhabitants)»: Ar-Rabb is the One who nurtures all the worlds – that is, everything besides Allah – by creating them, preparing the means for them and bestowing great favours on them",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2, from the Arabic; the reviewed en/fr/es/ur/ms/hi files as pivots)",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (de), 2026-11-19",
-     "translatorBack": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings"
+     "reviewer": "claude-opus-5-5, independent review (decision 168, force5), 2026-11-20",
+     "translatorBack": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 168 as ruled in the Opus review of force5: «رب العالمين» is 1:2's words that as-Saʿdī sets as the lemma of his tafsir, outside his sentence (FORCE, ctx «رب العالمين الرب»); our «Herr der Welten» becomes the language's human text of 1:2, verbatim, the shortest span that says the two words (Rowwad's dative, so «Zu …:» frames it); the rest of the item as reviewed before"
+     },
+     "rewrittenByReviewer": true
     },
     {
      "id": "name-86.easy.0",

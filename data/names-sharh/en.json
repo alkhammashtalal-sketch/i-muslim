@@ -17,13 +17,24 @@
  },
  "names": {
   "1": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "As-Samad means the perfect Lord and master, the Great, who lacks no attribute of perfection but has it, described with its utmost degree and its completeness."
     },
     "meaning.1": {
      "tr": "As-Samad is the One to whom all creation turns in all their needs and conditions."
+    },
+    "meaning.2": {
+     "tr": "«Allah, the Eternal Refuge», that is, the One sought in all needs. The people of the upper world and the lower world are in utmost need of Him; they ask Him for their needs and turn to Him in what concerns them.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah, the Eternal Refuge",
+       "source": "quran:112:2",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.3": {
      "tr": "Ikrimah said, on the authority of Ibn Abbas: it means the One to whom creation turns in their needs and requests."
@@ -390,7 +401,7 @@
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names, the Exalted, are Ash-Shākir and Ash-Shakūr: the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
@@ -401,6 +412,17 @@
       {
        "kind": "human",
        "text": "Indeed, He is Forgiving and Appreciative",
+       "source": "quran:35:30",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«Indeed, He is Forgiving», that is, of their sins, and Appreciative of the little they do",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is Forgiving",
        "source": "quran:35:30",
        "translator": "Sahih International"
       }
@@ -1035,10 +1057,21 @@
    }
   },
   "14": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh is the One who gathers all attributes of perfection and qualities of majesty, so all the most beautiful names are included in this name"
+    },
+    "meaning.1": {
+     "tr": "«one God», that is: unique and alone in His essence, His names, His attributes and His acts. He has no partner in His essence, no namesake, no equal, no like, no peer, and no creator or manager besides Him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "one God",
+       "source": "quran:2:163",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "The Exalted informs of His uniqueness in divinity, and that He has no partner and no equal"
@@ -1690,7 +1723,7 @@
    }
   },
   "22": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "At-Tawwāb is the One who has always accepted the repentance of those who repent and forgiven the sins of those who turn back to Him, so everyone who repents «to Allah with sincere repentance», Allah accepts his repentance",
@@ -1751,6 +1784,29 @@
     },
     "deep.2": {
      "tr": "The second: His accepting His servant's repentance, answering it, and wiping out the sins by it, for sincere repentance cuts off what came before it"
+    },
+    "deep.3": {
+     "tr": "«Then Adam received», that is: grasped and was taught, and Allah inspired him with «from his Lord [some] words» which is His statement: «Our Lord, we have wronged ourselves» the verse, and he acknowledged his sin and asked Allah for His forgiveness",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Then Adam received",
+       "source": "quran:2:37",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "from his Lord [some] words",
+       "source": "quran:2:37",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "Our Lord, we have wronged ourselves",
+       "source": "quran:7:23",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.5": {
      "tr": "The recommendation to seek forgiveness often, because the Prophet, peace and blessings be upon him, although certainly forgiven, used to seek forgiveness a hundred times in a single sitting"
@@ -3655,10 +3711,49 @@
    }
   },
   "50": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "His words: «indeed, I am the Perpetual Forgiver», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers, and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "indeed, I am the Perpetual Forgiver",
+       "source": "quran:20:82",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "Allah, His angels, His books, His messengers, and the Last Day",
+       "source": "quran:4:136",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: the One who has always been, and always will be, known for pardon and described by forgiveness and overlooking the faults of His servants."
+    },
+    "easy.0": {
+     "tr": "Al-Ghaffār is abundant in forgiveness «of whoever repents and believes and does righteousness and then continues in guidance».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "of whoever repents and believes and does righteousness and then continues in guidance",
+       "source": "quran:20:82",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "His words: «indeed, I am the Perpetual Forgiver», that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "indeed, I am the Perpetual Forgiver",
+        "source": "quran:20:82",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "Repentance is offered to the servant, whatever sins he has committed.",
@@ -5579,8 +5674,25 @@
    }
   },
   "77": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "His words: «and We are the Inheritor», as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "and We are the Inheritor",
+       "source": "quran:15:23",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.",
+       "source": "quran:19:40",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "And He, the Exalted, informed that «it is We who will inherit the earth and whoever is on it, and to Us they will be returned».",
      "quotes": [
@@ -6259,7 +6371,15 @@
      "tr": "More special than this is His nurturing of His chosen ones by setting right their hearts, their spirits and their character, and that is why they often call upon Him by this majestic name, because they ask Him for this special nurturing"
     },
     "meaning.2": {
-     "tr": "Lord of the worlds: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings"
+     "tr": "«Lord of the worlds»: Ar-Rabb is the One who nurtures all the worlds, that is, everything other than Allah, by His creating them, preparing for them the faculties, and blessing them with great blessings",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lord of the worlds",
+       "source": "quran:1:2",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Rabb nurtures His servants through His care and His blessings.",
