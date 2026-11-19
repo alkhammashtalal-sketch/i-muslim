@@ -170,6 +170,9 @@ export const ALSO = new Map([
   // last resort, CLAUDE.md §1)
   ['سمع الله لمن حمده', ['65101']],
   ['ولا حول ولا قوة إلا به', ['6203']],
+  // the Bengali review: HadeethEnc's Bengali of 5471 gives «তুমি আদি, তুমিই অন্ত» (You are the First, the Last) for «أنت المقدم
+  // وأنت المؤخر», another meaning; 8280 (the same supplication of Ali, Muslim) and 5483 (Abu Musa) translate the words
+  ['أنت المقدم وأنت المؤخر', ['8280', '5483']],
 ])
 const SENTENCE_END = /[.؟!]$/
 
