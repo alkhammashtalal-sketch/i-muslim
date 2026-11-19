@@ -365,6 +365,11 @@ LANGS = {
            'foot': OCR_FOOT, 'numPrefix': r'^[c(]\s+', 'tail': r"\s*\)?\.?\s*[A-Z][\w'’ -]{0,60}l['’]o gb[eé] [eéc] jade.*$", 'by': 'Sharafuddeen Gbadebọ Raji'},
     # bn: the risala edition by OCR (ben)
     'bn': {'item': 2842275, 'file': 'risala_bn_hisn_almuslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'numPrefix': r'^[০-৯\d]{1,3}\s*-\s*\([০-৯\d]{1,3}\)\s*', 'by': 'Message of The Two Holy Mosques'},
+    # ur: the risala edition by OCR (urd), its dhikr the voweled Arabic (merged with --voweled)
+    'ur': {'item': 2846918, 'file': 'risala_ur_hisnul_muslim.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'open': OPEN, 'num': None, 'ocr': True, 'foot': OCR_FOOT, 'close': OCR_CLOSE, 'by': 'Message of The Two Holy Mosques'},
+    # ps: 727736 by OCR (pus), its dhikr the voweled Arabic (merged with --voweled)
+    'ps': {'item': 727736, 'file': 'ps-fortress.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'harakat': True, 'num': None, 'ocr': True, 'foot': OCR_FOOT,
+           'close': r'\(\d{1,2}\)\s*[.،]?\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
