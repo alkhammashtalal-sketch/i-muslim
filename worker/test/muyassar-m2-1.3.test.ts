@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, hadithHumanOf as hadithHumanOfRow, humanHadithText, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -25,6 +25,7 @@ import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 import { BACKLOG_144, batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 import { meaningOf } from '../../web/src/v2/cards/decks'
+import { hadithHumanOf } from '../../web/src/quran/reviewed'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
@@ -734,5 +735,94 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       const bad = row(lang, 'quran:9:9', MU, [`${a}Allah - x.`, b], ['Allah said: x.', 'And Allah was forgiving, merciful.'])
       expect((await errorsOf(bad, lang, c)).join(), lang).toMatch(new RegExp(`Latin letters in ${lang}`))
     }
+  })
+})
+
+describe('A1 batch 31 (decision 155 (ب)): HadeethEnc\'s human translation of a kept hadith, beside the Arabic', () => {
+  // made-up hadith and made-up human text (not source texts)
+  const quote = 'نص حديث مصطنع للاختبار وحده'
+  const ar = `وقال رسول الله صلى الله عليه وسلم: "${quote}" رواه البخاري.`
+  const url = 'https://hadeethenc.com/ar/browse/hadith/8291'
+  const humanText = 'Dies ist ein erfundener Test-Hadith, der nirgends vorkommt. Und noch ein Satz.'
+  const span = 'erfundener Test-Hadith'
+  const hq = [{ kind: 'hadith', ar: quote, source: 'HadeethEnc', hadith: '8291', url }]
+  const hh = { kind: 'hadith-human', hadith: '8291', lang: 'de', ar: quote, text: span, source: 'HadeethEnc', url: 'https://hadeethenc.com/de/browse/hadith/8291' }
+  const c0 = ctxFor('de', { 'quran:1:1': ar })
+  const ctx = { ...c0, humanHadith: (id: string, lang: string) => (id === '8291' && lang === 'de' ? humanText : null) }
+  const sent = `Und der Gesandte Allahs ﷺ sagte: "${quote}" (HadeethEnc 8291: ${url}).`
+  const b = ['And the Messenger of Allah ﷺ said: "[the hadith, kept in Arabic]" (HadeethEnc 8291).']
+  const mk = (extra: Record<string, unknown> = {}, s: string = sent) => {
+    const gl = read('scripts/translate/glossary/de.json')
+    const glossaryTerms = muyassarGlossaryTerms(withoutHadith(ar, hq), withoutHadith(s, hq), muyassarEntries(gl))
+    return row('de', 'quran:1:1', ar, [s], b, { glossaryTerms, hadithQuotes: hq, ...extra })
+  }
+  const run = async (r: Row, c: typeof ctx = ctx) => (await checkMuyassarRow(r, 'de', c)) as { errors: string[]; warnings: string[] }
+
+  it('passes a span that is verbatim in the human text of that hadith in that language, with its page in the language', async () => {
+    const r = await run(mk({ hadithHuman: [hh] }))
+    expect(r.errors).toEqual([])
+    expect(r.warnings.join()).not.toMatch(/human translation/)
+  })
+
+  it('warns, never errors, where the language has the human translation and the row gives none', async () => {
+    const r = await run(mk())
+    expect(r.errors).toEqual([])
+    expect(r.warnings.join()).toMatch(/HadeethEnc 8291 has a human translation in de/)
+    // no human translation in the language: nothing to say
+    expect((await run(mk(), { ...ctx, humanHadith: () => null })).warnings.join()).not.toMatch(/human translation/)
+  })
+
+  it('refuses a span that is not verbatim, a language with no translation, a wrong language, page or hadith', async () => {
+    const e = async (h: Record<string, unknown>) => (await run(mk({ hadithHuman: [{ ...hh, ...h }] }))).errors.join()
+    expect(await e({ text: 'ein erfundenes Test-Hadith' })).toMatch(/not in HadeethEnc 8291's de text, verbatim/)
+    expect(await e({ text: 'erfundener  Test-Hadith' })).toMatch(/verbatim/)
+    expect(await e({ lang: 'pt', url: 'https://hadeethenc.com/pt/browse/hadith/8291' })).toMatch(/the language is pt/)
+    expect((await run(mk({ hadithHuman: [hh] }), { ...ctx, humanHadith: () => null })).errors.join()).toMatch(/has no human translation of this hadith in de/)
+    expect(await e({ url })).toMatch(/the reference is https:\/\/hadeethenc.com\/de\/browse\/hadith\/8291/)
+    expect(await e({ hadith: '8292', url: 'https://hadeethenc.com/de/browse/hadith/8292' })).toMatch(/not a kept hadith of this row/)
+    expect(await e({ ar: 'نص آخر' })).toMatch(/not a kept hadith of this row/)
+    expect(await e({ source: 'elsewhere' })).toMatch(/a hadithHuman entry is/)
+    expect(await e({ text: 'erfundener' })).toMatch(/at least two words/)
+    expect((await run(mk({ hadithHuman: 'x' }))).errors.join()).toMatch(/hadithHuman: \[/)
+  })
+
+  it('keeps the human translation out of the sentences: it is shown beside the Arabic', async () => {
+    const inside = `Und der Gesandte Allahs ﷺ sagte: "${quote}" (HadeethEnc 8291: ${url}), ${span}.`
+    expect((await run(mk({ hadithHuman: [hh] }, inside))).errors.join()).toMatch(/shown beside the Arabic, not inside the sentences/)
+  })
+
+  it('add carries `hh` of the chunk into the row as hadithHuman, and only when given', () => {
+    const gl = read('scripts/translate/glossary/ms.json')
+    expect(buildRow('quran:1:1', AR, { s: ['a'], b: ['a'], hh: [hh] }, gl).hadithHuman).toEqual([hh])
+    expect('hadithHuman' in buildRow('quran:1:1', AR, { s: ['a'], b: ['a'] }, gl)).toBe(false)
+  })
+
+  it('the publish script writes hadithHuman into the published file, and nothing else new', async () => {
+    const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'muyassar-m2-'))
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'muyassar-m2-'))
+    const withH = mk({ hadithHuman: [hh] })
+    fs.writeFileSync(path.join(dataDir, 'de.json'), JSON.stringify({ lang: 'de', set: 'muyassar', rows: [withH] }))
+    const v = JSON.stringify([{ id: 'quran:1:1', lang: 'de', verdict: 'pass' }])
+    const r = await publishMuyassar({ verdicts: v, dataDir, outDir, reviewedAt: '2026-11-20', ctxOf: async () => ctx })
+    expect(r.refused).toEqual([])
+    const out = JSON.parse(fs.readFileSync(path.join(outDir, 'de/1_1.json'), 'utf8'))
+    expect(out.hadithHuman).toEqual([{ hadith: '8291', lang: 'de', ar: quote, text: span, source: 'HadeethEnc', url: hh.url }])
+    expect(Object.keys(out)).toEqual(['id', 'lang', 'text', 'sentences', 'hadithHuman', 'label', 'reviewed_at', 'reviewer'])
+  })
+
+  it('the checker reads the real HadeethEnc text of a hadith, per language, when the data is there', () => {
+    if (!DATA || !fs.existsSync(path.join(ROOT, 'data/processed/hadith.jsonl'))) return
+    expect(humanHadithText('8918', 'de')).toMatch(/mehr als hundert Lügen/)
+    expect(humanHadithText('8918', 'ms')).toBeNull()
+    expect(humanHadithText('65268', 'de')).toBeNull()
+  })
+
+  it('the app reads only well-formed human hadith translations of a published file', () => {
+    const good = { hadith: '8291', lang: 'de', ar: quote, text: span, source: 'HadeethEnc' as const, url: hh.url }
+    expect(hadithHumanOf({ hadithHuman: [good] })).toEqual([good])
+    expect(hadithHumanOf(null)).toEqual([])
+    expect(hadithHumanOf({})).toEqual([])
+    expect(hadithHumanOf({ hadithHuman: [good, { ...good, url: 'https://example.com/x' }, { ...good, text: ' ' }, { ...good, source: 'x' as 'HadeethEnc' }, { ...good, ar: '' }, null as never] })).toEqual([good])
+    expect(hadithHumanOfRow({ hadithHuman: [good, { text: '' }] })).toEqual([good])
   })
 })

@@ -335,6 +335,9 @@ export function withoutHumanQuotes(text, quotes) {
 //      "hadith", ar, source: "HadeethEnc", hadith, url }, the hadith in our data). That Arabic is the only Arabic a
 //      Latin-script row may carry (ﷺ aside); the script share and the glossary are read without it. A Muyassar that
 //      says «رواه البخاري / مسلم» with no hadithQuotes is an error.
+//      Decision 155 (ب): where HadeethEnc has a human translation of that hadith in the language, the row may give its
+//      matching span beside the Arabic (`hadithHuman`: { kind: "hadith-human", hadith, lang, ar, text, source, url }), verbatim
+//      from that hadith's text in data/processed/hadith.jsonl, with its page in the language; a missing one is a warning.
 /** Decision 147: the seven languages of the 1.2 era whose published Muyassar files translate the ayah's words (bn, en, es, fr, hi, id, tr).
  *  A named list, never a rule: method 2 reaches them only for the ayat BACKLOG_144 names (muyassar-scope.mjs), never for a new batch. */
 export const MUYASSAR_BACKLOG_LANGS = ['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']
@@ -366,6 +369,36 @@ function hadithIdsInData() {
   if (fs.existsSync(f)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/"lang":"ar","version":"[^"]*","id":"(\d+)"/g)) hadithIdsCache.add(m[1])
   return hadithIdsCache
 }
+
+/** Decision 155 (ب): HadeethEnc's own human translation of a hadith in `lang` (data/processed/hadith.jsonl, the row's `hadeeth`),
+ *  or null. The file is read once, and only the rows of the hadith the Muyassar drafts keep in Arabic (plus those asked for)
+ *  are parsed. */
+const humanHadithCache = new Map()
+let humanHadithWanted = null
+export function humanHadithText(id, lang) {
+  const key = `${id}|${lang}`
+  if (humanHadithCache.has(key)) return humanHadithCache.get(key)
+  const f = P('data/processed/hadith.jsonl')
+  if (!fs.existsSync(f)) return null
+  if (!humanHadithWanted) {
+    humanHadithWanted = new Set()
+    const dir = P(MUYASSAR_DIR)
+    for (const n of fs.existsSync(dir) ? fs.readdirSync(dir) : [])
+      if (n.endsWith('.json')) for (const m of fs.readFileSync(path.join(dir, n), 'utf8').matchAll(/"hadith": "(\d+)"/g)) humanHadithWanted.add(m[1])
+  }
+  humanHadithWanted.add(String(id))
+  for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
+    const m = /^\{"lang":"([a-z]+)","version":"[^"]*","id":"(\d+)"/.exec(l)
+    if (!m || !humanHadithWanted.has(m[2])) continue
+    humanHadithCache.set(`${m[2]}|${m[1]}`, JSON.parse(l).hadeeth ?? null)
+  }
+  for (const w of humanHadithWanted) for (const lg of ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am', 'bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']) if (!humanHadithCache.has(`${w}|${lg}`)) humanHadithCache.set(`${w}|${lg}`, null)
+  return humanHadithCache.get(key) ?? null
+}
+/** HadeethEnc's page of a hadith in the reader's language (decision 155: the human translation's own page). */
+export const hadeethencLangUrl = (lang, id) => `https://hadeethenc.com/${lang}/browse/hadith/${id}`
+/** `hadithHuman` of a row: the entries that are well formed objects. */
+export const hadithHumanOf = (row) => (Array.isArray(row?.hadithHuman) ? row.hadithHuman.filter((h) => h && typeof h.text === 'string' && h.text) : [])
 
 /** The glossary's Muyassar terms as termOccurrences reads them. */
 export const muyassarEntries = (gl) =>
@@ -658,6 +691,27 @@ export async function checkMuyassarRow(row, lang, ctx) {
     if (q.url !== hadeethencUrl(q.hadith) || !text.includes(q.url) || !text.includes(`HadeethEnc ${q.hadith}`)) err(`the kept hadith carries no reference «HadeethEnc ${q.hadith}» and ${hadeethencUrl(q.hadith)}`)
     if (hadithIdsInData().size && !hadithIdsInData().has(String(q.hadith))) err(`HadeethEnc ${q.hadith} is not in data/processed/hadith.jsonl`)
   }
+  // decision 155 (ب): HadeethEnc's human translation of a kept hadith, in the reader's language, shown beside the Arabic
+  // wording: its span verbatim, with its reference. It is never in the sentences (the Muyassar's own words stay ours).
+  const hh = hadithHumanOf(row)
+  if (row.hadithHuman !== undefined && (!Array.isArray(row.hadithHuman) || hh.length !== row.hadithHuman.length)) err('hadithHuman: [{ kind: "hadith-human", hadith, lang, ar, text, source: "HadeethEnc", url }]')
+  const humanOf = ctx.humanHadith ?? humanHadithText
+  for (const h of hh) {
+    const label = `hadithHuman ${h.hadith ?? ''}`
+    if (h.kind !== 'hadith-human' || h.source !== 'HadeethEnc' || !/^\d+$/.test(String(h.hadith ?? '')) || typeof h.ar !== 'string' || typeof h.lang !== 'string') {
+      err('a hadithHuman entry is { kind: "hadith-human", hadith, lang, ar, text, source: "HadeethEnc", url }')
+      continue
+    }
+    if (h.lang !== lang) err(`${label}: the language is ${h.lang}, the row's is ${lang}`)
+    if (!hq6.some((q) => q.ar === h.ar && String(q.hadith) === String(h.hadith))) err(`${label}: «${h.ar.slice(0, 30)}» is not a kept hadith of this row (hadithQuotes) with that hadith number`)
+    if (h.url !== hadeethencLangUrl(h.lang, h.hadith)) err(`${label}: the reference is ${hadeethencLangUrl(h.lang, h.hadith)}`)
+    if (text.includes(h.text)) err(`${label}: the human translation is shown beside the Arabic, not inside the sentences`)
+    if (h.text.trim().split(/\s+/).length < 2) err(`${label}: a span of at least two words`)
+    const src = humanOf(h.hadith, h.lang)
+    if (!src) err(`${label}: HadeethEnc has no human translation of this hadith in ${h.lang} in data/processed/hadith.jsonl`)
+    else if (!src.includes(h.text)) err(`${label}: «${h.text.slice(0, 40)}» is not in HadeethEnc ${h.hadith}'s ${h.lang} text, verbatim`)
+  }
+  for (const q of hq6) if (!hh.some((h) => h.ar === q.ar && String(h.hadith) === String(q.hadith)) && humanOf(q.hadith, lang)) warnings.push(`${where}: HadeethEnc ${q.hadith} has a human translation in ${lang}: give its matching span in hadithHuman (decision 155)`)
   if (/رواه (البخاري|مسلم)|متفق عليه/.test(row.ar ?? '') && !hq6.length) err('the Muyassar quotes a hadith: it stays in Arabic with its reference (hadithQuotes), never translated')
   // decision 154: the Prophet's wording with no «رواه»: a run of four or more words of a HadeethEnc hadith (not an ayah's) that the
   // text gives translated is an error in a new or changed row, and a warning (a list, scripts/translate/muyassar-hadith-scan.mjs)
