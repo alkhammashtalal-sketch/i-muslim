@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran } from '../../scripts/translate/muyassar-quran-scan.mjs'
+import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran, windowEdits, WINDOW_EDITS } from '../../scripts/translate/muyassar-quran-scan.mjs'
 // @ts-expect-error a plain .mjs script
 import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
@@ -74,5 +74,29 @@ describe('A1 batch 31 (decision 156): the Muyassar against the whole Quran', () 
     const muy = q.muyassar.get('quran:43:40') as string
     const runs = crossSuraRuns(muy, '43:40', q.idx)
     expect(runs.some((r: { refs: string[] }) => r.refs.includes('2:272'))).toBe(true)
+  })
+
+  it('review 31: the Muyassar restating its own ayah within two word edits is the window\'s, not a quote of another sura', () => {
+    expect(WINDOW_EDITS).toBe(2)
+    // the explained ayah's own six words and one word of the Muyassar (11:25 «… إلى قومه فقال», 29:16 «… تعلمون ما»)
+    const own = 'اول ثاني ثالث رابع خامس'.split(' ')
+    expect(windowEdits('اول ثاني ثالث رابع خامس سادس'.split(' '), own)).toBe(1)
+    expect(crossSuraRuns('قال اول ثاني ثالث رابع خامس سادس', '9:5', idx, { ownSeq: own })).toEqual([])
+    // «و»/«ف» before a word and «في ما» / «فيما» cost no edit
+    expect(windowEdits(['وقال', 'فيما', 'كانوا'], ['قال', 'في', 'ما', 'كانوا'])).toBe(0)
+    // three edits or more: another ayah's wording, quoted (41:38 against 7:206, which decision 156 names)
+    expect(crossSuraRuns('قال اول ثاني ثالث رابع خامس سادس', '9:5', idx, { ownSeq: ['اول', 'ثاني', 'ثالث'] })).toHaveLength(1)
+  })
+
+  it('review 31: an interjection between dashes does not cut a run (decision 101: 7:155 «لن نؤمن لك -يا موسى- حتى نرى الله جهرة», 2:55)', () => {
+    const runs = crossSuraRuns('قال اول ثاني ثالث -يا قوم- رابع خامس سادس ثم ذهب', '9:5', idx)
+    expect(runs).toHaveLength(1)
+    expect(runs[0].words.join(' ')).toBe('اول ثاني ثالث رابع خامس سادس')
+    if (!fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))) return
+    const q = loadQuran()
+    const found = crossSuraRuns(q.muyassar.get('quran:7:155') as string, '7:155', q.idx, { ownSeq: q.ownSeqOf('quran:7:155') })
+    expect(found.some((r: { refs: string[] }) => r.refs.includes('2:55'))).toBe(true)
+    // the restated window passes in the real data: 29:16 quotes its six words, and «ما» after them is the Muyassar's
+    expect(crossSuraRuns(q.muyassar.get('quran:29:16') as string, '29:16', q.idx, { ownSeq: q.ownSeqOf('quran:29:16') })).toEqual([])
   })
 })

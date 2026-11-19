@@ -7,7 +7,10 @@
 //   node scripts/translate/muyassar-quran-scan.mjs [--out <file.md>] [--json <file>] [lang …]
 //
 // A run is left out when it is made only of the words of the ayat the text itself explains (those are the nearby check's),
-// when the row quotes it (`partialQuotes`: the span's Arabic, or a `humanQuotes` ayah of that reference), or when the
+// or (review 31) when it is those ayat's own wording in their order but for at most two words the Muyassar adds or changes
+// (WINDOW_EDITS): the Muyassar restating its own ayah, where the words happen to be another ayah's too (11:25 «… إلى قومه فقال»
+// is 23:23; 29:16 «ذلكم خير لكم إن كنتم تعلمون ما»). Those are judged by the window rule, and the human translation shown above
+// is the explained ayah's. When the row quotes it (`partialQuotes`: the span's Arabic, or a `humanQuotes` ayah of that reference), or when the
 // translation keeps its Arabic bytes (Urdu, Bengali, Hindi, a kept ayah).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -16,7 +19,29 @@ import { wordsOf, BREAK, keptIn } from './muyassar-hadith-scan.mjs'
 import { P } from './sources.mjs'
 
 export const MIN_QURAN_RUN = 6
+/** Review 31: a run within this many word edits (a word added, dropped or changed) of the wording of the ayat the text explains
+ *  is the Muyassar restating its own ayah, not a quote of another. Six-word runs that need three or more edits stay (41:38 «الذين
+ *  عند ربك لا يستكبرون عن», 7:206, which decision 156 names). */
+export const WINDOW_EDITS = 2
 const solid = (ws, i, n) => !ws.slice(i, i + n).includes(BREAK)
+/** The «و»/«ف» before a word, and «في ما» written as one word: no edit when the run is read against the explained ayat. */
+const bare = (w) => w.replace(/^[وف](?=..)/, '')
+const joined = (ws) => ws.reduce((o, w, i) => (w === 'ما' && ws[i - 1] === 'في' ? (o[o.length - 1] = 'فيما', o) : (o.push(w), o)), [])
+/** The fewest word edits that make `run` a stretch of `seq` (anywhere in it). */
+export function windowEdits(run, seq) {
+  const a = joined(run).map(bare)
+  const b = joined(seq).map(bare)
+  let prev = new Array(b.length + 1).fill(0)
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+    prev = cur
+  }
+  return Math.min(...prev)
+}
+/** Review 31 (decision 101): the Muyassar's interjection between two dashes («لن نؤمن لك -يا موسى- حتى نرى الله جهرة», 7:155
+ *  against 2:55) does not cut a run: the text is read a second time without it. */
+const withoutInterjections = (ar) => String(ar ?? '').replace(/-\s*[^-\n]{1,40}?\s*-/g, ' ')
 
 /** The Quran's 6-word keys: Map key → Set of "s:a" where the key starts (a key runs on across the ayat of a sura). rows: [{ sura, aya, text }]. */
 export function quranRunIndex(rows, n = MIN_QURAN_RUN) {
@@ -52,8 +77,15 @@ export function quranRunIndex(rows, n = MIN_QURAN_RUN) {
  *  opts: { ownWords: Set of the words of the ayat the text explains, quoted: [{ words }] spans the row quotes }.
  *  Returns [{ words, refs }]. */
 export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
+  const runs = runsOf(wordsOf(ar), ref, idx, opts, n)
+  const seen = new Set(runs.map((r) => r.words.join(' ')))
+  const inside = (r) => [...seen].some((k) => ` ${k} `.includes(` ${r.words.join(' ')} `))
+  for (const r of runsOf(wordsOf(withoutInterjections(ar)), ref, idx, opts, n)) if (!inside(r)) runs.push(r)
+  return runs
+}
+
+function runsOf(ws, ref, idx, opts, n) {
   const sura = String(ref).split(':')[0]
-  const ws = wordsOf(ar)
   const hit = new Array(ws.length).fill(null)
   for (let i = 0; i + n <= ws.length; i++) {
     if (!solid(ws, i, n)) continue
@@ -75,6 +107,7 @@ export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
     const refs = [...new Set(hit.slice(i, j).flat())].slice(0, 4)
     i = j
     if (opts.ownWords?.size && words.every((w) => opts.ownWords.has(w))) continue
+    if (opts.ownSeq?.length && windowEdits(words, opts.ownSeq) <= WINDOW_EDITS) continue
     if ((opts.quoted ?? []).some((q) => keptIn({ words }, q.words.join(' ')))) continue
     runs.push({ words, refs })
   }
@@ -102,26 +135,28 @@ export function loadQuran() {
   }
   const idx = quranRunIndex(rows)
   /** the words of the ayat a Muyassar text explains: the ayah's own and the neighbours of the sura sharing its text */
-  const ownWordsOf = (id) => {
+  /** the words, in order, of the ayat a Muyassar text explains: the ayah's own and the neighbours of the sura sharing its text */
+  const ownSeqOf = (id) => {
     const m = /^quran:(\d+):(\d+)$/.exec(id)
-    const set = new Set()
-    if (!m) return set
+    if (!m) return []
     const same = (k) => muy.get(`quran:${m[1]}:${k}`) === muy.get(id)
     let lo = Number(m[2])
     let hi = lo
     while (same(lo - 1)) lo--
     while (same(hi + 1)) hi++
-    for (let k = lo; k <= hi; k++) for (const w of wordsOf(text.get(`${m[1]}:${k}`) ?? '')) set.add(w)
-    return set
+    const out = []
+    for (let k = lo; k <= hi; k++) out.push(...wordsOf(text.get(`${m[1]}:${k}`) ?? ''))
+    return out
   }
-  return { idx, muyassar: muy, ayahText: (ref) => text.get(ref), ownWordsOf }
+  const ownWordsOf = (id) => new Set(ownSeqOf(id))
+  return { idx, muyassar: muy, ayahText: (ref) => text.get(ref), ownWordsOf, ownSeqOf }
 }
 
 /** One row's runs: row = { id, ar, text, partialQuotes?, humanQuotes? }. */
 export function rowRuns(row, q) {
   const ref = row.id.replace(/^quran:/, '')
   const quoted = quotedSpans(row, q.ayahText)
-  const runs = crossSuraRuns(row.ar, ref, q.idx, { ownWords: q.ownWordsOf(row.id), quoted })
+  const runs = crossSuraRuns(row.ar, ref, q.idx, { ownWords: q.ownWordsOf(row.id), ownSeq: q.ownSeqOf?.(row.id), quoted })
   // the translation keeps the run's Arabic bytes (Urdu, Bengali, Hindi, a kept ayah)
   return runs.filter((r) => !keptIn(r, row.text ?? ''))
 }
@@ -161,7 +196,7 @@ export function scanAll({ langs = MUYASSAR_LANGS, root = P('.'), quran = loadQur
 }
 
 export function reportMd(per) {
-  const L = ['# Ayah wording of another sura in the Muyassar translations (decision 156)', '', `A run is ${MIN_QURAN_RUN} or more consecutive words of the Muyassar's Arabic that are also an ayah's wording in another sura, with no quote marker: it is quoted, not translated. Left out: runs made only of the ayat the text explains, runs the row quotes (partialQuotes, humanQuotes), and runs whose Arabic bytes the translation keeps.`, '', '| lang | texts | with a run | runs |', '| --- | --- | --- | --- |']
+  const L = ['# Ayah wording of another sura in the Muyassar translations (decision 156)', '', `A run is ${MIN_QURAN_RUN} or more consecutive words of the Muyassar's Arabic that are also an ayah's wording in another sura, with no quote marker (an interjection between dashes does not cut it): it is quoted, not translated. Left out: runs made only of the ayat the text explains, runs within ${WINDOW_EDITS} word edits of those ayat's own wording (the Muyassar restating its ayah, review 31), runs the row quotes (partialQuotes, humanQuotes), and runs whose Arabic bytes the translation keeps.`, '', '| lang | texts | with a run | runs |', '| --- | --- | --- | --- |']
   for (const [lang, d] of Object.entries(per)) L.push(`| ${lang} | ${d.scanned} | ${d.found.length} | ${d.found.reduce((a, f) => a + f.runs.length, 0)} |`)
   for (const [lang, d] of Object.entries(per)) {
     if (!d.found.length) continue

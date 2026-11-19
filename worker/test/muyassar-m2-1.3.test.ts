@@ -26,6 +26,9 @@ import { BACKLOG_144, batchSets, scopeOf } from '../../scripts/translate/muyassa
 import { alignedCheck, languageCheck } from '../src/explain'
 import { meaningOf } from '../../web/src/v2/cards/decks'
 import { hadithHumanOf } from '../../web/src/quran/reviewed'
+import { ALL_LANGS } from '../../shared/langs'
+import { registerPack } from '../../web/src/i18n/pack-core'
+import { TOOLS, fill } from '../../web/src/v2/daily/strings-tools'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const DATA = fs.existsSync(path.join(ROOT, 'data/processed/quran.jsonl'))
@@ -827,5 +830,26 @@ describe('A1 batch 31 (decision 155 (ب)): HadeethEnc\'s human translation of a 
     expect(hadithHumanOf({})).toEqual([])
     expect(hadithHumanOf({ hadithHuman: [good, { ...good, url: 'https://example.com/x' }, { ...good, text: ' ' }, { ...good, source: 'x' as 'HadeethEnc' }, { ...good, ar: '' }, null as never] })).toEqual([good])
     expect(hadithHumanOfRow({ hadithHuman: [good, { text: '' }] })).toEqual([good])
+  })
+
+  it('review 31: the link under a human hadith translation is the encyclopedia and the number in the interface language, never «HadeethEnc N» (no Latin in the Arabic interface, CLAUDE.md §8), in all 32 languages', () => {
+    const src = fs.readFileSync(path.join(ROOT, 'web/src/trust/ReviewedBox.tsx'), 'utf8')
+    const box = src.slice(src.indexOf('hadithHumanOf(r).map'), src.indexOf('{sourceUrl &&'))
+    expect(box).toContain('{TOOLS[lang].hadithSource} · {fill(TOOLS[lang].hadithNo, { n: numFmt(lang)(Number(h.hadith)) })}')
+    expect(box).toContain('{t.humanTranslationTag}')
+    expect(box).not.toMatch(/HadeethEnc/)
+    const inline = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi']
+    for (const code of ALL_LANGS) if (!inline.includes(code)) registerPack(code, JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`), 'utf8')))
+    expect(ALL_LANGS.length).toBe(32)
+    for (const code of ALL_LANGS) {
+      const s = TOOLS[code as keyof typeof TOOLS]
+      expect(s.hadithSource?.trim(), `${code}.hadithSource`).toBeTruthy()
+      expect(s.hadithNo, `${code}.hadithNo`).toContain('{n}')
+      const tag = inline.includes(code)
+        ? fs.readFileSync(path.join(ROOT, `web/src/i18n/${code}.ts`), 'utf8').match(/humanTranslationTag: "([^"]+)"/)?.[1]
+        : JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`), 'utf8'))['web/src/i18n#STRINGS']?.humanTranslationTag
+      expect(tag?.trim(), `${code}.humanTranslationTag`).toBeTruthy()
+    }
+    expect(fill(TOOLS.ar.hadithNo, { n: '٣٤٢١' })).toBe('الحديث ٣٤٢١')
   })
 })
