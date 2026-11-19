@@ -144,15 +144,24 @@ export function reviewedIds(lang) {
   return new Set(fs.readdirSync(dir).map((f) => f.match(/^(\d+)_(\d+)\.json$/)).filter(Boolean).map((m) => `quran:${m[1]}:${m[2]}`))
 }
 
+/** Decision 144 (ب), batch 25 second part: the 1.2-era files that translate an ayah word are redone by method 2 and replace
+ *  their files by name, so these ayat are admitted though a reviewed file stands or the language's tafsir is shown. A named list, per language, never a rule. */
+export const BACKLOG_144 = {
+  ms: ['quran:37:35', 'quran:42:13', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  ur: ['quran:2:255', 'quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:59:23', 'quran:59:24'],
+}
+
 /** The batch for one language: the ids to translate, and what was left out and why. */
 export async function scopeOf(lang) {
   const covered = await coveredByAudit(lang)
   const reviewed = reviewedIds(lang)
+  const named = new Set(BACKLOG_144[lang] ?? [])
   const ids = []
   const tafsirShown = []
   const alreadyReviewed = []
   for (const id of batchIds()) {
-    if (covered.has(id)) tafsirShown.push(id)
+    if (named.has(id)) ids.push(id)
+    else if (covered.has(id)) tafsirShown.push(id)
     else if (reviewed.has(id)) alreadyReviewed.push(id)
     else ids.push(id)
   }

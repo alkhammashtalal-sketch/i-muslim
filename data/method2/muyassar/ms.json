@@ -72304,6 +72304,35 @@
    "reviewer": null
   },
   {
+   "id": "quran:37:35",
+   "ar": "إن أولئك المشركين كانوا في الدنيا إذا قيل لهم: لا إله إلا الله، ودعوا إليها، وأُمروا بترك ما ينافيها، يستكبرون عنها وعلى من جاء بها.",
+   "sentences": [
+    "Sesungguhnya orang-orang musyrik itu dahulu di dunia (idha qila lahum la ilaha illa llah) – apabila dikatakan kepada mereka demikian –, dan mereka diseru kepada kalimah itu, serta diperintahkan meninggalkan apa yang menyalahinya, mereka menyombongkan diri daripadanya dan terhadap orang yang membawanya."
+   ],
+   "text": "Sesungguhnya orang-orang musyrik itu dahulu di dunia (idha qila lahum la ilaha illa llah) – apabila dikatakan kepada mereka demikian –, dan mereka diseru kepada kalimah itu, serta diperintahkan meninggalkan apa yang menyalahinya, mereka menyombongkan diri daripadanya dan terhadap orang yang membawanya.",
+   "backSentences": [
+    "Indeed, those polytheists in the world (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would be arrogant toward it and toward the one who brought it."
+   ],
+   "backTranslation": "Indeed, those polytheists in the world (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would be arrogant toward it and toward the one who brought it.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "37:35",
+     "ar": "إذا قيل لهم: لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:37:36",
    "ar": "ويقولون: أنترك عبادة آلهتنا لقول رجل شاعر مجنون؟ يعنون رسول الله صلى الله عليه وسلم.",
    "sentences": [
@@ -83065,6 +83094,43 @@
    "reviewer": null
   },
   {
+   "id": "quran:42:13",
+   "ar": "شرع الله لكم- أيها الناس- من الدِّين الذي أوحيناه إليك -أيها الرسول، وهو الإسلام- ما وصَّى به نوحًا أن يعمله ويبلغه، وما وصينا به إبراهيم وموسى وعيسى (هؤلاء الخمسة هم أولو العزم من الرسل على المشهور) أن أقيموا الدين بالتوحيد وطاعة الله وعبادته دون مَن سواه، ولا تختلفوا في الدين الذي أمرتكم به، عَظُمَ على المشركين ما تدعوهم إليه من توحيد الله وإخلاص العبادة له، الله يصطفي للتوحيد مَن يشاء مِن خلقه، ويوفِّق للعمل بطاعته مَن يرجع إليه.",
+   "sentences": [
+    "Allah mensyariatkan bagi kamu – wahai manusia – daripada agama yang Kami wahyukan kepadamu – wahai Rasul, iaitu Islam – apa yang telah diwasiatkan-Nya kepada Nuh supaya dia mengamalkannya dan menyampaikannya, dan (wama wassayna bihi ibrahima wamusa wa'isa) – apa yang Kami wasiatkan kepada Ibrahim, Musa dan Isa – (mereka lima ini adalah Ulul Azmi daripada kalangan rasul menurut pendapat yang masyhur) (an aqimu d-dina) – iaitu: tegakkanlah agama – dengan tauhid dan ketaatan kepada Allah serta beribadah kepada-Nya sahaja tanpa selain-Nya, dan janganlah kamu berselisih dalam agama yang Aku perintahkan kepada kamu; berat bagi orang-orang musyrik apa yang engkau seru mereka kepadanya, iaitu tauhid kepada Allah dan keikhlasan ibadah kepada-Nya. Allah memilih untuk tauhid sesiapa yang Dia kehendaki daripada makhluk-Nya, dan memberi taufik untuk beramal dengan ketaatan kepada-Nya bagi sesiapa yang kembali kepada-Nya."
+   ],
+   "text": "Allah mensyariatkan bagi kamu – wahai manusia – daripada agama yang Kami wahyukan kepadamu – wahai Rasul, iaitu Islam – apa yang telah diwasiatkan-Nya kepada Nuh supaya dia mengamalkannya dan menyampaikannya, dan (wama wassayna bihi ibrahima wamusa wa'isa) – apa yang Kami wasiatkan kepada Ibrahim, Musa dan Isa – (mereka lima ini adalah Ulul Azmi daripada kalangan rasul menurut pendapat yang masyhur) (an aqimu d-dina) – iaitu: tegakkanlah agama – dengan tauhid dan ketaatan kepada Allah serta beribadah kepada-Nya sahaja tanpa selain-Nya, dan janganlah kamu berselisih dalam agama yang Aku perintahkan kepada kamu; berat bagi orang-orang musyrik apa yang engkau seru mereka kepadanya, iaitu tauhid kepada Allah dan keikhlasan ibadah kepada-Nya. Allah memilih untuk tauhid sesiapa yang Dia kehendaki daripada makhluk-Nya, dan memberi taufik untuk beramal dengan ketaatan kepada-Nya bagi sesiapa yang kembali kepada-Nya.",
+   "backSentences": [
+    "Allah has legislated for you – O people – from the religion which We revealed to you – O Messenger, which is Islam – what He enjoined upon Nuh that he act upon it and convey it, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Ibrahim, Musa and Isa – (these five are the Ulul Azm among the messengers according to the well-known opinion) (an aqimu d-dina) – that is: establish the religion – with tawhid, obedience to Allah and worship of Him alone without any other, and do not differ in the religion which I commanded you; heavy upon the polytheists is what you call them to, that is, tawhid of Allah and sincerity of worship for Him. Allah chooses for tawhid whom He wills of His creation, and grants success in acting in obedience to Him to whoever returns to Him."
+   ],
+   "backTranslation": "Allah has legislated for you – O people – from the religion which We revealed to you – O Messenger, which is Islam – what He enjoined upon Nuh that he act upon it and convey it, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Ibrahim, Musa and Isa – (these five are the Ulul Azm among the messengers according to the well-known opinion) (an aqimu d-dina) – that is: establish the religion – with tawhid, obedience to Allah and worship of Him alone without any other, and do not differ in the religion which I commanded you; heavy upon the polytheists is what you call them to, that is, tawhid of Allah and sincerity of worship for Him. Allah chooses for tawhid whom He wills of His creation, and grants success in acting in obedience to Him to whoever returns to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.islam",
+    "m.musa",
+    "m.mushrikun",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:13",
+     "ar": "وما وصينا به إبراهيم وموسى وعيسى"
+    },
+    {
+     "ref": "42:13",
+     "ar": "أن أقيموا الدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:42:14",
    "ar": "وما تفرَّق المشركون بالله في أديانهم فصاروا شيعًا وأحزابًا إلا مِن بعد ما جاءهم العلم وقامت الحجة عليهم، وما حملهم على ذلك إلا البغي والعناد، ولولا كلمة سبقت من ربك -أيها الرسول- بتأخير العذاب عنهم إلى أجل مسمى وهو يوم القيامة، لقضي بينهم بتعجيل عذاب الكافرين منهم. وإن الذين أورثوا التوراة والإنجيل من بعد هؤلاء المختلفين في الحق لفي شك من الدين والإيمان موقعٍ في الريبة والاختلاف المذموم.",
    "sentences": [
@@ -90803,6 +90869,52 @@
     {
      "ref": "48:25",
      "ar": "ليدخل الله في رحمته من يشاء"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:48:26",
+   "ar": "إذ جعل الذين كفروا في قلوبهم الأنَفَة أنَفَة الجاهلية؛ لئلا يقروا برسالة محمد صلى الله عليه وسلم، ومن ذلك امتناعهم أن يكتبوا في صلح \"الحديبية\"بسم الله الرحمن الرحيم\" وأبوا أن يكتبوا \"هذا ما قاضى عليه محمد رسول الله\"، فأنزل الله الطمأنينة على رسوله وعلى المؤمنين معه، وألزمهم قول \"لا إله إلا الله\" التي هي رأس كل تقوى، وكان الرسول صلى الله عليه وسلم والمؤمنون معه أحق بكلمة التقوى من المشركين، وكانوا كذلك أهل هذه الكلمة دون المشركين. وكان الله بكل شيء عليمًا لا يخفى عليه شيء.",
+   "sentences": [
+    "(idh ja'ala lladhina kafaru fi qulubihim) – ketika orang-orang kafir menjadikan dalam hati mereka – perasaan sombong, iaitu kesombongan jahiliah;",
+    "agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis (bismi llahi r-rahmani r-rahim) dalam perjanjian Hudaibiyah, dan mereka enggan menulis: \"Ini apa yang telah dipersetujui oleh Muhammad Rasul Allah\"; maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik.",
+    "Dan adalah Allah Maha Mengetahui segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya."
+   ],
+   "text": "(idh ja'ala lladhina kafaru fi qulubihim) – ketika orang-orang kafir menjadikan dalam hati mereka – perasaan sombong, iaitu kesombongan jahiliah; agar mereka tidak mengakui kerasulan Muhammad ﷺ, dan antara yang demikian itu keengganan mereka menulis (bismi llahi r-rahmani r-rahim) dalam perjanjian Hudaibiyah, dan mereka enggan menulis: \"Ini apa yang telah dipersetujui oleh Muhammad Rasul Allah\"; maka Allah menurunkan ketenangan ('ala rasulihi wa'ala l-mu'minina) – kepada Rasul-Nya dan kepada orang-orang beriman – yang bersamanya, dan mewajibkan mereka ucapan (la ilaha illa llah) yang menjadi pokok segala takwa, dan Rasul ﷺ serta orang-orang beriman yang bersamanya lebih berhak dengan kalimah takwa itu daripada orang-orang musyrik, dan mereka juga ahli kalimah itu, bukan orang-orang musyrik. Dan adalah Allah Maha Mengetahui segala sesuatu, tiada sesuatu pun yang tersembunyi daripada-Nya.",
+   "backSentences": [
+    "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – pride, which is the pride of the jahiliyyah;",
+    "so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write (bismi llahi r-rahmani r-rahim) in the Hudaibiyah treaty, and they refused to write: \"This is what Muhammad, the Messenger of Allah, has agreed\"; so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists.",
+    "And Allah is All-Knowing of everything, nothing is hidden from Him."
+   ],
+   "backTranslation": "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – pride, which is the pride of the jahiliyyah; so that they would not acknowledge the messengership of Muhammad ﷺ, and among that was their refusal to write (bismi llahi r-rahmani r-rahim) in the Hudaibiyah treaty, and they refused to write: \"This is what Muhammad, the Messenger of Allah, has agreed\"; so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – who were with him, and bound them to the saying (la ilaha illa llah) which is the head of all taqwa, and the Messenger ﷺ and the believers with him were more deserving of the word of taqwa than the polytheists, and they were likewise the people of that word, not the polytheists. And Allah is All-Knowing of everything, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "48:26",
+     "ar": "إذ جعل الذين كفروا في قلوبهم"
+    },
+    {
+     "ref": "48:26",
+     "ar": "على رسوله وعلى المؤمنين"
+    },
+    {
+     "ref": "27:30",
+     "ar": "بسم الله الرحمن الرحيم"
+    },
+    {
+     "ref": "37:35",
+     "ar": "لا إله إلا الله"
     }
    ],
    "mark": "machine",
@@ -102860,6 +102972,59 @@
     {
      "ref": "59:21",
      "ar": "وتلك الأمثال نضربها"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:23",
+   "ar": "هو الله المعبود بحق، الذي لا إله إلا هو، الملك لجميع الأشياء، المتصرف فيها بلا ممانعة ولا مدافعة، المنزَّه عن كل نقص، الذي سلِم من كل عيب، المصدِّق رسله وأنبياءه بما أرسلهم به من الآيات البينات، الرقيب على كل خلقه في أعمالهم، العزيز الذي لا يغالَب، الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، المتكبِّر الذي له الكبرياء والعظمة. تنزَّه الله تعالى عن كل ما يشركونه به في عبادته.",
+   "sentences": [
+    "Dialah Allah yang disembah dengan hak, (alladhi la ilaha illa huwa l-maliku) – Raja – bagi segala sesuatu, yang mengurus segala sesuatu tanpa halangan dan tanpa pertahanan, yang suci daripada segala kekurangan, yang selamat daripada segala cela, yang membenarkan rasul-rasul dan nabi-nabi-Nya dengan apa yang diutuskan kepada mereka daripada ayat-ayat yang jelas, yang mengawasi seluruh makhluk-Nya dalam amalan mereka, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Memaksa yang menundukkan semua hamba, dan seluruh makhluk tunduk kepada-Nya, Yang Maha Besar yang memiliki kebesaran dan keagungan.",
+    "Allah Taala suci daripada segala yang mereka sekutukan dengan-Nya dalam ibadah mereka."
+   ],
+   "text": "Dialah Allah yang disembah dengan hak, (alladhi la ilaha illa huwa l-maliku) – Raja – bagi segala sesuatu, yang mengurus segala sesuatu tanpa halangan dan tanpa pertahanan, yang suci daripada segala kekurangan, yang selamat daripada segala cela, yang membenarkan rasul-rasul dan nabi-nabi-Nya dengan apa yang diutuskan kepada mereka daripada ayat-ayat yang jelas, yang mengawasi seluruh makhluk-Nya dalam amalan mereka, Yang Maha Perkasa yang tidak dapat dikalahkan, Yang Maha Memaksa yang menundukkan semua hamba, dan seluruh makhluk tunduk kepada-Nya, Yang Maha Besar yang memiliki kebesaran dan keagungan. Allah Taala suci daripada segala yang mereka sekutukan dengan-Nya dalam ibadah mereka.",
+   "backSentences": [
+    "He is Allah, the one worshipped in truth, (alladhi la ilaha illa huwa l-maliku) – the King – of all things, who disposes of them without hindrance or defence, who is free of every deficiency, who is safe from every fault, who confirms His messengers and prophets with the clear signs with which He sent them, who watches over all His creation in their deeds, the Almighty who is not overcome, the Compeller who has subdued all servants, and all creation submits to Him, the Supremely Great who has greatness and majesty.",
+    "Allah the Exalted is far above all that they associate with Him in their worship."
+   ],
+   "backTranslation": "He is Allah, the one worshipped in truth, (alladhi la ilaha illa huwa l-maliku) – the King – of all things, who disposes of them without hindrance or defence, who is free of every deficiency, who is safe from every fault, who confirms His messengers and prophets with the clear signs with which He sent them, who watches over all His creation in their deeds, the Almighty who is not overcome, the Compeller who has subdued all servants, and all creation submits to Him, the Supremely Great who has greatness and majesty. Allah the Exalted is far above all that they associate with Him in their worship.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:23",
+     "ar": "الذي لا إله إلا هو، الملك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:24",
+   "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
+   "sentences": [
+    "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – yang ada di langit dan di bumi, dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya."
+   ],
+   "text": "Dialah Allah Subhanahu wa Ta'ala, Pencipta yang menentukan kadar bagi makhluk, Yang Mengadakan dan Yang Mewujudkan mereka menurut tuntutan hikmah-Nya, Yang Membentuk rupa makhluk-Nya sebagaimana yang Dia kehendaki; bagi-Nya, Maha Suci Dia, nama-nama yang sebaik-baiknya dan sifat-sifat yang tinggi; bertasbih kepada-Nya seluruh (ma fi s-samawati wal-ardi wahuwa l-'azizu) – yang ada di langit dan di bumi, dan Dialah Yang Maha Perkasa – yang keras pembalasan-Nya terhadap musuh-musuh-Nya, Yang Maha Bijaksana dalam mengatur urusan makhluk-Nya.",
+   "backSentences": [
+    "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – that is in the heavens and the earth, and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation."
+   ],
+   "backTranslation": "He is Allah, Subhanahu wa Ta'ala, the Creator who determines the measure of creation, the Originator and Bringer-into-being of them according to the requirement of His wisdom, the Fashioner of His creation as He wills; to Him, glory be to Him, belong the best names and the lofty attributes; there glorifies Him all (ma fi s-samawati wal-ardi wahuwa l-'azizu) – that is in the heavens and the earth, and He is the Almighty – severe in punishing His enemies, the Wise in the management of the affairs of His creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
     }
    ],
    "mark": "machine",
