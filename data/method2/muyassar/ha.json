@@ -10,6 +10,135 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:35:13",
+   "ar": "واللهُ يدخل من ساعات الليل في النهار، فيزيد النهار بقَدْر ما نقص من الليل، ويُدخل من ساعات النهار في الليل، فيزيد الليل بقَدْر ما نقص من النهار، وذلل الشمس والقمر، يجريان لوقت معلوم، ذلكم الذي فعل هذا هو الله ربكم له الملك كله، والذين تعبدون من دون الله ما يملكون مِن قطمير، وهي القشرة الرقيقة البيضاء تكون على النَّواة.",
+   "sentences": [
+    "Allah Yanã shigar da sã'õ'in dare a cikin rãna, sai rãna ta ƙãra gwargwadon abin da ya ragu daga dare, kuma Yanã shigar da sã'õ'in rãna a cikin dare, sai dare ya ƙãra gwargwadon abin da ya ragu daga rãna, kuma Ya hõre rãnã da watã, kõwannensu yanã gudãna zuwa ga ajali ambatacce. Wanda ya aikata wannan Shĩ ne Allah, Ubangijinku, gare Shi mulki yake gabã ɗaya, kuma waɗanda kuke bauta wa waninSa bã su mallakar kõ fãtar gurtsun dabĩno, wato fãta mai siriri, fara, wadda take a kan gurtsun dabĩno."
+   ],
+   "text": "Allah Yanã shigar da sã'õ'in dare a cikin rãna, sai rãna ta ƙãra gwargwadon abin da ya ragu daga dare, kuma Yanã shigar da sã'õ'in rãna a cikin dare, sai dare ya ƙãra gwargwadon abin da ya ragu daga rãna, kuma Ya hõre rãnã da watã, kõwannensu yanã gudãna zuwa ga ajali ambatacce. Wanda ya aikata wannan Shĩ ne Allah, Ubangijinku, gare Shi mulki yake gabã ɗaya, kuma waɗanda kuke bauta wa waninSa bã su mallakar kõ fãtar gurtsun dabĩno, wato fãta mai siriri, fara, wadda take a kan gurtsun dabĩno.",
+   "backSentences": [
+    "Allah makes the hours of the night enter into the day, so the day increases by as much as the night decreased, and makes the hours of the day enter into the night, so the night increases by as much as the day decreased, and He subjected the sun and the moon, each running to a known term. The One who did this is Allah, your Lord, to Him belongs all dominion, and those you worship besides Him do not own even the skin of a date stone, that is the thin white skin that is on the date stone."
+   ],
+   "backTranslation": "Allah makes the hours of the night enter into the day, so the day increases by as much as the night decreased, and makes the hours of the day enter into the night, so the night increases by as much as the day decreased, and He subjected the sun and the moon, each running to a known term. The One who did this is Allah, your Lord, to Him belongs all dominion, and those you worship besides Him do not own even the skin of a date stone, that is the thin white skin that is on the date stone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:14",
+   "ar": "إن تدعوا -أيها الناس- هذه المعبودات من دون الله لا يسمعوا دعاءكم، ولو سمعوا على سبيل الفرض ما أجابوكم، ويوم القيامة يتبرؤون منكم، ولا أحد يخبرك -أيها الرسول- أصدق من الله العليم الخبير.",
+   "sentences": [
+    "Idan kuka kira – yã kũ mutãne – waɗannan abũbuwan bauta waɗanda bã Allah ba, bã zã su ji kiranku ba, kuma kõ dã sun ji, a kan zaton haka, bã zã su karɓa muku ba, kuma a Ranar Ƙiyãma zã su kãfirce muku, kuma bãbu mai bã ka lãbãri – yã kai Manzo – mafi gaskiya daga Allah, Masani, Mai labartãwa."
+   ],
+   "text": "Idan kuka kira – yã kũ mutãne – waɗannan abũbuwan bauta waɗanda bã Allah ba, bã zã su ji kiranku ba, kuma kõ dã sun ji, a kan zaton haka, bã zã su karɓa muku ba, kuma a Ranar Ƙiyãma zã su kãfirce muku, kuma bãbu mai bã ka lãbãri – yã kai Manzo – mafi gaskiya daga Allah, Masani, Mai labartãwa.",
+   "backSentences": [
+    "If you call – O people – these objects of worship besides Allah, they will not hear your call, and even if they heard, by way of supposition, they would not answer you, and on the Day of Resurrection they will disown you, and no one informs you – O Messenger – more truthfully than Allah, the Knowing, the Aware."
+   ],
+   "backTranslation": "If you call – O people – these objects of worship besides Allah, they will not hear your call, and even if they heard, by way of supposition, they would not answer you, and on the Day of Resurrection they will disown you, and no one informs you – O Messenger – more truthfully than Allah, the Knowing, the Aware.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:15",
+   "ar": "يا أيها الناس أنتم المحتاجون إلى الله في كل شيء، لا تستغنون عنه طرفة عين، وهو سبحانه الغنيُّ عن الناس وعن كل شيء من مخلوقاته، الحميد في ذاته وأسمائه وصفاته، المحمود على نعمه؛ فإن كل نعمة بالناس فمنه، فله الحمد والشكر على كلِّ حال.",
+   "sentences": [
+    "Yã kũ mutãne, kũ ne mãsu bukãta zuwa ga Allah a cikin kõme, bã zã ku wadãta daga gare Shi ba kõ da kiftawar ido, kuma Shĩ – Mai tsarki – Shĩ ne Mawadãci daga mutãne da daga kõwane abu daga halittunSa, Gõdadde a cikin kansa da sunayenSa da siffofinSa, abin gõdẽwa a kan ni'imõminSa;",
+    "dõmin kõwace ni'ima da take ga mutãne daga gare Shi take, sabõda haka gõdiya da gõdẽwa sunã ga Shi a kõwane hãli."
+   ],
+   "text": "Yã kũ mutãne, kũ ne mãsu bukãta zuwa ga Allah a cikin kõme, bã zã ku wadãta daga gare Shi ba kõ da kiftawar ido, kuma Shĩ – Mai tsarki – Shĩ ne Mawadãci daga mutãne da daga kõwane abu daga halittunSa, Gõdadde a cikin kansa da sunayenSa da siffofinSa, abin gõdẽwa a kan ni'imõminSa; dõmin kõwace ni'ima da take ga mutãne daga gare Shi take, sabõda haka gõdiya da gõdẽwa sunã ga Shi a kõwane hãli.",
+   "backSentences": [
+    "O people, you are the ones in need of Allah in everything, you are not independent of Him for the blink of an eye, and He – the Glorified – is the Self-Sufficient, independent of people and of everything among His creatures, the Praised in Himself and His names and His attributes, the One to be praised for His favours;",
+    "for every favour that people have is from Him, so to Him are praise and thanks in every state."
+   ],
+   "backTranslation": "O people, you are the ones in need of Allah in everything, you are not independent of Him for the blink of an eye, and He – the Glorified – is the Self-Sufficient, independent of people and of everything among His creatures, the Praised in Himself and His names and His attributes, the One to be praised for His favours; for every favour that people have is from Him, so to Him are praise and thanks in every state.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:16",
+   "ar": "إن يشأ الله يهلكُّم أيها الناس، ويأت بقوم آخرين يطيعونه ويعبدونه وحده.",
+   "sentences": [
+    "Idan Allah Ya so, zai halaka ku, yã ku mutãne, kuma Ya zo da waɗansu mutãne waɗanda suke yi Masa ɗã'a kuma suna bauta Masa Shi kaɗai."
+   ],
+   "text": "Idan Allah Ya so, zai halaka ku, yã ku mutãne, kuma Ya zo da waɗansu mutãne waɗanda suke yi Masa ɗã'a kuma suna bauta Masa Shi kaɗai.",
+   "backSentences": [
+    "If Allah wills, He will destroy you, O people, and bring other people who obey Him and worship Him alone."
+   ],
+   "backTranslation": "If Allah wills, He will destroy you, O people, and bring other people who obey Him and worship Him alone.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:17",
+   "ar": "وما إهلاككم والإتيان بخلق سواكم على الله بممتنع، بل ذلك على الله سهل يسير.",
+   "sentences": [
+    "Kuma halaka ku da zuwa da wata halitta waninku bã abin da ya gagara Allah ba ne, amma wancan mai sauƙi ne ƙwarai ga Allah."
+   ],
+   "text": "Kuma halaka ku da zuwa da wata halitta waninku bã abin da ya gagara Allah ba ne, amma wancan mai sauƙi ne ƙwarai ga Allah.",
+   "backSentences": [
+    "And destroying you and bringing a creation other than you is not beyond Allah; rather that is easy and simple for Allah."
+   ],
+   "backTranslation": "And destroying you and bringing a creation other than you is not beyond Allah; rather that is easy and simple for Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:35:18",
+   "ar": "ولا تحمل نفس مذنبة ذنب نفس أخرى، وإن تَسْأل نفسٌ مثقَلَة بالخطايا مَن يحمل عنها من ذنوبها لم تجد من يَحمل عنها شيئًا، ولو كان الذي سألتْه ذا قرابة منها من أب أو أخ ونحوهما. إنما تحذِّر -أيها الرسول- الذين يخافون عذاب ربهم بالغيب، وأدَّوا الصلاة حق أدائها. ومن تطهر من الشرك وغيره من المعاصي فإنما يتطهر لنفسه. وإلى الله سبحانه مآل الخلائق ومصيرهم، فيجازي كلا بما يستحق.",
+   "sentences": [
+    "Kuma wani rai mai zunubi bã ya ɗaukar nauyin zunubin wani rai, kuma idan wani rai da aka nauyaya masa kãya da laifuffuka ya yi kira ga wanda zai ɗauki wani abu daga zunubansa, bã zã ya sãmi wanda zai ɗauki kõme daga gare shi ba, kõ dã wanda ya yi masa kiran yã kasance makusancin zumunta ne, daga uba kõ ɗan'uwa kõ makamantansu.",
+    "Kanã gargaɗi – yã kai Manzo – ga waɗanda ke tsõron Ubangijinsu a fake kawai, kuma suka tsayar da salla kamar yadda ya kamata.",
+    "Kuma wanda ya tsarkaka daga shirki da waninsa daga sãɓawa, to, yanã tsarkaka ne dõmin kansa.",
+    "Kuma zuwa ga Allah – Mai tsarki – makõmar halittu take da inda suke kõmãwa, sai Ya sãka wa kõwa da abin da ya cancanta."
+   ],
+   "text": "Kuma wani rai mai zunubi bã ya ɗaukar nauyin zunubin wani rai, kuma idan wani rai da aka nauyaya masa kãya da laifuffuka ya yi kira ga wanda zai ɗauki wani abu daga zunubansa, bã zã ya sãmi wanda zai ɗauki kõme daga gare shi ba, kõ dã wanda ya yi masa kiran yã kasance makusancin zumunta ne, daga uba kõ ɗan'uwa kõ makamantansu. Kanã gargaɗi – yã kai Manzo – ga waɗanda ke tsõron Ubangijinsu a fake kawai, kuma suka tsayar da salla kamar yadda ya kamata. Kuma wanda ya tsarkaka daga shirki da waninsa daga sãɓawa, to, yanã tsarkaka ne dõmin kansa. Kuma zuwa ga Allah – Mai tsarki – makõmar halittu take da inda suke kõmãwa, sai Ya sãka wa kõwa da abin da ya cancanta.",
+   "backSentences": [
+    "And no sinful soul bears the burden of another soul's sin, and if a soul burdened with sins calls on someone to bear some of its sins, it will not find anyone who will bear anything from it, even if the one it called was a near relative, from a father or a brother or the like.",
+    "You warn – O Messenger – only those who fear their Lord in the unseen, and who establish the prayer as it should be.",
+    "And whoever purifies himself from associating others with Allah and other disobedience, he purifies himself only for himself.",
+    "And to Allah – the Glorified – is the return of the creatures and their destination, so He recompenses each according to what he deserves."
+   ],
+   "backTranslation": "And no sinful soul bears the burden of another soul's sin, and if a soul burdened with sins calls on someone to bear some of its sins, it will not find anyone who will bear anything from it, even if the one it called was a near relative, from a father or a brother or the like. You warn – O Messenger – only those who fear their Lord in the unseen, and who establish the prayer as it should be. And whoever purifies himself from associating others with Allah and other disobedience, he purifies himself only for himself. And to Allah – the Glorified – is the return of the creatures and their destination, so He recompenses each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul",
+    "m.salah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:35:19",
    "ar": "وما يستوي الأعمى عن دين الله، والبصير الذي أبصر طريق الحق واتبعه، وما تستوي ظلمات الكفر ونور الإيمان، ولا الظل ولا الريح الحارة، وما يستوي أحياء القلوب بالإيمان، وأموات القلوب بالكفر. إن الله يسمع مَن يشاء سماع فَهْم وقَبول، وما أنت -أيها الرسول- بمسمع مَن في القبور، فكما لا تُسمع الموتى في قبورهم فكذلك لا تُسمع هؤلاء الكفار لموت قلوبهم، إن أنت إلا نذير لهم غضب الله وعقابه. إنا أرسلناك بالحق، وهو الإيمان بالله وشرائع الدين، مبشرًا بالجنة مَن صدَّقك وعمل بهديك، ومحذرًا مَن كذَّبك وعصاك النار. وما من أمة من الأمم إلا جاءها نذير يحذرها عاقبة كفرها وضلالها.",
    "sentences": [
