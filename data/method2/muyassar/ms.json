@@ -3874,6 +3874,195 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:143",
+   "ar": "ولقد كنتم -أيها المؤمنون- قبل غزوة \"أُحد\" تتمنون لقاء العدو؛ لتنالوا شرف الجهاد والاستشهاد في سبيل الله الذي حَظِي به إخوانكم في غزوة \"بدر\"، فها هو ذا قد حصل لكم الذي تمنيتموه وطلبتموه، فدونكم فقاتلوا وصابروا.",
+   "sentences": [
+    "Sesungguhnya kamu -wahai orang-orang yang beriman- sebelum peperangan \"Uhud\" menginginkan pertemuan dengan musuh;",
+    "supaya kamu memperoleh kemuliaan berjihad dan mati syahid di jalan Allah yang telah dicapai oleh saudara-saudara kamu dalam peperangan \"Badar\", maka inilah apa yang kamu inginkan dan kamu minta telah berlaku kepada kamu, maka hadapilah, berperanglah dan bersabarlah."
+   ],
+   "text": "Sesungguhnya kamu -wahai orang-orang yang beriman- sebelum peperangan \"Uhud\" menginginkan pertemuan dengan musuh; supaya kamu memperoleh kemuliaan berjihad dan mati syahid di jalan Allah yang telah dicapai oleh saudara-saudara kamu dalam peperangan \"Badar\", maka inilah apa yang kamu inginkan dan kamu minta telah berlaku kepada kamu, maka hadapilah, berperanglah dan bersabarlah.",
+   "backSentences": [
+    "Indeed you, O believers, before the battle of \"Uhud\" were wishing to meet the enemy;",
+    "so that you might gain the honour of striving and martyrdom in Allah's way that your brothers attained in the battle of \"Badr\", and here what you wished and asked for has come to pass for you, so face it, fight and be patient."
+   ],
+   "backTranslation": "Indeed you, O believers, before the battle of \"Uhud\" were wishing to meet the enemy; so that you might gain the honour of striving and martyrdom in Allah's way that your brothers attained in the battle of \"Badr\", and here what you wished and asked for has come to pass for you, so face it, fight and be patient.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:144",
+   "ar": "وما محمد إلا رسول من جنس الرسل الذين قبله يبلغ رسالة ربه. أفإن مات بانقضاء أجله أو قُتِل كما أشاعه الأعداء رجعتم عن دينكم،، تركتم ما جاءكم به نبيكم؟ ومن يرجِعُ منكم عن دينه فلن يضر الله شيئًا، إنما يضر نفسه ضررًا عظيمًا. أما مَن ثبت على الإيمان وشكر ربه على نعمة الإسلام، فإن الله يجزيه أحسن الجزاء.",
+   "sentences": [
+    "Dan Muhammad hanyalah seorang Rasul daripada jenis rasul-rasul yang sebelumnya, menyampaikan risalah Tuhannya.",
+    "Adakah jika dia meninggal dunia kerana tamat ajalnya atau dibunuh sebagaimana yang disebarkan oleh musuh, kamu akan kembali daripada agama kamu, dan meninggalkan apa yang dibawa oleh Nabi kamu kepada kamu?",
+    "Dan sesiapa di antara kamu yang kembali daripada agamanya, dia tidak akan memudaratkan Allah sedikit pun, sesungguhnya dia hanya memudaratkan dirinya dengan mudarat yang besar.",
+    "Adapun orang yang tetap teguh di atas iman dan bersyukur kepada Tuhannya atas nikmat Islam, maka sesungguhnya Allah akan memberinya sebaik-baik balasan."
+   ],
+   "text": "Dan Muhammad hanyalah seorang Rasul daripada jenis rasul-rasul yang sebelumnya, menyampaikan risalah Tuhannya. Adakah jika dia meninggal dunia kerana tamat ajalnya atau dibunuh sebagaimana yang disebarkan oleh musuh, kamu akan kembali daripada agama kamu, dan meninggalkan apa yang dibawa oleh Nabi kamu kepada kamu? Dan sesiapa di antara kamu yang kembali daripada agamanya, dia tidak akan memudaratkan Allah sedikit pun, sesungguhnya dia hanya memudaratkan dirinya dengan mudarat yang besar. Adapun orang yang tetap teguh di atas iman dan bersyukur kepada Tuhannya atas nikmat Islam, maka sesungguhnya Allah akan memberinya sebaik-baik balasan.",
+   "backSentences": [
+    "And Muhammad is only a Messenger of the kind of the messengers before him, conveying the message of his Lord.",
+    "If he dies by the ending of his term or is killed as the enemies spread, will you turn back from your religion and abandon what your Prophet brought you?",
+    "And whoever of you turns back from his religion will not harm Allah at all; he only harms himself with a great harm.",
+    "As for whoever stays firm upon faith and thanks his Lord for the blessing of Islam, Allah will give him the best of rewards."
+   ],
+   "backTranslation": "And Muhammad is only a Messenger of the kind of the messengers before him, conveying the message of his Lord. If he dies by the ending of his term or is killed as the enemies spread, will you turn back from your religion and abandon what your Prophet brought you? And whoever of you turns back from his religion will not harm Allah at all; he only harms himself with a great harm. As for whoever stays firm upon faith and thanks his Lord for the blessing of Islam, Allah will give him the best of rewards.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:145",
+   "ar": "لن يموت أحد إلا بإذن الله وقدره وحتى يستوفي المدة التي قدرها الله له كتابًا مؤجَّلا. ومن يطلب بعمله عَرَض الدنيا، نعطه ما قسمناه له من رزق، ولا حظَّ له في الآخرة، ومن يطلب بعمله الجزاء من الله في الآخرة نمنحه ما طلبه، ونؤته جزاءه وافرًا مع ما لَه في الدنيا من رزق مقسوم، فهذا قد شَكَرَنا بطاعته وجهاده، وسنجزي الشاكرين خيرًا.",
+   "sentences": [
+    "Tiada seorang pun akan mati melainkan dengan izin Allah dan takdir-Nya dan sehingga dia menyempurnakan tempoh yang telah Allah tentukan baginya, suatu ketetapan yang bertempoh.",
+    "Dan sesiapa yang mengejar dengan amalnya kesenangan dunia, Kami berikan kepadanya apa yang telah Kami bahagikan baginya daripada rezeki, dan dia tidak mendapat bahagian di akhirat; dan sesiapa yang mengharapkan dengan amalnya balasan daripada Allah di akhirat, Kami kurniakan kepadanya apa yang dimintanya, dan Kami berikan kepadanya balasannya dengan sempurna bersama apa yang menjadi bahagiannya di dunia daripada rezeki yang telah dibahagikan, maka orang ini telah bersyukur kepada Kami dengan ketaatan dan jihadnya, dan Kami akan membalas orang-orang yang bersyukur dengan kebaikan."
+   ],
+   "text": "Tiada seorang pun akan mati melainkan dengan izin Allah dan takdir-Nya dan sehingga dia menyempurnakan tempoh yang telah Allah tentukan baginya, suatu ketetapan yang bertempoh. Dan sesiapa yang mengejar dengan amalnya kesenangan dunia, Kami berikan kepadanya apa yang telah Kami bahagikan baginya daripada rezeki, dan dia tidak mendapat bahagian di akhirat; dan sesiapa yang mengharapkan dengan amalnya balasan daripada Allah di akhirat, Kami kurniakan kepadanya apa yang dimintanya, dan Kami berikan kepadanya balasannya dengan sempurna bersama apa yang menjadi bahagiannya di dunia daripada rezeki yang telah dibahagikan, maka orang ini telah bersyukur kepada Kami dengan ketaatan dan jihadnya, dan Kami akan membalas orang-orang yang bersyukur dengan kebaikan.",
+   "backSentences": [
+    "No one will die except by Allah's permission and decree, and until he completes the term that Allah has decreed for him, a written, appointed term.",
+    "And whoever seeks by his deeds the goods of this world, We give him what We have apportioned for him of provision, and he has no share in the Hereafter; and whoever seeks by his deeds the reward from Allah in the Hereafter, We grant him what he sought, and give him his reward in full along with what he has in this world of apportioned provision, so this one has thanked Us by his obedience and striving, and We shall reward the thankful with good."
+   ],
+   "backTranslation": "No one will die except by Allah's permission and decree, and until he completes the term that Allah has decreed for him, a written, appointed term. And whoever seeks by his deeds the goods of this world, We give him what We have apportioned for him of provision, and he has no share in the Hereafter; and whoever seeks by his deeds the reward from Allah in the Hereafter, We grant him what he sought, and give him his reward in full along with what he has in this world of apportioned provision, so this one has thanked Us by his obedience and striving, and We shall reward the thankful with good.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:146",
+   "ar": "كثير من الأنبياء السابقين قاتل معهم جموع كثيرة من أصحابهم، فما ضعفوا لِمَا نزل بهم من جروح أو قتل؛ لأن ذلك في سبيل ربهم، وما عَجَزوا، ولا خضعوا لعدوهم، إنما صبروا على ما أصابهم. والله يحب الصابرين.",
+   "sentences": [
+    "Ramai daripada nabi-nabi terdahulu, berperang bersama mereka kumpulan yang ramai daripada sahabat mereka, lalu mereka tidak lemah kerana luka atau pembunuhan yang menimpa mereka;",
+    "kerana itu di jalan Tuhan mereka, dan mereka tidak lemah semangat, dan tidak tunduk kepada musuh mereka, bahkan mereka bersabar atas apa yang menimpa mereka.",
+    "Dan Allah mencintai orang-orang yang sabar."
+   ],
+   "text": "Ramai daripada nabi-nabi terdahulu, berperang bersama mereka kumpulan yang ramai daripada sahabat mereka, lalu mereka tidak lemah kerana luka atau pembunuhan yang menimpa mereka; kerana itu di jalan Tuhan mereka, dan mereka tidak lemah semangat, dan tidak tunduk kepada musuh mereka, bahkan mereka bersabar atas apa yang menimpa mereka. Dan Allah mencintai orang-orang yang sabar.",
+   "backSentences": [
+    "Many of the earlier prophets had large groups of their companions fight with them, and they did not weaken at the wounds or killing that befell them;",
+    "because that was in the way of their Lord, and they did not lose heart, nor submit to their enemy; they were only patient over what befell them.",
+    "And Allah loves the patient."
+   ],
+   "backTranslation": "Many of the earlier prophets had large groups of their companions fight with them, and they did not weaken at the wounds or killing that befell them; because that was in the way of their Lord, and they did not lose heart, nor submit to their enemy; they were only patient over what befell them. And Allah loves the patient.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:147",
+   "ar": "وما كان قول هؤلاء الصابرين إلا أن قالوا: ربنا اغفر لنا ذنوبنا، وما وقع منا مِن تجاوزٍ في أمر ديننا، وثبِّت أقدامنا حتى لا نفرَّ من قتال عدونا، وانصرنا على مَن جحد وحدانيتك ونبوة أنبيائك.",
+   "sentences": [
+    "Dan kata-kata orang-orang yang sabar ini tidak lain (illa an qalu rabbana ghfir lana dhunubana), dan apa yang berlaku daripada kami berupa pelampauan batas dalam urusan agama kami, dan teguhkanlah tapak kaki kami supaya kami tidak lari daripada memerangi musuh kami, dan tolonglah kami terhadap orang yang mengingkari keesaan-Mu dan kenabian nabi-nabi-Mu."
+   ],
+   "text": "Dan kata-kata orang-orang yang sabar ini tidak lain (illa an qalu rabbana ghfir lana dhunubana), dan apa yang berlaku daripada kami berupa pelampauan batas dalam urusan agama kami, dan teguhkanlah tapak kaki kami supaya kami tidak lari daripada memerangi musuh kami, dan tolonglah kami terhadap orang yang mengingkari keesaan-Mu dan kenabian nabi-nabi-Mu.",
+   "backSentences": [
+    "And the words of these patient ones were nothing but (illa an qalu rabbana ghfir lana dhunubana), and what has occurred from us of transgression in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and help us against whoever denied Your oneness and the prophethood of Your prophets."
+   ],
+   "backTranslation": "And the words of these patient ones were nothing but (illa an qalu rabbana ghfir lana dhunubana), and what has occurred from us of transgression in the matter of our religion, and make our feet firm so that we do not flee from fighting our enemy, and help us against whoever denied Your oneness and the prophethood of Your prophets.",
+   "glossaryTerms": [],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 64), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "3:147",
+     "ar": "إلا أن قالوا: ربنا اغفر لنا ذنوبنا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:148",
+   "ar": "فأعطى الله أولئك الصابرين جزاءهم في الدنيا بالنصر على أعدائهم، وبالتمكين لهم في الأرض، وبالجزاء الحسن العظيم في الآخرة، وهو جنات النعيم. والله يحب كلَّ مَن أحسن عبادته لربه ومعاملته لخلقه.",
+   "sentences": [
+    "Maka Allah memberikan kepada orang-orang yang sabar itu balasan mereka di dunia dengan kemenangan atas musuh-musuh mereka dan dengan kekuasaan bagi mereka di bumi, dan dengan balasan yang baik lagi besar di akhirat, iaitu syurga-syurga yang penuh nikmat.",
+    "Dan Allah mencintai setiap orang yang memperbaiki ibadahnya kepada Tuhannya dan muamalahnya dengan makhluk-Nya."
+   ],
+   "text": "Maka Allah memberikan kepada orang-orang yang sabar itu balasan mereka di dunia dengan kemenangan atas musuh-musuh mereka dan dengan kekuasaan bagi mereka di bumi, dan dengan balasan yang baik lagi besar di akhirat, iaitu syurga-syurga yang penuh nikmat. Dan Allah mencintai setiap orang yang memperbaiki ibadahnya kepada Tuhannya dan muamalahnya dengan makhluk-Nya.",
+   "backSentences": [
+    "So Allah gave those patient ones their reward in this world by victory over their enemies and by establishment for them in the earth, and by the good, great reward in the Hereafter, which is the gardens of bliss.",
+    "And Allah loves everyone who does well in his worship of his Lord and in his dealings with His creation."
+   ],
+   "backTranslation": "So Allah gave those patient ones their reward in this world by victory over their enemies and by establishment for them in the earth, and by the good, great reward in the Hereafter, which is the gardens of bliss. And Allah loves everyone who does well in his worship of his Lord and in his dealings with His creation.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:149",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن تطيعوا الذين جحدوا ألوهيتي، ولم يؤمنوا برسلي من اليهود والنصارى والمنافقين والمشركين فيما يأمرونكم به وينهونكم عنه، يضلوكم عن طريق الحق، وترتدُّوا عن دينكم، فتعودوا بالخسران المبين والهلاك المحقق.",
+   "sentences": [
+    "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, jika kamu mentaati orang-orang yang mengingkari ketuhanan-Ku dan tidak beriman kepada rasul-rasul-Ku daripada kalangan Yahudi, Nasrani, munafik dan musyrik dalam apa yang mereka perintahkan dan larang kepada kamu, mereka akan menyesatkan kamu daripada jalan kebenaran, dan kamu akan murtad daripada agama kamu, lalu kamu kembali dengan kerugian yang nyata dan kebinasaan yang pasti."
+   ],
+   "text": "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, jika kamu mentaati orang-orang yang mengingkari ketuhanan-Ku dan tidak beriman kepada rasul-rasul-Ku daripada kalangan Yahudi, Nasrani, munafik dan musyrik dalam apa yang mereka perintahkan dan larang kepada kamu, mereka akan menyesatkan kamu daripada jalan kebenaran, dan kamu akan murtad daripada agama kamu, lalu kamu kembali dengan kerugian yang nyata dan kebinasaan yang pasti.",
+   "backSentences": [
+    "O you who have affirmed Allah and His Messenger and acted by His law, if you obey those who denied My divinity and did not believe in My messengers, of the Jews, Christians, hypocrites and polytheists, in what they command and forbid you, they will lead you astray from the way of truth, and you will turn back from your religion, and so return with manifest loss and certain ruin."
+   ],
+   "backTranslation": "O you who have affirmed Allah and His Messenger and acted by His law, if you obey those who denied My divinity and did not believe in My messengers, of the Jews, Christians, hypocrites and polytheists, in what they command and forbid you, they will lead you astray from the way of truth, and you will turn back from your religion, and so return with manifest loss and certain ruin.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:150",
+   "ar": "إنهم لن ينصروكم، بل الله ناصركم، وهو خير ناصر، فلا يحتاج معه إلى نصرة أحد.",
+   "sentences": [
+    "Mereka tidak akan menolong kamu, bahkan Allah penolong kamu, dan Dia sebaik-baik penolong, maka tidak diperlukan bersama-Nya pertolongan sesiapa pun."
+   ],
+   "text": "Mereka tidak akan menolong kamu, bahkan Allah penolong kamu, dan Dia sebaik-baik penolong, maka tidak diperlukan bersama-Nya pertolongan sesiapa pun.",
+   "backSentences": [
+    "They will not help you; rather Allah is your helper, and He is the best of helpers, so no one else's help is needed with Him."
+   ],
+   "backTranslation": "They will not help you; rather Allah is your helper, and He is the best of helpers, so no one else's help is needed with Him.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:3:173",
    "ar": "وهم الذين قال لهم بعض المشركين: إن أبا سفيان ومن معه قد أجمعوا أمرهم على الرجوع إليكم لاستئصالكم، فاحذروهم واتقوا لقاءهم، فإنه لا طاقة لكم بهم، فزادهم ذلك التخويف يقينًا وتصديقًا بوعد الله لهم، ولم يَثْنِهم ذلك عن عزمهم، فساروا إلى حيث شاء الله، وقالوا: حسبنا الله أي: كافينا، ونِعْم الوكيل المفوَّض إليه تدبير عباده.",
    "sentences": [
