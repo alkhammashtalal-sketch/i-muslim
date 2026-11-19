@@ -9,14 +9,14 @@
 //   or { "pass": ["quran:78:1|de", …] }. Anything not "pass" is not published.
 // A passing row is published only if it still passes the checker (scripts/translate/check.mjs checkMuyassarRow: the
 // Arabic of data/processed byte for byte, the structural guard, the glossary, the human translation of a quoted ayah).
-// Written: { id, lang, text, sentences, label: "reviewed-mt", reviewed_at, reviewer: "independent model review" }.
+// Written: { id, lang, text, sentences, hadithHuman? (decision 155), label: "reviewed-mt", reviewed_at, reviewer: "independent model review" }.
 // It never deletes a file and never replaces one: a file already there is left as it is and reported. The one exception
 // (decisions-1.3 #32): `--replace <file>` names, one "quran:S:A|lang" per line (or a JSON list of them), the published
 // files that may be overwritten by their corrected row; each is overwritten only if its row passed the review and the
 // checker, and only if the file there is our own reviewed Muyassar for that id and language. Nothing else is replaced.
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkMuyassarRow, muyassarContext, MUYASSAR_DIR, MUYASSAR_LANGS } from './check.mjs'
+import { checkMuyassarRow, hadithHumanOf, muyassarContext, MUYASSAR_DIR, MUYASSAR_LANGS } from './check.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const PASS = new Set(['pass', 'passed', 'ok', 'ناجح', 'نجح'])
@@ -74,7 +74,9 @@ export async function publishMuyassar({ verdicts, dataDir = path.join(ROOT, MUYA
       const [, s, a] = id.split(':')
       const file = path.join(outDir, lang, `${s}_${a}.json`)
       const sentences = row.sentences.map((x) => x.trim())
-      const body = JSON.stringify({ id, lang, text: sentences.join(' '), sentences, label: 'reviewed-mt', reviewed_at: reviewedAt, reviewer: 'independent model review' }) + '\n'
+      // decision 155 (ب): HadeethEnc's human translation of a kept hadith travels with the file, shown beside the Arabic
+      const hadithHuman = hadithHumanOf(row).map(({ hadith, lang: hl, ar, text, source, url }) => ({ hadith, lang: hl, ar, text, source, url }))
+      const body = JSON.stringify({ id, lang, text: sentences.join(' '), sentences, ...(hadithHuman.length ? { hadithHuman } : {}), label: 'reviewed-mt', reviewed_at: reviewedAt, reviewer: 'independent model review' }) + '\n'
       if (fs.existsSync(file)) {
         if (!replace.has(`${id}|${lang}`)) {
           res.exists.push(path.relative(outDir, file))

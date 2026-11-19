@@ -335,6 +335,9 @@ export function withoutHumanQuotes(text, quotes) {
 //      "hadith", ar, source: "HadeethEnc", hadith, url }, the hadith in our data). That Arabic is the only Arabic a
 //      Latin-script row may carry (ﷺ aside); the script share and the glossary are read without it. A Muyassar that
 //      says «رواه البخاري / مسلم» with no hadithQuotes is an error.
+//      Decision 155 (ب): where HadeethEnc has a human translation of that hadith in the language, the row may give its
+//      matching span beside the Arabic (`hadithHuman`: { kind: "hadith-human", hadith, lang, ar, text, source, url }), verbatim
+//      from that hadith's text in data/processed/hadith.jsonl, with its page in the language; a missing one is a warning.
 /** Decision 147: the seven languages of the 1.2 era whose published Muyassar files translate the ayah's words (bn, en, es, fr, hi, id, tr).
  *  A named list, never a rule: method 2 reaches them only for the ayat BACKLOG_144 names (muyassar-scope.mjs), never for a new batch. */
 export const MUYASSAR_BACKLOG_LANGS = ['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']
@@ -367,6 +370,36 @@ function hadithIdsInData() {
   return hadithIdsCache
 }
 
+/** Decision 155 (ب): HadeethEnc's own human translation of a hadith in `lang` (data/processed/hadith.jsonl, the row's `hadeeth`),
+ *  or null. The file is read once, and only the rows of the hadith the Muyassar drafts keep in Arabic (plus those asked for)
+ *  are parsed. */
+const humanHadithCache = new Map()
+let humanHadithWanted = null
+export function humanHadithText(id, lang) {
+  const key = `${id}|${lang}`
+  if (humanHadithCache.has(key)) return humanHadithCache.get(key)
+  const f = P('data/processed/hadith.jsonl')
+  if (!fs.existsSync(f)) return null
+  if (!humanHadithWanted) {
+    humanHadithWanted = new Set()
+    const dir = P(MUYASSAR_DIR)
+    for (const n of fs.existsSync(dir) ? fs.readdirSync(dir) : [])
+      if (n.endsWith('.json')) for (const m of fs.readFileSync(path.join(dir, n), 'utf8').matchAll(/"hadith": "(\d+)"/g)) humanHadithWanted.add(m[1])
+  }
+  humanHadithWanted.add(String(id))
+  for (const l of fs.readFileSync(f, 'utf8').split('\n')) {
+    const m = /^\{"lang":"([a-z]+)","version":"[^"]*","id":"(\d+)"/.exec(l)
+    if (!m || !humanHadithWanted.has(m[2])) continue
+    humanHadithCache.set(`${m[2]}|${m[1]}`, JSON.parse(l).hadeeth ?? null)
+  }
+  for (const w of humanHadithWanted) for (const lg of ['ms', 'de', 'pt', 'ur', 'ha', 'so', 'yo', 'am', 'bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']) if (!humanHadithCache.has(`${w}|${lg}`)) humanHadithCache.set(`${w}|${lg}`, null)
+  return humanHadithCache.get(key) ?? null
+}
+/** HadeethEnc's page of a hadith in the reader's language (decision 155: the human translation's own page). */
+export const hadeethencLangUrl = (lang, id) => `https://hadeethenc.com/${lang}/browse/hadith/${id}`
+/** `hadithHuman` of a row: the entries that are well formed objects. */
+export const hadithHumanOf = (row) => (Array.isArray(row?.hadithHuman) ? row.hadithHuman.filter((h) => h && typeof h.text === 'string' && h.text) : [])
+
 /** The glossary's Muyassar terms as termOccurrences reads them. */
 export const muyassarEntries = (gl) =>
   Object.entries(gl.muyassar?.terms ?? {})
@@ -379,6 +412,13 @@ export function muyassarTerms(ar, text, entries) {
 }
 /** `glossaryTerms` of a row: the terms found in the Arabic and rendered in the translation, sorted. */
 export const muyassarGlossaryTerms = (ar, text, entries) => [...new Set(muyassarTerms(ar, text, entries).flatMap((o) => o.rendered))].sort()
+
+let quranScanCache = null
+/** Decision 156: the Quran's 6-word runs, loaded once (muyassar-quran-scan.mjs). */
+async function loadQuranScan() {
+  quranScanCache ??= (await import('./muyassar-quran-scan.mjs')).loadQuran()
+  return quranScanCache
+}
 
 let normalizeArabicFn = null
 async function normalizer() {
@@ -417,15 +457,52 @@ export function partOfMarked(raw, span) {
   return false
 }
 
-/** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
- *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
+/** Decision 163: each `humanQuotes` entry names the Arabic it says, in `ar`: whole words of the ayah it quotes, side by side in it, the whole ayah for a quote
+ *  of the whole ayah as the app shows it. The scan (muyassar-quran-scan.mjs) then reads a run of the Muyassar as quoted only when `ar` covers it, not
+ *  because the ayah has it. What `ar` says of the human words is the reviewer's to read: no machine tells which Arabic a German span translates.
+ *  `edge` (a span's, optional) is the one word beside `ar` in the ayah that serves the Muyassar's own clause («شيء» of 15:86, «أولئك» of 57:19, triage §1.4):
+ *  it is left outside the span, declared, and the reviewer reads it. The Hausa file (another branch, the Gummi quotes) is given its `ar` when that branch is
+ *  merged here: AR_PENDING_LANGS. Returns the errors. */
+export const AR_PENDING_LANGS = ['ha']
+export function humanQuoteArErrors(q, lang, shown, ayah) {
+  const out = []
+  const ref = `${q.sura}:${q.aya}`
+  const has = typeof q.ar === 'string' && q.ar.trim()
+  if (!has) return AR_PENDING_LANGS.includes(lang) ? out : [`the human quote of ${ref} has no \`ar\`: the Arabic words of the run it says, whole words of the ayah (decision 163)`]
+  if (q.edge !== undefined && (typeof q.edge !== 'string' || arWords(q.edge).length !== 1 || q.span !== true)) out.push(`the human quote of ${ref}: \`edge\` is one Arabic word, and only a span (span: true) declares one`)
+  if (!ayah) return out
+  const f = (t) => arWords(t).map(foldWord)
+  const aw = f(ayah)
+  const w = f(q.ar)
+  const at = (() => {
+    for (let i = 0; i + w.length <= aw.length; i++) if (w.every((x, k) => aw[i + k] === x)) return i
+    return -1
+  })()
+  if (at < 0) out.push(`the human quote of ${ref}: \`ar\` «${q.ar.slice(0, 40)}» is not whole consecutive words of the ayah (decision 163)`)
+  else {
+    if (q.span !== true && shown === q.text && w.length !== aw.length) out.push(`the human quote of ${ref} is the whole ayah as the app shows it: its \`ar\` is the whole ayah (decision 163)`)
+    if (q.edge && arWords(q.edge).length === 1) {
+      const e = f(q.edge)[0]
+      if (aw[at - 1] !== e && aw[at + w.length] !== e) out.push(`the human quote of ${ref}: \`edge\` «${q.edge}» is not the word beside \`ar\` in the ayah`)
+    }
+  }
+  return out
+}
+
+/** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry; or, decision 156, a verbatim
+ *  span of it that the entry marks `span: true`: the matching span of another sura's ayah that the Muyassar repeats; an unmarked excerpt is not exempt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
  *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
  *  footnote marks off (shownMeaning); for a translation with no mark that is the data's text itself. */
+/** Review 32: a span marked `span: true` is exempt only when it has at least this many words. The exempt text is cut from the
+ *  whole sentence wherever it stands, so a one-word span («!», «esses!») would carry our own exclamation marks and length
+ *  away with it. The spans of decision 156 are the human rendering of a run of six Arabic words or more (five words at the least). */
+export const SPAN_MIN_WORDS = 3
+const spanWords = (t) => String(t ?? '').trim().split(/\s+/).filter(Boolean).length
 export function exemptQuoteSpans(row, lang, ctx) {
   const meaning = ctx.meaning ?? humanMeaning
   const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
   return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
-    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && shownMeaning(meaning(lang, q)) === q.text && text.includes(q.text) && text.includes(q.ref),
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && (q.span === true ? spanWords(q.text) >= SPAN_MIN_WORDS && shownMeaning(meaning(lang, q)).includes(q.text) : shownMeaning(meaning(lang, q)) === q.text) && text.includes(q.text) && text.includes(q.ref),
   )
 }
 
@@ -679,6 +756,27 @@ export async function checkMuyassarRow(row, lang, ctx) {
     if (q.url !== hadeethencUrl(q.hadith) || !text.includes(q.url) || !text.includes(`HadeethEnc ${q.hadith}`)) err(`the kept hadith carries no reference «HadeethEnc ${q.hadith}» and ${hadeethencUrl(q.hadith)}`)
     if (hadithIdsInData().size && !hadithIdsInData().has(String(q.hadith))) err(`HadeethEnc ${q.hadith} is not in data/processed/hadith.jsonl`)
   }
+  // decision 155 (ب): HadeethEnc's human translation of a kept hadith, in the reader's language, shown beside the Arabic
+  // wording: its span verbatim, with its reference. It is never in the sentences (the Muyassar's own words stay ours).
+  const hh = hadithHumanOf(row)
+  if (row.hadithHuman !== undefined && (!Array.isArray(row.hadithHuman) || hh.length !== row.hadithHuman.length)) err('hadithHuman: [{ kind: "hadith-human", hadith, lang, ar, text, source: "HadeethEnc", url }]')
+  const humanOf = ctx.humanHadith ?? humanHadithText
+  for (const h of hh) {
+    const label = `hadithHuman ${h.hadith ?? ''}`
+    if (h.kind !== 'hadith-human' || h.source !== 'HadeethEnc' || !/^\d+$/.test(String(h.hadith ?? '')) || typeof h.ar !== 'string' || typeof h.lang !== 'string') {
+      err('a hadithHuman entry is { kind: "hadith-human", hadith, lang, ar, text, source: "HadeethEnc", url }')
+      continue
+    }
+    if (h.lang !== lang) err(`${label}: the language is ${h.lang}, the row's is ${lang}`)
+    if (!hq6.some((q) => q.ar === h.ar && String(q.hadith) === String(h.hadith))) err(`${label}: «${h.ar.slice(0, 30)}» is not a kept hadith of this row (hadithQuotes) with that hadith number`)
+    if (h.url !== hadeethencLangUrl(h.lang, h.hadith)) err(`${label}: the reference is ${hadeethencLangUrl(h.lang, h.hadith)}`)
+    if (text.includes(h.text)) err(`${label}: the human translation is shown beside the Arabic, not inside the sentences`)
+    if (h.text.trim().split(/\s+/).length < 2) err(`${label}: a span of at least two words`)
+    const src = humanOf(h.hadith, h.lang)
+    if (!src) err(`${label}: HadeethEnc has no human translation of this hadith in ${h.lang} in data/processed/hadith.jsonl`)
+    else if (!src.includes(h.text)) err(`${label}: «${h.text.slice(0, 40)}» is not in HadeethEnc ${h.hadith}'s ${h.lang} text, verbatim`)
+  }
+  for (const q of hq6) if (!hh.some((h) => h.ar === q.ar && String(h.hadith) === String(q.hadith)) && humanOf(q.hadith, lang)) warnings.push(`${where}: HadeethEnc ${q.hadith} has a human translation in ${lang}: give its matching span in hadithHuman (decision 155)`)
   if (/رواه (البخاري|مسلم)|متفق عليه/.test(row.ar ?? '') && !hq6.length) err('the Muyassar quotes a hadith: it stays in Arabic with its reference (hadithQuotes), never translated')
   // decision 154: the Prophet's wording with no «رواه»: a run of four or more words of a HadeethEnc hadith (not an ayah's) that the
   // text gives translated is an error in a new or changed row, and a warning (a list, scripts/translate/muyassar-hadith-scan.mjs)
@@ -691,6 +789,18 @@ export async function checkMuyassarRow(row, lang, ctx) {
     for (const u of unused) err(`hadithExceptions «${u}» excuses no run of a hadith's wording (or names no reason)`)
     for (const r of runs) {
       const msg = `a hadith's wording «${r.words.join(' ')}» (HadeethEnc ${r.ids.join(', ')}) is translated: it stays in Arabic with its reference (hadithQuotes), never translated (decision 154)`
+      if (pub === text) warnings.push(`${where}: ${msg} [published]`)
+      else err(msg)
+    }
+  }
+  // decision 156: six or more words of the Muyassar's Arabic that are an ayah's wording in another sura, with no quote marker, are
+  // still the ayah's wording: quoted, never translated. An error in a new or changed row, a warning in a published one as it is.
+  const qscan = ctx.quranScan ? await ctx.quranScan() : null
+  if (qscan) {
+    const { rowRuns } = await import('./muyassar-quran-scan.mjs')
+    const pub = ctx.publishedText?.(row.id)
+    for (const r of rowRuns({ id: row.id, ar: row.ar, text, partialQuotes: row.partialQuotes, humanQuotes: row.humanQuotes }, qscan)) {
+      const msg = `«${r.words.join(' ')}» (${r.words.length} words) is also ayah wording of ${r.refs.join(', ')}: with no quote marker it is still the ayah's wording, quoted, never translated (decision 156)`
       if (pub === text) warnings.push(`${where}: ${msg} [published]`)
       else err(msg)
     }
@@ -791,6 +901,7 @@ export async function checkMuyassarRow(row, lang, ctx) {
       if (FOOTNOTE_MARK.test(q.text)) err(`the human translation of ${q.ref} keeps a footnote mark «[n]»: it is quoted as the app shows it, the mark off (decision 74)`)
       else if (FOOTNOTE_MARK.test(raw) && q.text !== shown && !partOfMarked(raw, q.text)) err(`«${q.text.slice(0, 40)}» is not the whole of ${q.sourceKey} ${q.sura}:${q.aya} as the app shows it, its footnote marks off (decisions 48 and 74)`)
       else if (!shown.includes(q.text)) err(`«${q.text.slice(0, 40)}» is not in ${q.sourceKey} ${q.sura}:${q.aya} in our data`)
+      for (const e of humanQuoteArErrors(q, lang, shown, ayahTextOf(ctx, `${q.sura}:${q.aya}`))) err(e)
     }
   }
   // 4. the rest
@@ -829,7 +940,7 @@ export async function muyassarContext(lang) {
     const f = m && P(`web/public/explain/${lang}/${m[1]}_${m[2]}.json`)
     return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).text : null
   }
-  return { gl: glossaryOf(lang), publishedText: published, hadithScan: loadHadithScan, source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
+  return { gl: glossaryOf(lang), publishedText: published, hadithScan: loadHadithScan, quranScan: loadQuranScan, source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
 }
 
 /** Check data/method2/muyassar/<lang>.json for each language that has one. */
