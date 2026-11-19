@@ -809,7 +809,7 @@ export function leastFor(line: string, roles: { body: string[]; source: string[]
 export async function drawn(deck: Deck, shape: Shape, style: Style, opt?: CardOpts, chrome?: Partial<ReturnType<typeof optsOf>>) {
   const pages = draw.layoutFor(deck, shape, deck.sections, style, opt)
   const cs = (await draw.drawCards({ ...optsOf(deck, shape, style, pages, opt), ...chrome }, 1)) as unknown as FakeCanvas[]
-  return { pages, cards: cs.map((c, i) => ({ page: pages[i], star: c.dataset.star, emblem: c.dataset.emblem, wells: c.dataset.wells, canvas: c, recs: c.recs.filter((r) => r.text.trim() && (L.parseColor(r.fill)[3] * r.alpha >= 0.3)) })) }
+  return { pages, cards: cs.map((c, i) => ({ page: pages[i], star: c.dataset.star, emblem: c.dataset.emblem, wells: c.dataset.wells, inkLines: c.dataset.inkLines, canvas: c, recs: c.recs.filter((r) => r.text.trim() && (L.parseColor(r.fill)[3] * r.alpha >= 0.3)) })) }
 }
 
 /** The grounds a text of the three first designs may lie on (draw.ts: the lapis; the paper and its grain; a tone with
@@ -884,8 +884,11 @@ export async function faultsOf(kind: Kind, lang: L5, style: Style, shape: Shape,
   const H = model.SIZES[shape].h
   const band = L.SAFE[shape]
   const ayahs = deck.sections.flatMap((s) => s.blocks.filter((b) => b.kind === 'ayah').map((b) => squash(b.text)))
-  cards.forEach(({ page, recs, star, emblem }, k) => {
+  cards.forEach(({ page, recs, star, emblem, inkLines }, k) => {
     const tone = page.kind === 'body' ? (page.section.tone ?? deck.tone) : deck.tone
+    // a large saying's lines (draw.ts heroPlan, the rounds of add-ons 0072-add184 to 0072-add204): set apart by their own
+    // ink, LINE_GAP of it at the least, measured on the card (inkSpacing), not by their face's least line height
+    const byInk = new Set((JSON.parse(inkLines ?? '[]') as [string, string][]).map(([a, b]) => `${a}\n${b}`))
     recs.forEach((r, j) => {
       lines++
       const at = `${kind} ${lang} ${style} ${shape} ${opt.size}/${opt.urdu} card ${k + 1} (${page.kind}) «${r.text.slice(0, 24)}»`
@@ -913,7 +916,7 @@ export async function faultsOf(kind: Kind, lang: L5, style: Style, shape: Shape,
       // two lines of one face, one under the other: never nearer than the face's least line height
       const next = recs[j + 1]
       const lh = leastLh(r.font)
-      if (next && lh && next.font === r.font && next.align === r.align && Math.abs(next.x - r.x) < 1 && next.y > r.y && next.y - r.y < r.px * 4) {
+      if (next && lh && !byInk.has(`${r.text}\n${next.text}`) && next.font === r.font && next.align === r.align && Math.abs(next.x - r.x) < 1 && next.y > r.y && next.y - r.y < r.px * 4) {
         if (next.y - r.y < lh * r.px - 0.6) bad.push(`${at}: lines ${(next.y - r.y).toFixed(1)} px apart < ${lh} × ${r.px}`)
       }
       // the Quran in the Complex's Hafs face, in every design
