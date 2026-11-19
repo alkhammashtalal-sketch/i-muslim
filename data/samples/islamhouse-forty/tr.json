@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/processed/forty-meanings/tr.json with where each stands in the staged text (outside git), for worker/test/forty-meanings-1.3.test.ts. IslamHouse item 69068, https://islamhouse.com/tr/books/69068/.",
+ "lang": "tr",
+ "staged": "data/raw/staging-1.3/islamhouse-forty/tr/tr-40-hadis-imam-nevevi.pdf.kit.txt",
+ "rows": [
+  {
+   "id": "66511",
+   "text": "Emirü'l-Mü'minin Ebû Hafs Ömer b. El-Hattâb (Radıyallahu Anhu) Demiştir ki, kendim işittim, Resûlullâh (Sallallahu Aleyhi ve Sellem) şöyle buyuruyordu: \"Ameller (in kıymeti) niyetlere bağlıdır. Herkesin niyet ettiği ne ise eline geçecek olan odur. Hicreti Allah'a ve Resülü'ne müteveccih olanın hicreti Allah'a ve Resûlullah'adır. Hicreti, eline geçireceği bir dünyaya veya nikah edeceği bir kadına müteveccih ise hicreti de gaye-i hicreti ne ise (dünya veya kadın) ona müntehidir\". 54 Actions are judged by intentions: On the authority of Omar bin Al-Khattab (Radeyallāhu ′Anhu), who said: I heared the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) say: \"Actions are but by intentions and every man shall have 52 http://www.jasimabed.com/books/?b=3&m=1",
+   "line": 949,
+   "arLine": 945
+  },
+  {
+   "id": "66512",
+   "text": "Ebû-Abdü'r-Rahmân Abdullah bin Ömer bin El-Hattâb (Radıyallahu Anhuma)'dan: Demiştir ki, kendim işittim, Resûlullâh (Sallallahu Aleyhi ve Sellem) şöyle buyurdu: \"(Binâ-yı) İslâm beş şey üzerine kurulmuştur: Allah'dan başka hiç bir ilâh ve Ma'bûd-ı bi'l-hak olmadığına ve Muhammed'in O'nun kulu ve Resûlü olduğuna şehâdet, namazğ ikâme, zekâtı vermek, hacc-ı Beytu'llâh, savm-ı Ramazan.\" 62 The five pillars of Islam: On the authority of Ibn Omar, the son of Omar bin Al-Khattab, may Allah be pleased with both (Radeyallāhu ′Anhuma), who said : I heared the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) say : \"Islam has been built on five [pillars]: testifying that there is no god but Allah and that Muhammed is the messenger of Allah, performing the prayers, paying the zakat, making the pilgrimage to the House, and fasting in Ramadan.\" 63 60 http://www.jasimabed.com/books/?b=3&m=3",
+   "line": 1090,
+   "arLine": 1087
+  },
+  {
+   "id": "66514",
+   "text": "Ümmü'l-Mü'minin Ümm-i Abdu'llah Aişe-i Sıddika (Radıyallahu Anha)'dan: Demiştir ki, Resûlullâh (Sallallahu Aleyhi ve Sellem) Efendimiz Hazretleri şöyle buyurdu: \"Her kim bizim bu işimizin (yâni dinimizin) içine ondan olmayan bir şeyi yeniden sokarsa (o yaptığı iş) merdûddur, başına çalınır.\", Müslim'den gelen diğer bir rivyaette de şöyle denilmiştir: \"Her kim emrimize (ahkâm-ı dinimize) uygun olmayan bir amel işlerse o ameli merdûddur, başına çalınır.\" 70 Ibadah & Bida'ah (Innovation): On the authority of the mother of the faithful, Aishah (Radeyallāhu ′Anhā), who said: The messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"He who innovates something in this matter of ours (i.e., Islam) that is not of it will have it rejected (by Allah).\" 71, and in one version by Muslim it reads: \"He who does an act which our matter is not [in agreement] with will have it rejected (by Allah).\" 72 68 http://www.jasimabed.com/books/?b=3&m=5",
+   "line": 1178,
+   "arLine": 1174
+  },
+  {
+   "id": "66515",
+   "text": "Ebu Abdi'llâh Nu'mân bin Beşir (Radıyallahu Anhuma)'dan: Demiştir ki, Resûlullâh (Sallallahu Aleyhi ve Sellem) Hazretlerinden kendim işittim; şöyle buyuruyordu: \"Halâl belli, haram da bellidir. İkisi arasında da (halâl mi, haram mı belli olmayan birtakım) şüpheli şeyler vardır ki, çok kimseler onları bilmezler. Şüpheli şeylerden her kim sakınırsa, dinini ve ırzını kurtarmış olur. Her kim şüpheli şeylerin içine dalarsa harâmın da içine dalmış olur. (Böylesi) tıpkı (içine girmek yasak edilen) koru etrâfında davar otlatan çoban gibidir ki, sürüsünü o koruya (düşünüp) otlatmak tehlikesi karşısında bulunur. Haberiniz olsun, her padişahın bir korusu olur. Biliniz ki, Allah'ın korusu da harâm ettiği şeylerdir. Ağah olunuz, cesedin içinde bir et parçası vardır ki, iyi olur 73 http://www.jasimabed.com/books/?b=3&m=6",
+   "line": 1212,
+   "arLine": 1205
+  },
+  {
+   "id": "66516",
+   "text": "Din hemen nasihattır: Ebu Rukayye Temin bin Evs ed-Dâri (Radıyallahu Anhu)'den: Demiştir ki, Nebiyy-i Ekrem (Sallallahu Aleyhi ve Sellem) Efendimiz şöyle buyurdu: \"Din hemen nasihattır.\". \"Yâ Resûla'llâh, kimin için nasihat?\" diye sorduk. \"Allah için, kitâbı için, Resûlü için, Eimme-i müslimin ve âmme-i müslimin için.\" buyurdular. 79 Nasihah: On the authority of Tamim Al-Dari (Radeyallāhu ′Anhu) that the prophet (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Religion is sincerity\". We said: \"To whom?\" He said: \"To Allah and His Book, and His messenger, and to the leaders of the Muslims and their common folk\". 80 77 http://www.jasimabed.com/books/?b=3&m=7",
+   "line": 1258,
+   "arLine": 1255
+  },
+  {
+   "id": "4211",
+   "text": "Abdullah bin Ömer (Radıyallahu Anhuma)'dan: Demiştir ki, Resûlullâh (Sallallahu Aleyhi ve Sellem) Efendimiz Hazretleri şöyle buyurdu: \"Allâh'tan başka Hak İlâh olmadığına ve Muhammed'in Resûlu'llâh olduğuna (zahirde) şehadet, namazı ikâme, zekâtı edâ edinceye kadar nâs ile muhârebe etmek bana emrolundu. Onlar bunları yapınca [Müslümanlık hakkın muktezâsı (olan hudûd) müstesnâ olmak üzere] canların ve mallarını benim elimden kurtarırlar. (Batınlarından dolayı olan) hesaplarına gelince, o (hesâbı görmek) Allâh'a kalmıştır.\" 83 The concept of Jihad: Abdullah bin Omar (Radeyallāhu ′Anhumā) narrated that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"I have been ordered to fight against people until they testify that there is no god but Allah and that Muhammed is the messenger of Allah and until they perform the prayers and pay the zakat, and if they do so they will have gained protection from me for their lives and property, unless [they do 81 http://www.jasimabed.com/books/?b=3&m=8",
+   "line": 1285,
+   "arLine": 1280
+  },
+  {
+   "id": "66517",
+   "text": "Ebû Hureyre Abdu'r-Rahmân bin Sahr-ı Devsi (Radıyallahu Anhu)'den: Demiştir ki, kendim işittim, Resûlullâh (Sallallahu Aleyhi ve Sellem) Efendimiz şöyle buyurdu: \"Sizi her neden nehyedersem ondan ictinâb ediniz. Size her neyi emredersem kudretiniz yettiği kadar yapınız (da nasıl yapacağınızı sormayınız.) Zirâ sizden evvelki (ümmet)leri helâk eden, ancak onların çok çok sormaları ve peygamberlerine muhâlefet etmeleri olmuştur.\" 87 How are obligations to be fulfilled? On the authority of Abu Hurairah (Radeyallāhu ′Anhu), who said: I heared the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) say: \"What I have forbidden to you, avoid; what I have ordered you [to do], do as much of it as you can. It was only their excessive questioning and their disagreeing with their prophets that destroyed those who were before you.\" 88 85 http://www.jasimabed.com/books/?b=3&m=9",
+   "line": 1322,
+   "arLine": 1318
+  },
+  {
+   "id": "66518",
+   "text": "Allah Tayyib'tir, Tayyib Olanı Kabûl Eder: Ebû Hüreyre (Radıyallahu Anhu)'den: Demiştir ki, Resûlullâh (Sallallahu Aleyhi ve Sellem) şöyle buyurdu: \"Allahû Teâla pâkdır. Pâk olandan başkasını kabûl etmez. Allahu Teâla mürsel olan Peygamberlerine neyi emrettiyse mü'minlere de onu emretmiştir. (Peygamberler): \"Ey peygamberler, pâk ve halâl taâmlardan yiyiniz ve sâlih amel işleyiniz\" (Mü'minlere de) \"Ey iman edenler, rızk olarak size verdiğimiz pâk ve halâl şeylerden yiyiniz\" buyurdu. Ondan sonra Resûl-i Ekrem (Sallallahu Aleyhi ve Sellem) Hazretleri (sözü döndüre dolaştıra) buyurdu ki, insan (Allah yolunda uzun seferlere katlanır, saçları birbirine karışmış, yüzü gözü toza bulanmış, \"Yâ Râb! Yâ Rab!\" diyerek ellerini gök yüzüne açar. Halbuki, yediği haram, içdiği haram, 89 http://www.jasimabed.com/books/?b=3&m=10",
+   "line": 1353,
+   "arLine": 1346
+  },
+  {
+   "id": "66519",
+   "text": "üpheli Olanları Terk Etmek: Resulullah (Sallallahu Aleyhi ve Sellem)'in torunu ve sevgili yavrusu Ebû Muhammed Hasan bin Ali bin Ebi Talîb (Radıyallahu Anhuma)'dan: Demiştir ki, Resûlullah (Sallallahu Aleyhi ve Sellem) Hazretleri'nin: \"(Hill ve hürmeti, fâide ve zararı) seni şüpheye düşüren şey'i bırak da düşürmeyene bak.\" buyurduklarını kendilerinden işitip belledim. 97 Avoiding doubtful acts: On the authority of Al-Hasan bin Ali (Radeyallāhu ′Anhumā), the grandson of the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam), who said: I memorized from the messenger of Allah his saying: \"Leave that which makes you doubt for that which does not make you doubt.\" 98 95 http://www.jasimabed.com/books/?b=3&m=11",
+   "line": 1401,
+   "arLine": 1397
+  },
+  {
+   "id": "66520",
+   "text": "Resûlullâh (Sallallahu Aleyhi ve Sellem)'in hadimi Ebû Hamza Enes bin Malik (Radıyallahu Anhu)'den: Demiştir ki: Resûlullâh (Sallallahu Aleyhi ve Sellem) Efendimiz: \"Her biriniz kendi nefsi için neyi severse (yani arzu ederse Müslüman) kardeşi için de onu arzu etmedikçe mü'min olmuş olmaz.\" buyurdu. 105 The obligation of loving all Muslims: On the authority of Anas bin Malik (Radeyallāhu ′Anhu), the servant of the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam), that the prophet (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"None of you [truely] believes until he wishes for his brother what he wishes for himself.\" 106 103 http://www.jasimabed.com/books/?b=3&m=13",
+   "line": 1453,
+   "arLine": 1450
+  },
+  {
+   "id": "4714",
+   "text": "İbn-i Mes'ud (Radıyallahu Anhu)'den Demiştir ki: Resûlullâh (Sallallahu Aleyhi ve Sellem) şöyle buyurdu: \"(Şu) üç sebebden biri olmadıkça hiç bir Müslümanın kanı halâl olmaz: Biri, seyyib zâninin (yani başından nikâh geçmiş zaninin ki, recm olunur), diğeri kat-i nefs edenin (ki maktûle bedel kısas olunur), biri de dinin terk eden ve cemâatten ayrılanın (ki, katl olunur).\" 109 The value of human life: Abdullah bin Masud (Radeyallāhu ′Anhu) narrated that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"The blood of a Muslim may not be legally spilt other than in one of three [instances]: the married person who commits adultery; a life for a life; and one who forsakes his religion and abandons the community.\" 110 107 http://www.jasimabed.com/books/?b=3&m=14",
+   "line": 1479,
+   "arLine": 1475
+  },
+  {
+   "id": "66521",
+   "text": "Ebû Ya'lâ Şeddâd bin Evs (Radıyallahu Anhu)den: Demiştir ki, Resûl-i Ekrem (Sallallahu Aleyhi ve Sellem) efendimiz şöyle buyurdu: \"Allahû Teâla  ve Tekaddes Hazretleri her şeye güzel muâmele edilmesini (iyilikle davranılmasını) emretmiştir. Öyle ise (canlı bir mahlûku haklı olarak) öldüreceğiniz vakitte (maktûlü ta'zîb etmiyecek) güzel bir sûret-i katli ihtiyâr ediniz. Kezâlik bir hayvanı boğazladığınız vakitte (hayvana ezâ vermiyecek) güzel bir sûrette boğazlayınız. Her hanginiz böyle bir işe girişecek olursa, bıçağını (iyice) bilesin ve zebîhasını (yâni keseceği hayvanı) rahatlandırsın.\" 121 The concept of Ihsan: Abu Yaala Shaddad bin Aws (Radeyallāhu ′Anhu) said that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Verily Allah has prescribed proficiency in all things. Thus, if you kill, kill well; and if you slaughter, slaughter well. Let each one of you sharpen his blade and let him spare suffering to the animal he slaughters.\" 122 119 http://www.jasimabed.com/books/?b=3&m=17",
+   "line": 1559,
+   "arLine": 1555
+  },
+  {
+   "id": "4302",
+   "text": "Her Nerede Olursan Ol, Allah'a Karşı Takvâlı Ol! : Ebû Zer Cündüb bin Cünâdete'l-Gıfârî ile Ebû Abdi'r-Rahmân Muâz bin Cebel (Radıyallahu Anhuma)dan: Demişlerdir ki, Resûl-i Ekrem (Sallallahu Aleyhi ve Sellem) Efendimiz şöyle buyurdu: \"Her nerede olursan ol, Allah'tan ittikâ üzere bulun (yâni hakkını gözet ve gözetmemekten sakın). Seyyienin ardınca hemen haseneyi yetiştir ki, o seyyieyi mahvedesin. Halka da güzel huy ile muâmele et.\" 125 The concept of Taqwa: On the authority of Abu Dhar Jundub bin Junadah, and Muadh bin Jabal (Radeyallāhu ′Anhumā) that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Fear Allah wherever you are, and follow up a bad deed with a good one and it will wipe it out, and behave well towards people.\" 126 123 http://www.jasimabed.com/books/?b=3&m=18",
+   "line": 1589,
+   "arLine": 1585
+  },
+  {
+   "id": "66523",
+   "text": "Hayâ: Ebû Mes'ûd Ukbe bin Amr el-Ensâri el-Bedri (Radıyallahu Anhu)'den: Demiştir ki, Resûlullah (Sallallahu Aleyhi ve Sellem) Hazretleri şöyle buyurdu: \"(Utanmadıktan sonra dilediğini yap) sözü, ilk nübüvvet zamanlarından nâsın hatırında kalan sözlerdendir.\" 136 The concept of Al-Haya' (modesty): Uqbah bin Amre Al-Ansari (Radeyallāhu ′Anhu) narrated that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Among the words people obtained from the First Prophecy are: If you feel no shame, then do as you wish.\" 137 134 http://www.jasimabed.com/books/?b=3&m=20",
+   "line": 1706,
+   "arLine": 1702
+  },
+  {
+   "id": "66524",
+   "text": "Îmân ve İstikâmet: Ebû Amr (yahud ebû Amre) Süfyan bin Abdullâh Sakafi (Radıyallahu Anhu)'den: Demiştir ki: \"Yâ Resûla'llah! İslâm'a dâir bana bir söz söyle ki, Senden başka birinden daha sormaya muhtaç olmayayım.\" dedim. \"'Âmentü bi'llâh....' de ondan sonra da dosdoğru ol (yâni Allah'ın emrine imtisâl ve nehyinden içtinâbda sâbit ol).\" buyurdu. 140 The concept of Istiqamah: On authority of Sufian bin ′Abdullah (Radeyallāhu ′Anhu), may Allah be pleased with him said: I said: \"O Messenger of Allah, tell me something about Islam which I can ask of no one but you\". He said: \"Say: 'I believe in Allah', and thereafter be upright.\" 141 138 http://www.jasimabed.com/books/?b=3&m=21",
+   "line": 1731,
+   "arLine": 1727
+  },
+  {
+   "id": "66525",
+   "text": "Farzlar ile Yetinip Harâmlardan Kaçınanın Kurtuluşa Ereceği: Ebû Abdillah Câbir bin Abdillhah Ensari (Radıyallahu Anhuma)'dan: Demiştir ki, biri Resûlullah (Sallallahu Aleyhi ve Sellem) Hazretleri'nden şu suâli sordu: \"Ne buyurursunuz? Eğer ben (Beş vakit) farz namazları kılar, Ramazan'ı tutar, halâli helal ve harâmı haram kılar da bundan ziyâde hiç bir şey yapmasam Cenne'te girer miyim? Resûl-i Ekrem (Sallallahu Aleyhi ve Sellem), \"Evet\" buyurdular. 144 Deeds that lead to Paradise I: On the authority of Abu ′Abdullah Jabir bin ′Abdullah al-Ansaree (Radeyallāhu ′Anhumā) (may Allah be pleased with him) that: A man questioned the Messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) (peace and blessings of Allah be upon him) and said, “Do you think that 142 http://www.jasimabed.com/books/?b=3&m=22",
+   "line": 1759,
+   "arLine": 1755
+  },
+  {
+   "id": "66526",
+   "text": "Ebû Mâlik Hâris bin Âsım Eş'ari (Radıyallahu Anhu)'den: Demiştir ki, Resûlullah (Sallallahu Aleyhi ve Sellem) Hazretleri şöyle buyurdu: \"(Abdest veya sâir) temizlik, imânın yarısıdır. \"El-Hamdü li'llah\" (sözü) mizânı doldurur. \"Subhâna'llâh ve'l-hamdü li'llâh\" (sözleri) de gözlerle yerin arasını doldurur. Namaz nûrdur. Sadaka (imâna) bürhandır. Sabır (zulumât-ı gam ve gussayı gideren) zıyâdır. Kur'ân da (haline göre) ya lehine ya aleyhine hüccettir. Herkes sabah olunca işine gücüne gider. ve nefsini (ya Allah'a, ya mâsiva'llâh'a) satar da (neticede) ya âzâd, ya helâk eder.\" 148 How to free oneself: On the authority of Abu Malik Al-Harith bin ′Asim Al-Ashari (Radeyallāhu ′Anhu) said that the messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Purity is half of faith. alhamdu-lillah [Praise be to Allah] fills the scales, and subhana-Allah [How far is Allah from 146 http://www.jasimabed.com/books/?b=3&m=23",
+   "line": 1801,
+   "arLine": 1795
+  },
+  {
+   "id": "4558",
+   "text": "Ebû Zerr-i Gıfâri (Radıyallahu Anhu)'den: Ashâb-ı Resûlullah (Sallallahu Aleyhi ve Sellem)'den (ve fukarâ-yı Muhacirinden) bazı kimseler Nebiyy-i Ekrem (Sallallahu Aleyhi ve Sellem)'e dediler ki: Ya Resûla'llah, ehl-i servet olanlar (büyük büyük) ecirleri alıp gidiyorlar. Hem bizim gibi namaz kılıyor, bizim gibi oruç tutuyarlar, hem de artan mallarıyla sadaka veriyorlar. Hazret-i Resûl (Sallallahu Aleyhi ve Sellem) buyurdu ki: \"Allahû Teâla ve Tekaddes Hazretleri size tasadduk edecek şey vermemiş mi (ki, böyle söylüyorsunuz)? Her tesbihinize mukâbil sadaka (ecri) vardır. Her tekbirinize mukâbil sadaka (ecri) vardır. Her tahmidinize mukâbil sadaka (ecri) vardır. Her 154 http://www.jasimabed.com/books/?b=3&m=25",
+   "line": 1937,
+   "arLine": 1928
+  },
+  {
+   "id": "66527",
+   "text": "Ebû Hüreyre (Radıyallahu Anhu)'den: Demiştir ki, Resûlullâh (Sallallahu Aleyhi ve Sellem) Efendimiz şöyle buyurdu: \"insanın mefâsılından her biri için güneş doğar her günde (şükrâne-i afiyet olarak) bir sadaka lâzımdır. İki kimsenin arasını bulup ıslâh etmen sadakadır. Bir kimseye, hayvanına binerken yardım edip bindirmen yâhud yükünü hayvanına yüklemekte ona muavenette bulunman sadakadır. Kelime-i Tayyibe sadakadır. Namaza gitmek için attığın her adıma bedel bir sadaka (ecri) vardır. Ezâ verecek şeyi geçecek yoldan uzaklaştırman (bile) sadakadır.\" 160 Charitable acts II: On the authority of Abu Hurairah (Radeyallāhu ′Anhu), who said: The messenger of Allah (Ṣallā -llāhu ʿalayhī wa-sallam) said: \"Each person's every joint must perform a charity every day the sun comes up: 158 http://www.jasimabed.com/books/?b=3&m=26",
+   "line": 1989,
+   "arLine": 1984
+  },
+  {
+   "id": "66510",
+   "text": "llah Teala’nın Hükümleri: Ebû Sa'lebete'l-Huşeni Cürsûmi'bn-i Nâşir (Radıyallahu Anhu)'den: Demiştir ki, Resûlullah (Sallallahu Aleyhi ve Sellem) Hazretleri şöyle buyurdu: \"Allahû Teâla bir takım şeyleri farz kılmıştır. Onları zâyi' etmeyiniz. (Bâzı meâsi için) birtakım hadler (yâni cezâlar) göstermiştir. Onlara da tecâvüz etmeyiniz. Bir takım şeyleri harâm etmiştir. Onlara el uzatmayınız. Bir takım şeylerden de unutkanlık (eseri) olmayarak size (mahzâ) merhamet olsun için sükût etmiştir. Onları soruşturmayınız.\" 180 178 http://www.jasimabed.com/books/?b=3&m=30",
+   "line": 2253,
+   "arLine": 2248
+  }
+ ]
+}

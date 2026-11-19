@@ -17,7 +17,7 @@
 #   python3 -I scripts/ingest/islamhouse-forty-build.py [--dump <lang>]
 # Writes data/processed/forty-meanings/<lang>.json (outside git, CLAUDE.md §7: what the Forty's screen shows; the build reads it there), data/samples/islamhouse-forty/<lang>.json (up
 # to 20 rows with the staged file and line) and relay/w1/0072-review-queue/forty-1.3/report.json.
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
 
@@ -79,12 +79,61 @@ LANGS = {
     'fa': {'item': 665, 'file': 'fa_forty_Hadith_nawawi.docx', 'head': r'^(حدیث|حديث)\s*[\d۰-۹]+\s*[:.-]?\s*'},
     'ru': {'item': 2834298, 'file': 'ru-40-nawawee.doc', 'head': r'^\d{1,2}\s*-\s*'},
     'ta': {'item': 733334, 'file': 'ta_the_forty_hadith.doc', 'head': r'^(ஹதீஸ்|ஹதீஸ்)\s*[\d௦-௯]+\s*[:.-]?\s*'},
+    # decision 134: the Arabic layer of this PDF is garbage; Vision (tr-TR, ar-SA) reads the pages
+    'tr': {'item': 69068, 'file': 'tr-40-hadis-imam-nevevi.pdf', 'ext': '.ocr.txt', 'head': r'^\d{1,2}\s*[-.]\s*'},
     'th': {'item': 292014, 'file': 'th_40_hadis_annawawi.doc', 'head': r'^ความว่า\s*:\s*'},
 }
 NO_ARABIC = ['az', 'en', 'es', 'fr', 'it', 'ja', 'ml', 'pt', 'tl', 'yo', 'zh', 'ur']
 # a text layer that cannot be read as it is: hi (2830508, Devanagari glyphs broken; Vision has no Hindi), tr (69068's
 # PDF tr-40-hadis-imam-nevevi.pdf: its Arabic layer is garbage; its Word file has no Arabic) — OCR for tr is the next step
-BROKEN = {'hi': 2830508, 'tr': 69068}
+BROKEN = {'hi': 2830508}
+
+
+KIT = {}
+
+
+def fold1(c):
+    """One letter without its marks, in lower case (ğ g, ş s, ı i, â a): OCR's slips on Turkish marks are not a
+    mismatch; what is shown is the text layer's letter, not the fold."""
+    d = ''.join(x for x in unicodedata.normalize('NFKD', c) if not unicodedata.combining(x)).lower()
+    return (d or c)[0] if c != 'ı' else 'i'
+
+
+def kit_span(path, text):
+    """decision 134: an OCR'd translation, checked against the book's own text layer and taken from it. The layer's
+    letters (macOS PDFKit's, <file>.kit.txt) are the book's; OCR found where they are. The span of the layer from the
+    OCR's first letter to its last, where 97% of the OCR's letters are found there in order and the two lengths are
+    within 5% of each other; else None (left out)."""
+    if path not in KIT:
+        kit = open(path).read()
+        idx = [i for i, c in enumerate(kit) if not c.isspace()]
+        KIT[path] = (kit, idx, ''.join(fold1(kit[i]) for i in idx))
+    kit, idx, flat = KIT[path]
+    v = ''.join(fold1(c) for c in re.sub(r'\s+', '', text))
+    if len(v) < 20:
+        return None
+    pos = -1
+    for a in range(0, min(len(v) - 15, 60), 5):
+        pos = flat.find(v[a:a + 15])
+        if pos >= 0:
+            pos = max(0, pos - a)
+            break
+    if pos < 0:
+        return None
+    win = flat[pos:pos + int(len(v) * 1.15) + 20]
+    ms = [m for m in SequenceMatcher(None, v, win, autojunk=False).get_matching_blocks() if m.size]
+    got = sum(m.size for m in ms)
+    if not ms or got / len(v) < 0.97:
+        return None
+    a0, a1 = ms[0].b, ms[-1].b + ms[-1].size
+    if abs((a1 - a0) - len(v)) > 0.05 * len(v):
+        return None
+    out = [re.sub(r'[ \t]+', ' ', x).strip() for x in kit[idx[pos + a0]:idx[pos + a1 - 1] + 1].split('\n') if x.strip()]
+    # the section's title in capitals («AMELLER NİYETLERDİR;») is the book's heading, not the hadith
+    if out and re.fullmatch(r'[^a-zçğıöşüâîû]+[:;]', out[0]) and len(out) > 1:
+        out = out[1:]
+    # a PDF's line breaks inside a paragraph are layout: one paragraph
+    return re.sub(r'(\w)- (\w)', r'\1-\2', ' '.join(out))
 
 
 def blocks_of(lines):
@@ -108,7 +157,7 @@ def cover(a, b):
 
 
 def build(lang, cfg, forty, dump=False):
-    src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
+    src = os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
     lines = [l.rstrip() for l in open(src).read().split('\n')]
     blocks = blocks_of(lines)
     rows, misses = {}, Counter()
@@ -171,6 +220,12 @@ def build(lang, cfg, forty, dump=False):
             misses['another number at its start'] += 1
             continue
         text = '\n'.join(x for x in body if x)
+        if cfg.get('ext') == '.ocr.txt':
+            # the Turkish book: its sections read by Vision, its translation taken from its own text layer
+            text = kit_span(os.path.join(STAGE, lang, cfg['file'] + '.kit.txt'), text)
+            if not text:
+                misses['the OCR does not match the text layer'] += 1
+                continue
         ratio = len(text) / max(1, len(h['text']))
         if not 0.5 <= ratio <= 3.5:
             misses['not the translation (length: commentary or a part)'] += 1
@@ -211,7 +266,7 @@ if __name__ == '__main__':
         with open(os.path.join(ROOT, 'data/processed/forty-meanings', f'{lang}.json'), 'w') as fh:
             json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
         sample = {'_about': f'Up to 20 rows of data/processed/forty-meanings/{lang}.json with where each stands in the staged text (outside git), for worker/test/forty-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
-                  'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-forty/{lang}/{cfg["file"]}.txt',
+                  'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-forty/{lang}/{cfg["file"]}{".kit.txt" if cfg.get("ext") == ".ocr.txt" else ".txt"}',
                   'rows': [{'id': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items(), key=lambda x: x[1]['n'])[:20]]}
         os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-forty'), exist_ok=True)
         with open(os.path.join(ROOT, 'data/samples/islamhouse-forty', f'{lang}.json'), 'w') as fh:
