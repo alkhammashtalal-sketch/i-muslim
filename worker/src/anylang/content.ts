@@ -16,6 +16,7 @@ import cfg from '../config/anylang.json'
 import salaf from '../../../data/salaf-daily.json'
 import type { Env } from '../index'
 import { isWorldLang, worldLang } from '../../../shared/world-langs'
+import { worldEnglish } from '../../../shared/world-names'
 import { splitPassage } from '../../../web/src/trust/sacred'
 import { glossaryFor, translateReviewed } from './method2'
 import { runModel } from './models'
@@ -102,7 +103,7 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
     const refused = await refusal(env, request, 'anytext')
     if (refused) return json({ ...head, status: 'capped', why: refused })
     const w = worldLang(lang)!
-    const target = { code: w.code, english: w.english, script: w.script }
+    const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
     // the reviewer's own English of the Arabic: the reference the back-translation must agree with
     const ref = await runModel(env.AI, cfg.reviewModel, translateContentMessages({ code: 'en', english: 'English', script: 'Latn' }, [slots.masked]))
     await record(env, cfg.reviewModel, ref.usage)

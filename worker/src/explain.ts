@@ -18,6 +18,7 @@ import { MUYASSAR_NAME, MUYASSAR_URL } from './passage'
 import { d1Lookup, guardFreeText, logGuard } from './fatwa-guard'
 import { quotedSacredTexts } from '../../web/src/trust/sacred'
 import { isWorldLang, scriptShare, worldLang } from '../../shared/world-langs'
+import { worldEnglish } from '../../shared/world-names'
 import anylangCfg from './config/anylang.json'
 import { carriesAyah } from './anylang/content'
 import { runModel } from './anylang/models'
@@ -109,7 +110,7 @@ export const explainLangOk = (lang: unknown): lang is string => (EXPLAIN_LANGS a
 export const needsReview = (lang: string): boolean => isWorldLang(lang) || (METHOD2_DRAFT_LANGS as readonly string[]).includes(lang)
 
 function worldHow(lang: string, glossary: readonly GlossaryTerm[]): string {
-  const w = worldLang(lang)!
+  const w = { ...worldLang(lang)!, english: worldEnglish(lang) }
   const forms = glossary.length ? ` Use exactly these forms: ${glossary.map((g) => `${g.term} → ${g.form}`).join('; ')}.` : ''
   return `Write in ${w.english} (ISO 639 ${w.code}), in its ${scriptName(w.script)} script${w.script === 'Latn' ? '' : ', never in Latin letters'}, for someone new to Islam. Keep the name Allah as "Allah" in ${w.english}'s usual spelling; Islamic terms in their usual form in ${w.english}, else the Arabic term in its letters.${forms}`
 }

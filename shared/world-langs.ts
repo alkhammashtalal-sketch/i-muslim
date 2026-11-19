@@ -10,16 +10,16 @@
 //   C         «أي لغة»: neither; the interface and the explanations by the any-language layer, marked «ترجمة آلية».
 // In every tier the ayah's and the hadith's own text are never machine translated (CLAUDE.md §1, §4): they show in
 // Arabic, beside the nearest human translation in the reader's support language («لغة مساندة», `support`).
-// The app's slim file (the languages a reader can choose); the full list with the candidates, the sources' keys and the
-// model quality test's numbers is shared/world-langs.json (the site, the tests, the reports).
+// The app's slim file (the languages a reader can choose, what the first screen needs); their English and Arabic names in
+// world-names.json (worldNames below: the Worker imports it, the app loads it with the picker); the full list with the
+// candidates, the sources' keys and the model quality test's numbers is world-langs.json (the site, the tests, reports).
 import data from './world-langs-app.json'
 
 export type WorldTier = 'reviewed' | 'A' | 'B' | 'C'
 export type WorldLang = {
   readonly code: string
-  readonly english: string
+  /** Its own name, in its script. */
   readonly native: string
-  readonly ar: string
   readonly tier: WorldTier
   /** ISO 15924. */
   readonly script: string
@@ -28,15 +28,17 @@ export type WorldLang = {
   readonly tag: string
   /** The digits: CLDR's default numbering system for the language (latn where CLDR does not know it). */
   readonly numbering: string
-  /** IslamHouse's count of materials in the language, or null (none, or not told apart from the whole catalogue). */
-  readonly islamhouse: number | null
+  /** IslamHouse has materials in the language (its API, 19 November 2026). */
+  readonly islamhouse: boolean
   /** The default support language: the language itself when the app serves its meanings, else the nearest that does. */
   readonly support: string
-  /** Shown in the picker: the 32 always, any other once it passed the model quality test (only those are in this file). */
-  readonly listed: boolean
 }
-/** A row of the full list (shared/world-langs.json): the candidates too, with the sources and the test's numbers. */
-export type WorldLangFull = WorldLang & {
+/** A row of the full list (shared/world-langs.json): the candidates too, with their names, the sources and the test. */
+export type WorldLangFull = Omit<WorldLang, 'islamhouse'> & {
+  readonly english: string
+  readonly ar: string
+  readonly islamhouse: number | null
+  readonly listed: boolean
   readonly sourceTier: 'A' | 'B' | 'C' | 'original'
   readonly quranenc: readonly string[] | null
   readonly meanings: boolean
@@ -44,19 +46,24 @@ export type WorldLangFull = WorldLang & {
   readonly origin: 'app' | 'sources' | 'extra'
   readonly quality: { pass: boolean; score: number | null; why: string | null; model: string | null; reviewer: string | null } | null
 }
+/** A language's English and Arabic names (world-names.json). */
+export type WorldNames = Record<string, readonly [english: string, ar: string]>
 
-/** The languages a reader can choose: the 32, then the listed ones. */
-export const WORLD_LANGS = data.langs as readonly WorldLang[]
+type Slim = { code: string; native: string; tier: WorldTier; script: string; support: string; tag?: string; numbering?: string; dir?: 'rtl' | 'ltr'; ih?: number }
+const fill = (l: Slim): WorldLang => ({ code: l.code, native: l.native, tier: l.tier, script: l.script, support: l.support, tag: l.tag ?? l.code, numbering: l.numbering ?? 'latn', dir: l.dir ?? 'ltr', islamhouse: !!l.ih })
+
+/** The languages a reader can choose: the 32, then the listed ones (only those are in the app's file). */
+export const WORLD_LANGS: readonly WorldLang[] = (data.langs as Slim[]).map(fill)
 const BY_CODE = new Map(WORLD_LANGS.map((l) => [l.code, l]))
 
 export const worldLang = (code: string): WorldLang | undefined => BY_CODE.get(code)
 /** A language of the any-language layer the reader may choose: listed, and not one of the 32. */
 export const isWorldLang = (code: unknown): code is string => {
   const l = typeof code === 'string' ? BY_CODE.get(code) : undefined
-  return !!l && l.tier !== 'reviewed' && l.listed
+  return !!l && l.tier !== 'reviewed'
 }
 /** Every listed language beyond the 32, in the list's order (sources first, then the others). */
-export const LISTED_WORLD = WORLD_LANGS.filter((l) => l.tier !== 'reviewed' && l.listed)
+export const LISTED_WORLD = WORLD_LANGS.filter((l) => l.tier !== 'reviewed')
 /** The tier a reader is shown for any code: the 32 are «مراجَعة», an unknown code «أي لغة». */
 export const tierOf = (code: string): WorldTier => BY_CODE.get(code)?.tier ?? 'C'
 /** The support language («لغة مساندة») a reader of `code` starts with. */

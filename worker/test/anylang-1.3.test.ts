@@ -10,6 +10,7 @@ import { LANG_REGISTRY } from '../../shared/langs'
 import { isWorldLang, LISTED_WORLD, WORLD_LANGS as APP_LANGS, scriptShare, supportOf, tierOf, type WorldLangFull } from '../../shared/world-langs'
 import full from '../../shared/world-langs.json'
 import appFile from '../../shared/world-langs-app.json'
+import { WORLD_NAMES } from '../../shared/world-names'
 
 const WORLD_LANGS = full.langs as readonly WorldLangFull[]
 import served from '../../data/served-langs.json'
@@ -69,7 +70,13 @@ describe('the world list (shared/world-langs.json)', () => {
   it('listed beyond the 32 only when the model quality test passed it; the app’s file holds the listed ones alone', () => {
     for (const l of WORLD_LANGS.slice(32)) expect(l.listed, l.code).toBe(l.quality?.pass === true)
     expect(APP_LANGS.map((l) => l.code)).toEqual(WORLD_LANGS.filter((l) => l.listed).map((l) => l.code))
-    expect(appFile.langs.every((l) => l.listed)).toBe(true)
+    // the app's file holds what the first screen needs; the names apart (world-names.json), for each language it holds
+    expect(appFile.langs.length).toBe(APP_LANGS.length)
+    for (const l of WORLD_LANGS.filter((x) => x.listed)) {
+      expect(WORLD_NAMES[l.code], l.code).toEqual([l.english, l.ar])
+      const a = APP_LANGS.find((x) => x.code === l.code)!
+      expect({ tag: a.tag, dir: a.dir, numbering: a.numbering, script: a.script, support: a.support, tier: a.tier, ih: a.islamhouse }, l.code).toEqual({ tag: l.tag, dir: l.dir, numbering: l.numbering, script: l.script, support: l.support, tier: l.tier, ih: !!l.islamhouse })
+    }
     for (const l of LISTED_WORLD) expect(isWorldLang(l.code)).toBe(true)
     expect(isWorldLang('ar')).toBe(false)
     expect(isWorldLang('en')).toBe(false)

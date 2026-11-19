@@ -16,6 +16,7 @@ import cfg from '../config/anylang.json'
 import source from '../config/anylang-ui-source.json'
 import type { Env } from '../index'
 import { isWorldLang, worldLang } from '../../../shared/world-langs'
+import { worldEnglish } from '../../../shared/world-names'
 import { glossaryFor, translateReviewed } from './method2'
 import { dropPending, holdPending, refusal, takePending } from './spend'
 
@@ -51,7 +52,7 @@ export async function handleUi(request: Request, env: Env, url: URL): Promise<Re
     const refused = await refusal(env, request, 'anyui')
     if (refused) return json({ ...head, status: 'capped', why: refused, strings: {} })
     const w = worldLang(lang)!
-    const target = { code: w.code, english: w.english, script: w.script }
+    const target = { code: w.code, english: worldEnglish(w.code), script: w.script }
     const glossary = await glossaryFor(env, target)
     const rows = partRows(part)
     const r = await translateReviewed(env, target, 'ui', rows.map((x) => x.en), rows.map((x) => x.en), glossary)

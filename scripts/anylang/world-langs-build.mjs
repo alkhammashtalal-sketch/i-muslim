@@ -208,11 +208,22 @@ const out = {
 }
 fs.writeFileSync(path.join(ROOT, 'shared/world-langs.json'), JSON.stringify(out, null, 1) + '\n')
 // What the app and the Worker read (shared/world-langs.ts): the languages a reader can choose (the 32 and the listed
-// ones), with the fields they draw and route by; the candidates, the sources' keys and the test's numbers stay in the
-// full file above (the size budget of the app's first screen, worker/test/budget-0072-add160.test.ts).
-const APP_FIELDS = ['code', 'english', 'native', 'ar', 'tier', 'script', 'dir', 'tag', 'numbering', 'support', 'islamhouse', 'listed']
-fs.writeFileSync(
-  path.join(ROOT, 'shared/world-langs-app.json'),
-  JSON.stringify({ _about: 'shared/world-langs.json, the languages a reader can choose and the fields the app reads (scripts/anylang/world-langs-build.mjs).', langs: rows.filter((r) => r.listed).map((r) => Object.fromEntries(APP_FIELDS.map((k) => [k, r[k]]))) }) + '\n',
-)
+// ones), with what the first screen draws and routes by, defaults left out (the tag when it is the code, Latin digits,
+// left to right); their English and Arabic names apart in shared/world-names.json, which the picker loads when opened
+// and the Worker imports. The candidates, the sources' keys and the test's numbers stay in the full file above. All for
+// the size budget of the app's first screen (worker/test/budget-0072-add160.test.ts).
+const listedRows = rows.filter((r) => r.listed)
+const slim = (r) => ({
+  code: r.code,
+  native: r.native,
+  tier: r.tier,
+  script: r.script,
+  support: r.support,
+  ...(r.tag !== r.code ? { tag: r.tag } : {}),
+  ...(r.numbering !== 'latn' ? { numbering: r.numbering } : {}),
+  ...(r.dir !== 'ltr' ? { dir: r.dir } : {}),
+  ...(r.islamhouse ? { ih: 1 } : {}),
+})
+fs.writeFileSync(path.join(ROOT, 'shared/world-langs-app.json'), JSON.stringify({ _about: 'scripts/anylang/world-langs-build.mjs: the languages a reader can choose, as shared/world-langs.ts reads them.', langs: listedRows.map(slim) }) + '\n')
+fs.writeFileSync(path.join(ROOT, 'shared/world-names.json'), JSON.stringify({ _about: 'scripts/anylang/world-langs-build.mjs: [English, Arabic] names of the languages a reader can choose.', names: Object.fromEntries(listedRows.map((r) => [r.code, [r.english, r.ar]])) }) + '\n')
 console.log(JSON.stringify(out.counts))

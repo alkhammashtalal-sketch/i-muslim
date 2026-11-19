@@ -15,7 +15,7 @@ export const IH_CATEGORIES = [
 /** The language whose IslamHouse pages the reader gets: their own where IslamHouse has materials in it, else the support
  *  language's, else none. */
 export function ihLangFor(reader: string, support?: string): string | null {
-  for (const c of [reader, support]) if (c && (worldLang(c)?.islamhouse ?? 0) > 0) return c
+  for (const c of [reader, support]) if (c && worldLang(c)?.islamhouse) return c
   return null
 }
 
