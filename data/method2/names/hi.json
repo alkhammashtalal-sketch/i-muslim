@@ -145,18 +145,19 @@
    "id": "name-9.meaning",
    "n": 9,
    "ar": "القريب قريب من كل أحد بعلمه وإحاطته.",
-   "tr": "अल-क़रीब अपने ज्ञान और हर चीज़ को घेरे होने के द्वारा हर एक के निकट है।",
+   "tr": "अल-क़रीब अपने ज्ञान से और हर चीज़ को घेरे होने से हर एक के निकट है।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Qarīb is near to each one through His knowledge and His encompassing of everything.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: अल-क़रीब अपने ज्ञान से और हर चीज़ को घेरे होने से हर एक के निकट है। | reason: unnatural syntax (bureaucratic 'के द्वारा'); meaning intact"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-10.meaning",
@@ -941,18 +942,19 @@
    "id": "name-57.meaning",
    "n": 57,
    "ar": "القوي له القوة كلها، ولا قوة لأحد إلا به.",
-   "tr": "अल-क़विय्य सारी शक्ति का स्वामी है, और किसी के पास कोई शक्ति नहीं सिवाय उसके द्वारा।",
+   "tr": "अल-क़विय्य सारी शक्ति का स्वामी है, और उसके बिना किसी के पास कोई शक्ति नहीं।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Qawiyy is the Owner of all strength, and no one has any strength except through Him.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: अल-क़विय्य सारी शक्ति का स्वामी है, और उसके बिना किसी के पास कोई शक्ति नहीं। | reason: ungrammatical 'सिवाय उसके द्वारा'; meaning intact"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-58.meaning",
@@ -1009,18 +1011,19 @@
    "id": "name-61.meaning",
    "n": 61,
    "ar": "المؤمن هو الذي صدّق رسله بالآيات والبراهين الواضحة.",
-   "tr": "अल-मुअमिन वह है जिसने अपने रसूलों की निशानियों और स्पष्ट प्रमाणों से पुष्टि की।",
+   "tr": "अल-मुअमिन वह है जिसने अपने रसूलों की पुष्टि स्पष्ट निशानियों और प्रमाणों से की।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Muʾmin is the One who confirmed His messengers with signs and clear proofs.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: अल-मुअमिन वह है जिसने अपने रसूलों की पुष्टि स्पष्ट निशानियों और प्रमाणों से की। | reason: object garbled: reads 'confirmed the signs of His messengers' instead of 'confirmed His messengers with signs'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-62.meaning",

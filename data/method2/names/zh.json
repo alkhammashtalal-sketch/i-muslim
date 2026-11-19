@@ -111,18 +111,19 @@
    "id": "name-7.meaning",
    "n": 7,
    "ar": "الجبار يجبر القلوب المنكسرة، ويغني الفقير، وييسّر على المعسر.",
-   "tr": "阿勒·贾巴尔抚慰破碎的心，使贫穷者富足，使身处困境者得到容易。",
+   "tr": "阿勒·贾巴尔抚慰破碎的心，使贫穷者富足，使处境艰难者得到便利。",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Jabbar comforts (mends) broken hearts, makes the poor sufficient, and brings ease to those in hardship.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: 阿勒·贾巴尔抚慰破碎的心，使贫穷者富足，使处境艰难者得到便利。 | reason: unnatural '得到容易'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-8.meaning",
@@ -555,18 +556,19 @@
    "id": "name-34.meaning",
    "n": 34,
    "ar": "الخلاق خالق كل مخلوق، كثير الخلق.",
-   "tr": "阿勒·哈拉格是一切被造物的创造者，是多造化的主。",
+   "tr": "阿勒·哈拉格是一切被造物的创造者，创造众多。",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Khallaq is the Creator of all created things, the Lord who creates much.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: 阿勒·哈拉格是一切被造物的创造者，创造众多。 | reason: unnatural '多造化的主'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-35.meaning",
@@ -1447,18 +1449,19 @@
    "id": "name-87.meaning",
    "n": 87,
    "ar": "الرفيق رفيق بعباده، يريد بهم اليسر، ولا يكلفهم فوق طاقتهم.",
-   "tr": "阿尔·拉菲格对祂的仆人温和；祂为他们意欲容易，不让他们负担力不能及的。",
+   "tr": "阿尔·拉菲格对祂的仆人温和；祂为他们意欲轻松便利，不让他们负担力不能及的。",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Ar-Rafiq is gentle to His servants; He wills ease for them, and does not make them bear what is beyond their power.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: 阿尔·拉菲格对祂的仆人温和；祂为他们意欲轻松便利，不让他们负担力不能及的。 | reason: unnatural '意欲容易'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-88.meaning",

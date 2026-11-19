@@ -839,18 +839,19 @@
    "id": "name-51.meaning",
    "n": 51,
    "ar": "الغني لا يحتاج إلى أحد في شيء، وغناه تام من كل وجه.",
-   "tr": "Аль-Ганий ни в чём ни в ком не нуждается, и Его богатство полно во всех отношениях.",
+   "tr": "Аль-Ганий ни в ком и ни в чём не нуждается, и Его богатство полно во всех отношениях.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Ghaniyy needs no one in anything, and His richness is complete in all respects.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: Аль-Ганий ни в ком и ни в чём не нуждается, и Его богатство полно во всех отношениях. | reason: unidiomatic word order 'ни в чём ни в ком'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-52.meaning",
@@ -873,18 +874,19 @@
    "id": "name-53.meaning",
    "n": 53,
    "ar": "القادر لا يعجزه شيء، وقدرته كاملة.",
-   "tr": "Аль-Кадир: ничто не может оказаться Ему не под силу, и Его могущество совершенно.",
+   "tr": "Аль-Кадир: ничто не бывает Ему не под силу, и Его могущество совершенно.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Qadir: nothing can be beyond His strength, and His might is perfect.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: Аль-Кадир: ничто не бывает Ему не под силу, и Его могущество совершенно. | reason: clumsy double negation 'не может оказаться ... не под силу'"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-54.meaning",

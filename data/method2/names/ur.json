@@ -1009,18 +1009,19 @@
    "id": "name-61.meaning",
    "n": 61,
    "ar": "المؤمن هو الذي صدّق رسله بالآيات والبراهين الواضحة.",
-   "tr": "المؤمن وہ ہے جس نے اپنے رسولوں کی نشانیوں اور واضح دلائل سے تصدیق کی۔",
+   "tr": "المؤمن وہ ہے جس نے اپنے رسولوں کی تصدیق واضح نشانیوں اور دلائل کے ذریعے کی۔",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
-   "status": "reviewed",
-   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "status": "draft",
+   "reviewer": null,
    "back": "Al-Muʾmin is the One who confirmed His messengers with signs and clear proofs.",
    "review2": {
     "status": "fail",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Corrected tr: المؤمن وہ ہے جس نے اپنے رسولوں کی تصدیق واضح نشانیوں اور دلائل کے ذریعے کی۔ | reason: ambiguous: reads 'the messengers' signs' as the means; Arabic: confirmed His messengers with signs"
-   }
+   },
+   "reviewNote": "fixed per review2"
   },
   {
    "id": "name-62.meaning",
