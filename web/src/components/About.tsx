@@ -1,6 +1,6 @@
 import { ADHAN_CREDIT, ALERT_TEXT } from '../native/alert-strings'
 import { ADHAN_SOURCES, ADHAN_TEXT } from '../native/adhan-strings'
-import { levelLabel, useI18n } from '../i18n'
+import { levelLabel, machineUi, useI18n } from '../i18n'
 import { isNative } from '../native/platform'
 import { fmt, numFmt } from '../quran/format'
 import { LEVELS } from '../trust/level-strings'
@@ -32,7 +32,7 @@ export function About() {
   return (
     <main id="main" className="page" tabIndex={-1}>
       <h1>{t.aboutTitle}</h1>
-      {lang !== 'ar' && lang !== 'en' && (
+      {machineUi(lang) && (
         <p className="about-mt">
           <span className="badge badge-mt">{t.badgeMT}</span>
         </p>

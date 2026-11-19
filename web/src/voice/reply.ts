@@ -2,7 +2,7 @@ import type { Lang } from '../../../shared/api'
 import { STRINGS } from '../i18n'
 import type { Strings } from '../i18n/en'
 import { getExplainStatus, postExplain } from '../quran/api'
-import { explainOffered } from '../../../shared/langs'
+import { explainOffered, METHOD2_DRAFT_LANGS } from '../../../shared/langs'
 import { getReviewed } from '../quran/reviewed'
 import { speakable, type Heard } from '../trust/speakable'
 import { fmt } from '../quran/format'
@@ -26,7 +26,9 @@ export async function startReading(
 ): Promise<Reading | null | undefined> {
   let explanation: string | undefined
   // Whether the machine explanation is on (/api/explain): off, nothing is asked for and nothing «machine» is read.
-  const explainOn = heard.type === 'answer' && !heard.disputed && lang !== 'ar' && explainOffered(lang) ? (await getExplainStatus()).enabled : false
+  // the eight method-2 drafts only once the Worker reviews their explanations (`anylang`, add-on 0072-add178 §3.8)
+  const status = heard.type === 'answer' && !heard.disputed && lang !== 'ar' && explainOffered(lang) ? await getExplainStatus() : null
+  const explainOn = !!status?.enabled && (!(METHOD2_DRAFT_LANGS as readonly string[]).includes(lang) || !!status.anylang)
   if (heard.type === 'answer' && !heard.disputed && lang !== 'ar' && !heard.direct && heard.explanation.length === 0) {
     const q = heard.quotes[0]
     if (q && (q.kind === 'ayah' || q.kind === 'aqeedah') && explainOn) {

@@ -11,7 +11,8 @@
 import type { Lang } from '../../../../shared/api'
 import { foldText, normalizeName, searchWord, typedArticle } from '../../../../shared/lang-norm'
 import aliasData from '../../../../data/lang-aliases.json'
-import { servedRows, uiName, type LangRow } from './served'
+import { servedRows, uiName, worldNamesGen, worldRows, type LangRow } from './served'
+import { worldLang } from '../../../../shared/world-langs'
 
 const ALIASES = aliasData.aliases as Record<string, string[]>
 
@@ -30,12 +31,13 @@ const wordsOf = (s: string): Words => {
 
 /** One searchable record per language: every field (each alias on its own) as normalised words. */
 function records(uiLang: Lang): Rec[] {
-  return servedRows(uiLang).map((row) => ({
+  // the served languages, then the world languages of the any-language layer (add-on 0072-add179 §1: «وبحث في القائمة»)
+  return [...servedRows(uiLang), ...worldRows(uiLang)].map((row) => ({
     row,
     fields: [
       { f: 'native' as Field, ...wordsOf(row.native) },
       { f: 'ui' as Field, ...wordsOf(row.ui) },
-      { f: 'ar' as Field, ...wordsOf(uiName(row.code, 'ar')) },
+      { f: 'ar' as Field, ...wordsOf(row.tier && !row.badges.length && worldLang(row.code) ? (worldRows('ar').find((w) => w.code === row.code)?.ui ?? row.native) : uiName(row.code, 'ar')) },
       { f: 'en' as Field, ...wordsOf(row.en) },
       { f: 'code' as Field, words: [row.code], raw: [row.code] },
       ...(row.namesAs ? [{ f: 'code' as Field, words: [row.namesAs], raw: [row.namesAs] }] : []),
@@ -43,8 +45,12 @@ function records(uiLang: Lang): Rec[] {
     ].filter((x) => x.words.length),
   }))
 }
-const cache = new Map<Lang, Rec[]>()
-const index = (uiLang: Lang) => cache.get(uiLang) ?? cache.set(uiLang, records(uiLang)).get(uiLang)!
+const cache = new Map<string, Rec[]>()
+// built again once the world languages' names arrive (served.ts loadWorldNames)
+const index = (uiLang: Lang) => {
+  const k = `${uiLang}|${worldNamesGen()}`
+  return cache.get(k) ?? cache.set(k, records(uiLang)).get(k)!
+}
 
 /** Edit distance with adjacent transpositions (optimal string alignment), by code points. */
 export function editDistance(a: string, b: string): number {

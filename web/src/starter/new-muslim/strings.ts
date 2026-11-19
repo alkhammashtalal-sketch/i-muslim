@@ -40,6 +40,11 @@ export type NewMuslimStrings = {
   stepsHead: string
   opened: string
   current: string
+  /** IslamHouse's own pages for the new Muslim in the reader's language (add-on 0072-add181 §4; ./islamhouse.ts). */
+  ihHead: string
+  ihMatters: string
+  ihEmbrace: string
+  ihNote: string
 }
 
 export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/strings.ts#NM', {
@@ -80,6 +85,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "الخطوات",
     opened: "فُتح",
     current: "أنت هنا",
+    ihHead: "من موقع دار الإسلام بلغتك",
+    ihMatters: "قضايا المسلم الجديد",
+    ihEmbrace: "كيف تدخل في الإسلام",
+    ihNote: "كتب ومواد بترجمة بشرية، تُفتح في موقعهم.",
   },
   en: {
     title: "The new Muslim",
@@ -118,6 +127,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "The steps",
     opened: "opened",
     current: "You are here",
+    ihHead: "From IslamHouse in your language",
+    ihMatters: "Matters of the new Muslim",
+    ihEmbrace: "How to embrace Islam",
+    ihNote: "Books and materials in human translation, opened on their site.",
   },
   ur: {
     title: "نیا مسلمان",
@@ -156,6 +169,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "قدم",
     opened: "کھولا گیا",
     current: "آپ یہاں ہیں",
+    ihHead: "اسلام ہاؤس سے آپ کی زبان میں",
+    ihMatters: "نئے مسلمان کے مسائل",
+    ihEmbrace: "اسلام میں کیسے داخل ہوں",
+    ihNote: "انسانی ترجمے میں کتابیں اور مواد، ان کی ویب سائٹ پر کھلتے ہیں۔",
   },
   id: {
     title: "Muslim baru",
@@ -194,6 +211,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "Langkah-langkah",
     opened: "dibuka",
     current: "Anda di sini",
+    ihHead: "Dari IslamHouse dalam bahasamu",
+    ihMatters: "Persoalan muslim baru",
+    ihEmbrace: "Cara masuk Islam",
+    ihNote: "Buku dan materi dalam terjemahan manusia, dibuka di situs mereka.",
   },
   ms: {
     title: "Muslim baharu",
@@ -232,6 +253,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "Langkah-langkah",
     opened: "dibuka",
     current: "Anda di sini",
+    ihHead: "Daripada IslamHouse dalam bahasa anda",
+    ihMatters: "Persoalan muslim baharu",
+    ihEmbrace: "Cara memeluk Islam",
+    ihNote: "Buku dan bahan dalam terjemahan manusia, dibuka di laman mereka.",
   },
   tr: {
     title: "Yeni Müslüman",
@@ -270,6 +295,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "Adımlar",
     opened: "açıldı",
     current: "Buradasınız",
+    ihHead: "Kendi dilinde IslamHouse'tan",
+    ihMatters: "Yeni Müslümanın meseleleri",
+    ihEmbrace: "İslam'a nasıl girilir",
+    ihNote: "İnsan çevirisiyle kitaplar ve materyaller, onların sitesinde açılır.",
   },
   fr: {
     title: "Le nouveau musulman",
@@ -308,6 +337,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "Les étapes",
     opened: "ouvert",
     current: "Vous êtes ici",
+    ihHead: "D’IslamHouse dans votre langue",
+    ihMatters: "Questions du nouveau musulman",
+    ihEmbrace: "Comment entrer en islam",
+    ihNote: "Livres et documents en traduction humaine, ouverts sur leur site.",
   },
   es: {
     title: "El nuevo musulmán",
@@ -346,6 +379,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "Los pasos",
     opened: "abierto",
     current: "Estás aquí",
+    ihHead: "De IslamHouse en tu idioma",
+    ihMatters: "Cuestiones del nuevo musulmán",
+    ihEmbrace: "Cómo abrazar el islam",
+    ihNote: "Libros y materiales en traducción humana, abiertos en su sitio.",
   },
   bn: {
     title: "নতুন মুসলিম",
@@ -384,6 +421,10 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "ধাপসমূহ",
     opened: "খোলা হয়েছে",
     current: "আপনি এখানে",
+    ihHead: "ইসলামহাউস থেকে আপনার ভাষায়",
+    ihMatters: "নতুন মুসলিমের বিষয়াবলি",
+    ihEmbrace: "কীভাবে ইসলাম গ্রহণ করবেন",
+    ihNote: "মানব অনুবাদে বই ও উপকরণ, তাদের সাইটে খোলে।",
   },
   hi: {
     title: "नया मुसलमान",
@@ -422,5 +463,9 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     stepsHead: "क़दम",
     opened: "खोला गया",
     current: "आप यहाँ हैं",
+    ihHead: "इस्लामहाउस से आपकी भाषा में",
+    ihMatters: "नए मुसलमान के मसले",
+    ihEmbrace: "इस्लाम में कैसे दाख़िल हों",
+    ihNote: "मानवीय अनुवाद में किताबें और सामग्री, उनकी साइट पर खुलती हैं।",
   },
 })

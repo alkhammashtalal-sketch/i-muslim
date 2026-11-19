@@ -1,0 +1,42 @@
+/* A world language of the any-language layer (web/src/anylang/layout.ts): nothing here applies to the 32, whose root
+ * carries none of these marks. */
+:root[data-anylang-font='system'] body,
+:root[data-anylang-font='system'] input,
+:root[data-anylang-font='system'] button,
+:root[data-anylang-font='system'] textarea {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+/* No spaces between words: a long line breaks inside a word rather than run out of its box. Arabic text keeps its own
+ * rules ([lang='ar'] inside, the ayah and the hadith). */
+:root[data-anylang-nospace] body {
+  overflow-wrap: anywhere;
+  line-break: auto;
+}
+:root[data-anylang-nospace] [lang='ar'] {
+  overflow-wrap: normal;
+}
+/* The any-language layer's own lines (the mark, the support language, the sacred line). */
+.al-mark {
+  display: inline-block;
+  font-size: 0.78em;
+  opacity: 0.8;
+  margin-inline-start: 0.4em;
+}
+.al-text {
+  margin: 0.4em 0 0;
+}
+.al-ask {
+  font: inherit;
+  font-size: 0.9em;
+  background: none;
+  border: 0;
+  padding: 0.2em 0;
+  color: var(--link, currentColor);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.al-line {
+  font-size: 0.88em;
+  opacity: 0.85;
+  margin: 0.5em 0 0;
+}

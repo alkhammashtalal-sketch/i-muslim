@@ -2235,7 +2235,17 @@
   "requestLimited": "Bugünkü istəklər limitə çatıb. Sabah istəyə bilərsiniz.",
   "requestFailed": "İstək çatmadı. Zəhmət olmasa, yenidən cəhd edin.",
   "requestLetters": "Dilin adını yalnız hərflərlə, 2-dən 40-a qədər yazın.",
-  "untilThen": "O vaxta qədər"
+  "untilThen": "O vaxta qədər",
+  "worldLangs": "Digər dillər",
+  "tierReviewed": "Yoxlanılıb",
+  "tierA": "Tam",
+  "tierB": "Quran və əsaslar",
+  "tierC": "İstənilən dil",
+  "legendTiers": "Səviyyələr",
+  "legendReviewed": "Yoxlanılıb: interfeys və məzmun bizim yoxlanılmış işimizdir.",
+  "legendA": "Tam: Quran və hədislər izahı ilə insan tərcüməsində; interfeys maşın tərcüməsində.",
+  "legendB": "Quran və əsaslar: Quranın mənaları insan tərcüməsində; qalanı maşın tərcüməsində.",
+  "legendC": "İstənilən dil: interfeys və izahlar maşın tərcüməsində; ayə və hədis ərəbcə, yanında insan tərcüməsi."
  },
  "web/src/v2/reading/store-mark.ts#APP_NAME_ON_IMAGE": {
   "": "Muslim"
@@ -2912,7 +2922,11 @@
   "fatiha": "Mushafda Fatihə surəsi",
   "stepsHead": "Addımlar",
   "opened": "açılıb",
-  "current": "Siz buradasınız"
+  "current": "Siz buradasınız",
+  "ihHead": "IslamHouse-dan öz dilinizdə",
+  "ihMatters": "Yeni müsəlmanın məsələləri",
+  "ihEmbrace": "İslamı necə qəbul etmək olar",
+  "ihNote": "İnsan tərcüməsində kitablar və materiallar, onların saytında açılır."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Yeni müsəlman: qısa addımlar və ilk {n} gün üçün plan"

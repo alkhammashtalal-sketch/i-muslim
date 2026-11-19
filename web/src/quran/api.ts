@@ -87,7 +87,9 @@ export function getKatheerEn(sura: number, aya: number): Promise<QfTafsir | null
 }
 
 // «بسّط لي» / «اشرح لي بلغتي» (rule 12). The button shows only while the server says the feature is on.
-export type ExplainStatus = { enabled: boolean; mode?: 'mock' | 'live' }
+/** `anylang`: the Worker explains in the world languages too (add-on 0072-add179 §1); before its deploy it does not say so,
+ *  and a world language's reader gets the English explanation, labelled as English's is. */
+export type ExplainStatus = { enabled: boolean; mode?: 'mock' | 'live'; anylang?: boolean }
 let explainStatus: Promise<ExplainStatus> | null = null
 export function getExplainStatus(): Promise<ExplainStatus> {
   explainStatus ??= fetch(api('/api/explain')).then(

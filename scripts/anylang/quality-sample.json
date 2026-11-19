@@ -1,0 +1,27 @@
+{
+  "_about": "The model quality test's fixed sample (add-on 0072-add179 §1: 20 sentences, translated by the runtime model and back-translated): 12 interface sentences in the app's English (the interface source of the any-language layer) and 8 explanation sentences in the Arabic the layer translates from (al-Tafsir al-Muyassar as the app shows it, and «من أقوال السلف» from data/salaf-daily.json), each with its reviewed English (web/public/explain/en, data/method2/salaf/en.json) as the reference the back-translation is scored against. No ayah or hadith text: those are never machine translated (CLAUDE.md §1).",
+  "ui": [
+    "Choose your language",
+    "Prayer times for {city}",
+    "{n} minutes until the next prayer",
+    "The text of the ayah and the hadith is never machine translated.",
+    "Report a mistake in this translation",
+    "Search for a language by its name",
+    "This question needs a fatwa from a qualified authority.",
+    "Saved on this device only, nothing is sent.",
+    "Read the explanation in your language",
+    "No connection. What is stored on your device is shown.",
+    "Share the good with those you love",
+    "The remembrance of Allah in the morning and the evening"
+  ],
+  "content": [
+    { "id": "quran:112:1", "kind": "muyassar", "ar": "قل -أيها الرسول-: هو الله المتفرد بالألوهية والربوبية والأسماء والصفات، لا يشاركه أحد فيها.", "en": "Say, O Messenger: He is Allah, who is unique in divinity, lordship, names, and attributes; no one shares with Him in any of that." },
+    { "id": "quran:2:21", "kind": "muyassar", "ar": "نداء من الله للبشر جميعًا: أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا تخالفوا دينه؛ فقد أوجدكم من العدم، وأوجد الذين من قبلكم؛ لتكونوا من المتقين الذين رضي الله عنهم ورضوا عنه.", "en": "A call from Allah to all mankind: that you worship Allah who has nurtured you with His blessings, and fear Him and do not oppose His religion; for He brought you into existence from nothing, and brought into existence those before you; so that you may be among the righteous whom Allah is pleased with and who are pleased with Him." },
+    { "id": "quran:51:56", "kind": "muyassar", "ar": "وما خلقت الجن والإنس وبعثت جميع الرسل إلا لغاية سامية، هي عبادتي وحدي دون مَن سواي.", "en": "And I did not create the jinn and mankind, nor send all the messengers, except for a lofty purpose, which is to worship Me alone, without anyone other than Me." },
+    { "id": "salaf-6", "kind": "salaf", "ar": "ما تكلمت بشيء في الغضب فندمت عليه في الرضا", "en": "I never said anything in anger that I then regretted once I was calm." },
+    { "id": "salaf-21", "kind": "salaf", "ar": "رب عمل صغير تكثره النية، ورب عمل كثير تصغره النية.", "en": "Many a small deed is made great by its intention, and many a great deed is made small by its intention." },
+    { "id": "salaf-13", "kind": "salaf", "ar": "ما دمت في صلاة فأنت تقرع باب المَلِك ومن يقرع باب المَلِك يفتح له", "en": "As long as you are in prayer, you are knocking at the door of the King, and whoever knocks at the door of the King, it is opened for him." },
+    { "id": "salaf-46", "kind": "salaf", "ar": "التوكل على الله عز وجل جماع الإيمان", "en": "Reliance on Allah the Mighty and Majestic is the sum of faith." },
+    { "id": "salaf-24", "kind": "salaf", "ar": "لا تستبطئ الإجابة وقد سددت طريقها بالذنوب", "en": "Do not think the answer slow in coming when you have blocked its way with sins." }
+  ]
+}

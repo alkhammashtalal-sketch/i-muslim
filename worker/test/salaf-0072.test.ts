@@ -176,7 +176,8 @@ describe('«من أقوال السلف»: the card', () => {
     for (const l of LANGS.filter((x) => x !== 'ar')) expect(salafShown(l), l).toBe(false)
     const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/salaf/SalafCard.tsx'), 'utf8')
     // the Arabic card as it was; another language's only with its reviewed rows (data/method2/web/index.json)
-    expect(src).toContain("const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : null")
+    // and in a world language (add-on 0072-add179 §1): its support language's card, or English's, so it never vanishes
+    expect(src).toContain("const trLang = lang !== 'ar' && SALAF_LANGS.has(content) ? content : world && SALAF_LANGS.has('en') ? 'en' : null")
     expect(src).toContain('if (!card || !(salafShown(lang) || inLang)) return null')
     // On the home page under «يومك», after «اسم من أسماء الله»: a card of «يومك» since add-on 0072-add161 §2 (its
     // default place in the layout, right after the Name).
