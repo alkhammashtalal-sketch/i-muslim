@@ -49,7 +49,7 @@ export const andalus: Kit = {
       if (f.story) return { ...x, headY: a - 240, top: a - 130 }
       // the post as the round sets it: «٢ من ٣» at y 282, the heading at 338, the saying from 430, «مسلم» at 1180
       if (f.H > 1080) return { ...x, headY: a - 260, top: a - 140, bottom: 1160, footY: 1205 }
-      return { ...x, headY: a - 260, top: a - 150, bottom: 900, footY: 940 }
+      return { ...x, headY: a - 260, top: a - 150, bottom: 884, footY: 944 }
     },
     ground(ctx, f) {
       ctx.fillStyle = C.ivory
