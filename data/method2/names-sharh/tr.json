@@ -12450,16 +12450,27 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص215",
       "url": "https://shamela.ws/book/10090/86#p1",
-      "tr": "Erişilmezlik izzeti ise O, zâtıyla ganîdir; bu yüzden kimseye muhtaç değildir, kullar O'na zarar verebilecek bir zarara ulaşamaz, O'na fayda sağlayabilecek bir faydaya da",
-      "quotes": [],
-      "back": "As for the might of inaccessibility, He is rich by His Self, so He needs no one; servants cannot reach a harm by which they would harm Him, nor a benefit by which they would benefit Him"
+      "tr": "Erişilmezlik izzeti ise O, zâtıyla ganîdir; bu yüzden kimseye muhtaç değildir, kullarına şöyle buyurduğu gibi: «Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "As for the might of inaccessibility, He is rich by His Essence; so He needs no one, as He says to His servants: «You cannot harm Me, and you cannot benefit Me either»"
      },
+     "back": "He is rich by His Self; no one can harm Him, no one can benefit Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is rich by His Self; no one can harm Him, no one can benefit Him."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14630,22 +14641,27 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«Ayetleri nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
+     "tr": "«ayetlerimizi nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Ayetleri nasıl açıkladığımıza bir bak",
-       "source": "quran:6:46",
+       "text": "ayetlerimizi nasıl açıkladığımıza bir bak",
+       "source": "quran:6:65",
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)",
        "span": true
       }
      ],
+     "back": "«See how We explain Our verses», that is: We diversify them and bring them in many ways; all of them point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "«Look how We explain the verses» that is: We vary them and bring them in many ways; all point to the truth."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "Look at how we explain our verses, that is: We diversify them and bring them in many forms; all of them point to the truth.",
+     "review": {
+      "status": "pass",
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+     }
     },
     {
      "id": "name-53.deep.4",

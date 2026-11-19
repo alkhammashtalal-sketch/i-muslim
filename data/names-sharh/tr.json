@@ -3388,7 +3388,15 @@
     "easy.1": {
      "tr": "O, zâtıyla ganîdir; hiç kimse O'na zarar veremez, hiç kimse O'na fayda veremez.",
      "basis": {
-      "tr": "Erişilmezlik izzeti ise O, zâtıyla ganîdir; bu yüzden kimseye muhtaç değildir, kullar O'na zarar verebilecek bir zarara ulaşamaz, O'na fayda sağlayabilecek bir faydaya da"
+      "tr": "Erişilmezlik izzeti ise O, zâtıyla ganîdir; bu yüzden kimseye muhtaç değildir, kullarına şöyle buyurduğu gibi: «Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3954,12 +3962,12 @@
      "tr": "Kudretinin eserlerinden biri de Kitabı'nda anlattığı gibi, sayıca ve donanımca az olan velî kullarına düşmanlarına karşı yardım etmesidir"
     },
     "deep.3": {
-     "tr": "«Ayetleri nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
+     "tr": "«ayetlerimizi nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Ayetleri nasıl açıkladığımıza bir bak",
-       "source": "quran:6:46",
+       "text": "ayetlerimizi nasıl açıkladığımıza bir bak",
+       "source": "quran:6:65",
        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
       }
      ]

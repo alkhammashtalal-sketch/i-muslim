@@ -3388,7 +3388,15 @@
     "easy.1": {
      "tr": "Dia Mahakaya dengan Dzat-Nya; tidak ada yang dapat merugikan-Nya dan tidak ada yang dapat menguntungkan-Nya.",
      "basis": {
-      "tr": "Dan keperkasaan keterjagaan: Dia Mahakaya dengan Dzat-Nya sehingga tidak membutuhkan siapa pun, dan para hamba tidak mampu mendatangkan mudarat kepada-Nya sehingga merugikan-Nya, tidak pula manfaat sehingga menguntungkan-Nya"
+      "tr": "Dan keperkasaan keterjagaan: Dia Mahakaya dengan Dzat-Nya sehingga tidak membutuhkan siapa pun, sebagaimana Dia berfirman kepada hamba-hamba-Nya: «kalian tidak akan bisa menimpakan mudarat kepada-Ku sehingga dapat membahayakan-Ku, sebagaimana kalian tidak akan bisa memberi manfaat kepada-Ku sehingga dapat memberi-Ku manfaat»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "kalian tidak akan bisa menimpakan mudarat kepada-Ku sehingga dapat membahayakan-Ku, sebagaimana kalian tidak akan bisa memberi manfaat kepada-Ku sehingga dapat memberi-Ku manfaat",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3954,12 +3962,12 @@
      "tr": "Di antara bekas kekuasaan-Nya adalah apa yang Dia sebut dalam Kitab-Nya tentang pertolongan-Nya kepada para kekasih-Nya yang sedikit jumlah dan perlengkapan mereka atas musuh-musuh mereka"
     },
     "deep.3": {
-     "tr": "«Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
+     "tr": "«Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang tanda-tanda (kekuasaan Kami)» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)",
-       "source": "quran:6:46",
+       "text": "Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang tanda-tanda (kekuasaan Kami)",
+       "source": "quran:6:65",
        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
       }
      ]

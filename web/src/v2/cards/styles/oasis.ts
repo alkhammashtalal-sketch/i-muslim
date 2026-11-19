@@ -1,6 +1,10 @@
 // «الواحة» (add-on 0072-add163 §٤ تفادي التكرار: the new «الزليج» renamed): palms drawn as simple geometric shapes by
 // code (a trunk of stacked rings, fronds of plain leaves, a cluster of dates as dots), a low sand line under them,
-// date-green and warm brown, calm. El Messiri for the title, Noto Naskh Arabic for the text, Lora for other scripts.
+// date-green and warm brown, calm. Add-on 0072-add200: the scene as it was, and between the palms an oasis in their
+// own flat manner and colours (art/cards/oasis-pond.svg, the round's generator: a pool with a natural edge, the far
+// bank's reflection, glints, wet sand, a bank of leaves, papyrus, stones and a tuft of grass) with two saplings of
+// the same palm drawn smaller behind its bank. Amiri for the saying, the title, the kicker and the number, El Messiri
+// for the short lines, Noto Naskh Arabic for long texts, Lora for other scripts.
 import { FACES, type Frame, type Kit, type Layout } from './kit'
 import { circle, fillPoly, rect, vgrad, type P } from './paint'
 
@@ -41,22 +45,51 @@ function palm(ctx: CanvasRenderingContext2D, x: number, base: number, h: number,
   for (let i = 0; i < 6; i++) circle(ctx, top[0] + (i % 3) * h * 0.03 - h * 0.03, top[1] + h * 0.05 + Math.floor(i / 3) * h * 0.035, h * 0.018, C.brown)
 }
 
+/** The palm's crown alone (its fronds and dates), its middle at (cx, y): the text card's separator (add-on 0072-add200 §13). */
+function crown(ctx: CanvasRenderingContext2D, cx: number, y: number) {
+  ctx.save()
+  ctx.beginPath()
+  ctx.rect(cx - 60, y - 50, 120, 66)
+  ctx.clip()
+  palm(ctx, cx, y + 96, 104, 0)
+  ctx.restore()
+  for (const s of [-1, 1]) rect(ctx, s < 0 ? cx - 70 - 120 : cx + 70, y - 0.5, 120, 1, C.brown)
+}
+
+/** Where the post's oasis lies on a card: its 1440 px drawing at the card's foot. */
+const oasisY = (f: Frame) => f.H - 1440
+
 /** The palms' band: at the foot of the card, below the text (on a story, under the apps' bottom band's line). */
 const bandTop = (f: Frame) => (f.H <= 1080 ? f.H - 170 : f.story ? Math.max(f.H - 420, f.H - f.safe.bottom + 20) : f.H - 300)
 
 export const oasis: Kit = {
   style: 'oasis',
-  title: FACES.messiriB,
+  title: FACES.amiriB,
   body: FACES.naskh,
   bold: FACES.naskhB,
   meta: FACES.messiriB,
+  extra: [FACES.amiriB, FACES.amiri],
   latin: FACES.lora,
   latinTitle: FACES.loraB,
   look: {
     pal: { ink: '#2b2a1c', big: '#2a4419', ref: '#5a4a32', label: C.brown, num: C.brown, app: C.brown, title: '#2a4419', kicker: C.brown, closeInk: '#2a4419', closeHint: '#5a4a32', qrDark: '#2a4419', qrLight: C.disc },
     align: 'center',
     head: 'col',
+    numFace: FACES.amiriB,
+    qrRim: C.brown,
+    heroSep: (ctx, cx, y) => crown(ctx, cx, y),
+    // add-on 0072-add200 §6-§10: «من أقوال السلف» over the roundel (Amiri 52, brown, y 132), the roundel 564 across at
+    // (258, 250), the title over its two palms (Amiri bold to 88, 400 wide, y 438), «مسلم» at y 872; no number
+    round: {
+      size: (f) => (f.H <= 1080 ? 480 : 600),
+      cy: (f) => (f.H <= 1080 ? 400 : f.story ? f.safe.top + 360 : 532),
+      kick: { px: 52, gap: 40, face: FACES.amiriB, ink: C.brown, y: (f) => (f.H <= 1080 ? 100 : f.story ? f.safe.top + 50 : 158) },
+      title: { from: () => 88, one: true },
+      signY: (f) => (f.H <= 1080 ? 700 : f.story ? f.safe.top + 760 : 894),
+    },
     layout: (f): Partial<Layout> => {
+      // the post as the board sets it: the number at y 84, the text from y 250, «مسلم» at 990 between the palms
+      if (!f.story && f.H > 1080) return { headY: 102, bottom: 905, footY: 1012 }
       // the palms' crowns rise over the band: the foot's line over them
       const t = bandTop(f) - (f.H - bandTop(f)) * 0.55
       return { bottom: t - 90, footY: t - 40 }
@@ -77,6 +110,17 @@ export const oasis: Kit = {
       palm(ctx, f.W * 0.16, f.H - 10, h, 0.08)
       palm(ctx, f.W * 0.3, f.H + 20, h * 0.75, -0.06)
       palm(ctx, f.W * 0.84, f.H - 10, h * 0.95, -0.08)
+      // the oasis between the palms, its two saplings behind its far bank (add-on 0072-add200 §3, §4); on the post
+      // where the round set it, on the other sizes at the same distance from the foot
+      const oy = oasisY(f)
+      palm(ctx, 500, 1312 + oy, 104, 0.05)
+      ctx.save()
+      ctx.translate(702 * 2, 0)
+      ctx.scale(-1, 1)
+      palm(ctx, 702, 1300 + oy, 80, 0.05)
+      ctx.restore()
+      const pond = f.pics?.extra?.pond
+      if (pond && pond.width) ctx.drawImage(pond, 0, 0, pond.width, pond.height, 0, oy, 1080, 1440)
       // a green rule over the head
       rect(ctx, f.W / 2 - 60, f.story ? Math.max(40, f.safe.top - 40) : f.H <= 1080 ? 36 : 50, 120, 3, C.green)
     },

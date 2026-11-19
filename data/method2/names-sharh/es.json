@@ -12616,20 +12616,26 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص215",
       "url": "https://shamela.ws/book/10090/86#p1",
-      "tr": "Y el poderío de la inaccesibilidad: Él es autosuficiente por Sí mismo, así que no necesita a nadie, y los siervos no alcanzan a perjudicarLo ni a beneficiarLo",
-      "quotes": [],
-      "back": "And the might of inaccessibility: He is self-sufficient by Himself, so He needs no one, and the servants cannot reach harming Him or benefiting Him"
+      "tr": "Y el poderío de la inaccesibilidad: Él es autosuficiente por Sí mismo, así que no necesita a nadie, como les dice a Sus siervos: «no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "And the might of inaccessibility: He is self-sufficient by Himself, so He needs no one, as He tells His servants: «you will not attain My harm so as to harm Me, nor My benefit so as to benefit Me»"
      },
      "back": "And He is self-sufficient by Himself: no one harms Him and no one benefits Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "basis: «perjudicarLo para hacerLo daño ni a beneficiarLo para hacerLo bien» doubled the verbs with a laísmo («hacerLe daño»; rule 5 of #148)"
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
      }
     },
     {
@@ -14820,27 +14826,26 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«Observa cómo les evidencio los signos» es decir: los vario y los presento de muchas formas, y todas ellas indican la verdad.",
+     "tr": "«Observa cómo evidencio los signos» es decir: los vario y los presento de muchas formas, y todas ellas indican la verdad.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Observa cómo les evidencio los signos",
-       "source": "quran:6:46",
+       "text": "Observa cómo evidencio los signos",
+       "source": "quran:6:65",
        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
        "span": true
       }
      ],
-     "back": "«Observe how I make the signs clear to them» that is: I vary them and present them in many forms, and all of them point to the truth.",
+     "back": "«Observe how I make the signs evident», that is: I vary them and present them in many forms, and all of them point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "\"Observe how I make the signs evident to them\", that is: we vary them and bring them in many forms, and all of them indicate the truth.",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "Observe how I make the signs clear, that is: I vary them and present them in many ways, and all of them point to the truth.",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: Isa Garcia gives His «نصرف» in the first person singular: our «los variamos y los traemos» now follows the verse, so the sentence keeps one speaker"
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
      }
     },
     {

@@ -12400,16 +12400,27 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص215",
       "url": "https://shamela.ws/book/10090/86#p1",
-      "tr": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, and the servants cannot reach harming Him so as to harm Him, nor benefiting Him so as to benefit Him",
-      "quotes": [],
-      "back": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, and the servants cannot reach harming Him so as to harm Him, nor benefiting Him so as to benefit Him"
+      "tr": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, as He says to His servants: «you can neither do Me harm nor do Me any good»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "you can neither do Me harm nor do Me any good",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ],
+      "back": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, as He says to His servants: «you can neither do Me harm nor do Me any good»"
      },
+     "back": "He is self-sufficient by His own self; no one harms Him and no one benefits Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "He is self-sufficient by His own self; no one harms Him and no one benefits Him."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14560,22 +14571,27 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura6-aya65.html",
-     "tr": "«Look how we diversify the verses» that is: We vary them and bring them in many forms, all of which point to the truth.",
+     "tr": "«Look how We diversify the signs» that is: We vary them and bring them in many forms, all of which point to the truth.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Look how we diversify the verses",
-       "source": "quran:6:46",
+       "text": "Look how We diversify the signs",
+       "source": "quran:6:65",
        "translator": "Sahih International",
        "span": true
       }
      ],
+     "back": "«Look how We diversify the signs», that is: We vary them and bring them in many forms, all of which point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "«Look how we diversify the verses» that is: We vary them and bring them in many forms, all of which point to the truth."
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "Look how We diversify the signs, that is: We vary them and bring them in many forms, all of which point to the truth.",
+     "review": {
+      "status": "pass",
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+     }
     },
     {
      "id": "name-53.deep.4",

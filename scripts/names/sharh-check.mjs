@@ -226,6 +226,9 @@ export const COMMON_NOUN = new Map([
   [textId('فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق، وعبادته وحده لا شريك له هي الحق، وكل شيء إليه فهو حق'), new Set([25])],
   [textId('وقوله حق، ووعده حق، ولقاؤه حق، ودينه هو الحق.'), new Set([25])],
   [textId('فقوله حق، وفعله حق، ولقاؤه حق، ورسوله حق، وكتبه حق، ودينه هو الحق'), new Set([25])],
+  // the Malay review (decision 152, «اسم الجنس يُكتب كلمةً»): «وقولُك الحقُّ» is «Your word is the truth», said of His word, not
+  // the Name; a draft that wrote «(Al-Haqq)» there to please this check made the common noun a Name
+  [textId('وقولُك الحقُّ ما قلتَه فهو صدق وحق وعدل، لا يأتيه الباطل من بين يديه، ولا من خلفه'), new Set([25])],
   // the review of batch 1: «وصفه البر» is His attribute al-birr (goodness), the quality the name Al-Barr is from
   [textId('وصفه البر وآثار هذا الوصف جميع النعم الظاهرة، والباطنة، فلا يستغني مخلوق عن إحسانه وبره طرفة عين'), new Set([20])],
   [textId('وصفه البر وآثار هذا الوصف جميع النعم الظاهرة، والباطنة'), new Set([20])],
