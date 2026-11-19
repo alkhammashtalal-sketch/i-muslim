@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest'
 import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, LANGS } from '../../scripts/names/sharh-check.mjs'
 import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
-import { buildAll, webOf } from '../../scripts/names/sharh-build.mjs'
+import { buildAll, showable, webOf } from '../../scripts/names/sharh-build.mjs'
 
 type Card = { n: number; name: string; items: any[] }
 const sc = scope()
@@ -207,7 +207,7 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       let n = 0
       for (const r of d.rows) for (const it of r.items) {
         const got = w.names[r.n]?.items[`${it.tier}.${it.i}`]
-        if (it.status === 'reviewed') { n++; expect(got?.tr, it.id).toBe(it.tr) } else expect(got, it.id).toBeUndefined()
+        if (it.status === 'reviewed' && showable(it)) { n++; expect(got?.tr, it.id).toBe(it.tr) } else expect(got, it.id).toBeUndefined()
       }
       expect(files['index.json'].langs[lang].names).toBe(Object.keys(w.names).length)
       expect(n).toBeGreaterThan(0)

@@ -28,6 +28,11 @@ export const OUT_DIR = 'data/names-sharh'
 const TAG = { zh: 'zh-Hans', uz: 'uz-Cyrl', ku: 'ckb', tl: 'fil' }
 const quotesOf = (qs) => (qs ?? []).map((q) => ({ kind: q.kind, text: q.text, source: q.source, ...(q.translator ? { translator: q.translator } : {}), ...(q.en ? { en: q.en } : {}) }))
 
+/** An item is not shown where one of its quotes would put Arabic in front of a reader with no meaning of it: a kept Arabic run
+ *  (an ayah or a hadith) with neither a human translation in the language nor HadeethEnc's English beside it (decision 135 (ب);
+ *  batch 3). The card then keeps today's display for that item. */
+export const showable = (it) => [it, it.basis].every((u) => !u || (u.quotes ?? []).every((q) => q.kind !== 'arabic' || q.en))
+
 /** One language's file for the app, or null when no item of it is reviewed. */
 export function webOf(lang) {
   const d = readFile(lang)
@@ -37,7 +42,7 @@ export function webOf(lang) {
   for (const row of d.rows) {
     const items = {}
     for (const it of row.items) {
-      if (it.status !== 'reviewed') continue
+      if (it.status !== 'reviewed' || !showable(it)) continue
       items[`${it.tier}.${it.i}`] = { tr: it.tr, ...(it.quotes?.length ? { quotes: quotesOf(it.quotes) } : {}), ...(it.basis ? { basis: { tr: it.basis.tr, ...(it.basis.quotes?.length ? { quotes: quotesOf(it.basis.quotes) } : {}) } } : {}) }
       count++
     }
