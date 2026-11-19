@@ -1493,7 +1493,6 @@
      "url": "https://shamela.ws/book/10090/80#p3",
      "tr": "至高なる御方のお名前には、アッ・シャーキルとアッ・シャクールがあります。それは、純粋で清らかで有益な行いのわずかなものをも労われ、多くの過ちを赦される御方です。",
      "quotes": [],
-     "back": "Among the Names of the Exalted are ash-Shakir and ash-Shakur: the One who appreciates the little of pure, clean, beneficial deeds and pardons many slips.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1520,7 +1519,6 @@
        "span": true
       }
      ],
-     "back": "'Indeed He is Forgiving, Appreciative.' He forgave them their evil deeds and accepted from them the little of their good deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1547,7 +1545,6 @@
        "span": true
       }
      ],
-     "back": "'Indeed He is Forgiving', that is, of their sins; and He is the One who appreciates the little of their deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1575,7 +1572,6 @@
       "tr": "それは、純粋で清らかで有益な行いのわずかなものを労われ、多くの過ちを赦される御方です。",
       "quotes": []
      },
-     "back": "Ash-Shakur accepts the little of pure deeds and pardons many slips.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1592,12 +1588,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "«ولا يضيع أجر من أحسن عمله»。それどころか、御方はそれを何倍にも増やされます。",
+     "tr": "«行いに善を尽くした者の褒美を無駄にはしない»。それどころか、御方はそれを何倍にも増やされます。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ولا يضيع أجر من أحسن عمله",
-       "source": "quran:18:30"
+       "kind": "human",
+       "text": "行いに善を尽くした者の褒美を無駄にはしない",
+       "source": "quran:18:30",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "basis": {
@@ -1606,12 +1604,14 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص210",
       "url": "https://shamela.ws/book/10090/80#p3",
-      "tr": "«ولا يضيع أجر من أحسن عملا»。それどころか、数えることも勘定することもなく、幾重にも倍にして増やされます。",
+      "tr": "«行いに善を尽くした者の褒美を無駄にはしない»。それどころか、数えることも勘定することもなく、幾重にも倍にして増やされます。",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "ولا يضيع أجر من أحسن عملا",
-        "source": "quran:18:30"
+        "kind": "human",
+        "text": "行いに善を尽くした者の褒美を無駄にはしない",
+        "source": "quran:18:30",
+        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+        "span": true
        }
       ]
      },
@@ -1621,11 +1621,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 18:30: the only span that says «ولا يضيع أجر من أحسن عمله» holds footnote mark [1] (a note on «善を尽くす者»), and no other ayah carries these words; a span free of the mark loses part of the run | basis: ja 18:30: the only span that says «ولا يضيع أجر من أحسن عملا» holds footnote mark [1] (a note on «善を尽くす者»); no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (18:30, QuranEnc ja) holds footnote mark [1], a cross-reference on 「善を尽くす者」 (see 7:128 note); no shorter span says «لا يضيع أجر من أحسن عمله»."
     },
     {
      "id": "name-6.easy.2",
@@ -1648,7 +1644,6 @@
       "tr": "しもべに対する御方の労いの一つは、アッラーのために何かを捨てた者に、アッラーがそれよりも善いもので償われることです。",
       "quotes": []
      },
-     "back": "Whoever leaves something for Allah's sake, Allah compensates him with something better than it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1667,7 +1662,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura35-aya34.html",
      "tr": "御方はシャクール、すなわちよく労われる御方です。なぜなら、私たちの善行を受け入れて倍にされ、私たちの行いも願いも及ばなかったものを、その恩寵から与えて下さったからです。",
      "quotes": [],
-     "back": "He is Shakur, the One who appreciates, because He accepted our good deeds and multiplied them, and gave us from His bounty what neither our deeds nor our wishes reached.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1686,7 +1680,6 @@
      "url": "https://shamela.ws/book/10090/80#p4",
      "tr": "御方のしもべが御方の命令を果たし、服従を実行すれば、御方はそのことについてその者を助け、称賛し、褒め、その者の心の中に光と信仰と広がりをもって報われます。",
      "quotes": [],
-     "back": "When His servant carries out His commands and acts in obedience, He helps him in that, praises him, commends him, and recompenses him in his heart with light, faith and spaciousness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1705,7 +1698,6 @@
      "url": "https://shamela.ws/book/10090/80#p3",
      "tr": "アッラーは時に、しもべにその行いの報いとして、後に得られる褒美に先立ち、すぐに得られる様々な褒美を与えられます。",
      "quotes": [],
-     "back": "Allah sometimes recompenses the servant for his deed with kinds of immediate reward before the later one.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1724,7 +1716,6 @@
      "url": "https://shamela.ws/book/10090/80#p5",
      "tr": "その後、その者は主のもとで、後に得られる褒美に、完全に十分な形で臨みます。これらの事柄はそれを少しも減らしません。",
      "quotes": [],
-     "back": "After that, he comes to the later reward with his Lord, complete and ample; these things have not diminished it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1743,7 +1734,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura35-aya30.html",
      "tr": "すなわち、彼らが行ったことの褒美を彼らに全うされ、彼らの思いも及ばなかった上乗せをもって、それを彼らのために倍にされるため、ということです。",
      "quotes": [],
-     "back": "That is: so that He may give them in full the reward of what they did and multiply it for them with additions that never crossed their minds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -1770,7 +1760,6 @@
        "span": true
       }
      ],
-     "back": "Part of the perfection of the Names being the most beautiful is that He is invoked only by them; therefore He said: 'invoke Him by it'. This includes the supplication of worship and the supplication of request: in every request He is invoked by the name that suits that request.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2413,7 +2402,6 @@
      "url": "https://shamela.ws/book/10090/95#p7",
      "tr": "アル・カリーブ、すなわち、すべての者に近いお方であり、御方の近さには二つの種類があります。",
      "quotes": [],
-     "back": "Al-Qarib, that is, He is near to everyone, and His nearness is of two kinds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2440,7 +2428,6 @@
        "span": true
       }
      ],
-     "back": "General nearness to everyone, by His knowledge, expertise, watchfulness, witnessing and encompassing; He is nearer to man than 'the jugular vein'.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2459,7 +2446,6 @@
      "url": "https://shamela.ws/book/10090/95#p9",
      "tr": "そして特別な近さは、御方を崇拝する者たち、御方に求める者たち、御方に応える者たちに対するものです。それは、愛、援助、動きにおいても静止においても支えること、祈る者たちへの応答、受け入れ、報いを伴う近さです。",
      "quotes": [],
-     "back": "And special nearness to those who worship Him, ask Him and respond to Him: a nearness that entails love, help, support in movements and stillness, answering those who call, acceptance, and reward.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2487,7 +2473,6 @@
       "tr": "一般的な近さ、すなわち、御方の知識、精通、監視、見届け、包み込みによる、すべての者への近さ。",
       "quotes": []
      },
-     "back": "Al-Qarib is near to everyone by His knowledge and encompassing.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2515,7 +2500,6 @@
       "tr": "特別な近さは、御方を崇拝する者たち、御方に求める者たち、御方に応える者たちに対するものであり、愛と援助を伴う近さです。",
       "quotes": []
      },
-     "back": "He is also near with a special nearness to the one who worships Him and calls upon Him: He loves him, helps him and answers him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2543,7 +2527,6 @@
       "tr": "それゆえ、お名前アル・カリーブには、お名前アル・ムジーブが並べられます。",
       "quotes": []
      },
-     "back": "For this reason His Name al-Qarib comes together with His Name al-Mujib.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2560,12 +2543,14 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya61.html",
-     "tr": "«إن ربي قريب مجيب»とは、すなわち、請願の祈願であれ崇拝の祈願であれ、御方に祈った者に近く、その者の求めるものを与え、その崇拝を受け入れることで応えられる御方、ということです。",
+     "tr": "«本当に私の主*は近くにおられるお方、（祈りを）聞き届けられるお方»とは、すなわち、請願の祈願であれ崇拝の祈願であれ、御方に祈った者に近く、その者の求めるものを与え、その崇拝を受け入れることで応えられる御方、ということです。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إن ربي قريب مجيب",
-       "source": "quran:11:61"
+       "kind": "human",
+       "text": "本当に私の主*は近くにおられるお方、（祈りを）聞き届けられるお方",
+       "source": "quran:11:61",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "back": "{1} means: near to whoever calls upon Him, whether by a supplication of request or of worship, answering him by giving what he asks and accepting his worship.",
@@ -2574,11 +2559,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 11:61: the span that says «إن ربي قريب مجيب» ends at footnote mark [2] (after «聞き届けられるお方»); a span without the mark would lose the end of the attribute «مجيب», and no other ayah carries the words"
-     }
+     "translatorNote": "Decision 164: the span (11:61) ends at footnote mark [2]: Allah is near to the sincere believer and answers his prayer; see 2:186. It agrees with the scholar."
     },
     {
      "id": "name-9.deep.2",
@@ -2592,7 +2573,6 @@
      "url": "https://shamela.ws/book/10090/96#p1",
      "tr": "この近さは、御方の近さであり、その実体は把握されません。知られるのはその影響だけであり、それはしもべへの優しい配慮、気遣い、導き、正しい方向への支えによるものです。その影響には、祈る者たちへの応答、崇拝する者たちへの報いがあります。",
      "quotes": [],
-     "back": "This nearness is His nearness, whose reality is not grasped; only its effects are known, from His fine care for His servant, His concern for him, His guidance and His directing him aright. Among its effects are answering those who call and rewarding those who worship.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2619,7 +2599,6 @@
        "span": true
       }
      ],
-     "back": "Ask His forgiveness for what came from you, disbelief, shirk and disobedience, and stop it; 'turn in repentance to Him', that is, return to Him with sincere repentance and turning back.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -2636,12 +2615,14 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura11-aya61.html",
-     "tr": "«إن ربي قريب مجيب»。至高なる御方が言われたとおりです：«وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان»。",
+     "tr": "«本当に私の主*は近くにおられるお方、（祈りを）聞き届けられるお方»。至高なる御方が言われたとおりです：«وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان»。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "إن ربي قريب مجيب",
-       "source": "quran:11:61"
+       "kind": "human",
+       "text": "本当に私の主*は近くにおられるお方、（祈りを）聞き届けられるお方",
+       "source": "quran:11:61",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       },
       {
        "kind": "arabic",
@@ -2655,11 +2636,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 11:61 {1} «إن ربي قريب مجيب»: the span ends at footnote mark [2] (after «聞き届けられるお方»); a span without it loses the end of the attribute «مجيب», and no other ayah carries the words (the run {2}, 2:186, was not drafted as a span)"
-     }
+     "translatorNote": "Decision 164: the span (11:61) ends at footnote mark [2]: Allah is near to the sincere believer and answers his prayer; see 2:186. It agrees with the scholar."
     },
     {
      "id": "name-9.deep.5",
@@ -2681,7 +2658,6 @@
        "span": true
       }
      ],
-     "back": "Part of the perfection of the Names being the most beautiful is that He is invoked only by them; therefore He said: 'invoke Him by it'. This includes the supplication of worship and the supplication of request: in every request He is invoked by the name that suits that request.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4691,7 +4667,6 @@
        }
       }
      ],
-     "back": "{1}",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4710,7 +4685,6 @@
      "url": "https://shamela.ws/book/10090/27#p1",
      "tr": "アッ・ザーヒルは、御方の属性の偉大さ、御方の偉大さの前であらゆるものが、本体も属性も消え失せること、そして御方の高さを示します。",
      "quotes": [],
-     "back": "Az-Zahir indicates the greatness of His attributes, the vanishing of everything, in essence and attributes, before His greatness, and His highness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4740,7 +4714,6 @@
        }
       }
      ],
-     "back": "Az-Zahir is the One of whom {1}.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4779,7 +4752,6 @@
       "tr": "アッ・ザーヒルは、御方の属性の偉大さ、御方の偉大さの前であらゆるものが、本体も属性も消え失せること、そして御方の高さを示します。",
       "quotes": []
      },
-     "back": "Az-Zahir is the One of whom {1}; He is high above everything.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4807,7 +4779,6 @@
       "tr": "また、御方の偉大さの前で、本体も属性も、あらゆるものが消え失せること。",
       "quotes": []
      },
-     "back": "Everything becomes small before His greatness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4832,26 +4803,23 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص170",
       "url": "https://shamela.ws/book/10090/27#p2",
-      "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において«ليس كمثله شيء»からです。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
+      "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において次のとおりだからです。«いかなるものも、かれには似ていない»。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "ليس كمثله شيء",
-        "source": "quran:42:11"
+        "kind": "human",
+        "text": "いかなるものも、かれには似ていない",
+        "source": "quran:42:11",
+        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+        "span": true
        }
       ]
      },
-     "back": "There is no contradiction between His two Names az-Zahir and al-Batin: He is al-Aliyy in His nearness and al-Qarib in His highness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 42:11: the span that says «ليس كمثله شيء» («いかなるものも、かれには似ていない») ends at footnote mark [1] (a note that Allah is not like any creature); a span without it loses the end of the run, and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (42:11) ends at footnote mark [1]: Allah is not like any creature in His Essence, Names, attributes or acts; it agrees with the sentence."
     },
     {
      "id": "name-17.deep.2",
@@ -4865,7 +4833,6 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6335",
      "tr": "アッラー（称えあれ、至高なる御方）は、世界の上に、真の上位性をもっておられます。",
      "quotes": [],
-     "back": "Allah, glory be to Him, the Exalted, is above the world with a real aboveness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4884,7 +4851,6 @@
      "url": "https://shamela.ws/book/10090/24#p3",
      "tr": "それは、御方が御座の上に上がっておられ、すべての被造物の上にあって、彼らとは別であり、それでいて、彼らの状態を見通し、彼らを見ておられる、ということです。",
      "quotes": [],
-     "back": "That is: that He is established above His Throne, above all His creation, distinct from them, and yet aware of their states and seeing them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4903,7 +4869,6 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6335",
      "tr": "アル・アウワル、アル・アーヒル、アッ・ザーヒル、アル・バーティンは、最も美しいお名前に含まれます。",
      "quotes": [],
-     "back": "Al-Awwal, al-Akhir, az-Zahir and al-Batin are among the most beautiful Names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4920,12 +4885,14 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص168",
      "url": "https://shamela.ws/book/10090/24#p5",
-     "tr": "御方こそ、«على العرش استوى»、王権を掌握し、威厳と偉大さ、荘厳と美、そして究極の完全さのすべての属性をもって形容されている御方です。",
+     "tr": "御方こそ、«まさに御座に上がられた»お方、王権を掌握し、威厳と偉大さ、荘厳と美、そして究極の完全さのすべての属性をもって形容されている御方です。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "على العرش استوى",
-       "source": "quran:20:5"
+       "kind": "human",
+       "text": "まさに御座に上がられた",
+       "source": "quran:20:5",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "back": "He is the One who {1}, who took hold of sovereignty and is described with all attributes of grandeur and greatness, majesty and beauty, and ultimate perfection.",
@@ -4934,11 +4901,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 20:5: the span that says «على العرش استوى» («まさに御座に上がられた») ends at footnote mark [1] (a cross-reference to 7:54), and no other ayah carries these words in this order"
-     }
+     "translatorNote": "Decision 164: the span (20:5) ends at footnote mark [1], a cross-reference to the note on 7:54 for «istawa»; the note adds nothing to the span."
     },
     {
      "id": "name-17.deep.6",
@@ -4952,7 +4915,6 @@
      "url": "https://shamela.ws/book/10090/26#p3",
      "tr": "そこで彼は、それぞれのお名前をそのすべての意味で解き明かし、それに反し矛盾するすべてのものを、そのお名前から退けました。",
      "quotes": [],
-     "back": "So he explained each name with its full meaning, and negated from it everything that opposes and contradicts it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -4969,25 +4931,23 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص170",
      "url": "https://shamela.ws/book/10090/27#p2",
-     "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において«ليس كمثله شيء»からです。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
+     "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において次のとおりだからです。«いかなるものも、かれには似ていない»。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ليس كمثله شيء",
-       "source": "quran:42:11"
+       "kind": "human",
+       "text": "いかなるものも、かれには似ていない",
+       "source": "quran:42:11",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "Az-Zahir and al-Batin do not contradict, because Allah, in all attributes, {1}. He is al-Aliyy in His nearness and al-Qarib in His highness.",
+     "back": "Az-Zahir and al-Batin do not contradict, because Allah, in all attributes, is as follows: {1}. He is al-Aliyy in His nearness and al-Qarib in His highness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 42:11: the span that says «ليس كمثله شيء» («いかなるものも、かれには似ていない») ends at footnote mark [1] (a note that Allah is not like any creature); a span without it loses the end of the run, and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (42:11) ends at footnote mark [1]: Allah is not like any creature in His Essence, Names, attributes or acts; it agrees with the sentence."
     },
     {
      "id": "name-17.deep.9",
@@ -5045,7 +5005,6 @@
        }
       }
      ],
-     "back": "The Prophet (blessings and peace of Allah be upon him) explained it fully and clearly, saying: {1}",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5064,7 +5023,6 @@
      "url": "https://shamela.ws/book/10090/27#p2",
      "tr": "アル・バーティンは、御方が、秘められたこと、心の内、隠されたこと、隠れたこと、そしてものの微細な点までも見通しておられることを示し、また、御方の近さと間近さの完全さを示します。",
      "quotes": [],
-     "back": "Al-Batin indicates His awareness of secrets, inner thoughts, hidden things, concealed things and the subtleties of things, and also indicates the perfection of His nearness and closeness.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5101,7 +5059,6 @@
        "span": true
       }
      ],
-     "back": "Al-Batin is the One of whom {1}. 'He is the Knower of all things.' His knowledge encompasses the outward and the inward, secrets and hidden things, matters earlier and later.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5137,7 +5094,6 @@
       "tr": "アル・バーティンは、御方が、秘められたこと、心の内、隠されたこと、隠れたこと、そしてものの微細な点までも見通しておられることを示します。",
       "quotes": []
      },
-     "back": "Al-Batin is the One of whom 'nothing can hide from Him': He knows what is in the hearts and what is hidden of matters and their subtleties.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5162,26 +5118,23 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص170",
       "url": "https://shamela.ws/book/10090/27#p2",
-      "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において«ليس كمثله شيء»からです。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
+      "tr": "アッ・ザーヒルとアル・バーティンは矛盾しません。アッラーは、あらゆる属性において次のとおりだからです。«いかなるものも、かれには似ていない»。御方は、その近さにおいてアル・アリイ、その高さにおいてアル・カリーブです。",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "ليس كمثله شيء",
-        "source": "quran:42:11"
+        "kind": "human",
+        "text": "いかなるものも、かれには似ていない",
+        "source": "quran:42:11",
+        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+        "span": true
        }
       ]
      },
-     "back": "He is, in His highness, near to His servants; so there is no contradiction between His Name az-Zahir and His Name al-Batin.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 42:11: the span that says «ليس كمثله شيء» («いかなるものも、かれには似ていない») ends at footnote mark [1] (a note that Allah is not like any creature); a span without it loses the end of the run, and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (42:11) ends at footnote mark [1]: Allah is not like any creature in His Essence, Names, attributes or acts; it agrees with the sentence."
     },
     {
      "id": "name-18.deep.2",
@@ -5195,7 +5148,6 @@
      "url": "https://shamela.ws/book/10090/26#p3",
      "tr": "そこで彼は、それぞれのお名前をそのすべての意味で解き明かし、それに反し矛盾するすべてのものを、そのお名前から退けました。",
      "quotes": [],
-     "back": "So he explained each name with its full meaning, and negated from it everything that opposes and contradicts it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5214,7 +5166,6 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6335",
      "tr": "祈願を、アッラーを、御方の最も美しいお名前と最も高い属性によって称えることから始めるのが、推奨されます。",
      "quotes": [],
-     "back": "It is recommended to begin supplication by praising Allah with His most beautiful Names and loftiest attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5242,7 +5193,6 @@
       "tr": "祈願を、アッラーを、御方の最も美しいお名前と最も高い属性によって称えることから始めるのが、推奨されます。",
       "quotes": []
      },
-     "back": "From here the Muslim begins his supplication by praising Allah with these Names, as in the supplication for sleep, and then asks for his need.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5818,7 +5768,6 @@
      "url": "https://shamela.ws/book/10090/35#p4",
      "tr": "アル・バスィール：その視覚が、大地と諸天の隅々にあるすべての見えるものを包み込む御方。最も隠れたものさえも、暗い夜の硬い岩の上の黒い蟻の這う動きまで、見ておられます。",
      "quotes": [],
-     "back": "Al-Basir: the One whose sight encompasses everything visible in the regions of the earth and the heavens, even the most hidden of what is in them, so He sees the crawling of the black ant on the hard rock in the dark night.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5837,7 +5786,6 @@
      "url": "https://shamela.ws/book/10090/36#p1",
      "tr": "また、御方は、御方の英知に従って報いに値する者について、よく聞き、よく見ておられます。最後の意味は、御方の英知に帰ります。",
      "quotes": [],
-     "back": "Also, He hears and sees well who deserves recompense according to His wisdom, and the last meaning returns to His wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5854,12 +5802,14 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
-     "tr": "«ليس كمثله شيء»、すなわち、至高なる御方に似るものも並ぶものも、被造物の中にはありません。その本質においても、お名前においても、属性においても、御業においても。",
+     "tr": "«いかなるものも、かれには似ていない»、すなわち、至高なる御方に似るものも並ぶものも、被造物の中にはありません。その本質においても、お名前においても、属性においても、御業においても。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ليس كمثله شيء",
-       "source": "quran:42:11"
+       "kind": "human",
+       "text": "いかなるものも、かれには似ていない",
+       "source": "quran:42:11",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "back": "{1}, that is: nothing of His creatures resembles or equals the Exalted, neither in His Essence, nor in His Names, nor in His attributes, nor in His acts.",
@@ -5868,11 +5818,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 42:11: the span that says «ليس كمثله شيء» («いかなるものも、かれには似ていない») ends at footnote mark [1] (a note that Allah is not like any creature); a span without it loses the end of the run, and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (42:11) ends at footnote mark [1]: Allah is not like any creature in His Essence, Names, attributes or acts; it agrees with the scholar."
     },
     {
      "id": "name-21.easy.0",
@@ -5895,7 +5841,6 @@
       "tr": "アル・バスィール：その視覚が、大地と諸天の隅々にあるすべての見えるものを包み込む御方。",
       "quotes": []
      },
-     "back": "Al-Basir sees everything in the earth and the heavens, however small or hidden.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5923,7 +5868,6 @@
       "tr": "また、目の裏切り（盗み見）、まぶたの動き、心の動きまでも見ておられます。",
       "quotes": []
      },
-     "back": "And He sees even the movements and thoughts that pass through the hearts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -5940,12 +5884,14 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "御方の視覚は、被造物の視覚に似ていません。«فليس كمثله شيء»。",
+     "tr": "御方の視覚は、被造物の視覚に似ていません。«いかなるものも、かれには似ていない»。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "فليس كمثله شيء",
-       "source": "quran:42:11"
+       "kind": "human",
+       "text": "いかなるものも、かれには似ていない",
+       "source": "quran:42:11",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "basis": {
@@ -5963,11 +5909,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 42:11: the span that says «ليس كمثله شيء» («いかなるものも、かれには似ていない») ends at footnote mark [1] (a note that Allah is not like any creature); a span without it loses the end of the run, and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (42:11) ends at footnote mark [1]: Allah is not like any creature in His Essence, Names, attributes or acts; it agrees with the sentence."
     },
     {
      "id": "name-21.deep.1",
@@ -6000,7 +5942,6 @@
        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)"
       }
      ],
-     "back": "The Exalted said: {1} {2} {3}",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6019,7 +5960,6 @@
      "url": "https://shamela.ws/book/10090/36#p2",
      "tr": "アッラーはしばしば、アッ・サミーとアル・バスィールを並べて挙げられます。",
      "quotes": [],
-     "back": "Allah often pairs as-Sami and al-Basir.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6038,7 +5978,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya11.html",
      "tr": "このアーヤとそれに類するものは、スンナと共同体の民の立場、すなわち、属性を肯定し、被造物との類似を否定することの証拠です。",
      "quotes": [],
-     "back": "This verse and similar ones are evidence for the position of the People of the Sunnah and the Community: affirming the attributes and negating resemblance to creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6098,7 +6037,6 @@
        "span": true
       }
      ],
-     "back": "At-Tawwab: the One who has never ceased to accept the repentance of those who repent and to forgive the sins of those who turn back. So everyone who repents as commanded, 'repent to Allah with sincere repentance', Allah accepts his repentance.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6125,7 +6063,6 @@
        "span": true
       }
      ],
-     "back": "'Indeed He is the Accepter of repentance', for whoever repents to Him and turns back. And His turning in repentance is of two kinds: first, His granting success in it; second, His accepting the repentance when its conditions are met.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6161,7 +6098,6 @@
        }
       ]
      },
-     "back": "At-Tawwab accepts the repentance of everyone who returns to Him sincerely, whatever his sin.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6189,7 +6125,6 @@
       "tr": "御方の悔悟には二つの種類があります。第一に、悔悟へと導くこと、第二に、その条件が揃ったときに悔悟を受け入れることです。",
       "quotes": []
      },
-     "back": "He is the One who first grants the servant success in repentance, and then accepts it from him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6217,7 +6152,6 @@
       "tr": "そこで彼は、悔悟とその条件を果たします。すなわち、背きをやめること、それを行ったことを悔いること、それに戻らないと決意すること、そしてそれを善行に置き換えることです。",
       "quotes": []
      },
-     "back": "The conditions of repentance: leaving the sin, regretting it, resolving not to return, and doing a righteous deed in its place.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6245,7 +6179,6 @@
       "tr": "ただし、預言者（アッラーの祝福と平安あれ）がそうされたのは、自らの共同体に教え、赦しを乞う道へと導くためでした。",
       "quotes": []
      },
-     "back": "The Prophet (blessings and peace of Allah be upon him) used to seek forgiveness often, to teach his community.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6264,7 +6197,6 @@
      "url": "https://shamela.ws/book/10090/37#p3",
      "tr": "その一つは、御方がしもべの心に、御方への悔悟と、御方への立ち返りを置かれることです。",
      "quotes": [],
-     "back": "One of them: that He puts into His servant's heart repentance to Him and turning back to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6283,7 +6215,6 @@
      "url": "https://shamela.ws/book/10090/37#p4",
      "tr": "第二は、御方がしもべの悔悟を受け入れ、それに応えることによって、しもべに対して悔悟をなさること、そしてそれによって罪を消し去られることです。真摯な悔悟は、それ以前のものを断ち切るからです。",
      "quotes": [],
-     "back": "The second: His turning to His servant by accepting his repentance and answering it, and wiping out sins by it, for sincere repentance cuts off what came before it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6300,17 +6231,21 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya37.html",
-     "tr": "«فتلقى آدم»とは、すなわち、受け取り、授けられ、アッラーが«من ربه كلمات»、すなわち«ربنا ظلمنا أنفسنا»の言葉を授けられた、ということです。それで彼は自分の罪を認め、アッラーに赦しを願いました。",
+     "tr": "«アーダム*は、彼の主*から御言葉を授かった»とは、すなわち、受け取り、授けられ、アッラーが«彼の主*から御言葉»を授けられた、すなわち«ربنا ظلمنا أنفسنا»という言葉です。それで彼は自分の罪を認め、アッラーに赦しを願いました。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "فتلقى آدم",
-       "source": "quran:2:37"
+       "kind": "human",
+       "text": "アーダム*は、彼の主*から御言葉を授かった",
+       "source": "quran:2:37",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       },
       {
-       "kind": "arabic",
-       "text": "من ربه كلمات",
-       "source": "quran:2:37"
+       "kind": "human",
+       "text": "彼の主*から御言葉",
+       "source": "quran:2:37",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       },
       {
        "kind": "arabic",
@@ -6324,11 +6259,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 2:37: the spans for «فتلقى آدم» and «من ربه كلمات» («アーダム*は、彼の主*から御言葉[1]を授かった») hold footnote mark [1] (a note on «御言葉»), and a span without it loses part of the run; the item is kept Arabic whole (7:23 «ربنا ظلمنا أنفسنا» is not the failing run)"
-     }
+     "translatorNote": "Decision 164: the spans (2:37) hold footnote mark [1] after 「御言葉」: the words are said to be those of 7:23 (Muyassar p. 6); it agrees with the scholar."
     },
     {
      "id": "name-22.deep.5",
@@ -6342,7 +6273,6 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/65925",
      "tr": "しばしば赦しを乞うことは推奨されます。それは、預言者（アッラーの祝福と平安あれ）が、確かに赦されていたにもかかわらず、一つの集まりの中で百回赦しを乞われたからです。",
      "quotes": [],
-     "back": "Seeking forgiveness often is recommended, because the Prophet (blessings and peace of Allah be upon him), although certainly forgiven, used to seek forgiveness a hundred times in a single sitting.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6903,7 +6833,6 @@
      "url": "https://shamela.ws/book/10090/48#p3",
      "tr": "アル・ハック：その本質においても、属性においても、まことなる御方。ゆえに御方は、存在が必然であり、属性と形容において完全であり、その存在は御自身に不可分に伴い、何ものの存在も御方によらずしてはありません。",
      "quotes": [],
-     "back": "Al-Haqq: true in His Essence and His attributes. So He is the Necessary Existent, perfect in attributes and descriptions, His existence inseparable from His Essence, and nothing at all exists except through Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6929,7 +6858,6 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "So His word is true, His act is true, meeting Him is true, His messenger is true, His books are true, His religion is the truth, the worship of Him, that is of 'the One, without peer', is the truth, and everything that goes back to Him is true.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -6976,7 +6904,6 @@
        }
       }
      ],
-     "back": "'Allah is the Truth' means: the Firm, who has never ceased and never perishes, al-Awwal, of whom {2}, al-Akhir, of whom {3}, perfect in Names and attributes, true to His promise.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7004,7 +6931,6 @@
       "tr": "ゆえに御方は、存在が必然であり、属性と形容において完全であり、その存在は御自身に不可分に伴い、何ものの存在も御方によらずしてはありません。",
       "quotes": []
      },
-     "back": "Allah is al-Haqq: existent without ceasing, perfect in His attributes, and nothing exists except through Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7032,7 +6958,6 @@
       "tr": "ゆえに、御方の言葉はまことであり、御方の御業はまことであり、御方との出会いはまことであり、御方の使徒はまことであり、御方の諸啓典はまことであり、御方の宗教こそがまことです。",
       "quotes": []
      },
-     "back": "His word is true, His promise is true, meeting Him is true, and His religion is the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7076,7 +7001,6 @@
        }
       ]
      },
-     "back": "Everything worshipped besides Him is false, because it possesses neither 'harm nor benefit'.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7095,7 +7019,6 @@
      "url": "https://shamela.ws/book/10090/48#p4",
      "tr": "御方は、これまでも今も、威厳と美と完全さによって形容されている御方です。",
      "quotes": [],
-     "back": "He has never ceased and does not cease to be described by majesty, beauty and perfection.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7112,12 +7035,14 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 8285",
      "url": "https://hadeethenc.com/ar/browse/hadith/8285",
-     "tr": "あなたの言葉こそまことであり、あなたが仰せになったことは、真実であり、まことであり、公正であり、«لا يأتيه الباطل من بين يديه، ولا من خلفه»。",
+     "tr": "あなたの言葉こそまことであり、あなたが仰せになったことは、真実であり、まことであり、公正であり、«その前からも、その後ろからも、虚妄が訪れることがない»。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "لا يأتيه الباطل من بين يديه، ولا من خلفه",
-       "source": "quran:41:42"
+       "kind": "human",
+       "text": "その前からも、その後ろからも、虚妄が訪れることがない",
+       "source": "quran:41:42",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
      "back": "Your word is the truth; what You have said is truthful, true and just, {1}.",
@@ -7126,11 +7051,7 @@
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 41:42: the span that says «لا يأتيه الباطل من بين يديه، ولا من خلفه» («その前からも、その後ろからも、虚妄が訪れることがない») ends at footnote mark [1] (a note that the Quran is guarded by Allah), and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (41:42) ends at footnote mark [1]: the Quran is guarded by Allah and nothing is added or removed; see 15:9."
     },
     {
      "id": "name-25.deep.3",
@@ -7144,7 +7065,6 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8285",
      "tr": "アル・ハックは、至高なる御方のお名前の一つであり、御方の属性の一つです。",
      "quotes": [],
-     "back": "Al-Haqq is one of the Names of the Exalted and one of His attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7194,25 +7114,22 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura24-aya25.html",
-     "tr": "そして彼らは、その偉大な場において、«أن الله هو الحق المبين»を知り、アル・ハック、アル・ムビーンが至高なるアッラーにのみ限られていることを知ります。",
+     "tr": "そして彼らは、その偉大な場において、«アッラー*こそが紛れもない真実»であることを知り、アル・ハック、アル・ムビーンが至高なるアッラーにのみ限られていることを知ります。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أن الله هو الحق المبين",
-       "source": "quran:24:25"
+       "kind": "human",
+       "text": "アッラー*こそが紛れもない真実",
+       "source": "quran:24:25",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "And in that great standing they know {1}, and they know that the manifest truth, al-Hagg, al-Mubin, is confined to Allah the Exalted.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 24:25: the span that says «أن الله هو الحق المبين» («アッラー*こそが紛れもない真実») ends at footnote mark [1] (a note on «真実»), and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (24:25) ends at footnote mark [1]: Allah, His promise and warning are true and He does no injustice. The span adds 「紛れもない」 (al-mubin): no shorter span exists."
     },
     {
      "id": "name-26.meaning.1",
@@ -7224,25 +7141,22 @@
      "book": "جامع البيان عن تأويل آي القرآن",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html",
-     "tr": "そして彼らはその日、«أن الله هو الحق»、彼らに、御方が現世で約束しておられた懲罰の真実を明らかにされる御方であることを知ります。",
+     "tr": "そして彼らはその日、«アッラー*こそが紛れもない真実»であり、御方が現世で約束しておられた懲罰の真実を彼らに明らかにされる御方であることを知ります。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "أن الله هو الحق",
-       "source": "quran:24:25"
+       "kind": "human",
+       "text": "アッラー*こそが紛れもない真実",
+       "source": "quran:24:25",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "And on that day they know {1}, who makes clear to them the realities of the punishment He used to promise them in the world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 24:25: the span that says «أن الله هو الحق المبين» («アッラー*こそが紛れもない真実») ends at footnote mark [1] (a note on «真実»), and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (24:25) ends at footnote mark [1] (see 26.meaning.0). The span adds 「紛れもない」 (al-mubin) to «أن الله هو الحق»: no shorter span exists, and the sentence goes on to say He makes the realities clear."
     },
     {
      "id": "name-26.meaning.2",
@@ -7254,25 +7168,22 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura24-aya25.html",
-     "tr": "«ويعلمون أن الله هو الحق المبين»、すなわち、御方の約束、警告、清算は、不正のない公正である、ということです。",
+     "tr": "«彼らは（その日、）アッラー*こそが紛れもない真実であることを知る»、すなわち、御方の約束、警告、清算は、不正のない公正である、ということです。",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "ويعلمون أن الله هو الحق المبين",
-       "source": "quran:24:25"
+       "kind": "human",
+       "text": "彼らは（その日、）アッラー*こそが紛れもない真実であることを知る",
+       "source": "quran:24:25",
+       "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+       "span": true
       }
      ],
-     "back": "{1}, that is: His promise, His warning and His reckoning are justice in which there is no injustice.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 24:25: the span that says «أن الله هو الحق المبين» («アッラー*こそが紛れもない真実») ends at footnote mark [1] (a note on «真実»), and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: the span (24:25) holds footnote mark [1] (see 26.meaning.0). The span has the translator parenthesis 「（その日、）」, which the run does not say but the ayah context does; no shorter span says «ويعلمون»."
     },
     {
      "id": "name-26.easy.0",
@@ -7292,26 +7203,23 @@
       "book": "جامع البيان عن تأويل آي القرآن",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html",
-      "tr": "«أن الله هو الحق»、彼らに、御方が現世で約束しておられた懲罰の真実を明らかにされる御方。",
+      "tr": "«アッラー*こそが紛れもない真実»であり、御方が現世で約束しておられた懲罰の真実を彼らに明らかにされる御方。",
       "quotes": [
        {
-        "kind": "arabic",
-        "text": "أن الله هو الحق",
-        "source": "quran:24:25"
+        "kind": "human",
+        "text": "アッラー*こそが紛れもない真実",
+        "source": "quran:24:25",
+        "translator": "Saeed Sato (QuranEnc japanese_saeedsato 1.0.13)",
+        "span": true
        }
       ]
      },
-     "back": "Al-Mubin is the manifest truth, who shows people on the Day of Judgment the reality of what He promised them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "draft",
      "reviewer": null,
-     "review": {
-      "status": "fail",
-      "reviewer": "ja translator, pending the Opus review",
-      "reason": "ja 24:25: the span that says «أن الله هو الحق المبين» («アッラー*こそが紛れもない真実») ends at footnote mark [1] (a note on «真実»), and no other ayah carries these words"
-     }
+     "translatorNote": "Decision 164: basis span (24:25) ends at footnote mark [1] (see 26.meaning.0); it adds 「紛れもない」 (al-mubin) to «أن الله هو الحق»: no shorter span exists."
     },
     {
      "id": "name-26.easy.1",
@@ -7334,7 +7242,6 @@
       "tr": "そして彼らは、アル・ハック、アル・ムビーンが至高なるアッラーにのみ限られていることを知ります。",
       "quotes": []
      },
-     "back": "On that day they know that all truth is in Allah alone.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7362,7 +7269,6 @@
       "tr": "すなわち、彼らの行いに対する報い、公正と公平による、まことの報いであり、彼らはそれを満たされた形で見出し、そこから何も失いません。",
       "quotes": []
      },
-     "back": "People find the recompense of their deeds complete, by justice, with nothing reduced from it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7381,7 +7287,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura24-aya25.html",
      "tr": "ゆえに、御方の偉大な属性はまことであり、御方の御業はまことであり、御方への崇拝こそがまことであり、御方との出会いはまことであり、御方の約束と警告、そして宗教上と報いに関する御方の裁きはまことであり、御方の使徒たちはまことです。したがって、アッラーと、アッラーからのもののほかに、まことはありません。",
      "quotes": [],
-     "back": "So His great attributes are true, His acts are true, His worship is the truth, meeting Him is true, His promise and warning and His religious and recompensing judgment are true, and His messengers are true. So there is no truth except in Allah and what is from Allah.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7400,7 +7305,6 @@
      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya25.html",
      "tr": "そのとき、偽信仰者たち、御方が現世で彼らに約束しておられたことについて疑っていた者たちから、御方についての疑いが消え去ります。",
      "quotes": [],
-     "back": "Then doubt about Him vanishes from the people of hypocrisy, who used to doubt what He promised them in the world.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
@@ -7428,7 +7332,6 @@
       "tr": "すなわち、御方の約束、警告、清算は、不正のない公正である、ということです。",
       "quotes": []
      },
-     "back": "Whoever knows this Name becomes certain of Allah's promise in the world before he sees it on the Day of Judgment.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
