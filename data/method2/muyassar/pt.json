@@ -9185,32 +9185,39 @@
    "id": "quran:16:63",
    "ar": "تالله لقد أرسلنا رسلا إلى أمم مِن قبلك -أيها الرسول- فحسَّن لهم الشيطان ما عملوه من الكفر والتكذيب وعبادة غير الله، فهو متولٍّ إغواءهم في الدنيا، ولهم في الآخرة عذاب أليم موجع.",
    "sentences": [
-    "Por Allah, enviámos Mensageiros a nações antes de ti, ó Mensageiro; mas Satã embelezou-lhes o que faziam de descrença, desmentido e adoração de outro que não Allah; e ele é quem governa o seu extravio (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – um castigo doloroso e atormentador."
+    "Por Allah, enviámos Mensageiros a nações antes de ti, ó Mensageiro; mas Satã embelezou-lhes o que faziam de descrença, desmentido e adoração de outro que não Allah; e ele é quem governa o seu extravio “na vida terrena. E terão, na Derradeira Vida, o castigo” [59:3, tradução do significado, Nasr] – doloroso e atormentador."
    ],
-   "text": "Por Allah, enviámos Mensageiros a nações antes de ti, ó Mensageiro; mas Satã embelezou-lhes o que faziam de descrença, desmentido e adoração de outro que não Allah; e ele é quem governa o seu extravio (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – um castigo doloroso e atormentador.",
+   "text": "Por Allah, enviámos Mensageiros a nações antes de ti, ó Mensageiro; mas Satã embelezou-lhes o que faziam de descrença, desmentido e adoração de outro que não Allah; e ele é quem governa o seu extravio “na vida terrena. E terão, na Derradeira Vida, o castigo” [59:3, tradução do significado, Nasr] – doloroso e atormentador.",
    "backSentences": [
-    "By Allah, We sent Messengers to nations before you, O Messenger; but Satan made beautiful to them what they did of disbelief, denial and worship of other than Allah; and he is the one who governs their going astray (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – a painful and tormenting punishment."
+    "By Allah, We sent Messengers to nations before you, O Messenger; but Satan made beautiful to them what they did of disbelief, denial and worship of other than Allah; and he is the one who governs their going astray \"in [this] world, and for them in the Hereafter is the punishment\" [59:3, in the Sahih International translation] – painful and tormenting."
    ],
-   "backTranslation": "By Allah, We sent Messengers to nations before you, O Messenger; but Satan made beautiful to them what they did of disbelief, denial and worship of other than Allah; and he is the one who governs their going astray (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – a painful and tormenting punishment.",
+   "backTranslation": "By Allah, We sent Messengers to nations before you, O Messenger; but Satan made beautiful to them what they did of disbelief, denial and worship of other than Allah; and he is the one who governs their going astray \"in [this] world, and for them in the Hereafter is the punishment\" [59:3, in the Sahih International translation] – painful and tormenting.",
    "glossaryTerms": [
+    "m.akhirah",
     "m.allah",
     "m.rasul",
     "m.shaytan"
    ],
-   "termExceptions": {
-    "m.dunya": "inside the ayah words kept in transliteration (decision 64), not translated",
-    "m.akhirah": "inside the ayah words kept in transliteration (decision 64), not translated"
-   },
-   "partialQuotes": [
-    {
-     "ref": "5:33",
-     "ar": "في الدنيا، ولهم في الآخرة عذاب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.dunya": "inside the human translation of 59:3 (Nasr «na vida terrena»), quoted verbatim, not translated by us"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:3",
+     "sura": 59,
+     "aya": 3,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "na vida terrena. E terão, na Derradeira Vida, o castigo",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:16:64",
@@ -48038,33 +48045,40 @@
    "id": "quran:42:16",
    "ar": "والذين يجادلون في دين الله الذي أرسلتُ به محمدًا صلى الله عليه وسلم، مِن بعد ما استجاب الناس له وأسلموا، حجتهم ومجادلتهم باطلة ذاهبة عند ربهم، وعليهم من الله غضب في الدنيا، ولهم في الآخرة عذاب شديد، وهو النار.",
    "sentences": [
-    "E aqueles que discutem a religião de Allah com a qual enviei Muhammad ﷺ, depois de as pessoas lhe terem correspondido e aceitado o Islam: o seu argumento e a sua discussão são nulos e perdem-se junto do seu Senhor, e sobre eles há ira de Allah (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – um castigo severo, que é o Fogo."
+    "E aqueles que discutem a religião de Allah com a qual enviei Muhammad ﷺ, depois de as pessoas lhe terem correspondido e aceitado o Islam: o seu argumento e a sua discussão são nulos e perdem-se junto do seu Senhor, e sobre eles há ira de Allah “na vida terrena. E terão, na Derradeira Vida, o castigo” [59:3, tradução do significado, Nasr] – severo, que é o Fogo."
    ],
-   "text": "E aqueles que discutem a religião de Allah com a qual enviei Muhammad ﷺ, depois de as pessoas lhe terem correspondido e aceitado o Islam: o seu argumento e a sua discussão são nulos e perdem-se junto do seu Senhor, e sobre eles há ira de Allah (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – um castigo severo, que é o Fogo.",
+   "text": "E aqueles que discutem a religião de Allah com a qual enviei Muhammad ﷺ, depois de as pessoas lhe terem correspondido e aceitado o Islam: o seu argumento e a sua discussão são nulos e perdem-se junto do seu Senhor, e sobre eles há ira de Allah “na vida terrena. E terão, na Derradeira Vida, o castigo” [59:3, tradução do significado, Nasr] – severo, que é o Fogo.",
    "backSentences": [
-    "And those who dispute about the religion of Allah with which I sent Muhammad ﷺ, after the people had responded to him and become Muslims: their argument and disputing is void and vanishes with their Lord, and upon them is wrath from Allah (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – a severe punishment, which is the Fire."
+    "And those who dispute about the religion of Allah with which I sent Muhammad ﷺ, after the people had responded to him and become Muslims: their argument and disputing is void and vanishes with their Lord, and upon them is wrath from Allah \"in [this] world, and for them in the Hereafter is the punishment\" [59:3, in the Sahih International translation] – a severe one, which is the Fire."
    ],
-   "backTranslation": "And those who dispute about the religion of Allah with which I sent Muhammad ﷺ, after the people had responded to him and become Muslims: their argument and disputing is void and vanishes with their Lord, and upon them is wrath from Allah (fi d-dunya wa-lahum fi l-akhirati 'adhab) [5:33] – a severe punishment, which is the Fire.",
+   "backTranslation": "And those who dispute about the religion of Allah with which I sent Muhammad ﷺ, after the people had responded to him and become Muslims: their argument and disputing is void and vanishes with their Lord, and upon them is wrath from Allah \"in [this] world, and for them in the Hereafter is the punishment\" [59:3, in the Sahih International translation] – a severe one, which is the Fire.",
    "glossaryTerms": [
+    "m.akhirah",
     "m.allah",
     "m.nar",
     "m.rabb",
     "m.saw"
    ],
-   "termExceptions": {
-    "m.dunya": "inside the ayah words kept in transliteration (decision 64), not translated",
-    "m.akhirah": "inside the ayah words kept in transliteration (decision 64), not translated"
-   },
-   "partialQuotes": [
-    {
-     "ref": "5:33",
-     "ar": "في الدنيا، ولهم في الآخرة عذاب"
-    }
-   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "termExceptions": {
+    "m.dunya": "inside the human translation of 59:3 (Nasr «na vida terrena»), quoted verbatim, not translated by us"
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "59:3",
+     "sura": 59,
+     "aya": 3,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "na vida terrena. E terão, na Derradeira Vida, o castigo",
+     "ar": "فِي الدُّنْيَا ۖ وَلَهُمْ فِي الْآخِرَةِ عَذَابُ",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:18",

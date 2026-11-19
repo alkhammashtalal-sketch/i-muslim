@@ -27417,15 +27417,37 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 10416",
      "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-     "tr": "وہ وتر ہے، یعنی: اللہ ایک ہے، اس کا کوئی شریک نہیں، وہ طاق کو پسند کرتا ہے، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
-     "quotes": [],
+     "tr": "«اللہ وتر (طاق) ہے»، یعنی: اللہ ایک ہے، اس کا کوئی شریک نہیں؛ وہ «وتر کو پسند کرتا ہے»، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "اللہ وتر (طاق) ہے",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "وتر کو پسند کرتا ہے",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience",
-     "back": "He is Witr, that is: Allah is One, with no partner; He loves the odd, that is: He prefers it in deeds and in many acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "«Allah is witr (odd)», that is: Allah is one, He has no partner; He «likes the witr», that is: He gives it preference in deeds and in many acts of worship",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: decision 166 forced from 10416, the hadith whose explanation the card quotes (not 11271, the witr-prayer hadith): both of the scholar's quoted clauses, «وهو وتر» and «يحب الوتر», are 10416's words (#161: never translated, however short); each span is 10416's own text in the language, the shortest that says the clause, our words around it taking its person"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.meaning.1",
@@ -27486,24 +27508,47 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "اور وہ بہت سے اعمال اور عبادتوں میں طاق کو پسند کرتا ہے۔",
-     "quotes": [],
+     "tr": "اور وہ بہت سے اعمال اور عبادتوں میں «وتر کو پسند کرتا ہے»۔",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "وتر کو پسند کرتا ہے",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
       "ar": "يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات",
       "scholar": "",
       "book": "موسوعة الأحاديث النبوية",
       "ref": "شرح الحديث 10416",
       "url": "https://hadeethenc.com/ar/browse/hadith/10416",
-      "tr": "وہ طاق کو پسند کرتا ہے، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
-      "quotes": []
+      "tr": "وہ «وتر کو پسند کرتا ہے»، یعنی: اسے اعمال اور بہت سی عبادتوں میں ترجیح دیتا ہے",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "وتر کو پسند کرتا ہے",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
-     "translator": "Claude Sonnet 5.5",
+     "translator": "force4 translator (Claude Sonnet 5.5), fixed in the Opus review",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ur), 2026-11-19",
-     "translatorBack": "And He loves the odd number in many deeds and acts of obedience.",
-     "back": "And He loves the odd in many deeds and acts of obedience."
+     "reviewer": "claude-opus-5-5, independent review (decision 166, force4), 2026-11-19",
+     "back": "And in many deeds and acts of worship He «likes the witr». (basis: He «likes the witr», that is: He gives it preference in deeds and in many acts of worship)",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the plain sentence says the hadith's own clause «يحب الوتر» of Allah again (its verb, not the gloss's «يفضله»), so it is forced too (#114, #166); the span in the sentence and in the basis is 10416's own text in the language"
+     },
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 39)",
+      "at": "2026-11-19",
+      "result": "pass"
+     }
     },
     {
      "id": "name-95.easy.2",

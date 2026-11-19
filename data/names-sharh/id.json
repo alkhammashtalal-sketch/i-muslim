@@ -6980,7 +6980,21 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Dia Witr, yaitu: Allah itu esa, tidak ada sekutu bagi-Nya, dan Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan"
+     "tr": "«Allah itu ganjil», yaitu: Allah itu esa, tidak ada sekutu bagi-Nya; Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah itu ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -6992,9 +7006,25 @@
      }
     },
     "easy.1": {
-     "tr": "Dan Dia mencintai bilangan ganjil dalam banyak amal dan ketaatan.",
+     "tr": "Dan Dia «menyukai yang ganjil» dalam banyak amal dan ketaatan.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "menyukai yang ganjil",
+       "source": "hadith:10416",
+       "translator": "HadeethEnc"
+      }
+     ],
      "basis": {
-      "tr": "Dia mencintai bilangan ganjil, maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan"
+      "tr": "Dia «menyukai yang ganjil», maksudnya: Dia mengutamakannya dalam amal dan banyak ketaatan",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "menyukai yang ganjil",
+        "source": "hadith:10416",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {

@@ -904,6 +904,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
       for (const e of humanQuoteArErrors(q, lang, shown, ayahTextOf(ctx, `${q.sura}:${q.aya}`))) err(e)
     }
   }
+  // review 34 (ms 3:168): every ayah reference in a bracket of the text («[Ali 'Imran 3:168, terjemahan makna Basmeih]», «[5:33]») is
+  // a quote the row declares, in humanQuotes or partialQuotes. A cited span with no entry is checked by nothing: not its words
+  // against the human translation, not its `ar` by the scan
+  const declared = new Set([...hq.map((q) => q?.ref), ...(Array.isArray(row.partialQuotes) ? row.partialQuotes.map((e) => (e && typeof e === 'object' ? e.ref : e)) : [])])
+  for (const b of text.matchAll(/\[[^\]]*\]/g))
+    for (const m of b[0].matchAll(/\d{1,3}:\d{1,3}(?:[-–]\d{1,3})?/g))
+      if (!declared.has(m[0])) err(`the text cites ${m[0]} in «${b[0].slice(0, 60)}», and no humanQuotes or partialQuotes entry declares that quote (review 34)`)
   // 4. the rest
   // decision 47: the exempt quote's own marks are the human translator's, not ours; everything outside it is checked
   const exempt = exemptQuoteSpans(row, lang, ctx)
