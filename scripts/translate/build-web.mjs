@@ -35,7 +35,9 @@ export function webOf(lang) {
     if (shown(r)) labels[k] = r.tr
   }
   const cards = {}
-  if (Object.keys(labels).length === 4)
+  // the title, the Shamela name and «التوضيح» are needed for the card; «ثبوت الإسناد» may wait for its review (add-on
+  // 0072-add181 §5: in the eight drafts the other model could not confirm it), and the card then shows no proof link
+  if (labels.title && labels.shamela && labels.explain)
     for (const r of sl.rows) {
       const m = r.id.match(/^salaf-(\d+)\.text$/)
       if (!m || !shown(r)) continue

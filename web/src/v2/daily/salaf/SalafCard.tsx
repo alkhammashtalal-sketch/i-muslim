@@ -208,14 +208,15 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
           )}
         </details>
       ) : (
-        (proof || explain) && (
+        // the proof link only with its label reviewed in the language (add-on 0072-add181 §5)
+        ((proof && tr.labels.proof) || explain) && (
           <p className="sl-ref sl-more" data-testid="salaf-more">
-            {proof && (
+            {proof && tr.labels.proof && (
               <a className="sl-link" href={proof} target="_blank" rel="noopener noreferrer" data-testid="salaf-proof">
                 {tr.labels.proof}
               </a>
             )}
-            {proof && explain && <span aria-hidden="true"> · </span>}
+            {proof && tr.labels.proof && explain && <span aria-hidden="true"> · </span>}
             {explain && (
               <a className="sl-link" href={explain} onClick={(e) => (e.preventDefault(), navigate(explain))} data-testid="salaf-explain">
                 {tr.labels.explain}
