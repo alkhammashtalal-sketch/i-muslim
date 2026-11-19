@@ -217,14 +217,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "kerana Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesabaran-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya meliputi segala sesuatu",
-     "quotes": [],
+     "tr": "kerana Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesabaran-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya «meliputi tiap-tiap sesuatu»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi tiap-tiap sesuatu",
+       "source": "quran:7:156",
+       "translator": "Basmeih",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm whose knowledge is perfect, Al-Halīm whose forbearance is perfect, Ar-Rahīm whose mercy is perfect, whose mercy encompasses all things"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose patience is perfect, Ar-Rahīm, whose mercy is perfect, whose mercy «covers each and every thing»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses every single thing»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Basmeih’s span «meliputi tiap-tiap sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16354,10 +16368,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
+     "status": "draft",
+     "reviewer": null,
      "back": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
-     "translatorBack": "And among His grandeur is that His Footstool encompasses the heavens and the earth, and among His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "ms 2:255 (Basmeih) reads «Luasnya Kursi Allah (ilmuNya dan kekuasaanNya) meliputi langit dan bumi»: a span with the Kursi carries the translator’s parenthesis, which reads the Kursi as His knowledge and His power, what the scholar does not say (he says on 2:255 «والكرسي ليس أكبر مخلوقات الله تعالى، بل هنا ما هو أعظم منه وهو العرش», and the Muyassar «الكرسي: هو موضع قدمي الرب»); and «Kursi-Nya «meliputi langit dan bumi»» would put our word for «كرسيه» where the human text has its own (unlike 7:156, the scholar’s «كرسيه» is the ayah’s word). So no span says the run (decision 162)"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18112,15 +18130,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "dan keluasannya; maka setiap sifat daripada sifat-sifat-Nya agung kedudukannya; Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
-     "quotes": [],
+     "tr": "dan keluasannya; maka setiap sifat daripada sifat-sifat-Nya agung kedudukannya; Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi tiap-tiap sesuatu», Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi tiap-tiap sesuatu",
+       "source": "quran:7:156",
+       "translator": "Basmeih",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "and their vastness; so each of His attributes is great in standing: He is Al-ʿAlīm perfect in His knowledge, Ar-Rahīm whose mercy encompasses all things, Al-Qadīr whom nothing renders unable",
-     "translatorBack": "and their vastness; so every one of His attributes is great in standing; He is Al-'Alim, perfect in knowledge, Ar-Rahim whose mercy encompasses everything, Al-Qadir whom nothing can frustrate"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "and its breadth; so every attribute among His attributes is great in standing; He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «covers each and every thing», Al-Qadīr, whom nothing at all weakens",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses every single thing», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Basmeih’s span «meliputi tiap-tiap sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -18197,16 +18228,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "Maka Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
-      "quotes": []
+      "tr": "Maka Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi tiap-tiap sesuatu», Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "meliputi tiap-tiap sesuatu",
+        "source": "quran:7:156",
+        "translator": "Basmeih",
+        "span": true
+       }
+      ]
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (ms), 2026-11-19",
-     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing can render His power unable.",
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing can frustrate His power."
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "So every attribute among His attributes is great: His knowledge is perfect, His mercy «covers each and every thing», and His power cannot be weakened by anything.",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses every single thing», and nothing overcomes His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Basmeih’s span «meliputi tiap-tiap sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",
