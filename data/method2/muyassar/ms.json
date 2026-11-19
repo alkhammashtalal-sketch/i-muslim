@@ -2782,29 +2782,6 @@
    "reviewer": null
   },
   {
-   "id": "quran:4:87",
-   "ar": "الله وحده المتفرد بالألوهية لجميع الخلق، ليجمعنكم يوم القيامة، الذي لا شك فيه، للحساب والجزاء. ولا أحد أصدق من الله حديثًا فيما أخبر به.",
-   "sentences": [
-    "Allah sahaja yang bersendirian dengan ketuhanan bagi seluruh makhluk; Dia akan mengumpulkan kamu pada Hari Kiamat yang tidak ada keraguan padanya, untuk hisab dan balasan.",
-    "Dan tiada seorang pun yang lebih benar perkataannya daripada Allah dalam apa yang dikhabarkan-Nya."
-   ],
-   "text": "Allah sahaja yang bersendirian dengan ketuhanan bagi seluruh makhluk; Dia akan mengumpulkan kamu pada Hari Kiamat yang tidak ada keraguan padanya, untuk hisab dan balasan. Dan tiada seorang pun yang lebih benar perkataannya daripada Allah dalam apa yang dikhabarkan-Nya.",
-   "backSentences": [
-    "Allah alone is unique in divinity for all creation; He will gather you on the Day of Resurrection, about which there is no doubt, for reckoning and recompense.",
-    "And no one is more truthful in speech than Allah in what He has reported."
-   ],
-   "backTranslation": "Allah alone is unique in divinity for all creation; He will gather you on the Day of Resurrection, about which there is no doubt, for reckoning and recompense. And no one is more truthful in speech than Allah in what He has reported.",
-   "glossaryTerms": [
-    "m.allah",
-    "m.hisab",
-    "m.qiyamah"
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
    "id": "quran:4:88",
    "ar": "فما لكم -أيها المؤمنون- في شأن المنافقين إذ اختلفتم فرقتين: فرقة تقول بقتالهم وأخرى لا تقول بذلك؟ والله تعالى قد أوقعهم في الكفر والضلال بسبب سوء أعمالهم. أتودون هداية من صرف الله تعالى قلبه عن دينه؟ ومن خذله الله عن دينه، واتباع ما أمره به، فلا طريق له إلى الهدى.",
    "sentences": [
@@ -3192,26 +3169,6 @@
      "ref": "4:102",
      "ar": "إن كان بكم أذى من مطر، أو كنتم"
     }
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
-   "id": "quran:4:103",
-   "ar": "فإذا أدَّيتم الصلاة، فأديموا ذكر الله في جميع أحوالكم، فإذا زال الخوف فأدُّوا الصلاة كاملة، ولا تفرِّطوا فيها فإنها واجبة في أوقات معلومة في الشرع.",
-   "sentences": [
-    "Maka apabila kamu telah menunaikan solat, kekalkanlah mengingati Allah dalam semua keadaan kamu; maka apabila ketakutan telah hilang, tunaikanlah solat dengan sempurna dan jangan kamu mencuaikannya, kerana ia wajib pada waktu-waktu yang diketahui dalam syariat."
-   ],
-   "text": "Maka apabila kamu telah menunaikan solat, kekalkanlah mengingati Allah dalam semua keadaan kamu; maka apabila ketakutan telah hilang, tunaikanlah solat dengan sempurna dan jangan kamu mencuaikannya, kerana ia wajib pada waktu-waktu yang diketahui dalam syariat.",
-   "backSentences": [
-    "So when you have performed the prayer, keep up the remembrance of Allah in all your states; then when the fear has gone, perform the prayer in full and do not neglect it, for it is obligatory at times known in the law."
-   ],
-   "backTranslation": "So when you have performed the prayer, keep up the remembrance of Allah in all your states; then when the fear has gone, perform the prayer in full and do not neglect it, for it is obligatory at times known in the law.",
-   "glossaryTerms": [
-    "m.allah",
-    "m.salah"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -3675,31 +3632,6 @@
    "reviewer": null
   },
   {
-   "id": "quran:4:125",
-   "ar": "لا أحد أحسن دينًا ممن انقاد بقلبه وسائر جوارحه لله تعالى وحده، وهو محسن، واتبع دين إبراهيم وشرعه، مائلا عن العقائد الفاسدة والشرائع الباطلة. وقد اصطفى الله إبراهيم -عليه الصلاة والسلام- واتخذه صفيّاً من بين سائر خلقه. وفي هذه الآية، إثبات صفة الخُلّة لله -تعالى- وهي أعلى مقامات المحبة، والاصطفاء.",
-   "sentences": [
-    "Tiada seorang pun yang lebih baik agamanya daripada orang yang tunduk dengan hatinya dan seluruh anggotanya kepada Allah Taala semata-mata, sedangkan dia berbuat ihsan, dan mengikuti agama Ibrahim serta syariatnya, berpaling daripada akidah-akidah yang rosak dan syariat-syariat yang batil.",
-    "Dan sesungguhnya Allah memilih Ibrahim – semoga solat dan salam ke atasnya – dan menjadikannya kekasih pilihan daripada kalangan seluruh makhluk-Nya.",
-    "Dan dalam ayat ini terdapat penetapan sifat khullah bagi Allah – Taala – dan ia adalah kedudukan kasih sayang dan pemilihan yang paling tinggi."
-   ],
-   "text": "Tiada seorang pun yang lebih baik agamanya daripada orang yang tunduk dengan hatinya dan seluruh anggotanya kepada Allah Taala semata-mata, sedangkan dia berbuat ihsan, dan mengikuti agama Ibrahim serta syariatnya, berpaling daripada akidah-akidah yang rosak dan syariat-syariat yang batil. Dan sesungguhnya Allah memilih Ibrahim – semoga solat dan salam ke atasnya – dan menjadikannya kekasih pilihan daripada kalangan seluruh makhluk-Nya. Dan dalam ayat ini terdapat penetapan sifat khullah bagi Allah – Taala – dan ia adalah kedudukan kasih sayang dan pemilihan yang paling tinggi.",
-   "backSentences": [
-    "No one is better in religion than one who submitted with his heart and all his limbs to Allah the Exalted alone, while doing good, and followed the religion of Ibrahim and his law, turning away from corrupt beliefs and false laws.",
-    "And Allah chose Ibrahim – may prayer and peace be upon him – and took him as a chosen intimate from among all His creation.",
-    "And in this ayah is the affirmation of the attribute of khullah for Allah – the Exalted – and it is the highest station of love and selection."
-   ],
-   "backTranslation": "No one is better in religion than one who submitted with his heart and all his limbs to Allah the Exalted alone, while doing good, and followed the religion of Ibrahim and his law, turning away from corrupt beliefs and false laws. And Allah chose Ibrahim – may prayer and peace be upon him – and took him as a chosen intimate from among all His creation. And in this ayah is the affirmation of the attribute of khullah for Allah – the Exalted – and it is the highest station of love and selection.",
-   "glossaryTerms": [
-    "m.allah",
-    "m.ibrahim",
-    "m.salah"
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
    "id": "quran:4:126",
    "ar": "ولله جميع ما في هذا الكون من المخلوقات، فهي ملك له تعالى وحده. وكان الله تعالى بكل شيء محيطًا، لا يخفى عليه شيء من أمور خلقه.",
    "sentences": [
@@ -3932,31 +3864,6 @@
    "glossaryTerms": [
     "m.allah",
     "m.rasul"
-   ],
-   "mark": "machine",
-   "label": "ترجمة آلية",
-   "status": "draft",
-   "reviewer": null
-  },
-  {
-   "id": "quran:4:136",
-   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه داوموا على ما أنتم عليه من التصديق الجازم بالله تعالى وبرسوله محمد صلى الله عليه وسلم، ومن طاعتهما، وبالقرآن الذي نزله عليه، وبجميع الكتب التي أنزلها الله على الرسل. ومن يكفر بالله تعالى، وملائكته المكرمين، وكتبه التي أنزلها لهداية خلقه، ورسله الذين اصطفاهم لتبليغ رسالته، واليوم الآخر الذي يقوم الناس فيه بعد موتهم للعرض والحساب، فقد خرج من الدين، وبَعُدَ بعدًا كبيرًا عن طريق الحق.",
-   "sentences": [
-    "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, berterusanlah kamu atas apa yang kamu berada di atasnya daripada pembenaran yang pasti kepada Allah Taala dan kepada Rasul-Nya Muhammad ﷺ, dan daripada mentaati keduanya, dan kepada al-Quran yang diturunkan kepadanya, dan kepada semua kitab yang Allah turunkan kepada para Rasul.",
-    "Dan sesiapa yang kufur kepada Allah Taala, malaikat-Nya yang dimuliakan, kitab-kitab-Nya yang diturunkan-Nya untuk memberi petunjuk kepada makhluk-Nya, rasul-rasul-Nya yang dipilih-Nya untuk menyampaikan risalah-Nya, dan hari akhirat yang manusia bangkit padanya selepas mati untuk paparan amal dan hisab, maka sesungguhnya dia telah keluar daripada agama dan menyimpang jauh daripada jalan kebenaran."
-   ],
-   "text": "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, berterusanlah kamu atas apa yang kamu berada di atasnya daripada pembenaran yang pasti kepada Allah Taala dan kepada Rasul-Nya Muhammad ﷺ, dan daripada mentaati keduanya, dan kepada al-Quran yang diturunkan kepadanya, dan kepada semua kitab yang Allah turunkan kepada para Rasul. Dan sesiapa yang kufur kepada Allah Taala, malaikat-Nya yang dimuliakan, kitab-kitab-Nya yang diturunkan-Nya untuk memberi petunjuk kepada makhluk-Nya, rasul-rasul-Nya yang dipilih-Nya untuk menyampaikan risalah-Nya, dan hari akhirat yang manusia bangkit padanya selepas mati untuk paparan amal dan hisab, maka sesungguhnya dia telah keluar daripada agama dan menyimpang jauh daripada jalan kebenaran.",
-   "backSentences": [
-    "O you who believed Allah and His Messenger and acted by His law, continue in what you are upon of firm belief in Allah the Exalted and in His Messenger Muhammad ﷺ, and in obeying them both, and in the Quran sent down to him, and in all the books that Allah sent down to the Messengers.",
-    "And whoever disbelieves in Allah the Exalted, His honoured angels, His books that He sent down to guide His creation, His messengers whom He chose to convey His message, and the last day on which people rise after their death for display of deeds and reckoning, has left the religion and strayed far from the path of truth."
-   ],
-   "backTranslation": "O you who believed Allah and His Messenger and acted by His law, continue in what you are upon of firm belief in Allah the Exalted and in His Messenger Muhammad ﷺ, and in obeying them both, and in the Quran sent down to him, and in all the books that Allah sent down to the Messengers. And whoever disbelieves in Allah the Exalted, His honoured angels, His books that He sent down to guide His creation, His messengers whom He chose to convey His message, and the last day on which people rise after their death for display of deeds and reckoning, has left the religion and strayed far from the path of truth.",
-   "glossaryTerms": [
-    "m.allah",
-    "m.hisab",
-    "m.quran",
-    "m.rasul",
-    "m.saw"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
