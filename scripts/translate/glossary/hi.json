@@ -2090,6 +2090,27 @@
    "render": "अली बिन अबी तलहा",
    "back": "Ali ibn Abi Talhah",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii narrator from Ibn Abbas"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "आदम",
+   "back": "Adam",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of the QuranEnc Hindi translator (hindi_omari)"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "याक़ूब",
+   "back": "Yaqub",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (2:132, 12:64)"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "इबराहीम",
+   "back": "Ibrahim",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (confirmed in decision 147 work)"
   }
  },
  "templates": {
