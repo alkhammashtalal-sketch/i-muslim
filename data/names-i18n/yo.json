@@ -114,7 +114,299 @@
   "مالك الملك": "Mālik al-Mulk",
   "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
  },
- "meaning": {},
+ "meaning": {
+  "1": {
+   "text": "As-Samad ni Ẹni tí gbogbo ẹ̀dá ń yíjú sí nínú gbogbo àìní wọn."
+  },
+  "2": {
+   "text": "Al-Hafīz ń pa ohun tí Ó dá mọ́, ìmọ̀ Rẹ̀ sì yí gbogbo ohun tí Ó mú wà ká."
+  },
+  "3": {
+   "text": "Al-Latīf mọ àwọn nǹkan tí ó pamọ́ jùlọ, títí kan ohun tí ó wà nínú ọkàn àti irúgbìn tí ó wà nínú ilẹ̀."
+  },
+  "4": {
+   "text": "Ash-Shāfī ni Ọlọ́hun nìkan; kò sí ìwòsàn bí kò ṣe ìwòsàn Rẹ̀."
+  },
+  "5": {
+   "text": "Al-Wakīl ń ṣètò ọ̀rọ̀ àwọn ẹ̀dá Rẹ̀ pẹ̀lú ìmọ̀ Rẹ̀, agbára Rẹ̀ àti ọgbọ́n Rẹ̀."
+  },
+  "6": {
+   "text": "Ash-Shakūr ń gba iṣẹ́ kékeré tí ó mọ́ gaara, ó sì ń dárí àṣìṣe púpọ̀ jì."
+  },
+  "7": {
+   "text": "Al-Jabbār ń tún ọkàn tí ó ti fọ́ ṣe, ó ń sọ aláìní di ọlọ́rọ̀, ó sì ń mú ìrọ̀rùn bá ẹni tí ó wà nínú ìṣòro."
+  },
+  "8": {
+   "text": "Al-Ghafūr ń dárí ẹ̀ṣẹ̀ jì, ó sì ń gba ìronúpìwàdà gbogbo ẹni tí ó bá ronú pìwàdà."
+  },
+  "9": {
+   "text": "Al-Qarīb súnmọ́ gbogbo ènìyàn pẹ̀lú ìmọ̀ Rẹ̀ àti bí Ó ṣe yí wọn ká."
+  },
+  "10": {
+   "text": "Ọlọ́hun ni Ẹni tí a ń jọ́sìn fún, tí ọkàn ń fẹ́ tí wọ́n sì ń jọ́sìn fún, nítorí ìjẹ́pípé Rẹ̀."
+  },
+  "11": {
+   "text": "Al-Ahad ni Ẹni tí Ó dá wà nínú ìjẹ́pípé, kò ní àfijọ tàbí ẹgbẹ́."
+  },
+  "12": {
+   "text": "Al-Aʿlā ní gbogbo gíga: gíga ẹni, gíga ipò àti gíga agbára."
+  },
+  "13": {
+   "text": "Al-Akram ní ọ̀pọ̀ ọ̀làwọ́ àti ìṣe rere, ọ̀làwọ́ Rẹ̀ sì gbòòrò."
+  },
+  "14": {
+   "text": "Al-Ilāh ni Ẹni tí ó yẹ fún ìjọ́sìn nìkan, nítorí pé Ó pé nínú gbogbo ìwà Rẹ̀."
+  },
+  "15": {
+   "text": "Al-Awwal: «ليس قبله شيء». Gbogbo ohun tí ó yàtọ̀ sí I wà lẹ́yìn tí kò sí."
+  },
+  "16": {
+   "text": "Al-Ākhir: «ليس بعده شيء». Òun ni ó wà títí láé, gbogbo nǹkan yóò sì parun."
+  },
+  "17": {
+   "text": "Az-Zāhir: «ليس فوقه شيء». Òun ni Ẹni gíga lékè gbogbo nǹkan."
+  },
+  "18": {
+   "text": "Al-Bātin ni Ẹni tí kò sí ohun tí ó pamọ́ fún: Ó mọ ohun tí ó wà nínú ọkàn àti àwọn ọ̀rọ̀ tí ó pamọ́ pẹ̀lú àwọn ìkékeré wọn."
+  },
+  "19": {
+   "text": "Al-Bāriʾ ni Ẹni tí ó ń mú ohun tí Ó ti ṣe ìdájọ́ rẹ̀ wá sí ìwà, nígbà náà ẹ̀dá yóò wà lẹ́yìn tí kò sí."
+  },
+  "20": {
+   "text": "Al-Barr ni Ẹni tí oore Rẹ̀ kárí gbogbo ẹ̀dá, nítorí náà gbogbo ìgbádùn, tí ó hàn tàbí tí ó pamọ́, jẹ́ àmì oore Rẹ̀."
+  },
+  "21": {
+   "text": "Al-Basīr ń rí ohun gbogbo, bí ó ti wù kí ó kéré tàbí kí ó pamọ́, ní ilẹ̀ àti ní àwọn ọ̀run."
+  },
+  "22": {
+   "text": "At-Tawwāb ń gba ìronúpìwàdà gbogbo ẹni tí ó padà sọ́dọ̀ Rẹ̀ pẹ̀lú òtítọ́, bí ẹ̀ṣẹ̀ rẹ̀ ti wù kí ó rí."
+  },
+  "23": {
+   "text": "Al-Hāfiz ń pa àwọn ẹrú Rẹ̀ mọ́ kúrò nínú gbogbo ohun tí wọ́n kórìíra."
+  },
+  "24": {
+   "text": "Al-Hasīb mọ iṣẹ́ àwọn ẹrú Rẹ̀, kékeré àti ńlá, ó sì ń san ẹ̀san fún wọn lórí rẹ̀."
+  },
+  "25": {
+   "text": "Ọlọ́hun ni Al-Haqq, ìyẹn Òtítọ́: Ẹni tí ó wà tí kò níí kúrò, tí ó pé nínú ìwà Rẹ̀, kò sì sí ohun tí ó wà bí kò ṣe nípasẹ̀ Rẹ̀."
+  },
+  "26": {
+   "text": "Al-Mubīn ni Òtítọ́ tí ó hàn gbangba, Ó ń fi òtítọ́ ohun tí Ó ṣèlérí fún àwọn ènìyàn hàn wọ́n ní Ọjọ́ Àjíǹde."
+  },
+  "27": {
+   "text": "Al-Hakīm kì í dá nǹkan lásán, kì í sì í ṣe òfin tí kò ní anfàní."
+  },
+  "28": {
+   "text": "Al-Halīm kì í yára fìyà jẹ àwọn aláìgbọràn, bí kò ṣe pé Ó ń fún wọn ní ààyè kí wọ́n lè ronú pìwàdà."
+  },
+  "29": {
+   "text": "Al-Hamīd ni Ẹni tí a ń yìn nínú ẹni Rẹ̀, àwọn orúkọ Rẹ̀, àwọn ìwà Rẹ̀ àti àwọn iṣẹ́ Rẹ̀."
+  },
+  "30": {
+   "text": "Al-Hayy ìgbésí ayé Rẹ̀ pé, kò sí àìpé tí ó dé ọ̀dọ̀ rẹ̀."
+  },
+  "31": {
+   "text": "Al-Qayyūm dúró fúnra Rẹ̀, kò sì nílò ẹnikẹ́ni."
+  },
+  "32": {
+   "text": "Al-Khabīr mọ ohun tí ó hàn àti ohun tí ó pamọ́, ti àtẹ̀yìnwá, ti ìsinsìnyí àti ti ọjọ́ iwájú, nítorí náà kò sí ohun tí ó pamọ́ fún Un."
+  },
+  "33": {
+   "text": "Al-Khāliq ni Ẹni tí ó dá gbogbo ohun tí ó wà, ó sì ṣe wọ́n lọ́nà tí ó tọ́ pẹ̀lú ọgbọ́n Rẹ̀."
+  },
+  "34": {
+   "text": "Al-Khallāq ni Ẹlẹ́dàá gbogbo ẹ̀dá, Ẹni tí ó ń dá púpọ̀."
+  },
+  "35": {
+   "text": "Ar-Raʾūf ní ọ̀pọ̀ àánú sí àwọn ẹrú Rẹ̀, Ó sì ń parí oore tí Ó bẹ̀rẹ̀ fún wọn."
+  },
+  "36": {
+   "text": "Ar-Rahmān àánú Rẹ̀ gbòòrò, ó sì kárí gbogbo ẹ̀dá."
+  },
+  "37": {
+   "text": "Ar-Rahīm ń ṣàánú àwọn ẹrú Rẹ̀, ó sì kọ àánú pípé fún ẹni tí ó bẹ̀rù Rẹ̀ tí ó sì tẹ̀lé àwọn òjíṣẹ́ Rẹ̀."
+  },
+  "38": {
+   "text": "Ar-Razzāq ń pèsè fún gbogbo ẹ̀dá, nítorí náà kò sí ẹ̀dá kan tí kì í gbé nínú ìpèsè Rẹ̀."
+  },
+  "39": {
+   "text": "Ar-Raqīb mọ ohun tí ó wà nínú ọkàn àti gbogbo ohun tí àwọn ènìyàn ń ṣe."
+  },
+  "40": {
+   "text": "As-Salām ni Ẹni tí ó yọ kúrò nínú gbogbo àbùkù àti àìpé."
+  },
+  "41": {
+   "text": "As-Samīʿ ń gbọ́ gbogbo ohùn, ní gbogbo èdè, bí àìní àwọn ènìyàn ti wù kí ó yàtọ̀."
+  },
+  "42": {
+   "text": "Ash-Shākir ń gba iṣẹ́ kékeré tí ó mọ́ gaara, ó sì ń fún ni ní ẹ̀san púpọ̀ lórí rẹ̀."
+  },
+  "43": {
+   "text": "Ash-Shahīd mọ ohun gbogbo: Ó ń gbọ́ gbogbo ohùn, ó sì ń rí gbogbo ohun tí ó wà."
+  },
+  "44": {
+   "text": "Al-ʿĀlim mọ ohun tí ó pamọ́ àti ohun tí a rí: ohun tí ó pamọ́ fún àwọn ènìyàn àti ohun tí wọ́n ń rí."
+  },
+  "45": {
+   "text": "Al-ʿAzīz ní gbogbo agbára: agbára tí a kò lè borí, ìṣẹ́gun lórí ohun gbogbo, àti ààbò tí ẹnikẹ́ni kò lè fi ibi kàn Án."
+  },
+  "46": {
+   "text": "Al-ʿAzīm ní gbogbo ìwà títóbi, ọlá àti ògo."
+  },
+  "47": {
+   "text": "Al-ʿAfuww kò yé dárí ji àwọn ẹrú Rẹ̀, ó sì ń fojú fo wọn."
+  },
+  "48": {
+   "text": "Al-ʿAlīm mọ ohun gbogbo, ní gbogbo ibi àti ní gbogbo àkókò."
+  },
+  "49": {
+   "text": "Al-ʿAliyy ga ní ẹni Rẹ̀ lókè Ìtẹ́ Rẹ̀, ga pẹ̀lú ìṣẹ́gun Rẹ̀ lórí gbogbo ẹ̀dá, ga ní ipò nítorí pípé àwọn ìwà Rẹ̀."
+  },
+  "50": {
+   "text": "Al-Ghaffār jẹ́ Aláforíjìn púpọ̀ fún «ẹnikẹ́ni tí ó bá ronú pìwàdà, tí ó gbàgbọ́ ní òdodo, tí ó sì ṣe iṣẹ́ rere, lẹ́yìn náà tí ó tún tẹ̀lé ìmọ̀nà»."
+  },
+  "51": {
+   "text": "Al-Ghaniyy kò nílò ẹnikẹ́ni nínú ohunkóhun, ọrọ̀ Rẹ̀ sì pé ní gbogbo ọ̀nà."
+  },
+  "52": {
+   "text": "Al-Fattāh ń ṣe ìdájọ́ láàrin àwọn ẹrú Rẹ̀ pẹ̀lú òtítọ́."
+  },
+  "53": {
+   "text": "Al-Qādir kò sí ohun tí ó kọjá agbára Rẹ̀, agbára Rẹ̀ sì pé."
+  },
+  "54": {
+   "text": "Al-Qāhir kò sí ohun tí ó ń rìn tàbí tí ó dúró bí kò ṣe pẹ̀lú ìfẹ́ Rẹ̀."
+  },
+  "55": {
+   "text": "Al-Quddūs mọ́ kúrò nínú gbogbo àìpé, a sì ń gbé E ga nínú àwọn ìwà Rẹ̀ àti ọlá Rẹ̀."
+  },
+  "56": {
+   "text": "Al-Qadīr agbára Rẹ̀ pé: pẹ̀lú rẹ̀ ni Ó fi mú àwọn ẹ̀dá wà tí ó sì ń ṣètò wọn."
+  },
+  "57": {
+   "text": "Al-Qawiyy ní gbogbo agbára, kò sì sí agbára fún ẹnikẹ́ni bí kò ṣe nípasẹ̀ Rẹ̀."
+  },
+  "58": {
+   "text": "Al-Qahhār ṣẹ́gun ohun gbogbo, nítorí náà àwọn ẹ̀dá ń tẹríba fún Un."
+  },
+  "59": {
+   "text": "Al-Kabīr ní ìtóbi nínú ẹni Rẹ̀ àti àwọn ìwà Rẹ̀."
+  },
+  "60": {
+   "text": "Al-Karīm ní ọ̀pọ̀ oore, ó ń fún àwọn olùdúpẹ́ àti àwọn aláìgbàgbọ́ pẹ̀lú."
+  },
+  "61": {
+   "text": "Al-Muʾmin ni Ẹni tí ó fi àwọn àmì àti ẹ̀rí tí ó hàn gbangba fi òtítọ́ àwọn òjíṣẹ́ Rẹ̀ múlẹ̀."
+  },
+  "62": {
+   "text": "Al-Mutaʿāl ga lórí gbogbo ẹ̀dá Rẹ̀ pẹ̀lú ẹni Rẹ̀, agbára Rẹ̀ àti ìṣẹ́gun Rẹ̀."
+  },
+  "63": {
+   "text": "Al-Mutakabbir mọ́ kúrò nínú gbogbo ibi, àìpé àti àbùkù, nítorí títóbi àti ọlá Rẹ̀."
+  },
+  "64": {
+   "text": "Al-Matīn lágbára gan-an, òun ni ó ní gbogbo okun àti agbára."
+  },
+  "65": {
+   "text": "Al-Mujīb ń dáhùn ìpè ẹni tí ó pè É, ó sì ń fún ẹni tí ó bèèrè."
+  },
+  "66": {
+   "text": "Al-Majīd ní ògo tí ó tóbi, tí ó jẹ́ títóbi àti ìgbòòrò àwọn ìwà Rẹ̀."
+  },
+  "67": {
+   "text": "Al-Muhīt yí ohun gbogbo ká pẹ̀lú ìmọ̀, agbára, àánú àti ìṣẹ́gun."
+  },
+  "68": {
+   "text": "Al-Musawwir ń fún ẹ̀dá kọ̀ọ̀kan ní àwòrán rẹ̀ tí Ó fẹ́ fún un."
+  },
+  "69": {
+   "text": "Al-Muqtadir agbára Rẹ̀ pé, ó ń ṣe ohun tí Ó bá fẹ́."
+  },
+  "70": {
+   "text": "Al-Muqīt ń gbé oúnjẹ àti ìpèsè rẹ̀ dé ọ̀dọ̀ ẹ̀dá kọ̀ọ̀kan."
+  },
+  "71": {
+   "text": "Al-Malik ní gbogbo ìjọba, ó ń ṣe ohun tí Ó bá fẹ́ nínú ẹ̀dá Rẹ̀ àti àṣẹ Rẹ̀."
+  },
+  "73": {
+   "text": "Al-Mawlā ń bójú tó ọ̀rọ̀ àwọn ẹrú Rẹ̀ onígbàgbọ́ pẹ̀lú àánú Rẹ̀, ó sì ń ràn wọ́n lọ́wọ́."
+  },
+  "74": {
+   "text": "Al-Muhaymin ń mọ àwọn ọ̀rọ̀ tí ó pamọ́ àti ohun tí àyà ń fi pamọ́."
+  },
+  "75": {
+   "text": "An-Nasīr ń ran àwọn ẹrú Rẹ̀ lọ́wọ́ lórí àwọn ọ̀tá wọn, ó sì ń kọ gbogbo ohun tí wọ́n kórìíra kúrò lọ́dọ̀ wọn."
+  },
+  "76": {
+   "text": "Al-Wāhid dá wà nínú ẹni Rẹ̀, àwọn ìwà Rẹ̀ àti iṣẹ́ Rẹ̀, kò ní alábàápín."
+  },
+  "77": {
+   "text": "Al-Wārith ni Ẹni tí ó kù lẹ́yìn òpin ẹ̀dá, ilẹ̀ àti àwọn tí ó wà lórí rẹ̀ ń padà sọ́dọ̀ Rẹ̀."
+  },
+  "78": {
+   "text": "Al-Wāsiʿ àwọn ìwà Rẹ̀ gbòòrò, kò sí ẹni tí ó lè ka ìyìn Rẹ̀."
+  },
+  "79": {
+   "text": "Al-Wadūd ń fẹ́ àwọn wòlíì Rẹ̀ àti àwọn ọ̀rẹ́ Rẹ̀, àwọn náà sì ń fẹ́ Ẹ ju ohun gbogbo lọ."
+  },
+  "80": {
+   "text": "Al-Waliyy ń bójú tó ọ̀rọ̀ àwọn ẹrú Rẹ̀, ó sì ń ṣe ohun tí ó dára fún ẹ̀sìn wọn àti ayé wọn."
+  },
+  "81": {
+   "text": "Al-Wahhāb gbòòrò nínú ìfúnni, ó ń fúnni lẹ́bùn púpọ̀."
+  },
+  "82": {
+   "text": "Al-Jamīl dára nínú ẹni Rẹ̀, àwọn orúkọ Rẹ̀, àwọn ìwà Rẹ̀ àti àwọn iṣẹ́ Rẹ̀."
+  },
+  "83": {
+   "text": "Al-Jawād ọ̀làwọ́ Rẹ̀ kárí gbogbo ẹ̀dá, ó sì fi ọlá àti ìgbádùn Rẹ̀ kún wọn."
+  },
+  "84": {
+   "text": "Al-Hakam ń ṣe ìdájọ́ láàrin àwọn ẹrú Rẹ̀ pẹ̀lú ìdájọ́ òdodo, nítorí náà kì í ṣe àìṣèdájọ́ sí ẹnikẹ́ni ní ìwọ̀n àtọ́mù."
+  },
+  "85": {
+   "text": "Al-Hayiyy: «يحب الحياء والستر»."
+  },
+  "86": {
+   "text": "Ar-Rabb ń tọ́jú àwọn ẹrú Rẹ̀ pẹ̀lú ìṣètò àti ìgbádùn Rẹ̀."
+  },
+  "87": {
+   "text": "Ar-Rafīq jẹ́ onínúure sí àwọn ẹrú Rẹ̀, ó ń fẹ́ ìrọ̀rùn fún wọn, kì í sì í gbé ẹrù ju agbára wọn lọ lé wọn lórí."
+  },
+  "88": {
+   "text": "As-Subbūh ni Ẹni tí a ń yìn tí a sì ń gbé ga kúrò nínú gbogbo àìpé."
+  },
+  "89": {
+   "text": "As-Sayyid ni Ọlọ́hun, ó ní ìṣàkóso pípé lórí ẹ̀dá Rẹ̀, àwọn sì ni ẹrú Rẹ̀."
+  },
+  "90": {
+   "text": "At-Tayyib mọ́ kúrò nínú gbogbo àìpé àti àbùkù, ó sì ní ìjẹ́pípé."
+  },
+  "91": {
+   "text": "Al-Qābid àti Al-Bāsit jẹ́ orúkọ méjì tí a ń dárúkọ papọ̀, nítorí pé ìjẹ́pípé wà nínú àpapọ̀ àwọn ìwà méjèèjì."
+  },
+  "92": {
+   "text": "Al-Muqaddim àti Al-Muʾakhkhir jẹ́ orúkọ méjì tí a ń dárúkọ papọ̀: Ọlọ́hun ń fi ẹni tí Ó bá fẹ́ síwájú, ó sì ń fi ẹni tí Ó bá fẹ́ sẹ́yìn pẹ̀lú ọgbọ́n Rẹ̀."
+  },
+  "93": {
+   "text": "Al-Muʿtī: «لا مانع لما أعطى، ولا معطي لما منع»."
+  },
+  "94": {
+   "text": "Al-Mannān ń ṣe oore nígbà gbogbo, ó ń fúnni lọ́pọ̀lọpọ̀."
+  },
+  "95": {
+   "text": "Al-Witr ni Ẹni kan tí kò ní alábàápín."
+  },
+  "96": {
+   "text": "As-Sittīr ń bo àwọn ẹrú Rẹ̀ mọ́lẹ̀, ó sì fẹ́ ìbòmọ́lẹ̀."
+  },
+  "97": {
+   "text": "Al-Hafiyy ni Aláàánú, Onínúure sí ẹrú Rẹ̀, ó sì ń ṣe ìtọ́jú rẹ̀."
+  },
+  "98": {
+   "text": "Al-Muhsin ni Ẹni tí ó ń ṣe ojú rere àti oore fún ẹ̀dá Rẹ̀, ó ń ṣàánú wọn."
+  }
+ },
  "cardOf": {
   "الصمد": 1,
   "الحفيظ": 2,
