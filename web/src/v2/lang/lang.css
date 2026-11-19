@@ -15,6 +15,7 @@
 .lp-count,
 .lp-note,
 .lp-badge.is-partial,
+.lp-badge.lp-tier,
 .lp-nf-msg {
   --lp-muted: color-mix(in srgb, var(--muted) 85%, var(--text));
 }
