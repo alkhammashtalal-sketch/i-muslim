@@ -2891,7 +2891,11 @@
   "fatiha": "በሙስሐፍ ውስጥ ሱረቱል ፋቲሓ",
   "stepsHead": "ደረጃዎች",
   "opened": "ተከፍቷል",
-  "current": "እዚህ ናችሁ"
+  "current": "እዚህ ናችሁ",
+  "ihHead": "ከኢስላምሃውስ በቋንቋዎ",
+  "ihMatters": "የአዲስ ሙስሊም ጉዳዮች",
+  "ihEmbrace": "እንዴት እስልምናን መቀበል እንደሚቻል",
+  "ihNote": "በሰው ትርጉም መጻሕፍትና ቁሳቁሶች፣ በድረ ገጻቸው ይከፈታሉ።"
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "አዲሱ ሙስሊም፦ አጫጭር ደረጃዎችና ለመጀመሪያዎቹ {n} ቀናት እቅድ"

@@ -2935,7 +2935,11 @@
   "fatiha": "Sura el-Fatiha u mushafu",
   "stepsHead": "Koraci",
   "opened": "otvoreno",
-  "current": "Ovdje si"
+  "current": "Ovdje si",
+  "ihHead": "Sa IslamHousea na vašem jeziku",
+  "ihMatters": "Pitanja novog muslimana",
+  "ihEmbrace": "Kako primiti islam",
+  "ihNote": "Knjige i materijali u ljudskom prijevodu, otvaraju se na njihovoj stranici."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Novi musliman: kratki koraci i plan za prvih {n} dana"

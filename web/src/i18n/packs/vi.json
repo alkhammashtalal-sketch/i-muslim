@@ -2991,7 +2991,11 @@
   "fatiha": "Chương al-Fatihah trong Mushaf",
   "stepsHead": "Các bước",
   "opened": "đã mở",
-  "current": "Bạn ở đây"
+  "current": "Bạn ở đây",
+  "ihHead": "Từ IslamHouse bằng ngôn ngữ của bạn",
+  "ihMatters": "Các vấn đề của người mới theo Islam",
+  "ihEmbrace": "Cách gia nhập Islam",
+  "ihNote": "Sách và tài liệu do con người dịch, mở trên trang của họ."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Người Muslim mới: những bước ngắn và kế hoạch cho {n} ngày đầu"

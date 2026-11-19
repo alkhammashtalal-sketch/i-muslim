@@ -2943,7 +2943,11 @@
   "fatiha": "Sura al-Fatiha katika Mus-haf",
   "stepsHead": "Hatua",
   "opened": "imefunguliwa",
-  "current": "Uko hapa"
+  "current": "Uko hapa",
+  "ihHead": "Kutoka IslamHouse kwa lugha yako",
+  "ihMatters": "Masuala ya Muislamu mpya",
+  "ihEmbrace": "Jinsi ya kuingia katika Uislamu",
+  "ihNote": "Vitabu na maudhui kwa tafsiri ya binadamu, hufunguka kwenye tovuti yao."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muislamu mpya: hatua fupi na mpango wa siku {n} za kwanza"

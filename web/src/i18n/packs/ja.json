@@ -2876,7 +2876,11 @@
   "fatiha": "ムスハフの開端章",
   "stepsHead": "ステップ",
   "opened": "開いた",
-  "current": "現在地"
+  "current": "現在地",
+  "ihHead": "イスラームハウスからあなたの言語で",
+  "ihMatters": "新しいムスリムの事柄",
+  "ihEmbrace": "イスラームへの入信のしかた",
+  "ihNote": "人による翻訳の本と資料で、彼らのサイトで開きます。"
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "新しいムスリム：短いステップと最初の{n}日間のプラン"

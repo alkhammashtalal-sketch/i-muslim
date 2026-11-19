@@ -2952,7 +2952,11 @@
   "fatiha": "Suratul Fatiha a cikin Mushafi",
   "stepsHead": "Matakai",
   "opened": "an buɗe",
-  "current": "Kana nan"
+  "current": "Kana nan",
+  "ihHead": "Daga IslamHouse a harshenka",
+  "ihMatters": "Al'amuran sabon Musulmi",
+  "ihEmbrace": "Yadda ake shiga Musulunci",
+  "ihNote": "Littattafai da kayan karatu a fassarar mutum, suna buɗewa a shafinsu."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Sabon Musulmi: gajerun matakai da tsari na kwanaki {n} na farko"

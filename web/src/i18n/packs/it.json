@@ -3042,7 +3042,11 @@
   "fatiha": "La sura al-Fatiha nel Mushaf",
   "stepsHead": "I passi",
   "opened": "aperto",
-  "current": "Sei qui"
+  "current": "Sei qui",
+  "ihHead": "Da IslamHouse nella tua lingua",
+  "ihMatters": "Questioni del nuovo musulmano",
+  "ihEmbrace": "Come abbracciare l’Islam",
+  "ihNote": "Libri e materiali in traduzione umana, aperti sul loro sito."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Il nuovo musulmano: brevi passi e un piano per i primi {n} giorni"

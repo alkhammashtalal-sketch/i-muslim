@@ -2935,7 +2935,11 @@
   "fatiha": "Suuratul Faatixa ee Mus-xafka",
   "stepsHead": "Tallaabooyinka",
   "opened": "la furay",
-  "current": "Halkan ayaad joogtaa"
+  "current": "Halkan ayaad joogtaa",
+  "ihHead": "Ka IslamHouse luqaddaada",
+  "ihMatters": "Arrimaha Muslimka cusub",
+  "ihEmbrace": "Sida loo galo Islaamka",
+  "ihNote": "Buugaag iyo agab turjumaad bini'aadam ah, waxay ka furmaan boggooda."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Muslinka cusub: tallaabooyin gaagaaban iyo qorshe {n}-ka maalmood ee ugu horreeya"

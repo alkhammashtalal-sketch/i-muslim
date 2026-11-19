@@ -6,6 +6,8 @@ import { AyahEnd } from './AyahEnd'
 import { useI18n } from '../i18n'
 import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { ExplainBox } from '../trust/ExplainBox'
+import { AnyText, SacredLine } from '../anylang/AnyText'
+import { nativeName } from '../v2/lang/served'
 import { ReviewedBox } from '../trust/ReviewedBox'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
 import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
@@ -565,6 +567,10 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                         <TafsirBody key={`${id}-m`} tafsir={muyassar} id="muyassar-text" />
                         {listenTafsir(muyassar)}
                         {sourceOf(muyassar)}
+                        {/* In a world language (add-on 0072-add179 §1): al-Muyassar in it by method 2, on request, marked;
+                            the ayah itself never (anylang/AnyText.tsx). Nothing in the 32. */}
+                        <SacredLine supportName={nativeName(content)} />
+                        <AnyText kind="muyassar" id={id} />
                         <ExplainBox id={id} sourceName={t.tafsirMuyassar} sourceUrl={muyassar.url} />
                         <ReviewedBox id={id} sourceUrl={muyassar.url} meaning={lang !== 'ar' ? p?.meaning : null} />
                       </div>

@@ -2984,7 +2984,11 @@
   "fatiha": "Sūrah al-Fātiḥah sa Muṣḥaf",
   "stepsHead": "Ang mga hakbang",
   "opened": "nabuksan",
-  "current": "Narito ka"
+  "current": "Narito ka",
+  "ihHead": "Mula sa IslamHouse sa iyong wika",
+  "ihMatters": "Mga usapin ng bagong Muslim",
+  "ihEmbrace": "Paano yumakap sa Islam",
+  "ihNote": "Mga aklat at materyal sa salin ng tao, binubuksan sa kanilang site."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "Ang bagong Muslim: maiikling hakbang at plano para sa unang {n} araw"

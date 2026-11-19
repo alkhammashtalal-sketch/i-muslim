@@ -45,3 +45,15 @@ export function AnyText({ kind, id }: { kind: AnyKind; id: string }) {
     </button>
   )
 }
+
+/** The truthful line beside an ayah or a hadith in a world language (add-on 0072-add181 §6): their own text is never
+ *  machine translated; it shows in Arabic with the human translation in the support language. Nothing in the 32. */
+export function SacredLine({ supportName }: { supportName: string }) {
+  const { lang, world } = useI18n()
+  if (!world) return null
+  return (
+    <p className="al-line" data-testid="anylang-sacred">
+      {anyText('sacredLine', lang, { lang: supportName })}
+    </p>
+  )
+}

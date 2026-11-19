@@ -3051,7 +3051,11 @@
   "fatiha": "A surata al-Fatiha no Mushaf",
   "stepsHead": "Os passos",
   "opened": "aberto",
-  "current": "Você está aqui"
+  "current": "Você está aqui",
+  "ihHead": "Do IslamHouse no seu idioma",
+  "ihMatters": "Questões do novo muçulmano",
+  "ihEmbrace": "Como abraçar o Islão",
+  "ihNote": "Livros e materiais em tradução humana, abertos no site deles."
  },
  "web/src/starter/new-muslim/entry.ts#NM_ENTRY": {
   "entry": "O novo muçulmano: passos curtos e um plano para os primeiros {n} dias"
