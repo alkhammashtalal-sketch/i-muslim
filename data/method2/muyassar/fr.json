@@ -1,0 +1,79 @@
+{
+ "lang": "fr",
+ "set": "muyassar",
+ "about": "Item A1, batch 27 (relay/w1/0072-review-queue/decisions-1.3.md #147): the published 1.2-era Muyassar files in French that translate an ayah's words, redone by method 2 for the ayat BACKLOG_144 names (scripts/translate/muyassar-scope.mjs) and no others. Each row starts from the reviewed 1.2 text (web/public/explain/fr/<S>_<A>.json) and changes only the spans that translate the ayah's words: the transliteration in parentheses (decision 48), with the bridge the following text needs and a back-translation per sentence (decision 56). `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte; the ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs --replace).",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ); the reviewed 1.2 text of web/public/explain/fr",
+ "translator": "Claude Sonnet 5.5 (claude-sonnet-5-5) over the reviewed 1.2 text, with scripts/translate/glossary/fr.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 2,
+ "rows": [
+  {
+   "id": "quran:42:53",
+   "ar": "وكما أوحينا إلى الأنبياء من قبلك -أيها النبي- أوحينا إليك قرآنًا من عندنا، ما كنت تدري قبله ما الكتب السابقة ولا الإيمان ولا الشرائع الإلهية؟ ولكن جعلنا القرآن ضياء للناس نهدي به مَن نشاء مِن عبادنا إلى الصراط المستقيم. وإنك -أيها الرسول- لَتَدُلُّ وَتُرْشِدُ بإذن الله إلى صراط مستقيم- وهو الإسلام- صراط الله الذي له ملك جميع ما في السموات وما في الأرض، لا شريك له في ذلك. ألا إلى الله- أيها الناس- ترجع جميع أموركم من الخير والشر، فيجازي كلا بعمله: إن خيرًا فخير، وإن شرًا فشر.",
+   "sentences": [
+    "Et de même que Nous avons révélé aux prophètes avant toi - ô Prophète - Nous t'avons révélé un Coran venant de Nous, tu ne savais pas avant lui ce qu'étaient les livres antérieurs ni la foi ni les lois divines.",
+    "Mais Nous avons fait du Coran une lumière pour les gens, (nahdi bihi man nasha'u min 'ibadina) – Nous guidons – vers le droit chemin.",
+    "Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, vers un droit chemin - qui est l'islam - le chemin d'Allah, à qui appartient la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela.",
+    "Certes, c'est vers Allah - ô gens - que reviennent toutes vos affaires, bonnes ou mauvaises, et Il rétribuera chacun selon son œuvre : si c'est un bien, ce sera un bien, et si c'est un mal, ce sera un mal."
+   ],
+   "text": "Et de même que Nous avons révélé aux prophètes avant toi - ô Prophète - Nous t'avons révélé un Coran venant de Nous, tu ne savais pas avant lui ce qu'étaient les livres antérieurs ni la foi ni les lois divines. Mais Nous avons fait du Coran une lumière pour les gens, (nahdi bihi man nasha'u min 'ibadina) – Nous guidons – vers le droit chemin. Et toi - ô Messager - tu guides et tu montres, avec la permission d'Allah, vers un droit chemin - qui est l'islam - le chemin d'Allah, à qui appartient la royauté de tout (ma fi s-samawati wama fi l-'ardi), sans associé en cela. Certes, c'est vers Allah - ô gens - que reviennent toutes vos affaires, bonnes ou mauvaises, et Il rétribuera chacun selon son œuvre : si c'est un bien, ce sera un bien, et si c'est un mal, ce sera un mal.",
+   "backSentences": [
+    "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws?",
+    "But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path.",
+    "And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
+    "Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil."
+   ],
+   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.quran",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:52",
+     "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:24",
+   "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
+   "sentences": [
+    "C'est Allah, gloire et exalté, le Créateur qui a déterminé la création, le Producteur qui a fait naître et a donné l'existence selon Sa sagesse, le Formateur de Ses créatures comme Il le veut, à Lui les plus beaux noms et les attributs les plus élevés, tout (ma fi s-samawati wal-ardi wahuwa l-'azizu) Le glorifie – et Il est le Puissant –, sévère dans la vengeance contre Ses ennemis, le Sage dans la gestion des affaires de Ses créatures."
+   ],
+   "text": "C'est Allah, gloire et exalté, le Créateur qui a déterminé la création, le Producteur qui a fait naître et a donné l'existence selon Sa sagesse, le Formateur de Ses créatures comme Il le veut, à Lui les plus beaux noms et les attributs les plus élevés, tout (ma fi s-samawati wal-ardi wahuwa l-'azizu) Le glorifie – et Il est le Puissant –, sévère dans la vengeance contre Ses ennemis, le Sage dans la gestion des affaires de Ses créatures.",
+   "backSentences": [
+    "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation."
+   ],
+   "backTranslation": "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

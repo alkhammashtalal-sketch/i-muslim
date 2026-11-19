@@ -27,6 +27,8 @@ const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '' && v !== 'None'
 
 export const LANGS = ['ms', 'de', 'pt', 'ur']
+/** Decision 147: the seven languages of the 1.2 era, reached only for the ayat BACKLOG_144 names (a named list, never a batch). */
+export const BACKLOG_ONLY_LANGS = ['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr']
 const AMMA_FIRST = 78
 /** Batch 2, in the order it is translated: whole suras, so each juz' is a range of suras. */
 export const BATCH2 = [
@@ -149,11 +151,20 @@ export function reviewedIds(lang) {
 export const BACKLOG_144 = {
   ms: ['quran:37:35', 'quran:42:13', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
   ur: ['quran:2:255', 'quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:59:23', 'quran:59:24'],
+  // decision 147: the 41 published 1.2-era files of the seven languages that translate an ayah's words (2:255, 37:35, 42:13,
+  // 42:53, 48:26, 59:23, 59:24), each language only where it has a file (review 26, «ما سُئل عنه» 1)
+  bn: ['quran:2:255', 'quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  en: ['quran:2:255', 'quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  es: ['quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  fr: ['quran:42:53', 'quran:59:24'],
+  hi: ['quran:2:255', 'quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  id: ['quran:37:35', 'quran:42:13', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
+  tr: ['quran:2:255', 'quran:37:35', 'quran:42:53', 'quran:48:26', 'quran:59:23', 'quran:59:24'],
 }
 
 /** The batch for one language: the ids to translate, and what was left out and why. */
 export async function scopeOf(lang) {
-  const covered = await coveredByAudit(lang)
+  const covered = BACKLOG_ONLY_LANGS.includes(lang) ? new Set() : await coveredByAudit(lang)
   const reviewed = reviewedIds(lang)
   const named = new Set(BACKLOG_144[lang] ?? [])
   const ids = []
@@ -161,6 +172,7 @@ export async function scopeOf(lang) {
   const alreadyReviewed = []
   for (const id of batchIds()) {
     if (named.has(id)) ids.push(id)
+    else if (BACKLOG_ONLY_LANGS.includes(lang)) continue // decision 147: only the named ayat, no batch
     else if (covered.has(id)) tafsirShown.push(id)
     else if (reviewed.has(id)) alreadyReviewed.push(id)
     else ids.push(id)

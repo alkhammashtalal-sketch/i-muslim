@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { ayahWordsOf, checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -673,16 +673,54 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       expect(missing, lang).toEqual(lang === 'ms' || lang === 'de' ? ['quran:55:13'] : [])
     }
   })
-  it('decision 144 (ب): the named 1.2-era ayat of ms and ur are in the scope though a reviewed file or a shown tafsir stands, and no other language is named', async () => {
-    expect(Object.keys(BACKLOG_144)).toEqual(['ms', 'ur'])
+  it('decision 144 (ب) and 147: the named 1.2-era ayat are in the scope though a reviewed file or a shown tafsir stands; the seven languages hold only those', async () => {
+    expect(Object.keys(BACKLOG_144)).toEqual(['ms', 'ur', 'bn', 'en', 'es', 'fr', 'hi', 'id', 'tr'])
     expect([BACKLOG_144.ms.length, BACKLOG_144.ur.length]).toEqual([5, 6])
-    for (const lang of ['ms', 'ur']) {
+    // decision 147: 41 files, each language only where it has a published file (bn 7, en 7, es 6, fr 2, hi 7, id 6, tr 6)
+    expect(MUYASSAR_BACKLOG_LANGS.map((l: string) => BACKLOG_144[l].length)).toEqual([7, 7, 6, 2, 7, 6, 6])
+    expect(MUYASSAR_BACKLOG_LANGS.reduce((n: number, l: string) => n + BACKLOG_144[l].length, 0)).toBe(41)
+    for (const lang of Object.keys(BACKLOG_144)) {
       const s = (await scopeOf(lang)) as { ids: string[]; tafsirShown: string[]; alreadyReviewed: string[] }
       for (const id of BACKLOG_144[lang]) {
         expect(s.ids, `${lang} ${id}`).toContain(id)
         expect(s.tafsirShown).not.toContain(id)
         expect(s.alreadyReviewed).not.toContain(id)
       }
+      if (MUYASSAR_BACKLOG_LANGS.includes(lang)) expect([...s.ids].sort(), `${lang} holds only the named ayat`).toEqual([...BACKLOG_144[lang]].sort())
+    }
+    if (DATA)
+      for (const lang of MUYASSAR_BACKLOG_LANGS)
+        for (const id of BACKLOG_144[lang]) {
+          const [, s, a] = id.split(':')
+          expect(fs.existsSync(path.join(ROOT, `web/public/explain/${lang}/${s}_${a}.json`)), `${lang} ${id} has its 1.2 file`).toBe(true)
+        }
+  })
+  it('decision 147: the seven languages are in MUYASSAR_LANGS by a named list, bn and hi read as Urdu does (Arabic bytes, no Latin letter, the hadith reference aside)', async () => {
+    for (const l of MUYASSAR_BACKLOG_LANGS) {
+      expect(MUYASSAR_LANGS).toContain(l)
+      expect(MUYASSAR_RATIO[l]).toHaveLength(2)
+    }
+    expect(MUYASSAR_BACKLOG_LANGS).toEqual(['bn', 'en', 'es', 'fr', 'hi', 'id', 'tr'])
+    // the 18 terms of the seven ayat, in each language's muyassar glossary, each with a form read from a source
+    const TERMS = ['m.allah', 'm.dunya', 'm.ibadah', 'm.ibrahim', 'm.iman', 'm.isa', 'm.islam', 'm.muminun', 'm.musa', 'm.mushrikun', 'm.nabi', 'm.quran', 'm.rabb', 'm.rasul', 'm.saw', 'm.subhanahu', 'm.taqwa', 'm.tawhid']
+    for (const l of MUYASSAR_BACKLOG_LANGS) {
+      const gl = read(`scripts/translate/glossary/${l}.json`)
+      expect(Object.keys(gl.muyassar.terms).sort(), l).toEqual([...TERMS].sort())
+      for (const k of TERMS) expect(gl.muyassar.terms[k].render && gl.muyassar.terms[k].evidence, `${l} ${k}`).toBeTruthy()
+    }
+    // a made-up Bengali / Hindi row: the ayah's words as Arabic bytes in parentheses pass; a Latin letter outside the reference does not
+    const AYAH_AR = 'أولئك المؤمنون حقا لهم درجات عند ربهم ومغفرة'
+    const MU = 'قال الله: أولئك المؤمنون حقا لهم درجات عند ربهم. وكان الله غفورا رحيما.'
+    for (const [lang, a, b] of [
+      ['bn', 'আল্লাহ বললেন: ', 'এবং আল্লাহ ক্ষমাশীল, দয়ালু ছিলেন।'],
+      ['hi', 'अल्लाह ने कहा: ', 'और अल्लाह क्षमा करने वाला, दयालु था।'],
+    ] as const) {
+      const c = { ...ctxFor(lang, { 'quran:9:9': MU }), ayah: () => ({ ar: AYAH_AR, en: null }), ayahText: () => AYAH_AR }
+      const ok = row(lang, 'quran:9:9', MU, [`${a}(أولئك المؤمنون حقا لهم درجات عند ربهم) - यह उनका है।`.replace('यह उनका है।', lang === 'bn' ? 'এটাই তাদের।' : 'यही उनका है।'), b], ['Allah said: (the ayah words) - this is theirs.', 'And Allah was forgiving, merciful.'], { partialQuotes: [{ ref: '9:9', ar: 'أولئك المؤمنون حقا لهم درجات عند ربهم' }] })
+      const errs = await errorsOf(ok, lang, c)
+      expect(errs.join(), lang).not.toMatch(/Latin letters|not_target_language|byte for byte/)
+      const bad = row(lang, 'quran:9:9', MU, [`${a}Allah - x.`, b], ['Allah said: x.', 'And Allah was forgiving, merciful.'])
+      expect((await errorsOf(bad, lang, c)).join(), lang).toMatch(new RegExp(`Latin letters in ${lang}`))
     }
   })
 })

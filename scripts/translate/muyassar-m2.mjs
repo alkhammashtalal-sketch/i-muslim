@@ -21,14 +21,28 @@
 // meaning is rendered inside the commentary, not as a translation of the Quran. Translator: Claude Opus 5.5.
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkMuyassarRow, muyassarContext, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences, withoutHadith } from './check.mjs'
+import { checkMuyassarRow, muyassarContext, MUYASSAR_BACKLOG_LANGS, muyassarEntries, muyassarGlossaryTerms, MUYASSAR_DIR, MUYASSAR_LANGS, splitSentences, withoutHadith } from './check.mjs'
 import { batchIds, inAyahRange, scopeOf } from './muyassar-scope.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const fileOf = (lang) => path.join(ROOT, MUYASSAR_DIR, `${lang}.json`)
-const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu' }
+const NAMES = { ms: 'Malay', de: 'German', pt: 'Portuguese', ur: 'Urdu', bn: 'Bengali', en: 'English', es: 'Spanish', fr: 'French', hi: 'Hindi', id: 'Indonesian', tr: 'Turkish' }
 
 export function header(lang, planned) {
+  // decision 147: the seven languages of the 1.2 era hold only the rows of the ayat BACKLOG_144 names for them
+  if (MUYASSAR_BACKLOG_LANGS.includes(lang))
+    return {
+      lang,
+      set: 'muyassar',
+      about: `Item A1, batch 27 (relay/w1/0072-review-queue/decisions-1.3.md #147): the published 1.2-era Muyassar files in ${NAMES[lang]} that translate an ayah's words, redone by method 2 for the ayat BACKLOG_144 names (scripts/translate/muyassar-scope.mjs) and no others. Each row starts from the reviewed 1.2 text (web/public/explain/${lang}/<S>_<A>.json) and changes only the spans that translate the ayah's words: ${['bn', 'hi'].includes(lang) ? "the ayah's Arabic words byte for byte (decision 62)" : 'the transliteration in parentheses (decision 48)'}, with the bridge the following text needs and a back-translation per sentence (decision 56). \`ar\` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte; the ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs --replace).`,
+      source: 'data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ); the reviewed 1.2 text of web/public/explain/' + lang,
+      translator: 'Claude Sonnet 5.5 (claude-sonnet-5-5) over the reviewed 1.2 text, with scripts/translate/glossary/' + lang + '.json (muyassar)',
+      label: 'ترجمة آلية',
+      status: 'draft',
+      reviewer: null,
+      planned,
+      rows: [],
+    }
   return {
     lang,
     set: 'muyassar',
