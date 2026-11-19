@@ -2136,7 +2136,8 @@
    "render": "آدم",
    "back": "Adam",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the prophet's name in Rowwad's form (QuranEnc persian_ih), rule 2 of decision 148"
   },
   "name.ibrahim": {
    "ar": "إبراهيم",
@@ -2144,7 +2145,8 @@
    "render": "ابراهیم",
    "back": "Ibrahim",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the prophet's name in Rowwad's form (QuranEnc persian_ih), rule 2 of decision 148"
   },
   "name.ismail": {
    "ar": "إسماعيل",
@@ -2152,7 +2154,8 @@
    "render": "اسماعیل",
    "back": "Ismail",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the prophet's name in Rowwad's form (QuranEnc persian_ih), rule 2 of decision 148"
   },
   "name.yaqub": {
    "ar": "يعقوب",
@@ -2160,7 +2163,8 @@
    "render": "یعقوب",
    "back": "Jacob",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the prophet's name in Rowwad's form (QuranEnc persian_ih), rule 2 of decision 148"
   },
   "name.zakariyya": {
    "ar": "زكريا",
@@ -2168,7 +2172,8 @@
    "render": "زکریا",
    "back": "Zakariyya",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the prophet's name in Rowwad's form (QuranEnc persian_ih), rule 2 of decision 148"
   },
   "name.wahbmunabbih": {
    "ar": "وهب بن منبه",
@@ -2176,7 +2181,8 @@
    "render": "وهب بن منبه",
    "back": "Wahb ibn Munabbih",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.mujahidshort": {
    "ar": "مجاهد",
@@ -2184,7 +2190,8 @@
    "render": "مجاهد",
    "back": "Mujahid",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.dahhakshort": {
    "ar": "الضحاك",
@@ -2192,7 +2199,8 @@
    "render": "الضحاک",
    "back": "al-Dahhak",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
@@ -2200,7 +2208,8 @@
    "render": "ابن زید",
    "back": "Ibn Zayd",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.ibnkathir": {
    "ar": "ابن كثير",
@@ -2208,7 +2217,8 @@
    "render": "ابن کثیر",
    "back": "Ibn Kathir",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.ata": {
    "ar": "عطاء",
@@ -2216,7 +2226,8 @@
    "render": "عطاء",
    "back": "Ata",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.atiyyah": {
    "ar": "عطية",
@@ -2224,7 +2235,8 @@
    "render": "عطیه",
    "back": "Atiyyah",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.suddi": {
    "ar": "السدي",
@@ -2232,7 +2244,8 @@
    "render": "السدی",
    "back": "al-Suddi",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.matarwarraq": {
    "ar": "مطر الوراق",
@@ -2240,7 +2253,8 @@
    "render": "مطر الوراق",
    "back": "Matar al-Warraq",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.saidjubayr": {
    "ar": "سعيد بن جبير",
@@ -2248,7 +2262,8 @@
    "render": "سعید بن جبیر",
    "back": "Said ibn Jubayr",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
@@ -2256,7 +2271,8 @@
    "render": "ابن عثیمین",
    "back": "Ibn Uthaymin",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.alibnabitalha": {
    "ar": "علي بن أبي طلحة",
@@ -2264,7 +2280,8 @@
    "render": "علی بن ابی طلحه",
    "back": "Ali ibn Abi Talhah",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.alamash": {
    "ar": "الأعمش",
@@ -2272,7 +2289,8 @@
    "render": "الاعمش",
    "back": "al-Amash",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.shaqiq": {
    "ar": "شقيق",
@@ -2280,7 +2298,8 @@
    "render": "شقیق",
    "back": "Shaqiq",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.abuwail": {
    "ar": "أبو وائل",
@@ -2288,7 +2307,8 @@
    "render": "ابو وائل",
    "back": "Abu Wail",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review",
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script",
    "arForms": [
     "أبي وائل"
    ]
@@ -2299,7 +2319,8 @@
    "render": "السعدی",
    "back": "al-Saadi",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.tabarani": {
    "ar": "الطبراني",
@@ -2307,7 +2328,8 @@
    "render": "الطبرانی",
    "back": "al-Tabarani",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.ikrimah": {
    "ar": "عكرمة",
@@ -2315,7 +2337,8 @@
    "render": "عکرمه",
    "back": "Ikrimah",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   },
   "name.shaykhalislam": {
    "ar": "شيخ الإسلام",
@@ -2323,7 +2346,8 @@
    "render": "شیخ الاسلام",
    "back": "Shaykh al-Islam",
    "how": "arabic-script",
-   "note": "added for the names sharh (fa), method 2; the usual Persian spelling of the name in Arabic script; pending the Opus review"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (fa), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-20, names-sharh-fa-1.3-0072); keyed «name.» by the review so the person check reads it; the usual Persian spelling of the name in Arabic script"
   }
  },
  "templates": {
