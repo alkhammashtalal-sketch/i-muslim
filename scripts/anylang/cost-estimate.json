@@ -1,18 +1,18 @@
 {
  "ui": {
-  "latin": 0.12541587417475727,
-  "khmer": 0.23396627453169616,
-  "ethiopic": 0.2593183237549971
+  "latin": 0.16630729504854366,
+  "khmer": 0.31177424866076525,
+  "ethiopic": 0.34574819400057105
  },
- "uiAvg": 0.17996776541062248,
+ "uiAvg": 0.23941156187549972,
  "item": {
   "latin": 0.0005701500000000001,
   "khmer": 0.00081745
  },
  "itemAvg": 0.0006814350000000001,
  "explain": 0.0009915,
- "chars": 93829,
- "parts": 46,
+ "chars": 125739,
+ "parts": 56,
  "assume": {
   "worldShare": "readers who choose a world language beyond the 32: 15%",
   "languages": "distinct world languages chosen: 8 for 100 users, 30 for 1,000, 80 for 10,000 (of the listed ones)",
@@ -26,30 +26,30 @@
    "users": 100,
    "worldReaders": 15,
    "languages": 8,
-   "uiOnce": 1.4397421232849799,
+   "uiOnce": 1.9152924950039978,
    "content": 0.10221525000000001,
    "explain": 0.0743625,
-   "firstMonth": 1.6163198732849797,
+   "firstMonth": 2.0918702450039977,
    "laterMonth": 0.17657775
   },
   {
    "users": 1000,
    "worldReaders": 150,
    "languages": 30,
-   "uiOnce": 5.399032962318675,
+   "uiOnce": 7.182346856264992,
    "content": 0.8177220000000001,
    "explain": 0.5949,
-   "firstMonth": 6.811654962318674,
+   "firstMonth": 8.594968856264991,
    "laterMonth": 1.412622
   },
   {
    "users": 10000,
    "worldReaders": 1500,
    "languages": 80,
-   "uiOnce": 14.397421232849798,
+   "uiOnce": 19.152924950039978,
    "content": 6.132915000000001,
    "explain": 4.46175,
-   "firstMonth": 24.9920862328498,
+   "firstMonth": 29.74758995003998,
    "laterMonth": 10.594665
   }
  ]
