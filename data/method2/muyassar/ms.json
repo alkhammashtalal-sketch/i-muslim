@@ -923,6 +923,365 @@
    "reviewer": null
   },
   {
+   "id": "quran:6:1",
+   "ar": "الثناء على الله بصفاته التي كلّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، الذي أنشأ السموات والأرض وما فيهن، وخلق الظلمات والنور، وذلك بتعاقب الليل والنهار. وفي هذا دلالة على عظمة الله تعالى، واستحقاقه وحده العبادة، فلا يجوز لأحد أن يشرك به غيره. ومع هذا الوضوح فإن الكافرين يسوون بالله غيره، ويشركون به.",
+   "sentences": [
+    "Pujian kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan dengan agama dan dunia, Dia yang telah menciptakan langit dan bumi serta apa yang ada di dalamnya, dan menjadikan kegelapan dan cahaya, iaitu dengan silih bergantinya malam dan siang.",
+    "Dan dalam hal ini terdapat petunjuk tentang keagungan Allah Taala dan bahawa hanya Dia yang berhak menerima ibadah, maka tidak boleh bagi sesiapa pun mempersekutukan yang lain dengan-Nya.",
+    "Namun dengan kejelasan ini, orang-orang kafir menyamakan yang lain dengan Allah dan mempersekutukan-Nya."
+   ],
+   "text": "Pujian kepada Allah dengan sifat-sifat-Nya yang semuanya sifat kesempurnaan, dan dengan nikmat-nikmat-Nya yang zahir dan batin, yang berkaitan dengan agama dan dunia, Dia yang telah menciptakan langit dan bumi serta apa yang ada di dalamnya, dan menjadikan kegelapan dan cahaya, iaitu dengan silih bergantinya malam dan siang. Dan dalam hal ini terdapat petunjuk tentang keagungan Allah Taala dan bahawa hanya Dia yang berhak menerima ibadah, maka tidak boleh bagi sesiapa pun mempersekutukan yang lain dengan-Nya. Namun dengan kejelasan ini, orang-orang kafir menyamakan yang lain dengan Allah dan mempersekutukan-Nya.",
+   "backSentences": [
+    "Praise to Allah with His attributes, all of which are attributes of perfection, and with His blessings, outward and inward, religious and worldly, He who created the heavens and the earth and what is in them, and made darkness and light, that is, through the alternation of night and day.",
+    "And in this is an indication of the greatness of Allah the Exalted and that He alone deserves worship, so it is not permitted for anyone to associate another with Him.",
+    "Yet with this clarity, the disbelievers make others equal to Allah and associate partners with Him."
+   ],
+   "backTranslation": "Praise to Allah with His attributes, all of which are attributes of perfection, and with His blessings, outward and inward, religious and worldly, He who created the heavens and the earth and what is in them, and made darkness and light, that is, through the alternation of night and day. And in this is an indication of the greatness of Allah the Exalted and that He alone deserves worship, so it is not permitted for anyone to associate another with Him. Yet with this clarity, the disbelievers make others equal to Allah and associate partners with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:2",
+   "ar": "هو الذي خلق أباكم آدم من طين وأنتم سلالة منه، ثم كتب مدة بقائكم في هذه الحياة الدنيا، وكتب أجلا آخر محدَّدًا لا يعلمه إلا هو جل وعلا وهو يوم القيامة، ثم أنتم بعد هذا تشكُّون في قدرة الله تعالى على البعث بعد الموت.",
+   "sentences": [
+    "Dialah yang menciptakan bapa kamu Adam daripada tanah liat sedangkan kamu adalah keturunannya, kemudian Dia menetapkan tempoh kekekalan kamu dalam kehidupan dunia ini, dan menetapkan satu ajal lain yang tertentu yang tiada siapa mengetahuinya melainkan Dia Yang Maha Agung lagi Maha Tinggi, iaitu Hari Kiamat, kemudian selepas ini kamu masih meragui kekuasaan Allah Taala untuk kebangkitan selepas mati."
+   ],
+   "text": "Dialah yang menciptakan bapa kamu Adam daripada tanah liat sedangkan kamu adalah keturunannya, kemudian Dia menetapkan tempoh kekekalan kamu dalam kehidupan dunia ini, dan menetapkan satu ajal lain yang tertentu yang tiada siapa mengetahuinya melainkan Dia Yang Maha Agung lagi Maha Tinggi, iaitu Hari Kiamat, kemudian selepas ini kamu masih meragui kekuasaan Allah Taala untuk kebangkitan selepas mati.",
+   "backSentences": [
+    "He is the one who created your father Adam from clay while you are his descendants, then He decreed the term of your stay in this worldly life, and decreed another appointed term that none knows but Him, the Majestic, the Exalted, which is the Day of Resurrection, then after this you still doubt the power of Allah the Exalted for the resurrection after death."
+   ],
+   "backTranslation": "He is the one who created your father Adam from clay while you are his descendants, then He decreed the term of your stay in this worldly life, and decreed another appointed term that none knows but Him, the Majestic, the Exalted, which is the Day of Resurrection, then after this you still doubt the power of Allah the Exalted for the resurrection after death.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:4",
+   "ar": "هؤلاء الكفار الذين يشركون مع الله تعالى غيره قد جاءتهم الحجج الواضحة والدلالات البينة على وحدانية الله -جل وعلا- وصِدْقِ محمد صلى الله عليه وسلم في نبوته، وما جاء به، ولكن ما إن جاءتهم حتى أعرضوا عن قبولها، ولم يؤمنوا بها.",
+   "sentences": [
+    "Orang-orang kafir yang mempersekutukan sesuatu yang lain dengan Allah Taala ini telah didatangi bukti-bukti yang jelas dan petunjuk-petunjuk yang terang tentang keesaan Allah, Yang Maha Agung lagi Maha Tinggi, dan kebenaran Muhammad ﷺ dalam kenabiannya dan apa yang dibawanya, tetapi sebaik sahaja ia datang kepada mereka, mereka berpaling daripada menerimanya dan tidak beriman dengannya."
+   ],
+   "text": "Orang-orang kafir yang mempersekutukan sesuatu yang lain dengan Allah Taala ini telah didatangi bukti-bukti yang jelas dan petunjuk-petunjuk yang terang tentang keesaan Allah, Yang Maha Agung lagi Maha Tinggi, dan kebenaran Muhammad ﷺ dalam kenabiannya dan apa yang dibawanya, tetapi sebaik sahaja ia datang kepada mereka, mereka berpaling daripada menerimanya dan tidak beriman dengannya.",
+   "backSentences": [
+    "These disbelievers who associate another with Allah the Exalted have been given clear proofs and evident signs of the oneness of Allah, the Majestic, the Exalted, and of the truthfulness of Muhammad ﷺ in his prophethood and in what he brought, but no sooner did they come to them than they turned away from accepting them and did not believe in them."
+   ],
+   "backTranslation": "These disbelievers who associate another with Allah the Exalted have been given clear proofs and evident signs of the oneness of Allah, the Majestic, the Exalted, and of the truthfulness of Muhammad ﷺ in his prophethood and in what he brought, but no sooner did they come to them than they turned away from accepting them and did not believe in them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:5",
+   "ar": "لقد جحد هؤلاء الكفار الحقَّ الذي جاءهم به محمد صلى الله عليه وسلم وسخروا من دعائه؛ جهلا منهم بالله واغترارًا بإمهاله إياهم، فسوف يرون ما استهزءوا به أنه الحق والصدق، ويبين الله للمكذبين كذبهم وافتراءهم، ويجازيهم عليه.",
+   "sentences": [
+    "Orang-orang kafir ini telah mengingkari kebenaran yang dibawa kepada mereka oleh Muhammad ﷺ dan mengejek seruannya;",
+    "kerana kejahilan mereka terhadap Allah dan tertipu dengan penangguhan-Nya kepada mereka, maka kelak mereka akan melihat bahawa apa yang mereka perolokkan itu ialah kebenaran dan hakikat, dan Allah akan menjelaskan kepada para pendusta kedustaan dan pembohongan mereka, dan membalas mereka atasnya."
+   ],
+   "text": "Orang-orang kafir ini telah mengingkari kebenaran yang dibawa kepada mereka oleh Muhammad ﷺ dan mengejek seruannya; kerana kejahilan mereka terhadap Allah dan tertipu dengan penangguhan-Nya kepada mereka, maka kelak mereka akan melihat bahawa apa yang mereka perolokkan itu ialah kebenaran dan hakikat, dan Allah akan menjelaskan kepada para pendusta kedustaan dan pembohongan mereka, dan membalas mereka atasnya.",
+   "backSentences": [
+    "These disbelievers have rejected the truth that Muhammad ﷺ brought them and mocked his call;",
+    "out of their ignorance of Allah and being deceived by His giving them respite, so they will soon see that what they mocked is the truth and the reality, and Allah will make clear to the deniers their lie and fabrication, and will recompense them for it."
+   ],
+   "backTranslation": "These disbelievers have rejected the truth that Muhammad ﷺ brought them and mocked his call; out of their ignorance of Allah and being deceived by His giving them respite, so they will soon see that what they mocked is the truth and the reality, and Allah will make clear to the deniers their lie and fabrication, and will recompense them for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:6",
+   "ar": "ألم يعلم هؤلاء الذين يجحدون وحدانية الله تعالى واستحقاقه وحده العبادة، ويكذبون رسوله محمدًا صلى الله عليه وسلم ما حلَّ بالأمم المكذبة قبلهم من هلاك وتدمير، وقد مكنَّاهم في الأرض ما لم نمكن لكم أيها الكافرون، وأنعمنا عليهم بإنزال الأمطار وجريان الأنهار من تحت مساكنهم؛ استدراجًا وإملاءً لهم، فكفروا بنعم الله وكذبوا الرسل، فأهلكناهم بسبب ذنونهم، وأنشأنا من بعدهم أممًا أخرى خلفوهم في عمارة الأرض؟",
+   "sentences": [
+    "Tidakkah orang-orang yang mengingkari keesaan Allah Taala dan hak-Nya semata-mata untuk menerima ibadah, dan mendustakan rasul-Nya Muhammad ﷺ itu mengetahui apa yang menimpa umat-umat pendusta sebelum mereka berupa kebinasaan dan kemusnahan, sedangkan Kami telah memberi mereka kekuasaan di bumi yang tidak Kami beri kepada kamu wahai orang-orang kafir, dan Kami melimpahkan nikmat kepada mereka dengan menurunkan hujan dan mengalirkan sungai-sungai di bawah tempat tinggal mereka;",
+    "sebagai tarikan beransur-ansur dan penangguhan bagi mereka, lalu mereka kufur terhadap nikmat-nikmat Allah dan mendustakan para rasul, maka Kami membinasakan mereka disebabkan dosa-dosa mereka, dan Kami menciptakan selepas mereka umat-umat lain yang menggantikan mereka dalam memakmurkan bumi?"
+   ],
+   "text": "Tidakkah orang-orang yang mengingkari keesaan Allah Taala dan hak-Nya semata-mata untuk menerima ibadah, dan mendustakan rasul-Nya Muhammad ﷺ itu mengetahui apa yang menimpa umat-umat pendusta sebelum mereka berupa kebinasaan dan kemusnahan, sedangkan Kami telah memberi mereka kekuasaan di bumi yang tidak Kami beri kepada kamu wahai orang-orang kafir, dan Kami melimpahkan nikmat kepada mereka dengan menurunkan hujan dan mengalirkan sungai-sungai di bawah tempat tinggal mereka; sebagai tarikan beransur-ansur dan penangguhan bagi mereka, lalu mereka kufur terhadap nikmat-nikmat Allah dan mendustakan para rasul, maka Kami membinasakan mereka disebabkan dosa-dosa mereka, dan Kami menciptakan selepas mereka umat-umat lain yang menggantikan mereka dalam memakmurkan bumi?",
+   "backSentences": [
+    "Do those who deny the oneness of Allah the Exalted and His sole right to receive worship, and who deny His Messenger Muhammad ﷺ, not know what befell the denying nations before them of destruction and ruin, although We had established them on the earth in a way We did not establish you, O disbelievers, and bestowed blessings on them by sending rain and making rivers flow beneath their dwellings;",
+    "as a gradual drawing-in and a respite for them, so they disbelieved in the blessings of Allah and denied the messengers, so We destroyed them because of their sins, and brought into being after them other nations who succeeded them in settling the earth?"
+   ],
+   "backTranslation": "Do those who deny the oneness of Allah the Exalted and His sole right to receive worship, and who deny His Messenger Muhammad ﷺ, not know what befell the denying nations before them of destruction and ruin, although We had established them on the earth in a way We did not establish you, O disbelievers, and bestowed blessings on them by sending rain and making rivers flow beneath their dwellings; as a gradual drawing-in and a respite for them, so they disbelieved in the blessings of Allah and denied the messengers, so We destroyed them because of their sins, and brought into being after them other nations who succeeded them in settling the earth?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:7",
+   "ar": "ولو نزَّلنا عليك -أيها الرسول- كتابًا من السماء في أوراق فلمسه هؤلاء المشركون بأيديهم لقالوا: إنَّ ما جئت به -أيها الرسول- سحر واضح بيِّن.",
+   "sentences": [
+    "Dan sekiranya Kami menurunkan kepadamu, wahai Rasul, sebuah kitab dari langit pada lembaran-lembaran lalu orang-orang musyrik ini menyentuhnya dengan tangan mereka, nescaya mereka berkata: Apa yang engkau bawa, wahai Rasul, ialah sihir yang nyata lagi jelas."
+   ],
+   "text": "Dan sekiranya Kami menurunkan kepadamu, wahai Rasul, sebuah kitab dari langit pada lembaran-lembaran lalu orang-orang musyrik ini menyentuhnya dengan tangan mereka, nescaya mereka berkata: Apa yang engkau bawa, wahai Rasul, ialah sihir yang nyata lagi jelas.",
+   "backSentences": [
+    "And if We sent down to you, O Messenger, a book from heaven on sheets and these polytheists touched it with their hands, they would surely say: What you have brought, O Messenger, is plain, clear magic."
+   ],
+   "backTranslation": "And if We sent down to you, O Messenger, a book from heaven on sheets and these polytheists touched it with their hands, they would surely say: What you have brought, O Messenger, is plain, clear magic.",
+   "glossaryTerms": [
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:8",
+   "ar": "وقال هؤلاء المشركون: هلا أنزل الله تعالى على محمد مَلَكًا من السماء؛ ليصدقه فيما جاء به من النبوة، ولوأنزلنا مَلَكًّا من السماء إجابة لطلبهم لقضي الأمر بإهلاكهم، ثم لا يمهلون لتوبة، فقد سبق في علم الله أنهم لا يؤمنون.",
+   "sentences": [
+    "Dan orang-orang musyrik ini berkata: Mengapa Allah Taala tidak menurunkan seorang malaikat dari langit kepada Muhammad;",
+    "supaya dia membenarkannya dalam apa yang dibawanya berupa kenabian, dan sekiranya Kami menurunkan seorang malaikat dari langit sebagai menjawab permintaan mereka nescaya selesailah urusan dengan membinasakan mereka, kemudian mereka tidak diberi tempoh untuk bertaubat, kerana telah terdahulu dalam ilmu Allah bahawa mereka tidak akan beriman."
+   ],
+   "text": "Dan orang-orang musyrik ini berkata: Mengapa Allah Taala tidak menurunkan seorang malaikat dari langit kepada Muhammad; supaya dia membenarkannya dalam apa yang dibawanya berupa kenabian, dan sekiranya Kami menurunkan seorang malaikat dari langit sebagai menjawab permintaan mereka nescaya selesailah urusan dengan membinasakan mereka, kemudian mereka tidak diberi tempoh untuk bertaubat, kerana telah terdahulu dalam ilmu Allah bahawa mereka tidak akan beriman.",
+   "backSentences": [
+    "And these polytheists said: Why has Allah the Exalted not sent down an angel from heaven to Muhammad;",
+    "so that he would confirm him in what he brought of prophethood, and if We sent down an angel from heaven in answer to their request the matter would be settled by destroying them, then they would not be given respite to repent, for it had already preceded in Allah's knowledge that they would not believe."
+   ],
+   "backTranslation": "And these polytheists said: Why has Allah the Exalted not sent down an angel from heaven to Muhammad; so that he would confirm him in what he brought of prophethood, and if We sent down an angel from heaven in answer to their request the matter would be settled by destroying them, then they would not be given respite to repent, for it had already preceded in Allah's knowledge that they would not believe.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:9",
+   "ar": "ولو جعلنا الرسول المرسل إليهم مَلَكًا إذ لم يقتنعوا بمحمد صلى الله عليه وسلم، لجعلنا ذلك الملك في صورة البشر، حتى يستطيعوا السماع منه ومخاطبته؛ إذ ليس بإمكانهم رؤية الملك على صورته الملائكية، ولو جاءهم الملك بصورة رجل لاشتبه الأمر عليهم، كما اشتبه عليهم أمر محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Dan sekiranya Kami menjadikan rasul yang diutus kepada mereka itu seorang malaikat kerana mereka tidak berpuas hati dengan Muhammad ﷺ, nescaya Kami menjadikan malaikat itu dalam rupa manusia, supaya mereka dapat mendengar daripadanya dan bercakap dengannya;",
+    "kerana mereka tidak mampu melihat malaikat dalam rupanya yang sebenar, dan sekiranya malaikat itu datang kepada mereka dalam rupa seorang lelaki nescaya urusan itu menjadi kabur kepada mereka, sebagaimana urusan Muhammad ﷺ menjadi kabur kepada mereka."
+   ],
+   "text": "Dan sekiranya Kami menjadikan rasul yang diutus kepada mereka itu seorang malaikat kerana mereka tidak berpuas hati dengan Muhammad ﷺ, nescaya Kami menjadikan malaikat itu dalam rupa manusia, supaya mereka dapat mendengar daripadanya dan bercakap dengannya; kerana mereka tidak mampu melihat malaikat dalam rupanya yang sebenar, dan sekiranya malaikat itu datang kepada mereka dalam rupa seorang lelaki nescaya urusan itu menjadi kabur kepada mereka, sebagaimana urusan Muhammad ﷺ menjadi kabur kepada mereka.",
+   "backSentences": [
+    "And if We made the messenger sent to them an angel because they were not satisfied with Muhammad ﷺ, We would have made that angel in human form, so that they could hear from him and speak with him;",
+    "for they are not able to see the angel in his angelic form, and if the angel came to them in the form of a man the matter would be confused for them, just as the matter of Muhammad ﷺ was confused for them."
+   ],
+   "backTranslation": "And if We made the messenger sent to them an angel because they were not satisfied with Muhammad ﷺ, We would have made that angel in human form, so that they could hear from him and speak with him; for they are not able to see the angel in his angelic form, and if the angel came to them in the form of a man the matter would be confused for them, just as the matter of Muhammad ﷺ was confused for them.",
+   "glossaryTerms": [
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:10",
+   "ar": "ولمَّا كان طلبهم إنزال الملك على سبيل الاستهزاء بمحمد صلى الله عليه وسلم بيَّن الله تعالى له أن الاستهزاء بالرسل عليهم السلام ليس أمرا حادثا، بل قد وقع من الكفار السابقين مع أنبيائهم، فأحاط بهم العذاب الذي كانوا يهزؤون به وينكرون وقوعه.",
+   "sentences": [
+    "Dan oleh kerana permintaan mereka agar malaikat diturunkan itu dengan tujuan memperolok-olokkan Muhammad ﷺ, Allah Taala menjelaskan kepadanya bahawa memperolok-olokkan para rasul alaihimussalam bukanlah perkara baharu, bahkan ia telah berlaku daripada orang-orang kafir terdahulu terhadap nabi-nabi mereka, lalu azab yang mereka perolok-olokkan dan ingkari kejadiannya itu meliputi mereka."
+   ],
+   "text": "Dan oleh kerana permintaan mereka agar malaikat diturunkan itu dengan tujuan memperolok-olokkan Muhammad ﷺ, Allah Taala menjelaskan kepadanya bahawa memperolok-olokkan para rasul alaihimussalam bukanlah perkara baharu, bahkan ia telah berlaku daripada orang-orang kafir terdahulu terhadap nabi-nabi mereka, lalu azab yang mereka perolok-olokkan dan ingkari kejadiannya itu meliputi mereka.",
+   "backSentences": [
+    "And since their request for an angel to be sent down was by way of mocking Muhammad ﷺ, Allah the Exalted made clear to him that mocking the messengers, peace be upon them, is not a new matter, but it had occurred from earlier disbelievers toward their prophets, so the punishment they used to mock and deny the occurrence of encompassed them."
+   ],
+   "backTranslation": "And since their request for an angel to be sent down was by way of mocking Muhammad ﷺ, Allah the Exalted made clear to him that mocking the messengers, peace be upon them, is not a new matter, but it had occurred from earlier disbelievers toward their prophets, so the punishment they used to mock and deny the occurrence of encompassed them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:11",
+   "ar": "قل لهم -أيها الرسول-: سيروا في الأرض ثم انظروا كيف أعقب الله المكذبين الهلاك والخزي؟ فاحذروا مثل مصارعهم، وخافوا أن يحلَّ بكم مثل الذي حل بهم.",
+   "sentences": [
+    "Katakanlah kepada mereka, wahai Rasul: Berjalanlah di muka bumi kemudian lihatlah bagaimana Allah menjadikan kesudahan para pendusta itu kebinasaan dan kehinaan?",
+    "Maka berwaspadalah terhadap tempat jatuh mereka seperti itu, dan takutlah bahawa menimpa kamu seperti yang menimpa mereka."
+   ],
+   "text": "Katakanlah kepada mereka, wahai Rasul: Berjalanlah di muka bumi kemudian lihatlah bagaimana Allah menjadikan kesudahan para pendusta itu kebinasaan dan kehinaan? Maka berwaspadalah terhadap tempat jatuh mereka seperti itu, dan takutlah bahawa menimpa kamu seperti yang menimpa mereka.",
+   "backSentences": [
+    "Say to them, O Messenger: Travel through the earth then see how Allah made the end of the deniers destruction and disgrace?",
+    "So beware of the like of their places of fall, and fear that there will befall you the like of what befell them."
+   ],
+   "backTranslation": "Say to them, O Messenger: Travel through the earth then see how Allah made the end of the deniers destruction and disgrace? So beware of the like of their places of fall, and fear that there will befall you the like of what befell them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:12",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: لمن مُلكُ السموات والأرض وما فيهن؟ قل: هو لله كما تقرون بذلك وتعلمونه، فاعبدوه وحده. كتب الله على نفسه الرحمة فلا يعجل على عباده بالعقوبة. ليجمعنكم إلى يوم القيامة الذي لا شك فيه للحساب والجزاء. الذين أشركوا بالله أهلكوا أنفسهم، فهم لا يوحدون الله، ولا يصدقون بوعده ووعيده، ولا يقرون بنبوة محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Kepunyaan siapakah kerajaan langit dan bumi serta apa yang ada di dalamnya?",
+    "Katakanlah: Ia kepunyaan Allah sebagaimana kamu mengakuinya dan mengetahuinya, maka sembahlah Dia semata-mata.",
+    "Allah telah mewajibkan rahmat atas diri-Nya maka Dia tidak tergesa-gesa menghukum hamba-hamba-Nya.",
+    "Dia pasti akan mengumpulkan kamu pada Hari Kiamat yang tiada keraguan padanya untuk hisab dan pembalasan.",
+    "Orang-orang yang mempersekutukan Allah telah membinasakan diri mereka sendiri, maka mereka tidak mengesakan Allah, tidak membenarkan janji dan ancaman-Nya, dan tidak mengakui kenabian Muhammad ﷺ."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Kepunyaan siapakah kerajaan langit dan bumi serta apa yang ada di dalamnya? Katakanlah: Ia kepunyaan Allah sebagaimana kamu mengakuinya dan mengetahuinya, maka sembahlah Dia semata-mata. Allah telah mewajibkan rahmat atas diri-Nya maka Dia tidak tergesa-gesa menghukum hamba-hamba-Nya. Dia pasti akan mengumpulkan kamu pada Hari Kiamat yang tiada keraguan padanya untuk hisab dan pembalasan. Orang-orang yang mempersekutukan Allah telah membinasakan diri mereka sendiri, maka mereka tidak mengesakan Allah, tidak membenarkan janji dan ancaman-Nya, dan tidak mengakui kenabian Muhammad ﷺ.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: To whom belongs the dominion of the heavens and the earth and what is in them?",
+    "Say: It belongs to Allah as you acknowledge and know, so worship Him alone.",
+    "Allah has prescribed mercy upon Himself, so He does not hasten to punish His servants.",
+    "He will surely gather you on the Day of Resurrection about which there is no doubt, for reckoning and recompense.",
+    "Those who associated others with Allah have destroyed themselves, so they do not affirm Allah's oneness, do not believe His promise and warning, and do not acknowledge the prophethood of Muhammad ﷺ."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: To whom belongs the dominion of the heavens and the earth and what is in them? Say: It belongs to Allah as you acknowledge and know, so worship Him alone. Allah has prescribed mercy upon Himself, so He does not hasten to punish His servants. He will surely gather you on the Day of Resurrection about which there is no doubt, for reckoning and recompense. Those who associated others with Allah have destroyed themselves, so they do not affirm Allah's oneness, do not believe His promise and warning, and do not acknowledge the prophethood of Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:13",
+   "ar": "ولله ملك كل شيء في السموات والأرض، سكن أو تحرك، خفي أو ظهر، الجميع عبيده وخلقه، وتحت قهره وتصرفه وتدبيره، وهو السميع لأقوال عباده، العليم بحركاتهم وسرائرهم.",
+   "sentences": [
+    "Dan milik Allah kerajaan segala sesuatu di langit dan bumi, yang diam atau yang bergerak, yang tersembunyi atau yang zahir, semuanya hamba-Nya dan ciptaan-Nya, di bawah kekuasaan-Nya, pengaturan-Nya dan penadbiran-Nya, dan Dialah Yang Maha Mendengar perkataan hamba-hamba-Nya, Maha Mengetahui gerak-geri dan rahsia-rahsia mereka."
+   ],
+   "text": "Dan milik Allah kerajaan segala sesuatu di langit dan bumi, yang diam atau yang bergerak, yang tersembunyi atau yang zahir, semuanya hamba-Nya dan ciptaan-Nya, di bawah kekuasaan-Nya, pengaturan-Nya dan penadbiran-Nya, dan Dialah Yang Maha Mendengar perkataan hamba-hamba-Nya, Maha Mengetahui gerak-geri dan rahsia-rahsia mereka.",
+   "backSentences": [
+    "And to Allah belongs the dominion of everything in the heavens and the earth, whether still or moving, hidden or apparent, all of it His servants and His creation, under His dominion, His disposal and His management, and He is the All-Hearing of the words of His servants, the All-Knowing of their movements and their secrets."
+   ],
+   "backTranslation": "And to Allah belongs the dominion of everything in the heavens and the earth, whether still or moving, hidden or apparent, all of it His servants and His creation, under His dominion, His disposal and His management, and He is the All-Hearing of the words of His servants, the All-Knowing of their movements and their secrets.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:14",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين مع الله تعالى غيره: أغير الله تعالى أتخذ وليًّا ونصيرًا، وهو خالق السموات والأرض وما فيهن، وهو الذي يرزق خلقه ولا يرزقه أحد؟ قل -أيها الرسول-: إني أُمِرْتُ أن أكون أول مَن خضع وانقاد له بالعبودية من هذه الأمة، ونهيت أن أكون من المشركين معه غيره.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah Taala ini: Adakah selain Allah Taala yang aku ambil sebagai pelindung dan penolong, sedangkan Dia pencipta langit dan bumi serta apa yang ada di dalamnya, dan Dialah yang memberi rezeki kepada makhluk-Nya dan tiada siapa pun memberi rezeki kepada-Nya?",
+    "Katakanlah, wahai Rasul: Sesungguhnya aku diperintahkan supaya menjadi yang pertama tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah Taala ini: Adakah selain Allah Taala yang aku ambil sebagai pelindung dan penolong, sedangkan Dia pencipta langit dan bumi serta apa yang ada di dalamnya, dan Dialah yang memberi rezeki kepada makhluk-Nya dan tiada siapa pun memberi rezeki kepada-Nya? Katakanlah, wahai Rasul: Sesungguhnya aku diperintahkan supaya menjadi yang pertama tunduk dan patuh kepada-Nya dengan penghambaan daripada umat ini, dan aku dilarang daripada termasuk orang-orang musyrik yang mempersekutukan yang lain dengan-Nya.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists who associate another with Allah the Exalted: Is it other than Allah the Exalted that I should take as a protector and helper, when He is the creator of the heavens and the earth and what is in them, and it is He who provides for His creation and no one provides for Him?",
+    "Say, O Messenger: I have been commanded to be the first to submit and yield to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists who associate another with Allah the Exalted: Is it other than Allah the Exalted that I should take as a protector and helper, when He is the creator of the heavens and the earth and what is in them, and it is He who provides for His creation and no one provides for Him? Say, O Messenger: I have been commanded to be the first to submit and yield to Him in servitude from among this nation, and I have been forbidden to be among the polytheists who associate another with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:15",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين مع الله غيره: إني أخاف إن عصيت ربي، فخالفت أمره، وأشركت معه غيره في عبادته، أن ينزل بي عذاب عظيم يوم القيامة.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah ini: Sesungguhnya aku takut, jika aku menderhakai Tuhanku, lalu menyalahi perintah-Nya dan mempersekutukan yang lain dengan-Nya dalam ibadah kepada-Nya, bahawa akan menimpaku azab yang besar pada Hari Kiamat."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik yang mempersekutukan yang lain dengan Allah ini: Sesungguhnya aku takut, jika aku menderhakai Tuhanku, lalu menyalahi perintah-Nya dan mempersekutukan yang lain dengan-Nya dalam ibadah kepada-Nya, bahawa akan menimpaku azab yang besar pada Hari Kiamat.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists who associate another with Allah: I fear, if I disobey my Lord, and so oppose His command and associate another with Him in worship of Him, that a great punishment will befall me on the Day of Resurrection."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists who associate another with Allah: I fear, if I disobey my Lord, and so oppose His command and associate another with Him in worship of Him, that a great punishment will befall me on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:16",
+   "ar": "من يصرف الله عنه ذلك العذاب الشديد فقد رحمه، وذلك الصرف هو الظفر البين بالنجاة من العذاب العظيم.",
+   "sentences": [
+    "Sesiapa yang Allah palingkan daripadanya azab yang berat itu maka sesungguhnya Dia telah merahmatinya, dan pemalingan itu ialah kemenangan yang nyata dengan selamat daripada azab yang besar."
+   ],
+   "text": "Sesiapa yang Allah palingkan daripadanya azab yang berat itu maka sesungguhnya Dia telah merahmatinya, dan pemalingan itu ialah kemenangan yang nyata dengan selamat daripada azab yang besar.",
+   "backSentences": [
+    "Whoever Allah turns that severe punishment away from, He has indeed shown him mercy, and that turning away is the clear triumph of being saved from the great punishment."
+   ],
+   "backTranslation": "Whoever Allah turns that severe punishment away from, He has indeed shown him mercy, and that turning away is the clear triumph of being saved from the great punishment.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:17",
+   "ar": "وإن يصبك الله تعالى -أيها الإنسان- بشيء يضرك كالفقر والمرض فلا كاشف له إلا هو، وإن يصبك بخير كالغنى والصحة فلا راد لفضله ولا مانع لقضائه، فهو -جل وعلا- القادر على كل شيء.",
+   "sentences": [
+    "Dan jika Allah Taala menimpakan kepadamu, wahai manusia, sesuatu yang memudaratkanmu seperti kemiskinan dan penyakit maka tiada yang dapat menghilangkannya melainkan Dia, dan jika Dia menimpakan kepadamu kebaikan seperti kekayaan dan kesihatan maka tiada yang dapat menolak kurnia-Nya dan tiada yang dapat menghalang ketetapan-Nya, kerana Dia, Yang Maha Agung lagi Maha Tinggi, berkuasa atas segala sesuatu."
+   ],
+   "text": "Dan jika Allah Taala menimpakan kepadamu, wahai manusia, sesuatu yang memudaratkanmu seperti kemiskinan dan penyakit maka tiada yang dapat menghilangkannya melainkan Dia, dan jika Dia menimpakan kepadamu kebaikan seperti kekayaan dan kesihatan maka tiada yang dapat menolak kurnia-Nya dan tiada yang dapat menghalang ketetapan-Nya, kerana Dia, Yang Maha Agung lagi Maha Tinggi, berkuasa atas segala sesuatu.",
+   "backSentences": [
+    "And if Allah the Exalted afflicts you, O human, with something that harms you such as poverty and illness, there is none to remove it but Him, and if He touches you with good such as wealth and health, there is none to repel His bounty and none to prevent His decree, for He, the Majestic, the Exalted, is able to do all things."
+   ],
+   "backTranslation": "And if Allah the Exalted afflicts you, O human, with something that harms you such as poverty and illness, there is none to remove it but Him, and if He touches you with good such as wealth and health, there is none to repel His bounty and none to prevent His decree, for He, the Majestic, the Exalted, is able to do all things.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:6:18",
    "ar": "والله سبحانه هو الغالب القاهر فوق عباده؛ خضعت له الرقاب وذَلَّتْ له الجبابرة، وهو الحكيم الذي يضع الأشياء مواضعها وَفْق حكمته، الخبير الذي لا يخفى عليه شيء. ومن اتصف بهذه الصفات يجب ألا يشرك به. وفي هذه الآية إثبات الفوقية لله -تعالى- على جميع خلقه، فوقية مطلقة تليق بجلاله سبحانه.",
    "sentences": [
@@ -948,6 +1307,1052 @@
    "reviewer": null
   },
   {
+   "id": "quran:6:19",
+   "ar": "قل -أيها الرسول لهؤلاء المشركين-: أيُّ شيء أعظم شهادة في إثبات صدقي فيما أخبرتكم به أني رسول الله؟ قل: الله شهيد بيني وبينكم أي: هو العالم بما جئتكم به وما أنتم قائلونه لي، وأوحى الله إليَّ هذا القرآن مِن أجل أن أنذركم به عذابه أن يحلَّ بكم، وأنذر به مَن وصل إليه من الأمم. إنكم لتقرون أن مع الله معبودات أخرى تشركونها به. قل لهم -أيها الرسول-: إني لا أشهد على ما أقررتم به، إنما الله إله واحد لا شريك له، وإنني بريء من كل شريك تعبدونه معه.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Apakah yang lebih besar kesaksiannya dalam membuktikan kebenaranku dalam apa yang aku khabarkan kepada kamu bahawa aku Rasul Allah?",
+    "Katakanlah: Allah menjadi saksi antara aku dan kamu, iaitu Dia Maha Mengetahui apa yang aku bawa kepada kamu dan apa yang kamu katakan kepadaku, dan Allah mewahyukan kepadaku al-Quran ini supaya aku memberi amaran kepada kamu dengannya tentang azab-Nya yang akan menimpa kamu, dan kepada sesiapa yang sampai kepadanya daripada umat-umat.",
+    "Kamu sesungguhnya mengakui bahawa bersama Allah ada tuhan-tuhan lain yang kamu sekutukan dengan-Nya.",
+    "Katakanlah kepada mereka, wahai Rasul: Sesungguhnya aku tidak bersaksi atas apa yang kamu akui, hanyasanya Allah ialah Tuhan Yang Esa tiada sekutu bagi-Nya, dan sesungguhnya aku berlepas diri daripada setiap sekutu yang kamu sembah bersama-Nya."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Apakah yang lebih besar kesaksiannya dalam membuktikan kebenaranku dalam apa yang aku khabarkan kepada kamu bahawa aku Rasul Allah? Katakanlah: Allah menjadi saksi antara aku dan kamu, iaitu Dia Maha Mengetahui apa yang aku bawa kepada kamu dan apa yang kamu katakan kepadaku, dan Allah mewahyukan kepadaku al-Quran ini supaya aku memberi amaran kepada kamu dengannya tentang azab-Nya yang akan menimpa kamu, dan kepada sesiapa yang sampai kepadanya daripada umat-umat. Kamu sesungguhnya mengakui bahawa bersama Allah ada tuhan-tuhan lain yang kamu sekutukan dengan-Nya. Katakanlah kepada mereka, wahai Rasul: Sesungguhnya aku tidak bersaksi atas apa yang kamu akui, hanyasanya Allah ialah Tuhan Yang Esa tiada sekutu bagi-Nya, dan sesungguhnya aku berlepas diri daripada setiap sekutu yang kamu sembah bersama-Nya.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: What is greater in testimony in proving my truthfulness in what I have told you, that I am the Messenger of Allah?",
+    "Say: Allah is witness between me and you, that is, He is the Knower of what I have brought you and of what you say to me, and Allah has revealed to me this Quran so that I warn you by it of His punishment that it may befall you, and whoever it reaches of the nations.",
+    "You indeed acknowledge that with Allah there are other deities that you associate with Him.",
+    "Say to them, O Messenger: I do not bear witness to what you acknowledge, Allah is only One God with no partner, and I am free of every partner you worship alongside Him."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: What is greater in testimony in proving my truthfulness in what I have told you, that I am the Messenger of Allah? Say: Allah is witness between me and you, that is, He is the Knower of what I have brought you and of what you say to me, and Allah has revealed to me this Quran so that I warn you by it of His punishment that it may befall you, and whoever it reaches of the nations. You indeed acknowledge that with Allah there are other deities that you associate with Him. Say to them, O Messenger: I do not bear witness to what you acknowledge, Allah is only One God with no partner, and I am free of every partner you worship alongside Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:20",
+   "ar": "الذين آتيناهم التوراة والإنجيل، يعرفون محمدًا صلى الله عليه وسلم بصفاته المكتوبة عندهم كمعرفتهم أبناءهم، فكما أن أبناءهم لا يشتبهون أمامهم بغيرهم، فكذلك محمد صلى الله عليه وسلم لا يشتبه بغيره لدقة وصفه في كتبهم، ولكنهم اتبعوا أهواءهم، فخسروا أنفسهم حين كفروا بمحمد صلى الله عليه وسلم وبما جاء به.",
+   "sentences": [
+    "Orang-orang yang Kami berikan Taurat dan Injil kepada mereka, mengenali Muhammad ﷺ dengan sifat-sifatnya yang tertulis di sisi mereka sebagaimana mereka mengenali anak-anak mereka, maka sebagaimana anak-anak mereka tidak keliru dengan orang lain di hadapan mereka, demikian jugalah Muhammad ﷺ tidak keliru dengan orang lain kerana ketepatan gambarannya dalam kitab-kitab mereka, tetapi mereka mengikuti hawa nafsu mereka, lalu mereka rugikan diri mereka sendiri apabila mereka kufur terhadap Muhammad ﷺ dan apa yang dibawanya."
+   ],
+   "text": "Orang-orang yang Kami berikan Taurat dan Injil kepada mereka, mengenali Muhammad ﷺ dengan sifat-sifatnya yang tertulis di sisi mereka sebagaimana mereka mengenali anak-anak mereka, maka sebagaimana anak-anak mereka tidak keliru dengan orang lain di hadapan mereka, demikian jugalah Muhammad ﷺ tidak keliru dengan orang lain kerana ketepatan gambarannya dalam kitab-kitab mereka, tetapi mereka mengikuti hawa nafsu mereka, lalu mereka rugikan diri mereka sendiri apabila mereka kufur terhadap Muhammad ﷺ dan apa yang dibawanya.",
+   "backSentences": [
+    "Those to whom We gave the Torah and the Gospel know Muhammad ﷺ by his attributes written with them as they know their sons, so just as their sons are not confused with others before them, so too Muhammad ﷺ is not confused with another because of the precision of his description in their books, but they followed their desires, so they lost themselves when they disbelieved in Muhammad ﷺ and in what he brought."
+   ],
+   "backTranslation": "Those to whom We gave the Torah and the Gospel know Muhammad ﷺ by his attributes written with them as they know their sons, so just as their sons are not confused with others before them, so too Muhammad ﷺ is not confused with another because of the precision of his description in their books, but they followed their desires, so they lost themselves when they disbelieved in Muhammad ﷺ and in what he brought.",
+   "glossaryTerms": [
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:21",
+   "ar": "لا أحد أشد ظلمًا ممَّن تَقَوَّلَ الكذب على الله تعالى، فزعم أن له شركاء في العبادة، أو ادَّعى أن له ولدًا أو صاحبة، أو كذب ببراهينه وأدلته التي أيَّد بها رسله عليهم السلام. إنه لا يفلح الظالمون الذين افتروا الكذب على الله، ولا يظفرون بمطالبهم في الدنيا ولا في الآخرة.",
+   "sentences": [
+    "Tiada seorang pun yang lebih zalim daripada orang yang mengada-adakan dusta terhadap Allah Taala, lalu mendakwa bahawa Dia mempunyai sekutu dalam ibadah, atau mengaku bahawa Dia mempunyai anak atau isteri, atau mendustakan bukti-bukti dan dalil-dalil-Nya yang dengannya Dia menguatkan para rasul-Nya alaihimussalam.",
+    "Sesungguhnya orang-orang zalim yang mengada-adakan dusta terhadap Allah itu tidak akan berjaya, dan tidak akan memperoleh apa yang mereka kehendaki di dunia mahupun di akhirat."
+   ],
+   "text": "Tiada seorang pun yang lebih zalim daripada orang yang mengada-adakan dusta terhadap Allah Taala, lalu mendakwa bahawa Dia mempunyai sekutu dalam ibadah, atau mengaku bahawa Dia mempunyai anak atau isteri, atau mendustakan bukti-bukti dan dalil-dalil-Nya yang dengannya Dia menguatkan para rasul-Nya alaihimussalam. Sesungguhnya orang-orang zalim yang mengada-adakan dusta terhadap Allah itu tidak akan berjaya, dan tidak akan memperoleh apa yang mereka kehendaki di dunia mahupun di akhirat.",
+   "backSentences": [
+    "There is no one more wrongdoing than one who fabricates a lie against Allah the Exalted, claiming that He has partners in worship, or alleging that He has a son or a consort, or denies His proofs and evidences with which He supported His messengers, peace be upon them.",
+    "Indeed the wrongdoers who fabricated lies against Allah will not succeed, and will not attain what they seek in this world or in the Hereafter."
+   ],
+   "backTranslation": "There is no one more wrongdoing than one who fabricates a lie against Allah the Exalted, claiming that He has partners in worship, or alleging that He has a son or a consort, or denies His proofs and evidences with which He supported His messengers, peace be upon them. Indeed the wrongdoers who fabricated lies against Allah will not succeed, and will not attain what they seek in this world or in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.ibadah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:22",
+   "ar": "وليحذر هؤلاء المشركون المكذبون بآيات الله تعالى يوم نحشرهم ثم نقول لهم: أين آلهتكم التي كنتم تدَّعون أنهم شركاء مع الله تعالى ليشفعوا لكم؟",
+   "sentences": [
+    "Dan hendaklah orang-orang musyrik yang mendustakan ayat-ayat Allah Taala ini berwaspada terhadap hari Kami menghimpunkan mereka kemudian Kami berkata kepada mereka: Di manakah tuhan-tuhan kamu yang kamu dakwa bahawa mereka sekutu bersama Allah Taala supaya mereka memberi syafaat kepada kamu?"
+   ],
+   "text": "Dan hendaklah orang-orang musyrik yang mendustakan ayat-ayat Allah Taala ini berwaspada terhadap hari Kami menghimpunkan mereka kemudian Kami berkata kepada mereka: Di manakah tuhan-tuhan kamu yang kamu dakwa bahawa mereka sekutu bersama Allah Taala supaya mereka memberi syafaat kepada kamu?",
+   "backSentences": [
+    "And let these polytheists who deny the ayat of Allah the Exalted beware of the day We gather them then say to them: Where are your gods whom you claimed were partners with Allah the Exalted so that they would intercede for you?"
+   ],
+   "backTranslation": "And let these polytheists who deny the ayat of Allah the Exalted beware of the day We gather them then say to them: Where are your gods whom you claimed were partners with Allah the Exalted so that they would intercede for you?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:23",
+   "ar": "ثم لم تكن إجابتهم حين فتنوا واختبروا بالسؤال عن شركائهم إلا أن تبرؤوا منهم، وأقسموا بالله ربهم أنهم لم يكونوا مشركين مع الله غيره.",
+   "sentences": [
+    "Kemudian jawapan mereka, ketika mereka diuji dan dicuba dengan soalan tentang sekutu-sekutu mereka, tidak lain melainkan mereka berlepas diri daripada sekutu-sekutu itu, dan bersumpah dengan nama Allah, Tuhan mereka, bahawa mereka tidak pernah menjadi orang-orang musyrik yang mempersekutukan yang lain dengan Allah."
+   ],
+   "text": "Kemudian jawapan mereka, ketika mereka diuji dan dicuba dengan soalan tentang sekutu-sekutu mereka, tidak lain melainkan mereka berlepas diri daripada sekutu-sekutu itu, dan bersumpah dengan nama Allah, Tuhan mereka, bahawa mereka tidak pernah menjadi orang-orang musyrik yang mempersekutukan yang lain dengan Allah.",
+   "backSentences": [
+    "Then their answer, when they were tried and tested with the question about their partners, was nothing but that they disowned them, and swore by Allah, their Lord, that they had never been polytheists who associated another with Allah."
+   ],
+   "backTranslation": "Then their answer, when they were tried and tested with the question about their partners, was nothing but that they disowned them, and swore by Allah, their Lord, that they had never been polytheists who associated another with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:24",
+   "ar": "تأمل -أيها الرسول- كيف كذب هؤلاء المشركون على أنفسهم وهم في الآخرة قد تبرؤوا من الشرك؟ وذهب وغاب عنهم ما كانوا يظنونه من شفاعة آلهتهم.",
+   "sentences": [
+    "Perhatikanlah, wahai Rasul, bagaimana orang-orang musyrik ini berdusta terhadap diri mereka sendiri sedangkan di akhirat mereka telah berlepas diri daripada syirik?",
+    "Dan hilang serta lenyaplah daripada mereka apa yang mereka sangka tentang syafaat tuhan-tuhan mereka."
+   ],
+   "text": "Perhatikanlah, wahai Rasul, bagaimana orang-orang musyrik ini berdusta terhadap diri mereka sendiri sedangkan di akhirat mereka telah berlepas diri daripada syirik? Dan hilang serta lenyaplah daripada mereka apa yang mereka sangka tentang syafaat tuhan-tuhan mereka.",
+   "backSentences": [
+    "Consider, O Messenger, how these polytheists lied against themselves while in the Hereafter they have disowned polytheism?",
+    "And what they used to suppose of the intercession of their gods departed from them and was lost."
+   ],
+   "backTranslation": "Consider, O Messenger, how these polytheists lied against themselves while in the Hereafter they have disowned polytheism? And what they used to suppose of the intercession of their gods departed from them and was lost.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:25",
+   "ar": "ومن هؤلاء المشركين من يستمع إليك القرآن -أيها الرسول-، فلا يصل إلى قلوبهم؛ لأنهم بسبب اتباعهم أهواءهم جعلنا على قلوبهم أغطية؛ لئلا يفقهوا القرآن، وجعلنا في آذانهم ثقلا وصممًا فلا تسمع ولا تعي شيئًا، وإن يروا الآيات الكثيرة الدالة على صدق محمد صلى الله عليه وسلم لا يصدقوا بها، حتى إذا جاؤوك -أيها الرسول- بعد معاينة الآيات الدالة على صدقك يخاصمونك: يقول الذين جحدوا آيات الله: ما هذا الذي نسمع إلا ما تناقله الأولون من حكايات لا حقيقة لها.",
+   "sentences": [
+    "Dan di kalangan orang-orang musyrik ini ada yang mendengarkan al-Quran kepadamu, wahai Rasul, tetapi ia tidak sampai ke dalam hati mereka;",
+    "kerana disebabkan mereka mengikuti hawa nafsu mereka, Kami jadikan penutup-penutup atas hati mereka;",
+    "supaya mereka tidak memahami al-Quran, dan Kami jadikan pada telinga mereka kekebalan dan ketulian maka ia tidak mendengar dan tidak menerima apa-apa, dan jika mereka melihat tanda-tanda yang banyak yang menunjukkan kebenaran Muhammad ﷺ mereka tidak membenarkannya, sehingga apabila mereka datang kepadamu, wahai Rasul, setelah menyaksikan tanda-tanda yang menunjukkan kebenaranmu, mereka berbantah denganmu: Orang-orang yang mengingkari ayat-ayat Allah berkata: Ini tidak lain hanyalah apa yang dipindahkan oleh orang-orang dahulu daripada cerita-cerita yang tiada hakikat baginya."
+   ],
+   "text": "Dan di kalangan orang-orang musyrik ini ada yang mendengarkan al-Quran kepadamu, wahai Rasul, tetapi ia tidak sampai ke dalam hati mereka; kerana disebabkan mereka mengikuti hawa nafsu mereka, Kami jadikan penutup-penutup atas hati mereka; supaya mereka tidak memahami al-Quran, dan Kami jadikan pada telinga mereka kekebalan dan ketulian maka ia tidak mendengar dan tidak menerima apa-apa, dan jika mereka melihat tanda-tanda yang banyak yang menunjukkan kebenaran Muhammad ﷺ mereka tidak membenarkannya, sehingga apabila mereka datang kepadamu, wahai Rasul, setelah menyaksikan tanda-tanda yang menunjukkan kebenaranmu, mereka berbantah denganmu: Orang-orang yang mengingkari ayat-ayat Allah berkata: Ini tidak lain hanyalah apa yang dipindahkan oleh orang-orang dahulu daripada cerita-cerita yang tiada hakikat baginya.",
+   "backSentences": [
+    "And among these polytheists are some who listen to the Quran from you, O Messenger, but it does not reach their hearts;",
+    "because of their following their desires, We placed coverings over their hearts;",
+    "so that they do not understand the Quran, and We placed in their ears heaviness and deafness so that they neither hear nor take in anything, and if they see the many signs that point to the truthfulness of Muhammad ﷺ they do not believe in them, until, when they come to you, O Messenger, after witnessing the signs that point to your truthfulness, they dispute with you: Those who rejected the ayat of Allah say: This is nothing but what was passed on by the ancients of tales that have no reality."
+   ],
+   "backTranslation": "And among these polytheists are some who listen to the Quran from you, O Messenger, but it does not reach their hearts; because of their following their desires, We placed coverings over their hearts; so that they do not understand the Quran, and We placed in their ears heaviness and deafness so that they neither hear nor take in anything, and if they see the many signs that point to the truthfulness of Muhammad ﷺ they do not believe in them, until, when they come to you, O Messenger, after witnessing the signs that point to your truthfulness, they dispute with you: Those who rejected the ayat of Allah say: This is nothing but what was passed on by the ancients of tales that have no reality.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:26",
+   "ar": "وهؤلاء المشركون ينهون الناس عن اتباع محمد صلى الله عليه وسلم والاستماع إليه، ويبتعدون بأنفسهم عنه، وما يهلكون -بصدهم عن سبيل الله- إلا أنفسهم، وما يحسون أنهم يعملون لهلاكها.",
+   "sentences": [
+    "Dan orang-orang musyrik ini menghalang manusia daripada mengikuti Muhammad ﷺ dan mendengar daripadanya, dan mereka sendiri menjauhkan diri daripadanya, dan mereka tidak membinasakan, dengan menghalang manusia daripada jalan Allah, melainkan diri mereka sendiri, dan mereka tidak menyedari bahawa mereka bekerja untuk kebinasaannya."
+   ],
+   "text": "Dan orang-orang musyrik ini menghalang manusia daripada mengikuti Muhammad ﷺ dan mendengar daripadanya, dan mereka sendiri menjauhkan diri daripadanya, dan mereka tidak membinasakan, dengan menghalang manusia daripada jalan Allah, melainkan diri mereka sendiri, dan mereka tidak menyedari bahawa mereka bekerja untuk kebinasaannya.",
+   "backSentences": [
+    "And these polytheists forbid people from following Muhammad ﷺ and from listening to him, and themselves keep far from him, and they destroy, by their obstructing from the path of Allah, none but themselves, and they do not perceive that they are working for its destruction."
+   ],
+   "backTranslation": "And these polytheists forbid people from following Muhammad ﷺ and from listening to him, and themselves keep far from him, and they destroy, by their obstructing from the path of Allah, none but themselves, and they do not perceive that they are working for its destruction.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:27",
+   "ar": "ولو ترى -أيها الرسول- هؤلاء المشركين يوم القيامة لرأيت أمرًا عظيمًا، وذلك حين يُحْبَسون على النار، ويشاهدون ما فيها من السلاسل والأغلال، ورأوا بأعينهم تلك الأمور العظام والأهوال، فعند ذلك قالوا: ياليتنا نُعاد إلى الحياة الدنيا، فنصدق بآيات الله ونعمل بها، ونكون من المؤمنين.",
+   "sentences": [
+    "Dan sekiranya engkau melihat, wahai Rasul, orang-orang musyrik ini pada Hari Kiamat nescaya engkau akan melihat perkara yang besar, iaitu ketika mereka ditahan di atas neraka, dan menyaksikan rantai-rantai dan belenggu-belenggu yang ada di dalamnya, dan mereka melihat dengan mata mereka perkara-perkara besar dan kengerian-kengerian itu, maka ketika itu mereka berkata: Alangkah baiknya kami dikembalikan kepada kehidupan dunia, lalu kami membenarkan ayat-ayat Allah dan beramal dengannya, dan kami menjadi orang-orang yang beriman."
+   ],
+   "text": "Dan sekiranya engkau melihat, wahai Rasul, orang-orang musyrik ini pada Hari Kiamat nescaya engkau akan melihat perkara yang besar, iaitu ketika mereka ditahan di atas neraka, dan menyaksikan rantai-rantai dan belenggu-belenggu yang ada di dalamnya, dan mereka melihat dengan mata mereka perkara-perkara besar dan kengerian-kengerian itu, maka ketika itu mereka berkata: Alangkah baiknya kami dikembalikan kepada kehidupan dunia, lalu kami membenarkan ayat-ayat Allah dan beramal dengannya, dan kami menjadi orang-orang yang beriman.",
+   "backSentences": [
+    "And if you could see, O Messenger, these polytheists on the Day of Resurrection you would see a momentous matter, which is when they are made to stand over the Fire, and see the chains and shackles in it, and see with their own eyes those great matters and terrors, then they say: If only we were returned to worldly life, so that we would believe in the ayat of Allah and act on them, and be among the believers."
+   ],
+   "backTranslation": "And if you could see, O Messenger, these polytheists on the Day of Resurrection you would see a momentous matter, which is when they are made to stand over the Fire, and see the chains and shackles in it, and see with their own eyes those great matters and terrors, then they say: If only we were returned to worldly life, so that we would believe in the ayat of Allah and act on them, and be among the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.mushrikun",
+    "m.nar",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:28",
+   "ar": "ليس الأمر كذلك، بل ظهر لهم يوم القيامة ما كانوا يعلمونه من أنفسهم من صدق ما جاءت به الرسل في الدنيا، وإن كانوا يظهرون لأتباعه خلافه. ولو فرض أن أعيدوا إلى الدنيا فأمهلوا لرجعوا إلى العناد بالكفر والتكذيب. وإنهم لكاذبون في قولهم: لو رددنا إلى الدنيا لم نكذب بآيات ربنا، وكنا من المؤمنين.",
+   "sentences": [
+    "Tidaklah demikian, bahkan jelas bagi mereka pada Hari Kiamat apa yang dahulu mereka ketahui tentang diri mereka iaitu kebenaran apa yang dibawa oleh para rasul di dunia, walaupun mereka menzahirkan kepada pengikut para rasul itu sebaliknya.",
+    "Dan sekiranya diandaikan mereka dikembalikan ke dunia lalu diberi tempoh nescaya mereka akan kembali kepada keras kepala dengan kekufuran dan pendustaan.",
+    "Dan sesungguhnya mereka pendusta dalam kata-kata mereka: Sekiranya kami dikembalikan ke dunia kami tidak akan mendustakan ayat-ayat Tuhan kami, dan kami akan menjadi orang-orang yang beriman."
+   ],
+   "text": "Tidaklah demikian, bahkan jelas bagi mereka pada Hari Kiamat apa yang dahulu mereka ketahui tentang diri mereka iaitu kebenaran apa yang dibawa oleh para rasul di dunia, walaupun mereka menzahirkan kepada pengikut para rasul itu sebaliknya. Dan sekiranya diandaikan mereka dikembalikan ke dunia lalu diberi tempoh nescaya mereka akan kembali kepada keras kepala dengan kekufuran dan pendustaan. Dan sesungguhnya mereka pendusta dalam kata-kata mereka: Sekiranya kami dikembalikan ke dunia kami tidak akan mendustakan ayat-ayat Tuhan kami, dan kami akan menjadi orang-orang yang beriman.",
+   "backSentences": [
+    "It is not so, rather it became clear to them on the Day of Resurrection what they used to know within themselves of the truth of what the messengers brought in this world, even though they showed its opposite to its followers.",
+    "And if it were supposed that they were returned to this world and given respite they would return to obstinacy with disbelief and denial.",
+    "And they are liars in their saying: If we were returned to the world we would not deny the ayat of our Lord, and we would be among the believers."
+   ],
+   "backTranslation": "It is not so, rather it became clear to them on the Day of Resurrection what they used to know within themselves of the truth of what the messengers brought in this world, even though they showed its opposite to its followers. And if it were supposed that they were returned to this world and given respite they would return to obstinacy with disbelief and denial. And they are liars in their saying: If we were returned to the world we would not deny the ayat of our Lord, and we would be among the believers.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.muminun",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:29",
+   "ar": "وقال هؤلاء المشركون المنكرون للبعث: ما الحياة إلا هذه الحياة التي نحن فيها، وما نحن بمبعوثين بعد موتنا.",
+   "sentences": [
+    "Dan orang-orang musyrik yang mengingkari kebangkitan ini berkata: Tiada kehidupan melainkan kehidupan ini yang kami berada di dalamnya, dan kami tidak akan dibangkitkan selepas kematian kami."
+   ],
+   "text": "Dan orang-orang musyrik yang mengingkari kebangkitan ini berkata: Tiada kehidupan melainkan kehidupan ini yang kami berada di dalamnya, dan kami tidak akan dibangkitkan selepas kematian kami.",
+   "backSentences": [
+    "And these polytheists who deny the resurrection said: There is no life but this life that we are in, and we will not be raised after our death."
+   ],
+   "backTranslation": "And these polytheists who deny the resurrection said: There is no life but this life that we are in, and we will not be raised after our death.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:30",
+   "ar": "ولو ترى -أيها الرسول- منكري البعث إذ حُبسوا بين يدي الله تعالى لقضائه فيهم يوم القيامة، لرأيت أسوأ حال، إذ يقول الله جل وعلا أليس هذا بالحق، أي: أليس هذا البعث الذي كنتم تنكرونه في الدنيا حقًّا؟ قالوا: بلى وربنا إنه لحق، قال الله تعالى: فذوقوا العذاب بما كنتم تكفرون أي: العذاب الذي كنتم تكذبون به في الدنيا بسبب جحودكم بالله تعالى ورسوله محمد صلى الله عليه وسلم.",
+   "sentences": [
+    "Dan sekiranya engkau melihat, wahai Rasul, orang-orang yang mengingkari kebangkitan ketika mereka ditahan di hadapan Allah Taala untuk ketetapan-Nya terhadap mereka pada Hari Kiamat, nescaya engkau akan melihat keadaan yang paling buruk, ketika Allah Yang Maha Agung lagi Maha Tinggi berfirman: Bukankah ini benar? Iaitu: Bukankah kebangkitan ini yang kamu ingkari di dunia itu benar?",
+    "Mereka berkata: Benar, demi Tuhan kami, sesungguhnya ia benar. Allah Taala berfirman: Maka rasailah azab disebabkan kamu dahulu kufur. Iaitu azab yang kamu dustakan di dunia disebabkan keingkaran kamu terhadap Allah Taala dan Rasul-Nya Muhammad ﷺ."
+   ],
+   "text": "Dan sekiranya engkau melihat, wahai Rasul, orang-orang yang mengingkari kebangkitan ketika mereka ditahan di hadapan Allah Taala untuk ketetapan-Nya terhadap mereka pada Hari Kiamat, nescaya engkau akan melihat keadaan yang paling buruk, ketika Allah Yang Maha Agung lagi Maha Tinggi berfirman: Bukankah ini benar? Iaitu: Bukankah kebangkitan ini yang kamu ingkari di dunia itu benar? Mereka berkata: Benar, demi Tuhan kami, sesungguhnya ia benar. Allah Taala berfirman: Maka rasailah azab disebabkan kamu dahulu kufur. Iaitu azab yang kamu dustakan di dunia disebabkan keingkaran kamu terhadap Allah Taala dan Rasul-Nya Muhammad ﷺ.",
+   "backSentences": [
+    "And if you could see, O Messenger, those who deny the resurrection when they are made to stand before Allah the Exalted for His decree concerning them on the Day of Resurrection, you would see the worst of states, when Allah, the Majestic, the Exalted, says: Is this not the truth? That is: Is this resurrection which you used to deny in this world not true?",
+    "They say: Yes, by our Lord, it is indeed true. Allah the Exalted says: So taste the punishment because you used to disbelieve. That is: the punishment which you used to deny in this world because of your rejection of Allah the Exalted and His Messenger Muhammad ﷺ."
+   ],
+   "backTranslation": "And if you could see, O Messenger, those who deny the resurrection when they are made to stand before Allah the Exalted for His decree concerning them on the Day of Resurrection, you would see the worst of states, when Allah, the Majestic, the Exalted, says: Is this not the truth? That is: Is this resurrection which you used to deny in this world not true? They say: Yes, by our Lord, it is indeed true. Allah the Exalted says: So taste the punishment because you used to disbelieve. That is: the punishment which you used to deny in this world because of your rejection of Allah the Exalted and His Messenger Muhammad ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:31",
+   "ar": "قد خسر الكفار الذين أنكروا البعث بعد الموت، حتى إذا قامت القيامة، وفوجئوا بسوء المصير، نادَوا على أنفسهم بالحسرة على ما ضيَّعوه في حياتهم الدنيا، وهم يحملون آثامهم على ظهورهم، فما أسوأ الأحمال الثقيلة السيئة التي يحملونها!!",
+   "sentences": [
+    "Sesungguhnya telah rugilah orang-orang kafir yang mengingkari kebangkitan selepas mati, sehingga apabila Kiamat berlaku dan mereka diterpa dengan buruknya tempat kembali, mereka menyeru diri mereka dengan penyesalan atas apa yang mereka sia-siakan dalam kehidupan dunia mereka, sedang mereka memikul dosa-dosa mereka di atas belakang mereka, maka alangkah buruknya beban-beban berat dan jahat yang mereka pikul itu."
+   ],
+   "text": "Sesungguhnya telah rugilah orang-orang kafir yang mengingkari kebangkitan selepas mati, sehingga apabila Kiamat berlaku dan mereka diterpa dengan buruknya tempat kembali, mereka menyeru diri mereka dengan penyesalan atas apa yang mereka sia-siakan dalam kehidupan dunia mereka, sedang mereka memikul dosa-dosa mereka di atas belakang mereka, maka alangkah buruknya beban-beban berat dan jahat yang mereka pikul itu.",
+   "backSentences": [
+    "The disbelievers who denied the resurrection after death have indeed lost, until when the Hour comes and they are taken by surprise by the evil of the destination, they call out against themselves with regret for what they wasted in their worldly life, while they carry their sins on their backs, so how evil are the heavy, bad burdens that they carry."
+   ],
+   "backTranslation": "The disbelievers who denied the resurrection after death have indeed lost, until when the Hour comes and they are taken by surprise by the evil of the destination, they call out against themselves with regret for what they wasted in their worldly life, while they carry their sins on their backs, so how evil are the heavy, bad burdens that they carry.",
+   "glossaryTerms": [
+    "m.bath",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:32",
+   "ar": "وما الحياة الدنيا في غالب أحوالها إلا غرور وباطل، والعمل الصالح للدار الآخرة خير للذين يخشون الله، فيتقون عذابه بطاعته واجتناب معاصيه. أفلا تعقلون -أيها المشركون المغترون بزينة الحياة الدنيا- فتقدِّموا ما يبقى على ما يفنى؟",
+   "sentences": [
+    "Dan kehidupan dunia ini dalam kebanyakan keadaannya tidak lain hanyalah tipuan dan kebatilan, dan amal soleh untuk negeri akhirat lebih baik bagi orang-orang yang takut kepada Allah, lalu mereka bertakwa kepada azab-Nya dengan mentaati-Nya dan menjauhi maksiat-maksiat-Nya.",
+    "Tidakkah kamu berfikir, wahai orang-orang musyrik yang tertipu dengan perhiasan kehidupan dunia, lalu kamu mengutamakan yang kekal berbanding yang binasa?"
+   ],
+   "text": "Dan kehidupan dunia ini dalam kebanyakan keadaannya tidak lain hanyalah tipuan dan kebatilan, dan amal soleh untuk negeri akhirat lebih baik bagi orang-orang yang takut kepada Allah, lalu mereka bertakwa kepada azab-Nya dengan mentaati-Nya dan menjauhi maksiat-maksiat-Nya. Tidakkah kamu berfikir, wahai orang-orang musyrik yang tertipu dengan perhiasan kehidupan dunia, lalu kamu mengutamakan yang kekal berbanding yang binasa?",
+   "backSentences": [
+    "And the life of this world in most of its states is nothing but delusion and falsehood, and righteous deeds for the abode of the Hereafter are better for those who fear Allah, so they guard against His punishment by obeying Him and avoiding disobedience to Him.",
+    "Will you not reason, O polytheists deceived by the adornment of worldly life, so that you would put forward what remains over what perishes?"
+   ],
+   "backTranslation": "And the life of this world in most of its states is nothing but delusion and falsehood, and righteous deeds for the abode of the Hereafter are better for those who fear Allah, so they guard against His punishment by obeying Him and avoiding disobedience to Him. Will you not reason, O polytheists deceived by the adornment of worldly life, so that you would put forward what remains over what perishes?",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:33",
+   "ar": "إنا نعلم إنه ليُدْخل الحزنَ إلى قلبك تكذيبُ قومك لك في الظاهر، فاصبر واطمئن؛ فإنهم لا يكذبونك في قرارة أنفسهم، بل يعتقدون صدقك، ولكنهم لظلمهم وعدوانهم يجحدون البراهين الواضحة على صدقك، فيكذبونك فيما جئت به.",
+   "sentences": [
+    "Sesungguhnya Kami mengetahui bahawa pendustaan kaummu terhadapmu pada zahirnya memasukkan kesedihan ke dalam hatimu, maka bersabarlah dan tenanglah;",
+    "kerana mereka tidak mendustakanmu dalam lubuk hati mereka, bahkan mereka meyakini kebenaranmu, tetapi disebabkan kezaliman dan permusuhan mereka, mereka mengingkari bukti-bukti yang jelas atas kebenaranmu lalu mereka mendustakanmu dalam apa yang engkau bawa."
+   ],
+   "text": "Sesungguhnya Kami mengetahui bahawa pendustaan kaummu terhadapmu pada zahirnya memasukkan kesedihan ke dalam hatimu, maka bersabarlah dan tenanglah; kerana mereka tidak mendustakanmu dalam lubuk hati mereka, bahkan mereka meyakini kebenaranmu, tetapi disebabkan kezaliman dan permusuhan mereka, mereka mengingkari bukti-bukti yang jelas atas kebenaranmu lalu mereka mendustakanmu dalam apa yang engkau bawa.",
+   "backSentences": [
+    "We know that your people's denial of you, outwardly, brings grief into your heart, so be patient and be at ease;",
+    "for they do not deny you in the depths of their selves, rather they believe in your truthfulness, but because of their wrongdoing and hostility they reject the clear proofs of your truthfulness and so deny you in what you brought."
+   ],
+   "backTranslation": "We know that your people's denial of you, outwardly, brings grief into your heart, so be patient and be at ease; for they do not deny you in the depths of their selves, rather they believe in your truthfulness, but because of their wrongdoing and hostility they reject the clear proofs of your truthfulness and so deny you in what you brought.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:34",
+   "ar": "ولقد كذَّب الكفارُ رسلا من قبلك أرسلهم الله تعالى إلى أممهم وأوذوا في سبيله، فصبروا على ذلك ومضوا في دعوتهم وجهادهم حتى أتاهم نصر الله. ولا مبدل لكلمات الله، وهي ما أنزل على نبيه محمد صلى الله عليه وسلم مِن وعده إياه بالنصر على مَن عاداه. ولقد جاءك -أيها الرسول- مِن خبر مَن كان قبلك من الرسل، وما تحقق لهم من نصر الله، وما جرى على مكذبيهم من نقمة الله منهم وغضبه عليهم، فلك فيمن تقدم من الرسل أسوة وقدوة. وفي هذا تسلية للرسول صلى الله عليه وسلم.",
+   "sentences": [
+    "Dan sesungguhnya orang-orang kafir telah mendustakan rasul-rasul sebelum kamu yang diutus oleh Allah Taala kepada umat-umat mereka, dan mereka disakiti di jalan-Nya, lalu mereka bersabar atas yang demikian dan terus dalam dakwah dan jihad mereka sehingga datanglah pertolongan Allah kepada mereka.",
+    "Dan tiada yang dapat mengubah kalimat-kalimat Allah, iaitu apa yang diturunkan kepada Nabi-Nya Muhammad ﷺ berupa janji-Nya kepadanya dengan kemenangan atas sesiapa yang memusuhinya.",
+    "Dan sesungguhnya telah sampai kepadamu, wahai Rasul, sebahagian khabar tentang rasul-rasul yang terdahulu daripadamu, dan apa yang terlaksana bagi mereka berupa pertolongan Allah, dan apa yang menimpa para pendusta mereka berupa pembalasan Allah ke atas mereka dan kemurkaan-Nya terhadap mereka, maka bagimu pada rasul-rasul yang terdahulu itu ada contoh dan teladan.",
+    "Dan dalam hal ini terdapat penghiburan bagi Rasul ﷺ."
+   ],
+   "text": "Dan sesungguhnya orang-orang kafir telah mendustakan rasul-rasul sebelum kamu yang diutus oleh Allah Taala kepada umat-umat mereka, dan mereka disakiti di jalan-Nya, lalu mereka bersabar atas yang demikian dan terus dalam dakwah dan jihad mereka sehingga datanglah pertolongan Allah kepada mereka. Dan tiada yang dapat mengubah kalimat-kalimat Allah, iaitu apa yang diturunkan kepada Nabi-Nya Muhammad ﷺ berupa janji-Nya kepadanya dengan kemenangan atas sesiapa yang memusuhinya. Dan sesungguhnya telah sampai kepadamu, wahai Rasul, sebahagian khabar tentang rasul-rasul yang terdahulu daripadamu, dan apa yang terlaksana bagi mereka berupa pertolongan Allah, dan apa yang menimpa para pendusta mereka berupa pembalasan Allah ke atas mereka dan kemurkaan-Nya terhadap mereka, maka bagimu pada rasul-rasul yang terdahulu itu ada contoh dan teladan. Dan dalam hal ini terdapat penghiburan bagi Rasul ﷺ.",
+   "backSentences": [
+    "And the disbelievers denied messengers before you whom Allah the Exalted sent to their nations, and they were harmed in His path, so they were patient in that and went on in their call and striving until the help of Allah came to them.",
+    "And none can alter the words of Allah, which are what was sent down to His Prophet Muhammad ﷺ of His promise to him of victory over whoever is hostile to him.",
+    "And there has come to you, O Messenger, some of the news of the messengers who came before you, and of what was achieved for them of Allah's help, and of what befell their deniers of Allah's retribution against them and His wrath upon them, so you have in the messengers who preceded an example and a model.",
+    "And in this is consolation for the Messenger ﷺ."
+   ],
+   "backTranslation": "And the disbelievers denied messengers before you whom Allah the Exalted sent to their nations, and they were harmed in His path, so they were patient in that and went on in their call and striving until the help of Allah came to them. And none can alter the words of Allah, which are what was sent down to His Prophet Muhammad ﷺ of His promise to him of victory over whoever is hostile to him. And there has come to you, O Messenger, some of the news of the messengers who came before you, and of what was achieved for them of Allah's help, and of what befell their deniers of Allah's retribution against them and His wrath upon them, so you have in the messengers who preceded an example and a model. And in this is consolation for the Messenger ﷺ.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.nabi",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:35",
+   "ar": "وإن كان عَظُمَ عليك -أيها الرسول- صدود هؤلاء المشركين وانصرافهم عن الاستجابة لدعوتك، فإن استطعت أن تتخذ نفقًا في الأرض، أو مصعدًا تصعد فيه إلى السماء، فتأتيهم بعلامة وبرهان على صحة قولك غير الذي جئناهم به فافعل. ولو شاء الله لَجَمعهم على الهدى الذي أنتم عليه ووفَّقهم للإيمان، ولكن لم يشأ ذلك لحكمة يعلمها سبحانه، فلا تكونن -أيها الرسول- من الجاهلين الذين اشتد حزنهم، وتحسَّروا حتى أوصلهم ذلك إلى الجزع الشديد.",
+   "sentences": [
+    "Dan jika berat atasmu, wahai Rasul, penolakan orang-orang musyrik ini dan berpalingnya mereka daripada menyambut seruanmu, maka jika engkau mampu membuat terowong di dalam bumi, atau tangga yang engkau naiki ke langit, lalu engkau datang kepada mereka dengan tanda dan bukti atas kebenaran katamu selain yang Kami bawakan kepada mereka maka lakukanlah.",
+    "Dan sekiranya Allah menghendaki nescaya Dia menghimpunkan mereka atas petunjuk yang kamu berada di atasnya dan memberi taufik kepada mereka untuk beriman, tetapi Dia tidak menghendaki yang demikian kerana suatu hikmah yang diketahui-Nya, Yang Maha Suci, maka janganlah sekali-kali engkau, wahai Rasul, termasuk orang-orang jahil yang sangat berdukacita dan menyesal sehingga ia membawa mereka kepada keresahan yang sangat."
+   ],
+   "text": "Dan jika berat atasmu, wahai Rasul, penolakan orang-orang musyrik ini dan berpalingnya mereka daripada menyambut seruanmu, maka jika engkau mampu membuat terowong di dalam bumi, atau tangga yang engkau naiki ke langit, lalu engkau datang kepada mereka dengan tanda dan bukti atas kebenaran katamu selain yang Kami bawakan kepada mereka maka lakukanlah. Dan sekiranya Allah menghendaki nescaya Dia menghimpunkan mereka atas petunjuk yang kamu berada di atasnya dan memberi taufik kepada mereka untuk beriman, tetapi Dia tidak menghendaki yang demikian kerana suatu hikmah yang diketahui-Nya, Yang Maha Suci, maka janganlah sekali-kali engkau, wahai Rasul, termasuk orang-orang jahil yang sangat berdukacita dan menyesal sehingga ia membawa mereka kepada keresahan yang sangat.",
+   "backSentences": [
+    "And if their turning away, O Messenger, these polytheists, and their refusal to respond to your call, weighs heavily on you, then if you are able to make a tunnel in the earth, or a ladder by which to ascend to heaven, and bring them a sign and proof of the truth of your words other than what We brought them, then do so.",
+    "And if Allah had willed He would have gathered them upon the guidance that you are on and enabled them to believe, but He did not will that, for a wisdom He knows, glorified is He, so do not be, O Messenger, among the ignorant who grieved intensely and regretted until it led them to severe distress."
+   ],
+   "backTranslation": "And if their turning away, O Messenger, these polytheists, and their refusal to respond to your call, weighs heavily on you, then if you are able to make a tunnel in the earth, or a ladder by which to ascend to heaven, and bring them a sign and proof of the truth of your words other than what We brought them, then do so. And if Allah had willed He would have gathered them upon the guidance that you are on and enabled them to believe, but He did not will that, for a wisdom He knows, glorified is He, so do not be, O Messenger, among the ignorant who grieved intensely and regretted until it led them to severe distress.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.iman",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:36",
+   "ar": "إنما يجيبك -أيها الرسول- إلى ما دعوت إليه من الهدى الذين يسمعون الكلام سماع قبول. أما الكفار فهم في عداد الموتى؛ لأن الحياة الحقيقية إنما تكون بالإسلام. والموتى يخرجهم الله من قبورهم أحياء، ثم يعودون إليه يوم القيامة ليوفوا حسابهم وجزاءهم.",
+   "sentences": [
+    "Hanyasanya yang menyambut kamu, wahai Rasul, kepada petunjuk yang kamu serukan ialah orang-orang yang mendengar kata-kata dengan pendengaran penerimaan.",
+    "Adapun orang-orang kafir maka mereka termasuk dalam bilangan orang-orang mati;",
+    "kerana kehidupan yang hakiki hanyalah dengan Islam.",
+    "Dan orang-orang mati itu, Allah akan mengeluarkan mereka dari kubur-kubur mereka dalam keadaan hidup, kemudian mereka kembali kepada-Nya pada Hari Kiamat untuk menerima hisab dan balasan mereka."
+   ],
+   "text": "Hanyasanya yang menyambut kamu, wahai Rasul, kepada petunjuk yang kamu serukan ialah orang-orang yang mendengar kata-kata dengan pendengaran penerimaan. Adapun orang-orang kafir maka mereka termasuk dalam bilangan orang-orang mati; kerana kehidupan yang hakiki hanyalah dengan Islam. Dan orang-orang mati itu, Allah akan mengeluarkan mereka dari kubur-kubur mereka dalam keadaan hidup, kemudian mereka kembali kepada-Nya pada Hari Kiamat untuk menerima hisab dan balasan mereka.",
+   "backSentences": [
+    "Only those who hear words with the hearing of acceptance respond to you, O Messenger, to the guidance you call to.",
+    "As for the disbelievers, they are counted among the dead;",
+    "because true life is only through Islam.",
+    "And the dead, Allah will bring them out of their graves alive, then they return to Him on the Day of Resurrection to be given their reckoning and their recompense."
+   ],
+   "backTranslation": "Only those who hear words with the hearing of acceptance respond to you, O Messenger, to the guidance you call to. As for the disbelievers, they are counted among the dead; because true life is only through Islam. And the dead, Allah will bring them out of their graves alive, then they return to Him on the Day of Resurrection to be given their reckoning and their recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.islam",
+    "m.kuffar",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:37",
+   "ar": "وقال المشركون -تعنتًا واستكبارًا-: هلا أنزل الله علامة تدل على صدق محمد صلى الله عليه وسلم من نوع العلامات الخارقة، قل لهم -أيها الرسول-: إن الله قادر على أن ينزل عليهم آية، ولكن أكثرهم لا يعلمون أن إنزال الآيات إنما يكون وَفْق حكمته تعالى.",
+   "sentences": [
+    "Dan orang-orang musyrik berkata, sebagai keras kepala dan takbur: Mengapa Allah tidak menurunkan tanda yang menunjukkan kebenaran Muhammad ﷺ daripada jenis tanda-tanda yang luar biasa, katakanlah kepada mereka, wahai Rasul: Sesungguhnya Allah berkuasa untuk menurunkan suatu tanda kepada mereka, tetapi kebanyakan mereka tidak mengetahui bahawa penurunan tanda-tanda itu hanya berlaku mengikut hikmah-Nya Yang Maha Tinggi."
+   ],
+   "text": "Dan orang-orang musyrik berkata, sebagai keras kepala dan takbur: Mengapa Allah tidak menurunkan tanda yang menunjukkan kebenaran Muhammad ﷺ daripada jenis tanda-tanda yang luar biasa, katakanlah kepada mereka, wahai Rasul: Sesungguhnya Allah berkuasa untuk menurunkan suatu tanda kepada mereka, tetapi kebanyakan mereka tidak mengetahui bahawa penurunan tanda-tanda itu hanya berlaku mengikut hikmah-Nya Yang Maha Tinggi.",
+   "backSentences": [
+    "And the polytheists said, out of obstinacy and arrogance: Why has no sign been sent down showing the truthfulness of Muhammad ﷺ of the kind of extraordinary signs, say to them, O Messenger: Allah is able to send down a sign to them, but most of them do not know that the sending down of signs happens only in accordance with His wisdom, the Exalted."
+   ],
+   "backTranslation": "And the polytheists said, out of obstinacy and arrogance: Why has no sign been sent down showing the truthfulness of Muhammad ﷺ of the kind of extraordinary signs, say to them, O Messenger: Allah is able to send down a sign to them, but most of them do not know that the sending down of signs happens only in accordance with His wisdom, the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:38",
+   "ar": "ليس في الأرض حيوان يَدِبُّ على الأرض أو طائر يطير في السماء بجناحيه إلا جماعات متجانسة الخلق مثلكم. ما تركنا في اللوح المحفوظ شيئًا إلا أثبتناه، ثم إنهم إلى ربهم يحشرون يوم القيامة، فيحاسب الله كلا بما عمل.",
+   "sentences": [
+    "Tiada di bumi ini haiwan yang merayap di atas bumi atau burung yang terbang di langit dengan kedua-dua sayapnya melainkan ia kumpulan-kumpulan yang seragam ciptaannya seperti kamu.",
+    "Tidak Kami tinggalkan sesuatu pun dalam Lauh Mahfuz melainkan Kami telah mencatatkannya, kemudian mereka akan dihimpunkan kepada Tuhan mereka pada Hari Kiamat, lalu Allah menghisab setiap satu mengikut apa yang dilakukannya."
+   ],
+   "text": "Tiada di bumi ini haiwan yang merayap di atas bumi atau burung yang terbang di langit dengan kedua-dua sayapnya melainkan ia kumpulan-kumpulan yang seragam ciptaannya seperti kamu. Tidak Kami tinggalkan sesuatu pun dalam Lauh Mahfuz melainkan Kami telah mencatatkannya, kemudian mereka akan dihimpunkan kepada Tuhan mereka pada Hari Kiamat, lalu Allah menghisab setiap satu mengikut apa yang dilakukannya.",
+   "backSentences": [
+    "There is no animal that crawls on the earth or bird that flies in the sky with its two wings but they are communities similar in creation to you.",
+    "We have left nothing out of the Preserved Tablet but We have recorded it, then they will be gathered to their Lord on the Day of Resurrection, and Allah will take account of each according to what it did."
+   ],
+   "backTranslation": "There is no animal that crawls on the earth or bird that flies in the sky with its two wings but they are communities similar in creation to you. We have left nothing out of the Preserved Tablet but We have recorded it, then they will be gathered to their Lord on the Day of Resurrection, and Allah will take account of each according to what it did.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:39",
+   "ar": "والذين كذبوا بحجج الله تعالى صمٌّ لا يسمعون ما ينفعهم، بُكْمٌ لا يتكلمون بالحق، فهم حائرون في الظلمات، لم يختاروا طريقة الاستقامة. من يشأ الله إضلاله يضلله، ومن يشأ هدايته يجعله على صراط مستقيم.",
+   "sentences": [
+    "Dan orang-orang yang mendustakan bukti-bukti Allah Taala itu pekak tidak mendengar apa yang bermanfaat bagi mereka, bisu tidak bercakap dengan kebenaran, maka mereka kebingungan dalam kegelapan, tidak memilih jalan yang lurus.",
+    "Sesiapa yang Allah kehendaki menyesatkannya maka Dia menyesatkannya, dan sesiapa yang Dia kehendaki memberinya petunjuk maka Dia menjadikannya di atas jalan yang lurus."
+   ],
+   "text": "Dan orang-orang yang mendustakan bukti-bukti Allah Taala itu pekak tidak mendengar apa yang bermanfaat bagi mereka, bisu tidak bercakap dengan kebenaran, maka mereka kebingungan dalam kegelapan, tidak memilih jalan yang lurus. Sesiapa yang Allah kehendaki menyesatkannya maka Dia menyesatkannya, dan sesiapa yang Dia kehendaki memberinya petunjuk maka Dia menjadikannya di atas jalan yang lurus.",
+   "backSentences": [
+    "And those who deny the proofs of Allah the Exalted are deaf, not hearing what benefits them, mute, not speaking the truth, so they are bewildered in darkness, not choosing the way of uprightness.",
+    "Whomever Allah wills to lead astray, He leads astray, and whomever He wills to guide, He places on a straight path."
+   ],
+   "backTranslation": "And those who deny the proofs of Allah the Exalted are deaf, not hearing what benefits them, mute, not speaking the truth, so they are bewildered in darkness, not choosing the way of uprightness. Whomever Allah wills to lead astray, He leads astray, and whomever He wills to guide, He places on a straight path.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:40",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن جاءكم عذاب الله في الدنيا أو جاءتكم الساعة التي تبعثون فيها: أغير الله تدعون هناك لكشف ما نزل بكم من البلاء، إن كتم محقين في زعمكم أن آلهتكم التي تعبدونها من دون الله تنفع أو تضر؟",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika datang kepada kamu azab Allah di dunia atau datang kepada kamu Kiamat yang pada waktu itu kamu dibangkitkan, adakah kepada selain Allah kamu berdoa di sana untuk menghilangkan bencana yang menimpa kamu, jika kamu benar dalam dakwaan kamu bahawa tuhan-tuhan kamu yang kamu sembah selain Allah itu memberi manfaat atau mudarat?"
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika datang kepada kamu azab Allah di dunia atau datang kepada kamu Kiamat yang pada waktu itu kamu dibangkitkan, adakah kepada selain Allah kamu berdoa di sana untuk menghilangkan bencana yang menimpa kamu, jika kamu benar dalam dakwaan kamu bahawa tuhan-tuhan kamu yang kamu sembah selain Allah itu memberi manfaat atau mudarat?",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Tell me, if the punishment of Allah comes to you in this world or the Hour comes to you at which you are raised, is it other than Allah that you call upon there to remove the affliction that has befallen you, if you are truthful in your claim that your gods whom you worship besides Allah benefit or harm?"
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Tell me, if the punishment of Allah comes to you in this world or the Hour comes to you at which you are raised, is it other than Allah that you call upon there to remove the affliction that has befallen you, if you are truthful in your claim that your gods whom you worship besides Allah benefit or harm?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:41",
+   "ar": "بل تدعون -هناك- ربكم الذي خلقكم لا غيره، وتستغيثون به، فيفرج عنكم البلاء العظيم النازل بكم إن شاء؛ لأنه القادر على كل شيء، وتتركون حينئذ أصنامكم وأوثانكم وأولياءكم.",
+   "sentences": [
+    "Bahkan kamu berdoa di sana kepada Tuhan kamu yang menciptakan kamu bukan yang lain, dan kamu memohon pertolongan kepada-Nya, lalu Dia menghilangkan daripada kamu bencana besar yang menimpa kamu jika Dia menghendaki;",
+    "kerana Dialah yang berkuasa atas segala sesuatu, dan pada waktu itu kamu meninggalkan berhala-berhala dan patung-patung dan wali-wali kamu."
+   ],
+   "text": "Bahkan kamu berdoa di sana kepada Tuhan kamu yang menciptakan kamu bukan yang lain, dan kamu memohon pertolongan kepada-Nya, lalu Dia menghilangkan daripada kamu bencana besar yang menimpa kamu jika Dia menghendaki; kerana Dialah yang berkuasa atas segala sesuatu, dan pada waktu itu kamu meninggalkan berhala-berhala dan patung-patung dan wali-wali kamu.",
+   "backSentences": [
+    "Rather you call there upon your Lord who created you, not another, and you seek His help, and He removes from you the great affliction that has befallen you if He wills;",
+    "for He is the One able to do all things, and at that time you leave your idols and your statues and your patrons."
+   ],
+   "backTranslation": "Rather you call there upon your Lord who created you, not another, and you seek His help, and He removes from you the great affliction that has befallen you if He wills; for He is the One able to do all things, and at that time you leave your idols and your statues and your patrons.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:42",
+   "ar": "ولقد بعثنا -أيها الرسول- إلى جماعات من الناس من قبلك رسلا يدعونهم إلى الله تعالى، فكذَّبوهم، فابتليناهم في أموالهم بشدة الفقر وضيق المعيشة، وابتليناهم في أجسامهم بالأمراض والآلام؛ رجاء أن يتذللوا لربهم، ويخضعوا له وحده بالعبادة.",
+   "sentences": [
+    "Dan sesungguhnya Kami telah mengutus, wahai Rasul, kepada kumpulan-kumpulan manusia sebelum kamu para rasul yang menyeru mereka kepada Allah Taala, lalu mereka mendustakan para rasul itu, maka Kami menguji mereka pada harta mereka dengan kemiskinan yang teruk dan kesempitan hidup, dan Kami menguji mereka pada tubuh mereka dengan penyakit dan kesakitan;",
+    "dengan harapan mereka merendahkan diri kepada Tuhan mereka, dan tunduk kepada-Nya semata-mata dengan ibadah."
+   ],
+   "text": "Dan sesungguhnya Kami telah mengutus, wahai Rasul, kepada kumpulan-kumpulan manusia sebelum kamu para rasul yang menyeru mereka kepada Allah Taala, lalu mereka mendustakan para rasul itu, maka Kami menguji mereka pada harta mereka dengan kemiskinan yang teruk dan kesempitan hidup, dan Kami menguji mereka pada tubuh mereka dengan penyakit dan kesakitan; dengan harapan mereka merendahkan diri kepada Tuhan mereka, dan tunduk kepada-Nya semata-mata dengan ibadah.",
+   "backSentences": [
+    "And We sent, O Messenger, to groups of people before you messengers who called them to Allah the Exalted, and they denied them, so We tested them in their wealth with severe poverty and narrowness of livelihood, and We tested them in their bodies with illnesses and pains;",
+    "in the hope that they would humble themselves to their Lord, and submit to Him alone in worship."
+   ],
+   "backTranslation": "And We sent, O Messenger, to groups of people before you messengers who called them to Allah the Exalted, and they denied them, so We tested them in their wealth with severe poverty and narrowness of livelihood, and We tested them in their bodies with illnesses and pains; in the hope that they would humble themselves to their Lord, and submit to Him alone in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:43",
+   "ar": "فهلا إذ جاء هذه الأمم المكذبة بلاؤنا تذللوا لنا، ولكن قست قلوبهم، وزيَّن لهم الشيطان ما كانوا يعملون من المعاصي، ويأتون من الشرك.",
+   "sentences": [
+    "Maka mengapa ketika datang kepada umat-umat pendusta ini bencana Kami mereka tidak merendahkan diri kepada Kami, bahkan hati mereka menjadi keras, dan syaitan menghiasi bagi mereka apa yang mereka lakukan daripada maksiat-maksiat dan apa yang mereka kerjakan daripada syirik."
+   ],
+   "text": "Maka mengapa ketika datang kepada umat-umat pendusta ini bencana Kami mereka tidak merendahkan diri kepada Kami, bahkan hati mereka menjadi keras, dan syaitan menghiasi bagi mereka apa yang mereka lakukan daripada maksiat-maksiat dan apa yang mereka kerjakan daripada syirik.",
+   "backSentences": [
+    "So why, when Our affliction came to these denying nations, did they not humble themselves to Us, rather their hearts became hard, and Satan made attractive to them what they used to do of acts of disobedience, and what they committed of polytheism."
+   ],
+   "backTranslation": "So why, when Our affliction came to these denying nations, did they not humble themselves to Us, rather their hearts became hard, and Satan made attractive to them what they used to do of acts of disobedience, and what they committed of polytheism.",
+   "glossaryTerms": [
+    "m.shaytan",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:44",
+   "ar": "فلما تركوا العمل بأوامر الله تعالى معرضين عنها، فتحنا عليهم أبواب كل شيء من الرزق فأبدلناهم بالبأساء رخاءً في العيش، وبالضراء صحة في الأجسام؛ استدراجا منا لهم، حتى إذا بطروا، وأعجبوا بما أعطيناهم من الخير والنعمة أخذناهم بالعذاب فجأة، فإذا هم آيسون منقطعون من كل خير.",
+   "sentences": [
+    "Maka apabila mereka meninggalkan beramal dengan perintah-perintah Allah Taala sambil berpaling daripadanya, Kami bukakan ke atas mereka pintu-pintu segala sesuatu daripada rezeki, lalu Kami gantikan kesusahan mereka dengan kelapangan dalam kehidupan, dan kemudaratan dengan kesihatan pada tubuh;",
+    "sebagai tarikan beransur-ansur daripada Kami kepada mereka, sehingga apabila mereka bermegah dan kagum dengan apa yang Kami berikan kepada mereka daripada kebaikan dan nikmat, Kami menimpakan azab kepada mereka dengan tiba-tiba, maka ketika itu mereka berputus asa lagi terputus daripada segala kebaikan."
+   ],
+   "text": "Maka apabila mereka meninggalkan beramal dengan perintah-perintah Allah Taala sambil berpaling daripadanya, Kami bukakan ke atas mereka pintu-pintu segala sesuatu daripada rezeki, lalu Kami gantikan kesusahan mereka dengan kelapangan dalam kehidupan, dan kemudaratan dengan kesihatan pada tubuh; sebagai tarikan beransur-ansur daripada Kami kepada mereka, sehingga apabila mereka bermegah dan kagum dengan apa yang Kami berikan kepada mereka daripada kebaikan dan nikmat, Kami menimpakan azab kepada mereka dengan tiba-tiba, maka ketika itu mereka berputus asa lagi terputus daripada segala kebaikan.",
+   "backSentences": [
+    "So when they abandoned acting on the commands of Allah the Exalted, turning away from them, We opened upon them the doors of everything of provision, and exchanged for their hardship ease in life, and for harm health in bodies;",
+    "as a gradual drawing-in from Us of them, until when they became arrogant and were amazed by what We gave them of good and blessing, We seized them with punishment suddenly, and then they were in despair, cut off from all good."
+   ],
+   "backTranslation": "So when they abandoned acting on the commands of Allah the Exalted, turning away from them, We opened upon them the doors of everything of provision, and exchanged for their hardship ease in life, and for harm health in bodies; as a gradual drawing-in from Us of them, until when they became arrogant and were amazed by what We gave them of good and blessing, We seized them with punishment suddenly, and then they were in despair, cut off from all good.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:45",
+   "ar": "فاستؤصل هؤلاء القوم وأُهلكوا إذ كفروا بالله وكذَّبوا رسله، فلم يبق منهم أحد. والشكر والثناء لله تعالى -خالق كل شيء ومالكه- على نصرة أوليائه وهلاك أعدائه.",
+   "sentences": [
+    "Maka dibasmilah kaum itu dan dibinasakan kerana mereka kufur kepada Allah dan mendustakan rasul-rasul-Nya, lalu tidak tinggal seorang pun daripada mereka.",
+    "Dan syukur serta pujian bagi Allah Taala, pencipta dan pemilik segala sesuatu, atas pertolongan kepada wali-wali-Nya dan kebinasaan musuh-musuh-Nya."
+   ],
+   "text": "Maka dibasmilah kaum itu dan dibinasakan kerana mereka kufur kepada Allah dan mendustakan rasul-rasul-Nya, lalu tidak tinggal seorang pun daripada mereka. Dan syukur serta pujian bagi Allah Taala, pencipta dan pemilik segala sesuatu, atas pertolongan kepada wali-wali-Nya dan kebinasaan musuh-musuh-Nya.",
+   "backSentences": [
+    "So those people were uprooted and destroyed because they disbelieved in Allah and denied His messengers, and not one of them was left.",
+    "And thanks and praise be to Allah the Exalted, the creator and owner of all things, for helping His friends and destroying His enemies."
+   ],
+   "backTranslation": "So those people were uprooted and destroyed because they disbelieved in Allah and denied His messengers, and not one of them was left. And thanks and praise be to Allah the Exalted, the creator and owner of all things, for helping His friends and destroying His enemies.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:46",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن أذهب الله سمعكم فأصمَّكم، وذهب بأبصاركم فأعماكم، وطبع على قلوبكم فأصبحتم لا تفقهون قولا أيُّ إله غير الله جل وعلا يقدر على ردِّ ذلك لكم؟! انظر -أيها الرسول- كيف ننوِّع لهم الحجج، ثم هم بعد ذلك يعرضون عن التذكر والاعتبار؟",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika Allah mengambil pendengaran kamu lalu menulikan kamu, dan mengambil penglihatan kamu lalu membutakan kamu, dan mengunci hati kamu lalu kamu tidak lagi memahami sebarang perkataan, tuhan manakah selain Allah, Yang Maha Agung lagi Maha Tinggi, yang berkuasa mengembalikan semua itu kepada kamu?",
+    "Perhatikanlah, wahai Rasul, bagaimana Kami menganekaragamkan bukti-bukti bagi mereka, kemudian selepas itu mereka berpaling daripada peringatan dan pengajaran?"
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika Allah mengambil pendengaran kamu lalu menulikan kamu, dan mengambil penglihatan kamu lalu membutakan kamu, dan mengunci hati kamu lalu kamu tidak lagi memahami sebarang perkataan, tuhan manakah selain Allah, Yang Maha Agung lagi Maha Tinggi, yang berkuasa mengembalikan semua itu kepada kamu? Perhatikanlah, wahai Rasul, bagaimana Kami menganekaragamkan bukti-bukti bagi mereka, kemudian selepas itu mereka berpaling daripada peringatan dan pengajaran?",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Tell me, if Allah takes away your hearing and so makes you deaf, and takes away your sight and so makes you blind, and seals your hearts so that you no longer understand any speech, which god other than Allah, the Majestic, the Exalted, is able to restore that to you?",
+    "Look, O Messenger, how We vary the proofs for them, and then after that they turn away from remembrance and taking lesson?"
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Tell me, if Allah takes away your hearing and so makes you deaf, and takes away your sight and so makes you blind, and seals your hearts so that you no longer understand any speech, which god other than Allah, the Majestic, the Exalted, is able to restore that to you? Look, O Messenger, how We vary the proofs for them, and then after that they turn away from remembrance and taking lesson?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:47",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أخبروني إن نزل بكم عقاب الله فجأة وأنتم لا تشعرون به، أو ظاهرًا عِيانًا وأنتم تنظرون إليه: هل يُهلك إلا القوم الظالمون الذين تجاوزوا الحد، بصرفهم العبادة لغير الله تعالى وبتكذيبهم رسله؟",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika turun ke atas kamu hukuman Allah dengan tiba-tiba sedangkan kamu tidak menyedarinya, atau secara nyata dengan terang sedangkan kamu melihatnya: Adakah yang dibinasakan melainkan kaum yang zalim yang melampaui batas dengan memalingkan ibadah kepada selain Allah Taala dan dengan mendustakan rasul-rasul-Nya?"
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Khabarkanlah kepadaku, jika turun ke atas kamu hukuman Allah dengan tiba-tiba sedangkan kamu tidak menyedarinya, atau secara nyata dengan terang sedangkan kamu melihatnya: Adakah yang dibinasakan melainkan kaum yang zalim yang melampaui batas dengan memalingkan ibadah kepada selain Allah Taala dan dengan mendustakan rasul-rasul-Nya?",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Tell me, if the punishment of Allah comes upon you suddenly while you are unaware of it, or openly, visibly while you are looking at it: Is any destroyed except the wrongdoing people who exceeded the limit by directing worship to other than Allah the Exalted and by denying His messengers?"
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Tell me, if the punishment of Allah comes upon you suddenly while you are unaware of it, or openly, visibly while you are looking at it: Is any destroyed except the wrongdoing people who exceeded the limit by directing worship to other than Allah the Exalted and by denying His messengers?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:48",
+   "ar": "وما نرسل رسلنا إلا مبشرين أهل طاعتنا بالنعيم المقيم، ومنذرين أهل المعصية بالعذاب الأليم، فمن آمن وصدَّق الرسل وعمل صالحًا فأولئك لا يخافون عند لقاء ربهم، ولا يحزنون على شيء فاتهم من حظوظ الدنيا.",
+   "sentences": [
+    "Dan Kami tidak mengutus rasul-rasul Kami melainkan sebagai pembawa berita gembira kepada orang-orang yang mentaati Kami dengan nikmat yang kekal, dan pemberi amaran kepada orang-orang yang menderhaka dengan azab yang pedih, maka sesiapa yang beriman dan membenarkan para rasul serta beramal soleh maka mereka itu tidak takut ketika bertemu Tuhan mereka, dan tidak bersedih atas apa-apa yang terlepas daripada mereka berupa bahagian-bahagian dunia."
+   ],
+   "text": "Dan Kami tidak mengutus rasul-rasul Kami melainkan sebagai pembawa berita gembira kepada orang-orang yang mentaati Kami dengan nikmat yang kekal, dan pemberi amaran kepada orang-orang yang menderhaka dengan azab yang pedih, maka sesiapa yang beriman dan membenarkan para rasul serta beramal soleh maka mereka itu tidak takut ketika bertemu Tuhan mereka, dan tidak bersedih atas apa-apa yang terlepas daripada mereka berupa bahagian-bahagian dunia.",
+   "backSentences": [
+    "And We do not send Our messengers except as bearers of good news to those who obey Us of everlasting bliss, and as warners to those who disobey of painful punishment, so whoever believes and affirms the messengers and does righteous deeds, those do not fear when meeting their Lord, and do not grieve over anything that escaped them of the portions of this world."
+   ],
+   "backTranslation": "And We do not send Our messengers except as bearers of good news to those who obey Us of everlasting bliss, and as warners to those who disobey of painful punishment, so whoever believes and affirms the messengers and does righteous deeds, those do not fear when meeting their Lord, and do not grieve over anything that escaped them of the portions of this world.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:49",
+   "ar": "والذين كذَّبوا بآياتنا من القرآن والمعجزات فأولئك يصيبهم العذاب يوم القيامة، بسبب كفرهم وخروجهم عن طاعة الله تعالى.",
+   "sentences": [
+    "Dan orang-orang yang mendustakan ayat-ayat Kami daripada al-Quran dan mukjizat-mukjizat, maka mereka itu akan ditimpa azab pada Hari Kiamat, disebabkan kekufuran mereka dan keluar mereka daripada ketaatan kepada Allah Taala."
+   ],
+   "text": "Dan orang-orang yang mendustakan ayat-ayat Kami daripada al-Quran dan mukjizat-mukjizat, maka mereka itu akan ditimpa azab pada Hari Kiamat, disebabkan kekufuran mereka dan keluar mereka daripada ketaatan kepada Allah Taala.",
+   "backSentences": [
+    "And those who denied Our ayat of the Quran and the miracles, those will be afflicted with punishment on the Day of Resurrection, because of their disbelief and their departing from obedience to Allah the Exalted."
+   ],
+   "backTranslation": "And those who denied Our ayat of the Quran and the miracles, those will be afflicted with punishment on the Day of Resurrection, because of their disbelief and their departing from obedience to Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:50",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إني لا أدَّعي أني أملك خزائن السموات والأرض، فأتصرف فيها، ولا أدَّعي أني أعلم الغيب، ولا أدَّعي أني ملك، وإنما أنا رسول من عند الله، أتبع ما يوحى إليَّ، وأبلِّغ وحيه إلى الناس، قل -أيها الرسول- لهؤلاء المشركين: هل يستوي الكافر الذي عَمِي عن آيات الله تعالى فلم يؤمن بها والمؤمن الذي أبصر آيات الله فآمن بها؟ أفلا تتفكرون في آيات الله؛ لتبصروا الحق فتؤمنوا به؟",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Aku tidak mendakwa bahawa aku memiliki perbendaharaan langit dan bumi sehingga aku bertindak ke atasnya, dan aku tidak mendakwa bahawa aku mengetahui perkara ghaib, dan aku tidak mendakwa bahawa aku malaikat, aku hanyalah seorang rasul dari sisi Allah, aku mengikuti apa yang diwahyukan kepadaku, dan menyampaikan wahyu-Nya kepada manusia. Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Adakah sama orang kafir yang buta terhadap ayat-ayat Allah Taala lalu tidak beriman dengannya dan orang beriman yang melihat ayat-ayat Allah lalu beriman dengannya?",
+    "Tidakkah kamu berfikir tentang ayat-ayat Allah;",
+    "supaya kamu melihat kebenaran lalu beriman dengannya?"
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Aku tidak mendakwa bahawa aku memiliki perbendaharaan langit dan bumi sehingga aku bertindak ke atasnya, dan aku tidak mendakwa bahawa aku mengetahui perkara ghaib, dan aku tidak mendakwa bahawa aku malaikat, aku hanyalah seorang rasul dari sisi Allah, aku mengikuti apa yang diwahyukan kepadaku, dan menyampaikan wahyu-Nya kepada manusia. Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Adakah sama orang kafir yang buta terhadap ayat-ayat Allah Taala lalu tidak beriman dengannya dan orang beriman yang melihat ayat-ayat Allah lalu beriman dengannya? Tidakkah kamu berfikir tentang ayat-ayat Allah; supaya kamu melihat kebenaran lalu beriman dengannya?",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: I do not claim that I possess the treasuries of the heavens and the earth so that I act in them, and I do not claim that I know the unseen, and I do not claim that I am an angel, I am only a messenger from Allah, I follow what is revealed to me, and convey His revelation to people. Say, O Messenger, to these polytheists: Are the disbeliever who was blind to the ayat of Allah the Exalted and so did not believe in them and the believer who saw the ayat of Allah and so believed in them equal?",
+    "Will you not reflect on the ayat of Allah;",
+    "so that you see the truth and believe in it?"
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: I do not claim that I possess the treasuries of the heavens and the earth so that I act in them, and I do not claim that I know the unseen, and I do not claim that I am an angel, I am only a messenger from Allah, I follow what is revealed to me, and convey His revelation to people. Say, O Messenger, to these polytheists: Are the disbeliever who was blind to the ayat of Allah the Exalted and so did not believe in them and the believer who saw the ayat of Allah and so believed in them equal? Will you not reflect on the ayat of Allah; so that you see the truth and believe in it?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:51",
+   "ar": "وخوِّف -أيها النبي- بالقرآن الذين يعلمون أنهم يُحشرون إلى ربهم، فهم مصدِّقون بوعد الله ووعيده، ليس لهم غير الله وليّ ينصرهم، ولا شفيع يشفع لهم عنده تعالى، فيخلصهم من عذابه؛ لعلهم يتقون الله تعالى بفعل الأوامر واجتناب النواهي.",
+   "sentences": [
+    "Dan berilah amaran, wahai Nabi, dengan al-Quran kepada orang-orang yang mengetahui bahawa mereka akan dihimpunkan kepada Tuhan mereka, lalu mereka membenarkan janji dan ancaman Allah, tiada bagi mereka selain Allah seorang pelindung yang menolong mereka, dan tiada pemberi syafaat yang memberi syafaat kepada mereka di sisi-Nya Yang Maha Tinggi, lalu menyelamatkan mereka daripada azab-Nya;",
+    "dengan harapan mereka bertakwa kepada Allah Taala dengan melaksanakan perintah-perintah dan menjauhi larangan-larangan."
+   ],
+   "text": "Dan berilah amaran, wahai Nabi, dengan al-Quran kepada orang-orang yang mengetahui bahawa mereka akan dihimpunkan kepada Tuhan mereka, lalu mereka membenarkan janji dan ancaman Allah, tiada bagi mereka selain Allah seorang pelindung yang menolong mereka, dan tiada pemberi syafaat yang memberi syafaat kepada mereka di sisi-Nya Yang Maha Tinggi, lalu menyelamatkan mereka daripada azab-Nya; dengan harapan mereka bertakwa kepada Allah Taala dengan melaksanakan perintah-perintah dan menjauhi larangan-larangan.",
+   "backSentences": [
+    "And warn, O Prophet, with the Quran those who know that they will be gathered to their Lord, so they believe in Allah's promise and warning, they have besides Allah no protector who helps them, and no intercessor who intercedes for them with Him, the Exalted, and so rescues them from His punishment;",
+    "in the hope that they will fear Allah the Exalted by doing the commands and avoiding the prohibitions."
+   ],
+   "backTranslation": "And warn, O Prophet, with the Quran those who know that they will be gathered to their Lord, so they believe in Allah's promise and warning, they have besides Allah no protector who helps them, and no intercessor who intercedes for them with Him, the Exalted, and so rescues them from His punishment; in the hope that they will fear Allah the Exalted by doing the commands and avoiding the prohibitions.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.quran",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:52",
+   "ar": "ولا تُبْعد -أيها النبي- عن مجالستك ضعفاء المسلمين الذين يعبدون ربهم أول النهار وآخره، يريدون بأعمالهم الصالحة وجه الله، ما عليك من حساب هؤلاء الفقراء من شيء، إنما حسابهم على الله، وليس عليهم شيء من حسابك، فإن أبعدتهم فإنك تكون من المتجاوزين حدود الله، الذين يضعون الشيء في غير موضعه.",
+   "sentences": [
+    "Dan janganlah engkau menjauhkan, wahai Nabi, daripada majlismu orang-orang Islam yang lemah yang menyembah Tuhan mereka pada awal siang dan akhirnya, mereka mengharapkan dengan amal-amal soleh mereka keredaan Allah, tiada atasmu sesuatu pun daripada hisab orang-orang fakir ini, hanyasanya hisab mereka atas Allah, dan tiada atas mereka sesuatu pun daripada hisabmu, maka jika engkau menjauhkan mereka sesungguhnya engkau termasuk orang-orang yang melampaui batas-batas Allah, yang meletakkan sesuatu bukan pada tempatnya."
+   ],
+   "text": "Dan janganlah engkau menjauhkan, wahai Nabi, daripada majlismu orang-orang Islam yang lemah yang menyembah Tuhan mereka pada awal siang dan akhirnya, mereka mengharapkan dengan amal-amal soleh mereka keredaan Allah, tiada atasmu sesuatu pun daripada hisab orang-orang fakir ini, hanyasanya hisab mereka atas Allah, dan tiada atas mereka sesuatu pun daripada hisabmu, maka jika engkau menjauhkan mereka sesungguhnya engkau termasuk orang-orang yang melampaui batas-batas Allah, yang meletakkan sesuatu bukan pada tempatnya.",
+   "backSentences": [
+    "And do not keep away, O Prophet, from your gathering the weak Muslims who worship their Lord at the beginning of the day and its end, seeking by their righteous deeds the countenance of Allah, you are not responsible for anything of the reckoning of these poor, their reckoning is only on Allah, and they are not responsible for anything of your reckoning, so if you keep them away you would be among those who transgress the limits of Allah, who put a thing in other than its place."
+   ],
+   "backTranslation": "And do not keep away, O Prophet, from your gathering the weak Muslims who worship their Lord at the beginning of the day and its end, seeking by their righteous deeds the countenance of Allah, you are not responsible for anything of the reckoning of these poor, their reckoning is only on Allah, and they are not responsible for anything of your reckoning, so if you keep them away you would be among those who transgress the limits of Allah, who put a thing in other than its place.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:53",
+   "ar": "وكذالك ابتلى الله تعالى بعض عباده ببعض بتباين حظوظهم من الأرزاق والأخلاق، فجعل بعضهم غنيًّا وبعضهم فقيرًا، وبعضهم قويًّا وبعضهم ضعيفًا، فأحوج بعضهم إلى بعض اختبارًا منه لهم بذلك؛ ليقول الكافرون الأغنياء: أهؤلاء الضعفاء مَنَّ الله عليهم بالهداية إلى الإسلام مِن بيننا؟ أليس الله تعالى بأعلم بمن يشكرون نعمته، فيوفقهم إلى الهداية لدينه؟",
+   "sentences": [
+    "Dan demikianlah Allah Taala menguji sebahagian hamba-Nya dengan sebahagian yang lain melalui perbezaan bahagian mereka daripada rezeki dan akhlak, lalu Dia menjadikan sebahagian mereka kaya dan sebahagian miskin, sebahagian kuat dan sebahagian lemah, maka Dia menjadikan sebahagian memerlukan sebahagian yang lain sebagai ujian daripada-Nya kepada mereka dengan itu;",
+    "supaya orang-orang kafir yang kaya berkata: Adakah mereka yang lemah ini yang Allah anugerahkan kepada mereka petunjuk kepada Islam di antara kita?",
+    "Bukankah Allah Taala lebih mengetahui tentang orang-orang yang bersyukur atas nikmat-Nya, lalu Dia memberi taufik kepada mereka kepada petunjuk menuju agama-Nya?"
+   ],
+   "text": "Dan demikianlah Allah Taala menguji sebahagian hamba-Nya dengan sebahagian yang lain melalui perbezaan bahagian mereka daripada rezeki dan akhlak, lalu Dia menjadikan sebahagian mereka kaya dan sebahagian miskin, sebahagian kuat dan sebahagian lemah, maka Dia menjadikan sebahagian memerlukan sebahagian yang lain sebagai ujian daripada-Nya kepada mereka dengan itu; supaya orang-orang kafir yang kaya berkata: Adakah mereka yang lemah ini yang Allah anugerahkan kepada mereka petunjuk kepada Islam di antara kita? Bukankah Allah Taala lebih mengetahui tentang orang-orang yang bersyukur atas nikmat-Nya, lalu Dia memberi taufik kepada mereka kepada petunjuk menuju agama-Nya?",
+   "backSentences": [
+    "And thus Allah the Exalted tested some of His servants by others through the difference in their shares of provision and character, so He made some of them rich and some poor, some strong and some weak, and made some in need of others as a test from Him of them by that;",
+    "so that the rich disbelievers say: Are these weak ones those upon whom Allah has bestowed guidance to Islam from among us?",
+    "Is Allah the Exalted not most knowing of those who are grateful for His blessing, so He enables them to guidance to His religion?"
+   ],
+   "backTranslation": "And thus Allah the Exalted tested some of His servants by others through the difference in their shares of provision and character, so He made some of them rich and some poor, some strong and some weak, and made some in need of others as a test from Him of them by that; so that the rich disbelievers say: Are these weak ones those upon whom Allah has bestowed guidance to Islam from among us? Is Allah the Exalted not most knowing of those who are grateful for His blessing, so He enables them to guidance to His religion?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:54",
+   "ar": "وإذا جاءك -أيها النبي- الذين صَدَّقوا بآيات الله الشاهدة على صدقك من القرآن وغيره مستفتين عن التوبة من ذنوبهم السابقة، فأكرِمْهم بردِّ السلام عليهم، وبَشِّرهم برحمة الله الواسعة؛ فإنه جلَّ وعلا قد كتب على نفسه الرحمة بعباده تفضلا أنه من اقترف ذنبًا بجهالة منه لعاقبتها وإيجابها لسخط الله -فكل عاص لله مخطئًا أو متعمدًا فهو جاهل بهذا الاعتبار وإن كان عالمًا بالتحريم- ثم تاب من بعده وداوم على العمل الصالح، فإنه تعالى يغفر ذنبه، فهو غفور لعباده التائبين، رحيم بهم.",
+   "sentences": [
+    "Dan apabila datang kepadamu, wahai Nabi, orang-orang yang membenarkan ayat-ayat Allah yang menjadi saksi atas kebenaranmu daripada al-Quran dan selainnya untuk meminta fatwa tentang taubat daripada dosa-dosa mereka yang lalu, maka muliakanlah mereka dengan menjawab salam mereka, dan berilah mereka khabar gembira dengan rahmat Allah yang luas;",
+    "kerana Dia, Yang Maha Agung lagi Maha Tinggi, telah mewajibkan rahmat atas diri-Nya terhadap hamba-hamba-Nya sebagai kurnia bahawa sesiapa yang melakukan dosa dengan kejahilan daripadanya tentang akibatnya dan ia mewajibkan kemurkaan Allah, maka setiap orang yang menderhakai Allah, sama ada tersilap atau sengaja, adalah jahil dengan pertimbangan ini walaupun dia mengetahui pengharamannya, kemudian dia bertaubat selepas itu dan berterusan beramal soleh, maka Dia Taala mengampunkan dosanya, kerana Dia Maha Pengampun terhadap hamba-hamba-Nya yang bertaubat, Maha Penyayang kepada mereka."
+   ],
+   "text": "Dan apabila datang kepadamu, wahai Nabi, orang-orang yang membenarkan ayat-ayat Allah yang menjadi saksi atas kebenaranmu daripada al-Quran dan selainnya untuk meminta fatwa tentang taubat daripada dosa-dosa mereka yang lalu, maka muliakanlah mereka dengan menjawab salam mereka, dan berilah mereka khabar gembira dengan rahmat Allah yang luas; kerana Dia, Yang Maha Agung lagi Maha Tinggi, telah mewajibkan rahmat atas diri-Nya terhadap hamba-hamba-Nya sebagai kurnia bahawa sesiapa yang melakukan dosa dengan kejahilan daripadanya tentang akibatnya dan ia mewajibkan kemurkaan Allah, maka setiap orang yang menderhakai Allah, sama ada tersilap atau sengaja, adalah jahil dengan pertimbangan ini walaupun dia mengetahui pengharamannya, kemudian dia bertaubat selepas itu dan berterusan beramal soleh, maka Dia Taala mengampunkan dosanya, kerana Dia Maha Pengampun terhadap hamba-hamba-Nya yang bertaubat, Maha Penyayang kepada mereka.",
+   "backSentences": [
+    "And when there come to you, O Prophet, those who believed in the ayat of Allah that bear witness to your truthfulness from the Quran and other than it, asking for a ruling about repentance from their past sins, honour them by returning their greeting, and give them good news of Allah's wide mercy;",
+    "for He, the Majestic, the Exalted, has prescribed mercy upon Himself toward His servants as a favour, that whoever commits a sin out of ignorance of its consequence and its necessitating Allah's wrath, so every disobedient person to Allah, whether mistaken or deliberate, is ignorant by this consideration even if he knows the prohibition, then repents after it and continues in righteous deeds, He the Exalted forgives his sin, for He is Forgiving to His repentant servants, Merciful to them."
+   ],
+   "backTranslation": "And when there come to you, O Prophet, those who believed in the ayat of Allah that bear witness to your truthfulness from the Quran and other than it, asking for a ruling about repentance from their past sins, honour them by returning their greeting, and give them good news of Allah's wide mercy; for He, the Majestic, the Exalted, has prescribed mercy upon Himself toward His servants as a favour, that whoever commits a sin out of ignorance of its consequence and its necessitating Allah's wrath, so every disobedient person to Allah, whether mistaken or deliberate, is ignorant by this consideration even if he knows the prohibition, then repents after it and continues in righteous deeds, He the Exalted forgives his sin, for He is Forgiving to His repentant servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:55",
+   "ar": "ومثل هذا البيان الذي بيَّنَّاه لك -أيها الرسول- نبيِّن الحجج الواضحة على كل حق ينكره أهل الباطل؛ ليتبين الحق، وليظهر طريق أهل الباطل المخالفين للرسل.",
+   "sentences": [
+    "Dan seperti penjelasan ini yang telah Kami jelaskan kepadamu, wahai Rasul, Kami menjelaskan bukti-bukti yang nyata atas setiap kebenaran yang diingkari oleh ahli kebatilan;",
+    "supaya jelas kebenaran, dan supaya terzahir jalan ahli kebatilan yang menyalahi para rasul."
+   ],
+   "text": "Dan seperti penjelasan ini yang telah Kami jelaskan kepadamu, wahai Rasul, Kami menjelaskan bukti-bukti yang nyata atas setiap kebenaran yang diingkari oleh ahli kebatilan; supaya jelas kebenaran, dan supaya terzahir jalan ahli kebatilan yang menyalahi para rasul.",
+   "backSentences": [
+    "And like this explanation which We have explained to you, O Messenger, We explain the clear proofs for every truth that the people of falsehood deny;",
+    "so that the truth becomes clear, and the way of the people of falsehood who oppose the messengers becomes manifest."
+   ],
+   "backTranslation": "And like this explanation which We have explained to you, O Messenger, We explain the clear proofs for every truth that the people of falsehood deny; so that the truth becomes clear, and the way of the people of falsehood who oppose the messengers becomes manifest.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:56",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: إن الله عز وجل نهاني أن أعبد الأوثان التي تعبدونها من دونه، وقل لهم: لا أتبع أهواءكم قد ضللت عن الصراط المستقيم إن اتبعت أهواءَكم، وما أنا من المهتدين.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya Allah Yang Maha Agung lagi Maha Mulia melarang aku menyembah berhala-berhala yang kamu sembah selain-Nya, dan katakanlah kepada mereka: Aku tidak mengikut hawa nafsu kamu, sesungguhnya aku telah sesat daripada jalan yang lurus jika aku mengikut hawa nafsu kamu, dan aku bukan termasuk orang-orang yang mendapat petunjuk."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya Allah Yang Maha Agung lagi Maha Mulia melarang aku menyembah berhala-berhala yang kamu sembah selain-Nya, dan katakanlah kepada mereka: Aku tidak mengikut hawa nafsu kamu, sesungguhnya aku telah sesat daripada jalan yang lurus jika aku mengikut hawa nafsu kamu, dan aku bukan termasuk orang-orang yang mendapat petunjuk.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Allah, the Mighty and Majestic, has forbidden me to worship the idols you worship besides Him, and say to them: I do not follow your desires, I would have strayed from the straight path if I followed your desires, and I would not be among the rightly guided."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Allah, the Mighty and Majestic, has forbidden me to worship the idols you worship besides Him, and say to them: I do not follow your desires, I would have strayed from the straight path if I followed your desires, and I would not be among the rightly guided.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:57",
+   "ar": "قل -أيها الرسول لهؤلاء المشركين-: إني على بصيرة واضحة من شريعة الله التي أوحاها إليَّ، وذلك بإفراده وحده بالعبادة، وقد كذَّبتم بهذا، وليس في قدرتي إنزال العذاب الذي تستعجلون به، وما الحكم في تأخر ذلك إلا إلى الله تعالى، يقصُّ الحقَّ، وهو خير مَن يفصل بين الحق والباطل بقضائه وحكمه.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya aku berada di atas bukti yang jelas daripada syariat Allah yang diwahyukan kepadaku, iaitu dengan mengesakan-Nya semata-mata dengan ibadah, sedangkan kamu telah mendustakan perkara ini, dan tiada dalam kuasaku menurunkan azab yang kamu minta disegerakan, dan tiadalah hukum dalam penangguhan itu melainkan kepada Allah Taala, Dia menerangkan kebenaran, dan Dialah sebaik-baik pemutus antara kebenaran dan kebatilan dengan ketetapan dan hukum-Nya."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya aku berada di atas bukti yang jelas daripada syariat Allah yang diwahyukan kepadaku, iaitu dengan mengesakan-Nya semata-mata dengan ibadah, sedangkan kamu telah mendustakan perkara ini, dan tiada dalam kuasaku menurunkan azab yang kamu minta disegerakan, dan tiadalah hukum dalam penangguhan itu melainkan kepada Allah Taala, Dia menerangkan kebenaran, dan Dialah sebaik-baik pemutus antara kebenaran dan kebatilan dengan ketetapan dan hukum-Nya.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: I am upon a clear proof from the law of Allah which He revealed to me, which is singling Him out alone for worship, and you have denied this, and it is not within my power to send down the punishment you seek to hasten, and the judgment in delaying that belongs only to Allah the Exalted, He relates the truth, and He is the best to decide between truth and falsehood by His decree and judgment."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: I am upon a clear proof from the law of Allah which He revealed to me, which is singling Him out alone for worship, and you have denied this, and it is not within my power to send down the punishment you seek to hasten, and the judgment in delaying that belongs only to Allah the Exalted, He relates the truth, and He is the best to decide between truth and falsehood by His decree and judgment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:58",
+   "ar": "قل -أيها الرسول-: لو أنني أملك إنزال العذاب الذي تستعجلونه لأنزلته بكم، وقضي الأمر بيني وبينكم، ولكن ذلك إلى الله تعالى، وهو أعلم بالظالمين الذين تجاوزوا حدَّهم فأشركوا معه غيره.",
+   "sentences": [
+    "Katakanlah, wahai Rasul: Sekiranya aku berkuasa menurunkan azab yang kamu minta disegerakan nescaya aku turunkannya ke atas kamu, dan selesailah urusan antara aku dan kamu, tetapi hal itu kepada Allah Taala, dan Dia lebih mengetahui tentang orang-orang zalim yang melampaui had mereka lalu mempersekutukan yang lain dengan-Nya."
+   ],
+   "text": "Katakanlah, wahai Rasul: Sekiranya aku berkuasa menurunkan azab yang kamu minta disegerakan nescaya aku turunkannya ke atas kamu, dan selesailah urusan antara aku dan kamu, tetapi hal itu kepada Allah Taala, dan Dia lebih mengetahui tentang orang-orang zalim yang melampaui had mereka lalu mempersekutukan yang lain dengan-Nya.",
+   "backSentences": [
+    "Say, O Messenger: If I had the power to send down the punishment you seek to hasten I would send it down upon you, and the matter would be settled between me and you, but that belongs to Allah the Exalted, and He knows best the wrongdoers who exceeded their limit and associated another with Him."
+   ],
+   "backTranslation": "Say, O Messenger: If I had the power to send down the punishment you seek to hasten I would send it down upon you, and the matter would be settled between me and you, but that belongs to Allah the Exalted, and He knows best the wrongdoers who exceeded their limit and associated another with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:59",
+   "ar": "وعند الله -جل وعلا- مفاتح الغيب أي: خزائن الغيب، لا يعلمها إلا هو، ومنها: علم الساعة، ونزول الغيث، وما في الأرحام، والكسب في المستقبل، ومكان موت الإنسان، ويعلم كل ما في البر والبحر، وما تسقط من ورقة من نبتة إلا يعلمها، فكل حبة في خفايا الأرض، وكل رطب ويابس، مثبت في كتاب واضح لا لَبْس فيه، وهو اللوح المحفوظ.",
+   "sentences": [
+    "Dan di sisi Allah, Yang Maha Agung lagi Maha Tinggi, kunci-kunci perkara ghaib iaitu perbendaharaan-perbendaharaan perkara ghaib, tiada yang mengetahuinya melainkan Dia, dan antaranya: ilmu tentang Kiamat, turunnya hujan, apa yang ada dalam rahim, usaha pada masa depan, dan tempat kematian manusia, dan Dia mengetahui segala yang ada di darat dan di laut, dan tiada gugur sehelai daun daripada tumbuhan melainkan Dia mengetahuinya, maka setiap biji di tempat-tempat tersembunyi bumi, dan setiap yang basah dan yang kering, tercatat dalam kitab yang jelas yang tiada kekaburan padanya, iaitu Lauh Mahfuz."
+   ],
+   "text": "Dan di sisi Allah, Yang Maha Agung lagi Maha Tinggi, kunci-kunci perkara ghaib iaitu perbendaharaan-perbendaharaan perkara ghaib, tiada yang mengetahuinya melainkan Dia, dan antaranya: ilmu tentang Kiamat, turunnya hujan, apa yang ada dalam rahim, usaha pada masa depan, dan tempat kematian manusia, dan Dia mengetahui segala yang ada di darat dan di laut, dan tiada gugur sehelai daun daripada tumbuhan melainkan Dia mengetahuinya, maka setiap biji di tempat-tempat tersembunyi bumi, dan setiap yang basah dan yang kering, tercatat dalam kitab yang jelas yang tiada kekaburan padanya, iaitu Lauh Mahfuz.",
+   "backSentences": [
+    "And with Allah, the Majestic, the Exalted, are the keys of the unseen, that is, the treasuries of the unseen, none knows them but Him, and among them: the knowledge of the Hour, the descent of rain, what is in the wombs, what will be earned in the future, and the place where a person will die, and He knows all that is on land and in the sea, and no leaf falls from a plant but He knows it, so every seed in the hidden places of the earth, and everything moist and dry, is recorded in a clear book in which there is no obscurity, which is the Preserved Tablet."
+   ],
+   "backTranslation": "And with Allah, the Majestic, the Exalted, are the keys of the unseen, that is, the treasuries of the unseen, none knows them but Him, and among them: the knowledge of the Hour, the descent of rain, what is in the wombs, what will be earned in the future, and the place where a person will die, and He knows all that is on land and in the sea, and no leaf falls from a plant but He knows it, so every seed in the hidden places of the earth, and everything moist and dry, is recorded in a clear book in which there is no obscurity, which is the Preserved Tablet.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:60",
+   "ar": "وهو سبحانه الذي يقبض أرواحكم بالليل بما يشبه قبضها عند الموت، ويعلم ما اكتسبتم في النهار من الأعمال، ثم يعيد أرواحكم إلى أجسامكم باليقظة من النوم نهارًا بما يشبه الأحياء بعد الموت؛ لتُقضى آجالكم المحددة في الدنيا، ثم إلى الله تعالى معادكم بعد بعثكم من قبوركم أحياءً، ثم يخبركم بما كنتم تعملون في حياتكم الدنيا، ثم يجازيكم بذلك.",
+   "sentences": [
+    "Dan Dialah, Yang Maha Suci, yang mengambil roh-roh kamu pada waktu malam dengan sesuatu yang menyerupai pengambilannya ketika mati, dan mengetahui apa yang kamu usahakan pada siang hari daripada amalan, kemudian Dia mengembalikan roh-roh kamu ke dalam jasad kamu dengan terjaga daripada tidur pada siang hari dengan sesuatu yang menyerupai menghidupkan selepas mati;",
+    "supaya ditunaikan ajal-ajal kamu yang ditentukan di dunia, kemudian kepada Allah Taala tempat kembali kamu selepas kamu dibangkitkan daripada kubur-kubur kamu dalam keadaan hidup, kemudian Dia mengkhabarkan kepada kamu apa yang telah kamu kerjakan dalam kehidupan dunia kamu, kemudian Dia membalas kamu dengannya."
+   ],
+   "text": "Dan Dialah, Yang Maha Suci, yang mengambil roh-roh kamu pada waktu malam dengan sesuatu yang menyerupai pengambilannya ketika mati, dan mengetahui apa yang kamu usahakan pada siang hari daripada amalan, kemudian Dia mengembalikan roh-roh kamu ke dalam jasad kamu dengan terjaga daripada tidur pada siang hari dengan sesuatu yang menyerupai menghidupkan selepas mati; supaya ditunaikan ajal-ajal kamu yang ditentukan di dunia, kemudian kepada Allah Taala tempat kembali kamu selepas kamu dibangkitkan daripada kubur-kubur kamu dalam keadaan hidup, kemudian Dia mengkhabarkan kepada kamu apa yang telah kamu kerjakan dalam kehidupan dunia kamu, kemudian Dia membalas kamu dengannya.",
+   "backSentences": [
+    "And He, glorified is He, is the One who takes your souls at night in a way resembling their taking at death, and knows what you earned in the daytime of deeds, then returns your souls to your bodies by waking from sleep in the day in a way resembling giving life after death;",
+    "so that your appointed terms in this world may be fulfilled, then to Allah the Exalted is your return after you are raised from your graves alive, then He informs you of what you used to do in your worldly life, then He recompenses you for it."
+   ],
+   "backTranslation": "And He, glorified is He, is the One who takes your souls at night in a way resembling their taking at death, and knows what you earned in the daytime of deeds, then returns your souls to your bodies by waking from sleep in the day in a way resembling giving life after death; so that your appointed terms in this world may be fulfilled, then to Allah the Exalted is your return after you are raised from your graves alive, then He informs you of what you used to do in your worldly life, then He recompenses you for it.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:61",
+   "ar": "والله تعالى هو القاهر فوق عباده، فوقية مطلقة من كل وجه، تليق بجلاله سبحانه وتعالى. كل شيء خاضع لجلاله وعظمته، ويرسل على عباده ملائكة، يحفظون أعمالهم ويُحْصونها، حتى إذا نزل الموت بأحدهم قبض روحَه مَلكُ الموت وأعوانه، وهم لا يضيعون ما أُمروا به.",
+   "sentences": [
+    "Dan Allah Taala Dialah Yang Maha Perkasa di atas hamba-hamba-Nya, dengan ketinggian yang mutlak dari segala segi, sebagaimana layak bagi keagungan-Nya Yang Maha Suci lagi Maha Tinggi.",
+    "Segala sesuatu tunduk kepada keagungan dan kebesaran-Nya, dan Dia mengutus kepada hamba-hamba-Nya malaikat-malaikat yang menjaga amalan mereka dan mencatatnya, sehingga apabila kematian datang kepada salah seorang daripada mereka, malaikat maut dan pembantu-pembantunya mengambil rohnya, dan mereka tidak mengabaikan apa yang diperintahkan kepada mereka."
+   ],
+   "text": "Dan Allah Taala Dialah Yang Maha Perkasa di atas hamba-hamba-Nya, dengan ketinggian yang mutlak dari segala segi, sebagaimana layak bagi keagungan-Nya Yang Maha Suci lagi Maha Tinggi. Segala sesuatu tunduk kepada keagungan dan kebesaran-Nya, dan Dia mengutus kepada hamba-hamba-Nya malaikat-malaikat yang menjaga amalan mereka dan mencatatnya, sehingga apabila kematian datang kepada salah seorang daripada mereka, malaikat maut dan pembantu-pembantunya mengambil rohnya, dan mereka tidak mengabaikan apa yang diperintahkan kepada mereka.",
+   "backSentences": [
+    "And Allah the Exalted is the Subjugator above His servants, with an absolute highness in every respect, as befits His majesty, the Glorified, the Exalted.",
+    "Everything submits to His majesty and greatness, and He sends upon His servants angels who guard their deeds and record them, until when death comes to one of them the angel of death and his helpers take his soul, and they do not neglect what they are commanded."
+   ],
+   "backTranslation": "And Allah the Exalted is the Subjugator above His servants, with an absolute highness in every respect, as befits His majesty, the Glorified, the Exalted. Everything submits to His majesty and greatness, and He sends upon His servants angels who guard their deeds and record them, until when death comes to one of them the angel of death and his helpers take his soul, and they do not neglect what they are commanded.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:62",
+   "ar": "ثم أعيد هؤلاء المتوفون إلى الله تعالى مولاهم الحق. ألا له القضاء والفصل يوم القيامة بين عباده وهو أسرع الحاسبين.",
+   "sentences": [
+    "Kemudian orang-orang yang diwafatkan itu dikembalikan kepada Allah Taala, Pelindung mereka yang sebenar.",
+    "Ketahuilah, kepada-Nyalah ketetapan dan pemutusan pada Hari Kiamat antara hamba-hamba-Nya, dan Dialah yang paling cepat hisab-Nya."
+   ],
+   "text": "Kemudian orang-orang yang diwafatkan itu dikembalikan kepada Allah Taala, Pelindung mereka yang sebenar. Ketahuilah, kepada-Nyalah ketetapan dan pemutusan pada Hari Kiamat antara hamba-hamba-Nya, dan Dialah yang paling cepat hisab-Nya.",
+   "backSentences": [
+    "Then these who have died are returned to Allah the Exalted, their true Protector.",
+    "Know that His alone is the decree and the judgment on the Day of Resurrection between His servants, and He is the swiftest of reckoners."
+   ],
+   "backTranslation": "Then these who have died are returned to Allah the Exalted, their true Protector. Know that His alone is the decree and the judgment on the Day of Resurrection between His servants, and He is the swiftest of reckoners.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:63",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: من ينقذكم من مخاوف ظلمات البر والبحر؟ أليس هو الله تعالى الذي تدعونه في الشدائد متذللين جهرًا وسرًّا؟ تقولون: لئن أنجانا ربنا من هذه المخاوف لنكونن من الشاكرين بعبادته عز وجل وحده لا شريك له.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Siapakah yang menyelamatkan kamu daripada ketakutan kegelapan darat dan laut?",
+    "Bukankah Dia Allah Taala yang kamu berdoa kepada-Nya dalam kesusahan dengan merendah diri secara terang-terangan dan secara sembunyi?",
+    "Kamu berkata: Sekiranya Tuhan kami menyelamatkan kami daripada ketakutan-ketakutan ini, kami pasti menjadi orang-orang yang bersyukur dengan beribadah kepada-Nya, Yang Maha Agung lagi Maha Mulia, semata-mata tiada sekutu bagi-Nya."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Siapakah yang menyelamatkan kamu daripada ketakutan kegelapan darat dan laut? Bukankah Dia Allah Taala yang kamu berdoa kepada-Nya dalam kesusahan dengan merendah diri secara terang-terangan dan secara sembunyi? Kamu berkata: Sekiranya Tuhan kami menyelamatkan kami daripada ketakutan-ketakutan ini, kami pasti menjadi orang-orang yang bersyukur dengan beribadah kepada-Nya, Yang Maha Agung lagi Maha Mulia, semata-mata tiada sekutu bagi-Nya.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Who rescues you from the fears of the darkness of land and sea?",
+    "Is it not Allah the Exalted whom you call upon in hardships, humbling yourselves openly and secretly?",
+    "You say: If our Lord rescues us from these fears, we will surely be among the grateful by worshipping Him, the Mighty and Majestic, alone, with no partner."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Who rescues you from the fears of the darkness of land and sea? Is it not Allah the Exalted whom you call upon in hardships, humbling yourselves openly and secretly? You say: If our Lord rescues us from these fears, we will surely be among the grateful by worshipping Him, the Mighty and Majestic, alone, with no partner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:64",
+   "ar": "قل لهم -أيها الرسول-: الله وحده هو الذي ينقذكم من هذه المخاوف ومن كل شدة، ثم أنتم بعد ذلك تشركون معه في العبادة غيره.",
+   "sentences": [
+    "Katakanlah kepada mereka, wahai Rasul: Allah semata-mata yang menyelamatkan kamu daripada ketakutan-ketakutan ini dan daripada setiap kesusahan, kemudian selepas itu kamu mempersekutukan yang lain dengan-Nya dalam ibadah."
+   ],
+   "text": "Katakanlah kepada mereka, wahai Rasul: Allah semata-mata yang menyelamatkan kamu daripada ketakutan-ketakutan ini dan daripada setiap kesusahan, kemudian selepas itu kamu mempersekutukan yang lain dengan-Nya dalam ibadah.",
+   "backSentences": [
+    "Say to them, O Messenger: Allah alone is the One who rescues you from these fears and from every hardship, then after that you associate another with Him in worship."
+   ],
+   "backTranslation": "Say to them, O Messenger: Allah alone is the One who rescues you from these fears and from every hardship, then after that you associate another with Him in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:6:65",
    "ar": "قل -أيها الرسول-: الله عز وجل هو القادر وحده على أن يرسل عليكم عذابًا مِن فوقكم كالرَّجْم أو الطوفان، وما أشبه ذلك، أو من تحت أرجلكم كالزلازل والخسف، أو يخلط أمركم عليكم فتكونوا فرقًا متناحرة يقتل بعضكم بعضًا. انظر -أيها الرسول- كيف نُنوِّع حججنا الواضحات لهؤلاء المشركين لعلهم يفهمون فيعتبروا؟",
    "sentences": [
@@ -964,6 +2369,316 @@
     "m.allah",
     "m.mushrikun",
     "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:66",
+   "ar": "وكذَّب بهذا القرآن الكفارُ مِن قومك أيها الرسول، وهو الكتاب الصادق في كل ما جاء به. قل لهم: لست عليكم بحفيظ ولا رقيب، وإنما أنا رسول الله أبلغكم ما أرسلت به.",
+   "sentences": [
+    "Dan orang-orang kafir daripada kaummu, wahai Rasul, mendustakan al-Quran ini, sedangkan ia kitab yang benar dalam segala yang dibawanya.",
+    "Katakanlah kepada mereka: Aku bukan penjaga atas kamu dan bukan pengawas, aku hanyalah Rasul Allah yang menyampaikan kepada kamu apa yang aku diutus dengannya."
+   ],
+   "text": "Dan orang-orang kafir daripada kaummu, wahai Rasul, mendustakan al-Quran ini, sedangkan ia kitab yang benar dalam segala yang dibawanya. Katakanlah kepada mereka: Aku bukan penjaga atas kamu dan bukan pengawas, aku hanyalah Rasul Allah yang menyampaikan kepada kamu apa yang aku diutus dengannya.",
+   "backSentences": [
+    "And the disbelievers of your people, O Messenger, denied this Quran, though it is the book that is true in all that it brought.",
+    "Say to them: I am not a guardian over you nor a watcher, I am only the Messenger of Allah conveying to you what I was sent with."
+   ],
+   "backTranslation": "And the disbelievers of your people, O Messenger, denied this Quran, though it is the book that is true in all that it brought. Say to them: I am not a guardian over you nor a watcher, I am only the Messenger of Allah conveying to you what I was sent with.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.quran",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:67",
+   "ar": "لكل خبر قرار يستقر عنده، ونهاية ينتهي إليها، فيتبيَّن الحق من الباطل، وسوف تعلمون -أيها الكفار- عاقبة أمركم عند حلول عذاب الله بكم.",
+   "sentences": [
+    "Bagi setiap khabar ada tempat tetap yang ia menetap padanya, dan penghujung yang ia berakhir kepadanya, maka jelaslah kebenaran daripada kebatilan, dan kelak kamu akan mengetahui, wahai orang-orang kafir, akibat urusan kamu apabila azab Allah menimpa kamu."
+   ],
+   "text": "Bagi setiap khabar ada tempat tetap yang ia menetap padanya, dan penghujung yang ia berakhir kepadanya, maka jelaslah kebenaran daripada kebatilan, dan kelak kamu akan mengetahui, wahai orang-orang kafir, akibat urusan kamu apabila azab Allah menimpa kamu.",
+   "backSentences": [
+    "For every report there is a settled place where it settles, and an end to which it comes, so the truth becomes distinct from falsehood, and you will soon know, O disbelievers, the outcome of your affair when Allah's punishment comes upon you."
+   ],
+   "backTranslation": "For every report there is a settled place where it settles, and an end to which it comes, so the truth becomes distinct from falsehood, and you will soon know, O disbelievers, the outcome of your affair when Allah's punishment comes upon you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:68",
+   "ar": "وإذا رأيت -أيها الرسول- المشركين الذين يتكلمون في آيات القرآن بالباطل والاستهزاء، فابتعد عنهم حتى يأخذوا في حديث آخر، وإن أنساك الشيطان هذا الأمر فلا تقعد بعد تذكرك مع القوم المعتدين، الذين تكلموا في آيات الله بالباطل.",
+   "sentences": [
+    "Dan apabila engkau melihat, wahai Rasul, orang-orang musyrik yang berbicara tentang ayat-ayat al-Quran dengan kebatilan dan memperolok-olokkan, maka jauhilah mereka sehingga mereka beralih kepada perbualan yang lain, dan jika syaitan menjadikan engkau lupa perkara ini maka janganlah engkau duduk selepas engkau teringat bersama kaum yang melampaui batas, yang berbicara tentang ayat-ayat Allah dengan kebatilan."
+   ],
+   "text": "Dan apabila engkau melihat, wahai Rasul, orang-orang musyrik yang berbicara tentang ayat-ayat al-Quran dengan kebatilan dan memperolok-olokkan, maka jauhilah mereka sehingga mereka beralih kepada perbualan yang lain, dan jika syaitan menjadikan engkau lupa perkara ini maka janganlah engkau duduk selepas engkau teringat bersama kaum yang melampaui batas, yang berbicara tentang ayat-ayat Allah dengan kebatilan.",
+   "backSentences": [
+    "And when you see, O Messenger, the polytheists who speak about the ayat of the Quran with falsehood and mockery, keep away from them until they engage in other talk, and if Satan makes you forget this matter then do not sit, after you remember, with the transgressing people, who speak about the ayat of Allah with falsehood."
+   ],
+   "backTranslation": "And when you see, O Messenger, the polytheists who speak about the ayat of the Quran with falsehood and mockery, keep away from them until they engage in other talk, and if Satan makes you forget this matter then do not sit, after you remember, with the transgressing people, who speak about the ayat of Allah with falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.mushrikun",
+    "m.quran",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:69",
+   "ar": "وما على المؤمنين الذين يخافون الله تعالى، فيطيعون أوامره، ويجتنبون نواهيه من حساب الله للخائضين المستهزئين بآيات الله من شيء، ولكن عليهم أن يعظوهم ليمسكوا عن ذلك الكلام الباطل، لعلهم يتقون الله تعالى.",
+   "sentences": [
+    "Dan tiada atas orang-orang beriman yang takut kepada Allah Taala lalu mereka mentaati perintah-perintah-Nya dan menjauhi larangan-larangan-Nya sesuatu pun daripada hisab Allah ke atas orang-orang yang berbual kosong lagi memperolok-olokkan ayat-ayat Allah, tetapi atas mereka menasihati mereka supaya menahan diri daripada perkataan batil itu, dengan harapan mereka bertakwa kepada Allah Taala."
+   ],
+   "text": "Dan tiada atas orang-orang beriman yang takut kepada Allah Taala lalu mereka mentaati perintah-perintah-Nya dan menjauhi larangan-larangan-Nya sesuatu pun daripada hisab Allah ke atas orang-orang yang berbual kosong lagi memperolok-olokkan ayat-ayat Allah, tetapi atas mereka menasihati mereka supaya menahan diri daripada perkataan batil itu, dengan harapan mereka bertakwa kepada Allah Taala.",
+   "backSentences": [
+    "And there is nothing on the believers who fear Allah the Exalted, so they obey His commands and avoid His prohibitions, of Allah's reckoning of those who indulge in idle talk and mock the ayat of Allah, but it is upon them to admonish them to refrain from that false speech, in the hope that they will fear Allah the Exalted."
+   ],
+   "backTranslation": "And there is nothing on the believers who fear Allah the Exalted, so they obey His commands and avoid His prohibitions, of Allah's reckoning of those who indulge in idle talk and mock the ayat of Allah, but it is upon them to admonish them to refrain from that false speech, in the hope that they will fear Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:70",
+   "ar": "واترك -أيها الرسول- هؤلاء المشركين الذين جعلوا دين الإسلام لعبًا ولهوًا؛ مستهزئين بآيات الله تعالى، وغرَّتهم الحياة الدنيا بزينتها، وذكّر بالقرآن هؤلاء المشركين وغيرهم؛ كي لا ترتهن نفس بذنوبها وكفرها بربها، ليس لها غير الله ناصر ينصرها، فينقذها من عذابه، ولا شافع يشفع لها عنده، وإن تَفْتَدِ بأي فداء لا يُقْبَل منها. أولئك الذين ارتُهِنوا بذنوبهم، لهم في النار شراب شديد الحرارة وعذاب موجع؛ بسبب كفرهم بالله تعالى ورسوله محمَّد صلى الله عليه وسلم وبدين الإسلام.",
+   "sentences": [
+    "Dan tinggalkanlah, wahai Rasul, orang-orang musyrik ini yang menjadikan agama Islam sebagai permainan dan senda gurau;",
+    "mereka memperolok-olokkan ayat-ayat Allah Taala, dan mereka ditipu oleh kehidupan dunia dengan perhiasannya, dan ingatkanlah dengan al-Quran orang-orang musyrik ini dan selain mereka;",
+    "supaya satu jiwa tidak tergadai dengan dosa-dosanya dan kekufurannya terhadap Tuhannya, tiada baginya selain Allah penolong yang menolongnya lalu menyelamatkannya daripada azab-Nya, dan tiada pemberi syafaat yang memberi syafaat kepadanya di sisi-Nya, dan jika ia menebus dengan apa jua tebusan tidak akan diterima daripadanya.",
+    "Mereka itulah orang-orang yang tergadai dengan dosa-dosa mereka, bagi mereka di dalam neraka minuman yang sangat panas dan azab yang menyakitkan;",
+    "disebabkan kekufuran mereka terhadap Allah Taala dan Rasul-Nya Muhammad ﷺ dan agama Islam."
+   ],
+   "text": "Dan tinggalkanlah, wahai Rasul, orang-orang musyrik ini yang menjadikan agama Islam sebagai permainan dan senda gurau; mereka memperolok-olokkan ayat-ayat Allah Taala, dan mereka ditipu oleh kehidupan dunia dengan perhiasannya, dan ingatkanlah dengan al-Quran orang-orang musyrik ini dan selain mereka; supaya satu jiwa tidak tergadai dengan dosa-dosanya dan kekufurannya terhadap Tuhannya, tiada baginya selain Allah penolong yang menolongnya lalu menyelamatkannya daripada azab-Nya, dan tiada pemberi syafaat yang memberi syafaat kepadanya di sisi-Nya, dan jika ia menebus dengan apa jua tebusan tidak akan diterima daripadanya. Mereka itulah orang-orang yang tergadai dengan dosa-dosa mereka, bagi mereka di dalam neraka minuman yang sangat panas dan azab yang menyakitkan; disebabkan kekufuran mereka terhadap Allah Taala dan Rasul-Nya Muhammad ﷺ dan agama Islam.",
+   "backSentences": [
+    "And leave, O Messenger, these polytheists who took the religion of Islam as play and amusement;",
+    "mocking the ayat of Allah the Exalted, and the worldly life deceived them with its adornment, and remind with the Quran these polytheists and others;",
+    "so that no soul is held in pledge for its sins and its disbelief in its Lord, it has besides Allah no helper to help it and so rescue it from His punishment, and no intercessor to intercede for it with Him, and if it ransoms itself with any ransom it will not be accepted from it.",
+    "Those are the ones held in pledge for their sins, for them in the Fire is a drink of intense heat and a painful punishment;",
+    "because of their disbelief in Allah the Exalted and His Messenger Muhammad ﷺ and the religion of Islam."
+   ],
+   "backTranslation": "And leave, O Messenger, these polytheists who took the religion of Islam as play and amusement; mocking the ayat of Allah the Exalted, and the worldly life deceived them with its adornment, and remind with the Quran these polytheists and others; so that no soul is held in pledge for its sins and its disbelief in its Lord, it has besides Allah no helper to help it and so rescue it from His punishment, and no intercessor to intercede for it with Him, and if it ransoms itself with any ransom it will not be accepted from it. Those are the ones held in pledge for their sins, for them in the Fire is a drink of intense heat and a painful punishment; because of their disbelief in Allah the Exalted and His Messenger Muhammad ﷺ and the religion of Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.islam",
+    "m.mushrikun",
+    "m.nar",
+    "m.quran",
+    "m.rabb",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:71",
+   "ar": "قل -أيها الرسول- لهؤلاء المشركين: أنعبد من دون الله تعالى أوثانًا لا تنفع ولا تضر؟ ونرجع إلى الكفر بعد هداية الله تعالى لنا إلى الإسلام، فنشبه -في رجوعنا إلى الكفر- مَن فسد عقله باستهواء الشياطين له، فَضَلَّ في الأرض، وله رفقة عقلاء مؤمنون يدعونه إلى الطريق الصحيح الذي هم عليه فيأبى. قل -أيها الرسول- لهؤلاء المشركين: إنَّ هدى الله الذي بعثني به هو الهدى الحق، وأُمِرنا جميعًا لنسلم لله تعالى رب العالمين بعبادته وحده لا شريك له، فهو رب كل شيء ومالكه.",
+   "sentences": [
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Adakah kami menyembah selain Allah Taala berhala-berhala yang tidak memberi manfaat dan tidak memberi mudarat?",
+    "Dan kami kembali kepada kekufuran selepas Allah Taala memberi kami petunjuk kepada Islam, maka kami menyerupai, dalam kembalinya kami kepada kekufuran, orang yang rosak akalnya dengan dipesonakan oleh syaitan-syaitan, lalu dia sesat di bumi, sedangkan dia mempunyai rakan-rakan berakal lagi beriman yang menyerunya ke jalan yang betul yang mereka berada di atasnya lalu dia enggan.",
+    "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya petunjuk Allah yang Dia mengutus aku dengannya ialah petunjuk yang benar, dan kita semua diperintahkan supaya berserah diri kepada Allah Taala, Tuhan sekalian alam, dengan beribadah kepada-Nya semata-mata tiada sekutu bagi-Nya, kerana Dia Tuhan segala sesuatu dan pemiliknya."
+   ],
+   "text": "Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Adakah kami menyembah selain Allah Taala berhala-berhala yang tidak memberi manfaat dan tidak memberi mudarat? Dan kami kembali kepada kekufuran selepas Allah Taala memberi kami petunjuk kepada Islam, maka kami menyerupai, dalam kembalinya kami kepada kekufuran, orang yang rosak akalnya dengan dipesonakan oleh syaitan-syaitan, lalu dia sesat di bumi, sedangkan dia mempunyai rakan-rakan berakal lagi beriman yang menyerunya ke jalan yang betul yang mereka berada di atasnya lalu dia enggan. Katakanlah, wahai Rasul, kepada orang-orang musyrik ini: Sesungguhnya petunjuk Allah yang Dia mengutus aku dengannya ialah petunjuk yang benar, dan kita semua diperintahkan supaya berserah diri kepada Allah Taala, Tuhan sekalian alam, dengan beribadah kepada-Nya semata-mata tiada sekutu bagi-Nya, kerana Dia Tuhan segala sesuatu dan pemiliknya.",
+   "backSentences": [
+    "Say, O Messenger, to these polytheists: Shall we worship besides Allah the Exalted idols that neither benefit nor harm?",
+    "And shall we return to disbelief after Allah the Exalted guided us to Islam, so that we resemble, in our returning to disbelief, one whose mind was corrupted by the seduction of devils, so he strayed in the land, while he has sensible, believing companions who call him to the right way on which they are, and he refuses.",
+    "Say, O Messenger, to these polytheists: The guidance of Allah with which He sent me is the true guidance, and we have all been commanded to submit to Allah the Exalted, Lord of the worlds, by worshipping Him alone with no partner, for He is the Lord of everything and its owner."
+   ],
+   "backTranslation": "Say, O Messenger, to these polytheists: Shall we worship besides Allah the Exalted idols that neither benefit nor harm? And shall we return to disbelief after Allah the Exalted guided us to Islam, so that we resemble, in our returning to disbelief, one whose mind was corrupted by the seduction of devils, so he strayed in the land, while he has sensible, believing companions who call him to the right way on which they are, and he refuses. Say, O Messenger, to these polytheists: The guidance of Allah with which He sent me is the true guidance, and we have all been commanded to submit to Allah the Exalted, Lord of the worlds, by worshipping Him alone with no partner, for He is the Lord of everything and its owner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.islam",
+    "m.mushrikun",
+    "m.rasul",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:73",
+   "ar": "والله سبحانه هو الذي خلق السموات والأرض بالحق، واذكر -أيها الرسول- يوم القيامة إذ يقول الله: \"كن\"، فيكون عن أمره كلمح البصر أو هو أقرب، قوله هو الحق الكامل، وله الملك سبحانه وحده، يوم ينفخ المَلَك في \"القرن\" النفخة الثانية التي تكون بها عودة الأرواح إلى الأجسام. وهو سبحانه الذي يعلم ما غاب عن حواسكم -أيها الناس - وما تشاهدونه، وهو الحكيم الذي يضع الأمور في مواضعها، الخبير بأمور خلقه. والله تعالى هو الذي يختص بهذه الأمور وغيرها بدءًا ونهاية، نشأة ومصيرًا، وهو وحده الذي يجب على العباد الانقياد لشرعه، والتسليم لحكمه، والتطلع لرضوانه ومغفرته.",
+   "sentences": [
+    "Dan Allah Yang Maha Suci Dialah yang menciptakan langit dan bumi dengan benar, dan ingatlah, wahai Rasul, Hari Kiamat apabila Allah berfirman: “Jadilah”, lalu jadilah ia dengan perintah-Nya seperti sekelip mata atau lebih dekat, firman-Nya ialah kebenaran yang sempurna, dan kepunyaan-Nya kerajaan, Yang Maha Suci, semata-mata, pada hari malaikat meniup dalam “sangkakala” tiupan kedua yang dengannya roh-roh kembali kepada jasad-jasad.",
+    "Dan Dialah, Yang Maha Suci, yang mengetahui apa yang tersembunyi daripada pancaindera kamu, wahai manusia, dan apa yang kamu saksikan, dan Dialah Yang Maha Bijaksana yang meletakkan urusan pada tempat-tempatnya, Maha Mengetahui urusan makhluk-Nya.",
+    "Dan Allah Taala Dialah yang mengkhususkan perkara-perkara ini dan selainnya, dari awal hingga akhir, dari penciptaan hingga tempat kembali, dan Dialah semata-mata yang wajib atas hamba-hamba tunduk kepada syariat-Nya, berserah kepada hukum-Nya, dan berharap kepada keredaan dan keampunan-Nya."
+   ],
+   "text": "Dan Allah Yang Maha Suci Dialah yang menciptakan langit dan bumi dengan benar, dan ingatlah, wahai Rasul, Hari Kiamat apabila Allah berfirman: “Jadilah”, lalu jadilah ia dengan perintah-Nya seperti sekelip mata atau lebih dekat, firman-Nya ialah kebenaran yang sempurna, dan kepunyaan-Nya kerajaan, Yang Maha Suci, semata-mata, pada hari malaikat meniup dalam “sangkakala” tiupan kedua yang dengannya roh-roh kembali kepada jasad-jasad. Dan Dialah, Yang Maha Suci, yang mengetahui apa yang tersembunyi daripada pancaindera kamu, wahai manusia, dan apa yang kamu saksikan, dan Dialah Yang Maha Bijaksana yang meletakkan urusan pada tempat-tempatnya, Maha Mengetahui urusan makhluk-Nya. Dan Allah Taala Dialah yang mengkhususkan perkara-perkara ini dan selainnya, dari awal hingga akhir, dari penciptaan hingga tempat kembali, dan Dialah semata-mata yang wajib atas hamba-hamba tunduk kepada syariat-Nya, berserah kepada hukum-Nya, dan berharap kepada keredaan dan keampunan-Nya.",
+   "backSentences": [
+    "And Allah, glorified is He, is the One who created the heavens and the earth with truth, and remember, O Messenger, the Day of Resurrection when Allah says: “Be”, and it comes to be by His command like the blink of an eye or nearer, His word is the complete truth, and to Him alone belongs the dominion, glorified is He, on the day the angel blows into the “horn” the second blast by which souls return to bodies.",
+    "And He, glorified is He, is the One who knows what is hidden from your senses, O people, and what you witness, and He is the All-Wise who puts matters in their places, the All-Aware of the affairs of His creation.",
+    "And Allah the Exalted is the One who alone has these matters and others, from beginning to end, from origin to destination, and He alone is the One to whose law servants must submit, to whose judgment they must yield, and for whose pleasure and forgiveness they must hope."
+   ],
+   "backTranslation": "And Allah, glorified is He, is the One who created the heavens and the earth with truth, and remember, O Messenger, the Day of Resurrection when Allah says: “Be”, and it comes to be by His command like the blink of an eye or nearer, His word is the complete truth, and to Him alone belongs the dominion, glorified is He, on the day the angel blows into the “horn” the second blast by which souls return to bodies. And He, glorified is He, is the One who knows what is hidden from your senses, O people, and what you witness, and He is the All-Wise who puts matters in their places, the All-Aware of the affairs of His creation. And Allah the Exalted is the One who alone has these matters and others, from beginning to end, from origin to destination, and He alone is the One to whose law servants must submit, to whose judgment they must yield, and for whose pleasure and forgiveness they must hope.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:74",
+   "ar": "واذكر -أيها الرسول- مُحاجَّة إبراهيم عليه السلام لأبيه آزر، إذ قال له: أتجعل من الأصنام آلهة تعبدها من دون الله تعالى؟ إني أراك وقومك في ضلال بيِّن عن طريق الحق.",
+   "sentences": [
+    "Dan ingatlah, wahai Rasul, hujah Ibrahim alaihissalam kepada bapanya Azar, ketika dia berkata kepadanya: Adakah engkau menjadikan berhala-berhala sebagai tuhan-tuhan yang engkau sembah selain Allah Taala?",
+    "Sesungguhnya aku melihat engkau dan kaummu berada dalam kesesatan yang nyata daripada jalan kebenaran."
+   ],
+   "text": "Dan ingatlah, wahai Rasul, hujah Ibrahim alaihissalam kepada bapanya Azar, ketika dia berkata kepadanya: Adakah engkau menjadikan berhala-berhala sebagai tuhan-tuhan yang engkau sembah selain Allah Taala? Sesungguhnya aku melihat engkau dan kaummu berada dalam kesesatan yang nyata daripada jalan kebenaran.",
+   "backSentences": [
+    "And remember, O Messenger, the argument of Ibrahim, peace be upon him, with his father Azar, when he said to him: Do you take idols as gods whom you worship besides Allah the Exalted?",
+    "Indeed I see you and your people in clear error away from the path of truth."
+   ],
+   "backTranslation": "And remember, O Messenger, the argument of Ibrahim, peace be upon him, with his father Azar, when he said to him: Do you take idols as gods whom you worship besides Allah the Exalted? Indeed I see you and your people in clear error away from the path of truth.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.ibrahim",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:75",
+   "ar": "وكما هدينا إبراهيم عليه السلام إلى الحق في أمر العبادة نُريه ما تحتوي عليه السموات والأرض من ملك عظيم، وقدرة باهرة، ليكون من الراسخين في الإيمان.",
+   "sentences": [
+    "Dan sebagaimana Kami memberi petunjuk kepada Ibrahim alaihissalam kepada kebenaran dalam urusan ibadah, Kami perlihatkan kepadanya apa yang terkandung dalam langit dan bumi daripada kerajaan yang agung dan kekuasaan yang menakjubkan, supaya dia termasuk orang-orang yang teguh dalam iman."
+   ],
+   "text": "Dan sebagaimana Kami memberi petunjuk kepada Ibrahim alaihissalam kepada kebenaran dalam urusan ibadah, Kami perlihatkan kepadanya apa yang terkandung dalam langit dan bumi daripada kerajaan yang agung dan kekuasaan yang menakjubkan, supaya dia termasuk orang-orang yang teguh dalam iman.",
+   "backSentences": [
+    "And just as We guided Ibrahim, peace be upon him, to the truth in the matter of worship, We show him what the heavens and the earth contain of a great dominion and a dazzling power, so that he would be among those firmly grounded in faith."
+   ],
+   "backTranslation": "And just as We guided Ibrahim, peace be upon him, to the truth in the matter of worship, We show him what the heavens and the earth contain of a great dominion and a dazzling power, so that he would be among those firmly grounded in faith.",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:76",
+   "ar": "فلما أظلم على إبراهيم عليه السلام الليل وغطَّاه ناظر قومه؛ ليثبت لهم أن دينهم باطل، وكانوا يعبدون النجوم. رأى إبراهيم عليه السلام كوكبًا، فقال -مستدرجا قومه لإلزامهم بالتوحيد-: هذا ربي، فلما غاب الكوكب، قال: لا أحب الآلهة التي تغيب.",
+   "sentences": [
+    "Maka apabila malam menjadi gelap ke atas Ibrahim alaihissalam dan menyelubunginya pandangan kaumnya;",
+    "supaya dia membuktikan kepada mereka bahawa agama mereka batil, dan mereka dahulu menyembah bintang-bintang.",
+    "Ibrahim alaihissalam melihat sebuah bintang, lalu dia berkata, sambil menarik kaumnya beransur-ansur untuk mewajibkan mereka dengan tauhid: Inilah Tuhanku, maka apabila bintang itu terbenam, dia berkata: Aku tidak suka tuhan-tuhan yang terbenam."
+   ],
+   "text": "Maka apabila malam menjadi gelap ke atas Ibrahim alaihissalam dan menyelubunginya pandangan kaumnya; supaya dia membuktikan kepada mereka bahawa agama mereka batil, dan mereka dahulu menyembah bintang-bintang. Ibrahim alaihissalam melihat sebuah bintang, lalu dia berkata, sambil menarik kaumnya beransur-ansur untuk mewajibkan mereka dengan tauhid: Inilah Tuhanku, maka apabila bintang itu terbenam, dia berkata: Aku tidak suka tuhan-tuhan yang terbenam.",
+   "backSentences": [
+    "So when the night grew dark over Ibrahim, peace be upon him, and covered him from the sight of his people;",
+    "in order to prove to them that their religion was false, and they used to worship the stars.",
+    "Ibrahim, peace be upon him, saw a star, and said, drawing his people on gradually to bind them to the oneness of Allah: This is my Lord, and when the star set, he said: I do not love gods that set."
+   ],
+   "backTranslation": "So when the night grew dark over Ibrahim, peace be upon him, and covered him from the sight of his people; in order to prove to them that their religion was false, and they used to worship the stars. Ibrahim, peace be upon him, saw a star, and said, drawing his people on gradually to bind them to the oneness of Allah: This is my Lord, and when the star set, he said: I do not love gods that set.",
+   "glossaryTerms": [
+    "m.as",
+    "m.ibrahim",
+    "m.rabb",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:77",
+   "ar": "فلما رأى إبراهيم القمر طالعًا قال لقومه -على سبيل استدراج الخصم-: هذا ربي، فلما غاب، قال -مفتقرا إلى هداية ربه-: لئن لم يوفقني ربي إلى الصواب في توحيده، لأكونن من القوم الضالين عن سواء السبيل بعبادة غير الله تعالى.",
+   "sentences": [
+    "Maka apabila Ibrahim melihat bulan terbit, dia berkata kepada kaumnya, dalam cara menarik lawan beransur-ansur: Inilah Tuhanku, maka apabila ia terbenam, dia berkata, sambil memerlukan petunjuk Tuhannya: Sekiranya Tuhanku tidak memberi taufik kepadaku kepada kebenaran dalam mengesakan-Nya, nescaya aku termasuk kaum yang sesat daripada jalan yang lurus dengan menyembah selain Allah Taala."
+   ],
+   "text": "Maka apabila Ibrahim melihat bulan terbit, dia berkata kepada kaumnya, dalam cara menarik lawan beransur-ansur: Inilah Tuhanku, maka apabila ia terbenam, dia berkata, sambil memerlukan petunjuk Tuhannya: Sekiranya Tuhanku tidak memberi taufik kepadaku kepada kebenaran dalam mengesakan-Nya, nescaya aku termasuk kaum yang sesat daripada jalan yang lurus dengan menyembah selain Allah Taala.",
+   "backSentences": [
+    "So when Ibrahim saw the moon rising, he said to his people, by way of gradually drawing in the opponent: This is my Lord, and when it set, he said, in need of the guidance of his Lord: If my Lord does not enable me to the truth in affirming His oneness, I would surely be among the people who have strayed from the right path by worshipping other than Allah the Exalted."
+   ],
+   "backTranslation": "So when Ibrahim saw the moon rising, he said to his people, by way of gradually drawing in the opponent: This is my Lord, and when it set, he said, in need of the guidance of his Lord: If my Lord does not enable me to the truth in affirming His oneness, I would surely be among the people who have strayed from the right path by worshipping other than Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:78",
+   "ar": "فلما رأى الشمس طالعة قال لقومه: هذا ربي، هذا أكبر من الكوكب والقمر، فلما غابت، قال لقومه: إني بريء مما تشركون من عبادة الأوثان والنجوم والأصنام التي تعبدونها من دون الله تعالى.",
+   "sentences": [
+    "Maka apabila dia melihat matahari terbit, dia berkata kepada kaumnya: Inilah Tuhanku, ini lebih besar daripada bintang dan bulan, maka apabila ia terbenam, dia berkata kepada kaumnya: Sesungguhnya aku berlepas diri daripada apa yang kamu sekutukan daripada penyembahan berhala-berhala, bintang-bintang dan patung-patung yang kamu sembah selain Allah Taala."
+   ],
+   "text": "Maka apabila dia melihat matahari terbit, dia berkata kepada kaumnya: Inilah Tuhanku, ini lebih besar daripada bintang dan bulan, maka apabila ia terbenam, dia berkata kepada kaumnya: Sesungguhnya aku berlepas diri daripada apa yang kamu sekutukan daripada penyembahan berhala-berhala, bintang-bintang dan patung-patung yang kamu sembah selain Allah Taala.",
+   "backSentences": [
+    "So when he saw the sun rising, he said to his people: This is my Lord, this is greater than the star and the moon, and when it set, he said to his people: I am free of what you associate of worshipping idols, stars and statues which you worship besides Allah the Exalted."
+   ],
+   "backTranslation": "So when he saw the sun rising, he said to his people: This is my Lord, this is greater than the star and the moon, and when it set, he said to his people: I am free of what you associate of worshipping idols, stars and statues which you worship besides Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:6:79",
+   "ar": "إني توجَّهت بوجهي في العبادة لله عز وجل وحده، فهو الذي خلق السموات والأرض، مائلا عن الشرك إلى التوحيد، وما أنا من المشركين مع الله غيره.",
+   "sentences": [
+    "Sesungguhnya aku menghadapkan wajahku dalam ibadah kepada Allah, Yang Maha Agung lagi Maha Mulia, semata-mata, kerana Dialah yang menciptakan langit dan bumi, dengan berpaling daripada syirik kepada tauhid, dan aku bukan termasuk orang-orang musyrik yang mempersekutukan yang lain dengan Allah."
+   ],
+   "text": "Sesungguhnya aku menghadapkan wajahku dalam ibadah kepada Allah, Yang Maha Agung lagi Maha Mulia, semata-mata, kerana Dialah yang menciptakan langit dan bumi, dengan berpaling daripada syirik kepada tauhid, dan aku bukan termasuk orang-orang musyrik yang mempersekutukan yang lain dengan Allah.",
+   "backSentences": [
+    "I have turned my face in worship to Allah, the Mighty and Majestic, alone, for He is the One who created the heavens and the earth, turning away from polytheism to the oneness of Allah, and I am not among the polytheists who associate another with Allah."
+   ],
+   "backTranslation": "I have turned my face in worship to Allah, the Mighty and Majestic, alone, for He is the One who created the heavens and the earth, turning away from polytheism to the oneness of Allah, and I am not among the polytheists who associate another with Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.mushrikun",
+    "m.shirk",
+    "m.tawhid"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
