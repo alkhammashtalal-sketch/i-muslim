@@ -2132,6 +2132,27 @@
    "render": "मुजाहिद",
    "back": "Mujahid",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, quoted in the card of al-Quddus"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "अद-दह्हाक",
+   "back": "al-Dahhak",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, narrating from Ibn Abbas"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "इब्ने ज़ैद",
+   "back": "Ibn Zayd",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete Abd al-Rahman ibn Zayd"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "इब्ने कसीर",
+   "back": "Ibn Kathir",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete, as the scholar's sources name him"
   }
  },
  "templates": {
