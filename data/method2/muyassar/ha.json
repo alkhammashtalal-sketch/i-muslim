@@ -10,6 +10,383 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:36:1",
+   "ar": "(يس) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة.",
+   "sentences": [
+    "(Ya Sin) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara."
+   ],
+   "text": "(Ya Sin) Maganar kan haruffan da aka yanke ta gabata a farkon sũrar Al-Baqara.",
+   "backSentences": [
+    "(Ya Sin) The discussion of the disjointed letters has preceded at the beginning of Surah al-Baqarah."
+   ],
+   "backTranslation": "(Ya Sin) The discussion of the disjointed letters has preceded at the beginning of Surah al-Baqarah.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:3",
+   "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
+   "sentences": [
+    "Allah Yanã yin rantsuwa da Alƙur'ãni tabbatacce, mai hukunce-hukunce da hikima da hujjõji waɗanda suke a cikinsa: “Lalle kai, haƙĩƙa kanã cikin Manzanni.” [Sũrar Yã Sĩn 36:3, ma'anar Alƙur'ãni ta Gummi] – ya kai Manzo – ana aiko ka da wahayin Allah zuwa ga bãyinSa, a kan tafarki madaidaici mai daidaitãwa, wato Musulunci."
+   ],
+   "text": "Allah Yanã yin rantsuwa da Alƙur'ãni tabbatacce, mai hukunce-hukunce da hikima da hujjõji waɗanda suke a cikinsa: “Lalle kai, haƙĩƙa kanã cikin Manzanni.” [Sũrar Yã Sĩn 36:3, ma'anar Alƙur'ãni ta Gummi] – ya kai Manzo – ana aiko ka da wahayin Allah zuwa ga bãyinSa, a kan tafarki madaidaici mai daidaitãwa, wato Musulunci.",
+   "backSentences": [
+    "Allah swears by the Quran, firm in the rulings, wisdom and proofs that are in it: “Indeed you, truly, are among the Messengers.” [Ya Sin 36:3, Gummi's translation of the meanings] – O Messenger – you are sent with Allah's revelation to His servants, on a straight and balanced path, that is Islam."
+   ],
+   "backTranslation": "Allah swears by the Quran, firm in the rulings, wisdom and proofs that are in it: “Indeed you, truly, are among the Messengers.” [Ya Sin 36:3, Gummi's translation of the meanings] – O Messenger – you are sent with Allah's revelation to His servants, on a straight and balanced path, that is Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.quran",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:3",
+     "sura": 36,
+     "aya": 3,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle kai, haƙĩƙa kanã cikin Manzanni.",
+     "ar": "إِنَّكَ لَمِنَ الْمُرْسَلِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:4",
+   "ar": "يقسم الله تعالى بالقرآن المحكم بما فيه من الأحكام والحكم والحجج، إنك -أيها الرسول- لمن المرسلين بوحي الله إلى عباده، على طريق مستقيم معتدل، وهو الإسلام.",
+   "sentences": [
+    "Allah Yanã yin rantsuwa da Alƙur'ãni tabbatacce, mai hukunce-hukunce da hikima da hujjõji waɗanda suke a cikinsa: “Lalle kai, haƙĩƙa kanã cikin Manzanni.” [Sũrar Yã Sĩn 36:3, ma'anar Alƙur'ãni ta Gummi] – ya kai Manzo – ana aiko ka da wahayin Allah zuwa ga bãyinSa, a kan tafarki madaidaici mai daidaitãwa, wato Musulunci."
+   ],
+   "text": "Allah Yanã yin rantsuwa da Alƙur'ãni tabbatacce, mai hukunce-hukunce da hikima da hujjõji waɗanda suke a cikinsa: “Lalle kai, haƙĩƙa kanã cikin Manzanni.” [Sũrar Yã Sĩn 36:3, ma'anar Alƙur'ãni ta Gummi] – ya kai Manzo – ana aiko ka da wahayin Allah zuwa ga bãyinSa, a kan tafarki madaidaici mai daidaitãwa, wato Musulunci.",
+   "backSentences": [
+    "Allah swears by the Quran, firm in the rulings, wisdom and proofs that are in it: “Indeed you, truly, are among the Messengers.” [Ya Sin 36:3, Gummi's translation of the meanings] – O Messenger – you are sent with Allah's revelation to His servants, on a straight and balanced path, that is Islam."
+   ],
+   "backTranslation": "Allah swears by the Quran, firm in the rulings, wisdom and proofs that are in it: “Indeed you, truly, are among the Messengers.” [Ya Sin 36:3, Gummi's translation of the meanings] – O Messenger – you are sent with Allah's revelation to His servants, on a straight and balanced path, that is Islam.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.quran",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "36:3",
+     "sura": 36,
+     "aya": 3,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Lalle kai, haƙĩƙa kanã cikin Manzanni.",
+     "ar": "إِنَّكَ لَمِنَ الْمُرْسَلِينَ"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:5",
+   "ar": "هذا القرآن تنزيل العزيز في انتقامه من أهل الكفر والمعاصي، الرحيم بمن تاب من عباده وعمل صالحًا.",
+   "sentences": [
+    "Wannan Alƙur'ãni saukarwa ne daga Mabuwãyi, wajen ɗaukar fansarSa a kan mutãnen kãfirci da laifuffuka, Mai jin ƙai ga wanda ya tũba daga cikin bãyinSa kuma ya aikata aikin ƙwarai."
+   ],
+   "text": "Wannan Alƙur'ãni saukarwa ne daga Mabuwãyi, wajen ɗaukar fansarSa a kan mutãnen kãfirci da laifuffuka, Mai jin ƙai ga wanda ya tũba daga cikin bãyinSa kuma ya aikata aikin ƙwarai.",
+   "backSentences": [
+    "This Quran is a revelation from the Almighty, in His taking vengeance on the people of disbelief and sins, the Merciful to the one who repented among His servants and did righteous work."
+   ],
+   "backTranslation": "This Quran is a revelation from the Almighty, in His taking vengeance on the people of disbelief and sins, the Merciful to the one who repented among His servants and did righteous work.",
+   "glossaryTerms": [
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:6",
+   "ar": "أنزلناه عليك -أيها الرسول- لتحذر به قومًا لم يُنْذَرْ آباؤهم من قبلك، وهم العرب، فهؤلاء القوم ساهون عن الإيمان والاستقامة على العمل الصالح. وكل أمة ينقطع عنها الإنذار تقع في الغفلة، وفي هذا دليل على وجوب الدعوة والتذكير على العلماء بالله وشرعه؛ لإيقاظ المسلمين من غفلتهم.",
+   "sentences": [
+    "Mun saukar da shi a kanka – ya kai Manzo – dõmin ka yi wa mutãne gargaɗi da shi, waɗanda ba a yi wa ubanninsu gargaɗi ba a gabãninka, sũ ne Larabawa, sabõda haka waɗannan mutãne mãsu rafkana ne daga ĩmãni da tsayuwa a kan aikin ƙwarai.",
+    "Kuma dukan al'umma da gargaɗi ya yanke daga gare ta tanã shiga cikin gafala, kuma a cikin wannan akwai dalĩli a kan wajibcin kira da tunãtarwa a kan masana game da Allah da shari'arSa;",
+    "dõmin a farkar da Musulmi daga rafkanarsu."
+   ],
+   "text": "Mun saukar da shi a kanka – ya kai Manzo – dõmin ka yi wa mutãne gargaɗi da shi, waɗanda ba a yi wa ubanninsu gargaɗi ba a gabãninka, sũ ne Larabawa, sabõda haka waɗannan mutãne mãsu rafkana ne daga ĩmãni da tsayuwa a kan aikin ƙwarai. Kuma dukan al'umma da gargaɗi ya yanke daga gare ta tanã shiga cikin gafala, kuma a cikin wannan akwai dalĩli a kan wajibcin kira da tunãtarwa a kan masana game da Allah da shari'arSa; dõmin a farkar da Musulmi daga rafkanarsu.",
+   "backSentences": [
+    "We sent it down upon you – O Messenger – so that you warn by it a people whose fathers were not warned before you, and they are the Arabs, so these people are heedless of faith and of standing firm upon righteous work.",
+    "And every nation from which warning is cut off falls into heedlessness, and in this is evidence of the obligation of calling and reminding upon those who know about Allah and His law;",
+    "to awaken the Muslims from their heedlessness."
+   ],
+   "backTranslation": "We sent it down upon you – O Messenger – so that you warn by it a people whose fathers were not warned before you, and they are the Arabs, so these people are heedless of faith and of standing firm upon righteous work. And every nation from which warning is cut off falls into heedlessness, and in this is evidence of the obligation of calling and reminding upon those who know about Allah and His law; to awaken the Muslims from their heedlessness.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:8",
+   "ar": "إنا جعلنا هؤلاء الكفار الذين عُرض عليهم الحق فردُّوه، وأصرُّوا على الكفر وعدم الإيمان، كمن جُعِل في أعناقهم أغلال، فجمعت أيديهم مع أعناقهم تحت أذقانهم، فاضطروا إلى رفع رؤوسهم إلى السماء، فهم مغلولون عن كل خير، لا يبصرون الحق ولا يهتدون إليه.",
+   "sentences": [
+    "Lalle, Mun sanya waɗannan kãfirai waɗanda aka bayyana musu gaskiya, sai suka ƙi ta, kuma suka dage a kan kãfirci da rashin ĩmãni, kamar waɗanda aka sanya ƙuƙumma a wuyõyinsu, sai aka tãra hannuwansu da wuyõyinsu a ƙarƙashin haɓõɓinsu, sai aka tilasta su ɗaga kansu zuwa sama, sabõda haka sũ waɗanda aka ɗaure daga kõwane alhẽri, bã su ganin gaskiya, kuma bã su shiryuwa zuwa gare ta."
+   ],
+   "text": "Lalle, Mun sanya waɗannan kãfirai waɗanda aka bayyana musu gaskiya, sai suka ƙi ta, kuma suka dage a kan kãfirci da rashin ĩmãni, kamar waɗanda aka sanya ƙuƙumma a wuyõyinsu, sai aka tãra hannuwansu da wuyõyinsu a ƙarƙashin haɓõɓinsu, sai aka tilasta su ɗaga kansu zuwa sama, sabõda haka sũ waɗanda aka ɗaure daga kõwane alhẽri, bã su ganin gaskiya, kuma bã su shiryuwa zuwa gare ta.",
+   "backSentences": [
+    "Indeed, We made these disbelievers, to whom the truth was shown and they rejected it, and persisted in disbelief and lack of faith, like one on whose neck collars were put, so their hands were gathered with their necks under their chins, so they were forced to raise their heads to the sky, so they are bound from every good, they do not see the truth, and are not guided to it."
+   ],
+   "backTranslation": "Indeed, We made these disbelievers, to whom the truth was shown and they rejected it, and persisted in disbelief and lack of faith, like one on whose neck collars were put, so their hands were gathered with their necks under their chins, so they were forced to raise their heads to the sky, so they are bound from every good, they do not see the truth, and are not guided to it.",
+   "glossaryTerms": [
+    "m.iman",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:9",
+   "ar": "وجعلنا من أمام الكافرين سدًّا ومن ورائهم سدًّا، فهم بمنزلة من سُدَّ طريقه من بين يديه ومن خلفه، فأعمينا أبصارهم؛ بسبب كفرهم واستكبارهم، فهم لا يبصرون رشدًا، ولا يهتدون. وكل من قابل دعوة الإسلام بالإعراض والعناد، فهو حقيق بهذا العقاب.",
+   "sentences": [
+    "Kuma Mun sanya tõshiya a gaban kãfirai da tõshiya a bãyansu, sabõda haka sũ kamar wanda aka rufe hanyarsa daga gabansa da daga bãyansa, sai Muka makantar da ganinsu;",
+    "sabõda kãfircinsu da girman kansu, sabõda haka bã su ganin shiriya, kuma bã su shiryuwa.",
+    "Kuma dukan wanda ya karɓi kiran Musulunci da jũyãwa da taurin kai, to, shi ya cancanci wannan azãba."
+   ],
+   "text": "Kuma Mun sanya tõshiya a gaban kãfirai da tõshiya a bãyansu, sabõda haka sũ kamar wanda aka rufe hanyarsa daga gabansa da daga bãyansa, sai Muka makantar da ganinsu; sabõda kãfircinsu da girman kansu, sabõda haka bã su ganin shiriya, kuma bã su shiryuwa. Kuma dukan wanda ya karɓi kiran Musulunci da jũyãwa da taurin kai, to, shi ya cancanci wannan azãba.",
+   "backSentences": [
+    "And We placed a barrier in front of the disbelievers and a barrier behind them, so they are like one whose way is blocked from in front of him and from behind him, so We blinded their sight;",
+    "because of their disbelief and their arrogance, so they do not see guidance, and are not guided.",
+    "And everyone who meets the call of Islam with turning away and stubbornness, he deserves this punishment."
+   ],
+   "backTranslation": "And We placed a barrier in front of the disbelievers and a barrier behind them, so they are like one whose way is blocked from in front of him and from behind him, so We blinded their sight; because of their disbelief and their arrogance, so they do not see guidance, and are not guided. And everyone who meets the call of Islam with turning away and stubbornness, he deserves this punishment.",
+   "glossaryTerms": [
+    "m.islam",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:10",
+   "ar": "يستوي عند هؤلاء الكفار المعاندين تحذيرك لهم -أيها الرسول- وعدم تحذيرك، فهم لا يصدِّقون ولا يعملون.",
+   "sentences": [
+    "Gargaɗinka gare su – ya kai Manzo – da rashin gargaɗinka daidai suke a wurin waɗannan kãfirai mãsu taurin kai, sabõda haka bã su gaskatãwa, kuma bã su aikatãwa."
+   ],
+   "text": "Gargaɗinka gare su – ya kai Manzo – da rashin gargaɗinka daidai suke a wurin waɗannan kãfirai mãsu taurin kai, sabõda haka bã su gaskatãwa, kuma bã su aikatãwa.",
+   "backSentences": [
+    "Your warning them – O Messenger – and your not warning them are the same with these stubborn disbelievers, so they do not believe and do not act."
+   ],
+   "backTranslation": "Your warning them – O Messenger – and your not warning them are the same with these stubborn disbelievers, so they do not believe and do not act.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:11",
+   "ar": "إنما ينفع تحذيرك مَن آمن بالقرآن، واتبع ما فيه من أحكام الله، وخاف الرحمن، حيث لا يراه أحد إلا الله، فبشِّره بمغفرة من الله لذنوبه، وثواب منه في الآخرة على أعماله الصالحة، وهو دخوله الجنة.",
+   "sentences": [
+    "Gargaɗinka yanã amfãni ga wanda ya yi ĩmãni da Alƙur'ãni kawai, kuma ya bi abin da ke cikinsa na hukuncin Allah, kuma yanã tsõron Mai rahama a lõkacin da bãbu wanda yake ganinsa fãce Allah, to, ka yi masa bushãra da gãfara daga Allah ga zunubansa, da lãdar da take daga gare Shi a Lãhira a kan aikinsa nagari, wato shigarsa Aljanna."
+   ],
+   "text": "Gargaɗinka yanã amfãni ga wanda ya yi ĩmãni da Alƙur'ãni kawai, kuma ya bi abin da ke cikinsa na hukuncin Allah, kuma yanã tsõron Mai rahama a lõkacin da bãbu wanda yake ganinsa fãce Allah, to, ka yi masa bushãra da gãfara daga Allah ga zunubansa, da lãdar da take daga gare Shi a Lãhira a kan aikinsa nagari, wato shigarsa Aljanna.",
+   "backSentences": [
+    "Your warning benefits only the one who believed in the Quran, and followed what is in it of Allah's rulings, and fears the Merciful when no one sees him except Allah, so give him glad tidings of forgiveness from Allah for his sins, and of a reward from Him in the Hereafter for his righteous deeds, which is his entering Paradise."
+   ],
+   "backTranslation": "Your warning benefits only the one who believed in the Quran, and followed what is in it of Allah's rulings, and fears the Merciful when no one sees him except Allah, so give him glad tidings of forgiveness from Allah for his sins, and of a reward from Him in the Hereafter for his righteous deeds, which is his entering Paradise.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.jannah",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:12",
+   "ar": "إنا نحن نحيي الأموات جميعًا ببعثهم يوم القيامة، ونكتب ما عملوا من الخير والشر، وآثارهم التي كانوا سببًا فيها في حياتهم وبعد مماتهم من خير، كالولد الصالح، والعلم النافع، والصدقة الجارية، ومن شر، كالشرك والعصيان، وكلَّ شيء أحصيناه في كتاب واضح هو أمُّ الكتب، وإليه مرجعها، وهو اللوح المحفوظ. فعلى العاقل محاسبة نفسه؛ ليكون قدوة في الخير في حياته وبعد مماته.",
+   "sentences": [
+    "Lalle Mũ kaɗai ne Muke rãyar da dukan matattu ta hanyar tãyar da su a Ranar Ƙiyãma, kuma Munã rubũta abin da suka aikata na alheri da sharri, da gurãbunsu waɗanda suka zama sababi a gare su a rãyuwarsu da kuma bãyan mutuwarsu, na alheri, kamar ɗa nagari da ilimi mai amfani da sadaka mai gudãna, kuma na sharri, kamar shirki da sãɓã, kuma Mun ƙididdige dukan abu a cikin wani Littãfi bayyananne wanda yake uwar littattafai, kuma zuwa gare shi mayar da su yake, shĩ ne Lauhul Mahfũz.",
+    "Sabõda haka a kan mai hankali ya yi wa kansa hisãbi;",
+    "dõmin ya zama abin koyi a cikin alheri a rãyuwarsa da kuma bãyan mutuwarsa."
+   ],
+   "text": "Lalle Mũ kaɗai ne Muke rãyar da dukan matattu ta hanyar tãyar da su a Ranar Ƙiyãma, kuma Munã rubũta abin da suka aikata na alheri da sharri, da gurãbunsu waɗanda suka zama sababi a gare su a rãyuwarsu da kuma bãyan mutuwarsu, na alheri, kamar ɗa nagari da ilimi mai amfani da sadaka mai gudãna, kuma na sharri, kamar shirki da sãɓã, kuma Mun ƙididdige dukan abu a cikin wani Littãfi bayyananne wanda yake uwar littattafai, kuma zuwa gare shi mayar da su yake, shĩ ne Lauhul Mahfũz. Sabõda haka a kan mai hankali ya yi wa kansa hisãbi; dõmin ya zama abin koyi a cikin alheri a rãyuwarsa da kuma bãyan mutuwarsa.",
+   "backSentences": [
+    "Indeed We alone give life to all the dead by raising them on the Day of Resurrection, and We write what they did of good and evil, and their traces which they were a cause of in their life and after their death, of good, like a righteous child, beneficial knowledge and continuing charity, and of evil, like shirk and disobedience, and We have counted everything in a clear Book that is the mother of books, and to it their return is, and it is the Preserved Tablet.",
+    "So it is upon the one with sense to hold himself to account;",
+    "so that he be an example in good in his life and after his death."
+   ],
+   "backTranslation": "Indeed We alone give life to all the dead by raising them on the Day of Resurrection, and We write what they did of good and evil, and their traces which they were a cause of in their life and after their death, of good, like a righteous child, beneficial knowledge and continuing charity, and of evil, like shirk and disobedience, and We have counted everything in a clear Book that is the mother of books, and to it their return is, and it is the Preserved Tablet. So it is upon the one with sense to hold himself to account; so that he be an example in good in his life and after his death.",
+   "glossaryTerms": [
+    "m.qiyamah",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:14",
+   "ar": "واضرب -أيها الرسول- لمشركي قومك الرادِّين لدعوتك مثلا يعتبرون به، وهو قصة أهل القرية، حين ذهب إليهم المرسلون، إذ أرسلنا إليهم رسولين لدعوتهم إلى الإيمان بالله وترك عبادة غيره، فكذَّب أهل القرية الرسولين، فعزَّزناهما وقويناهما برسول ثالث، فقال الثلاثة لأهل القرية: إنا إليكم -أيها القوم- مرسلون.",
+   "sentences": [
+    "Kuma ka buga – ya kai Manzo – ga mushirikai na mutãnenka waɗanda suke ƙin kiranka, misãli da zã su yi tunãni da shi, shĩ ne lãbãrin mutãnen alƙarya, a lõkacin da manzanni suka jẽ musu, a lõkacin da Mun aika zuwa gare su manzo biyu dõmin kiran su zuwa ga ĩmãni da Allah da barin bautar waninSa, sai mutãnen alƙarya suka ƙaryata manzo biyun, sai Muka ƙarfafa su da manzo na uku, sai ukun suka ce wa mutãnen alƙarya: Lalle mũ – ya ku mutãne – manzanni ne zuwa gare ku."
+   ],
+   "text": "Kuma ka buga – ya kai Manzo – ga mushirikai na mutãnenka waɗanda suke ƙin kiranka, misãli da zã su yi tunãni da shi, shĩ ne lãbãrin mutãnen alƙarya, a lõkacin da manzanni suka jẽ musu, a lõkacin da Mun aika zuwa gare su manzo biyu dõmin kiran su zuwa ga ĩmãni da Allah da barin bautar waninSa, sai mutãnen alƙarya suka ƙaryata manzo biyun, sai Muka ƙarfafa su da manzo na uku, sai ukun suka ce wa mutãnen alƙarya: Lalle mũ – ya ku mutãne – manzanni ne zuwa gare ku.",
+   "backSentences": [
+    "And strike – O Messenger – for the polytheists of your people who reject your call, an example by which they take heed, which is the story of the people of the town, when the messengers went to them, when We sent to them two messengers to call them to faith in Allah and to leave the worship of other than Him, so the people of the town denied the two messengers, so We strengthened them with a third messenger, so the three said to the people of the town: Indeed we – O people – are messengers to you."
+   ],
+   "backTranslation": "And strike – O Messenger – for the polytheists of your people who reject your call, an example by which they take heed, which is the story of the people of the town, when the messengers went to them, when We sent to them two messengers to call them to faith in Allah and to leave the worship of other than Him, so the people of the town denied the two messengers, so We strengthened them with a third messenger, so the three said to the people of the town: Indeed we – O people – are messengers to you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:15",
+   "ar": "قال أهل القرية للمرسلين: ما أنتم إلا أناس مثلنا، وما أنزل الرحمن شيئًا من الوحي، وما أنتم -أيها الرسل- إلا تكذبون.",
+   "sentences": [
+    "Mutãnen alƙarya suka ce wa manzannin: Bã ku zama kõme ba fãce mutãne kamarmu, Mai rahama kuwa bai saukar da wani abu daga wahayi ba, kuma bã ku zama – ya ku manzanni – fãce kunã ƙarya kawai."
+   ],
+   "text": "Mutãnen alƙarya suka ce wa manzannin: Bã ku zama kõme ba fãce mutãne kamarmu, Mai rahama kuwa bai saukar da wani abu daga wahayi ba, kuma bã ku zama – ya ku manzanni – fãce kunã ƙarya kawai.",
+   "backSentences": [
+    "The people of the town said to the messengers: You are nothing but people like us, and the Merciful has not sent down anything of revelation, and you – O messengers – are nothing but lying."
+   ],
+   "backTranslation": "The people of the town said to the messengers: You are nothing but people like us, and the Merciful has not sent down anything of revelation, and you – O messengers – are nothing but lying.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:16",
+   "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
+   "sentences": [
+    "Manzannin suka ce, sunã tabbatarwa: Ubangijinmu wanda Ya aiko mu (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) bãbu wani abu a kanmu fãce iyar da saƙo a sarari, kuma bã mu iya shiryar da ku, dõmin shiriya a hannun Allah kaɗai take."
+   ],
+   "text": "Manzannin suka ce, sunã tabbatarwa: Ubangijinmu wanda Ya aiko mu (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) bãbu wani abu a kanmu fãce iyar da saƙo a sarari, kuma bã mu iya shiryar da ku, dõmin shiriya a hannun Allah kaɗai take.",
+   "backSentences": [
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) there is nothing upon us except delivering the message clearly, and we do not own your guidance, because guidance is in Allah's hand alone."
+   ],
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) there is nothing upon us except delivering the message clearly, and we do not own your guidance, because guidance is in Allah's hand alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:17",
+   "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
+   "sentences": [
+    "Manzannin suka ce, sunã tabbatarwa: Ubangijinmu wanda Ya aiko mu (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) bãbu wani abu a kanmu fãce iyar da saƙo a sarari, kuma bã mu iya shiryar da ku, dõmin shiriya a hannun Allah kaɗai take."
+   ],
+   "text": "Manzannin suka ce, sunã tabbatarwa: Ubangijinmu wanda Ya aiko mu (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) bãbu wani abu a kanmu fãce iyar da saƙo a sarari, kuma bã mu iya shiryar da ku, dõmin shiriya a hannun Allah kaɗai take.",
+   "backSentences": [
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) there is nothing upon us except delivering the message clearly, and we do not own your guidance, because guidance is in Allah's hand alone."
+   ],
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum la-mursalun), (wa-ma 'alayna illa) there is nothing upon us except delivering the message clearly, and we do not own your guidance, because guidance is in Allah's hand alone.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:18",
+   "ar": "قال أهل القرية: إنا تَشَاءَمْنا بكم، لئن لم تكُفُّوا عن دعوتكم لنا لنقتلنكم رميًا بالحجارة، وليصيبنكم منَّا عذاب أليم موجع.",
+   "sentences": [
+    "Mutãnen alƙarya suka ce: Lalle mũ munã shu'umci da ku, idan ba ku daina kiranku a gare mu ba, haƙĩƙa zã mu jẽfe ku da duwatsu mu kashe ku, kuma haƙĩƙa wata azãba mai raɗaɗi, mai cũtarwa zã ta shãfe ku daga gare mu."
+   ],
+   "text": "Mutãnen alƙarya suka ce: Lalle mũ munã shu'umci da ku, idan ba ku daina kiranku a gare mu ba, haƙĩƙa zã mu jẽfe ku da duwatsu mu kashe ku, kuma haƙĩƙa wata azãba mai raɗaɗi, mai cũtarwa zã ta shãfe ku daga gare mu.",
+   "backSentences": [
+    "The people of the town said: Indeed we see an ill omen in you, if you do not stop your calling to us, we will surely stone you with rocks and kill you, and a painful, hurting punishment will surely touch you from us."
+   ],
+   "backTranslation": "The people of the town said: Indeed we see an ill omen in you, if you do not stop your calling to us, we will surely stone you with rocks and kill you, and a painful, hurting punishment will surely touch you from us.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:36:19",
+   "ar": "قال المرسلون: شؤمكم وأعمالكم من الشرك والشر معكم ومردودة عليكم، أإن وُعظتم بما فيه خيركم تشاءمتم وتوعدتمونا بالرجم والتعذيب؟ بل أنتم قوم عادتكم الإسراف في العصيان والتكذيب.",
+   "sentences": [
+    "Manzannin suka ce: Shu'umcinku da aikinku na shirki da sharri yanã tãre da ku kuma yanã kõmãwa gare ku, shin, idan an yi muku wa'azi da abin da alherinku yake a cikinsa kuka yi shu'umci kuma kuka yi mana tsõro da jifa da azãba?",
+    "Ã'a, kũ mutãne ne waɗanda al'ãdarsu ita ce ƙẽtare haddi a cikin sãɓã da ƙaryatãwa."
+   ],
+   "text": "Manzannin suka ce: Shu'umcinku da aikinku na shirki da sharri yanã tãre da ku kuma yanã kõmãwa gare ku, shin, idan an yi muku wa'azi da abin da alherinku yake a cikinsa kuka yi shu'umci kuma kuka yi mana tsõro da jifa da azãba? Ã'a, kũ mutãne ne waɗanda al'ãdarsu ita ce ƙẽtare haddi a cikin sãɓã da ƙaryatãwa.",
+   "backSentences": [
+    "The messengers said: Your ill omen and your deeds of shirk and evil are with you and return to you, is it that when you are admonished with what holds your good, you took ill omen and threatened us with stoning and punishment?",
+    "Rather, you are a people whose habit is transgression in disobedience and denial."
+   ],
+   "backTranslation": "The messengers said: Your ill omen and your deeds of shirk and evil are with you and return to you, is it that when you are admonished with what holds your good, you took ill omen and threatened us with stoning and punishment? Rather, you are a people whose habit is transgression in disobedience and denial.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:36:51",
    "ar": "ونُفِخ في \"القرن\" النفخةُ الثانية، فتُرَدُّ أرواحهم إلى أجسادهم، فإذا هم من قبورهم يخرجون إلى ربهم سراعًا.",
    "sentences": [
