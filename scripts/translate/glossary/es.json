@@ -2194,6 +2194,13 @@
    "render": "Ismael",
    "back": "Ishmael",
    "how": "transliteration"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
   }
  },
  "templates": {
