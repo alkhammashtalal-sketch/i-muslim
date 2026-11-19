@@ -2243,6 +2243,13 @@
    "render": "As-Suddi",
    "back": "as-Suddi",
    "how": "transliteration"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn ʿUthaymīn",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration"
   }
  },
  "templates": {
