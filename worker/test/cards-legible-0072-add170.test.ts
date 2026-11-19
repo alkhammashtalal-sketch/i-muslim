@@ -98,7 +98,8 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
   const art = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(style)
   // the designs drawn from the art: a text card inside its window (its body, crown and foot), the cover and the closing
   // card inside the art's own frame (as web/e2e/cards-ill-check.ts holds them)
-  const frameOf = (kind: Page['kind']) => (art && frames.length === 6 ? (kind === 'body' ? frames.slice(0, 3) : frames.slice(3)) : frames)
+  // (and a cover's block a round places in its own part of the art, add-on 0072-add185 §1, after them)
+  const frameOf = (kind: Page['kind']) => (art && frames.length >= 6 ? (kind === 'body' ? frames.slice(0, 3) : frames.slice(3)) : frames)
   const n = (counts[style] ??= { lines: 0, cards: 0, wells: 0, unknownGround: 0 })
   cards.forEach(({ page, recs, canvas, wells }, k) => {
     n.cards++

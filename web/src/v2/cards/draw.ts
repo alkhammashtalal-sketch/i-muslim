@@ -1985,6 +1985,9 @@ type CoverIll = { title?: Face; kick?: Face; app?: Face; titleMax: number; lines
 const TADHHIB_INK = '#1c1206'
 const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add185 §1: the block in the middle of the gold the cartouche shows (it runs past the card's edge, so not the
+  // card's middle), the kicker over the title, the title about two and a half times larger in Amiri bold, «مسلم» under it
+  goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: 40, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
   // add-on 0072-add184 §1: no number in the cartouche; the title about two and a half times larger, in Amiri bold;
   // «من أقوال السلف» and «مسلم» larger and bold; a darker ink with a faint gold halo (§3)
   tadhhib: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: 40, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO },
@@ -2299,6 +2302,8 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add185 §2, §3: every line in the middle of the cartouche, as «تذهيب»
+  goldleaf: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: 34, ink: TADHHIB_INK } },
   // add-on 0072-add184 §2: three even lines about 1.5 of the size before, the by-line bold on one line, the source on
   // two with no star, «مسلم» and the number under them (the cartouche and its art as they are)
   tadhhib: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: 34, ink: TADHHIB_INK } },
@@ -2315,18 +2320,19 @@ const HERO: Partial<Record<Style, HeroCfg>> = {
  *  window's foot, «مسلم» and the card's number side by side, the number no longer in the crown. */
 function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Extract<Page, { kind: 'body' }>, b: Extract<Block, { kind: 'quote' }>, cfg: HeroCfg, i: number): boolean {
   const box = d.box
-  const ill = d.ill!
   const width = box.x1 - box.x0
   const k = d.shape === 'square' ? 0.92 : 1
   const heading = headingShown(b, p.section.heading) ? p.section.heading : ''
   const hFont = cfg.head && heading ? fontIn(katibehFor(heading) ? cfg.head.face : faceFor(d, 'meta', heading), cfg.head.px * k, 'chrome') : ''
   const hLh = hFont ? pxIn(hFont) * 1.45 + cfg.head!.gap * k : 0
-  // the foot under the source: in the window's foot slot, or under the block where the window has none
+  // the foot right under the source, in the block (add-ons 0072-add184 §2, 0072-add185 §2: under the by-line and the
+  // source, not in the crown)
   const foot = cfg.foot
+  const footH = foot ? foot.px * k * 1.5 + 16 * k : 0
   const top = box.top
   const bottom = box.bottom
   const room = bottom - top
-  const plan = heroPlan(ctx, d, b, width, room, room, cfg, hLh)
+  const plan = heroPlan(ctx, d, b, width, room, room, cfg, hLh + footH)
   if (!plan) return false
   const cx = (box.x0 + box.x1) / 2
   let y = top + (room - plan.h) / 2
@@ -2341,11 +2347,11 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
     draw(ctx, 'head', [heading], cx, y + (hLh - cfg.head!.gap * k) / 2, hLh, hFont, cfg.head!.ink, 'center')
     y += hLh
   }
-  drawHero(ctx, plan, cx, y, 'center', cx, k, draw)
+  const end = drawHero(ctx, plan, cx, y, 'center', cx, k, draw)
   if (foot) {
     const { i: at, n } = numberIn(o.pages, i)
     const num = `${digitsOf(o.deck.lang, at)} / ${digitsOf(o.deck.lang, n)}`
-    footPair(ctx, o, d, ill.foot, num, foot, k)
+    footPair(ctx, o, d, { cx, y0: end + 16 * k, y1: end + footH, w: width }, num, foot, k)
   } else chromeIll(ctx, o, d, i)
   return true
 }
