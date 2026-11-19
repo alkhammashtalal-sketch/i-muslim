@@ -2581,9 +2581,12 @@
    "m.tawhid": {
     "ar": "التوحيد",
     "translit": "al-tawḥīd",
-    "render": "oneness of Allah",
+    "render": "monotheism",
+    "forms": [
+     "oneness of Allah"
+    ],
     "back": "the oneness of Allah (tawhid)",
-    "evidence": "displayed translation (Sahih International) / HadeethEnc en, whole-corpus counts: oneness of Allah: Q0 H1"
+    "evidence": "displayed translation (Sahih International) / HadeethEnc en, whole-corpus counts: monotheism: H41; oneness of Allah: Q0 H1"
    }
   }
  },
