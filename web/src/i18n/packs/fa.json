@@ -1770,7 +1770,9 @@
   "navLabel": "نام‌های الله",
   "pairedBy": "سعدی این دو نام را با هم می‌آورد",
   "pairOpen": "رفتن به «{name}»",
-  "sharhInArabic": "توضیح به عربی"
+  "sharhInArabic": "توضیح به عربی",
+  "sharhEnglish": "ترجمهٔ انگلیسی (HadeethEnc)",
+  "sharhBy": "ترجمه: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "اذکار روزه",

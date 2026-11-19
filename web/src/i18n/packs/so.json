@@ -1815,7 +1815,9 @@
   "navLabel": "Magacyada Alle",
   "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
   "pairOpen": "U gudub «{name}»",
-  "sharhInArabic": "Sharaxaadda Carabiga"
+  "sharhInArabic": "Sharaxaadda Carabiga",
+  "sharhEnglish": "Tarjumaadda Ingiriisiga (HadeethEnc)",
+  "sharhBy": "Tarjumaad: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",

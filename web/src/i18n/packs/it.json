@@ -1915,7 +1915,9 @@
   "navLabel": "I Nomi di Allah",
   "pairedBy": "Al-Saʿdi accosta i due nomi",
   "pairOpen": "Vai a «{name}»",
-  "sharhInArabic": "La spiegazione in arabo"
+  "sharhInArabic": "La spiegazione in arabo",
+  "sharhEnglish": "Traduzione inglese (HadeethEnc)",
+  "sharhBy": "Traduzione: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkar del digiuno",

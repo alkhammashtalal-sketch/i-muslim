@@ -1853,7 +1853,9 @@
   "navLabel": "Awọn Orukọ Allahu",
   "pairedBy": "Al-Saʿdi so awọn orukọ mejeeji pọ",
   "pairOpen": "Lọ si «{name}»",
-  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá"
+  "sharhInArabic": "Àlàyé ní èdè Lárúbáwá",
+  "sharhEnglish": "Ìtúmọ̀ Gẹ̀ẹ́sì (HadeethEnc)",
+  "sharhBy": "Ìtúmọ̀: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Awọn iranti awẹ",

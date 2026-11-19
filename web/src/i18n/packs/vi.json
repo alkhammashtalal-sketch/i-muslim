@@ -1878,7 +1878,9 @@
   "navLabel": "Các tên gọi của Allah",
   "pairedBy": "Al-Saʿdi ghép đôi hai tên gọi này",
   "pairOpen": "Đến «{name}»",
-  "sharhInArabic": "Lời giải thích bằng tiếng Ả Rập"
+  "sharhInArabic": "Lời giải thích bằng tiếng Ả Rập",
+  "sharhEnglish": "Bản dịch tiếng Anh (HadeethEnc)",
+  "sharhBy": "Bản dịch: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Azkar nhịn chay",

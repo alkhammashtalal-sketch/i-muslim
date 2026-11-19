@@ -1823,7 +1823,9 @@
   "navLabel": "Majina ya Allah",
   "pairedBy": "As-Sa‘di huyataja majina haya mawili pamoja",
   "pairOpen": "Nenda kwa «{name}»",
-  "sharhInArabic": "Maelezo kwa Kiarabu"
+  "sharhInArabic": "Maelezo kwa Kiarabu",
+  "sharhEnglish": "Tafsiri ya Kiingereza (HadeethEnc)",
+  "sharhBy": "Tafsiri: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkari za funga",

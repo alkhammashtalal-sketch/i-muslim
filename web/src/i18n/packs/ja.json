@@ -1763,7 +1763,9 @@
   "navLabel": "アッラーの御名",
   "pairedBy": "サアディーはこの二つの御名を対にして挙げています",
   "pairOpen": "「{name}」へ",
-  "sharhInArabic": "アラビア語の説明"
+  "sharhInArabic": "アラビア語の説明",
+  "sharhEnglish": "英語訳 (HadeethEnc)",
+  "sharhBy": "訳: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斎戒のズィクル",

@@ -1771,7 +1771,9 @@
   "navLabel": "የአላህ ስሞች",
   "pairedBy": "አስ-ሰዕዲ ሁለቱን ስሞች አጣምሮ ይጠቅሳቸዋል",
   "pairOpen": "ወደ «{name}» ይሂዱ",
-  "sharhInArabic": "ማብራሪያው በዐረብኛ"
+  "sharhInArabic": "ማብራሪያው በዐረብኛ",
+  "sharhEnglish": "የእንግሊዝኛ ትርጉም (HadeethEnc)",
+  "sharhBy": "ትርጉም፦ {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "የጾም አዝካር",

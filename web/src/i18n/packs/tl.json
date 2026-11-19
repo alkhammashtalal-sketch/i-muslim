@@ -1864,7 +1864,9 @@
   "navLabel": "Ang mga Pangalan ni Allāh",
   "pairedBy": "Ipinapares ni al-Saʿdi ang dalawang pangalang ito",
   "pairOpen": "Pumunta sa «{name}»",
-  "sharhInArabic": "Ang paliwanag sa Arabe"
+  "sharhInArabic": "Ang paliwanag sa Arabe",
+  "sharhEnglish": "Salin sa Ingles (HadeethEnc)",
+  "sharhBy": "Salin: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adhkār sa pag-aayuno",
