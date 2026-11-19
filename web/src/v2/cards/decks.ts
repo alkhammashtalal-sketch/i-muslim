@@ -16,6 +16,7 @@ import { NAME_DAY } from '../daily/names/strings-name-day'
 import { heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteSite, quoteSource, shownQuotes } from '../daily/names/name-card-model'
 import { readingPieces, type NameEnriched, type NameEntry, type NameReadings } from '../daily/names/name-day-api'
 import type { Loaded } from '../daily/names/NameEntry'
+import type { NameGlossData } from '../daily/names/name-i18n'
 import { salafAttribution, salafSource, type SalafCard } from '../daily/salaf/salaf-model'
 import { arabicIndicIn } from '../daily/arabic-marks'
 import { isWeak, type Hadith, type HadithPair } from '../hadith/api'
@@ -183,7 +184,12 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
 
 export type NameDeckData = { entry: NameEntry; count: number; readings?: NameReadings; sunnah?: ToolHadith | null } & NameEnriched
 
-export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: boolean): Deck {
+/** The name's gloss outside Arabic (add-on 0072-add177 §3د, the coordinator's item after add-on 0072-add204): its
+ *  pronunciation and its short meaning in the reader's language, where reviewed rows exist (../daily/names/name-i18n.ts),
+ *  with the interface's «ترجمة آلية» for `mark` when the meaning is ours. */
+export type NameDeckGloss = NameGlossData & { mark: string }
+
+export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: boolean, gloss?: NameDeckGloss | null): Deck {
   const c = L(NAME_CARD, lang)
   const nd = L(NAME_DAY, lang)
   const e = d.entry
@@ -227,7 +233,15 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
     if (sb && sb.kind === 'quote') sec('tafsir', `${c.tafsir}${sepOf(lang)}${r.srcSaadi}`, [{ ...sb, by }], 'ayah')
     if (kb && kb.kind === 'quote') sec('katheer', `${c.tafsir}${sepOf(lang)}${r.srcKatheer}`, [{ ...kb, by }], 'ayah')
   }
-  return base(lang, `اسم الله ${e.name}`, `muslim-cards-name-${e.n}`, sections, { kicker: today ? c.today : c.other, shamsaName: e.name, tone: 'name', href: `/today/name/${e.n}` })
+  // Outside Arabic, under the name: its pronunciation on the cover (in the title's place under the name), and its
+  // meaning the set's first card, its pronunciation over it, marked «ترجمة آلية» when it is ours or credited to its book
+  const g = lang !== 'ar' ? gloss : null
+  if (g?.meaning) {
+    const head = g.pron ?? e.name
+    const note = g.machine ? g.mark : g.human ? [g.human.book, g.human.translator].filter(Boolean).join(sepOf(lang)) : undefined
+    sections.unshift({ id: 'gloss', label: head, heading: head, blocks: [{ kind: 'explain', title: head, text: g.meaning, lang, dir: dirOf(lang), ...(note ? { note } : {}) }], tone: 'name' })
+  }
+  return base(lang, g?.pron ?? `اسم الله ${e.name}`, `muslim-cards-name-${e.n}`, sections, { kicker: today ? c.today : c.other, shamsaName: e.name, tone: 'name', href: `/today/name/${e.n}` })
 }
 
 // MARK: - «من أقوال السلف»

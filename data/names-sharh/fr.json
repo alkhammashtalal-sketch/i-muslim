@@ -405,15 +405,7 @@
      "tr": "Il est Très Clément, c’est-à-dire envers leurs péchés, et Reconnaissant du peu de leurs actes"
     },
     "easy.0": {
-     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, «se taisant sur nombre de vos dissimulations» en fait de fautes.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "se taisant sur nombre de vos dissimulations",
-       "source": "quran:5:15",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
+     "tr": "Ash-Shakūr accepte le peu d’œuvre sincère, et pardonne beaucoup de fautes.",
      "basis": {
       "tr": "Il est Celui qui reconnaît le peu d’œuvre sincère, pure et utile, et pardonne beaucoup de fautes"
      }
@@ -3396,7 +3388,15 @@
     "easy.1": {
      "tr": "Et Il se suffit à Lui-même : nul ne Lui nuit et nul ne Lui profite.",
      "basis": {
-      "tr": "Et la puissance de l’inaccessibilité : Il se suffit à Lui-même, Il n’a donc besoin de personne, et les serviteurs ne peuvent parvenir ni à Lui nuire ni à Lui être utiles"
+      "tr": "Et la puissance de l’inaccessibilité : Il se suffit à Lui-même, Il n’a donc besoin de personne, comme Il le dit à Ses serviteurs : «Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3789,11 +3789,11 @@
      }
     },
     "easy.2": {
-     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, cela «ne diminuerait en rien» Son royaume.",
+     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, «cela ne diminuerait en rien Mon royaume».",
      "quotes": [
       {
        "kind": "human",
-       "text": "ne diminuerait en rien",
+       "text": "cela ne diminuerait en rien Mon royaume",
        "source": "hadith:4810",
        "translator": "HadeethEnc"
       }
@@ -3962,12 +3962,12 @@
      "tr": "Parmi les effets de Son pouvoir, ce qu’Il a mentionné dans Son Livre de Son soutien à Ses proches, peu nombreux et peu équipés, contre leurs ennemis"
     },
     "deep.3": {
-     "tr": "«Vois comment Nous leur exposons toutes sortes d’arguments» c’est-à-dire : Nous les varions et les apportons sous de nombreuses formes, toutes indiquant la vérité.",
+     "tr": "«Vois comment Nous leur exposons clairement Nos enseignements» c’est-à-dire : Nous les varions et les apportons sous de nombreuses formes, toutes indiquant la vérité.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Vois comment Nous leur exposons toutes sortes d’arguments",
-       "source": "quran:6:46",
+       "text": "Vois comment Nous leur exposons clairement Nos enseignements",
+       "source": "quran:6:65",
        "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
       }
      ]

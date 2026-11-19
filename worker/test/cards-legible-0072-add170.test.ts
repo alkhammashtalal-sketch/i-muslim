@@ -33,20 +33,23 @@ type L3 = (typeof LANGS3)[number]
 let KICK: { name: Record<string, string>; hadith: Record<string, string> } = { name: {}, hadith: {} }
 /** The short lines the builder gives the cards in each language (CardsSheet.tsx): the corner, the app's name, the
  *  store's line, the hint under it, «الجزء ١ من ٣». */
-const CHROME: Record<string, { corner: string; appName: string; storeLine: string; scanHint: string; partOf: string }> = {}
+const CHROME: Record<string, { corner: string; appName: string; storeLine: string; scanHint: string; storeUrl: string; partOf: string }> = {}
 
 beforeAll(async () => {
   await load()
   const { NAME_CARD } = await import('../../web/src/v2/daily/names/strings-name-card')
   const { HOME } = await import('../../web/src/v2/home/strings')
   const { cardsStrings } = await import('../../web/src/v2/cards/strings')
-  const { fanStrings } = await import('../../web/src/v2/cards/strings-fan')
-  const { storeMark, APP_NAME_ON_IMAGE } = await import('../../web/src/v2/reading/store-mark')
+  const { APP_NAME_ON_IMAGE } = await import('../../web/src/v2/reading/store-mark')
+  // the closing card's lines as the builder gives them since add-on 0072-add180 §٣ 7 (./closing.ts: «حمّل «مسلم»», the
+  // code to the site's /get)
+  const { closingLines } = await import('../../web/src/v2/cards/closing')
   for (const l of LANGS3) {
     KICK.name[l] = (NAME_CARD as Record<string, { today: string }>)[l]?.today ?? NAME_CARD.ar.today
     KICK.hadith[l] = (HOME as Record<string, { hadithDayTitle: string }>)[l]?.hadithDayTitle ?? HOME.ar.hadithDayTitle
     const s = cardsStrings(l)
-    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: storeMark(l, false).line, scanHint: fanStrings(l).scanHint, partOf: s.partOf }
+    const c = closingLines(l)
+    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: c.storeLine, scanHint: c.scanHint, storeUrl: c.storeUrl, partOf: s.partOf }
   }
 })
 
@@ -95,7 +98,8 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
   const art = ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'].includes(style)
   // the designs drawn from the art: a text card inside its window (its body, crown and foot), the cover and the closing
   // card inside the art's own frame (as web/e2e/cards-ill-check.ts holds them)
-  const frameOf = (kind: Page['kind']) => (art && frames.length === 6 ? (kind === 'body' ? frames.slice(0, 3) : frames.slice(3)) : frames)
+  // (and a cover's block a round places in its own part of the art, add-on 0072-add185 §1, after them)
+  const frameOf = (kind: Page['kind']) => (art && frames.length >= 6 ? (kind === 'body' ? frames.slice(0, 3) : frames.slice(3)) : frames)
   const n = (counts[style] ??= { lines: 0, cards: 0, wells: 0, unknownGround: 0 })
   cards.forEach(({ page, recs, canvas, wells }, k) => {
     n.cards++
@@ -116,7 +120,8 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
       if (model.isStory(shape) && (b.y0 < band.top - 0.5 || b.y1 > H - band.bottom + 0.5 || b.x0 < band.side - 0.5 || b.x1 > model.SIZES[shape].w - band.side + 0.5)) add('band', `${t} ink [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}] in the app's band`)
       // the contrast on the ground it lies on (the art designs' covers and closing cards: their picture, measured on its
       // pixels by web/e2e/v2-0072-cards-158.spec.ts; «المخطوطة»'s name on the shamsa's picture: cards-legible-0072-add162)
-      const onPicture = (art && page.kind !== 'body') || (style === 'manuscript' && page.kind === 'cover' && r.fill === '#1e3a6b')
+      // (and «الليل»'s title in the shamsa's disc since add-on 0072-add193, as «المخطوطة»'s name and title there)
+      const onPicture = (art && page.kind !== 'body') || ((style === 'manuscript' || style === 'night') && page.kind === 'cover' && r.fill === '#1e3a6b')
       if (onPicture) continue
       const c = contrastOf(r, canvas)
       if (c === null) {
@@ -189,7 +194,7 @@ describe(`every card legible, every name and number centred (add-on 0072-add170)
     expect(L.inWell({ x0: 440, x1: 560, y0: 470, y1: 530 }, disc)).toBe(true)
     expect(L.inWell({ x0: 420, x1: 580, y0: 450, y1: 550 }, disc)).toBe(false)
   })
-  for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'sadu', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq'] as Style[])
+  for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'] as Style[])
     it(`«${style}»: no text under its least size, under its contrast, out of its frame or in an app's band; every name and number centred in its shape`, async () => {
       const before = faults.length
       for (const f of forms()) {

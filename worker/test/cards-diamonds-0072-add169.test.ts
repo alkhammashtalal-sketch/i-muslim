@@ -7,6 +7,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { SHAPES, STYLES, type CardOpts, type Shape, type Style } from '../../web/src/v2/cards/model'
 import { canvasOptions, deckOf, draw, drawn, load, model, type Box, type FakeCanvas } from './cards-harness'
+import { kitOf } from '../../web/src/v2/cards/styles'
 
 beforeAll(async () => {
   canvasOptions.faceMetrics = true
@@ -63,7 +64,13 @@ describe('the corner diamonds (add-on 0072-add169 §١): every design × shape �
         const ds = draw.cornerDiamonds(style, shape) as D[]
         const { w: W, h: H } = model.SIZES[shape]
         expect(new Set(ds.map((d) => d.half.toFixed(6))).size).toBe(1)
-        expect(new Set(ds.map((d) => d.color)).size).toBe(1)
+        // the upper two in the design's colour, the lower two the same: in it, or in the light colour of a design whose
+        // foot is dark (Look.diamondFoot: «الصحراء»'s dunes, add-on 0072-add196)
+        const foot = kitOf(style).look?.diamondFoot
+        expect(new Set(ds.slice(0, 2).map((d) => d.color)).size).toBe(1)
+        expect(new Set(ds.slice(2).map((d) => d.color)).size).toBe(1)
+        if (!foot) expect(ds[2].color).toBe(ds[0].color)
+        else expect(ds[2].color).toBe(foot)
         expect(ds[0].x).toBeCloseTo(W - ds[1].x, 6)
         expect(ds[0].y).toBeCloseTo(H - ds[2].y, 6)
         expect(ds[0].half).toBeGreaterThan(0)
@@ -74,7 +81,7 @@ describe('the corner diamonds (add-on 0072-add169 §١): every design × shape �
   it('the small card of «اختر تصميمك» (drawSwatch): its design’s ground, its word, and its four diamonds', async () => {
     const deck = deckOf('name', 'ar')
     canvasOptions.grounds = true
-    for (const style of ['manuscript', 'tadhhib', 'sadu'] as Style[]) {
+    for (const style of ['manuscript', 'tadhhib', 'roshan'] as Style[]) {
       const c = (await draw.drawSwatch({ style, shape: 'post', deck, word: 'الحفيظ' }, 0.1)) as unknown as FakeCanvas
       expect(c.width).toBe(108)
       expect(c.recs.some((r) => r.text === 'الحفيظ')).toBe(true)

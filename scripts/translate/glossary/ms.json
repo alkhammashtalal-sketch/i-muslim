@@ -1092,6 +1092,138 @@
    "back": "Rabi'ah ibn Amir",
    "how": "transliteration"
   },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Nabi Adam",
+   "back": "Prophet Adam",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Nabi Yaakub",
+   "back": "Prophet Jacob",
+   "how": "transliteration"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "Nabi Ibrahim",
+   "back": "Prophet Abraham",
+   "how": "transliteration",
+   "forms": [
+    "Ibrahim"
+   ],
+   "note": "the Opus review of the Malay names sharh: the narrators' lines of grade-takhrij name the same Arabic as a narrator's ancestor or the scholar (takhrij:457e7e12dbe2 «محمد بن إسماعيل بن إبراهيم», takhrij:dd2484a4c494), written without «Nabi»; the names sharh checker reads «render» alone, so the prophet keeps «Nabi» there"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Nabi Ismail",
+   "back": "Prophet Ishmael",
+   "how": "transliteration",
+   "forms": [
+    "Ismail"
+   ],
+   "note": "the Opus review of the Malay names sharh: the narrators' lines of grade-takhrij name the same Arabic as a narrator's ancestor or the scholar (takhrij:457e7e12dbe2 «محمد بن إسماعيل بن إبراهيم», takhrij:dd2484a4c494), written without «Nabi»; the names sharh checker reads «render» alone, so the prophet keeps «Nabi» there"
+  },
+  "name.wahb": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb bin Munabbih",
+   "back": "Wahb bin Munabbih",
+   "how": "transliteration"
+  },
+  "name.dahhak": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "Ad-Dahhak",
+   "back": "Ad-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathīr",
+   "back": "Ibn Kathir",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zaid",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id bin Jubair",
+   "back": "Sa'id bin Jubair",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "As-Suddi",
+   "back": "As-Suddi",
+   "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Nabi Zakaria",
+   "back": "Nabi Zakaria",
+   "how": "transliteration"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn ʿUthaymīn",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration",
+   "forms": [
+    "Ibn Uthaimin"
+   ],
+   "note": "the Opus review of the Malay names sharh: the narrators' lines of grade-takhrij name the same Arabic as a narrator's ancestor or the scholar (takhrij:457e7e12dbe2 «محمد بن إسماعيل بن إبراهيم», takhrij:dd2484a4c494), written without «Nabi»; the names sharh checker reads «render» alone, so the prophet keeps «Nabi» there"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "As-Saʿdī",
+   "back": "As-Saʿdī",
+   "how": "transliteration"
+  },
+  "name.amash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "Al-A'masy",
+   "back": "Al-A'mash",
+   "how": "transliteration",
+   "note": "the Opus review of the Malay names sharh: Malay writes «ش» «sy» (the glossary's «Syaikhul Islam», HadeethEnc's «Aisyah»), not the English «sh»"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Syaikhul Islam",
+   "back": "Syaikhul Islam",
+   "how": "transliteration"
+  },
   "topic.tawbah": {
    "ar": "التوبة",
    "translit": "al-tawbah",
@@ -1721,6 +1853,22 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.mujahid": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration",
+   "note": "the Opus review of the Malay names sharh (as fr): on the names cards «مجاهد» as a whole word is only the Successor (55.meaning.2, 70.meaning.2)"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Syaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration",
+   "note": "the Opus review of the Malay names sharh: Shaqiq ibn Salamah (89.deep.2), «ش» as «sy»; on the names cards «شقيق» as a whole word is only him"
   }
  },
  "templates": {
@@ -3120,6 +3268,32 @@
      ]
     },
     "status": "draft"
+   }
+  }
+ },
+ "personsByHand": {
+  "about": "The Opus review of the Malay names sharh (data/method2/names-sharh/ms.json): persons the cards name whose Arabic is also a common noun on the cards, so they cannot be `name.*` terms (scripts/names/sharh-check.mjs would then force the name where the word is the noun). Written by hand in these forms; the reviewer checks them.",
+  "items": {
+   "ata": {
+    "ar": "عطاء",
+    "render": "Ata'",
+    "back": "Ata",
+    "where": "70.meaning.2 («وعطاء»)",
+    "why": "«عطاء» is «a gift» in 99.deep.4 («من عطاء أو منع») and 81.easy.0, 94.easy.0, 99.deep.0, 99.deep.3 («العطاء»)"
+   },
+   "atiyyah": {
+    "ar": "عطية",
+    "render": "Atiyyah",
+    "back": "Atiyyah",
+    "where": "70.meaning.2 («وعطية»)",
+    "why": "«عطية» is «a gift» as a common noun; on the cards it stands only with «و», which the person check does not see"
+   },
+   "khalil": {
+    "ar": "الخليل",
+    "render": "Al-Khalil (Nabi Ibrahim)",
+    "back": "the Intimate Friend (Prophet Ibrahim)",
+    "where": "97.deep.1",
+    "why": "an epithet of Nabi Ibrahim (Khalilullah), not his name; the name «Nabi Ibrahim» (the glossary's form) is put beside it so a Malay reader knows who is meant"
    }
   }
  }
