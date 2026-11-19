@@ -15,7 +15,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Samad is He to whom all creation turns, dependent, in all their needs."
+   "back": "As-Samad is He to whom all creation turns, dependent, in all their needs.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-2.meaning",
@@ -27,7 +32,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hafīz preserves His creation, and His knowledge encompasses everything He brought into existence."
+   "back": "Al-Hafīz preserves His creation, and His knowledge encompasses everything He brought into existence.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-3.meaning",
@@ -39,7 +49,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Latīf knows even the most secret matter, even what is in hearts and the seed inside the soil."
+   "back": "Al-Latīf knows even the most secret matter, even what is in hearts and the seed inside the soil.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-4.meaning",
@@ -51,7 +66,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ash-Shāfī is Allah alone; there is no healing except His healing."
+   "back": "Ash-Shāfī is Allah alone; there is no healing except His healing.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-5.meaning",
@@ -63,7 +83,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wakīl runs all the affairs of His creation with His knowledge, power and wisdom."
+   "back": "Al-Wakīl runs all the affairs of His creation with His knowledge, power and wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-6.meaning",
@@ -75,7 +100,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ash-Shakūr accepts even a little deed done sincerely, and forgives many faults."
+   "back": "Ash-Shakūr accepts even a little deed done sincerely, and forgives many faults.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-7.meaning",
@@ -87,7 +117,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Jabbār joins broken hearts back together, frees the poor from want and makes things easy for the one in hardship."
+   "back": "Al-Jabbār joins broken hearts back together, frees the poor from want and makes things easy for the one in hardship.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-8.meaning",
@@ -99,7 +134,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Ghafūr forgives sins, and accepts the repentance of whoever repents."
+   "back": "Al-Ghafūr forgives sins, and accepts the repentance of whoever repents.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-9.meaning",
@@ -111,7 +151,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qarīb is near to everyone through His knowledge and His encompassing of everything."
+   "back": "Al-Qarīb is near to everyone through His knowledge and His encompassing of everything.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-10.meaning",
@@ -123,7 +168,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Allah is that Worshipped One whom hearts love and worship, because of His perfection."
+   "back": "Allah is that Worshipped One whom hearts love and worship, because of His perfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-11.meaning",
@@ -135,7 +185,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Ahad is single in perfection; He has no likeness and no equal."
+   "back": "Al-Ahad is single in perfection; He has no likeness and no equal.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-12.meaning",
@@ -159,7 +214,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Akram is extremely generous and beneficent; His giving is wide."
+   "back": "Al-Akram is extremely generous and beneficent; His giving is wide.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-14.meaning",
@@ -171,7 +231,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Ilāh is He who alone is worthy of worship, because He is perfect in all His attributes."
+   "back": "Al-Ilāh is He who alone is worthy of worship, because He is perfect in all His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-15.meaning",
@@ -219,7 +284,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Bātin is He from whom nothing is hidden: He knows what is in hearts and hidden matters and their fine details."
+   "back": "Al-Bātin is He from whom nothing is hidden: He knows what is in hearts and hidden matters and their fine details.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-19.meaning",
@@ -231,7 +301,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Bāriʾ is He who brings into existence what He determined, so creation comes into existence after being non-existent."
+   "back": "Al-Bāriʾ is He who brings into existence what He determined, so creation comes into existence after being non-existent.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-20.meaning",
@@ -243,7 +318,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Barr is He whose kindness pervades all creation; every blessing, open or hidden, is a sign of His kindness."
+   "back": "Al-Barr is He whose kindness pervades all creation; every blessing, open or hidden, is a sign of His kindness.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-21.meaning",
@@ -255,7 +335,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Basīr sees everything, however small or hidden, on earth and in the heavens."
+   "back": "Al-Basīr sees everything, however small or hidden, on earth and in the heavens.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-22.meaning",
@@ -267,7 +352,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "At-Tawwāb accepts the repentance of whoever sincerely returns to Him, whatever his sin."
+   "back": "At-Tawwāb accepts the repentance of whoever sincerely returns to Him, whatever his sin.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-23.meaning",
@@ -279,7 +369,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hāfiz protects His servants from everything they dislike."
+   "back": "Al-Hāfiz protects His servants from everything they dislike.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-24.meaning",
@@ -291,7 +386,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hasīb knows all the deeds of His servants, small and great, and gives their recompense."
+   "back": "Al-Hasīb knows all the deeds of His servants, small and great, and gives their recompense.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-25.meaning",
@@ -303,7 +403,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Allah is Al-Haqq: He exists and never vanishes, is perfect in His attributes, and through Him alone everything exists."
+   "back": "Allah is Al-Haqq: He exists and never vanishes, is perfect in His attributes, and through Him alone everything exists.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-26.meaning",
@@ -315,7 +420,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mubīn is the clear truth; on the Day of Resurrection He will show people the reality of the promise He gave them."
+   "back": "Al-Mubīn is the clear truth; on the Day of Resurrection He will show people the reality of the promise He gave them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-27.meaning",
@@ -327,7 +437,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hakīm creates nothing in vain, and institutes no ruling without benefit."
+   "back": "Al-Hakīm creates nothing in vain, and institutes no ruling without benefit.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-28.meaning",
@@ -339,7 +454,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Halīm does not hurry to punish the disobedient, but gives them respite so that they repent."
+   "back": "Al-Halīm does not hurry to punish the disobedient, but gives them respite so that they repent.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-29.meaning",
@@ -351,7 +471,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hamīd is praised in His Self, names, attributes and deeds."
+   "back": "Al-Hamīd is praised in His Self, names, attributes and deeds.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-30.meaning",
@@ -363,7 +488,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hayy: His life is perfect; no defect touches it."
+   "back": "Al-Hayy: His life is perfect; no defect touches it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-31.meaning",
@@ -375,7 +505,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qayyūm is established by Himself, dependent on no one."
+   "back": "Al-Qayyūm is established by Himself, dependent on no one.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-32.meaning",
@@ -387,7 +522,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Khabīr knows the open and the hidden, the past, present and future; nothing is hidden from Him."
+   "back": "Al-Khabīr knows the open and the hidden, the past, present and future; nothing is hidden from Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-33.meaning",
@@ -399,7 +539,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Khāliq is He who created all existing things, and arranged them by His wisdom."
+   "back": "Al-Khāliq is He who created all existing things, and arranged them by His wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-34.meaning",
@@ -411,7 +556,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Khallāq is the Creator of every creation, the One who creates abundantly."
+   "back": "Al-Khallāq is the Creator of every creation, the One who creates abundantly.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-35.meaning",
@@ -423,7 +573,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Raʾūf is extremely tender toward His servants; He completes for them the blessing He began."
+   "back": "Ar-Raʾūf is extremely tender toward His servants; He completes for them the blessing He began.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-36.meaning",
@@ -435,7 +590,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Rahmān: His mercy is wide, pervading every creation."
+   "back": "Ar-Rahmān: His mercy is wide, pervading every creation.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-37.meaning",
@@ -447,7 +607,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Rahīm is merciful to His servants, and has appointed complete mercy for those who fear Him and follow His messengers."
+   "back": "Ar-Rahīm is merciful to His servants, and has appointed complete mercy for those who fear Him and follow His messengers.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-38.meaning",
@@ -459,7 +624,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Razzāq gives provision to all creation; there is no living being that does not live on His provision."
+   "back": "Ar-Razzāq gives provision to all creation; there is no living being that does not live on His provision.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-39.meaning",
@@ -471,7 +641,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Raqīb is aware of what is in hearts and of all the deeds of people."
+   "back": "Ar-Raqīb is aware of what is in hearts and of all the deeds of people.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-40.meaning",
@@ -483,7 +658,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Salām is free of every fault and defect."
+   "back": "As-Salām is free of every fault and defect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-41.meaning",
@@ -495,7 +675,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Samīʿ hears all voices, in all languages, however different people's needs are."
+   "back": "As-Samīʿ hears all voices, in all languages, however different people's needs are.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-42.meaning",
@@ -507,7 +692,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ash-Shākir accepts even a little deed done sincerely, and gives a great recompense for it."
+   "back": "Ash-Shākir accepts even a little deed done sincerely, and gives a great recompense for it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-43.meaning",
@@ -519,7 +709,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ash-Shahīd is witness of everything: He hears every voice and sees every existing thing."
+   "back": "Ash-Shahīd is witness of everything: He hears every voice and sees every existing thing.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-44.meaning",
@@ -531,7 +726,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-ʿĀlim knows all the unseen and the seen: what is hidden from people and what they see."
+   "back": "Al-ʿĀlim knows all the unseen and the seen: what is hidden from people and what they see.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-45.meaning",
@@ -543,7 +743,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-ʿAzīz possesses all might: a strength never overcome, dominion over everything, and such insurmountability that no one can do Him any harm."
+   "back": "Al-ʿAzīz possesses all might: a strength never overcome, dominion over everything, and such insurmountability that no one can do Him any harm.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-46.meaning",
@@ -555,7 +760,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-ʿAzīm possesses all attributes of greatness, glory and dignity."
+   "back": "Al-ʿAzīm possesses all attributes of greatness, glory and dignity.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-47.meaning",
@@ -567,7 +777,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-ʿAfuww always pardons His servants and overlooks their faults."
+   "back": "Al-ʿAfuww always pardons His servants and overlooks their faults.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-48.meaning",
@@ -579,7 +794,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-ʿAlīm knows everything, in every place and at every time."
+   "back": "Al-ʿAlīm knows everything, in every place and at every time.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-49.meaning",
@@ -627,7 +847,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Fattāh decides between His servants with the truth."
+   "back": "Al-Fattāh decides between His servants with the truth.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-53.meaning",
@@ -639,7 +864,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qādir: nothing can make Him incapable, and His power is perfect."
+   "back": "Al-Qādir: nothing can make Him incapable, and His power is perfect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-54.meaning",
@@ -651,7 +881,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qāhir: without His will nothing moves, nor stops."
+   "back": "Al-Qāhir: without His will nothing moves, nor stops.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-55.meaning",
@@ -663,7 +898,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Quddūs is pure of every defect, glorified in His attributes and majesty."
+   "back": "Al-Quddūs is pure of every defect, glorified in His attributes and majesty.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-56.meaning",
@@ -675,7 +915,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qadīr possesses perfect power: by it He brought creation into existence and runs it."
+   "back": "Al-Qadīr possesses perfect power: by it He brought creation into existence and runs it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-57.meaning",
@@ -699,7 +944,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qahhār has overpowered everything, so all creation is bowed before Him."
+   "back": "Al-Qahhār has overpowered everything, so all creation is bowed before Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-59.meaning",
@@ -711,7 +961,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Kabīr possesses greatness in His Self and attributes."
+   "back": "Al-Kabīr possesses greatness in His Self and attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-60.meaning",
@@ -723,7 +978,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Karīm possesses abundant good, which reaches both the grateful and the disbeliever."
+   "back": "Al-Karīm possesses abundant good, which reaches both the grateful and the disbeliever.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-61.meaning",
@@ -747,7 +1007,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mutaʿāl is exalted above all His creation in His Self, power and dominion."
+   "back": "Al-Mutaʿāl is exalted above all His creation in His Self, power and dominion.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-63.meaning",
@@ -759,7 +1024,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mutakabbir, because of His greatness and glory, is pure of every evil, defect and fault."
+   "back": "Al-Mutakabbir, because of His greatness and glory, is pure of every evil, defect and fault.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-64.meaning",
@@ -771,7 +1041,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Matīn possesses mighty strength; all strength and power are His."
+   "back": "Al-Matīn possesses mighty strength; all strength and power are His.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-65.meaning",
@@ -783,7 +1058,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mujīb responds to the call of whoever calls on Him, and gives to whoever asks of Him."
+   "back": "Al-Mujīb responds to the call of whoever calls on Him, and gives to whoever asks of Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-66.meaning",
@@ -795,7 +1075,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Majīd possesses great glory, and that is the greatness and comprehensiveness of His attributes."
+   "back": "Al-Majīd possesses great glory, and that is the greatness and comprehensiveness of His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-67.meaning",
@@ -807,7 +1092,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muhīt encompasses everything with knowledge, power, mercy and dominion."
+   "back": "Al-Muhīt encompasses everything with knowledge, power, mercy and dominion.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-68.meaning",
@@ -831,7 +1121,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muqtadir possesses perfect power; He does whatever He wills."
+   "back": "Al-Muqtadir possesses perfect power; He does whatever He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-70.meaning",
@@ -843,7 +1138,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muqīt has delivered to every creation its food and provision."
+   "back": "Al-Muqīt has delivered to every creation its food and provision.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-71.meaning",
@@ -855,7 +1155,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Malik possesses all kingship; He exercises authority in His creation and command as He wills."
+   "back": "Al-Malik possesses all kingship; He exercises authority in His creation and command as He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-72.meaning",
@@ -867,7 +1172,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Malīk is the great Emperor, the Creator of everything and the One who determines their measure."
+   "back": "Al-Malīk is the great Emperor, the Creator of everything and the One who determines their measure.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-73.meaning",
@@ -879,7 +1189,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mawlā looks after the affairs of His believing servants by His grace, and helps them."
+   "back": "Al-Mawlā looks after the affairs of His believing servants by His grace, and helps them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-74.meaning",
@@ -891,7 +1206,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muhaymin is aware of hidden matters and words concealed inside the breast."
+   "back": "Al-Muhaymin is aware of hidden matters and words concealed inside the breast.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-75.meaning",
@@ -903,7 +1223,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "An-Nasīr helps His servants against their enemies, and removes all harm from them."
+   "back": "An-Nasīr helps His servants against their enemies, and removes all harm from them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-76.meaning",
@@ -915,7 +1240,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wāhid is single in His Self, attributes and deeds; He has no partner."
+   "back": "Al-Wāhid is single in His Self, attributes and deeds; He has no partner.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-77.meaning",
@@ -927,7 +1257,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wārith is He who remains after creation vanishes; the earth and all that is on it return to Him."
+   "back": "Al-Wārith is He who remains after creation vanishes; the earth and all that is on it return to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-78.meaning",
@@ -939,7 +1274,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wāsiʿ: His attributes are comprehensive; no one can finish counting His praise."
+   "back": "Al-Wāsiʿ: His attributes are comprehensive; no one can finish counting His praise.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-79.meaning",
@@ -951,7 +1291,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wadūd loves His prophets and His close servants, and they love Him more than everything."
+   "back": "Al-Wadūd loves His prophets and His close servants, and they love Him more than everything.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-80.meaning",
@@ -975,7 +1320,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Wahhāb is a wide giver, an abundant giver of gifts."
+   "back": "Al-Wahhāb is a wide giver, an abundant giver of gifts.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-82.meaning",
@@ -987,7 +1337,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Jamīl is beautiful in His Self, names, attributes and deeds."
+   "back": "Al-Jamīl is beautiful in His Self, names, attributes and deeds.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-83.meaning",
@@ -999,7 +1354,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Jawād: His generosity has pervaded all creation, and He has filled them with His grace and blessings."
+   "back": "Al-Jawād: His generosity has pervaded all creation, and He has filled them with His grace and blessings.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-84.meaning",
@@ -1011,7 +1371,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Hakam decides between His servants with justice, and does not wrong anyone even an atom's amount."
+   "back": "Al-Hakam decides between His servants with justice, and does not wrong anyone even an atom's amount.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-85.meaning",
@@ -1035,7 +1400,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Rabb nurtures His servants through His management and blessings."
+   "back": "Ar-Rabb nurtures His servants through His management and blessings.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-87.meaning",
@@ -1047,7 +1417,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Ar-Rafīq is gentle toward His servants; He wants ease for them, and does not place a burden on them beyond their capacity."
+   "back": "Ar-Rafīq is gentle toward His servants; He wants ease for them, and does not place a burden on them beyond their capacity.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-88.meaning",
@@ -1059,7 +1434,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Subbūh is He whose glorification is recited and who is declared pure of every defect."
+   "back": "As-Subbūh is He whose glorification is recited and who is declared pure of every defect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-89.meaning",
@@ -1071,7 +1451,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Sayyid is Allah; He has complete authority over His creation, and they are His servants."
+   "back": "As-Sayyid is Allah; He has complete authority over His creation, and they are His servants.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-90.meaning",
@@ -1083,7 +1468,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "At-Tayyib is pure of every defect and fault, adorned with the quality of perfection."
+   "back": "At-Tayyib is pure of every defect and fault, adorned with the quality of perfection.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-91.meaning",
@@ -1095,7 +1485,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Qābid and Al-Bāsit are two names that are mentioned together, because perfection lies in the two attributes being together."
+   "back": "Al-Qābid and Al-Bāsit are two names that are mentioned together, because perfection lies in the two attributes being together.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-92.meaning",
@@ -1107,7 +1502,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names that are mentioned together: Allah by His wisdom moves forward whom He wills and moves back whom He wills."
+   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names that are mentioned together: Allah by His wisdom moves forward whom He wills and moves back whom He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-93.meaning",
@@ -1131,7 +1531,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Mannān is ever-gracious, an abundant giver."
+   "back": "Al-Mannān is ever-gracious, an abundant giver.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-95.meaning",
@@ -1143,7 +1548,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Witr is that Single One who has no partner."
+   "back": "Al-Witr is that Single One who has no partner.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-96.meaning",
@@ -1155,7 +1565,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "As-Sittīr keeps hidden the faults of His servants, and loves keeping hidden."
+   "back": "As-Sittīr keeps hidden the faults of His servants, and loves keeping hidden.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-97.meaning",
@@ -1179,7 +1594,12 @@
    "translator": "claude-opus-5-5",
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-   "back": "Al-Muhsin is gracious to His creation, a giver of blessings and merciful toward them."
+   "back": "Al-Muhsin is gracious to His creation, a giver of blessings and merciful toward them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   },
   {
    "id": "name-99.meaning",
@@ -1192,7 +1612,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
    "reviewFix": "«যাকে চান বিরত রাখেন» reads «He holds back (restrains) whom He wills»; the Arabic «يمنع من يشاء» is withholding from whom He wills (was: আল-মানি তাঁর প্রজ্ঞা ও রহমতে যাকে চান বিরত রাখেন, যেমন তিনি যাকে চান দান করেন।)",
-   "back": "Al-Māniʿ, by His wisdom and mercy, keeps from His giving whom He wills, just as He gives to whom He wills."
+   "back": "Al-Māniʿ, by His wisdom and mercy, keeps from His giving whom He wills, just as He gives to whom He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
+   }
   }
  ]
 }
