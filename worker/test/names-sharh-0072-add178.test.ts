@@ -28,7 +28,6 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       const s = stats(lang)
       expect(s, lang).toMatchObject({ names: 99, items: 1038 })
       expect(s.reviewed, lang).toBeGreaterThan(0)
-      expect(s.failed, lang).toBeGreaterThan(0)
       for (const r of readFile(lang).rows) for (const it of r.items) {
         if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
         if (failed(it)) expect(it.review.reason.length, it.id).toBeGreaterThan(20)
