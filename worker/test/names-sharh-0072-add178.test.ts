@@ -2,7 +2,7 @@
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
 import { describe, expect, it } from 'vitest'
 import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, LANGS } from '../../scripts/names/sharh-check.mjs'
-import { runsOf, contentWords, FORCE, NOT_QUOTE } from '../../scripts/names/sharh-runs.mjs'
+import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, webOf } from '../../scripts/names/sharh-build.mjs'
 
 type Card = { n: number; name: string; items: any[] }
@@ -156,6 +156,39 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
     const withEn = Object.values(w.names).flatMap((n: any) => Object.values(n.items) as any[]).flatMap((i: any) => [...(i.quotes ?? []), ...(i.basis?.quotes ?? [])]).filter((q: any) => q.en)
     expect(withEn.every((q: any) => q.kind === 'arabic' && q.en.source.startsWith('hadeethenc:'))).toBe(true)
   })
+
+  it('the review of batch 2: the same words in another HadeethEnc hadith where the run’s own has no translation of them (ALSO), and no hadith run left Arabic alone', async () => {
+    // 65102's Turkish only transliterates the supplication; 10924, the same words after the bowing, translates them
+    const ar = 'لا مانع لما أعطى، ولا معطي لما منع'
+    const [run] = await runsFor(ar)
+    expect(run).toMatchObject({ kind: 'hadith', id: '65102', also: ['10924'] })
+    const ok = await expand('tr', ar, '{1|@10924:Verdiğine engel olacak yoktur. Engel olduğunu da verecek yoktur}')
+    expect(ok.faults).toEqual([])
+    expect(ok.quotes[0]).toMatchObject({ kind: 'human', source: 'hadith:10924', translator: 'HadeethEnc' })
+    const card93 = { n: 93, name: 'المعطي', items: [] }
+    expect(await unitFaults('tr', 'x', { ar, tr: ok.tr, quotes: ok.quotes }, card93 as any)).toEqual([])
+    // a hadith not named for these words, or words that are not its text
+    expect((await expand('tr', ar, '{1|@3008:yalnız O vardır}')).faults.join()).toMatch(/not one that carries these words/)
+    expect((await expand('tr', ar, '{1|@10924:Verdiğine engel olacak kimse yoktur}')).faults.join()).toMatch(/not a verbatim span of HadeethEnc 10924 in tr/)
+    // every hadith named carries the words in its Arabic (the person may change: أعطيت for أعطى)
+    const { hadithText } = await import('../../scripts/names/sharh-check.mjs')
+    for (const [text, ids] of ALSO) for (const id of ids) {
+      const a = (await hadithText('ar', id)).split(/\s+/).map(norm).join(' ')
+      const head = text.split(/\s+/).map(norm).map((w: string) => w.replace(/^و/, '')).slice(0, 2).join(' ')
+      expect(a.includes(head), `${id}: ${text}`).toBe(true)
+    }
+    // the scholar's own words that only look like a run: an adverbial of place and count, 6:65 in the third person
+    expect(await runsOf('كان يستغفر في المجلس الواحد مائة مرة')).toEqual([])
+    expect(await runsOf('ولكن من رحمته، أن رفع عن هذه الأمة العذاب من فوقهم بالرجم والحصب، ونحوه، ومن تحت أرجلهم بالخسف.')).toEqual([])
+    // the run is the verse the scholar explains: 13:16 (they possess), 11:61 (Saleh's «then repent»), 3:7 (whose prayer is 3:8)
+    expect((await runsOf('ولا أحد غيره يملك نفعًا ولا ضرًّا، فيُعلَّق به وحده الحب والخوف والرجاء.'))[0]).toMatchObject({ id: 'quran:13:16' })
+    expect((await runsOf('ويسأله الراسخون في العلم أن يهب لهم رحمة'))[0]).toMatchObject({ id: 'quran:3:7' })
+    // after batch 2 no item shows a hadith run in Arabic with nothing beside it
+    for (const lang of ['en', 'id', 'tr']) for (const r of readFile(lang).rows) for (const it of r.items) for (const u of [it, it.basis].filter(Boolean)) {
+      for (const q of u.quotes ?? []) if (q.kind === 'arabic') expect(q.en, `${lang} ${it.id}`).toBeTruthy()
+      if (it.status === 'reviewed') expect(it.reviewer, it.id).toMatch(/opus/)
+    }
+  }, 120000)
 
   it('a person of the glossary is written as the glossary writes him (the review of batch 1: «ابن عباس» is «Ibn Abbas»)', async () => {
     const c = card(1)

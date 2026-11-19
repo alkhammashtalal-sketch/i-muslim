@@ -113,6 +113,14 @@ export const FORCE = [
   ['ما غرك', 'quran:82:6', 'ما غرك يا ابن آدم بربك الكريم'],
   ['بربك الكريم', 'quran:82:6', 'ما غرك يا ابن آدم بربك الكريم'],
   ['فَادْعُوهُ بِهَا', 'quran:7:180', 'ولذلك قال: فَادْعُوهُ بِهَا'],
+  // the review of batch 2: «no one other than Him possesses benefit or harm» is 13:16's «لا يملكون لأنفسهم نفعا ولا ضرا», not
+  // 7:188's first person «لا أملك لنفسي نفعا ولا ضرا», whose Turkish span cannot stand in a sentence about Him
+  ['نفعًا ولا ضرًّا', 'quran:13:16', 'ولا أحد غيره يملك نفعًا ولا ضرًّا'],
+  // «الراسخون في العلم» who ask Him for mercy: 3:7's, whose supplication is 3:8 «وهب لنا من لدنك رحمة» (the item's basis), not
+  // 4:162's, whose Turkish has only a converb («ilimde derinleşip»)
+  ['الراسخون في العلم', 'quran:3:7', 'ويسأله الراسخون في العلم'],
+  // Saleh's «فاستغفروه ثم توبوا إليه إن ربي قريب مجيب» (11:61, card 9's verse), not Hud's 11:3, which has no «then» in English
+  ['ثم توبوا إليه', 'quran:11:61', 'وأقلعوا عنها، ثم توبوا إليه'],
 ].map(([text, source, ctx]) => ({ text, source, ctx: ctx ?? text }))
 /** Runs the finder takes that are not the words of that ayah or hadith (the same review): common words that happen to stand in
  *  one (7:191 is the idols «لا يخلق شيئًا», 11:278's «خاف أن لا يقوم» the witr), a list of the Names (written as the names
@@ -127,6 +135,27 @@ export const NOT_QUOTE = new Set([
   'وارحمني، إنك أنت الغفور الرحيم', 'واغفر لنا ذنوبنا',
   // his own sentence that breaks the formula with his words («فلا حول ولا قوة لأحد من المخلوقين إلا به»)
   'فلا حول ولا قوة',
+  // the review of batch 2: the scholar's own words on the punishment lifted from this community, from above and from beneath
+  // (6:65's wording turned to «them»): 29:55's punishment of the Day and 5:66's provision would put another verse's meaning
+  // into his sentence
+  'العذاب من فوقهم', 'ومن تحت أرجلهم',
+  // «وعمل صالحا من أعمال القلب»: his «من» is «of (the deeds)»; 16:97's «من» is «whoever», another sentence
+  'وعمل صالحا من',
+  // an adverbial of place and count (#114 «ظروف») around the scholar's own verb «كان يستغفر»: the Companion's count in 65925,
+  // which has no translation in any language
+  'في المجلس الواحد مائة مرة',
+])
+/** The same words in another HadeethEnc hadith (the review of batch 2): where the run's own hadith has no translation of them in
+ *  a language, or one that misleads out of its sentence, a span may come from one of these, written `{k|@<id>:<span>}`, and the
+ *  quote then carries that hadith. 65102's Turkish only transliterates the supplication; 10924 (the same words after the
+ *  bowing) translates them. 3008's Turkish «yalnız O vardır» («only He is») reads, out of its sentence, as «only He exists»;
+ *  6203 and 6112 say «one, with no partner». Run text -> hadith ids. */
+export const ALSO = new Map([
+  ['لا مانع لما أعطى، ولا معطي لما منع', ['10924']],
+  ['لا معطي لما منع', ['10924']],
+  ['ولا مانع لما أعطى', ['10924']],
+  ['ولا معطي لما منعت', ['10924']],
+  ['وحده لا شريك له', ['6203', '6112']],
 ])
 const SENTENCE_END = /[.؟!]$/
 
@@ -238,7 +267,7 @@ export async function runsOf(text) {
     }
   }
   const kept = out.filter((r) => !forced.some((f) => f.s < r.e && r.s < f.e))
-  return [...kept, ...forced].sort((x, y) => x.s - y.s)
+  return [...kept, ...forced].sort((x, y) => x.s - y.s).map((r) => (r.kind === 'hadith' && ALSO.has(r.text) ? { ...r, also: ALSO.get(r.text) } : r))
 }
 export const ayahOf = async (id) => (await index()).ayat.get(id)
 
