@@ -215,14 +215,23 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y abarca todas las cosas",
-     "quotes": [],
+     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y «lo abarca todo»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose forbearance is perfect, Ar-Rahīm, whose mercy is perfect and encompasses all things"
+     "status": "draft",
+     "reviewer": null,
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»"
     },
     {
      "id": "name-1.deep.3",
@@ -16355,15 +16364,23 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "Y de Su magnificencia es que Su escabel (Kursi) abarca los cielos y la Tierra, y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad",
-     "quotes": [],
-     "back": "And of His magnificence is that His Footstool (Kursi) encompasses the heavens and the earth, and of His greatness and His magnificence is that the forelocks of the servants are in His hand, so that they act only by His will",
+     "tr": "Y de Su magnificencia es que el «escabel de Su Trono abarca los cielos y la Tierra», y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "escabel de Su Trono abarca los cielos y la Tierra",
+       "source": "quran:2:255",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "And part of His magnificence is that His footstool (Kursi) encompasses the heavens and the earth, and part of His greatness and magnificence is that the foreheads of the servants are in His hand, so that they act only by His will"
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
     },
     {
      "id": "name-59.deep.2",
@@ -18109,15 +18126,23 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarca todo, Al-Qadīr, a quien nada supera",
-     "quotes": [],
-     "back": "and their vastness, so each of His attributes is of great importance: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy embraces everything, Al-Qadīr, whom nothing is beyond",
+     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "and their vastness, so every one of His attributes is of great importance: He is Al-Alim, perfect in His knowledge, Ar-Rahim, whose mercy encompasses everything, Al-Qadir, whom nothing overcomes"
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes"
     },
     {
      "id": "name-66.meaning.2",
@@ -18195,17 +18220,25 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarcó todo, Al-Qadīr, a quien nada supera",
-      "quotes": [],
+      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "lo abarca todo",
+        "source": "quran:7:156",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+        "span": true
+       }
+      ],
       "back": "So He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy embraced everything, Al-Qadīr, whom nothing is beyond"
      },
-     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «embraces everything», and His power, nothing is beyond it.",
+     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy \"encompasses everything\", and His power, nothing overcomes it."
+     "status": "draft",
+     "reviewer": null,
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power."
     },
     {
      "id": "name-66.easy.2",
