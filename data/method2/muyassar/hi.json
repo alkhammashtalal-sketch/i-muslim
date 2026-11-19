@@ -1,0 +1,263 @@
+{
+ "lang": "hi",
+ "set": "muyassar",
+ "about": "Item A1, batch 27 (relay/w1/0072-review-queue/decisions-1.3.md #147): the published 1.2-era Muyassar files in Hindi that translate an ayah's words, redone by method 2 for the ayat BACKLOG_144 names (scripts/translate/muyassar-scope.mjs) and no others. Each row starts from the reviewed 1.2 text (web/public/explain/hi/<S>_<A>.json) and changes only the spans that translate the ayah's words: the ayah's Arabic words byte for byte (decision 62), with the bridge the following text needs and a back-translation per sentence (decision 56). `ar` is the Muyassar of data/processed/quran.jsonl (source أ) byte for byte; the ayah itself is never translated. Draft: not shown in the app until an independent review by another model passes it (scripts/translate/publish-muyassar-m2.mjs --replace).",
+ "source": "data/processed/quran.jsonl `muyassar` (quran.ksu.edu.sa, source أ); the reviewed 1.2 text of web/public/explain/hi",
+ "translator": "Claude Sonnet 5.5 (claude-sonnet-5-5) over the reviewed 1.2 text, with scripts/translate/glossary/hi.json (muyassar)",
+ "label": "ترجمة آلية",
+ "status": "draft",
+ "reviewer": null,
+ "planned": 7,
+ "rows": [
+  {
+   "id": "quran:2:255",
+   "ar": "الله الذي لا يستحق الألوهية والعبودية إلا هو، الحيُّ الذي له جميع معاني الحياة الكاملة كما يليق بجلاله، القائم على كل شيء، لا تأخذه سِنَة أي: نعاس، ولا نوم، كل ما في السماوات وما في الأرض ملك له، ولا يتجاسر أحد أن يشفع عنده إلا بإذنه، محيط علمه بجميع الكائنات ماضيها وحاضرها ومستقبلها، يعلم ما بين أيدي الخلائق من الأمور المستقبلة، وما خلفهم من الأمور الماضية، ولا يَطَّلعُ أحد من الخلق على شيء من علمه إلا بما أعلمه الله وأطلعه عليه. وسع كرسيه السماوات والأرض، والكرسي: هو موضع قدمي الرب -جل جلاله- ولا يعلم كيفيته إلا الله سبحانه، ولا يثقله سبحانه حفظهما، وهو العلي بذاته وصفاته على جميع مخلوقاته، الجامع لجميع صفات العظمة والكبرياء. وهذه الآية أعظم آية في القرآن، وتسمى: (آية الكرسي).",
+   "sentences": [
+    "अल्लाह जो कि अकेला है जो अलोहियत और इबादत के योग्य है, ज़िंदा है जिसके पास सभी पूर्ण जीवन के अर्थ हैं जैसा कि उसकी महिमा के योग्य है, हर चीज़ पर क़ायम है, उसे नींद नहीं आती यानी ऊँघ, और न ही नींद, (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) सब उसी का मिल्क है, और कोई उसके पास सिफ़ारिश करने की हिम्मत नहीं करता सिवाय उसकी इजाज़त के, उसका इल्म सभी मख़लूक़ात को घेरता है उनके गुज़रे, हाज़िर और आइंदा, वह जानता है जो मख़लूक़ के सामने है भविष्य के मामले, और जो उनके पीछे है गुज़रे मामले, और कोई मख़लूक़ उसके इल्म में से किसी चीज़ पर मुत्तला नहीं होता सिवाय उसके जो अल्लाह ने उसे बताया और उसे मुत्तला किया।",
+    "उसकी कुर्सी आसमानों और ज़मीन को घेरती है, और कुर्सी: वह रब के पैरों की जगह है - उसकी महिमा महान है - और उसकी कैफ़ियत को अल्लाह सुब्हानहु के अलावा कोई नहीं जानता, और उसे इन दोनों की हिफ़ाज़त भारी नहीं होती, और वह अपनी ज़ात और सिफ़ात के साथ अपनी सभी मख़लूक़ात पर बुलंद है, जो अज़मत और किब्रिया की सभी सिफ़ात को जामे है।",
+    "और यह आयत क़ुरआन की सबसे बड़ी आयत है, और इसे (आयतुल कुर्सी) कहा जाता है।"
+   ],
+   "text": "अल्लाह जो कि अकेला है जो अलोहियत और इबादत के योग्य है, ज़िंदा है जिसके पास सभी पूर्ण जीवन के अर्थ हैं जैसा कि उसकी महिमा के योग्य है, हर चीज़ पर क़ायम है, उसे नींद नहीं आती यानी ऊँघ, और न ही नींद, (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) सब उसी का मिल्क है, और कोई उसके पास सिफ़ारिश करने की हिम्मत नहीं करता सिवाय उसकी इजाज़त के, उसका इल्म सभी मख़लूक़ात को घेरता है उनके गुज़रे, हाज़िर और आइंदा, वह जानता है जो मख़लूक़ के सामने है भविष्य के मामले, और जो उनके पीछे है गुज़रे मामले, और कोई मख़लूक़ उसके इल्म में से किसी चीज़ पर मुत्तला नहीं होता सिवाय उसके जो अल्लाह ने उसे बताया और उसे मुत्तला किया। उसकी कुर्सी आसमानों और ज़मीन को घेरती है, और कुर्सी: वह रब के पैरों की जगह है - उसकी महिमा महान है - और उसकी कैफ़ियत को अल्लाह सुब्हानहु के अलावा कोई नहीं जानता, और उसे इन दोनों की हिफ़ाज़त भारी नहीं होती, और वह अपनी ज़ात और सिफ़ात के साथ अपनी सभी मख़लूक़ात पर बुलंद है, जो अज़मत और किब्रिया की सभी सिफ़ात को जामे है। और यह आयत क़ुरआन की सबसे बड़ी आयत है, और इसे (आयतुल कुर्सी) कहा जाता है।",
+   "backSentences": [
+    "Allah, who alone deserves divinity and worship, the Ever-Living who possesses all meanings of perfect life as befits His majesty, the Sustainer of everything, no drowsiness overtakes Him, that is, slumber, nor sleep; (ma fi s-samawati wama fi l-'ardi) all belongs to Him, and no one dares to intercede with Him except by His permission; His knowledge encompasses all creatures, past, present, and future; He knows what lies before the creatures of future matters and what is behind them of past matters, and none of the creation can access anything of His knowledge except what Allah has taught him and revealed to him.",
+    "His Kursi extends over the heavens and the earth, and the Kursi is the place of the Lord's feet—glory be to His majesty—and no one knows its nature except Allah, Glorified be He, and He is not burdened by preserving them, and He is the Most High in His essence and attributes above all His creation, the One who combines all attributes of greatness and pride.",
+    "And this verse is the greatest verse in the Quran, and it is called: (Ayat al-Kursi)."
+   ],
+   "backTranslation": "Allah, who alone deserves divinity and worship, the Ever-Living who possesses all meanings of perfect life as befits His majesty, the Sustainer of everything, no drowsiness overtakes Him, that is, slumber, nor sleep; (ma fi s-samawati wama fi l-'ardi) all belongs to Him, and no one dares to intercede with Him except by His permission; His knowledge encompasses all creatures, past, present, and future; He knows what lies before the creatures of future matters and what is behind them of past matters, and none of the creation can access anything of His knowledge except what Allah has taught him and revealed to him. His Kursi extends over the heavens and the earth, and the Kursi is the place of the Lord's feet—glory be to His majesty—and no one knows its nature except Allah, Glorified be He, and He is not burdened by preserving them, and He is the Most High in His essence and attributes above all His creation, the One who combines all attributes of greatness and pride. And this verse is the greatest verse in the Quran, and it is called: (Ayat al-Kursi).",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "2:255",
+     "ar": "ما في السماوات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:35",
+   "ar": "إن أولئك المشركين كانوا في الدنيا إذا قيل لهم: لا إله إلا الله، ودعوا إليها، وأُمروا بترك ما ينافيها، يستكبرون عنها وعلى من جاء بها.",
+   "sentences": [
+    "निश्चय ही वे मुशरिकीन दुनिया में (إِذَا قِيلَ لَهُمْ لَا إِلَٰهَ إِلَّا اللَّهُ) - जब उनसे ऐसा कहा जाता था -, और उन्हें उस कलमे की ओर बुलाया जाता था, और उन्हें उसके विरोधी कार्यों को छोड़ने का आदेश दिया जाता था, तो वे उससे और उसके लाने वाले से घमंड करते थे।"
+   ],
+   "text": "निश्चय ही वे मुशरिकीन दुनिया में (إِذَا قِيلَ لَهُمْ لَا إِلَٰهَ إِلَّا اللَّهُ) - जब उनसे ऐसा कहा जाता था -, और उन्हें उस कलमे की ओर बुलाया जाता था, और उन्हें उसके विरोधी कार्यों को छोड़ने का आदेश दिया जाता था, तो वे उससे और उसके लाने वाले से घमंड करते थे।",
+   "backSentences": [
+    "Indeed, those polytheists, in the worldly life (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would show arrogance toward it and toward the one who brought it."
+   ],
+   "backTranslation": "Indeed, those polytheists, in the worldly life (idha qila lahum la ilaha illa llah) – when it was said to them thus –, and they were called to that word, and commanded to abandon what contradicts it, they would show arrogance toward it and toward the one who brought it.",
+   "glossaryTerms": [
+    "m.dunya",
+    "m.mushrikun"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in Arabic (decision 62), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "37:35",
+     "ar": "إذا قيل لهم: لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:42:13",
+   "ar": "شرع الله لكم- أيها الناس- من الدِّين الذي أوحيناه إليك -أيها الرسول، وهو الإسلام- ما وصَّى به نوحًا أن يعمله ويبلغه، وما وصينا به إبراهيم وموسى وعيسى (هؤلاء الخمسة هم أولو العزم من الرسل على المشهور) أن أقيموا الدين بالتوحيد وطاعة الله وعبادته دون مَن سواه، ولا تختلفوا في الدين الذي أمرتكم به، عَظُمَ على المشركين ما تدعوهم إليه من توحيد الله وإخلاص العبادة له، الله يصطفي للتوحيد مَن يشاء مِن خلقه، ويوفِّق للعمل بطاعته مَن يرجع إليه.",
+   "sentences": [
+    "अल्लाह ने तुम्हें—ऐ लोगों—उस धर्म का विधान किया जो हमने तुम्हारी ओर वह्य किया—ऐ रसूल—और वह इस्लाम है, जिसका नूह को निर्देश दिया गया था कि वह उसे अमल करे और पहुँचाए, और (وَمَا وَصَّيْنَا بِهِ إِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَىٰ) - जिसका हमने इब्राहीम, मूसा और ईसा को निर्देश दिया - (ये पाँचों प्रसिद्ध रूप से उलुल-अज़्म रसूल हैं) (أَنْ أَقِيمُوا الدِّينَ) - यानी धर्म को क़ायम करो - एकेश्वरवाद और अल्लाह की आज्ञाकारिता और उसकी इबादत के साथ उसके सिवा किसी और की नहीं, और धर्म में जो मैंने तुम्हें आदेश दिया है उसमें मतभेद मत करो, मुशरिकों पर भारी हो गया जो तुम उन्हें बुलाते हो एकेश्वरवाद की ओर और उसकी इबादत की ख़ालिसियत के लिए, अल्लाह अपनी रचना में से जिसे चाहता है एकेश्वरवाद के लिए चुनता है, और उसकी आज्ञाकारिता के अमल के लिए उसे तौफ़ीक़ देता है जो उसकी ओर रुजू करता है।"
+   ],
+   "text": "अल्लाह ने तुम्हें—ऐ लोगों—उस धर्म का विधान किया जो हमने तुम्हारी ओर वह्य किया—ऐ रसूल—और वह इस्लाम है, जिसका नूह को निर्देश दिया गया था कि वह उसे अमल करे और पहुँचाए, और (وَمَا وَصَّيْنَا بِهِ إِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَىٰ) - जिसका हमने इब्राहीम, मूसा और ईसा को निर्देश दिया - (ये पाँचों प्रसिद्ध रूप से उलुल-अज़्म रसूल हैं) (أَنْ أَقِيمُوا الدِّينَ) - यानी धर्म को क़ायम करो - एकेश्वरवाद और अल्लाह की आज्ञाकारिता और उसकी इबादत के साथ उसके सिवा किसी और की नहीं, और धर्म में जो मैंने तुम्हें आदेश दिया है उसमें मतभेद मत करो, मुशरिकों पर भारी हो गया जो तुम उन्हें बुलाते हो एकेश्वरवाद की ओर और उसकी इबादत की ख़ालिसियत के लिए, अल्लाह अपनी रचना में से जिसे चाहता है एकेश्वरवाद के लिए चुनता है, और उसकी आज्ञाकारिता के अमल के लिए उसे तौफ़ीक़ देता है जो उसकी ओर रुजू करता है।",
+   "backSentences": [
+    "God has prescribed for you—O people—from the religion which We revealed to you—O Messenger, which is Islam—what He enjoined upon Noah to practice and convey, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Abraham, Moses, and Jesus – (these five are the resolute messengers according to the well-known view) (an aqimu d-dina) – that is: establish the religion – through monotheism, obedience to God, and worship of Him alone, and not to differ in the religion which I have commanded you. It was great upon the polytheists what you call them to of the oneness of God and sincere worship of Him. God chooses for monotheism whom He wills from His creation, and grants success in acting in obedience to Him to whoever turns back to Him."
+   ],
+   "backTranslation": "God has prescribed for you—O people—from the religion which We revealed to you—O Messenger, which is Islam—what He enjoined upon Noah to practice and convey, and (wama wassayna bihi ibrahima wamusa wa'isa) – what We enjoined upon Abraham, Moses, and Jesus – (these five are the resolute messengers according to the well-known view) (an aqimu d-dina) – that is: establish the religion – through monotheism, obedience to God, and worship of Him alone, and not to differ in the religion which I have commanded you. It was great upon the polytheists what you call them to of the oneness of God and sincere worship of Him. God chooses for monotheism whom He wills from His creation, and grants success in acting in obedience to Him to whoever turns back to Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.ibrahim",
+    "m.isa",
+    "m.islam",
+    "m.musa",
+    "m.mushrikun",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:13",
+     "ar": "وما وصينا به إبراهيم وموسى وعيسى"
+    },
+    {
+     "ref": "42:13",
+     "ar": "أن أقيموا الدين"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:42:53",
+   "ar": "وكما أوحينا إلى الأنبياء من قبلك -أيها النبي- أوحينا إليك قرآنًا من عندنا، ما كنت تدري قبله ما الكتب السابقة ولا الإيمان ولا الشرائع الإلهية؟ ولكن جعلنا القرآن ضياء للناس نهدي به مَن نشاء مِن عبادنا إلى الصراط المستقيم. وإنك -أيها الرسول- لَتَدُلُّ وَتُرْشِدُ بإذن الله إلى صراط مستقيم- وهو الإسلام- صراط الله الذي له ملك جميع ما في السموات وما في الأرض، لا شريك له في ذلك. ألا إلى الله- أيها الناس- ترجع جميع أموركم من الخير والشر، فيجازي كلا بعمله: إن خيرًا فخير، وإن شرًا فشر.",
+   "sentences": [
+    "और जैसे हमने तुमसे पहले के नबियों पर वह़्य भेजी थी - ऐ नबी - उसी तरह हमने तुम पर भी अपनी ओर से क़ुरआन भेजा है, तुम इससे पहले नहीं जानते थे कि पिछली किताबें क्या हैं, न ईमान, न शरीअत के आदेश?",
+    "लेकिन हमने क़ुरआन को लोगों के लिए रोशनी बनाया, (نَّهْدِي بِهِ مَن نَّشَاءُ مِنْ عِبَادِنَا) - हम मार्गदर्शन करते हैं - सीधे रास्ते की ओर।",
+    "और निश्चय ही तुम - ऐ रसूल - अल्लाह की अनुमति से सीधे रास्ते की ओर मार्गदर्शन और हिदायत करते हो - और वह इस्लाम है - अल्लाह का रास्ता, जिसका (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) सब पर राज्य है, उसमें उसका कोई साझीदार नहीं।",
+    "सुन लो, ऐ लोगों, अल्लाह ही की ओर तुम्हारे सारे मामले लौटते हैं - अच्छे और बुरे - तो वह हर एक को उसके कर्म के अनुसार बदला देगा: अगर अच्छा है तो अच्छा, और अगर बुरा है तो बुरा।"
+   ],
+   "text": "और जैसे हमने तुमसे पहले के नबियों पर वह़्य भेजी थी - ऐ नबी - उसी तरह हमने तुम पर भी अपनी ओर से क़ुरआन भेजा है, तुम इससे पहले नहीं जानते थे कि पिछली किताबें क्या हैं, न ईमान, न शरीअत के आदेश? लेकिन हमने क़ुरआन को लोगों के लिए रोशनी बनाया, (نَّهْدِي بِهِ مَن نَّشَاءُ مِنْ عِبَادِنَا) - हम मार्गदर्शन करते हैं - सीधे रास्ते की ओर। और निश्चय ही तुम - ऐ रसूल - अल्लाह की अनुमति से सीधे रास्ते की ओर मार्गदर्शन और हिदायत करते हो - और वह इस्लाम है - अल्लाह का रास्ता, जिसका (مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ) सब पर राज्य है, उसमें उसका कोई साझीदार नहीं। सुन लो, ऐ लोगों, अल्लाह ही की ओर तुम्हारे सारे मामले लौटते हैं - अच्छे और बुरे - तो वह हर एक को उसके कर्म के अनुसार बदला देगा: अगर अच्छा है तो अच्छा, और अगर बुरा है तो बुरा।",
+   "backSentences": [
+    "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws?",
+    "But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path.",
+    "And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that.",
+    "Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil."
+   ],
+   "backTranslation": "And just as We revealed to the prophets before you - O Prophet - We revealed to you a Qur'an from Us; you did not know before it what the previous scriptures were, nor faith, nor the divine laws? But We made the Qur'an a light for people, (nahdi bihi man nasha'u min 'ibadina) – We guide – to the straight path. And you - O Messenger - indeed guide and direct, by Allah's permission, to a straight path - which is Islam - the path of Allah, to Whom belongs the dominion of all (ma fi s-samawati wama fi l-'ardi); there is no partner for Him in that. Indeed, to Allah - O people - all your affairs return, whether good or evil, and He will recompense each according to his deed: if good, then good; and if evil, then evil.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi",
+    "m.quran",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "42:52",
+     "ar": "نهدي به مَن نشاء مِن عبادنا"
+    },
+    {
+     "ref": "42:53",
+     "ar": "ما في السموات وما في الأرض"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:48:26",
+   "ar": "إذ جعل الذين كفروا في قلوبهم الأنَفَة أنَفَة الجاهلية؛ لئلا يقروا برسالة محمد صلى الله عليه وسلم، ومن ذلك امتناعهم أن يكتبوا في صلح \"الحديبية\"بسم الله الرحمن الرحيم\" وأبوا أن يكتبوا \"هذا ما قاضى عليه محمد رسول الله\"، فأنزل الله الطمأنينة على رسوله وعلى المؤمنين معه، وألزمهم قول \"لا إله إلا الله\" التي هي رأس كل تقوى، وكان الرسول صلى الله عليه وسلم والمؤمنون معه أحق بكلمة التقوى من المشركين، وكانوا كذلك أهل هذه الكلمة دون المشركين. وكان الله بكل شيء عليمًا لا يخفى عليه شيء.",
+   "sentences": [
+    "(إِذْ جَعَلَ الَّذِينَ كَفَرُوا فِي قُلُوبِهِمُ) - जब काफिरों ने अपने दिलों में रखा - घमंड, जो जाहिलियत का घमंड था;",
+    "ताकि वे मुहम्मद सल्लल्लाहु अलैहि व सल्लम की रिसालत को स्वीकार न करें, और उसी में से उनका हुदैबिया की सुलह में \"بسم الله الرحمن الرحيم\" लिखने से इनकार करना और \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342) लिखने से मना करना था, तो अल्लाह ने सकीना उतारी (عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ) - अपने रसूल और मोमिनों पर - जो उनके साथ थे, और उन्हें (لَا إِلَٰهَ إِلَّا اللَّهُ) - यह कलमा - पकड़ाया जो हर तक़वा की जड़ है, और रसूल सल्लल्लाहु अलैहि व सल्लम और उनके साथ के मोमिन मुशरिकों से ज़्यादा तक़वा के कलमे के हक़दार थे, और वे इस कलमे के अहल थे, मुशरिक नहीं।",
+    "और अल्लाह हर चीज़ का जानने वाला है, उससे कुछ छिपा नहीं।"
+   ],
+   "text": "(إِذْ جَعَلَ الَّذِينَ كَفَرُوا فِي قُلُوبِهِمُ) - जब काफिरों ने अपने दिलों में रखा - घमंड, जो जाहिलियत का घमंड था; ताकि वे मुहम्मद सल्लल्लाहु अलैहि व सल्लम की रिसालत को स्वीकार न करें, और उसी में से उनका हुदैबिया की सुलह में \"بسم الله الرحمن الرحيم\" लिखने से इनकार करना और \"هذا ما قاضى عليه محمد رسول الله\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342) लिखने से मना करना था, तो अल्लाह ने सकीना उतारी (عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ) - अपने रसूल और मोमिनों पर - जो उनके साथ थे, और उन्हें (لَا إِلَٰهَ إِلَّا اللَّهُ) - यह कलमा - पकड़ाया जो हर तक़वा की जड़ है, और रसूल सल्लल्लाहु अलैहि व सल्लम और उनके साथ के मोमिन मुशरिकों से ज़्यादा तक़वा के कलमे के हक़दार थे, और वे इस कलमे के अहल थे, मुशरिक नहीं। और अल्लाह हर चीज़ का जानने वाला है, उससे कुछ छिपा नहीं।",
+   "backSentences": [
+    "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – the pride—the pride of ignorance;",
+    "so that they would not acknowledge the message of Muhammad, peace and blessings be upon him, and among that was their refusal to write in the Treaty of al-Hudaybiyyah \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\", and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – with him, and He made them adhere to the saying (la ilaha illa llah), which is the head of all piety, and the Messenger of Allah, peace and blessings be upon him, and the believers with him were more deserving of the word of piety than the polytheists, and they were indeed the people of this word, not the polytheists.",
+    "And Allah is All-Knowing of everything, nothing is hidden from Him."
+   ],
+   "backTranslation": "(idh ja'ala lladhina kafaru fi qulubihim) – when those who disbelieved placed in their hearts – the pride—the pride of ignorance; so that they would not acknowledge the message of Muhammad, peace and blessings be upon him, and among that was their refusal to write in the Treaty of al-Hudaybiyyah \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\", and they refused to write \"[the Prophet's dictated words, kept in Arabic as the Muyassar quotes them, not translated]\" (HadeethEnc 66342: https://hadeethenc.com/ar/browse/hadith/66342); so Allah sent down tranquility ('ala rasulihi wa'ala l-mu'minina) – upon His Messenger and upon the believers – with him, and He made them adhere to the saying (la ilaha illa llah), which is the head of all piety, and the Messenger of Allah, peace and blessings be upon him, and the believers with him were more deserving of the word of piety than the polytheists, and they were indeed the people of this word, not the polytheists. And Allah is All-Knowing of everything, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.mushrikun",
+    "m.rasul",
+    "m.saw",
+    "m.taqwa"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "بسم الله الرحمن الرحيم",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    },
+    {
+     "kind": "hadith",
+     "ar": "هذا ما قاضى عليه محمد رسول الله",
+     "source": "HadeethEnc",
+     "hadith": "66342",
+     "url": "https://hadeethenc.com/ar/browse/hadith/66342",
+     "ref": "HadeethEnc 66342 (رواه البخاري, صحيح): the words the Prophet dictated at al-Hudaybiyah, as the Muyassar quotes them"
+    }
+   ],
+   "partialQuotes": [
+    {
+     "ref": "48:26",
+     "ar": "إذ جعل الذين كفروا في قلوبهم"
+    },
+    {
+     "ref": "48:26",
+     "ar": "على رسوله وعلى المؤمنين"
+    },
+    {
+     "ref": "37:35",
+     "ar": "لا إله إلا الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:23",
+   "ar": "هو الله المعبود بحق، الذي لا إله إلا هو، الملك لجميع الأشياء، المتصرف فيها بلا ممانعة ولا مدافعة، المنزَّه عن كل نقص، الذي سلِم من كل عيب، المصدِّق رسله وأنبياءه بما أرسلهم به من الآيات البينات، الرقيب على كل خلقه في أعمالهم، العزيز الذي لا يغالَب، الجبار الذي قهر جميع العباد، وأذعن له سائر الخلق، المتكبِّر الذي له الكبرياء والعظمة. تنزَّه الله تعالى عن كل ما يشركونه به في عبادته.",
+   "sentences": [
+    "वह अल्लाह है जो सत्य पूजा का हक़दार है, (الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ) - राजा - सभी चीज़ों का, उनमें बिना किसी रुकावट और विरोध के कार्य करने वाला, हर कमी से पवित्र, हर दोष से मुक्त, जो अपने रसूलों और नबियों को उन आयतों के साथ सत्यापित करता है जो उसने उन्हें भेजीं, अपनी सारी सृष्टि के कर्मों पर निगरानी रखने वाला, वह प्रभुत्वशाली जिसे कोई पराजित नहीं कर सकता, वह जबरदस्त जिसने सभी बंदों को वश में किया और सारी सृष्टि उसके आगे झुकी, वह बड़ाई वाला जिसके लिए है बड़प्पन और महानता।",
+    "अल्लाह तआला उन सब चीज़ों से पवित्र है जो उसके साथ उसकी पूजा में शरीक करते हैं।"
+   ],
+   "text": "वह अल्लाह है जो सत्य पूजा का हक़दार है, (الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْمَلِكُ) - राजा - सभी चीज़ों का, उनमें बिना किसी रुकावट और विरोध के कार्य करने वाला, हर कमी से पवित्र, हर दोष से मुक्त, जो अपने रसूलों और नबियों को उन आयतों के साथ सत्यापित करता है जो उसने उन्हें भेजीं, अपनी सारी सृष्टि के कर्मों पर निगरानी रखने वाला, वह प्रभुत्वशाली जिसे कोई पराजित नहीं कर सकता, वह जबरदस्त जिसने सभी बंदों को वश में किया और सारी सृष्टि उसके आगे झुकी, वह बड़ाई वाला जिसके लिए है बड़प्पन और महानता। अल्लाह तआला उन सब चीज़ों से पवित्र है जो उसके साथ उसकी पूजा में शरीक करते हैं।",
+   "backSentences": [
+    "He is Allah, the One worshipped with truth, (alladhi la ilaha illa huwa l-maliku) – the Sovereign – over all things, the Disposer of them without opposition or resistance, the One exalted above every deficiency, the One free from every flaw, the One who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Almighty who cannot be overcome, the Compeller who has subdued all servants, and all creation has submitted to Him, the Proud who possesses pride and majesty.",
+    "Allah, the Exalted, is exalted above everything they associate with Him in His worship."
+   ],
+   "backTranslation": "He is Allah, the One worshipped with truth, (alladhi la ilaha illa huwa l-maliku) – the Sovereign – over all things, the Disposer of them without opposition or resistance, the One exalted above every deficiency, the One free from every flaw, the One who confirms His messengers and prophets with the clear signs He sent them with, the Watcher over all His creation in their deeds, the Almighty who cannot be overcome, the Compeller who has subdued all servants, and all creation has submitted to Him, the Proud who possesses pride and majesty. Allah, the Exalted, is exalted above everything they associate with Him in His worship.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:23",
+     "ar": "الذي لا إله إلا هو، الملك"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:59:24",
+   "ar": "هو الله سبحانه وتعالى الخالق المقدر للخلق، البارئ المنشئ الموجد لهم على مقتضى حكمته، المصوِّر خلقه كيف يشاء، له سبحانه الأسماء الحسنى والصفات العلى، يسبِّح له جميع ما في السموات والأرض، وهو العزيز شديد الانتقام مِن أعدائه، الحكيم في تدبيره أمور خلقه.",
+   "sentences": [
+    "वह अल्लाह है, पाक और उच्च, सृष्टिकर्ता जो प्राणियों का निर्धारण करता है, सृजनकर्ता जो उन्हें अपनी बुद्धि के अनुसार अस्तित्व में लाता है, आकार देने वाला जो अपनी सृष्टि को जैसा चाहता है बनाता है, उसके लिए पाक हैं सुंदर नाम और उच्च गुण, उसकी तस्बीह करते हैं वे सब (مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ) - और वह प्रबल है -, अपने दुश्मनों से कठोर बदला लेने वाला, अपनी सृष्टि के मामलों में बुद्धिमान।"
+   ],
+   "text": "वह अल्लाह है, पाक और उच्च, सृष्टिकर्ता जो प्राणियों का निर्धारण करता है, सृजनकर्ता जो उन्हें अपनी बुद्धि के अनुसार अस्तित्व में लाता है, आकार देने वाला जो अपनी सृष्टि को जैसा चाहता है बनाता है, उसके लिए पाक हैं सुंदर नाम और उच्च गुण, उसकी तस्बीह करते हैं वे सब (مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ وَهُوَ الْعَزِيزُ) - और वह प्रबल है -, अपने दुश्मनों से कठोर बदला लेने वाला, अपनी सृष्टि के मामलों में बुद्धिमान।",
+   "backSentences": [
+    "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation."
+   ],
+   "backTranslation": "He is Allah, Glorified and Exalted, the Creator who decrees creation, the Originator who brings them into existence according to His wisdom, the Fashioner of His creation as He wills; to Him belong the most beautiful names and the highest attributes; all (ma fi s-samawati wal-ardi wahuwa l-'azizu) glorifies Him – and He is the Almighty – severe in retribution against His enemies, the Wise in managing the affairs of His creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.subhanahu"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "59:24",
+     "ar": "ما في السموات والأرض، وهو العزيز"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  }
+ ]
+}

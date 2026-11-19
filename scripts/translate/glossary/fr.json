@@ -2399,6 +2399,187 @@
    "back": "p. {p}"
   }
  },
+ "muyassar": {
+  "about": "Decision 147 (relay/w1/0072-review-queue/decisions-1.3.md #147): the 18 terms of the seven ayat 2:255, 37:35, 42:13, 42:53, 48:26, 59:23 and 59:24 as our method-2 translation into French renders them (data/method2/muyassar/fr.json, checked by scripts/translate/check.mjs checkMuyassar). «render» is the form written; «forms» are its other forms the checker accepts, the ones the reviewed 1.2 text of the language already uses. Each form is read from the language's existing glossary (w.allah, w.dunya) or the displayed human Quran translation or HadeethEnc in the language, never from memory: «evidence» gives the whole-corpus counts (Q: the displayed Quran translation, H: HadeethEnc); a form with 0 and 0 is the reviewed 1.2 text's own and is named for the reviewer. Draft: status as the rows, until the independent review.",
+  "status": "draft",
+  "reviewer": null,
+  "terms": {
+   "m.allah": {
+    "ar": "الله",
+    "arForms": [
+     "لله"
+    ],
+    "translit": "Allāh",
+    "render": "Allah",
+    "back": "Allah",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Allah: Q2638 H6009"
+   },
+   "m.dunya": {
+    "ar": "الدنيا",
+    "translit": "al-dunyā",
+    "render": "monde",
+    "back": "this world",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: monde: Q61 H56"
+   },
+   "m.ibadah": {
+    "ar": "العبادة",
+    "translit": "al-ʿibādah",
+    "render": "adoration",
+    "back": "worship",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: adoration: Q21 H71"
+   },
+   "m.ibrahim": {
+    "ar": "إبراهيم",
+    "translit": "Ibrāhīm",
+    "render": "Abraham",
+    "back": "Ibrahim (Abraham)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Abraham: Q91 H35"
+   },
+   "m.iman": {
+    "ar": "الإيمان",
+    "translit": "al-īmān",
+    "render": "foi",
+    "back": "faith (iman)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: foi: Q418 H268"
+   },
+   "m.isa": {
+    "ar": "عيسى",
+    "translit": "ʿĪsā",
+    "render": "Jésus",
+    "back": "'Isa (Jesus)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Jésus: Q31 H13"
+   },
+   "m.islam": {
+    "ar": "الإسلام",
+    "translit": "al-Islām",
+    "render": "islam",
+    "back": "Islam",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: islam: Q15 H95"
+   },
+   "m.muminun": {
+    "ar": "المؤمنين",
+    "arForms": [
+     "المؤمنون"
+    ],
+    "translit": "al-muʾminūn",
+    "render": "croyants",
+    "back": "the believers",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: croyants: Q291 H43"
+   },
+   "m.musa": {
+    "ar": "موسى",
+    "translit": "Mūsā",
+    "render": "Moïse",
+    "back": "Musa (Moses)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Moïse: Q186 H43"
+   },
+   "m.mushrikun": {
+    "ar": "المشركون",
+    "arForms": [
+     "المشركين"
+    ],
+    "translit": "al-mushrikūn",
+    "render": "idolâtres",
+    "forms": [
+     "polythéistes"
+    ],
+    "back": "the polytheists (who associate others with Allah)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: idolâtres: Q34 H0; polythéistes: Q0 H27"
+   },
+   "m.nabi": {
+    "ar": "النبي",
+    "arForms": [
+     "الأنبياء",
+     "نبيه"
+    ],
+    "translit": "al-nabiyy",
+    "render": "Prophète",
+    "forms": [
+     "prophètes"
+    ],
+    "back": "the Prophet",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Prophète: Q117 H1059; prophètes: Q38 H19"
+   },
+   "m.quran": {
+    "ar": "القرآن",
+    "translit": "al-Qurʾān",
+    "render": "Coran",
+    "back": "the Quran",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Coran: Q116 H183"
+   },
+   "m.rabb": {
+    "ar": "ربك",
+    "arForms": [
+     "ربه",
+     "ربهم",
+     "ربكم",
+     "ربنا",
+     "ربي",
+     "الرب",
+     "ربها",
+     "ربهما"
+    ],
+    "translit": "rabb",
+    "render": "Seigneur",
+    "back": "Lord",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Seigneur: Q1096 H218"
+   },
+   "m.rasul": {
+    "ar": "الرسول",
+    "arForms": [
+     "رسول الله",
+     "الرسل",
+     "رسوله",
+     "رسولنا"
+    ],
+    "translit": "al-rasūl",
+    "render": "Messager",
+    "back": "the Messenger",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: Messager: Q381 H2019"
+   },
+   "m.saw": {
+    "ar": "صلى الله عليه وسلم",
+    "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
+    "render": "sur lui la paix et le salut",
+    "forms": [
+     "paix et salut"
+    ],
+    "back": "ﷺ (peace and blessings of Allah be upon him)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: sur lui la paix et le salut: Q0 H2233; paix et salut: Q0 H28"
+   },
+   "m.subhanahu": {
+    "ar": "سبحانه وتعالى",
+    "translit": "subḥānahu wa taʿālā",
+    "render": "gloire",
+    "forms": [
+     "exalté"
+    ],
+    "back": "the Glorified, the Exalted",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: gloire: Q87 H39; exalté: Q3 H80"
+   },
+   "m.taqwa": {
+    "ar": "التقوى",
+    "arForms": [
+     "المتقين",
+     "المتقون"
+    ],
+    "translit": "al-taqwā",
+    "render": "piété",
+    "back": "fear of Allah, mindfulness of Him (taqwa)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: piété: Q150 H10"
+   },
+   "m.tawhid": {
+    "ar": "التوحيد",
+    "translit": "al-tawḥīd",
+    "render": "unicité",
+    "forms": [
+     "monothéisme"
+    ],
+    "back": "the oneness of Allah (tawhid)",
+    "evidence": "displayed translation (QuranEnc french_rashid) / HadeethEnc fr, whole-corpus counts: unicité: Q6 H7; monothéisme: Q0 H1"
+   }
+  }
+ },
  "sharh": {
   "about": "Item A2 of 1.3 (add-on 0072-add160 §أ2; decisions-1.3 #49): the recurring religious terms and formulas of HadeethEnc's Arabic explanations and benefits, as our method-2 translation of «معناه» into this language writes them every time (data/method2/sharh/fr.json, checked by scripts/translate/sharh-check.mjs). «render» is the form written; «forms» the other forms the checker accepts. «hadeethenc» is the witness from HadeethEnc's own human rows in this language (scripts/translate/build-sharh-glossary.mjs): the rendering, in how many («n») of the rows whose Arabic holds the term («of»), and the first hadith ids; null where HadeethEnc has no row to witness it. A row where the Arabic word does not carry the term's sense (al-nar as an ordinary fire, al-sunnah as a year) names the term in its «termExceptions» with the reason. Draft, every term: the independent reviewer settles them.",
   "status": "draft",
