@@ -10,6 +10,831 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:37:151",
+   "ar": "وإنَّ مِن كذبهم قولهم: ولَد الله، وإنهم لكاذبون؛ لأنهم يقولون ما لا يعلمون.",
+   "sentences": [
+    "Kuma lalle daga ƙaryarsu maganarsu ce: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [Sũrar As-Saffat 37:152, ma'anar Alƙur'ãni ta Gummi]",
+    "dõmin sunã cẽwa abin da bã su sani ba."
+   ],
+   "text": "Kuma lalle daga ƙaryarsu maganarsu ce: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [Sũrar As-Saffat 37:152, ma'anar Alƙur'ãni ta Gummi] dõmin sunã cẽwa abin da bã su sani ba.",
+   "backSentences": [
+    "And indeed part of their lying is their saying: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [As-Saffat 37:152, Gummi's translation of the meanings]",
+    "because they say what they do not know."
+   ],
+   "backTranslation": "And indeed part of their lying is their saying: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [As-Saffat 37:152, Gummi's translation of the meanings] because they say what they do not know.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:152",
+     "sura": 37,
+     "aya": 152,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:152",
+   "ar": "وإنَّ مِن كذبهم قولهم: ولَد الله، وإنهم لكاذبون؛ لأنهم يقولون ما لا يعلمون.",
+   "sentences": [
+    "Kuma lalle daga ƙaryarsu maganarsu ce: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [Sũrar As-Saffat 37:152, ma'anar Alƙur'ãni ta Gummi]",
+    "dõmin sunã cẽwa abin da bã su sani ba."
+   ],
+   "text": "Kuma lalle daga ƙaryarsu maganarsu ce: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [Sũrar As-Saffat 37:152, ma'anar Alƙur'ãni ta Gummi] dõmin sunã cẽwa abin da bã su sani ba.",
+   "backSentences": [
+    "And indeed part of their lying is their saying: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [As-Saffat 37:152, Gummi's translation of the meanings]",
+    "because they say what they do not know."
+   ],
+   "backTranslation": "And indeed part of their lying is their saying: “\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne.” [As-Saffat 37:152, Gummi's translation of the meanings] because they say what they do not know.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:152",
+     "sura": 37,
+     "aya": 152,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Allah Yã haihu,\" alhãli kuwa lalle sũ, haƙĩƙa maƙaryata ne."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:153",
+   "ar": "لأي شيء يختار الله البنات دون البنين؟",
+   "sentences": [
+    "Dõmin mẽne Allah Ya zãɓi 'yã'ya mãtã bã ɗiya maza ba?"
+   ],
+   "text": "Dõmin mẽne Allah Ya zãɓi 'yã'ya mãtã bã ɗiya maza ba?",
+   "backSentences": [
+    "For what reason does God choose daughters and not sons?"
+   ],
+   "backTranslation": "For what reason does God choose daughters and not sons?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:154",
+   "ar": "بئس الحكم ما تحكمونه -أيها القوم- أن يكون لله البنات ولكم البنون، وأنتم لا ترضون البنات لأنفسكم.",
+   "sentences": [
+    "Mũnana ne hukuncin da kuke yi – yã ku mutãne – cẽwa Allah Yanã da 'yã'ya mãtã, kuma ku kunã da ɗiya maza, alhãli kuwa kũ bã ku yarda da 'yã'ya mãtã ga kanku."
+   ],
+   "text": "Mũnana ne hukuncin da kuke yi – yã ku mutãne – cẽwa Allah Yanã da 'yã'ya mãtã, kuma ku kunã da ɗiya maza, alhãli kuwa kũ bã ku yarda da 'yã'ya mãtã ga kanku.",
+   "backSentences": [
+    "Evil is the judgement you make – O people – that God has daughters and you have sons, while you do not accept daughters for yourselves."
+   ],
+   "backTranslation": "Evil is the judgement you make – O people – that God has daughters and you have sons, while you do not accept daughters for yourselves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:155",
+   "ar": "أفلا تذكرون أنه لا يجوز ولا ينبغي أن يكون له ولد؟ تعالى الله عن ذلك علوًّا كبيرًا.",
+   "sentences": [
+    "“Shin, bã ku tunãni?” [Sũrar As-Saffat 37:155, ma'anar Alƙur'ãni ta Gummi] cẽwa bã ya halatta, kuma bã ya kamata, ya kasance Yanã da ɗa?",
+    "Allah Ya ɗaukaka daga wannan ɗaukaka mai girma."
+   ],
+   "text": "“Shin, bã ku tunãni?” [Sũrar As-Saffat 37:155, ma'anar Alƙur'ãni ta Gummi] cẽwa bã ya halatta, kuma bã ya kamata, ya kasance Yanã da ɗa? Allah Ya ɗaukaka daga wannan ɗaukaka mai girma.",
+   "backSentences": [
+    "“Shin, bã ku tunãni?” [As-Saffat 37:155, Gummi's translation of the meanings] that it is not permissible, and it is not fitting, that He should have a child?",
+    "God is exalted above that with a great exaltation."
+   ],
+   "backTranslation": "“Shin, bã ku tunãni?” [As-Saffat 37:155, Gummi's translation of the meanings] that it is not permissible, and it is not fitting, that He should have a child? God is exalted above that with a great exaltation.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:155",
+     "sura": 37,
+     "aya": 155,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Shin, bã ku tunãni?"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:156",
+   "ar": "بل ألكم حجة بيِّنة على قولكم وافترائكم؟",
+   "sentences": [
+    "Ã'a, kunã da hujja bayyananna ne a kan maganarku da ƙiren ƙaryarku?"
+   ],
+   "text": "Ã'a, kunã da hujja bayyananna ne a kan maganarku da ƙiren ƙaryarku?",
+   "backSentences": [
+    "Rather, do you have a clear proof for your saying and your fabrication?"
+   ],
+   "backTranslation": "Rather, do you have a clear proof for your saying and your fabrication?",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:157",
+   "ar": "إن كانت لكم حجة في كتاب من عند الله فأتوا بها، إن كنتم صادقين في قولكم؟",
+   "sentences": [
+    "Idan kunã da hujja a cikin wani littãfi daga wurin Allah, to, ku zo da ita, idan kun kasance mãsu gaskiya a cikin maganarku?"
+   ],
+   "text": "Idan kunã da hujja a cikin wani littãfi daga wurin Allah, to, ku zo da ita, idan kun kasance mãsu gaskiya a cikin maganarku?",
+   "backSentences": [
+    "If you have a proof in a book from God, then bring it, if you are truthful in your saying?"
+   ],
+   "backTranslation": "If you have a proof in a book from God, then bring it, if you are truthful in your saying?",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:158",
+   "ar": "وجعل المشركون بين الله والملائكة قرابة ونسبًا، ولقد علمت الملائكة أن المشركين محضرون للعذاب يوم القيامة.",
+   "sentences": [
+    "Kuma mushirikai suka sanya dangantaka da nasaba tsakãnin Allah da mala'iku, kuma lalle mala'iku sun sani cẽwa lalle mushirikai waɗanda ake halartarwa ne zuwa ga azãba a Ranar Ƙiyãma."
+   ],
+   "text": "Kuma mushirikai suka sanya dangantaka da nasaba tsakãnin Allah da mala'iku, kuma lalle mala'iku sun sani cẽwa lalle mushirikai waɗanda ake halartarwa ne zuwa ga azãba a Ranar Ƙiyãma.",
+   "backSentences": [
+    "And the polytheists made a kinship and lineage between God and the angels, and the angels have known that the polytheists will be brought forward to the punishment on the Day of Resurrection."
+   ],
+   "backTranslation": "And the polytheists made a kinship and lineage between God and the angels, and the angels have known that the polytheists will be brought forward to the punishment on the Day of Resurrection.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah",
+    "m.mushrikun",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:159",
+   "ar": "تنزَّه الله عن كل ما لا يليق به ممَّا يصفه به الكافرون.",
+   "sentences": [
+    "Allah Ya tsarkaka daga dukan abin da bai dace da Shi ba, daga abin da kãfirai suke siffanta Shi da shi."
+   ],
+   "text": "Allah Ya tsarkaka daga dukan abin da bai dace da Shi ba, daga abin da kãfirai suke siffanta Shi da shi.",
+   "backSentences": [
+    "God is exalted above everything that does not befit Him, above what the disbelievers describe Him with."
+   ],
+   "backTranslation": "God is exalted above everything that does not befit Him, above what the disbelievers describe Him with.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:160",
+   "ar": "لكن عباد الله المخلصين له في عبادته لا يصفونه إلا بما يليق بجلاله سبحانه.",
+   "sentences": [
+    "Amma “Sai bãyin Allah waɗanda aka tsarkake.” [Sũrar As-Saffat 37:160, ma'anar Alƙur'ãni ta Gummi] gare Shi a cikin bautarSa, bã su siffanta Shi fãce da abin da ya dace da ɗaukakarSa – Mai tsarki."
+   ],
+   "text": "Amma “Sai bãyin Allah waɗanda aka tsarkake.” [Sũrar As-Saffat 37:160, ma'anar Alƙur'ãni ta Gummi] gare Shi a cikin bautarSa, bã su siffanta Shi fãce da abin da ya dace da ɗaukakarSa – Mai tsarki.",
+   "backSentences": [
+    "But “Sai bãyin Allah waɗanda aka tsarkake.” [As-Saffat 37:160, Gummi's translation of the meanings] to Him in His worship, they describe Him only with what befits His majesty – Glorified is He."
+   ],
+   "backTranslation": "But “Sai bãyin Allah waɗanda aka tsarkake.” [As-Saffat 37:160, Gummi's translation of the meanings] to Him in His worship, they describe Him only with what befits His majesty – Glorified is He.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:160",
+     "sura": 37,
+     "aya": 160,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai bãyin Allah waɗanda aka tsarkake."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:161",
+   "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
+   "sentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm;",
+    "sabõda kãfircinsa da zãluncinsa."
+   ],
+   "text": "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm; sabõda kãfircinsa da zãluncinsa.",
+   "backSentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim;",
+    "because of his disbelief and his wrongdoing."
+   ],
+   "backTranslation": "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim; because of his disbelief and his wrongdoing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahim",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:161",
+     "sura": 37,
+     "aya": 161,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, lalle, ku da abin da kuke bautãwa,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:162",
+   "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
+   "sentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm;",
+    "sabõda kãfircinsa da zãluncinsa."
+   ],
+   "text": "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm; sabõda kãfircinsa da zãluncinsa.",
+   "backSentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim;",
+    "because of his disbelief and his wrongdoing."
+   ],
+   "backTranslation": "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim; because of his disbelief and his wrongdoing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahim",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:161",
+     "sura": 37,
+     "aya": 161,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, lalle, ku da abin da kuke bautãwa,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:163",
+   "ar": "فإنكم -أيها المشركون بالله- وما تعبدون من دون الله من آلهة، ما أنتم بمضلِّين أحدًا إلا مَن قدَّر الله عز وجل عليه أن يَصْلَى الجحيم؛ لكفره وظلمه.",
+   "sentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm;",
+    "sabõda kãfircinsa da zãluncinsa."
+   ],
+   "text": "“To, lalle, ku da abin da kuke bautãwa,” [Sũrar As-Saffat 37:161, ma'anar Alƙur'ãni ta Gummi] – yã ku mushirikai da Allah – da abin da kuke bautãwa baicin Allah daga gumãka, bã ku zama mãsu ɓatar da kõwa fãce wanda Allah Maɗaukaki Ya ƙaddara a kansa cẽwa zai shiga Jahĩm; sabõda kãfircinsa da zãluncinsa.",
+   "backSentences": [
+    "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim;",
+    "because of his disbelief and his wrongdoing."
+   ],
+   "backTranslation": "“To, lalle, ku da abin da kuke bautãwa,” [As-Saffat 37:161, Gummi's translation of the meanings] – O you who associate partners with God – and what you worship besides God of idols, you are not misleading anyone except one whom God the Exalted has decreed that he will enter Jahim; because of his disbelief and his wrongdoing.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jahim",
+    "m.mushrikun"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:161",
+     "sura": 37,
+     "aya": 161,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "To, lalle, ku da abin da kuke bautãwa,"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:165",
+   "ar": "قالت الملائكة: وما منا أحدٌ إلا له مقام في السماء معلوم، وإنا لنحن الواقفون صفوفًا في عبادة الله وطاعته، وإنا لنحن المنزِّهون الله عن كل ما لا يليق به.",
+   "sentences": [
+    "Mala'iku suka ce: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [Sũrar As-Saffat 37:164, ma'anar Alƙur'ãni ta Gummi] a cikin sama, kuma lalle mũ, mũ ne waɗanda suke tsaitsaye sahu-sahu a cikin bautar Allah da biyayyarSa, kuma lalle mũ, mũ ne waɗanda suke tsarkake Allah daga dukan abin da bai dace da Shi ba."
+   ],
+   "text": "Mala'iku suka ce: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [Sũrar As-Saffat 37:164, ma'anar Alƙur'ãni ta Gummi] a cikin sama, kuma lalle mũ, mũ ne waɗanda suke tsaitsaye sahu-sahu a cikin bautar Allah da biyayyarSa, kuma lalle mũ, mũ ne waɗanda suke tsarkake Allah daga dukan abin da bai dace da Shi ba.",
+   "backSentences": [
+    "The angels said: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [As-Saffat 37:164, Gummi's translation of the meanings] in the heavens, and indeed we are those who stand in rows in the worship of God and obedience to Him, and indeed we are those who declare God free of everything that does not befit Him."
+   ],
+   "backTranslation": "The angels said: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [As-Saffat 37:164, Gummi's translation of the meanings] in the heavens, and indeed we are those who stand in rows in the worship of God and obedience to Him, and indeed we are those who declare God free of everything that does not befit Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:164",
+     "sura": 37,
+     "aya": 164,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:166",
+   "ar": "قالت الملائكة: وما منا أحدٌ إلا له مقام في السماء معلوم، وإنا لنحن الواقفون صفوفًا في عبادة الله وطاعته، وإنا لنحن المنزِّهون الله عن كل ما لا يليق به.",
+   "sentences": [
+    "Mala'iku suka ce: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [Sũrar As-Saffat 37:164, ma'anar Alƙur'ãni ta Gummi] a cikin sama, kuma lalle mũ, mũ ne waɗanda suke tsaitsaye sahu-sahu a cikin bautar Allah da biyayyarSa, kuma lalle mũ, mũ ne waɗanda suke tsarkake Allah daga dukan abin da bai dace da Shi ba."
+   ],
+   "text": "Mala'iku suka ce: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [Sũrar As-Saffat 37:164, ma'anar Alƙur'ãni ta Gummi] a cikin sama, kuma lalle mũ, mũ ne waɗanda suke tsaitsaye sahu-sahu a cikin bautar Allah da biyayyarSa, kuma lalle mũ, mũ ne waɗanda suke tsarkake Allah daga dukan abin da bai dace da Shi ba.",
+   "backSentences": [
+    "The angels said: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [As-Saffat 37:164, Gummi's translation of the meanings] in the heavens, and indeed we are those who stand in rows in the worship of God and obedience to Him, and indeed we are those who declare God free of everything that does not befit Him."
+   ],
+   "backTranslation": "The angels said: “\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\"” [As-Saffat 37:164, Gummi's translation of the meanings] in the heavens, and indeed we are those who stand in rows in the worship of God and obedience to Him, and indeed we are those who declare God free of everything that does not befit Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:164",
+     "sura": 37,
+     "aya": 164,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Kuma bãbu kõwa daga cikinmu, fãce yanã da matsayi sananne.\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:167",
+   "ar": "وإن كفار \"مكة\" ليقولون قبل بعثتك -أيها الرسول-: لو جاءنا من الكتب والأنبياء ما جاء الأولين قبلنا، لكنا عباد الله الصادقين في الإيمان، المخلَصين في العبادة.",
+   "sentences": [
+    "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta."
+   ],
+   "text": "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta.",
+   "backSentences": [
+    "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship."
+   ],
+   "backTranslation": "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman",
+    "m.makkah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:169",
+     "sura": 37,
+     "aya": 169,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:168",
+   "ar": "وإن كفار \"مكة\" ليقولون قبل بعثتك -أيها الرسول-: لو جاءنا من الكتب والأنبياء ما جاء الأولين قبلنا، لكنا عباد الله الصادقين في الإيمان، المخلَصين في العبادة.",
+   "sentences": [
+    "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta."
+   ],
+   "text": "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta.",
+   "backSentences": [
+    "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship."
+   ],
+   "backTranslation": "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman",
+    "m.makkah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:169",
+     "sura": 37,
+     "aya": 169,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:169",
+   "ar": "وإن كفار \"مكة\" ليقولون قبل بعثتك -أيها الرسول-: لو جاءنا من الكتب والأنبياء ما جاء الأولين قبلنا، لكنا عباد الله الصادقين في الإيمان، المخلَصين في العبادة.",
+   "sentences": [
+    "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta."
+   ],
+   "text": "Kuma lalle kãfiran \"Makka\" sunã cẽwa kafin aiko ka – yã kai Manzo –: Dã mun sãmi daga littattafai da annabãwa abin da ya zo wa mutãnen farko a gabãninmu, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [Sũrar As-Saffat 37:169, ma'anar Alƙur'ãni ta Gummi] mãsu gaskiya a cikin ĩmãni, mãsu tsarkakewa a cikin bauta.",
+   "backSentences": [
+    "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship."
+   ],
+   "backTranslation": "And the disbelievers of \"Makka\" used to say before you were sent – O Messenger –: If we had received of books and prophets what came to the earlier peoples before us, “\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\"” [As-Saffat 37:169, Gummi's translation of the meanings] truthful in faith, sincere in worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.iman",
+    "m.makkah",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:169",
+     "sura": 37,
+     "aya": 169,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "\"Lalle dã mun kasance bãyin Allah waɗanda aka tsarkake.\""
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:170",
+   "ar": "فلما جاءهم ذكر الأولين، وعلم الآخرين، وأكمل الكتب، وأفضل الرسل، وهو محمد صلى الله عليه وسلم، كفروا به، فسوف يعلمون ما لهم من العذاب في الآخرة.",
+   "sentences": [
+    "To, a lõkacin da abin tunãtarwa na mutãnen farko, da ilmin mutãnen ƙarshe, da littãfi mafi cika, da mafi falalar manzanni – shĩ ne Muhammadu ﷺ – ya zo musu, “Sai suka kãfirta da shi. Sabõda haka zã su sani.” [Sũrar As-Saffat 37:170, ma'anar Alƙur'ãni ta Gummi] abin da suke da shi na azãba a Lãhira."
+   ],
+   "text": "To, a lõkacin da abin tunãtarwa na mutãnen farko, da ilmin mutãnen ƙarshe, da littãfi mafi cika, da mafi falalar manzanni – shĩ ne Muhammadu ﷺ – ya zo musu, “Sai suka kãfirta da shi. Sabõda haka zã su sani.” [Sũrar As-Saffat 37:170, ma'anar Alƙur'ãni ta Gummi] abin da suke da shi na azãba a Lãhira.",
+   "backSentences": [
+    "So when the reminder of the earlier peoples, the knowledge of the later peoples, the most complete of the books and the most excellent of the messengers – he is Muhammad ﷺ – came to them, “Sai suka kãfirta da shi. Sabõda haka zã su sani.” [As-Saffat 37:170, Gummi's translation of the meanings] what they have of punishment in the Hereafter."
+   ],
+   "backTranslation": "So when the reminder of the earlier peoples, the knowledge of the later peoples, the most complete of the books and the most excellent of the messengers – he is Muhammad ﷺ – came to them, “Sai suka kãfirta da shi. Sabõda haka zã su sani.” [As-Saffat 37:170, Gummi's translation of the meanings] what they have of punishment in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:170",
+     "sura": 37,
+     "aya": 170,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Sai suka kãfirta da shi. Sabõda haka zã su sani."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:171",
+   "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
+   "sentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma."
+   ],
+   "text": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma.",
+   "backSentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return."
+   ],
+   "backTranslation": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:171",
+     "sura": 37,
+     "aya": 171,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni."
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:173",
+     "sura": 37,
+     "aya": 173,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:172",
+   "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
+   "sentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma."
+   ],
+   "text": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma.",
+   "backSentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return."
+   ],
+   "backTranslation": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:171",
+     "sura": 37,
+     "aya": 171,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni."
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:173",
+     "sura": 37,
+     "aya": 173,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:173",
+   "ar": "ولقد سبقت كلمتنا -التي لا مردَّ لها- لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة، وأن جندنا المجاهدين في سبيلنا لهم الغالبون لأعدائهم في كل مقام باعتبار العاقبة والمآل.",
+   "sentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma."
+   ],
+   "text": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [Sũrar As-Saffat 37:171, ma'anar Alƙur'ãni ta Gummi] – wadda bã ta da mayarwa – cẽwa sunã da taimako a kan maƙiyansu da hujja da ƙarfi, kuma “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [Sũrar As-Saffat 37:173, ma'anar Alƙur'ãni ta Gummi] – mãsu jihãdi a hanyarMu – a kan maƙiyansu a cikin kõwane matsayi bisa ƙarshe da makõma.",
+   "backSentences": [
+    "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return."
+   ],
+   "backTranslation": "“Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni.” [As-Saffat 37:171, Gummi's translation of the meanings] – which cannot be turned back – that they have help against their enemies by proof and by strength, and “Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya.” [As-Saffat 37:173, Gummi's translation of the meanings] – those who strive in Our way – over their enemies in every position, in view of the end and the final return.",
+   "glossaryTerms": [],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:171",
+     "sura": 37,
+     "aya": 171,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle, haƙĩƙa kalmar Mu ta gabãta ga bãyinMu, Manzanni."
+    },
+    {
+     "kind": "ayah",
+     "ref": "37:173",
+     "sura": 37,
+     "aya": 173,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma lalle rundunarMu, haƙĩƙa, sũ ne marinjaya."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:174",
+   "ar": "فأعرض -أيها الرسول- عَمَّن عاند، ولم يقبل الحق حتى تنقضي المدة التي أمهلهم فيها، ويأتي أمر الله بعذابهم، وأنظرهم وارتقب ماذا يحل بهم من العذاب بمخالفتك؟ فسوف يرون ما يحل بهم من عذاب الله.",
+   "sentences": [
+    "To, ka jũya – yã kai Manzo – daga wanda ya yi taurin kai, bai karɓi gaskiya ba, har lõkacin da jinkirin da Ya yi musu a cikinsa ya ƙãre, kuma umurnin Allah da azãbarsu ya zo, kuma ka lura da abin da zai sauka a kansu na azãba sabõda sãɓa maka?",
+    "To, zã su ga abin da zai sauka a kansu na azãbar Allah."
+   ],
+   "text": "To, ka jũya – yã kai Manzo – daga wanda ya yi taurin kai, bai karɓi gaskiya ba, har lõkacin da jinkirin da Ya yi musu a cikinsa ya ƙãre, kuma umurnin Allah da azãbarsu ya zo, kuma ka lura da abin da zai sauka a kansu na azãba sabõda sãɓa maka? To, zã su ga abin da zai sauka a kansu na azãbar Allah.",
+   "backSentences": [
+    "So turn away – O Messenger – from the one who was stubborn and did not accept the truth, until the period in which He gave them respite ends and God's command of their punishment comes, and watch what will befall them of punishment for opposing you?",
+    "So they will see what will befall them of God's punishment."
+   ],
+   "backTranslation": "So turn away – O Messenger – from the one who was stubborn and did not accept the truth, until the period in which He gave them respite ends and God's command of their punishment comes, and watch what will befall them of punishment for opposing you? So they will see what will befall them of God's punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:176",
+   "ar": "أفبنزول عذابنا بهم يستعجلونك أيها الرسول؟ فإذا نزل عذابنا بهم، فبئس الصباح صباحهم.",
+   "sentences": [
+    "Shin, da saukar azãbarMu a kansu sunã nẽman ka gaggauta, yã kai Manzo?",
+    "To, idan azãbarMu ta sauka a kansu, to, sãfiyarsu ta mũnana."
+   ],
+   "text": "Shin, da saukar azãbarMu a kansu sunã nẽman ka gaggauta, yã kai Manzo? To, idan azãbarMu ta sauka a kansu, to, sãfiyarsu ta mũnana.",
+   "backSentences": [
+    "Is it the coming down of Our punishment upon them that they ask you to hasten, O Messenger?",
+    "So when Our punishment comes down upon them, their morning will be evil."
+   ],
+   "backTranslation": "Is it the coming down of Our punishment upon them that they ask you to hasten, O Messenger? So when Our punishment comes down upon them, their morning will be evil.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:177",
+   "ar": "أفبنزول عذابنا بهم يستعجلونك أيها الرسول؟ فإذا نزل عذابنا بهم، فبئس الصباح صباحهم.",
+   "sentences": [
+    "Shin, da saukar azãbarMu a kansu sunã nẽman ka gaggauta, yã kai Manzo?",
+    "To, idan azãbarMu ta sauka a kansu, to, sãfiyarsu ta mũnana."
+   ],
+   "text": "Shin, da saukar azãbarMu a kansu sunã nẽman ka gaggauta, yã kai Manzo? To, idan azãbarMu ta sauka a kansu, to, sãfiyarsu ta mũnana.",
+   "backSentences": [
+    "Is it the coming down of Our punishment upon them that they ask you to hasten, O Messenger?",
+    "So when Our punishment comes down upon them, their morning will be evil."
+   ],
+   "backTranslation": "Is it the coming down of Our punishment upon them that they ask you to hasten, O Messenger? So when Our punishment comes down upon them, their morning will be evil.",
+   "glossaryTerms": [
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:178",
+   "ar": "وأعرض عنهم حتى يأذن الله بعذابهم، وأنظرهم فسوف يرون ما يحل بهم من العذاب والنكال.",
+   "sentences": [
+    "Kuma ka jũya daga barinsu har Allah Ya yi izni da azãbarsu, kuma ka lura da su, to, zã su ga abin da zai sauka a kansu na azãba da uƙũba."
+   ],
+   "text": "Kuma ka jũya daga barinsu har Allah Ya yi izni da azãbarsu, kuma ka lura da su, to, zã su ga abin da zai sauka a kansu na azãba da uƙũba.",
+   "backSentences": [
+    "And turn away from them until God permits their punishment, and watch them, for they will see what will befall them of punishment and retribution."
+   ],
+   "backTranslation": "And turn away from them until God permits their punishment, and watch them, for they will see what will befall them of punishment and retribution.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:179",
+   "ar": "وأعرض عنهم حتى يأذن الله بعذابهم، وأنظرهم فسوف يرون ما يحل بهم من العذاب والنكال.",
+   "sentences": [
+    "Kuma ka jũya daga barinsu har Allah Ya yi izni da azãbarsu, kuma ka lura da su, to, zã su ga abin da zai sauka a kansu na azãba da uƙũba."
+   ],
+   "text": "Kuma ka jũya daga barinsu har Allah Ya yi izni da azãbarsu, kuma ka lura da su, to, zã su ga abin da zai sauka a kansu na azãba da uƙũba.",
+   "backSentences": [
+    "And turn away from them until God permits their punishment, and watch them, for they will see what will befall them of punishment and retribution."
+   ],
+   "backTranslation": "And turn away from them until God permits their punishment, and watch them, for they will see what will befall them of punishment and retribution.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:180",
+   "ar": "تنزَّه الله وتعالى رب العزة عما يصفه هؤلاء المفترون عليه.",
+   "sentences": [
+    "Allah Ya tsarkaka kuma Ya ɗaukaka, Ubangijin rinjãye, daga abin da waɗannan mãsu ƙirƙirar ƙarya a kanSa suke siffantãwa."
+   ],
+   "text": "Allah Ya tsarkaka kuma Ya ɗaukaka, Ubangijin rinjãye, daga abin da waɗannan mãsu ƙirƙirar ƙarya a kanSa suke siffantãwa.",
+   "backSentences": [
+    "God is exalted above all imperfection and He is most high, Lord of might, above what these who invent lies against Him describe."
+   ],
+   "backTranslation": "God is exalted above all imperfection and He is most high, Lord of might, above what these who invent lies against Him describe.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:181",
+   "ar": "وتحية الله الدائمة وثناؤه وأمانه لجميع المرسلين.",
+   "sentences": [
+    "Gaisuwar Allah madawwamiya da yabonSa da amincinSa ga dukan manzanni."
+   ],
+   "text": "Gaisuwar Allah madawwamiya da yabonSa da amincinSa ga dukan manzanni.",
+   "backSentences": [
+    "God's constant greeting, His praise and His safety to all the messengers."
+   ],
+   "backTranslation": "God's constant greeting, His praise and His safety to all the messengers.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:37:182",
+   "ar": "والحمد لله رب العالمين في الأولى والآخرة، فهو المستحق لذلك وحده لا شريك له.",
+   "sentences": [
+    "“Kuma gõdiya ta tabbata ga Allah Ubangijin halittu.” [Sũrar As-Saffat 37:182, ma'anar Alƙur'ãni ta Gummi] a cikin ta farko da Lãhira, to, Shi kaɗai ne Ya cancanta da haka, bãbu abõkin tarayya a gare Shi."
+   ],
+   "text": "“Kuma gõdiya ta tabbata ga Allah Ubangijin halittu.” [Sũrar As-Saffat 37:182, ma'anar Alƙur'ãni ta Gummi] a cikin ta farko da Lãhira, to, Shi kaɗai ne Ya cancanta da haka, bãbu abõkin tarayya a gare Shi.",
+   "backSentences": [
+    "“Kuma gõdiya ta tabbata ga Allah Ubangijin halittu.” [As-Saffat 37:182, Gummi's translation of the meanings] in the first and the Hereafter, so He alone deserves that, there is no partner with Him."
+   ],
+   "backTranslation": "“Kuma gõdiya ta tabbata ga Allah Ubangijin halittu.” [As-Saffat 37:182, Gummi's translation of the meanings] in the first and the Hereafter, so He alone deserves that, there is no partner with Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "37:182",
+     "sura": 37,
+     "aya": 182,
+     "sourceKey": "hausa_gummi",
+     "source": "the hausa_gummi translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kuma gõdiya ta tabbata ga Allah Ubangijin halittu."
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:38:1",
    "ar": "(ص) سبق الكلام على الحروف المقطَّعة في أول سورة البقرة. يقسم الله سبحانه بالقرآن المشتمل على تذكير الناس بما هم عنه غافلون.",
    "sentences": [
