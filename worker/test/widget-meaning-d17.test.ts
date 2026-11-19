@@ -7,7 +7,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
-import { daySeq, handleHadith } from '../src/hadith'
+import { daySeq, daySeqIn, handleHadith } from '../src/hadith'
 import type { Env } from '../src/index'
 import { SqliteD1 } from './d1-sqlite'
 
@@ -55,10 +55,20 @@ describe('GET /api/today/days with a language', () => {
       expect(b.days[0].hadith, p).toEqual({ id: '500', text: 'نص 0', grade: 'صحيح', attribution: 'متفق عليه' })
     }
   })
-  it('in French: HadeethEnc\'s French row beside the Arabic; a day with no French row has none', async () => {
-    const b = await get(envWith(rows), '/api/today/days?n=2&lang=fr')
+  it('in French: HadeethEnc\'s French row beside the Arabic; a day with no French row gives no hadith (add-on 0072-add177 §2: never the Arabic alone)', async () => {
+    // outside Arabic the day's seq comes from the language's own list (worker/src/config/hadith-day-langs.json)
+    const s0 = daySeqIn('fr', Date.now())
+    const s1 = daySeqIn('fr', Date.now() + D)
+    expect(s0).not.toBeNull()
+    expect(s1).not.toBeNull()
+    const frRows = [
+      { id: '500', lang: 'ar', text: 'نص 0', seq: s0! },
+      { id: '500', lang: 'fr', text: 'Texte de HadeethEnc' },
+      { id: '501', lang: 'ar', text: 'نص 1', seq: s1! },
+    ]
+    const b = await get(envWith(frRows), '/api/today/days?n=2&lang=fr')
     expect(b.days[0].hadith).toEqual({ id: '500', text: 'نص 0', grade: 'صحيح', attribution: 'متفق عليه', tr: { lang: 'fr', text: 'Texte de HadeethEnc' } })
-    expect(b.days[1].hadith).toEqual({ id: '501', text: 'نص 1', grade: 'صحيح', attribution: 'متفق عليه' })
+    expect(b.days[1].hadith).toBeNull()
   })
 })
 

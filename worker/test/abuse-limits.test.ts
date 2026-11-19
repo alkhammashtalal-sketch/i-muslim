@@ -219,13 +219,13 @@ describe('the limits the reports quote (out/0033-abuse.md; reply 0037 §5): chan
   })
 
   it('the budget is priced at the configured model’s published price, with its source and date', () => {
-    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4-flash-0731')
-    expect((limits.llmPriceUsdPerMTokens as Record<string, unknown>)[llmConfig.model]).toEqual({ input: 0.44, output: 1.32 })
+    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4.1-flash-1017')
+    expect((limits.llmPriceUsdPerMTokens as Record<string, unknown>)[llmConfig.model]).toEqual({ input: 0.3, output: 1.2 })
     expect(limits.pricesSource).toBe('https://developers.cloudflare.com/workers-ai/platform/pricing/')
-    expect(limits.pricesReadOn).toBe('2026-10-13')
-    // The measured average question (out/0033-abuse.md §4: 3,769 tokens in, 40 out) costs about $0.00171.
-    expect(spentUsd(3769, 40)).toBeCloseTo(0.00171, 5)
-    expect(spentUsd(1_000_000, 1_000_000)).toBeCloseTo(1.76, 10)
+    expect(limits.pricesReadOn).toBe('2026-11-19')
+    // The measured average question (out/0033-abuse.md §4: 3,769 tokens in, 40 out) costs about $0.00118 (was $0.00171).
+    expect(spentUsd(3769, 40)).toBeCloseTo(0.00118, 5)
+    expect(spentUsd(1_000_000, 1_000_000)).toBeCloseTo(1.5, 10)
   })
 
   it('the burst binding is in env.next and env v11 (each its own namespace), with the limit limits.json names; scripts/wr.sh decides as before', () => {
@@ -303,7 +303,7 @@ describe.skipIf(!hasFullData)('/api/explain past the limits', () => {
   it('stops at the monthly budget (503 monthly_cap) while cached explanations keep working', async () => {
     const ip = '198.51.100.92'
     expect((await call(post('/api/explain', ip, 'android', JSON.stringify({ id: 'quran:2:1', lang: 'tr' })))).status).toBe(200)
-    const restore = setUsage(0, 113_636_364, 0) // 113,636,364 × $0.44/M = $50.0000002
+    const restore = setUsage(0, 166_666_667, 0) // 166,666,667 × $0.30/M = $50.0000001
     try {
       const capped = await call(post('/api/explain', ip, 'android', JSON.stringify({ id: 'quran:2:2', lang: 'tr' })))
       expect(capped.status).toBe(503)
@@ -428,15 +428,15 @@ describe('the monthly budget: $50 of recorded tokens (replacing the 30,000-call 
       .prepare('INSERT INTO faq (lang, question, question_key, answer, approved_by, approved_at) VALUES (?, ?, ?, ?, ?, ?)')
       .run('ar', question, await sha256Hex(tokenize(question).join(' ')), JSON.stringify(plan), 'reviewer', '2026-10-13')
     // 100,000 calls, far past the old cap, and $49.99: still under the budget.
-    let restore = setUsage(100_000, 100_000_000, 4_537_879)
+    let restore = setUsage(100_000, 100_000_000, 16_658_334)
     try {
-      expect(spentUsd(100_000_000, 4_537_879)).toBeCloseTo(49.99, 4)
+      expect(spentUsd(100_000_000, 16_658_334)).toBeCloseTo(49.99, 4)
       nextMinute()
       expect(await (await ask(ip, 'ما فضل الزكاة 101')).json()).toMatchObject({ type: 'answer', fromCache: false })
     } finally {
       restore()
     }
-    restore = setUsage(0, 100_000_000, 4_545_455) // $50.0000006
+    restore = setUsage(0, 100_000_000, 16_666_667) // $50.0000004
     try {
       nextMinute()
       const capped = await ask(ip, 'ما فضل الزكاة 102')
