@@ -22,26 +22,33 @@ type Props = {
  * in the languages it is not offered in (shared/langs.ts EXPLAIN_LANGS).
  */
 export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
-  const { t, lang } = useI18n()
+  const { t, lang, world } = useI18n()
   const [enabled, setEnabled] = useState(false)
+  const [anylang, setAnylang] = useState(false)
+  // a world language (add-on 0072-add179 §1): asked in it once the Worker says it explains in the world languages, else
+  // in English (the interface's carrier), as before
+  const asked = world && anylang ? world : lang
   const [state, setState] = useState<{ key: string; r: ExplainResult | 'loading' } | null>(null)
-  const key = `${id}|${lang}`
+  const key = `${id}|${asked}`
 
   useEffect(() => {
     let alive = true
-    getExplainStatus().then((s) => alive && setEnabled(s.enabled))
+    getExplainStatus().then((s) => {
+      if (!alive) return
+      setEnabled(s.enabled)
+      setAnylang(!!s.anylang)
+    })
     return () => {
       alive = false
     }
   }, [])
 
-  // Arabic and the 23 languages whose method-2 work is reviewed (decision 29 of 1.3, A9; shared/langs.ts): the eight
-  // drafts show no button until a speaker reviews a sample.
+  // The 32 (shared/langs.ts EXPLAIN_LANGS; add-on 0072-add178 §3.8), and a world language through its carrier.
   if (!enabled || !explainOffered(lang)) return null
   const cur = state?.key === key ? state.r : null
   const run = async () => {
     setState({ key, r: 'loading' })
-    const r = await postExplain(id, lang)
+    const r = await postExplain(id, asked)
     setState((s) => (s?.key === key ? { key, r } : s))
   }
 
@@ -77,14 +84,14 @@ export function ExplainBox({ id, sourceName, sourceUrl }: Props) {
       <p className="section-label explain-title">{fmt(t.explainFrom, { source: sourceName })}</p>
       <div className="badges">
         <span className="badge">{t.machineExplanation}</span>
-        {lang !== 'ar' && lang !== 'en' && <span className="badge badge-mt">{t.badgeMT}</span>}
+        {((lang !== 'ar' && lang !== 'en') || asked !== lang) && <span className="badge badge-mt">{t.badgeMT}</span>}
         {cur.mock && <span className="badge">{t.demoTag}</span>}
       </div>
       <p className="explanation" dir="auto">
         {cur.text}
       </p>
       {/* The machine explanation in the device's voice, in the interface language (add-on 0072-add14 §2). */}
-      <ListenText text={cur.text} lang={lang} role="explanation" />
+      <ListenText text={cur.text} lang={asked} role="explanation" />
       <a className="text-link" href={sourceUrl} target="_blank" rel="noopener noreferrer">
         {fmt(t.explainSourceLink, { source: sourceName })}
       </a>
