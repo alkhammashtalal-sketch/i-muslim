@@ -20699,12 +20699,17 @@
      "url": "https://shamela.ws/book/10090/112#p3",
      "tr": "Al-Majīd là Đấng có sự cao quý (majd) vĩ đại, và sự cao quý (majd) là sự vĩ đại của các thuộc tính,",
      "quotes": [],
-     "back": "Al-Majid is the One who has great majd, and majd is the greatness of the attributes,",
+     "back": "Al-Majīd is the One who has great glory, and glory is the greatness of the attributes,",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Majid is the One who has great majd, and majd is the greatness of the attributes,",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.meaning.1",
@@ -20716,22 +20721,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "và sự rộng lớn của chúng. Nên mọi thuộc tính của Ngài đều vĩ đại về tầm vóc: Ngài là Al-ʿAlīm trọn vẹn trong kiến thức của Ngài, Ar-Rahīm, Đấng mà: «lòng thương xót của TA bao trùm tất cả mọi thứ», Al-Qadīr, Đấng mà không điều gì làm Ngài bất lực",
+     "tr": "và sự rộng lớn của chúng. Nên mọi thuộc tính của Ngài đều vĩ đại về tầm vóc: Ngài là Al-ʿAlīm trọn vẹn trong kiến thức của Ngài, Ar-Rahīm, Đấng mà lòng thương xót của Ngài «bao trùm tất cả mọi thứ», Al-Qadīr, Đấng mà không điều gì làm Ngài bất lực",
      "quotes": [
       {
        "kind": "human",
-       "text": "lòng thương xót của TA bao trùm tất cả mọi thứ",
+       "text": "bao trùm tất cả mọi thứ",
        "source": "quran:7:156",
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)",
        "span": true
       }
      ],
-     "back": "and their breadth. So every one of His attributes is great in standing: He is Al-ʿAlim, perfect in His knowledge, Ar-Rahim, the One whose: {1}, Al-Qadir, whom nothing frustrates",
+     "back": "and their vastness. So every one of His attributes is great in standing: He is Al-ʿAlīm, perfect in His knowledge; Ar-Rahīm, whose mercy «encompasses all things»; Al-Qadīr, whom nothing frustrates",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "and their breadth. So every one of His attributes is great in standing: He is Al-ʿAlim, perfect in His knowledge, Ar-Rahim, the One whose: {1}, Al-Qadir, whom nothing frustrates",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: 7:156 FORCE (#162): the span «lòng thương xót của TA bao trùm tất cả mọi thứ» carried «của TA» (رحمتي), which the scholar's «رحمته» does not say, after «Đấng mà:»; Rowwad's span «bao trùm tất cả mọi thứ» says «وسعت … كل شيء», the shortest that does, and «lòng thương xót của Ngài» stays ours (as 1.deep.2)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -20743,14 +20754,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
-     "tr": "Majīd, và sự cao quý (majd) là sự vĩ đại của các thuộc tính và sự rộng lớn của chúng; nên Ngài có các thuộc tính của sự viên mãn, và từ mỗi thuộc tính, Ngài có điều viên mãn nhất, trọn vẹn nhất và bao quát nhất.",
+     "tr": "Majīd (Đấng Chí Tôn), và sự cao quý (majd) là sự vĩ đại của các thuộc tính và sự rộng lớn của chúng; nên Ngài có các thuộc tính của sự viên mãn, và từ mỗi thuộc tính, Ngài có điều viên mãn nhất, trọn vẹn nhất và bao quát nhất.",
      "quotes": [],
-     "back": "Majid, and majd is the greatness of the attributes and their breadth; so He has the attributes of perfection, and from every attribute He has the most perfect, most complete and most comprehensive.",
+     "back": "Majīd (the Glorious), and glory is the greatness and vastness of the attributes; so He has the attributes of perfection, and of each attribute of perfection He has its most perfect, most complete and most comprehensive.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Majid, and majd is the greatness of the attributes and their breadth; so He has the attributes of perfection, and from every attribute He has the most perfect, most complete and most comprehensive.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Majīd» stood as a bare word heading the gloss; it takes Rowwad's «Đấng Chí Tôn» (11:73) in brackets"
+     }
     },
     {
      "id": "name-66.easy.0",
@@ -20773,12 +20790,17 @@
       "tr": "Al-Majīd là Đấng có sự cao quý (majd) vĩ đại, và sự cao quý (majd) là sự vĩ đại của các thuộc tính,",
       "quotes": []
      },
-     "back": "Al-Majid has great majd, and it is the greatness of the attributes and their breadth.",
+     "back": "Al-Majīd has great glory, which is the greatness and vastness of the attributes.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Majid has great majd, and it is the greatness of the attributes and their breadth.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.easy.1",
@@ -20806,23 +20828,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "Nên Ngài là Al-ʿAlīm trọn vẹn trong kiến thức của Ngài, Ar-Rahīm, Đấng mà: «lòng thương xót của TA bao trùm tất cả mọi thứ», Al-Qadīr, Đấng mà không điều gì làm Ngài bất lực",
+      "tr": "Nên Ngài là Al-ʿAlīm trọn vẹn trong kiến thức của Ngài, Ar-Rahīm, Đấng mà lòng thương xót của Ngài «bao trùm tất cả mọi thứ», Al-Qadīr, Đấng mà không điều gì làm Ngài bất lực",
       "quotes": [
        {
         "kind": "human",
-        "text": "lòng thương xót của TA bao trùm tất cả mọi thứ",
+        "text": "bao trùm tất cả mọi thứ",
         "source": "quran:7:156",
         "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)",
         "span": true
        }
       ]
      },
-     "back": "So every attribute of His is great: His knowledge is perfect, His mercy {1}, and nothing frustrates His power.",
+     "back": "So every attribute of His is great: His knowledge is perfect, His mercy «encompasses all things», and His power nothing frustrates.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So every attribute of His is great: His knowledge is perfect, His mercy {1}, and nothing frustrates His power.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: 7:156 FORCE (#162): the span «lòng thương xót của TA bao trùm tất cả mọi thứ» carried «của TA» (رحمتي), which the scholar's «رحمته» does not say, after «Đấng mà:»; Rowwad's span «bao trùm tất cả mọi thứ» says «وسعت … كل شيء», the shortest that does, and «lòng thương xót của Ngài» stays ours (as 1.deep.2)"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -20845,12 +20873,17 @@
       "tr": "Và Ngài có, từ mỗi thuộc tính của sự viên mãn, điều viên mãn nhất, trọn vẹn nhất và bao quát nhất.",
       "quotes": []
      },
-     "back": "And He has, from every attribute of perfection, the most perfect and most complete.",
+     "back": "And of every attribute of perfection He has its most perfect and most complete.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He has, from every attribute of perfection, the most perfect and most complete.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.deep.1",
@@ -20872,12 +20905,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: praiseworthy in attributes, because His attributes are attributes of perfection, praiseworthy in actions, because His actions are beneficence, generosity, goodness, wisdom, justice and fairness.",
+     "back": "«He is Praiseworthy, Glorious», that is: praiseworthy in attributes, for His attributes are attributes of perfection; praiseworthy in acts, for His acts are kindness, bounty, goodness, wisdom, justice and equity.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: praiseworthy in attributes, because His attributes are attributes of perfection, praiseworthy in actions, because His actions are beneficence, generosity, goodness, wisdom, justice and fairness.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.deep.2",
@@ -20891,12 +20929,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura11-aya73.html",
      "tr": "tức là: lòng thương xót, ân đức và các phúc lành của Ngài luôn tiếp diễn, và đó là: sự gia tăng điều tốt và ân đức của Ngài, và việc điều tốt đến từ Thượng Đế giáng xuống bầy tôi",
      "quotes": [],
-     "back": "that is: His mercy, beneficence and blessings continue, and they are: the increase of His good and beneficence, and the descent of divine good upon the servant",
+     "back": "That is: His mercy, His kindness and His blessings never cease, and they are: the increase of His good and kindness, and the coming down of divine good on the servant",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "that is: His mercy, beneficence and blessings continue, and they are: the increase of His good and beneficence, and the descent of divine good upon the servant",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.deep.3",
@@ -20910,12 +20953,17 @@
      "url": "https://shamela.ws/book/10090/21#p1",
      "tr": "Và giống như Al-Hamīd, Al-Majīd: vì Al-Hamīd là tên chỉ ra mọi sự ca tụng và sự viên mãn thuộc về Allah, Đấng Tối Cao, còn Al-Majīd là tên chỉ ra các thuộc tính của sự vĩ đại và uy nghi",
      "quotes": [],
-     "back": "And like Al-Hamid, Al-Majid: for Al-Hamid is the name that indicates all praises and perfections belonging to Allah, the Most High, and Al-Majid is the name that indicates the attributes of greatness and majesty",
+     "back": "And like Al-Hamīd Al-Majīd: Al-Hamīd is the name showing all praises and perfections for Allah, the Exalted, and Al-Majīd the one showing the attributes of greatness and majesty",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And like Al-Hamid, Al-Majid: for Al-Hamid is the name that indicates all praises and perfections belonging to Allah, the Most High, and Al-Majid is the name that indicates the attributes of greatness and majesty",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-66.deep.5",
@@ -20976,12 +21024,17 @@
        "span": true
       }
      ],
-     "back": "Al-Muhit encompasses {1}, and encompasses in power, mercy and overpowering",
+     "back": "Al-Muhīt encompasses «all things in knowledge», and in power, mercy and dominion",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muhit encompasses {1}, and encompasses in power, mercy and overpowering",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.meaning.1",
@@ -20995,12 +21048,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
      "tr": "Và ayah cao quý này nêu rõ việc Allah, Đấng Tối Cao, bao trùm mọi vật.",
      "quotes": [],
-     "back": "And this noble ayah shows that Allah, the Most High, encompasses all things.",
+     "back": "And this noble ayah sets out that Allah, the Exalted, encompasses all things.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And this noble ayah shows that Allah, the Most High, encompasses all things.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.easy.0",
@@ -21039,12 +21097,17 @@
        }
       ]
      },
-     "back": "Al-Muhit: {1}, and in power, mercy and overpowering.",
+     "back": "Al-Muhīt: «encompasses all things in knowledge», and in power, mercy and dominion.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muhit: {1}, and in power, mercy and overpowering.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.easy.1",
@@ -21075,12 +21138,17 @@
       "tr": "tức là: tất cả đều là vật sở hữu và các bầy tôi của Ngài, họ là những kẻ bị sở hữu còn Ngài là Đấng Chủ Sở Hữu độc nhất điều hành họ",
       "quotes": []
      },
-     "back": "{1}, all of them are His possession and His servants.",
+     "back": "«To Allah belongs all that is in the heavens and all that is in the earth»; all are His possession and His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, all of them are His possession and His servants.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.easy.2",
@@ -21107,8 +21175,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His knowledge encompasses everything known, His sight everything seen, and His hearing everything heard.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.deep.1",
@@ -21122,12 +21195,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura4-aya126.html",
      "tr": "Và ý muốn cùng quyền năng của Ngài đã thi hành trên toàn bộ các vật hiện hữu, lòng thương xót của Ngài đã bao trùm cư dân trái đất và các tầng trời, bằng quyền thế và sự áp đảo của Ngài, Ngài đã áp đảo mọi tạo vật, và mọi vật đều thần phục Ngài.",
      "quotes": [],
-     "back": "And His will and power have been carried out over all existing things, His mercy has encompassed the people of the earth and the heavens, by His might and overpowering He overpowered every creature, and all things submitted to Him.",
+     "back": "And His will and power have been carried out in all existing things, His mercy has embraced the people of the earth and the heavens, by His might and dominion He has subdued every creature, and all things have yielded to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His will and power have been carried out over all existing things, His mercy has encompassed the people of the earth and the heavens, by His might and overpowering He overpowered every creature, and all things submitted to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.deep.2",
@@ -21152,8 +21230,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "And that nothing escapes Him, «even a thing of an atom's weight, on the earth or in the heaven, or smaller than that or greater», and that He is not heedless and does not forget",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.deep.3",
@@ -21167,12 +21250,17 @@
      "url": "https://shamela.ws/book/10090/24#p3",
      "tr": "Và cùng với điều này, Ngài biết rõ tình trạng của họ, chứng kiến họ, và điều hành các việc của họ, cả điều hiển lộ lẫn điều ẩn kín",
      "quotes": [],
-     "back": "And with this, He is aware of their states, witnesses them, and directs their affairs, the manifest and the hidden",
+     "back": "And with this He knows their states, witnesses them and manages their affairs, outward and inward",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And with this, He is aware of their states, witnesses them, and directs their affairs, the manifest and the hidden",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-67.deep.4",
@@ -21184,14 +21272,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya20.html",
-     "tr": "Và Ngài, Đấng Tối Cao, bao trùm họ bằng quyền năng và kiến thức, nên họ không thoát khỏi Ngài và không làm Ngài bất lực; ngược lại, Ngài giữ lại cho họ các việc làm của họ và đền đáp họ trọn vẹn về các việc ấy.",
+     "tr": "Và Ngài, Đấng Tối Cao, bao trùm họ bằng quyền năng và kiến thức, nên họ không thoát khỏi Ngài và không làm Ngài bất lực; ngược lại, Ngài lưu giữ đầy đủ các việc làm của họ và đền đáp họ trọn vẹn về các việc ấy.",
      "quotes": [],
-     "back": "And He, the Most High, encompasses them in power and knowledge, so they do not escape Him nor frustrate Him; rather, He preserves their deeds for them and recompenses them fully for them.",
+     "back": "And He, the Exalted, encompasses them in power and knowledge, so they do not escape Him or frustrate Him; rather He keeps their deeds on record and recompenses them for them in fullest measure.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He, the Most High, encompasses them in power and knowledge, so they do not escape Him nor frustrate Him; rather, He preserves their deeds for them and recompenses them fully for them.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «يحفظ عليهم أعمالهم» (حفظ على, #148 rule 3) is He keeps their deeds on record against them, not «giữ lại cho họ» (keeps for them), as 2.easy.1"
+     }
     },
     {
      "id": "name-67.deep.5",
@@ -21268,12 +21362,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya24.html",
      "tr": "Vì thế Ngài phán: Al-Musawwir, tức là: Đấng thi hành điều Ngài muốn tạo ra theo hình dạng mà Ngài muốn",
      "quotes": [],
-     "back": "Therefore He said: Al-Musawwir, that is: the One who carries out what He wills to bring into being in the form He wills",
+     "back": "That is why He said: Al-Musawwir, that is: the One who carries out what He wills to bring into being in the form He wills",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Therefore He said: Al-Musawwir, that is: the One who carries out what He wills to bring into being in the form He wills",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.meaning.2",
@@ -21287,12 +21386,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
      "tr": "Al-Musawwir đối với những vật được tạo hình",
      "quotes": [],
-     "back": "Al-Musawwir of the things that are formed",
+     "back": "Al-Musawwir of all things shaped",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Musawwir of the things that are formed",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.easy.0",
@@ -21319,8 +21423,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Musawwir gives every creature the form He willed for it.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.easy.1",
@@ -21343,12 +21452,17 @@
       "tr": "và Ngài đã tạo hình chúng bằng sự ca tụng và minh triết của Ngài",
       "quotes": []
      },
-     "back": "And He formed the creatures by His praise and wisdom.",
+     "back": "And He shaped the creatures by His praiseworthiness and wisdom.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He formed the creatures by His praise and wisdom.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.easy.2",
@@ -21387,12 +21501,17 @@
        }
       ]
      },
-     "back": "And {1}, it is in the form He chooses.",
+     "back": "And «when He wills a thing», it is in the form He chooses.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And {1}, it is in the form He chooses.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.deep.1",
@@ -21413,12 +21532,17 @@
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
       }
      ],
-     "back": "As He said: {1}",
+     "back": "As He said: «He assembled you in whatever form He willed.»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "As He said: {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-68.deep.2",
@@ -21454,13 +21578,19 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya24.html",
-     "tr": "Và trong vẻ đẹp của chúng, Allah yêu thích chúng, yêu người yêu thích chúng, và yêu bầy tôi của Ngài cầu xin và thỉnh cầu Ngài bằng chúng",
+     "tr": "Và trong vẻ đẹp của chúng, Allah yêu thích chúng, yêu người yêu thích chúng, và yêu thích việc các bầy tôi của Ngài cầu xin và thỉnh cầu Ngài bằng chúng",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "And of their beauty is that Allah loves them, loves whoever loves them, and loves that His servants call on Him and ask Him by them",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «ويحب من عباده أن يدعوه» is He loves that His servants call on Him (as 19.deep.2)"
+     }
     },
     {
      "id": "name-68.deep.4",
@@ -21569,12 +21699,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: with the great King, the Creator of all things and the One who measures them, and He has full power (muqtadir) over what He wills of what they ask and want",
+     "back": "«with the All-Powerful Sovereign», that is: with the great King, Creator of all things and their Measurer, and He is all-powerful over what He wills of what they ask and want",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: with the great King, the Creator of all things and the One who measures them, and He has full power (muqtadir) over what He wills of what they ask and want",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.meaning.1",
@@ -21629,12 +21764,17 @@
       "tr": "và Ngài có toàn quyền năng (muqtadir) trên điều Ngài muốn trong những gì họ xin và họ muốn",
       "quotes": []
      },
-     "back": "Al-Muqtadir has perfect power, the One who {1}.",
+     "back": "Al-Muqtadir is perfect in power, the One who «does whatever He wills».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muqtadir has perfect power, the One who {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.easy.1",
@@ -21665,12 +21805,17 @@
       "tr": "Vậy sau điều này, bạn chớ hỏi về điều mà Thượng Đế của họ ban cho họ từ sự cao quý và sự quảng đại của Ngài, và cung cấp thêm cho họ từ ân đức và hồng ân của Ngài",
       "quotes": []
      },
-     "back": "And the people of Paradise are with Him: {1}, He gives them of His honor and generosity.",
+     "back": "And the people of Paradise are with Him «in a seat of honour»; He gives them of His honour and bounty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And the people of Paradise are with Him: {1}, He gives them of His honor and generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.easy.2",
@@ -21693,12 +21838,17 @@
       "tr": "Và bằng quyền năng của Ngài, Ngài ban sự sống và gây ra cái chết, và làm các bầy tôi sống lại để chịu sự đền đáp",
       "quotes": []
      },
-     "back": "And by His power He gives life and causes death, and resurrects the servants for recompense.",
+     "back": "And by His power He gives life and causes death, and raises the servants for recompense.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And by His power He gives life and causes death, and resurrects the servants for recompense.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.deep.1",
@@ -21720,12 +21870,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: in the abode of Allah's honor, His pleasure, grace, favor, generosity and beneficence",
+     "back": "«In a seat of honour», that is: in the abode of Allah's honour, His pleasure, His grace, His favour, His bounty and His kindness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: in the abode of Allah's honor, His pleasure, grace, favor, generosity and beneficence",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.deep.2",
@@ -21739,12 +21894,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura54-aya55.html",
      "tr": "Cầu xin Allah làm cho chúng ta thuộc về họ, và đừng tước đoạt của chúng ta điều tốt nơi Ngài vì điều xấu nơi chúng ta.",
      "quotes": [],
-     "back": "May Allah make us among them, and not deprive us of the good with Him because of the evil with us.",
+     "back": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "May Allah make us among them, and not deprive us of the good with Him because of the evil with us.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-69.deep.3",
@@ -21756,13 +21916,19 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص214",
      "url": "https://shamela.ws/book/10090/85#p5",
-     "tr": "Những tên vĩ đại này có ý nghĩa gần nhau, nên Ngài, Đấng Tối Cao, trọn vẹn về sức mạnh, vĩ đại về quyền năng (qudrah), bao trùm về ʿizzah",
+     "tr": "Những tên vĩ đại này có ý nghĩa gần nhau, nên Ngài, Đấng Tối Cao, trọn vẹn về sức mạnh, vĩ đại về quyền năng (qudrah), bao trùm về quyền lực (ʿizzah)",
      "quotes": [],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "These great names are close in meaning, so He, the Exalted, is perfect in strength, great in power, all-embracing in might",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «ʿizzah» bare took its meaning, «quyền lực (ʿizzah)» (as card 45)"
+     }
     },
     {
      "id": "name-69.deep.4",
@@ -21815,12 +21981,17 @@
      "url": "https://shamela.ws/book/10090/116#p3",
      "tr": "Al-Muqīt là Đấng đã đưa đến mọi vật hiện hữu điều mà nhờ đó nó được nuôi sống, đã đưa đến chúng bổng lộc của chúng, và điều hành chúng tùy ý Ngài bằng phán quyết và sự ca tụng của Ngài",
      "quotes": [],
-     "back": "Al-Muqit is the One who delivered to every existing thing that by which it is sustained, delivered to them their provisions, and directed them as He wills by His ruling and His praise",
+     "back": "Al-Muqīt is the One who has brought to every existing thing what it is nourished by, brought them their provision, and disposed of it as He wills by His judgement and His praiseworthiness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muqit is the One who delivered to every existing thing that by which it is sustained, delivered to them their provisions, and directed them as He wills by His ruling and His praise",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.meaning.1",
@@ -21842,12 +22013,18 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: a witness, guardian and reckoner over these deeds, so He recompenses each as he deserves.",
+     "back": "«Allah oversees all things», that is: Witness, Guardian and Reckoner over these deeds, and He recompenses each with what he deserves.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: a witness, guardian and reckoner over these deeds, so He recompenses each as he deserves.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: Rowwad's 4:85 «giám sát» (oversees) agrees with the scholar's gloss «شاهدا حفيظا حسيبا» (unlike Basmeih's Malay, #158)"
+     }
     },
     {
      "id": "name-70.meaning.2",
@@ -21861,12 +22038,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
      "tr": "Ibn Abbas, Ata, Atiyyah, Qatadah và Matar al-Warraq nói: Muqītan tức là: bảo vệ. Còn Mujahid nói: chứng kiến",
      "quotes": [],
-     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqitan, that is: guardian. And Mujahid said: witness",
+     "back": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: Muqītan means: Guardian. And Mujahid said: Witness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqitan, that is: guardian. And Mujahid said: witness",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.easy.0",
@@ -21889,12 +22071,17 @@
       "tr": "Al-Muqīt là Đấng đã đưa đến mọi vật hiện hữu điều mà nhờ đó nó được nuôi sống, và đã đưa đến chúng bổng lộc của chúng",
       "quotes": []
      },
-     "back": "Al-Muqit delivered to every creature its sustenance and provision.",
+     "back": "Al-Muqīt has brought every creature its nourishment and its provision.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muqit delivered to every creature its sustenance and provision.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.easy.1",
@@ -21917,12 +22104,17 @@
       "tr": "tức là: Đấng chứng kiến, bảo vệ và thanh toán về những việc làm này",
       "quotes": []
      },
-     "back": "And He is the witness, guardian and reckoner over the deeds of the servants.",
+     "back": "And He is the Witness, Guardian and Reckoner over the servants' deeds.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is the witness, guardian and reckoner over the deeds of the servants.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.easy.2",
@@ -21945,12 +22137,17 @@
       "tr": "Nên ai can thiệp cho người khác và đứng cùng họ trong một việc thiện... thì y có một phần từ sự can thiệp của mình tùy theo nỗ lực, việc làm và lợi ích của y... Còn ai giúp người khác trong một việc ác thì y gánh một phần tội lỗi",
       "quotes": []
      },
-     "back": "And whoever helps with a good has a share of it, and whoever helps with an evil bears a share of it.",
+     "back": "And whoever helps toward good has a share of it, and whoever helps toward evil bears a share of it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And whoever helps with a good has a share of it, and whoever helps with an evil bears a share of it.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.deep.1",
@@ -21979,12 +22176,17 @@
        "span": true
       }
      ],
-     "back": "So in this is a great urging to cooperate in {1}, and a great warning against cooperating in {2}",
+     "back": "So in this is a great encouragement to cooperate «in righteousness and taqwa (uprightness, fear of Allah)», and a great deterrent from cooperating «in sin and aggression»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So in this is a great urging to cooperate in {1}, and a great warning against cooperating in {2}",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.deep.2",
@@ -21998,12 +22200,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
      "tr": "Sa'id ibn Jubayr, As-Suddi và Ibn Zayd nói: Đấng toàn năng",
      "quotes": [],
-     "back": "Said ibn Jubayr, As-Suddi and Ibn Zayd said: powerful",
+     "back": "And Saʿid ibn Jubayr, As-Suddi and Ibn Zayd said: All-Powerful",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Said ibn Jubayr, As-Suddi and Ibn Zayd said: powerful",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.deep.3",
@@ -22017,12 +22224,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya85.html",
      "tr": "Ad-Dahhak nói: Al-Muqīt: Ar-Razzāq",
      "quotes": [],
-     "back": "Ad-Dahhak said: Al-Muqit: Ar-Razzaq",
+     "back": "And Ad-Dahhak said: Al-Muqīt: Ar-Razzāq",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Ad-Dahhak said: Al-Muqit: Ar-Razzaq",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.deep.4",
@@ -22044,12 +22256,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: whoever strives in a matter and good results from it, has a share of that",
+     "back": "«Whoever intercedes with a good intercession will have a reward for it», that is: whoever strives in a matter from which good results has a share of it",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: whoever strives in a matter and good results from it, has a share of that",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-70.deep.5",
@@ -22100,14 +22317,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص233",
      "url": "https://shamela.ws/book/10090/108#p3",
-     "tr": "Al-Malik là Đấng sở hữu (al-mālik): Đấng có vương quyền (mulk), nên Ngài là Đấng được mô tả bằng thuộc tính",
+     "tr": "Al-Malik, Al-Mālik: Đấng có vương quyền (mulk), nên Ngài là Đấng được mô tả bằng thuộc tính",
      "quotes": [],
-     "back": "Al-Malik is the Owner (al-malik): the One who has kingship (mulk), so He is the One described with the attribute",
+     "back": "Al-Malik, Al-Mālik: the One to whom dominion belongs, so He is described by the attribute",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Malik is the Owner (al-malik): the One who has kingship (mulk), so He is the One described with the attribute",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «الملك المالك» are two Names the scholar sets side by side; «Al-Malik là Đấng sở hữu (al-mālik)» made the second a gloss of the first"
+     }
     },
     {
      "id": "name-71.meaning.1",
@@ -22119,14 +22342,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p1",
-     "tr": "Vương quyền (mulk) là các thuộc tính của sự vĩ đại, sự kiêu hãnh (kibriyāʾ), sự áp đảo và sự điều hành, Đấng có quyền chi phối tuyệt đối trong sự tạo hóa, mệnh lệnh và sự đền đáp",
+     "tr": "Vương quyền (mulk) là các thuộc tính của sự vĩ đại, sự uy nghi (kibriyāʾ), sự áp đảo và sự điều hành, Đấng có quyền chi phối tuyệt đối trong sự tạo hóa, mệnh lệnh và sự đền đáp",
      "quotes": [],
-     "back": "Kingship (mulk) is the attributes of greatness, kibriya, overpowering and direction, the One who has absolute disposal in creation, command and recompense",
+     "back": "of dominion (mulk), which is the attributes of greatness, supreme majesty, dominance and management; the One who has absolute disposal in creation, command and recompense",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Kingship (mulk) is the attributes of greatness, kibriya, overpowering and direction, the One who has absolute disposal in creation, command and recompense",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «kibriyāʾ» was «sự kiêu hãnh» (pride), a word that can blame, said of Him (#148 rule 4): «sự uy nghi», as the reviewed short meanings of 46, 59 and 63"
+     }
     },
     {
      "id": "name-71.meaning.2",
@@ -22148,12 +22377,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: the Owner of all things, directing them without hindrance or opposition",
+     "back": "«He is Allah, there is no true god but Him, He is the King», that is: the Owner of all things, who disposes of them with none to withstand or repel",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: the Owner of all things, directing them without hindrance or opposition",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.easy.0",
@@ -22176,12 +22410,17 @@
       "tr": "Đấng có quyền chi phối tuyệt đối trong sự tạo hóa, mệnh lệnh và sự đền đáp",
       "quotes": []
      },
-     "back": "Al-Malik has all the kingship (mulk); He disposes of His creation and His command as He wills.",
+     "back": "Al-Malik has all dominion; He disposes of His creation and His command as He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Malik has all the kingship (mulk); He disposes of His creation and His command as He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.easy.1",
@@ -22204,12 +22443,17 @@
       "tr": "Và Ngài có toàn bộ thế giới ở trên cao và ở dưới thấp, tất cả đều là bầy tôi, vật sở hữu, và bị buộc phải cần đến Ngài",
       "quotes": []
      },
-     "back": "And the whole world is His servants, in need of Him.",
+     "back": "And the whole world are His servants, in need of Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And the whole world is His servants, in need of Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.easy.2",
@@ -22232,12 +22476,17 @@
       "tr": "Và Ngài là Đấng ra lệnh và cấm, Đấng làm vẻ vang và làm nhục, Đấng điều hành công việc của các bầy tôi của Ngài như Ngài yêu thích, và xoay chuyển họ như Ngài muốn",
       "quotes": []
      },
-     "back": "And He is the One who commands and forbids, honors whom He wills and humbles whom He wills.",
+     "back": "And He is the One who commands and forbids, who honours whom He wills and abases whom He wills.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is the One who commands and forbids, honors whom He wills and humbles whom He wills.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.deep.1",
@@ -22251,12 +22500,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "Rồi Ngài lặp lại việc nhắc đến sự phổ quát của thần tính của Ngài và việc Ngài độc nhất trong đó, và rằng Ngài là Đấng sở hữu mọi vương quốc: thế giới ở trên cao và ở dưới thấp cùng cư dân của nó, tất cả đều là vật sở hữu của Allah, nghèo túng và được điều hành.",
      "quotes": [],
-     "back": "Then He repeated mentioning the generality of His divinity and His being alone in it, and that He is the Owner of all kingdoms: the upper and lower world and its people, all of them are possessions of Allah, poor and directed.",
+     "back": "Then He repeated the mention of the universality of His divinity and His being alone in it, and that He is the Owner of all dominions: the upper and lower world and their people, all of them, are owned by Allah, in need and managed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Then He repeated mentioning the generality of His divinity and His being alone in it, and that He is the Owner of all kingdoms: the upper and lower world and its people, all of them are possessions of Allah, poor and directed.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.deep.2",
@@ -22270,12 +22524,17 @@
      "url": "https://shamela.ws/book/10090/109#p2",
      "tr": "Và Ngài có, từ nghĩa của vương quyền (mulk), điều mà Ngài xứng đáng từ các tên tốt đẹp nhất, như Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
      "quotes": [],
-     "back": "And He has, of the meaning of kingship (mulk), what He deserves of the most beautiful names, such as Al-ʿAziz, Al-Jabbar, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
+     "back": "And of the meaning of dominion He has what He deserves of the most beautiful names, such as Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He has, of the meaning of kingship (mulk), what He deserves of the most beautiful names, such as Al-ʿAziz, Al-Jabbar, Al-Mutakabbir, Al-Hakam, Al-ʿAdl",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-71.deep.4",
@@ -22336,12 +22595,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: with the great King, the Creator of all things and the One who measures them",
+     "back": "«with the All-Powerful Sovereign», that is: with the great King, Creator of all things and their Measurer",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: with the great King, the Creator of all things and the One who measures them",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.meaning.1",
@@ -22353,14 +22617,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص234",
      "url": "https://shamela.ws/book/10090/109#p1",
-     "tr": "Vương quyền (mulk) là các thuộc tính của sự vĩ đại, sự kiêu hãnh (kibriyāʾ), sự áp đảo và sự điều hành, Đấng có quyền chi phối tuyệt đối trong sự tạo hóa, mệnh lệnh và sự đền đáp",
+     "tr": "Vương quyền (mulk) là các thuộc tính của sự vĩ đại, sự uy nghi (kibriyāʾ), sự áp đảo và sự điều hành, Đấng có quyền chi phối tuyệt đối trong sự tạo hóa, mệnh lệnh và sự đền đáp",
      "quotes": [],
-     "back": "Kingship (mulk) is the attributes of greatness, kibriya, overpowering and direction, the One who has absolute disposal in creation, command and recompense",
+     "back": "of dominion (mulk), which is the attributes of greatness, supreme majesty, dominance and management; the One who has absolute disposal in creation, command and recompense",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Kingship (mulk) is the attributes of greatness, kibriya, overpowering and direction, the One who has absolute disposal in creation, command and recompense",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «kibriyāʾ» was «sự kiêu hãnh» (pride), a word that can blame, said of Him (#148 rule 4): «sự uy nghi», as the reviewed short meanings of 46, 59 and 63"
+     }
     },
     {
      "id": "name-72.easy.0",
@@ -22383,12 +22653,17 @@
       "tr": "tức là: ở bên Đức Vua vĩ đại, Đấng tạo ra mọi vật và định lượng chúng",
       "quotes": []
      },
-     "back": "Al-Malik is the great King, the Creator of all things and the One who measures them.",
+     "back": "Al-Malīk is the great King, Creator of all things and their Measurer.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Malik is the great King, the Creator of all things and the One who measures them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.easy.1",
@@ -22427,12 +22702,17 @@
        }
       ]
      },
-     "back": "And the God-fearing are with Him: {1}, in the abode of His honor and pleasure.",
+     "back": "And the God-fearing are with Him «in a seat of honour», in the abode of His honour and His pleasure.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And the God-fearing are with Him: {1}, in the abode of His honor and pleasure.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.easy.2",
@@ -22455,12 +22735,17 @@
       "tr": "Vậy sau điều này, bạn chớ hỏi về điều mà Thượng Đế của họ ban cho họ từ sự cao quý và sự quảng đại của Ngài, và cung cấp thêm cho họ từ ân đức và hồng ân của Ngài",
       "quotes": []
      },
-     "back": "So after this, do not ask about what He gives them of His honor and generosity.",
+     "back": "So after this do not ask about what He gives them of His honour and bounty.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So after this, do not ask about what He gives them of His honor and generosity.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.deep.1",
@@ -22477,8 +22762,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "and He is all-powerful over what He wills of what they ask and want",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.deep.2",
@@ -22492,12 +22782,17 @@
      "url": "https://shamela.ws/book/10090/109#p2",
      "tr": "Và Ngài có toàn bộ thế giới ở trên cao và ở dưới thấp, tất cả đều là bầy tôi, vật sở hữu, và bị buộc phải cần đến Ngài",
      "quotes": [],
-     "back": "And He has the whole world, the upper and the lower, all of them servants, possessions, and compelled to need Him",
+     "back": "And His is the whole upper and lower world; all are servants, owned and in dire need of Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He has the whole world, the upper and the lower, all of them servants, possessions, and compelled to need Him",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.deep.3",
@@ -22514,8 +22809,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-72.deep.5",
@@ -22568,12 +22868,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "Rồi Ngài báo rằng Ngài là Đấng Bảo Hộ (mawlā) và Đấng giúp đỡ họ, trong đó có sự báo cho họ điều đó, và tin vui rằng Ngài sẽ đảm nhận các việc của họ bằng sự dịu dàng của Ngài, và che chở họ khỏi các loại điều xấu.",
      "quotes": [],
-     "back": "Then He informed that He is their Protector (mawla) and their Helper, in which is a notice to them of that, and a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil.",
+     "back": "Then He told that He is their Protector (mawlā) and their Helper, which is a telling of that to them and glad tidings that He will take charge of their affairs by His kindness and guard them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Then He informed that He is their Protector (mawla) and their Helper, in which is a notice to them of that, and a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.meaning.1",
@@ -22594,12 +22899,17 @@
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
       }
      ],
-     "back": "Then He commanded them to obey Him and to be loyal to Him, to seek His help and rely on Him, so He said: {1}",
+     "back": "Then He commanded them to obey Him and be loyal to Him, seek His help and rely on Him, and He said: «Rather, (if you obey Allah) Allah is your true Protector, and He is the best of helpers to victory.»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Then He commanded them to obey Him and to be loyal to Him, to seek His help and rely on Him, so He said: {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.easy.0",
@@ -22622,12 +22932,17 @@
       "tr": "Rồi Ngài báo rằng Ngài là Đấng Bảo Hộ (mawlā) và Đấng giúp đỡ họ, trong đó có sự báo cho họ điều đó, và tin vui rằng Ngài sẽ đảm nhận các việc của họ bằng sự dịu dàng của Ngài",
       "quotes": []
      },
-     "back": "Al-Mawla takes charge of the affairs of His believing servants with His gentleness, and helps them.",
+     "back": "Al-Mawlā takes charge of the affairs of His believing servants by His kindness, and helps them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Mawla takes charge of the affairs of His believing servants with His gentleness, and helps them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.easy.1",
@@ -22650,12 +22965,17 @@
       "tr": "Và che chở họ khỏi các loại điều xấu.",
       "quotes": []
      },
-     "back": "And He guards them from kinds of evil.",
+     "back": "And He guards them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He guards them from kinds of evil.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.easy.2",
@@ -22682,8 +23002,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So the believer obeys Him, seeks His help and relies on Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.deep.1",
@@ -22695,14 +23020,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص244",
      "url": "https://shamela.ws/book/10090/122#p2",
-     "tr": "Và Đấng đảm nhận các bạn hữu (awliyāʾ) của Ngài nên làm cho họ dễ dàng đến điều dễ dàng nhất (al-yusrā) và tránh cho họ điều khó khăn nhất (al-ʿusrā), và lo liệu các việc cho họ. Ai nhận Ngài làm Đấng Ủy Thác (wakīl) thì Ngài lo đủ cho y.",
+     "tr": "Và Đấng đảm nhận các bạn hữu (awliyāʾ) của Ngài nên làm cho họ dễ dàng đến điều dễ dàng nhất (al-yusrā) và tránh cho họ điều khó khăn nhất (al-ʿusrā), và lo liệu các việc cho họ. Ai nhận Ngài làm Đấng Bảo Hộ (wakīl) thì Ngài lo đủ cho y.",
      "quotes": [],
-     "back": "And the One who takes charge of His friends (awliya'), so He eases them to the easiest (al-yusra) and spares them the hardest (al-ʿusra), and suffices them in affairs. Whoever takes Him as trustee (wakil), He suffices him.",
+     "back": "And the One who has taken charge of His allies, easing them to the easiest and keeping them from the hardest, and seeing to their affairs. Whoever takes Him as Guardian (wakīl), He suffices him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And the One who takes charge of His friends (awliya'), so He eases them to the easiest (al-yusra) and spares them the hardest (al-ʿusra), and suffices them in affairs. Whoever takes Him as trustee (wakil), He suffices him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Đấng Ủy Thác» is the one who entrusts, the reverse of «وكيل» (the trustee to whom one entrusts); «Đấng Bảo Hộ (wakīl)», as card 5"
+     }
     },
     {
      "id": "name-73.deep.2",
@@ -22716,12 +23047,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "Và Ngài là Al-Waliyy, Đấng đảm nhận các bầy tôi của Ngài bằng nhiều loại điều hành, và đảm nhận việc lo các lợi ích về đạo và đời của họ.",
      "quotes": [],
-     "back": "And He is Al-Waliyy, who takes charge of His servants with kinds of direction, and takes charge of the interests of their religion and worldly life.",
+     "back": "And He is Al-Waliyy, who takes charge of His servants with all kinds of management and undertakes the good of their religion and their worldly life.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is Al-Waliyy, who takes charge of His servants with kinds of direction, and takes charge of the interests of their religion and worldly life.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-73.deep.3",
@@ -22743,12 +23079,18 @@
        "span": true
       }
      ],
-     "back": "And part of His gentleness toward His believing servants is that He takes charge of them with His gentleness: {1}",
+     "back": "And of His kindness to His believing servants is that He takes charge of them by His kindness: «He brings them out of the darkness into the light»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And part of His gentleness toward His believing servants is that He takes charge of them with His gentleness: {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the 2:257 span has no bracketed gloss (point 3 of the brief), and says the run"
+     }
     },
     {
      "id": "name-73.deep.5",
@@ -22809,12 +23151,17 @@
        "span": true
       }
      ],
-     "back": "Al-Muhaymin: the One aware of the hidden matters and what the breasts conceal, the One who {1}",
+     "back": "Al-Muhaymin: the One aware of the hidden things of matters and the secrets of the breasts, who «encompasses all things in knowledge»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muhaymin: the One aware of the hidden matters and what the breasts conceal, the One who {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.meaning.1",
@@ -22828,12 +23175,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
      "tr": "Al-Muhaymin: Ibn Abbas và nhiều người khác nói: tức là Đấng chứng kiến tạo vật của Ngài về các việc làm của chúng, theo nghĩa: Ngài là Đấng giám sát (raqīb) chúng",
      "quotes": [],
-     "back": "Al-Muhaymin: Ibn Abbas and more than one said: that is, the witness over His creation of their deeds, meaning: He is a watcher (raqib) over them",
+     "back": "Al-Muhaymin: Ibn Abbas and others said: that is, the Witness over His creation of their deeds, in the sense: He is a Watcher (raqīb) over them",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muhaymin: Ibn Abbas and more than one said: that is, the witness over His creation of their deeds, meaning: He is a watcher (raqib) over them",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.easy.0",
@@ -22856,12 +23208,17 @@
       "tr": "Al-Muhaymin: Đấng thông tỏ những điều khuất kín của mọi việc, và những điều giấu trong lồng ngực",
       "quotes": []
      },
-     "back": "Al-Muhaymin is aware of the hidden matters and what the breasts conceal.",
+     "back": "Al-Muhaymin is aware of the hidden things of matters and what the breasts conceal.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Muhaymin is aware of the hidden matters and what the breasts conceal.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.easy.1",
@@ -22884,12 +23241,17 @@
       "tr": "tức là Đấng chứng kiến tạo vật của Ngài về các việc làm của chúng, theo nghĩa: Ngài là Đấng giám sát (raqīb) chúng",
       "quotes": []
      },
-     "back": "And He is the witness over the deeds of His creation, the watcher (raqib) over them.",
+     "back": "And He is the Witness of His creatures' deeds, the Watcher (raqīb) over them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is the witness over the deeds of His creation, the watcher (raqib) over them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.easy.2",
@@ -22901,7 +23263,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "«bao trùm toàn bộ mọi thứ bằng kiến thức của Ngài».",
+     "tr": "Và Ngài «bao trùm toàn bộ mọi thứ bằng kiến thức của Ngài».",
      "quotes": [
       {
        "kind": "human",
@@ -22928,12 +23290,18 @@
        }
       ]
      },
-     "back": "{1}.",
+     "back": "And He «encompasses all things in knowledge».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the span stood with no subject; «Và Ngài» (the scholar's «وقد … », He has)"
+     }
     },
     {
      "id": "name-74.deep.1",
@@ -22955,12 +23323,17 @@
        "span": true
       }
      ],
-     "back": "As He said: {1}",
+     "back": "As He said: «Allah is Witness over all things»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "As He said: {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.deep.2",
@@ -22972,22 +23345,28 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya23.html",
-     "tr": "Và lời Ngài phán: Phải chăng Đấng «giám sát từng linh hồn về những gì nó làm»",
+     "tr": "Và lời Ngài phán: «Vậy Đấng (cung dưỡng cho vạn vật và) giám sát từng linh hồn về những gì nó làm»",
      "quotes": [
       {
        "kind": "human",
-       "text": "giám sát từng linh hồn về những gì nó làm",
+       "text": "Vậy Đấng (cung dưỡng cho vạn vật và) giám sát từng linh hồn về những gì nó làm",
        "source": "quran:13:33",
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)",
        "span": true
       }
      ],
-     "back": "And His saying: Is He who {1}",
+     "back": "And His words: «Is then He (who sustains all things and) watches over every soul in what it does»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His saying: Is He who {1}",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the run is the whole «أفمن هو قائم على كل نفس بما كسبت», and «Phải chăng Đấng» was ours for «أفمن هو» outside the span (#152); Rowwad's 13:33 opens «Vậy Đấng (cung dưỡng cho vạn vật và) giám sát …», so the span takes it, the bracket being the translator's own gloss, which agrees with the scholar"
+     }
     },
     {
      "id": "name-74.deep.3",
@@ -23001,12 +23380,17 @@
      "url": "https://shamela.ws/book/10090/77#p1",
      "tr": "Nên khi bầy tôi biết rằng các cử động hiển lộ và ẩn kín của mình đều đã được Allah bao trùm bằng kiến thức của Ngài, và ghi nhớ điều hiểu biết này trong mọi hoàn cảnh của mình, điều đó khiến y có sự canh giữ bên trong khỏi mọi ý nghĩ và ý niệm thoáng qua mà Allah ghét",
      "quotes": [],
-     "back": "So when the servant knows that his outward and inward movements have been encompassed by Allah's knowledge, and keeps this knowledge present in all his states, that necessitates for him an inner guarding against every thought and passing notion that Allah hates",
+     "back": "So when the servant knows that Allah's knowledge has encompassed his outward and inward movements, and keeps this knowledge present in all his states, it obliges him to guard his inward from every thought and notion Allah hates",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So when the servant knows that his outward and inward movements have been encompassed by Allah's knowledge, and keeps this knowledge present in all his states, that necessitates for him an inner guarding against every thought and passing notion that Allah hates",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.deep.4",
@@ -23018,11 +23402,11 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص207",
      "url": "https://shamela.ws/book/10090/76#p7",
-     "tr": "Ar-Raqīb là Đấng thông tỏ điều mà các lồng ngực che giấu, Đấng đứng trông coi «từng linh hồn về những gì nó làm»",
+     "tr": "Ar-Raqīb là Đấng thông tỏ điều mà các lồng ngực che giấu, Đấng «giám sát từng linh hồn về những gì nó làm»",
      "quotes": [
       {
        "kind": "human",
-       "text": "từng linh hồn về những gì nó làm",
+       "text": "giám sát từng linh hồn về những gì nó làm",
        "source": "quran:13:33",
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)",
        "span": true
@@ -23031,8 +23415,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "back": "Ar-Raqīb is the One aware of what the breasts conceal, who «watches over every soul in what it does»",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: the run «القائم على كل نفس بما كسبت» takes «giám sát» into the 13:33 span (as 39.meaning.1)"
+     }
     },
     {
      "id": "name-74.deep.5",
@@ -23046,12 +23436,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura59-aya23.html",
      "tr": "Đấng được thánh hóa, thoát khỏi mọi khiếm khuyết, tai họa và thiếu sót, Đấng được tôn kính và tán dương",
      "quotes": [],
-     "back": "The sanctified, free of every defect, affliction and deficiency, the exalted and glorified",
+     "back": "The Holy One, free of every flaw, blight and deficiency, the Revered, the Glorified",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "The sanctified, free of every defect, affliction and deficiency, the exalted and glorified",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-74.deep.6",
@@ -23102,14 +23497,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-     "tr": "Và Đấng giúp đỡ (naṣīr) giúp bạn chống kẻ thù của bạn và xua khỏi bạn mọi điều khó chịu trong việc đạo và đời, nên hãy lấy Ngài làm đủ và hãy phó thác cho Ngài.",
+     "tr": "Và Đấng giúp đỡ (naṣīr) giúp Ngươi chống kẻ thù của Ngươi và xua khỏi Ngươi mọi điều khó chịu trong việc đạo và đời, nên hãy lấy Ngài làm đủ và hãy phó thác cho Ngài.",
      "quotes": [],
-     "back": "And a helper (nasir) who helps you against your enemies and repels from you every disliked thing in matters of religion and worldly life, so be content with Him and rely on Him.",
+     "back": "And a Helper (naṣīr) who helps you against your enemies and repels from you every hardship in matters of religion and the world, so be content with Him and rely on Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And a helper (nasir) who helps you against your enemies and repels from you every disliked thing in matters of religion and worldly life, so be content with Him and rely on Him.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «bạn» (the casual you) for the Prophet, whom as-Sa'di addresses here («ينصرك», after 25:31, where Rowwad writes «Ngươi (Thiên Sứ Muhammad)»): «Ngươi», as Rowwad"
+     }
     },
     {
      "id": "name-75.meaning.1",
@@ -23121,14 +23522,20 @@
      "book": "تفسير القرآن العظيم",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html",
-     "tr": "tức là: với ai theo Sứ giả của Ngài, tin vào kinh sách của Ngài, xác nhận và theo nó, thì quả thật Allah là Đấng hướng dẫn y và Đấng giúp đỡ y ở trần gian và Đời Sau.",
+     "tr": "tức là: với ai theo Thiên Sứ của Ngài, tin vào Kinh Sách của Ngài, xác nhận và theo nó, thì quả thật Allah là Đấng hướng dẫn y và Đấng giúp đỡ y ở trần gian và Đời Sau.",
      "quotes": [],
-     "back": "that is: for whoever follows His Messenger, believes in His Book, confirms it and follows it, Allah is his guide and his helper in this world and the Hereafter.",
+     "back": "That is: for whoever follows His Messenger, believes in His Book, affirms it and follows it, Allah is his Guide and his Helper in this world and the Hereafter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "that is: for whoever follows His Messenger, believes in His Book, confirms it and follows it, Allah is his guide and his helper in this world and the Hereafter.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «Sứ giả … kinh sách» take the glossary's «Thiên Sứ» and «Kinh Sách», as everywhere else in the file"
+     }
     },
     {
      "id": "name-75.easy.0",
@@ -23148,15 +23555,21 @@
       "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-      "tr": "giúp bạn chống kẻ thù của bạn và xua khỏi bạn mọi điều khó chịu trong việc đạo và đời",
+      "tr": "giúp Ngươi chống kẻ thù của Ngươi và xua khỏi Ngươi mọi điều khó chịu trong việc đạo và đời",
       "quotes": []
      },
-     "back": "An-Nasir helps His servants against their enemies, and repels from them every disliked thing.",
+     "back": "An-Nasīr helps His servants against their enemies and repels every hardship from them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "An-Nasir helps His servants against their enemies, and repels from them every disliked thing.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "basis: «bạn» (the casual you) for the Prophet, whom as-Sa'di addresses here («ينصرك», after 25:31, where Rowwad writes «Ngươi (Thiên Sứ Muhammad)»): «Ngươi», as Rowwad"
+     }
     },
     {
      "id": "name-75.easy.1",
@@ -23168,7 +23581,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Và ai theo Sứ giả của Ngài và tin vào kinh sách của Ngài thì Allah là Đấng giúp đỡ y ở trần gian và Đời Sau.",
+     "tr": "Và ai theo Thiên Sứ của Ngài và tin vào Kinh Sách của Ngài thì Allah là Đấng giúp đỡ y ở trần gian và Đời Sau.",
      "quotes": [],
      "basis": {
       "ar": "لمن اتبع رسوله، وآمن بكتابه وصدقه واتبعه، فإن الله هاديه وناصره في الدنيا والآخرة.",
@@ -23176,15 +23589,21 @@
       "book": "تفسير القرآن العظيم",
       "ref": "",
       "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html",
-      "tr": "với ai theo Sứ giả của Ngài, tin vào kinh sách của Ngài, xác nhận và theo nó, thì quả thật Allah là Đấng hướng dẫn y và Đấng giúp đỡ y ở trần gian và Đời Sau.",
+      "tr": "với ai theo Thiên Sứ của Ngài, tin vào Kinh Sách của Ngài, xác nhận và theo nó, thì quả thật Allah là Đấng hướng dẫn y và Đấng giúp đỡ y ở trần gian và Đời Sau.",
       "quotes": []
      },
-     "back": "And whoever follows His Messenger and believes in His Book, Allah is his helper in this world and the Hereafter.",
+     "back": "And whoever follows His Messenger and believes in His Book, Allah is his Helper in this world and the Hereafter.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And whoever follows His Messenger and believes in His Book, Allah is his helper in this world and the Hereafter.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «Sứ giả … kinh sách» take the glossary's «Thiên Sứ» and «Kinh Sách», as everywhere else in the file"
+     }
     },
     {
      "id": "name-75.easy.2",
@@ -23207,12 +23626,17 @@
       "tr": "Nên hãy lấy Ngài làm đủ và hãy phó thác cho Ngài.",
       "quotes": []
      },
-     "back": "So the believer is content with His help, and relies on Him.",
+     "back": "So the believer is content with His help and relies on Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So the believer is content with His help, and relies on Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-75.deep.1",
@@ -23224,7 +23648,7 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura25-aya31.html",
-     "tr": "«Thượng Đế của Ngươi (Thiên Sứ Muhammad) đủ làm một Vị Hướng Dẫn», Ngài hướng dẫn bạn nên bạn đạt được điều mong muốn và những lợi ích về đạo và đời của bạn.",
+     "tr": "«Thượng Đế của Ngươi (Thiên Sứ Muhammad) đủ làm một Vị Hướng Dẫn», Ngài hướng dẫn Ngươi nên Ngươi đạt được điều mong muốn và những lợi ích về đạo và đời của Ngươi.",
      "quotes": [
       {
        "kind": "human",
@@ -23234,12 +23658,18 @@
        "span": true
       }
      ],
-     "back": "{1}, He guides you so you attain what is sought and the interests of your religion and worldly life.",
+     "back": "«Your Lord (O Messenger Muhammad) suffices as a Guide»; He guides you, so you attain what you seek and the good of your religion and your worldly life.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, He guides you so you attain what is sought and the interests of your religion and worldly life.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «bạn» (the casual you) for the Prophet, whom as-Sa'di addresses here («ينصرك», after 25:31, where Rowwad writes «Ngươi (Thiên Sứ Muhammad)»): «Ngươi», as Rowwad. The span's «(Thiên Sứ Muhammad)» is Rowwad's gloss naming the one addressed, the Prophet, whom as-Sa'di addresses too, so it agrees with the run (point 3 of the brief)"
+     }
     },
     {
      "id": "name-75.deep.2",
@@ -23277,12 +23707,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "tin vui rằng Ngài sẽ đảm nhận các việc của họ bằng sự dịu dàng của Ngài, và che chở họ khỏi các loại điều xấu",
      "quotes": [],
-     "back": "a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil",
+     "back": "glad tidings that He will take charge of their affairs by His kindness and guard them from all kinds of evil",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-75.deep.4",
@@ -23296,12 +23731,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura25-aya31.html",
      "tr": "vì những kẻ đa thần đã ngăn người ta khỏi việc theo Qur'an, để không ai được hướng dẫn bởi nó, và để đường lối của chúng thắng đường lối của Qur'an",
      "quotes": [],
-     "back": "because the polytheists used to turn people away from following the Qur'an, so that no one would be guided by it, and so that their way would prevail over the way of the Qur'an",
+     "back": "because the idolaters used to turn people away from following the Qur'an, so that no one would be guided by it and so that their way would overcome the way of the Qur'an",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "because the polytheists used to turn people away from following the Qur'an, so that no one would be guided by it, and so that their way would prevail over the way of the Qur'an",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-75.deep.6",
@@ -23378,12 +23818,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "Al-Wāhid là Đấng độc nhất trong bản thể, các thuộc tính và các hành động của Ngài, nên Ngài không có đối tác trong bất cứ điều gì thuộc về đó.",
      "quotes": [],
-     "back": "Al-Wahid is the One in His essence, attributes and actions, so He has no partner in any of that.",
+     "back": "Al-Wāhid is the One alone in His Essence, His attributes and His acts, so He has no partner in any of that.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wahid is the One in His essence, attributes and actions, so He has no partner in any of that.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.easy.0",
@@ -23406,12 +23851,17 @@
       "tr": "Al-Wāhid là Đấng độc nhất trong bản thể, các thuộc tính và các hành động của Ngài, nên Ngài không có đối tác trong bất cứ điều gì thuộc về đó.",
       "quotes": []
      },
-     "back": "Al-Wahid is unique in His essence, attributes and actions, with no partner.",
+     "back": "Al-Wāhid is alone in His Essence, His attributes and His acts; He has no partner.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wahid is unique in His essence, attributes and actions, with no partner.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.easy.1",
@@ -23434,12 +23884,17 @@
       "tr": "và Ngài độc nhất trong mọi sự viên mãn",
       "quotes": []
      },
-     "back": "And He is unique in every perfection, with no likeness and no peer.",
+     "back": "And He is alone in every perfection; none is like Him and none is equal to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is unique in every perfection, with no likeness and no peer.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.easy.2",
@@ -23451,7 +23906,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Nên Ngài được dành riêng cho sự thờ phụng, duy nhất, bằng niềm tin, lời nói và hành động.",
+     "tr": "Nên sự thờ phụng được dành riêng cho một mình Ngài, bằng niềm tin, lời nói và hành động.",
      "quotes": [],
      "basis": {
       "ar": "فيجب على العبيد توحيده، عقداً، وقولاً، وعملاً، بأن يعترفوا بكماله المطلق، وتفرده بالوحدانية، ويفردوه بأنواع العبادة",
@@ -23462,12 +23917,18 @@
       "tr": "Nên các bầy tôi phải nhìn nhận Ngài là duy nhất (tawḥīd) bằng niềm tin, lời nói và hành động, bằng việc họ thừa nhận sự viên mãn tuyệt đối của Ngài, sự độc nhất của Ngài trong tính duy nhất (wahdāniyyah), và dành riêng cho Ngài mọi loại thờ phụng",
       "quotes": []
      },
-     "back": "So He alone is singled out for worship, in belief, word and deed.",
+     "back": "So worship is devoted to Him alone, in belief, word and deed.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So He alone is singled out for worship, in belief, word and deed.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «فيُفرد بالعبادة وحده» is He alone is singled out for worship; «Ngài được dành riêng cho sự thờ phụng» said He is devoted to worship"
+     }
     },
     {
      "id": "name-76.deep.1",
@@ -23481,12 +23942,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya39.html",
      "tr": "những chủ tể (arbāb) bất lực, yếu ớt, không đem lại lợi ích cũng không gây tác hại, không ban cho cũng không cản trở, và chúng rải rác thành cây cối, đá, thiên thần và người chết",
      "quotes": [],
-     "back": "powerless, weak lords (arbab) that neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead",
+     "back": "helpless, weak lords (arbāb) that neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "powerless, weak lords (arbab) that neither benefit nor harm, neither give nor withhold, and they are scattered among trees, stones, angels and the dead",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.deep.2",
@@ -23524,12 +23990,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya163.html",
      "tr": "Không, Ngài là Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, Đấng mà không có Thượng Đế đích thực nào khác ngoài Ngài",
      "quotes": [],
-     "back": "Rather He is Allah, Al-Wahid, Al-Ahad, Al-Fard, As-Samad, the One besides whom there is no true god",
+     "back": "Rather He is Allah, Al-Wāhid, Al-Ahad, Al-Fard, As-Samad, besides whom there is no true god",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Rather He is Allah, Al-Wahid, Al-Ahad, Al-Fard, As-Samad, the One besides whom there is no true god",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.deep.4",
@@ -23543,12 +24014,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya163.html",
      "tr": "Đấng độc nhất, duy nhất trong bản thể, các tên, các thuộc tính và các hành động của Ngài",
      "quotes": [],
-     "back": "The One, sole in His essence, names, attributes and actions",
+     "back": "Alone and unique in His Essence, His names, His attributes and His acts",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "The One, sole in His essence, names, attributes and actions",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-76.deep.5",
@@ -23615,12 +24091,18 @@
        "translator": "Rowwad Translation Center (QuranEnc vietnamese_rwwad 1.0.9)"
       }
      ],
-     "back": "He said: {1}, as His saying: {2}",
+     "back": "He said: «it is I who am the sole Heir of all», as He said: «Indeed I (Allah) will inherit the earth and whoever is on it, and to Me they will be returned.»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "He said: {1}, as His saying: {2}",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «ونحن الوارثون» (15:23, FORCE #168) is Rowwad's verbatim, and says «the Heir»; 19:40 whole"
+     }
     },
     {
      "id": "name-77.meaning.1",
@@ -23642,12 +24124,17 @@
        "span": true
       }
      ],
-     "back": "And He informed that He, the Most High: {1}.",
+     "back": "And He told that He, the Exalted: «will inherit the earth and whoever is on it, and they will be returned to Me».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He informed that He, the Most High: {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-77.meaning.2",
@@ -23675,8 +24162,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "vi translator, pending the Opus review",
-      "reason": "vi 21:89 (Rowwad, QuranEnc vietnamese_rwwad 1.0.9) renders «وأنت خير الوارثين» as «Ngài là Đấng để lại di sản tốt nhất» (the best who leaves a legacy), which reverses the meaning of al-wārith (the heir, the one who inherits), the very Name of the card and the sense the scholar glosses («خير الباقين»); no span says the run without that rendering, so the run stays Arabic (decisions 114, 162)"
+      "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+      "reason": "item: confirmed. The run «وأنت خير الوارثين» (21:89, Zakariya's supplication by the card's Name) is in Rowwad «Ngài là Đấng để lại di sản tốt nhất» (the best One who leaves an inheritance), the reverse of al-wārith, the Heir who remains after all (the scholar's gloss «خير الباقين»); no span of 21:89 says «the best of heirs», so the run would stand Arabic with no meaning beside it, which #145 bars (no human English fallback exists for an ayah). For Talal: Rowwad's Vietnamese of 21:89 reverses the Name"
      }
     },
     {
@@ -23708,12 +24195,17 @@
        }
       ]
      },
-     "back": "Al-Warith is the One who remains after the perishing of creation; the earth and those on it return to Him.",
+     "back": "Al-Wārith is the One who remains after creation perishes; the earth and whoever is on it return to Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Warith is the One who remains after the perishing of creation; the earth and those on it return to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-77.easy.1",
@@ -23754,12 +24246,18 @@
        }
       ]
      },
-     "back": "And He is the One who gives life to creation and makes them die.",
+     "back": "And He is the One who gives creation life and causes them to die.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is the One who gives life to creation and makes them die.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: «وحده لا شريك له» kept Arabic with HadeethEnc's English beside: 3008 has no Vietnamese, and its ALSO 6203 and 6112 only transliterate the formula (#135 (ب))"
+     }
     },
     {
      "id": "name-77.easy.2",
@@ -23796,8 +24294,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "vi translator, pending the Opus review",
-      "reason": "vi 21:89 (Rowwad, QuranEnc vietnamese_rwwad 1.0.9) renders «وأنت خير الوارثين» as «Ngài là Đấng để lại di sản tốt nhất» (the best who leaves a legacy), which reverses the meaning of al-wārith (the heir, the one who inherits), the very Name of the card and the sense the scholar glosses («خير الباقين»); no span says the run without that rendering, so the run stays Arabic (decisions 114, 162)"
+      "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+      "reason": "item: confirmed. The run «وأنت خير الوارثين» (21:89, Zakariya's supplication by the card's Name) is in Rowwad «Ngài là Đấng để lại di sản tốt nhất» (the best One who leaves an inheritance), the reverse of al-wārith, the Heir who remains after all (the scholar's gloss «خير الباقين»); no span of 21:89 says «the best of heirs», so the run would stand Arabic with no meaning beside it, which #145 bars (no human English fallback exists for an ayah). For Talal: Rowwad's Vietnamese of 21:89 reverses the Name"
      }
     },
     {
@@ -23812,12 +24310,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura15-aya23.html",
      "tr": "Là lời báo về quyền năng của Ngài, Đấng Tối Cao, trong việc bắt đầu sự tạo hóa và tái lập nó, và rằng chính Ngài là Đấng đã làm cho tạo vật sống từ hư vô, rồi làm cho chúng chết, rồi làm cho tất cả sống lại cho ngày tập hợp.",
      "quotes": [],
-     "back": "A report of His power, the Most High, to begin creation and to repeat it, and that He is the One who gave life to creation from nothing, then makes them die, then resurrects all of them for the day of gathering.",
+     "back": "A telling of His power, the Exalted, to begin creation and to repeat it, and that He is the One who gave creation life from nothing, then causes them to die, then raises them all for the Day of Gathering.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "A report of His power, the Most High, to begin creation and to repeat it, and that He is the One who gave life to creation from nothing, then makes them die, then resurrects all of them for the day of gathering.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-77.deep.2",
@@ -23829,14 +24332,20 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura21-aya89.html",
-     "tr": "rằng khi kỳ hạn của ông gần đến, ông sợ rằng sẽ không còn ai thay thế vị trí của ông sau ông trong việc kêu gọi đến Allah và khuyên nhủ các bầy tôi của Allah",
+     "tr": "rằng khi kỳ hạn của Người gần đến, Người sợ rằng sẽ không còn ai thay thế vị trí của Người sau Người trong việc kêu gọi đến Allah và khuyên nhủ các bầy tôi của Allah",
      "quotes": [],
-     "back": "that when his term drew near, he feared that no one after him would take his place in calling to Allah and advising the servants of Allah",
+     "back": "that when his term drew near, he feared that no one after him would take his place in calling to Allah and giving sincere counsel to Allah's servants",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "that when his term drew near, he feared that no one after him would take his place in calling to Allah and advising the servants of Allah",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «ông» for the prophet Zakariya; «Người», the respectful form (#157)"
+     }
     },
     {
      "id": "name-77.deep.3",
@@ -23850,12 +24359,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura15-aya23.html",
      "tr": "Và điều đó không khó và không bất khả đối với Allah",
      "quotes": [],
-     "back": "And that is neither difficult nor impossible for Allah",
+     "back": "And that is neither hard nor impossible for Allah",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And that is neither difficult nor impossible for Allah",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-77.deep.5",
@@ -23908,12 +24422,17 @@
      "url": "https://shamela.ws/book/10090/119#p5",
      "tr": "Al-Wāsiʿ về các thuộc tính, các phẩm tính và những gì liên quan đến chúng, đến mức không ai kể xiết lời ca ngợi Ngài; mà Ngài đúng như Ngài đã ca ngợi chính Ngài, rộng lớn về sự vĩ đại, quyền thế và vương quyền, rộng lớn về ân sủng và ân đức, vĩ đại về sự quảng đại và hào phóng",
      "quotes": [],
-     "back": "Al-Wasiʿ in the attributes, descriptions and what relates to them, such that no one can count praise of Him; rather He is as He praised Himself, vast in greatness, authority and kingship, vast in grace and beneficence, great in generosity and bounty",
+     "back": "Al-Wāsiʿ in attributes, traits and what they reach, so that no one can count His praise; rather He is as He has praised Himself: vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wasiʿ in the attributes, descriptions and what relates to them, such that no one can count praise of Him; rather He is as He praised Himself, vast in greatness, authority and kingship, vast in grace and beneficence, great in generosity and bounty",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.meaning.1",
@@ -23927,12 +24446,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya115.html",
      "tr": "Và Ngài, Đấng Tối Cao, rộng lớn về ân sủng, và vĩ đại về các thuộc tính, biết rõ điều thầm kín và ý định của các bạn.",
      "quotes": [],
-     "back": "And He, the Most High, is vast in grace and great in attributes, aware of your secrets and intentions.",
+     "back": "And He, the Exalted, is vast in bounty and great in attributes, knowing your secrets and your intentions.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He, the Most High, is vast in grace and great in attributes, aware of your secrets and intentions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.easy.0",
@@ -23955,12 +24479,17 @@
       "tr": "Al-Wāsiʿ về các thuộc tính, các phẩm tính và những gì liên quan đến chúng, đến mức không ai kể xiết lời ca ngợi Ngài",
       "quotes": []
      },
-     "back": "Al-Wasiʿ has vast attributes; no one can count praise of Him.",
+     "back": "Al-Wāsiʿ: His attributes are vast; no one can count His praise.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wasiʿ has vast attributes; no one can count praise of Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.easy.1",
@@ -23983,12 +24512,17 @@
       "tr": "rộng lớn về ân sủng và ân đức, vĩ đại về sự quảng đại và hào phóng",
       "quotes": []
      },
-     "back": "And His grace is vast, and His generosity and bounty are great.",
+     "back": "And His bounty is vast, His generosity and nobility great.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His grace is vast, and His generosity and bounty are great.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.easy.2",
@@ -24011,12 +24545,17 @@
       "tr": "Nên từ sự rộng lớn và kiến thức của Ngài, Ngài đã nới rộng việc ấy cho các bạn, và chấp nhận điều được ra lệnh từ các bạn; nên sự ca ngợi và lòng biết ơn thuộc về Ngài.",
       "quotes": []
      },
-     "back": "And part of His vastness is that He made it broad for His servants in the matter of the qibla and accepted it from them.",
+     "back": "And of His vastness is that He made the matter of the qiblah broad for His servants and accepted it from them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And part of His vastness is that He made it broad for His servants in the matter of the qibla and accepted it from them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.deep.1",
@@ -24038,12 +24577,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: abundant in grace, vast in mercy, His mercy and beneficence reach wherever His knowledge reaches.",
+     "back": "«Allah is All-Encompassing», that is: abundant in bounty, vast in mercy; His mercy and kindness reach wherever His knowledge reaches.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: abundant in grace, vast in mercy, His mercy and beneficence reach wherever His knowledge reaches.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.deep.2",
@@ -24057,12 +24601,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya268.html",
      "tr": "Đấng rộng lớn về ân sủng, vĩ đại về ân đức, biết rõ những gì các bạn chi ra, ít hay nhiều, thầm kín hay công khai, nên Ngài đền đáp các bạn về điều ấy từ sự rộng lớn, ân sủng và ân đức của Ngài",
      "quotes": [],
-     "back": "Vast in grace, great in beneficence, aware of what you spend, little or much, secret or open, so He recompenses you for it from His vastness, grace and beneficence",
+     "back": "Vast in bounty, great in kindness, knowing what you spend, little or much, secret or open, so He recompenses you for it out of His vastness, bounty and kindness",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Vast in grace, great in beneficence, aware of what you spend, little or much, secret or open, so He recompenses you for it from His vastness, grace and beneficence",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.deep.3",
@@ -24076,12 +24625,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura2-aya115.html",
      "tr": "Và trong mọi trường hợp, không hướng nào mà y quay về lại nằm ngoài vương quyền của Thượng Đế của y.",
      "quotes": [],
-     "back": "And in every case, no direction he faces is outside the dominion of his Lord.",
+     "back": "And in any case, whatever direction he faces is not outside his Lord's dominion.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And in every case, no direction he faces is outside the dominion of his Lord.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-78.deep.4",
@@ -24132,14 +24686,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص242",
      "url": "https://shamela.ws/book/10090/119#p7",
-     "tr": "Al-Wadūd là Đấng yêu thương và được yêu thương, theo nghĩa wādd và mawdūd, nên Ngài là Đấng yêu các nhà tiên tri, các sứ giả của Ngài và những người theo họ, và họ yêu Ngài, nên Ngài được họ yêu hơn mọi thứ",
+     "tr": "Al-Wadūd là Đấng yêu thương và được yêu thương, theo nghĩa wādd (Đấng yêu thương) và mawdūd (Đấng được yêu thương), nên Ngài là Đấng yêu các Nabi, các Thiên Sứ của Ngài và những người theo họ, và họ yêu Ngài, nên Ngài được họ yêu hơn mọi thứ",
      "quotes": [],
-     "back": "Al-Wadud is the One who loves and is loved, in the sense of wadd and mawdud, so He is the One who loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything",
+     "back": "Al-Wadūd is the One who loves and is loved, in the sense of wādd (loving) and mawdūd (loved); He loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than anything",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wadud is the One who loves and is loved, in the sense of wadd and mawdud, so He is the One who loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «các nhà tiên tri, các sứ giả» for «أنبياءه ورسله»: the glossary's «Nabi» and «Thiên Sứ», as everywhere else in the file; «wādd» and «mawdūd» stood bare, and take their meanings"
+     }
     },
     {
      "id": "name-79.meaning.1",
@@ -24153,12 +24713,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya14.html",
      "tr": "Al-Wadūd là Đấng mà những người thân yêu của Ngài yêu Ngài bằng một tình yêu không gì giống được",
      "quotes": [],
-     "back": "Al-Wadud is the One whom His beloved love with a love that nothing resembles",
+     "back": "Al-Wadūd is the One whom His beloved love with a love like no other",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wadud is the One whom His beloved love with a love that nothing resembles",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.easy.0",
@@ -24170,7 +24735,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Al-Wadūd yêu các nhà tiên tri và những người thân cận (awliyāʾ) của Ngài, và họ yêu Ngài hơn mọi thứ.",
+     "tr": "Al-Wadūd yêu các Nabi và những người thân cận (awliyāʾ) của Ngài, và họ yêu Ngài hơn mọi thứ.",
      "quotes": [],
      "basis": {
       "ar": "فهو الذي يحب أنبياءه ورسله وأتباعهم ويحبونه فهو أحب إليهم من كل شيء",
@@ -24178,15 +24743,21 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص242",
       "url": "https://shamela.ws/book/10090/119#p7",
-      "tr": "Nên Ngài là Đấng yêu các nhà tiên tri, các sứ giả của Ngài và những người theo họ, và họ yêu Ngài, nên Ngài được họ yêu hơn mọi thứ",
+      "tr": "Nên Ngài là Đấng yêu các Nabi, các Thiên Sứ của Ngài và những người theo họ, và họ yêu Ngài, nên Ngài được họ yêu hơn mọi thứ",
       "quotes": []
      },
-     "back": "Al-Wadud loves His prophets and friends (awliya'), and they love Him more than everything.",
+     "back": "Al-Wadūd loves His prophets and His close allies, and they love Him more than anything.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wadud loves His prophets and friends (awliya'), and they love Him more than everything.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «các nhà tiên tri, các sứ giả» for «أنبياءه ورسله»: the glossary's «Nabi» and «Thiên Sứ», as everywhere else in the file"
+     }
     },
     {
      "id": "name-79.easy.1",
@@ -24209,12 +24780,17 @@
       "tr": "Và sự thương mến (mawaddah) là tình yêu thuần khiết",
       "quotes": []
      },
-     "back": "And affection (mawadda) is pure love.",
+     "back": "And mawaddah is pure love.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And affection (mawadda) is pure love.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.easy.2",
@@ -24241,8 +24817,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And whoever repents to Him, He forgives him and loves him.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.deep.1",
@@ -24256,12 +24837,17 @@
      "url": "https://shamela.ws/book/10090/120#p1",
      "tr": "Và đây là điều bắt buộc và phải làm: rằng tình yêu Allah trong trái tim bầy tôi phải đi trước mọi tình yêu và thắng mọi tình yêu",
      "quotes": [],
-     "back": "And this is the obligation and duty: that love of Allah in the servant's heart precede every love and prevail over every love",
+     "back": "And this is the obligation and the duty: that love of Allah in the servant's heart come before every love and prevail over every love",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And this is the obligation and duty: that love of Allah in the servant's heart precede every love and prevail over every love",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.deep.2",
@@ -24279,8 +24865,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And love of Allah is the spirit of deeds, and all worship, outward and inward, arises from love of Allah",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.deep.3",
@@ -24298,8 +24889,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So the servant's love for his Lord is surrounded by two loves from his Lord",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.deep.4",
@@ -24313,12 +24909,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura85-aya14.html",
      "tr": "Và vì thế tình yêu Ngài là gốc của sự thờ phụng, và đó là tình yêu đi trước mọi tình yêu và thắng chúng.",
      "quotes": [],
-     "back": "And for this reason love of Him is the root of worship, and it is the love that precedes all loves and prevails over them.",
+     "back": "And that is why love of Him is the root of worship, and it is the love that comes before all loves and prevails over them.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And for this reason love of Him is the root of worship, and it is the love that precedes all loves and prevails over them.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-79.deep.5",
@@ -24371,12 +24972,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "Và Ngài là Al-Waliyy, Đấng đảm nhận các bầy tôi của Ngài bằng nhiều loại điều hành, và đảm nhận việc lo các lợi ích về đạo và đời của họ.",
      "quotes": [],
-     "back": "And He is Al-Waliyy, who takes charge of His servants with kinds of direction, and takes charge of the interests of their religion and worldly life.",
+     "back": "And He is Al-Waliyy, who takes charge of His servants with all kinds of management and undertakes the good of their religion and their worldly life.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is Al-Waliyy, who takes charge of His servants with kinds of direction, and takes charge of the interests of their religion and worldly life.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.meaning.1",
@@ -24423,12 +25029,17 @@
       "tr": "Đấng đảm nhận các bầy tôi của Ngài bằng nhiều loại điều hành, và đảm nhận việc lo các lợi ích về đạo và đời của họ.",
       "quotes": []
      },
-     "back": "Al-Waliyy takes charge of the affairs of His servants, and attends to the interests of their religion and worldly life.",
+     "back": "Al-Waliyy takes charge of His servants' affairs and sees to the good of their religion and worldly life.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Waliyy takes charge of the affairs of His servants, and attends to the interests of their religion and worldly life.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.easy.1",
@@ -24451,12 +25062,17 @@
       "tr": "nên làm cho họ dễ dàng đến điều dễ dàng nhất (al-yusrā) và tránh cho họ điều khó khăn nhất (al-ʿusrā)",
       "quotes": []
      },
-     "back": "And He eases His friends to the good, and spares them hardship.",
+     "back": "And He eases His allies toward good and keeps them from hardship.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He eases His friends to the good, and spares them hardship.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.easy.2",
@@ -24494,12 +25110,17 @@
        }
       ]
      },
-     "back": "And part of His taking charge (wilaya) is that He sends down rain after people despair.",
+     "back": "And of His guardianship is that He sends down rain after people have despaired.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And part of His taking charge (wilaya) is that He sends down rain after people despair.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.deep.1",
@@ -24513,12 +25134,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura42-aya28.html",
      "tr": "Al-Hamīd trong sự đảm nhận và điều hành của Ngài, Al-Hamīd về sự viên mãn của Ngài, và về các loại ân sủng mà Ngài đã đưa đến tạo vật của Ngài.",
      "quotes": [],
-     "back": "Al-Hamid in His taking charge and direction, Al-Hamid for His perfection and for the kinds of bounty He has delivered to His creation.",
+     "back": "Al-Hamīd in His guardianship and management, Al-Hamīd for the perfection He has and the kinds of favour He has brought to His creation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Hamid in His taking charge and direction, Al-Hamid for His perfection and for the kinds of bounty He has delivered to His creation.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.deep.2",
@@ -24540,12 +25166,17 @@
        "span": true
       }
      ],
-     "back": "And part of His gentleness toward His believing servants is that He takes charge of them with His gentleness: {1}, from the darknesses of ignorance, disbelief, innovations and sins to the light of knowledge, faith and obedience",
+     "back": "And of His kindness to His believing servants is that He takes charge of them by His kindness: «He brings them out of the darkness into the light», from the darkness of ignorance, disbelief, innovations and sins to the light of knowledge, faith and obedience",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And part of His gentleness toward His believing servants is that He takes charge of them with His gentleness: {1}, from the darknesses of ignorance, disbelief, innovations and sins to the light of knowledge, faith and obedience",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.deep.3",
@@ -24559,12 +25190,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya150.html",
      "tr": "Và tin vui rằng Ngài sẽ đảm nhận các việc của họ bằng sự dịu dàng của Ngài, và che chở họ khỏi các loại điều xấu.",
      "quotes": [],
-     "back": "And a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil.",
+     "back": "And glad tidings that He will take charge of their affairs by His kindness and guard them from all kinds of evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And a glad tiding that He will take charge of their affairs with His gentleness, and protect them from kinds of evil.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-80.deep.5",
@@ -24625,12 +25261,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: vast in gifts and bestowals, abundant in beneficence, whose generosity has covered all creatures.",
+     "back": "«Indeed, You are the Bestower», that is: vast in gifts and grants, abundant in kindness, whose bounty has covered all creation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: vast in gifts and bestowals, abundant in beneficence, whose generosity has covered all creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.meaning.1",
@@ -24644,12 +25285,17 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "Trong các tên của Ngài, Đấng Tối Cao: Al-Barr, Al-Wahhāb, Al-Karīm, Đấng đã bao trùm toàn thể các vật hiện hữu bằng lòng nhân từ (birr), các món ban tặng và sự quảng đại của Ngài",
      "quotes": [],
-     "back": "Among His names, the Most High: Al-Barr, Al-Wahhab, Al-Karim, who covered all beings with His goodness (birr), His bestowals and His generosity",
+     "back": "Among the names of Him, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, who has covered all beings with His goodness (birr), His gifts and His bounty",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Among His names, the Most High: Al-Barr, Al-Wahhab, Al-Karim, who covered all beings with His goodness (birr), His bestowals and His generosity",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.easy.0",
@@ -24672,12 +25318,17 @@
       "tr": "rộng lớn về các món ban tặng và quà tặng, nhiều ân đức",
       "quotes": []
      },
-     "back": "Al-Wahhab is vast in giving, abundant in gifts.",
+     "back": "Al-Wahhāb is vast in giving, abundant in gifts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Wahhab is vast in giving, abundant in gifts.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.easy.1",
@@ -24700,12 +25351,17 @@
       "tr": "Đấng mà sự quảng đại của Ngài đã bao trùm toàn thể tạo vật.",
       "quotes": []
      },
-     "back": "And His generosity has covered all creatures.",
+     "back": "And His bounty has covered all creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His generosity has covered all creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.easy.2",
@@ -24744,12 +25400,18 @@
        }
       ]
      },
-     "back": "And {1} ask Him to grant them a mercy that enables them to the good and protects them from evil.",
+     "back": "And «those firmly grounded in knowledge» ask Him to grant them a mercy that leads them to good and guards them from evil.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And {1} ask Him to grant them a mercy that enables them to the good and protects them from evil.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "basis: Rowwad's 3:8 gives «رحمة» as «hồng phúc» (great grace), His favour, and the scholar's gloss right after («một lòng thương xót vĩ đại») names the mercy, so the span stands (point 3 of the brief)"
+     }
     },
     {
      "id": "name-81.deep.1",
@@ -24771,12 +25433,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: do not incline it away from the truth out of ignorance and stubbornness on our part, but make us upright, guiding and guided",
+     "back": "«Our Lord, let not our hearts deviate after You have guided us», that is: do not incline them from the truth through ignorance and obstinacy on our part, but make us upright, guiding and guided",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: do not incline it away from the truth out of ignorance and stubbornness on our part, but make us upright, guiding and guided",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.deep.2",
@@ -24790,12 +25457,17 @@
      "url": "https://shamela.ws/book/10090/33#p2",
      "tr": "và rộng lớn về các món ban tặng; thuộc tính của Ngài là lòng nhân từ (birr), và dấu vết của thuộc tính này là toàn bộ các ân huệ hiển lộ và ẩn kín",
      "quotes": [],
-     "back": "and vast in bestowals; His attribute is goodness (birr), and the traces of this attribute are all the outward and inward favors",
+     "back": "and vast in gifts; His attribute is goodness (birr), and the traces of this attribute are all blessings, outward and inward",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "and vast in bestowals; His attribute is goodness (birr), and the traces of this attribute are all the outward and inward favors",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.deep.3",
@@ -24809,12 +25481,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura3-aya8.html",
      "tr": "Xin hãy làm cho chúng ta vững vàng trên sự hướng dẫn của Ngài, và ban cho chúng ta sự an toàn khỏi điều mà Ngài đã thử thách những kẻ lệch lạc",
      "quotes": [],
-     "back": "So make us firm upon Your guidance, and grant us well-being from what You tried the deviant with",
+     "back": "So make us firm on Your guidance, and keep us safe from what You tried the deviant with",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So make us firm upon Your guidance, and grant us well-being from what You tried the deviant with",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-81.deep.4",
@@ -24915,12 +25592,17 @@
      "url": "https://shamela.ws/book/10090/41#p4",
      "tr": "Al-Jamīl là Đấng có các phẩm tính của vẻ đẹp và ân đức, vì Ngài đẹp trong bản thể, các tên, các thuộc tính và các hành động của Ngài, nên không tạo vật nào có thể diễn tả dù một phần vẻ đẹp của bản thể Ngài",
      "quotes": [],
-     "back": "Al-Jamil is the One who has the descriptions of beauty and beneficence, for He is beautiful in His essence, names, attributes and actions, so no creature can express even part of the beauty of His essence",
+     "back": "Al-Jamīl is the One who has the traits of beauty and kindness, for He is beautiful in His Essence, names, attributes and acts, so no creature can express even some of the beauty of His Essence",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Jamil is the One who has the descriptions of beauty and beneficence, for He is beautiful in His essence, names, attributes and actions, so no creature can express even part of the beauty of His essence",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.meaning.1",
@@ -24934,12 +25616,17 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6209",
      "tr": "Đẹp trong bản thể, đẹp trong các hành động, đẹp trong các thuộc tính: mọi điều phát ra từ Allah, Đấng Quyền Uy và Vĩ Đại, đều đẹp và không xấu.",
      "quotes": [],
-     "back": "Beautiful in essence, beautiful in actions, beautiful in attributes: everything that issues from Allah, the Mighty and Majestic, is beautiful and not ugly.",
+     "back": "Beautiful in His Essence, beautiful in His acts, beautiful in His attributes: everything that comes from Allah, the Mighty and Majestic, is beautiful and not ugly.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Beautiful in essence, beautiful in actions, beautiful in attributes: everything that issues from Allah, the Mighty and Majestic, is beautiful and not ugly.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.easy.0",
@@ -24962,12 +25649,17 @@
       "tr": "vì Ngài đẹp trong bản thể, các tên, các thuộc tính và các hành động của Ngài",
       "quotes": []
      },
-     "back": "Al-Jamil is beautiful in His essence, names, attributes and actions.",
+     "back": "Al-Jamīl is beautiful in His Essence, names, attributes and acts.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Jamil is beautiful in His essence, names, attributes and actions.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.easy.1",
@@ -24979,7 +25671,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Và tất cả các tên của Ngài đều là những tên tốt đẹp nhất, những tên tốt đẹp nhất và đẹp nhất.",
+     "tr": "Và tất cả các tên của Ngài đều tốt đẹp nhất: là những tên hay nhất và đẹp nhất.",
      "quotes": [],
      "basis": {
       "ar": "وكذلك هو جميل في أسمائه، فإنها كلها حسنى بل أحسن الأسماء على الإطلاق وأجملها",
@@ -24990,12 +25682,18 @@
       "tr": "Và Ngài cũng đẹp trong các tên của Ngài, vì tất cả chúng đều là những tên tốt đẹp nhất, mà còn là những tên tốt đẹp nhất một cách tuyệt đối và đẹp nhất",
       "quotes": []
      },
-     "back": "And all His names are the most beautiful, the best and most beautiful of names.",
+     "back": "And all His names are most beautiful: the best and the loveliest of names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And all His names are the most beautiful, the best and most beautiful of names.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «حسنى، أحسن الأسماء» said «những tên tốt đẹp nhất» twice"
+     }
     },
     {
      "id": "name-82.easy.2",
@@ -25018,12 +25716,17 @@
       "tr": "tức là Ngài yêu việc làm đẹp, theo nghĩa Ngài yêu việc con người làm đẹp cho mình trong quần áo, trong giày dép, trong thân thể và trong mọi việc của mình",
       "quotes": []
      },
-     "back": "And He loves that a person beautify himself in his clothes, body and affairs.",
+     "back": "And He loves that a person make himself beautiful in his clothes, his body and his affairs.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He loves that a person beautify himself in his clothes, body and affairs.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.deep.1",
@@ -25037,12 +25740,17 @@
      "url": "https://shamela.ws/book/10090/42#p2",
      "tr": "Và các hành động của Ngài cũng đều đẹp, vì chúng xoay quanh giữa các hành động của lòng nhân từ và ân đức mà Ngài được ca ngợi, được tán dương và được cảm tạ vì chúng, và các hành động của công lý mà Ngài được ca ngợi vì chúng phù hợp với minh triết và sự ca ngợi",
      "quotes": [],
-     "back": "And likewise all His actions are beautiful, for they revolve between actions of goodness and beneficence for which He is praised, extolled and thanked, and actions of justice for which He is praised because they agree with wisdom and praise",
+     "back": "And likewise all His acts are beautiful, for they turn between acts of goodness and kindness, for which He is praised, extolled and thanked, and acts of justice, for which He is praised because they accord with wisdom and praise",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And likewise all His actions are beautiful, for they revolve between actions of goodness and beneficence for which He is praised, extolled and thanked, and actions of justice for which He is praised because they agree with wisdom and praise",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.deep.2",
@@ -25056,12 +25764,17 @@
      "url": "https://shamela.ws/book/10090/43#p7",
      "tr": "Và việc thờ phụng bằng tên Al-Jamīl của Ngài đòi hỏi tình yêu Ngài, sự thần phục Ngài (taʾalluh), và việc bầy tôi dành cho Ngài sự thuần khiết",
      "quotes": [],
-     "back": "And worshipping by His name Al-Jamil requires loving Him, devotion to Him (ta'alluh), and that the servant offer Him the pure",
+     "back": "And worshipping Him by His name Al-Jamīl requires loving Him, devotion to Him (taʾalluh), and that the servant give Him the purest",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And worshipping by His name Al-Jamil requires loving Him, devotion to Him (ta'alluh), and that the servant offer Him the pure",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.deep.3",
@@ -25073,14 +25786,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص181",
      "url": "https://shamela.ws/book/10090/44#p1",
-     "tr": "của tình yêu, và sự trong sáng của lòng thương mến, đến mức trái tim bơi trong những vườn nhận biết Ngài và những đấu trường vẻ đẹp của Ngài",
+     "tr": "của tình yêu, và sự trong sáng của lòng thương mến, đến mức trái tim bơi trong những khu vườn của sự nhận biết Ngài và những khoảng rộng của vẻ đẹp Ngài",
      "quotes": [],
-     "back": "of love, and the clarity of affection, such that the heart swims in the gardens of knowing Him and the fields of His beauty",
+     "back": "love and the clearest affection, so that the heart swims in the gardens of knowing Him and the open fields of His beauty",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "of love, and the clarity of affection, such that the heart swims in the gardens of knowing Him and the fields of His beauty",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «ميادين» are open fields; «đấu trường» (arenas for combat) is not the image"
+     }
     },
     {
      "id": "name-82.deep.4",
@@ -25094,12 +25813,17 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/6209",
      "tr": "Vẻ đẹp, khi không nhằm khoe khoang, kiêu căng và tự phụ, thì không thuộc về sự kiêu ngạo (kibr).",
      "quotes": [],
-     "back": "Beauty, when not meant for boasting, haughtiness and bragging, does not fall under arrogance (kibr).",
+     "back": "Beauty, when not by way of boasting, vanity and showing off, does not fall under arrogance (kibr).",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Beauty, when not meant for boasting, haughtiness and bragging, does not fall under arrogance (kibr).",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.deep.5",
@@ -25113,12 +25837,17 @@
      "url": "https://shamela.ws/book/10090/43#p3",
      "tr": "Nên Đấng đã ban cho họ thính giác, thị giác, sự sống, kiến thức, quyền năng và vẻ đẹp thì xứng đáng với điều đó hơn họ.",
      "quotes": [],
-     "back": "So the One who gave them hearing, sight, life, knowledge, power and beauty is more deserving of that than they.",
+     "back": "So the One who gave them hearing, sight, life, knowledge, power and beauty is more worthy of that than they.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So the One who gave them hearing, sight, life, knowledge, power and beauty is more deserving of that than they.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-82.deep.6",
@@ -25171,12 +25900,17 @@
      "url": "https://shamela.ws/book/10090/45#p3",
      "tr": "Al-Jawād: nghĩa là Ngài, Đấng Tối Cao, là Al-Jawād tuyệt đối, Đấng đã bao trùm toàn thể các vật hiện hữu bằng sự quảng đại của Ngài, và đã làm đầy chúng bằng ân sủng, sự hào phóng và các ân huệ muôn dạng của Ngài",
      "quotes": [],
-     "back": "Al-Jawad: meaning that He, the Most High, is Al-Jawad absolutely, who covered all beings with His generosity and filled them with His grace, bounty and varied favors",
+     "back": "Al-Jawād: meaning He, the Exalted, is the absolutely Bountiful, who has covered all beings with His bounty and filled them with His favour, generosity and various blessings",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Jawad: meaning that He, the Most High, is Al-Jawad absolutely, who covered all beings with His generosity and filled them with His grace, bounty and varied favors",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.meaning.1",
@@ -25190,12 +25924,17 @@
      "url": "https://shamela.ws/book/8874/20#p2",
      "tr": "Al-Jamīl, Al-Jawād, Al-Hakam",
      "quotes": [],
-     "back": "Al-Jamil, Al-Jawad, Al-Hakam",
+     "back": "Al-Jamīl, Al-Jawād, Al-Hakam",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Jamil, Al-Jawad, Al-Hakam",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.easy.0",
@@ -25218,12 +25957,17 @@
       "tr": "Đấng đã bao trùm toàn thể các vật hiện hữu bằng sự quảng đại của Ngài, và đã làm đầy chúng bằng ân sủng, sự hào phóng và các ân huệ muôn dạng của Ngài",
       "quotes": []
      },
-     "back": "Al-Jawad covered all creatures with His generosity and filled them with His grace and favors.",
+     "back": "Al-Jawād's bounty has covered all creatures and filled them with His favour and blessings.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Jawad covered all creatures with His generosity and filled them with His grace and favors.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.easy.1",
@@ -25250,8 +25994,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And whoever asks Him, He gives him what he asked.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.easy.2",
@@ -25274,12 +26023,17 @@
       "tr": "Al-Jamīl, Al-Jawād, Al-Hakam",
       "quotes": []
      },
-     "back": "Ibn Uthaymin affirmed it in The Best Rules, and in counting it as a name there is disagreement among the scholars.",
+     "back": "Ibn Uthaymin affirmed it in Al-Qawaʿid al-Muthla, and whether it is counted as a name is disputed among the scholars.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Ibn Uthaymin affirmed it in The Best Rules, and in counting it as a name there is disagreement among the scholars.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.easy.3",
@@ -25302,12 +26056,17 @@
       "tr": "Nhưng các bầy tôi khác nhau về mức độ được tuôn đổ sự quảng đại lên họ, tùy theo những nguyên do mà Allah đã ban ân cho họ, những nguyên do đòi hỏi sự quảng đại và hào phóng của Ngài, và lớn nhất trong đó là sự hoàn thiện việc thờ phụng Allah",
       "quotes": []
      },
-     "back": "And people differ in the generosity toward them according to their fulfilling worship of Him and following the Prophet ﷺ.",
+     "back": "And people differ in His bounty upon them according to how far they carry out His worship and follow the Prophet ﷺ.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And people differ in the generosity toward them according to their fulfilling worship of Him and following the Prophet ﷺ.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.deep.1",
@@ -25321,12 +26080,17 @@
      "url": "https://shamela.ws/book/10090/45#p4",
      "tr": "Và từ sự quảng đại rộng lớn của Ngài có điều Ngài đã chuẩn bị cho các bạn hữu của Ngài trong nơi cư ngụ của sự an lạc",
      "quotes": [],
-     "back": "And part of His vast generosity is what He prepared for His friends in the abode of bliss",
+     "back": "And of His vast bounty is what He has prepared for His allies in the abode of bliss",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And part of His vast generosity is what He prepared for His friends in the abode of bliss",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.deep.2",
@@ -25338,7 +26102,7 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص181",
      "url": "https://shamela.ws/book/10090/45#p5",
-     "tr": "Và Al-Jawād là Đấng đã bao trùm cư dân các tầng trời và trái đất bằng sự quảng đại của Ngài, vậy còn các bầy tôi thì: «Mọi ân huệ mà các ngươi (hỡi con người) có được đều do Allah ban cho». Và Ngài là Đấng mà: «khi nghịch cảnh chạm đến các ngươi, các ngươi khóc than cầu cứu với Ngài», họ quay về, và nơi Ngài họ khẩn cầu",
+     "tr": "Và Al-Jawād là Đấng đã bao trùm cư dân các tầng trời và trái đất bằng sự quảng đại của Ngài, nên: «Mọi ân huệ mà các ngươi (hỡi con người) có được đều do Allah ban cho»; và Ngài là Đấng mà «khi nghịch cảnh chạm đến các ngươi, các ngươi khóc than cầu cứu với Ngài»: họ quay về với Ngài và khẩn cầu nơi Ngài",
      "quotes": [
       {
        "kind": "human",
@@ -25355,12 +26119,18 @@
        "span": true
       }
      ],
-     "back": "And Al-Jawad is the One who covered the people of the heavens and the earth with His generosity, so as for the servants: {1}. And He is the One of whom: {2}, they return, and to Him they supplicate",
+     "back": "And Al-Jawād is the One whose bounty has covered the people of heaven and earth, so: «Every blessing you (O mankind) have is from Allah»; and He is the One to whom «when hardship touches you, you cry out to Him»: they return to Him and implore Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And Al-Jawad is the One who covered the people of the heavens and the earth with His generosity, so as for the servants: {1}. And He is the One of whom: {2}, they return, and to Him they supplicate",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «vậy còn các bầy tôi thì: «…»» doubled the first 16:53 clause (as 14.deep.3); and «Ngài là Đấng mà: «…», họ quay về, và …» left «họ quay về» hanging; the colon now leads the scholar's «يرجعون، وبه يتضرعون». The second span carries «khóc than cầu cứu» (تجأرون) where the scholar says «يرجعون»; his «وبه يتضرعون» says the same imploring, so it adds no other meaning"
+     }
     },
     {
      "id": "name-83.deep.3",
@@ -25382,12 +26152,17 @@
        "span": true
       }
      ],
-     "back": "{1}, that is: vast in gifts and bestowals, abundant in beneficence, whose generosity has covered all creatures.",
+     "back": "«Indeed, You are the Bestower», that is: vast in gifts and grants, abundant in kindness, whose bounty has covered all creation.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "{1}, that is: vast in gifts and bestowals, abundant in beneficence, whose generosity has covered all creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.deep.4",
@@ -25401,12 +26176,17 @@
      "url": "https://shamela.ws/book/10090/20#p3",
      "tr": "Vì Ngài, Đấng Tối Cao, là Al-Jawād tuyệt đối, Đấng mà sự quảng đại và hào phóng không có điểm kết thúc; Ngài yêu sự quảng đại với các bầy tôi của Ngài, và trong những điều lớn nhất mà Ngài đã ban cho họ là việc Ngài cho họ biết Ngài bằng các tên tốt đẹp nhất và các thuộc tính tối cao của Ngài",
      "quotes": [],
-     "back": "For He, the Most High, is Al-Jawad absolutely, whose generosity and bounty have no end; He loves generosity toward His servants, and among the greatest of what He gave them is His making Himself known to them by His most beautiful names and highest attributes",
+     "back": "For He, the Exalted, is the absolutely Bountiful, whose bounty and generosity have no end; He loves to be bountiful to His servants, and among the greatest things He has bestowed on them is making Himself known to them by His most beautiful names and highest attributes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "For He, the Most High, is Al-Jawad absolutely, whose generosity and bounty have no end; He loves generosity toward His servants, and among the greatest of what He gave them is His making Himself known to them by His most beautiful names and highest attributes",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-83.deep.5",
@@ -25467,12 +26247,18 @@
        "span": true
       }
      ],
-     "back": "And among His names are Al-Hakam, Al-ʿAdl: who judges between His servants in this world and the Hereafter with His justice and fairness; He {1}, and no one bears the burden of another",
+     "back": "And among His names are Al-Hakam, Al-ʿAdl, who judges between His servants in this world and the Hereafter by His justice and equity; He «does not wrong (anyone in anything) even (by) an atom's weight», and makes no one bear another's burden",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And among His names are Al-Hakam, Al-ʿAdl: who judges between His servants in this world and the Hereafter with His justice and fairness; He {1}, and no one bears the burden of another",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: the 4:40 span's brackets are Rowwad's own glosses («to anyone in anything», «it»), which say what the run implies and change nothing (point 3 of the brief)"
+     }
     },
     {
      "id": "name-84.meaning.1",
@@ -25500,8 +26286,8 @@
      "reviewer": null,
      "review": {
       "status": "fail",
-      "reviewer": "vi translator, pending the Opus review",
-      "reason": "vi 6:114 (Rowwad, QuranEnc vietnamese_rwwad 1.0.9) renders «أفغير الله أبتغي حكما» as «tìm một giáo luật nào đó ngoài (giáo luật của) Allah để phân xử», turning hakam (a judge, the card's Name Al-Hakam) into a law, and adds «(giáo luật của)»; no span says the run as a judge, so the run stays Arabic (decisions 114, 162)"
+      "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+      "reason": "item: confirmed. The run «أفغير الله أبتغي حكما» (6:114) is in Rowwad «tìm một giáo luật nào đó ngoài (giáo luật của) Allah để phân xử»: «حكما» (a judge, the card's Name Al-Hakam, which the scholar glosses «أحاكم إليه») becomes «a religious law», and the bracket adds «(the law of)»; no span says «a judge other than Allah», so the run would stand Arabic with no meaning beside it (#145). For Talal: Rowwad's Vietnamese of 6:114 turns the judge into a law"
      }
     },
     {
@@ -25533,12 +26319,17 @@
        }
       ]
      },
-     "back": "Al-Hakam judges between His servants with justice, so He wrongs no one even by the weight of an atom.",
+     "back": "Al-Hakam judges between His servants with justice, so He wrongs no one even by an atom's weight.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Hakam judges between His servants with justice, so He wrongs no one even by the weight of an atom.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-84.easy.1",
@@ -25565,8 +26356,13 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He brings every right to its owner.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-84.easy.2",
@@ -25578,7 +26374,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Và không ai được đưa ra phân xử trừ Ngài, vì phán quyết của tạo vật có sự thiếu sót.",
+     "tr": "Và người ta chỉ tìm đến Ngài để được phân xử, vì phán quyết của tạo vật có sự thiếu sót.",
      "quotes": [],
      "basis": {
       "ar": "وكل تدبير وحكم للمخلوق فإنه مشتمل على النقص، والعيب، والجور، وإنما الذي يجب أن يتخذ حاكما، فهو الله وحده",
@@ -25589,12 +26385,18 @@
       "tr": "Và mọi sự điều hành và phán quyết của tạo vật đều chứa sự thiếu sót, khiếm khuyết và bất công; và điều bắt buộc phải lấy làm Đấng phán xử chỉ là Allah duy nhất",
       "quotes": []
      },
-     "back": "And none is referred to for judgment except Him, because the judgment of a creature has deficiency.",
+     "back": "And judgement is sought from none but Him, for the judgement of a creature has deficiency in it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And none is referred to for judgment except Him, because the judgment of a creature has deficiency.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «ولا يُتحاكم إلا إليه» is none is taken as judge but Him; «không ai được đưa ra phân xử trừ Ngài» said no one is brought to judgement but Him"
+     }
     },
     {
      "id": "name-84.deep.1",
@@ -25606,14 +26408,20 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص185",
      "url": "https://shamela.ws/book/10090/49#p5",
-     "tr": "Và Al-Hakam, Al-ʿAdl, Đấng mà mọi việc trong mọi sự đều thuộc về phán quyết của Ngài, nên Ngài, Đấng Tối Cao, phán quyết bằng luật của Ngài",
+     "tr": "Và Al-Hakam, Al-ʿAdl, Đấng mà quyền phán quyết trong mọi điều đều thuộc về Ngài, nên Ngài, Đấng Tối Cao, phán quyết bằng luật của Ngài",
      "quotes": [],
-     "back": "And Al-Hakam, Al-ʿAdl, to whom judgment in everything belongs, so He, the Most High, judges by His law",
+     "back": "And Al-Hakam, Al-ʿAdl, to whom judgement in everything belongs, so He, the Exalted, judges by His law",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And Al-Hakam, Al-ʿAdl, to whom judgment in everything belongs, so He, the Most High, judges by His law",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «الذي إليه الحكم في كل شيء» was knotted («mọi việc trong mọi sự đều thuộc về phán quyết của Ngài»)"
+     }
     },
     {
      "id": "name-84.deep.2",
@@ -25627,12 +26435,17 @@
      "url": "https://shamela.ws/book/10090/49#p5",
      "tr": "Và các tạo vật ca ngợi Ngài về phán quyết của Ngài, đến cả những ai Ngài phán quyết hình phạt cho họ cũng thừa nhận Ngài công bằng, và rằng Ngài không bất công với họ dù bằng trọng lượng một hạt nguyên tử",
      "quotes": [],
-     "back": "And the creatures praise Him for His judgment, even those for whom He decreed punishment acknowledge His justice, and that He did not wrong them even by the weight of an atom",
+     "back": "And creatures praise Him for His judgement; even those He has sentenced to punishment acknowledge His justice and that He did not wrong them by an atom's weight",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And the creatures praise Him for His judgment, even those for whom He decreed punishment acknowledge His justice, and that He did not wrong them even by the weight of an atom",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-84.deep.3",
@@ -25646,12 +26459,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya40.html",
      "tr": "Rồi Ngài báo cho họ biết rằng quyền phán quyết, quyền chi phối, ý muốn và vương quyền, tất cả đều thuộc về Allah",
      "quotes": [],
-     "back": "Then He informed them that judgment, disposal, will and kingship, all belong to Allah",
+     "back": "Then He told them that judgement, disposal, will and dominion all belong to Allah",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Then He informed them that judgment, disposal, will and kingship, all belong to Allah",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-84.deep.4",
@@ -25665,12 +26483,17 @@
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura12-aya40.html",
      "tr": "Vì quyền phán quyết chỉ thuộc về riêng Allah, nên Ngài là Đấng ra lệnh và cấm, ban luật và lập ra các phán quyết",
      "quotes": [],
-     "back": "Because judgment belongs to Allah alone, so He is the One who commands and forbids, legislates laws and establishes rulings",
+     "back": "Because judgement belongs to Allah alone; He is the One who commands and forbids, lays down the laws and sets the rulings",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Because judgment belongs to Allah alone, so He is the One who commands and forbids, legislates laws and establishes rulings",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-84.deep.5",
@@ -25734,12 +26557,18 @@
        }
       }
      ],
-     "back": "that is: among the names of Allah, the Most High, are Al-Hayiyy, As-Sittir, so He, glory be to Him, {1}",
+     "back": "That is: among the names of Allah, the Exalted, are Al-Hayiyy, As-Sittīr; so He, glorified is He, «loves modesty and concealment»",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "that is: among the names of Allah, the Most High, are Al-Hayiyy, As-Sittir, so He, glory be to Him, {1}",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «يحب الحياء والستر» kept Arabic with HadeethEnc's English beside: 8292 has no Vietnamese (#135 (ب))"
+     }
     },
     {
      "id": "name-85.meaning.1",
@@ -25753,12 +26582,17 @@
      "url": "https://shamela.ws/book/10090/58#p2",
      "tr": "Và đây là từ lòng thương xót, sự quảng đại, sự viên mãn và sự nhẫn nại của Ngài, rằng bầy tôi công khai phạm tội trong khi y rất cần đến Ngài",
      "quotes": [],
-     "back": "And this is from His mercy, generosity, perfection and forbearance, that the servant openly commits sins while being in utmost need of Him",
+     "back": "And this is of His mercy, generosity, perfection and forbearance: that the servant sins openly while in dire need of Him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And this is from His mercy, generosity, perfection and forbearance, that the servant openly commits sins while being in utmost need of Him",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.easy.0",
@@ -25803,12 +26637,17 @@
        }
       ]
      },
-     "back": "Al-Hayiyy {1}.",
+     "back": "Al-Hayiyy «loves modesty and concealment».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Hayiyy {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.easy.1",
@@ -25831,12 +26670,18 @@
       "tr": "Và sự xấu hổ (hayāʾ) của Ngài, Đấng Tối Cao, là một thuộc tính thích hợp với Ngài, không giống sự xấu hổ của các tạo vật",
       "quotes": []
      },
-     "back": "And His shyness (haya') suits Him, not like the shyness of creatures.",
+     "back": "And His modesty befits Him; it does not resemble the modesty of creatures.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And His shyness (haya') suits Him, not like the shyness of creatures.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «sự xấu hổ (hayāʾ)» for His hayāʾ is HadeethEnc's own Vietnamese («Đấng Xấu Hổ», «Ngài xấu hổ», 5499), and the sentence says at once it does not resemble the creatures', so it is kept"
+     }
     },
     {
      "id": "name-85.easy.2",
@@ -25848,7 +26693,7 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Và Ngài xấu hổ trước người đã «giơ tay lên (cầu xin Ngài) mà Ngài không đáp lại y gì cả».",
+     "tr": "Và Ngài xấu hổ với người bề tôi khi y «giơ tay lên (cầu xin Ngài) mà Ngài không đáp lại y gì cả».",
      "quotes": [
       {
        "kind": "human",
@@ -25863,7 +26708,7 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص193",
       "url": "https://shamela.ws/book/10090/58#p3",
-      "tr": "Và trước người nào «giơ tay lên (cầu xin Ngài) mà Ngài không đáp lại y gì cả», và Ngài mời gọi các bầy tôi cầu nguyện Ngài, và hứa với họ sự đáp lại.",
+      "tr": "Và với người nào khi y «giơ tay lên (cầu xin Ngài) mà Ngài không đáp lại y gì cả», và Ngài mời gọi các bầy tôi cầu nguyện Ngài, và hứa với họ sự đáp lại.",
       "quotes": [
        {
         "kind": "human",
@@ -25873,12 +26718,18 @@
        }
       ]
      },
-     "back": "And He is shy before one who {1}.",
+     "back": "And He is shy before His servant when he «raises his hands (asking Him) and He would give him nothing».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is shy before one who {1}.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item and basis: «xấu hổ trước người đã «giơ tay … không đáp lại y gì cả»»: «người đã» (the one who has) made the empty return a thing that happened; HadeethEnc's own frame «xấu hổ với người bề tôi … khi y giơ tay lên … mà Ngài không đáp lại» (5499) says He is shy to return him empty, so our words take it"
+     }
     },
     {
      "id": "name-85.deep.1",
@@ -25892,12 +26743,17 @@
      "url": "https://shamela.ws/book/10090/58#p2",
      "tr": "Và Ar-Rabb, cùng với sự giàu có trọn vẹn của Ngài không cần mọi tạo vật, từ sự quảng đại của Ngài, Ngài xấu hổ trước việc bầy tôi bị vạch trần, bị làm nhục và bị giáng hình phạt, nên Ngài che chở y bằng những nguyên do che chở mà Ngài tuôn đến cho y, và xá tội cho y, và tha thứ cho y",
      "quotes": [],
-     "back": "And Ar-Rabb, with His perfect independence of all creatures, out of His generosity is shy of his being exposed, disgraced and having punishment fall on him, so He covers him with the means of covering He pours out for him, pardons him and forgives him",
+     "back": "And the Lord, with His perfect self-sufficiency from all creation, out of His generosity is shy of exposing the servant, disgracing him and bringing punishment on him, so He covers him with the means of covering He pours out for him, and pardons him and forgives him",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And Ar-Rabb, with His perfect independence of all creatures, out of His generosity is shy of his being exposed, disgraced and having punishment fall on him, so He covers him with the means of covering He pours out for him, pardons him and forgives him",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.2",
@@ -25911,12 +26767,17 @@
      "url": "https://shamela.ws/book/10090/58#p4",
      "tr": "Và Ngài là Al-Hayiyy, As-Sittīr: yêu những người có sự xấu hổ và sự che đậy",
      "quotes": [],
-     "back": "And He is Al-Hayiyy, As-Sittir: He loves the people of shyness and covering",
+     "back": "And He is Al-Hayiyy, As-Sittīr: He loves people of modesty and of concealment",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He is Al-Hayiyy, As-Sittir: He loves the people of shyness and covering",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.3",
@@ -25930,12 +26791,17 @@
      "url": "https://shamela.ws/book/10090/58#p3",
      "tr": "Và Ngài, Đấng Tối Cao, xấu hổ trước việc trừng phạt người đã bạc đầu trong Islam",
      "quotes": [],
-     "back": "And He, the Most High, is shy of punishing one who has grown grey in Islam",
+     "back": "And He, the Exalted, is shy of punishing one who has grown grey in Islam",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "And He, the Most High, is shy of punishing one who has grown grey in Islam",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.4",
@@ -25949,12 +26815,17 @@
      "url": "https://shamela.ws/book/10090/58#p2",
      "tr": "Nên Ngài khiến các bầy tôi của Ngài yêu mến Ngài bằng các ân huệ, còn họ khiến mình trở nên đáng ghét với Ngài bằng các tội",
      "quotes": [],
-     "back": "So He endears Himself to His servants with favors, while they make themselves hateful to Him with sins",
+     "back": "So He makes Himself beloved to His servants by blessings, while they make themselves hateful to Him by sins",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "So He endears Himself to His servants with favors, while they make themselves hateful to Him with sins",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.5",
@@ -25968,12 +26839,17 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8292",
      "tr": "Al-Hayiyy và As-Sittīr là hai trong các tên tốt đẹp nhất.",
      "quotes": [],
-     "back": "Al-Hayiyy and As-Sittir are among the most beautiful names.",
+     "back": "Al-Hayiyy and As-Sittīr are among the most beautiful names.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "Al-Hayiyy and As-Sittir are among the most beautiful names.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.6",
@@ -25987,12 +26863,17 @@
      "url": "https://hadeethenc.com/ar/browse/hadith/8292",
      "tr": "Sự bắt buộc phải che mình khi tắm.",
      "quotes": [],
-     "back": "The obligation of covering oneself when bathing.",
+     "back": "The obligation to cover oneself when bathing.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (vi), 2026-11-20",
+     "translatorBack": "The obligation of covering oneself when bathing.",
+     "review": {
+      "status": "pass",
+      "fixed": false
+     }
     },
     {
      "id": "name-85.deep.7",
