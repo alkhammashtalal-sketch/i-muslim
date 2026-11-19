@@ -2153,6 +2153,48 @@
    "render": "इब्ने कसीर",
    "back": "Ibn Kathir",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete, as the scholar's sources name him"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "अता",
+   "back": "Ata",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete (the person; not the common noun ʿaṭāʾ, gift)"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "अतिय्या",
+   "back": "Atiyyah",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "मतर अल-वर्राक़",
+   "back": "Matar al-Warraq",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+  },
+  "name.saidibnjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "सईद बिन जुबैर",
+   "back": "Said ibn Jubayr",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "अस-सुद्दी",
+   "back": "al-Suddi",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "ज़करिया",
+   "back": "Zakariyya",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (21:89)"
   }
  },
  "templates": {
