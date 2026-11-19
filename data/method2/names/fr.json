@@ -251,8 +251,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "rien n’est avant Toi",
@@ -260,7 +260,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «nothing is before You». All that is other than Him came to exist after not having been."
   },
   {
    "id": "name-16.meaning",
@@ -270,8 +271,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "rien n’est après Toi",
@@ -279,7 +280,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «nothing is after You». He remains, and every thing perishes."
   },
   {
    "id": "name-17.meaning",
@@ -289,8 +291,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "rien n’est au-dessus de Toi",
@@ -298,7 +300,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), fr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: «nothing is above You». He is the Most High, above every thing."
   },
   {
    "id": "name-18.meaning",
@@ -852,8 +855,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "quiconque se repent, préserve sa foi et fait le bien sans jamais dévier du droit chemin",
@@ -861,7 +864,8 @@
      "source": "QuranEnc Rachid Maach v1.0.3 (french_rashid), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār grants His forgiveness abundantly to «whoever repents, keeps his faith and does good without ever straying from the right path»."
   },
   {
    "id": "name-51.meaning",
@@ -1449,8 +1453,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "Il aime la pudeur et Il aime que l’on se cache",
@@ -1458,7 +1462,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), fr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «He loves modesty and He loves that one cover oneself»."
   },
   {
    "id": "name-86.meaning",
@@ -1587,8 +1592,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "Personne ne peut empêcher ce que Tu donnes et personne ne peut donner ce que Tu empêches",
@@ -1596,7 +1601,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), fr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «no one can prevent what You give and no one can give what You prevent»."
   },
   {
    "id": "name-94.meaning",

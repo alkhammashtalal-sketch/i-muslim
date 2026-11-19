@@ -252,8 +252,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "walang anuman bago Mo",
@@ -261,7 +261,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «there is nothing before You». Everything other than Him came into existence after it did not exist."
   },
   {
    "id": "name-16.meaning",
@@ -271,8 +272,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "walang anuman matapos Mo",
@@ -280,7 +281,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «there is nothing after You». He remains, and everything vanishes."
   },
   {
    "id": "name-17.meaning",
@@ -290,8 +292,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "walang anuman sa ibabaw Mo",
@@ -299,7 +301,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: «there is nothing above You». He is the Most High, above everything."
   },
   {
    "id": "name-18.meaning",
@@ -853,8 +856,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "sinumang nagbalik-loob, sumampalataya, at gumawa ng maayos, pagkatapos napatnubayan",
@@ -862,7 +865,8 @@
      "source": "QuranEnc Rowwad Translation Center v1.1.4 (tagalog_rwwad), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār greatly forgives «whoever turned back in repentance, believed, and did good, then was guided»."
   },
   {
    "id": "name-51.meaning",
@@ -1451,8 +1455,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "naiibigan ang hiya at ang pagtatakip",
@@ -1460,7 +1464,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), tl text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «He likes modesty and covering»."
   },
   {
    "id": "name-86.meaning",
@@ -1589,8 +1594,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo",
@@ -1598,7 +1603,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), tl text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «there is no withholder of whatever You have given, no giver of whatever You have withheld»."
   },
   {
    "id": "name-94.meaning",

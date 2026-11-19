@@ -251,8 +251,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "prije Tebe nema ničega",
@@ -260,7 +260,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), bs text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «before You there is nothing». Everything besides Him came into existence after it had not existed."
   },
   {
    "id": "name-16.meaning",
@@ -270,8 +271,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "poslije Tebe nema ničega",
@@ -279,7 +280,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), bs text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «after You there is nothing». He remains, and everything passes away."
   },
   {
    "id": "name-17.meaning",
@@ -289,8 +291,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "ništa nije iznad Tebe",
@@ -298,7 +300,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), bs text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: «nothing is above You». He is the Most Exalted, above everything."
   },
   {
    "id": "name-18.meaning",
@@ -852,8 +855,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "onom koji se pokaje i uzvjeruje i dobra djela čini i koji zatim na Pravom putu istraje",
@@ -861,7 +864,8 @@
      "source": "QuranEnc Rowwad Translation Centre v2.0.4 (bosnian_rwwad), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār abundantly forgives «the one who repents and believes and does good deeds and then persists on the Right Path»."
   },
   {
    "id": "name-51.meaning",
@@ -1449,8 +1453,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "Voli stidljivost i pokrivanje",
@@ -1458,7 +1462,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), bs text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «He loves bashfulness and covering»."
   },
   {
    "id": "name-86.meaning",
@@ -1588,8 +1593,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "nema toga ko će uskratiti ono što Ti daš, niti dati ono što Ti uskratiš",
@@ -1597,7 +1602,8 @@
      "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), bs text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: «there is none who will withhold what You give, nor give what You withhold»."
   },
   {
    "id": "name-94.meaning",

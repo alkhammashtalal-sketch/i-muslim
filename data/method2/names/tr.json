@@ -251,8 +251,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "senden önce hiçbir varlık yoktur",
@@ -260,7 +260,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Awwal: «there is no being before You». Everything other than Him came into existence while it did not exist."
   },
   {
    "id": "name-16.meaning",
@@ -270,8 +271,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "senden sonra hiçbir varlık yoktur",
@@ -279,7 +280,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ākhir: «there is no being after You». He is everlasting; everything passes away."
   },
   {
    "id": "name-17.meaning",
@@ -289,8 +291,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "senin üzerinde hiçbir varlık yoktur",
@@ -298,7 +300,8 @@
      "source": "HadeethEnc hadith 6335 (Muslim 2713), tr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Az-Zāhir: «there is no being above You». He is exalted above everything."
   },
   {
    "id": "name-18.meaning",
@@ -853,8 +856,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "tevbe edeni ve iman edip salih amel işleyen sonra da hidayete erişen kimseyi",
@@ -862,7 +865,8 @@
      "source": "QuranEnc Rowad Tercüme Merkezi v1.0.4 (turkish_rwwad), 20:82"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Ghaffār abundantly forgives «the one who repents and believes and does righteous deeds and then attains guidance»."
   },
   {
    "id": "name-51.meaning",
@@ -1451,8 +1455,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "hayâlı ve örtülü olanları sever",
@@ -1460,7 +1464,8 @@
      "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), tr text"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Hayiyy: «He loves those who are modest and covered»."
   },
   {
    "id": "name-86.meaning",
@@ -1589,16 +1594,17 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "quotes": [
     {
      "text": "لا مانع لما أعطى، ولا معطي لما منع",
      "kind": "arabic",
-     "source": "kept in Arabic: no tr text of the hadith in the app's data (HadeethEnc #65102)"
+     "source": "kept in Arabic: HadeethEnc #65102 has tr, but gives this dhikr there only in Latin transliteration, not translated (rule A)"
     }
    ],
-   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated",
+   "back": "Al-Muʿtī: [Arabic kept: \"none withholds what He gave, and none gives what He withheld\"]."
   },
   {
    "id": "name-94.meaning",
