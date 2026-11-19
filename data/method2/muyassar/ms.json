@@ -3071,6 +3071,240 @@
    "reviewer": null
   },
   {
+   "id": "quran:3:109",
+   "ar": "ولله ما في السموات وما في الأرض، ملكٌ له وحده خلقًا وتدبيرًا، ومصير جميع الخلائق إليه وحده، فيجازي كلا على قدر استحقاقه.",
+   "sentences": [
+    "Dan kepunyaan Allah segala yang ada di langit dan di bumi, hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya."
+   ],
+   "text": "Dan kepunyaan Allah segala yang ada di langit dan di bumi, hak milik-Nya semata-mata dari segi penciptaan dan pengurusan, dan kesudahan semua makhluk kembali kepada-Nya semata-mata, lalu Dia membalas setiap orang menurut kadar kelayakannya.",
+   "backSentences": [
+    "And to Allah belongs all that is in the heavens and the earth, His alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves."
+   ],
+   "backTranslation": "And to Allah belongs all that is in the heavens and the earth, His alone in creation and management, and the return of all creatures is to Him alone, and He recompenses each according to what he deserves.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:110",
+   "ar": "أنتم - يا أمة محمد - خير الأمم وأنفع الناس للناس، تأمرون بالمعروف، وهو ما عُرف حسنه شرعًا وعقلا وتنهون عن المنكر، وهو ما عُرف قبحه شرعًا وعقلا وتصدقون بالله تصديقًا جازمًا يؤيده العمل. ولو آمن أهل الكتاب من اليهود والنصارى بمحمد صلى الله عليه وسلم وما جاءهم به من عند الله كما آمنتم، لكان خيرا لهم في الدنيا والآخرة، منهم المؤمنون المصدقون برسالة محمد صلى الله عليه وسلم العاملون بها، وهم قليل، وأكثرهم الخارجون عن دين الله وطاعته.",
+   "sentences": [
+    "Kamu – wahai umat Muhammad – ialah sebaik-baik umat dan manusia yang paling bermanfaat kepada manusia, kamu menyuruh kepada yang makruf, iaitu apa yang diketahui kebaikannya menurut syarak dan akal, dan kamu melarang daripada yang mungkar, iaitu apa yang diketahui keburukannya menurut syarak dan akal, dan kamu membenarkan Allah dengan pembenaran yang tegas yang disokong oleh amalan.",
+    "Dan sekiranya Ahli Kitab daripada orang Yahudi dan Nasrani beriman kepada Muhammad ﷺ dan apa yang dibawanya kepada mereka daripada Allah sebagaimana kamu beriman, nescaya itu lebih baik bagi mereka di dunia dan akhirat; antara mereka ada orang-orang beriman yang membenarkan risalah Muhammad ﷺ dan beramal dengannya, dan mereka sedikit, sedangkan kebanyakan mereka ialah orang-orang yang keluar daripada agama Allah dan ketaatan kepada-Nya."
+   ],
+   "text": "Kamu – wahai umat Muhammad – ialah sebaik-baik umat dan manusia yang paling bermanfaat kepada manusia, kamu menyuruh kepada yang makruf, iaitu apa yang diketahui kebaikannya menurut syarak dan akal, dan kamu melarang daripada yang mungkar, iaitu apa yang diketahui keburukannya menurut syarak dan akal, dan kamu membenarkan Allah dengan pembenaran yang tegas yang disokong oleh amalan. Dan sekiranya Ahli Kitab daripada orang Yahudi dan Nasrani beriman kepada Muhammad ﷺ dan apa yang dibawanya kepada mereka daripada Allah sebagaimana kamu beriman, nescaya itu lebih baik bagi mereka di dunia dan akhirat; antara mereka ada orang-orang beriman yang membenarkan risalah Muhammad ﷺ dan beramal dengannya, dan mereka sedikit, sedangkan kebanyakan mereka ialah orang-orang yang keluar daripada agama Allah dan ketaatan kepada-Nya.",
+   "backSentences": [
+    "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people, you enjoin what is right, which is what is known to be good by the law and by reason, and forbid what is wrong, which is what is known to be bad by the law and by reason, and you affirm Allah with a firm affirmation that deeds support.",
+    "And if the People of the Book, the Jews and Christians, believed in Muhammad ﷺ and in what he brought them from Allah as you have believed, it would be better for them in this world and the Hereafter; among them are believers who affirm the message of Muhammad ﷺ and act by it, and they are few, while most of them are those who depart from the religion of Allah and obedience to Him."
+   ],
+   "backTranslation": "You – O nation of Muhammad – are the best of nations and the most beneficial of people to people, you enjoin what is right, which is what is known to be good by the law and by reason, and forbid what is wrong, which is what is known to be bad by the law and by reason, and you affirm Allah with a firm affirmation that deeds support. And if the People of the Book, the Jews and Christians, believed in Muhammad ﷺ and in what he brought them from Allah as you have believed, it would be better for them in this world and the Hereafter; among them are believers who affirm the message of Muhammad ﷺ and act by it, and they are few, while most of them are those who depart from the religion of Allah and obedience to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.muminun",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:111",
+   "ar": "لن يضركم هؤلاء الفاسقون من أهل الكتاب إلا ما يؤذي أسماعكم من ألفاظ الشرك والكفر وغير ذلك، فإن يقاتلوكم يُهْزَموا، ويهربوا مولِّين الأدبار، ثم لا ينصرون عليكم بأي حال.",
+   "sentences": [
+    "Orang-orang fasik daripada Ahli Kitab ini tidak akan memudaratkan kamu kecuali gangguan pada pendengaran kamu daripada lafaz-lafaz syirik dan kufur dan selainnya; maka jika mereka memerangi kamu, mereka akan dikalahkan dan melarikan diri membelakangi kamu, kemudian mereka tidak akan ditolong atas kamu dalam apa jua keadaan."
+   ],
+   "text": "Orang-orang fasik daripada Ahli Kitab ini tidak akan memudaratkan kamu kecuali gangguan pada pendengaran kamu daripada lafaz-lafaz syirik dan kufur dan selainnya; maka jika mereka memerangi kamu, mereka akan dikalahkan dan melarikan diri membelakangi kamu, kemudian mereka tidak akan ditolong atas kamu dalam apa jua keadaan.",
+   "backSentences": [
+    "These transgressors among the People of the Book will not harm you except for what hurts your ears of words of shirk and disbelief and other things; so if they fight you, they will be defeated and flee turning their backs, then they will not be helped against you in any case."
+   ],
+   "backTranslation": "These transgressors among the People of the Book will not harm you except for what hurts your ears of words of shirk and disbelief and other things; so if they fight you, they will be defeated and flee turning their backs, then they will not be helped against you in any case.",
+   "glossaryTerms": [
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:112",
+   "ar": "جعل الله الهوان والصغار أمرًا لازمًا لا يفارق اليهود، فهم أذلاء محتقرون أينما وُجِدوا، إلا بعهد من الله وعهد من الناس يأمنون به على أنفسهم وأموالهم، وذلك هو عقد الذمة لهم وإلزامهم أحكام الإسلام، ورجعوا بغضب من الله مستحقين له، وضُربت عليهم الذلَّة والمسكنة، فلا ترى اليهوديَّ إلا وعليه الخوف والرعب من أهل الإيمان؛ ذلك الذي جعله الله عليهم بسبب كفرهم بالله، وتجاوزهم حدوده، وقَتْلهم الأنبياء ظلمًا واعتداء، وما جرَّأهم على هذا إلا ارتكابهم للمعاصي، وتجاوزهم حدود الله.",
+   "sentences": [
+    "Allah menjadikan kehinaan dan kerendahan satu perkara yang melekat, tidak berpisah daripada orang Yahudi, maka mereka hina lagi dipandang rendah di mana sahaja mereka berada, kecuali dengan perjanjian daripada Allah dan perjanjian daripada manusia yang dengannya mereka aman atas diri dan harta mereka, dan itulah akad zimmah bagi mereka serta mewajibkan mereka dengan hukum-hukum Islam, dan mereka kembali dengan kemurkaan daripada Allah yang layak mereka terima, dan ditimpakan ke atas mereka kehinaan dan kemiskinan, maka tidak engkau lihat seorang Yahudi melainkan ada padanya ketakutan dan kegerunan terhadap orang-orang beriman;",
+    "itulah yang Allah jadikan ke atas mereka disebabkan kekufuran mereka terhadap Allah, dan pelampauan mereka terhadap batas-batas-Nya, dan pembunuhan mereka terhadap para nabi secara zalim dan melampaui batas, dan tidak ada yang memberanikan mereka atas perkara ini melainkan perlakuan maksiat mereka dan pelampauan mereka terhadap batas-batas Allah."
+   ],
+   "text": "Allah menjadikan kehinaan dan kerendahan satu perkara yang melekat, tidak berpisah daripada orang Yahudi, maka mereka hina lagi dipandang rendah di mana sahaja mereka berada, kecuali dengan perjanjian daripada Allah dan perjanjian daripada manusia yang dengannya mereka aman atas diri dan harta mereka, dan itulah akad zimmah bagi mereka serta mewajibkan mereka dengan hukum-hukum Islam, dan mereka kembali dengan kemurkaan daripada Allah yang layak mereka terima, dan ditimpakan ke atas mereka kehinaan dan kemiskinan, maka tidak engkau lihat seorang Yahudi melainkan ada padanya ketakutan dan kegerunan terhadap orang-orang beriman; itulah yang Allah jadikan ke atas mereka disebabkan kekufuran mereka terhadap Allah, dan pelampauan mereka terhadap batas-batas-Nya, dan pembunuhan mereka terhadap para nabi secara zalim dan melampaui batas, dan tidak ada yang memberanikan mereka atas perkara ini melainkan perlakuan maksiat mereka dan pelampauan mereka terhadap batas-batas Allah.",
+   "backSentences": [
+    "Allah made humiliation and abasement a binding matter that does not leave the Jews, so they are humbled and despised wherever they are found, except by a covenant from Allah and a covenant from the people by which they are safe in their persons and property, which is the contract of dhimma for them and obliging them to the rulings of Islam, and they returned with anger from Allah which they deserved, and humiliation and poverty were struck upon them, so you do not see a Jew except that fear and dread of the believers is upon him;",
+    "that is what Allah put upon them because of their disbelief in Allah, their transgression of His limits, and their killing of the prophets unjustly and in aggression, and nothing emboldened them to this except their committing sins and their transgression of the limits of Allah."
+   ],
+   "backTranslation": "Allah made humiliation and abasement a binding matter that does not leave the Jews, so they are humbled and despised wherever they are found, except by a covenant from Allah and a covenant from the people by which they are safe in their persons and property, which is the contract of dhimma for them and obliging them to the rulings of Islam, and they returned with anger from Allah which they deserved, and humiliation and poverty were struck upon them, so you do not see a Jew except that fear and dread of the believers is upon him; that is what Allah put upon them because of their disbelief in Allah, their transgression of His limits, and their killing of the prophets unjustly and in aggression, and nothing emboldened them to this except their committing sins and their transgression of the limits of Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.islam",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:113",
+   "ar": "ليس أهل الكتاب متساوين: فمنهم جماعة مستقيمة على أمر الله مؤمنة برسوله محمد صلى الله عليه وسلم، يقومون الليل مرتلين آيات القرآن الكريم، مقبلين على مناجاة الله في صلواتهم.",
+   "sentences": [
+    "Ahli Kitab tidaklah sama: maka di kalangan mereka ada satu golongan yang istiqamah atas perintah Allah, beriman kepada Rasul-Nya Muhammad ﷺ, mereka bangun malam sambil mentartilkan ayat-ayat al-Quran yang mulia, menghadap bermunajat kepada Allah dalam solat mereka."
+   ],
+   "text": "Ahli Kitab tidaklah sama: maka di kalangan mereka ada satu golongan yang istiqamah atas perintah Allah, beriman kepada Rasul-Nya Muhammad ﷺ, mereka bangun malam sambil mentartilkan ayat-ayat al-Quran yang mulia, menghadap bermunajat kepada Allah dalam solat mereka.",
+   "backSentences": [
+    "The People of the Book are not alike: among them is an upright group on the command of Allah, believing in His Messenger Muhammad ﷺ, who stand at night reciting the verses of the noble Quran in measured tones, turning to conversing with Allah in their prayers."
+   ],
+   "backTranslation": "The People of the Book are not alike: among them is an upright group on the command of Allah, believing in His Messenger Muhammad ﷺ, who stand at night reciting the verses of the noble Quran in measured tones, turning to conversing with Allah in their prayers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:114",
+   "ar": "يؤمنون بالله واليوم الآخر، ويأمرون بالخير كله، وينهون عن الشر كلِّه، ويبادرون إلى فعل الخيرات، وأولئك مِن عباد الله الصالحين.",
+   "sentences": [
+    "Mereka beriman kepada Allah dan Hari Akhirat, dan menyuruh kepada segala kebaikan, dan melarang daripada segala keburukan, dan bersegera melakukan kebaikan-kebaikan, dan mereka itu termasuk hamba-hamba Allah yang soleh."
+   ],
+   "text": "Mereka beriman kepada Allah dan Hari Akhirat, dan menyuruh kepada segala kebaikan, dan melarang daripada segala keburukan, dan bersegera melakukan kebaikan-kebaikan, dan mereka itu termasuk hamba-hamba Allah yang soleh.",
+   "backSentences": [
+    "They believe in Allah and the Last Day, and enjoin all good, and forbid all evil, and hasten to do good deeds, and those are among the righteous servants of Allah."
+   ],
+   "backTranslation": "They believe in Allah and the Last Day, and enjoin all good, and forbid all evil, and hasten to do good deeds, and those are among the righteous servants of Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:115",
+   "ar": "وأيُّ عمل قلَّ أو كَثُر من أعمال الخير تعمله هذه الطائفة المؤمنة فلن يضيع عند الله، بل يُشكر لهم، ويجازون عليه. والله عليم بالمتقين الذين فعلوا الخيرات وابتعدوا عن المحرمات؛ ابتغاء رضوان الله، وطلبًا لثوابه.",
+   "sentences": [
+    "Dan apa jua amalan kebaikan yang sedikit atau banyak yang dilakukan oleh golongan beriman ini, maka tidak akan hilang di sisi Allah, bahkan akan disyukuri untuk mereka, dan mereka akan dibalas atasnya.",
+    "Dan Allah Maha Mengetahui tentang orang-orang yang bertakwa, yang melakukan kebaikan-kebaikan dan menjauhi perkara-perkara yang diharamkan;",
+    "kerana mencari keredaan Allah, dan menuntut pahala-Nya."
+   ],
+   "text": "Dan apa jua amalan kebaikan yang sedikit atau banyak yang dilakukan oleh golongan beriman ini, maka tidak akan hilang di sisi Allah, bahkan akan disyukuri untuk mereka, dan mereka akan dibalas atasnya. Dan Allah Maha Mengetahui tentang orang-orang yang bertakwa, yang melakukan kebaikan-kebaikan dan menjauhi perkara-perkara yang diharamkan; kerana mencari keredaan Allah, dan menuntut pahala-Nya.",
+   "backSentences": [
+    "And whatever deed of good, little or much, this believing group does will not be lost with Allah, but will be appreciated for them, and they will be recompensed for it.",
+    "And Allah is All-Knowing of the God-fearing, who do good deeds and keep away from the forbidden things;",
+    "seeking the pleasure of Allah and asking for His reward."
+   ],
+   "backTranslation": "And whatever deed of good, little or much, this believing group does will not be lost with Allah, but will be appreciated for them, and they will be recompensed for it. And Allah is All-Knowing of the God-fearing, who do good deeds and keep away from the forbidden things; seeking the pleasure of Allah and asking for His reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:116",
+   "ar": "إن الذين كفروا بآيات الله، وكذبوا رسله، لن تدفع عنهم أموالهم ولا أولادهم شيئًا من عذاب الله في الدنيا ولا في الآخرة، وأولئك أصحاب النار الملازمون لها، لا يخرجون منها.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang kufur terhadap ayat-ayat Allah dan mendustakan rasul-rasul-Nya, harta mereka dan anak-anak mereka tidak akan menolak daripada mereka sesuatu pun daripada azab Allah di dunia dan akhirat, dan mereka itulah penghuni neraka yang sentiasa bersamanya, tidak keluar daripadanya."
+   ],
+   "text": "Sesungguhnya orang-orang yang kufur terhadap ayat-ayat Allah dan mendustakan rasul-rasul-Nya, harta mereka dan anak-anak mereka tidak akan menolak daripada mereka sesuatu pun daripada azab Allah di dunia dan akhirat, dan mereka itulah penghuni neraka yang sentiasa bersamanya, tidak keluar daripadanya.",
+   "backSentences": [
+    "Indeed those who disbelieved in the verses of Allah and denied His messengers, their wealth and their children will not ward off from them anything of the punishment of Allah in this world and the Hereafter, and those are the companions of the Fire who remain in it, not leaving it."
+   ],
+   "backTranslation": "Indeed those who disbelieved in the verses of Allah and denied His messengers, their wealth and their children will not ward off from them anything of the punishment of Allah in this world and the Hereafter, and those are the companions of the Fire who remain in it, not leaving it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:117",
+   "ar": "مَثَلُ ما ينفق الكافرون في وجوه الخير في هذه الحياة الدنيا وما يؤملونه من ثواب، كمثل ريح فيها برد شديد هَبَّتْ على زرع قوم كانوا يرجون خيره، وبسبب ذنوبهم لم تُبْقِ الريح منه شيئًا. وهؤلاء الكافرون لا يجدون في الآخرة ثوابًا، وما ظلمهم الله بذلك، ولكنهم ظلموا أنفسهم بكفرهم وعصيانهم.",
+   "sentences": [
+    "Perumpamaan apa yang dinafkahkan oleh orang-orang kafir pada jalan-jalan kebaikan dalam kehidupan dunia ini dan apa yang mereka harapkan daripada pahala, ialah seperti angin yang mengandungi sejuk yang sangat kuat yang bertiup ke atas tanaman suatu kaum yang mengharapkan hasilnya, dan disebabkan dosa-dosa mereka angin itu tidak meninggalkan sesuatu pun daripadanya.",
+    "Dan orang-orang kafir ini tidak mendapat pahala di akhirat, dan Allah tidak menzalimi mereka dengan itu, tetapi merekalah yang menzalimi diri mereka dengan kekufuran dan kederhakaan mereka."
+   ],
+   "text": "Perumpamaan apa yang dinafkahkan oleh orang-orang kafir pada jalan-jalan kebaikan dalam kehidupan dunia ini dan apa yang mereka harapkan daripada pahala, ialah seperti angin yang mengandungi sejuk yang sangat kuat yang bertiup ke atas tanaman suatu kaum yang mengharapkan hasilnya, dan disebabkan dosa-dosa mereka angin itu tidak meninggalkan sesuatu pun daripadanya. Dan orang-orang kafir ini tidak mendapat pahala di akhirat, dan Allah tidak menzalimi mereka dengan itu, tetapi merekalah yang menzalimi diri mereka dengan kekufuran dan kederhakaan mereka.",
+   "backSentences": [
+    "The likeness of what the disbelievers spend on good causes in this worldly life and the reward they hope for is like a wind containing intense cold that blew over the crops of a people who hoped for their yield, and because of their sins the wind left nothing of it.",
+    "And these disbelievers find no reward in the Hereafter, and Allah did not wrong them by that, but they wronged themselves by their disbelief and disobedience."
+   ],
+   "backTranslation": "The likeness of what the disbelievers spend on good causes in this worldly life and the reward they hope for is like a wind containing intense cold that blew over the crops of a people who hoped for their yield, and because of their sins the wind left nothing of it. And these disbelievers find no reward in the Hereafter, and Allah did not wrong them by that, but they wronged themselves by their disbelief and disobedience.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:3:118",
+   "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، لا تتخذوا الكافرين أولياء من دون المؤمنين، تُطْلعونهم على أسراركم، فهؤلاء لا يَفْتُرون عن إفساد حالكم، وهم يفرحون بما يصيبكم من ضرر ومكروه، وقد ظهرت شدة البغض في كلامهم، وما تخفي صدورهم من العداوة لكم أكبر وأعظم. قد بيَّنَّا لكم البراهين والحجج، لتتعظوا وتحذروا، إن كنتم تعقلون عن الله مواعظه وأمره ونهيه.",
+   "sentences": [
+    "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, “janganlah kamu mengambil orang-orang kafir menjadi teman rapat dengan meninggalkan orang-orang yang beriman” [an-Nisa' 4:144, terjemahan makna Basmeih], kamu memberitahu mereka rahsia-rahsia kamu; sesungguhnya mereka tidak berhenti daripada merosakkan keadaan kamu, dan mereka bergembira dengan apa yang menimpa kamu daripada mudarat dan perkara yang tidak disukai, dan telah nyata kuatnya kebencian dalam ucapan mereka, dan apa yang disembunyikan oleh dada mereka daripada permusuhan terhadap kamu lebih besar dan lebih hebat.",
+    "Sesungguhnya Kami telah menerangkan kepada kamu bukti-bukti dan hujah-hujah, supaya kamu mengambil pengajaran dan berwaspada, jika kamu memahami daripada Allah nasihat-Nya, perintah-Nya dan larangan-Nya."
+   ],
+   "text": "Wahai orang-orang yang membenarkan Allah dan Rasul-Nya serta beramal dengan syariat-Nya, “janganlah kamu mengambil orang-orang kafir menjadi teman rapat dengan meninggalkan orang-orang yang beriman” [an-Nisa' 4:144, terjemahan makna Basmeih], kamu memberitahu mereka rahsia-rahsia kamu; sesungguhnya mereka tidak berhenti daripada merosakkan keadaan kamu, dan mereka bergembira dengan apa yang menimpa kamu daripada mudarat dan perkara yang tidak disukai, dan telah nyata kuatnya kebencian dalam ucapan mereka, dan apa yang disembunyikan oleh dada mereka daripada permusuhan terhadap kamu lebih besar dan lebih hebat. Sesungguhnya Kami telah menerangkan kepada kamu bukti-bukti dan hujah-hujah, supaya kamu mengambil pengajaran dan berwaspada, jika kamu memahami daripada Allah nasihat-Nya, perintah-Nya dan larangan-Nya.",
+   "backSentences": [
+    "O you who have affirmed Allah and His Messenger and acted by His law, \"do not take the disbelievers as allies instead of the believers\" [4:144, in the Sahih International translation], letting them know your secrets; indeed they do not cease from corrupting your condition, and they rejoice at what befalls you of harm and what is disliked, and the intensity of hatred has appeared in their speech, and what their breasts conceal of enmity toward you is greater and more terrible.",
+    "We have made clear to you the proofs and arguments, so that you take admonition and beware, if you understand from Allah His counsels, His command and His prohibition."
+   ],
+   "backTranslation": "O you who have affirmed Allah and His Messenger and acted by His law, \"do not take the disbelievers as allies instead of the believers\" [4:144, in the Sahih International translation], letting them know your secrets; indeed they do not cease from corrupting your condition, and they rejoice at what befalls you of harm and what is disliked, and the intensity of hatred has appeared in their speech, and what their breasts conceal of enmity toward you is greater and more terrible. We have made clear to you the proofs and arguments, so that you take admonition and beware, if you understand from Allah His counsels, His command and His prohibition.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "4:144",
+     "sura": 4,
+     "aya": 144,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "janganlah kamu mengambil orang-orang kafir menjadi teman rapat dengan meninggalkan orang-orang yang beriman",
+     "span": true
+    }
+   ]
+  },
+  {
    "id": "quran:3:173",
    "ar": "وهم الذين قال لهم بعض المشركين: إن أبا سفيان ومن معه قد أجمعوا أمرهم على الرجوع إليكم لاستئصالكم، فاحذروهم واتقوا لقاءهم، فإنه لا طاقة لكم بهم، فزادهم ذلك التخويف يقينًا وتصديقًا بوعد الله لهم، ولم يَثْنِهم ذلك عن عزمهم، فساروا إلى حيث شاء الله، وقالوا: حسبنا الله أي: كافينا، ونِعْم الوكيل المفوَّض إليه تدبير عباده.",
    "sentences": [
