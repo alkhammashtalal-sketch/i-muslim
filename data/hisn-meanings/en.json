@@ -1,0 +1,175 @@
+{
+ "_about": "Decision 15 of 1.3 (the first rule, add-on 0072-add160): Hisn al-Muslim in this language from IslamHouse, item 2846907, the translation paragraph of each dhikr whose Arabic matches one of our adhkar, verbatim. Keys: «part:id» a dhikr of the morning or evening list, «id» a dhikr of the other categories, «mq:<situation>-<index>» an item of «أذكار المواقف». `hisn`: the dhikr's number in the book where it numbers them as the Arabic original does. Built by scripts/ingest/islamhouse-hisn-build.py from data/raw/staging-1.3/islamhouse-hisn (outside git); checked by worker/test/hisn-meanings-1.3.test.ts.",
+ "lang": "en",
+ "source": {
+  "item": 2846907,
+  "url": "https://islamhouse.com/en/books/2846907/",
+  "title": "Hisn Al-Muslim  (Fortress of the Muslim) Supplications from the Qur’an and Sunnah",
+  "by": "Message of The Two Holy Mosques",
+  "file": "risala_en_hisnulmuslim.pdf",
+  "fileUrl": "https://d1.islamhouse.com/data/en/ih_books/single/risala_en_hisnulmuslim.pdf",
+  "version": "en24v5.0 - 04/10/2026",
+  "fetched": "2026-11-12"
+ },
+ "rows": {
+  "10904": {
+   "text": "O Allah, distance me from my sins as You have distanced the east from the west. O Allah, purify me from my sins as the white garment is purified from dirt. O Allah, wash out my sins with snow, water, and hail."
+  },
+  "3104": {
+   "text": "O Allah, distance me from my sins as You have distanced the east from the west. O Allah, purify me from my sins as the white garment is purified from dirt. O Allah, wash out my sins with snow, water, and hail."
+  },
+  "3492": {
+   "text": "May Allah provide you with piety, forgive your sin, and facilitate goodness for you wherever you may be."
+  },
+  "3504": {
+   "text": "In the name of Allah, I rely upon Allah, and there is no might nor strength except through Allah."
+  },
+  "3518": {
+   "text": "O Allah, help me remember You, give thanks to You, and worship You properly."
+  },
+  "3566": {
+   "text": "O Allah, I seek refuge in Your pleasure from Your wrath and in Your pardon from Your punishment, and I seek refuge in You from You. I cannot count the praises You deserve. You are as You have praised Yourself."
+  },
+  "5141": {
+   "text": "There is no god but Allah, the Most Great, the Forbearing. There is no god but Allah, the Lord of the Mighty Throne. There is no god but Allah, the Lord of the heavens, the Lord of the earth, and the Lord of the Honorable Throne."
+  },
+  "5431": {
+   "text": "Praise be to Allah Who fed me and provided me with this food without any power or strength on my part."
+  },
+  "5473": {
+   "text": "O Allah, we place You before them, and we seek refuge with You against their evil."
+  },
+  "5882": {
+   "text": "Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for there are many who have no one to provide for them or give them shelter."
+  },
+  "5884": {
+   "text": "O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of others."
+  },
+  "6015": {
+   "text": "You are the Most Glorious, the Most Holy, and the Lord of the angels and the Spirit."
+  },
+  "6203": {
+   "text": "There is no god but Allah, alone, with no partners. To Him belongs the sovereignty and all praise is due to Him, and He is Competent over all things. There is neither might nor power except through Allah. There is no god but Allah, and we worship none but Him. To Him belong blessings and to Him belong favor and to Him is due good praise. There is no god but Allah, we are sincere to Him in religion, even if the disbelievers may hate it."
+  },
+  "65461": {
+   "text": "O Allah, I have wronged myself too much, and none forgives sins but You. So, forgive me with forgiveness from You, and have mercy on me. Indeed, You are the Oft-Forgiving, The Most Merciful."
+  },
+  "65511": {
+   "text": "Thirst has gone, the veins are moistened, and the reward is confirmed by Allah’s will."
+  },
+  "65527": {
+   "text": "O Allah, may it be beneficial rain."
+  },
+  "65873": {
+   "text": "O Allah, send upon us rain that comes with relief, wholesome, productive, useful not harmful, sooner rather than later."
+  },
+  "66257": {
+   "text": "Glory and praise be to You, O Allah. I testify that there is no god but You. I seek Your forgiveness and I repent to You."
+  },
+  "8281": {
+   "text": "Glory be to the Owner of the might, the dominion, the pride, and the greatness."
+  },
+  "8294": {
+   "text": "I seek refuge with Allah, the Most Great, and with His Noble Face, and His eternal authority from the accursed devil."
+  },
+  "evening:3008": {
+   "text": "We have reached the evening and in this evening all sovereignty belongs to Allah, and all praise is due to Allah. There is no god but Allah, alone, without a partner, to Him belongs all sovereignty and all praise and He is Competent over all things. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge with You from the evil of this night and the evil of what follows it. My Lord, I seek refuge with You from laziness and woeful aging. My Lord, I seek refuge with You from torment in Hellfire and punishment in the grave."
+  },
+  "evening:6093": {
+   "text": "In the Name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+  },
+  "morning:3008": {
+   "text": "We have reached the morning and in this morning all sovereignty belongs to Allah, and all praise is due to Allah. There is no god but Allah, alone, without a partner, to Him belongs all sovereignty and all praise and He is Competent over all things. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and woeful aging. My Lord, I seek refuge in You from torment in Hellfire and torment in the grave."
+  },
+  "morning:5490": {
+   "text": "O Allah, with Your Power we have reached the morning, with Your Power we have reached the evening, with Your Power we live and we die, and to You will be the resurrection."
+  },
+  "morning:5508": {
+   "text": "Glory and praise be to Allah by the number of His creatures and His pleasure, and by the weight of His Throne and the ink of His Words."
+  },
+  "morning:6093": {
+   "text": "In the Name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+  },
+  "mq:adhan-0": {
+   "text": "And I bear witness that there is no deity worthy of worship except Allah alone without any partner, and that Muhammad is His slave and Messenger. I am pleased with Allah as a Lord, with Muhammad as a Messenger, and with Islam as a religion."
+  },
+  "mq:calamity-0": {
+   "text": "Indeed, we belong to Allah and to Him we shall return. O Allah, reward me for my calamity, and give me something better instead."
+  },
+  "mq:clothes-0": {
+   "text": "O Allah, praise be to You, You clothed me therewith. I ask You for its good and the good of that for which it was made, and I seek refuge with You from its evil and the evil of what it was made for."
+  },
+  "mq:debt-0": {
+   "text": "O Allah, suffice me with what You have made lawful against what You have made unlawful, and make me with Your bounty in no need of others."
+  },
+  "mq:distress-0": {
+   "text": "There is no god but Allah, the Most Great, the Forbearing. There is no god but Allah, the Lord of the Mighty Throne. There is no god but Allah, the Lord of the heavens, the Lord of the earth, and the Lord of the Honorable Throne."
+  },
+  "mq:fasting-2": {
+   "text": "Thirst has gone, the veins are moistened, and the reward is confirmed by Allah’s will."
+  },
+  "mq:fasting-3": {
+   "text": "May the fasting people break their fast in your house, and may the righteous eat your food, and may the angels ask forgiveness and mercy for you."
+  },
+  "mq:fear-0": {
+   "text": "O Allah, we place You before them, and we seek refuge with You against their evil."
+  },
+  "mq:food-2": {
+   "text": "Praise be to Allah Who fed me and provided me with this food without any power or strength on my part."
+  },
+  "mq:food-7": {
+   "text": "O Allah, bless them in what You have provided them with, and forgive them and have mercy on them."
+  },
+  "mq:home-1": {
+   "text": "In the name of Allah, I rely upon Allah, and there is no might nor strength except through Allah."
+  },
+  "mq:iftar-0": {
+   "text": "Thirst has gone, the veins are moistened, and the reward is confirmed by Allah’s will."
+  },
+  "mq:majlis-0": {
+   "text": "Glory and praise be to You, O Allah. I testify that there is no god but You. I seek Your forgiveness and I repent to You."
+  },
+  "mq:marriage-0": {
+   "text": "May Allah bless you, and bless upon you, and unite you both in goodness."
+  },
+  "mq:mosque-0": {
+   "text": "O Allah, open for me the doors of Your mercy"
+  },
+  "mq:mosque-1": {
+   "text": "I seek refuge with Allah, the Most Great, and with His Noble Face, and His eternal authority from the accursed devil."
+  },
+  "mq:rain-0": {
+   "text": "O Allah, may it be beneficial rain."
+  },
+  "mq:rain-1": {
+   "text": "We have been given rain by the grace and mercy of Allah."
+  },
+  "mq:sick-0": {
+   "text": "I ask Allah the Magnificent, Lord of the Mighty Throne to cure you."
+  },
+  "mq:sleep-0": {
+   "text": "By Your name, O Allah, I die and I live."
+  },
+  "mq:sleep-5": {
+   "text": "O Allah, You created my soul and You take it in death. To You belongs its death and its life. If You let it live, then protect it, and if You cause it to die, then forgive it. O Allah, I ask You for wellness."
+  },
+  "mq:sleep-6": {
+   "text": "Praise be to Allah Who gave us food and drink, provided for us sufficiently, and gave us shelter, for there are many who have no one to provide for them or give them shelter."
+  },
+  "mq:toilet-0": {
+   "text": "In the name of Allah, O Allah, I seek refuge with You from the male and female devils."
+  },
+  "mq:toilet-2": {
+   "text": "I seek Your forgiveness."
+  },
+  "mq:travel-10": {
+   "text": "We are returning, repenting, worshiping, and praising our Lord."
+  },
+  "mq:travel-8": {
+   "text": "I entrust to Allah your religion, your trust, and your final deeds."
+  },
+  "mq:waking-0": {
+   "text": "Praise be to Allah Who gave us life after He caused us to die and to Him is the resurrection."
+  }
+ }
+}

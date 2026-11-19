@@ -2329,7 +2329,7 @@
   "sources.alifta.take": "Tunaelekeza kwake maswali ya fatwa na hali za watu binafsi, na hatunukuu andiko lolote kutoka kwake",
   "sources.mp3quran.take": "Usomaji kwa sauti za wasomaji, na nyakati za aya",
   "sources.mp3quran.terms": "Kutoka kiolesura chao cha umma; sauti huchezwa kutoka seva zao unapobonyeza, na kamwe hatuihifadhi kwetu.",
-  "sources.adhan-doha.take": "Rekodi za adhana kutoka Doha kwa sala tano, ikiwemo adhana ya Alfajiri yenyewe",
+  "sources.adhan-doha.take": "Rekodi za adhana kutoka Doha kwa sala tano, ikiwemo adhana ya Alfajiri yenyewe. Kukatika katika takbira ya tatu kulirekebishwa kutoka kwenye rekodi ya mwadhini mwenyewe",
   "sources.photo-alqatami.name": "Picha ya Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Picha yake kwenye ukurasa wa wasomaji, katika sehemu ya kusikiliza na katika mipangilio, imekatwa hadi kichwa na mabega na kuwekwa juu ya mandharinyuma meupe",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2418,7 +2418,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Picha halisi chini ya hatua za «Kusujudu» katika somo la swala, iliyokatwa hadi mtu anayesujudu",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, kupitia Wikimedia Commons",
-  "sources.islamhouse.take": "Ngome ya Muislamu kwa lugha yako, iliyotafsiriwa na watu: maana ya kila dhikri chini ya maandishi yake ya Kiarabu, pale maneno yake yanapolingana na yetu",
+  "sources.islamhouse.take": "Ngome ya Muislamu, Hadithi Arobaini za an-Nawawi na Riyadh as-Salihin kwa lugha yako, zilizotafsiriwa na watu: maana ya kila dhikri na kila hadithi chini ya maandishi yake ya Kiarabu, pale nambari yake na maandishi yake ya Kiarabu yanapolingana na yetu",
   "sources.islamhouse.terms": "Sera yao iliyoandikwa inaruhusu kuchapisha upya, hata katika programu, bila ruhusa ya awali, kwa masharti, yakiwemo: maandishi hayabadilishwi; chanzo kinatajwa pamoja na mtafsiri au mchapishaji; toleo linahifadhiwa na kusasishwa; na hakuna matangazo yasiyofaa kando ya Qur’ani na hadithi."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

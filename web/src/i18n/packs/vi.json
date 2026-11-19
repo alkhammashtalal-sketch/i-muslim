@@ -2378,7 +2378,7 @@
   "sources.alifta.take": "Chúng tôi chuyển các câu hỏi về Fatwa và trường hợp cá nhân đến cơ quan này, và không trích dẫn văn bản nào từ đó",
   "sources.mp3quran.take": "Các bài đọc tụng bằng giọng của các Qari, và thời gian các câu Kinh",
   "sources.mp3quran.terms": "Từ API công khai của họ; âm thanh phát từ máy chủ của họ khi bạn nhấn, và chúng tôi không bao giờ lưu trữ.",
-  "sources.adhan-doha.take": "Các bản ghi âm adhan từ Doha cho năm lễ nguyện, trong đó có adhan riêng của Fajr",
+  "sources.adhan-doha.take": "Các bản ghi âm adhan từ Doha cho năm lễ nguyện, trong đó có adhan riêng của Fajr. Một chỗ đứt quãng trong lần Takbir thứ ba đã được sửa từ chính bản ghi âm của vị muezzin",
   "sources.photo-alqatami.name": "Ảnh của Sheikh Nasser Alqatami",
   "sources.photo-alqatami.take": "Ảnh của ông trên trang các Qari, trong phần nghe và trong cài đặt, được cắt đến đầu và vai và đặt trên nền trắng",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2467,7 +2467,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Ảnh thật dưới các bước «Sujud» trong bài học lễ nguyện Salah, cắt đến người đang Sujud",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, qua Wikimedia Commons",
-  "sources.islamhouse.take": "Hisnul Muslim bằng ngôn ngữ của bạn, do con người dịch: ý nghĩa của từng lời tụng niệm dưới văn bản tiếng Ả Rập, nơi lời lẽ trùng với của chúng tôi",
+  "sources.islamhouse.take": "Hisnul Muslim, Bốn mươi Hadith của an-Nawawi và Riyad as-Salihin bằng ngôn ngữ của bạn, do con người dịch: ý nghĩa của từng lời tụng niệm và từng Hadith dưới văn bản tiếng Ả Rập, nơi số thứ tự và văn bản tiếng Ả Rập trùng với của chúng tôi",
   "sources.islamhouse.terms": "Chính sách bằng văn bản của họ cho phép tái xuất bản, kể cả trong ứng dụng, không cần xin phép trước, với các điều kiện, trong đó: không thay đổi văn bản; ghi nguồn cùng người dịch hoặc nhà xuất bản; giữ và cập nhật phiên bản; và không có quảng cáo không phù hợp bên cạnh Qur’an và hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

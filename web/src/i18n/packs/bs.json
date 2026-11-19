@@ -2320,7 +2320,7 @@
   "sources.alifta.take": "Njemu upućujemo pitanja o fetvama i lične slučajeve i ne citiramo iz njega nikakav tekst",
   "sources.mp3quran.take": "Učenja glasovima učača i vremena ajeta",
   "sources.mp3quran.terms": "Iz njihovog javnog sučelja; zvuk se pušta s njihovih servera na vaš pritisak, a mi ga nikada ne hostujemo.",
-  "sources.adhan-doha.take": "Snimci ezana iz Dohe za pet namaza, među njima i sabahski ezan",
+  "sources.adhan-doha.take": "Snimci ezana iz Dohe za pet namaza, među njima i sabahski ezan. Prekid u trećem tekbiru popravljen je iz snimka samog mujezina",
   "sources.photo-alqatami.name": "Fotografija šejha Nasira el-Katamija",
   "sources.photo-alqatami.take": "Njegova fotografija na stranici učača, u dijelu za slušanje i u postavkama, izrezana na glavu i ramena i postavljena na bijelu pozadinu",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2409,7 +2409,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Stvarna fotografija ispod koraka „Sedžda“ u lekciji o namazu, izrezana na osobu na sedždi",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, preko Wikimedia Commons",
-  "sources.islamhouse.take": "Hisnul-muslim na vašem jeziku, u prijevodu ljudi: značenje svakog zikra ispod arapskog teksta, gdje se njegove riječi poklapaju s našim",
+  "sources.islamhouse.take": "Hisnul-muslim, Nevevijevih četrdeset hadisa i Rijadus-salihin na vašem jeziku, u prijevodu ljudi: značenje svakog zikra i hadisa ispod arapskog teksta, gdje se njegov broj i arapski tekst poklapaju s našim",
   "sources.islamhouse.terms": "Njihova pisana politika dozvoljava ponovno objavljivanje, i u aplikacijama, bez prethodne dozvole, uz uslove, među kojima: tekst se ne mijenja; izvor se navodi s prevodiocem ili izdavačem; verzija se čuva i ažurira; i nema neprikladnih reklama uz Kur’an i hadis."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

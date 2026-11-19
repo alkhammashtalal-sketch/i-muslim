@@ -662,3 +662,78 @@
   font-size: 1.0625rem;
   line-height: 2;
 }
+
+/* Under the name, outside Arabic (add-on 0072-add177 §3د; NameGloss.tsx): its pronunciation in the reader's script, in
+ * the line's gold (#e2c27c, 8:1 on the sky), and its meaning in the paper's cream (#f6eedb, 11:1 on #162d5b), each on
+ * its own line with room between them (no two lines touch); the «ترجمة آلية» mark in the gold, not the paper's grey. */
+.nc-head .ng {
+  position: relative;
+  z-index: 1;
+  margin: 10px 12px 0;
+}
+.nc-head .ng-pron {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  color: var(--nc-gold2);
+}
+.nc-head .ng-pron:lang(ar) {
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  line-height: 2;
+}
+.nc-head .ng-mean {
+  margin: 4px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: #f6eedb;
+}
+.nc-head .ng .m2-mark {
+  color: var(--nc-gold2);
+  border-color: rgba(226, 194, 124, 0.55);
+}
+.nc-head .ng-src {
+  display: inline-block;
+  margin-inline-start: 6px;
+  font-size: 0.8125rem;
+  color: var(--nc-gold2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2; NameBooks.tsx), on the
+ * paper: folded under its title, the book's words in the reader's language with room between paragraphs. */
+.nb {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--soft-box);
+}
+.nb-head {
+  cursor: pointer;
+  line-height: 1.6;
+}
+.nb-title {
+  font-weight: 700;
+  color: var(--gold-dark);
+}
+.nb-by {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nb-sec p {
+  margin: 8px 0 0;
+  line-height: 1.8;
+}
+.nb-h {
+  font-weight: 700;
+}
+.nb-ayah a,
+.nb-src {
+  font-size: 0.875rem;
+}

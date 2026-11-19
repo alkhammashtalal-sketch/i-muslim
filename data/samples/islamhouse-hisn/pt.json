@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/pt.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/pt/pt-fortificac-o-do-muculmano.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 344717, https://islamhouse.com/pt/books/344717/.",
+ "lang": "pt",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/pt/pt-fortificac-o-do-muculmano.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Ó Allah, distancia-me de meus pecados, assim como Tu distanciaste o nascente do poente, ó Allah purifica-me de meus pecados como a roupa branca é purificada da sujeira, ó Allah lava-me de meus pecados com a neve, a água e o granizo",
+   "line": 891,
+   "arLine": 881
+  },
+  {
+   "key": "3104",
+   "text": "Ó Allah, distancia-me de meus pecados, assim como Tu distanciaste o nascente do poente, ó Allah purifica-me de meus pecados como a roupa branca é purificada da sujeira, ó Allah lava-me de meus pecados com a neve, a água e o granizo",
+   "line": 891,
+   "arLine": 881
+  },
+  {
+   "key": "3492",
+   "text": "Possa Allah te prover a temência, e perdoar a seu pecado, e facilitar a você todo o bem onde quer que esteja",
+   "line": 3824,
+   "arLine": 3819
+  },
+  {
+   "key": "3504",
+   "text": "Em nome de Allah, eu entrego-me a Allah, não há mudança nem poder a não ser por Allah",
+   "line": 720,
+   "arLine": 717
+  },
+  {
+   "key": "3518",
+   "text": "Ó Allah, ajuda-me a lembrar-me de Ti, a sempre agradecer a Ti, e a adorar a Ti da melhor forma",
+   "line": 1460,
+   "arLine": 1457
+  },
+  {
+   "key": "3578",
+   "text": "Eu me amparo em Allah contra o maldito Satanás",
+   "line": 3484,
+   "arLine": 3481
+  },
+  {
+   "key": "4828",
+   "text": "Louvado seja Allah com um louvor abundante, agradável, abençoado nele, sem fim, interminável, e indispensável. Ó nosso Senhor",
+   "line": 3358,
+   "arLine": 3348
+  },
+  {
+   "key": "5141",
+   "text": "Não há divindade real a não ser Allah, o Poderoso, o Tolerante. Não há divindade real a não ser Allah, o Senhor do trono poderoso, não há divindade real a não ser Allah, Senhor dos céus e Senhor da terra, Senhor do trono generoso",
+   "line": 2618,
+   "arLine": 2610
+  },
+  {
+   "key": "5431",
+   "text": "Todos os louvores são para Allah, que me alimentou com isto, e me proveu isto, sem eu possuir nenhuma força ou poder",
+   "line": 3343,
+   "arLine": 3338
+  },
+  {
+   "key": "5473",
+   "text": "O Allah, nós colocamos-te na frente de seus peitos, e nos protegemos em Ti de suas maldades",
+   "line": 2664,
+   "arLine": 2660
+  },
+  {
+   "key": "5882",
+   "text": "Todos os louvores pertencem a Allah, Que nos deu de comer e beber, que nos deu suficiência e o refúgio. Pois quantos são os que não possuem alguém que os satisfaça ou lhes refugie",
+   "line": 2347,
+   "arLine": 2338
+  },
+  {
+   "key": "5884",
+   "text": "Ó Allah, me faça suficiente com Teu lícito contra Teu ilícito, e me enriquece através de Teu favor sobre todos além de Ti",
+   "line": 2722,
+   "arLine": 2717
+  },
+  {
+   "key": "6203",
+   "text": "Não há divindade real além de Allah, o Único que não possui sócio, Ele é o Possuidor de toda soberania e louvores, Ele é quem possui poder sobre todas as coisas, não há mudança nem poder a não ser por Allah, não adoramos a não ser Ele, a Ele pertencem a graça, o favor, e a virtude do louvor, não há divindade real a não ser Allah, somos sinceros na Sua crença e devoção, mesmo que isso desgoste os incrédulos",
+   "line": 1648,
+   "arLine": 1635
+  },
+  {
+   "key": "65102",
+   "text": "Não há divindade real além de Allah, o Único que não possui sócio, Ele é o Possuidor de toda soberania e louvores, Ele é quem possui poder sobre todas as coisas. Ó Allah, ninguém recebe se Tu impedes. E ninguém pode beneficiar-se com o esforço, pois Tu és o distribuidor do esforço",
+   "line": 1622,
+   "arLine": 1613
+  },
+  {
+   "key": "65461",
+   "text": "Ó Allah eu tenho oprimido minha alma excessivamente, e não há ninguém que possa perdoar os pecados não ser Ti. Então me perdoa, pois o perdão vem de Ti, e tenha misericórdia de mim, pois em verdade Tu és o Perdoador, o Misericordioso",
+   "line": 1425,
+   "arLine": 1417
+  },
+  {
+   "key": "65511",
+   "text": "A sede se foi, as veias foram umedecidas, e a recompensa foi confirmada, se Allah assim permitir",
+   "line": 3280,
+   "arLine": 3276
+  },
+  {
+   "key": "65527",
+   "text": "Ó Allah, faça esta chuva ser benéfica",
+   "line": 3234,
+   "arLine": 3232
+  },
+  {
+   "key": "65873",
+   "text": "Ó Allah envia-nos uma chuva abundante, irrigadora, produtiva, benéfica e que não cause dano, apressadamente e sem demora",
+   "line": 3207,
+   "arLine": 3198
+  },
+  {
+   "key": "8311",
+   "text": "Ó Allah, Senhor de Gabriel, de Miguel, de Israfil, Criador dos céus e da terra. Conhecedor do que está oculto e do que está evidente, Tu julgarás Teus servos entre tudo que eles se divergiram. Guia-me à Verdade que as pessoas divergiram, com sua permissão. (Em verdade, Tu guias a quem Tu queres à senda reta)",
+   "line": 989,
+   "arLine": 977
+  },
+  {
+   "key": "8956",
+   "text": "Ó Allah eu imploro pelo seu bem, e pelo bem que nele está, e pelo bem que foi enviado com ele, eu protejo-me em Ti de seu mal, do mal que está nele, e do que foi enviado nele",
+   "line": 3177,
+   "arLine": 3169
+  }
+ ]
+}

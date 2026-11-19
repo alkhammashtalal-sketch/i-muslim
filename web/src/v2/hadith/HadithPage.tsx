@@ -16,6 +16,7 @@ import { HADITH } from './strings'
 import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { SourceFoot } from '../sources/ReportError'
 import { contentDir } from '../lang/served'
+import { RiyadMeaning, useRiyadMeanings } from './riyad-meanings'
 import { UNDERSTAND } from './strings-understand'
 import { Understand } from './Understand'
 import { getSharhM2, type SharhFile } from './sharh-m2'
@@ -114,6 +115,7 @@ export function HadithPage({ id }: { id: string }) {
   const s = HADITH[lang]
   const num = numFmt(lang)
   const m2 = useMethod2(content)
+  const riyad = useRiyadMeanings()
   const [sheet, setSheet] = useState(false)
   const [more, setMore] = useState(false)
   // «كل المراجع» is open for one hadith only: the page stays mounted from one hadith to the next (same-topic links, back).
@@ -314,6 +316,8 @@ export function HadithPage({ id }: { id: string }) {
               {split.body}
             </p>
           </div>
+          {/* add-on 0072-add178 §2: no HadeethEnc translation in the language: the hadith from IslamHouse's Riyad al-Salihin */}
+          {content !== 'ar' && !showTr && <RiyadMeaning file={riyad} id={ar.id} />}
           {showTr && tr && (
             <div className="hd-tr">
               <p className="hd-part-sub">{s.translation}</p>
