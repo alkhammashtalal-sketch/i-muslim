@@ -1,0 +1,480 @@
+{
+ "about": "Review 30 of the Muyassar (decision 154): the runs of the hadith-wording scan that are not a hadith's wording repeated. Each 4-word key inside a run is left out of the scan: in every row, or with `ayahs` only in the rows of those ayat. A run is written with the Muyassar's letters (the scan folds them). Every entry names its reason; the triage is relay/w1/0072-review-queue/muyassar-m2-1.3/hadith-scan-triage.md.",
+ "phrases": [
+  {
+   "run": "لا إله إلا الله وحده لا شريك له وأن",
+   "reason": "the formula of tawhid («لا إله إلا الله وحده لا شريك له»), said by every Muslim and in the Muyassar's own words everywhere; not one hadith's wording"
+  },
+  {
+   "run": "اعبدوا الله وحده لا شريك له",
+   "reason": "the formula of tawhid («لا إله إلا الله وحده لا شريك له»), said by every Muslim and in the Muyassar's own words everywhere; not one hadith's wording"
+  },
+  {
+   "run": "شهادة أن لا إله إلا الله وأن محمدا رسول الله",
+   "reason": "the two testimonies, the formula of Islam, not one hadith's wording"
+  },
+  {
+   "run": "قول لا إله إلا الله",
+   "reason": "the word of tawhid named («قول لا إله إلا الله»), not one hadith's wording"
+  },
+  {
+   "run": "على كل شيء قدير لا",
+   "reason": "the Quranic «على كل شيء قدير» with the first word of the Muyassar's next clause"
+  },
+  {
+   "run": "أهون على الله من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما أمره الله به",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما أمرك الله به",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما نهى الله عنه",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "من الإبل والبقر والغنم",
+   "reason": "the Muyassar's gloss of «الأنعام»: the names of three kinds of livestock (decision 114: names, not a sentence)"
+  },
+  {
+   "run": "الجهاد في سبيل الله",
+   "reason": "the Quranic idiom «في سبيل الله» in the Muyassar's own words; not the Prophet's wording quoted"
+  },
+  {
+   "run": "يجاهد في سبيل الله",
+   "reason": "the Quranic idiom «في سبيل الله» in the Muyassar's own words; not the Prophet's wording quoted"
+  },
+  {
+   "run": "في سبيل الله من",
+   "reason": "the Quranic idiom «في سبيل الله» in the Muyassar's own words; not the Prophet's wording quoted"
+  },
+  {
+   "run": "النفقة في سبيل الله",
+   "reason": "the Quranic idiom «في سبيل الله» in the Muyassar's own words; not the Prophet's wording quoted"
+  },
+  {
+   "run": "الجهاد مع رسول الله",
+   "reason": "the Quranic idiom «في سبيل الله» in the Muyassar's own words; not the Prophet's wording quoted"
+  },
+  {
+   "run": "ما عند الله من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "أن ما عند الله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما نحن فيه من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "عن يمينه وعن شماله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "أحد من هذه الأمة",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "أحد من أهل الكتاب",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "لا تضر ولا تنفع",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "بالمعروف والنهي عن المنكر",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "فإذا كان يوم القيامة",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "يوم القيامة إلا من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "عند الله يوم القيامة",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "يوم عظيم وهو يوم",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "طاعة الله وطاعة رسوله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما في كتاب الله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "في حياة رسول الله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "في نار جهنم ثم",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "من الدنيا وما فيها",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "كل ذي حق حقه",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما على الأرض من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ثم جاء بعد ذلك",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "طبع الله على قلبه",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "في الدنيا على طاعته",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما كان عليه من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "تؤمن بالله واليوم الآخر",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "من ليل أو نهار",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "من كفرة الجن والإنس",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "إلى ما شاء الله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما بين المشرق والمغرب",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "في شيء من ذلك",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "ما شاء الله أن",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "كل واحد منهما من",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "وما فيها من الخير",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "يعبد من دون الله",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "من آيات الله لا",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "في الله لومة لائم",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "إما إلى الجنة وإما إلى النار",
+   "reason": "a stock phrase of Arabic and of the Muyassar's own words, found in a hadith by coincidence; the Muyassar does not repeat that hadith"
+  },
+  {
+   "run": "أعوذ بالله من الشيطان",
+   "reason": "the formula of seeking refuge that 16:98 commands; not one hadith's wording"
+  },
+  {
+   "run": "محمد بن عبد الله",
+   "reason": "a name (decision 114)"
+  },
+  {
+   "run": "عبد الله بن أبي ابن سلول",
+   "reason": "a name (decision 114)"
+  },
+  {
+   "run": "الظهر والعصر والمغرب والعشاء",
+   "reason": "the names of the prayers (decision 114: names, not a sentence)"
+  },
+  {
+   "run": "ذو القعدة وذو الحجة والمحرم ورجب",
+   "reason": "the names of the sacred months (decision 114: names, not a sentence)"
+  },
+  {
+   "run": "طلوع الشمس من مغربها",
+   "reason": "the name of a sign of the Hour, a noun phrase (decision 114), not a hadith's sentence"
+  },
+  {
+   "run": "ملائكة الليل وملائكة النهار",
+   "reason": "a noun phrase (decision 114: names, not a sentence); review 30 notes it as the nearest to the line",
+   "ayahs": [
+    "17:78"
+   ]
+  },
+  {
+   "run": "بالله وعقوق الوالدين وقتل النفس",
+   "reason": "a list of the names of sins (decision 114: names, not a sentence); review 30 notes it as near the line",
+   "ayahs": [
+    "4:31"
+   ]
+  },
+  {
+   "run": "كل ذي ناب من السباع",
+   "reason": "the name of a category of animals (decision 114: names, not a sentence) in the Muyassar's «تحريم …»; review 30 notes it as near the line",
+   "ayahs": [
+    "6:145"
+   ]
+  },
+  {
+   "run": "ستة مساكين لكل مسكين نصف صاع من طعام أو",
+   "reason": "a number with its counted noun and a measure (decision 114), the Muyassar's own fiqh wording, as in 5:89 and 5:95; review 30 notes it as near the line",
+   "ayahs": [
+    "2:196"
+   ]
+  },
+  {
+   "run": "مساكين لكل مسكين نصف صاع",
+   "reason": "a number with its counted noun and a measure (decision 114), the Muyassar's own fiqh wording",
+   "ayahs": [
+    "5:89"
+   ]
+  },
+  {
+   "run": "لكل مسكين نصف صاع",
+   "reason": "a measure (decision 114), the Muyassar's own fiqh wording",
+   "ayahs": [
+    "5:95"
+   ]
+  },
+  {
+   "run": "الكريم يوسف بن يعقوب",
+   "reason": "a name with its epithet (decision 114)",
+   "ayahs": [
+    "40:34"
+   ]
+  },
+  {
+   "run": "جمعه في صدرك ثم",
+   "reason": "the ayah's «جمعه» with the plain words of its tafsir; the Muyassar explains the ayah, it does not report a saying (review 30 notes it as near the line)",
+   "ayahs": [
+    "75:16",
+    "75:17",
+    "75:18",
+    "75:19"
+   ]
+  },
+  {
+   "run": "عن يمينك وعن شمالك",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (70:37 «عن اليمين وعن الشمال»)",
+   "ayahs": [
+    "70:36",
+    "70:37",
+    "70:38",
+    "70:39"
+   ]
+  },
+  {
+   "run": "لا يمس القرآن إلا",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (56:79 «لا يمسه إلا»)",
+   "ayahs": [
+    "56:77",
+    "56:78",
+    "56:79"
+   ]
+  },
+  {
+   "run": "رب اغفر لي ذنبي",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (38:35 «رب اغفر لي»)",
+   "ayahs": [
+    "38:34",
+    "38:35",
+    "38:36"
+   ]
+  },
+  {
+   "run": "ب بسم الله الرحمن",
+   "reason": "the basmala the ayah itself quotes (27:30), with the letter «ب» of «مفتتح ب» cut off by the quote mark",
+   "ayahs": [
+    "27:30",
+    "27:31"
+   ]
+  },
+  {
+   "run": "وهو في بطن الحوت",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "37:143",
+    "37:144"
+   ]
+  },
+  {
+   "run": "جئت به من الحق",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "33:45",
+    "33:46"
+   ]
+  },
+  {
+   "run": "يصيبكم مثل ما أصابهم",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats (the ordinary warning; 11:89 «أن يصيبكم مثل ما أصاب»)",
+   "ayahs": [
+    "37:137",
+    "37:138"
+   ]
+  },
+  {
+   "run": "الحمد لله الذي سخر لنا",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (43:13 «سبحان الذي سخر لنا»)",
+   "ayahs": [
+    "43:13",
+    "43:14"
+   ]
+  },
+  {
+   "run": "يزعم أنه رسول الله",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "25:7",
+    "25:8"
+   ]
+  },
+  {
+   "run": "ولا يشركوا به شيئا",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats (the Quranic «ولا تشركوا به شيئا»)",
+   "ayahs": [
+    "14:19"
+   ]
+  },
+  {
+   "run": "له أتأذن لي أن",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats (18:66, Moses to al-Khidr)",
+   "ayahs": [
+    "18:66"
+   ]
+  },
+  {
+   "run": "على أصحاب رسول الله",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (63:7 «على من عند رسول الله»)",
+   "ayahs": [
+    "63:7"
+   ]
+  },
+  {
+   "run": "فإن المساجد لم تبن",
+   "reason": "the Muyassar's own reasoning («لم تبن إلا ليعبد الله وحده»); it shares an opening with a hadith, not its statement (review 30 notes it as near the line)",
+   "ayahs": [
+    "72:18"
+   ]
+  },
+  {
+   "run": "الله يا رسول الله قد",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "24:63"
+   ]
+  },
+  {
+   "run": "بالمعروف ونهيك عن المنكر",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (31:17 «وأمر بالمعروف وانه عن المنكر»)",
+   "ayahs": [
+    "31:17"
+   ]
+  },
+  {
+   "run": "الله الذي أرسلت به",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "42:16"
+   ]
+  },
+  {
+   "run": "ثم إنكم أيها الناس",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats",
+   "ayahs": [
+    "45:15"
+   ]
+  },
+  {
+   "run": "ولا في السماء وهو",
+   "reason": "a coincidence: the Muyassar's own words for this ayah, not a hadith it repeats (the Quranic «في الأرض ولا في السماء»)",
+   "ayahs": [
+    "57:3"
+   ]
+  },
+  {
+   "run": "رأيت في المنام أني",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (12:36 «إني أراني»)",
+   "ayahs": [
+    "12:36"
+   ]
+  },
+  {
+   "run": "له موسى لو شئت",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (18:77 «قال لو شئت»)",
+   "ayahs": [
+    "18:77"
+   ]
+  },
+  {
+   "run": "فمن لم يجد هديا",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (2:196 «فمن لم يجد»)",
+   "ayahs": [
+    "2:196"
+   ]
+  },
+  {
+   "run": "المشركين إن صلاتي ونسكي",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (6:162 «إن صلاتي ونسكي»)",
+   "ayahs": [
+    "6:162"
+   ]
+  },
+  {
+   "run": "الله ما علمنا عليه",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (12:51 «حاش لله ما علمنا عليه»)",
+   "ayahs": [
+    "12:51"
+   ]
+  },
+  {
+   "run": "على أن يضروك بشيء",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (5:42 «فلن يضروك شيئا»)",
+   "ayahs": [
+    "5:42"
+   ]
+  },
+  {
+   "run": "المسجد الذي أسس على التقوى",
+   "reason": "the ayah's own words in the Muyassar's paraphrase, which a hadith also has; not a hadith's wording (9:108 «لمسجد أسس على التقوى»)",
+   "ayahs": [
+    "9:108"
+   ]
+  }
+ ]
+}

@@ -415,8 +415,10 @@ const ayahTextOf = (ctx, ref) => {
   return ctx?.ayahText ? ctx.ayahText(ref) ?? null : quranText(Number(m[1]), Number(m[2]))
 }
 /** Diacritics set aside, nothing else (the letters, hamza forms included, stay as they are). */
-const unmark = (s) => String(s ?? '').replace(/[\p{Mn}ـ]/gu, '')
-const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
+export const unmark = (s) => String(s ?? '').replace(/[\p{Mn}ـ]/gu, '')
+export const arWords = (s) => unmark(s).replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean)
+/** The folds of ayahWordsOf on one unmarked word (decisions 71, 76, 89, 141 and review 18), exported for the hadith-wording scan (decision 154). */
+export const foldWord = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود').replace(/[إا]سرائيل/g, 'اسرائيل')
 /** decisions-1.3 #48/#62: the ayah's own words that a span of the Muyassar gives, or null. The span must be whole words
  *  of the ayah, word by word with the diacritics (and the Muyassar's punctuation) set aside, and a strict part of it.
  *  Returns the ayah's bytes for those words, as data/processed/quran.jsonl writes them. */
@@ -434,7 +436,7 @@ export function ayahWordsOf(span, ayah) {
   // brings out ms 6:84 alone (the six names «داود وسليمان وأيوب ويوسف وموسى وهارون»).
   // Decision 141 §2 (as 77, a spelling added by name): the Muyassar's «اسرائيل» (5:32, no hamza) and the ayah's «إِسْرَائِيلَ» are one word,
   // at matching only; the bytes returned stay the ayah's.
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود').replace(/[إا]سرائيل/g, 'اسرائيل')
+  const fold = foldWord
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):
@@ -657,6 +659,21 @@ export async function checkMuyassarRow(row, lang, ctx) {
     if (hadithIdsInData().size && !hadithIdsInData().has(String(q.hadith))) err(`HadeethEnc ${q.hadith} is not in data/processed/hadith.jsonl`)
   }
   if (/رواه (البخاري|مسلم)|متفق عليه/.test(row.ar ?? '') && !hq6.length) err('the Muyassar quotes a hadith: it stays in Arabic with its reference (hadithQuotes), never translated')
+  // decision 154: the Prophet's wording with no «رواه»: a run of four or more words of a HadeethEnc hadith (not an ayah's) that the
+  // text gives translated is an error in a new or changed row, and a warning (a list, scripts/translate/muyassar-hadith-scan.mjs)
+  // in a row that is already published as it is
+  const scan = ctx.hadithScan ? await ctx.hadithScan() : null
+  if (scan) {
+    const { translatedRuns } = await import('./muyassar-hadith-scan.mjs')
+    const pub = ctx.publishedText?.(row.id)
+    const { runs, unused } = translatedRuns({ id: row.id, ar: row.ar, text, hadithExceptions: row.hadithExceptions }, scan.idx, scan.quran, scan)
+    for (const u of unused) err(`hadithExceptions «${u}» excuses no run of a hadith's wording (or names no reason)`)
+    for (const r of runs) {
+      const msg = `a hadith's wording «${r.words.join(' ')}» (HadeethEnc ${r.ids.join(', ')}) is translated: it stays in Arabic with its reference (hadithQuotes), never translated (decision 154)`
+      if (pub === text) warnings.push(`${where}: ${msg} [published]`)
+      else err(msg)
+    }
+  }
   const arOut = withoutHadith(row.ar, hq6)
   const [lo, hi] = MUYASSAR_RATIO[lang] ?? [0.5, 3]
   // decision 47: the whole-text length ratio is the same length guard, read without the exempt quotes (and the quoted Arabic)
@@ -670,7 +687,9 @@ export async function checkMuyassarRow(row, lang, ctx) {
   const share = (re) => (textOut.match(re) ?? []).length / letters
   if (lang === 'ur') {
     if (share(/\p{Script=Arabic}/gu) < 0.8) err('not_target_language: under 80% Arabic script')
-    const latin = text.match(/[A-Za-zÀ-ɏ]+/g)
+    // review 30: no Latin letter but a hadith's reference (HadeethEnc N and its URL), as bn and hi (decision 147) — the
+    // first Urdu rows to keep a hadith's wording (decision 154: 4:154, 26:221, 53:12–13)
+    const latin = hq6.reduce((a, q) => a.split(q.url).join(' ').split(`HadeethEnc ${q.hadith}`).join(' '), text).match(/[A-Za-zÀ-ɏ]+/g)
     if (latin) err(`Latin letters in Urdu: ${latin.slice(0, 5).join(' ')}`)
     if (/[٪٬]/.test(text)) err('odd_marks U+066A/U+066C')
   } else if (lang === 'am') {
@@ -767,6 +786,13 @@ export async function checkMuyassarRow(row, lang, ctx) {
   return { errors, warnings }
 }
 
+let hadithScanCache = null
+/** The hadith index of the scan (decision 154), read once and only when a row is checked. */
+export function loadHadithScan() {
+  hadithScanCache ??= import('./muyassar-hadith-scan.mjs').then((m) => m.loadIndexes())
+  return hadithScanCache
+}
+
 /** The context from our data: the Muyassar and the ayah of each id, the glossary, the batch. */
 export async function muyassarContext(lang) {
   const byId = new Map()
@@ -777,7 +803,12 @@ export async function muyassarContext(lang) {
   }
   const { scopeOf } = await import('./muyassar-scope.mjs')
   const s = await scopeOf(lang)
-  return { gl: glossaryOf(lang), source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
+  const published = (id) => {
+    const m = /^quran:(\d+):(\d+)$/.exec(id)
+    const f = m && P(`web/public/explain/${lang}/${m[1]}_${m[2]}.json`)
+    return f && fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).text : null
+  }
+  return { gl: glossaryOf(lang), publishedText: published, hadithScan: loadHadithScan, source: (id) => byId.get(id)?.muyassar ?? null, ayah: (id) => (byId.has(id) ? { ar: byId.get(id).text, en: byId.get(id).text_en } : null), scope: new Set([...s.ids, ...s.alreadyReviewed]) }
 }
 
 /** Check data/method2/muyassar/<lang>.json for each language that has one. */
@@ -785,6 +816,9 @@ export async function checkMuyassar({ quiet = false, only = null, dir = P(MUYASS
   const errors = []
   const warnings = []
   const stats = {}
+  // review 30: the named common phrases of the hadith-wording scan (decision 154) each carry a run and a reason
+  const { commonErrors } = await import('./muyassar-hadith-scan.mjs')
+  errors.push(...commonErrors((await loadHadithScan()).commonList))
   for (const lang of MUYASSAR_LANGS.filter((l) => !only || only.includes(l))) {
     const f = path.join(dir, `${lang}.json`)
     if (!fs.existsSync(f)) continue
