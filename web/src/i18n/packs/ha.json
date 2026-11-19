@@ -1836,7 +1836,9 @@
   "navLabel": "Sunayen Allah",
   "pairedBy": "Al-Sa'di yana ambaton sunayen biyu tare",
   "pairOpen": "Je zuwa «{name}»",
-  "sharhInArabic": "Bayanin da Larabci"
+  "sharhInArabic": "Bayanin da Larabci",
+  "sharhEnglish": "Fassarar Turanci (HadeethEnc)",
+  "sharhBy": "Fassara: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Zikiran azumi",
@@ -2256,8 +2258,8 @@
   "badgeNoTafsir": "Babu tafsirin da aka fassara",
   "badgeSomeHadithAr": "Wasu hadisai da Larabci",
   "badgeHadithAr": "Hadisai da Larabci",
-  "legendLabel": "Ma'anar alamomi",
-  "legendFull": "Ma'anar aya da tafsirinta, hadisi da sharhinsa, duka a fassarar mutum.",
+  "legendLabel": "Alamomin abun ciki",
+  "legendFull": "Cikakken abun ciki: ma'anar aya da tafsirinta, hadisi da sharhinsa, duka a fassarar mutum.",
   "legendNoTafsir": "Ma'anar aya da hadisi a fassarar mutum; tafsirin da Larabci har sai fassararsa ta samu.",
   "legendSomeHadithAr": "Hadisan da ba a fassara ba tukuna suna bayyana da Larabci.",
   "legendHadithAr": "Hadisai suna da Larabci har sai fassararsu ta samu.",

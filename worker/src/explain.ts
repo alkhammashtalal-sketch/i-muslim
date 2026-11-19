@@ -318,8 +318,9 @@ export async function handleExplain(request: Request, env: Env, url: URL): Promi
   // Switched off: the status says so with 200 (a 404 here logged an error in every page's console); POST is 404.
   if (!explainEnabled(env)) return request.method === 'GET' ? json({ enabled: false }) : null
   const mode = llmMode(env)
-  // `anylang`: this Worker explains in the world languages too (the app asks in them only when it says so)
-  if (request.method === 'GET') return json({ enabled: true, mode, anylang: true })
+  // `anylang`: this Worker explains in the world languages too (the app asks in them only when it says so); `anyrich`: it
+  // has the explanations with an ayah or a hadith inside on request too (anylang/rich.ts: the names, the lessons, the adhkar)
+  if (request.method === 'GET') return json({ enabled: true, mode, anylang: true, anyrich: true })
   if (request.method !== 'POST') return null
 
   const body = (await request.json().catch(() => null)) as { id?: unknown; lang?: unknown } | null

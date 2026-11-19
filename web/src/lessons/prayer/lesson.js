@@ -22,6 +22,7 @@ import { watchStepper } from '../stepper-fit.js'
 import { attachSwipe } from '../../paging/swipe.js'
 import { buildSteps, isFatwa, practiceBeats } from './prayers.js'
 import { viewsBlock, viewsFor } from '../views.js'
+import { excerptId } from '../../anylang/rich-ids'
 // Add-on 0072-add13 §1 (each prayer, step by step): the lesson opens with «أي صلاة تريد أن تتعلم؟», a card for each
 // prayer of the definitions it is given (opts.prayers: prayers.js), with its rakahs, its recitation and today's time
 // from the prayer-times screen (opts.times). A chosen prayer's steps are the approved steps, every rakah written out
@@ -128,6 +129,9 @@ const RV = RLO ? readerLangViews({ RL, h, tag: RLO.tag, dir: RLO.dir, labels: RL
 const need = (x) => needBoth(TX.need(x), RL.need(x))
 // the ayah as its page of the Madinah mushaf, drawn by the app into an element it gives (../lesson-host.tsx; add-on
 // 0072-add167); the lesson's own text stays beside it out of sight, for the screen reader, the texts' check and the cards
+// a scholar's words in the reader's world language on request (decision 143 of 1.3), drawn by the app into an element it
+// gives (../lesson-host.tsx); only while a world language is the interface
+const rich = (id) => (opts.rich && !offscreen ? opts.rich({ id }) : null)
 const mushaf = (A) => { const g = TX.ayah(A.id, 'text'); return opts.mushaf && !offscreen && g && g.s === 'ok' ? opts.mushaf({ sura: A.sura, aya: A.aya, id: A.id, text: g.text }) : null }
 const withMushaf = (A, el, tag = 'div') => { const m = el ? mushaf(A) : null; return m ? [m, h(tag, { class: 'sr-only' }, el)] : [el] }
 const arOf = (id) => { const g = TX.hadith(id, 'ar', 'hadeeth'); return g.s === 'ok' ? g.text : '' }
@@ -521,6 +525,7 @@ function rulingQuote(r, own = false) {
   return h('div', { class: 'ruling' }, r.topic ? h('p', { class: 'topic', text: r.topic[state.lang] }) : null,
     own ? h('p', { class: 'part-label', text: isIU(r) ? t.fromIU : t.fromBinbaz }) : null,
     h('p', { class: 'ar', lang: 'ar', dir: 'rtl', 'data-ref': `${isIU(r) ? 'binothaimeen' : 'binbaz'}:${r.id}`, 'data-kind': 'excerpt', 'data-start': r.start, 'data-end': r.end, text: r.text }),
+    rich(excerptId(r)),
     h('p', { class: 'src' }, h('span', { text: src }), h('a', { href: r.url, target: '_blank', rel: 'noopener', text: t.openPage })))
 }
 function rulingBlock(st) {
@@ -539,7 +544,7 @@ function rulingBlock(st) {
       h('p', { class: 'topic', text: khilaf.topic[state.lang] }),
       h('p', { class: 'fixed', text: t.disputedText }),
       // the views as their scholars said them, with who said them and the links (add-on 0072-add157 §2, ../views.js)
-      viewsBlock(h, state.lang, viewsFor(khilaf.topic.ar), khilaf.texts.filter(isFatwa).map((x) => x.text), TR),
+      viewsBlock(h, state.lang, viewsFor(khilaf.topic.ar), khilaf.texts.filter(isFatwa).map((x) => x.text), TR, rich),
       // our data first, then sunnah.com and the Dorar link (add-on 0071-add10), then Ibn Baz's words
       ...khilaf.texts.filter((x) => !isFatwa(x)).map((x) => excerptBlock(x, 'how-item')),
       ...sunnah.map(evItem),
@@ -548,7 +553,7 @@ function rulingBlock(st) {
       h('p', {}, h('a', { class: 'btn referral', href: 'https://www.alifta.gov.sa', target: '_blank', rel: 'noopener', text: t.referralButton }))))
   }
   // Ibn Baz's words on a matter with no second view in our sources (add-on 0072-add17 ش4): titled so, not «فيها أكثر من قول»
-  for (const B of bbBoxes) kids.push(h('div', { class: 'bb-box', role: 'note' }, h('p', { class: 'badge', text: t.bbBadge }), h('p', { class: 'topic', text: B.topic[state.lang] }), viewsBlock(h, state.lang, viewsFor(B.topic.ar), B.texts.map((r) => r.text), TR), ...B.texts.map((r) => rulingQuote(r))))
+  for (const B of bbBoxes) kids.push(h('div', { class: 'bb-box', role: 'note' }, h('p', { class: 'badge', text: t.bbBadge }), h('p', { class: 'topic', text: B.topic[state.lang] }), viewsBlock(h, state.lang, viewsFor(B.topic.ar), B.texts.map((r) => r.text), TR, rich), ...B.texts.map((r) => rulingQuote(r))))
   return kids
 }
 // a row of prayer-evidence.md that our data does not have, in its step after our texts (add-on 0071-add10):

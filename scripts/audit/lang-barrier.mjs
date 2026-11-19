@@ -74,7 +74,7 @@ export const CLOSE = {
   'names.evidence': 'QuranEnc للآية، HadeethEnc للحديث',
   'names.dua': 'QuranEnc للآية، HadeethEnc للحديث',
   'names.tafsir': 'المختصر من QuranEnc للآية نفسها؛ وإلا الطريقة 2',
-  'names.quoted': 'كتب أسماء الله المترجمة في IslamHouse إن وُجدت؛ وإلا الشروح (add157) بالطريقة 2 (add160 §أ4)',
+  'names.quoted': 'كتب أسماء الله المترجمة في IslamHouse إن وُجدت؛ وإلا الشروح (add157) بالطريقة 2 مراجَعة، data/names-sharh/<lang>.json (add178 §3.4، قرار 39)',
   'names.enriched': 'كتب أسماء الله المترجمة في IslamHouse؛ وإلا الطريقة 2',
   'salaf.card': 'المعنى بالطريقة 2 والنص العربي بجانبه، وإظهار البطاقة في كل لغة (add160 §أ5)',
   'lessons.lines': 'IslamHouse للغة؛ وإلا الطريقة 2 (موجودة ومراجعة بنموذج آخر)',
@@ -559,6 +559,9 @@ export async function audit(opts = {}) {
     const daily = readJson(P('data/names-daily.json'))
     const quoted = readJson(P('data/names-quoted.json')).entries
     const enriched = readJson(P('data/names-enriched.json')).entries
+    // the full explanation in the reader's language (add178 §3.4): an item of the three quoted parts is «machine» (method 2,
+    // marked «ترجمة آلية», the Arabic beside it) where the language's reviewed file (scripts/names/sharh-build.mjs) has it
+    const sharh = Object.fromEntries(NON_AR.map((l) => [l, has(P(`data/names-sharh/${l}.json`)) ? readJson(P(`data/names-sharh/${l}.json`)).names : {}]))
     const item = (field, kind, id) => each('names', field, 1, (l) => (kind === 'ayah' ? ayahCls(l) : hd && hasTr(l, id) ? 'human' : 'arabicOnly'))
     for (const e of daily.entries) {
       if (e.ayah) item('evidence', 'ayah', e.ayah)
@@ -567,7 +570,7 @@ export async function audit(opts = {}) {
       for (const d of e.duas) item('dua', d.kind, d.id)
       if (e.tafsirOf) each('names', 'tafsir', 1, () => 'arabicOnly')
       const q = quoted[String(e.n)]
-      if (q) for (const part of ['meaning', 'easy', 'deep']) for (const it of q[part] ?? []) if (it.kind === 'quote' || it.kind === 'simple') each('names', 'quoted', 1, () => 'arabicOnly')
+      if (q) for (const part of ['meaning', 'easy', 'deep']) (q[part] ?? []).forEach((it, i) => { if (it.kind === 'quote' || it.kind === 'simple') each('names', 'quoted', 1, (l) => (sharh[l]?.[String(e.n)]?.items?.[`${part}.${i}`] ? 'machine' : 'arabicOnly')) })
     }
     for (const e of Object.values(enriched)) {
       const n = (e.meaning?.length ?? 0) + (e.salaf?.length ?? 0) + (e.heart ? 1 : 0)

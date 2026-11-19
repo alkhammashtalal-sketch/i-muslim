@@ -1753,7 +1753,9 @@
   "navLabel": "安拉的尊名",
   "pairedBy": "赛阿迪将这两个尊名并提",
   "pairOpen": "前往“{name}”",
-  "sharhInArabic": "阿拉伯语解释"
+  "sharhInArabic": "阿拉伯语解释",
+  "sharhEnglish": "英文译文（HadeethEnc）",
+  "sharhBy": "译文：{who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "斋戒记念词",
@@ -2167,8 +2169,8 @@
   "badgeNoTafsir": "无经注译文",
   "badgeSomeHadithAr": "部分圣训为阿拉伯语",
   "badgeHadithAr": "圣训为阿拉伯语",
-  "legendLabel": "标记的含义",
-  "legendFull": "经文的意思及其经注、圣训及其解释，全部为人工翻译。",
+  "legendLabel": "内容标记",
+  "legendFull": "内容完整：经文的意思及其经注、圣训及其解释，全部为人工翻译。",
   "legendNoTafsir": "经文的意思和圣训为人工翻译；经注在其译文可用之前为阿拉伯语。",
   "legendSomeHadithAr": "尚未翻译的圣训以阿拉伯语显示。",
   "legendHadithAr": "圣训在其译文可用之前为阿拉伯语。",
