@@ -4286,6 +4286,373 @@
    "reviewer": null
   },
   {
+   "id": "quran:4:150",
+   "ar": "إن الذين يكفرون بالله ورسله من اليهود والنصارى، ويريدون أن يفرقوا بين الله ورسله بأن يؤمنوا بالله ويكذبوا رسله الذين أرسلهم إلى خلقه، أو يعترفوا بصدق بعض الرسل دون بعض، ويزعموا أنَّ بعضهم افتروا على ربِّهم، ويريدون أن يتخذوا طريقًا إلى الضلالة التي أحدثوها والبدعة التي ابتدعوها.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang kufur kepada Allah dan rasul-rasul-Nya daripada kalangan Yahudi dan Nasrani, (wa-yuriduna an yufarriqu bayna llahi wa-rusulihi), iaitu dengan beriman kepada Allah dan mendustakan rasul-rasul-Nya yang Dia utuskan kepada makhluk-Nya, atau mengakui kebenaran sebahagian rasul tanpa sebahagian yang lain, dan mendakwa bahawa sebahagian mereka telah mengada-adakan dusta terhadap Tuhan mereka, dan mereka mahu menempuh jalan kepada kesesatan yang mereka ada-adakan dan bidaah yang mereka cipta."
+   ],
+   "text": "Sesungguhnya orang-orang yang kufur kepada Allah dan rasul-rasul-Nya daripada kalangan Yahudi dan Nasrani, (wa-yuriduna an yufarriqu bayna llahi wa-rusulihi), iaitu dengan beriman kepada Allah dan mendustakan rasul-rasul-Nya yang Dia utuskan kepada makhluk-Nya, atau mengakui kebenaran sebahagian rasul tanpa sebahagian yang lain, dan mendakwa bahawa sebahagian mereka telah mengada-adakan dusta terhadap Tuhan mereka, dan mereka mahu menempuh jalan kepada kesesatan yang mereka ada-adakan dan bidaah yang mereka cipta.",
+   "backSentences": [
+    "Indeed those who disbelieve in Allah and His messengers among the Jews and Christians, (wa-yuriduna an yufarriqu bayna llahi wa-rusulihi), that is by believing in Allah and denying His messengers whom He sent to His creation, or acknowledging the truthfulness of some messengers and not others, and claiming that some of them fabricated lies against their Lord, and they want to take a path to the misguidance they invented and the innovation they devised."
+   ],
+   "backTranslation": "Indeed those who disbelieve in Allah and His messengers among the Jews and Christians, (wa-yuriduna an yufarriqu bayna llahi wa-rusulihi), that is by believing in Allah and denying His messengers whom He sent to His creation, or acknowledging the truthfulness of some messengers and not others, and claiming that some of them fabricated lies against their Lord, and they want to take a path to the misguidance they invented and the innovation they devised.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:150",
+     "ar": "ويريدون أن يفرقوا بين الله ورسله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:151",
+   "ar": "أولئك هم أهل الكفر المحقَّق الذي لا شك فيه، وأعتدنا للكافرين عذابًا يخزيهم ويهينهم.",
+   "sentences": [
+    "Mereka itulah ahli kekufuran yang pasti tanpa keraguan padanya, dan Kami telah menyediakan bagi orang-orang kafir azab yang menghinakan dan memalukan mereka."
+   ],
+   "text": "Mereka itulah ahli kekufuran yang pasti tanpa keraguan padanya, dan Kami telah menyediakan bagi orang-orang kafir azab yang menghinakan dan memalukan mereka.",
+   "backSentences": [
+    "Those are the people of established disbelief about which there is no doubt, and We have prepared for the disbelievers a punishment that disgraces and humiliates them."
+   ],
+   "backTranslation": "Those are the people of established disbelief about which there is no doubt, and We have prepared for the disbelievers a punishment that disgraces and humiliates them.",
+   "glossaryTerms": [
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:152",
+   "ar": "والذين صَدَّقوا بوحدانية الله، وأقرُّوا بنبوَّة رسله أجمعين، ولم يفرقوا بين أحد منهم، وعملوا بشريعة الله، أولئك سوف يعطيهم جزاءهم وثوابهم على إيمانهم به وبرسله. وكان الله غفورًا رحيمًا.",
+   "sentences": [
+    "Dan orang-orang yang membenarkan keesaan Allah, mengakui kenabian semua rasul-Nya, dan tidak membezakan antara seorang pun daripada mereka, serta beramal dengan syariat Allah, merekalah yang akan Dia beri ganjaran dan pahala mereka atas iman mereka kepada-Nya dan kepada rasul-rasul-Nya.",
+    "Dan Allah sentiasa Maha Pengampun lagi Maha Penyayang."
+   ],
+   "text": "Dan orang-orang yang membenarkan keesaan Allah, mengakui kenabian semua rasul-Nya, dan tidak membezakan antara seorang pun daripada mereka, serta beramal dengan syariat Allah, merekalah yang akan Dia beri ganjaran dan pahala mereka atas iman mereka kepada-Nya dan kepada rasul-rasul-Nya. Dan Allah sentiasa Maha Pengampun lagi Maha Penyayang.",
+   "backSentences": [
+    "And those who believed in the oneness of Allah, acknowledged the prophethood of all His messengers, and made no distinction between any of them, and acted by Allah's law, those He will give their recompense and reward for their faith in Him and in His messengers.",
+    "And Allah has always been Forgiving, Merciful."
+   ],
+   "backTranslation": "And those who believed in the oneness of Allah, acknowledged the prophethood of all His messengers, and made no distinction between any of them, and acted by Allah's law, those He will give their recompense and reward for their faith in Him and in His messengers. And Allah has always been Forgiving, Merciful.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:153",
+   "ar": "يسألك اليهود -أيها الرسول- معجزة مثل معجزة موسى تشهد لك بالصدق: بأن تنزل عليهم صُحُفًا من الله مكتوبةً، مثل مجيء موسى بالألواح من عند الله، فلا تعجب -أيها الرسول- فقد سأل أسلافهم موسى -عليه السلام- ما هو أعظم: سألوه أن يريهم الله علانيةً، فَصُعِقوا بسبب ظلمهم أنفسهم حين سألوا أمرًا ليس من حقِّهم. وبعد أن أحياهم الله بعد الصعق، وشاهدوا الآيات البينات على يد موسى القاطعة بنفي الشرك، عبدوا العجل من دون الله، فعَفونا عن عبادتهم العجل بسبب توبتهم، وآتينا موسى حجة عظيمة تؤيِّد صِدق نُبُوَّتِه.",
+   "sentences": [
+    "Orang-orang Yahudi meminta daripadamu – wahai Rasul – satu mukjizat seperti mukjizat Musa yang menyaksikan kebenaranmu: iaitu engkau menurunkan kepada mereka lembaran-lembaran bertulis daripada Allah, seperti kedatangan Musa dengan luh-luh daripada Allah; maka janganlah engkau hairan – wahai Rasul – kerana nenek moyang mereka telah meminta daripada Musa alaihissalam sesuatu yang lebih besar: mereka meminta supaya Dia menunjukkan Allah kepada mereka secara terang-terangan, lalu mereka disambar petir disebabkan kezaliman mereka terhadap diri mereka apabila mereka meminta sesuatu yang bukan hak mereka.",
+    "Dan selepas Allah menghidupkan mereka selepas sambaran petir itu, dan mereka menyaksikan tanda-tanda yang nyata di tangan Musa yang memutuskan penafian syirik, mereka menyembah anak lembu selain Allah, lalu Kami memaafkan penyembahan anak lembu mereka disebabkan taubat mereka, dan Kami berikan kepada Musa hujah yang besar yang mengukuhkan kebenaran kenabiannya."
+   ],
+   "text": "Orang-orang Yahudi meminta daripadamu – wahai Rasul – satu mukjizat seperti mukjizat Musa yang menyaksikan kebenaranmu: iaitu engkau menurunkan kepada mereka lembaran-lembaran bertulis daripada Allah, seperti kedatangan Musa dengan luh-luh daripada Allah; maka janganlah engkau hairan – wahai Rasul – kerana nenek moyang mereka telah meminta daripada Musa alaihissalam sesuatu yang lebih besar: mereka meminta supaya Dia menunjukkan Allah kepada mereka secara terang-terangan, lalu mereka disambar petir disebabkan kezaliman mereka terhadap diri mereka apabila mereka meminta sesuatu yang bukan hak mereka. Dan selepas Allah menghidupkan mereka selepas sambaran petir itu, dan mereka menyaksikan tanda-tanda yang nyata di tangan Musa yang memutuskan penafian syirik, mereka menyembah anak lembu selain Allah, lalu Kami memaafkan penyembahan anak lembu mereka disebabkan taubat mereka, dan Kami berikan kepada Musa hujah yang besar yang mengukuhkan kebenaran kenabiannya.",
+   "backSentences": [
+    "The Jews ask you – O Messenger – for a miracle like Musa's miracle that testifies to your truthfulness: that you send down to them written scrolls from Allah, like Musa's coming with the tablets from Allah; so do not be amazed – O Messenger – for their forebears asked Musa alaihissalam for something greater: they asked that He show them Allah openly, so they were struck by lightning because of their wronging themselves when they asked for something that was not their right.",
+    "And after Allah revived them after the striking, and they witnessed the clear signs at Musa's hand that decisively deny shirk, they worshipped the calf besides Allah, so We pardoned their worship of the calf because of their repentance, and We gave Musa a great proof supporting the truth of his prophethood."
+   ],
+   "backTranslation": "The Jews ask you – O Messenger – for a miracle like Musa's miracle that testifies to your truthfulness: that you send down to them written scrolls from Allah, like Musa's coming with the tablets from Allah; so do not be amazed – O Messenger – for their forebears asked Musa alaihissalam for something greater: they asked that He show them Allah openly, so they were struck by lightning because of their wronging themselves when they asked for something that was not their right. And after Allah revived them after the striking, and they witnessed the clear signs at Musa's hand that decisively deny shirk, they worshipped the calf besides Allah, so We pardoned their worship of the calf because of their repentance, and We gave Musa a great proof supporting the truth of his prophethood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.rasul",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:154",
+   "ar": "ورفعنا فوق رؤوسهم جبل الطور حين امتنعوا عن الالتزام بالعهد المؤكد الذي أعطوه بالعمل بأحكام التوراة، وأمرناهم أن يدخلوا باب \"بيت المقدس\" سُجَّدًا، فدخلوا يزحفون على أستاههم، وأمرناهم ألا يَعْتَدُوا بالصيد في يوم السبت فاعتدَوا، وصادوا، وأخذنا عليهم عهدًا مؤكدًا، فنقضوه.",
+   "sentences": [
+    "Dan Kami mengangkat gunung Tur di atas kepala mereka apabila mereka enggan berpegang kepada perjanjian yang dikukuhkan yang mereka berikan untuk beramal dengan hukum-hukum Taurat, dan Kami memerintahkan mereka supaya memasuki pintu Baitulmaqdis dalam keadaan sujud, lalu mereka masuk dengan menyeret punggung mereka, dan Kami memerintahkan mereka supaya tidak melampaui batas dengan menangkap ikan pada hari Sabtu lalu mereka melampaui batas dan menangkap ikan, dan Kami mengambil daripada mereka perjanjian yang dikukuhkan lalu mereka melanggarnya."
+   ],
+   "text": "Dan Kami mengangkat gunung Tur di atas kepala mereka apabila mereka enggan berpegang kepada perjanjian yang dikukuhkan yang mereka berikan untuk beramal dengan hukum-hukum Taurat, dan Kami memerintahkan mereka supaya memasuki pintu Baitulmaqdis dalam keadaan sujud, lalu mereka masuk dengan menyeret punggung mereka, dan Kami memerintahkan mereka supaya tidak melampaui batas dengan menangkap ikan pada hari Sabtu lalu mereka melampaui batas dan menangkap ikan, dan Kami mengambil daripada mereka perjanjian yang dikukuhkan lalu mereka melanggarnya.",
+   "backSentences": [
+    "And We raised Mount Tur above their heads when they refused to hold to the firm covenant they had given to act by the rulings of the Torah, and We commanded them to enter the gate of Bayt al-Maqdis prostrating, so they entered dragging on their backsides, and We commanded them not to transgress by fishing on the Sabbath, so they transgressed and fished, and We took from them a firm covenant, and they broke it."
+   ],
+   "backTranslation": "And We raised Mount Tur above their heads when they refused to hold to the firm covenant they had given to act by the rulings of the Torah, and We commanded them to enter the gate of Bayt al-Maqdis prostrating, so they entered dragging on their backsides, and We commanded them not to transgress by fishing on the Sabbath, so they transgressed and fished, and We took from them a firm covenant, and they broke it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:155",
+   "ar": "فلعنَّاهم بسبب نقضهم للعهود، وكفرهم بآيات الله الدالة على صدق رسله، وقتلهم للأنبياء ظلمًا واعتداءً، وقولهم: قلوبنا عليها أغطية فلا تفقه ما تقول، بل طمس الله عليها بسبب كفرهم، فلا يؤمنون إلا إيمانًا قليلا لا ينفعهم.",
+   "sentences": [
+    "Maka Kami melaknat mereka disebabkan mereka melanggar perjanjian-perjanjian, mengkufuri ayat-ayat Allah yang menunjukkan kebenaran rasul-rasul-Nya, membunuh para Nabi secara zalim dan melampau, dan perkataan mereka: hati kami berpenutup maka ia tidak memahami apa yang engkau katakan; bahkan Allah telah menutupnya disebabkan kekufuran mereka, maka mereka tidak beriman melainkan dengan iman yang sedikit yang tidak memberi manfaat kepada mereka."
+   ],
+   "text": "Maka Kami melaknat mereka disebabkan mereka melanggar perjanjian-perjanjian, mengkufuri ayat-ayat Allah yang menunjukkan kebenaran rasul-rasul-Nya, membunuh para Nabi secara zalim dan melampau, dan perkataan mereka: hati kami berpenutup maka ia tidak memahami apa yang engkau katakan; bahkan Allah telah menutupnya disebabkan kekufuran mereka, maka mereka tidak beriman melainkan dengan iman yang sedikit yang tidak memberi manfaat kepada mereka.",
+   "backSentences": [
+    "So We cursed them because of their breaking of covenants, their disbelief in Allah's ayat that indicate the truthfulness of His messengers, their killing of the Prophets unjustly and aggressively, and their saying: our hearts have coverings so they do not grasp what you say; rather Allah has sealed them because of their disbelief, so they do not believe except with a little faith that does not benefit them."
+   ],
+   "backTranslation": "So We cursed them because of their breaking of covenants, their disbelief in Allah's ayat that indicate the truthfulness of His messengers, their killing of the Prophets unjustly and aggressively, and their saying: our hearts have coverings so they do not grasp what you say; rather Allah has sealed them because of their disbelief, so they do not believe except with a little faith that does not benefit them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:156",
+   "ar": "وكذلك لعنَّاهم بسبب كفرهم وافترائهم على مريم بما نسبوه إليها من الزنى، وهي بريئة منه.",
+   "sentences": [
+    "Dan demikian juga Kami melaknat mereka disebabkan kekufuran mereka dan pembohongan mereka terhadap Maryam dengan apa yang mereka nisbahkan kepadanya daripada zina, sedangkan dia bersih daripadanya."
+   ],
+   "text": "Dan demikian juga Kami melaknat mereka disebabkan kekufuran mereka dan pembohongan mereka terhadap Maryam dengan apa yang mereka nisbahkan kepadanya daripada zina, sedangkan dia bersih daripadanya.",
+   "backSentences": [
+    "And likewise We cursed them because of their disbelief and their fabrication against Maryam with what they ascribed to her of fornication, while she is innocent of it."
+   ],
+   "backTranslation": "And likewise We cursed them because of their disbelief and their fabrication against Maryam with what they ascribed to her of fornication, while she is innocent of it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:157",
+   "ar": "وبسبب قولهم -على سبيل التهكم والاستهزاء-: هذا الذي يدعي لنفسه هذا المنصب (قتلناه)، وما قتلوا عيسى وما صلبوه، بل صلبوا رجلا شبيهًا به ظنًّا منهم أنه عيسى. ومن ادَّعى قَتْلَهُ من اليهود، ومن أسلمه إليهم من النصارى، كلهم واقعون في شك وحَيْرَة، لا عِلْمَ لديهم إلا اتباع الظن، وما قتلوه متيقنين بل شاكين متوهمين.",
+   "sentences": [
+    "Dan disebabkan perkataan mereka – secara mengejek dan memperolok-olokkan –: orang yang mendakwa bagi dirinya kedudukan ini (kami telah membunuhnya), padahal mereka tidak membunuh Isa dan tidak menyalibnya, tetapi mereka menyalib seorang lelaki yang menyerupainya kerana menyangka bahawa dia ialah Isa.",
+    "Dan orang yang mendakwa telah membunuhnya daripada kalangan Yahudi dan orang yang menyerahkannya kepada mereka daripada kalangan Nasrani, semuanya berada dalam keraguan dan kebingungan; mereka tidak mempunyai ilmu melainkan mengikut sangkaan, dan mereka tidak membunuhnya dengan yakin, bahkan dengan ragu-ragu dan berkhayal."
+   ],
+   "text": "Dan disebabkan perkataan mereka – secara mengejek dan memperolok-olokkan –: orang yang mendakwa bagi dirinya kedudukan ini (kami telah membunuhnya), padahal mereka tidak membunuh Isa dan tidak menyalibnya, tetapi mereka menyalib seorang lelaki yang menyerupainya kerana menyangka bahawa dia ialah Isa. Dan orang yang mendakwa telah membunuhnya daripada kalangan Yahudi dan orang yang menyerahkannya kepada mereka daripada kalangan Nasrani, semuanya berada dalam keraguan dan kebingungan; mereka tidak mempunyai ilmu melainkan mengikut sangkaan, dan mereka tidak membunuhnya dengan yakin, bahkan dengan ragu-ragu dan berkhayal.",
+   "backSentences": [
+    "And because of their saying – in mockery and ridicule –: this one who claims for himself this position (we killed him), while they did not kill Isa and did not crucify him, but they crucified a man resembling him, thinking that he was Isa.",
+    "And whoever claimed to have killed him among the Jews, and whoever handed him over to them among the Christians, all of them are in doubt and perplexity, having no knowledge except following conjecture, and they did not kill him with certainty but doubtingly and imagining."
+   ],
+   "backTranslation": "And because of their saying – in mockery and ridicule –: this one who claims for himself this position (we killed him), while they did not kill Isa and did not crucify him, but they crucified a man resembling him, thinking that he was Isa. And whoever claimed to have killed him among the Jews, and whoever handed him over to them among the Christians, all of them are in doubt and perplexity, having no knowledge except following conjecture, and they did not kill him with certainty but doubtingly and imagining.",
+   "glossaryTerms": [
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:158",
+   "ar": "بل رفع الله عيسى إليه ببدنه وروحه حيًّا، وطهَّره من الذين كفروا. وكان الله عزيزًا في ملكه، حكيمًا في تدبيره وقضائه.",
+   "sentences": [
+    "Bahkan Allah mengangkat Isa kepada-Nya dengan jasad dan rohnya dalam keadaan hidup, dan menyucikannya daripada orang-orang yang kufur.",
+    "Dan Allah sentiasa Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan ketentuan-Nya."
+   ],
+   "text": "Bahkan Allah mengangkat Isa kepada-Nya dengan jasad dan rohnya dalam keadaan hidup, dan menyucikannya daripada orang-orang yang kufur. Dan Allah sentiasa Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran dan ketentuan-Nya.",
+   "backSentences": [
+    "Rather, Allah raised Isa to Himself with his body and soul, alive, and purified him from those who disbelieved.",
+    "And Allah has always been Almighty in His dominion, Wise in His management and decree."
+   ],
+   "backTranslation": "Rather, Allah raised Isa to Himself with his body and soul, alive, and purified him from those who disbelieved. And Allah has always been Almighty in His dominion, Wise in His management and decree.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.isa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:159",
+   "ar": "وإنه لا يبقى أحدٌ من أهل الكتاب بعد نزول عيسى آخر الزمان إلا آمن به قبل موته عليه السلام، ويوم القيامة يكون عيسى -عليه السلام- شهيدًا بتكذيب مَن كذَّبه، وتصديق مَن صدَّقه.",
+   "sentences": [
+    "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman kepadanya sebelum wafatnya alaihissalam, dan pada Hari Kiamat Isa – alaihissalam – menjadi saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya."
+   ],
+   "text": "Dan sesungguhnya tidak ada seorang pun daripada Ahli Kitab yang tinggal selepas turunnya Isa pada akhir zaman melainkan beriman kepadanya sebelum wafatnya alaihissalam, dan pada Hari Kiamat Isa – alaihissalam – menjadi saksi atas pendustaan orang yang mendustakannya dan pembenaran orang yang membenarkannya.",
+   "backSentences": [
+    "And indeed none of the People of the Book will remain after the descent of Isa at the end of time except that he will believe in him before his death, peace be upon him, and on the Day of Resurrection Isa – peace be upon him – will be a witness to the denial of whoever denied him and the belief of whoever believed him."
+   ],
+   "backTranslation": "And indeed none of the People of the Book will remain after the descent of Isa at the end of time except that he will believe in him before his death, peace be upon him, and on the Day of Resurrection Isa – peace be upon him – will be a witness to the denial of whoever denied him and the belief of whoever believed him.",
+   "glossaryTerms": [
+    "m.as",
+    "m.isa",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:160",
+   "ar": "فبسبب ظلم اليهود بما ارتكبوه من الذنوب العظيمة حَرَّم الله عليهم طيبات من المأكل كانت حلالا لهم، وبسبب صدِّهم أنفسهم وغيرهم عن دين الله القويم.",
+   "sentences": [
+    "Maka disebabkan kezaliman orang-orang Yahudi dengan dosa-dosa besar yang mereka lakukan, Allah mengharamkan ke atas mereka makanan-makanan yang baik yang dahulunya halal bagi mereka, dan disebabkan mereka menghalang diri mereka dan orang lain daripada agama Allah yang lurus."
+   ],
+   "text": "Maka disebabkan kezaliman orang-orang Yahudi dengan dosa-dosa besar yang mereka lakukan, Allah mengharamkan ke atas mereka makanan-makanan yang baik yang dahulunya halal bagi mereka, dan disebabkan mereka menghalang diri mereka dan orang lain daripada agama Allah yang lurus.",
+   "backSentences": [
+    "So because of the wrongdoing of the Jews, through the great sins they committed, Allah forbade them wholesome foods that had been lawful to them, and because of their barring themselves and others from Allah's upright religion."
+   ],
+   "backTranslation": "So because of the wrongdoing of the Jews, through the great sins they committed, Allah forbade them wholesome foods that had been lawful to them, and because of their barring themselves and others from Allah's upright religion.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:161",
+   "ar": "وبسبب تناولهم الربا الذي نهوا عنه، واستحلالهم أموال الناس بغير استحقاق، وأعتدنا للكافرين بالله ورسوله مِن هؤلاء اليهود عذابًا موجعًا في الآخرة.",
+   "sentences": [
+    "Dan disebabkan mereka mengambil riba yang dilarang daripadanya, dan menghalalkan harta manusia tanpa hak, dan Kami telah menyediakan bagi orang-orang kafir daripada kalangan Yahudi ini yang kufur kepada Allah dan Rasul-Nya azab yang pedih di akhirat."
+   ],
+   "text": "Dan disebabkan mereka mengambil riba yang dilarang daripadanya, dan menghalalkan harta manusia tanpa hak, dan Kami telah menyediakan bagi orang-orang kafir daripada kalangan Yahudi ini yang kufur kepada Allah dan Rasul-Nya azab yang pedih di akhirat.",
+   "backSentences": [
+    "And because of their taking usury which they were forbidden, and their treating people's wealth as lawful without entitlement, and We have prepared for the disbelievers among these Jews who disbelieve in Allah and His Messenger a painful punishment in the hereafter."
+   ],
+   "backTranslation": "And because of their taking usury which they were forbidden, and their treating people's wealth as lawful without entitlement, and We have prepared for the disbelievers among these Jews who disbelieve in Allah and His Messenger a painful punishment in the hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.kuffar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:162",
+   "ar": "لكنِ المتمكنون في العلم بأحكام الله من اليهود، والمؤمنون بالله ورسوله، يؤمنون بالذي أنزله الله إليك -أيها الرسول- وهو القرآن، وبالذي أنزل إلى الرسل من قبلك كالتوراة والإنجيل، ويؤدُّون الصلاة في أوقاتها، ويخرجون زكاة أموالهم، ويؤمنون بالله وبالبعث والجزاء، أولئك سيعطيهم الله ثوابًا عظيمًا، وهو الجنة.",
+   "sentences": [
+    "Tetapi orang-orang yang mantap dalam ilmu tentang hukum-hukum Allah daripada kalangan Yahudi, dan orang-orang yang beriman kepada Allah dan Rasul-Nya, beriman dengan apa yang Allah turunkan kepadamu – wahai Rasul – iaitu al-Quran, dan dengan apa yang diturunkan kepada para Rasul sebelummu seperti Taurat dan Injil, dan menunaikan solat pada waktunya, dan mengeluarkan zakat harta mereka, dan beriman kepada Allah dan kepada kebangkitan dan pembalasan; merekalah yang Allah akan beri pahala yang besar, iaitu syurga."
+   ],
+   "text": "Tetapi orang-orang yang mantap dalam ilmu tentang hukum-hukum Allah daripada kalangan Yahudi, dan orang-orang yang beriman kepada Allah dan Rasul-Nya, beriman dengan apa yang Allah turunkan kepadamu – wahai Rasul – iaitu al-Quran, dan dengan apa yang diturunkan kepada para Rasul sebelummu seperti Taurat dan Injil, dan menunaikan solat pada waktunya, dan mengeluarkan zakat harta mereka, dan beriman kepada Allah dan kepada kebangkitan dan pembalasan; merekalah yang Allah akan beri pahala yang besar, iaitu syurga.",
+   "backSentences": [
+    "But those firmly grounded in knowledge of Allah's rulings among the Jews, and the believers in Allah and His Messenger, believe in what Allah sent down to you – O Messenger – which is the Quran, and in what was sent down to the Messengers before you like the Torah and Gospel, and perform the prayer at its times, and give the zakat of their wealth, and believe in Allah and in resurrection and recompense; those Allah will give a great reward, which is the Garden."
+   ],
+   "backTranslation": "But those firmly grounded in knowledge of Allah's rulings among the Jews, and the believers in Allah and His Messenger, believe in what Allah sent down to you – O Messenger – which is the Quran, and in what was sent down to the Messengers before you like the Torah and Gospel, and perform the prayer at its times, and give the zakat of their wealth, and believe in Allah and in resurrection and recompense; those Allah will give a great reward, which is the Garden.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.jannah",
+    "m.muminun",
+    "m.quran",
+    "m.rasul",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:163",
+   "ar": "إنا أوحينا اليك -أيها الرسول- بتبليغ الرسالة كما أوحينا إلى نوح والنبيين من بعده، وأوحينا إلى إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة من ولد يعقوب- وعيسى وأيوب ويونس وهارون وسليمان. وآتينا داود زبورًا، وهو كتاب وصحف مكتوبة.",
+   "sentences": [
+    "Sesungguhnya Kami mewahyukan kepadamu – wahai Rasul – supaya menyampaikan risalah, (ka-ma awhayna ila nuhin wa-n-nabiyyina min ba'dihi wa-awhayna ila ibrahima wa-isma'ila wa-ishaqa wa-ya'quba wa-l-asbati) – iaitu para Nabi yang ada dalam dua belas kabilah Bani Israil daripada keturunan Yaakub – (wa-'isa wa-ayyuba wa-yunusa wa-haruna wa-sulayman).",
+    "(wa-atayna dawuda zaburan), iaitu sebuah kitab dan lembaran-lembaran yang bertulis."
+   ],
+   "text": "Sesungguhnya Kami mewahyukan kepadamu – wahai Rasul – supaya menyampaikan risalah, (ka-ma awhayna ila nuhin wa-n-nabiyyina min ba'dihi wa-awhayna ila ibrahima wa-isma'ila wa-ishaqa wa-ya'quba wa-l-asbati) – iaitu para Nabi yang ada dalam dua belas kabilah Bani Israil daripada keturunan Yaakub – (wa-'isa wa-ayyuba wa-yunusa wa-haruna wa-sulayman). (wa-atayna dawuda zaburan), iaitu sebuah kitab dan lembaran-lembaran yang bertulis.",
+   "backSentences": [
+    "Indeed We have revealed to you – O Messenger – to convey the message, (ka-ma awhayna ila nuhin wa-n-nabiyyina min ba'dihi wa-awhayna ila ibrahima wa-isma'ila wa-ishaqa wa-ya'quba wa-l-asbati) – who are the Prophets who were in the twelve tribes of Bani Israil from the descendants of Yaqub – (wa-'isa wa-ayyuba wa-yunusa wa-haruna wa-sulayman).",
+    "(wa-atayna dawuda zaburan), which is a book and written scrolls."
+   ],
+   "backTranslation": "Indeed We have revealed to you – O Messenger – to convey the message, (ka-ma awhayna ila nuhin wa-n-nabiyyina min ba'dihi wa-awhayna ila ibrahima wa-isma'ila wa-ishaqa wa-ya'quba wa-l-asbati) – who are the Prophets who were in the twelve tribes of Bani Israil from the descendants of Yaqub – (wa-'isa wa-ayyuba wa-yunusa wa-haruna wa-sulayman). (wa-atayna dawuda zaburan), which is a book and written scrolls.",
+   "glossaryTerms": [
+    "m.ibrahim",
+    "m.isa",
+    "m.nabi",
+    "m.rasul"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "4:163",
+     "ar": "كما أوحينا إلى نوح والنبيين من بعده، وأوحينا إلى إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط"
+    },
+    {
+     "ref": "4:163",
+     "ar": "وعيسى وأيوب ويونس وهارون وسليمان"
+    },
+    {
+     "ref": "4:163",
+     "ar": "وآتينا داود زبورًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:164",
+   "ar": "وأرسلنا رسلا قد قصصناهم عليك في القرآن من قبل هذه الآية، ورسلا لم نقصصهم عليك لحكمة أردناها. وكلم الله موسى تكليمًا؛ تشريفًا له بهذه الصفة. وفي هذه الآية الكريمة، إثبات صفة الكلام لله -تعالى- كما يليق بجلاله، وأنه سبحانه كلم نبيه موسى -عليه السلام- حقيقة بلا وساطة.",
+   "sentences": [
+    "Dan Kami mengutus rasul-rasul yang telah Kami ceritakan kepadamu dalam al-Quran sebelum ayat ini, dan rasul-rasul yang tidak Kami ceritakan kepadamu kerana hikmah yang Kami kehendaki.",
+    "Dan Allah berkata-kata dengan Musa secara langsung;",
+    "sebagai kemuliaan baginya dengan sifat ini.",
+    "Dan dalam ayat yang mulia ini terdapat penetapan sifat kalam bagi Allah – Taala – sebagaimana yang layak bagi keagungan-Nya, dan bahawa Dia, Maha Suci Dia, telah berkata-kata dengan Nabi-Nya Musa alaihissalam secara hakiki tanpa perantara."
+   ],
+   "text": "Dan Kami mengutus rasul-rasul yang telah Kami ceritakan kepadamu dalam al-Quran sebelum ayat ini, dan rasul-rasul yang tidak Kami ceritakan kepadamu kerana hikmah yang Kami kehendaki. Dan Allah berkata-kata dengan Musa secara langsung; sebagai kemuliaan baginya dengan sifat ini. Dan dalam ayat yang mulia ini terdapat penetapan sifat kalam bagi Allah – Taala – sebagaimana yang layak bagi keagungan-Nya, dan bahawa Dia, Maha Suci Dia, telah berkata-kata dengan Nabi-Nya Musa alaihissalam secara hakiki tanpa perantara.",
+   "backSentences": [
+    "And We sent messengers whom We have related to you in the Quran before this ayah, and messengers whom We have not related to you for a wisdom We willed.",
+    "And Allah spoke to Musa directly;",
+    "as an honour for him with this attribute.",
+    "And in this noble ayah is the affirmation of the attribute of speech for Allah – the Exalted – as befits His majesty, and that He, glorified is He, spoke to His Prophet Musa alaihissalam truly without an intermediary."
+   ],
+   "backTranslation": "And We sent messengers whom We have related to you in the Quran before this ayah, and messengers whom We have not related to you for a wisdom We willed. And Allah spoke to Musa directly; as an honour for him with this attribute. And in this noble ayah is the affirmation of the attribute of speech for Allah – the Exalted – as befits His majesty, and that He, glorified is He, spoke to His Prophet Musa alaihissalam truly without an intermediary.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.as",
+    "m.musa",
+    "m.nabi",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:4:165",
+   "ar": "أرسَلْتُ رسلا إلى خَلْقي مُبشِّرين بثوابي، ومنذرين بعقابي؛ لئلا يكون للبشر حجة يعتذرون بها بعد إرسال الرسل. وكان الله عزيزًا في ملكه، حكيمًا في تدبيره.",
+   "sentences": [
+    "Aku mengutus rasul-rasul kepada makhluk-Ku sebagai pembawa berita gembira tentang pahala-Ku dan pemberi peringatan tentang azab-Ku;",
+    "supaya tiada bagi manusia sebarang hujah yang dengannya mereka memberi alasan selepas diutuskan para Rasul.",
+    "Dan Allah sentiasa Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran-Nya."
+   ],
+   "text": "Aku mengutus rasul-rasul kepada makhluk-Ku sebagai pembawa berita gembira tentang pahala-Ku dan pemberi peringatan tentang azab-Ku; supaya tiada bagi manusia sebarang hujah yang dengannya mereka memberi alasan selepas diutuskan para Rasul. Dan Allah sentiasa Maha Perkasa dalam kerajaan-Nya, Maha Bijaksana dalam pentadbiran-Nya.",
+   "backSentences": [
+    "I sent messengers to My creation as bearers of glad tidings of My reward and warners of My punishment;",
+    "so that people would have no argument by which to make excuse after the sending of the Messengers.",
+    "And Allah has always been Almighty in His dominion, Wise in His management."
+   ],
+   "backTranslation": "I sent messengers to My creation as bearers of glad tidings of My reward and warners of My punishment; so that people would have no argument by which to make excuse after the sending of the Messengers. And Allah has always been Almighty in His dominion, Wise in His management.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:5:1",
    "ar": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، أتِمُّوا عهود الله الموثقة، من الإيمان بشرائع الدين، والانقياد لها، وأَدُّوا العهود لبعضكم على بعض من الأمانات، والبيوع وغيرها، مما لم يخالف كتاب الله، وسنة رسوله محمد صلى الله عليه وسلم. وقد أحَلَّ الله لكم البهيمة من الأنعام، وهي الإبلُ والبقر والغنم، إلا ما بيَّنه لكم من تحريم الميتة والدم وغير ذلك، ومن تحريم الصيد وأنتم محرمون. إن الله يحكم ما يشاء وَفْق حكمته وعدله.",
    "sentences": [
