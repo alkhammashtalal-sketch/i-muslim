@@ -17,7 +17,7 @@
  },
  "names": {
   "1": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "As-Samad signifie le Seigneur parfait et le maître, le Grand, qui n’a laissé aucun attribut de perfection sans le posséder, décrit par son degré le plus haut et par sa plénitude."
@@ -51,9 +51,6 @@
     },
     "deep.1": {
      "tr": "Il est As-Samad vers lequel se tournent toutes les créatures, Le recherchant dans l’humilité, le besoin et la dépendance."
-    },
-    "deep.2": {
-     "tr": "car Il est parfait dans Ses attributs : Al-ʿAlīm dont la science est parfaite, Al-Halīm dont la clémence est parfaite, Ar-Rahīm dont la miséricorde est parfaite, dont la miséricorde embrasse toute chose"
     },
     "deep.3": {
      "tr": "Le monde entier se réfugie auprès de Lui, et Il est Celui qui est parfait par Sa science, Sa sagesse, Sa clémence, Sa puissance, Sa grandeur, Sa miséricorde et tous Ses autres attributs"
@@ -4369,7 +4366,15 @@
      }
     },
     "deep.1": {
-     "tr": "Et de Sa suprématie : Son Kursi embrasse les cieux et la terre ; et de Sa grandeur et de Sa suprématie : les fronts des serviteurs sont dans Sa main, et ils n’agissent que par Sa volonté"
+     "tr": "Et de Sa suprématie : «Son Koursi embrasse les cieux et la terre» ; et de Sa grandeur et de Sa suprématie : les fronts des serviteurs sont dans Sa main, et ils n’agissent que par Sa volonté",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Son Koursi embrasse les cieux et la terre",
+       "source": "quran:2:255",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Et de même Son grand nom Al-Kabīr, qui possède tous les sens de la grandeur et de la suprématie en Son Essence, Ses noms et Ses attributs, et possède tous les sens de la magnification de la part de l’élite de Sa création."
@@ -4780,13 +4785,10 @@
    }
   },
   "66": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-Majīd est Celui qui possède la grande gloire, et la gloire est la grandeur des attributs,"
-    },
-    "meaning.1": {
-     "tr": "et leur étendue ; chacun de Ses attributs est de grand rang : Il est Al-ʿAlīm, parfait dans Sa science, Ar-Rahīm dont la miséricorde embrasse toute chose, Al-Qadīr à qui rien n’est impossible"
     },
     "meaning.2": {
      "tr": "Glorieux ; et la gloire est la grandeur des attributs et leur étendue : Il possède les attributs de perfection, et de chaque attribut de perfection Il possède le plus parfait, le plus complet, le plus général."
@@ -4795,20 +4797,6 @@
      "tr": "Al-Majīd possède la gloire immense, qui est la grandeur de Ses attributs et leur étendue.",
      "basis": {
       "tr": "Al-Majīd est Celui qui possède la grande gloire, et la gloire est la grandeur des attributs,"
-     }
-    },
-    "easy.1": {
-     "tr": "Chacun de Ses attributs est grand : Sa science est parfaite, Sa miséricorde «s’étend à tous les hommes», et nulle chose n’est impossible à Son pouvoir.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "s’étend à tous les hommes",
-       "source": "quran:7:156",
-       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
-      }
-     ],
-     "basis": {
-      "tr": "Il est Al-ʿAlīm, parfait dans Sa science, Ar-Rahīm dont la miséricorde embrasse toute chose, Al-Qadīr à qui rien n’est impossible"
      }
     },
     "easy.2": {

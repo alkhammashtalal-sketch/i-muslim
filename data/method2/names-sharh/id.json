@@ -215,14 +215,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya meliputi segala sesuatu",
-     "quotes": [],
+     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya «meliputi segala sesuatu»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm whose knowledge is perfect, Al-Halīm whose forbearance is perfect, Ar-Rahīm whose mercy is perfect, whose mercy encompasses everything"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose gentleness is perfect, Ar-Rahīm, whose mercy is perfect, whose mercy «covers everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -1553,7 +1567,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "«Indeed Allah is Most Forgiving, Most Appreciative»: He forgave their bad deeds and accepted from them their few good deeds."
+     "back": "«Indeed Allah is Most Forgiving, Most Appreciative»: He forgave their bad deeds and accepted from them their few good deeds.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 35:30 [714] (the span ends at it): an explanation that agrees with the span, Allah «thanks» His servant: He rewards his deeds, pardons him and adds to His favour",
+      "footnotes": [
+       "35:30 [714]"
+      ]
+     }
     },
     {
      "id": "name-6.meaning.2",
@@ -2293,9 +2315,17 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "This noble verse is a call to all sinners, disbelievers and others, to repent and return, and an announcement that «Allah forgives all sins» for whoever repents of them and leaves them"
+     "status": "draft",
+     "reviewer": null,
+     "back": "This noble verse is a call to all sinners, disbelievers and others, to repent and return, and an announcement that «Allah forgives all sins» for whoever repents of them and leaves them",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 164), 2026-11-19",
+      "reason": "id 39:53 (Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)) marks «Allah mengampuni dosa-dosa semuanya» with footnote [765]: «See 4:48: except the sin of shirk», a limit put on «dosa-dosa semuanya». The translator limits what the span says, so it is not shown without the footnote (decisions 163, 164 (ج)); cut before the marked word, the span no longer says the run, and an ayah run has no English fallback (decision 152)",
+      "footnotes": [
+       "39:53 [765]"
+      ]
+     }
     },
     {
      "id": "name-8.deep.2",
@@ -2377,9 +2407,17 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "But know your Lord by His names that point to His generosity and munificence, and know that «Allah forgives all sins»"
+     "status": "draft",
+     "reviewer": null,
+     "back": "But know your Lord by His names that point to His generosity and munificence, and know that «Allah forgives all sins»",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 164), 2026-11-19",
+      "reason": "id 39:53 (Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)) marks «Allah mengampuni dosa-dosa semuanya» with footnote [765]: «See 4:48: except the sin of shirk», a limit put on «dosa-dosa semuanya». The translator limits what the span says, so it is not shown without the footnote (decisions 163, 164 (ج)); cut before the marked word, the span no longer says the run, and an ayah run has no English fallback (decision 152)",
+      "footnotes": [
+       "39:53 [765]"
+      ]
+     }
     },
     {
      "id": "name-8.deep.7",
@@ -5038,7 +5076,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan») | footnote (decision 164 (ج)): item 20:5 [509] (the span ends at it): an explanation that agrees with the span, an attribute of Allah to believe in, as befits His greatness and holiness",
+      "footnotes": [
+       "20:5 [509]"
+      ]
      }
     },
     {
@@ -6474,7 +6515,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "So Adam received, that is, grasped and was taught, and Allah inspired him with «some words from his Lord», which is His saying: «Our Lord, we have wronged ourselves», the verse, then he acknowledged his sin and asked Allah for forgiveness"
+     "back": "So Adam received, that is, grasped and was taught, and Allah inspired him with «some words from his Lord», which is His saying: «Our Lord, we have wronged ourselves», the verse, then he acknowledged his sin and asked Allah for forgiveness",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 2:37 [20] (inside the span): an explanation that agrees with the span, the words were, per some exegetes, words asking forgiveness",
+      "footnotes": [
+       "2:37 [20]"
+      ]
+     }
     },
     {
      "id": "name-22.deep.5",
@@ -10606,7 +10655,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the third span takes the verse’s «melainkan» (إلا), the run’s first word"
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»); the third span takes the verse’s «melainkan» (إلا), the run’s first word | footnote (decision 164 (ج)): item 11:6 [395] (the span ends at it): an explanation that agrees with the span, the dwelling is this world and the depository the Hereafter, or the loins and the womb; on each, He knows both",
+      "footnotes": [
+       "11:6 [395]"
+      ]
      }
     },
     {
@@ -13100,7 +13152,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan»)"
+      "note": "item: our frame around the span removed (no «as the verse says», «of whom», «hakkında … buyrulan») | footnote (decision 164 (ج)): item 34:3 [691] (the span ends at it): an explanation that agrees with the span, «zarah» is the smallest ant; the Arabs say it for the least of things",
+      "footnotes": [
+       "34:3 [691]"
+      ]
      }
     },
     {
@@ -14540,7 +14595,10 @@
      "translatorBack": "Look, how We explain again and again the signs (of Our power), that is: We vary them and bring them in many forms, all of them point to the truth.",
      "review": {
       "status": "pass",
-      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text | footnote (decision 164 (ج)): item 6:65 [313] (the span ends at it): an explanation that agrees with the span, He shows the signs of His power in many ways; some read «ayat» as warnings, stories and rulings, a wider sense, not a correction",
+      "footnotes": [
+       "6:65 [313]"
+      ]
      }
     },
     {
@@ -15985,7 +16043,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "basis: «bumi genggaman-Nya» had no preposition: the span starts at «dalam»"
+      "note": "basis: «bumi genggaman-Nya» had no preposition: the span starts at «dalam» | footnote (decision 164 (ج)): basis 39:67 [766] (the span ends at it): an explanation that agrees with the span, His greatness, and that He alone rules on the Day of Rising",
+      "footnotes": [
+       "39:67 [766]"
+      ]
      }
     },
     {
@@ -15998,18 +16059,30 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "Dan di antara kebesaran-Nya adalah bahwa Kursi-Nya meliputi langit dan bumi, dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya",
-     "quotes": [],
+     "tr": "Dan di antara kebesaran-Nya adalah bahwa «Kursi-Nya meliputi langit dan bumi», dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kursi-Nya meliputi langit dan bumi",
+       "source": "quran:2:255",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they do not act except by His will",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "And among His grandeur is that «His Kursi covers the heavens and the earth», and among His majesty and grandeur is that the forelocks of the servants are in His hand, so that they do not act except by His will",
+     "translatorBack": "And part of His grandeur is that «His Kursi encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: a chance match over two clauses, translated"
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «Kursi-Nya meliputi langit dan bumi» says the run | footnote (decision 164 (ج)): item 2:255 [96] (inside the span): an explanation that agrees with the span, the views on الكرسي (His knowledge, His power, the place of His feet, others), none chosen; the span keeps «Kursi», as the Muyassar and al-Sadi do",
+      "footnotes": [
+       "2:255 [96]"
+      ]
      }
     },
     {
@@ -17681,14 +17754,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya",
-     "quotes": [],
+     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
-     "back": "and their vastness, so every attribute of His is great in standing: He is Al-ʿAlīm, perfect in knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing can frustrate"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "and its breadth, so each of His attributes is great in standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «covers everything», Al-Qadīr, whom nothing weakens",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -17764,20 +17851,29 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya",
-      "quotes": [],
-      "back": "He is Al-ʿAlīm, perfect in knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing can frustrate"
+      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "meliputi segala sesuatu",
+        "source": "quran:7:156",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)",
+        "span": true
+       }
+      ],
+      "back": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «covers everything», Al-Qadīr, whom nothing weakens"
      },
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and His power cannot be weakened by anything.",
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «covers everything», and His power cannot be weakened by anything.",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
      "review": {
       "status": "pass",
-      "fixed": true,
-      "note": "item: the span cut to the run’s words (it carried words the scholar did not say)"
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)’s span «meliputi segala sesuatu» says «وسعت … كل شيء», the shortest that does; «rahmat-Nya» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
      }
     },
     {
@@ -20580,7 +20676,10 @@
      "review": {
       "status": "pass",
       "fixed": true,
-      "note": "item: 19:40 in the text the app shows (QuranEnc, Ministry 1.0.1)"
+      "note": "item: 19:40 in the text the app shows (QuranEnc, Ministry 1.0.1) | footnote (decision 164 (ج)): item 19:40 [503] (inside the span): an explanation that agrees with the span, after all the world perishes, Allah alone remains",
+      "footnotes": [
+       "19:40 [503]"
+      ]
      }
     },
     {
@@ -20608,7 +20707,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "And He the Exalted informed that «it is We who inherit the earth and all that is on it, and to Us alone they will be returned»."
+     "back": "And He the Exalted informed that «it is We who inherit the earth and all that is on it, and to Us alone they will be returned».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 19:40 [503] (inside the span): an explanation that agrees with the span, after all the world perishes, Allah alone remains",
+      "footnotes": [
+       "19:40 [503]"
+      ]
+     }
     },
     {
      "id": "name-77.meaning.2",
@@ -20635,7 +20742,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "«You are the best of heirs» that is: the best of those who remain, and the best successor after me in good"
+     "back": "«You are the best of heirs» that is: the best of those who remain, and the best successor after me in good",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 21:89 [537] (the span ends at it): an explanation that agrees with the span, if no child is given, Zakariya entrusts himself to Allah, the best of heirs",
+      "footnotes": [
+       "21:89 [537]"
+      ]
+     }
     },
     {
      "id": "name-77.easy.0",
@@ -20672,7 +20787,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Al-Wārith is the Being who remains after creation perishes; the earth and all on it return to Him."
+     "back": "Al-Wārith is the Being who remains after creation perishes; the earth and all on it return to Him.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): basis 19:40 [503] (inside the span): an explanation that agrees with the span, after all the world perishes, Allah alone remains",
+      "footnotes": [
+       "19:40 [503]"
+      ]
+     }
     },
     {
      "id": "name-77.easy.1",
@@ -20757,7 +20880,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "And Zakariyya, peace be upon him, called upon Him by this name: «You are the best of heirs»."
+     "back": "And Zakariyya, peace be upon him, called upon Him by this name: «You are the best of heirs».",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 21:89 [537] (the span ends at it): an explanation that agrees with the span, if no child is given, Zakariya entrusts himself to Allah, the best of heirs",
+      "footnotes": [
+       "21:89 [537]"
+      ]
+     }
     },
     {
      "id": "name-77.deep.1",
@@ -22425,7 +22556,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Among His names are Al-Hakam, Al-ʿAdl, who judges between His servants in this world and the Hereafter with His justice and fairness, «Allah will not wrong anyone even the weight of an atom», and does not load the sin of one onto another"
+     "back": "Among His names are Al-Hakam, Al-ʿAdl, who judges between His servants in this world and the Hereafter with His justice and fairness, «Allah will not wrong anyone even the weight of an atom», and does not load the sin of one onto another",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): item 4:40 [195] (the span ends at it): an explanation that agrees with the span, «zarah» is the smallest and lightest thing",
+      "footnotes": [
+       "4:40 [195]"
+      ]
+     }
     },
     {
      "id": "name-84.meaning.1",
@@ -22489,7 +22628,15 @@
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
-     "back": "Al-Hakam judges between His servants with justice; He wrongs no one even by the weight of an atom."
+     "back": "Al-Hakam judges between His servants with justice; He wrongs no one even by the weight of an atom.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "footnote (decision 164 (ج)): basis 4:40 [195] (the span ends at it): an explanation that agrees with the span, «zarah» is the smallest and lightest thing",
+      "footnotes": [
+       "4:40 [195]"
+      ]
+     }
     },
     {
      "id": "name-84.easy.1",

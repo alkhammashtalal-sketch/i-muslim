@@ -1,7 +1,7 @@
 // Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
 // language by method 2, checked by scripts/names/sharh-check.mjs and read by the app through scripts/names/sharh-build.mjs.
 import { describe, expect, it } from 'vitest'
-import { checkAll, expand, failed, humanOf, itemFaults, readFile, runsFor, scope, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
+import { checkAll, expand, failed, footnoteText, footnoteWarnings, humanOf, itemFaults, marksOfSpan, readFile, runsFor, scope, shownOf, stats, textId, unitFaults, COMMON_PERSON, LANGS } from '../../scripts/names/sharh-check.mjs'
 import { runsOf, contentWords, ALSO, FORCE, NOT_QUOTE, norm } from '../../scripts/names/sharh-runs.mjs'
 import { buildAll, showable, webOf } from '../../scripts/names/sharh-build.mjs'
 
@@ -225,6 +225,35 @@ describe('the names’ full explanation outside Arabic (add-on 0072-add178 §3.4
       expect(files['index.json'].langs[lang].names).toBe(Object.keys(w.names).length)
       expect(n).toBeGreaterThan(0)
     }
+  }, 120000)
+})
+
+describe('footnote marks in the human quotes of the full explanation (decisions-1.3 #164 (ج))', () => {
+  const raw = 'Primeira parte do texto[1], segunda parte. Terceira «parte»[2] do texto, fim[3].'
+  const notes = '[1] Uma nota.\n[2]Outra nota, com [vírgula].\n[3] Última.'
+  it('marksOfSpan: a mark inside the span, or at its end with only spaces, punctuation or a quote mark between', () => {
+    expect(shownOf(raw)).toBe('Primeira parte do texto, segunda parte. Terceira «parte» do texto, fim.')
+    expect(marksOfSpan(raw, 'Primeira parte')).toEqual([])
+    expect(marksOfSpan(raw, 'Primeira parte do texto')).toEqual([{ n: '1', at: 'end' }]) // stops at [1]
+    expect(marksOfSpan(raw, 'parte do texto, segunda')).toEqual([{ n: '1', at: 'inside' }])
+    expect(marksOfSpan(raw, 'segunda parte. Terceira «parte')).toEqual([{ n: '2', at: 'end' }]) // only «»» between
+    expect(marksOfSpan(raw, 'segunda parte.')).toEqual([])
+    expect(marksOfSpan(raw, 'do texto, fim')).toEqual([{ n: '3', at: 'end' }])
+    expect(marksOfSpan(raw, 'Terceira «parte» do texto, fim.')).toEqual([{ n: '2', at: 'inside' }, { n: '3', at: 'inside' }])
+    expect(marksOfSpan('Sem marca nenhuma.', 'Sem marca')).toEqual([])
+  })
+  it('footnoteText: the footnote of a mark, from QuranEnc’s footnotes field', () => {
+    expect(footnoteText(notes, 1)).toBe('Uma nota.')
+    expect(footnoteText(notes, '2')).toBe('Outra nota, com [vírgula].')
+    expect(footnoteText(notes, 4)).toBeNull()
+  })
+  it('the real files: every warning carries its footnote, and every one is judged (a review naming the mark) or its item failed', async () => {
+    const ws = await footnoteWarnings()
+    expect(ws.length).toBeGreaterThan(0)
+    expect(ws.find((w: any) => w.lang === 'fr' && w.source === 'quran:2:255' && w.n === '158')?.footnote).toMatch(/Repose-Pied/)
+    expect(ws.filter((w: any) => !w.footnote)).toEqual([])
+    expect(ws.filter((w: any) => !w.judged)).toEqual([])
+    for (const w of ws.filter((x: any) => x.status === 'fail')) expect(readFile(w.lang).rows.flatMap((r: any) => r.items).find((i: any) => i.id === w.id).review.reason, w.id).toMatch(/footnote/)
   }, 120000)
 })
 

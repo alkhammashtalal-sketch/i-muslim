@@ -53,7 +53,15 @@
      "tr": "Él es As-Samad, hacia quien se vuelven todas las criaturas, buscándolo con humildad, necesidad y dependencia."
     },
     "deep.2": {
-     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y abarca todas las cosas"
+     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y «lo abarca todo»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "deep.3": {
      "tr": "El mundo entero se refugia en Él, y Él es perfecto en Su ciencia, Su sabiduría, Su clemencia, Su poder, Su grandeza, Su misericordia y todos Sus demás atributos"
@@ -4369,7 +4377,15 @@
      }
     },
     "deep.1": {
-     "tr": "Y de Su magnificencia es que Su escabel (Kursi) abarca los cielos y la Tierra, y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad"
+     "tr": "Y de Su magnificencia es que el «escabel de Su Trono abarca los cielos y la Tierra», y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "escabel de Su Trono abarca los cielos y la Tierra",
+       "source": "quran:2:255",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Y así Su gran nombre Al-Kabīr, que posee todos los significados de la grandeza y la magnificencia en Su esencia, Sus nombres y Sus atributos, y posee todos los significados de la veneración por parte de los elegidos de Su creación."
@@ -4786,7 +4802,15 @@
      "tr": "Al-Majīd es Aquel que posee la gloria inmensa, y la gloria es la grandeza de los atributos,"
     },
     "meaning.1": {
-     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarca todo, Al-Qadīr, a quien nada supera"
+     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Al-Majīd, el Glorioso; y la gloria es la grandeza de los atributos y su amplitud, así que posee los atributos de perfección, y de cada atributo de perfección posee el más perfecto, el más completo y el más abarcador."
@@ -4808,7 +4832,15 @@
       }
      ],
      "basis": {
-      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarcó todo, Al-Qadīr, a quien nada supera"
+      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "lo abarca todo",
+        "source": "quran:7:156",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+       }
+      ]
      }
     },
     "easy.2": {
