@@ -27,9 +27,13 @@ export type CardsFanStrings = {
   videoDownloaded: string
   /** A calm line when the video could not be made; the images still can. */
   videoFailed: string
-  /** Under the QR code on the closing card (add-on 0072-add169 §٣): «امسح الرمز، وحمّل ما تريد». Here, with the sheet,
-   *  not in ./strings.ts, whose table loads before the first screen. */
+  /** Under the QR code on the closing card: «امسح الرمز لتحميل التطبيق» (add-on 0072-add180 §٣ and every round's
+   *  closing card since; it was «امسح الرمز، وحمّل ما تريد», add-on 0072-add169 §٣). Here, with the sheet, not in
+   *  ./strings.ts, whose table loads before the first screen. */
   scanHint: string
+  /** The closing card's line over the code: «حمّل «مسلم»», with no Latin in the Arabic line (add-on 0072-add180 §٣ 7;
+   *  it was ««مسلم» ✦ App Store»): the code opens the site's page /get, not a store. */
+  getApp: string
   /** A short line under each design's name in the strip: what it looks like. */
   about: Record<Style, string>
 }
@@ -45,7 +49,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'حُفظ الفيديو في الصور',
     videoDownloaded: 'نُزِّل الفيديو إلى جهازك',
     videoFailed: 'تعذّر صنع الفيديو هذه المرة، ويمكنك حفظ الكروت صورًا.',
-    scanHint: 'امسح الرمز، وحمّل ما تريد',
+    scanHint: 'امسح الرمز لتحميل التطبيق',
+    getApp: 'حمّل «مسلم»',
     about: {
       manuscript: 'إطار ذهبي مزدوج',
       paper: 'ورق مكتوب بعناية',
@@ -79,7 +84,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'The video is saved to Photos',
     videoDownloaded: 'The video is downloaded to your device',
     videoFailed: 'The video could not be made this time. You can still save the cards as images.',
-    scanHint: 'Scan the code, and download what you like',
+    scanHint: 'Scan the code to download the app',
+    getApp: 'Get the Muslim app',
     about: {
       manuscript: 'A double gold frame',
       paper: 'Paper written with care',
@@ -113,7 +119,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'ویڈیو تصاویر میں محفوظ ہو گئی',
     videoDownloaded: 'ویڈیو آپ کے آلے پر ڈاؤن لوڈ ہو گئی',
     videoFailed: 'اس بار ویڈیو نہیں بن سکی۔ آپ کارڈ تصاویر کے طور پر محفوظ کر سکتے ہیں۔',
-    scanHint: 'کوڈ اسکین کریں، اور جو چاہیں ڈاؤن لوڈ کریں',
+    scanHint: 'ایپ ڈاؤن لوڈ کرنے کے لیے کوڈ اسکین کریں',
+    getApp: '«مسلم» ڈاؤن لوڈ کریں',
     about: {
       manuscript: 'دوہرا سنہری فریم',
       paper: 'احتیاط سے لکھا کاغذ',
@@ -147,7 +154,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video tersimpan di Foto',
     videoDownloaded: 'Video telah diunduh ke perangkat Anda',
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda tetap dapat menyimpan kartu sebagai gambar.',
-    scanHint: 'Pindai kodenya, lalu unduh yang Anda inginkan',
+    scanHint: 'Pindai kodenya untuk mengunduh aplikasi',
+    getApp: 'Unduh aplikasi Muslim',
     about: {
       manuscript: 'Bingkai emas ganda',
       paper: 'Kertas yang ditulis dengan cermat',
@@ -181,7 +189,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video disimpan dalam Foto',
     videoDownloaded: 'Video telah dimuat turun ke peranti anda',
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda masih boleh menyimpan kad sebagai gambar.',
-    scanHint: 'Imbas kod, dan muat turun apa yang anda mahu',
+    scanHint: 'Imbas kod untuk memuat turun aplikasi',
+    getApp: 'Muat turun aplikasi Muslim',
     about: {
       manuscript: 'Bingkai emas berganda',
       paper: 'Kertas yang ditulis dengan teliti',
@@ -215,7 +224,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video Fotoğraflar’a kaydedildi',
     videoDownloaded: 'Video cihazınıza indirildi',
     videoFailed: 'Video bu sefer hazırlanamadı. Kartları yine de resim olarak kaydedebilirsiniz.',
-    scanHint: 'Kodu tara, istediğini indir',
+    scanHint: 'Uygulamayı indirmek için kodu tarayın',
+    getApp: 'Muslim uygulamasını indirin',
     about: {
       manuscript: 'Çift altın çerçeve',
       paper: 'Özenle yazılmış kâğıt',
@@ -249,7 +259,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'La vidéo est enregistrée dans Photos',
     videoDownloaded: 'La vidéo est téléchargée sur votre appareil',
     videoFailed: 'La vidéo n’a pas pu être créée cette fois. Vous pouvez toujours enregistrer les cartes en images.',
-    scanHint: 'Scannez le code, et téléchargez ce que vous voulez',
+    scanHint: 'Scannez le code pour télécharger l’application',
+    getApp: 'Téléchargez l’application Muslim',
     about: {
       manuscript: 'Un double cadre doré',
       paper: 'Un papier écrit avec soin',
@@ -283,7 +294,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'El vídeo se guardó en Fotos',
     videoDownloaded: 'El vídeo se descargó en tu dispositivo',
     videoFailed: 'No se pudo crear el vídeo esta vez. Puedes guardar las tarjetas como imágenes.',
-    scanHint: 'Escanea el código y descarga lo que quieras',
+    scanHint: 'Escanea el código para descargar la app',
+    getApp: 'Descarga la app Muslim',
     about: {
       manuscript: 'Un doble marco dorado',
       paper: 'Papel escrito con esmero',
@@ -317,7 +329,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'ভিডিওটি ফটোতে সংরক্ষিত হয়েছে',
     videoDownloaded: 'ভিডিওটি আপনার ডিভাইসে ডাউনলোড হয়েছে',
     videoFailed: 'এবার ভিডিওটি তৈরি করা যায়নি। আপনি কার্ডগুলো ছবি হিসেবে সংরক্ষণ করতে পারেন।',
-    scanHint: 'কোডটি স্ক্যান করুন, আর যা চান ডাউনলোড করুন',
+    scanHint: 'অ্যাপটি ডাউনলোড করতে কোডটি স্ক্যান করুন',
+    getApp: 'মুসলিম অ্যাপ ডাউনলোড করুন',
     about: {
       manuscript: 'দ্বিগুণ সোনালি ফ্রেম',
       paper: 'যত্নে লেখা কাগজ',
@@ -351,7 +364,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'वीडियो फ़ोटो में सहेजा गया',
     videoDownloaded: 'वीडियो आपके डिवाइस पर डाउनलोड हो गया',
     videoFailed: 'इस बार वीडियो नहीं बन सका। आप कार्ड तस्वीरों के रूप में सहेज सकते हैं।',
-    scanHint: 'कोड स्कैन करें, और जो चाहें डाउनलोड करें',
+    scanHint: 'ऐप डाउनलोड करने के लिए कोड स्कैन करें',
+    getApp: 'मुस्लिम ऐप डाउनलोड करें',
     about: {
       manuscript: 'दोहरा सुनहरा फ़्रेम',
       paper: 'सावधानी से लिखा काग़ज़',

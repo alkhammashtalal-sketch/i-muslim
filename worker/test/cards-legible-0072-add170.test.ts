@@ -33,20 +33,23 @@ type L3 = (typeof LANGS3)[number]
 let KICK: { name: Record<string, string>; hadith: Record<string, string> } = { name: {}, hadith: {} }
 /** The short lines the builder gives the cards in each language (CardsSheet.tsx): the corner, the app's name, the
  *  store's line, the hint under it, «الجزء ١ من ٣». */
-const CHROME: Record<string, { corner: string; appName: string; storeLine: string; scanHint: string; partOf: string }> = {}
+const CHROME: Record<string, { corner: string; appName: string; storeLine: string; scanHint: string; storeUrl: string; partOf: string }> = {}
 
 beforeAll(async () => {
   await load()
   const { NAME_CARD } = await import('../../web/src/v2/daily/names/strings-name-card')
   const { HOME } = await import('../../web/src/v2/home/strings')
   const { cardsStrings } = await import('../../web/src/v2/cards/strings')
-  const { fanStrings } = await import('../../web/src/v2/cards/strings-fan')
-  const { storeMark, APP_NAME_ON_IMAGE } = await import('../../web/src/v2/reading/store-mark')
+  const { APP_NAME_ON_IMAGE } = await import('../../web/src/v2/reading/store-mark')
+  // the closing card's lines as the builder gives them since add-on 0072-add180 §٣ 7 (./closing.ts: «حمّل «مسلم»», the
+  // code to the site's /get)
+  const { closingLines } = await import('../../web/src/v2/cards/closing')
   for (const l of LANGS3) {
     KICK.name[l] = (NAME_CARD as Record<string, { today: string }>)[l]?.today ?? NAME_CARD.ar.today
     KICK.hadith[l] = (HOME as Record<string, { hadithDayTitle: string }>)[l]?.hadithDayTitle ?? HOME.ar.hadithDayTitle
     const s = cardsStrings(l)
-    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: storeMark(l, false).line, scanHint: fanStrings(l).scanHint, partOf: s.partOf }
+    const c = closingLines(l)
+    CHROME[l] = { corner: s.of, appName: (APP_NAME_ON_IMAGE as Record<string, string>)[l] ?? APP_NAME_ON_IMAGE.ar, storeLine: c.storeLine, scanHint: c.scanHint, storeUrl: c.storeUrl, partOf: s.partOf }
   }
 })
 

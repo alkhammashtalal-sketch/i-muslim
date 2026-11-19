@@ -51,7 +51,8 @@ export function faceKeyOf(font: string): string {
     .split(',')
     .map((x) => x.trim().replace(/^["']|["']$/g, ''))
     .find((x) => x && x !== 'Cards Salawat')
-  return `${fam ?? ''}|${weight}`
+  // Amiri's NR face (web/src/v2/cards/nr.ts, add-on 0072-add198 §2): Amiri's own files, measured as Amiri
+  return `${fam === 'Cards Amiri NR' ? 'Amiri Arabic' : (fam ?? '')}|${weight}`
 }
 /** A line's measures in a face: its advance, its ink over and under its baseline (as `baseline` places it), and, for a
  *  line measured exactly (./cards-face-metrics.json `lines`), how far its ink lies left and right of a centred point. */
@@ -521,11 +522,32 @@ class FakeCtx {
     return this.textAlign === 'start' ? (this.direction === 'rtl' ? 'right' : 'left') : this.textAlign === 'end' ? (this.direction === 'rtl' ? 'left' : 'right') : this.textAlign
   }
   fillText(t: string, x: number, y: number) {
+    // a line web/src/v2/cards/nr.ts draws as runs (Amiri's NR words among others): recorded once, whole, as given
+    const line = (this as unknown as { nrLine?: { text: string; x: number; y: number; align: string; font: string; done: boolean } }).nrLine
+    if (line) {
+      if (line.done) return
+      line.done = true
+      const [font, align] = [this.font, this.textAlign]
+      this.font = line.font
+      this.textAlign = line.align as typeof this.textAlign
+      try {
+        this.fillText0(line.text, line.x, line.y)
+      } finally {
+        this.font = font
+        this.textAlign = align
+      }
+      return
+    }
+    this.fillText0(t, x, y)
+  }
+  fillText0(t: string, x: number, y: number) {
     const s = Math.abs(this.m[3])
     const px = pxOf(this.font) * s
     const [X, Y] = apply(this.m, x, y)
     const align = this.alignOf()
-    const rec: Rec = { text: t, font: this.font, px, fill: String(this.fillStyle), alpha: this.globalAlpha, x: X, y: Y, align, baseline: this.textBaseline, w: advance(t, px) }
+    // a line drawn in Amiri's NR face (web/src/v2/cards/nr.ts, add-on 0072-add198 §2) recorded in the font it was given:
+    // the same files, its lam ligatures off, measured as Amiri
+    const rec: Rec = { text: t, font: this.font.replace('"Cards Amiri NR", ', ''), px, fill: String(this.fillStyle), alpha: this.globalAlpha, x: X, y: Y, align, baseline: this.textBaseline, w: advance(t, px) }
     if (canvasOptions.faceMetrics || canvasOptions.grounds) {
       const b = inkBoxOf(t, this.font, x, y, align, this.textBaseline)
       const [ax, ay] = apply(this.m, b.x0, b.y0)
