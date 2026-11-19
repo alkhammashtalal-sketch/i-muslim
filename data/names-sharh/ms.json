@@ -53,7 +53,15 @@
      "tr": "Dialah As-Samad yang dituju oleh semua makhluk, mereka mencari-Nya dengan penuh kerendahan, keperluan dan pergantungan."
     },
     "deep.2": {
-     "tr": "kerana Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesabaran-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya meliputi segala sesuatu"
+     "tr": "kerana Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesabaran-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya «meliputi tiap-tiap sesuatu»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi tiap-tiap sesuatu",
+       "source": "quran:7:156",
+       "translator": "Basmeih"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Seluruh alam berlindung kepada-Nya, dan Dialah yang sempurna pada ilmu, hikmah, kesabaran, kekuasaan, keagungan, rahmat dan semua sifat-Nya yang lain"
@@ -4368,9 +4376,6 @@
       "tr": "Dan bagi-Nya kebesaran dalam hati penghuni langit dan bumi"
      }
     },
-    "deep.1": {
-     "tr": "Dan antara kebesaran-Nya ialah Kursi-Nya meliputi langit dan bumi, dan antara keagungan-Nya dan kebesaran-Nya ialah ubun-ubun para hamba di tangan-Nya, maka mereka tidak bertindak melainkan dengan kehendak-Nya"
-    },
     "deep.2": {
      "tr": "Dan seperti itu nama-Nya Al-ʿAzīm Al-Kabīr yang bagi-Nya semua makna keagungan dan kebesaran pada Zat-Nya, nama-nama-Nya dan sifat-sifat-Nya, dan bagi-Nya semua makna pengagungan daripada golongan pilihan makhluk-Nya."
     },
@@ -4786,7 +4791,15 @@
      "tr": "Al-Majīd yang bagi-Nya kemuliaan yang agung, dan kemuliaan (al-majd) ialah keagungan sifat-sifat,"
     },
     "meaning.1": {
-     "tr": "dan keluasannya; maka setiap sifat daripada sifat-sifat-Nya agung kedudukannya; Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tiada sesuatu pun melemahkan-Nya"
+     "tr": "dan keluasannya; maka setiap sifat daripada sifat-sifat-Nya agung kedudukannya; Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi tiap-tiap sesuatu», Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi tiap-tiap sesuatu",
+       "source": "quran:7:156",
+       "translator": "Basmeih"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Dia Maha Mulia (majīd); dan kemuliaan (al-majd) ialah keagungan sifat-sifat dan keluasannya; maka bagi-Nya sifat-sifat kesempurnaan, dan bagi-Nya daripada setiap sifat kesempurnaan yang paling sempurna, paling lengkap dan paling menyeluruh."
@@ -4808,7 +4821,15 @@
       }
      ],
      "basis": {
-      "tr": "Maka Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tiada sesuatu pun melemahkan-Nya"
+      "tr": "Maka Dialah Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi tiap-tiap sesuatu», Al-Qadīr yang tiada sesuatu pun melemahkan-Nya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "meliputi tiap-tiap sesuatu",
+        "source": "quran:7:156",
+        "translator": "Basmeih"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -6552,7 +6573,19 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Lalu baginda ﷺ bersabda kepada mereka: As-Sayyid ialah Allah; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya."
+     "tr": "Lalu Nabi ﷺ bersabda kepada mereka: «السيدُ الله»; maka bagi-Nya kepimpinan yang sempurna atas makhluk-Nya dan mereka ialah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "السيدُ الله",
+       "source": "hadith:3389",
+       "en": {
+        "text": "The Master is Allah",
+        "source": "hadeethenc:3389",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad, iaitu Tuhan yang sempurna dan tuan (As-Sayyid) yang agung, yang tiada satu pun sifat kesempurnaan yang tinggal melainkan Dia disifatkan dengannya"

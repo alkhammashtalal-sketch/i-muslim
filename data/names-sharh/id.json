@@ -53,7 +53,15 @@
      "tr": "Dialah As-Samad yang dituju oleh semua makhluk, mereka mencari-Nya dengan penuh kerendahan, kebutuhan dan ketergantungan."
     },
     "deep.2": {
-     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya meliputi segala sesuatu"
+     "tr": "karena Dia sempurna dalam sifat-sifat-Nya: Al-ʿAlīm yang ilmu-Nya sempurna, Al-Halīm yang kesantunan-Nya sempurna, Ar-Rahīm yang rahmat-Nya sempurna, yang rahmat-Nya «meliputi segala sesuatu»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Seluruh alam berlindung kepada-Nya, dan Dialah yang sempurna dalam ilmu, hikmah, kesantunan, kekuasaan, keagungan, rahmat dan seluruh sifat-Nya yang lain"
@@ -4369,7 +4377,15 @@
      }
     },
     "deep.1": {
-     "tr": "Dan di antara kebesaran-Nya adalah bahwa Kursi-Nya meliputi langit dan bumi, dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya"
+     "tr": "Dan di antara kebesaran-Nya adalah bahwa «Kursi-Nya meliputi langit dan bumi», dan di antara keagungan dan kebesaran-Nya adalah bahwa ubun-ubun para hamba berada di tangan-Nya, sehingga mereka tidak bertindak kecuali dengan kehendak-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Kursi-Nya meliputi langit dan bumi",
+       "source": "quran:2:255",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Dan demikian pula nama-Nya yang agung Al-Kabīr, yang memiliki seluruh makna keagungan dan kebesaran dalam Dzat, nama dan sifat-Nya, dan memiliki seluruh makna pengagungan dari makhluk pilihan-Nya."
@@ -4786,7 +4802,15 @@
      "tr": "Al-Majīd adalah Dzat yang memiliki kemuliaan yang agung, dan kemuliaan adalah keagungan sifat-sifat,"
     },
     "meaning.1": {
-     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya"
+     "tr": "dan keluasannya, maka setiap sifat-Nya agung kedudukannya: Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "meliputi segala sesuatu",
+       "source": "quran:7:156",
+       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Mulia; dan kemuliaan adalah keagungan sifat-sifat dan keluasannya, maka bagi-Nya sifat-sifat kesempurnaan, dan dari setiap sifat kesempurnaan Dia memiliki yang paling sempurna, paling lengkap dan paling menyeluruh."
@@ -4808,7 +4832,15 @@
       }
      ],
      "basis": {
-      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya meliputi segala sesuatu, Al-Qadīr yang tidak ada yang melemahkan-Nya"
+      "tr": "Dia Al-ʿAlīm yang sempurna ilmu-Nya, Ar-Rahīm yang rahmat-Nya «meliputi segala sesuatu», Al-Qadīr yang tidak ada yang melemahkan-Nya",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "meliputi segala sesuatu",
+        "source": "quran:7:156",
+        "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -6515,7 +6547,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: As-Sayyid adalah Allah, maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya."
+     "tr": "Maka Nabi shallallahu 'alaihi wa sallam bersabda kepada mereka: «As-Sayyid sebenarnya adalah Allah», maka bagi-Nya kepemimpinan sempurna atas makhluk-Nya, dan mereka adalah hamba-hamba-Nya.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "As-Sayyid sebenarnya adalah Allah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad berarti Rabb yang sempurna dan tuan yang agung, yang tidak ada satu pun sifat kesempurnaan melainkan Dia sandang"

@@ -2161,6 +2161,14 @@
    "render": "আতিয়্যাহ",
    "back": "Atiyyah",
    "how": "transliteration"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "ইসমাঈল",
+   "back": "Ismail",
+   "how": "transliteration",
+   "note": "the prophet, as Muhiuddin Khan writes him"
   }
  },
  "templates": {

@@ -53,7 +53,15 @@
      "tr": "O, bütün yaratılmışların alçalma, ihtiyaç ve muhtaçlık içinde kendisine yöneldiği As-Samad'dır."
     },
     "deep.2": {
-     "tr": "çünkü O sıfatlarında kâmildir: ilmi tam olan Al-ʿAlīm, hilmi tam olan Al-Halīm, rahmeti tam olan Ar-Rahīm; rahmeti her şeyi kuşatmıştır"
+     "tr": "çünkü O sıfatlarında kâmildir: ilmi tam olan Al-ʿAlīm, hilmi tam olan Al-Halīm, rahmeti tam olan Ar-Rahīm; rahmeti «her şeyi kuşatmıştır»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "her şeyi kuşatmıştır",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "deep.3": {
      "tr": "Bütün âlem O'na sığınır; O, ilminde, hikmetinde, hilminde, kudretinde, azametinde, rahmetinde ve diğer bütün sıfatlarında kâmil olandır"
@@ -4369,7 +4377,15 @@
      }
     },
     "deep.1": {
-     "tr": "Kibriyâsından biri de Kürsîsinin gökleri ve yeri kuşatmasıdır; azametinden ve kibriyâsından biri de kulların alınlarının O'nun elinde olmasıdır; bu yüzden ancak O'nun meşieti ile tasarruf ederler"
+     "tr": "Kibriyâsından biri de şudur: «O'nun Kürsü'sü gökleri ve yeri kaplamıştır»; azametinden ve kibriyâsından biri de kulların alınlarının O'nun elinde olmasıdır; bu yüzden ancak O'nun meşieti ile tasarruf ederler",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "O'nun Kürsü'sü gökleri ve yeri kaplamıştır",
+       "source": "quran:2:255",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "deep.2": {
      "tr": "Ve aynı şekilde büyük ismi Al-Kabīr, zâtında, isimlerinde ve sıfatlarında azamet ve kibriyânın bütün mânâlarına sahip olan, yaratılmışlarının seçkinlerinden ta'zimin bütün mânâlarına sahip olan."
@@ -4777,7 +4793,15 @@
      "tr": "Al-Majīd, büyük mecd sahibi olan Zât'tır; mecd ise sıfatların azametidir,"
     },
     "meaning.1": {
-     "tr": "ve genişliğidir; bu yüzden O'nun her sıfatının şanı büyüktür: O, ilmi kâmil olan Al-ʿAlīm'dir, rahmeti her şeyi kuşatan Ar-Rahīm'dir, hiçbir şeyin âciz bırakmadığı Al-Qadīr'dir"
+     "tr": "ve genişliğidir; bu yüzden O'nun her sıfatının şanı büyüktür: O, ilmi kâmil olan Al-ʿAlīm'dir, Ar-Rahīm'dir: rahmeti «her şeyi kuşatmıştır»; hiçbir şeyin âciz bırakmadığı Al-Qadīr'dir",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "her şeyi kuşatmıştır",
+       "source": "quran:7:156",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Mecîd; mecd ise sıfatların azameti ve genişliğidir; O'nun kemal sıfatları vardır ve her kemal sıfatından en kâmilini, en tamını ve en kapsayıcısını taşır."
@@ -4799,7 +4823,15 @@
       }
      ],
      "basis": {
-      "tr": "O, ilmi kâmil olan Al-ʿAlīm'dir, rahmeti her şeyi kuşatan Ar-Rahīm'dir, hiçbir şeyin âciz bırakmadığı Al-Qadīr'dir"
+      "tr": "O, ilmi kâmil olan Al-ʿAlīm'dir, Ar-Rahīm'dir: rahmeti «her şeyi kuşatmıştır»; hiçbir şeyin âciz bırakmadığı Al-Qadīr'dir",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "her şeyi kuşatmıştır",
+        "source": "quran:7:156",
+        "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -6514,7 +6546,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: As-Sayyid Allah'tır; yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır."
+     "tr": "Bunun üzerine Peygamber sallallahu aleyhi ve sellem onlara dedi ki: «Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır», yaratılmışları üzerinde tam efendilik O'nundur ve onlar O'nun kullarıdır.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Es-Seyyid Allah -Tebâreke ve Teâlâ-'dır",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad, kâmil Rab ve ulu efendi demektir; kemal sıfatlarından hiçbirini eksik bırakmaz, hepsiyle vasıflanmıştır"

@@ -220,9 +220,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy encompasses everything"
+     "status": "draft",
+     "reviewer": null,
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is complete, Al-Halīm, whose forbearance is complete, Ar-Rahīm, whose mercy is complete, whose mercy encompasses everything",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "fr 7:156 (Rachid Maach) reads «Ma miséricorde s’étend à tous les hommes»: all people, where the ayah and the scholar say «كل شيء», all things; no span of it says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decision 162)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -15959,14 +15964,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "Et de Sa suprématie : Son Kursi embrasse les cieux et la terre ; et de Sa grandeur et de Sa suprématie : les fronts des serviteurs sont dans Sa main, et ils n’agissent que par Sa volonté",
-     "quotes": [],
+     "tr": "Et de Sa suprématie : «Son Koursi embrasse les cieux et la terre» ; et de Sa grandeur et de Sa suprématie : les fronts des serviteurs sont dans Sa main, et ils n’agissent que par Sa volonté",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Son Koursi embrasse les cieux et la terre",
+       "source": "quran:2:255",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "And of His supremacy: «His Koursi embraces the heavens and the earth»; and of His greatness and His supremacy: the foreheads of the servants are in His hand, and they act only by His will",
+     "translatorBack": "And part of His grandeur is that «His Koursi embraces the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Rachid Maach (QuranEnc french_rashid 1.0.3)’s span «Son Koursi embrasse les cieux et la terre» says the run; it stops before «dont Il assure la pérennité», Maach’s own clause"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -17672,9 +17691,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+     "status": "draft",
+     "reviewer": null,
+     "back": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "fr 7:156 (Rachid Maach) reads «Ma miséricorde s’étend à tous les hommes»: all people, where the ayah and the scholar say «كل شيء», all things; no span of it says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decision 162)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -17757,9 +17781,14 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power."
+     "status": "draft",
+     "reviewer": null,
+     "back": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power.",
+     "review": {
+      "status": "fail",
+      "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+      "reason": "fr 7:156 (Rachid Maach) reads «Ma miséricorde s’étend à tous les hommes»: all people, where the ayah and the scholar say «كل شيء», all things; no span of it says the run «وسعت رحمته كل شيء», and an ayah run has no English fallback (decision 162); the draft’s «s’étend à tous les hommes» in the plain sentence is the same fault"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -23824,7 +23853,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Et il leur a dit, paix et bénédictions sur lui : «Le Maître est Allah», à Lui revient donc la seigneurie complète sur Sa création, et ils sont Ses serviteurs.",
+     "tr": "Et le Prophète, paix et bénédictions sur lui, leur a dit : «Le Maître est Allah», à Lui revient donc la seigneurie complète sur Sa création, et ils sont Ses serviteurs.",
      "quotes": [
       {
        "kind": "human",
@@ -23836,9 +23865,15 @@
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "back": "So the Prophet, peace and blessings be upon him, said to them: «The Master is Allah», so to Him belongs complete lordship over His creation, and they are His servants.",
-     "translatorBack": "So the Prophet, peace and blessings be upon him, said to them: «The Master is Allah», so to Him belongs complete lordship over His creation, and they are His servants."
+     "status": "reviewed",
+     "back": "And the Prophet, peace and blessings be upon him, said to them: «The Master is Allah», so to Him belongs complete lordship over His creation, and they are His servants.",
+     "translatorBack": "So the Prophet, peace and blessings be upon him, said to them: «The Master is Allah», so to Him belongs complete lordship over His creation, and they are His servants.",
+     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 161: HadeethEnc's French of 3389 «Le Maître est Allah», shortest span; fixed: «il» became «le Prophète», so the card's first line names him as en, id, tr and ur do (the Arabic «صلى الله عليه وسلم» stands for him)"
+     }
     },
     {
      "id": "name-89.meaning.1",

@@ -215,14 +215,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura112-aya2.html",
-     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y abarca todas las cosas",
-     "quotes": [],
+     "tr": "porque Él es perfecto en Sus atributos: Al-ʿAlīm, cuya ciencia es perfecta, Al-Halīm, cuya clemencia es perfecta, Ar-Rahīm, cuya misericordia es perfecta y «lo abarca todo»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose forbearance is perfect, Ar-Rahīm, whose mercy is perfect and encompasses all things"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "back": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect, Al-Halīm, whose clemency is perfect, Ar-Rahīm, whose mercy is perfect and «embraces everything»",
+     "translatorBack": "because He is perfect in His attributes: Al-ʿAlīm, whose knowledge is perfect; Al-Halīm, whose forbearance is perfect; Ar-Rahīm, whose mercy is perfect, whose mercy «encompasses everything»",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-1.deep.3",
@@ -16355,15 +16369,28 @@
      "book": "تيسير الكريم الرحمن في تفسير كلام المنان",
      "ref": "",
      "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura22-aya62.html",
-     "tr": "Y de Su magnificencia es que Su escabel (Kursi) abarca los cielos y la Tierra, y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad",
-     "quotes": [],
-     "back": "And of His magnificence is that His Footstool (Kursi) encompasses the heavens and the earth, and of His greatness and His magnificence is that the forelocks of the servants are in His hand, so that they act only by His will",
+     "tr": "Y de Su magnificencia es que el «escabel de Su Trono abarca los cielos y la Tierra», y de Su grandeza y Su magnificencia es que las frentes de los siervos están en Su mano, de modo que no actúan sino por Su voluntad",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "escabel de Su Trono abarca los cielos y la Tierra",
+       "source": "quran:2:255",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "And of His magnificence is that the «footstool of His Throne embraces the heavens and the Earth», and of His greatness and His magnificence is that the foreheads of the servants are in His hand, so they act only by His will",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "And part of His magnificence is that His footstool (Kursi) encompasses the heavens and the earth, and part of His greatness and magnificence is that the foreheads of the servants are in His hand, so that they act only by His will"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "And part of His grandeur is that the «footstool of His Throne encompasses the heavens and the earth», and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «كرسيه وسع السماوات والأرض» is 2:255’s «وسع كرسيه السماوات والأرض» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «escabel de Su Trono abarca los cielos y la Tierra» says the run; it starts at «escabel» so Garcia’s capital «El» is not changed (our «el» before it), and «escabel de Su Trono» is the Muyassar’s «موضع القدمين», distinct from the Throne as Garcia’s own note [2] says"
+     }
     },
     {
      "id": "name-59.deep.2",
@@ -18109,15 +18136,28 @@
      "book": "تفسير أسماء الله الحسنى",
      "ref": "ص237",
      "url": "https://shamela.ws/book/10090/113#p1",
-     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarca todo, Al-Qadīr, a quien nada supera",
-     "quotes": [],
-     "back": "and their vastness, so each of His attributes is of great importance: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy embraces everything, Al-Qadīr, whom nothing is beyond",
+     "tr": "y su amplitud, así que cada uno de Sus atributos es de gran importancia: Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "lo abarca todo",
+       "source": "quran:7:156",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+       "span": true
+      }
+     ],
+     "back": "and their breadth, so each of His attributes is of great importance: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «embraces everything», Al-Qadīr, whom nothing overcomes",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "and their vastness, so every one of His attributes is of great importance: He is Al-Alim, perfect in His knowledge, Ar-Rahim, whose mercy encompasses everything, Al-Qadir, whom nothing overcomes"
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "and their vastness, so every one of His attributes is of great standing: He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy «encompasses everything», Al-Qadīr whom nothing overcomes",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.meaning.2",
@@ -18195,17 +18235,30 @@
       "book": "تفسير أسماء الله الحسنى",
       "ref": "ص237",
       "url": "https://shamela.ws/book/10090/113#p1",
-      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia abarcó todo, Al-Qadīr, a quien nada supera",
-      "quotes": [],
-      "back": "So He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy embraced everything, Al-Qadīr, whom nothing is beyond"
+      "tr": "Así, Él es Al-ʿAlīm, perfecto en Su conocimiento, Ar-Rahīm, cuya misericordia «lo abarca todo», Al-Qadīr, a quien nada supera",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "lo abarca todo",
+        "source": "quran:7:156",
+        "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)",
+        "span": true
+       }
+      ],
+      "back": "Thus He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm, whose mercy «embraces everything», Al-Qadīr, whom nothing overcomes"
      },
-     "back": "So each of His attributes is great: His knowledge is perfect, His mercy «embraces everything», and His power, nothing is beyond it.",
+     "back": "Thus each of His attributes is great: His knowledge is perfect, His mercy «embraces everything», and His power, nothing overcomes it.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
      "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
-     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy \"encompasses everything\", and His power, nothing overcomes it."
+     "reviewer": "claude-opus-5-5, independent review (decision 162), 2026-11-19",
+     "translatorBack": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses everything», and nothing overcomes His power.",
+     "review": {
+      "status": "pass",
+      "fixed": false,
+      "note": "item and basis: «وسعت رحمته كل شيء» is 7:156’s «ورحمتي وسعت كل شيء» (decisions 114, 162; FORCE): Isa Garcia (QuranEnc spanish_garcia 1.0.2)’s span «lo abarca todo» says «وسعت … كل شيء», the shortest that does; «misericordia» before it stays ours, as the scholar’s «رحمته» is not the ayah’s «رحمتي» (as in ru)"
+     }
     },
     {
      "id": "name-66.easy.2",
@@ -24429,7 +24482,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Entonces les dijo, la paz y las bendiciones sean con él: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
+     "tr": "Entonces el Profeta, la paz y las bendiciones sean con él, les dijo: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
      "quotes": [
       {
        "kind": "human",
@@ -24438,12 +24491,18 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants.",
+     "back": "Then the Prophet, peace and blessings be upon him, said to them: «The Master (Lord) is Allah», for to Him belongs complete mastery over His creation, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "translatorBack": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants."
+     "status": "reviewed",
+     "translatorBack": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants.",
+     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 161: HadeethEnc's Spanish of 3389 «El Señor es Al-lah», shortest span («Señor» is HadeethEnc's word for «السيد»); fixed: the subject «el Profeta» named, as in en, id, tr and ur"
+     }
     },
     {
      "id": "name-89.meaning.1",
