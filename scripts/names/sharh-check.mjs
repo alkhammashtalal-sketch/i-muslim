@@ -1,0 +1,440 @@
+// Add-on 0072-add178 §3.4 (tier 3 of the Beautiful Names, decision 39): the full explanation of each name in the reader's
+// language, by method 2 (CLAUDE.md §1, rule 2), data/method2/names-sharh/<lang>.json. «The explanation» is every item the
+// card shows in Arabic beyond the short meaning: the scholar's quotes of «المعنى» and «قراءة أعمق», and the plain sentences of
+// «قراءة ميسرة» (with the quote each simplifies shown beside it, `basis`) of data/names-quoted.json (add157). The ayah and
+// hadith items of a card are not ours to translate: the screen reads their human text in the reader's language already.
+//
+//   node scripts/names/sharh-check.mjs [lang …]         check the files (all languages if none)
+//   node scripts/names/sharh-check.mjs scope [from to]   the Arabic texts to translate, by card, each with its id and its runs
+//   node scripts/names/sharh-check.mjs prefill <lang>    the short-meaning translations already made (names/<lang>.json) for texts here
+//   node scripts/names/sharh-check.mjs add <lang> <chunk.json>
+//        chunk: { "_translator": "<model>", "_sources": { "<scholar or book in Arabic>": "<its name in the language>" }?,
+//                 "<text id>": "<translation, with {1} {2} … where the text's runs go>" , … }
+//        The runs (below) are put in by the script, never typed: the human translation of a whole ayah, else the Arabic.
+//        A chunk with any fault is refused whole; a name's row is written when all its texts are translated.
+//
+// A row of a file: { id: "name-<n>.sharh", n, name, items: [ item … ] }; an item: { id: "name-<n>.<tier>.<i>", tier, i, kind:
+// "quote"|"simple", ar, scholar, book, ref, url, tr, quotes, basis?, mark, label, translator, status, reviewer, back? } where
+// `ar` is the card's Arabic byte for byte, `basis` (a simple item's quote) the same fields without `kind`, and `quotes` the
+// runs of three words or more of an ayah or a hadith in `ar` (sharh-runs.mjs, decisions-1.3 #114, #133 rule A):
+//   { kind: "human", text, source: "quran:S:A", translator }   a whole ayah in the app's ayah-meaning data, verbatim
+//   { kind: "arabic", text, source: "quran:S:A"|"hadith:N" }    kept Arabic, a verbatim span of `ar`
+// both between « » in `tr`. Only the words around them are ours; a hadith's words are never translated.
+//
+// The checks, per item (each has a failing case in worker/test/names-sharh-0072-add178.test.ts):
+//   1. `ar`, the scholar, the book, the page and the link are the card's now (a changed card makes the item stale);
+//   2. the runs: the quotes are exactly the runs of `ar`, in order; each stands in `tr` between « »; a human quote is a
+//      verbatim span of that ayah's text in the language and the run is that whole ayah; an Arabic one is the run itself,
+//      inside `ar`; none is translated outside its quote (no Arabic letter outside the quotes in a language not written in
+//      Arabic script; in one that is, no three consecutive words of the Arabic carried over);
+//   3. the card's own name is written as its pronunciation column writes it, and «الله» as the language's glossary does;
+//   4. no Latin letter in a language not written in Latin letters; no «!»; a length in sane proportion to the Arabic;
+//   5. machine rows marked «ترجمة آلية», a draft with no reviewer or a reviewed item with its reviewer and `back`;
+//   6. the file's `sources` give every scholar and book of the cards in the language.
+// Exit code 1 on any fault.
+import fs from 'node:fs'
+import path from 'node:path'
+import { createHash } from 'node:crypto'
+import { fileURLToPath } from 'node:url'
+import { runsOf, index, tokens } from './sharh-runs.mjs'
+import { LANGS, ARABIC_SCRIPT, nameIn, allahIn, readFile as readShort } from './i18n-check.mjs'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
+const P = (...p) => path.join(ROOT, ...p)
+export const SHARH_NAMES_DIR = 'data/method2/names-sharh'
+const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
+export { LANGS }
+const NON_LATIN = new Set(['ur', 'fa', 'ps', 'ku', 'zh', 'ru', 'uz', 'am', 'ta', 'ml', 'th', 'ja', 'bn', 'hi'])
+const AR_LETTER = /[ء-يٱ-ۓۺ-ۿ]/g
+const LATIN_LETTER = /[A-Za-zÀ-ɏḀ-ỿ]/
+/** The tr/ar length proportion allowed (characters, quotes taken out of both): wide on purpose, it catches a truncated or a
+ *  runaway line, not a style. */
+export const RATIO = { default: [0.4, 4], zh: [0.1, 1.5], ja: [0.15, 2], th: [0.4, 5], hi: [0.5, 5], bn: [0.5, 5], ur: [0.5, 4], ml: [0.5, 6], ta: [0.5, 6] }
+export const TIERS = ['meaning', 'easy', 'deep']
+export const textId = (ar) => 't' + createHash('sha1').update(ar).digest('hex').slice(0, 8)
+
+/** The cards' translatable items, from data/names-quoted.json: { names: [{ n, name, items }], texts: Map id -> { id, ar, n } }. */
+export function scope() {
+  const quoted = readJson(P('data/names-quoted.json')).entries
+  const names = []
+  const texts = new Map()
+  const put = (ar, n) => {
+    const id = textId(ar)
+    if (!texts.has(id)) texts.set(id, { id, ar, n })
+    return id
+  }
+  const src = (q) => ({ ar: q.text, scholar: q.author ?? '', by: q.by ?? '', book: q.book, ref: q.ref ?? '', url: q.url })
+  for (const n of Object.keys(quoted).map(Number).sort((a, b) => a - b)) {
+    const e = quoted[String(n)]
+    const items = []
+    for (const tier of TIERS) {
+      ;(e[tier] ?? []).forEach((it, i) => {
+        if (it.kind === 'quote') {
+          const q = it.quotes[0]
+          items.push({ id: `name-${n}.${tier}.${i}`, tier, i, kind: 'quote', ...src(q), tid: put(q.text, n) })
+        } else if (it.kind === 'simple') {
+          const q = (it.quotes ?? [])[0]
+          items.push({ id: `name-${n}.${tier}.${i}`, tier, i, kind: 'simple', ar: it.text, scholar: '', by: '', book: '', ref: '', url: '', tid: put(it.text, n), basis: q ? { ...src(q), tid: put(q.text, n) } : null })
+        }
+      })
+    }
+    names.push({ n, name: e.name, items })
+  }
+  return { names, texts }
+}
+
+const runCache = new Map()
+export async function runsFor(ar) {
+  if (!runCache.has(ar)) runCache.set(ar, await runsOf(ar))
+  return runCache.get(ar)
+}
+
+/** The language's human text of an ayah (the app's ayah-meaning data): en = Sahih International (quran.jsonl `text_en`),
+ *  the rest data/processed/ayah_translations.jsonl (id, tr, ms, bn, fr, es, ur). */
+let ayahTr = null
+let quranEn = null
+export async function humanOf(lang, id) {
+  if (lang === 'en') {
+    if (!quranEn) quranEn = (await index()).ayat
+    const a = quranEn.get(id)
+    return a?.text_en ? { text: a.text_en.trim(), translator: 'Sahih International' } : null
+  }
+  if (!ayahTr) {
+    ayahTr = new Map()
+    for (const l of fs.readFileSync(P('data/processed/ayah_translations.jsonl'), 'utf8').split('\n')) {
+      if (!l.trim()) continue
+      const d = JSON.parse(l)
+      ayahTr.set(`${d.lang}|quran:${d.sura}:${d.aya}`, { text: d.text.trim(), translator: d.translator })
+    }
+  }
+  return ayahTr.get(`${lang}|${id}`) ?? null
+}
+
+/** HadeethEnc's text of a hadith in the language (data/processed/hadith.jsonl, the rows of that language), by id; the ids asked. */
+const hadithTexts = new Map()
+export async function hadithText(lang, id) {
+  const key = `${lang}|${id}`
+  if (!hadithTexts.has(key)) {
+    if (!hadithTexts.has(`${lang}|*`)) {
+      hadithTexts.set(`${lang}|*`, true)
+      const { createReadStream } = await import('node:fs')
+      const rl = (await import('node:readline')).createInterface({ input: createReadStream(P('data/processed/hadith.jsonl')), crlfDelay: Infinity })
+      for await (const l of rl) {
+        if (!l.includes(`"lang": "${lang}"`) && !l.includes(`"lang":"${lang}"`)) continue
+        const d = JSON.parse(l)
+        if (d.lang === lang && d.hadeeth) hadithTexts.set(`${lang}|${d.id}`, d.hadeeth.trim())
+      }
+    }
+    if (!hadithTexts.has(key)) hadithTexts.set(key, null)
+  }
+  return hadithTexts.get(key)
+}
+
+/** The runs of `ar` put into the translation's placeholders: { tr, quotes, faults }. */
+export async function expand(lang, ar, draft) {
+  const runs = await runsFor(ar)
+  const quotes = []
+  let tr = draft
+  const faults = []
+  for (let k = 0; k < runs.length; k++) {
+    const r = runs[k]
+    const h = r.whole ? await humanOf(lang, r.id) : null
+    let q = h ? { kind: 'human', text: h.text, source: r.id, translator: h.translator } : { kind: 'arabic', text: r.text, source: r.kind === 'ayah' ? r.id : `hadith:${r.id}` }
+    // a hadith run may be given as {k|<span>}: a verbatim span of HadeethEnc's text of that hadith in the language
+    const m = new RegExp(`\\{${k + 1}\\|([^}]+)\\}`).exec(draft)
+    let mark = `{${k + 1}}`
+    if (m && r.kind === 'hadith') {
+      mark = m[0]
+      const full = await hadithText(lang, r.id)
+      const span = m[1].trim()
+      if (!full || !full.includes(span)) faults.push(`${mark}: not a verbatim span of HadeethEnc ${r.id} in ${lang}`)
+      else q = { kind: 'human', text: span, source: `hadith:${r.id}`, translator: 'HadeethEnc' }
+    } else if (m) faults.push(`${mark}: only a hadith run takes a span`)
+    if (!draft.includes(mark)) faults.push(`placeholder ${mark} missing (${r.kind}: ${r.text})`)
+    tr = tr.split(mark).join(`«${q.text}»`)
+    quotes.push(q)
+  }
+  if (/\{\d+[|}]/.test(tr)) faults.push('a placeholder that is not a run of the text')
+  return { tr, quotes, faults }
+}
+
+/** The card's own name and «الله» the Arabic says outside the runs (as whole words). */
+/** Texts where the card's own name is a common noun, not the Name (البر والفاجر: the righteous and the sinner, on the card of
+ *  «البر»): the name check skips them there. text id -> cards. */
+export const COMMON_NOUN = new Map([[textId('وهذا يشترك فيه البر، والفاجر، وأهل السماء، وأهل الأرض، والمكلفون، وغيرهم.'), new Set([20])]])
+const FORMULAS = /صلى الله عليه وسلم|رضي الله عنه(?:ا|م|ما)?|صلى الله عليه وآله وسلم|عليه الصلاة والسلام|رحمه الله/g
+function namesSaid(arRest0, card) {
+  const arRest = arRest0.replace(FORMULAS, ' ') // a pious formula is not a mention of the name «الله»
+  const word = (w) => new RegExp(`(^|[^\\u0621-\\u064A])${w}([^\\u0621-\\u064A]|$)`).test(arRest)
+  const own = card.name === 'الله' ? [] : card.name === 'القابض الباسط' || card.name === 'المقدم المؤخر' ? card.name.split(' ') : [card.name]
+  return { own: own.filter((n) => word(n)), allah: word('الله') }
+}
+
+/** The faults of one translated text (an item or a basis): `unit` { ar, tr, quotes }, the card it belongs to. */
+export async function unitFaults(lang, id, unit, card) {
+  const f = []
+  const tr = typeof unit.tr === 'string' ? unit.tr.trim() : ''
+  if (!tr) return [`${id}: empty`]
+  const runs = await runsFor(unit.ar)
+  const quotes = Array.isArray(unit.quotes) ? unit.quotes : []
+  if (quotes.length !== runs.length) f.push(`${id}: ${runs.length} run(s) of an ayah or a hadith in the Arabic, ${quotes.length} quote(s)`)
+  let rest = tr
+  let arRest = unit.ar
+  for (let k = 0; k < runs.length; k++) {
+    const r = runs[k]
+    const q = quotes[k]
+    if (!q) continue
+    arRest = arRest.split(r.text).join(' ')
+    if (!(typeof q.text === 'string' && q.text.trim() && (q.kind === 'human' || q.kind === 'arabic') && typeof q.source === 'string')) f.push(`${id}: a quote needs its text, its kind (human or arabic) and its source`)
+    else if (!tr.includes(`«${q.text}»`)) f.push(`${id}: quote ${k + 1} is not in the translation between « »`)
+    else if (q.kind === 'arabic' && (q.text !== r.text || !unit.ar.includes(q.text))) f.push(`${id}: an Arabic quote is not the run of the Arabic sentence`)
+    else if (q.kind === 'human' && q.source.startsWith('hadith:')) {
+      const full = await hadithText(lang, q.source.slice(7))
+      if (r.kind !== 'hadith' || r.id !== q.source.slice(7)) f.push(`${id}: a human hadith quote stands for the hadith run of its number`)
+      else if (!full || !full.includes(q.text)) f.push(`${id}: the human quote is not a verbatim span of HadeethEnc's text in the language`)
+    } else if (q.kind === 'human') {
+      const h = await humanOf(lang, q.source)
+      if (!r.whole || r.id !== q.source) f.push(`${id}: a human quote stands only for a whole ayah of the Arabic`)
+      else if (!h || !h.text.includes(q.text)) f.push(`${id}: the human quote is not a verbatim span of the ayah's text in the language`)
+      if (!q.translator) f.push(`${id}: a human quote carries its translator`)
+    }
+    rest = rest.split(`«${q.text}»`).join(' ')
+  }
+  const said = namesSaid(arRest, card)
+  if (COMMON_NOUN.get(textId(unit.ar))?.has(card.n)) said.own = []
+  for (const n of said.own) {
+    const p = nameIn(lang, n)
+    if (!p || !tr.includes(p)) f.push(`${id}: the name «${n}» is not written «${p}»`)
+    else rest = rest.split(p).join(' ')
+  }
+  if (said.allah) {
+    const a = allahIn(lang)
+    if (a && !tr.includes(a)) f.push(`${id}: «الله» is not the glossary's «${a}»`)
+    else if (a) rest = rest.split(a).join(' ')
+  }
+  if (!ARABIC_SCRIPT.has(lang)) {
+    if ((rest.match(AR_LETTER) ?? []).length) f.push(`${id}: Arabic letters outside the quotes`)
+  } else {
+    const A = new Set()
+    const aw = tokens(arRest).map((t) => t.w)
+    for (let i = 0; i + 3 <= aw.length; i++) A.add(aw.slice(i, i + 3).join(' '))
+    const bw = tokens(rest).map((t) => t.w)
+    for (let i = 0; i + 3 <= bw.length; i++) if (A.has(bw.slice(i, i + 3).join(' '))) { f.push(`${id}: three words of the Arabic carried over outside a quote`); break }
+  }
+  if (NON_LATIN.has(lang) && LATIN_LETTER.test(rest)) f.push(`${id}: Latin letters in a language not written in them`)
+  if (/!/.test(rest)) f.push(`${id}: an exclamation mark in our words`)
+  const [lo, hi] = RATIO[lang] ?? RATIO.default
+  const arLen = arRest.replace(/\s+/g, ' ').trim().length
+  const trLen = rest.replace(/\s+/g, ' ').trim().length
+  if (arLen > 15) {
+    const ratio = trLen / arLen
+    if (ratio < lo || ratio > hi) f.push(`${id}: the translation is ${ratio.toFixed(2)} times the Arabic (allowed ${lo}–${hi})`)
+  }
+  return f
+}
+
+/** The faults of one item against its card's item now. */
+export async function itemFaults(lang, item, cur, card) {
+  const f = []
+  const id = item.id
+  if (!cur) return [`${id}: no such item on the card`]
+  if (item.kind !== cur.kind) f.push(`${id}: the kind is not the card's`)
+  for (const k of ['ar', 'scholar', 'book', 'ref', 'url']) if (item[k] !== cur[k]) f.push(`${id}: ${k} is not the card's now (stale)`)
+  f.push(...(await unitFaults(lang, id, item, card)))
+  if (cur.kind === 'simple' && cur.basis) {
+    const b = item.basis
+    if (!b) f.push(`${id}: the quote this sentence simplifies (basis) is missing`)
+    else {
+      for (const k of ['ar', 'scholar', 'book', 'ref', 'url']) if (b[k] !== cur.basis[k]) f.push(`${id}: basis ${k} is not the card's now (stale)`)
+      f.push(...(await unitFaults(lang, `${id} basis`, b, card)))
+    }
+  }
+  if (item.label !== 'ترجمة آلية') f.push(`${id}: not marked «ترجمة آلية»`)
+  if (item.mark !== 'machine') f.push(`${id}: mark is not machine`)
+  if (!item.translator) f.push(`${id}: no translator`)
+  if (item.status === 'reviewed') {
+    if (!item.reviewer) f.push(`${id}: status and reviewer disagree`)
+    if (!(typeof item.back === 'string' && item.back.trim())) f.push(`${id}: reviewed with no back-translation`)
+  } else if (item.status !== 'draft' || item.reviewer) f.push(`${id}: status and reviewer disagree`)
+  return f
+}
+
+const fileOf = (lang) => P(SHARH_NAMES_DIR, `${lang}.json`)
+export const readFile = (lang) => (fs.existsSync(fileOf(lang)) ? readJson(fileOf(lang)) : null)
+
+export function header(lang) {
+  return {
+    lang,
+    set: 'names-sharh',
+    about:
+      "The full explanation of each Beautiful Name in the language (add-on 0072-add178 §3.4, decision 39): every scholar's quote and plain sentence the name's card shows in Arabic (data/names-quoted.json, add157), by method 2 (CLAUDE.md §1, rule 2). `ar` is the card's Arabic byte for byte; `tr` the translation, the name written as the names screens pronounce it; a run of three words or more of an ayah or a hadith is never translated by us: a whole ayah is its human translation in the app's ayah-meaning data, verbatim, the rest stays Arabic, both between « » (`quotes`, decisions-1.3 #114, #133). Draft until an independent review by Opus passes the item; shown then marked «ترجمة آلية» with the Arabic beside it (scripts/names/sharh-build.mjs).",
+    source: 'data/names-quoted.json (meaning, easy, deep: the items of kind quote and simple)',
+    label: 'ترجمة آلية',
+    sources: {},
+    rows: [],
+  }
+}
+function writeFile(lang, d) {
+  d.rows.sort((a, b) => a.n - b.n)
+  fs.mkdirSync(P(SHARH_NAMES_DIR), { recursive: true })
+  const f = fileOf(lang)
+  const tmp = `${f}.tmp-${process.pid}`
+  fs.writeFileSync(tmp, JSON.stringify(d, null, 1) + '\n')
+  fs.renameSync(tmp, f)
+}
+
+/** Every scholar and book the cards name. */
+export function sourceNames(sc = scope()) {
+  const s = new Set()
+  for (const c of sc.names) for (const it of c.items) for (const x of [it, it.basis]) if (x) { if (x.scholar) s.add(x.scholar); if (x.by) s.add(x.by); if (x.book) s.add(x.book) }
+  return [...s]
+}
+
+export async function checkAll(langs = LANGS) {
+  const sc = scope()
+  const cards = new Map(sc.names.map((c) => [c.n, c]))
+  const faults = []
+  for (const lang of langs) {
+    const d = readFile(lang)
+    if (!d) continue
+    for (const s of sourceNames(sc)) if (!d.sources?.[s]) faults.push(`${lang}: no sources entry for «${s}»`)
+    const seen = new Set()
+    for (const row of d.rows) {
+      const card = cards.get(row.n)
+      if (seen.has(row.n)) faults.push(`${lang} ${row.id}: twice`)
+      seen.add(row.n)
+      if (row.id !== `name-${row.n}.sharh`) faults.push(`${lang} ${row.id}: the id is not name-<n>.sharh`)
+      if (!card) { faults.push(`${lang} ${row.id}: no such card`); continue }
+      const byId = new Map(card.items.map((it) => [it.id, it]))
+      const got = new Set()
+      for (const it of row.items) {
+        if (got.has(it.id)) faults.push(`${lang} ${it.id}: twice`)
+        got.add(it.id)
+        faults.push(...(await itemFaults(lang, it, byId.get(it.id), card)).map((x) => `${lang} ${x}`))
+      }
+      for (const id of byId.keys()) if (!got.has(id)) faults.push(`${lang} ${row.id}: item ${id} missing`)
+    }
+  }
+  return faults
+}
+
+/** Per-language counts: names, items, quotes human/arabic. */
+export function stats(lang) {
+  const d = readFile(lang)
+  if (!d) return null
+  let items = 0, human = 0, arabic = 0, reviewed = 0
+  for (const r of d.rows) for (const it of r.items) {
+    items++
+    if (it.status === 'reviewed') reviewed++
+    for (const q of [...(it.quotes ?? []), ...(it.basis?.quotes ?? [])]) q.kind === 'human' ? human++ : arabic++
+  }
+  return { names: d.rows.length, items, reviewed, human, arabic }
+}
+
+/** The short-meaning translation (names/<lang>.json, a machine row with no quote) of a text that is a card's plain sentence and
+ *  has no run: the same sentence, the same translation. */
+export async function prefillFor(lang, sc = scope()) {
+  const out = {}
+  for (const r of readShort(lang)?.rows ?? []) {
+    if (r.quotes?.length || r.mark !== 'machine') continue
+    for (const c of sc.names) for (const it of c.items) if (it.ar === r.ar && it.kind === 'simple' && !(await runsFor(it.ar)).length) out[it.tid] = r.tr
+  }
+  return out
+}
+
+/** The text with its runs replaced by {1} {2} …, the way a chunk is written. */
+function marked(ar, runs) {
+  let out = ar
+  runs.forEach((r, k) => { out = out.slice(0, r.s) + `{${k + 1}}` + out.slice(r.e) })
+  // offsets shift: rebuild from the end
+  out = ar
+  for (let k = runs.length - 1; k >= 0; k--) out = out.slice(0, runs[k].s) + `{${k + 1}}` + out.slice(runs[k].e)
+  return out
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const [cmd, ...args] = process.argv.slice(2)
+  if (cmd === 'scope') {
+    const sc = scope()
+    const from = Number(args[0] ?? 1)
+    const to = Number(args[1] ?? 99)
+    const names = sc.names.filter((c) => c.n >= from && c.n <= to)
+    const done = new Set()
+    for (const c of sc.names) if (c.n < from) for (const it of c.items) { done.add(it.tid); if (it.basis) done.add(it.basis.tid) }
+    for (const c of names) {
+      console.log(`\n=== ${c.n} ${c.name}`)
+      for (const it of c.items) for (const x of [it, it.basis]) {
+        if (!x || done.has(x.tid)) continue
+        done.add(x.tid)
+        const runs = await runsFor(x.ar)
+        console.log(`${x.tid}\t${marked(x.ar, runs)}${runs.length ? `\t[${runs.map((r, k) => `${k + 1}=${r.kind}${r.whole ? ' WHOLE' : ''}`).join(' ')}]` : ''}`)
+      }
+    }
+  } else if (cmd === 'prefill') {
+    console.log(JSON.stringify(await prefillFor(args[0]), null, 1))
+  } else if (cmd === 'add') {
+    const [lang, chunkFile] = args
+    if (!LANGS.includes(lang)) throw new Error(`no language ${lang}`)
+    const chunk = readJson(chunkFile)
+    if (args.includes('--prefill')) for (const [k, v] of Object.entries(await prefillFor(lang))) chunk[k] ??= v
+    const translator = chunk._translator
+    if (!translator) throw new Error('the chunk names no _translator')
+    const sc = scope()
+    const d = readFile(lang) ?? header(lang)
+    Object.assign(d.sources, chunk._sources ?? {})
+    const known = new Map()
+    for (const r of d.rows) for (const it of r.items) {
+      known.set(textId(it.ar), { tr: it.tr, quotes: it.quotes, translator: it.translator })
+      if (it.basis) known.set(textId(it.basis.ar), { tr: it.basis.tr, quotes: it.basis.quotes, translator: it.translator })
+    }
+    const faults = []
+    const fresh = new Set()
+    for (const [k, v] of Object.entries(chunk)) {
+      if (k.startsWith('_')) continue
+      const t = sc.texts.get(k)
+      if (!t) { faults.push(`${k}: no such text`); continue }
+      const ex = await expand(lang, t.ar, String(Array.isArray(v) ? v[0] : v).trim())
+      faults.push(...ex.faults.map((x) => `${k}: ${x}`))
+      known.set(k, { tr: ex.tr, quotes: ex.quotes, translator, ...(Array.isArray(v) && v[1] ? { back: String(v[1]).trim() } : {}) })
+      fresh.add(k)
+    }
+    const rows = []
+    const waiting = []
+    for (const card of sc.names) {
+      const need = card.items.flatMap((it) => [it.tid, ...(it.basis ? [it.basis.tid] : [])])
+      if (!need.some((t) => fresh.has(t))) continue
+      if (!need.every((t) => known.has(t))) { waiting.push(card.n); continue }
+      const old = d.rows.find((r) => r.n === card.n)
+      if (old?.items.some((it) => it.status === 'reviewed')) { faults.push(`name-${card.n}: already reviewed; replaced only by name after a review`); continue }
+      const mk = (x) => { const e = known.get(x.tid); return { ar: x.ar, scholar: x.scholar, book: x.book, ref: x.ref, url: x.url, tr: e.tr, quotes: e.quotes } }
+      const items = card.items.map((it) => {
+        const e = known.get(it.tid)
+        return { id: it.id, tier: it.tier, i: it.i, kind: it.kind, ...mk(it), ...(it.basis ? { basis: mk(it.basis) } : {}), ...(e.back ? { back: e.back } : {}), mark: 'machine', label: 'ترجمة آلية', translator: e.translator ?? translator, status: 'draft', reviewer: null }
+      })
+      for (const it of items) faults.push(...(await itemFaults(lang, it, card.items.find((x) => x.id === it.id), card)))
+      rows.push({ id: `name-${card.n}.sharh`, n: card.n, name: card.name, items })
+    }
+    if (rows.length) for (const s of sourceNames(sc)) if (!d.sources[s]) faults.push(`no sources entry for «${s}» (_sources in the chunk)`)
+    if (faults.length) {
+      console.error(faults.join('\n'))
+      console.error(`refused: ${faults.length} fault(s), nothing written`)
+      process.exit(1)
+    }
+    d.rows = [...d.rows.filter((r) => !rows.some((x) => x.n === r.n)), ...rows]
+    writeFile(lang, d)
+    console.log(`${lang}: ${rows.length} name(s) written (${rows.map((r) => r.n).join(',')}), ${d.rows.length} in the file${waiting.length ? `; ${waiting.length} name(s) wait for more texts` : ''}`)
+  } else {
+    const picked = [cmd, ...args].filter((x) => x && !x.startsWith('--'))
+    const langs = picked.length ? picked : LANGS
+    const faults = await checkAll(langs)
+    for (const lang of langs) {
+      const s = stats(lang)
+      if (s && !process.argv.includes('--quiet')) console.log(`${lang}: ${s.names} names, ${s.items} items (${s.reviewed} reviewed), quotes ${s.human} human, ${s.arabic} Arabic`)
+    }
+    if (faults.length) {
+      console.error(faults.join('\n'))
+      process.exit(1)
+    }
+    console.log('names sharh: no fault')
+  }
+}
