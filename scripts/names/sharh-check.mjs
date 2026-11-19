@@ -161,7 +161,15 @@ export async function expand(lang, ar, draft) {
 /** The card's own name and «الله» the Arabic says outside the runs (as whole words). */
 /** Texts where the card's own name is a common noun, not the Name (البر والفاجر: the righteous and the sinner, on the card of
  *  «البر»): the name check skips them there. text id -> cards. */
-export const COMMON_NOUN = new Map([[textId('وهذا يشترك فيه البر، والفاجر، وأهل السماء، وأهل الأرض، والمكلفون، وغيرهم.'), new Set([20])]])
+export const COMMON_NOUN = new Map([
+  [textId('وهذا يشترك فيه البر، والفاجر، وأهل السماء، وأهل الأرض، والمكلفون، وغيرهم.'), new Set([20])],
+  [textId('ثم أخبرهم أن الحكم والتصرف والمشيئة والملك كله لله'), new Set([84])],
+  [textId('وهو وتر أي: الله واحد لا شريك له يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات'), new Set([95])],
+  [textId('ويحب الوتر في كثير من الأعمال والطاعات.'), new Set([95])],
+  [textId('يحب الوتر يعني: يفضله في الأعمال وكثير من الطاعات'), new Set([95])],
+  [textId('الوتر وهو العدد المفرد، مفضَّل في الأعمال وكثير من الطاعات.'), new Set([95])],
+  [textId('لأن الحكم لله وحده، فهو الذي يأمر وينهى، ويشرع الشرائع، ويسن الأحكام'), new Set([84])],
+])
 const FORMULAS = /صلى الله عليه وسلم|رضي الله عنه(?:ا|م|ما)?|صلى الله عليه وآله وسلم|عليه الصلاة والسلام|رحمه الله/g
 function namesSaid(arRest0, card) {
   const arRest = arRest0.replace(FORMULAS, ' ') // a pious formula is not a mention of the name «الله»
