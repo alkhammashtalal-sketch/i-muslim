@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/ms.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/ms/ms-invocations.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 1121, https://islamhouse.com/ms/books/1121/.",
+ "lang": "ms",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/ms/ms-invocations.pdf.txt",
+ "rows": [
+  {
+   "key": "3492",
+   "text": "Semoga Allah membekalkanmu dengan ketaqwaan, mengampuni dosamu dan memudahkan kebaikan buatmu di mana-mana jua kamu berada.",
+   "line": 3084,
+   "arLine": 3082
+  },
+  {
+   "key": "3504",
+   "text": "Dengan nama Allah, aku bertawakkal kepada Allah, dan tiada daya serta upaya kecuali dengan (keizinan) Allah.",
+   "line": 503,
+   "arLine": 502
+  },
+  {
+   "key": "3518",
+   "text": "Ya Allah, bantulah aku dalam mengingati-Mu dan bersyukur kepada-Mu serta melakukan ibadat yang terbaik kepada-Mu.",
+   "line": 1005,
+   "arLine": 1004
+  },
+  {
+   "key": "4828",
+   "text": "Sebanyak-banyak pujian bagi Allah, pujian yang elok lagi berkat padanya, yang memberi dan tidak diberi, tiada tempat berserah yang paling baik dan tiada yang lebih kaya daripada-Nya. Dialah Tuhan kami tiada terkaya kami dari-Nya.",
+   "line": 2727,
+   "arLine": 2719
+  },
+  {
+   "key": "4949",
+   "text": "Cukuplah bagi kami Allah sebagai penolong, dan Allahlah sebaik-baik penolong.",
+   "line": 2159,
+   "arLine": 2158
+  },
+  {
+   "key": "5141",
+   "text": "Tiada Tuhan yang berhak disembah melainkan Allah, Yang Maha Agung lagi Maha Lemah Lembut. Tiada Tuhan yang berhak disembah melainkan Allah, Tuhan Arasy yang agung, tiada Tuhan yang berhak disembah melainkan Allah, Tuhan langit dan bumi dan Tuhan Arasy yang mulia.",
+   "line": 2113,
+   "arLine": 2110
+  },
+  {
+   "key": "5431",
+   "text": "Segala puji bagi Allah yang memberiku makanan ini dan mengurniakannya untukku sedangkan tiada daya dan upaya untuk aku mendapatkannya sendiri.",
+   "line": 2716,
+   "arLine": 2714
+  },
+  {
+   "key": "5473",
+   "text": "Ya Allah, sesungguhnya kami jadikan Engkau sebagai penghapus dan pemusnah mereka (musuh) dan kami berlindung dengan-Mu daripada kejahatan mereka.",
+   "line": 2149,
+   "arLine": 2148
+  },
+  {
+   "key": "5475",
+   "text": "‘Maha Suci Allah, bagi-Nya segala kepujian, Tiada Tuhan yang berhak disembah selain-Nya dan Allah Maha Besar,’ lebih aku sukai daripada segala sesuatu yang disinari oleh matahari ke atasnya.",
+   "line": 3594,
+   "arLine": 3593
+  },
+  {
+   "key": "5882",
+   "text": "Segala puji bagi Allah yang memberi makan dan memberi minum kepada kami dan mencukupkan kami serta memberi tempat berteduh kepada kami. Alangkah ramainya orang yang tidak ada yang mencukupkannya dan tidak ada tempat untuk berteduh.",
+   "line": 1921,
+   "arLine": 1919
+  },
+  {
+   "key": "5884",
+   "text": "Ya Allah, cukupkanlah aku dengan segala perkara yang telah Engkau halalkan daripada (berkeperluan kepada) segala perkara yang telah Engkau haramkan. Kayakanlah aku dengan kelebihan Engkau daripada meminta-minta kepada orang lain.",
+   "line": 2243,
+   "arLine": 2241
+  },
+  {
+   "key": "5932",
+   "text": "Aku berlindung dengan kalimah-kalimah Allah yang sempurna daripada kejahatan makhluk-makhluk yang jahat.",
+   "line": 1716,
+   "arLine": 1715
+  },
+  {
+   "key": "6211",
+   "text": "‘Maha Suci Allah, bagi-Nya segala kepujian, Tiada Tuhan yang berhak disembah selain-Nya dan Allah Maha Besar,’ lebih aku sukai daripada segala sesuatu yang disinari oleh matahari ke atasnya.",
+   "line": 3594,
+   "arLine": 3593
+  },
+  {
+   "key": "65461",
+   "text": "Ya Allah, aku telah banyak menzalimi diriku dan tidak ada yang berhak untuk mengampunkan dosa kecuali Engkau. Ampunilah aku dengan keampunan daripada-Mu dan kasihanilah aku. Sesungguhnya Engkau Maha Pengampun lagi Maha Mengasihani.",
+   "line": 985,
+   "arLine": 983
+  },
+  {
+   "key": "65511",
+   "text": "Telah hilanglah dahaga dan telah basahlah urat-urat, dan telah tetaplah ganjaran pahala insyaAllah (sekiranya dikehendaki Allah ()).",
+   "line": 2673,
+   "arLine": 2672
+  },
+  {
+   "key": "65527",
+   "text": "Ya Allah, cucurilah kami dengan hujan yang memberi manfaat.",
+   "line": 2643,
+   "arLine": 2634
+  },
+  {
+   "key": "8281",
+   "text": "Maha Suci Tuhan Yang memiliki segala kekuasaan dan kerajaan, kebesaran dan keagungan.",
+   "line": 797,
+   "arLine": 796
+  },
+  {
+   "key": "8956",
+   "text": "Ya Allah, aku memohon kepada-Mu kebaikannya, kebaikan yang terdapat padanya dan kebaikan yang datang bersamanya. Aku berlindung dengan-Mu daripada keburukannya, keburukan yang terdapat padanya dan keburukan yang datang bersamanya.",
+   "line": 2600,
+   "arLine": 2598
+  },
+  {
+   "key": "evening:5490",
+   "text": "Ya Allah, dengan-Mu kami hayati waktu petang kami, dengan-Mu kami hayati waktu pagi kami, dengan-Mu kami hidup, dengan-Mu kami mati dan kepada-Mu kami akan kembali.",
+   "line": 1441,
+   "arLine": 1439
+  },
+  {
+   "key": "evening:6093",
+   "text": "Dengan Nama Allah yang tidak mendatangkan mudharat bersama nama-Nya oleh sesuatu di bumi dan tidak juga di langit, Dialah Yang Maha Mendengar lagi Maha Mengetahui.",
+   "line": 1582,
+   "arLine": 1580
+  }
+ ]
+}
