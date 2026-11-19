@@ -220,6 +220,19 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
     // a span that is not in the data's translation is never exempt
     expect((await errorsOf(mk(sent.replace('Unser', 'Unsre'), { ...q, text: span.replace('Unser', 'Unsre'), span: true }), 'de', c4)).join()).toMatch(/exclamation/)
   })
+
+  it('does not let a span of fewer than three words carry our own exclamation mark away (review 32)', async () => {
+    const span = human.slice(0, human.indexOf('!') + 1)
+    const c4 = ctxFor('de', { 'quran:1:1': ar }, { '7:23': human })
+    // our own «!» after the quote: a verbatim one-mark or one-word "span" of the human text would cut every «!» of the sentence
+    const own = `Und Allah, erhaben ist Er, sagte: „${span}“ [7:23]; und Er erhörte ihn, sie gehören!`
+    expect((await errorsOf(mk(own, { ...q, text: '!', span: true }), 'de', c4)).join()).toMatch(/exclamation/)
+    expect((await errorsOf(mk(own, { ...q, text: 'gehören!', span: true }), 'de', c4)).join()).toMatch(/exclamation/)
+    expect((await errorsOf(mk(own, { ...q, text: 'Verlierern gehören!', span: true }), 'de', c4)).join()).toMatch(/exclamation/)
+    // three words or more, the real span: exempt as before, and our own «!» is still caught
+    expect((await errorsOf(mk(own, { ...q, text: span, span: true }), 'de', c4)).join()).toMatch(/exclamation/)
+    expect((await errorsOf(mk(own.replace('sie gehören!', 'sie gehören.'), { ...q, text: span, span: true }), 'de', c4)).join()).not.toMatch(/exclamation/)
+  })
 })
 
 describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {

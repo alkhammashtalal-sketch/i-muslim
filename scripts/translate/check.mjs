@@ -450,11 +450,16 @@ export function partOfMarked(raw, span) {
  *  span of it that the entry marks `span: true`: the matching span of another sura's ayah that the Muyassar repeats; an unmarked excerpt is not exempt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
  *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
  *  footnote marks off (shownMeaning); for a translation with no mark that is the data's text itself. */
+/** Review 32: a span marked `span: true` is exempt only when it has at least this many words. The exempt text is cut from the
+ *  whole sentence wherever it stands, so a one-word span («!», «esses!») would carry our own exclamation marks and length
+ *  away with it. The spans of decision 156 are the human rendering of a run of six Arabic words or more (five words at the least). */
+export const SPAN_MIN_WORDS = 3
+const spanWords = (t) => String(t ?? '').trim().split(/\s+/).filter(Boolean).length
 export function exemptQuoteSpans(row, lang, ctx) {
   const meaning = ctx.meaning ?? humanMeaning
   const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
   return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
-    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && (q.span === true ? shownMeaning(meaning(lang, q)).includes(q.text) : shownMeaning(meaning(lang, q)) === q.text) && text.includes(q.text) && text.includes(q.ref),
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && (q.span === true ? spanWords(q.text) >= SPAN_MIN_WORDS && shownMeaning(meaning(lang, q)).includes(q.text) : shownMeaning(meaning(lang, q)) === q.text) && text.includes(q.text) && text.includes(q.ref),
   )
 }
 

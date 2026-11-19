@@ -84,12 +84,16 @@ export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
   return runs
 }
 
+/** Review 32: the edge words that may open the Muyassar's next clause: «ثم», or «و»/«ف» on a particle («ولا», «فما», «وقد» …), never
+ *  a word that only begins with the letter («في», «فيها», «والأرض», «وجوه»): such a word is the other ayah's wording, and the
+ *  quote that leaves it out is one word short (the longest match comes first, triage §1.3). */
+export const EDGE_PARTICLE = /^(?:ثم|[وف](?:لا|ما|لم|لن|إن|ان|أن|قد|لو|لما|هو|هي|هم|إذ|اذ|إذا|اذا))$/
 /** A run the row quotes: its words stand consecutively in the quoted ayah's words, or (decision 156, triage §1.4) all but one edge
  *  word that is a «و»/«ف»/«ثم» particle opening the Muyassar's next clause (15:86 «… في السماء ولا» ← 3:5; the quote is the six words). */
 function quotedRun(words, text, n) {
   if (keptIn({ words }, text)) return true
   if (words.length - 1 < n) return false
-  const particle = (w) => /^[وف]/.test(w) || w === 'ثم'
+  const particle = (w) => EDGE_PARTICLE.test(w)
   return (particle(words[0]) && keptIn({ words: words.slice(1) }, text)) || (particle(words[words.length - 1]) && keptIn({ words: words.slice(0, -1) }, text))
 }
 

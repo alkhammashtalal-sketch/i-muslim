@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran, windowEdits, WINDOW_EDITS } from '../../scripts/translate/muyassar-quran-scan.mjs'
+import { crossSuraRuns, quranRunIndex, quotedSpans, rowRuns, reportMd, loadQuran, windowEdits, WINDOW_EDITS, EDGE_PARTICLE } from '../../scripts/translate/muyassar-quran-scan.mjs'
 // @ts-expect-error a plain .mjs script
 import { checkMuyassarRow, muyassarEntries, muyassarGlossaryTerms } from '../../scripts/translate/check.mjs'
 
@@ -114,5 +114,17 @@ describe('A1 batch 32 (decision 156, triage §1.4): an edge particle that opens 
     // an edge word that is not a particle is not tolerated
     const idx2 = quranRunIndex([...rows, { sura: 5, aya: 1, text: 'ثاني ثالث رابع خامس سادس جديد' }])
     expect(crossSuraRuns('قال اول ثاني ثالث رابع خامس سادس جديد', '9:5', idx2, { quoted: quotedSpans(row, ayahText) })).toHaveLength(1)
+  })
+  it('a word that only begins with «و» or «ف» is the other ayah\'s wording, not an edge particle (review 32)', () => {
+    const row = { id: 'quran:9:5', ar: 'x', text: 'x', humanQuotes: [{ ref: '2:1' }] }
+    for (const edge of ['في', 'فيها', 'والأرض', 'وجوه']) {
+      const idx3 = quranRunIndex([...rows, { sura: 5, aya: 1, text: `ثاني ثالث رابع خامس سادس ${edge} اخر` }])
+      expect(crossSuraRuns(`قال اول ثاني ثالث رابع خامس سادس ${edge}`, '9:5', idx3, { quoted: quotedSpans(row, ayahText) })).toHaveLength(1)
+    }
+    for (const edge of ['ولا', 'فما', 'ثم', 'وقد']) {
+      const idx4 = quranRunIndex([...rows, { sura: 5, aya: 1, text: `ثاني ثالث رابع خامس سادس ${edge} اخر` }])
+      expect(crossSuraRuns(`قال اول ثاني ثالث رابع خامس سادس ${edge}`, '9:5', idx4, { quoted: quotedSpans(row, ayahText) })).toEqual([])
+    }
+    expect(EDGE_PARTICLE.test('ولا') && !EDGE_PARTICLE.test('في')).toBe(true)
   })
 })
