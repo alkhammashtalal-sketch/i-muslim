@@ -12,7 +12,7 @@ import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
 import { IcCheck, IcClear, IcGlobe, IcHand, IcInfo, IcLock, IcSearch } from './icons'
 import { highlightOrWhole, searchLangs, type Hit } from './search'
-import { deviceLang, isServed, loadWorldNames, MEANINGS_ONLY, servedRows, servedTier, shownBadges, worldNamesGen, worldRows, type Badge, type LangRow } from './served'
+import { deviceLang, isServed, loadWorldNames, MEANINGS_ONLY, servedRows, shownBadges, worldNamesGen, worldRows, type Badge, type LangRow } from './served'
 import { isWorldLang, type WorldTier } from '../../../../shared/world-langs'
 import { alreadyRequested, previousChoice, requestLang, requestTextOf, type RequestResult } from './store'
 import { countText, fill, LANG_PICKER, NAMES_TYPED, type LangStrings } from './strings'
@@ -76,7 +76,9 @@ function TierTag({ tier, s }: { tier: WorldTier; s: LangStrings }) {
 }
 
 function LangButton({ row, sub, selected, onPick, s, name, subParts }: { row: LangRow; sub?: string; selected: boolean; onPick: (code: string) => void; s: LangStrings; name?: Part[]; subParts?: Part[] }) {
-  const tier = row.tier ?? servedTier(row.code)
+  // Only a row of «لغات أخرى» carries its tier: the first list (the 32 and the other content languages) shows none, as
+  // the welcome page's lock has it (CLAUDE.md §8; the coordinator's decision, 19 Nov 2026), and the legend names them.
+  const tier = row.tier
   return (
     <button type="button" className="lp-row" aria-pressed={selected} onClick={() => onPick(row.code)}>
       <span className="lp-text">

@@ -6,7 +6,7 @@ import type { Lang } from '../../../../shared/api'
 import data from '../../../../data/served-langs.json'
 import { isLang } from '../../i18n'
 import { BASE_LANGS } from '../../../../shared/langs'
-import { isWorldLang, LISTED_WORLD, tierOf, type WorldNames, type WorldTier } from '../../../../shared/world-langs'
+import { LISTED_WORLD, type WorldNames, type WorldTier } from '../../../../shared/world-langs'
 
 /** The badges, in the order they are shown (reply 0033-add2 §2; scripts/daily/served-langs-rule.mjs): they say what
  *  is missing, and «كامل» when nothing is. */
@@ -134,8 +134,6 @@ export function worldRows(uiLang: Lang): LangRow[] {
     return { code: w.code, native: w.native, ui: uiLang === 'ar' ? ar : english, en: english, badges: [], dir: w.dir, tier: w.tier }
   })
 }
-/** The tier a served language beyond the 32 shows, when the any-language layer lists it. */
-export const servedTier = (code: string): WorldTier | undefined => (isWorldLang(code) ? tierOf(code) : undefined)
 
 /** The badges that some row of the list carries, in their order: one line under the list for each (reply 0033-add2 §2). */
 export const shownBadges = (rows: readonly { badges: readonly Badge[] }[]): Badge[] => BADGES.filter((b) => rows.some((r) => r.badges.includes(b)))
