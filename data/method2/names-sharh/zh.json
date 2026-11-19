@@ -9042,7 +9042,13 @@
       "fixed": true,
       "note": "item: «القيوم لأهل السماوات» was «天上与地上居民的自立者» (their self-subsisting one); the «لـ» is His sustaining of them"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "No ayah run, no spans needed. Faithful to the Saadi line: li-ahl as His sustaining of them, tadbir/arzaq/ahwal all present, third person, nothing added. Back fair."
+     }
     },
     {
      "id": "name-31.meaning.1",
@@ -9901,7 +9907,13 @@
       "fixed": true,
       "note": "item: «لكل مخلوق» was set as «对每一个受造物而言» (as for every creature), cut off from al-Khallaq; it is His creating every creature"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span «你的主确是创造万物的主» is verbatim from Makin 15:86 and is the shortest span covering the 4-word run «إن ربك هو الخلاق»; the following «العليم» is cut off by «لكل مخلوق», so «全知一切事物» stays ours. Words stay in the scholar's third person, nothing added. Back fair."
+     }
     },
     {
      "id": "name-34.meaning.1",
@@ -12774,7 +12786,13 @@
       "fixed": true,
       "note": "item: «عز كل شيء» (He overcame all things) was «使万物蒙其尊严» (made all things receive His might); it is «胜过万物»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "No ayah run. «عز كل شيء فقهره» as «胜过万物而制服之» is faithful; qahr, ghalaba, janab, izza/azama/jabarut/kibriya all rendered, third person, nothing added. Reads naturally. Back fair."
+     }
     },
     {
      "id": "name-45.easy.0",
@@ -15953,7 +15971,13 @@
       "note": "item: the draft's fail is not upheld: «万能的» is Makin's constant word for «العزيز» (42:19, 59:24, 60:5; «全能的» is his word for «القدير»), and «至刚的» says «القوي», the card's name; the span says the run, and the Arabic kept alone is replaced"
      },
      "translatorBack": "{And He is the Strong, the Almighty}: He who has all strength, so no creature has might or power except through Him, and everything submitted to Him.",
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Span «他确是至刚的，确是万能的» is verbatim from Makin 42:19 and the shortest span for the 3-word run «هو القوي العزيز»; Makin's «万能的» for al-Aziz is confirmed in 59:24 and 60:5. The rest («祂拥有一切力量…») is faithful and in the scholar's third person. Back fair."
+     }
     },
     {
      "id": "name-57.meaning.1",
@@ -23203,7 +23227,13 @@
       "fixed": true,
       "note": "item: the loose «故众仆所有的，» before the first 16:53 span and the clause «他们所归向的，也是…» after the second set in order; spans unchanged"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "Both spans are verbatim from Makin 16:53 («凡你们所享受的恩惠都是从安拉那里降下的», «当你们遭难的时候，你们只向他祈祷»), split at the «然后，» that Makin has between them; the second span necessarily carries «只向他祈祷» (fa-ilayhi tajarun) with the run «إذا مسهم الضر فإليه». Our connective words («对于众仆», «祂就是那位», «众仆归向祂，向祂恳求») are third person, add nothing, and translate no run. Reads a little formal with the em-dashes but natural enough. Back fair."
+     }
     },
     {
      "id": "name-83.deep.3",
@@ -23767,7 +23797,13 @@
       "fixed": true,
       "note": "item: «مع كمال غناه عن الخلق» was garbled («对一切受造物的需要最为自足»); «يستحي من هتكه» is His being too modest to expose him (active), not «他被揭露»"
      },
-     "rewrittenByReviewer": true
+     "rewrittenByReviewer": true,
+     "crossCheck": {
+      "by": "claude-sonnet-5-5, other-model check of the Opus rewrite (decision 169)",
+      "at": "2026-11-20",
+      "result": "pass",
+      "note": "No ayah or hadith run. Faithful: ghina, karam, yastahyi min hatkihi (active «羞于揭露他»), fadiha, ihlal al-uquba, satr, afw, maghfira all present, third person, nothing added. One slightly heavy phrase («以祂为他赋予的各种遮盖的缘由», for yafidu lahu min asbab al-satr; «赋予» is a little weaker than «pours out») but not wrong. Back fair."
+     }
     },
     {
      "id": "name-85.deep.2",
