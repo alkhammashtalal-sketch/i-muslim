@@ -2050,6 +2050,26 @@ function zelligeStar(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: n
   ctx.restore()
 }
 
+/** A small rosette of the tiles (add-on 0072-add189 §1): eight petals turquoise and pink about a blue heart. */
+function iznikRosette(ctx: CanvasRenderingContext2D, cx: number, cy: number, r: number) {
+  ctx.save()
+  for (let k = 0; k < 8; k++) {
+    const a = (k * Math.PI) / 4 - Math.PI / 2
+    ctx.beginPath()
+    ctx.ellipse(cx + Math.cos(a) * r * 0.58, cy + Math.sin(a) * r * 0.58, r * 0.4, r * 0.24, a, 0, Math.PI * 2)
+    ctx.fillStyle = k % 2 ? '#b98a9a' : '#4fb3bd'
+    ctx.fill()
+  }
+  ctx.beginPath()
+  ctx.arc(cx, cy, r * 0.3, 0, Math.PI * 2)
+  ctx.fillStyle = '#1f4fa0'
+  ctx.fill()
+  ctx.beginPath()
+  ctx.arc(cx, cy, r * 0.12, 0, Math.PI * 2)
+  ctx.fillStyle = '#e8f4f5'
+  ctx.fill()
+  ctx.restore()
+}
 /** «تذهيب»'s ink and halo (add-on 0072-add184 §3): a darker ink, and round its letters a light gold halo so faint it is
  *  not seen as a shadow, parting them from the gold leaf's grain. */
 const TADHHIB_INK = '#1c1206'
@@ -2066,7 +2086,18 @@ const zelligeSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
   fadeRules(ctx, cx, y, 120, 26, ZELLIGE.rule)
   zelligeStar(ctx, cx, y, 13)
 }
+/** «إزنيق»'s inks (add-on 0072-add189 §3): the text white, the kicker and the foot a light turquoise, the source a light
+ *  blue. */
+const IZNIK_INK = { ink: '#fdfdfb', turq: '#7fd0d6', src: '#bcd3f2', rule: '#4fb3bd' }
+/** The tiles' separator: two turquoise rules and a small rosette (add-on 0072-add189 §1, §2). */
+const iznikSep = (ctx: CanvasRenderingContext2D, cx: number, y: number) => {
+  fadeRules(ctx, cx, y, 120, 24, IZNIK_INK.rule)
+  iznikRosette(ctx, cx, y, 13)
+}
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add189 §1: a small rosette over the kicker, the title on two large lines (about two and a half times),
+  // the separator, «مسلم»; no number
+  iznik: { titleMax: 112, lines: 2, kickPx: 40, appPx: 36, ink: IZNIK_INK.ink, small: IZNIK_INK.turq, top: { h: 70, draw: (ctx, cx, cy) => iznikRosette(ctx, cx, cy, 24) }, under: { h: 56, draw: iznikSep } },
   // add-on 0072-add188 §1, §4-§6: the kicker and the title in the same Maghribi face, larger (the title about twice),
   // in the middle of the arch's opening; a small zellige star over the kicker, the separator under the title; «مسلم»
   // in the middle of the lower band, no number
@@ -2401,6 +2432,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add189 §2, §3: three even lines («من» with «الخير»), the rosette's separator, the by-line, the source on
+  // two lines in a light blue, «مسلم» and the number under them
+  iznik: { max: 68, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 52, gapBy: 0, gapSrc: 4, ink: { quote: IZNIK_INK.ink, by: IZNIK_INK.ink, src: IZNIK_INK.src }, sep: iznikSep, head: { face: FACES.sheh, px: 38, ink: IZNIK_INK.turq, gap: 6 }, foot: { face: FACES.sheh, px: 34, ink: IZNIK_INK.turq } },
   // add-on 0072-add188 §2, §5-§7: three even lines a little larger, the separator between the saying and its source, the
   // by-line and the source in the wide naskh (bold for the by-line) with room between them, the foot in the middle of
   // the arch's foot
