@@ -70,7 +70,7 @@ export function cardSentences(n) {
   const out = []
   for (const tier of ['meaning', 'easy', 'deep']) for (const it of e[tier] ?? []) {
     if (typeof it.text === 'string' && it.text.trim()) out.push({ text: it.text, tier, plain: true })
-    for (const q of it.quotes ?? []) if (typeof q.text === 'string') out.push({ text: q.text, tier, author: q.author ?? q.by, book: q.book, ref: q.ref })
+    for (const q of it.quotes ?? []) if (typeof q.text === 'string') out.push({ text: q.text, tier, author: q.author || q.by, book: q.book, ref: q.ref })
   }
   return out
 }

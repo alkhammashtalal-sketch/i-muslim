@@ -4,7 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { checkAll, LANGS, rowFaults, scope, nameIn } from '../../scripts/names/i18n-check.mjs'
+import { cardSentences, checkAll, LANGS, rowFaults, scope, nameIn } from '../../scripts/names/i18n-check.mjs'
 import { buildAll, webOf } from '../../scripts/names/i18n-build.mjs'
 import { evidenceRefs, glossOf, type NamesI18nFile } from '../../web/src/v2/daily/names/name-i18n'
 
@@ -75,6 +75,12 @@ describe('the names’ meaning outside Arabic (add-on 0072-add177 §3د)', () =>
       const shown = new Set(rows.filter((r) => r.mark === 'human' || r.status === 'reviewed').map((r) => String(r.n)))
       expect(Object.keys(w?.meaning ?? {}).sort(), lang).toEqual([...shown].sort())
     }
+  })
+
+  it('batch 4: a HadeethEnc quote with an empty author is named by its `by` in the card sentences', () => {
+    const q = cardSentences(4).find((x: { text: string }) => x.text.startsWith('لا شفاء حاصل للمريض'))
+    expect(q?.author).toBe('شارح موسوعة الأحاديث النبوية')
+    for (const n of [4, 15, 16, 31]) for (const x of cardSentences(n)) if (!x.plain) expect(x.author, `${n}: ${x.text.slice(0, 20)}`).toBeTruthy()
   })
 
   it('batch 4: the screen shows the evidence’s HadeethEnc number with its page in the reader’s language', () => {
