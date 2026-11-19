@@ -436,15 +436,15 @@ export const FOOTNOTE_MARK = /\[\d+\]/
  *  translator's own words in parentheses stay. A text with no mark is returned as it is. */
 export const shownMeaning = (t) => String(t ?? '').replace(/\s*\[\d+\]\s*(?=[،,.۔])/g, '').replace(/\s*\[\d+\]/g, '')
 
-/** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry, not an
- *  excerpt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
+/** Decision 47: the humanQuotes whose text is the human translation in our data byte for byte (the whole entry; or, decision 156, a verbatim
+ *  span of it that the entry marks `span: true`: the matching span of another sura's ayah that the Muyassar repeats; an unmarked excerpt is not exempt) and that carry their reference in the translation: only these are exempt from the exclamation mark and the
  *  sentence-length guards, which are about our own writing. Decision 74: the whole entry as the app shows it, its
  *  footnote marks off (shownMeaning); for a translation with no mark that is the data's text itself. */
 export function exemptQuoteSpans(row, lang, ctx) {
   const meaning = ctx.meaning ?? humanMeaning
   const text = Array.isArray(row?.sentences) ? row.sentences.map((s) => String(s).trim()).join(' ') : ''
   return (Array.isArray(row?.humanQuotes) ? row.humanQuotes : []).filter(
-    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && shownMeaning(meaning(lang, q)) === q.text && text.includes(q.text) && text.includes(q.ref),
+    (q) => q?.kind === 'ayah' && typeof q.text === 'string' && q.text && typeof q.ref === 'string' && q.ref && q.sura > 0 && q.aya > 0 && (q.span === true ? shownMeaning(meaning(lang, q)).includes(q.text) : shownMeaning(meaning(lang, q)) === q.text) && text.includes(q.text) && text.includes(q.ref),
   )
 }
 

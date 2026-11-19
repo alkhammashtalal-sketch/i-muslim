@@ -100,3 +100,19 @@ describe('A1 batch 31 (decision 156): the Muyassar against the whole Quran', () 
     expect(crossSuraRuns(q.muyassar.get('quran:29:16') as string, '29:16', q.idx, { ownSeq: q.ownSeqOf('quran:29:16') })).toEqual([])
   })
 })
+
+describe('A1 batch 32 (decision 156, triage §1.4): an edge particle that opens the Muyassar\'s next clause is not wording', () => {
+  const ar = 'قال اول ثاني ثالث رابع خامس سادس ولا'
+  const wideIdx = quranRunIndex([...rows, { sura: 5, aya: 1, text: 'ثاني ثالث رابع خامس سادس ولا اخر' }])
+  const ayahText = (ref: string) => ({ '2:1': 'اول ثاني ثالث رابع خامس سادس سابع' })[ref]
+  it('a run of seven whose last word is «و…» is quoted by the six', () => {
+    const row = { id: 'quran:9:5', ar, text: 'x', humanQuotes: [{ ref: '2:1' }] }
+    const runs = crossSuraRuns(ar, '9:5', wideIdx, { quoted: quotedSpans(row, ayahText) })
+    expect(runs).toEqual([])
+    // no quote: the run is there
+    expect(crossSuraRuns(ar, '9:5', wideIdx, {}).length).toBe(1)
+    // an edge word that is not a particle is not tolerated
+    const idx2 = quranRunIndex([...rows, { sura: 5, aya: 1, text: 'ثاني ثالث رابع خامس سادس جديد' }])
+    expect(crossSuraRuns('قال اول ثاني ثالث رابع خامس سادس جديد', '9:5', idx2, { quoted: quotedSpans(row, ayahText) })).toHaveLength(1)
+  })
+})

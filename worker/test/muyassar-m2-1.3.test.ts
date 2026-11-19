@@ -210,6 +210,16 @@ describe('A1 batch 5 (decision 47): a verbatim human translation of a quoted aya
     expect((await errorsOf(mk(good), 'de', c3)).join()).toMatch(/exclamation/)
     expect((await errorsOf(mk(good.replace(' [7:23]', '')), 'de', c)).join()).toMatch(/exclamation/)
   })
+
+  it('exempts a verbatim span of the translation only when the entry marks span: true (decision 156)', async () => {
+    const span = human.slice(0, human.indexOf('!') + 1)
+    const c4 = ctxFor('de', { 'quran:1:1': ar }, { '7:23': human })
+    const sent = `Und Allah, erhaben ist Er, sagte: „${span}“ [7:23]; und Er erhörte ihn.`
+    expect((await errorsOf(mk(sent, { ...q, text: span }), 'de', c4)).join()).toMatch(/exclamation/)
+    expect((await errorsOf(mk(sent, { ...q, text: span, span: true }), 'de', c4)).join()).not.toMatch(/exclamation/)
+    // a span that is not in the data's translation is never exempt
+    expect((await errorsOf(mk(sent.replace('Unser', 'Unsre'), { ...q, text: span.replace('Unser', 'Unsre'), span: true }), 'de', c4)).join()).toMatch(/exclamation/)
+  })
 })
 
 describe('A1 batch 8 (decision 65): the Muyassar repeats a whole ayah with no mark', () => {

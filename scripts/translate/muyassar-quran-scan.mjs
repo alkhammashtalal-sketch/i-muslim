@@ -84,6 +84,15 @@ export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
   return runs
 }
 
+/** A run the row quotes: its words stand consecutively in the quoted ayah's words, or (decision 156, triage §1.4) all but one edge
+ *  word that is a «و»/«ف»/«ثم» particle opening the Muyassar's next clause (15:86 «… في السماء ولا» ← 3:5; the quote is the six words). */
+function quotedRun(words, text, n) {
+  if (keptIn({ words }, text)) return true
+  if (words.length - 1 < n) return false
+  const particle = (w) => /^[وف]/.test(w) || w === 'ثم'
+  return (particle(words[0]) && keptIn({ words: words.slice(1) }, text)) || (particle(words[words.length - 1]) && keptIn({ words: words.slice(0, -1) }, text))
+}
+
 function runsOf(ws, ref, idx, opts, n) {
   const sura = String(ref).split(':')[0]
   const hit = new Array(ws.length).fill(null)
@@ -108,7 +117,7 @@ function runsOf(ws, ref, idx, opts, n) {
     i = j
     if (opts.ownWords?.size && words.every((w) => opts.ownWords.has(w))) continue
     if (opts.ownSeq?.length && windowEdits(words, opts.ownSeq) <= WINDOW_EDITS) continue
-    if ((opts.quoted ?? []).some((q) => keptIn({ words }, q.words.join(' ')))) continue
+    if ((opts.quoted ?? []).some((q) => quotedRun(words, q.words.join(' '), n))) continue
     runs.push({ words, refs })
   }
   return runs

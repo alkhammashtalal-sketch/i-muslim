@@ -8192,20 +8192,32 @@
    "id": "quran:15:86",
    "ar": "إنَّ ربك هو الخلاَّق لكل شيء، العليم به، فلا يعجزه شيء في الأرض ولا في السماء، ولا يخفى عليه.",
    "sentences": [
-    "بے شک آپ کا رب ہی ہر چیز کا بہت زیادہ پیدا کرنے والا اور اسے خوب جاننے والا ہے، زمین اور آسمان میں کوئی چیز اسے عاجز نہیں کر سکتی اور نہ اس سے چھپی رہ سکتی ہے۔"
+    "بے شک آپ کا رب ہی ہر چیز کا بہت زیادہ پیدا کرنے والا اور اسے خوب جاننے والا ہے، اسے عاجز نہیں کر سکتی [کوئی چیز اس سے پوشیدہ نہیں نہ زمین میں اور نہ آسمان میں] (سورہ آل عمران 3:5)، اور نہ اس سے چھپی رہ سکتی ہے۔"
    ],
-   "text": "بے شک آپ کا رب ہی ہر چیز کا بہت زیادہ پیدا کرنے والا اور اسے خوب جاننے والا ہے، زمین اور آسمان میں کوئی چیز اسے عاجز نہیں کر سکتی اور نہ اس سے چھپی رہ سکتی ہے۔",
+   "text": "بے شک آپ کا رب ہی ہر چیز کا بہت زیادہ پیدا کرنے والا اور اسے خوب جاننے والا ہے، اسے عاجز نہیں کر سکتی [کوئی چیز اس سے پوشیدہ نہیں نہ زمین میں اور نہ آسمان میں] (سورہ آل عمران 3:5)، اور نہ اس سے چھپی رہ سکتی ہے۔",
    "backSentences": [
-    "Truly your Lord is the Creator of all things, who knows them fully; nothing on earth or in the heaven can defeat Him or be hidden from Him."
+    "Truly your Lord is the Creator of all things, who knows them fully; it cannot defeat Him: \"nothing is hidden in the earth nor in the heaven\" [3:5, in the Sahih International translation], and nothing can be hidden from Him."
    ],
-   "backTranslation": "Truly your Lord is the Creator of all things, who knows them fully; nothing on earth or in the heaven can defeat Him or be hidden from Him.",
+   "backTranslation": "Truly your Lord is the Creator of all things, who knows them fully; it cannot defeat Him: \"nothing is hidden in the earth nor in the heaven\" [3:5, in the Sahih International translation], and nothing can be hidden from Him.",
    "glossaryTerms": [
     "m.rabb"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "3:5",
+     "sura": 3,
+     "aya": 5,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "کوئی چیز اس سے پوشیدہ نہیں نہ زمین میں اور نہ آسمان میں",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:15:89",
@@ -12304,14 +12316,14 @@
    "ar": "هذان فريقان اختلفوا في ربهم: أهل الإيمان وأهل الكفر، كل يدَّعي أنه محقٌّ، فالذين كفروا يحيط بهم العذاب في هيئة ثياب جُعلت لهم من نار يَلْبَسونها، فتشوي أجسادهم، ويُصبُّ على رؤوسهم الماء المتناهي في حره، ويَنزِل إلى أجوافهم فيذيب ما فيها، حتى ينفُذ إلى جلودهم فيشويها فتسقط، وتضربهم الملائكة على رؤوسهم بمطارق من حديد. كلما حاولوا الخروج من النار -لشدة غمِّهم وكربهم- أعيدوا للعذاب فيها، وقيل لهم: ذوقوا عذاب النار المحرق.",
    "sentences": [
     "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
-    "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔"
+    "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، تو عذاب کی طرف [اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو] (سورہ سجدہ 32:20)، یعنی جلانے والی آگ کا عذاب۔"
    ],
-   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
+   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، تو عذاب کی طرف [اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو] (سورہ سجدہ 32:20)، یعنی جلانے والی آگ کا عذاب۔",
    "backSentences": [
     "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces.",
-    "Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire."
+    "Whenever they try to leave the Fire, from their intense distress and anguish, then, to the punishment, \"they will be returned to it while it is said to them, \"Taste the punishment of the Fire\" [32:20, in the Sahih International translation] – that is, the punishment of the burning Fire."
    ],
-   "backTranslation": "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces. Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire.",
+   "backTranslation": "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces. Whenever they try to leave the Fire, from their intense distress and anguish, then, to the punishment, \"they will be returned to it while it is said to them, \"Taste the punishment of the Fire\" [32:20, in the Sahih International translation] – that is, the punishment of the burning Fire.",
    "glossaryTerms": [
     "m.iman",
     "m.malaikah",
@@ -12321,21 +12333,33 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "32:20",
+     "sura": 32,
+     "aya": 20,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:22:21",
    "ar": "هذان فريقان اختلفوا في ربهم: أهل الإيمان وأهل الكفر، كل يدَّعي أنه محقٌّ، فالذين كفروا يحيط بهم العذاب في هيئة ثياب جُعلت لهم من نار يَلْبَسونها، فتشوي أجسادهم، ويُصبُّ على رؤوسهم الماء المتناهي في حره، ويَنزِل إلى أجوافهم فيذيب ما فيها، حتى ينفُذ إلى جلودهم فيشويها فتسقط، وتضربهم الملائكة على رؤوسهم بمطارق من حديد. كلما حاولوا الخروج من النار -لشدة غمِّهم وكربهم- أعيدوا للعذاب فيها، وقيل لهم: ذوقوا عذاب النار المحرق.",
    "sentences": [
     "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔",
-    "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔"
+    "جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، تو عذاب کی طرف [اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو] (سورہ سجدہ 32:20)، یعنی جلانے والی آگ کا عذاب۔"
    ],
-   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، انہیں اس میں عذاب کی طرف لوٹا دیا جائے گا، اور ان سے کہا جائے گا: جلانے والی آگ کا عذاب چکھو۔",
+   "text": "یہ دو گروہ ہیں جنہوں نے اپنے رب کے بارے میں جھگڑا کیا: اہلِ ایمان اور اہلِ کفر، ہر ایک دعویٰ کرتا ہے کہ وہ حق پر ہے، تو جنہوں نے کفر کیا ان پر عذاب آگ کے ان کپڑوں کی صورت میں احاطہ کرے گا جو ان کے لیے بنائے گئے ہیں، وہ انہیں پہنیں گے تو ان کے جسم بھن جائیں گے، اور ان کے سروں پر انتہائی گرم پانی انڈیلا جائے گا، اور وہ ان کے پیٹوں میں اترے گا تو جو کچھ ان میں ہے اسے پگھلا دے گا، یہاں تک کہ ان کی کھالوں تک پہنچ کر انہیں بھون دے گا تو وہ گر جائیں گی، اور فرشتے ان کے سروں پر لوہے کے گرزوں سے ماریں گے۔ جب بھی وہ اپنی شدید گھٹن اور کرب کی وجہ سے آگ سے نکلنے کی کوشش کریں گے، تو عذاب کی طرف [اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو] (سورہ سجدہ 32:20)، یعنی جلانے والی آگ کا عذاب۔",
    "backSentences": [
     "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces.",
-    "Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire."
+    "Whenever they try to leave the Fire, from their intense distress and anguish, then, to the punishment, \"they will be returned to it while it is said to them, \"Taste the punishment of the Fire\" [32:20, in the Sahih International translation] – that is, the punishment of the burning Fire."
    ],
-   "backTranslation": "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces. Whenever they try to leave the Fire, from their intense distress and anguish, they will be returned to the punishment in it, and it will be said to them: taste the punishment of the burning Fire.",
+   "backTranslation": "These are two parties who disputed about their Lord: the people of faith and the people of disbelief, each claiming to be in the right; those who disbelieved will be encompassed by punishment in the form of garments of fire made for them, which they will wear and their bodies will be scorched, and water of extreme heat will be poured over their heads and go down into their insides, melting what is in them until it reaches their skins and scorches them so they fall off, and the angels will strike them on their heads with iron maces. Whenever they try to leave the Fire, from their intense distress and anguish, then, to the punishment, \"they will be returned to it while it is said to them, \"Taste the punishment of the Fire\" [32:20, in the Sahih International translation] – that is, the punishment of the burning Fire.",
    "glossaryTerms": [
     "m.iman",
     "m.malaikah",
@@ -12345,7 +12369,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "32:20",
+     "sura": 32,
+     "aya": 20,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اس میں لوٹا دیئے جائیں گے۔ اور اُن سے کہا جائے گا کہ جس دوزخ کے عذاب کو تم جھوٹ سمجھتے تھے اس کے مزے چکھو",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:22:35",
@@ -14028,7 +14064,7 @@
    "id": "quran:25:69",
    "ar": "والذين يوحدون الله، ولا يدعون ولا يعبدون إلهًا غيره، ولا يقتلون النفس التي حرَّم الله قتلها إلا بما يحق قتلها به: من كفر بعد إيمان، أو زنى بعد زواج، أو قتل نفس عدوانًا، ولا يزنون، بل يحفظون فروجهم، إلا على أزواجهم أو ما ملكت أيمانهم، ومن يفعل شيئًا من هذه الكبائر يَلْقَ في الآخرة عقابًا. يُضاعَفْ له العذاب يوم القيامة، ويَخْلُدْ فيه ذليلا حقيرًا. (والوعيد بالخلود لمن فعلها كلَّها، أو لمن أشرك بالله). لكن مَن تاب مِن هذه الذنوب توبة نصوحًا وآمن إيمانًا جازمًا مقرونًا بالعمل الصالح، فأولئك يمحو الله عنهم سيئاتهم ويجعل مكانها حسنات؛ بسبب توبتهم وندمهم. وكان الله غفورًا لمن تاب، رحيمًا بعباده حيث دعاهم إلى التوبة بعد مبارزته بأكبر المعاصي. ومن تاب عمَّا ارتكب من الذنوب، وعمل عملا صالحا فإنه بذلك يرجع إلى الله رجوعًا صحيحًا، فيقبل الله توبته ويكفر ذنوبه.",
    "sentences": [
-    "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور (وَلَا يَقْتُلُونَ النَّفْسَ الَّتِي حَرَّمَ اللَّهُ)، یعنی اسے قتل نہیں کرتے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، سوائے اپنی بیویوں یا اپنی ملکیت میں آئی ہوئی عورتوں کے، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔",
+    "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور (وَلَا يَقْتُلُونَ النَّفْسَ الَّتِي حَرَّمَ اللَّهُ)، یعنی اسے قتل نہیں کرتے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، [مگر اپنی بیویوں سے یا (کنیزوں سے) جو ان کی مِلک ہوتی ہیں] (سورہ مؤمنون 23:6)، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔",
     "(يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ)، ذلیل اور حقیر ہو کر۔",
     "(اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔",
     "لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛",
@@ -14036,9 +14072,9 @@
     "اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔",
     "اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔"
    ],
-   "text": "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور (وَلَا يَقْتُلُونَ النَّفْسَ الَّتِي حَرَّمَ اللَّهُ)، یعنی اسے قتل نہیں کرتے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، سوائے اپنی بیویوں یا اپنی ملکیت میں آئی ہوئی عورتوں کے، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔ (يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ)، ذلیل اور حقیر ہو کر۔ (اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔ لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛ ان کی توبہ اور ندامت کی وجہ سے۔ اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔ اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔",
+   "text": "اور وہ لوگ جو اللہ کو ایک مانتے ہیں، اور اس کے سوا کسی معبود کو نہ پکارتے ہیں نہ اس کی عبادت کرتے ہیں، اور (وَلَا يَقْتُلُونَ النَّفْسَ الَّتِي حَرَّمَ اللَّهُ)، یعنی اسے قتل نہیں کرتے مگر اس سبب سے جس سے اسے قتل کرنا جائز ہے: ایمان کے بعد کفر، یا شادی کے بعد زنا، یا کسی جان کو ظلم سے قتل کرنا، اور وہ زنا نہیں کرتے بلکہ اپنی شرمگاہوں کی حفاظت کرتے ہیں، [مگر اپنی بیویوں سے یا (کنیزوں سے) جو ان کی مِلک ہوتی ہیں] (سورہ مؤمنون 23:6)، اور جو ان بڑے گناہوں میں سے کوئی کام کرے گا وہ آخرت میں سزا پائے گا۔ (يُضَاعَفْ لَهُ الْعَذَابُ يَوْمَ الْقِيَامَةِ وَيَخْلُدْ فِيهِ)، ذلیل اور حقیر ہو کر۔ (اور ہمیشہ رہنے کی وعید اس کے لیے ہے جو ان سب کا ارتکاب کرے، یا جو اللہ کے ساتھ شرک کرے)۔ لیکن جس نے ان گناہوں سے سچی توبہ کی اور ایسے پختہ ایمان کے ساتھ ایمان لایا جو نیک عمل کے ساتھ ملا ہوا ہو، تو یہی لوگ ہیں جن کی برائیاں اللہ مٹا دیتا ہے اور ان کی جگہ نیکیاں رکھ دیتا ہے؛ ان کی توبہ اور ندامت کی وجہ سے۔ اور اللہ توبہ کرنے والے کے لیے بخشنے والا ہے، اپنے بندوں پر مہربان ہے کہ اس نے انہیں توبہ کی طرف بلایا، حالانکہ وہ سب سے بڑے گناہوں کے ذریعے اس کے مقابل آ چکے تھے۔ اور جس نے اپنے کیے ہوئے گناہوں سے توبہ کی اور نیک عمل کیا تو وہ اس کے ذریعے اللہ کی طرف صحیح طور پر لوٹتا ہے، چنانچہ اللہ اس کی توبہ قبول کرتا ہے اور اس کے گناہ مٹا دیتا ہے۔",
    "backSentences": [
-    "Those who believe in Allah's oneness, do not call on or worship any god other than Him, and (wala yaqtuluna n-nafsa llati harrama Allahu), that is, they do not kill it except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, except with their wives or those women who have come into their possession; and whoever does any of these major sins will meet a punishment in the Hereafter.",
+    "Those who believe in Allah's oneness, do not call on or worship any god other than Him, and (wala yaqtuluna n-nafsa llati harrama Allahu), that is, they do not kill it except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, \"Except from their wives or those their right hands possess\" [23:6, in the Sahih International translation]; and whoever does any of these major sins will meet a punishment in the Hereafter.",
     "(yuda'af lahu l-'adhabu yawma l-qiyamati wayakhlud fihi), humiliated and despised.",
     "(The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.)",
     "But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place;",
@@ -14046,7 +14082,7 @@
     "And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins.",
     "And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins."
    ],
-   "backTranslation": "Those who believe in Allah's oneness, do not call on or worship any god other than Him, and (wala yaqtuluna n-nafsa llati harrama Allahu), that is, they do not kill it except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, except with their wives or those women who have come into their possession; and whoever does any of these major sins will meet a punishment in the Hereafter. (yuda'af lahu l-'adhabu yawma l-qiyamati wayakhlud fihi), humiliated and despised. (The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.) But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place; because of their repentance and regret. And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins. And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins.",
+   "backTranslation": "Those who believe in Allah's oneness, do not call on or worship any god other than Him, and (wala yaqtuluna n-nafsa llati harrama Allahu), that is, they do not kill it except by what makes killing it lawful: disbelief after faith, adultery after marriage, or killing a soul unjustly; and they do not commit adultery but guard their private parts, \"Except from their wives or those their right hands possess\" [23:6, in the Sahih International translation]; and whoever does any of these major sins will meet a punishment in the Hereafter. (yuda'af lahu l-'adhabu yawma l-qiyamati wayakhlud fihi), humiliated and despised. (The threat of remaining forever is for whoever does all of them, or whoever associates others with Allah.) But whoever repents of these sins with sincere repentance and believes with firm faith joined with righteous action, those are the ones whose evil deeds Allah erases and puts good deeds in their place; because of their repentance and regret. And Allah is forgiving to the one who repents and merciful to His servants in that He called them to repentance even after they had stood against Him with the greatest sins. And whoever repents of the sins he committed and does a righteous deed, by that he returns to Allah rightly, so Allah accepts his repentance and expiates his sins.",
    "glossaryTerms": [
     "m.akhirah",
     "m.allah"
@@ -14067,7 +14103,19 @@
    ],
    "termExceptions": {
     "m.qiyamah": "inside the ayah words kept in the ayah's Arabic (decision 64), not translated"
-   }
+   },
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "23:6",
+     "sura": 23,
+     "aya": 6,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "مگر اپنی بیویوں سے یا (کنیزوں سے) جو ان کی مِلک ہوتی ہیں",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:25:75",
@@ -16994,13 +17042,13 @@
    "id": "quran:29:22",
    "ar": "وما أنتم -أيها الناس- بمعجزي الله في الأرض ولا في السماء إن عصيتموه، وما كان لكم من دون الله مِن وليٍّ يلي أموركم، ولا نصير ينصركم من الله إن أراد بكم سوءًا.",
    "sentences": [
-    "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور نہیں ہے (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔"
+    "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور نہیں ہے (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے، [اگر خدا تمہارے ساتھ برائی کا ارادہ کرے] (سورہ احزاب 33:17)۔"
    ],
-   "text": "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور نہیں ہے (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے اگر وہ تمہارے ساتھ برائی کا ارادہ کرے۔",
+   "text": "اور اے لوگو، اگر تم اس کی نافرمانی کرو تو تم نہ زمین میں اللہ کو عاجز کر سکتے ہو اور نہ آسمان میں، اور نہیں ہے (لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ) جو تمہارے معاملات سنبھالے، اور نہ کوئی مددگار جو اللہ کے مقابلے میں تمہاری مدد کرے، [اگر خدا تمہارے ساتھ برائی کا ارادہ کرے] (سورہ احزاب 33:17)۔",
    "backSentences": [
-    "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and there is not (lakum min duni Allahi min waliyyin) to manage your affairs, nor helper to help you against Allah if He intends evil for you."
+    "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and there is not (lakum min duni Allahi min waliyyin) to manage your affairs, nor a helper who helps you against Allah, \"from Allah if He intends for you an ill\" [33:17, in the Sahih International translation]."
    ],
-   "backTranslation": "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and there is not (lakum min duni Allahi min waliyyin) to manage your affairs, nor helper to help you against Allah if He intends evil for you.",
+   "backTranslation": "And O people, if you disobey Him you cannot frustrate Allah on the earth nor in the heaven, and there is not (lakum min duni Allahi min waliyyin) to manage your affairs, nor a helper who helps you against Allah, \"from Allah if He intends for you an ill\" [33:17, in the Sahih International translation].",
    "glossaryTerms": [
     "m.allah"
    ],
@@ -17012,6 +17060,18 @@
     {
      "ref": "29:22",
      "ar": "لكم من دون الله مِن وليٍّ"
+    }
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "33:17",
+     "sura": 33,
+     "aya": 17,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "اگر خدا تمہارے ساتھ برائی کا ارادہ کرے",
+     "span": true
     }
    ]
   },
@@ -21410,13 +21470,13 @@
    "id": "quran:41:38",
    "ar": "فإن استكبر هؤلاء المشركون عن السجود لله، فإن الملائكة الذين عند ربك لا يستكبرون عن ذلك، بل يسبحون له، وينزِّهونه عن كل نقص بالليل والنهار، وهم لا يَفْتُرون عن ذلك، ولا يملون.",
    "sentences": [
-    "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک وہ فرشتے جو آپ کے رب کے پاس ہیں اس سے تکبر نہیں کرتے، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔"
+    "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک فرشتے [جو لوگ تمہارے پروردگار کے پاس ہیں وہ اس کی عبادت سے گردن کشی نہیں کرتے] (سورہ اعراف 7:206)، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔"
    ],
-   "text": "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک وہ فرشتے جو آپ کے رب کے پاس ہیں اس سے تکبر نہیں کرتے، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔",
+   "text": "پھر اگر یہ مشرک اللہ کو سجدہ کرنے سے تکبر کریں تو بے شک فرشتے [جو لوگ تمہارے پروردگار کے پاس ہیں وہ اس کی عبادت سے گردن کشی نہیں کرتے] (سورہ اعراف 7:206)، بلکہ رات اور دن اس کی تسبیح کرتے ہیں اور اسے ہر نقص سے پاک ٹھہراتے ہیں، اور وہ اس سے نہ سست پڑتے ہیں نہ اکتاتے ہیں۔",
    "backSentences": [
-    "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels who are with your Lord are not arrogant about that, but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary."
+    "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels, \"those who are near your Lord are not prevented by arrogance from His worship\" [7:206, in the Sahih International translation], but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary."
    ],
-   "backTranslation": "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels who are with your Lord are not arrogant about that, but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary.",
+   "backTranslation": "Then if these polytheists are arrogant about prostrating to Allah, indeed the angels, \"those who are near your Lord are not prevented by arrogance from His worship\" [7:206, in the Sahih International translation], but they glorify Him and declare Him free of every defect by night and day, and they neither slacken from that nor grow weary.",
    "glossaryTerms": [
     "m.allah",
     "m.malaikah",
@@ -21426,7 +21486,19 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "7:206",
+     "sura": 7,
+     "aya": 206,
+     "sourceKey": "ur_jalandhry",
+     "source": "the ur_jalandhry translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "جو لوگ تمہارے پروردگار کے پاس ہیں وہ اس کی عبادت سے گردن کشی نہیں کرتے",
+     "span": true
+    }
+   ]
   },
   {
    "id": "quran:42:1",
