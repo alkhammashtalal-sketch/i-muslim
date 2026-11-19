@@ -1994,6 +1994,177 @@
    "how": "transliteration",
    "reviewer": "opus-independent",
    "note": "added for salaf batch 2 (cards 54-66; decisions-1.3 #50), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-14; relay/w1/0072-review-queue/salaf365-1.3/salaf-tr-verdicts-2.jsonl)"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Ǣdem",
+   "back": "Ǣdem",
+   "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Ya’qub",
+   "back": "Ya’qub",
+   "how": "transliteration",
+   "note": "Rowwad's own form, with his ’ (14 times): «Ya’qub» (the Opus review of names-sharh it, rule 2 of decision 148)"
+  },
+  "name.ibrahim": {
+   "ar": "إبراهيم",
+   "translit": "Ibrāhīm",
+   "render": "Ibrāhīm",
+   "back": "Ibrāhīm",
+   "how": "transliteration"
+  },
+  "name.ismail": {
+   "ar": "إسماعيل",
+   "translit": "Ismāʿīl",
+   "render": "Ismā’īl",
+   "back": "Ismā’īl",
+   "how": "transliteration",
+   "note": "Rowwad writes «Ismā’īl» (14:39, 2:125 and others) and «Isma’īl»; the form with ā matches his «Ibrāhīm» (the Opus review of names-sharh it, rule 2 of decision 148)"
+  },
+  "name.wahbmunabbih": {
+   "ar": "وهب بن منبه",
+   "translit": "Wahb ibn Munabbih",
+   "render": "Wahb ibn Munabbih",
+   "back": "Wahb ibn Munabbih",
+   "how": "transliteration"
+  },
+  "name.mujahidshort": {
+   "ar": "مجاهد",
+   "translit": "Mujāhid",
+   "render": "Mujahid",
+   "back": "Mujahid",
+   "how": "transliteration"
+  },
+  "name.dahhakshort": {
+   "ar": "الضحاك",
+   "translit": "al-Ḍaḥḥāk",
+   "render": "al-Dahhak",
+   "back": "al-Dahhak",
+   "how": "transliteration"
+  },
+  "name.ibnzayd": {
+   "ar": "ابن زيد",
+   "translit": "Ibn Zayd",
+   "render": "Ibn Zayd",
+   "back": "Ibn Zayd",
+   "how": "transliteration"
+  },
+  "name.ibnkathir": {
+   "ar": "ابن كثير",
+   "translit": "Ibn Kathīr",
+   "render": "Ibn Kathir",
+   "back": "Ibn Kathir",
+   "how": "transliteration"
+  },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata",
+   "back": "Ata",
+   "how": "transliteration"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "as-Suddī",
+   "render": "as-Suddi",
+   "back": "as-Suddi",
+   "how": "transliteration"
+  },
+  "name.matarwarraq": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id ibn Jubayr",
+   "back": "Sa'id ibn Jubayr",
+   "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Zakeryē",
+   "back": "Zakeryē",
+   "how": "transliteration",
+   "note": "Rowwad writes «Zakeryē» four times (3:37, 3:38, 6:85, 21:89) and «Zekeryē» twice (19:2, 19:7); card 77 cites 21:89, so his form there (the Opus review of names-sharh it, rule 2 of decision 148)"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "Ibn Uthaymin",
+   "back": "Ibn Uthaymin",
+   "how": "transliteration"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "Ali ibn Abi Talha",
+   "back": "Ali ibn Abi Talha",
+   "how": "transliteration"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "al-A'mash",
+   "back": "al-A'mash",
+   "how": "transliteration"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "Shaqiq",
+   "back": "Shaqiq",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "as-Sa'di",
+   "back": "as-Sa'di",
+   "how": "transliteration"
+  },
+  "name.ikrimah": {
+   "ar": "عكرمة",
+   "translit": "ʿIkrimah",
+   "render": "Ikrimah",
+   "back": "Ikrimah",
+   "how": "transliteration"
+  },
+  "name.tabarani": {
+   "ar": "الطبراني",
+   "translit": "aṭ-Ṭabarānī",
+   "render": "at-Tabarani",
+   "back": "at-Tabarani",
+   "how": "transliteration"
+  },
+  "name.shaykhalislam": {
+   "ar": "شيخ الإسلام",
+   "translit": "Shaykh al-Islām",
+   "render": "Shaykh al-Islam",
+   "back": "Shaykh al-Islam",
+   "how": "transliteration"
   }
  },
  "templates": {
