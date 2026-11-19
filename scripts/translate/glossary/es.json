@@ -2250,6 +2250,27 @@
    "render": "Ibn ʿUthaymīn",
    "back": "Ibn Uthaymin",
    "how": "transliteration"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "Ali ibn Abi Talha",
+   "back": "Ali ibn Abi Talhah",
+   "how": "transliteration"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "Al-A'mash",
+   "back": "al-A'mash",
+   "how": "transliteration"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "Abu Wa'il",
+   "back": "Abu Wa'il",
+   "how": "transliteration"
   }
  },
  "templates": {
