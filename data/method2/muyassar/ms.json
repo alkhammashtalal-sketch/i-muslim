@@ -3710,7 +3710,7 @@
    "hadithExceptions": [
     {
      "run": "أنه لا يغفر الذنوب إلا",
-     "reason": "the Muyassar restating 3:135 own meaning «ومن يغفر الذنوب إلا الله», a statement of belief any believer makes in these words, not the Prophet wording; the hadiths that use the phrase quote the ayah"
+     "reason": "the Muyassar restating its own ayah 3:135 «ومن يغفر الذنوب إلا الله» as a statement, Allah named as in the ayah; the hadiths that share the five words (5271, 5503, 8280) are the Prophet's supplications addressed to Allah, «إنه لا يغفر الذنوب إلا أنت», which the Muyassar does not quote (review 33)"
     }
    ],
    "mark": "machine",
@@ -18669,7 +18669,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Wahai Musa! Kami tidak akan beriman kepadamu sehingga kami dapat melihat Allah dengan terang (dengan mata kepala kami)",
-     "ar": "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً",
+     "ar": "يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً",
      "span": true
     }
    ]
@@ -93756,7 +93756,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "Tidaklah engkau diwajibkan (wahai Muhammad) menjadiKan mereka (yang kafir) mendapat petunjuk (kerana kewajipanmu hanya menyampaikan petunjuk), akan tetapi Allah jualah yang memberi petunjuk (dengan memberi taufik) kepada sesiapa yang dikehendakinya (menurut undang-undang peraturanNya)",
-     "ar": "عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
+     "ar": "لَّيْسَ عَلَيْكَ هُدَاهُمْ وَلَٰكِنَّ اللَّهَ يَهْدِي مَن يَشَاءُ",
      "span": true
     }
    ]
@@ -99560,7 +99560,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
-     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
+     "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا",
      "span": true
     }
    ]
@@ -99607,7 +99607,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
-     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
+     "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا",
      "span": true
     }
    ]
@@ -99654,7 +99654,7 @@
      "sourceKey": "ms_basmeih",
      "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
      "text": "dan mereka pula tidak akan memperoleh sesiapa pun - yang lain dari Allah - yang akan menjadi pelindung atau penolong bagi mereka",
-     "ar": "يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا",
+     "ar": "وَلَا يَجِدُونَ لَهُم مِّن دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا",
      "span": true
     }
    ]

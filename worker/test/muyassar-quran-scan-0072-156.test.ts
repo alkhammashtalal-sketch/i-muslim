@@ -161,6 +161,23 @@ describe('A1 batch 33 (decision 163): a human quote covers the run by its `ar`, 
     expect(rowRuns({ ...p, humanQuotes: [hq('ثاني ثالث رابع خامس سادس', 'اول')] }, { ...q, idx: wide })).toEqual([])
   })
 
+  it('review 33: the edge goes on its own side, beside the span, and an `ar` that is not the ayah\'s words covers nothing', () => {
+    // two made-up ayat of other suras: the span's words then «اول»; «اول» then the span's words from its middle
+    const more = quranRunIndex([...rows, { sura: 7, aya: 1, text: 'ثاني ثالث رابع خامس سادس اول' }, { sura: 8, aya: 1, text: 'اول ثالث رابع خامس سادس سابع' }])
+    const at = (a: string, hqs: unknown[]) => rowRuns({ id: 'quran:9:5', ar: a, text: 'x', humanQuotes: hqs }, { ...q, idx: more })
+    const left = hq('ثاني ثالث رابع خامس سادس', 'اول')
+    // «اول» stands before the span in 2:1: it may not go at the run's other end, where it is 7:1's word, translated
+    expect(at('قال ثاني ثالث رابع خامس سادس اول ثم', [left])).toHaveLength(1)
+    // nor before words that do not begin the span (8:1)
+    expect(at('قال اول ثالث رابع خامس سادس سابع ثم', [hq('ثاني ثالث رابع خامس سادس سابع', 'اول')])).toHaveLength(1)
+    // on its own side, before the span's first words, it goes
+    expect(at('قال اول ثاني ثالث رابع خامس سادس ثم', [left])).toEqual([])
+    expect(humanQuoteSpans([left], ayahText)).toEqual([{ words: ['ثاني', 'ثالث', 'رابع', 'خامس', 'سادس'], edge: ['اول'], lo: 'اول' }])
+    // an `ar` that is not consecutive words of the ayah hides no run
+    expect(run([hq('اول ثاني ثالث رابع خامس سادس قال')])).toHaveLength(1)
+    expect(humanQuoteSpans([hq('قال اول ثاني')], ayahText)).toEqual([])
+  })
+
   it('the row checker reads `ar`: missing is an error (but for the pending Hausa file), whole consecutive words of the ayah, the whole ayah for a whole-ayah quote, the edge beside it', () => {
     const base = { sura: 2, aya: 1, text: 'x' }
     const shownWhole = 'x'

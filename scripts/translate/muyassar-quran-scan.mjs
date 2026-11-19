@@ -88,21 +88,28 @@ export function crossSuraRuns(ar, ref, idx, opts = {}, n = MIN_QURAN_RUN) {
  *  a word that only begins with the letter («في», «فيها», «والأرض», «وجوه»): such a word is the other ayah's wording, and the
  *  quote that leaves it out is one word short (the longest match comes first, triage §1.3). */
 export const EDGE_PARTICLE = /^(?:ثم|[وف](?:لا|ما|لم|لن|إن|ان|أن|قد|لو|لما|هو|هي|هم|إذ|اذ|إذا|اذا))$/
-/** A run the row quotes: its words stand consecutively in the quoted ayah's words, or (decision 156, triage §1.4) all but one edge
- *  word that is a «و»/«ف»/«ثم» particle opening the Muyassar's next clause (15:86 «… في السماء ولا» ← 3:5; the quote is the six words). */
-function quotedRun(words, text, n, edge = []) {
+/** A run the row quotes: its words stand consecutively in the quoted span's words, or (decision 156, triage §1.4) all but one edge
+ *  word that is a «و»/«ف»/«ثم» particle opening the Muyassar's next clause (15:86 «… في السماء ولا» ← 3:5; the quote is the six words).
+ *  Decision 163: a span whose quote declares an `edge` word (the one word beside its `ar` in the ayah that serves the Muyassar's own clause,
+ *  «شيء» in 15:86, «أولئك» in 57:19) leaves that word out on its own side only (`lo` before the span, `hi` after it), and the rest of the run
+ *  must then begin the span (or end it) where the edge stands beside it in the ayah (review 33: an edge of one side, or the same word met
+ *  elsewhere, hid a translated word of another ayah's run). An edge particle may go at the other end, as before. */
+function quotedRun(words, q, n) {
+  const sw = q.words
+  const text = sw.join(' ')
   if (keptIn({ words }, text)) return true
-  // decision 163: a quote that declares an `edge` word (the one word beside its `ar` in the ayah that serves the Muyassar's own clause,
-  // «شيء» in 15:86 or «أولئك» in 57:19) leaves that one word at either end of the run outside, whatever the length left. An edge particle
-  // (below) may go with it, at the other end.
-  const particle = (w) => words.length - 1 >= n && EDGE_PARTICLE.test(w)
-  const loose = (w) => edge.includes(w) || particle(w)
-  for (const [lo, hi] of [[1, 0], [0, 1], [1, 1]]) {
-    if (words.length - lo - hi < 1) continue
-    if ((lo && !loose(words[0])) || (hi && !loose(words[words.length - 1]))) continue
-    // a particle alone is the old rule; two words go only when one of them is the declared edge
-    if (lo + hi === 2 && !(edge.includes(words[0]) || edge.includes(words[words.length - 1]))) continue
-    if (keptIn({ words: words.slice(lo, words.length - hi) }, text)) return true
+  const particle = (w) => words.length - 1 >= n && EDGE_PARTICLE.test(w ?? '')
+  if (particle(words[0]) && keptIn({ words: words.slice(1) }, text)) return true
+  if (particle(words[words.length - 1]) && keptIn({ words: words.slice(0, -1) }, text)) return true
+  const prefix = (ws) => ws.length > 0 && ws.length <= sw.length && ws.every((x, k) => sw[k] === x)
+  const suffix = (ws) => ws.length > 0 && ws.length <= sw.length && ws.every((x, k) => sw[sw.length - ws.length + k] === x)
+  if (q.lo && words[0] === q.lo) {
+    if (prefix(words.slice(1))) return true
+    if (particle(words[words.length - 1]) && prefix(words.slice(1, -1))) return true
+  }
+  if (q.hi && words[words.length - 1] === q.hi) {
+    if (suffix(words.slice(0, -1))) return true
+    if (particle(words[0]) && suffix(words.slice(1, -1))) return true
   }
   return false
 }
@@ -131,7 +138,7 @@ function runsOf(ws, ref, idx, opts, n) {
     i = j
     if (opts.ownWords?.size && words.every((w) => opts.ownWords.has(w))) continue
     if (opts.ownSeq?.length && windowEdits(words, opts.ownSeq) <= WINDOW_EDITS) continue
-    if ((opts.quoted ?? []).some((q) => quotedRun(words, q.words.join(' '), n, q.edge))) continue
+    if ((opts.quoted ?? []).some((q) => quotedRun(words, q, n))) continue
     runs.push({ words, refs })
   }
   return runs
@@ -140,7 +147,8 @@ function runsOf(ws, ref, idx, opts, n) {
 /** Decision 163: the Arabic a `humanQuotes` entry says is its `ar` (the words of the run, whole words of the ayah `ref`), not the whole ayah
  *  by assumption. The entries of one ayah whose `ar` lie side by side in it (42:11: «لكم من أنفسكم أزواجا» and «لتسكنوا إليها وجعل») are one span
  *  of their union. An entry with no `ar` is still read as the whole ayah, as before (a language whose rows are not yet given theirs); an `edge` word
- *  (one word beside `ar` in the ayah) is left outside the span, declared. Returns [{ words, edge }]. */
+ *  (one word beside `ar` in the ayah) is left outside the span, declared, on its own side: `lo` (the ayah word before the span) or `hi` (the
+ *  word after it). An `ar` that is not consecutive words of its ayah covers nothing (review 33; the checker names it). Returns [{ words, edge, lo?, hi? }]. */
 export function humanQuoteSpans(quotes, ayahText) {
   const out = []
   const by = new Map()
@@ -154,7 +162,7 @@ export function humanQuoteSpans(quotes, ayahText) {
     }
     let at = -1
     for (let i = 0; i + w.length <= aw.length && at < 0; i++) if (w.every((x, k) => aw[i + k] === x)) at = i
-    if (at < 0) out.push({ words: w, edge: wordsOf(q.edge ?? '') })
+    if (at < 0) continue
     else {
       if (!by.has(q.ref)) by.set(q.ref, { aw, parts: [] })
       by.get(q.ref).parts.push({ s: at, e: at + w.length, edge: wordsOf(q.edge ?? '') })
@@ -170,7 +178,12 @@ export function humanQuoteSpans(quotes, ayahText) {
         last.edge.push(...p.edge)
       } else merged.push({ ...p, edge: [...p.edge] })
     }
-    for (const m of merged) out.push({ words: aw.slice(m.s, m.e), edge: m.edge })
+    for (const m of merged) {
+      const span = { words: aw.slice(m.s, m.e), edge: m.edge }
+      if (m.s > 0 && m.edge.includes(aw[m.s - 1])) span.lo = aw[m.s - 1]
+      if (m.e < aw.length && m.edge.includes(aw[m.e])) span.hi = aw[m.e]
+      out.push(span)
+    }
   }
   return out
 }
