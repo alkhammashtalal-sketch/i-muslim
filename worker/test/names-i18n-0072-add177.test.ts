@@ -25,13 +25,14 @@ describe('the names’ meaning outside Arabic (add-on 0072-add177 §3د)', () =>
     expect(checkAll()).toEqual([])
   })
 
-  it('the checker refuses a row that drops the name’s pronunciation, keeps Arabic, or is Thai and machine', () => {
+  it('the checker refuses a row that drops the name’s pronunciation, keeps Arabic, or is not marked machine', () => {
     const c = card1()
     const row = (lang: string, tr: string) => ({ id: 'name-1.meaning', n: 1, ar: c.ar, tr, mark: 'machine', label: 'ترجمة آلية', status: 'draft', reviewer: null })
     expect(rowFaults('en', row('en', 'The One whom all creation turns to.'), c).join()).toMatch(/not written «As-Samad»/)
     expect(rowFaults('en', row('en', 'As-Samad is الذي يقصده.'), c).join()).toMatch(/Arabic letters/)
     expect(rowFaults('ru', row('ru', 'Ас-Самад — Тот, к Кому обращаются (Samad).'), c).join()).toMatch(/Latin letters/)
-    expect(rowFaults('th', row('th', `${nameIn('th', 'الصمد')} คือ`), c).join()).toMatch(/Thai/)
+    expect(rowFaults('th', row('th', `${nameIn('th', 'الصمد')} คือ`), c)).toEqual([])
+    expect(rowFaults('th', { ...row('th', `${nameIn('th', 'الصمد')} คือ`), label: 'x' }, c).join()).toMatch(/not marked/)
     expect(rowFaults('en', { ...row('en', 'As-Samad is the One whom all creation turns to.'), ar: 'غير' }, c).join()).toMatch(/not the card's short meaning/)
     expect(rowFaults('en', { ...row('en', 'As-Samad is the One whom all creation turns to.'), status: 'reviewed', reviewer: 'x' }, c).join()).toMatch(/back-translation/)
   })
@@ -51,7 +52,7 @@ describe('the names’ meaning outside Arabic (add-on 0072-add177 §3د)', () =>
         const f = path.join(ROOT, 'data/method2/names', `${lang}.json`)
         return fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, 'utf8')).rows as { n: number; status: string; mark: string }[]) : []
       })()
-      const shown = new Set(rows.filter((r) => r.mark === 'human' || (r.status === 'reviewed' && lang !== 'th')).map((r) => String(r.n)))
+      const shown = new Set(rows.filter((r) => r.mark === 'human' || r.status === 'reviewed').map((r) => String(r.n)))
       expect(Object.keys(w?.meaning ?? {}).sort(), lang).toEqual([...shown].sort())
     }
   })

@@ -19,7 +19,8 @@
 //      again; no Latin letter in a language not written in Latin letters (scripts/translate/check.mjs NON_LATIN);
 //   4. machine rows are marked «ترجمة آلية», a draft with no reviewer or a reviewed row with its reviewer and the
 //      reviewer's own back-translation into English (`back`, written by the independent review against the Arabic); a human row carries its book, its link and the translator as the book names them;
-//   5. Thai: no machine row (decisions-1.3 #113: nothing Thai is published before a Thai Muslim speaker reads it).
+//   5. Thai is checked like the rest (decisions-1.3 #132 lifts the exclusion of #113): machine rows marked «ترجمة آلية»; a Thai
+//      Muslim speaker's reading is a later improvement, asked in «ما يحتاجك».
 // Exit code 1 on any fault. Checked in worker/test/names-i18n-0072-add177.test.ts.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -82,7 +83,6 @@ export function rowFaults(lang, row, card) {
     if (!(s.book && /^https:\/\/islamhouse\.com\//.test(s.url ?? '') && s.translator !== undefined)) f.push(`${row.id}: a human row needs its book, link and translator`)
     return f
   }
-  if (lang === 'th') f.push(`${row.id}: Thai machine rows wait for a Thai Muslim speaker (decisions-1.3 #113)`)
   const said = namesSaid(card.ar, card)
   let rest = tr
   // Rule A (decisions-1.3 #114, #133): a run of three words or more of an ayah or a hadith is quoted in its human

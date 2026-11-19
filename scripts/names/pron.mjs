@@ -423,7 +423,8 @@ export function kana(ph) {
  *  for a, after q ḫ ġ «-็อ», and the long ā after them «อ»; ʿayn closing a syllable is «อฺ» and a hamza «อ์», other closing
  *  letters Thai cannot end a syllable with take the thanthakhat (์), the article's consonant none, a doubled consonant is
  *  written plain twice («ฆ็อฟฟาร») or once at a word's end, and «อัลลอฮ์» for Allah, as the app's Thai glossary writes it.
- *  Held for a Thai Muslim speaker's reading as an improvement (decisions-1.3 #113, #132: shown, marked «ترجمة آلية»). */
+ *  Shown like the other scripts once reviewed, its meanings marked «ترجمة آلية» (decision 132 lifted the hold of #113); a Thai
+ *  Muslim speaker's reading is a later improvement. */
 const THAI = { ʾ: 'อ', b: 'บ', t: 'ต', ṯ: 'ษ', j: 'ญ', ḥ: 'ห', ḫ: 'ค', d: 'ด', ḏ: 'ซ', r: 'ร', z: 'ซ', s: 'ส', š: 'ช', ṣ: 'ศ', ḍ: 'ฎ', ṭ: 'ฏ', ẓ: 'ซ', ʿ: 'อ', ġ: 'ฆ', f: 'ฟ', q: 'ก', k: 'ก', l: 'ล', m: 'ม', n: 'น', h: 'ฮ', w: 'ว', y: 'ย' }
 const THAI_FINAL_OK = new Set(['บ', 'ด', 'ต', 'ก', 'ม', 'น', 'ว', 'ย', 'ร', 'ล'])
 const THAI_HEAVY_A = new Set([...'rṣḍṭẓ']) // short a: «เ-าะ»
@@ -562,7 +563,7 @@ export function build(prev) {
   const review = prev?.review ?? Object.fromEntries(scripts.map((s) => [s, { status: 'draft', reviewer: null }]))
   return {
     _about:
-      "The Beautiful Names' pronunciation in the reader's script (add-on 0072-add177 §3د), built by scripts/names/pron.mjs from one phonemic form per name (`ph`, written by hand) by one fixed scheme per script (the scheme's rules are in that file). Not a translation: a name's sounds in other letters. `voc` is the name with its vowel marks, the pronunciation in Arabic script (Urdu, Persian, Pashto, Central Kurdish). Each language's script is SCRIPT_OF in that file. `review`: per script, \"draft\" until an independent review reads its column, then \"reviewed\" with the reviewer; the app shows a script's column only when reviewed (scripts/names/i18n-build.mjs). Thai waits for a Thai Muslim speaker (decisions-1.3 #113).",
+      "The Beautiful Names' pronunciation in the reader's script (add-on 0072-add177 §3د), built by scripts/names/pron.mjs from one phonemic form per name (`ph`, written by hand) by one fixed scheme per script (the scheme's rules are in that file). Not a translation: a name's sounds in other letters. `voc` is the name with its vowel marks, the pronunciation in Arabic script (Urdu, Persian, Pashto, Central Kurdish). Each language's script is SCRIPT_OF in that file. `review`: per script, \"draft\" until an independent review reads its column, then \"reviewed\" with the reviewer; the app shows a script's column only when reviewed (scripts/names/i18n-build.mjs). Thai is shown like the rest once reviewed (decision 132), a Thai Muslim speaker's reading being a later improvement.",
     review,
     names: Object.fromEntries(NAMES.map((e) => [e.ar, { ph: e.ph, ...Object.fromEntries(scripts.map((s) => [s, pronIn(e, s)])) }])),
   }

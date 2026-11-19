@@ -94,7 +94,7 @@ describe('the names’ pronunciation (add-on 0072-add177 §3د)', () => {
     expect(ethi('ar-raḥmān')).toBe('አር-ረሕማን')
   })
 
-  it('nothing is shown before an independent review reads a script’s column; Thai waits for a speaker', () => {
+  it('nothing is shown before an independent review reads a script’s column', () => {
     for (const [sc, r] of Object.entries(file.review)) {
       expect(['draft', 'reviewed'], sc).toContain(r.status)
       expect(r.status === 'reviewed' ? !!r.reviewer : r.reviewer === null, sc).toBe(true)

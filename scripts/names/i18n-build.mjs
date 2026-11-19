@@ -7,7 +7,7 @@
 // Only what may be shown: a script's pronunciations once its column is reviewed (data/names-pron.json `review`), and the
 // meanings that are human (an IslamHouse book, with its source) or method 2 rows an independent review passed
 // (data/method2/names/<lang>.json `status: "reviewed"`); drafts stay out, so a language still in draft keeps today's
-// display (the Arabic name alone). Thai shows nothing machine (decisions-1.3 #113).
+// display (the Arabic name alone). Thai is built like the rest (decisions-1.3 #132), marked «ترجمة آلية».
 //   pron     the card's and the book's names (as data/names-daily.json and data/names.json write them) → the spelling;
 //   meaning  card n → { text } (machine, marked «ترجمة آلية» by the screen) or { text, human: { book, translator, url } };
 //   cardOf   each name as the data writes it (a book spelling, a pair's half) → its card n, for the book's list.
@@ -40,14 +40,14 @@ export function cardOf() {
 
 export function webOf(lang, pronFile = readJson(P('data/names-pron.json'))) {
   const script = SCRIPT_OF[lang]
-  const reviewed = pronFile.review?.[script]?.status === 'reviewed' && !(script === 'Thai')
+  const reviewed = pronFile.review?.[script]?.status === 'reviewed'
   const pron = reviewed ? Object.fromEntries(NAMES.map((e) => [e.ar, pronIn(e, script)])) : null
   const cards = new Map(scope().map((c) => [c.n, c]))
   const meaning = {}
   for (const r of readFile(lang)?.rows ?? []) {
     if (cards.get(r.n)?.ar !== r.ar) continue
     if (r.mark === 'human') meaning[r.n] = { text: r.tr, human: { book: r.source.book, translator: r.source.translator ?? null, url: r.source.url } }
-    else if (r.status === 'reviewed' && lang !== 'th') meaning[r.n] = { text: r.tr }
+    else if (r.status === 'reviewed') meaning[r.n] = { text: r.tr }
   }
   if (!pron && !Object.keys(meaning).length) return null
   return { lang, tag: TAG[lang] ?? lang, script, pron, meaning, cardOf: cardOf() }
