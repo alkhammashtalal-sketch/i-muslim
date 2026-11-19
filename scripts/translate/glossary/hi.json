@@ -2082,147 +2082,168 @@
    "translit": "ʿIkrimah",
    "render": "इक्रिमा",
    "back": "Ikrimah",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, the student of Ibn Abbas"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii, the student of Ibn Abbas"
   },
   "name.alibntalhah": {
    "ar": "علي بن أبي طلحة",
    "translit": "ʿAlī ibn Abī Ṭalḥah",
    "render": "अली बिन अबी तलहा",
    "back": "Ali ibn Abi Talhah",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii narrator from Ibn Abbas"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii narrator from Ibn Abbas"
   },
   "name.adam": {
    "ar": "آدم",
    "translit": "Ādam",
    "render": "आदम",
    "back": "Adam",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of the QuranEnc Hindi translator (hindi_omari)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the prophet, in the form of the QuranEnc Hindi translator (hindi_omari)"
   },
   "name.yaqub": {
    "ar": "يعقوب",
    "translit": "Yaʿqūb",
    "render": "याक़ूब",
    "back": "Yaqub",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (2:132, 12:64)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the prophet, in the form of hindi_omari (2:132, 12:64)"
   },
   "name.ibrahim": {
    "ar": "إبراهيم",
    "translit": "Ibrāhīm",
    "render": "इबराहीम",
    "back": "Ibrahim",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (confirmed in decision 147 work)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the prophet, in the form of hindi_omari (confirmed in decision 147 work)"
   },
   "name.ismail": {
    "ar": "إسماعيل",
    "translit": "Ismāʿīl",
    "render": "इसमाईल",
    "back": "Ismail",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (14:39)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the prophet, in the form of hindi_omari (14:39)"
   },
   "name.wahbmunabbih": {
    "ar": "وهب بن منبه",
    "translit": "Wahb ibn Munabbih",
    "render": "वहब बिन मुनब्बिह",
    "back": "Wahb ibn Munabbih",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, quoted in the card of al-Quddus"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii, quoted in the card of al-Quddus"
   },
   "name.mujahidshort": {
    "ar": "مجاهد",
    "translit": "Mujāhid",
    "render": "मुजाहिद",
    "back": "Mujahid",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, quoted in the card of al-Quddus"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii, quoted in the card of al-Quddus"
   },
   "name.dahhakshort": {
    "ar": "الضحاك",
    "translit": "al-Ḍaḥḥāk",
    "render": "अद-दह्हाक",
    "back": "al-Dahhak",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii, narrating from Ibn Abbas"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii, narrating from Ibn Abbas"
   },
   "name.ibnzayd": {
    "ar": "ابن زيد",
    "translit": "Ibn Zayd",
    "render": "इब्ने ज़ैद",
    "back": "Ibn Zayd",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete Abd al-Rahman ibn Zayd"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the exegete Abd al-Rahman ibn Zayd"
   },
   "name.ibnkathir": {
    "ar": "ابن كثير",
    "translit": "Ibn Kathīr",
    "render": "इब्ने कसीर",
    "back": "Ibn Kathir",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the exegete, as the scholar's sources name him"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the exegete, as the scholar's sources name him"
   },
   "name.atiyyah": {
    "ar": "عطية",
    "translit": "ʿAṭiyyah",
    "render": "अतिय्या",
    "back": "Atiyyah",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii exegete"
   },
   "name.matarwarraq": {
    "ar": "مطر الوراق",
    "translit": "Maṭar al-Warrāq",
    "render": "मतर अल-वर्राक़",
    "back": "Matar al-Warraq",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii exegete"
   },
   "name.saidibnjubayr": {
    "ar": "سعيد بن جبير",
    "translit": "Saʿīd ibn Jubayr",
    "render": "सईद बिन जुबैर",
    "back": "Said ibn Jubayr",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii exegete"
   },
   "name.suddi": {
    "ar": "السدي",
    "translit": "al-Suddī",
    "render": "अस-सुद्दी",
    "back": "al-Suddi",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii exegete"
   },
   "name.zakariyya": {
    "ar": "زكريا",
    "translit": "Zakariyyā",
    "render": "ज़करिया",
    "back": "Zakariyya",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (21:89)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the prophet, in the form of hindi_omari (21:89)"
   },
   "name.ibnuthaymin": {
    "ar": "ابن عثيمين",
    "translit": "Ibn ʿUthaymīn",
    "render": "इब्ने उसैमीन",
    "back": "Ibn Uthaymin",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the scholar, as named inside the card's text"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the scholar, as named inside the card's text"
   },
   "name.amash": {
    "ar": "الأعمش",
    "translit": "al-Aʿmash",
    "render": "अल-अअमश",
    "back": "al-A'mash",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii narrator, in the isnad of the card of as-Samad"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii narrator, in the isnad of the card of as-Samad"
   },
   "name.shaqiq": {
    "ar": "شقيق",
    "translit": "Shaqīq",
    "render": "शक़ीक़",
    "back": "Shaqiq",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii Shaqiq ibn Salamah, in the same isnad"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii Shaqiq ibn Salamah, in the same isnad"
   },
   "name.abuwail": {
    "ar": "أبي وائل",
    "translit": "Abī Wāʾil",
    "render": "अबू वाइल",
    "back": "Abu Wail",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the same isnad; the genitive form as the card writes it"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the same isnad; the genitive form as the card writes it"
   },
   "name.ata": {
    "ar": "عطاء",
    "translit": "ʿAṭāʾ",
    "render": "अता",
    "back": "Ata",
-   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the tabii exegete (the person; not the common noun ʿaṭāʾ, gift)"
+   "reviewer": "opus-independent",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; reviewed by an independent Opus review (opus-independent, 2026-11-19, names-sharh-hi-1.3-0072). the tabii exegete (the person; not the common noun ʿaṭāʾ, gift)"
   }
  },
  "templates": {
