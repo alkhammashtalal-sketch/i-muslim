@@ -12458,14 +12458,19 @@
         "source": "hadith:4810",
         "translator": "HadeethEnc"
        }
-      ]
+      ],
+      "back": "As for the might of inaccessibility, He is rich by His Essence; so He needs no one, as He says to His servants: «You cannot harm Me, and you cannot benefit Me either»"
      },
      "back": "He is rich by His Self; no one can harm Him, no one can benefit Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14646,12 +14651,17 @@
        "span": true
       }
      ],
-     "back": "Look at how we explain our verses, that is: We diversify them and bring them in many forms; all of them point to the truth.",
+     "back": "«See how We explain Our verses», that is: We diversify them and bring them in many ways; all of them point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "Look at how we explain our verses, that is: We diversify them and bring them in many forms; all of them point to the truth.",
+     "review": {
+      "status": "pass",
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+     }
     },
     {
      "id": "name-53.deep.4",

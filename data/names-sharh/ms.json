@@ -3382,7 +3382,7 @@
    }
   },
   "45": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz yang memiliki seluruh keperkasaan: keperkasaan kekuatan, keperkasaan kemenangan dan keperkasaan ketakterjangkauan; maka mustahil seorang pun daripada makhluk dapat mencapai-Nya, Dia menundukkan semua yang ada, dan seluruh makhluk tunduk patuh kepada-Nya dan merendah di hadapan keagungan-Nya"
@@ -3397,6 +3397,20 @@
      "tr": "Al-ʿAzīz memiliki seluruh keperkasaan: kekuatan yang tidak dapat dikalahkan, kemenangan atas segala sesuatu, dan ketakterjangkauan sehingga tiada sesiapa dapat menimpakan keburukan kepada-Nya.",
      "basis": {
       "tr": "Al-ʿAzīz yang memiliki seluruh keperkasaan: keperkasaan kekuatan, keperkasaan kemenangan dan keperkasaan ketakterjangkauan"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan Dia Maha Kaya dengan Zat-Nya sendiri, tiada sesiapa dapat memudaratkan-Nya dan tiada sesiapa dapat memberi manfaat kepada-Nya.",
+     "basis": {
+      "tr": "Dan keperkasaan ketakterjangkauan, kerana Dialah Al-Ghaniyy dengan Zat-Nya sendiri, maka Dia tidak memerlukan sesiapa, sebagaimana Dia berfirman kepada hamba-hamba-Nya: «Kamu tidak akan dapat memberi kemudaratan kepada-Ku yang boleh memudaratkan Aku dan kamu tidak akan boleh memberi manfaat kepada-Ku yang Aku boleh mendapat manfaat tersebut»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Kamu tidak akan dapat memberi kemudaratan kepada-Ku yang boleh memudaratkan Aku dan kamu tidak akan boleh memberi manfaat kepada-Ku yang Aku boleh mendapat manfaat tersebut",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3922,7 +3936,7 @@
    }
   },
   "53": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "iaitu: Dia Taala berkuasa menghantar azab kepada kamu dari setiap arah."
@@ -3968,6 +3982,17 @@
     },
     "deep.2": {
      "tr": "Dan antara kesan kekuasaan-Nya ialah apa yang Dia sebut dalam Kitab-Nya tentang pertolongan-Nya kepada kekasih-kekasih-Nya, walaupun sedikit bilangan dan peralatan mereka, ke atas musuh-musuh mereka"
+    },
+    "deep.3": {
+     "tr": "«Perhatikanlah bagaimana Kami menjelaskan ayat-ayat keterangan (yang menunjukkan kebesaran Kami) dengan berbagai cara» iaitu: Kami menganekakannya dan mendatangkannya dalam banyak cara, dan semuanya menunjukkan kebenaran.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Perhatikanlah bagaimana Kami menjelaskan ayat-ayat keterangan (yang menunjukkan kebesaran Kami) dengan berbagai cara",
+       "source": "quran:6:65",
+       "translator": "Basmeih"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",

@@ -3368,7 +3368,7 @@
    }
   },
   "45": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz est Celui qui possède toute la puissance : la puissance de la force, la puissance de la victoire et la puissance de l’inaccessibilité ; il est donc impossible qu’une créature L’atteigne, et Il a dominé tout ce qui existe, et la création Lui a obéi et s’est soumise à Sa grandeur"
@@ -3383,6 +3383,20 @@
      "tr": "Al-ʿAzīz possède toute la puissance : une force qu’on ne vainc pas, une victoire sur toute chose, et une inaccessibilité telle que nul ne peut L’atteindre d’un mal.",
      "basis": {
       "tr": "Al-ʿAzīz est Celui qui possède toute la puissance : la puissance de la force, la puissance de la victoire et la puissance de l’inaccessibilité"
+     }
+    },
+    "easy.1": {
+     "tr": "Et Il se suffit à Lui-même : nul ne Lui nuit et nul ne Lui profite.",
+     "basis": {
+      "tr": "Et la puissance de l’inaccessibilité : Il se suffit à Lui-même, Il n’a donc besoin de personne, comme Il le dit à Ses serviteurs : «Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Vous n’atteindrez jamais une capacité de nuisance au point de Me nuire et vous n’atteindrez jamais une capacité d’utilité au point de M’être utiles",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3904,7 +3918,7 @@
    }
   },
   "53": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "c’est-à-dire : Lui, le Très-Haut, est capable d’envoyer sur vous le châtiment de toute direction."
@@ -3946,6 +3960,17 @@
     },
     "deep.2": {
      "tr": "Parmi les effets de Son pouvoir, ce qu’Il a mentionné dans Son Livre de Son soutien à Ses proches, peu nombreux et peu équipés, contre leurs ennemis"
+    },
+    "deep.3": {
+     "tr": "«Vois comment Nous leur exposons clairement Nos enseignements» c’est-à-dire : Nous les varions et les apportons sous de nombreuses formes, toutes indiquant la vérité.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Vois comment Nous leur exposons clairement Nos enseignements",
+       "source": "quran:6:65",
+       "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Une partie de la perfection de ces noms, qui sont les plus beaux, est qu’on ne L’invoque que par eux, et c’est pourquoi Il a dit : «Invoquez-Le donc par ces noms». Cela couvre l’invocation d’adoration et l’invocation de demande : dans chaque demande, on L’invoque par le nom qui convient à cette demande.",

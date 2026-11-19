@@ -3368,7 +3368,7 @@
    }
   },
   "45": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz, bütün izzet O'na ait olan Zât'tır: kuvvet izzeti, galebe izzeti ve erişilmezlik izzeti; bu yüzden yaratılmışlardan hiçbirinin O'na ulaşması imkânsızdır, bütün varlıkları kahretmiştir, mahlûkat O'na boyun eğmiş ve azameti karşısında alçalmıştır"
@@ -3383,6 +3383,20 @@
      "tr": "Al-ʿAzīz bütün izzete sahiptir: yenilmeyen bir kuvvet, her şeye galip gelme ve hiç kimsenin kendisine kötülükle ulaşamayacağı bir yücelik.",
      "basis": {
       "tr": "Al-ʿAzīz, bütün izzet O'na ait olan Zât'tır: kuvvet izzeti, galebe izzeti ve erişilmezlik izzeti"
+     }
+    },
+    "easy.1": {
+     "tr": "O, zâtıyla ganîdir; hiç kimse O'na zarar veremez, hiç kimse O'na fayda veremez.",
+     "basis": {
+      "tr": "Erişilmezlik izzeti ise O, zâtıyla ganîdir; bu yüzden kimseye muhtaç değildir, kullarına şöyle buyurduğu gibi: «Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Siz bana zarar veremezsiniz ve bana fayda da veremezsiniz",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3904,7 +3918,7 @@
    }
   },
   "53": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "yani: Yüce Allah, size her yönden azap göndermeye kâdirdir."
@@ -3946,6 +3960,17 @@
     },
     "deep.2": {
      "tr": "Kudretinin eserlerinden biri de Kitabı'nda anlattığı gibi, sayıca ve donanımca az olan velî kullarına düşmanlarına karşı yardım etmesidir"
+    },
+    "deep.3": {
+     "tr": "«ayetlerimizi nasıl açıkladığımıza bir bak» yani: onları çeşitlendiririz ve birçok şekilde getiririz; hepsi hakka delâlet eder.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ayetlerimizi nasıl açıkladığımıza bir bak",
+       "source": "quran:6:65",
+       "translator": "Rowwad Translation Center (QuranEnc turkish_rwwad 1.0.4)"
+      }
+     ]
     },
     "deep.4": {
      "tr": "İsimlerinin en güzel olmasının tamamlayıcılarından biri de O'na ancak onlarla dua edilmesidir; bu yüzden şöyle buyurdu: «O halde O’na bunlarla dua edin». Bu, ibadet duasını da istek duasını da kapsar: her istekte, o isteğe uygun olan isimle O'na dua edilir.",

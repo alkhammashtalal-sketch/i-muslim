@@ -12655,14 +12655,19 @@
         "source": "hadith:4810",
         "translator": "HadeethEnc"
        }
-      ]
+      ],
+      "back": "And the might of being beyond reach: for He is free of need by His own Self, so He depends on no one, as He says to His servants: «your reach cannot extend to harming Me so that you harm Me, nor can your reach extend to benefiting Me so that you benefit Me»"
      },
      "back": "He is free of need by Himself; no one can harm Him and no one can benefit Him.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "note": "basis: the run (decisions 114, 158) is HadeethEnc 4810 verbatim in the language; the frame «as He says to His servants» only names the speaker and the addressed of that first-person span"
+     }
     },
     {
      "id": "name-45.easy.2",
@@ -14851,12 +14856,17 @@
        "span": true
       }
      ],
-     "back": "See for yourself how We explain the proofs from various angles, that is: We explain them in many ways and bring them by many methods, and all of them point to the truth.",
+     "back": "«Just see how We set out the proofs from different angles», that is: We set them out in varied ways and bring them by many methods, and all of them point to the truth.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "reviewer": null
+     "status": "reviewed",
+     "reviewer": "claude-opus-5-5, independent review (FORCE redraft, decision 158), 2026-11-19",
+     "translatorBack": "See for yourself how We explain the proofs from various angles, that is: We explain them in many ways and bring them by many methods, and all of them point to the truth.",
+     "review": {
+      "status": "pass",
+      "note": "item: 6:65 (as-Saʿdī's «على أوجه كثيرة» is on 6:65, not 6:46), a verbatim span of its human text"
+     }
     },
     {
      "id": "name-53.deep.4",

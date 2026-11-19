@@ -3368,7 +3368,7 @@
    }
   },
   "45": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz es Aquel que posee todo el poderío: el poderío de la fuerza, el poderío de la victoria y el poderío de la inaccesibilidad; es imposible que alguna criatura Lo alcance; sometió a todo lo existente, y la creación Le obedece y se humilla ante Su grandeza"
@@ -3383,6 +3383,20 @@
      "tr": "Al-ʿAzīz posee todo el poderío: una fuerza que no es vencida, una victoria sobre todo y una inaccesibilidad por la que nadie Lo alcanza con mal.",
      "basis": {
       "tr": "Al-ʿAzīz es Aquel que posee todo el poderío: el poderío de la fuerza, el poderío de la victoria y el poderío de la inaccesibilidad"
+     }
+    },
+    "easy.1": {
+     "tr": "Y Él es autosuficiente por Sí mismo: nadie Le perjudica y nadie Le beneficia.",
+     "basis": {
+      "tr": "Y el poderío de la inaccesibilidad: Él es autosuficiente por Sí mismo, así que no necesita a nadie, como les dice a Sus siervos: «no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "no alcanzaréis Mi perjuicio para perjudicarme ni Mi beneficio para beneficiarme",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3904,7 +3918,7 @@
    }
   },
   "53": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "es decir: Él, el Altísimo, es capaz de enviarles el castigo desde todas las direcciones."
@@ -3946,6 +3960,17 @@
     },
     "deep.2": {
      "tr": "Y de los efectos de Su poder está lo que mencionó en Su Libro de Su auxilio a Sus allegados, pocos en número y en equipo, frente a sus enemigos"
+    },
+    "deep.3": {
+     "tr": "«Observa cómo evidencio los signos» es decir: los vario y los presento de muchas formas, y todas ellas indican la verdad.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Observa cómo evidencio los signos",
+       "source": "quran:6:65",
+       "translator": "Isa Garcia (QuranEnc spanish_garcia 1.0.2)"
+      }
+     ]
     },
     "deep.4": {
      "tr": "Parte de la perfección de estos nombres, que son los más bellos, es que solo se lo invoca por ellos, y por eso dijo: «invócalo a través de ellos». Esto abarca la súplica de adoración y la súplica de petición: en cada petición se lo invoca con el nombre que conviene a esa petición.",
