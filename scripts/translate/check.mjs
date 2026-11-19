@@ -426,7 +426,9 @@ export function ayahWordsOf(span, ayah) {
   // Review 18 (as decision 77: a spelling added by name after measurement): the name «داود» (the Muyassar) and the ayah's
   // «دَاوُودَ» (two waws) are one word, at matching only; the bytes returned stay the ayah's. Measured on the four files: it
   // brings out ms 6:84 alone (the six names «داود وسليمان وأيوب ويوسف وموسى وهارون»).
-  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود')
+  // Decision 141 §2 (as 77, a spelling added by name): the Muyassar's «اسرائيل» (5:32, no hamza) and the ayah's «إِسْرَائِيلَ» are one word,
+  // at matching only; the bytes returned stay the ayah's.
+  const fold = (w) => w.replace(/ة/g, 'ه').replace(/سماوات/g, 'سموات').replace(/ؤو/g, 'ءو').replace(/داوود/g, 'داود').replace(/[إا]سرائيل/g, 'اسرائيل')
   // decision 77: the dropped final «ي» (يهديني/يهدين, عبادي/عباد) and the tanween alif (فوج/فوجًا) make no second word. Each is
   // read by its mark, so that a final «ي» or «ا» that is a word of its own stays a difference (review 12: «قال» is not the
   // ayah's dual «قالا», nor «إن» its «إني»/«إنا», «ولهما» its «ولهم», «إذا» its «إذ»):

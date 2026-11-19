@@ -2277,7 +2277,10 @@
    "m.makkah": {
     "ar": "مكة",
     "translit": "Makkah",
-    "render": "Mekah",
+    "render": "Makkah",
+    "forms": [
+     "Mekah"
+    ],
     "back": "Makkah"
    },
    "m.tabaraka": {

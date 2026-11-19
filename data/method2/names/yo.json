@@ -212,8 +212,8 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
    "quotes": [
     {
      "text": "أنت الآخرُ فليس بعدك شيء",
@@ -221,8 +221,8 @@
      "source": "evidence: the hadith's Arabic as in HadeethEnc hadith 6335 (Muslim 2713); no yo human translation of it in the app's data"
     }
    ],
-   "reviewNote": "redrafted (batch 4) after the failed review: «ibi ìkẹyìn» (the last place) replaced by «òpin» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin» says for «المنتهى». Awaiting Opus review",
-   "back": "Al-Akhir indicates that He is the final goal, and As-Samad to whom the creatures turn.",
+   "reviewNote": "redrafted (batch 4) after the failed review: «ibi ìkẹyìn» (the last place) replaced by «òpin» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin» says for «المنتهى».; passed by Opus (batch 4): «òpin» for «الغاية» as QuranEnc Yoruba (Mikail) 53:42 «ọ̀dọ̀ Olúwa rẹ ni òpin (ìrìn-àjò ẹ̀dá)» for «المنتهى»; basis is the card's scholar sentence, no three words of the hadith translated, the evidence verbatim from HadeethEnc and last (decision 135 (ج))",
+   "back": "Al-Ākhir shows that He is the end, and As-Samad to whom the creatures go. «evidence: the hadith's Arabic, HadeethEnc 6335»",
    "basis": [
     {
      "ar": "والآخر: يدل على أنه هو الغاية، والصمد الذي تصمد إليه المخلوقات",
