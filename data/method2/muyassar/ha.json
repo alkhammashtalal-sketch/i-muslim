@@ -10,6 +10,176 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:33:40",
+   "ar": "ما كان محمد أبًا لأحد من رجالكم، ولكنه رسول الله وخاتم النبيين، فلا نبوة بعده إلى يوم القيامة. وكان الله بكل شيء من أعمالكم عليمًا، لا يخفى عليه شيء.",
+   "sentences": [
+    "Muhammadu bai kasance uban kõwa daga mazanku ba, amma shĩ Manzon Allah ne kuma cikon Annabãwa, sabõda haka bãbu annabci a bãyansa har zuwa Ranar Ƙiyãma.",
+    "Kuma Allah Yã kasance Masani ga kõme daga ayyukanku, bãbu wani abu da ke ɓõyuwa gare Shi."
+   ],
+   "text": "Muhammadu bai kasance uban kõwa daga mazanku ba, amma shĩ Manzon Allah ne kuma cikon Annabãwa, sabõda haka bãbu annabci a bãyansa har zuwa Ranar Ƙiyãma. Kuma Allah Yã kasance Masani ga kõme daga ayyukanku, bãbu wani abu da ke ɓõyuwa gare Shi.",
+   "backSentences": [
+    "Muhammad was not the father of any of your men, but he is the Messenger of Allah and the seal of the Prophets, so there is no prophethood after him until the Day of Resurrection.",
+    "And Allah was Knowing of everything of your deeds, nothing is hidden from Him."
+   ],
+   "backTranslation": "Muhammad was not the father of any of your men, but he is the Messenger of Allah and the seal of the Prophets, so there is no prophethood after him until the Day of Resurrection. And Allah was Knowing of everything of your deeds, nothing is hidden from Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:41",
+   "ar": "يا أيها الذين صَدَّقوا الله ورسوله وعملوا بشرعه، اذكروا الله بقلوبكم وألسنتكم وجوارحكم ذِكْرًا كثيرًا، واشغلوا أوقاتكم بذكر الله تعالى عند الصباح والمساء، وأدبار الصلوات المفروضات، وعند العوارض والأسباب، فإن ذلك عبادة مشروعة، تدعو إلى محبة الله، وكف اللسان عن الآثام، وتعين على كل خير.",
+   "sentences": [
+    "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, ku ambaci Allah da zukãtanku da harsunanku da gaɓõɓinku ambata mai yawa, kuma ku shagaltar da lõkacinku da ambaton Allah Maɗaukaki a safiya da maraice, da bãyan sallõli na farilla, da lõkacin abũbuwan da ke fãruwa da dalilai, dõmin wannan bauta ce da aka shar'anta, tanã kiran zuwa ga son Allah, da kãre harshe daga zunubai, kuma tanã taimakon kõwane alhẽri."
+   ],
+   "text": "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, ku ambaci Allah da zukãtanku da harsunanku da gaɓõɓinku ambata mai yawa, kuma ku shagaltar da lõkacinku da ambaton Allah Maɗaukaki a safiya da maraice, da bãyan sallõli na farilla, da lõkacin abũbuwan da ke fãruwa da dalilai, dõmin wannan bauta ce da aka shar'anta, tanã kiran zuwa ga son Allah, da kãre harshe daga zunubai, kuma tanã taimakon kõwane alhẽri.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and acted by His law, remember Allah with your hearts and your tongues and your limbs with much remembrance, and occupy your time with the remembrance of Allah the Exalted in the morning and evening, and after the obligatory prayers, and at times of incidents and causes, for that is a legislated worship, it calls to the love of Allah, and to restraining the tongue from sins, and it helps with every good."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and acted by His law, remember Allah with your hearts and your tongues and your limbs with much remembrance, and occupy your time with the remembrance of Allah the Exalted in the morning and evening, and after the obligatory prayers, and at times of incidents and causes, for that is a legislated worship, it calls to the love of Allah, and to restraining the tongue from sins, and it helps with every good.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:42",
+   "ar": "يا أيها الذين صَدَّقوا الله ورسوله وعملوا بشرعه، اذكروا الله بقلوبكم وألسنتكم وجوارحكم ذِكْرًا كثيرًا، واشغلوا أوقاتكم بذكر الله تعالى عند الصباح والمساء، وأدبار الصلوات المفروضات، وعند العوارض والأسباب، فإن ذلك عبادة مشروعة، تدعو إلى محبة الله، وكف اللسان عن الآثام، وتعين على كل خير.",
+   "sentences": [
+    "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, ku ambaci Allah da zukãtanku da harsunanku da gaɓõɓinku ambata mai yawa, kuma ku shagaltar da lõkacinku da ambaton Allah Maɗaukaki a safiya da maraice, da bãyan sallõli na farilla, da lõkacin abũbuwan da ke fãruwa da dalilai, dõmin wannan bauta ce da aka shar'anta, tanã kiran zuwa ga son Allah, da kãre harshe daga zunubai, kuma tanã taimakon kõwane alhẽri."
+   ],
+   "text": "Yã kũ waɗanda suka gaskata Allah da ManzonSa kuma suka yi aiki da shari'arSa, ku ambaci Allah da zukãtanku da harsunanku da gaɓõɓinku ambata mai yawa, kuma ku shagaltar da lõkacinku da ambaton Allah Maɗaukaki a safiya da maraice, da bãyan sallõli na farilla, da lõkacin abũbuwan da ke fãruwa da dalilai, dõmin wannan bauta ce da aka shar'anta, tanã kiran zuwa ga son Allah, da kãre harshe daga zunubai, kuma tanã taimakon kõwane alhẽri.",
+   "backSentences": [
+    "O you who have believed Allah and His Messenger and acted by His law, remember Allah with your hearts and your tongues and your limbs with much remembrance, and occupy your time with the remembrance of Allah the Exalted in the morning and evening, and after the obligatory prayers, and at times of incidents and causes, for that is a legislated worship, it calls to the love of Allah, and to restraining the tongue from sins, and it helps with every good."
+   ],
+   "backTranslation": "O you who have believed Allah and His Messenger and acted by His law, remember Allah with your hearts and your tongues and your limbs with much remembrance, and occupy your time with the remembrance of Allah the Exalted in the morning and evening, and after the obligatory prayers, and at times of incidents and causes, for that is a legislated worship, it calls to the love of Allah, and to restraining the tongue from sins, and it helps with every good.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:43",
+   "ar": "هو الذي يرحمكم ويثني عليكم وتدعو لكم ملائكته؛ ليخرجكم من ظلمات الجهل والضلال إلى نور الإسلام، وكان بالمؤمنين رحيمًا في الدنيا والآخرة، لا يعذبهم ما داموا مطيعين مخلصين له.",
+   "sentences": [
+    "Shĩ ne wanda ke jin ƙanku, kuma ke yabonku, kuma mala'ikunSa sunã yi muku addu'a;",
+    "dõmin Ya fitar da ku daga duffan jãhilci da ɓacẽwa zuwa hasken Musulunci, kuma Ya kasance Mai jin ƙai ga mũminai a dũniya da Lãhira, bã Ya azabtar da su matuƙar sunã mãsu biyayya mãsu tsarkake Masa."
+   ],
+   "text": "Shĩ ne wanda ke jin ƙanku, kuma ke yabonku, kuma mala'ikunSa sunã yi muku addu'a; dõmin Ya fitar da ku daga duffan jãhilci da ɓacẽwa zuwa hasken Musulunci, kuma Ya kasance Mai jin ƙai ga mũminai a dũniya da Lãhira, bã Ya azabtar da su matuƙar sunã mãsu biyayya mãsu tsarkake Masa.",
+   "backSentences": [
+    "He is the One who has mercy on you and praises you and His angels pray for you;",
+    "so that He brings you out of the darkness of ignorance and misguidance into the light of Islam, and He was Merciful to the believers in this world and the Hereafter, He does not punish them as long as they are obedient and sincere to Him."
+   ],
+   "backTranslation": "He is the One who has mercy on you and praises you and His angels pray for you; so that He brings you out of the darkness of ignorance and misguidance into the light of Islam, and He was Merciful to the believers in this world and the Hereafter, He does not punish them as long as they are obedient and sincere to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.islam",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:44",
+   "ar": "تحية هؤلاء المؤمنين من الله في الجنة يوم يلقونه سلام، وأمان لهم من عذاب الله، وقد أعدَّ لهم ثوابًا حسنًا، وهو الجنة.",
+   "sentences": [
+    "Gaisuwar waɗannan mũminai daga Allah a cikin Aljanna a rãnar da suke haɗuwa da Shi ita ce Salãm, kuma aminci ne a gare su daga azãbar Allah, kuma Ya yi musu tattalin sakamako mai kyau, shĩ ne Aljanna."
+   ],
+   "text": "Gaisuwar waɗannan mũminai daga Allah a cikin Aljanna a rãnar da suke haɗuwa da Shi ita ce Salãm, kuma aminci ne a gare su daga azãbar Allah, kuma Ya yi musu tattalin sakamako mai kyau, shĩ ne Aljanna.",
+   "backSentences": [
+    "The greeting of these believers from Allah in Paradise on the day they meet Him is Salam, and security for them from the punishment of Allah, and He has prepared for them a good reward, which is Paradise."
+   ],
+   "backTranslation": "The greeting of these believers from Allah in Paradise on the day they meet Him is Salam, and security for them from the punishment of Allah, and He has prepared for them a good reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:45",
+   "ar": "يا أيها النبي إنَّا أرسلناك شاهدًا على أمتك بإبلاغهم الرسالة، ومبشرًا المؤمنين منهم بالرحمة والجنة، ونذيرًا للعصاة والمكذبين من النار، وداعيًا إلى توحيد الله وعبادته وحده بأمره إياك، وسراجًا منيرًا لمن استنار بك، فأمْرك ظاهر فيما جئتَ به من الحق كالشمس في إشراقها وإضاءتها، لا يجحدها إلا معاند.",
+   "sentences": [
+    "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – Mun aike ka kanã mai shaida – a kan al'ummarka da isar musu da saƙo, kuma mai bãyar da bushãra ga mũminai daga cikinsu da rahama da Aljanna, kuma mai gargaɗi ga mãsu sãɓa da mãsu ƙaryatãwa daga wuta, kuma mai kira zuwa ga tauhidin Allah da bautarSa shi kaɗai da umurninSa gare ka, kuma fitila mai haskakãwa ga wanda ya sãmi haske daga gare ka, sabõda haka al'amarinka bayyananne ne a cikin abin da ka zo da shi na gaskiya kamar rãnã a fitowarta da haskenta, bã mai musunta ta fãce mai taurin kai."
+   ],
+   "text": "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – Mun aike ka kanã mai shaida – a kan al'ummarka da isar musu da saƙo, kuma mai bãyar da bushãra ga mũminai daga cikinsu da rahama da Aljanna, kuma mai gargaɗi ga mãsu sãɓa da mãsu ƙaryatãwa daga wuta, kuma mai kira zuwa ga tauhidin Allah da bautarSa shi kaɗai da umurninSa gare ka, kuma fitila mai haskakãwa ga wanda ya sãmi haske daga gare ka, sabõda haka al'amarinka bayyananne ne a cikin abin da ka zo da shi na gaskiya kamar rãnã a fitowarta da haskenta, bã mai musunta ta fãce mai taurin kai.",
+   "backSentences": [
+    "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – We sent you as a witness – over your nation by conveying the message to them, and as a bearer of glad tidings to the believers among them of mercy and Paradise, and as a warner to the disobedient and the deniers of the Fire, and as a caller to the oneness of Allah and His worship alone by His command to you, and as a shining lamp to whoever takes light from you, so your matter is manifest in the truth you came with like the sun in its rising and its light, none denies it except a stubborn one."
+   ],
+   "backTranslation": "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – We sent you as a witness – over your nation by conveying the message to them, and as a bearer of glad tidings to the believers among them of mercy and Paradise, and as a warner to the disobedient and the deniers of the Fire, and as a caller to the oneness of Allah and His worship alone by His command to you, and as a shining lamp to whoever takes light from you, so your matter is manifest in the truth you came with like the sun in its rising and its light, none denies it except a stubborn one.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun",
+    "m.nar"
+   ],
+   "termExceptions": {
+    "m.nabi": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "33:45",
+     "ar": "يا أيها النبي إنَّا أرسلناك شاهدًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:33:46",
+   "ar": "يا أيها النبي إنَّا أرسلناك شاهدًا على أمتك بإبلاغهم الرسالة، ومبشرًا المؤمنين منهم بالرحمة والجنة، ونذيرًا للعصاة والمكذبين من النار، وداعيًا إلى توحيد الله وعبادته وحده بأمره إياك، وسراجًا منيرًا لمن استنار بك، فأمْرك ظاهر فيما جئتَ به من الحق كالشمس في إشراقها وإضاءتها، لا يجحدها إلا معاند.",
+   "sentences": [
+    "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – Mun aike ka kanã mai shaida – a kan al'ummarka da isar musu da saƙo, kuma mai bãyar da bushãra ga mũminai daga cikinsu da rahama da Aljanna, kuma mai gargaɗi ga mãsu sãɓa da mãsu ƙaryatãwa daga wuta, kuma mai kira zuwa ga tauhidin Allah da bautarSa shi kaɗai da umurninSa gare ka, kuma fitila mai haskakãwa ga wanda ya sãmi haske daga gare ka, sabõda haka al'amarinka bayyananne ne a cikin abin da ka zo da shi na gaskiya kamar rãnã a fitowarta da haskenta, bã mai musunta ta fãce mai taurin kai."
+   ],
+   "text": "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – Mun aike ka kanã mai shaida – a kan al'ummarka da isar musu da saƙo, kuma mai bãyar da bushãra ga mũminai daga cikinsu da rahama da Aljanna, kuma mai gargaɗi ga mãsu sãɓa da mãsu ƙaryatãwa daga wuta, kuma mai kira zuwa ga tauhidin Allah da bautarSa shi kaɗai da umurninSa gare ka, kuma fitila mai haskakãwa ga wanda ya sãmi haske daga gare ka, sabõda haka al'amarinka bayyananne ne a cikin abin da ka zo da shi na gaskiya kamar rãnã a fitowarta da haskenta, bã mai musunta ta fãce mai taurin kai.",
+   "backSentences": [
+    "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – We sent you as a witness – over your nation by conveying the message to them, and as a bearer of glad tidings to the believers among them of mercy and Paradise, and as a warner to the disobedient and the deniers of the Fire, and as a caller to the oneness of Allah and His worship alone by His command to you, and as a shining lamp to whoever takes light from you, so your matter is manifest in the truth you came with like the sun in its rising and its light, none denies it except a stubborn one."
+   ],
+   "backTranslation": "(ya ayyuha n-nabiyyu inna arsalnaka shahida) – We sent you as a witness – over your nation by conveying the message to them, and as a bearer of glad tidings to the believers among them of mercy and Paradise, and as a warner to the disobedient and the deniers of the Fire, and as a caller to the oneness of Allah and His worship alone by His command to you, and as a shining lamp to whoever takes light from you, so your matter is manifest in the truth you came with like the sun in its rising and its light, none denies it except a stubborn one.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun",
+    "m.nar"
+   ],
+   "termExceptions": {
+    "m.nabi": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "33:45",
+     "ar": "يا أيها النبي إنَّا أرسلناك شاهدًا"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:33:47",
    "ar": "وبَشِّر -أيها النبي- أهل الإيمان بأن لهم من الله ثوابًا عظيمًا، وهو روضات الجنات.",
    "sentences": [
