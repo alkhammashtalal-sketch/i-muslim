@@ -128,6 +128,12 @@ export const FORCE = [
   // decisions-1.3 #158 (53.deep.3): as-Saʿdī's «انظر كيف نصرف الآيات» is on 6:65 (the item's link); the finder takes the first ayah
   // with these words, 6:46, whose human text says it in other words
   ['انظر كيف نصرف الآيات', 'quran:6:65'],
+  // the Hindi review (flag 8, card 89): «السيدُ الله» is the Prophet's whole answer in HadeethEnc 3389 («فقال: «السيد الله»»),
+  // quoted as his speech («فقال لهم ﷺ:»). Two words are under RUN_MIN and HADITH_MIN, so the finder misses it, but it is the
+  // hadith's own wording, not a shared collocation, and a hadith's words are never translated by us (CLAUDE.md §1, §4). Every
+  // language's 89.meaning.0 quotes HadeethEnc's human text of 3389 (en «The Master is Allah»), or keeps the Arabic with the
+  // English beside it where the language has no row (decision 135 (ب))
+  ['السيدُ الله', 'hadith:3389', 'فقال لهم صلى الله عليه وسلم: السيدُ الله'],
   // the Russian review (as-Saʿdī's «الرحيم الذي وسعت رحمته كل شيء», 1.deep.2, 66.meaning.1, 66.easy.1's basis): 7:156's «ورحمتي
   // وسعت كل شيء» said again with its person changed and its subject after the verb. A change of person does not cut a run
   // (#114), and the one word between «وسعت» and «كل شيء» is the ayah's own subject naming its referent (#115 (ب)); the finder
