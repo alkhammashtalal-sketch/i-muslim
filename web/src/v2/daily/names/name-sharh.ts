@@ -42,16 +42,23 @@ export function sharhOf(file: NamesSharhFile | null | undefined, lang: string, n
 /** The translation cut at its « » quotes: the words around them are ours, each quote stands as the data says it (found by
  *  its words, so their order in the sentence is the sentence's own). */
 export function sharhPieces(u: SharhUnit): SharhPiece[] {
-  const pool = [...(u.quotes ?? [])]
+  // Each quote by its own «text», not by the first » after a «: a human translation may hold « » of its own (QuranEnc's
+  // French 36:82, «… de dire : « Sois ! » et celle-ci s’accomplit», fr 33 deep.3). The longest first, so a quote inside
+  // another's words is not taken for it; then in the sentence's order.
+  const found: { at: number; end: number; q: SharhQuote }[] = []
+  for (const q of [...(u.quotes ?? [])].sort((a, b) => b.text.length - a.text.length)) {
+    const s = `«${q.text}»`
+    let at = u.tr.indexOf(s)
+    while (at >= 0 && found.some((f) => at < f.end && f.at < at + s.length)) at = u.tr.indexOf(s, at + 1)
+    if (at >= 0) found.push({ at, end: at + s.length, q })
+  }
+  found.sort((a, b) => a.at - b.at)
   const out: SharhPiece[] = []
   let at = 0
-  for (const m of u.tr.matchAll(/«([^»]*)»/g)) {
-    const q = pool.find((x) => x.text === m[1])
-    if (!q) continue
-    pool.splice(pool.indexOf(q), 1)
-    if (m.index! > at) out.push({ text: u.tr.slice(at, m.index) })
-    out.push({ quote: q })
-    at = m.index! + m[0].length
+  for (const f of found) {
+    if (f.at > at) out.push({ text: u.tr.slice(at, f.at) })
+    out.push({ quote: f.q })
+    at = f.end
   }
   if (at < u.tr.length) out.push({ text: u.tr.slice(at) })
   return out

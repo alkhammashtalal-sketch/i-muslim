@@ -136,7 +136,8 @@ async function openName(page: Page, n: number, lang: string, errors: string[]) {
 
 // en: card 99 (human ayah and hadith quotes, four bases); tr: card 86 and fr: card 85 (kept Arabic runs with
 // HadeethEnc's English beside them, and human quotes).
-for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85]] as const)
+// fr 33: deep.3 quotes QuranEnc's French of 36:82, which has « Sois ! » inside its own « » (the quote found by its words).
+for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85], ['fr', 33]] as const)
   test(`${lang} at 390: the explanation under each Arabic item of card ${n}, marked, its quotes and sources`, async ({ page }) => {
     const errors: string[] = []
     const f = SHARH(lang)
@@ -154,7 +155,8 @@ for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85]] as const)
       await expect(b).toHaveAttribute('dir', 'ltr')
       await expect(b).toHaveAttribute('data-machine', 'true')
       // the words around the quotes are the file's, and each quote stands between « »
-      for (const piece of w.unit.tr.split(/«[^»]*»/).map((s) => s.trim()).filter((s) => s.length > 3)) await expect(b.locator('.nc-tr-text')).toContainText(piece)
+      const around = (w.unit.quotes ?? []).reduce((t, x) => t.split(`«${x.text}»`).join('\u0000'), w.unit.tr)
+      for (const piece of around.split('\u0000').map((s) => s.trim()).filter((s) => s.length > 3)) await expect(b.locator('.nc-tr-text')).toContainText(piece)
       await expect(b.getByTestId('m2-mark')).toHaveCount(1)
       const hs = b.getByTestId('name-sharh-human')
       const as = b.locator('.nc-tr-ar')
@@ -206,8 +208,9 @@ for (const [lang, n] of [['en', 99], ['tr', 86], ['fr', 85]] as const)
       else await expect(b.getByTestId('name-sharh-src')).toHaveCount(0)
     }
     expect(human).toBeGreaterThan(0)
-    if (lang !== 'en') expect(english).toBeGreaterThan(0)
-    if (lang !== 'en') expect(arabic).toBeGreaterThan(0)
+    // the cards chosen for their kept Arabic runs
+    if (n === 86 || n === 85) expect(english).toBeGreaterThan(0)
+    if (n === 86 || n === 85) expect(arabic).toBeGreaterThan(0)
     // the mark at AA: the first, one in the middle and the last
     for (const k of [0, Math.floor(want.length / 2), want.length - 1]) {
       const c = await markContrast(page, blocks.nth(k).getByTestId('m2-mark'))
