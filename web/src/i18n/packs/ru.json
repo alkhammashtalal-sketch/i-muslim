@@ -592,6 +592,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Из приложения «Муслим»"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Маркет"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Слушать",
   "listenAyah": "Слушать аят",
@@ -2197,7 +2200,12 @@
   "stepByStep": "Шаг за шагом",
   "lessonSub": "Каждый шаг с текстом и источником",
   "fastingOpen": "Дни поста с их доводами, в календаре",
-  "qiblaDeg": "{deg} от севера"
+  "qiblaDeg": "{deg} от севера",
+  "shareTitle": "Разделите с ними награду",
+  "shareSub": "Поделитесь благом с теми, кого любите",
+  "shareApp": "Поделитесь приложением «Муслим»",
+  "shareInvite": "Приложение «Муслим»: Коран, хадисы и азкары — с текстами и источниками.",
+  "copied": "Скопировано вместе со ссылкой"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Язык",

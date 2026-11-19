@@ -162,7 +162,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
-   "web/src/v2/cards/strings.ts#CARDS/urduNaskh"
+   "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -722,6 +723,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Dall’app Muslim"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Ascolta",
@@ -2317,7 +2321,12 @@
   "stepByStep": "Passo dopo passo",
   "lessonSub": "Ogni passo con il suo testo e il suo riferimento",
   "fastingOpen": "I giorni di digiuno con le loro prove, nel calendario",
-  "qiblaDeg": "{deg} da nord"
+  "qiblaDeg": "{deg} da nord",
+  "shareTitle": "Condividi la ricompensa",
+  "shareSub": "Condividi il bene con chi ami",
+  "shareApp": "Condividi l’app Muslim",
+  "shareInvite": "L’app Muslim: il Corano, gli hadith e gli adhkar, con i loro testi e riferimenti.",
+  "copied": "Copiato, con il link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lingua",

@@ -584,6 +584,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "از برنامهٔ «مسلم»"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "پلی استور"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "گوش دهید",
   "listenAyah": "گوش دادن به آیه",
@@ -2167,7 +2170,12 @@
   "stepByStep": "گام به گام",
   "lessonSub": "هر گام با متن و منبعش",
   "fastingOpen": "روزهای روزه با دلیل‌هایشان، در تقویم",
-  "qiblaDeg": "{deg} از شمال"
+  "qiblaDeg": "{deg} از شمال",
+  "shareTitle": "آنان را در پاداش شریک کنید",
+  "shareSub": "خیر را با کسانی که دوستشان دارید به اشتراک بگذارید",
+  "shareApp": "برنامهٔ «مسلم» را به اشتراک بگذارید",
+  "shareInvite": "برنامهٔ «مسلم»: قرآن، حدیث و اذکار، با متن و منبع آن‌ها.",
+  "copied": "همراه با پیوند کپی شد"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "زبان",

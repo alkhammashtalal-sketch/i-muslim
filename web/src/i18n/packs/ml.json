@@ -593,6 +593,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "«മുസ്‌ലിം» ആപ്പിൽ നിന്ന്"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "പ്ലേ സ്റ്റോർ"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "കേൾക്കുക",
   "listenAyah": "ആയത്ത് കേൾക്കുക",
@@ -2176,7 +2179,12 @@
   "stepByStep": "ഘട്ടം ഘട്ടമായി",
   "lessonSub": "ഓരോ ഘട്ടവും അതിന്റെ വാചകവും അവലംബവും സഹിതം",
   "fastingOpen": "നോമ്പ് ദിവസങ്ങൾ അവയുടെ തെളിവുകളോടെ, കലണ്ടറിൽ",
-  "qiblaDeg": "വടക്കുനിന്ന് {deg}"
+  "qiblaDeg": "വടക്കുനിന്ന് {deg}",
+  "shareTitle": "അവരെയും പ്രതിഫലത്തിൽ പങ്കാളികളാക്കുക",
+  "shareSub": "നിങ്ങൾ സ്നേഹിക്കുന്നവരുമായി നന്മ പങ്കിടുക",
+  "shareApp": "«മുസ്‌ലിം» ആപ്പ് പങ്കിടുക",
+  "shareInvite": "«മുസ്‌ലിം» ആപ്പ്: ഖുർആൻ, ഹദീസ്, അദ്കാർ, അവയുടെ പാഠവും അവലംബവും സഹിതം.",
+  "copied": "ലിങ്ക് സഹിതം പകർത്തി"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ഭാഷ",

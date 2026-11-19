@@ -585,6 +585,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "د «مسلم» له اپلیکېشن څخه"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "پلې سټور"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "واورئ",
   "listenAyah": "آیت واورئ",
@@ -2168,7 +2171,12 @@
   "stepByStep": "ګام په ګام",
   "lessonSub": "هر ګام د خپل متن او ماخذ سره",
   "fastingOpen": "د روژې ورځې د خپلو دلیلونو سره، په جنتري کې",
-  "qiblaDeg": "له شماله {deg}"
+  "qiblaDeg": "له شماله {deg}",
+  "shareTitle": "هغوی هم په اجر کې شریک کړئ",
+  "shareSub": "خیر له هغو سره شریک کړئ چې مینه ورسره لرئ",
+  "shareApp": "د «مسلم» اپلیکېشن شریک کړئ",
+  "shareInvite": "د «مسلم» اپلیکېشن: قرآن، حدیث او اذکار، له خپلو متنونو او سرچینو سره.",
+  "copied": "له لینک سره کاپي شو"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ژبه",

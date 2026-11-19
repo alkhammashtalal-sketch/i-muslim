@@ -54,13 +54,15 @@ type Props = {
   glimpseOf?: string
   /** The line's language when it is neither the interface's nor Arabic (HadeethEnc's translation of the hadith). */
   lineLang?: string
+  /** A seal of another shape than the one disc (the three overlapping discs of «شاركهم الأجر», add-on 0072-add179 §2). */
+  sealClass?: string
 }
 
-export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily = true, large, testId, still, lineSay, glimpseOf, lineLang }: Props) {
+export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily = true, large, testId, still, lineSay, glimpseOf, lineLang, sealClass }: Props) {
   const view = useCardView()
   // A card that opens in place (not a link, not still): one line, the header of the card (add-on 0072-add177 §0).
   if (!href && !still)
-    return <HeaderCard seal={seal} title={title} line={glimpseOf ? glimpse(glimpseOf, glimpseRoom(title)) : line} lineAr={lineAr} lineLang={lineLang} lineSay={lineSay} large={large} testId={testId} view={view} />
+    return <HeaderCard seal={seal} title={title} line={glimpseOf ? glimpse(glimpseOf, glimpseRoom(title)) : line} lineAr={lineAr} lineLang={lineLang} lineSay={lineSay} large={large} testId={testId} view={view} sealClass={sealClass} />
   const cls = `yd-kc${large ? ' is-large' : ''}`
   const body = (
     <>
@@ -113,7 +115,7 @@ export function CompactCard({ seal, title, line, lineAr, sub, subAr, href, daily
 
 /** The one-line header of a card that opens in place: the title and the glimpse on one line (wrapping only when the
  *  reader's text size needs it), and the arrow that turns. */
-function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, large, testId, view }: Pick<Props, 'seal' | 'title' | 'line' | 'lineAr' | 'lineLang' | 'lineSay' | 'large' | 'testId'> & { view: CardView | null }) {
+function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, large, testId, view, sealClass }: Pick<Props, 'seal' | 'title' | 'line' | 'lineAr' | 'lineLang' | 'lineSay' | 'large' | 'testId' | 'sealClass'> & { view: CardView | null }) {
   const expanded = !!view?.expanded
   const lg = lineAr ? 'ar' : lineLang
   return (
@@ -127,7 +129,7 @@ function HeaderCard({ seal, title, line, lineAr, lineLang, lineSay, large, testI
       data-testid={testId}
       data-yd-head=""
     >
-      <span className="yd-seal" aria-hidden="true">
+      <span className={sealClass ? `yd-seal ${sealClass}` : 'yd-seal'} aria-hidden="true">
         {seal}
       </span>
       <span className="yd-tx">

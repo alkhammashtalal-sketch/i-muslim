@@ -24,6 +24,8 @@
 import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
+import { PLAY_STORE_NAME } from '../../native/share-text'
+import { ALL_LANGS } from '../../../../shared/langs'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape } from './illuminated'
 import { textShape, type TextShape } from './templates'
@@ -361,18 +363,28 @@ const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
  *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
 const SEPARATOR = /^[✦·•|]$/
 const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
-/** The two words of a store's name never part («App Store», «Google Play»: the second goes with the first; the review of
- *  decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
-const PAIRS: [RegExp, RegExp][] = [
-  [/^App$/, /^Store\b/],
-  [/^Google$/, /^Play\b/],
-]
+/** The words of a store's name never part («App Store», and the Play Store by its name in each language, «بلاي ستور»,
+ *  «Play Store», «Gedung Play»…, share-text.ts PLAY_STORE_NAME, add-on 0072-add179 §3: each word goes with the one
+ *  before it; the review of decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
+const PAIRS: [RegExp, RegExp][] = [[/^App$/, /^Store\b/]]
+/** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped: a pack
+ *  loaded since gives its own). */
+const playPairs = (): [string, string][] => {
+  const out = new Map<string, [string, string]>()
+  for (const code of ALL_LANGS) {
+    const ws = PLAY_STORE_NAME[code].split(/\s+/)
+    for (let i = 0; i + 1 < ws.length; i++) out.set(`${ws[i]} ${ws[i + 1]}`, [ws[i], ws[i + 1]])
+  }
+  return [...out.values()]
+}
+const storePair = (last: string, w: string, play: [string, string][]) => PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || play.some(([a, b]) => a === last && w.startsWith(b))
 
 /** Lines that fit `width`, breaking between words only; a line break in the text stays one. `cling`: a waqf mark or
  *  the ayah's number never starts a line (the illuminated designs' ayah). A separator never ends a line, a version never
- *  starts one (SEPARATOR, VERSION), and a store's name stays whole (PAIRS). */
+ *  starts one (SEPARATOR, VERSION), and a store's name stays whole (storePair). */
 export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: number, cling = false): string[] {
   const out: string[] = []
+  const play = playPairs()
   for (const para of text.split(/\n+/)) {
     const words = para
       .split(/\s+/)
@@ -380,7 +392,7 @@ export function wrapText(ctx: CanvasRenderingContext2D, text: string, width: num
       .reduce<string[]>((ws, w) => {
         const prev = ws[ws.length - 1]
         const last = prev?.slice(prev.lastIndexOf(' ') + 1) ?? ''
-        if (prev !== undefined && (SEPARATOR.test(last) || VERSION.test(w) || PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
+        if (prev !== undefined && (SEPARATOR.test(last) || VERSION.test(w) || storePair(last, w, play) || (cling && CLINGS.test(w)))) ws[ws.length - 1] = `${prev} ${w}`
         else ws.push(w)
         return ws
       }, [])

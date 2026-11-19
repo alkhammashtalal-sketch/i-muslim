@@ -55,7 +55,8 @@
    "web/src/native/adhan-strings.ts#ADHAN_TEXT/channel",
    "web/src/quran/qiraat-strings.ts#QIRAAT/hafs",
    "web/src/v2/cards/strings.ts#CARDS/mihrab",
-   "web/src/v2/cards/strings.ts#CARDS/snap"
+   "web/src/v2/cards/strings.ts#CARDS/snap",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -615,6 +616,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Iz aplikacije „Muslim“"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Slušaj",
@@ -2210,7 +2214,12 @@
   "stepByStep": "Korak po korak",
   "lessonSub": "Svaki korak sa svojim tekstom i izvorom",
   "fastingOpen": "Dani posta sa svojim dokazima, u kalendaru",
-  "qiblaDeg": "{deg} od sjevera"
+  "qiblaDeg": "{deg} od sjevera",
+  "shareTitle": "Učini ih sudionicima u nagradi",
+  "shareSub": "Podijeli dobro s onima koje voliš",
+  "shareApp": "Podijeli aplikaciju „Muslim“",
+  "shareInvite": "Aplikacija „Muslim“: Kur'an, hadisi i zikrovi, s njihovim tekstovima i izvorima.",
+  "copied": "Kopirano, zajedno s linkom"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Jezik",
