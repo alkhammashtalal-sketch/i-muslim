@@ -27,6 +27,7 @@ import { MakeCardsButton } from '../v2/cards/MakeCardsButton'
 import { lessonDeck, lessonStepDeck } from '../v2/cards/lesson-deck'
 import type { Deck } from '../v2/cards/model'
 import { cardsStrings } from '../v2/cards/strings'
+import { AnyRich } from '../anylang/AnyRich'
 
 export type MountOptions = {
   data: unknown
@@ -54,6 +55,9 @@ export type MountOptions = {
   /** An ayah drawn as its page of the Madinah mushaf (add-on 0072-add167), into an element the app gives; the lesson
    *  keeps its own text beside it for the screen reader, the texts' check and the cards. */
   mushaf?: (spec: MushafSpec) => HTMLElement
+  /** A scholar's words in the reader's world language on request (decision 143 of 1.3; ../anylang/AnyRich.tsx), in an
+   *  element the lesson places under his Arabic: given only while a world language is the interface. */
+  rich?: (spec: RichSpec) => HTMLElement
   /** «اصنع كروت» (add-on 0072-add30 §1): an element at the foot of each step's card where the app draws its two buttons
    *  (this step, and the whole lesson). Absent on the review page. */
   cards?: (spec: CardsSpec) => HTMLElement
@@ -70,6 +74,8 @@ export type ListenSpec =
   | { kind: 'ayah'; id: string; meaning?: { text: string; lang: string; ayah?: string } | null }
   | { kind: 'speak'; text: string; lang: string; role: SpeakRole; guard?: SpeakGuard }
 export type CardsSpec = { kind: 'step'; step: number; count: number }
+/** A scholar's excerpt or a view, by its id (../anylang/rich-ids.ts). */
+export type RichSpec = { id: string }
 /** An ayah by its place, and the lesson's own text of it (source أ) for a device without the Complex's file. */
 export type MushafSpec = { sura: number; aya: number; id: string; text: string }
 export type ReaderLangOpts = {
@@ -140,6 +146,7 @@ async function fetchTranslit(sura: number): Promise<Record<string, string> | nul
 type Slot = { n: number; el: HTMLElement; spec: ListenSpec }
 type CardSlot = { n: number; el: HTMLElement; spec: CardsSpec }
 type MushafSlot = { n: number; el: HTMLElement; spec: MushafSpec }
+type RichSlot = { n: number; el: HTMLElement; spec: RichSpec }
 
 /** The two buttons at a step's foot: this step's cards, and the whole lesson's. */
 function CardsButtons({ onStep, onWhole, lang }: { onStep: () => void; onWhole: () => void; lang: Lang }) {
@@ -235,6 +242,21 @@ export function LessonHost({
     })
     return el
   }, [])
+  // A scholar's words in the world language (decision 143 of 1.3): their elements, as the listen slots.
+  const { world } = useI18n()
+  const [richSlots, setRichSlots] = useState<RichSlot[]>([])
+  const freshRich = useRef<RichSlot[]>([])
+  const richSlot = useCallback((spec: RichSpec) => {
+    const el = document.createElement('div')
+    el.className = 'lsn-rich'
+    freshRich.current.push({ n: ++count.current, el, spec })
+    queueMicrotask(() => {
+      const add = freshRich.current.splice(0)
+      setRichSlots((prev) => (add.length || prev.some((x) => !x.el.isConnected) ? [...prev, ...add].filter((x) => x.el.isConnected) : prev))
+    })
+    return el
+  }, [])
+  const rich = world ? richSlot : undefined
   const mounted = useRef<MountedLesson | null>(null)
   const [deck, setDeck] = useState<Deck | Promise<Deck | null> | null>(null)
   const title = LESSONS[id]?.title[lang] ?? ''
@@ -295,6 +317,7 @@ export function LessonHost({
       listen,
       mushaf,
       cards,
+      rich,
       ...more,
     })
     mounted.current = lesson
@@ -311,8 +334,9 @@ export function LessonHost({
       setSlots([])
       setCardSlots([])
       setMushafSlots([])
+      setRichSlots([])
     }
-  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, more, onMounted])
+  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, rich, more, onMounted])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">
@@ -324,6 +348,7 @@ export function LessonHost({
         createPortal(<MushafAyah sura={x.spec.sura} aya={x.spec.aya} id={x.spec.id} fallback={x.spec.text} srHidden as="span" className="lsn-ayah" mark={lessonMark} complexSource />, x.el, `m${x.n}`),
       )}
       {cardSlots.map((x) => createPortal(<CardsButtons lang={lang} onStep={() => openStep(x.el)} onWhole={openWhole} />, x.el, `c${x.n}`))}
+      {richSlots.map((x) => createPortal(<AnyRich route="lessons" id={x.spec.id} />, x.el, `r${x.n}`))}
       <CardsSheet open={!!deck} onClose={() => setDeck(null)} deck={deck} />
     </div>
   )

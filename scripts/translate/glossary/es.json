@@ -1480,7 +1480,7 @@
     "قتادة بن ملحان"
    ],
    "translit": "Qatādah",
-   "render": "Qatadah",
+   "render": "Qatada",
    "back": "Qatadah",
    "how": "transliteration"
   },
@@ -2571,9 +2571,13 @@
    "m.saw": {
     "ar": "صلى الله عليه وسلم",
     "translit": "ṣallā Allāhu ʿalayhi wa-sallam",
-    "render": "la paz sea con él",
+    "render": "la paz y las bendiciones de Al-lah sean con él",
+    "forms": [
+     "la paz y las bendiciones de Allah sean con él",
+     "la paz sea con él"
+    ],
     "back": "ﷺ (peace and blessings of Allah be upon him)",
-    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: la paz sea con él: Q0 H10"
+    "evidence": "displayed translation (QuranEnc spanish_garcia) / HadeethEnc es, whole-corpus counts: la paz y las bendiciones de Al-lah sean con él: H3726; la paz sea con él: Q0 H57"
    },
    "m.subhanahu": {
     "ar": "سبحانه وتعالى",

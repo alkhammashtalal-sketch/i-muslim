@@ -6,6 +6,7 @@
 // One adhkar page (add-on 0072-add160 §ب10): the grid is the tab «المواقف» of the adhkar page (adhkar/Adhkar.tsx,
 // /today/adhkar?part=mawaqif); the old address /mawaqif (the home card, the iPhone's control imuslim://mawaqif, old
 // links) and /mawaqif/auto in a browser go there, the address replaced.
+import { AnyRich } from '../../../anylang/AnyRich'
 import { useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
@@ -150,6 +151,8 @@ function SituationPage({ sit, step }: { sit: Situation; step: string | null }) {
               {item.note}
             </p>
           )}
+          {/* the note in a world language on request (decision 143 of 1.3), the Arabic above it as it is */}
+          {item.note && <AnyRich route="adhkar" id={`mq:${sit.id}-${cur.index}:note`} />}
           <div className="mq-src">
             {item.attribution && (
               <span lang="ar" dir="rtl">

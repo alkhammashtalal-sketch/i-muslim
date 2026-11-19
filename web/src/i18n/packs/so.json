@@ -1819,7 +1819,9 @@
   "navLabel": "Magacyada Alle",
   "pairedBy": "Al-Sacdi labada magac wuu isla xusaa",
   "pairOpen": "U gudub «{name}»",
-  "sharhInArabic": "Sharaxaadda Carabiga"
+  "sharhInArabic": "Sharaxaadda Carabiga",
+  "sharhEnglish": "Tarjumaadda Ingiriisiga (HadeethEnc)",
+  "sharhBy": "Tarjumaad: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Adkaarta soonka",
@@ -2239,8 +2241,8 @@
   "badgeNoTafsir": "Tafsiir la turjumay ma leh",
   "badgeSomeHadithAr": "Axaadiista qaarkood waa Carabi",
   "badgeHadithAr": "Axaadiistu waa Carabi",
-  "legendLabel": "Macnaha calaamadaha",
-  "legendFull": "Macnaha aayadda iyo tafsiirkeeda, xadiiska iyo sharaxaaddiisa, dhammaan turjumaad bini'aadam.",
+  "legendLabel": "Calaamadaha nuxurka",
+  "legendFull": "Nuxur dhammaystiran: macnaha aayadda iyo tafsiirkeeda, xadiiska iyo sharaxaaddiisa, dhammaan turjumaad bini'aadam.",
   "legendNoTafsir": "Macnaha aayadda iyo xadiiska turjumaad bini'aadam; tafsiirka Carabi ilaa turjumaaddiisu diyaar noqoto.",
   "legendSomeHadithAr": "Axaadiista aan weli la turjumin waxay ku muuqdaan Carabi.",
   "legendHadithAr": "Axaadiistu waa Carabi ilaa turjumaaddoodu diyaar noqoto.",

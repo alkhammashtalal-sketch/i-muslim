@@ -40,3 +40,15 @@
   opacity: 0.85;
   margin: 0.5em 0 0;
 }
+/* An explanation with an ayah or a hadith inside (AnyRich.tsx): the ayah or the hadith kept Arabic in its own direction,
+ * the support language's human text beside it, its language and translator in the small line. */
+.al-q-ar {
+  unicode-bidi: isolate;
+}
+.al-q-beside {
+  unicode-bidi: isolate;
+}
+.al-q-by {
+  font-size: 0.78em;
+  opacity: 0.8;
+}

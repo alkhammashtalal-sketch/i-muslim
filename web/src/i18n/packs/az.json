@@ -1797,7 +1797,9 @@
   "navLabel": "Allahın adları",
   "pairedBy": "əs-Sədi bu iki adı birlikdə zikr edir",
   "pairOpen": "«{name}» adına keçin",
-  "sharhInArabic": "Ərəbcə izah"
+  "sharhInArabic": "Ərəbcə izah",
+  "sharhEnglish": "İngilis dilinə tərcümə (HadeethEnc)",
+  "sharhBy": "Tərcümə: {who}"
  },
  "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN": {
   "adhkar": "Oruc zikrləri",
@@ -2217,8 +2219,8 @@
   "badgeNoTafsir": "Tərcümə olunmuş təfsir yoxdur",
   "badgeSomeHadithAr": "Bəzi hədislər ərəbcə",
   "badgeHadithAr": "Hədislər ərəbcə",
-  "legendLabel": "Nişanların mənası",
-  "legendFull": "Ayənin mənası və təfsiri, hədis və izahı, hamısı insan tərcüməsində.",
+  "legendLabel": "Məzmun nişanları",
+  "legendFull": "Tam məzmun: ayənin mənası və təfsiri, hədis və izahı, hamısı insan tərcüməsində.",
   "legendNoTafsir": "Ayənin mənası və hədis insan tərcüməsində; təfsir isə tərcüməsi mövcud olanadək ərəbcə.",
   "legendSomeHadithAr": "Hələ tərcümə olunmamış hədislər ərəbcə görünür.",
   "legendHadithAr": "Hədislər tərcüməsi mövcud olanadək ərəbcədir.",

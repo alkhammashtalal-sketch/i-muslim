@@ -737,3 +737,42 @@
 .nb-src {
   font-size: 0.875rem;
 }
+
+/* The full explanation outside Arabic (add-on 0072-add178 §3.4; NameSharh.tsx): the translation of a scholar's words or of
+   a plain sentence under its Arabic, in the reader's script and direction, the «ترجمة آلية» mark after it, the scholar's and
+   the book's names in the language under it. A quote inside it keeps its own face: Arabic in the text face (lang="ar"), a
+   human ayah or hadith with its translator in small type, HadeethEnc's English labelled beside a kept Arabic hadith run. */
+.nc-tr {
+  margin: 8px 0 0;
+  padding: 0 4px;
+}
+.nc-tr-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.85;
+  color: var(--text);
+}
+.nc-tr-ar {
+  font-family: var(--font-text);
+  font-size: 1.1em;
+  line-height: 2;
+}
+.nc-tr-en {
+  display: inline;
+  font-family: inherit;
+  font-size: 0.92em;
+  color: var(--muted, inherit);
+}
+.nc-tr-by,
+.nc-tr-en small,
+.nc-tr-src {
+  font-size: 0.8125rem;
+  color: var(--muted, inherit);
+}
+.nc-tr-src {
+  margin: 4px 0 0;
+}
+.nc-tr + .nc-quote,
+.nc-tr + .nc-simple {
+  margin-top: 14px;
+}

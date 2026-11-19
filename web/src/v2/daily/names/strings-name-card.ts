@@ -42,6 +42,10 @@ export type NameCardStrings = {
   pairedBy: string
   /** Under them: the link to the other name's card, {name} its Arabic name. */
   pairOpen: string
+  /** Beside HadeethEnc's English translation of a kept Arabic hadith run (decision 135 (ب), add-on 0072-add178 §3.4). */
+  sharhEnglish: string
+  /** After a human ayah or hadith in the translation of a name's explanation: {who} the translator or the source. */
+  sharhBy: string
 }
 
 const ar: NameCardStrings = {
@@ -65,6 +69,8 @@ const ar: NameCardStrings = {
   navLabel: 'أسماء الله',
   pairedBy: 'يقرنهما السعدي',
   pairOpen: 'انتقل إلى «{name}»',
+  sharhEnglish: 'الترجمة الإنجليزية (HadeethEnc)',
+  sharhBy: 'ترجمة: {who}',
 }
 
 const en: NameCardStrings = {
@@ -88,6 +94,8 @@ const en: NameCardStrings = {
   navLabel: 'The Names of Allah',
   pairedBy: 'Al-Saʿdi pairs the two names',
   pairOpen: 'Go to «{name}»',
+  sharhEnglish: 'English translation (HadeethEnc)',
+  sharhBy: 'Translation: {who}',
 }
 
 const ur: NameCardStrings = {
@@ -111,6 +119,8 @@ const ur: NameCardStrings = {
   navLabel: 'اللہ کے نام',
   pairedBy: 'السعدی ان دونوں ناموں کو ساتھ ذکر کرتے ہیں',
   pairOpen: '«{name}» پر جائیں',
+  sharhEnglish: 'انگریزی ترجمہ (HadeethEnc)',
+  sharhBy: 'ترجمہ: {who}',
 }
 
 const id: NameCardStrings = {
@@ -134,6 +144,8 @@ const id: NameCardStrings = {
   navLabel: 'Nama-nama Allah',
   pairedBy: 'As-Saʿdi menyebut kedua nama ini bersamaan',
   pairOpen: 'Buka «{name}»',
+  sharhEnglish: 'Terjemahan Inggris (HadeethEnc)',
+  sharhBy: 'Terjemahan: {who}',
 }
 
 const ms: NameCardStrings = {
@@ -157,6 +169,8 @@ const ms: NameCardStrings = {
   navLabel: 'Nama-nama Allah',
   pairedBy: 'As-Saʿdi menyebut kedua-dua nama ini bersama',
   pairOpen: 'Pergi ke «{name}»',
+  sharhEnglish: 'Terjemahan Inggeris (HadeethEnc)',
+  sharhBy: 'Terjemahan: {who}',
 }
 
 const tr: NameCardStrings = {
@@ -180,6 +194,8 @@ const tr: NameCardStrings = {
   navLabel: 'Allah’ın isimleri',
   pairedBy: 'Sa‘dî bu iki ismi birlikte zikreder',
   pairOpen: '«{name}» ismine git',
+  sharhEnglish: 'İngilizce çeviri (HadeethEnc)',
+  sharhBy: 'Çeviri: {who}',
 }
 
 const fr: NameCardStrings = {
@@ -203,6 +219,8 @@ const fr: NameCardStrings = {
   navLabel: 'Les noms d’Allah',
   pairedBy: 'As-Saʿdi associe ces deux noms',
   pairOpen: 'Aller à «{name}»',
+  sharhEnglish: 'Traduction anglaise (HadeethEnc)',
+  sharhBy: 'Traduction : {who}',
 }
 
 const es: NameCardStrings = {
@@ -226,6 +244,8 @@ const es: NameCardStrings = {
   navLabel: 'Los nombres de Al-lah',
   pairedBy: 'As-Saʿdi une estos dos nombres',
   pairOpen: 'Ir a «{name}»',
+  sharhEnglish: 'Traducción al inglés (HadeethEnc)',
+  sharhBy: 'Traducción: {who}',
 }
 
 const bn: NameCardStrings = {
@@ -249,6 +269,8 @@ const bn: NameCardStrings = {
   navLabel: 'আল্লাহর নামসমূহ',
   pairedBy: 'সা‘দী এ দুটি নাম একসঙ্গে উল্লেখ করেন',
   pairOpen: '«{name}»-এ যান',
+  sharhEnglish: 'ইংরেজি অনুবাদ (HadeethEnc)',
+  sharhBy: 'অনুবাদ: {who}',
 }
 
 const hi: NameCardStrings = {
@@ -272,6 +294,8 @@ const hi: NameCardStrings = {
   navLabel: 'अल्लाह के नाम',
   pairedBy: 'अस-सादी इन दोनों नामों को एक साथ ज़िक्र करते हैं',
   pairOpen: '«{name}» पर जाएँ',
+  sharhEnglish: 'अंग्रेज़ी अनुवाद (HadeethEnc)',
+  sharhBy: 'अनुवाद: {who}',
 }
 
 export const NAME_CARD: Record<Lang, NameCardStrings> = withPacks<NameCardStrings>('web/src/v2/daily/names/strings-name-card.ts#NAME_CARD', { ar, en, ur, id, ms, tr, fr, es, bn, hi })
