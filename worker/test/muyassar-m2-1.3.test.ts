@@ -22,7 +22,7 @@ import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translat
 // @ts-expect-error a plain .mjs script
 import { buildRow } from '../../scripts/translate/muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
-import { batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
+import { BACKLOG_144, batchSets, scopeOf } from '../../scripts/translate/muyassar-scope.mjs'
 import { alignedCheck, languageCheck } from '../src/explain'
 import { meaningOf } from '../../web/src/v2/cards/decks'
 
@@ -683,6 +683,18 @@ describe.runIf(DATA)('A1 batch 1: the drafts against the data', () => {
       const done = new Set((read(`data/method2/muyassar/${lang}.json`) as { rows: Row[] }).rows.map((r) => r.id))
       const missing = ((await scopeOf(lang)) as { ids: string[] }).ids.filter((id) => batch3.has(id) && !done.has(id))
       expect(missing, lang).toEqual(lang === 'ms' || lang === 'de' ? ['quran:55:13'] : [])
+    }
+  })
+  it('decision 144 (ب): the named 1.2-era ayat of ms and ur are in the scope though a reviewed file or a shown tafsir stands, and no other language is named', async () => {
+    expect(Object.keys(BACKLOG_144)).toEqual(['ms', 'ur'])
+    expect([BACKLOG_144.ms.length, BACKLOG_144.ur.length]).toEqual([5, 6])
+    for (const lang of ['ms', 'ur']) {
+      const s = (await scopeOf(lang)) as { ids: string[]; tafsirShown: string[]; alreadyReviewed: string[] }
+      for (const id of BACKLOG_144[lang]) {
+        expect(s.ids, `${lang} ${id}`).toContain(id)
+        expect(s.tafsirShown).not.toContain(id)
+        expect(s.alreadyReviewed).not.toContain(id)
+      }
     }
   })
 })
