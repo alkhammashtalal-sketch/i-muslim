@@ -247,37 +247,58 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "アル・アウワルは、その前に何ものも存在しない御方であり、それ以外のすべては無かった後に存在するようになりました。",
+   "tr": "アル・アウワル：「ليس قبله شيء」。彼以外のすべては、存在しなかった後に存在するようになった。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس قبله شيء» restates the hadith of Muslim 2713 («فليس قبلك شيء») with only the person changed: three words of hadith text (decision 114 threshold, by analogy); not machine-translated until the coordinator rules"
+   "quotes": [
+    {
+     "text": "ليس قبله شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no ja text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "アル・アーヒルは、その後に何ものも存在しない御方であり、御方は永続し、すべては消え去ります。",
+   "tr": "アル・アーヒル：「ليس بعده شيء」。彼は存続し、すべてのものは滅びる。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس بعده شيء» restates Muslim 2713 («فليس بعدك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "ليس بعده شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no ja text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "アッ・ザーヒルは、その上に何ものも存在しない御方であり、すべてのものの上に高くあります。",
+   "tr": "アッ・ザーヒル：「ليس فوقه شيء」。彼は至高なる方で、すべてのものの上におられる。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس فوقه شيء» restates Muslim 2713 («فليس فوقك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "ليس فوقه شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no ja text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-18.meaning",
@@ -827,13 +848,20 @@
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "アル・ガッファールは、悔い改め、信仰し、善行を行い、その後も導きを保つ者を大いに赦します。",
+   "tr": "アル・ガッファールは「悔悟し、信仰し、正しい行いに励み、そして導かれた者」に対し、多く赦す方である。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لمن تاب وآمن وعمل صالحًا ثم اهتدى» is seven consecutive words of Ta-Ha 20:82 (over the six-word line of decision 64): ayah text machine-translated; coordinator to rule (e.g. the human QuranEnc rendering of those words)"
+   "quotes": [
+    {
+     "text": "悔悟し、信仰し、正しい行いに励み、そして導かれた者",
+     "kind": "human",
+     "source": "QuranEnc Saeed Sato v1.0.13 (japanese_saeedsato), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-51.meaning",
@@ -1417,13 +1445,20 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "アル・ハイイは慎みと覆い隠すことを好みます。",
+   "tr": "アル・ハイイ：「يحب الحياء والستر」。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «يحب الحياء والستر» is the hadith that gives the name («إن الله حيي ستير يحب الحياء والستر», Abu Dawud): three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "يحب الحياء والستر",
+     "kind": "arabic",
+     "source": "kept in Arabic: no ja text of the hadith in the app's data (HadeethEnc #8292)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-86.meaning",
@@ -1548,13 +1583,20 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "アル・ムティー。御方が与えたものを妨げる者はなく、御方が妨げたものを与える者もいません。",
+   "tr": "アル・ムティー：「あなたが与えたものを禁じる者はなく､あなたが禁じれば他に与える者はおりません」。",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لا مانع لما أعطى ولا معطي لما منع» is the hadith dhikr after the prayer («لا مانع لما أعطيت ولا معطي لما منعت», al-Bukhari and Muslim) with only the person changed: hadith text machine-translated; coordinator to rule"
+   "quotes": [
+    {
+     "text": "あなたが与えたものを禁じる者はなく､あなたが禁じれば他に与える者はおりません",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), ja text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-94.meaning",

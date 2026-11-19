@@ -34,6 +34,8 @@ const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 /** The languages: every one of the registry but Arabic (shared/langs.ts), in its order. */
 export const LANGS = Object.keys(SCRIPT_OF)
 export const ARABIC_SCRIPT = new Set(['ur', 'fa', 'ps', 'ku'])
+/** The cards whose Arabic sentence quotes three words or more of an ayah or a hadith (decisions-1.3 #133). */
+export const RULE_A_ROWS = new Set([15, 16, 17, 50, 85, 93])
 const NON_LATIN = new Set(['ur', 'fa', 'ps', 'ku', 'zh', 'ru', 'uz', 'am', 'ta', 'ml', 'th', 'ja', 'bn', 'hi'])
 const AR_LETTER = /[ء-يٱ-ۓۺ-ۿ]/g
 const LATIN_LETTER = /[A-Za-zÀ-ɏḀ-ỿ]/
@@ -83,6 +85,17 @@ export function rowFaults(lang, row, card) {
   if (lang === 'th') f.push(`${row.id}: Thai machine rows wait for a Thai Muslim speaker (decisions-1.3 #113)`)
   const said = namesSaid(card.ar, card)
   let rest = tr
+  // Rule A (decisions-1.3 #114, #133): a run of three words or more of an ayah or a hadith is quoted in its human
+  // translation (`kind: "human"`, with its source), or kept in Arabic (`kind: "arabic"`, a part of the Arabic sentence),
+  // between quotation marks; only the words around it are ours. The quoted text is not checked as our words.
+  const quotes = Array.isArray(row.quotes) ? row.quotes : []
+  for (const q of quotes) {
+    if (!(q && typeof q.text === 'string' && q.text.trim() && (q.kind === 'human' || q.kind === 'arabic') && typeof q.source === 'string' && q.source.trim())) f.push(`${row.id}: a quote needs its text, its kind (human or arabic) and its source`)
+    else if (!tr.includes(q.text)) f.push(`${row.id}: the quote is not in the translation`)
+    else if (q.kind === 'arabic' && !card.ar.includes(q.text)) f.push(`${row.id}: an Arabic quote is not a part of the Arabic sentence`)
+    else rest = rest.split(q.text).join(' ')
+  }
+  if (RULE_A_ROWS.has(row.n) && !quotes.length) f.push(`${row.id}: this card's sentence quotes an ayah or a hadith (rule A): it needs its quote`)
   for (const n of said.own) {
     const p = nameIn(lang, n)
     if (!p || !tr.includes(p)) f.push(`${row.id}: the name «${n}» is not written «${p}»`)

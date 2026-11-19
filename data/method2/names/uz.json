@@ -222,37 +222,58 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Аль-Авваль Ундан олдин ҳеч нарса бўлмаган Зотдир; Ундан бошқа ҳамма нарса йўқ эди, кейин пайдо бўлди.",
+   "tr": "Аль-Авваль: «ليس قبله شيء». Ундан бошқа ҳамма нарса йўқ бўлганидан кейин пайдо бўлган.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس قبله شيء» restates the hadith of Muslim 2713 («فليس قبلك شيء») with only the person changed: three words of hadith text (decision 114 threshold, by analogy); not machine-translated until the coordinator rules"
+   "quotes": [
+    {
+     "text": "ليس قبله شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Аль-Ахир Ундан кейин ҳеч нарса бўлмайдиган Зотдир; У боқийдир, ҳамма нарса эса фонийдир.",
+   "tr": "Аль-Ахир: «ليس بعده شيء». У боқийдир, ҳамма нарса фонийдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس بعده شيء» restates Muslim 2713 («فليس بعدك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "ليس بعده شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Аз-Захир Унинг устида ҳеч нарса бўлмаган Зотдир; У ҳамма нарсадан юксакдир.",
+   "tr": "Аз-Захир: «ليس فوقه شيء». У ҳамма нарсанинг устида Олий Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس فوقه شيء» restates Muslim 2713 («فليس فوقك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "ليس فوقه شيء",
+     "kind": "arabic",
+     "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #6335)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-18.meaning",
@@ -727,13 +748,20 @@
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "Аль-Гаффар тавба қилган, иймон келтирган, солиҳ амал қилган, сўнг ҳидоятда собит турган кишини кўп кечиради.",
+   "tr": "Аль-Гаффар «тавба қилган, иймон келтирган, солиҳ амал қилган, кейин эса ҳидоят йўлидан борганларни» кўп мағфират қилувчидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لمن تاب وآمن وعمل صالحًا ثم اهتدى» is seven consecutive words of Ta-Ha 20:82 (over the six-word line of decision 64): ayah text machine-translated; coordinator to rule (e.g. the human QuranEnc rendering of those words)"
+   "quotes": [
+    {
+     "text": "тавба қилган, иймон келтирган, солиҳ амал қилган, кейин эса ҳидоят йўлидан борганларни",
+     "kind": "human",
+     "source": "QuranEnc Rowwad Translation Center v1.0.4 (uzbek_rwwad), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-51.meaning",
@@ -1242,13 +1270,20 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Аль-Хайий ҳаёни ва беркитишни яхши кўради.",
+   "tr": "Аль-Хайий: «يحب الحياء والستر».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «يحب الحياء والستر» is the hadith that gives the name («إن الله حيي ستير يحب الحياء والستر», Abu Dawud): three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "يحب الحياء والستر",
+     "kind": "arabic",
+     "source": "kept in Arabic: no uz text of the hadith in the app's data (HadeethEnc #8292)"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-86.meaning",
@@ -1353,13 +1388,20 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "Аль-Мути: У берган нарсани тўсадиган, У тўсган нарсани берадиган ҳеч ким йўқ.",
+   "tr": "Аль-Мути: «Сен берган нарсани манъ қилувчи йўқ. Сен манъ қилган нарсани берувчи йўқ».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لا مانع لما أعطى ولا معطي لما منع» is the hadith dhikr after the prayer («لا مانع لما أعطيت ولا معطي لما منعت», al-Bukhari and Muslim) with only the person changed: hadith text machine-translated; coordinator to rule"
+   "quotes": [
+    {
+     "text": "Сен берган нарсани манъ қилувчи йўқ. Сен манъ қилган нарсани берувчи йўқ",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), uz text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-94.meaning",

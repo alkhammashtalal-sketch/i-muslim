@@ -247,37 +247,58 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Al-Awwal es Aquel antes de quien no hay nada, y todo lo que no es Él llegó a existir después de no haber sido.",
+   "tr": "Al-Awwal: «nada hubo antes de Ti». Todo lo que existe fuera de Él llegó a existir después de no haber sido.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس قبله شيء» restates the hadith of Muslim 2713 («فليس قبلك شيء») with only the person changed: three words of hadith text (decision 114 threshold, by analogy); not machine-translated until the coordinator rules"
+   "quotes": [
+    {
+     "text": "nada hubo antes de Ti",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), es text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Al-Ākhir es Aquel después de quien no hay nada; Él permanece y todo perece.",
+   "tr": "Al-Ākhir: «nada hay después de Ti». Él permanece y todo perece.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس بعده شيء» restates Muslim 2713 («فليس بعدك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "nada hay después de Ti",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), es text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Az-Zāhir es Aquel por encima de quien no hay nada, pues Él está sobre todas las cosas.",
+   "tr": "Az-Zāhir: «nada hay sobre Ti». Él es el Altísimo, por encima de todo.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس فوقه شيء» restates Muslim 2713 («فليس فوقك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "nada hay sobre Ti",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), es text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-18.meaning",
@@ -827,13 +848,20 @@
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "Al-Ghaffār perdona abundantemente a quien se arrepiente, cree, obra el bien y luego se mantiene en la guía.",
+   "tr": "Al-Ghaffār perdona abundantemente a «quienes se arrepienten, creen, obran rectamente y se encaminan [por el sendero recto]».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لمن تاب وآمن وعمل صالحًا ثم اهتدى» is seven consecutive words of Ta-Ha 20:82 (over the six-word line of decision 64): ayah text machine-translated; coordinator to rule (e.g. the human QuranEnc rendering of those words)"
+   "quotes": [
+    {
+     "text": "quienes se arrepienten, creen, obran rectamente y se encaminan [por el sendero recto]",
+     "kind": "human",
+     "source": "QuranEnc Isa García v1.0.2 (spanish_garcia), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-51.meaning",
@@ -1417,13 +1445,20 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Al-Hayiyy ama el pudor y el encubrimiento.",
+   "tr": "Al-Hayiyy: «ama el pudor y la discreción».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «يحب الحياء والستر» is the hadith that gives the name («إن الله حيي ستير يحب الحياء والستر», Abu Dawud): three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "ama el pudor y la discreción",
+     "kind": "human",
+     "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), es text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-86.meaning",
@@ -1548,13 +1583,20 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "Al-Muʿtī: nadie puede impedir lo que Él da, ni nadie puede dar lo que Él impide.",
+   "tr": "Al-Muʿtī: «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لا مانع لما أعطى ولا معطي لما منع» is the hadith dhikr after the prayer («لا مانع لما أعطيت ولا معطي لما منعت», al-Bukhari and Muslim) with only the person changed: hadith text machine-translated; coordinator to rule"
+   "quotes": [
+    {
+     "text": "nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), es text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-94.meaning",

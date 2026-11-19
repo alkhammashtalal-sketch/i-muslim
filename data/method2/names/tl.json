@@ -248,37 +248,58 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Si Al-Awwal ang Siyang walang anumang nauna sa Kanya, at ang lahat maliban sa Kanya ay umiral matapos na hindi umiral.",
+   "tr": "Al-Awwal: «walang anuman bago Mo». Ang lahat maliban sa Kanya ay nagkaroon ng pag-iral matapos na hindi ito umiral.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس قبله شيء» restates the hadith of Muslim 2713 («فليس قبلك شيء») with only the person changed: three words of hadith text (decision 114 threshold, by analogy); not machine-translated until the coordinator rules"
+   "quotes": [
+    {
+     "text": "walang anuman bago Mo",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Si Al-Ākhir ang Siyang walang anumang kasunod sa Kanya; Siya ay nananatili at ang lahat ay naglalaho.",
+   "tr": "Al-Ākhir: «walang anuman matapos Mo». Nananatili Siya, at ang lahat ay nawawala.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس بعده شيء» restates Muslim 2713 («فليس بعدك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "walang anuman matapos Mo",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Si Az-Zāhir ang Siyang walang anumang nasa itaas Niya, sapagkat Siya ay mataas sa ibabaw ng lahat ng bagay.",
+   "tr": "Az-Zāhir: «walang anuman sa ibabaw Mo». Siya ang Pinakamataas, sa ibabaw ng lahat.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس فوقه شيء» restates Muslim 2713 («فليس فوقك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "walang anuman sa ibabaw Mo",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), tl text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-18.meaning",
@@ -828,13 +849,20 @@
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "Si Al-Ghaffār ay labis na nagpapatawad sa sinumang nagbabalik-loob, sumasampalataya, gumagawa ng mabuti, at pagkatapos ay nananatili sa patnubay.",
+   "tr": "Al-Ghaffār ay labis na nagpapatawad sa «sinumang nagbalik-loob, sumampalataya, at gumawa ng maayos, pagkatapos napatnubayan».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لمن تاب وآمن وعمل صالحًا ثم اهتدى» is seven consecutive words of Ta-Ha 20:82 (over the six-word line of decision 64): ayah text machine-translated; coordinator to rule (e.g. the human QuranEnc rendering of those words)"
+   "quotes": [
+    {
+     "text": "sinumang nagbalik-loob, sumampalataya, at gumawa ng maayos, pagkatapos napatnubayan",
+     "kind": "human",
+     "source": "QuranEnc Rowwad Translation Center v1.1.4 (tagalog_rwwad), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-51.meaning",
@@ -1419,13 +1447,20 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Iniibig ni Al-Hayiyy ang pagkamahiyain at ang pagtatakip.",
+   "tr": "Al-Hayiyy: «naiibigan ang hiya at ang pagtatakip».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «يحب الحياء والستر» is the hadith that gives the name («إن الله حيي ستير يحب الحياء والستر», Abu Dawud): three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "naiibigan ang hiya at ang pagtatakip",
+     "kind": "human",
+     "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), tl text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-86.meaning",
@@ -1550,13 +1585,20 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "Si Al-Muʿtī: walang makapipigil sa Kanyang ibinibigay, at walang makapagbibigay ng Kanyang pinipigilan.",
+   "tr": "Al-Muʿtī: «walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لا مانع لما أعطى ولا معطي لما منع» is the hadith dhikr after the prayer («لا مانع لما أعطيت ولا معطي لما منعت», al-Bukhari and Muslim) with only the person changed: hadith text machine-translated; coordinator to rule"
+   "quotes": [
+    {
+     "text": "walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), tl text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-94.meaning",

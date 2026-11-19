@@ -248,37 +248,58 @@
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "الأول کسی است که پیش از او چیزی نیست، و هر آنچه جز اوست پس از نبودن پدید آمده است.",
+   "tr": "الأول: «قبل از تو چيزى وجود ندارد». هر چیزی جز او پس از نبودن به وجود آمده است.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس قبله شيء» restates the hadith of Muslim 2713 («فليس قبلك شيء») with only the person changed: three words of hadith text (decision 114 threshold, by analogy); not machine-translated until the coordinator rules"
+   "quotes": [
+    {
+     "text": "قبل از تو چيزى وجود ندارد",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "الآخر کسی است که پس از او چیزی نیست؛ او می‌ماند و همه چیز نابود می‌شود.",
+   "tr": "الآخر: «بعد از تو چيزى نيست». او باقی است و هر چیزی فانی می‌شود.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس بعده شيء» restates Muslim 2713 («فليس بعدك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "بعد از تو چيزى نيست",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "الظاهر کسی است که بالای او چیزی نیست، زیرا او بر فراز همه چیز است.",
+   "tr": "الظاهر: «چيزی بالاتر از تو نيست». او برتر از همه چیز است.",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «ليس فوقه شيء» restates Muslim 2713 («فليس فوقك شيء»), three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "چيزی بالاتر از تو نيست",
+     "kind": "human",
+     "source": "HadeethEnc hadith 6335 (Muslim 2713), fa text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-18.meaning",
@@ -828,13 +849,20 @@
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "الغفار کسی را که توبه کند، ایمان آورد، کار نیک کند و سپس بر راه هدایت بماند، بسیار می‌آمرزد.",
+   "tr": "الغفار بسیار آمرزنده است برای کسی «كه توبه كند و ایمان آورد و كاری شایسته کند و آنگاه بر هدایت [خود باقى] بماند».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لمن تاب وآمن وعمل صالحًا ثم اهتدى» is seven consecutive words of Ta-Ha 20:82 (over the six-word line of decision 64): ayah text machine-translated; coordinator to rule (e.g. the human QuranEnc rendering of those words)"
+   "quotes": [
+    {
+     "text": "كه توبه كند و ایمان آورد و كاری شایسته کند و آنگاه بر هدایت [خود باقى] بماند",
+     "kind": "human",
+     "source": "QuranEnc Rowwad Translation Center v1.1.3 (persian_ih), 20:82"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-51.meaning",
@@ -1418,13 +1446,20 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "الحيي حیا و پرده‌پوشی را دوست دارد.",
+   "tr": "الحيي: «حيا و پرده پوشی را دوست می دارد».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «يحب الحياء والستر» is the hadith that gives the name («إن الله حيي ستير يحب الحياء والستر», Abu Dawud): three words of hadith text (decision 114 threshold, by analogy); coordinator to rule"
+   "quotes": [
+    {
+     "text": "حيا و پرده پوشی را دوست می دارد",
+     "kind": "human",
+     "source": "HadeethEnc hadith 8292 (Abu Dawud and al-Nasa’i), fa text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-86.meaning",
@@ -1549,13 +1584,20 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "المعطي: هیچ کس نمی‌تواند آنچه را او عطا کرده باز دارد، و هیچ کس نمی‌تواند آنچه را او باز داشته عطا کند.",
+   "tr": "المعطي: «برای آنچه تو عطا کنی بازدارنده‌‌ای نیست و برای آنچه تو مانع شوی عطا کننده‌ای نیست».",
    "mark": "machine",
    "label": "ترجمة آلية",
-   "translator": "claude-opus-5-5",
+   "translator": "claude-sonnet-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "held: «لا مانع لما أعطى ولا معطي لما منع» is the hadith dhikr after the prayer («لا مانع لما أعطيت ولا معطي لما منعت», al-Bukhari and Muslim) with only the person changed: hadith text machine-translated; coordinator to rule"
+   "quotes": [
+    {
+     "text": "برای آنچه تو عطا کنی بازدارنده‌‌ای نیست و برای آنچه تو مانع شوی عطا کننده‌ای نیست",
+     "kind": "human",
+     "source": "HadeethEnc hadith 65102 (al-Bukhari and Muslim), fa text"
+    }
+   ],
+   "reviewNote": "rule A (decision 133): a run of 3+ words of an ayah or hadith is quoted in its human translation, else kept in Arabic; only the surrounding words are translated"
   },
   {
    "id": "name-94.meaning",
