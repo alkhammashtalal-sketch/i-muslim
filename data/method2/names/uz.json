@@ -33,7 +33,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hafīz preserves what He created; His knowledge encompasses everything He brought into existence."
+   "back": "Al-Hafīz preserves what He created; His knowledge encompasses everything He brought into existence.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-3.meaning",
@@ -135,7 +140,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Ghafūr forgives sins and accepts the repentance of everyone who repents."
+   "back": "Al-Ghafūr forgives sins and accepts the repentance of everyone who repents.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-9.meaning",
@@ -148,7 +158,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qarīb is near to every person by His knowledge and His encompassing all things."
+   "back": "Al-Qarīb is near to every person by His knowledge and His encompassing all things.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-10.meaning",
@@ -178,7 +193,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Ahad is the One unique in perfection; He has neither likeness nor equal."
+   "back": "Al-Ahad is the One unique in perfection; He has neither likeness nor equal.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-12.meaning",
@@ -227,7 +247,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Ilāh is the One alone worthy of worship, because He is perfect in all His attributes."
+   "back": "Al-Ilāh is the One alone worthy of worship, because He is perfect in all His attributes.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-15.meaning",
@@ -390,7 +415,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hāfiz protects His servants from everything they dislike."
+   "back": "Al-Hāfiz protects His servants from everything they dislike.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-24.meaning",
@@ -403,7 +433,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hasīb knows the small and great deeds of His servants and gives them reward accordingly."
+   "back": "Al-Hasīb knows the small and great deeds of His servants and gives them reward accordingly.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-25.meaning",
@@ -417,7 +452,12 @@
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "fixed in review (claude-opus-5-5, batch 2, 2026-11-19): «ҳеч нарса фақат У билан мавжуддир» (a garbled negation: \"nothing exists only with Him\") now «ҳеч нарса Усиз мавжуд бўлмайди» for «ولا يوجد شيء إلا به»; «Ал-Ҳаққ-дир» joined as «Ал-Ҳаққдир»",
    "trBefore": "Аллоҳ Ал-Ҳаққ-дир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса фақат У билан мавжуддир.",
-   "back": "Allah is Al-Haqq: existent and never ceasing to be, perfect in His attributes, and nothing exists without Him."
+   "back": "Allah is Al-Haqq: existent and never ceasing to be, perfect in His attributes, and nothing exists without Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-26.meaning",
@@ -448,7 +488,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hakīm creates nothing in vain and lays down no ruling without benefit."
+   "back": "Al-Hakīm creates nothing in vain and lays down no ruling without benefit.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-28.meaning",
@@ -461,7 +506,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Halīm does not hasten punishment upon the disobedient, but gives them respite so that they may repent."
+   "back": "Al-Halīm does not hasten punishment upon the disobedient, but gives them respite so that they may repent.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-29.meaning",
@@ -474,7 +524,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hamīd is the One praised in His Essence, His names, His attributes and His actions."
+   "back": "Al-Hamīd is the One praised in His Essence, His names, His attributes and His actions.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-30.meaning",
@@ -487,7 +542,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hayy: His life is perfect; no deficiency reaches it."
+   "back": "Al-Hayy: His life is perfect; no deficiency reaches it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-31.meaning",
@@ -500,7 +560,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qayyūm is self-subsisting; He needs no one."
+   "back": "Al-Qayyūm is self-subsisting; He needs no one.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-32.meaning",
@@ -531,7 +596,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Khāliq is the One who created all beings and set them in order with His wisdom."
+   "back": "Al-Khāliq is the One who created all beings and set them in order with His wisdom.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-34.meaning",
@@ -544,7 +614,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Khallāq is the Creator of every created thing, the One who creates much."
+   "back": "Al-Khallāq is the Creator of every created thing, the One who creates much.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-35.meaning",
@@ -575,7 +650,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ar-Rahmān: His mercy is vast; it has embraced every creature."
+   "back": "Ar-Rahmān: His mercy is vast; it has embraced every creature.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-37.meaning",
@@ -588,7 +668,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ar-Rahīm is merciful to His servants and has written complete mercy for those who are mindful of Him and follow His messengers."
+   "back": "Ar-Rahīm is merciful to His servants and has written complete mercy for those who are mindful of Him and follow His messengers.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-38.meaning",
@@ -601,7 +686,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ar-Razzāq gives provision to all creatures; there is no creature that does not live by His provision."
+   "back": "Ar-Razzāq gives provision to all creatures; there is no creature that does not live by His provision.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-39.meaning",
@@ -614,7 +704,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ar-Raqīb is aware of what is in hearts and of everything people do."
+   "back": "Ar-Raqīb is aware of what is in hearts and of everything people do.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-40.meaning",
@@ -681,7 +776,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ash-Shahīd is witness to everything: He hears every voice and sees everything that exists."
+   "back": "Ash-Shahīd is witness to everything: He hears every voice and sees everything that exists.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-44.meaning",
@@ -822,7 +922,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Ghaniyy needs no one in anything; His richness is complete in every respect."
+   "back": "Al-Ghaniyy needs no one in anything; His richness is complete in every respect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-52.meaning",
@@ -835,7 +940,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Fattāh judges between His servants with the truth."
+   "back": "Al-Fattāh judges between His servants with the truth.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-53.meaning",
@@ -848,7 +958,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qādir: nothing can render Him incapable; His power is perfect."
+   "back": "Al-Qādir: nothing can render Him incapable; His power is perfect.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-54.meaning",
@@ -861,7 +976,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qāhir: without His will nothing moves and nothing rests."
+   "back": "Al-Qāhir: without His will nothing moves and nothing rests.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-55.meaning",
@@ -874,7 +994,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Quddūs is pure of every deficiency, magnified in His attributes and His majesty."
+   "back": "Al-Quddūs is pure of every deficiency, magnified in His attributes and His majesty.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-56.meaning",
@@ -887,7 +1012,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qadīr is the One perfect in power: by it He brought creation into being and He governs it."
+   "back": "Al-Qadīr is the One perfect in power: by it He brought creation into being and He governs it.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-57.meaning",
@@ -900,7 +1030,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qawiyy possesses all strength; without Him no one has strength."
+   "back": "Al-Qawiyy possesses all strength; without Him no one has strength.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-58.meaning",
@@ -913,7 +1048,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qahhār has overcome everything; all creation has submitted to Him."
+   "back": "Al-Qahhār has overcome everything; all creation has submitted to Him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-59.meaning",
@@ -1070,7 +1210,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muhīt has encompassed everything with His knowledge, power, mercy and dominance."
+   "back": "Al-Muhīt has encompassed everything with His knowledge, power, mercy and dominance.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees. Note: «ғолиблиги» for «قهر» is close to \"victory\"; acceptable beside the Arabic."
+   }
   },
   {
    "id": "name-68.meaning",
@@ -1101,7 +1246,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muqtadir is the One perfect in power; He does what He wills."
+   "back": "Al-Muqtadir is the One perfect in power; He does what He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-70.meaning",
@@ -1114,7 +1264,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muqīt has brought to every creature its nourishment and its provision."
+   "back": "Al-Muqīt has brought to every creature its nourishment and its provision.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-71.meaning",
@@ -1181,7 +1336,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muhaymin is aware of the hidden sides of matters and of what breasts conceal."
+   "back": "Al-Muhaymin is aware of the hidden sides of matters and of what breasts conceal.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-75.meaning",
@@ -1212,7 +1372,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Wāhid is unique in His Essence, His attributes and His actions; He has no partner."
+   "back": "Al-Wāhid is unique in His Essence, His attributes and His actions; He has no partner.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-77.meaning",
@@ -1297,7 +1462,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Wahhāb is the One whose giving is vast and whose gifts are many."
+   "back": "Al-Wahhāb is the One whose giving is vast and whose gifts are many.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-82.meaning",
@@ -1346,7 +1516,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hakam judges between His servants with justice and does not wrong anyone even by the weight of a particle."
+   "back": "Al-Hakam judges between His servants with justice and does not wrong anyone even by the weight of a particle.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-85.meaning",
@@ -1396,7 +1571,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Ar-Rafīq is gentle with His servants; He wills ease for them and does not load them beyond their capacity."
+   "back": "Ar-Rafīq is gentle with His servants; He wills ease for them and does not load them beyond their capacity.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-88.meaning",
@@ -1409,7 +1589,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "As-Subbūh is the One glorified and remembered as pure of every deficiency."
+   "back": "As-Subbūh is the One glorified and remembered as pure of every deficiency.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-89.meaning",
@@ -1456,7 +1641,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection lies in the two attributes being together."
+   "back": "Al-Qābid and Al-Bāsit are two names mentioned together, because perfection lies in the two attributes being together.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-92.meaning",
@@ -1469,7 +1659,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allah, by His wisdom, brings forward whom He wills and holds back whom He wills."
+   "back": "Al-Muqaddim and Al-Muʾakhkhir are two names mentioned together: Allah, by His wisdom, brings forward whom He wills and holds back whom He wills.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-93.meaning",
@@ -1556,7 +1751,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Hafiyy is the One merciful and kind to His servant and caring for him."
+   "back": "Al-Hafiyy is the One merciful and kind to His servant and caring for him.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-98.meaning",
@@ -1569,7 +1769,12 @@
    "status": "reviewed",
    "reviewer": "claude-opus-5-5, independent review (batch 2), 2026-11-19",
    "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before",
-   "back": "Al-Muhsin is the One who shows favour to His creation, gives blessings, and is merciful to them."
+   "back": "Al-Muhsin is the One who shows favour to His creation, gives blessings, and is merciful to them.",
+   "review2": {
+    "status": "pass",
+    "reviewer": "claude-sonnet-5-5, 2026-11-19",
+    "note": "Meaning faithful to the Arabic, no attribute explained away; the name is spelled as the current pronunciation column; the English back-translation agrees."
+   }
   },
   {
    "id": "name-99.meaning",
