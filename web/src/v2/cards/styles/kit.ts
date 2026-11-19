@@ -37,6 +37,10 @@ export const FACES = {
   kufam: F('Cards Kufam', 400, 1.9, 'Kufam'),
   kufamB: F('Cards Kufam', 700, 1.9, 'Kufam 700'),
   messiriB: F('Cards Messiri', 700, 1.68, 'El Messiri 700'),
+  // the app's own face (styles: @fontsource IBM Plex Sans Arabic, loaded with the app), «البسيط»'s since add-on 0072-add197
+  plex: F('"IBM Plex Sans Arabic"', 400, 1.75, 'IBM Plex Sans Arabic', false, true),
+  plexSemi: F('"IBM Plex Sans Arabic"', 600, 1.75, 'IBM Plex Sans Arabic 600', false, true),
+  plexB: F('"IBM Plex Sans Arabic"', 700, 1.75, 'IBM Plex Sans Arabic 700', false, true),
   alex: F('Cards Alexandria', 400, 2.0, 'Alexandria'),
   alexB: F('Cards Alexandria', 700, 2.0, 'Alexandria 700'),
   nastaliq: F('Cards Nastaliq', 400, 3.35, 'Noto Nastaliq Urdu'),
@@ -85,7 +89,10 @@ export type Palette = {
 /** Where a card is drawn: its size, the bands of the apps (a story's: `safe` the heights of the top and bottom bands
  *  and the side band's width, ../legible.ts SAFE; 0 on the post and the square), its kind, its colour (a tone), its
  *  reading side. */
-export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean }
+export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean; pics?: LookPics }
+/** The app's pictures a design may draw with (loaded by ../draw.ts for the designs that use them): the welcome
+ *  painting's starless lapis (art/sky-lapis.png), the shamsa (art/medallion.png), the sky's gold (art/sky-gold-mask.png). */
+export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null; extra?: Record<string, HTMLImageElement | null> }
 /** The place of a card's text and its head and foot lines. */
 export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
 
@@ -114,6 +121,47 @@ export type Look = {
   /** For the checks (worker/test/cards-legible-0072-add162.test.ts): every colour a text of each kind of card may lie
    *  on, the gradients' ends and the ornament's under the text frame. */
   grounds: { body: string[]; cover: string[]; closing: string[] }
+  /** A round's cover (add-ons 0072-add192 to 0072-add204): no number, the kicker over the emblem, the title in it. */
+  round?: LookRound
+  /** the face of the card's number, where the design's own face would mislead (Aref Ruqaa's «١» reads as an alif) */
+  numFace?: Face
+  /** the separator between a large saying and its source (draw.ts HERO), the design's own ornament */
+  heroSep?: (ctx: CanvasRenderingContext2D, cx: number, y: number, f?: Frame) => void
+  /** a rim round the closing card's tile of the code, in this colour */
+  qrRim?: string
+  /** the card's number as «٢ / ٣» (add-on 0072-add194 §4), not the interface's «٢ من ٣» */
+  numSlash?: boolean
+  /** the colour of the two lower corner diamonds, where the foot's ground is dark */
+  diamondFoot?: string
+  /** «مسلم» at the text's side on the text cards (its cover's in the middle) */
+  signSide?: boolean
+  /** «مسلم»'s face, and the closing card's lines', where the short lines' own would mislead (Nastaliq's quotation marks
+   *  part from the falling word: add-on 0072-add201 §14) */
+  signFace?: Face
+  closeFace?: Face
+  /** the closing card's head as a text card's, the set's kicker for its heading */
+  closeHead?: boolean
+  /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
+  around?: (ctx: CanvasRenderingContext2D, f: Frame, ink: { x0: number; x1: number; y0: number; y1: number }) => void
+}
+
+/** A round's cover: the emblem's side and the middle of the emblem (its box's top + side / 2) at a size, the kicker's
+ *  size, face and ink and its distance over the emblem, the title's largest size in the emblem, its face and ink; with
+ *  no `cy` the block (the kicker and the emblem) in the middle between the top and «مسلم». */
+export type LookRound = {
+  size: (f: Frame) => number
+  cy?: (f: Frame) => number
+  kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number; /** its width where it lies in the emblem */ w?: (f: Frame) => number }
+  title: { from: (size: number) => number; face?: Face; ink?: string; /** on one line where it fits */ one?: boolean; /** on two lines where it has two words */ two?: boolean; /** another face for a title
+   *  the design's own would mislead in (Bouazzi's final «ف» has no dot: add-on 0072-add203 §7) */ faceOf?: (t: string) => Face | undefined }
+  /** the emblem is the ground's (drawn by the scene): it stays at its place and size */
+  fixed?: boolean
+  /** the highest the cover's block may begin (under an arch's apex) */
+  top?: (f: Frame) => number
+  /** how far over and under its middle the emblem draws (its rays), where it passes its side's half */
+  reach?: (size: number) => number
+  /** «مسلم»'s middle on the cover (else the layout's foot) */
+  signY?: (f: Frame) => number
 }
 
 export type Kit = {
@@ -129,4 +177,7 @@ export type Kit = {
   latinTitle: Face
   /** the ten drawn here */
   look?: Look
+  /** faces a design's own lines take beside its roles (a cover's title in a face of its own, the rounds of add-ons
+   *  0072-add183 to 0072-add204), loaded with the kit */
+  extra?: Face[]
 }

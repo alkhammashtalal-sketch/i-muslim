@@ -15,7 +15,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain .mjs script
-import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, hadithHumanOf as hadithHumanOfRow, humanHadithText, muyassarEntries, muyassarGlossaryTerms, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
+import { MUYASSAR_BACKLOG_LANGS, MUYASSAR_LANGS, MUYASSAR_RATIO, ayahWordsOf, checkMuyassar, checkMuyassarRow, hadithHumanOf as hadithHumanOfRow, humanHadithText, muyassarEntries, muyassarGlossaryTerms, partOfMarked, partialQuotesOf, shownMeaning, splitSentences, withoutHadith } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { passedKeys, publishMuyassar, replaceKeys } from '../../scripts/translate/publish-muyassar-m2.mjs'
 // @ts-expect-error a plain .mjs script
@@ -276,6 +276,32 @@ describe('A1 batch 9 (decision 74): a human translation with a footnote mark is 
     expect(kept).toMatch(/keeps a footnote mark/)
     // neither is exempt: the exclamation mark is read as ours
     expect(kept).toMatch(/exclamation/)
+  })
+})
+
+describe('decision 160: a part of a human translation with a footnote mark is accepted when it neither holds the mark nor stops at it', () => {
+  const ar = 'نص آية مصطنع للاختبار وحده، أي: كلام كتبناه للتجربة وحدها لا لغيرها من الأغراض.'
+  const raw = 'Primeira parte do texto de prova, segunda parte[1] e terceira parte do texto[2] fim de prova.'
+  const c = ctxFor('pt', { 'quran:1:1': ar }, { '1:1': raw })
+  const q = (text: string) => ({ kind: 'ayah', ref: '1:1', sura: 1, aya: 1, sourceKey: 'portuguese_nasr', source: 'test', text })
+  const b = ['"[a part of the human translation of 1:1]" [1:1, in the Sahih International translation], that is, words we wrote for the test alone, not for any other end.']
+  const mk = (text: string) => row('pt', 'quran:1:1', ar, [`"${text}" [1:1, Nasr], isto é, palavras que escrevemos só para a prova, não para outro fim.`], b, { humanQuotes: [q(text)] })
+
+  it('partOfMarked: a span clear of the marks, not followed by one', () => {
+    expect(partOfMarked(raw, 'Primeira parte do texto de prova, segunda parte')).toBe(false) // stops at [1]
+    expect(partOfMarked(raw, 'Primeira parte do texto de prova,')).toBe(true)
+    expect(partOfMarked(raw, 'e terceira parte do texto')).toBe(false) // stops at [2]
+    expect(partOfMarked(raw, 'terceira parte do')).toBe(true)
+    expect(partOfMarked(raw, 'fim de prova.')).toBe(true)
+    expect(partOfMarked(raw, 'segunda parte[1] e terceira')).toBe(false) // holds a mark
+    expect(partOfMarked(raw, 'nada disto')).toBe(false)
+  })
+
+  it('the checker passes such a part, and still refuses a span that holds a mark or stops at one', async () => {
+    expect(await errorsOf(mk('Primeira parte do texto de prova,'), 'pt', c)).toEqual([])
+    expect(await errorsOf(mk('terceira parte do'), 'pt', c)).toEqual([])
+    expect((await errorsOf(mk('segunda parte'), 'pt', c)).join()).toMatch(/not the whole of portuguese_nasr 1:1/)
+    expect((await errorsOf(mk('segunda parte[1] e terceira'), 'pt', c)).join()).toMatch(/keeps a footnote mark/)
   })
 })
 

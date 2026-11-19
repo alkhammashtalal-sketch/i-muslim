@@ -1,70 +1,180 @@
-// «المحراب»: an ivory pointed arch on emerald, its gold rules, a star at its apex, the text in the arch. Scheherazade New
-// for the title and the text, Playfair Display for other scripts.
+// «المحراب» (add-on 0072-add194, after the cards' council): an ivory page under a true two-centred pointed arch on
+// emerald, flowing into its sides with no corner (the arch before met its sides at a sharp angle, a gable rather than
+// a mihrab), its gold rules, one gold of #C29A3E for every rule and ornament, and one star (two squares, their corners
+// rounded, the heart hollow) at its apex, in the small mihrab of the cover and in the separator. Amiri for the Arabic,
+// Playfair Display for other scripts.
 import { FACES, type Frame, type Kit, type Layout } from './kit'
-import { archPath, fillPoly, khatam, rect } from './paint'
+import { rect } from './paint'
 
-const C = { emerald: '#0d4a3a', ivory: '#f6f0e1', gold: '#b8963f', goldLine: '#c9a24a', star: '#e7cf8f' }
+const C = { emerald: '#0d4a3a', ivory: '#f6f0e1', gold: '#c29a3e', green: '#0b3a2e', brown: '#6a531f' }
+/** The arch on the post (add-on 0072-add194 §1): its two centres at x 640 and 440, on the line where it springs (y 633),
+ *  the radii of its outer gold rule, the ivory page's edge and its inner gold rule. */
+const A = { cr: 640, cl: 440, spring: 633, out: 598.25, page: 584, inner: 562.5 }
+/** The page's apex over the springing line: sqrt(584² - 100²). */
+const RISE = Math.sqrt(A.page * A.page - 100 * 100)
 
-/** The arch at a size: its sides, its apex, its springing and its foot (on a story the apex and the foot in the apps'
- *  bands, so the arch's straight part holds the text). */
+/** The arch at a size: its springing line (633 on the post, the page's apex at 57.6; on a story the apex in the top
+ *  band, so the page's straight part holds the text) and its foot. */
 const arch = (f: Frame) => {
   const m = 56
-  const archH = f.H <= 1080 ? 190 : 300
-  const ya = f.story ? Math.max(m, f.safe.top - 150) : m
-  return { m, ya, ys: ya + archH, bottom: f.story ? Math.min(f.H - m, f.H - f.safe.bottom + 120) : f.H - m }
+  const apex = f.story ? Math.max(57.6, f.safe.top - 150) : 57.6
+  return { m, spring: apex + RISE, apex, bottom: f.story ? Math.min(f.H - m, f.H - f.safe.bottom + 120) : f.H - m }
+}
+
+/** The pointed arch of radius `r` (its left half about the right centre, its right half about the left one), its sides
+ *  down from the springing line to `bottom`. */
+function archPath2(ctx: CanvasRenderingContext2D, f: Frame, r: number, spring: number, bottom: number) {
+  const dx = (A.cr - A.cl) / 2
+  const cx = f.W / 2
+  const right = cx + dx
+  const left = cx - dx
+  const h = Math.sqrt(r * r - dx * dx)
+  ctx.beginPath()
+  ctx.moveTo(right - r, bottom)
+  ctx.lineTo(right - r, spring)
+  ctx.arc(right, spring, r, Math.PI, Math.atan2(-h, -dx) + 2 * Math.PI, false)
+  ctx.arc(left, spring, r, Math.atan2(-h, dx) + 2 * Math.PI, 2 * Math.PI, false)
+  ctx.lineTo(left + r, bottom)
+  ctx.closePath()
+}
+
+/** The design's one star: two squares, their corners rounded, the heart hollow (add-on 0072-add194 §2). */
+export function mihrabStar(ctx: CanvasRenderingContext2D, x: number, y: number, r: number, hollow = C.ivory) {
+  ctx.save()
+  ctx.beginPath()
+  for (const rot of [Math.PI / 4, 0])
+    for (let k = 0; k < 4; k++) {
+      const a = rot + (k * Math.PI) / 2
+      const px = x + r * Math.cos(a)
+      const py = y + r * Math.sin(a)
+      if (k) ctx.lineTo(px, py)
+      else ctx.moveTo(px, py)
+      if (k === 3) ctx.closePath()
+    }
+  ctx.fillStyle = C.gold
+  ctx.strokeStyle = C.gold
+  ctx.lineJoin = 'round'
+  ctx.lineWidth = r * 0.28
+  ctx.fill('nonzero')
+  ctx.stroke()
+  ctx.beginPath()
+  ctx.arc(x, y, r * 0.34, 0, Math.PI * 2)
+  ctx.fillStyle = hollow
+  ctx.fill()
+  ctx.restore()
+}
+
+/** The cover's small mihrab, in its own units (add-on 0072-add194 §3): the gold and the green arches, x about its
+ *  middle, y from its apex; the title in the green under its star. */
+const SMALL = { h: 642, w: 400 }
+function smallMihrab(ctx: CanvasRenderingContext2D, cx: number, top: number, k: number) {
+  const P = (x: number, y: number): [number, number] => [cx + x * k, top + (y + 2) * k]
+  const arch = (half: number, foot: number, r: number, apexY: number, fill: string | null, line?: string) => {
+    ctx.beginPath()
+    ctx.moveTo(...P(-half, foot))
+    ctx.lineTo(...P(-half, 260))
+    // the two arcs through the apex, each of radius r (the SVG's A r,r 0 0 1)
+    const arc = (from: [number, number], to: [number, number]) => {
+      const mx = (from[0] + to[0]) / 2
+      const my = (from[1] + to[1]) / 2
+      const dx = to[0] - from[0]
+      const dy = to[1] - from[1]
+      const d = Math.hypot(dx, dy)
+      const R = r * k
+      const hh = Math.sqrt(Math.max(0, R * R - (d / 2) * (d / 2)))
+      // the centre on the right of the chord's direction (sweep 1: clockwise on the canvas)
+      const ox = mx - (dy / d) * hh
+      const oy = my + (dx / d) * hh
+      ctx.arc(ox, oy, R, Math.atan2(from[1] - oy, from[0] - ox), Math.atan2(to[1] - oy, to[0] - ox), false)
+    }
+    arc(P(-half, 260), P(0, apexY))
+    arc(P(0, apexY), P(half, 260))
+    ctx.lineTo(...P(half, foot))
+    ctx.closePath()
+    if (fill) {
+      ctx.fillStyle = fill
+      ctx.fill()
+    }
+    if (line) {
+      ctx.strokeStyle = line
+      ctx.lineWidth = 2.5 * k
+      ctx.stroke()
+    }
+  }
+  // the gold arch a fine rule round the green one, the page between them (the board's)
+  arch(200, 640, 271.6, -2, null, C.gold)
+  arch(172, 618, 243.6, 27.2, C.emerald)
 }
 
 export const mihrab: Kit = {
   style: 'mihrab',
-  title: FACES.wideB,
-  body: FACES.wide,
-  bold: FACES.wideB,
-  meta: FACES.wideB,
+  title: FACES.amiriB,
+  body: FACES.amiri,
+  bold: FACES.amiriB,
+  meta: FACES.amiriB,
   latin: FACES.play,
   latinTitle: FACES.playB,
   look: {
-    pal: { ink: '#123d31', big: '#0b3a2e', ref: '#57451a', label: C.emerald, num: C.emerald, app: C.emerald, title: '#0b3a2e', kicker: '#57451a', closeInk: '#0b3a2e', closeHint: '#57451a', qrDark: C.emerald, qrLight: C.ivory },
+    pal: { ink: C.green, big: C.green, ref: C.brown, label: C.brown, num: C.brown, app: C.emerald, title: C.green, kicker: C.brown, closeInk: C.green, closeHint: C.brown, qrDark: C.emerald, qrLight: C.ivory },
     align: 'center',
     head: 'col',
+    numSlash: true,
+    qrRim: C.gold,
     layout: (f): Partial<Layout> => {
       const a = arch(f)
-      // the number under the apex's star, the heading under it, the text in the arch's straight part
-      const headY = Math.max(a.ya + 150, f.story ? f.safe.top + 30 : 0)
-      return { x0: a.m + 70, x1: f.W - a.m - 70, headY, top: Math.max(a.ys + 20, headY + 120), bottom: a.bottom - 110, footY: a.bottom - 50 }
+      // the number under the apex's star, the heading under it, the text in the arch; «مسلم» over the lower rule
+      const headY = Math.max(a.apex + 150, f.story ? f.safe.top + 30 : 0)
+      return { x0: 120, x1: f.W - 120, headY, top: headY + 120, bottom: a.bottom - 150, footY: a.bottom - 92 }
     },
     ground(ctx, f) {
       const a = arch(f)
       rect(ctx, 0, 0, f.W, f.H, C.emerald)
-      archPath(ctx, a.m - 14, f.W - a.m + 14, a.ys, a.ya - 14, a.bottom + 14)
-      ctx.strokeStyle = C.goldLine
-      ctx.lineWidth = 3
+      archPath2(ctx, f, A.out, a.spring, a.bottom + 14)
+      ctx.strokeStyle = C.gold
+      ctx.lineWidth = 2.5
       ctx.stroke()
-      archPath(ctx, a.m, f.W - a.m, a.ys, a.ya, a.bottom)
+      archPath2(ctx, f, A.page, a.spring, a.bottom)
       ctx.fillStyle = C.ivory
       ctx.fill()
-      archPath(ctx, a.m + 22, f.W - a.m - 22, a.ys + 8, a.ya + 26, a.bottom - 22)
+      archPath2(ctx, f, A.inner, a.spring, a.bottom - 22)
       ctx.strokeStyle = C.gold
       ctx.lineWidth = 2
       ctx.stroke()
-      fillPoly(ctx, khatam(f.W / 2, a.ya + (f.H <= 1080 ? 52 : 74), f.H <= 1080 ? 18 : 22), C.gold)
+      mihrabStar(ctx, f.W / 2, a.apex + 74, f.H <= 1080 ? 16 : 19)
     },
     emblem(ctx, x, y, s) {
-      const k = s / 1000
-      archPath(ctx, x + 220 * k, x + 780 * k, y + 420 * k, y + 90 * k, y + 940 * k)
-      ctx.strokeStyle = C.gold
-      ctx.lineWidth = 6 * k
-      ctx.stroke()
-      archPath(ctx, x + 260 * k, x + 740 * k, y + 440 * k, y + 150 * k, y + 900 * k)
-      ctx.fillStyle = C.emerald
-      ctx.fill()
-      fillPoly(ctx, khatam(x + 500 * k, y + 280 * k, 40 * k), C.star)
-      // the niche under the arch's spring (x 260–740, y 440–900 of 1000), the star in the arch over it
-      return { color: C.ivory, ground: C.emerald, width: 400 * k, at: y + 670 * k, well: { kind: 'rect', cx: x + 500 * k, cy: y + 670 * k, r: 0, w: 480 * k, h: 460 * k, margin: 0.08 } }
+      // `s`: the small mihrab's height (642 on the post), its apex at y
+      const k = s / SMALL.h
+      const cx = x + s / 2
+      smallMihrab(ctx, cx, y, k)
+      mihrabStar(ctx, cx, y + 120 * k, 22 * k, C.emerald)
+      // the title in the green under its star
+      return { color: C.ivory, ground: C.emerald, width: 300 * k, at: y + 400 * k, well: { kind: 'rect', cx, cy: y + 410 * k, r: 0, w: 330 * k, h: 380 * k, margin: 0.06 } }
+    },
+    // add-on 0072-add194 §3: «من أقوال السلف» over the small mihrab, 1.35 of its size before, the title on two lines in
+    // it in ivory under its star; no number
+    round: {
+      size: (f) => (f.H <= 1080 ? 520 : 642),
+      cy: (f) => (f.H <= 1080 ? 300 + 260 : f.story ? f.safe.top + 120 + 321 : 438 + 321),
+      kick: { px: 44, gap: 40, ink: C.brown },
+      // under the apex's star (a long title's block moves up from the round's place)
+      top: (f) => arch(f).apex + 130,
+      title: { from: (s) => s * 0.16, ink: C.ivory },
     },
     sep(ctx, cx, _x0, _x1, y) {
-      ctx.fillStyle = C.gold
-      ctx.fillRect(cx - 100, y - 1, 200, 2)
+      mihrabSep(ctx, cx, y)
     },
+    heroSep: (ctx, cx, y) => mihrabSep(ctx, cx, y),
     grounds: { body: [C.ivory], cover: [C.ivory], closing: [C.ivory] },
   },
+}
+
+/** The star between two fine gold rules (add-on 0072-add194 §4). */
+function mihrabSep(ctx: CanvasRenderingContext2D, cx: number, y: number) {
+  ctx.save()
+  ctx.fillStyle = C.gold
+  ctx.fillRect(cx - 160, y - 0.75, 125, 1.5)
+  ctx.fillRect(cx + 35, y - 0.75, 125, 1.5)
+  ctx.restore()
+  mihrabStar(ctx, cx, y, 12)
 }

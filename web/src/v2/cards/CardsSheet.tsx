@@ -23,7 +23,8 @@ import { isNative } from '../../native/platform'
 import { deviceStorage } from '../../storage/device'
 import { saveImages, shareImages } from '../../native/photos'
 import { isCurrentPath, navigate } from '../../quran/route'
-import { storeMark, APP_NAME_ON_IMAGE } from '../reading/store-mark'
+import { APP_NAME_ON_IMAGE } from '../reading/store-mark'
+import { closingLines } from './closing'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
 import { DEFAULT_OPTS, defaultChoice, postRanges, setReady, SIZES, STYLES, unfitIn, type Block, type CardOpts, type Deck, type FontSize, type Page, type Shape, type Style, type UrduFace } from './model'
@@ -101,6 +102,11 @@ const hasUrdu = (d: Deck) => d.lang === 'ur' || d.sections.some((x) => x.blocks.
 function savedStyle(): Style {
   try {
     const v = deviceStorage.getItem(STYLE_KEY)
+    // «السدو», removed (add-on 0072-add202 §2): its readers move to «الروشان», saved as theirs
+    if (v === 'sadu') {
+      saveStyle('roshan')
+      return 'roshan'
+    }
     return STYLES.includes(v as Style) ? (v as Style) : 'manuscript'
   } catch {
     return 'manuscript'
@@ -309,7 +315,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
   // this count; not imported, so the video's code stays in its own chunk, loaded when the button is pressed)
   const clips = Math.ceil(pages.length / 20)
   const opts = useMemo(
-    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt } : null),
+    () => (deck ? { deck, shape, style: drawn, pages, corner: s.of, appName: appNameOn(lang), ...closingLines(lang), partOf: s.partOf, opt } : null),
     [deck, shape, drawn, pages, s.of, f.scanHint, s.partOf, lang, opt],
   )
   const key = `${shape}|${drawn}|${size}|${urdu}|${chosen.map((x) => x.id).join(',')}`
@@ -375,7 +381,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
     void (async () => {
       const urls: Partial<Record<Style, string>> = {}
       const sc = (SWATCH_W * 2) / SIZES[shape].w
-      const base = { deck, shape, corner: s.of, appName: appNameOn(lang), storeLine: storeMark(lang).line, storeUrl: storeMark(lang).url, scanHint: f.scanHint, partOf: s.partOf, opt }
+      const base = { deck, shape, corner: s.of, appName: appNameOn(lang), ...closingLines(lang), partOf: s.partOf, opt }
       for (const st of STYLES) {
         const k = coverKey(deck, st, shape, opt, lang)
         let u = COVERS.get(k)

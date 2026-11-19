@@ -27,9 +27,13 @@ export type CardsFanStrings = {
   videoDownloaded: string
   /** A calm line when the video could not be made; the images still can. */
   videoFailed: string
-  /** Under the QR code on the closing card (add-on 0072-add169 §٣): «امسح الرمز، وحمّل ما تريد». Here, with the sheet,
-   *  not in ./strings.ts, whose table loads before the first screen. */
+  /** Under the QR code on the closing card: «امسح الرمز لتحميل التطبيق» (add-on 0072-add180 §٣ and every round's
+   *  closing card since; it was «امسح الرمز، وحمّل ما تريد», add-on 0072-add169 §٣). Here, with the sheet, not in
+   *  ./strings.ts, whose table loads before the first screen. */
   scanHint: string
+  /** The closing card's line over the code: «حمّل «مسلم»», with no Latin in the Arabic line (add-on 0072-add180 §٣ 7;
+   *  it was ««مسلم» ✦ App Store»): the code opens the site's page /get, not a store. */
+  getApp: string
   /** A short line under each design's name in the strip: what it looks like. */
   about: Record<Style, string>
 }
@@ -45,7 +49,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'حُفظ الفيديو في الصور',
     videoDownloaded: 'نُزِّل الفيديو إلى جهازك',
     videoFailed: 'تعذّر صنع الفيديو هذه المرة، ويمكنك حفظ الكروت صورًا.',
-    scanHint: 'امسح الرمز، وحمّل ما تريد',
+    scanHint: 'امسح الرمز لتحميل التطبيق',
+    getApp: 'حمّل «مسلم»',
     about: {
       manuscript: 'إطار ذهبي مزدوج',
       paper: 'ورق مكتوب بعناية',
@@ -57,7 +62,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'زليج مغربي ملوّن',
       iznik: 'خزف عثماني أزرق',
       kufic: 'صفحة كوفية على رَقّ',
-      sadu: 'نقش السدو',
+      roshan: 'روشان خشبي حجازي',
       ruqaa: 'خط الرقعة الدافئ',
       night: 'كحلي وذهب',
       mihrab: 'قوس عاجي على زمرّد',
@@ -67,6 +72,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'ألوان الفجر الهادئة',
       oasis: 'نخيل وخضرة',
       nastaliq: 'لقرّاء الأردية والفارسية',
+      andalus: 'قوس أندلسي مفصّص',
+      madinah: 'تحت مظلات المسجد النبوي',
     },
   },
   en: {
@@ -79,7 +86,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'The video is saved to Photos',
     videoDownloaded: 'The video is downloaded to your device',
     videoFailed: 'The video could not be made this time. You can still save the cards as images.',
-    scanHint: 'Scan the code, and download what you like',
+    scanHint: 'Scan the code to download the app',
+    getApp: 'Get the Muslim app',
     about: {
       manuscript: 'A double gold frame',
       paper: 'Paper written with care',
@@ -91,7 +99,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Coloured Moroccan tilework',
       iznik: 'Blue Ottoman ceramic',
       kufic: 'A Kufic page on parchment',
-      sadu: 'The Sadu weave',
+      roshan: 'A Hijazi wooden roshan',
       ruqaa: 'The warm Ruqʿa script',
       night: 'Navy and gold',
       mihrab: 'An ivory arch on emerald',
@@ -101,6 +109,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'The calm colours of dawn',
       oasis: 'Palms and greenery',
       nastaliq: 'For readers of Urdu and Persian',
+      andalus: 'A lobed Andalusian arch',
+      madinah: 'Under the Prophet\'s Mosque\'s umbrellas',
     },
   },
   ur: {
@@ -113,7 +123,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'ویڈیو تصاویر میں محفوظ ہو گئی',
     videoDownloaded: 'ویڈیو آپ کے آلے پر ڈاؤن لوڈ ہو گئی',
     videoFailed: 'اس بار ویڈیو نہیں بن سکی۔ آپ کارڈ تصاویر کے طور پر محفوظ کر سکتے ہیں۔',
-    scanHint: 'کوڈ اسکین کریں، اور جو چاہیں ڈاؤن لوڈ کریں',
+    scanHint: 'ایپ ڈاؤن لوڈ کرنے کے لیے کوڈ اسکین کریں',
+    getApp: '«مسلم» ڈاؤن لوڈ کریں',
     about: {
       manuscript: 'دوہرا سنہری فریم',
       paper: 'احتیاط سے لکھا کاغذ',
@@ -125,7 +136,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'رنگین مراکشی ٹائلیں',
       iznik: 'نیلی عثمانی کاشی کاری',
       kufic: 'جھلی پر کوفی صفحہ',
-      sadu: 'سدو کی بُنائی',
+      roshan: 'حجاز کا لکڑی کا روشان',
       ruqaa: 'خطِ رقعہ کی گرمجوشی',
       night: 'گہرا نیلا اور سنہرا',
       mihrab: 'زمردی زمین پر عاجی محراب',
@@ -135,6 +146,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'فجر کے پُرسکون رنگ',
       oasis: 'کھجوریں اور ہریالی',
       nastaliq: 'اردو اور فارسی پڑھنے والوں کے لیے',
+      andalus: 'اندلس کی کنگورے دار محراب',
+      madinah: 'مسجدِ نبوی کی چھتریوں تلے',
     },
   },
   id: {
@@ -147,7 +160,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video tersimpan di Foto',
     videoDownloaded: 'Video telah diunduh ke perangkat Anda',
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda tetap dapat menyimpan kartu sebagai gambar.',
-    scanHint: 'Pindai kodenya, lalu unduh yang Anda inginkan',
+    scanHint: 'Pindai kodenya untuk mengunduh aplikasi',
+    getApp: 'Unduh aplikasi Muslim',
     about: {
       manuscript: 'Bingkai emas ganda',
       paper: 'Kertas yang ditulis dengan cermat',
@@ -159,7 +173,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Ubin Maroko berwarna',
       iznik: 'Keramik Utsmani biru',
       kufic: 'Halaman Kufi di atas perkamen',
-      sadu: 'Tenun Sadu',
+      roshan: 'Roshan kayu khas Hijaz',
       ruqaa: 'Khat Riq‘ah yang hangat',
       night: 'Biru tua dan emas',
       mihrab: 'Lengkungan gading di atas zamrud',
@@ -169,6 +183,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Warna fajar yang tenang',
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Persia',
+      andalus: 'Lengkung Andalusia berlekuk',
+      madinah: 'Di bawah payung Masjid Nabawi',
     },
   },
   ms: {
@@ -181,7 +197,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video disimpan dalam Foto',
     videoDownloaded: 'Video telah dimuat turun ke peranti anda',
     videoFailed: 'Video tidak dapat dibuat kali ini. Anda masih boleh menyimpan kad sebagai gambar.',
-    scanHint: 'Imbas kod, dan muat turun apa yang anda mahu',
+    scanHint: 'Imbas kod untuk memuat turun aplikasi',
+    getApp: 'Muat turun aplikasi Muslim',
     about: {
       manuscript: 'Bingkai emas berganda',
       paper: 'Kertas yang ditulis dengan teliti',
@@ -193,7 +210,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Jubin Maghribi berwarna',
       iznik: 'Seramik Uthmaniyah biru',
       kufic: 'Halaman Kufi di atas kulit',
-      sadu: 'Tenunan Sadu',
+      roshan: 'Roshan kayu Hijaz',
       ruqaa: 'Khat Riq‘ah yang mesra',
       night: 'Biru gelap dan emas',
       mihrab: 'Gerbang gading di atas zamrud',
@@ -203,6 +220,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Warna fajar yang tenang',
       oasis: 'Kurma dan kehijauan',
       nastaliq: 'Untuk pembaca Urdu dan Parsi',
+      andalus: 'Gerbang Andalus berlekuk',
+      madinah: 'Di bawah payung Masjid Nabawi',
     },
   },
   tr: {
@@ -215,7 +234,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'Video Fotoğraflar’a kaydedildi',
     videoDownloaded: 'Video cihazınıza indirildi',
     videoFailed: 'Video bu sefer hazırlanamadı. Kartları yine de resim olarak kaydedebilirsiniz.',
-    scanHint: 'Kodu tara, istediğini indir',
+    scanHint: 'Uygulamayı indirmek için kodu tarayın',
+    getApp: 'Muslim uygulamasını indirin',
     about: {
       manuscript: 'Çift altın çerçeve',
       paper: 'Özenle yazılmış kâğıt',
@@ -227,7 +247,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Renkli Fas çinisi',
       iznik: 'Mavi Osmanlı çinisi',
       kufic: 'Parşömen üzerinde kûfî sayfa',
-      sadu: 'Sadu dokuması',
+      roshan: 'Hicaz’ın ahşap cumbası',
       ruqaa: 'Sıcak rika hattı',
       night: 'Lacivert ve altın',
       mihrab: 'Zümrüt üzerinde fildişi kemer',
@@ -237,6 +257,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Şafağın sakin renkleri',
       oasis: 'Hurma ağaçları ve yeşillik',
       nastaliq: 'Urduca ve Farsça okuyanlar için',
+      andalus: 'Dilimli bir Endülüs kemeri',
+      madinah: 'Mescid-i Nebevî’nin şemsiyeleri altında',
     },
   },
   fr: {
@@ -249,7 +271,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'La vidéo est enregistrée dans Photos',
     videoDownloaded: 'La vidéo est téléchargée sur votre appareil',
     videoFailed: 'La vidéo n’a pas pu être créée cette fois. Vous pouvez toujours enregistrer les cartes en images.',
-    scanHint: 'Scannez le code, et téléchargez ce que vous voulez',
+    scanHint: 'Scannez le code pour télécharger l’application',
+    getApp: 'Téléchargez l’application Muslim',
     about: {
       manuscript: 'Un double cadre doré',
       paper: 'Un papier écrit avec soin',
@@ -261,7 +284,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Zellige marocain coloré',
       iznik: 'Céramique ottomane bleue',
       kufic: 'Une page coufique sur parchemin',
-      sadu: 'Le tissage sadu',
+      roshan: 'Un moucharabieh de bois du Hedjaz',
       ruqaa: 'La chaleur de l’écriture roqʿa',
       night: 'Bleu marine et or',
       mihrab: 'Un arc d’ivoire sur émeraude',
@@ -271,6 +294,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Les couleurs paisibles de l’aube',
       oasis: 'Palmiers et verdure',
       nastaliq: 'Pour les lecteurs d’ourdou et de persan',
+      andalus: 'Un arc andalou polylobé',
+      madinah: 'Sous les ombrelles de la Mosquée du Prophète',
     },
   },
   es: {
@@ -283,7 +308,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'El vídeo se guardó en Fotos',
     videoDownloaded: 'El vídeo se descargó en tu dispositivo',
     videoFailed: 'No se pudo crear el vídeo esta vez. Puedes guardar las tarjetas como imágenes.',
-    scanHint: 'Escanea el código y descarga lo que quieras',
+    scanHint: 'Escanea el código para descargar la app',
+    getApp: 'Descarga la app Muslim',
     about: {
       manuscript: 'Un doble marco dorado',
       paper: 'Papel escrito con esmero',
@@ -295,7 +321,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'Azulejo marroquí de colores',
       iznik: 'Cerámica otomana azul',
       kufic: 'Una página cúfica sobre pergamino',
-      sadu: 'El tejido sadu',
+      roshan: 'Una celosía de madera del Hiyaz',
       ruqaa: 'La calidez de la escritura ruq‘a',
       night: 'Azul marino y oro',
       mihrab: 'Un arco de marfil sobre esmeralda',
@@ -305,6 +331,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'Los colores serenos del alba',
       oasis: 'Palmeras y verdor',
       nastaliq: 'Para lectores de urdu y persa',
+      andalus: 'Un arco andalusí lobulado',
+      madinah: 'Bajo las sombrillas de la Mezquita del Profeta',
     },
   },
   bn: {
@@ -317,7 +345,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'ভিডিওটি ফটোতে সংরক্ষিত হয়েছে',
     videoDownloaded: 'ভিডিওটি আপনার ডিভাইসে ডাউনলোড হয়েছে',
     videoFailed: 'এবার ভিডিওটি তৈরি করা যায়নি। আপনি কার্ডগুলো ছবি হিসেবে সংরক্ষণ করতে পারেন।',
-    scanHint: 'কোডটি স্ক্যান করুন, আর যা চান ডাউনলোড করুন',
+    scanHint: 'অ্যাপটি ডাউনলোড করতে কোডটি স্ক্যান করুন',
+    getApp: 'মুসলিম অ্যাপ ডাউনলোড করুন',
     about: {
       manuscript: 'দ্বিগুণ সোনালি ফ্রেম',
       paper: 'যত্নে লেখা কাগজ',
@@ -329,7 +358,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'রঙিন মরক্কোর টালি',
       iznik: 'নীল উসমানি মৃৎশিল্প',
       kufic: 'চর্মপত্রে কুফি পাতা',
-      sadu: 'সাদু বুনন',
+      roshan: 'হিজাজের কাঠের রোশান',
       ruqaa: 'রুকআ লিপির উষ্ণতা',
       night: 'গাঢ় নীল ও সোনালি',
       mihrab: 'পান্নার ওপর হাতির দাঁতের খিলান',
@@ -339,6 +368,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'ভোরের শান্ত রং',
       oasis: 'খেজুর গাছ ও সবুজ',
       nastaliq: 'উর্দু ও ফারসি পাঠকদের জন্য',
+      andalus: 'আন্দালুসের খাঁজকাটা খিলান',
+      madinah: 'মসজিদে নববীর ছাতার নিচে',
     },
   },
   hi: {
@@ -351,7 +382,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
     videoSaved: 'वीडियो फ़ोटो में सहेजा गया',
     videoDownloaded: 'वीडियो आपके डिवाइस पर डाउनलोड हो गया',
     videoFailed: 'इस बार वीडियो नहीं बन सका। आप कार्ड तस्वीरों के रूप में सहेज सकते हैं।',
-    scanHint: 'कोड स्कैन करें, और जो चाहें डाउनलोड करें',
+    scanHint: 'ऐप डाउनलोड करने के लिए कोड स्कैन करें',
+    getApp: 'मुस्लिम ऐप डाउनलोड करें',
     about: {
       manuscript: 'दोहरा सुनहरा फ़्रेम',
       paper: 'सावधानी से लिखा काग़ज़',
@@ -363,7 +395,7 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       zellige: 'रंगीन मोरक्को टाइलें',
       iznik: 'नीली उस्मानी चीनी मिट्टी',
       kufic: 'चर्मपत्र पर कूफ़ी पृष्ठ',
-      sadu: 'सदु बुनाई',
+      roshan: 'हिजाज़ का लकड़ी का रोशान',
       ruqaa: 'रुक़आ लिपि की गर्माहट',
       night: 'गहरा नीला और सुनहरा',
       mihrab: 'पन्ने पर हाथीदाँत का मेहराब',
@@ -373,6 +405,8 @@ const CARDS_FAN_BASE: Record<BaseLang, CardsFanStrings> = {
       dawn: 'भोर के शांत रंग',
       oasis: 'खजूर के पेड़ और हरियाली',
       nastaliq: 'उर्दू और फ़ारसी पाठकों के लिए',
+      andalus: 'अंदलुस की कंगूरेदार मेहराब',
+      madinah: 'मस्जिद-ए-नबवी की छतरियों के नीचे',
     },
   },
 }

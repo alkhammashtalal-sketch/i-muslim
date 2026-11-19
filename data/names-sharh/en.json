@@ -3388,7 +3388,15 @@
     "easy.1": {
      "tr": "He is self-sufficient by His own self; no one harms Him and no one benefits Him.",
      "basis": {
-      "tr": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, and the servants cannot reach harming Him so as to harm Him, nor benefiting Him so as to benefit Him"
+      "tr": "And the might of inaccessibility: He is self-sufficient by His own self, so He needs no one, as He says to His servants: «you can neither do Me harm nor do Me any good»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "you can neither do Me harm nor do Me any good",
+        "source": "hadith:4810",
+        "translator": "HadeethEnc"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -3954,12 +3962,12 @@
      "tr": "Among the effects of His power is what He mentioned in His Book of His helping His close servants, few in number and equipment, against their enemies"
     },
     "deep.3": {
-     "tr": "«Look how we diversify the verses» that is: We vary them and bring them in many forms, all of which point to the truth.",
+     "tr": "«Look how We diversify the signs» that is: We vary them and bring them in many forms, all of which point to the truth.",
      "quotes": [
       {
        "kind": "human",
-       "text": "Look how we diversify the verses",
-       "source": "quran:6:46",
+       "text": "Look how We diversify the signs",
+       "source": "quran:6:65",
        "translator": "Sahih International"
       }
      ]
