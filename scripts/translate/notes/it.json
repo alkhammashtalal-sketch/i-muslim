@@ -15,7 +15,7 @@
   "takhrij:17eb1d8221dd": "L'hadith di {name.anas}: riferito da {c.bukhari}; nella formulazione di {c.bukhari} c'è {Q0} invece di {Q1}.\nL'hadith di {name.ibnmasud}: riferito da {c.bukhari}",
   "takhrij:bb0d3105582c": "Riferito da {c.abudawud} {mod.thisWording}, e da {c.bukhari} senza l'aggiunta {Q0}",
   "takhrij:90ede702ca6b": "Riferito da {c.ahmad}.\nNota:\n{c.bukhari} ha riferito una parte di questo hadith {mod.muallaq}, dicendo: «Si menziona da {name.jabir}, da Abdullah ibn Unays, che disse: Ho udito il Profeta (pace e benedizioni di Allah su di lui) dire: {Q0}»",
-  "takhrij:457e7e12dbe2": "Riferito dai due imam dei sapienti dell'hadith, Abu Abdullah Muhammad ibn Isma'il ibn Ibrahim ibn {name.mughirah} ibn Bardizbah {c.bukhari}, e Abu al-Husayn {c.muslim} ibn al-Hajjaj ibn {c.muslim} al-Qushayri al-Naysaburi, {book.theirSahihs|nei loro due Sahih}, i libri più autentici mai composti",
+  "takhrij:457e7e12dbe2": "Riferito dai due imam dei sapienti dell'hadith, Abu Abdullah Muhammad ibn {name.ismail} ibn {name.ibrahim} ibn {name.mughirah} ibn Bardizbah {c.bukhari}, e Abu al-Husayn {c.muslim} ibn al-Hajjaj ibn {c.muslim} al-Qushayri al-Naysaburi, {book.theirSahihs|nei loro due Sahih}, i libri più autentici mai composti",
   "takhrij:3d01b8ff84f0": "Riferito da {c.ibnabishaybah} e {c.abdurrazzaq}; ma {c.abdurrazzaq} lo riporta col dubbio se provenga da {name.ibnmasud} o da {name.ibnumar}",
   "takhrij:5bab325764ea": "Riferito da {c.ibnhibban} e {c.hakim}; {c.nasai} lo ha riferito in {book.kubra}, ma come hadith di {name.abuhurayrah}",
   "takhrij:6c9cb53278ca": "Riferito da {c.ibnmajah} e dall'Imam {c.ahmad}; {c.bukhari} lo ha menzionato {book.hisSahih|nel suo Sahih} {mod.muallaq}, in forma affermativa",
