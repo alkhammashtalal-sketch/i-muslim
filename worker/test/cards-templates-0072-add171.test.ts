@@ -54,8 +54,9 @@ describe('the text cards of the designs drawn from the art: the cover grown (add
         expect(t.body.bottom - t.body.top).toBeGreaterThanOrEqual(220)
         // the writing frame draw.ts checks every text against: the window's frames for a text card, the cover's own
         const frames = draw.writingFrame(style, shape).rects
-        // and, for a cover a round places in its own part of the art (add-on 0072-add185 §1: «ورق الذهب»'s gold), that place
-        expect(frames.length).toBe(style === 'goldleaf' ? 7 : 6)
+        // and, for a cover a round places in its own part of the art (add-on 0072-add185 §1: «ورق الذهب»'s gold; add-on
+        // 0072-add186 §1: «تشجير»'s shamsa from its crown to its foot), that place
+        expect(frames.length).toBe(['goldleaf', 'tashjir'].includes(style) ? 7 : 6)
         expect(frames[0]).toEqual(t.body)
       })
 

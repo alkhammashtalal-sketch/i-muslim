@@ -1943,8 +1943,9 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
       if (out.length) {
         const prev = out[out.length - 1]
         y = prev.box.y1 + LINE_GAP + 4 - at0.y0
-        // two lines of one face never nearer than its least line height (./styles/kit.ts Face.lh)
-        if (prev.font === l.font) y = Math.max(y, prev.y + faceLh(l.font) * parseFloat(/(\d+(?:\.\d+)?)px/.exec(l.font)?.[1] ?? '0'))
+        // two lines of one face never nearer than its least line height (./styles/kit.ts Face.lh); a round's title by its
+        // own ink, LINE_GAP of it and more (the rounds' two large lines, add-ons 0072-add184 to 0072-add190)
+        if (prev.font === l.font && !cv) y = Math.max(y, prev.y + faceLh(l.font) * parseFloat(/(\d+(?:\.\d+)?)px/.exec(l.font)?.[1] ?? '0'))
       }
       out.push({ ...l, y, box: { ...at0, y0: at0.y0 + y, y1: at0.y1 + y } })
     }
@@ -1973,6 +1974,9 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
   inkHalo = null
   inkShadow = null
   if (centred) wells.push({ kind: 'rect', cx: (b.x0 + b.x1) / 2, cy: (b.top + b.bottom) / 2, r: 0, w: b.x1 - b.x0, h: b.bottom - b.top, lines: items.map((it) => it.text), fonts: items.map((it) => it.font), role: 'title' })
+  // for the checks: a round's lines of one face set apart by their ink (worker/test/cards-harness.ts)
+  const cvs = ctx.canvas as HTMLCanvasElement
+  if (cv && cvs?.dataset) cvs.dataset.inkLines = JSON.stringify(items.slice(1).filter((it, j) => it.font === items[j].font).map((it) => [items[items.indexOf(it) - 1].text, it.text]))
   // no number on a round's cover (add-ons 0072-add184 §1 …); «مسلم» in the block, or in the foot as before
   chromeIll(ctx, o, d, i, !cv?.appPx, !cv)
 }
@@ -1984,7 +1988,13 @@ type CoverIll = { title?: Face; kick?: Face; app?: Face; titleMax: number; lines
  *  not seen as a shadow, parting them from the gold leaf's grain. */
 const TADHHIB_INK = '#1c1206'
 const TADHHIB_HALO = 'rgba(255, 244, 214, 0.75)'
+/** «تشجير»'s inks (add-on 0072-add186 §3): an ivory white with a faint dark shadow under its letters, the labels a light
+ *  gold. */
+const TASHJIR = { ink: '#fbf5e4', label: '#ecd89a', shadow: 'rgba(28, 20, 0, 0.55)' }
 const COVER_ILL: Partial<Record<Style, CoverIll>> = {
+  // add-on 0072-add186 §1: the title on two large lines (about two and a half times) in the middle of the shamsa, the
+  // kicker over it and «مسلم» under it, all inside the shamsa clear of its top
+  tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: 36, ink: TASHJIR.ink, small: TASHJIR.label, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
   // add-on 0072-add185 §1: the block in the middle of the gold the cartouche shows (it runs past the card's edge, so not the
   // card's middle), the kicker over the title, the title about two and a half times larger in Amiri bold, «مسلم» under it
   goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: 40, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
@@ -2261,7 +2271,9 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
     const limit = px > base + 1e-9 ? Math.min(room, fill) : room
     const qFont = fontOf(qFace, px)
     ctx.font = qFont
-    for (let n = cfg.lines[0]; n <= Math.min(cfg.lines[1], Math.ceil(words.length / 2)); n++) {
+    // a short saying on fewer lines than the round's (its words two to a line at the most)
+    const most = Math.max(1, Math.min(cfg.lines[1], Math.ceil(words.length / 2)))
+    for (let n = Math.min(cfg.lines[0], most); n <= most; n++) {
       const cut = evenSplit(ctx, words, n, width)
       if (!cut) continue
       const qLh = clearLh(qFont, cut.lines, pxIn(qFont) * (cfg.lh ?? 1.6), 'center', LINE_GAP)
@@ -2302,6 +2314,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add186 §2, §3: three even lines about 1.5 of the size, the block in the middle of the shamsa, the source
+  // on two lines, «مسلم» and the number under it
+  tashjir: { max: 72, lines: [3, 4], fill: 1, lh: 1.58, byPx: 40, srcPx: 34, sepH: 12, gapBy: 0, gapSrc: 2, ink: { quote: TASHJIR.ink, by: TASHJIR.ink, src: TASHJIR.ink }, head: { face: FACES.sheh, px: 40, ink: TASHJIR.label, gap: 6 }, shadow: TASHJIR.shadow, foot: { face: FACES.sheh, px: 34, ink: TASHJIR.label } },
   // add-on 0072-add185 §2, §3: every line in the middle of the cartouche, as «تذهيب»
   goldleaf: { max: 76, lines: [3, 4], fill: 1, lh: 1.62, byPx: 42, srcPx: 34, byFace: FACES.amiriB, srcFace: FACES.amiri, qFace: FACES.amiriB, sepH: 14, gapBy: 0, gapSrc: 2, ink: { quote: TADHHIB_INK, by: TADHHIB_INK, src: TADHHIB_INK }, head: { face: FACES.amiri, px: 40, ink: TADHHIB_INK, gap: 6 }, halo: TADHHIB_HALO, foot: { face: FACES.amiriB, px: 34, ink: TADHHIB_INK } },
   // add-on 0072-add184 §2: three even lines about 1.5 of the size before, the by-line bold on one line, the source on
