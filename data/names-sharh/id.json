@@ -3368,7 +3368,7 @@
    }
   },
   "45": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz adalah Dzat yang memiliki seluruh keperkasaan: keperkasaan kekuatan, keperkasaan kemenangan dan keperkasaan keterjagaan, sehingga mustahil dijangkau oleh satu pun makhluk, dan Dia menundukkan seluruh yang ada, dan makhluk patuh kepada-Nya serta tunduk kepada keagungan-Nya"
@@ -3383,12 +3383,6 @@
      "tr": "Al-ʿAzīz memiliki seluruh kemuliaan: kekuatan yang tidak terkalahkan, keperkasaan atas segala sesuatu, dan tak terjangkau, sehingga tidak ada yang dapat mencelakai-Nya.",
      "basis": {
       "tr": "Al-ʿAzīz adalah Dzat yang memiliki seluruh keperkasaan: keperkasaan kekuatan, keperkasaan kemenangan dan keperkasaan keterjagaan"
-     }
-    },
-    "easy.1": {
-     "tr": "Dia Mahakaya dengan Dzat-Nya; tidak ada yang dapat merugikan-Nya dan tidak ada yang dapat menguntungkan-Nya.",
-     "basis": {
-      "tr": "Dan keperkasaan keterjagaan: Dia Mahakaya dengan Dzat-Nya sehingga tidak membutuhkan siapa pun, dan para hamba tidak mampu mendatangkan mudarat kepada-Nya sehingga merugikan-Nya, tidak pula manfaat sehingga menguntungkan-Nya"
      }
     },
     "easy.2": {
@@ -3910,7 +3904,7 @@
    }
   },
   "53": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "yaitu: Dia Ta'ala mampu mengirimkan azab kepada kalian dari segala arah."
@@ -3952,17 +3946,6 @@
     },
     "deep.2": {
      "tr": "Di antara bekas kekuasaan-Nya adalah apa yang Dia sebut dalam Kitab-Nya tentang pertolongan-Nya kepada para kekasih-Nya yang sedikit jumlah dan perlengkapan mereka atas musuh-musuh mereka"
-    },
-    "deep.3": {
-     "tr": "«Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)» yaitu: Kami variasikan dan Kami datangkan dalam banyak bentuk, semuanya menunjukkan kebenaran.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "Perhatikanlah, bagaimana Kami menjelaskan berulang-ulang (kepada mereka) tanda-tanda kekuasaan (Kami)",
-       "source": "quran:6:46",
-       "translator": "Ministry of Religious Affairs (QuranEnc indonesian_affairs 1.0.1)"
-      }
-     ]
     },
     "deep.4": {
      "tr": "Di antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah adalah bahwa Dia tidak diseru kecuali dengannya, karena itu Dia berfirman: «maka bermohonlah kepada-Nya dengan menyebut Asmāul Ḥusnā itu». Ini mencakup doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
