@@ -1,0 +1,506 @@
+{
+ "lang": "vi",
+ "tag": "vi",
+ "script": "Latn",
+ "pron": {
+  "الصمد": "As-Samad",
+  "الحفيظ": "Al-Hafīz",
+  "اللطيف": "Al-Latīf",
+  "الشافي": "Ash-Shāfī",
+  "الوكيل": "Al-Wakīl",
+  "الشكور": "Ash-Shakūr",
+  "الجبار": "Al-Jabbār",
+  "الغفور": "Al-Ghafūr",
+  "القريب": "Al-Qarīb",
+  "الله": "Allāh",
+  "الأحد": "Al-Ahad",
+  "الأعلى": "Al-Aʿlā",
+  "الأكرم": "Al-Akram",
+  "الإله": "Al-Ilāh",
+  "الأول": "Al-Awwal",
+  "الآخر": "Al-Ākhir",
+  "الظاهر": "Az-Zāhir",
+  "الباطن": "Al-Bātin",
+  "البارئ": "Al-Bāriʾ",
+  "البر": "Al-Barr",
+  "البصير": "Al-Basīr",
+  "التواب": "At-Tawwāb",
+  "الحافظ": "Al-Hāfiz",
+  "الحسيب": "Al-Hasīb",
+  "الحق": "Al-Haqq",
+  "المبين": "Al-Mubīn",
+  "الحكيم": "Al-Hakīm",
+  "الحليم": "Al-Halīm",
+  "الحميد": "Al-Hamīd",
+  "الحي": "Al-Hayy",
+  "القيوم": "Al-Qayyūm",
+  "الخبير": "Al-Khabīr",
+  "الخالق": "Al-Khāliq",
+  "الخلاق": "Al-Khallāq",
+  "الرؤوف": "Ar-Raʾūf",
+  "الرحمن": "Ar-Rahmān",
+  "الرحيم": "Ar-Rahīm",
+  "الرزاق": "Ar-Razzāq",
+  "الرقيب": "Ar-Raqīb",
+  "السلام": "As-Salām",
+  "السميع": "As-Samīʿ",
+  "الشاكر": "Ash-Shākir",
+  "الشهيد": "Ash-Shahīd",
+  "العالم": "Al-ʿĀlim",
+  "العزيز": "Al-ʿAzīz",
+  "العظيم": "Al-ʿAzīm",
+  "العفو": "Al-ʿAfuww",
+  "العليم": "Al-ʿAlīm",
+  "العلي": "Al-ʿAliyy",
+  "الغفار": "Al-Ghaffār",
+  "الغني": "Al-Ghaniyy",
+  "الفتاح": "Al-Fattāh",
+  "القادر": "Al-Qādir",
+  "القاهر": "Al-Qāhir",
+  "القدوس": "Al-Quddūs",
+  "القدير": "Al-Qadīr",
+  "القوي": "Al-Qawiyy",
+  "القهار": "Al-Qahhār",
+  "الكبير": "Al-Kabīr",
+  "الكريم": "Al-Karīm",
+  "المؤمن": "Al-Muʾmin",
+  "المتعال": "Al-Mutaʿāl",
+  "المتعالي": "Al-Mutaʿālī",
+  "المتكبر": "Al-Mutakabbir",
+  "المتين": "Al-Matīn",
+  "المجيب": "Al-Mujīb",
+  "المجيد": "Al-Majīd",
+  "المحيط": "Al-Muhīt",
+  "المصور": "Al-Musawwir",
+  "المقتدر": "Al-Muqtadir",
+  "المقيت": "Al-Muqīt",
+  "الملك": "Al-Malik",
+  "المليك": "Al-Malīk",
+  "المولى": "Al-Mawlā",
+  "المهيمن": "Al-Muhaymin",
+  "النصير": "An-Nasīr",
+  "الواحد": "Al-Wāhid",
+  "الوارث": "Al-Wārith",
+  "الواسع": "Al-Wāsiʿ",
+  "الودود": "Al-Wadūd",
+  "الولي": "Al-Waliyy",
+  "الوهاب": "Al-Wahhāb",
+  "الجميل": "Al-Jamīl",
+  "الجواد": "Al-Jawād",
+  "الحكم": "Al-Hakam",
+  "الحيي": "Al-Hayiyy",
+  "الحييُ": "Al-Hayiyy",
+  "الرب": "Ar-Rabb",
+  "الرفيق": "Ar-Rafīq",
+  "السبوح": "As-Subbūh",
+  "السُّبوح": "As-Subbūh",
+  "السيد": "As-Sayyid",
+  "الطيب": "At-Tayyib",
+  "القابض": "Al-Qābid",
+  "الباسط": "Al-Bāsit",
+  "القابض الباسط": "Al-Qābid al-Bāsit",
+  "المقدم": "Al-Muqaddim",
+  "المؤخر": "Al-Muʾakhkhir",
+  "المقدم المؤخر": "Al-Muqaddim al-Muʾakhkhir",
+  "المعطي": "Al-Muʿtī",
+  "المنان": "Al-Mannān",
+  "الوتر": "Al-Witr",
+  "الستير": "As-Sittīr",
+  "الحفي": "Al-Hafiyy",
+  "المحسن": "Al-Muhsin",
+  "المانع": "Al-Māniʿ",
+  "الهادي": "Al-Hādī",
+  "المسعر": "Al-Musaʿʿir",
+  "مالك الملك": "Mālik al-Mulk",
+  "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
+ },
+ "meaning": {
+  "1": {
+   "text": "As-Samad là Đấng mà mọi tạo vật đều hướng về trong mọi nhu cầu của chúng."
+  },
+  "2": {
+   "text": "Al-Hafīz gìn giữ những gì Ngài đã tạo ra, và kiến thức của Ngài bao trùm mọi thứ Ngài làm cho hiện hữu."
+  },
+  "3": {
+   "text": "Al-Latīf biết những điều kín đáo nhất, kể cả những gì trong lòng người và những hạt giống trong lòng đất."
+  },
+  "4": {
+   "text": "Ash-Shāfī là Allah duy nhất; không có sự chữa lành nào ngoài sự chữa lành của Ngài."
+  },
+  "5": {
+   "text": "Al-Wakīl điều hành mọi việc của tạo vật Ngài bằng kiến thức, quyền năng và sự anh minh của Ngài."
+  },
+  "6": {
+   "text": "Ash-Shakūr chấp nhận việc làm ít ỏi nhưng thành tâm, và tha thứ cho nhiều lỗi lầm."
+  },
+  "7": {
+   "text": "Al-Jabbār hàn gắn những trái tim tan vỡ, làm giàu cho người nghèo và làm cho dễ dàng đối với người gặp khó khăn."
+  },
+  "8": {
+   "text": "Al-Ghafūr tha thứ tội lỗi, và chấp nhận sự sám hối của bất cứ ai biết sám hối."
+  },
+  "9": {
+   "text": "Al-Qarīb ở gần mọi người bằng kiến thức của Ngài và bằng sự bao trùm mọi thứ của Ngài."
+  },
+  "10": {
+   "text": "Allah là Đấng được thờ phượng, Đấng mà các trái tim yêu thương và thờ phượng, vì sự hoàn hảo của Ngài."
+  },
+  "11": {
+   "text": "Al-Ahad là Đấng duy nhất trong sự hoàn hảo, không có gì giống Ngài và không có gì ngang bằng Ngài."
+  },
+  "12": {
+   "text": "Al-Aʿlā có tất cả sự tối cao: tối cao về bản thể, tối cao về địa vị và tối cao về quyền chế ngự."
+  },
+  "13": {
+   "text": "Al-Akram có lòng rộng lượng và sự tốt lành dồi dào, ban phát bao la."
+  },
+  "14": {
+   "text": "Al-Ilāh là Đấng duy nhất xứng đáng được thờ phượng, vì Ngài hoàn hảo trong mọi thuộc tính của Ngài."
+  },
+  "18": {
+   "text": "Al-Bātin là Đấng không có gì giấu được Ngài: Ngài biết những gì trong lòng người, những điều kín đáo và những chi tiết nhỏ nhặt của chúng."
+  },
+  "19": {
+   "text": "Al-Bāriʾ là Đấng đưa những gì Ngài đã định vào sự hiện hữu, để tạo vật hiện hữu sau khi không có."
+  },
+  "20": {
+   "text": "Al-Barr là Đấng có lòng tốt bao trùm toàn thể tạo vật; mọi ân huệ, dù hiện rõ hay kín đáo, đều là dấu vết lòng tốt của Ngài."
+  },
+  "21": {
+   "text": "Al-Basīr nhìn thấy mọi thứ, dù nhỏ bé hay kín đáo đến đâu, trên trái đất và trong các tầng trời."
+  },
+  "22": {
+   "text": "At-Tawwāb chấp nhận sự sám hối của bất cứ ai thành tâm quay về với Ngài, dù tội lỗi của người đó là gì."
+  },
+  "23": {
+   "text": "Al-Hāfiz bảo vệ bề tôi của Ngài khỏi mọi điều họ ghét."
+  },
+  "24": {
+   "text": "Al-Hasīb biết việc làm của bề tôi Ngài, nhỏ cũng như lớn, và thưởng phạt họ vì chúng."
+  },
+  "25": {
+   "text": "Allah là Al-Haqq: hiện hữu và không bao giờ mất đi, hoàn hảo trong các thuộc tính của Ngài, và không có gì hiện hữu nếu không nhờ Ngài."
+  },
+  "26": {
+   "text": "Al-Mubīn là chân lý rõ ràng; vào Ngày Phục Sinh, Ngài cho con người thấy thực chất của những gì Ngài đã hứa với họ."
+  },
+  "27": {
+   "text": "Al-Hakīm không tạo ra điều gì vô ích, và không ban hành luật lệ nào mà không có lợi ích."
+  },
+  "28": {
+   "text": "Al-Halīm không vội trừng phạt những kẻ bất tuân, mà gia hạn cho họ để họ sám hối."
+  },
+  "29": {
+   "text": "Al-Hamīd là Đấng đáng được ca ngợi trong bản thể, các danh xưng, các thuộc tính và các hành động của Ngài."
+  },
+  "30": {
+   "text": "Al-Hayy: sự sống của Ngài hoàn hảo, không bị bất kỳ khiếm khuyết nào chạm đến."
+  },
+  "31": {
+   "text": "Al-Qayyūm tự tồn tại, không cần đến bất kỳ ai."
+  },
+  "32": {
+   "text": "Al-Khabīr biết điều hiện rõ và điều kín đáo, quá khứ, hiện tại và tương lai; không có gì giấu được Ngài."
+  },
+  "33": {
+   "text": "Al-Khāliq là Đấng đã tạo ra mọi vật hiện hữu, và sắp đặt chúng bằng sự anh minh của Ngài."
+  },
+  "34": {
+   "text": "Al-Khallāq là Đấng Tạo Hóa của mọi tạo vật, Đấng tạo hóa rất nhiều."
+  },
+  "35": {
+   "text": "Ar-Raʾūf vô cùng nhân từ với bề tôi của Ngài; Ngài hoàn tất cho họ ân huệ mà Ngài đã khởi đầu."
+  },
+  "36": {
+   "text": "Ar-Rahmān: lòng thương xót của Ngài bao la, bao trùm mọi tạo vật."
+  },
+  "37": {
+   "text": "Ar-Rahīm thương xót bề tôi của Ngài, và đã định sẵn lòng thương xót trọn vẹn cho những ai kính sợ Ngài và đi theo các vị sứ giả của Ngài."
+  },
+  "38": {
+   "text": "Ar-Razzāq ban bổng lộc cho mọi tạo vật; không có tạo vật nào mà không sống nhờ bổng lộc của Ngài."
+  },
+  "39": {
+   "text": "Ar-Raqīb thấu suốt những gì trong lòng người, và mọi điều con người làm."
+  },
+  "40": {
+   "text": "As-Salām là Đấng không có bất kỳ khuyết điểm và thiếu sót nào."
+  },
+  "41": {
+   "text": "As-Samīʿ nghe mọi tiếng nói, bằng mọi ngôn ngữ, dù nhu cầu của con người khác nhau đến đâu."
+  },
+  "42": {
+   "text": "Ash-Shākir chấp nhận việc làm ít ỏi nhưng thành tâm, và ban phần thưởng lớn cho nó."
+  },
+  "43": {
+   "text": "Ash-Shahīd chứng kiến mọi thứ: Ngài nghe mọi tiếng nói và thấy mọi vật hiện hữu."
+  },
+  "44": {
+   "text": "Al-ʿĀlim biết điều vô hình và điều hữu hình: những gì bị che khuất khỏi con người và những gì họ nhìn thấy."
+  },
+  "45": {
+   "text": "Al-ʿAzīz có tất cả quyền lực: sức mạnh không bao giờ bị khuất phục, sự chế ngự trên mọi thứ, và không ai có thể chạm đến Ngài để gây hại."
+  },
+  "46": {
+   "text": "Al-ʿAzīm có mọi thuộc tính của sự vĩ đại, uy nghi và vinh quang."
+  },
+  "47": {
+   "text": "Al-ʿAfuww không ngừng xá tội cho bề tôi của Ngài và bỏ qua lỗi lầm của họ."
+  },
+  "48": {
+   "text": "Al-ʿAlīm biết mọi thứ, ở mọi nơi và mọi lúc."
+  },
+  "49": {
+   "text": "Al-ʿAliyy tối cao bằng bản thể của Ngài trên chiếc Ngai của Ngài, tối cao bằng quyền chế ngự mọi tạo vật, và tối cao về địa vị vì sự hoàn hảo của các thuộc tính của Ngài."
+  },
+  "51": {
+   "text": "Al-Ghaniyy không cần đến bất kỳ ai trong bất cứ điều gì, và sự giàu có của Ngài trọn vẹn về mọi mặt."
+  },
+  "52": {
+   "text": "Al-Fattāh phân xử giữa các bề tôi của Ngài bằng chân lý."
+  },
+  "53": {
+   "text": "Al-Qādir: không có gì làm Ngài bất lực, và quyền năng của Ngài hoàn hảo."
+  },
+  "54": {
+   "text": "Al-Qāhir: không có gì chuyển động hay đứng yên ngoại trừ theo ý muốn của Ngài."
+  },
+  "55": {
+   "text": "Al-Quddūs trong sạch khỏi mọi khiếm khuyết, được tôn vinh trong các thuộc tính và sự uy nghi của Ngài."
+  },
+  "56": {
+   "text": "Al-Qadīr có quyền năng hoàn hảo: bằng nó Ngài đưa các tạo vật vào hiện hữu và điều hành chúng."
+  },
+  "57": {
+   "text": "Al-Qawiyy có tất cả sức mạnh, và không ai có sức mạnh nếu không nhờ Ngài."
+  },
+  "58": {
+   "text": "Al-Qahhār đã chế ngự mọi thứ, nên mọi tạo vật đều quy phục Ngài."
+  },
+  "59": {
+   "text": "Al-Kabīr có sự vĩ đại trong bản thể và các thuộc tính của Ngài."
+  },
+  "60": {
+   "text": "Al-Karīm có điều tốt lành dồi dào, ban cho cả người biết ơn lẫn người vô đức tin."
+  },
+  "61": {
+   "text": "Al-Muʾmin là Đấng xác nhận các vị sứ giả của Ngài bằng các dấu hiệu và bằng chứng rõ ràng."
+  },
+  "62": {
+   "text": "Al-Mutaʿāl ở trên cao hơn toàn thể tạo vật của Ngài bằng bản thể, quyền năng và sự chế ngự của Ngài."
+  },
+  "63": {
+   "text": "Al-Mutakabbir trong sạch khỏi mọi điều xấu, khiếm khuyết và khuyết điểm, vì sự vĩ đại và uy nghi của Ngài."
+  },
+  "64": {
+   "text": "Al-Matīn có sức mạnh vô cùng; mọi sức mạnh và quyền năng đều thuộc về Ngài."
+  },
+  "65": {
+   "text": "Al-Mujīb đáp lời cầu xin của người cầu xin Ngài, và ban cho người cầu xin Ngài."
+  },
+  "66": {
+   "text": "Al-Majīd có vinh quang vĩ đại, đó là sự vĩ đại và bao la của các thuộc tính của Ngài."
+  },
+  "67": {
+   "text": "Al-Muhīt bao trùm mọi thứ bằng kiến thức, quyền năng, lòng thương xót và sự chế ngự của Ngài."
+  },
+  "68": {
+   "text": "Al-Musawwir ban cho mỗi tạo vật hình dạng mà Ngài muốn cho nó."
+  },
+  "69": {
+   "text": "Al-Muqtadir có quyền năng hoàn hảo; Ngài làm những gì Ngài muốn."
+  },
+  "70": {
+   "text": "Al-Muqīt đã mang đến cho mỗi tạo vật thức ăn và bổng lộc của nó."
+  },
+  "71": {
+   "text": "Al-Malik sở hữu toàn bộ vương quyền; Ngài định đoạt tạo vật và mệnh lệnh của Ngài theo ý Ngài."
+  },
+  "72": {
+   "text": "Al-Malīk là Đức Vua vĩ đại, Đấng Tạo Hóa mọi vật và Đấng định lượng cho chúng."
+  },
+  "73": {
+   "text": "Al-Mawlā lo liệu mọi việc của các bề tôi có đức tin bằng lòng nhân hậu của Ngài, và giúp họ chiến thắng."
+  },
+  "74": {
+   "text": "Al-Muhaymin thấu suốt những điều kín đáo và những gì lồng ngực che giấu."
+  },
+  "75": {
+   "text": "An-Nasīr giúp bề tôi của Ngài chiến thắng kẻ thù, và đẩy lùi mọi điều xấu khỏi họ."
+  },
+  "76": {
+   "text": "Al-Wāhid duy nhất trong bản thể, các thuộc tính và các hành động của Ngài; Ngài không có đối tác."
+  },
+  "77": {
+   "text": "Al-Wārith là Đấng còn lại sau khi tạo vật tiêu vong; trái đất và mọi thứ trên đó đều trở về với Ngài."
+  },
+  "78": {
+   "text": "Al-Wāsiʿ: các thuộc tính của Ngài bao la; không ai có thể đếm hết lời ca ngợi Ngài."
+  },
+  "79": {
+   "text": "Al-Wadūd yêu thương các vị nabi và những người thân cận của Ngài, và họ yêu thương Ngài hơn mọi thứ."
+  },
+  "80": {
+   "text": "Al-Waliyy lo liệu mọi việc của bề tôi Ngài, và chăm lo lợi ích tôn giáo và đời sống trần gian của họ."
+  },
+  "81": {
+   "text": "Al-Wahhāb ban phát bao la, ban tặng dồi dào."
+  },
+  "82": {
+   "text": "Al-Jamīl đẹp đẽ trong bản thể, các danh xưng, các thuộc tính và các hành động của Ngài."
+  },
+  "83": {
+   "text": "Al-Jawād: lòng hào phóng của Ngài bao trùm mọi tạo vật, và Ngài đã ban đầy cho chúng hồng ân và ân huệ của Ngài."
+  },
+  "84": {
+   "text": "Al-Hakam phân xử giữa các bề tôi của Ngài bằng công lý, và không bất công với ai dù chỉ bằng sức nặng của một hạt bụi."
+  },
+  "86": {
+   "text": "Ar-Rabb nuôi dưỡng bề tôi của Ngài bằng sự điều hành và ân huệ của Ngài."
+  },
+  "87": {
+   "text": "Ar-Rafīq hiền hòa với bề tôi của Ngài; Ngài muốn sự dễ dàng cho họ, và không bắt họ gánh vác quá sức của họ."
+  },
+  "88": {
+   "text": "As-Subbūh là Đấng được tán dương và được tuyên bố là trong sạch khỏi mọi khiếm khuyết."
+  },
+  "89": {
+   "text": "As-Sayyid là Allah; Ngài có quyền làm chủ trọn vẹn trên tạo vật của Ngài, và họ là bề tôi của Ngài."
+  },
+  "90": {
+   "text": "At-Tayyib trong sạch khỏi mọi khiếm khuyết và khuyết điểm, được mô tả bằng sự hoàn hảo."
+  },
+  "91": {
+   "text": "Al-Qābid và Al-Bāsit là hai danh xưng được nhắc đến cùng nhau, vì sự hoàn hảo nằm ở sự kết hợp của hai thuộc tính."
+  },
+  "92": {
+   "text": "Al-Muqaddim và Al-Muʾakhkhir là hai danh xưng được nhắc đến cùng nhau: Allah đưa lên trước người Ngài muốn và để lại sau người Ngài muốn, bằng sự anh minh của Ngài."
+  },
+  "94": {
+   "text": "Al-Mannān luôn ban điều tốt lành, ban phát dồi dào."
+  },
+  "95": {
+   "text": "Al-Witr là Đấng Duy Nhất không có đối tác."
+  },
+  "96": {
+   "text": "As-Sittīr che đậy lỗi lầm của bề tôi Ngài, và yêu thích sự che đậy."
+  },
+  "97": {
+   "text": "Al-Hafiyy là Đấng Nhân Từ, Đấng Thương Xót đối với bề tôi của Ngài, Đấng quan tâm chăm sóc người đó."
+  },
+  "98": {
+   "text": "Al-Muhsin là Đấng ban hồng ân và ân huệ cho tạo vật của Ngài, thương xót chúng."
+  },
+  "99": {
+   "text": "Al-Māniʿ giữ lại không ban cho người Ngài muốn, bằng sự anh minh và lòng thương xót của Ngài, cũng như Ngài ban cho người Ngài muốn."
+  }
+ },
+ "cardOf": {
+  "الصمد": 1,
+  "الحفيظ": 2,
+  "اللطيف": 3,
+  "الشافي": 4,
+  "الوكيل": 5,
+  "الشكور": 6,
+  "الجبار": 7,
+  "الغفور": 8,
+  "القريب": 9,
+  "الله": 10,
+  "الأحد": 11,
+  "الأعلى": 12,
+  "الأكرم": 13,
+  "الإله": 14,
+  "الأول": 15,
+  "الآخر": 16,
+  "الظاهر": 17,
+  "الباطن": 18,
+  "البارئ": 19,
+  "البر": 20,
+  "البصير": 21,
+  "التواب": 22,
+  "الحافظ": 23,
+  "الحسيب": 24,
+  "الحق": 25,
+  "المبين": 26,
+  "الحكيم": 27,
+  "الحليم": 28,
+  "الحميد": 29,
+  "الحي": 30,
+  "القيوم": 31,
+  "الخبير": 32,
+  "الخالق": 33,
+  "الخلاق": 34,
+  "الرؤوف": 35,
+  "الرحمن": 36,
+  "الرحيم": 37,
+  "الرزاق": 38,
+  "الرقيب": 39,
+  "السلام": 40,
+  "السميع": 41,
+  "الشاكر": 42,
+  "الشهيد": 43,
+  "العالم": 44,
+  "العزيز": 45,
+  "العظيم": 46,
+  "العفو": 47,
+  "العليم": 48,
+  "العلي": 49,
+  "الغفار": 50,
+  "الغني": 51,
+  "الفتاح": 52,
+  "القادر": 53,
+  "القاهر": 54,
+  "القدوس": 55,
+  "القدير": 56,
+  "القوي": 57,
+  "القهار": 58,
+  "الكبير": 59,
+  "الكريم": 60,
+  "المؤمن": 61,
+  "المتعال": 62,
+  "المتعالي": 62,
+  "المتكبر": 63,
+  "المتين": 64,
+  "المجيب": 65,
+  "المجيد": 66,
+  "المحيط": 67,
+  "المصور": 68,
+  "المقتدر": 69,
+  "المقيت": 70,
+  "الملك": 71,
+  "المليك": 72,
+  "المولى": 73,
+  "المهيمن": 74,
+  "النصير": 75,
+  "الواحد": 76,
+  "الوارث": 77,
+  "الواسع": 78,
+  "الودود": 79,
+  "الولي": 80,
+  "الوهاب": 81,
+  "الجميل": 82,
+  "الجواد": 83,
+  "الحكم": 84,
+  "الحيي": 85,
+  "الحييُ": 85,
+  "الرب": 86,
+  "الرفيق": 87,
+  "السبوح": 88,
+  "السُّبوح": 88,
+  "السيد": 89,
+  "الطيب": 90,
+  "القابض الباسط": 91,
+  "القابض": 91,
+  "الباسط": 91,
+  "المقدم المؤخر": 92,
+  "المقدم": 92,
+  "المؤخر": 92,
+  "المعطي": 93,
+  "المنان": 94,
+  "الوتر": 95,
+  "الستير": 96,
+  "الحفي": 97,
+  "المحسن": 98,
+  "المانع": 99
+ }
+}

@@ -2,48 +2,59 @@
  "_about": "The Beautiful Names' pronunciation in the reader's script (add-on 0072-add177 §3د), built by scripts/names/pron.mjs from one phonemic form per name (`ph`, written by hand) by one fixed scheme per script (the scheme's rules are in that file). Not a translation: a name's sounds in other letters. `voc` is the name with its vowel marks, the pronunciation in Arabic script (Urdu, Persian, Pashto, Central Kurdish). Each language's script is SCRIPT_OF in that file. `review`: per script, \"draft\" until an independent review reads its column, then \"reviewed\" with the reviewer; the app shows a script's column only when reviewed (scripts/names/i18n-build.mjs). Thai waits for a Thai Muslim speaker (decisions-1.3 #113).",
  "review": {
   "Latn": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "every ph checked against the Arabic; reads as the Islamic books write the names in Latin letters"
   },
   "Cyrl": {
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "note": "failed review (claude-opus-5-5, independent review, 2026-11-19): right for Russian as written (the Russian Islamic books drop length, so الحفيظ/الحافظ, الملك/المليك, العالم/العليم, القادر/القدير read alike; accepted for ru), but the column also serves uz, and Uzbek reads х as kh, к as k, г as g: «Ар-Рахман», «Аль-Кадир», «Аль-Гафур», «Аллах» are mispronounced in Uzbek, which writes ҳ қ ғ and «Аллоҳ» (the uz glossary). Fix: give uz its own Uzbek Cyrillic scheme (ḥ h → ҳ, ḫ → х, q → қ, ġ → ғ, j → ж, the article «ал-»), then pass Cyrl for ru"
   },
   "Deva": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the Hindi of Muslim writing, ʿayn and hamza as अ as Hindi writes them («मुअमिन», «मअरूफ़»)"
   },
   "Beng": {
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "note": "failed review (claude-opus-5-5, independent review, 2026-11-19): rows: العلي «আল-আলিই», الغني «আল-গানিই», القوي «আল-কাউইই», الولي «আল-ওয়ালিই», الحيي/الحييُ «আল-হায়িই», الحفي «আল-হাফিই» (final -iyy; the Bengali books write «আল-আলী», «আল-গনী/গানী», «আল-ওয়ালী», «আল-কাবী/কাওয়ী», «আল-হাফী»); الأعلى «আল-আআলা», المؤمن «আল-মুআমিন», المعطي «আল-মুআতী», المسعر «আল-মুসাআইর» (a coda ʿayn or hamza written as the full vowel আ, which adds a syllable; the books write «আল-আ’লা», «আল-মু’মিন», «আল-মু’তী»); المصور «আল-মুসাউইর» (books «আল-মুসাওয়্যির»). Fix: final -iyy as ী, a coda ʿ/ʾ inside a word as an apostrophe (or nothing), a doubled w before i as «ওয়্যি»; the other names pass"
   },
   "Arab": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the vocalized names, checked letter by letter against the cards"
   },
   "Hani": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the Chinese Muslim transliteration; it cannot show length, so الحفيظ/الحافظ (哈菲兹), الملك/المليك (马利克), العالم/العليم (阿利姆), القادر/القدير (卡迪尔) are written alike, accepted as the script’s limit with the Arabic shown above; «阿勒·阿拉» for الأعلى may be misread as «the Allah» (阿拉 is also a Chinese rendering of Allah), noted"
   },
   "Kana": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the Japanese Muslim style, length and doubling kept, so no two names collide"
   },
   "Thai": {
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "note": "failed review (claude-opus-5-5, independent review, 2026-11-19): decision 132 brought it into scope. Thai Muslim writing (the Thai Quran translations) keeps ʿayn and hamza in a coda as «อฺ»/«อ์» («อัล-มุอ์มิน», «อัส-สะมีอฺ», «อัล-อะอฺลา»), which the column drops («อัลฺ-มุมิน», «อัสฺ-สะมี», «อัลฺ-อัลา», «อัลฺ-วาสิ», «อัลฺ-มานิ», «อัลฺ-มุฏี», «อัลฺ-บาริ»), and colours the vowel after r, ṣ ḍ ṭ ẓ, q, ḫ, ġ («อัร-เราะห์มาน», «อัศ-เศาะมัด», «อัล-ก็อดีร», «อัล-คอลิก», «อัล-ฆ็อฟฟาร»), which the column writes plain («อัรฺ-รัหฺมาน», «อัศฺ-ศะมัด», «อัลฺ-กาดิรฺ», «อัลฺ-คาลิก»); «อัลฺ-บัรฺรฺ» doubles the phinthu. Fix the scheme to those conventions and keep the speaker request of decision 113"
   },
   "Taml": {
    "status": "draft",
-   "reviewer": null
+   "reviewer": null,
+   "note": "failed review (claude-opus-5-5, independent review, 2026-11-19): rows: a doubled consonant at the word’s end is written twice with two pulli, which Tamil does not write or say: الحي «அல்-ஹய்ய்», الحق «அல்-ஹக்க்», البر «அல்-பர்ர்», العفو «அல்-அஃபுவ்வ்», العلي «அல்-அலிய்ய்», الغني «அல்-கனிய்ய்», القوي «அல்-கவிய்ய்», الولي «அல்-வலிய்ய்», الحيي «அல்-ஹயிய்ய்», الحفي «அல்-ஹஃபிய்ய்», الرب «அர்-ரப்ப்» (write once, as the Malayalam fix 2adf369b did); الخبير and الكبير are both «அல்-கபீர்» (ḫ as க; write ḫ as ஹ, as in «ஹதீஜா»); ذو الجلال والإكرام «ஸுல்-ஜலாலி» (Tamil Muslims write ذ as த: «துல்-ஜலாலி», as in «திக்ர்»)"
   },
   "Mlym": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the Malayalam Muslim writing (ള for ض ظ, ഖ for ق, chillu letters); a coda ʿayn or hamza is dropped («അൽ-മുമിൻ» where books write «മുഅ്മിൻ»), noted, not failed"
   },
   "Ethi": {
-   "status": "draft",
-   "reviewer": null
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review, 2026-11-19",
+   "note": "the Ethiopian Muslim writing; Geʿez does not mark i length or gemination, so الملك/المليك are both «አል-መሊክ», accepted as the script’s limit"
   }
  },
  "names": {

@@ -1,0 +1,506 @@
+{
+ "lang": "bs",
+ "tag": "bs",
+ "script": "Latn",
+ "pron": {
+  "الصمد": "As-Samad",
+  "الحفيظ": "Al-Hafīz",
+  "اللطيف": "Al-Latīf",
+  "الشافي": "Ash-Shāfī",
+  "الوكيل": "Al-Wakīl",
+  "الشكور": "Ash-Shakūr",
+  "الجبار": "Al-Jabbār",
+  "الغفور": "Al-Ghafūr",
+  "القريب": "Al-Qarīb",
+  "الله": "Allāh",
+  "الأحد": "Al-Ahad",
+  "الأعلى": "Al-Aʿlā",
+  "الأكرم": "Al-Akram",
+  "الإله": "Al-Ilāh",
+  "الأول": "Al-Awwal",
+  "الآخر": "Al-Ākhir",
+  "الظاهر": "Az-Zāhir",
+  "الباطن": "Al-Bātin",
+  "البارئ": "Al-Bāriʾ",
+  "البر": "Al-Barr",
+  "البصير": "Al-Basīr",
+  "التواب": "At-Tawwāb",
+  "الحافظ": "Al-Hāfiz",
+  "الحسيب": "Al-Hasīb",
+  "الحق": "Al-Haqq",
+  "المبين": "Al-Mubīn",
+  "الحكيم": "Al-Hakīm",
+  "الحليم": "Al-Halīm",
+  "الحميد": "Al-Hamīd",
+  "الحي": "Al-Hayy",
+  "القيوم": "Al-Qayyūm",
+  "الخبير": "Al-Khabīr",
+  "الخالق": "Al-Khāliq",
+  "الخلاق": "Al-Khallāq",
+  "الرؤوف": "Ar-Raʾūf",
+  "الرحمن": "Ar-Rahmān",
+  "الرحيم": "Ar-Rahīm",
+  "الرزاق": "Ar-Razzāq",
+  "الرقيب": "Ar-Raqīb",
+  "السلام": "As-Salām",
+  "السميع": "As-Samīʿ",
+  "الشاكر": "Ash-Shākir",
+  "الشهيد": "Ash-Shahīd",
+  "العالم": "Al-ʿĀlim",
+  "العزيز": "Al-ʿAzīz",
+  "العظيم": "Al-ʿAzīm",
+  "العفو": "Al-ʿAfuww",
+  "العليم": "Al-ʿAlīm",
+  "العلي": "Al-ʿAliyy",
+  "الغفار": "Al-Ghaffār",
+  "الغني": "Al-Ghaniyy",
+  "الفتاح": "Al-Fattāh",
+  "القادر": "Al-Qādir",
+  "القاهر": "Al-Qāhir",
+  "القدوس": "Al-Quddūs",
+  "القدير": "Al-Qadīr",
+  "القوي": "Al-Qawiyy",
+  "القهار": "Al-Qahhār",
+  "الكبير": "Al-Kabīr",
+  "الكريم": "Al-Karīm",
+  "المؤمن": "Al-Muʾmin",
+  "المتعال": "Al-Mutaʿāl",
+  "المتعالي": "Al-Mutaʿālī",
+  "المتكبر": "Al-Mutakabbir",
+  "المتين": "Al-Matīn",
+  "المجيب": "Al-Mujīb",
+  "المجيد": "Al-Majīd",
+  "المحيط": "Al-Muhīt",
+  "المصور": "Al-Musawwir",
+  "المقتدر": "Al-Muqtadir",
+  "المقيت": "Al-Muqīt",
+  "الملك": "Al-Malik",
+  "المليك": "Al-Malīk",
+  "المولى": "Al-Mawlā",
+  "المهيمن": "Al-Muhaymin",
+  "النصير": "An-Nasīr",
+  "الواحد": "Al-Wāhid",
+  "الوارث": "Al-Wārith",
+  "الواسع": "Al-Wāsiʿ",
+  "الودود": "Al-Wadūd",
+  "الولي": "Al-Waliyy",
+  "الوهاب": "Al-Wahhāb",
+  "الجميل": "Al-Jamīl",
+  "الجواد": "Al-Jawād",
+  "الحكم": "Al-Hakam",
+  "الحيي": "Al-Hayiyy",
+  "الحييُ": "Al-Hayiyy",
+  "الرب": "Ar-Rabb",
+  "الرفيق": "Ar-Rafīq",
+  "السبوح": "As-Subbūh",
+  "السُّبوح": "As-Subbūh",
+  "السيد": "As-Sayyid",
+  "الطيب": "At-Tayyib",
+  "القابض": "Al-Qābid",
+  "الباسط": "Al-Bāsit",
+  "القابض الباسط": "Al-Qābid al-Bāsit",
+  "المقدم": "Al-Muqaddim",
+  "المؤخر": "Al-Muʾakhkhir",
+  "المقدم المؤخر": "Al-Muqaddim al-Muʾakhkhir",
+  "المعطي": "Al-Muʿtī",
+  "المنان": "Al-Mannān",
+  "الوتر": "Al-Witr",
+  "الستير": "As-Sittīr",
+  "الحفي": "Al-Hafiyy",
+  "المحسن": "Al-Muhsin",
+  "المانع": "Al-Māniʿ",
+  "الهادي": "Al-Hādī",
+  "المسعر": "Al-Musaʿʿir",
+  "مالك الملك": "Mālik al-Mulk",
+  "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
+ },
+ "meaning": {
+  "1": {
+   "text": "As-Samad je Onaj kome se sva stvorenja obraćaju u svim svojim potrebama."
+  },
+  "2": {
+   "text": "Al-Hafīz čuva ono što je stvorio, a Njegovo znanje obuhvata sve što je dao da postoji."
+  },
+  "3": {
+   "text": "Al-Latīf zna i ono najskrivenije, čak i ono što je u srcima i sjemenke u zemlji."
+  },
+  "4": {
+   "text": "Ash-Shāfī je samo Allah; nema izlječenja osim Njegovog izlječenja."
+  },
+  "5": {
+   "text": "Al-Wakīl upravlja poslovima Svojih stvorenja Svojim znanjem, moći i mudrošću."
+  },
+  "6": {
+   "text": "Ash-Shakūr prima malo djelo učinjeno iskreno i oprašta mnoge posrtaje."
+  },
+  "7": {
+   "text": "Al-Jabbār liječi slomljena srca, obogaćuje siromaha i olakšava onome ko je u teškoći."
+  },
+  "8": {
+   "text": "Al-Ghafūr oprašta grijehe i prima pokajanje svakoga ko se pokaje."
+  },
+  "9": {
+   "text": "Al-Qarīb je blizu svakome Svojim znanjem i time što sve obuhvata."
+  },
+  "10": {
+   "text": "Allah je Onaj Koji se obožava, Koga srca vole i obožavaju zbog Njegove savršenosti."
+  },
+  "11": {
+   "text": "Al-Ahad je Jedini u savršenstvu; nema Mu sličnog ni ravnog."
+  },
+  "12": {
+   "text": "Al-Aʿlā posjeduje svu uzvišenost: uzvišenost Bića, uzvišenost položaja i uzvišenost nadmoći."
+  },
+  "13": {
+   "text": "Al-Akram je obilan u plemenitosti i dobroti, širok u darivanju."
+  },
+  "14": {
+   "text": "Al-Ilāh je Onaj Koji jedini zaslužuje obožavanje, jer je savršen u svim Svojim svojstvima."
+  },
+  "18": {
+   "text": "Al-Bātin je Onaj od Koga ništa nije skriveno: zna šta je u srcima i skrivene stvari u njihovim tančinama."
+  },
+  "19": {
+   "text": "Al-Bāriʾ je Onaj Koji izvodi u postojanje ono što je odredio, pa stvorenje postoji nakon što nije postojalo."
+  },
+  "20": {
+   "text": "Al-Barr je Onaj čija dobrota obuhvata sva stvorenja; svaka blagodat, vidljiva ili skrivena, trag je Njegove dobrote."
+  },
+  "21": {
+   "text": "Al-Basīr vidi sve, koliko god malo ili skriveno bilo, na Zemlji i na nebesima."
+  },
+  "22": {
+   "text": "At-Tawwāb prima pokajanje svakoga ko Mu se iskreno vrati, kakav god bio njegov grijeh."
+  },
+  "23": {
+   "text": "Al-Hāfiz čuva Svoje robove od svega što im je mrsko."
+  },
+  "24": {
+   "text": "Al-Hasīb zna djela Svojih robova, mala i velika, i nagrađuje ih za njih."
+  },
+  "25": {
+   "text": "Allah je Al-Haqq: postoji i nikada ne nestaje, savršen je u Svojim svojstvima, i ništa ne postoji osim Njime."
+  },
+  "26": {
+   "text": "Al-Mubīn je jasna Istina; na Sudnjem danu pokazat će ljudima zbilju onoga što im je obećao."
+  },
+  "27": {
+   "text": "Al-Hakīm ništa ne stvara uzalud i ne propisuje nijedan propis bez koristi."
+  },
+  "28": {
+   "text": "Al-Halīm ne požuruje kaznu griješnicima, nego im daje rok da se pokaju."
+  },
+  "29": {
+   "text": "Al-Hamīd je Hvaljeni u Svom Biću, imenima, svojstvima i djelima."
+  },
+  "30": {
+   "text": "Al-Hayy: Njegov život je savršen, ne dotiče ga nikakav nedostatak."
+  },
+  "31": {
+   "text": "Al-Qayyūm postoji Sam po Sebi i nikome nije potreban."
+  },
+  "32": {
+   "text": "Al-Khabīr zna vidljivo i skriveno, prošlost, sadašnjost i budućnost; ništa Mu nije skriveno."
+  },
+  "33": {
+   "text": "Al-Khāliq je Onaj Koji je stvorio sve što postoji i uskladio ga Svojom mudrošću."
+  },
+  "34": {
+   "text": "Al-Khallāq je Stvoritelj svakog stvorenja, Onaj Koji mnogo stvara."
+  },
+  "35": {
+   "text": "Ar-Raʾūf je izuzetno samilostan prema Svojim robovima; upotpunjuje im blagodat koju je započeo."
+  },
+  "36": {
+   "text": "Ar-Rahmān: Njegova milost je široka i obuhvatila je svako stvorenje."
+  },
+  "37": {
+   "text": "Ar-Rahīm se smiluje Svojim robovima i propisao je potpunu milost onima koji Ga se boje i slijede Njegove poslanike."
+  },
+  "38": {
+   "text": "Ar-Razzāq daje opskrbu svim stvorenjima; nema stvorenja koje ne živi od Njegove opskrbe."
+  },
+  "39": {
+   "text": "Ar-Raqīb vidi šta je u srcima i sve što ljudi rade."
+  },
+  "40": {
+   "text": "As-Salām je Onaj Koji je slobodan od svake mahane i nedostatka."
+  },
+  "41": {
+   "text": "As-Samīʿ čuje sve glasove, na svim jezicima, koliko god se potrebe ljudi razlikovale."
+  },
+  "42": {
+   "text": "Ash-Shākir prima malo djelo učinjeno iskreno i za njega daje veliku nagradu."
+  },
+  "43": {
+   "text": "Ash-Shahīd je svjedok svega: čuje svaki glas i vidi sve što postoji."
+  },
+  "44": {
+   "text": "Al-ʿĀlim zna nevidljivo i vidljivo: ono što je skriveno od ljudi i ono što oni vide."
+  },
+  "45": {
+   "text": "Al-ʿAzīz posjeduje svu silu: snagu koja se nikada ne može savladati, nadmoć nad svim i nedostižnost, pa Ga niko ne može zlom dosegnuti."
+  },
+  "46": {
+   "text": "Al-ʿAzīm posjeduje sva svojstva veličine, uzvišenosti i slave."
+  },
+  "47": {
+   "text": "Al-ʿAfuww nikada ne prestaje opraštati Svojim robovima i prelaziti preko njihovih grešaka."
+  },
+  "48": {
+   "text": "Al-ʿAlīm zna sve, na svakom mjestu i u svakom vremenu."
+  },
+  "49": {
+   "text": "Al-ʿAliyy je uzvišen Svojim Bićem iznad Svoga Arša, uzvišen nadmoći nad svim stvorenjima i uzvišen položajem zbog savršenstva Svojih svojstava."
+  },
+  "51": {
+   "text": "Al-Ghaniyy nikome ni u čemu nije potreban, a Njegovo bogatstvo je potpuno u svakom pogledu."
+  },
+  "52": {
+   "text": "Al-Fattāh presuđuje među Svojim robovima po istini."
+  },
+  "53": {
+   "text": "Al-Qādir: ništa Ga ne može onemogućiti, a Njegova moć je savršena."
+  },
+  "54": {
+   "text": "Al-Qāhir: ništa se ne pokreće niti miruje osim Njegovom voljom."
+  },
+  "55": {
+   "text": "Al-Quddūs je čist od svakog nedostatka, uzvišen u Svojim svojstvima i veličanstvu."
+  },
+  "56": {
+   "text": "Al-Qadīr je savršene moći: njome je dao da stvorenja postoje i upravlja njima."
+  },
+  "57": {
+   "text": "Al-Qawiyy posjeduje svu snagu, i niko nema snage osim s Njim."
+  },
+  "58": {
+   "text": "Al-Qahhār je pokorio sve, pa su Mu se sva stvorenja pokorila."
+  },
+  "59": {
+   "text": "Al-Kabīr posjeduje veličinu u Svom Biću i Svojim svojstvima."
+  },
+  "60": {
+   "text": "Al-Karīm je obilan u dobru, koje obuhvata i zahvalnog i nevjernika."
+  },
+  "61": {
+   "text": "Al-Muʾmin je Onaj Koji je potvrdio Svoje poslanike znakovima i jasnim dokazima."
+  },
+  "62": {
+   "text": "Al-Mutaʿāl je uzvišen iznad svih Svojih stvorenja Svojim Bićem, moći i nadmoći."
+  },
+  "63": {
+   "text": "Al-Mutakabbir je daleko od svakog zla, nedostatka i mahane, zbog Svoje veličine i uzvišenosti."
+  },
+  "64": {
+   "text": "Al-Matīn je silne snage; sva snaga i moć pripadaju Njemu."
+  },
+  "65": {
+   "text": "Al-Mujīb se odaziva dovi onoga ko Mu se obrati i daje onome ko od Njega traži."
+  },
+  "66": {
+   "text": "Al-Majīd posjeduje veliku slavu, a to je veličina i širina Njegovih svojstava."
+  },
+  "67": {
+   "text": "Al-Muhīt obuhvata sve znanjem, moći, milošću i nadmoći."
+  },
+  "68": {
+   "text": "Al-Musawwir daje svakom stvorenju oblik koji mu je htio dati."
+  },
+  "69": {
+   "text": "Al-Muqtadir je savršene moći; čini šta hoće."
+  },
+  "70": {
+   "text": "Al-Muqīt je svakom stvorenju dostavio njegovu hranu i opskrbu."
+  },
+  "71": {
+   "text": "Al-Malik posjeduje svu vlast; raspolaže Svojim stvorenjima i Svojom odredbom kako hoće."
+  },
+  "72": {
+   "text": "Al-Malīk je veliki Vladar, Stvoritelj svih stvari i Onaj Koji im je odredio mjeru."
+  },
+  "73": {
+   "text": "Al-Mawlā brine o poslovima Svojih robova vjernika Svojom blagošću i pomaže im."
+  },
+  "74": {
+   "text": "Al-Muhaymin vidi skrivene stvari i ono što grudi kriju."
+  },
+  "75": {
+   "text": "An-Nasīr pomaže Svojim robovima protiv njihovih neprijatelja i otklanja od njih svako zlo."
+  },
+  "76": {
+   "text": "Al-Wāhid je jedini u Svom Biću, svojstvima i djelima; nema sudruga."
+  },
+  "77": {
+   "text": "Al-Wārith je Onaj Koji ostaje nakon nestanka stvorenja; Zemlja i sve na njoj vraća se Njemu."
+  },
+  "78": {
+   "text": "Al-Wāsiʿ: Njegova svojstva su široka; niko ne može nabrojati hvalu koja Mu pripada."
+  },
+  "79": {
+   "text": "Al-Wadūd voli Svoje vjerovjesnike i Svoje miljenike, a oni Njega vole više od svega."
+  },
+  "80": {
+   "text": "Al-Waliyy brine o poslovima Svojih robova i stara se o dobru njihove vjere i njihovog dunjaluka."
+  },
+  "81": {
+   "text": "Al-Wahhāb je širok u darivanju, obilan u poklonima."
+  },
+  "82": {
+   "text": "Al-Jamīl je lijep u Svom Biću, imenima, svojstvima i djelima."
+  },
+  "83": {
+   "text": "Al-Jawād: Njegova darežljivost obuhvata sva stvorenja, i ispunio ih je Svojom dobrotom i blagodatima."
+  },
+  "84": {
+   "text": "Al-Hakam presuđuje među Svojim robovima pravedno i nikome ne čini nepravdu ni koliko trun."
+  },
+  "86": {
+   "text": "Ar-Rabb odgaja Svoje robove Svojim upravljanjem i blagodatima."
+  },
+  "87": {
+   "text": "Ar-Rafīq je blag prema Svojim robovima; želi im olakšanje i ne opterećuje ih preko njihovih mogućnosti."
+  },
+  "88": {
+   "text": "As-Subbūh je Onaj Koji se slavi i Koji se oglašava čistim od svakog nedostatka."
+  },
+  "89": {
+   "text": "As-Sayyid je Allah; ima potpuno gospodstvo nad Svojim stvorenjima, a oni su Njegovi robovi."
+  },
+  "90": {
+   "text": "At-Tayyib je čist od svakog nedostatka i mahane, opisan savršenstvom."
+  },
+  "91": {
+   "text": "Al-Qābid i Al-Bāsit su dva imena koja se spominju zajedno, jer je savršenstvo u spoju oba svojstva."
+  },
+  "92": {
+   "text": "Al-Muqaddim i Al-Muʾakhkhir su dva imena koja se spominju zajedno: Allah stavlja naprijed koga hoće i ostavlja nazad koga hoće, po Svojoj mudrosti."
+  },
+  "94": {
+   "text": "Al-Mannān je stalan u dobroti, obilan u darivanju."
+  },
+  "95": {
+   "text": "Al-Witr je Jedini Koji nema sudruga."
+  },
+  "96": {
+   "text": "As-Sittīr pokriva greške Svojih robova i voli pokrivanje."
+  },
+  "97": {
+   "text": "Al-Hafiyy je Milostivi, Samilosni prema Svom robu, Koji o njemu brine."
+  },
+  "98": {
+   "text": "Al-Muhsin je Onaj Koji daruje Svoju dobrotu i blagodati Svojim stvorenjima i smiluje im se."
+  },
+  "99": {
+   "text": "Al-Māniʿ uskraćuje kome hoće, po Svojoj mudrosti i milosti, kao što daje kome hoće."
+  }
+ },
+ "cardOf": {
+  "الصمد": 1,
+  "الحفيظ": 2,
+  "اللطيف": 3,
+  "الشافي": 4,
+  "الوكيل": 5,
+  "الشكور": 6,
+  "الجبار": 7,
+  "الغفور": 8,
+  "القريب": 9,
+  "الله": 10,
+  "الأحد": 11,
+  "الأعلى": 12,
+  "الأكرم": 13,
+  "الإله": 14,
+  "الأول": 15,
+  "الآخر": 16,
+  "الظاهر": 17,
+  "الباطن": 18,
+  "البارئ": 19,
+  "البر": 20,
+  "البصير": 21,
+  "التواب": 22,
+  "الحافظ": 23,
+  "الحسيب": 24,
+  "الحق": 25,
+  "المبين": 26,
+  "الحكيم": 27,
+  "الحليم": 28,
+  "الحميد": 29,
+  "الحي": 30,
+  "القيوم": 31,
+  "الخبير": 32,
+  "الخالق": 33,
+  "الخلاق": 34,
+  "الرؤوف": 35,
+  "الرحمن": 36,
+  "الرحيم": 37,
+  "الرزاق": 38,
+  "الرقيب": 39,
+  "السلام": 40,
+  "السميع": 41,
+  "الشاكر": 42,
+  "الشهيد": 43,
+  "العالم": 44,
+  "العزيز": 45,
+  "العظيم": 46,
+  "العفو": 47,
+  "العليم": 48,
+  "العلي": 49,
+  "الغفار": 50,
+  "الغني": 51,
+  "الفتاح": 52,
+  "القادر": 53,
+  "القاهر": 54,
+  "القدوس": 55,
+  "القدير": 56,
+  "القوي": 57,
+  "القهار": 58,
+  "الكبير": 59,
+  "الكريم": 60,
+  "المؤمن": 61,
+  "المتعال": 62,
+  "المتعالي": 62,
+  "المتكبر": 63,
+  "المتين": 64,
+  "المجيب": 65,
+  "المجيد": 66,
+  "المحيط": 67,
+  "المصور": 68,
+  "المقتدر": 69,
+  "المقيت": 70,
+  "الملك": 71,
+  "المليك": 72,
+  "المولى": 73,
+  "المهيمن": 74,
+  "النصير": 75,
+  "الواحد": 76,
+  "الوارث": 77,
+  "الواسع": 78,
+  "الودود": 79,
+  "الولي": 80,
+  "الوهاب": 81,
+  "الجميل": 82,
+  "الجواد": 83,
+  "الحكم": 84,
+  "الحيي": 85,
+  "الحييُ": 85,
+  "الرب": 86,
+  "الرفيق": 87,
+  "السبوح": 88,
+  "السُّبوح": 88,
+  "السيد": 89,
+  "الطيب": 90,
+  "القابض الباسط": 91,
+  "القابض": 91,
+  "الباسط": 91,
+  "المقدم المؤخر": 92,
+  "المقدم": 92,
+  "المؤخر": 92,
+  "المعطي": 93,
+  "المنان": 94,
+  "الوتر": 95,
+  "الستير": 96,
+  "الحفي": 97,
+  "المحسن": 98,
+  "المانع": 99
+ }
+}
