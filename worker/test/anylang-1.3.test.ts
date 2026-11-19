@@ -221,6 +221,39 @@ describe('GET /api/anylang/ui (ui.ts)', () => {
   })
 })
 
+const postText = async (env: Env, body: unknown) => {
+  const url = new URL('https://x.test/api/anylang/text')
+  const res = (await handleAnylang(new Request(url, { method: 'POST', body: JSON.stringify(body), headers: { 'cf-connecting-ip': '192.0.2.1' } }), env, url))!
+  return { status: res.status, body: (await res.json()) as { status: string; text?: string } }
+}
+describe('POST /api/anylang/text (content.ts)', () => {
+  const lang = LISTED_WORLD.find((l) => l.script === 'Latn')?.code
+  it('refuses the ayah and the hadith themselves, any kind but the three, and a code the reader cannot choose', async () => {
+    const { env } = envFor()
+    for (const body of [{ kind: 'ayah', id: 'quran:2:255', lang }, { kind: 'hadith', id: '4560', lang }, { kind: 'muyassar', id: 'quran:2:255', lang: 'fr' }, { kind: 'salaf', id: 'x', lang }])
+      expect((await postText(env, body)).status, JSON.stringify(body)).toBe(400)
+  })
+  it.runIf(!!lang)('a saying of the salaf made once from its Arabic (the reviewer’s own English its reference), kept, then read by its key', async () => {
+    // the stub reviewer gives its «English» of the Arabic as the flipped Arabic-free text the translator also writes
+    const ai = (model: string, input: Record<string, unknown>) => {
+      const user = String(input.input ?? ((input.messages as { role: string; content: string }[]) ?? []).find((m) => m.role === 'user')?.content ?? '')
+      const items = numbered(user)
+      if (model === cfg.reviewModel && String(input.instructions ?? '').includes('Arabic into English'))
+        return { output: [{ type: 'message', content: [{ type: 'output_text', text: JSON.stringify({ items: items.map(() => 'Reliance on Allah is the sum of faith') }) }] }], usage: { input_tokens: 10, output_tokens: 10 } }
+      if (model === cfg.translateModel) return { choices: [{ message: { content: JSON.stringify({ items: items.map(() => flip('Reliance on Allah is the sum of faith')) }) } }], usage: { prompt_tokens: 10, completion_tokens: 10 } }
+      return { output: [{ type: 'message', content: [{ type: 'output_text', text: JSON.stringify({ lang, items: items.map(flip) }) }] }], usage: { input_tokens: 10, output_tokens: 10 } }
+    }
+    const { env, calls } = envFor({ ai })
+    const first = await postText(env, { kind: 'salaf', id: '46', lang })
+    expect(first.body.status).toBe('made')
+    expect(first.body.text).toBe(flip('Reliance on Allah is the sum of faith'))
+    const n = calls.length
+    const again = await postText(env, { kind: 'salaf', id: '46', lang })
+    expect(again.body).toMatchObject({ status: 'stored', text: first.body.text })
+    expect(calls.length).toBe(n)
+  })
+})
+
 describe('the spend alert (spend.ts)', () => {
   it('logged once a day when the day crosses alertAt of the cap', async () => {
     const { record } = await import('../src/anylang/spend')
