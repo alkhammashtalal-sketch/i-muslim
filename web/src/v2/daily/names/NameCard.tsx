@@ -56,6 +56,7 @@ import { EvidenceSlot, NameSlot, nameHeard } from './name-card-listen'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { NameGloss, useNamesI18n } from './NameGloss'
+import { NameBooks } from './NameBooks'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { nameDeck } from '../../cards/decks'
@@ -778,6 +779,8 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
             )}
             {/* A matter of more than one view on the name (add-on 0072-add157 §2), once the section shows all it has. */}
             {data.khilaf && n('meaning') === meaningItems.length && <NameKhilafBox khilaf={data.khilaf} shown={meanings.map((q) => q.text)} />}
+            {/* Outside Arabic, the name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2). */}
+            {outside && n('meaning') === meaningItems.length && <NameBooks n={e.n} open={!home} />}
           </Section>
         )}
         {n('salaf') > 0 && (

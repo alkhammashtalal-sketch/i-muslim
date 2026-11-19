@@ -680,3 +680,37 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* The name's explanation from a book translated by people (add-on 0072-add177 §3د, tier 2; NameBooks.tsx), on the
+ * paper: folded under its title, the book's words in the reader's language with room between paragraphs. */
+.nb {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--soft-box);
+}
+.nb-head {
+  cursor: pointer;
+  line-height: 1.6;
+}
+.nb-title {
+  font-weight: 700;
+  color: var(--gold-dark);
+}
+.nb-by {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.nb-sec p {
+  margin: 8px 0 0;
+  line-height: 1.8;
+}
+.nb-h {
+  font-weight: 700;
+}
+.nb-ayah a,
+.nb-src {
+  font-size: 0.875rem;
+}
