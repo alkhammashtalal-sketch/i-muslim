@@ -3727,7 +3727,7 @@
    }
   },
   "51": {
-   "complete": true,
+   "complete": false,
    "items": {
     "meaning.0": {
      "tr": "Il est Al-Ghaniyy par Son Essence, Celui qui possède la suffisance complète et absolue, sous tous les rapports et toutes les considérations, en raison de Sa perfection et de la perfection de Ses attributs."
@@ -3772,20 +3772,6 @@
         "translator": "Rachid Maach (QuranEnc french_rashid 1.0.3)"
        }
       ]
-     }
-    },
-    "easy.2": {
-     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, cela «ne diminuerait en rien» Son royaume.",
-     "quotes": [
-      {
-       "kind": "human",
-       "text": "ne diminuerait en rien",
-       "source": "hadith:4810",
-       "translator": "HadeethEnc"
-      }
-     ],
-     "basis": {
-      "tr": "et Il a donné à chacun d’eux ce qu’il a demandé et ce qu’ont atteint ses souhaits, et cela n’a pas diminué Son royaume du poids d’un atome"
      }
     },
     "deep.1": {

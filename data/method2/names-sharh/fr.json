@@ -13851,11 +13851,11 @@
      "book": "",
      "ref": "",
      "url": "",
-     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, cela «ne diminuerait en rien» Son royaume.",
+     "tr": "Et même s’Il donnait à toute la création ce qu’elle Lui a demandé, «cela ne diminuerait en rien Mon royaume».",
      "quotes": [
       {
        "kind": "human",
-       "text": "ne diminuerait en rien",
+       "text": "cela ne diminuerait en rien Mon royaume",
        "source": "hadith:4810",
        "translator": "HadeethEnc"
       }
@@ -13867,20 +13867,14 @@
       "ref": "ص220",
       "url": "https://shamela.ws/book/10090/92#p3",
       "tr": "et Il a donné à chacun d’eux ce qu’il a demandé et ce qu’ont atteint ses souhaits, et cela n’a pas diminué Son royaume du poids d’un atome",
-      "quotes": [],
-      "back": "and He gave each of them what he asked and what his wishes reached, and that did not diminish His dominion by an atom’s weight"
+      "quotes": []
      },
+     "back": "And even if He gave all creation what it asked of Him, «that would not diminish My dominion in the least».",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "reviewed",
-     "reviewer": "claude-opus-5-5, independent review (fr), 2026-11-19",
-     "back": "Even if He gave all creation what they asked, «this would cause no loss to My dominion».",
-     "review": {
-      "status": "pass",
-      "fixed": true,
-      "note": "basis: «n’a diminué» without «pas» read as a slip"
-     }
+     "status": "draft",
+     "reviewer": null
     },
     {
      "id": "name-51.deep.1",
