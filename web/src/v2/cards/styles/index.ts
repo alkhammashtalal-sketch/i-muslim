@@ -12,7 +12,7 @@ import { mamluk } from './mamluk'
 import { zellige } from './zellige'
 import { iznik } from './iznik'
 import { kufic } from './kufic'
-import { sadu } from './sadu'
+import { roshan } from './roshan'
 import { ruqaa } from './ruqaa'
 import { night } from './night'
 import { mihrab } from './mihrab'
@@ -23,5 +23,5 @@ import { dawn } from './dawn'
 import { oasis } from './oasis'
 import { nastaliq } from './nastaliq'
 
-export const KITS: Record<Style, Kit> = { manuscript, paper, geometry, tadhhib, goldleaf, tashjir, mamluk, zellige, iznik, kufic, sadu, ruqaa, night, mihrab, marble, desert, simple, dawn, oasis, nastaliq }
+export const KITS: Record<Style, Kit> = { manuscript, paper, geometry, tadhhib, goldleaf, tashjir, mamluk, zellige, iznik, kufic, roshan, ruqaa, night, mihrab, marble, desert, simple, dawn, oasis, nastaliq }
 export const kitOf = (s: Style): Kit => KITS[s] ?? manuscript

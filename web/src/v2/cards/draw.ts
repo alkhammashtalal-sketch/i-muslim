@@ -1115,6 +1115,7 @@ const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
 const ON_GOLD: Style[] = ['night']
 /** A design's own pictures, by name (the rounds' vectors from their generators, add-ons 0072-add196 to 0072-add204). */
 const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
+  roshan: { roshanPost: '/art/cards/roshan-frame-post.svg', roshanStory: '/art/cards/roshan-frame-story.svg', roshanSquare: '/art/cards/roshan-frame-square.svg', roshanShutter: '/art/cards/roshan-shutter.svg', roshanSep: '/art/cards/roshan-sep.svg' },
   desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
   oasis: { pond: '/art/cards/oasis-pond.svg' },
   dawn: { dawnCover: '/art/cards/dawn-cover.svg', dawnPlain: '/art/cards/dawn-plain.svg', dawnSun: '/art/cards/dawn-sun.svg' },
@@ -2522,6 +2523,9 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add202 §13-§16: «٢ من ٣», the heading, three lines of Amiri bold at 78 with a line of 1.45 in the panel
+  // (640 wide at the most), the small lattice diamond between two rules, the by-line at 46, the source on two lines at 34
+  roshan: { max: 78, lines: [3, 4], fill: 0.62, lh: 1.45, byPx: 46, srcPx: 34, qFace: FACES.amiriB, byFace: FACES.amiriB, srcFace: FACES.amiri, sepH: 90, gapBy: 0, gapSrc: 8, ink: { quote: '#3e2718', by: '#3e2718', src: '#56371f' } },
   // add-on 0072-add201 §8-§12: three lines in Nastaliq at 84 with a line of 1.95 and the words .45 of the size apart
   // («الخيرفاعمل» read as one word otherwise), the small star with a gold heart between two gold rules, the by-line in
   // Nastaliq at 54 with its words .5 apart («عمروبن»), the source on two lines in Amiri; 32 px between the rule and the name
@@ -3192,7 +3196,7 @@ function lookCover(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numbe
     let t = fitTitle(ctx, deck.title, tf, name ? 52 : d.H <= 1080 ? 70 : 80, CHROME, width, name ? 2 : 4)
     let tlh = clearLh(tf(t.px), t.lines, t.px * Math.max(1.4, faceLh(tf(t.px))), 'center')
     const total = () => (kick ? kick.lines.length * kickLh + 24 : 0) + size + 40 + t.lines.length * tlh
-    // a name its shape does not hold at the default size (a name of two words in «السدو»'s diamond on the square): the
+    // a name its shape does not hold at the default size (a name of two words in a small diamond on the square): the
     // emblem larger, up to a third more, the title under it smaller to make the room
     for (const most = size * 1.34; name && !nameFits(size) && size + 20 <= most; ) {
       if (total() + 20 <= room) {

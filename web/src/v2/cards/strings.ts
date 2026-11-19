@@ -86,7 +86,7 @@ export type CardsStrings = {
   continues: string
   /** The ten designs of add-on 0072-add162 §٤ (the approved mockups; «السدو» and «الواحة» renamed by add-on 0072-add163
    *  §٤); Arabic as named, in every other language a translation of the meaning or the script's own name. */
-  sadu: string
+  roshan: string
   ruqaa: string
   night: string
   mihrab: string
@@ -160,7 +160,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'بعض الأقسام لا يسعها أي شكل بهذا المقاس بخط مريح، فجرّب مقاسًا آخر.',
     styleNoFit: 'لا يسع هذه المجموعة',
     continues: 'يتبع…',
-    sadu: 'السدو',
+    roshan: 'الروشان',
     ruqaa: 'الرقعة',
     night: 'الليل',
     mihrab: 'المحراب',
@@ -229,7 +229,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'No design holds some sections in comfortable text at this size; try another size.',
     styleNoFit: 'Can’t hold this set',
     continues: 'Continued…',
-    sadu: 'Sadu weave',
+    roshan: 'Roshan',
     ruqaa: 'Ruqʿa',
     night: 'Night',
     mihrab: 'Mihrab',
@@ -298,7 +298,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'کچھ حصے اس سائز میں کسی بھی ڈیزائن میں آرام دہ خط میں نہیں سماتے؛ کوئی اور سائز آزمائیں۔',
     styleNoFit: 'یہ مجموعہ اس میں نہیں سماتا',
     continues: 'جاری ہے…',
-    sadu: 'سدو',
+    roshan: 'روشان',
     ruqaa: 'رقعہ',
     night: 'رات',
     mihrab: 'محراب',
@@ -367,7 +367,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'Tidak ada desain yang memuat beberapa bagian dengan teks yang nyaman pada ukuran ini; coba ukuran lain.',
     styleNoFit: 'Tidak dapat memuat set ini',
     continues: 'Bersambung…',
-    sadu: 'Tenun Sadu',
+    roshan: 'Roshan',
     ruqaa: 'Riqʿah',
     night: 'Malam',
     mihrab: 'Mihrab',
@@ -436,7 +436,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'Tiada reka bentuk yang memuatkan beberapa bahagian dengan teks yang selesa pada saiz ini; cuba saiz lain.',
     styleNoFit: 'Tidak dapat memuatkan set ini',
     continues: 'Bersambung…',
-    sadu: 'Tenunan Sadu',
+    roshan: 'Roshan',
     ruqaa: 'Riqʿah',
     night: 'Malam',
     mihrab: 'Mihrab',
@@ -505,7 +505,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'Bu boyutta hiçbir tasarım bazı bölümleri rahat okunur yazıyla almıyor; başka bir boyut deneyin.',
     styleNoFit: 'Bu seti alamıyor',
     continues: 'Devamı var…',
-    sadu: 'Sadu dokuması',
+    roshan: 'Revşen',
     ruqaa: 'Rika',
     night: 'Gece',
     mihrab: 'Mihrap',
@@ -574,7 +574,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'Aucun style ne contient certaines sections en texte confortable à cette taille ; essayez une autre taille.',
     styleNoFit: 'Ne peut pas contenir cet ensemble',
     continues: 'À suivre…',
-    sadu: 'Tissage sadu',
+    roshan: 'Rawshan',
     ruqaa: 'Roqʿa',
     night: 'Nuit',
     mihrab: 'Mihrab',
@@ -643,7 +643,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'Ningún diseño contiene algunas secciones con texto cómodo en este tamaño; prueba otro tamaño.',
     styleNoFit: 'No puede contener este conjunto',
     continues: 'Continúa…',
-    sadu: 'Tejido sadu',
+    roshan: 'Roshan',
     ruqaa: 'Ruqʿa',
     night: 'Noche',
     mihrab: 'Mihrab',
@@ -712,7 +712,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'এই আকারে কোনো নকশায় কিছু অংশ আরামদায়ক লেখায় ধরে না; অন্য আকার চেষ্টা করুন।',
     styleNoFit: 'এই সেটটি ধরে না',
     continues: 'চলবে…',
-    sadu: 'সাদু বুনন',
+    roshan: 'রোশান',
     ruqaa: 'রুকআ লিপি',
     night: 'রাত',
     mihrab: 'মিহরাব',
@@ -781,7 +781,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     noStyleHolds: 'इस आकार में कोई भी शैली कुछ भागों को आरामदायक अक्षरों में नहीं समाती; कोई दूसरा आकार आज़माएँ।',
     styleNoFit: 'यह सेट इसमें नहीं समाता',
     continues: 'जारी है…',
-    sadu: 'सदु बुनाई',
+    roshan: 'रोशान',
     ruqaa: 'रुक़आ लिपि',
     night: 'रात',
     mihrab: 'मेहराब',

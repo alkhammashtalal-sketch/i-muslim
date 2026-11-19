@@ -102,6 +102,11 @@ const hasUrdu = (d: Deck) => d.lang === 'ur' || d.sections.some((x) => x.blocks.
 function savedStyle(): Style {
   try {
     const v = deviceStorage.getItem(STYLE_KEY)
+    // «السدو», removed (add-on 0072-add202 §2): its readers move to «الروشان», saved as theirs
+    if (v === 'sadu') {
+      saveStyle('roshan')
+      return 'roshan'
+    }
     return STYLES.includes(v as Style) ? (v as Style) : 'manuscript'
   } catch {
     return 'manuscript'

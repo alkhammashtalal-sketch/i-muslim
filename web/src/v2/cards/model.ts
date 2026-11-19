@@ -43,10 +43,11 @@ export const DEFAULT_OPTS: CardOpts = { size: 'normal', urdu: 'naskh' }
  *  (add-ons 0072-add103 §1, 0072-add104 §1, ./illuminated.ts): «تذهيب» and «ورق الذهب»; the five of r7 (add-on
  *  0072-add107 §1, ./designs-r7.ts): «تشجير», «النجمة المملوكية», «زليج», «إزنيق», «كوفي»; and the ten of add-on
  *  0072-add162 §٤ (./styles/, the approved mockups, two renamed by add-on 0072-add163 §٤): «السدو», «الرقعة», «الليل»,
- *  «المحراب», «الرخام», «الصحراء», «البسيط», «الفجر», «الواحة», «النستعليق». Twenty, none removed; each its kit. */
-export type Style = 'manuscript' | 'paper' | 'geometry' | 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic' | 'sadu' | 'ruqaa' | 'night' | 'mihrab' | 'marble' | 'desert' | 'simple' | 'dawn' | 'oasis' | 'nastaliq'
+ *  «المحراب», «الرخام», «الصحراء», «البسيط», «الفجر», «الواحة», «النستعليق»; «السدو» of them removed by Talal's
+ *  decision of 18 November (add-on 0072-add202), «الروشان» in its place. Each its kit. */
+export type Style = 'manuscript' | 'paper' | 'geometry' | 'tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'kufic' | 'roshan' | 'ruqaa' | 'night' | 'mihrab' | 'marble' | 'desert' | 'simple' | 'dawn' | 'oasis' | 'nastaliq'
 /** The picker's order: the three, the seven drawn from the art, the ten. */
-export const STYLES: Style[] = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'sadu', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq']
+export const STYLES: Style[] = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq']
 /** «الهندسة» colours a card by what is on it: a name emerald, an ayah blue, a hadith, a saying or an explanation brick,
  *  a lesson emerald, an answer of «اسأل» blue. */
 export type Tone = 'name' | 'ayah' | 'hadith' | 'lesson' | 'answer'

@@ -14,8 +14,8 @@ test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
 // the ayah's panel from the rows D1 is loaded from (as v2-0072-cards-illuminated), so the picker runs on vite dev too
 test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura']))
 const NAMES = {
-  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'السدو', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'],
-  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Sadu weave', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'],
+  ar: ['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'],
+  en: ['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'],
 }
 
 async function open(page: Page, lang: 'ar' | 'en') {
@@ -119,7 +119,7 @@ test('the four shapes, and a few designs drawn in each, none switched', async ({
   await expect(tabs).toHaveText(['منشور ٣:٤', 'قصة إنستغرام', 'سناب', 'مربع'])
   for (const [k, shape] of [[1, 'story'], [2, 'snap'], [3, 'square'], [0, 'post']] as const) {
     await tabs.nth(k).click()
-    for (const name of ['تذهيب', 'السدو', 'المحراب', 'الفجر']) {
+    for (const name of ['تذهيب', 'الروشان', 'المحراب', 'الفجر']) {
       await group.getByRole('radio', { name, exact: true }).click()
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)

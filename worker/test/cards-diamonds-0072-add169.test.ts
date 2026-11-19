@@ -81,7 +81,7 @@ describe('the corner diamonds (add-on 0072-add169 §١): every design × shape �
   it('the small card of «اختر تصميمك» (drawSwatch): its design’s ground, its word, and its four diamonds', async () => {
     const deck = deckOf('name', 'ar')
     canvasOptions.grounds = true
-    for (const style of ['manuscript', 'tadhhib', 'sadu'] as Style[]) {
+    for (const style of ['manuscript', 'tadhhib', 'roshan'] as Style[]) {
       const c = (await draw.drawSwatch({ style, shape: 'post', deck, word: 'الحفيظ' }, 0.1)) as unknown as FakeCanvas
       expect(c.width).toBe(108)
       expect(c.recs.some((r) => r.text === 'الحفيظ')).toBe(true)

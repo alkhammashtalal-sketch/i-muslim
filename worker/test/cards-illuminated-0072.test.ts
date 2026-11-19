@@ -79,11 +79,11 @@ const cutOk = (text: string, at: number) => text[at - 1] === ' ' && /[ۖۗۘۚ]/
 
 describe('the two designs: in STYLES, named in the ten languages', () => {
   it('ten designs, none removed: the three, «تذهيب» and «ورق الذهب», and the five of r7, «تشجير» as r8 drew it (add-ons 0072-add107, 0072-add110); and the ten of add-on 0072-add162 §٤ after them, twenty (add-on 0072-add163 §٤)', () => {
-    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'sadu', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq'])
+    expect(STYLES).toEqual(['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq'])
     expect(STYLES.filter(isIlluminated)).toEqual(['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'])
     expect(R7_STYLES).toEqual(['tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'])
-    expect(STYLES.map((x) => CARDS.ar[x])).toEqual(['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'السدو', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'])
-    expect(STYLES.map((x) => CARDS.en[x])).toEqual(['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Sadu weave', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'])
+    expect(STYLES.map((x) => CARDS.ar[x])).toEqual(['المخطوطة', 'الورق', 'الهندسة', 'تذهيب', 'ورق الذهب', 'تشجير', 'النجمة المملوكية', 'زليج', 'إزنيق', 'كوفي', 'الروشان', 'الرقعة', 'الليل', 'المحراب', 'الرخام', 'الصحراء', 'البسيط', 'الفجر', 'الواحة', 'النستعليق'])
+    expect(STYLES.map((x) => CARDS.en[x])).toEqual(['Manuscript', 'Paper', 'Geometry', 'Illumination', 'Gold leaf', 'Floral Gilding', 'Mamluk Star', 'Zellige', 'Iznik', 'Kufic', 'Roshan', 'Ruqʿa', 'Night', 'Mihrab', 'Marble', 'Desert', 'Simple', 'Dawn', 'Oasis', 'Nastaliq'])
     for (const [lang, s] of Object.entries(CARDS)) {
       const names = STYLES.map((x) => s[x].trim())
       expect(names.every(Boolean), lang).toBe(true)
