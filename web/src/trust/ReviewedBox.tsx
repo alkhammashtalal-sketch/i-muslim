@@ -2,15 +2,16 @@ import { useEffect, useState, type ReactNode } from 'react'
 import type { Meaning } from '../../../shared/api'
 import { Rose } from '../components/Ornaments'
 import { useI18n } from '../i18n'
-import { fmt } from '../quran/format'
+import { fmt, numFmt } from '../quran/format'
 import { namedTranslator, quranEncUrl } from '../quran/meaning-credit'
 import { getMukhtasar, type Mukhtasar } from '../quran/mukhtasar'
-import { getReviewed, type Reviewed } from '../quran/reviewed'
+import { getReviewed, hadithHumanOf, type Reviewed } from '../quran/reviewed'
 import { tafsirPlace, translatorFootnotes, type Footnotes, type PlaceItem } from '../quran/tafsir-place'
 import { getTranslatorNotes } from '../quran/translator-notes'
 import { getSaadiTranslation, type SaadiTranslation } from '../quran/saadi-translation'
 import { contentDir } from '../v2/lang/served'
 import { READING } from '../v2/reading/strings'
+import { TOOLS, fill } from '../v2/daily/strings-tools'
 import './trust.css'
 import { numberLocale } from '../i18n/digits'
 
@@ -118,6 +119,24 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
       <p className="explanation" lang={lang} dir={lang === 'ur' ? 'rtl' : 'ltr'}>
         {r.text}
       </p>
+      {hadithHumanOf(r).map((h) => (
+        <figure key={`${h.hadith}|${h.ar}`} className="hadith-human" data-testid="hadith-human">
+          <blockquote className="hadith-human-ar" lang="ar" dir="rtl">
+            {h.ar}
+          </blockquote>
+          <div className="badges">
+            <span className="badge">{t.humanTranslationTag}</span>
+          </div>
+          <p className="explanation" lang={h.lang} dir={contentDir(h.lang)}>
+            {h.text}
+          </p>
+          {/* the encyclopedia's name and the hadith's number in the interface language, as the names screen gives them
+              (review 31: no Latin inside the Arabic interface, CLAUDE.md §8) */}
+          <a className="text-link" href={h.url} target="_blank" rel="noopener noreferrer">
+            {TOOLS[lang].hadithSource} · {fill(TOOLS[lang].hadithNo, { n: numFmt(lang)(Number(h.hadith)) })}
+          </a>
+        </figure>
+      ))}
       {sourceUrl && (
         <a className="text-link" href={sourceUrl} target="_blank" rel="noopener noreferrer">
           {t.muyassarSource}
