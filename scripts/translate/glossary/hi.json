@@ -2195,6 +2195,13 @@
    "render": "ज़करिया",
    "back": "Zakariyya",
    "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the prophet, in the form of hindi_omari (21:89)"
+  },
+  "name.ibnuthaymin": {
+   "ar": "ابن عثيمين",
+   "translit": "Ibn ʿUthaymīn",
+   "render": "इब्ने उसैमीन",
+   "back": "Ibn Uthaymin",
+   "note": "added for the names sharh (hi), Claude Sonnet, method 2; draft until the independent review. the scholar, as named inside the card's text"
   }
  },
  "templates": {
