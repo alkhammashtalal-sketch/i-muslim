@@ -96,6 +96,346 @@
    ]
   },
   {
+   "id": "quran:2:2",
+   "ar": "ذلك القرآن هو الكتاب العظيم الذي لا شَكَّ أنه من عند الله، فلا يصح أن يرتاب فيه أحد لوضوحه، ينتفع به المتقون بالعلم النافع والعمل الصالح وهم الذين يخافون الله، ويتبعون أحكامه.",
+   "sentences": [
+    "Aquele Alcorão é o grande Livro, do qual não há dúvida de que provém de Allah, e por isso não cabe a ninguém duvidar dele, dada a sua clareza; dele beneficiam os tementes a Allah, pelo conhecimento útil e pela ação íntegra, e são os que temem Allah e seguem os Seus preceitos."
+   ],
+   "text": "Aquele Alcorão é o grande Livro, do qual não há dúvida de que provém de Allah, e por isso não cabe a ninguém duvidar dele, dada a sua clareza; dele beneficiam os tementes a Allah, pelo conhecimento útil e pela ação íntegra, e são os que temem Allah e seguem os Seus preceitos.",
+   "backSentences": [
+    "That Quran is the great Book, about which there is no doubt that it is from Allah, so it is not proper for anyone to doubt it, given its clarity; the God-fearing benefit from it through useful knowledge and righteous action, and they are those who fear Allah and follow His rulings."
+   ],
+   "backTranslation": "That Quran is the great Book, about which there is no doubt that it is from Allah, so it is not proper for anyone to doubt it, given its clarity; the God-fearing benefit from it through useful knowledge and righteous action, and they are those who fear Allah and follow His rulings.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.quran",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:5",
+   "ar": "أصحاب هذه الصفات يسيرون على نور من ربهم وبتوفيق مِن خالقهم وهاديهم، وهم الفائزون الذين أدركوا ما طلبوا، ونَجَوا من شرِّ ما منه هربوا.",
+   "sentences": [
+    "Os que têm estas qualidades caminham sobre uma luz do seu Senhor e com o êxito concedido pelo seu Criador e Guia, e são os vitoriosos, que alcançaram o que buscaram e se salvaram do mal de que fugiram."
+   ],
+   "text": "Os que têm estas qualidades caminham sobre uma luz do seu Senhor e com o êxito concedido pelo seu Criador e Guia, e são os vitoriosos, que alcançaram o que buscaram e se salvaram do mal de que fugiram.",
+   "backSentences": [
+    "Those with these qualities walk on a light from their Lord and with the success granted by their Creator and Guide, and they are the victorious, who attained what they sought and were saved from the evil they fled from."
+   ],
+   "backTranslation": "Those with these qualities walk on a light from their Lord and with the success granted by their Creator and Guide, and they are the victorious, who attained what they sought and were saved from the evil they fled from.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:6",
+   "ar": "إن الذين جحدوا ما أُنزل إليك من ربك استكبارًا وطغيانًا، لن يقع منهم الإيمان، سواء أخوَّفتهم وحذرتهم من عذاب الله، أم تركت ذلك؛ لإصرارهم على باطلهم.",
+   "sentences": [
+    "Os que negaram o que foi revelado a ti da parte do teu Senhor, por soberba e tirania, a fé não virá da parte deles, quer os tenhas atemorizado e advertido do castigo de Allah, quer tenhas deixado de o fazer;",
+    "pela sua obstinação na sua falsidade."
+   ],
+   "text": "Os que negaram o que foi revelado a ti da parte do teu Senhor, por soberba e tirania, a fé não virá da parte deles, quer os tenhas atemorizado e advertido do castigo de Allah, quer tenhas deixado de o fazer; pela sua obstinação na sua falsidade.",
+   "backSentences": [
+    "Those who denied what was revealed to you from your Lord, out of arrogance and tyranny, faith will not come from them, whether you have frightened them and warned them of the punishment of Allah, or have left that;",
+    "because of their persistence in their falsehood."
+   ],
+   "backTranslation": "Those who denied what was revealed to you from your Lord, out of arrogance and tyranny, faith will not come from them, whether you have frightened them and warned them of the punishment of Allah, or have left that; because of their persistence in their falsehood.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:8",
+   "ar": "ومن الناس فريق يتردد متحيِّرًا بين المؤمنين والكافرين، وهم المنافقون الذين يقولون بألسنتهم: صدَّقْنَا بالله وباليوم الآخر، وهم في باطنهم كاذبون لم يؤمنوا.",
+   "sentences": [
+    "E entre os homens há um grupo que vacila, perplexo, entre os crentes e os descrentes; são os hipócritas, que dizem com as suas línguas: Acreditamos em Allah e no Último Dia, mas no seu íntimo são mentirosos e não creram."
+   ],
+   "text": "E entre os homens há um grupo que vacila, perplexo, entre os crentes e os descrentes; são os hipócritas, que dizem com as suas línguas: Acreditamos em Allah e no Último Dia, mas no seu íntimo são mentirosos e não creram.",
+   "backSentences": [
+    "And among people there is a group that wavers, bewildered, between the believers and the disbelievers; they are the hypocrites, who say with their tongues: We believe in Allah and the Last Day, but inwardly they are liars and have not believed."
+   ],
+   "backTranslation": "And among people there is a group that wavers, bewildered, between the believers and the disbelievers; they are the hypocrites, who say with their tongues: We believe in Allah and the Last Day, but inwardly they are liars and have not believed.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:11",
+   "ar": "وإذا نُصحوا ليكفُّوا عن الإفساد في الأرض بالكفر والمعاصي، وإفشاء أسرار المؤمنين، وموالاة الكافرين، قالوا كذبًا وجدالا إنما نحن أهل الإصلاح.",
+   "sentences": [
+    "E quando são aconselhados a cessar a corrupção na terra pela descrença e pelas desobediências, pela divulgação dos segredos dos crentes e pela aliança com os descrentes, dizem, por mentira e por polémica: Nós somos apenas gente que promove o bem."
+   ],
+   "text": "E quando são aconselhados a cessar a corrupção na terra pela descrença e pelas desobediências, pela divulgação dos segredos dos crentes e pela aliança com os descrentes, dizem, por mentira e por polémica: Nós somos apenas gente que promove o bem.",
+   "backSentences": [
+    "And when they are advised to stop corrupting the earth through disbelief and acts of disobedience, by disclosing the secrets of the believers and allying with the disbelievers, they say, out of lying and disputation: We are only people who promote what is good."
+   ],
+   "backTranslation": "And when they are advised to stop corrupting the earth through disbelief and acts of disobedience, by disclosing the secrets of the believers and allying with the disbelievers, they say, out of lying and disputation: We are only people who promote what is good.",
+   "glossaryTerms": [
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:12",
+   "ar": "إنَّ هذا الذي يفعلونه ويزعمون أنه إصلاح هو عين الفساد، لكنهم بسبب جهلهم وعنادهم لا يُحِسُّون.",
+   "sentences": [
+    "Aquilo que fazem e que afirmam ser reforma é a própria corrupção, mas, por causa da sua ignorância e teimosia, não se dão conta."
+   ],
+   "text": "Aquilo que fazem e que afirmam ser reforma é a própria corrupção, mas, por causa da sua ignorância e teimosia, não se dão conta.",
+   "backSentences": [
+    "What they do and claim to be reform is itself corruption, but because of their ignorance and stubbornness they do not perceive it."
+   ],
+   "backTranslation": "What they do and claim to be reform is itself corruption, but because of their ignorance and stubbornness they do not perceive it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:13",
+   "ar": "وإذا قيل للمنافقين: آمِنُوا -مثل إيمان الصحابة، وهو الإيمان بالقلب واللسان والجوارح-، جادَلوا وقالوا: أَنُصَدِّق مثل تصديق ضعاف العقل والرأي، فنكون نحن وهم في السَّفَهِ سواء؟ فردَّ الله عليهم بأن السَّفَهَ مقصور عليهم، وهم لا يعلمون أن ما هم فيه هو الضلال والخسران.",
+   "sentences": [
+    "E quando se diz aos hipócritas: Crede – como creram os Companheiros, que é a fé do coração, da língua e dos membros –, discutem e dizem: Acreditaremos como acreditam os fracos de espírito e de juízo, para sermos nós e eles iguais na insensatez?",
+    "E Allah respondeu-lhes que a insensatez se limita a eles, e eles não sabem que aquilo em que se encontram é o extravio e a perdição."
+   ],
+   "text": "E quando se diz aos hipócritas: Crede – como creram os Companheiros, que é a fé do coração, da língua e dos membros –, discutem e dizem: Acreditaremos como acreditam os fracos de espírito e de juízo, para sermos nós e eles iguais na insensatez? E Allah respondeu-lhes que a insensatez se limita a eles, e eles não sabem que aquilo em que se encontram é o extravio e a perdição.",
+   "backSentences": [
+    "And when the hypocrites are told: Believe – as the Companions believed, which is faith of the heart, the tongue and the limbs –, they argue and say: Shall we believe as the weak of mind and judgment believe, so that we and they are equal in foolishness?",
+    "And Allah answered them that foolishness is confined to them, and they do not know that what they are in is misguidance and loss."
+   ],
+   "backTranslation": "And when the hypocrites are told: Believe – as the Companions believed, which is faith of the heart, the tongue and the limbs –, they argue and say: Shall we believe as the weak of mind and judgment believe, so that we and they are equal in foolishness? And Allah answered them that foolishness is confined to them, and they do not know that what they are in is misguidance and loss.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:15",
+   "ar": "الله يستهزئ بهم ويُمهلهم؛ ليزدادوا ضلالا وحَيْرة وترددًا، ويجازيهم على استهزائهم بالمؤمنين.",
+   "sentences": [
+    "Allah zomba deles e concede-lhes um prazo;",
+    "para que aumentem em extravio, perplexidade e hesitação, e retribui-lhes o seu escárnio dos crentes."
+   ],
+   "text": "Allah zomba deles e concede-lhes um prazo; para que aumentem em extravio, perplexidade e hesitação, e retribui-lhes o seu escárnio dos crentes.",
+   "backSentences": [
+    "Allah mocks them and grants them respite;",
+    "so that they increase in misguidance, bewilderment and hesitation, and He repays them for their mockery of the believers."
+   ],
+   "backTranslation": "Allah mocks them and grants them respite; so that they increase in misguidance, bewilderment and hesitation, and He repays them for their mockery of the believers.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:16",
+   "ar": "أولئك المنافقون باعوا أنفسهم في صفقة خاسرة، فأخذوا الكفر، وتركوا الإيمان، فما كسبوا شيئًا، بل خَسِروا الهداية. وهذا هو الخسران المبين.",
+   "sentences": [
+    "Esses hipócritas venderam-se num negócio perdedor: tomaram a descrença e deixaram a fé, e nada ganharam, antes perderam a orientação.",
+    "E esta é a perda evidente."
+   ],
+   "text": "Esses hipócritas venderam-se num negócio perdedor: tomaram a descrença e deixaram a fé, e nada ganharam, antes perderam a orientação. E esta é a perda evidente.",
+   "backSentences": [
+    "Those hypocrites sold themselves in a losing bargain: they took disbelief and left faith, and gained nothing, rather they lost guidance.",
+    "And this is the manifest loss."
+   ],
+   "backTranslation": "Those hypocrites sold themselves in a losing bargain: they took disbelief and left faith, and gained nothing, rather they lost guidance. And this is the manifest loss.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:18",
+   "ar": "هم صُمٌّ عن سماع الحق سماع تدبر، بُكْم عن النطق به، عُمْي عن إبصار نور الهداية؛ لذلك لا يستطيعون الرجوع إلى الإيمان الذي تركوه، واستعاضوا عنه بالضلال.",
+   "sentences": [
+    "São surdos para ouvir a verdade com reflexão, mudos para a proferir, cegos para ver a luz da orientação;",
+    "por isso não conseguem regressar à fé que deixaram e em lugar da qual tomaram o extravio."
+   ],
+   "text": "São surdos para ouvir a verdade com reflexão, mudos para a proferir, cegos para ver a luz da orientação; por isso não conseguem regressar à fé que deixaram e em lugar da qual tomaram o extravio.",
+   "backSentences": [
+    "They are deaf to hearing the truth with reflection, mute to uttering it, blind to seeing the light of guidance;",
+    "therefore they cannot return to the faith they left and in place of which they took misguidance."
+   ],
+   "backTranslation": "They are deaf to hearing the truth with reflection, mute to uttering it, blind to seeing the light of guidance; therefore they cannot return to the faith they left and in place of which they took misguidance.",
+   "glossaryTerms": [
+    "m.iman"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:21",
+   "ar": "نداء من الله للبشر جميعًا: أن اعبدوا الله الذي ربَّاكم بنعمه، وخافوه ولا تخالفوا دينه؛ فقد أوجدكم من العدم، وأوجد الذين من قبلكم؛ لتكونوا من المتقين الذين رضي الله عنهم ورضوا عنه.",
+   "sentences": [
+    "Um apelo de Allah a toda a humanidade: adorai Allah, que vos sustentou com as Suas graças, e temei-O e não contrarieis a Sua religião;",
+    "pois fez-vos existir do nada, e fez existir os que vieram antes de vós;",
+    "para que sejais dos tementes a Allah, aqueles de quem Allah está satisfeito e que estão satisfeitos com Ele."
+   ],
+   "text": "Um apelo de Allah a toda a humanidade: adorai Allah, que vos sustentou com as Suas graças, e temei-O e não contrarieis a Sua religião; pois fez-vos existir do nada, e fez existir os que vieram antes de vós; para que sejais dos tementes a Allah, aqueles de quem Allah está satisfeito e que estão satisfeitos com Ele.",
+   "backSentences": [
+    "A call from Allah to all humankind: worship Allah, who nurtured you with His blessings, and fear Him and do not go against His religion;",
+    "for He brought you into existence from nothing, and brought into existence those before you;",
+    "so that you may be among the God-fearing, those with whom Allah is pleased and who are pleased with Him."
+   ],
+   "backTranslation": "A call from Allah to all humankind: worship Allah, who nurtured you with His blessings, and fear Him and do not go against His religion; for He brought you into existence from nothing, and brought into existence those before you; so that you may be among the God-fearing, those with whom Allah is pleased and who are pleased with Him.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.taqwa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:22",
+   "ar": "ربكم الذي جعل لكم الأرض بساطًا؛ لتسهل حياتكم عليها، والسماء محكمة البناء، وأنزل المطر من السحاب فأخرج لكم به من ألوان الثمرات وأنواع النبات رزقًا لكم، فلا تجعلوا لله نظراء في العبادة، وأنتم تعلمون تفرُّده بالخلق والرزق، واستحقاقِه العبودية.",
+   "sentences": [
+    "O vosso Senhor é Quem fez para vós a terra como um leito;",
+    "para que a vossa vida nela seja fácil, e o céu de construção sólida, e fez descer a chuva das nuvens e fez sair com ela, de entre os frutos de várias cores e espécies de plantas, sustento para vós; portanto, não atribuais a Allah semelhantes na adoração, quando sabeis que só Ele criou e provê e que só Ele merece a servidão."
+   ],
+   "text": "O vosso Senhor é Quem fez para vós a terra como um leito; para que a vossa vida nela seja fácil, e o céu de construção sólida, e fez descer a chuva das nuvens e fez sair com ela, de entre os frutos de várias cores e espécies de plantas, sustento para vós; portanto, não atribuais a Allah semelhantes na adoração, quando sabeis que só Ele criou e provê e que só Ele merece a servidão.",
+   "backSentences": [
+    "Your Lord is the One who made the earth a bed for you;",
+    "so that your life on it may be easy, and the sky firmly built, and sent down rain from the clouds and brought forth with it, of the fruits of various colours and kinds of plants, provision for you; so do not set up equals to Allah in worship, when you know that He alone created and provides and that He alone deserves servitude."
+   ],
+   "backTranslation": "Your Lord is the One who made the earth a bed for you; so that your life on it may be easy, and the sky firmly built, and sent down rain from the clouds and brought forth with it, of the fruits of various colours and kinds of plants, provision for you; so do not set up equals to Allah in worship, when you know that He alone created and provides and that He alone deserves servitude.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:25",
+   "ar": "وأخبر -أيها الرسول- أهل الإيمان والعمل الصالح خبرًا يملؤهم سرورًا، بأن لهم في الآخرة حدائق عجيبة، تجري الأنهار تحت قصورها العالية وأشجارها الظليلة. كلَّما رزقهم الله فيها نوعًا من الفاكهة اللذيذة قالوا: قد رَزَقَنا الله هذا النوع من قبل، فإذا ذاقوه وجدوه شيئًا جديدًا في طعمه ولذته، وإن تشابه مع سابقه في اللون والمنظر والاسم. ولهم في الجنَّات زوجات مطهَّرات من كل ألوان الدنس الحسيِّ كالبول والحيض، والمعنوي كالكذب وسوء الخُلُق. وهم في الجنة ونعيمها دائمون، لا يموتون فيها ولا يخرجون منها.",
+   "sentences": [
+    "E anuncia – ó Mensageiro – aos que têm fé e fazem obras íntegras uma notícia que os enche de alegria: que terão na Outra Vida jardins maravilhosos, por baixo de cujos altos palácios e de cujas árvores frondosas correm rios.",
+    "Sempre que Allah lhes concede nela uma espécie de fruta deliciosa, dizem: Allah já nos concedeu esta espécie antes; mas, quando a provam, encontram nela algo novo no sabor e no deleite, ainda que se pareça com a anterior na cor, no aspecto e no nome.",
+    "E terão nos Paraísos esposas purificadas de toda espécie de impureza física, como a urina e a menstruação, e moral, como a mentira e o mau carácter.",
+    "E permanecem no Paraíso e na sua felicidade para sempre; não morrem nele nem dele saem."
+   ],
+   "text": "E anuncia – ó Mensageiro – aos que têm fé e fazem obras íntegras uma notícia que os enche de alegria: que terão na Outra Vida jardins maravilhosos, por baixo de cujos altos palácios e de cujas árvores frondosas correm rios. Sempre que Allah lhes concede nela uma espécie de fruta deliciosa, dizem: Allah já nos concedeu esta espécie antes; mas, quando a provam, encontram nela algo novo no sabor e no deleite, ainda que se pareça com a anterior na cor, no aspecto e no nome. E terão nos Paraísos esposas purificadas de toda espécie de impureza física, como a urina e a menstruação, e moral, como a mentira e o mau carácter. E permanecem no Paraíso e na sua felicidade para sempre; não morrem nele nem dele saem.",
+   "backSentences": [
+    "And give good news – O Messenger – to those who have faith and do righteous deeds, news that fills them with joy: that they will have in the Hereafter wonderful gardens, beneath whose lofty palaces and shady trees rivers flow.",
+    "Whenever Allah provides them in it with a kind of delicious fruit, they say: Allah has provided us with this kind before; but when they taste it, they find it new in taste and delight, though it resembles the earlier one in colour, appearance and name.",
+    "And they will have in the Paradises wives purified of every kind of impurity, physical, like urine and menstruation, and moral, like lying and bad character.",
+    "And they remain in Paradise and its bliss forever; they do not die in it nor leave it."
+   ],
+   "backTranslation": "And give good news – O Messenger – to those who have faith and do righteous deeds, news that fills them with joy: that they will have in the Hereafter wonderful gardens, beneath whose lofty palaces and shady trees rivers flow. Whenever Allah provides them in it with a kind of delicious fruit, they say: Allah has provided us with this kind before; but when they taste it, they find it new in taste and delight, though it resembles the earlier one in colour, appearance and name. And they will have in the Paradises wives purified of every kind of impurity, physical, like urine and menstruation, and moral, like lying and bad character. And they remain in Paradise and its bliss forever; they do not die in it nor leave it.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.iman",
+    "m.jannah",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:27",
+   "ar": "الذين ينكثون عهد الله الذي أخذه عليهم بالتوحيد والطاعة، وقد أكَّده بإرسال الرسل، وإنزال الكتب، ويخالفون دين الله كقطع الأرحام ونشر الفساد في الأرض، أولئك هم الخاسرون في الدنيا والآخرة.",
+   "sentences": [
+    "Os que violam o pacto de Allah, que Ele tomou deles sobre o monoteísmo e a obediência e que reforçou ao enviar os Mensageiros e ao fazer descer os Livros, e contrariam a religião de Allah, como cortar os laços de parentesco e espalhar a corrupção na terra, esses são os perdedores neste mundo e na Outra Vida."
+   ],
+   "text": "Os que violam o pacto de Allah, que Ele tomou deles sobre o monoteísmo e a obediência e que reforçou ao enviar os Mensageiros e ao fazer descer os Livros, e contrariam a religião de Allah, como cortar os laços de parentesco e espalhar a corrupção na terra, esses são os perdedores neste mundo e na Outra Vida.",
+   "backSentences": [
+    "Those who break the covenant of Allah, which He took from them regarding monotheism and obedience and which He reinforced by sending the Messengers and sending down the Books, and who go against the religion of Allah, such as cutting kinship ties and spreading corruption on earth, those are the losers in this world and the Hereafter."
+   ],
+   "backTranslation": "Those who break the covenant of Allah, which He took from them regarding monotheism and obedience and which He reinforced by sending the Messengers and sending down the Books, and who go against the religion of Allah, such as cutting kinship ties and spreading corruption on earth, those are the losers in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.rasul",
+    "m.tawhid"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:29",
+   "ar": "اللهُ وحده الذي خَلَق لأجلكم كل ما في الأرض من النِّعم التي تنتفعون بها، ثم قصد إلى خلق السموات، فسوَّاهنَّ سبع سموات، وهو بكل شيء عليم. فعِلْمُه -سبحانه- محيط بجميع ما خلق.",
+   "sentences": [
+    "Allah, só Ele, criou para vós tudo o que há na terra, das graças de que tirais proveito; depois dirigiu-Se à criação dos céus, “e dele formou sete céus. - E Ele, de todas as cousas, é Onisciente” [2:29, tradução do significado, Nasr].",
+    "O Seu conhecimento, glorificado seja, abrange tudo o que criou."
+   ],
+   "text": "Allah, só Ele, criou para vós tudo o que há na terra, das graças de que tirais proveito; depois dirigiu-Se à criação dos céus, “e dele formou sete céus. - E Ele, de todas as cousas, é Onisciente” [2:29, tradução do significado, Nasr]. O Seu conhecimento, glorificado seja, abrange tudo o que criou.",
+   "backSentences": [
+    "Allah, He alone, created for you everything on earth, of the blessings you benefit from; then He turned to the creation of the heavens, \"and from it formed seven heavens. - And He, of all things, is Omniscient\" [2:29, translation of the meaning, Nasr].",
+    "His knowledge, glorified be He, encompasses everything He created."
+   ],
+   "backTranslation": "Allah, He alone, created for you everything on earth, of the blessings you benefit from; then He turned to the creation of the heavens, \"and from it formed seven heavens. - And He, of all things, is Omniscient\" [2:29, translation of the meaning, Nasr]. His knowledge, glorified be He, encompasses everything He created.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:29",
+     "sura": 2,
+     "aya": 29,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "e dele formou sete céus. - E Ele, de todas as cousas, é Onisciente",
+     "ar": "فَسَوَّاهُنَّ سَبْعَ سَمَاوَاتٍ ۚ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:32",
    "ar": "قالت الملائكة: ننزِّهك يا ربَّنا، ليس لنا علم إلا ما علَّمتنا إياه. إنك أنت وحدك العليم بشئون خلقك، الحكيم في تدبيرك.",
    "sentences": [
@@ -111,6 +451,347 @@
    "glossaryTerms": [
     "m.malaikah",
     "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:39",
+   "ar": "والذين جحدوا وكذبوا بآياتنا المتلوة ودلائل توحيدنا، أولئك الذين يلازمون النار، هم فيها خالدون، لا يخرجون منها.",
+   "sentences": [
+    "E os que negaram e desmentiram os Nossos versículos recitados e as provas da Nossa unicidade, esses são os que permanecem no Fogo, nele permanecerão para sempre, e dele não saem."
+   ],
+   "text": "E os que negaram e desmentiram os Nossos versículos recitados e as provas da Nossa unicidade, esses são os que permanecem no Fogo, nele permanecerão para sempre, e dele não saem.",
+   "backSentences": [
+    "And those who denied and rejected Our recited verses and the proofs of Our oneness, those are the ones who remain in the Fire, they will abide in it forever, and do not leave it."
+   ],
+   "backTranslation": "And those who denied and rejected Our recited verses and the proofs of Our oneness, those are the ones who remain in the Fire, they will abide in it forever, and do not leave it.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:42",
+   "ar": "ولا تخلِطوا الحق الذي بيَّنته لكم بالباطل الذي افتريتموه، واحذروا كتمان الحق الصريح من صفة نبي الله ورسوله محمد صلى الله عليه وسلم التي في كتبكم، وأنتم تجدونها مكتوبة عندكم، فيما تعلمون من الكتب التي بأيديكم.",
+   "sentences": [
+    "E não mistureis a verdade que vos expliquei com a falsidade que forjastes, e guardai-vos de ocultar a verdade evidente quanto à descrição do Profeta de Allah e Seu Mensageiro Muhammad ﷺ, que está nos vossos livros e que encontrais escrita junto de vós, no que sabeis dos livros que tendes nas mãos."
+   ],
+   "text": "E não mistureis a verdade que vos expliquei com a falsidade que forjastes, e guardai-vos de ocultar a verdade evidente quanto à descrição do Profeta de Allah e Seu Mensageiro Muhammad ﷺ, que está nos vossos livros e que encontrais escrita junto de vós, no que sabeis dos livros que tendes nas mãos.",
+   "backSentences": [
+    "And do not mix the truth that I explained to you with the falsehood you invented, and beware of concealing the clear truth about the description of the Prophet of Allah and His Messenger Muhammad ﷺ, which is in your books and which you find written with you, in what you know of the books you hold."
+   ],
+   "backTranslation": "And do not mix the truth that I explained to you with the falsehood you invented, and beware of concealing the clear truth about the description of the Prophet of Allah and His Messenger Muhammad ﷺ, which is in your books and which you find written with you, in what you know of the books you hold.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:45",
+   "ar": "واستعينوا في كل أموركم بالصبر بجميع أنواعه، وكذلك الصلاة. وإنها لشاقة إلا على الخاشعين.",
+   "sentences": [
+    "E buscai ajuda em todos os vossos assuntos na paciência, em todas as suas formas, e também na oração.",
+    "E ela é, de facto, penosa, exceto para os humildes."
+   ],
+   "text": "E buscai ajuda em todos os vossos assuntos na paciência, em todas as suas formas, e também na oração. E ela é, de facto, penosa, exceto para os humildes.",
+   "backSentences": [
+    "And seek help in all your affairs through patience, in all its kinds, and likewise through prayer.",
+    "And it is indeed hard, except for the humble."
+   ],
+   "backTranslation": "And seek help in all your affairs through patience, in all its kinds, and likewise through prayer. And it is indeed hard, except for the humble.",
+   "glossaryTerms": [
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:46",
+   "ar": "الذين يخشون الله ويرجون ما عنده، ويوقنون أنهم ملاقو ربِّهم جلَّ وعلا بعد الموت، وأنهم إليه راجعون يوم القيامة للحساب والجزاء.",
+   "sentences": [
+    "Os que temem Allah e esperam o que há junto d'Ele, e têm a certeza de que vão encontrar o seu Senhor, majestoso e elevado seja, depois da morte, e de que a Ele regressarão no Dia da Ressurreição para o ajuste de contas e a retribuição."
+   ],
+   "text": "Os que temem Allah e esperam o que há junto d'Ele, e têm a certeza de que vão encontrar o seu Senhor, majestoso e elevado seja, depois da morte, e de que a Ele regressarão no Dia da Ressurreição para o ajuste de contas e a retribuição.",
+   "backSentences": [
+    "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, majestic and exalted, after death, and that to Him they will return on the Day of Resurrection for the reckoning and the recompense."
+   ],
+   "backTranslation": "Those who fear Allah and hope for what is with Him, and are certain that they will meet their Lord, majestic and exalted, after death, and that to Him they will return on the Day of Resurrection for the reckoning and the recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.hisab",
+    "m.qiyamah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:49",
+   "ar": "واذكروا نعمتنا عليكم حين أنقذناكم من بطش فرعون وأتباعه، وهم يُذيقونكم أشدَّ العذاب، فيُكثِرون مِن ذَبْح أبنائكم، وترك بناتكم للخدمة والامتهان. وفي ذلك اختبار لكم من ربكم، وفي إنجائكم منه نعمة عظيمة، تستوجب شكر الله تعالى في كل عصوركم وأجيالكم.",
+   "sentences": [
+    "E lembrai-vos da Nossa graça sobre vós, quando vos salvámos da tirania de Faraó e dos seus seguidores, que vos faziam provar o pior castigo, degolando em abundância os vossos filhos e deixando as vossas filhas para o serviço e a humilhação.",
+    "E nisso havia uma prova da parte do vosso Senhor, e em vos salvar dele uma grande graça, que exige agradecer a Allah, o Altíssimo, em todas as vossas épocas e gerações."
+   ],
+   "text": "E lembrai-vos da Nossa graça sobre vós, quando vos salvámos da tirania de Faraó e dos seus seguidores, que vos faziam provar o pior castigo, degolando em abundância os vossos filhos e deixando as vossas filhas para o serviço e a humilhação. E nisso havia uma prova da parte do vosso Senhor, e em vos salvar dele uma grande graça, que exige agradecer a Allah, o Altíssimo, em todas as vossas épocas e gerações.",
+   "backSentences": [
+    "And remember Our favour upon you, when We saved you from the tyranny of Pharaoh and his followers, who made you taste the worst punishment, slaughtering your sons in abundance and leaving your daughters for service and humiliation.",
+    "And in that was a test for you from your Lord, and in saving you from it a great favour, which requires thanking Allah, the Most High, in all your eras and generations."
+   ],
+   "backTranslation": "And remember Our favour upon you, when We saved you from the tyranny of Pharaoh and his followers, who made you taste the worst punishment, slaughtering your sons in abundance and leaving your daughters for service and humiliation. And in that was a test for you from your Lord, and in saving you from it a great favour, which requires thanking Allah, the Most High, in all your eras and generations.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.firawn",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:50",
+   "ar": "واذكروا نعمتنا عليكم، حين فَصَلْنا بسببكم البحر، وجعلنا فيه طرقًا يابسةً، فعبرتم، وأنقذناكم من فرعون وجنوده، ومن الهلاك في الماء. فلما دخل فرعون وجنوده طرقكم أهلكناهم في الماء أمام أعينكم.",
+   "sentences": [
+    "E lembrai-vos da Nossa graça sobre vós, quando, por vossa causa, dividimos o mar e fizemos nele caminhos secos, e o atravessastes, e vos salvámos de Faraó e das suas tropas e de perecer na água.",
+    "E quando Faraó e as suas tropas entraram nos vossos caminhos, aniquilámo-los na água diante dos vossos olhos."
+   ],
+   "text": "E lembrai-vos da Nossa graça sobre vós, quando, por vossa causa, dividimos o mar e fizemos nele caminhos secos, e o atravessastes, e vos salvámos de Faraó e das suas tropas e de perecer na água. E quando Faraó e as suas tropas entraram nos vossos caminhos, aniquilámo-los na água diante dos vossos olhos.",
+   "backSentences": [
+    "And remember Our favour upon you, when, for your sake, We split the sea and made dry paths in it, and you crossed, and We saved you from Pharaoh and his troops and from perishing in the water.",
+    "And when Pharaoh and his troops entered your paths, We destroyed them in the water before your eyes."
+   ],
+   "backTranslation": "And remember Our favour upon you, when, for your sake, We split the sea and made dry paths in it, and you crossed, and We saved you from Pharaoh and his troops and from perishing in the water. And when Pharaoh and his troops entered your paths, We destroyed them in the water before your eyes.",
+   "glossaryTerms": [
+    "m.firawn"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:52",
+   "ar": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى؛ رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+   "sentences": [
+    "Depois, relevámos este ato reprovável e aceitámos o vosso arrependimento após o regresso de Moisés;",
+    "na esperança de que agradecêsseis a Allah pelas Suas graças e favores e não persistísseis na descrença e na tirania."
+   ],
+   "text": "Depois, relevámos este ato reprovável e aceitámos o vosso arrependimento após o regresso de Moisés; na esperança de que agradecêsseis a Allah pelas Suas graças e favores e não persistísseis na descrença e na tirania.",
+   "backSentences": [
+    "Then We overlooked this reprehensible act and accepted your repentance after the return of Moses;",
+    "in the hope that you would thank Allah for His blessings and favours and not persist in disbelief and tyranny."
+   ],
+   "backTranslation": "Then We overlooked this reprehensible act and accepted your repentance after the return of Moses; in the hope that you would thank Allah for His blessings and favours and not persist in disbelief and tyranny.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:55",
+   "ar": "واذكروا إذ قلتم: يا موسى لن نصدقك في أن الكلام الذي نسمعه منك هو كلام الله، حتى نرى الله عِيَانًا، فنزلت نار من السماء رأيتموها بأعينكم، فقَتَلَتْكم بسبب ذنوبكم، وجُرْأتكم على الله تعالى.",
+   "sentences": [
+    "E lembrai-vos de quando dissestes: Ó Moisés, não te daremos crédito de que a palavra que ouvimos de ti é a palavra de Allah, até vermos Allah abertamente; então desceu do céu um fogo que vistes com os vossos olhos e vos matou, por causa dos vossos pecados e da vossa ousadia contra Allah, o Altíssimo."
+   ],
+   "text": "E lembrai-vos de quando dissestes: Ó Moisés, não te daremos crédito de que a palavra que ouvimos de ti é a palavra de Allah, até vermos Allah abertamente; então desceu do céu um fogo que vistes com os vossos olhos e vos matou, por causa dos vossos pecados e da vossa ousadia contra Allah, o Altíssimo.",
+   "backSentences": [
+    "And remember when you said: O Moses, we will not credit you that the speech we hear from you is the speech of Allah, until we see Allah openly; then a fire came down from the sky that you saw with your eyes and killed you, because of your sins and your boldness against Allah, the Most High."
+   ],
+   "backTranslation": "And remember when you said: O Moses, we will not credit you that the speech we hear from you is the speech of Allah, until we see Allah openly; then a fire came down from the sky that you saw with your eyes and killed you, because of your sins and your boldness against Allah, the Most High.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:56",
+   "ar": "ثم أحييناكم مِن بعد موتكم بالصاعقة؛ لتشكروا نعمة الله عليكم، فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم.",
+   "sentences": [
+    "Depois, devolvemo-vos a vida após a vossa morte pelo raio;",
+    "para que agradecêsseis a graça de Allah sobre vós; pois esta morte foi um castigo para eles, e depois Allah ressuscitou-os para completarem os seus termos de vida."
+   ],
+   "text": "Depois, devolvemo-vos a vida após a vossa morte pelo raio; para que agradecêsseis a graça de Allah sobre vós; pois esta morte foi um castigo para eles, e depois Allah ressuscitou-os para completarem os seus termos de vida.",
+   "backSentences": [
+    "Then We gave you life again after your death by the thunderbolt;",
+    "so that you would thank the favour of Allah upon you; for this death was a punishment for them, and then Allah raised them to complete their lifespans."
+   ],
+   "backTranslation": "Then We gave you life again after your death by the thunderbolt; so that you would thank the favour of Allah upon you; for this death was a punishment for them, and then Allah raised them to complete their lifespans.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:59",
+   "ar": "فبدَّل الجائرون الضالون من بني إسرائيل قول الله، وحرَّفوا القول والفعل جميعًا، إذ دخلوا يزحفون على أستاههم وقالوا: حبة في شعرة، واستهزءوا بدين الله. فأنزل الله عليهم عذابًا من السماء؛ بسبب تمردهم وخروجهم عن طاعة الله.",
+   "sentences": [
+    "Então os injustos e extraviados dos filhos de Israel alteraram a palavra de Allah, e deturparam tanto a palavra como o ato, quando entraram \"يزحفون على أستاههم وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), e zombaram da religião de Allah.",
+    "Então Allah fez descer sobre eles um castigo do céu;",
+    "por causa da sua rebeldia e da sua saída da obediência a Allah."
+   ],
+   "text": "Então os injustos e extraviados dos filhos de Israel alteraram a palavra de Allah, e deturparam tanto a palavra como o ato, quando entraram \"يزحفون على أستاههم وقالوا: حبة في شعرة\" (HadeethEnc 65268: https://hadeethenc.com/ar/browse/hadith/65268), e zombaram da religião de Allah. Então Allah fez descer sobre eles um castigo do céu; por causa da sua rebeldia e da sua saída da obediência a Allah.",
+   "backSentences": [
+    "Then the unjust and misguided among the children of Israel altered the word of Allah, and distorted both word and deed, when they entered \"[… kept in Arabic …]\" (HadeethEnc 65268), and mocked the religion of Allah.",
+    "Then Allah sent down upon them a punishment from the sky;",
+    "because of their rebelliousness and their departure from obedience to Allah."
+   ],
+   "backTranslation": "Then the unjust and misguided among the children of Israel altered the word of Allah, and distorted both word and deed, when they entered \"[… kept in Arabic …]\" (HadeethEnc 65268), and mocked the religion of Allah. Then Allah sent down upon them a punishment from the sky; because of their rebelliousness and their departure from obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "hadithQuotes": [
+    {
+     "kind": "hadith",
+     "ar": "يزحفون على أستاههم وقالوا: حبة في شعرة",
+     "source": "HadeethEnc",
+     "hadith": "65268",
+     "url": "https://hadeethenc.com/ar/browse/hadith/65268",
+     "ref": "HadeethEnc 65268 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:60",
+   "ar": "واذكروا نعمتنا عليكم -وأنتم عطاش في التِّيْه- حين دعانا موسى -بضراعة- أن نسقي قومه، فقلنا: اضرب بعصاك الحجر، فضرب، فانفجرت منه اثنتا عشرة عينًا، بعدد القبائل، مع إعلام كل قبيلة بالعين الخاصة بها حتى لا يتنازعوا. وقلنا لهم: كلوا واشربوا من رزق الله، ولا تسعوا في الأرض مفسدين.",
+   "sentences": [
+    "E lembrai-vos da Nossa graça sobre vós – quando estáveis sedentos no deserto de Tih – quando Moisés Nos invocou, com humildade, para dar de beber ao seu povo, e dissemos: Bate com o teu cajado na rocha; ele bateu, e dela brotaram doze nascentes, conforme o número das tribos, e cada tribo foi informada da nascente que lhe cabia, para que não disputassem.",
+    "E dissemos-lhes: Comei e bebei do sustento de Allah, e não andeis pela terra a corromper."
+   ],
+   "text": "E lembrai-vos da Nossa graça sobre vós – quando estáveis sedentos no deserto de Tih – quando Moisés Nos invocou, com humildade, para dar de beber ao seu povo, e dissemos: Bate com o teu cajado na rocha; ele bateu, e dela brotaram doze nascentes, conforme o número das tribos, e cada tribo foi informada da nascente que lhe cabia, para que não disputassem. E dissemos-lhes: Comei e bebei do sustento de Allah, e não andeis pela terra a corromper.",
+   "backSentences": [
+    "And remember Our favour upon you – when you were thirsty in the desert of Tih – when Moses supplicated Us, with humility, to give his people water to drink, and We said: Strike the rock with your staff; he struck, and twelve springs gushed from it, according to the number of the tribes, each tribe being told which spring was its own so that they would not dispute.",
+    "And We said to them: Eat and drink of the provision of Allah, and do not go about the earth corrupting."
+   ],
+   "backTranslation": "And remember Our favour upon you – when you were thirsty in the desert of Tih – when Moses supplicated Us, with humility, to give his people water to drink, and We said: Strike the rock with your staff; he struck, and twelve springs gushed from it, according to the number of the tribes, each tribe being told which spring was its own so that they would not dispute. And We said to them: Eat and drink of the provision of Allah, and do not go about the earth corrupting.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.musa"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:64",
+   "ar": "ثم خالفتم وعصيتم مرة أخرى، بعد أَخْذِ الميثاق ورَفْع الجبل كشأنكم دائمًا. فلولا فَضْلُ الله عليكم ورحمته بالتوبة، والتجاوز عن خطاياكم، لصرتم من الخاسرين في الدنيا والآخرة.",
+   "sentences": [
+    "Depois, contrariastes e desobedecestes mais uma vez, após a tomada do compromisso e o levantamento do monte, como sempre fazeis.",
+    "Se não fosse o favor de Allah sobre vós e a Sua misericórdia, com o arrependimento e o perdão dos vossos erros, ter-vos-íeis tornado dos perdedores neste mundo e na Outra Vida."
+   ],
+   "text": "Depois, contrariastes e desobedecestes mais uma vez, após a tomada do compromisso e o levantamento do monte, como sempre fazeis. Se não fosse o favor de Allah sobre vós e a Sua misericórdia, com o arrependimento e o perdão dos vossos erros, ter-vos-íeis tornado dos perdedores neste mundo e na Outra Vida.",
+   "backSentences": [
+    "Then you went against and disobeyed once more, after the taking of the covenant and the raising of the mountain, as you always do.",
+    "Had it not been for the favour of Allah upon you and His mercy, with repentance and the forgiveness of your errors, you would have become among the losers in this world and the Hereafter."
+   ],
+   "backTranslation": "Then you went against and disobeyed once more, after the taking of the covenant and the raising of the mountain, as you always do. Had it not been for the favour of Allah upon you and His mercy, with repentance and the forgiveness of your errors, you would have become among the losers in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:66",
+   "ar": "فجعلنا هذه القرية عبرة لمن بحضرتها من القرى، يبلغهم خبرها وما حلَّ بها، وعبرة لمن يعمل بعدها مثل تلك الذُّنوب، وجعلناها تذكرة للصالحين؛ ليعلموا أنهم على الحق، فيثبتوا عليه.",
+   "sentences": [
+    "Então fizemos desta aldeia uma lição para as aldeias que lhe estavam próximas, às quais chega a notícia dela e do que lhe sucedeu, e uma lição para os que, depois dela, cometessem pecados como aqueles, e fizemo-la uma advertência para os íntegros;",
+    "para que saibam que estão na verdade e nela se mantenham firmes."
+   ],
+   "text": "Então fizemos desta aldeia uma lição para as aldeias que lhe estavam próximas, às quais chega a notícia dela e do que lhe sucedeu, e uma lição para os que, depois dela, cometessem pecados como aqueles, e fizemo-la uma advertência para os íntegros; para que saibam que estão na verdade e nela se mantenham firmes.",
+   "backSentences": [
+    "So We made this village a lesson for the villages near it, to which the news of it and of what befell it reaches, and a lesson for those who, after it, commit sins like those, and We made it a reminder for the righteous;",
+    "so that they know they are on the truth and remain firm upon it."
+   ],
+   "backTranslation": "So We made this village a lesson for the villages near it, to which the news of it and of what befell it reaches, and a lesson for those who, after it, commit sins like those, and We made it a reminder for the righteous; so that they know they are on the truth and remain firm upon it.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:68",
+   "ar": "قالوا: ادع لنا ربَّك يوضح لنا صفة هذه البقرة، فأجابهم: إن الله يقول لكم: صفتها ألا تكون مسنَّة هَرِمة، ولا صغيرة فَتِيَّة، وإنما هي متوسطة بينهما، فسارِعوا إلى امتثال أمر ربكم.",
+   "sentences": [
+    "Disseram: Invoca por nós o teu Senhor para que nos explique as características desta vaca; e ele respondeu-lhes: Allah diz-vos: a sua característica é não ser velha e decrépita nem pequena e jovem, mas sim de idade intermédia entre ambas; portanto, apressai-vos a cumprir a ordem do vosso Senhor."
+   ],
+   "text": "Disseram: Invoca por nós o teu Senhor para que nos explique as características desta vaca; e ele respondeu-lhes: Allah diz-vos: a sua característica é não ser velha e decrépita nem pequena e jovem, mas sim de idade intermédia entre ambas; portanto, apressai-vos a cumprir a ordem do vosso Senhor.",
+   "backSentences": [
+    "They said: Call upon your Lord for us to explain to us the characteristics of this cow; and he answered them: Allah says to you: its characteristic is that it is neither old and decrepit nor small and young, but rather of middle age between the two; so hasten to carry out the command of your Lord."
+   ],
+   "backTranslation": "They said: Call upon your Lord for us to explain to us the characteristics of this cow; and he answered them: Allah says to you: its characteristic is that it is neither old and decrepit nor small and young, but rather of middle age between the two; so hasten to carry out the command of your Lord.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:69",
+   "ar": "فعادوا إلى جدالهم قائلين: ادع لنا ربك يوضح لنا لونها. قال: إنه يقول: إنها بقرة صفراء شديدة الصُّفْرة، تَسُرُّ مَن ينظر إليها.",
+   "sentences": [
+    "Então voltaram à sua discussão, dizendo: Invoca por nós o teu Senhor para que nos explique a sua cor.",
+    "“Disse: \"Ele diz que, por certo, é uma vaca amarela” [2:69, tradução do significado, Nasr], de um amarelo intenso, que alegra quem olha para ela."
+   ],
+   "text": "Então voltaram à sua discussão, dizendo: Invoca por nós o teu Senhor para que nos explique a sua cor. “Disse: \"Ele diz que, por certo, é uma vaca amarela” [2:69, tradução do significado, Nasr], de um amarelo intenso, que alegra quem olha para ela.",
+   "backSentences": [
+    "So they returned to their argument, saying: Call upon your Lord for us to explain to us its colour.",
+    "\"He said: 'He says that, indeed, it is a yellow cow'\" [2:69, translation of the meaning, Nasr], of an intense yellow, which pleases whoever looks at it."
+   ],
+   "backTranslation": "So they returned to their argument, saying: Call upon your Lord for us to explain to us its colour. \"He said: 'He says that, indeed, it is a yellow cow'\" [2:69, translation of the meaning, Nasr], of an intense yellow, which pleases whoever looks at it.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:69",
+     "sura": 2,
+     "aya": 69,
+     "sourceKey": "portuguese_nasr",
+     "source": "the portuguese_nasr translation of the meanings in our data (QuranEnc, source ط)",
+     "text": "Disse: \"Ele diz que, por certo, é uma vaca amarela",
+     "ar": "قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ",
+     "span": true
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
