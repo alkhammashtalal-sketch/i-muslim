@@ -10,7 +10,9 @@
 //   C         «أي لغة»: neither; the interface and the explanations by the any-language layer, marked «ترجمة آلية».
 // In every tier the ayah's and the hadith's own text are never machine translated (CLAUDE.md §1, §4): they show in
 // Arabic, beside the nearest human translation in the reader's support language («لغة مساندة», `support`).
-import data from './world-langs.json'
+// The app's slim file (the languages a reader can choose); the full list with the candidates, the sources' keys and the
+// model quality test's numbers is shared/world-langs.json (the site, the tests, the reports).
+import data from './world-langs-app.json'
 
 export type WorldTier = 'reviewed' | 'A' | 'B' | 'C'
 export type WorldLang = {
@@ -19,8 +21,6 @@ export type WorldLang = {
   readonly native: string
   readonly ar: string
   readonly tier: WorldTier
-  /** The tier by the sources alone (the 32 too): A, B, C, or 'original' for Arabic. */
-  readonly sourceTier: 'A' | 'B' | 'C' | 'original'
   /** ISO 15924. */
   readonly script: string
   readonly dir: 'rtl' | 'ltr'
@@ -28,24 +28,26 @@ export type WorldLang = {
   readonly tag: string
   /** The digits: CLDR's default numbering system for the language (latn where CLDR does not know it). */
   readonly numbering: string
-  /** QuranEnc's human translations of the meanings in the language (their keys), or null. */
-  readonly quranenc: readonly string[] | null
-  /** The app serves the meanings in this language (data/served-langs.json). */
-  readonly meanings: boolean
-  readonly hadeethenc: boolean
   /** IslamHouse's count of materials in the language, or null (none, or not told apart from the whole catalogue). */
   readonly islamhouse: number | null
   /** The default support language: the language itself when the app serves its meanings, else the nearest that does. */
   readonly support: string
-  readonly origin: 'app' | 'sources' | 'extra'
-  readonly quality: { pass: boolean; score: number | null; why: string | null; model: string | null; reviewer: string | null } | null
-  /** Shown in the picker: the 32 always, any other once it passed the model quality test. */
+  /** Shown in the picker: the 32 always, any other once it passed the model quality test (only those are in this file). */
   readonly listed: boolean
 }
+/** A row of the full list (shared/world-langs.json): the candidates too, with the sources and the test's numbers. */
+export type WorldLangFull = WorldLang & {
+  readonly sourceTier: 'A' | 'B' | 'C' | 'original'
+  readonly quranenc: readonly string[] | null
+  readonly meanings: boolean
+  readonly hadeethenc: boolean
+  readonly origin: 'app' | 'sources' | 'extra'
+  readonly quality: { pass: boolean; score: number | null; why: string | null; model: string | null; reviewer: string | null } | null
+}
 
+/** The languages a reader can choose: the 32, then the listed ones. */
 export const WORLD_LANGS = data.langs as readonly WorldLang[]
 const BY_CODE = new Map(WORLD_LANGS.map((l) => [l.code, l]))
-export const WORLD_COUNTS = data.counts
 
 export const worldLang = (code: string): WorldLang | undefined => BY_CODE.get(code)
 /** A language of the any-language layer the reader may choose: listed, and not one of the 32. */

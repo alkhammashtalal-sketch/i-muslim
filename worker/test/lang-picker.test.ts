@@ -1,5 +1,6 @@
 // The language picker of reply 0033 §أ1: the served languages and their badges from the data, the names, the order,
 // the device's language, the search (normalisation, aliases, slips, «أقرب نتيجة», highlights) and the content language.
+import { isWorldLang } from '../../shared/world-langs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -228,8 +229,12 @@ describe('search', () => {
     expect(top('fr')).toBe('fr')
     expect(top('Persian', 'en')).toBe('fa')
   })
-  it('nothing for what is not a served language', () => {
-    for (const q of ['Hmong', 'Klingon', 'Ελληνικά', '한국어', 'Zulu', 'qq', '١٢٣', 'يوناني', 'اليونانية']) expect(searchLangs(q, 'ar'), q).toEqual([])
+  it('nothing for what is not a served language, nor a world language of the any-language layer (add-on 0072-add179 §1)', () => {
+    for (const q of ['Hmong', 'Klingon', 'qq', '١٢٣']) expect(searchLangs(q, 'ar'), q).toEqual([])
+    // a language the model quality test listed is found by its own name and its Arabic name; one it did not, not at all
+    for (const [q, c] of [['Ελληνικά', 'el'], ['اليونانية', 'el'], ['한국어', 'ko'], ['Zulu', 'zu']] as const)
+      if (isWorldLang(c)) expect(searchLangs(q, 'ar')[0]?.row.code, q).toBe(c)
+      else expect(searchLangs(q, 'ar'), q).toEqual([])
     // Russian and Italian are served since add-on 0072-add158 §1.6
     for (const [q, c] of [['Italiano', 'it'], ['Русский', 'ru'], ['إيطالي', 'it'], ['الروسية', 'ru']]) expect(searchLangs(q, 'ar')[0]?.row.code, q).toBe(c)
   })

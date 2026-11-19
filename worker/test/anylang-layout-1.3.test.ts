@@ -3,7 +3,10 @@
 // overlay of pack-core.ts (English's tables read the world language's strings, English where it has none, and English
 // again, exactly, once one of the 32 is chosen).
 import { afterEach, describe, expect, it } from 'vitest'
-import { WORLD_LANGS } from '../../shared/world-langs'
+import full from '../../shared/world-langs.json'
+import type { WorldLangFull } from '../../shared/world-langs'
+
+const WORLD_LANGS = full.langs as readonly WorldLangFull[]
 import { layoutOf, rootAttrs, DRAWN_BY_UI_STACK, NO_SPACES } from '../../web/src/anylang/layout'
 import { numberLocale, setWorldDigits, digitsIn } from '../../web/src/i18n/digits'
 import { localizeData, registerPack, setOverlay, withPacks } from '../../web/src/i18n/pack-core'

@@ -7,7 +7,11 @@ import { DatabaseSync } from 'node:sqlite'
 import { describe, expect, it } from 'vitest'
 import type { Env } from '../src/index'
 import { LANG_REGISTRY } from '../../shared/langs'
-import { isWorldLang, LISTED_WORLD, WORLD_LANGS, scriptShare, supportOf, tierOf } from '../../shared/world-langs'
+import { isWorldLang, LISTED_WORLD, WORLD_LANGS as APP_LANGS, scriptShare, supportOf, tierOf, type WorldLangFull } from '../../shared/world-langs'
+import full from '../../shared/world-langs.json'
+import appFile from '../../shared/world-langs-app.json'
+
+const WORLD_LANGS = full.langs as readonly WorldLangFull[]
 import served from '../../data/served-langs.json'
 import cfg from '../src/config/anylang.json'
 import source from '../src/config/anylang-ui-source.json'
@@ -42,9 +46,8 @@ describe('the world list (shared/world-langs.json)', () => {
       const want = l.quranenc && l.hadeethenc ? 'A' : l.quranenc ? 'B' : 'C'
       expect(l.tier, l.code).toBe(want)
     }
-    expect(tierOf('km')).toBe('A')
-    expect(tierOf('aa')).toBe('B')
-    expect(tierOf('to')).toBe('C')
+    // a code the reader cannot choose reads «أي لغة»; a listed one its own tier
+    for (const l of APP_LANGS) expect(tierOf(l.code), l.code).toBe(l.tier)
     expect(tierOf('xx')).toBe('C')
   })
   it('the support language has a human translation of the meanings in the app; the language itself where it has one', () => {
@@ -52,9 +55,10 @@ describe('the world list (shared/world-langs.json)', () => {
       expect(SERVED.has(l.support), `${l.code} → ${l.support}`).toBe(true)
       if (SERVED.has(l.code)) expect(l.support, l.code).toBe(l.code)
     }
-    expect(supportOf('ti')).toBe('am')
-    expect(supportOf('qu')).toBe('es')
-    expect(supportOf('to')).toBe('en')
+    expect(WORLD_LANGS.find((l) => l.code === 'ti')?.support).toBe('am')
+    expect(WORLD_LANGS.find((l) => l.code === 'qu')?.support).toBe('es')
+    expect(WORLD_LANGS.find((l) => l.code === 'to')?.support).toBe('en')
+    expect(supportOf('xx')).toBe('en')
   })
   it('the direction follows the script; the digits are CLDR’s for the code', () => {
     const RTL = new Set(['Arab', 'Hebr', 'Thaa', 'Nkoo', 'Syrc', 'Adlm', 'Rohg'])
@@ -62,8 +66,10 @@ describe('the world list (shared/world-langs.json)', () => {
     expect(WORLD_LANGS.find((l) => l.code === 'ne')?.numbering).toBe('deva')
     expect(WORLD_LANGS.find((l) => l.code === 'my')?.numbering).toBe('mymr')
   })
-  it('listed beyond the 32 only when the model quality test passed it', () => {
+  it('listed beyond the 32 only when the model quality test passed it; the app’s file holds the listed ones alone', () => {
     for (const l of WORLD_LANGS.slice(32)) expect(l.listed, l.code).toBe(l.quality?.pass === true)
+    expect(APP_LANGS.map((l) => l.code)).toEqual(WORLD_LANGS.filter((l) => l.listed).map((l) => l.code))
+    expect(appFile.langs.every((l) => l.listed)).toBe(true)
     for (const l of LISTED_WORLD) expect(isWorldLang(l.code)).toBe(true)
     expect(isWorldLang('ar')).toBe(false)
     expect(isWorldLang('en')).toBe(false)

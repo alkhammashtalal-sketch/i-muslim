@@ -207,4 +207,12 @@ const out = {
   langs: rows,
 }
 fs.writeFileSync(path.join(ROOT, 'shared/world-langs.json'), JSON.stringify(out, null, 1) + '\n')
+// What the app and the Worker read (shared/world-langs.ts): the languages a reader can choose (the 32 and the listed
+// ones), with the fields they draw and route by; the candidates, the sources' keys and the test's numbers stay in the
+// full file above (the size budget of the app's first screen, worker/test/budget-0072-add160.test.ts).
+const APP_FIELDS = ['code', 'english', 'native', 'ar', 'tier', 'script', 'dir', 'tag', 'numbering', 'support', 'islamhouse', 'listed']
+fs.writeFileSync(
+  path.join(ROOT, 'shared/world-langs-app.json'),
+  JSON.stringify({ _about: 'shared/world-langs.json, the languages a reader can choose and the fields the app reads (scripts/anylang/world-langs-build.mjs).', langs: rows.filter((r) => r.listed).map((r) => Object.fromEntries(APP_FIELDS.map((k) => [k, r[k]]))) }) + '\n',
+)
 console.log(JSON.stringify(out.counts))
