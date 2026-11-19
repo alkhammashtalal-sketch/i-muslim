@@ -2173,6 +2173,41 @@
    "render": "ابن عثیمین",
    "back": "Ibn Uthaymin",
    "how": "arabic-script"
+  },
+  "name.alibnabitalha": {
+   "ar": "علي بن أبي طلحة",
+   "translit": "ʿAlī ibn Abī Ṭalḥa",
+   "render": "علی بن ابی طلحہ",
+   "back": "Ali ibn Abi Talhah",
+   "how": "arabic-script"
+  },
+  "name.alamash": {
+   "ar": "الأعمش",
+   "translit": "al-Aʿmash",
+   "render": "الاعمش",
+   "back": "al-A'mash",
+   "how": "arabic-script"
+  },
+  "name.shaqiq": {
+   "ar": "شقيق",
+   "translit": "Shaqīq",
+   "render": "شقیق",
+   "back": "Shaqiq",
+   "how": "arabic-script"
+  },
+  "name.abuwail": {
+   "ar": "أبو وائل",
+   "translit": "Abū Wāʾil",
+   "render": "ابو وائل",
+   "back": "Abu Wa'il",
+   "how": "arabic-script"
+  },
+  "name.saadi": {
+   "ar": "السعدي",
+   "translit": "as-Saʿdī",
+   "render": "السعدی",
+   "back": "as-Sa'di",
+   "how": "arabic-script"
   }
  },
  "templates": {
