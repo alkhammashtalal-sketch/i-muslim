@@ -10,6 +10,521 @@
  "planned": 5160,
  "rows": [
   {
+   "id": "quran:57:1",
+   "ar": "نزَّه الله عن السوء كلُّ ما في السموات والأرض من جميع مخلوقاته، وهو العزيز على خلقه، الحكيم في تدبير أمورهم.",
+   "sentences": [
+    "Dukan abin da ke cikin sammai da ƙasa daga dukan halittunsa ya tsarkake Allah daga mugunta, kuma Shi Mabuwayi ne a kan halittarsa, Mai hikima a tsara al'amuransu."
+   ],
+   "text": "Dukan abin da ke cikin sammai da ƙasa daga dukan halittunsa ya tsarkake Allah daga mugunta, kuma Shi Mabuwayi ne a kan halittarsa, Mai hikima a tsara al'amuransu.",
+   "backSentences": [
+    "Everything in the heavens and the earth of all His creation declared Allah free of evil, and He is Mighty over His creation, Wise in managing their affairs."
+   ],
+   "backTranslation": "Everything in the heavens and the earth of all His creation declared Allah free of evil, and He is Mighty over His creation, Wise in managing their affairs.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:2",
+   "ar": "له ملك السموات والأرض وما فيهما، فهو المالك المتصرف في خلقه، يحيي ويميت، وهو على كل شيء قدير، لا يتعذَّر عليه شيء أراده، فما شاءه كان، وما لم يشأ لم يكن.",
+   "sentences": [
+    "Shi ne Mamallakin mulkin sammai da ƙasa da abin da ke cikinsu, to Shi ne Mamallaki Mai tafiyar da halittarsa, (yuhyi wa-yumitu wa-huwa 'ala kulli shay'in qadirun) – babu abin da Ya yi nufi da ya ke wahala gare shi, to abin da Ya so ya kasance, abin da bai so ba bai kasance ba."
+   ],
+   "text": "Shi ne Mamallakin mulkin sammai da ƙasa da abin da ke cikinsu, to Shi ne Mamallaki Mai tafiyar da halittarsa, (yuhyi wa-yumitu wa-huwa 'ala kulli shay'in qadirun) – babu abin da Ya yi nufi da ya ke wahala gare shi, to abin da Ya so ya kasance, abin da bai so ba bai kasance ba.",
+   "backSentences": [
+    "To Him belongs the dominion of the heavens and the earth and what is in them, so He is the Owner who disposes of His creation, (yuhyi wa-yumitu wa-huwa 'ala kulli shay'in qadirun) – nothing He wills is difficult for Him, so what He wills is, and what He does not will is not."
+   ],
+   "backTranslation": "To Him belongs the dominion of the heavens and the earth and what is in them, so He is the Owner who disposes of His creation, (yuhyi wa-yumitu wa-huwa 'ala kulli shay'in qadirun) – nothing He wills is difficult for Him, so what He wills is, and what He does not will is not.",
+   "glossaryTerms": [],
+   "partialQuotes": [
+    {
+     "ref": "57:2",
+     "ar": "يحيي ويميت، وهو على كل شيء قدير،"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:3",
+   "ar": "هو الأول الذي ليس قبله شيء، والآخر الذي ليس بعده شيء، والظاهر الذي ليس فوقه شيء، والباطن الذي ليس دونه شيء، ولا تخفى عليه خافية في الأرض ولا في السماء، وهو بكل شيء عليم.",
+   "sentences": [
+    "Shi ne na Farko wanda babu komai kafinsa, kuma na Ƙarshe wanda babu komai bayansa, kuma Mai Bayyana wanda babu komai samansa, kuma Mai Ɓoyuwa wanda babu komai ƙasa da Shi, kuma babu abin ɓoyayye da ke ɓoye masa a ƙasa ko a sama, kuma Shi Masani ne ga kowane abu."
+   ],
+   "text": "Shi ne na Farko wanda babu komai kafinsa, kuma na Ƙarshe wanda babu komai bayansa, kuma Mai Bayyana wanda babu komai samansa, kuma Mai Ɓoyuwa wanda babu komai ƙasa da Shi, kuma babu abin ɓoyayye da ke ɓoye masa a ƙasa ko a sama, kuma Shi Masani ne ga kowane abu.",
+   "backSentences": [
+    "He is the First before whom there is nothing, the Last after whom there is nothing, the Manifest above whom there is nothing, the Hidden below whom there is nothing, and nothing hidden is hidden from Him on earth or in heaven, and He is Knowing of everything."
+   ],
+   "backTranslation": "He is the First before whom there is nothing, the Last after whom there is nothing, the Manifest above whom there is nothing, the Hidden below whom there is nothing, and nothing hidden is hidden from Him on earth or in heaven, and He is Knowing of everything.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:4",
+   "ar": "هو الذي خلق السموات والأرض وما بينهما في ستة أيام، ثم استوى -أي علا وارتفع- على عرشه فوق جميع خلقه استواء يليق بجلاله، يعلم ما يدخل في الأرض من حب ومطر وغير ذلك، وما يخرج منها من نبات وزرع وثمار، وما ينزل من السماء من مطر وغيره، وما يعرج فيها من الملائكة والأعمال، وهو سبحانه معكم بعلمه أينما كنتم، والله بصير بأعمالكم التي تعملونها، وسيجازيكم عليها.",
+   "sentences": [
+    "Shi ne Wanda Ya halicci sammai da ƙasa da abin da ke tsakaninsu (fi sittati ayyamin thumma stawa) – wato Ya ɗaukaka Ya hau – ('ala) Al'arshinsa a samansa dukan halittunsa hawa da ya dace da ɗaukakarsa, Yana sanin abin da ke shiga ƙasa na ƙwaya da ruwan sama da waninsa, da abin da ke fita daga gare ta na tsirrai da amfanin gona da 'ya'yan itace, da abin da ke sauka daga sama na ruwan sama da waninsa, da abin da ke hawa a cikinta na mala'iku da ayyuka, kuma Shi, Mai tsarki, yana tare da ku da iliminsa duk inda kuke, kuma Allah Mai gani ne ga ayyukanku da kuke aikatawa, kuma Zai saka muku da su."
+   ],
+   "text": "Shi ne Wanda Ya halicci sammai da ƙasa da abin da ke tsakaninsu (fi sittati ayyamin thumma stawa) – wato Ya ɗaukaka Ya hau – ('ala) Al'arshinsa a samansa dukan halittunsa hawa da ya dace da ɗaukakarsa, Yana sanin abin da ke shiga ƙasa na ƙwaya da ruwan sama da waninsa, da abin da ke fita daga gare ta na tsirrai da amfanin gona da 'ya'yan itace, da abin da ke sauka daga sama na ruwan sama da waninsa, da abin da ke hawa a cikinta na mala'iku da ayyuka, kuma Shi, Mai tsarki, yana tare da ku da iliminsa duk inda kuke, kuma Allah Mai gani ne ga ayyukanku da kuke aikatawa, kuma Zai saka muku da su.",
+   "backSentences": [
+    "He is the One who created the heavens and the earth and what is between them (fi sittati ayyamin thumma stawa) – that is, rose and ascended – ('ala) His Throne above all His creation, an ascension befitting His majesty, He knows what enters the earth of seed, rain and other than that, and what comes out of it of plants, crops and fruits, and what descends from the sky of rain and other, and what ascends in it of angels and deeds, and He, the Glorified, is with you by His knowledge wherever you are, and Allah is Seeing of your deeds that you do, and will recompense you for them."
+   ],
+   "backTranslation": "He is the One who created the heavens and the earth and what is between them (fi sittati ayyamin thumma stawa) – that is, rose and ascended – ('ala) His Throne above all His creation, an ascension befitting His majesty, He knows what enters the earth of seed, rain and other than that, and what comes out of it of plants, crops and fruits, and what descends from the sky of rain and other, and what ascends in it of angels and deeds, and He, the Glorified, is with you by His knowledge wherever you are, and Allah is Seeing of your deeds that you do, and will recompense you for them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.malaikah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:4",
+     "ar": "في ستة أيام، ثم استوى"
+    },
+    {
+     "ref": "57:4",
+     "ar": "على"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:5",
+   "ar": "له ملك السموات والأرض، وإلى الله مصير أمور الخلائق في الآخرة، وسيجازيهم على أعمالهم.",
+   "sentences": [
+    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – makomar al'amuran halittu a Lãhira, kuma Zai saka musu da ayyukansu."
+   ],
+   "text": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – makomar al'amuran halittu a Lãhira, kuma Zai saka musu da ayyukansu.",
+   "backSentences": [
+    "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – the destination of the affairs of creation in the Hereafter, and He will recompense them for their deeds."
+   ],
+   "backTranslation": "(lahu mulku s-samawati wa-l-ardi wa-ila llahi) – the destination of the affairs of creation in the Hereafter, and He will recompense them for their deeds.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.allah": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "57:5",
+     "ar": "له ملك السموات والأرض، وإلى الله"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:6",
+   "ar": "يُدْخِل ما نقص من ساعات الليل في النهار فيزيد النهار، ويُدْخِل ما نقص من ساعات النهار في الليل فيزيد الليل، وهو سبحانه عليم بما في صدور خلقه.",
+   "sentences": [
+    "Yana shigar da abin da ya ragu na sa'o'in dare a cikin yini sai yini ya ƙaru, kuma Yana shigar da abin da ya ragu na sa'o'in yini a cikin dare sai dare ya ƙaru, kuma Shi, Mai tsarki, Masani ne ga abin da ke cikin ƙirjin halittunsa."
+   ],
+   "text": "Yana shigar da abin da ya ragu na sa'o'in dare a cikin yini sai yini ya ƙaru, kuma Yana shigar da abin da ya ragu na sa'o'in yini a cikin dare sai dare ya ƙaru, kuma Shi, Mai tsarki, Masani ne ga abin da ke cikin ƙirjin halittunsa.",
+   "backSentences": [
+    "He makes enter into the day what decreased of the night's hours so the day increases, and makes enter into the night what decreased of the day's hours so the night increases, and He, the Glorified, is Knowing of what is in the chests of His creation."
+   ],
+   "backTranslation": "He makes enter into the day what decreased of the night's hours so the day increases, and makes enter into the night what decreased of the day's hours so the night increases, and He, the Glorified, is Knowing of what is in the chests of His creation.",
+   "glossaryTerms": [],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:7",
+   "ar": "آمنوا بالله ورسوله محمد صلى الله عليه وسلم، وأنفقوا مما رزقكم الله من المال واستخلفكم فيه، فالذين آمنوا منكم أيها الناس، وأنفقوا من مالهم، لهم ثواب عظيم.",
+   "sentences": [
+    "Ku yi ĩmãni da Allah da ManzonSa Muhammad ﷺ, kuma ku ciyar daga abin da Allah Ya arzuta ku da shi na dukiya Ya ba ku halifanci a cikinta, to waɗanda suka yi ĩmãni daga cikinku – ya ku mutane – kuma suka ciyar daga dukiyarsu, suna da lada mai girma."
+   ],
+   "text": "Ku yi ĩmãni da Allah da ManzonSa Muhammad ﷺ, kuma ku ciyar daga abin da Allah Ya arzuta ku da shi na dukiya Ya ba ku halifanci a cikinta, to waɗanda suka yi ĩmãni daga cikinku – ya ku mutane – kuma suka ciyar daga dukiyarsu, suna da lada mai girma.",
+   "backSentences": [
+    "Believe in Allah and His Messenger Muhammad ﷺ, and spend of what Allah provided you of wealth and made you successors in, so those who believed among you, O people, and spent of their wealth, have a great reward."
+   ],
+   "backTranslation": "Believe in Allah and His Messenger Muhammad ﷺ, and spend of what Allah provided you of wealth and made you successors in, so those who believed among you, O people, and spent of their wealth, have a great reward.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.rasul",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:9",
+   "ar": "هو الذي ينزل على عبده محمد صلى الله عليه وسلم آيات مفصلات واضحات من القرآن؛ ليخرجكم بذلك من ظلمة الكفر إلى نور الإيمان، إن الله بكم في إخراجكم من الظلمات إلى النور لِيَرْحمكم رحمة واسعة في عاجلكم وآجلكم، فيجازيكم أحسن الجزاء.",
+   "sentences": [
+    "Shi ne Wanda ke saukar da ayoyi dalla-dalla bayyanannu daga Alƙur'ãni a kan bawansa Muhammad ﷺ;",
+    "don Ya fitar da ku da haka daga duhun kafirci zuwa hasken ĩmãni, lalle Allah game da ku a fitar da ku daga duhu zuwa haske don Ya yi muku rahama mai yalwa a halin yanzu da na gaba, sai Ya saka muku da mafi kyawun sakamako."
+   ],
+   "text": "Shi ne Wanda ke saukar da ayoyi dalla-dalla bayyanannu daga Alƙur'ãni a kan bawansa Muhammad ﷺ; don Ya fitar da ku da haka daga duhun kafirci zuwa hasken ĩmãni, lalle Allah game da ku a fitar da ku daga duhu zuwa haske don Ya yi muku rahama mai yalwa a halin yanzu da na gaba, sai Ya saka muku da mafi kyawun sakamako.",
+   "backSentences": [
+    "He is the One who sends down upon His servant Muhammad ﷺ detailed, clear verses of the Quran;",
+    "to bring you out by that from the darkness of disbelief to the light of faith, truly Allah, in bringing you out from darkness to light, is to have mercy on you with vast mercy in your present and future, and recompense you with the best recompense."
+   ],
+   "backTranslation": "He is the One who sends down upon His servant Muhammad ﷺ detailed, clear verses of the Quran; to bring you out by that from the darkness of disbelief to the light of faith, truly Allah, in bringing you out from darkness to light, is to have mercy on you with vast mercy in your present and future, and recompense you with the best recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.quran",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:11",
+   "ar": "من ذا الذي ينفق في سبيل الله محتسبًا من قلبه بلا مَنٍّ ولا أذى، فيضاعف له ربه الأجر والثواب، وله جزاء كريم، وهو الجنة؟",
+   "sentences": [
+    "Wane ne wannan wanda ke ciyarwa a hanyar Allah yana neman lada daga zuciyarsa ba tare da gori ko cuta ba, sai Ubangijinsa Ya ninka masa lada da sakamako, kuma yana da sakamako mai karamci, shi ne Aljanna?"
+   ],
+   "text": "Wane ne wannan wanda ke ciyarwa a hanyar Allah yana neman lada daga zuciyarsa ba tare da gori ko cuta ba, sai Ubangijinsa Ya ninka masa lada da sakamako, kuma yana da sakamako mai karamci, shi ne Aljanna?",
+   "backSentences": [
+    "Who is it that spends in Allah's cause seeking reward from his heart without reproach or harm, so his Lord multiplies for him the reward and recompense, and he has a generous recompense, which is Paradise?"
+   ],
+   "backTranslation": "Who is it that spends in Allah's cause seeking reward from his heart without reproach or harm, so his Lord multiplies for him the reward and recompense, and he has a generous recompense, which is Paradise?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:12",
+   "ar": "يوم ترى المؤمنين والمؤمنات يسعى نورهم على الصراط بين أيديهم وعن أيمانهم، بقدر أعمالهم، ويقال لهم: بشراكم اليوم دخول جنات واسعة تجري من تحت أشجارها الأنهار، لا تخرجون منها أبدًا، ذلك الجزاء هو الفوز العظيم لكم في الآخرة.",
+   "sentences": [
+    "(yawma tara l-mu'minina wa-l-mu'minati yas'a nuruhum) – a kan siraɗi a gaban su da damansu, gwargwadon ayyukansu, kuma a ce musu: Bushara gare ku yau shiga gidajen Aljanna masu faɗi ƙoramu na gudana a ƙarƙashin itatuwansu, ba za ku fita daga gare su ba har abada, wannan sakamako shi ne babban rabo a gare ku a Lãhira."
+   ],
+   "text": "(yawma tara l-mu'minina wa-l-mu'minati yas'a nuruhum) – a kan siraɗi a gaban su da damansu, gwargwadon ayyukansu, kuma a ce musu: Bushara gare ku yau shiga gidajen Aljanna masu faɗi ƙoramu na gudana a ƙarƙashin itatuwansu, ba za ku fita daga gare su ba har abada, wannan sakamako shi ne babban rabo a gare ku a Lãhira.",
+   "backSentences": [
+    "(yawma tara l-mu'minina wa-l-mu'minati yas'a nuruhum) – on the bridge before them and on their right, according to their deeds, and it will be said to them: Glad tidings for you today of entering vast gardens beneath whose trees rivers flow, you will not leave them forever, that recompense is the great success for you in the Hereafter."
+   ],
+   "backTranslation": "(yawma tara l-mu'minina wa-l-mu'minati yas'a nuruhum) – on the bridge before them and on their right, according to their deeds, and it will be said to them: Glad tidings for you today of entering vast gardens beneath whose trees rivers flow, you will not leave them forever, that recompense is the great success for you in the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah"
+   ],
+   "termExceptions": {
+    "m.muminun": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "57:12",
+     "ar": "يوم ترى المؤمنين والمؤمنات يسعى نورهم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:13",
+   "ar": "يوم يقول المنافقون والمنافقات للذين آمنوا، وهم على الصراط: انتظرونا نستضئْ من نوركم، فتقول لهم الملائكة: ارجعوا وراءكم فاطلبوا نورًا (سخرية منهم)، فَفُصِل بينهم بسور له باب، باطنه مما يلي المؤمنين فيه الرحمة، وظاهره مما يلي المنافقين من جهته العذاب.",
+   "sentences": [
+    "(yawma yaqulu l-munafiquna wa-l-munafiqatu lilladhina amanu) – suna kan siraɗi: Ku jira mu mu haskaka daga hasken ku, sai mala'iku su ce musu: Ku koma bayanku ku nemi haske (suna yi musu ba'a), sai aka raba tsakaninsu da katanga mai ƙofa, cikinta, wanda ke gefen mũminai, rahama ce a cikinsa, kuma wajenta, wanda ke gefen munafukai, daga gefensa azaba ce."
+   ],
+   "text": "(yawma yaqulu l-munafiquna wa-l-munafiqatu lilladhina amanu) – suna kan siraɗi: Ku jira mu mu haskaka daga hasken ku, sai mala'iku su ce musu: Ku koma bayanku ku nemi haske (suna yi musu ba'a), sai aka raba tsakaninsu da katanga mai ƙofa, cikinta, wanda ke gefen mũminai, rahama ce a cikinsa, kuma wajenta, wanda ke gefen munafukai, daga gefensa azaba ce.",
+   "backSentences": [
+    "(yawma yaqulu l-munafiquna wa-l-munafiqatu lilladhina amanu) – while they are on the bridge: Wait for us that we may take light from your light, so the angels say to them: Return behind you and seek light (mocking them), so a wall with a gate was set between them, its inner side, which faces the believers, has mercy in it, and its outer side, which faces the hypocrites, from its side is punishment."
+   ],
+   "backTranslation": "(yawma yaqulu l-munafiquna wa-l-munafiqatu lilladhina amanu) – while they are on the bridge: Wait for us that we may take light from your light, so the angels say to them: Return behind you and seek light (mocking them), so a wall with a gate was set between them, its inner side, which faces the believers, has mercy in it, and its outer side, which faces the hypocrites, from its side is punishment.",
+   "glossaryTerms": [
+    "m.malaikah",
+    "m.muminun"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:13",
+     "ar": "يوم يقول المنافقون والمنافقات للذين آمنوا،"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:14",
+   "ar": "ينادي المنافقون المؤمنين قائلين: ألم نكن معكم في الدنيا، نؤدي شعائر الدين مثلكم؟ قال المؤمنون لهم: بلى قد كنتم معنا في الظاهر، ولكنكم أهلكتم أنفسكم بالنفاق والمعاصي، وتربصتم بالنبي الموت وبالمؤمنين الدوائر، وشككتم في البعث بعد الموت، وخدعتكم أمانيكم الباطلة، وبقيتم على ذلك حتى جاءكم الموت وخدعكم بالله الشيطان.",
+   "sentences": [
+    "Munafukai suna kiran mũminai suna cewa: Ashe ba mu kasance tare da ku ba a dũniya, muna aikata alamun addini kamarku?",
+    "Mũminai suka ce musu: I, lalle kun kasance tare da mu a zahiri, amma kun halaka kanku da munafunci da saɓo, kuma kun jira ga Annabi mutuwa da ga mũminai masifu, kuma kun yi shakka a tãyarwa bayan mutuwa, kuma burinku na ƙarya ya ruɗe ku, kuka ci gaba a kan haka har mutuwa ta zo muku, kuma Shaiɗan ya ruɗe ku game da Allah."
+   ],
+   "text": "Munafukai suna kiran mũminai suna cewa: Ashe ba mu kasance tare da ku ba a dũniya, muna aikata alamun addini kamarku? Mũminai suka ce musu: I, lalle kun kasance tare da mu a zahiri, amma kun halaka kanku da munafunci da saɓo, kuma kun jira ga Annabi mutuwa da ga mũminai masifu, kuma kun yi shakka a tãyarwa bayan mutuwa, kuma burinku na ƙarya ya ruɗe ku, kuka ci gaba a kan haka har mutuwa ta zo muku, kuma Shaiɗan ya ruɗe ku game da Allah.",
+   "backSentences": [
+    "The hypocrites call to the believers saying: Were we not with you in the world, performing the rites of religion like you?",
+    "The believers said to them: Yes, you were with us outwardly, but you destroyed yourselves with hypocrisy and sins, and you waited for death for the Prophet and calamities for the believers, and doubted the resurrection after death, and your false wishes deluded you, and you remained so until death came to you and Satan deluded you about Allah."
+   ],
+   "backTranslation": "The hypocrites call to the believers saying: Were we not with you in the world, performing the rites of religion like you? The believers said to them: Yes, you were with us outwardly, but you destroyed yourselves with hypocrisy and sins, and you waited for death for the Prophet and calamities for the believers, and doubted the resurrection after death, and your false wishes deluded you, and you remained so until death came to you and Satan deluded you about Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.dunya",
+    "m.muminun",
+    "m.nabi",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:15",
+   "ar": "فاليوم لا يُقبل من أحد منكم أيها المنافقون عوض؛ ليفتدي به من عذاب الله، ولا من الذين كفروا بالله ورسوله، مصيركم جميعًا النار، هي أولى بكم من كل منزل، وبئس المصير هي.",
+   "sentences": [
+    "To, yau ba a karɓar wani sakamako daga kowa daga cikinku – ya ku munafukai –;",
+    "don ya fanshi kansa da shi daga azabar Allah, ko daga waɗanda suka kafirta da Allah da ManzonSa, makomarku gaba ɗaya wuta ce, ita ta fi dacewa da ku fiye da kowane masauki, kuma makoma ce mummuna ita."
+   ],
+   "text": "To, yau ba a karɓar wani sakamako daga kowa daga cikinku – ya ku munafukai –; don ya fanshi kansa da shi daga azabar Allah, ko daga waɗanda suka kafirta da Allah da ManzonSa, makomarku gaba ɗaya wuta ce, ita ta fi dacewa da ku fiye da kowane masauki, kuma makoma ce mummuna ita.",
+   "backSentences": [
+    "So today no compensation is accepted from any of you, O hypocrites;",
+    "to ransom himself with it from Allah's punishment, nor from those who disbelieved in Allah and His Messenger, your destination all of you is the Fire, it is more fitting for you than any lodging, and evil is that destination."
+   ],
+   "backTranslation": "So today no compensation is accepted from any of you, O hypocrites; to ransom himself with it from Allah's punishment, nor from those who disbelieved in Allah and His Messenger, your destination all of you is the Fire, it is more fitting for you than any lodging, and evil is that destination.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nar",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:18",
+   "ar": "إن المتصدقين من أموالهم والمتصدقات، وأنفقوا في سبيل الله نفقات طيبة بها نفوسهم؛ ابتغاء وجه الله تعالى، يضاعف لهم ثواب ذلك، ولهم فوق ذلك ثواب جزيل، وهو الجنة.",
+   "sentences": [
+    "Lalle masu sadaka daga dukiyoyinsu maza da mata, kuma suka ciyar a hanyar Allah da ciyarwa masu daɗi ga ransu;",
+    "don neman fuskar Allah Maɗaukaki, Zai ninka musu ladan haka, kuma suna da bayan haka lada mai yawa, shi ne Aljanna."
+   ],
+   "text": "Lalle masu sadaka daga dukiyoyinsu maza da mata, kuma suka ciyar a hanyar Allah da ciyarwa masu daɗi ga ransu; don neman fuskar Allah Maɗaukaki, Zai ninka musu ladan haka, kuma suna da bayan haka lada mai yawa, shi ne Aljanna.",
+   "backSentences": [
+    "Truly the men and women who give charity from their wealth, and spent in Allah's cause good spending that their souls are pleased with;",
+    "seeking the face of Allah the Exalted, He will multiply for them the reward of that, and they have beyond that abundant reward, which is Paradise."
+   ],
+   "backTranslation": "Truly the men and women who give charity from their wealth, and spent in Allah's cause good spending that their souls are pleased with; seeking the face of Allah the Exalted, He will multiply for them the reward of that, and they have beyond that abundant reward, which is Paradise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:19",
+   "ar": "والذين آمنوا بالله ورسله ولم يفرِّقوا بين أحد منهم، أولئك هم الصديقون الذين كمُل تصديقهم بما جاءت به الرسل، اعتقادًا وقولا وعملا، والشهداء عند ربهم لهم ثوابهم الجزيل عند الله، ونورهم العظيم يوم القيامة، والذين كفروا وكذَّبوا بأدلتنا وحججنا أولئك أصحاب الجحيم، فلا أجر لهم، ولا نور.",
+   "sentences": [
+    "Kuma waɗanda suka yi ĩmãni da Allah da manzanninsa kuma ba su bambanta tsakanin kowa daga cikinsu ba, waɗannan su ne masu gaskiya waɗanda gaskatawarsu ta cika da abin da Manzanni suka zo da shi, a ɗabi'a da magana da aiki, da shahidai a wurin Ubangijinsu suna da ladansu mai yawa a wurin Allah, da hasken su mai girma a Ranar Ƙiyãma, kuma waɗanda suka kafirta suka ƙaryata ayoyinmu da hujjojinmu, waɗannan ma'abota Jahĩm ne, to ba su da lada kuma ba su da haske."
+   ],
+   "text": "Kuma waɗanda suka yi ĩmãni da Allah da manzanninsa kuma ba su bambanta tsakanin kowa daga cikinsu ba, waɗannan su ne masu gaskiya waɗanda gaskatawarsu ta cika da abin da Manzanni suka zo da shi, a ɗabi'a da magana da aiki, da shahidai a wurin Ubangijinsu suna da ladansu mai yawa a wurin Allah, da hasken su mai girma a Ranar Ƙiyãma, kuma waɗanda suka kafirta suka ƙaryata ayoyinmu da hujjojinmu, waɗannan ma'abota Jahĩm ne, to ba su da lada kuma ba su da haske.",
+   "backSentences": [
+    "And those who believed in Allah and His messengers and made no distinction between any of them, those are the truthful whose belief is complete in what the Messengers came with, in conviction, word and deed, and the martyrs with their Lord have their abundant reward with Allah, and their great light on the Day of Resurrection, and those who disbelieved and denied Our proofs and arguments, those are the people of Jahim, so they have no reward and no light."
+   ],
+   "backTranslation": "And those who believed in Allah and His messengers and made no distinction between any of them, those are the truthful whose belief is complete in what the Messengers came with, in conviction, word and deed, and the martyrs with their Lord have their abundant reward with Allah, and their great light on the Day of Resurrection, and those who disbelieved and denied Our proofs and arguments, those are the people of Jahim, so they have no reward and no light.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.qiyamah",
+    "m.rabb",
+    "m.rasul"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:20",
+   "ar": "اعلموا -أيها الناس- أنما الحياة الدنيا لعب ولهو، تلعب بها الأبدان وتلهو بها القلوب، وزينة تتزينون بها، وتفاخر بينكم بمتاعها، وتكاثر بالعدد في الأموال والأولاد، مثلها كمثل مطر أعجب الزُّرَّاع نباته، ثم يهيج هذا النبات فييبس، فتراه مصفرًا بعد خضرته، ثم يكون فُتاتًا يابسًا متهشمًا، وفي الآخرة عذاب شديد للكفار ومغفرة من الله ورضوان لأهل الإيمان. وما الحياة الدنيا لمن عمل لها ناسيًا آخرته إلا متاع الغرور.",
+   "sentences": [
+    "(i'lamu) – ya ku mutane – (annama l-hayatu d-dunya la'ibun wa-lahwun) – jikuna suna wasa da ita zukata kuma suna ɓata lokaci da ita, da ƙawa da kuke ƙawata kanku da ita, da alfahari a tsakaninku da jin daɗinta, da gasa ta yawa cikin dukiya da 'ya'ya, misalinta kamar ruwan sama wanda tsirrinsa ya ba manoma sha'awa, sa'an nan wannan tsiro ya bushe ya zama rawaya, sai ka gan shi ya zama rawaya bayan korensa, sa'an nan ya zama ɓarɓashi busasshe maras kyau, kuma a Lãhira akwai azaba mai tsanani ga kãfirai, da gafara daga Allah da yarda ga ma'abota ĩmãni.",
+    "Kuma rayuwar dũniya, ga wanda ya yi aiki dominta yana mantawa da Lãhirarsa, ba ta zama ba sai jin daɗin ruɗu."
+   ],
+   "text": "(i'lamu) – ya ku mutane – (annama l-hayatu d-dunya la'ibun wa-lahwun) – jikuna suna wasa da ita zukata kuma suna ɓata lokaci da ita, da ƙawa da kuke ƙawata kanku da ita, da alfahari a tsakaninku da jin daɗinta, da gasa ta yawa cikin dukiya da 'ya'ya, misalinta kamar ruwan sama wanda tsirrinsa ya ba manoma sha'awa, sa'an nan wannan tsiro ya bushe ya zama rawaya, sai ka gan shi ya zama rawaya bayan korensa, sa'an nan ya zama ɓarɓashi busasshe maras kyau, kuma a Lãhira akwai azaba mai tsanani ga kãfirai, da gafara daga Allah da yarda ga ma'abota ĩmãni. Kuma rayuwar dũniya, ga wanda ya yi aiki dominta yana mantawa da Lãhirarsa, ba ta zama ba sai jin daɗin ruɗu.",
+   "backSentences": [
+    "(i'lamu) – O people – (annama l-hayatu d-dunya la'ibun wa-lahwun) – bodies play with it and hearts amuse themselves with it, and adornment with which you adorn yourselves, boasting among you with its enjoyment, and competition in numbers in wealth and children, its likeness is like rain whose growth pleases the farmers, then this growth dries and withers, so you see it yellow after its greenness, then it becomes dry crumbled chaff, and in the Hereafter is severe punishment for the disbelievers, and forgiveness from Allah and pleasure for the people of faith.",
+    "And the life of this world, for one who works for it forgetting his Hereafter, is only the enjoyment of delusion."
+   ],
+   "backTranslation": "(i'lamu) – O people – (annama l-hayatu d-dunya la'ibun wa-lahwun) – bodies play with it and hearts amuse themselves with it, and adornment with which you adorn yourselves, boasting among you with its enjoyment, and competition in numbers in wealth and children, its likeness is like rain whose growth pleases the farmers, then this growth dries and withers, so you see it yellow after its greenness, then it becomes dry crumbled chaff, and in the Hereafter is severe punishment for the disbelievers, and forgiveness from Allah and pleasure for the people of faith. And the life of this world, for one who works for it forgetting his Hereafter, is only the enjoyment of delusion.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.iman",
+    "m.kuffar"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:20",
+     "ar": "اعلموا"
+    },
+    {
+     "ref": "57:20",
+     "ar": "أنما الحياة الدنيا لعب ولهو،"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:21",
+   "ar": "سابقوا -أيها الناس- في السعي إلى أسباب المغفرة من التوبة النصوح والابتعاد عن المعاصي؛ لِتُجْزَوْا مغفرة من ربكم وجنة عرضها كعرض السماء والأرض، وهي مُعَدَّة للذين وحَّدوا الله واتَّبَعوا رسله، ذلك فضل الله الذي يؤتيه مَن يشاء مِن خلقه، فالجنة لا تُنال إلا برحمة الله وفضله، والعمل الصالح. والله ذو الفضل العظيم على عباده المؤمنين.",
+   "sentences": [
+    "Ku yi gasa – ya ku mutane – wajen ƙoƙarin zuwa ga hanyoyin gafara na tuba ta gaskiya da nisantar saɓo;",
+    "don a saka muku da (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi) – an tanadar da ita ga waɗanda suka kaɗaita Allah suka bi manzanninsa, wannan falalar Allah ce da Yake ba da ita ga wanda Ya so daga halittunsa, to Aljanna ba a samunta sai da rahamar Allah da falalarsa, da aiki na ƙwarai.",
+    "Kuma Allah Ma'abucin falala mai girma ne ga bayinsa mũminai."
+   ],
+   "text": "Ku yi gasa – ya ku mutane – wajen ƙoƙarin zuwa ga hanyoyin gafara na tuba ta gaskiya da nisantar saɓo; don a saka muku da (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi) – an tanadar da ita ga waɗanda suka kaɗaita Allah suka bi manzanninsa, wannan falalar Allah ce da Yake ba da ita ga wanda Ya so daga halittunsa, to Aljanna ba a samunta sai da rahamar Allah da falalarsa, da aiki na ƙwarai. Kuma Allah Ma'abucin falala mai girma ne ga bayinsa mũminai.",
+   "backSentences": [
+    "Compete, O people, in striving toward the means of forgiveness of sincere repentance and avoiding sins;",
+    "so that you are recompensed with (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi) – prepared for those who affirmed Allah's oneness and followed His messengers, that is Allah's favour which He gives to whom He wills of His creation, so Paradise is not attained except by Allah's mercy and favour and righteous deeds.",
+    "And Allah is Possessor of great bounty toward His believing servants."
+   ],
+   "backTranslation": "Compete, O people, in striving toward the means of forgiveness of sincere repentance and avoiding sins; so that you are recompensed with (maghfiratin min rabbikum wa-jannatin 'arduha ka-'ardi s-sama'i wa-l-ardi) – prepared for those who affirmed Allah's oneness and followed His messengers, that is Allah's favour which He gives to whom He wills of His creation, so Paradise is not attained except by Allah's mercy and favour and righteous deeds. And Allah is Possessor of great bounty toward His believing servants.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.jannah",
+    "m.muminun"
+   ],
+   "termExceptions": {
+    "m.rabb": "inside the ayah words kept in transliteration (decision 48), not translated"
+   },
+   "partialQuotes": [
+    {
+     "ref": "57:21",
+     "ar": "مغفرة من ربكم وجنة عرضها كعرض السماء والأرض،"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:22",
+   "ar": "ما أصابكم- أيها الناس- من مصيبة في الأرض ولا في أنفسكم من الأمراض والجوع والأسقام إلا هو مكتوب في اللوح المحفوظ من قبل أن تُخْلَق الخليقة. إن ذلك على الله تعالى يسير.",
+   "sentences": [
+    "Abin da ya same ku – ya ku mutane – (min musibatin fi l-ardi wa-la fi anfusikum) – na cututtuka da yunwa da rashin lafiya, ba ya zama ba sai rubutacce a cikin Allo Tsararre kafin a halicci halitta.",
+    "Lalle wannan abu ne mai sauƙi ga Allah Maɗaukaki."
+   ],
+   "text": "Abin da ya same ku – ya ku mutane – (min musibatin fi l-ardi wa-la fi anfusikum) – na cututtuka da yunwa da rashin lafiya, ba ya zama ba sai rubutacce a cikin Allo Tsararre kafin a halicci halitta. Lalle wannan abu ne mai sauƙi ga Allah Maɗaukaki.",
+   "backSentences": [
+    "What befalls you, O people, (min musibatin fi l-ardi wa-la fi anfusikum) – of diseases, hunger and illnesses, is only written in the Preserved Tablet before creation is created.",
+    "Truly that is easy for Allah the Exalted."
+   ],
+   "backTranslation": "What befalls you, O people, (min musibatin fi l-ardi wa-la fi anfusikum) – of diseases, hunger and illnesses, is only written in the Preserved Tablet before creation is created. Truly that is easy for Allah the Exalted.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "57:22",
+     "ar": "من مصيبة في الأرض ولا في أنفسكم"
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:23",
+   "ar": "لكي لا تحزنوا على ما فاتكم من الدنيا، ولا تفرحوا بما آتاكم فرحَ بطر وأشر. والله لا يحب كل متكبر بما أوتي من الدنيا فخور به على غيره. هؤلاء المتكبرون هم الذين يبخلون بمالهم، ولا ينفقونه في سبيل الله، ويأمرون الناس بالبخل بتحسينه لهم. ومن يتولَّ عن طاعة الله لا يضر إلا نفسه، ولن يضر الله شيئًا، فإن الله هو الغني عن خلقه، الحميد الذي له كل وصف حسن كامل، وفعل جميل يستحق أن يحمد عليه.",
+   "sentences": [
+    "don kada ku yi baƙin ciki a kan abin da ya kuɓuce muku na dũniya, kuma kada ku yi murna da abin da Ya ba ku murnar fahariya da girman kai.",
+    "Kuma Allah ba Ya son kowane mai girman kai da abin da aka ba shi na dũniya mai alfahari da shi a kan waninsa.",
+    "Waɗannan masu girman kai su ne waɗanda ke rowa da dukiyarsu, ba sa ciyar da ita a hanyar Allah, kuma suna umartar mutane da rowa ta ƙawata musu ita.",
+    "Kuma wanda ya kau da kai daga biyayya ga Allah ba ya cutar da kowa sai kansa, kuma ba zai cutar da Allah da komai ba, domin Allah Shi ne Mawadaci daga halittarsa, Abin yabo wanda Yake da kowace siffa kyakkyawa cikakkiya, da aiki mai kyau da ya cancanci a yabe shi a kansa."
+   ],
+   "text": "don kada ku yi baƙin ciki a kan abin da ya kuɓuce muku na dũniya, kuma kada ku yi murna da abin da Ya ba ku murnar fahariya da girman kai. Kuma Allah ba Ya son kowane mai girman kai da abin da aka ba shi na dũniya mai alfahari da shi a kan waninsa. Waɗannan masu girman kai su ne waɗanda ke rowa da dukiyarsu, ba sa ciyar da ita a hanyar Allah, kuma suna umartar mutane da rowa ta ƙawata musu ita. Kuma wanda ya kau da kai daga biyayya ga Allah ba ya cutar da kowa sai kansa, kuma ba zai cutar da Allah da komai ba, domin Allah Shi ne Mawadaci daga halittarsa, Abin yabo wanda Yake da kowace siffa kyakkyawa cikakkiya, da aiki mai kyau da ya cancanci a yabe shi a kansa.",
+   "backSentences": [
+    "so that you do not grieve over what escaped you of this world, nor rejoice at what He gave you with the rejoicing of arrogance and boastfulness.",
+    "And Allah does not love every arrogant one over what he was given of this world, boasting of it over others.",
+    "These arrogant ones are those who are stingy with their wealth and do not spend it in Allah's cause, and command people to stinginess by making it appealing to them.",
+    "And whoever turns away from obeying Allah harms only himself, and will not harm Allah at all, for Allah is the Self-Sufficient beyond His creation, the Praiseworthy who has every complete fine attribute and a beautiful deed deserving praise."
+   ],
+   "backTranslation": "so that you do not grieve over what escaped you of this world, nor rejoice at what He gave you with the rejoicing of arrogance and boastfulness. And Allah does not love every arrogant one over what he was given of this world, boasting of it over others. These arrogant ones are those who are stingy with their wealth and do not spend it in Allah's cause, and command people to stinginess by making it appealing to them. And whoever turns away from obeying Allah harms only himself, and will not harm Allah at all, for Allah is the Self-Sufficient beyond His creation, the Praiseworthy who has every complete fine attribute and a beautiful deed deserving praise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:24",
+   "ar": "لكي لا تحزنوا على ما فاتكم من الدنيا، ولا تفرحوا بما آتاكم فرحَ بطر وأشر. والله لا يحب كل متكبر بما أوتي من الدنيا فخور به على غيره. هؤلاء المتكبرون هم الذين يبخلون بمالهم، ولا ينفقونه في سبيل الله، ويأمرون الناس بالبخل بتحسينه لهم. ومن يتولَّ عن طاعة الله لا يضر إلا نفسه، ولن يضر الله شيئًا، فإن الله هو الغني عن خلقه، الحميد الذي له كل وصف حسن كامل، وفعل جميل يستحق أن يحمد عليه.",
+   "sentences": [
+    "don kada ku yi baƙin ciki a kan abin da ya kuɓuce muku na dũniya, kuma kada ku yi murna da abin da Ya ba ku murnar fahariya da girman kai.",
+    "Kuma Allah ba Ya son kowane mai girman kai da abin da aka ba shi na dũniya mai alfahari da shi a kan waninsa.",
+    "Waɗannan masu girman kai su ne waɗanda ke rowa da dukiyarsu, ba sa ciyar da ita a hanyar Allah, kuma suna umartar mutane da rowa ta ƙawata musu ita.",
+    "Kuma wanda ya kau da kai daga biyayya ga Allah ba ya cutar da kowa sai kansa, kuma ba zai cutar da Allah da komai ba, domin Allah Shi ne Mawadaci daga halittarsa, Abin yabo wanda Yake da kowace siffa kyakkyawa cikakkiya, da aiki mai kyau da ya cancanci a yabe shi a kansa."
+   ],
+   "text": "don kada ku yi baƙin ciki a kan abin da ya kuɓuce muku na dũniya, kuma kada ku yi murna da abin da Ya ba ku murnar fahariya da girman kai. Kuma Allah ba Ya son kowane mai girman kai da abin da aka ba shi na dũniya mai alfahari da shi a kan waninsa. Waɗannan masu girman kai su ne waɗanda ke rowa da dukiyarsu, ba sa ciyar da ita a hanyar Allah, kuma suna umartar mutane da rowa ta ƙawata musu ita. Kuma wanda ya kau da kai daga biyayya ga Allah ba ya cutar da kowa sai kansa, kuma ba zai cutar da Allah da komai ba, domin Allah Shi ne Mawadaci daga halittarsa, Abin yabo wanda Yake da kowace siffa kyakkyawa cikakkiya, da aiki mai kyau da ya cancanci a yabe shi a kansa.",
+   "backSentences": [
+    "so that you do not grieve over what escaped you of this world, nor rejoice at what He gave you with the rejoicing of arrogance and boastfulness.",
+    "And Allah does not love every arrogant one over what he was given of this world, boasting of it over others.",
+    "These arrogant ones are those who are stingy with their wealth and do not spend it in Allah's cause, and command people to stinginess by making it appealing to them.",
+    "And whoever turns away from obeying Allah harms only himself, and will not harm Allah at all, for Allah is the Self-Sufficient beyond His creation, the Praiseworthy who has every complete fine attribute and a beautiful deed deserving praise."
+   ],
+   "backTranslation": "so that you do not grieve over what escaped you of this world, nor rejoice at what He gave you with the rejoicing of arrogance and boastfulness. And Allah does not love every arrogant one over what he was given of this world, boasting of it over others. These arrogant ones are those who are stingy with their wealth and do not spend it in Allah's cause, and command people to stinginess by making it appealing to them. And whoever turns away from obeying Allah harms only himself, and will not harm Allah at all, for Allah is the Self-Sufficient beyond His creation, the Praiseworthy who has every complete fine attribute and a beautiful deed deserving praise.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:57:26",
+   "ar": "ولقد أرسلنا نوحًا وإبراهيم إلى قومهما، وجعلنا في ذريتهما النبوة والكتب المنزلة، فمِن ذريتهما مهتدٍ إلى الحق، وكثير منهم خارجون عن طاعة الله.",
+   "sentences": [
+    "Kuma lalle Mun aiki Nũhu da Ibrãhĩm zuwa ga mutanensu, kuma Muka sanya a zuriyarsu annabci da littattafai da aka saukar, to daga zuriyarsu akwai mai shiryuwa zuwa gaskiya, kuma da yawa daga cikinsu masu fita daga biyayya ga Allah ne."
+   ],
+   "text": "Kuma lalle Mun aiki Nũhu da Ibrãhĩm zuwa ga mutanensu, kuma Muka sanya a zuriyarsu annabci da littattafai da aka saukar, to daga zuriyarsu akwai mai shiryuwa zuwa gaskiya, kuma da yawa daga cikinsu masu fita daga biyayya ga Allah ne.",
+   "backSentences": [
+    "And We sent Nuh and Ibrahim to their people, and placed in their descendants prophethood and the revealed books, so among their descendants is one guided to the truth, and many of them depart from obedience to Allah."
+   ],
+   "backTranslation": "And We sent Nuh and Ibrahim to their people, and placed in their descendants prophethood and the revealed books, so among their descendants is one guided to the truth, and many of them depart from obedience to Allah.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibrahim"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:58:2",
    "ar": "الذين يُظاهرون منكم من نسائهم، فيقول الرجل منهم لزوجته: \"أنت عليَّ كظهر أمي\" -أي في حرمة النكاح- قد عصوا الله وخالفوا الشرع، ونساؤهم لَسْنَ في الحقيقة أمهاتهم، إنما هن زوجاتهم، ما أمهاتهم إلا اللائي ولدنهم. وإن هؤلاء المظاهِرين ليقولون قولا كاذبًا فظيعًا لا تُعرف صحته. وإن الله لعفو غفور عمَّن صدر منه بعض المخالفات، فتداركها بالتوبة النصوح.",
    "sentences": [
