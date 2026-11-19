@@ -1653,7 +1653,7 @@ const sideX = (d: Spec, dir: 'rtl' | 'ltr') => (dir === 'rtl' ? d.box.x1 : d.box
 
 /** A body card's head and foot: the number and the heading, «مسلم» small, in the kit's short-line face. */
 function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, heading: string, closing = false, cover = false) {
-  const { W, H } = d
+  const { W } = d
   const { i: at, n } = numberIn(o.pages, i)
   const lang = o.deck.lang
   const rtl = o.deck.dir === 'rtl'
@@ -1672,27 +1672,19 @@ function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, 
     return
   }
   if (d.style === 'paper') {
-    if (closing) return
+    // the head as it was (the heading at the reading side, the number at the other end, a gold rule under them; on
+    // the closing card «مسلم» for the heading), «مسلم» in the middle of the foot with no rule, and no large faint number
+    // (add-on 0072-add182 §5, §8)
     const start = rtl ? W - 96 : 96
     const end = rtl ? 96 : W - 96
     // mockup M2: the heading and the number at 32–34 (they were 26)
     const num = `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`
-    text(ctx, heading, start, d.headY, mf(heading, 34), PAPER_GOLD, rtl ? 'right' : 'left', dir)
+    const head = closing ? o.appName : heading
+    text(ctx, head, start, d.headY, mf(head, 34), PAPER_GOLD, rtl ? 'right' : 'left', dir)
     text(ctx, num, end, d.headY, mf(num, 32), PAPER_GOLD, rtl ? 'left' : 'right', dir)
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(96, d.headY + 35, W - 192, 1.5)
-    // The card's number large and faint toward the end of the reading.
-    ctx.save()
-    ctx.font = `700 ${H <= 1080 ? 230 : 300}px ${d.kit.title.stack}`
-    ctx.fillStyle = 'rgba(176,141,60,0.18)'
-    ctx.textAlign = rtl ? 'left' : 'right'
-    ctx.textBaseline = 'alphabetic'
-    ctx.direction = dir
-    // An ornament, not a text: the number again, large and faint, toward the end of the reading (over the story's band
-    // of the apps, which may cover it; the number is read in the head).
-    ctx.fillText(digitsOf(lang, at), rtl ? 70 : W - 70, d.safe.bottom < H ? d.safe.bottom : H - 40 - (H <= 1080 ? 40 : 60))
-    ctx.restore()
-    text(ctx, o.appName, rtl ? W - 110 : 110, d.footY, mf(o.appName, 32), '#1e3a6b', rtl ? 'right' : 'left', dir)
+    text(ctx, o.appName, W / 2, d.footY, mf(o.appName, SIGN_PX), '#1e3a6b', 'center', dir)
     return
   }
   // «الهندسة» (mockup M3): the heading at the reading side and «٢ من ٦» at the other end of the head, at 32–34 (the
@@ -2238,6 +2230,9 @@ const HERO: Partial<Record<Style, HeroCfg>> = {
   // add-on 0072-add180 §٢: about half the frame's height, the lines even, the by-line and the source two lines under a
   // gold separator
   manuscript: { max: 84, lines: [1, 3], fill: 0.5, lh: 1.7, byPx: 40, srcPx: 34, sepH: 76, gapBy: 8, gapSrc: 4, ink: { quote: '#f3e7c8', by: '#f3e7c8', src: '#d6c497' }, sep: (ctx, cx, y) => goldStarRule(ctx, cx, y) },
+  // add-on 0072-add182 §4, §6, §7: in the middle of the card, Amiri bold in a dark ink, the by-line and the source two
+  // lines under it with no ornament (the page's calm)
+  paper: { max: 84, lines: [1, 3], fill: 0.5, lh: 1.7, byPx: 40, srcPx: 34, sepH: 28, gapBy: 0, gapSrc: 4, ink: { quote: '#1f1a14', by: '#3d3227', src: '#5f4d31' } },
 }
 
 /** A card of a design of HERO drawn with its saying large; false where the design's room does not take it (the card is
@@ -2510,7 +2505,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     const fitBig = (from: number) => (name ? fitTitle(ctx, name, (px) => TF(name, px), from, 60, W - 220, 1) : fitTitle(ctx, deck.title, (px) => TF(deck.title, px), from, CHROME, W - 220, 4))
     const lhOf = (b: { px: number; lines: string[] }) => clearLh(TF(bigT, b.px), b.lines, b.px * (name ? 1.2 : Math.max(1.45, faceLh(TF(bigT, b.px)))), 'center')
     const partGap = Math.max(50, faceLh(MF(part || '١', cpx(32))) * pxIn(MF(part || '١', cpx(32))))
-    const blockOf = (b: { px: number; lines: string[] }) => (kicker ? 42 : 0) + 81.5 + b.lines.length * lhOf(b) + 81.5 + 42 + (part ? partGap : 0)
+    // no number on the cover (add-on 0072-add182 §3); the two short gold rules over and under the title stay
+    const blockOf = (b: { px: number; lines: string[] }) => (kicker ? 50 : 0) + 81.5 + b.lines.length * lhOf(b) + 81.5 + (part ? partGap : 0)
     let big = fitBig(name ? (H <= 1080 ? 220 : 290) : H <= 1080 ? 84 : 110)
     // clear of the foot's «مسلم» (and a story's bands): the block is centred in the band
     const roomBig = room0 < H ? room0 - 160 : H - 300
@@ -2523,8 +2519,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     const block = blockOf(big)
     let y = top0 + (room0 - block) / 2
     if (kicker) {
-      text(ctx, kicker, W / 2, y + 21, MF(kicker, cpx(32)), PAPER_GOLD, 'center', dirOfText(kicker))
-      y += 42
+      text(ctx, kicker, W / 2, y + 25, MF(kicker, cpx(36)), PAPER_GOLD, 'center', dirOfText(kicker))
+      y += 50
     }
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(W / 2 - 60, y + 40, 120, 1.5)
@@ -2534,9 +2530,8 @@ function drawCover2(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: P
     ctx.fillStyle = '#b08d3c'
     ctx.fillRect(W / 2 - 60, y + 40, 120, 1.5)
     y += 81.5
-    text(ctx, `${digitsOf(lang, 1)} / ${digitsOf(lang, n)}`, W / 2, y + 21, MF(digitsOf(lang, 1), cpx(32)), '#5f4d31', 'center', deck.dir)
-    if (part) text(ctx, part, W / 2, y + 21 + partGap, MF(part, cpx(32)), PAPER_GOLD, 'center', deck.dir)
-    text(ctx, o.appName, W / 2, d.footY, MF(o.appName, cpx(32)), '#1e3a6b', 'center', deck.dir)
+    if (part) text(ctx, part, W / 2, y + partGap / 2, MF(part, cpx(32)), PAPER_GOLD, 'center', deck.dir)
+    text(ctx, o.appName, W / 2, d.footY, MF(o.appName, SIGN_PX), '#1e3a6b', 'center', deck.dir)
     return
   }
   // «الهندسة»: the gold star large, the name in it in the tone's colour; the title under it, «١ من ٦» at the top.
@@ -2644,9 +2639,9 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   const hintFont = MF(o.scanHint, hintFit.px)
   const hintLh = clearLh(hintFont, hintFit.lines, hintFit.px * Math.max(1.3, faceLh(hintFont) * 0.7), 'center')
   // a story's, between its app's bands; the others between the head's and the foot's lines of a design of ./styles
-  const lo = d.lay ? d.lay.headY + 40 : ms ? d.headY + 40 : d.safe.top
-  const hi = d.lay ? d.lay.footY - 20 : ms ? d.footY - 40 : d.safe.bottom
-  const block = icon + 34 + line.lines.length * lineLh + 8 + hintFit.lines.length * hintLh + 40 + qr + 2 * pad + (d.style === 'paper' ? 50 + 42 : 0)
+  const lo = d.lay ? d.lay.headY + 40 : ms || d.style === 'paper' ? d.headY + 40 : d.safe.top
+  const hi = d.lay ? d.lay.footY - 20 : ms || d.style === 'paper' ? d.footY - 40 : d.safe.bottom
+  const block = icon + 34 + line.lines.length * lineLh + 8 + hintFit.lines.length * hintLh + 40 + qr + 2 * pad
   let y = lo + (hi - lo - block) / 2
   const cx = W / 2
   ctx.save()
@@ -2675,9 +2670,8 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   ctx.fill()
   drawStoreQr(ctx, o.storeUrl, { x: Math.round(cx - qr / 2), y: Math.round(y + pad), module, dark: qrDark, light: null })
   y += qr + 2 * pad
-  if (d.style === 'paper') text(ctx, `${digitsOf(deck.lang, at)} / ${digitsOf(deck.lang, n)}`, cx, y + 50 + 21, MF(digitsOf(deck.lang, at), cpx(32)), PAPER_GOLD, 'center', deck.dir)
   if (d.style === 'geometry') text(ctx, cornerOf(deck.lang, o.corner, at, n), cx, d.safe.bottom < H ? d.headY : 90, MF(cornerOf(deck.lang, o.corner, at, n), cpx(32)), '#3a2a14', 'center', deck.dir)
-  if (d.style === 'manuscript' || d.look) chrome(ctx, o, d, i, '', true)
+  if (d.style === 'manuscript' || d.style === 'paper' || d.look) chrome(ctx, o, d, i, '', true)
 }
 
 /** The cover of a design of ./styles: the number at the head, the kicker, the emblem (the name of Allah in it, in the
@@ -2904,7 +2898,8 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
     return { rects: [...own(d.ill), ...(d.illCover && d.text ? own(d.illCover) : [])] }
   }
   // a design of ./styles: inside the page's 40 px margin
-  const m = style === 'manuscript' ? 50.75 : style === 'paper' || d.look ? 40 : 30
+  // «الورق»: 72 px, its corner diamonds in from the edge outside it (add-on 0072-add182 §2)
+  const m = style === 'manuscript' ? 50.75 : style === 'paper' ? 72 : d.look ? 40 : 30
   return { rects: [{ x0: m, x1: d.W - m, top: m, bottom: d.H - m }] }
 }
 
@@ -2915,6 +2910,9 @@ export function writingFrame(style: Style, shape: Shape): { rects: { x0: number;
 const DIAMOND = { at: 8.5 / 214, half: (9 * Math.SQRT1_2) / 214 }
 /** The least room between a diamond and the card's edge, and between it and the writing frame. */
 const DIAMOND_EDGE = 4
+/** A design whose diamonds sit further in, never cut by a card's rounded corner (the fan's): their middle this far in
+ *  (add-on 0072-add182 §2: «الورق»'s four, a little in from the edge, with no frame). */
+const DIAMOND_IN: Partial<Record<Style, number>> = { paper: 52 }
 const DIAMOND_GAP = 2
 export type Diamond = { x: number; y: number; half: number; color: string }
 
@@ -2941,7 +2939,7 @@ export function cornerDiamonds(style: Style, shape: Shape, kind: Page['kind'] = 
   const h0 = W * DIAMOND.half
   const at = (k: number) => {
     const half = h0 * k
-    const c = Math.max(DIAMOND_EDGE + half, c0 * k)
+    const c = Math.max(DIAMOND_EDGE + half, c0 * k, DIAMOND_IN[style] ?? 0)
     return { c, half }
   }
   const clear = (c: number, half: number) =>
