@@ -4,6 +4,8 @@
 // bn, hi, ta, ml, ur, am). One book at a time. Not a dependency of the repository:
 //   swiftc -O scripts/ingest/vision-ocr.swift -o /tmp/vision-ocr
 //   /tmp/vision-ocr <book.pdf> <lang,lang> [first-page last-page] > <book.pdf>.ocr.txt
+// With OCR_Y=1 each line is «<top>\t<text>», its top as a fraction of the page (0 at the top), so another OCR's lines
+// can be set among them (scripts/ingest/ocr-merge.py).
 import Foundation
 import PDFKit
 import Vision
@@ -30,6 +32,11 @@ for i in from...to {
     try? VNImageRequestHandler(cgImage: cg, options: [:]).perform([req])
     print("[[page \(i)]]")
     let obs = (req.results ?? []).sorted { $0.boundingBox.midY > $1.boundingBox.midY }
-    for o in obs { if let t = o.topCandidates(1).first { print(t.string) } }
+    let withY = ProcessInfo.processInfo.environment["OCR_Y"] == "1"
+    for o in obs {
+      if let t = o.topCandidates(1).first {
+        print(withY ? String(format: "%.4f\t%@", 1 - o.boundingBox.maxY, t.string) : t.string)
+      }
+    }
   }
 }

@@ -217,6 +217,9 @@ def lex_score(lang, t):
     return sum(1 for x in toks if rx.match(x)) / len(toks)
 
 
+USED = {}  # a paragraph's first line -> the lines it took (for the OCR confidence check)
+
+
 def pdf_para(cfg, lines, b, blocks_start, limit):
     """add-on 0072-add177 §3أ: the paragraphs after a block, up to the next Arabic block, a page's footnotes and its
     number left out. A paragraph opens on a line that starts with a space or an opening mark (the PDFs set each
@@ -252,9 +255,9 @@ def pdf_para(cfg, lines, b, blocks_start, limit):
         if blank:
             cur = None; blank = False
         if cur is None or raw[:1] == ' ' or (l[:1] in OPEN and cfg.get('openStarts', True)) or (cfg.get('numPrefix') and re.match(cfg['numPrefix'], l)):
-            cur = {'start': j - 1, 'lines': [l]}; paras.append(cur)
+            cur = {'start': j - 1, 'lines': [l], 'idx': [j - 1]}; paras.append(cur)
         else:
-            cur['lines'].append(l)
+            cur['lines'].append(l); cur['idx'].append(j - 1)
         if re.search(cfg['close'], l) if cfg.get('close') else CLOSE.search(l):
             cur = None
     sep = cfg.get('sep', ' ')
@@ -270,6 +273,7 @@ def pdf_para(cfg, lines, b, blocks_start, limit):
             continue
         if cfg.get('lex') and lex_score(cfg['lex'], head) < 0.1:
             continue
+        USED[p['start']] = p['idx']
         return p['start'], t
     return None
 
@@ -346,6 +350,9 @@ LANGS = {
            'close': r'\(\d{1,2}\)\s*$', 'numPrefix': r'^\d{1,3}-\(\d{1,3}\)', 'openStarts': False},
     # decision 132: the Arabic by Vision OCR, matched with the number (scripts/ingest/vision-ocr.swift)
     'de': {'item': 247027, 'file': 'de_Hisnul_ElMuslim.pdf', 'pick': 'ocr-numbered', 'num': None, 'by': 'Ministerium für islamische Angelegenheiten, Stiftungen, Da’wa und Rechtweisung'},
+    # decision 134: the Arabic by Vision, the translation by tesseract.js (tessdata_best), set together by their place on
+    # the page (scripts/ingest/ocr-merge.py); a translation with a line tesseract was unsure of is left out
+    'hi': {'item': 2842335, 'file': 'risala_hi_hisnul-muslim_4.0.pdf', 'ext': '.ocrm.txt', 'pick': 'pdf-para', 'skeleton': True, 'open': OPEN, 'num': None, 'ocr': True, 'by': 'Message of The Two Holy Mosques'},
     'zh': {'item': 2846954, 'file': 'risala_zh-hisnul_muslim.pdf', 'pick': 'quote-before', 'skeleton': True, 'sep': '', 'ratio': (0.15, 2.5), 'num': None, 'by': 'Message of The Two Holy Mosques'},
     'uz': {'item': 2809940, 'file': 'uz_Musulmonning_qorgoni.docx', 'pick': 'prefix:\\d{1,3}-\\d{1,3}\\.', 'num': r'^\s*(\d{1,3}) -'},
 }
@@ -493,6 +500,9 @@ def clean(cfg, raw):
                 t = t[:-1].strip()
         if cfg['pick'] == 'pdf-para':
             t = re.sub(r'^<>\s*|\s*>>\s*\.?$', '', t).strip()
+        if cfg.get('ocr'):
+            # a footnote mark OCR read as «?», «*», «!» or «%» after the closing quotation mark
+            t = re.sub(r'(?<=[»”"])\s*[?*!%$¹²³]+\s*$', '', t).strip()
         # a paragraph the edition sets in brackets or quotation marks as a whole, with the full stop after them
         m = re.fullmatch(r'[(«“"]([^()«»“”"]*)[)»”"]+\s*[.,]?', t)
         if m:
@@ -591,7 +601,9 @@ def ocr_numbered(lang, cfg, E, dump=False):
 def build(lang, cfg, E, dump=False):
     if cfg.get('pick') == 'ocr-numbered':
         return ocr_numbered(lang, cfg, E, dump)
-    src = os.path.join(STAGE, lang, cfg['file'] + '.txt')
+    src = os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))
+    conf = json.load(open(os.path.join(STAGE, lang, cfg['file'] + '.ocrm.conf.json'))) if cfg.get('ext') == '.ocrm.txt' else None
+    USED.clear()
     lines = open(src).read().split('\n')
     if cfg.get('reverse'):
         # the Swahili edition's text layer writes each Arabic line backwards (visual order): read it the right way
@@ -631,6 +643,19 @@ def build(lang, cfg, E, dump=False):
             continue
         b, (j, raw) = got[0]
         text = clean(cfg, raw)
+        if conf is not None:
+            # decision 134: OCR by tesseract.js; a translation any of whose lines it was not sure of is left out
+            idx = USED.get(j, [j])
+            cs = [conf[i] for i in idx if i < len(conf) and conf[i]]
+            if not cs or any(c[0] < 65 or c[1] < 85 for c in cs):
+                misses['OCR not sure of a line'] += 1
+                if dump:
+                    print('  UNSURE', e['key'], [c for c in cs], raw[:120])
+                continue
+        if conf is not None and not re.search(r'[.!?।॥»”"\)]$', text):
+            # an OCR'd translation that stops mid-sentence (a line or a page lost): left out
+            misses['OCR text ends mid-sentence'] += 1
+            continue
         if cfg.get('kit'):
             text = respace(os.path.join(STAGE, lang, cfg['file']), text)
             # a hyphen at a line's end is the word's own («kesalahan-kesalahanku»): the line break is not a space
@@ -695,9 +720,17 @@ if __name__ == '__main__':
         print(lang, len(rows), 'of', len(E), dict(misses))
         if dump:
             continue
+        if len(rows) <= 10:
+            # decision 134: too few sure rows to be worth a language's file (the test asks for more than ten): none
+            for d_ in ('data/hisn-meanings', 'data/samples/islamhouse-hisn'):
+                fp = os.path.join(ROOT, d_, f'{lang}.json')
+                if os.path.exists(fp):
+                    os.remove(fp)
+            report['langs'][lang] = {'item': cfg['item'], 'file': cfg['file'], 'matched': len(rows), 'of': len(E), 'notTaken': dict(misses), 'written': False}
+            continue
         it = items[(lang, cfg['item'])]
         f = next(x for x in it['files'] if x['name'] == cfg['file'])
-        staged = open(os.path.join(STAGE, lang, cfg['file'] + '.txt')).read()
+        staged = open(os.path.join(STAGE, lang, cfg['file'] + cfg.get('ext', '.txt'))).read()
         mark = re.search(r'\b([a-z]{2}\d+v[\d.]+\s*-\s*\d{2}/\d{2}/\d{4})', staged)
         by = cfg.get('by') or (', '.join(it['translator']) if it['translator'] else next((x for x in it['publisher'] if x), None))
         src = {
@@ -722,7 +755,7 @@ if __name__ == '__main__':
             json.dump(out, fh, ensure_ascii=False, indent=1); fh.write('\n')
         sample = {
             '_about': f'Up to 20 rows of data/hisn-meanings/{lang}.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item {it["id"]}, {it["url"]}.',
-            'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}.txt',
+            'lang': lang, 'staged': f'data/raw/staging-1.3/islamhouse-hisn/{lang}/{cfg["file"]}{cfg.get("ext", ".txt")}',
             'rows': [{'key': k, 'text': v['text'], 'line': v['line'], 'arLine': v['arLine']} for k, v in sorted(rows.items())[:20]],
         }
         os.makedirs(os.path.join(ROOT, 'data/samples/islamhouse-hisn'), exist_ok=True)
