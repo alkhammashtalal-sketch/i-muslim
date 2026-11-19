@@ -58,6 +58,11 @@ describe('rich-client.ts', () => {
   it('the pieces: ours around the quotes, each quote as the data has it', () => {
     expect(richPieces(done)).toEqual([{ text: 'Ia nag-ingon: ' }, { quote: done.quotes[0] }, { text: ' ug kini naglangkob sa pag-ampo.' }])
   })
+  it('finds a human quote that holds « » of its own (QuranEnc’s French 36:82, Russian or Kazakh typography)', () => {
+    const q = { kind: 'human' as const, text: 'lorsqu’Il veut une chose, de dire : « Sois ! » et celle-ci s’accomplit', source: 'quran:36:82', translator: 'Rachid Maach', lang: 'fr' }
+    const d: RichDone = { tr: `Celui à qui il suffit, «${q.text}», selon Sa volonté.`, quotes: [q], mark: 'machine', label: 'ترجمة آلية' }
+    expect(richPieces(d)).toEqual([{ text: 'Celui à qui il suffit, ' }, { quote: q }, { text: ', selon Sa volonté.' }])
+  })
 })
 
 describe('the ids (rich-ids.ts): the Worker’s', () => {

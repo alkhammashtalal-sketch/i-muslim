@@ -72,16 +72,18 @@ export async function askRich(route: RichRoute, id: string, lang: string, suppor
 
 /** The translation cut at its quotes, in their order («…» around each; the words between are ours). */
 export function richPieces(d: RichDone): RichPiece[] {
+  // Each quote found by «its own text», in order (as fillRich put them in), not cut at the first » after a «: a human
+  // translation may hold « » of its own (QuranEnc's French 36:82 «… « Sois ! » …», and the « » of Russian or Kazakh
+  // typography), which the old cut missed, showing the quote as our words with no translator (heavy check, 19 November).
   const out: RichPiece[] = []
   let at = 0
-  let k = 0
-  for (const m of d.tr.matchAll(/«([^»]*)»/g)) {
-    const q = d.quotes[k]
-    if (!q || q.text !== m[1]) continue
-    k++
-    if (m.index! > at) out.push({ text: d.tr.slice(at, m.index) })
+  for (const q of d.quotes) {
+    const s = `«${q.text}»`
+    const i = d.tr.indexOf(s, at)
+    if (i < 0) continue
+    if (i > at) out.push({ text: d.tr.slice(at, i) })
     out.push({ quote: q })
-    at = m.index! + m[0].length
+    at = i + s.length
   }
   if (at < d.tr.length) out.push({ text: d.tr.slice(at) })
   return out
