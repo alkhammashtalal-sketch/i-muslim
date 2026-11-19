@@ -1,0 +1,22 @@
+{
+  "_about": "The any-language layer (add-on 0072-add179 §1, add-on 0072-add181; worker/src/anylang/). translateModel: the runtime model of llm.json (CLAUDE.md §5). reviewModel: the independent review by another model (CLAUDE.md §1 method 2), a back-translation in a fresh call; on Workers AI on the existing plan (CLAUDE.md §9: no new service). Prices from https://developers.cloudflare.com/workers-ai/platform/pricing/ (read 19 November 2026): deepseek-v4.1-flash-1017 $0.300 / $1.200 per M input / output tokens; gpt-oss-120b $0.350 / $0.750.",
+  "translateModel": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "reviewModel": "@cf/openai/gpt-oss-120b",
+  "prices": {
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": { "input": 0.3, "output": 1.2 },
+    "@cf/openai/gpt-oss-120b": { "input": 0.35, "output": 0.75 },
+    "@cf/google/gemma-4-26b-a4b-it": { "input": 0.1, "output": 0.3 },
+    "@cf/meta/llama-4-scout-17b-16e-instruct": { "input": 0.27, "output": 0.85 }
+  },
+  "_review": "A string passes the review when the reviewer names the language asked for and its back-translation scores chrF ≥ itemPass against the English (scripts/anylang/quality-test.mjs sets the same threshold for the list). A string that fails is translated once more; failing again, it is left out and the reader sees the English for it.",
+  "itemPass": 0.4,
+  "uiPartSize": 60,
+  "contentMaxChars": 1500,
+  "maxTokensPart": 6000,
+  "timeoutMs": 90000,
+  "_caps": "add-on 0072-add179 §1 «التكلفة»: a daily spend cap for the layer's model calls (both models), an alert line at alertAt of it (worker/src/anylang/spend.ts; how it reaches Talal is in relay/w1/0072-review-queue/anylang-1.3/README.md §5), and per-device caps by the daily HMAC of limits.ts. At a cap the routes answer 200 with what is stored and {capped: true}: the app shows the English, never an error. The monthly budget of limits.json bounds these calls too (they are recorded in usage_monthly).",
+  "dailyBudgetUsd": 5,
+  "alertAt": 0.8,
+  "uiPartsPerDevice": 150,
+  "contentPerDevice": 40
+}
