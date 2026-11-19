@@ -17,7 +17,7 @@
  },
  "names": {
   "1": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "As-Samad means the perfect Lord and master, the Great, who lacks no attribute of perfection but has it, described with its utmost degree and its completeness."
@@ -60,17 +60,39 @@
     },
     "deep.4": {
      "tr": "Ali ibn Abi Talhah said, on the authority of Ibn Abbas: He is the master whose lordship is complete, the noble whose nobility is complete, and the great whose greatness is complete"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "2": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Hafīz is the One who preserves what He created, whose knowledge encompasses what He brought into being, and who protects His close servants from falling into sins and ruin."
     },
     "meaning.1": {
      "tr": "He is gentle with them in their movements and their stillness, and He counts the deeds of His servants and their recompense. Al-Hafīz includes two meanings."
+    },
+    "meaning.2": {
+     "tr": "«Indeed my Lord is, over all things, Guardian» that is: a witness and guardian of the words and deeds of His servants, and He repays them for them: good for good, and evil for evil",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed my Lord is, over all things, Guardian",
+       "source": "quran:11:57",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Hafīz preserves what He created, and His knowledge encompasses all that He brought into being.",
@@ -107,19 +129,63 @@
      "basis": {
       "tr": "that is: guard His commands by carrying them out, His prohibitions by avoiding them, and His limits by not transgressing them, and He will protect you in yourself, your religion, your wealth and your children"
      }
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "3": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His most beautiful names is Al-Latīf: the One whose knowledge is so subtle that it perceives hidden and concealed things, what the hearts contain and what lies hidden in the earth as seeds, who is gentle with His close servants and chosen ones, making the easy path easy for them and keeping them from the hard one."
+    },
+    "meaning.1": {
+     "tr": "Subtlety, as an attribute of His, means: the One who perceives the hearts and the secrets, who brings His servants, especially the believers, to what is good for them «from where they do not know», and without their reckoning it.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "from where they do not know",
+       "source": "quran:7:182",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Latīf knows the most hidden of things, even what is in the hearts and the seeds within the earth.",
      "basis": {
       "tr": "The One whose knowledge is so subtle that it perceives hidden and concealed things, what the hearts contain and what lies hidden in the earth as seeds"
+     }
+    },
+    "easy.1": {
+     "tr": "And He brings good to His servants «from where they did not perceive».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "from where they did not perceive",
+       "source": "quran:16:26",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The One who brings His servants, especially the believers, to what is good for them «from where they do not know», and without their reckoning it.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "from where they do not know",
+        "source": "quran:7:182",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -137,13 +203,35 @@
     "deep.3": {
      "tr": "Part of Allah's gentleness with His servant is that He makes the sins with which He tests him a cause of His mercy, opening to him, when they happen, the door of repentance, humble entreaty and earnest supplication to his Lord"
     },
+    "deep.4": {
+     "tr": "He acknowledged this blessing and said: «Indeed, my Lord is Subtle in what He wills. Indeed, it is He who is the Knowing, the Wise»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, my Lord is Subtle in what He wills. Indeed, it is He who is the Knowing, the Wise",
+       "source": "quran:12:100",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.5": {
      "tr": "and: provide for me, O Razzāq, and be gentle with me, O Latīf, and the like"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "4": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Heal this sick person; You, glory be to You, are Ash-Shāfī, and I seek a means to You by Your name Ash-Shāfī: there is no healing that comes to the sick except Your healing and Your well-being."
@@ -197,11 +285,22 @@
     },
     "deep.7": {
      "tr": "The answer: supplication is worship, and it does not conflict with reward and expiation, because both come with the first illness and with patience in it"
+    },
+    "deep.9": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "5": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Wakīl is the One who takes charge of the management of His creation by His knowledge, His perfect power and the all-embracing nature of His wisdom, who takes charge of His close servants, makes the easy path easy for them, keeps them from the hard one and suffices them in their affairs. Whoever takes Him as a disposer of affairs, He suffices him."
@@ -227,8 +326,41 @@
       "tr": "Complete trusteeship requires that the trustee know what he has been entrusted with, encompass its details, and have complete power over what he is entrusted with"
      }
     },
+    "deep.1": {
+     "tr": "that Allah, the Exalted, informed about His noble self that He is the creator of the whole world, upper and lower, and that «He is Disposer of all things»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Disposer of all things",
+       "source": "quran:6:102",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "who takes charge of His close servants, makes the easy path easy for them, keeps them from the hard one and suffices them in their affairs"
+    },
+    "deep.3": {
+     "tr": "His informing that «He is Disposer of all things» shows that His knowledge encompasses all things, that His power to manage them is perfect, that His management is perfect, and that His wisdom, by which He puts things in their places, is perfect",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Disposer of all things",
+       "source": "quran:6:102",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Whoever finds something burdensome, let him say: «Sufficient for us is Allah, and [He is] the best Disposer of affairs».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Sufficient for us is Allah, and [He is] the best Disposer of affairs",
+       "source": "quran:3:173",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.5": {
      "tr": "An encouragement to seek Allah's help, to take refuge in Him, and to hasten to righteous deeds."
@@ -238,17 +370,75 @@
      "basis": {
       "tr": "and suffices them in their affairs. Whoever takes Him as a disposer of affairs, He suffices him."
      }
+    },
+    "deep.8": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "6": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names, the Exalted, are Ash-Shākir and Ash-Shakūr: the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
     },
+    "meaning.1": {
+     "tr": "«Indeed, He is Forgiving and Appreciative»: He forgave them their bad deeds and accepted from them their few good deeds.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is Forgiving and Appreciative",
+       "source": "quran:35:30",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.2": {
      "tr": "He is Forgiving, that is, of their sins, and Appreciative of the little they do"
+    },
+    "easy.0": {
+     "tr": "Ash-Shakūr accepts a small sincere deed, «overlooking much» of slips.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "overlooking much",
+       "source": "quran:5:15",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "He is the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips"
+     }
+    },
+    "easy.1": {
+     "tr": "«We will not allow to be lost the reward of any who did well in deeds», rather He multiplies it many times over.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "We will not allow to be lost the reward of any who did well in deeds",
+       "source": "quran:18:30",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "«We will not allow to be lost the reward of any who did well in deeds», rather He multiplies it manifold, without number or reckoning",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "We will not allow to be lost the reward of any who did well in deeds",
+        "source": "quran:18:30",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.2": {
      "tr": "Whoever gives up something for the sake of Allah, Allah compensates him with something better.",
@@ -270,11 +460,22 @@
     },
     "deep.5": {
      "tr": "that is: so that He may give them in full the reward for what they did and multiply it for them with increases that never crossed their minds"
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "7": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Jabbār means the Most High, the Exalted, and it means the Subduer, and it means"
@@ -320,11 +521,22 @@
     },
     "deep.6": {
      "tr": "Al-Mutakabbir is the One to whom belong grandeur and greatness, who is exalted above all defects, wrongdoing and injustice."
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "8": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Ghafūr is the One who has always forgiven sins and accepts the repentance of everyone who repents"
@@ -332,10 +544,41 @@
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: the One who has always been, and always will be, known for pardon and described by forgiveness and overlooking the faults of His servants."
     },
+    "meaning.2": {
+     "tr": "«Indeed, it is He who is the Forgiving, the Merciful» that is: forgiveness and mercy are His attributes, two attributes inseparable from His very self, which are never apart from His being",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, it is He who is the Forgiving, the Merciful",
+       "source": "quran:12:98",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "easy.0": {
      "tr": "Al-Ghafūr forgives sins, and accepts the repentance of everyone who repents.",
      "basis": {
       "tr": "Al-Ghafūr is the One who has always forgiven sins and accepts the repentance of everyone who repents"
+     }
+    },
+    "easy.1": {
+     "tr": "So let no one despair of Allah's mercy, however many his sins.",
+     "basis": {
+      "tr": "«do not despair of the mercy of Allah» that is: do not despair of it, and «do not throw [yourselves] with your [own] hands into destruction»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "do not despair of the mercy of Allah",
+        "source": "quran:39:53",
+        "translator": "Sahih International"
+       },
+       {
+        "kind": "human",
+        "text": "do not throw [yourselves] with your [own] hands into destruction",
+        "source": "quran:2:195",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -343,6 +586,17 @@
      "basis": {
       "tr": "Allah has opened the ways to obtaining His forgiveness: repentance, seeking forgiveness, faith, righteous deeds, doing good to Allah's servants, and pardoning them"
      }
+    },
+    "deep.1": {
+     "tr": "This noble verse is a call to all sinners, disbelievers and others, to repentance and turning back, and an announcement that «Allah forgives all sins» for whoever repents of them and turns away from them",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah forgives all sins",
+       "source": "quran:39:53",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.2": {
      "tr": "and strong hope in Allah's bounty, thinking well of Allah, and other things Allah has made a means of nearness to His forgiveness"
@@ -353,16 +607,49 @@
     "deep.4": {
      "tr": "and their effects have never ceased to flow through existence, filling all that exists"
     },
+    "deep.5": {
+     "tr": "But know your Lord by His names that point to His generosity and bounty, and know that «Allah forgives all sins»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah forgives all sins",
+       "source": "quran:39:53",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.7": {
      "tr": "So the one who supplicates says, for example: O Allah, forgive me and have mercy on me, indeed You are Al-Ghafūr, Ar-Rahīm"
+    },
+    "deep.8": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "9": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Qarīb, that is: He is near to everyone, and His nearness is of two kinds"
+    },
+    "meaning.1": {
+     "tr": "A general nearness to everyone by His knowledge, His awareness, His watching, His witnessing and His encompassing, and He is nearer to the human being «than [his] jugular vein».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "than [his] jugular vein",
+       "source": "quran:50:16",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "And a special nearness to those who worship Him, ask Him and respond to Him, a nearness that implies love, support and backing in their movements and stillness, answering those who call, acceptance and reward."
@@ -385,19 +672,80 @@
       "tr": "That is why His name Al-Mujīb is joined with His name Al-Qarīb"
      }
     },
+    "deep.1": {
+     "tr": "«Indeed, my Lord is near and responsive» that is: near to the one who calls upon Him, whether in a prayer of asking or a prayer of worship, answering him by giving him what he asks and accepting his worship",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, my Lord is near and responsive",
+       "source": "quran:11:61",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "This nearness of His is one whose reality cannot be grasped; only its effects are known: His gentleness with His servant, His care for him, His granting of success and guidance, and among its effects the answering of those who call and the rewarding of those who worship"
+    },
+    "deep.3": {
+     "tr": "So seek His forgiveness for what came from you of disbelief, associating partners and sins, and give them up, «then repent to Him» that is: return to Him with sincere repentance and turning back",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "then repent to Him",
+       "source": "quran:11:61",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "«Indeed, my Lord is near and responsive» as the Exalted said: «And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, my Lord is near and responsive",
+       "source": "quran:11:61",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me",
+       "source": "quran:2:186",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "10": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Allah is the One who is worshipped and adored, the Lord of divinity and of servitude over all His creation, because of the attributes of divinity with which He is described, which are the attributes of perfection"
     },
     "meaning.1": {
      "tr": "The name Allah is the one that gathers all the most beautiful names and the highest attributes"
+    },
+    "meaning.2": {
+     "tr": "«I am Allah. There is no deity except Me» that is: Allah, who deserves divinity and is described by it, because He is perfect in His names and attributes and unique in His acts",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "I am Allah. There is no deity except Me",
+       "source": "quran:20:14",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Allah is the One worshipped, whom hearts adore and worship, because of His perfection.",
@@ -409,6 +757,20 @@
      "tr": "The name Allah gathers the meanings of all the most beautiful names.",
      "basis": {
       "tr": "The name Allah is the one that gathers all the most beautiful names and the highest attributes"
+     }
+    },
+    "easy.2": {
+     "tr": "And no one other than Him possesses «any benefit or any harm», so love, fear and hope are tied to Him alone.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "any benefit or any harm",
+       "source": "quran:13:16",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "Once it is established in his mind that Allah alone is the One worshipped, it becomes necessary for him to tie his love, fear and hope to his Lord"
      }
     },
     "deep.1": {
@@ -430,17 +792,59 @@
     },
     "deep.4": {
      "tr": "Allah is the name that gathers all the meanings of divinity, which are all the attributes of perfection"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "11": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Wāhid, Al-Ahad is the One who is unique in all perfections and alone in every perfection, glory, majesty, beauty, praise, wisdom, mercy and the other attributes of perfection, so He has in them no like and no equal"
     },
+    "meaning.1": {
+     "tr": "«He is Allah, [who is] One» that is: oneness is confined to Him, so He is Al-Ahad, alone in perfection, who has «the best names», and the perfect and most exalted attributes, the sacred acts, with no equal and no like.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Allah, [who is] One",
+       "source": "quran:112:1",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "the best names",
+       "source": "quran:20:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.2": {
      "tr": "He is Al-Wāhid, Al-Ahad, who has no equal and no helper, no peer, no likeness and no match"
+    },
+    "easy.0": {
+     "tr": "Al-Ahad is the One alone in perfection, with no like and no equal.",
+     "basis": {
+      "tr": "He is Al-Ahad, alone in perfection, who has «the best names», and the perfect and most exalted attributes, the sacred acts, with no equal and no like.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "the best names",
+        "source": "quran:20:8",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "So He must be declared one in belief, word and deed.",
@@ -465,11 +869,33 @@
     },
     "deep.4": {
      "tr": "and nothing resembling Him in any way"
+    },
+    "deep.5": {
+     "tr": "who has «the best names», and the perfect and most exalted attributes, the sacred acts",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "the best names",
+       "source": "quran:20:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "12": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His most beautiful names is Al-ʿAliyy, Al-Aʿlā, and that shows that all the meanings of highness are established for Allah in every respect: He has highness of essence"
@@ -512,11 +938,22 @@
     },
     "deep.5": {
      "tr": "Al-ʿAliyy, above whom there is none higher; Al-Kabīr, greater than whom there is none; exalted, holy and far above every defect"
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "13": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "«Recite, and your Lord is the most Generous -» that is: of many and vast attributes, of much generosity and kindness, vast in bounty.",
@@ -544,6 +981,40 @@
       "tr": "whose kindness, gifts and generosity cover all beings"
      }
     },
+    "easy.2": {
+     "tr": "Part of His generosity is that He «Taught man that which he knew not».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Taught man that which he knew not",
+       "source": "quran:96:5",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "«Recite, and your Lord is the most Generous -» «Who taught by the pen -» «Taught man that which he knew not.»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Recite, and your Lord is the most Generous -",
+        "source": "quran:96:3",
+        "translator": "Sahih International"
+       },
+       {
+        "kind": "human",
+        "text": "Who taught by the pen -",
+        "source": "quran:96:4",
+        "translator": "Sahih International"
+       },
+       {
+        "kind": "human",
+        "text": "Taught man that which he knew not.",
+        "source": "quran:96:5",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "These names point to the vastness of His mercy and of His gifts, with which He has covered all existence according to what His wisdom requires."
     },
@@ -555,11 +1026,22 @@
     },
     "deep.4": {
      "tr": "In this the righteous and the sinner share, the people of the heavens and the people of the earth, those held responsible and others."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "14": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Ilāh is the One who gathers all attributes of perfection and qualities of majesty, so all the most beautiful names are included in this name"
@@ -593,11 +1075,33 @@
     },
     "deep.2": {
      "tr": "By His mercy creatures came to exist, by His mercy they received every kind of perfection, and by His mercy every punishment was repelled from them"
+    },
+    "deep.3": {
+     "tr": "So when it is known that «whatever you have of favor - it is from Allah», and that none of creation benefits another",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "whatever you have of favor - it is from Allah",
+       "source": "quran:16:53",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "15": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "The Prophet, peace and blessings be upon him, explained it fully and clearly, saying: «You are the First, there is nothing before You»",
@@ -661,11 +1165,22 @@
     },
     "deep.5": {
      "tr": "It is recommended to begin supplication by praising Allah with His most beautiful names and His highest attributes."
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "16": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "«You are the Last and there is nothing after You»",
@@ -678,6 +1193,9 @@
       }
      ]
     },
+    "meaning.1": {
+     "tr": "Al-Ākhir shows that He is the final goal, and As-Samad to whom creatures turn with their worship, their longing, their fear and all their needs."
+    },
     "meaning.2": {
      "tr": "and Al-Ākhir: «there is nothing after You»",
      "quotes": [
@@ -689,6 +1207,34 @@
       }
      ]
     },
+    "easy.0": {
+     "tr": "Al-Ākhir: «there is nothing after You». He remains, and everything perishes.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "there is nothing after You",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "And there remains «the Ever-Living who does not die»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "the Ever-Living who does not die",
+        "source": "quran:25:58",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "He is the goal to which creatures turn with their longing, their fear and all their needs.",
+     "basis": {
+      "tr": "Al-Ākhir shows that He is the final goal, and As-Samad to whom creatures turn with their worship, their longing, their fear and all their needs."
+     }
+    },
     "easy.2": {
      "tr": "However far forward people may reckon later ages, Allah is after that.",
      "basis": {
@@ -697,6 +1243,17 @@
     },
     "deep.3": {
      "tr": "that is: everyone on the earth, of humans, jinn, animals and all other creatures, will perish, die and be destroyed"
+    },
+    "deep.4": {
+     "tr": "«Owner of Majesty and Honor» that is: the possessor of greatness, grandeur and glory, for whose sake one is magnified, venerated and honored",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Owner of Majesty and Honor",
+       "source": "quran:55:27",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.5": {
      "tr": "and honor, which is vastness of bounty and generosity, and which calls for honoring His close servants and the elect of His creation with kinds of honor"
@@ -709,11 +1266,22 @@
     },
     "deep.8": {
      "tr": "He is the One who brought time and all that exists into being, and all of it depends for its existence and continuance on Allah"
+    },
+    "deep.10": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "17": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "«You are the Highest and there is nothing above You»",
@@ -760,6 +1328,20 @@
       "tr": "and the vanishing of everything before His greatness, of essences and attributes"
      }
     },
+    "easy.2": {
+     "tr": "There is no contradiction between His names Az-Zāhir and Al-Bātin: He is the High in His nearness, the Near in His highness.",
+     "basis": {
+      "tr": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «There is nothing like unto Him», in all the qualities, so He is the High in His nearness, the Near in His highness",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "There is nothing like unto Him",
+        "source": "quran:42:11",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.2": {
      "tr": "Allah, glory be to Him, the Exalted, is above the world in a real aboveness."
     },
@@ -769,13 +1351,46 @@
     "deep.4": {
      "tr": "Al-Awwal, Al-Ākhir, Az-Zāhir and Al-Bātin are among the most beautiful names."
     },
+    "deep.5": {
+     "tr": "So He is the One «[who is] above the Throne established», who has taken hold of the dominion, and is described with all the attributes of greatness, grandeur, majesty and beauty and the utmost perfection",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "[who is] above the Throne established",
+       "source": "quran:20:5",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.6": {
      "tr": "So he explained each name with its whole meaning, and negated of it everything that opposes and contradicts it"
+    },
+    "deep.7": {
+     "tr": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «There is nothing like unto Him», in all the qualities, so He is the High in His nearness, the Near in His highness",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "There is nothing like unto Him",
+       "source": "quran:42:11",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.9": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "18": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "The Prophet, peace and blessings be upon him, explained it fully and clearly, saying: «You are the First, there is nothing before You, You are the Last and there is nothing after You, You are the Highest and there is nothing above You, and You are the Nearest and there is nothing nearer than You.»",
@@ -791,6 +1406,51 @@
     "meaning.1": {
      "tr": "Al-Bātin shows that He is aware of the secrets, the inner thoughts, the hidden and the concealed, and the finest details of things, as it shows the perfection of His nearness and closeness"
     },
+    "meaning.2": {
+     "tr": "and Al-Bātin: «there is nothing nearer than You». «He is, of all things, Knowing»: His knowledge has encompassed the outward and the inward, the secrets and the hidden, the earlier matters and the later",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "there is nothing nearer than You",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "He is, of all things, Knowing",
+       "source": "quran:57:3",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Bātin is the One from whom «nothing is hidden»: He knows what is in the hearts and what is hidden of matters and their finest details.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "nothing is hidden",
+       "source": "quran:3:5",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "Al-Bātin shows that He is aware of the secrets, the inner thoughts, the hidden and the concealed, and the finest details of things"
+     }
+    },
+    "easy.1": {
+     "tr": "Though high, He is near to His servants, so there is no contradiction between His name Az-Zāhir and His name Al-Bātin.",
+     "basis": {
+      "tr": "Az-Zāhir and Al-Bātin do not contradict each other, because Allah, «There is nothing like unto Him», in all the qualities, so He is the High in His nearness, the Near in His highness",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "There is nothing like unto Him",
+        "source": "quran:42:11",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.2": {
      "tr": "So he explained each name with its whole meaning, and negated of it everything that opposes and contradicts it"
     },
@@ -802,17 +1462,39 @@
      "basis": {
       "tr": "It is recommended to begin supplication by praising Allah with His most beautiful names and His highest attributes."
      }
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "19": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, who created all that exists and brought it into being, fashioned it by His wisdom, shaped it by His praise and wisdom, and has always been, and will always be, described by this great attribute"
     },
     "meaning.1": {
      "tr": "Creating is decreeing; and bara' is al-fary, which is carrying out and bringing into existence what He decreed and determined"
+    },
+    "meaning.2": {
+     "tr": "«He is Allah, the Creator» of all creatures, Al-Bāriʾ of all that is brought forth, Al-Musawwir of all that is shaped; these names relate to creation, management and decreeing, and Allah alone has all of this, with no one sharing it with Him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Allah, the Creator",
+       "source": "quran:59:24",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Bāriʾ is the One who brings what He has decreed into being, so the created thing exists after it was not.",
@@ -837,17 +1519,50 @@
     },
     "deep.2": {
      "tr": "Part of their beauty is that Allah loves them, loves whoever loves them, and loves that His servants call upon Him and ask Him by them"
+    },
+    "deep.3": {
+     "tr": "that «those within the heavens and earth» are all in constant need of Him, glorifying Him with praise and asking Him for their needs, and He gives them of His bounty and generosity what His mercy and wisdom require",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "those within the heavens and earth",
+       "source": "quran:3:83",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "20": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, whose kindness, gifts and generosity cover all beings, so He is the bestower of good, constant in kindness, and vast in gifts"
     },
     "meaning.1": {
      "tr": "His attribute is goodness, and the effects of this attribute are all the blessings, outward and inward, so no creature can do without His kindness and goodness for the blink of an eye"
+    },
+    "meaning.2": {
+     "tr": "«Indeed, it is He who is the Beneficent, the Merciful» So out of His goodness to us and His mercy toward us, He gave us His pleasure and Paradise, and protected us from His anger and the Fire",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, it is He who is the Beneficent, the Merciful",
+       "source": "quran:52:28",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Barr is the One whose kindness covers all creation, so every blessing, seen or hidden, is a trace of His kindness.",
@@ -881,17 +1596,39 @@
     },
     "deep.5": {
      "tr": "and this includes the supplication of worship and the supplication of asking, that is: we have not ceased to draw near to Him with kinds of acts of nearness and to call upon Him at all times"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "21": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Basīr is the One whose sight encompasses everything that can be seen in the regions of the earth and the heavens, even the most hidden of what is in them, so He sees the crawling of the black ant on the solid rock in the dark night."
     },
     "meaning.1": {
      "tr": "He is also All-Hearing and All-Seeing of whoever deserves recompense according to His wisdom, and the last meaning goes back to His wisdom."
+    },
+    "meaning.2": {
+     "tr": "«There is nothing like unto Him» that is: nothing of His creation resembles the Exalted or equals Him, not in His essence, not in His names, not in His attributes, and not in His acts",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "There is nothing like unto Him",
+       "source": "quran:42:11",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Basīr sees everything, however small or hidden, on earth and in the heavens.",
@@ -903,6 +1640,20 @@
      "tr": "He even sees what goes on in the hearts of movements and passing thoughts.",
      "basis": {
       "tr": "He sees the treachery of the eyes, the turning of the eyelids, and the movements of the heart"
+     }
+    },
+    "easy.2": {
+     "tr": "His sight does not resemble the sight of creatures: «There is nothing like unto Him».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "There is nothing like unto Him",
+       "source": "quran:42:11",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "nothing of His creation resembles the Exalted or equals Him, not in His essence, not in His names, not in His attributes, and not in His acts"
      }
     },
     "deep.1": {
@@ -933,12 +1684,59 @@
     },
     "deep.3": {
      "tr": "This verse and the like of it are evidence for the position of Ahl as-Sunnah wal-Jamāʿah: affirming the attributes and denying any likeness of creatures"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "22": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "At-Tawwāb is the One who has always accepted the repentance of those who repent and forgiven the sins of those who turn back to Him, so everyone who repents «to Allah with sincere repentance», Allah accepts his repentance",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "to Allah with sincere repentance",
+       "source": "quran:66:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Indeed, it is He who is the Accepting of repentance» to whoever repents to Him and turns back. His acceptance of repentance is of two kinds: first, granting the success to repent; second, accepting the repentance once its conditions are met",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, it is He who is the Accepting of repentance",
+       "source": "quran:2:37",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "At-Tawwāb accepts the repentance of everyone who returns to Him sincerely, whatever his sin.",
+     "basis": {
+      "tr": "So everyone who repents «to Allah with sincere repentance», Allah accepts his repentance",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "to Allah with sincere repentance",
+        "source": "quran:66:8",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "easy.1": {
      "tr": "He is the One who first grants the servant the success to repent, then accepts it from him.",
      "basis": {
@@ -963,23 +1761,55 @@
     "deep.2": {
      "tr": "The second: His accepting His servant's repentance, answering it, and wiping out the sins by it, for sincere repentance cuts off what came before it"
     },
-    "deep.5": {
-     "tr": "The recommendation to seek forgiveness often, because the Prophet, peace and blessings be upon him, although certainly forgiven, used to seek forgiveness «في المجلس الواحد مائة مرة»",
+    "deep.3": {
+     "tr": "So Adam received, that is: grasped and was taught, and Allah inspired him with «from his Lord [some] words» which is His statement: «Our Lord, we have wronged ourselves» the verse, and he acknowledged his sin and asked Allah for His forgiveness",
      "quotes": [
       {
-       "kind": "arabic",
-       "text": "في المجلس الواحد مائة مرة",
-       "source": "hadith:65925"
+       "kind": "human",
+       "text": "from his Lord [some] words",
+       "source": "quran:2:37",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "Our Lord, we have wronged ourselves",
+       "source": "quran:7:23",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "The recommendation to seek forgiveness often, because the Prophet, peace and blessings be upon him, although certainly forgiven, used to seek forgiveness a hundred times in a single sitting"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
       }
      ]
     }
    }
   },
   "23": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "The second meaning of Al-Hafīz: that He, the Exalted, is Al-Hāfiz of His servants from everything they dislike"
+    },
+    "meaning.1": {
+     "tr": "«But Allah is the best guardian, and He is the most merciful of the merciful» that is: He knows my state, and I hope He will have mercy on me, so that He preserves him and returns him to me",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "But Allah is the best guardian, and He is the most merciful of the merciful",
+       "source": "quran:12:64",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Hāfiz protects His servants from all that they dislike.",
@@ -993,19 +1823,77 @@
       "tr": "so I do not trust your commitment and your guarding, but I trust Allah, the Exalted"
      }
     },
+    "easy.2": {
+     "tr": "Part of His protection of creation is that He appointed for the human being angels who repel from him what harms him.",
+     "basis": {
+      "tr": "He has appointed over the human being noble guardian angels who «protect him by the decree of Allah», that is, they repel from him everything that harms him",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "protect him by the decree of Allah",
+        "source": "quran:13:11",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "«and He is the most merciful of the merciful» that is: He is the Most Merciful of the merciful toward me, and He will have mercy on my old age, my weakness and my longing for my son, and I hope Allah will return him to me and bring my family together with him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "and He is the most merciful of the merciful",
+       "source": "quran:12:64",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "He is the One who preserves «the heavens and the earth, lest they cease», and preserves creatures by His blessings",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "the heavens and the earth, lest they cease",
+       "source": "quran:35:41",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "This is general, in repelling everything that harms them in their religion and their worldly life; according to the faith the servant has, Allah defends him by His gentleness"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "24": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Hasīb is the One who knows His servants well, who suffices those who rely on Him, and who repays His servants with good and evil according to His wisdom and His knowledge of their deeds, fine and great"
     },
     "meaning.1": {
      "tr": "Al-Hasīb means the Watcher who holds His servants to account and takes charge of their recompense with justice and with favor, and it means the One who suffices His servant in his worries and his griefs"
+    },
+    "meaning.2": {
+     "tr": "«Indeed, Allah is ever, over all things, an Accountant» so He keeps a record of the servants' deeds, good and bad, small and great, then repays them as His favor, His justice and His praiseworthy judgment require",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, Allah is ever, over all things, an Accountant",
+       "source": "quran:4:86",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Hasīb knows the deeds of His servants, small and great, and recompenses them for them.",
@@ -1019,19 +1907,55 @@
       "tr": "and it means the One who suffices His servant in his worries and his griefs"
      }
     },
+    "easy.2": {
+     "tr": "Whoever relies on Allah, He suffices him in the affairs of his religion and his worldly life.",
+     "basis": {
+      "tr": "More special than that, He is Al-Hasīb for those who rely on Him: «And whoever relies upon Allah - then He is sufficient for him» that is, He suffices him in the affairs of his religion and his worldly life",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "And whoever relies upon Allah - then He is sufficient for him",
+        "source": "quran:65:3",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "that is: He suffices you and suffices your followers. Allah's sufficing His servant is according to how he has followed the Messenger, outwardly and inwardly, and fulfilled servitude to Allah, the Exalted"
+    },
+    "deep.2": {
+     "tr": "Then the Exalted warned, and gave warning, about doing good deeds and bad deeds with His saying: «Indeed, Allah is ever, over all things, an Accountant»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, Allah is ever, over all things, an Accountant",
+       "source": "quran:4:86",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "deep.3": {
      "tr": "The more the servant follows the Messenger, peace and blessings be upon him, and worships Allah, the more Allah suffices him.",
      "basis": {
       "tr": "Allah's sufficing His servant is according to how he has followed the Messenger, outwardly and inwardly, and fulfilled servitude to Allah, the Exalted"
      }
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "25": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Haqq in His essence and attributes: He is the Necessary Being, perfect in attributes and qualities, His existence follows from His essence, and nothing exists except through Him."
@@ -1043,6 +1967,29 @@
        "kind": "human",
        "text": "alone without any partner",
        "source": "hadith:3008",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«Allah is the Truth» that is: the Firm, who has never ceased and never ceases, the First: «there is nothing before You», the Last: «there is nothing after You», perfect in names and attributes, true to His promise",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah is the Truth",
+       "source": "quran:22:6",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "there is nothing before You",
+       "source": "hadith:6335",
+       "translator": "HadeethEnc"
+      },
+      {
+       "kind": "human",
+       "text": "there is nothing after You",
+       "source": "hadith:6335",
        "translator": "HadeethEnc"
       }
      ]
@@ -1059,17 +2006,108 @@
       "tr": "So His word is true, His act is true, meeting Him is true, His messenger is true, His books are true, and His religion is the truth"
      }
     },
+    "easy.2": {
+     "tr": "And everything worshipped besides Him is false, because it possesses «no [power of] harm or benefit».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "no [power of] harm or benefit",
+       "source": "quran:5:76",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "Everything worshipped besides Him, the Exalted, is false, because it possesses «no [power of] harm or benefit»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "no [power of] harm or benefit",
+        "source": "quran:5:76",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "He is the One who has always been, and always will be, described with majesty, beauty and perfection."
     },
+    "deep.2": {
+     "tr": "Your word is Al-Haqq: what You said is true, right and just, «Falsehood cannot approach it from before it or from behind it»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Falsehood cannot approach it from before it or from behind it",
+       "source": "quran:41:42",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "Al-Haqq is one of His names, the Exalted, and one of His attributes."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "26": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "And in that great standing they will know «that it is Allah who is the perfect in justice», so they will know that the manifest truth, Al-Mubīn, is confined to Allah, the Exalted.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "that it is Allah who is the perfect in justice",
+       "source": "quran:24:25",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "They will know on that day «that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "that it is Allah who is the perfect in justice",
+       "source": "quran:24:25",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«they will know that it is Allah who is the perfect in justice» that is: His promise, His warning and His reckoning are justice, in which there is no injustice",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "they will know that it is Allah who is the perfect in justice",
+       "source": "quran:24:25",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Mubīn is the clear Truth; on the Day of Resurrection He shows people the reality of what He promised them.",
+     "basis": {
+      "tr": "«that it is Allah who is the perfect in justice», who makes clear to them the realities of the punishment He used to promise them in the world",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "that it is Allah who is the perfect in justice",
+        "source": "quran:24:25",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "easy.1": {
      "tr": "So on that day they will know that all truth is with Allah alone.",
      "basis": {
@@ -1093,12 +2131,34 @@
      "basis": {
       "tr": "that is: His promise, His warning and His reckoning are justice, in which there is no injustice"
      }
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "27": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Hakīm is the One who has the highest wisdom in His creation and His command: «Who perfected everything which He created»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Who perfected everything which He created",
+       "source": "quran:32:7",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "So He creates nothing in vain and legislates nothing without purpose, the One to whom belongs the judgment in this life and the Hereafter"
     },
@@ -1140,12 +2200,34 @@
     },
     "deep.5": {
      "tr": "Al-Hakīm is the One who puts things in their places: so by Your might and Your wisdom, grant us victory over our enemies, forgive us our sins and set right our faults"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "28": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Halīm is the One of perfect forbearance, whose forbearance encompasses the people of «disbelief, defiance and disobedience», and who holds back His punishment from falling quickly on the wrongdoers: He gives them time so that they repent, and does not neglect them if they persist",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "disbelief, defiance and disobedience",
+       "source": "quran:49:7",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Halīm is the One who pours upon His creation outward and inward blessings despite their disobedience and their many slips"
     },
@@ -1178,11 +2260,22 @@
     },
     "deep.3": {
      "tr": "He guided them to keep good in their hearts rather than evil, then did not make them despair of His mercy nor lose hope of His favor"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "29": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Hamīd in His essence, His names, His attributes and His acts: He has the most beautiful of names, the most perfect of attributes, and the most complete and finest of acts, for His acts, the Exalted, revolve between favor and justice"
@@ -1208,16 +2301,38 @@
       "tr": "The second aspect: that He is praised for the most beautiful names and perfect, highest attributes that belong to Him"
      }
     },
+    "deep.1": {
+     "tr": "Whatever the servants have «of favor - it is from Allah», and none but He repels evils, so He deserves that they praise Him at all times, extol Him, and thank Him as many times as there are moments.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "of favor - it is from Allah",
+       "source": "quran:16:53",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "The details of praising Him, and what He is praised for, are beyond the reach of thought and the count of pens"
     },
     "deep.3": {
      "tr": "who has complete self-sufficiency in every respect, so He does not need what His creation needs"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "30": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Hayy, Al-Qayyūm: perfect in life and self-subsisting."
@@ -1238,6 +2353,20 @@
      "tr": "Part of the perfection of His life is the perfection of His knowledge, power, hearing and sight.",
      "basis": {
       "tr": "Al-Hayy is the One who has perfect life, which requires all the attributes of the essence, such as hearing, sight, knowledge and power"
+     }
+    },
+    "easy.2": {
+     "tr": "Neither drowsiness nor sleep overtakes Him.",
+     "basis": {
+      "tr": "Part of the perfection of His life and self-subsistence is that «Neither drowsiness overtakes Him nor sleep», drowsiness being dozing",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Neither drowsiness overtakes Him nor sleep",
+        "source": "quran:2:255",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -1268,11 +2397,22 @@
     },
     "deep.5": {
      "tr": "and all the attributes of perfection go back to these two noble names"
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "31": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Qayyūm for the people of the heavens and the earth, who takes charge of their management, their provision and all their states"
@@ -1309,12 +2449,67 @@
     },
     "deep.3": {
      "tr": "All the attributes of act, glory, greatness and majesty go back to His name Al-Qayyūm"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "32": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Khabīr, Al-ʿAlīm is the One whose knowledge encompasses the outward and the inward, the secret and the open, the necessary, the impossible and the possible, the upper and the lower world, the past, the present and the future, so, of things, «from Allah nothing is hidden»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "from Allah nothing is hidden",
+       "source": "quran:3:5",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«and He is the Subtle, the Acquainted» the One whose knowledge and awareness are so subtle that they perceive the secrets, the inner thoughts and the hidden things",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "and He is the Subtle, the Acquainted",
+       "source": "quran:6:103",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Khabīr knows the outward and the hidden, the past, the present and the future, so «from Allah nothing is hidden».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "from Allah nothing is hidden",
+       "source": "quran:3:5",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "and the past, the present and the future, so, of things, «from Allah nothing is hidden»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "from Allah nothing is hidden",
+        "source": "quran:3:5",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "easy.1": {
      "tr": "Whoever created creation and perfected it, how could He not know what He created?",
      "basis": {
@@ -1327,22 +2522,55 @@
       "tr": "The knowledge of creatures, for all its breadth and variety, when compared to Allah's knowledge, fades away and vanishes"
      }
     },
+    "deep.1": {
+     "tr": "He is the One «teaching you that which you did not know» and enabling them to do what they were not able to do.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "teaching you that which you did not know",
+       "source": "quran:2:151",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "The believer who is sincere toward himself should spend what he can of his ability in knowing Allah's names and attributes and declaring Him holy, and make this question the most important of his questions"
     },
     "deep.3": {
      "tr": "He knows the states of those held responsible since He brought them into being, after He causes them to die, and after He gives them life; His knowledge has encompassed all their deeds, the good and the bad"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "33": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, who created all that exists and brought it into being, fashioned it by His wisdom, and shaped it by His praise and wisdom"
     },
     "meaning.1": {
      "tr": "Creating is decreeing, and al-fary is carrying out"
+    },
+    "meaning.2": {
+     "tr": "«He is Allah, the Creator» of all creatures",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Allah, the Creator",
+       "source": "quran:59:24",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Khāliq is the One who created all that exists, and fashioned it by His wisdom.",
@@ -1368,16 +2596,74 @@
     "deep.2": {
      "tr": "and He has always been, and will always be, described with this great attribute"
     },
+    "deep.3": {
+     "tr": "that is: the One who, «when He intends a thing that He says to it, \"Be,\" and it is», in the form He wills and the shape He chooses",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "when He intends a thing that He says to it, \"Be,\" and it is",
+       "source": "quran:36:82",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "that «those within the heavens and earth» are all in constant need of Him, glorifying Him with praise and asking Him for their needs, and He gives them of His bounty and generosity what His mercy and wisdom require",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "those within the heavens and earth",
+       "source": "quran:3:83",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.5": {
      "tr": "All of them are most beautiful, that is, attributes of perfection; indeed they point to the most perfect and greatest attributes, with no deficiency in any of them in any respect"
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "34": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«Indeed, your Lord - He is the Knowing Creator» of every creature, the All-Knowing of everything, so no one is beyond Him of all that His knowledge encompasses and His creation has come upon, and that is all that exists",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, your Lord - He is the Knowing Creator",
+       "source": "quran:15:86",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "who created all that exists and brought it into being, formed it with His wisdom, shaped it with His praise and wisdom, and has always been, and will always be, described with this great attribute"
+    },
+    "easy.0": {
+     "tr": "Al-Khallāq is the Creator of every created thing, abundant in creating.",
+     "basis": {
+      "tr": "«Indeed, your Lord - He is the Knowing Creator» of every creature",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Indeed, your Lord - He is the Knowing Creator",
+        "source": "quran:15:86",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "His name Al-Khallāq is joined with His knowledge of everything, so no one He created is beyond Him.",
@@ -1397,16 +2683,60 @@
       "tr": "These names relate to creation, management and decreeing, and Allah alone has all of this, with no one sharing it with Him"
      }
     },
+    "deep.1": {
+     "tr": "that is: the One who, «when He intends a thing that He says to it, \"Be,\" and it is», in the form He wills and the shape He chooses",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "when He intends a thing that He says to it, \"Be,\" and it is",
+       "source": "quran:36:82",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "These names relate to creation, management and decreeing, and Allah alone has all of this, with no one sharing it with Him"
+    },
+    "deep.3": {
+     "tr": "that «those within the heavens and earth» are all in constant need of Him, glorifying Him with praise and asking Him for their needs",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "those within the heavens and earth",
+       "source": "quran:3:83",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "35": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Ar-Raʾūf, that is: intensely compassionate toward His servants. Part of His compassion and mercy toward them is that He completes upon them the blessing with which He began."
+    },
+    "meaning.1": {
+     "tr": "«Indeed Allah is, to the people, Kind and Merciful» that is: intensely and greatly merciful toward them. Part of His compassion and mercy toward them is that He completes upon them the blessing with which He began",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed Allah is, to the people, Kind and Merciful",
+       "source": "quran:2:143",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Raʾūf is intensely merciful to His servants; He completes for them the blessing He began.",
@@ -1434,12 +2764,59 @@
     },
     "deep.3": {
      "tr": "So we ask Him, the Exalted, to complete His kindness upon us by following the straight path and being safe from the paths that lead whoever takes them to Hell"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "36": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Ar-Rahmān, Ar-Rahīm: two names showing that the Exalted possesses the vast, great mercy that «encompasses all things», and that covered every creature",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Ar-Rahmān, Ar-Rahīm are two names showing that the Exalted possesses the vast, great mercy that «encompasses all things», and that covered every living thing, and which He decreed for the God-fearing who follow His prophets and messengers",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Ar-Rahmān: His mercy is vast, and has covered every created being.",
+     "basis": {
+      "tr": "the possessor of the vast, great mercy that «encompasses all things», and that covered every creature",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "encompasses all things",
+        "source": "quran:7:156",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "easy.1": {
      "tr": "Every blessing people have is one of the effects of His mercy.",
      "basis": {
@@ -1463,11 +2840,22 @@
     },
     "deep.4": {
      "tr": "That is why He ended it by mentioning what Allah has prepared for the obedient in Paradise of lasting, perfect bliss, which is an effect of His mercy, the Exalted"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "37": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He decreed perfect mercy for the God-fearing who follow His prophets and messengers; these have absolute mercy joined to eternal happiness"
@@ -1517,14 +2905,48 @@
     },
     "deep.3": {
      "tr": "And he recites Surat an-Nahl, which points to the roots and branches of blessings that are a gift and an effect of Allah's mercy"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "38": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Ar-Razzāq of all creatures: there is nothing that exists in the upper or the lower world that does not enjoy His provision and is not drenched in His generosity"
+    },
+    "meaning.1": {
+     "tr": "«Indeed, it is Allah who is the [continual] Provider» that is: abundant in providing; «there is no creature on earth», nor in the sky, «but that upon Allah is its provision, and He knows its place of dwelling and place of storage»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, it is Allah who is the [continual] Provider",
+       "source": "quran:51:58",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "there is no creature on earth",
+       "source": "quran:11:6",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "but that upon Allah is its provision, and He knows its place of dwelling and place of storage",
+       "source": "quran:11:6",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ar-Razzāq provides for all creatures; there is no creature but it lives from His provision.",
@@ -1555,17 +2977,53 @@
     },
     "deep.4": {
      "tr": "and: provide for me, O Razzāq, and be gentle with me, O Latīf, and the like"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "39": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Ar-Raqīb and Ash-Shahīd are among His most beautiful names and they are synonyms; both show that Allah's hearing encompasses what is heard, His sight what is seen, and His knowledge all that is known, the evident and the hidden"
     },
+    "meaning.1": {
+     "tr": "Ar-Raqīb is also the One aware of what the chests conceal, who is «a maintainer of every soul, [knowing] what it has earned», who preserved creatures and ran them in the finest order and most perfect management",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "a maintainer of every soul, [knowing] what it has earned",
+       "source": "quran:13:33",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.2": {
      "tr": "Likewise the report that He is Raqīb, that is: aware of the servants in their movements and their stillness, their secret and their open, and all their states"
+    },
+    "easy.0": {
+     "tr": "Ar-Raqīb sees what is in the hearts, and all that people do.",
+     "basis": {
+      "tr": "Ar-Raqīb is also the One aware of what the chests conceal, who is «a maintainer of every soul, [knowing] what it has earned»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "a maintainer of every soul, [knowing] what it has earned",
+        "source": "quran:13:33",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "He is Raqīb even over passing thoughts and glances of the eyes.",
@@ -1590,11 +3048,22 @@
      "basis": {
       "tr": "and protects his outward from every word or deed that angers Allah, and he worships at the station of ihsan"
      }
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "40": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names are Al-Quddūs and As-Salām, that is: the Magnified, exalted above all attributes of deficiency and above anyone of creation being like Him"
@@ -1634,11 +3103,22 @@
      "basis": {
       "tr": "he was praising Him for being free of every deficiency and affirming every perfection"
      }
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "41": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His most beautiful names is As-Samīʿ, who hears all voices in their different languages and the variety of needs; the secret is to Him as the open, and the far is to Him near"
@@ -1667,14 +3147,53 @@
     "deep.1": {
      "tr": "One of them: His hearing of all voices, outward and inward, hidden and evident, and His complete encompassing of them."
     },
+    "deep.2": {
+     "tr": "And from it is His saying, the Exalted: «Indeed, my Lord is the Hearer of supplication» and the saying of the one praying «Allah hears whoever praises Him» that is: He responded",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, my Lord is the Hearer of supplication",
+       "source": "quran:14:39",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "Allah hears whoever praises Him",
+       "source": "hadith:3095",
+       "translator": "HadeethEnc"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "As-Samīʿ is the One whose hearing encompasses everything that is heard, so every voice in the upper and lower world, He hears its secret and its open, as if they were one voice to Him"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "42": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Among His names, the Exalted, are Ash-Shākir and Ash-Shakūr: the One who appreciates a small deed that is sincere, pure and beneficial, and pardons many slips, «We will not allow to be lost the reward of any who did well in deeds», but multiplies it manifold, without number or reckoning",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "We will not allow to be lost the reward of any who did well in deeds",
+       "source": "quran:18:30",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Ash-Shākir and Ash-Shakūr are among Allah's names, the Exalted; He accepts from His servants a little deed and repays them for it with a great reward"
     },
@@ -1720,14 +3239,36 @@
     },
     "deep.3": {
      "tr": "This shows that the more the servant increases in obedience to Allah, the more his good, his perfection and his rank with Allah increase, because of the increase of his faith"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "43": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Ash-Shahīd, that is: the One aware of all things, who heard all voices, hidden and evident, and saw all that exists, fine and great, small and large, whose knowledge encompassed everything, who bears witness for His servants and against His servants of what they did"
+    },
+    "meaning.1": {
+     "tr": "«and Allah is, over all things, Witness» in knowledge, hearing and sight",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "and Allah is, over all things, Witness",
+       "source": "quran:58:6",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Ash-Shahīd is witness over everything: He hears every voice and sees everything that exists.",
@@ -1752,11 +3293,33 @@
     },
     "deep.2": {
      "tr": "That is why muraqabah, which is among the highest works of the heart, is worshipping Allah by His name Ar-Raqīb, Ash-Shahīd"
+    },
+    "deep.3": {
+     "tr": "«You are, over all things, Witness» in knowledge, hearing and sight: Your knowledge has encompassed what is known, Your hearing what is heard, and Your sight what is seen",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "You are, over all things, Witness",
+       "source": "quran:5:117",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "44": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Then He described Himself with the all-embracing generality of knowledge, of what is absent from creatures and what they witness"
@@ -1782,16 +3345,38 @@
       "tr": "He knows what was, and what will be in the futures that have no end, and what was not, how it would have been if it were"
      }
     },
+    "deep.1": {
+     "tr": "So He informed that He is Allah, the One worshipped, «other than whom there is no deity», and that is because of His great perfection, His all-embracing kindness, and His general management",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "other than whom there is no deity",
+       "source": "quran:59:22",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "He knows the states of those held responsible since He brought them into being, after He causes them to die, and after He gives them life; His knowledge has encompassed all their deeds, the good and the bad"
     },
     "deep.3": {
      "tr": "Reflecting on some of that is enough for the insightful believer to know that Allah's knowledge, the Exalted, encompasses everything, and the perfection of His greatness and the loftiness of His rank"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "45": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīz is the One who has all might: the might of strength, the might of prevailing and the might of inaccessibility, so it is impossible for any creature to reach Him, and He has subdued everything that exists, and creation obeys Him and is humble before His greatness"
@@ -1833,11 +3418,33 @@
        "translator": "HadeethEnc"
       }
      ]
+    },
+    "deep.4": {
+     "tr": "«our Lord. Indeed, it is You who is the Exalted in Might» the Subduer of everything",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "our Lord. Indeed, it is You who is the Exalted in Might",
+       "source": "quran:60:5",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "46": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAzīm is the One who gathers all the attributes of greatness, grandeur, glory and splendor that hearts love and spirits magnify"
@@ -1874,14 +3481,36 @@
     },
     "deep.3": {
      "tr": "and part of magnifying Him is not to object to anything of what He created or legislated"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "47": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: the One who has always been, and always will be, known for pardon and described by forgiveness and overlooking the faults of His servants."
+    },
+    "meaning.1": {
+     "tr": "«For those it is expected that Allah will pardon them» that is: He passes over them by waiving emigration, and ʿasa from Allah is binding",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "For those it is expected that Allah will pardon them",
+       "source": "quran:4:99",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-ʿAfuww has never ceased to pardon His servants and overlook their faults.",
@@ -1909,11 +3538,22 @@
     },
     "deep.3": {
      "tr": "And in the noble verse is evidence that whoever is unable to do what he was commanded, obligatory or otherwise, is excused"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "48": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-ʿAlīm whose knowledge encompasses everything: the necessary, the impossible and the possible"
@@ -1925,6 +3565,28 @@
      "tr": "Al-ʿAlīm knows everything, in every place and at every time.",
      "basis": {
       "tr": "He is Al-ʿAlīm whose knowledge has encompassed the upper and the lower world; no place and no time is without His knowledge"
+     }
+    },
+    "easy.1": {
+     "tr": "He is not heedless and does not forget, and «Not absent from Him is an atom's weight».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Not absent from Him is an atom's weight",
+       "source": "quran:34:3",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "and that there is not absent from Him «any [part] of an atom's weight within the earth or within the heaven or [anything] smaller than that or greater», and that He is not heedless and does not forget",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "any [part] of an atom's weight within the earth or within the heaven or [anything] smaller than that or greater",
+        "source": "quran:10:61",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -1941,11 +3603,22 @@
     },
     "deep.3": {
      "tr": "The knowledge of creatures, for all its breadth and variety, when compared to Allah's knowledge, fades away and vanishes"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "49": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-ʿAliyy in His essence, above His throne; Al-ʿAliyy by His subjugation of all creatures; Al-ʿAliyy in rank by the perfection of His attributes"
@@ -1985,14 +3658,50 @@
     },
     "deep.5": {
      "tr": "and on the encompassing of His dominion, the encompassing of His knowledge, the vastness of His authority, His majesty, glory, greatness, grandeur and His highness over all His creatures"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "50": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "And I am surely Forgiving, that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness, and believes in «Allah, His angels, His books, His messengers, and the Last Day», and does righteousness among the deeds of the heart and body and the words of the tongue",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah, His angels, His books, His messengers, and the Last Day",
+       "source": "quran:4:136",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-ʿAfuww, Al-Ghafūr, Al-Ghaffār: the One who has always been, and always will be, known for pardon and described by forgiveness and overlooking the faults of His servants."
+    },
+    "easy.0": {
+     "tr": "Al-Ghaffār is abundant in forgiveness «of whoever repents and believes and does righteousness and then continues in guidance».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "of whoever repents and believes and does righteousness and then continues in guidance",
+       "source": "quran:20:82",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "And I am surely Forgiving, that is: abundantly forgiving and merciful, to whoever repents of disbelief, innovation and wickedness"
+     }
     },
     "easy.1": {
      "tr": "Repentance is offered to the servant, whatever sins he has committed.",
@@ -2017,11 +3726,22 @@
     },
     "deep.4": {
      "tr": "So the one who supplicates says, for example: O Allah, forgive me and have mercy on me, indeed You are Al-Ghafūr, Ar-Rahīm, and accept my repentance, O Tawwāb"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "51": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-Ghaniyy by His essence, who has complete, absolute self-sufficiency in every respect and consideration, by reason of His perfection and the perfection of His attributes."
@@ -2029,10 +3749,43 @@
     "meaning.1": {
      "tr": "because His self-sufficiency follows from His essence, just as He can only be Creator, Powerful, Provider and Doer of good, so He needs no one in any respect."
     },
+    "meaning.2": {
+     "tr": "«while Allah is the Free of need, the Praiseworthy» that is: the One who has complete self-sufficiency in every respect, so He does not need what His creation needs, and is not in want of anything of which creation is in want",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "while Allah is the Free of need, the Praiseworthy",
+       "source": "quran:35:15",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "easy.0": {
      "tr": "Al-Ghaniyy needs no one for anything, and His richness is complete in every respect.",
      "basis": {
       "tr": "So He needs no one in any respect."
+     }
+    },
+    "easy.1": {
+     "tr": "And in His hand are «the depositories of the heavens and the earth», and this world and the Hereafter.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "the depositories of the heavens and the earth",
+       "source": "quran:63:7",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "He is Al-Ghaniyy, in whose hand are «the depositories of the heavens and the earth», and the treasuries of this world and the Hereafter",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "the depositories of the heavens and the earth",
+        "source": "quran:63:7",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -2057,17 +3810,56 @@
     },
     "deep.3": {
      "tr": "Such a one is most deserving of complete help from his Lord and God, who is more merciful to him than a mother to her child."
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of His self-sufficiency is that «He has not taken a wife or a son», «and has had no partner in [His] dominion and has no [need of a] protector out of weakness».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He has not taken a wife or a son",
+       "source": "quran:72:3",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "and has had no partner in [His] dominion and has no [need of a] protector out of weakness",
+       "source": "quran:17:111",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "52": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Fattāh is the One who judges between His servants by His legal rulings, His rulings of destiny and His rulings of recompense, who by His gentleness opened the insight of the truthful, and opened"
     },
     "meaning.1": {
      "tr": "their hearts to knowing Him, loving Him and turning to Him, and opened to His servants the doors of mercy and varied provisions"
+    },
+    "meaning.2": {
+     "tr": "«And He is the Knowing Judge» that is: the just Judge who knows the realities of matters",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And He is the Knowing Judge",
+       "source": "quran:34:26",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Fattāh judges between His servants with the truth.",
@@ -2081,6 +3873,28 @@
       "tr": "their hearts to knowing Him, loving Him and turning to Him, and opened to His servants the doors of mercy and varied provisions"
      }
     },
+    "easy.2": {
+     "tr": "«Whatever Allah grants to people of mercy - none can withhold it».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Whatever Allah grants to people of mercy - none can withhold it",
+       "source": "quran:35:2",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The Exalted said: «Whatever Allah grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Whatever Allah grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter",
+        "source": "quran:35:2",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "His opening by His religious ruling is His laying down, on the tongues of His messengers, everything that those held responsible need, by which they stay upright on the straight path"
     },
@@ -2089,11 +3903,22 @@
     },
     "deep.3": {
      "tr": "and arranged for them the causes by which they obtain the good of this world and the Hereafter"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "53": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "that is: He, the Exalted, is able to send punishment upon you from every direction."
@@ -2108,6 +3933,12 @@
      "tr": "Al-Qādir: nothing is beyond His power, and His power is perfect.",
      "basis": {
       "tr": "He, the Exalted, is perfect in strength, great in power, and all-embracing in might"
+     }
+    },
+    "easy.1": {
+     "tr": "Part of His mercy is that He lifted from this community the punishment of annihilation although He is able to bring it.",
+     "basis": {
+      "tr": "But part of His mercy is that He lifted from this community the punishment from above them, by stoning, pebbles and the like, and from beneath their feet, by sinking."
      }
     },
     "easy.2": {
@@ -2129,12 +3960,56 @@
     },
     "deep.2": {
      "tr": "Among the effects of His power is what He mentioned in His Book of His helping His close servants, few in number and equipment, against their enemies"
+    },
+    "deep.3": {
+     "tr": "«Look how we diversify the verses» that is: We vary them and bring them in many forms, all of which point to the truth.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Look how we diversify the verses",
+       "source": "quran:6:46",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "54": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«And He is the subjugator over His servants» so none of them acts, moves or rests except by His will",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And He is the subjugator over His servants",
+       "source": "quran:6:18",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«And He is the subjugator over His servants» that is: He is the One before whom necks bowed, tyrants were humbled and faces were lowered; He has subdued everything and creation is obedient to Him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And He is the subjugator over His servants",
+       "source": "quran:6:18",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.2": {
      "tr": "Al-Qahhār: of the whole upper and lower world, the Subduer of everything, before whom creatures are humble, by His might, His strength and the perfection of His ability"
     },
@@ -2159,16 +4034,38 @@
     "deep.1": {
      "tr": "And things humbled themselves before the greatness of His majesty, grandeur, greatness, highness and power, and were lowly and shrank before Him and under His judgment and subjugation"
     },
+    "deep.2": {
+     "tr": "All creation is in need of Allah, helpless: «not possessing [even] for themselves any benefit or any harm», and neither good nor evil",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "not possessing [even] for themselves any benefit or any harm",
+       "source": "quran:13:16",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "He is the Wise in what He commanded and forbade, rewarded and punished, and in what He created and decreed."
     },
     "deep.4": {
      "tr": "He is the One who subdued all beings; all creatures were humbled before Him, or the materials and elements of the upper and lower world submitted to His power and will"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "55": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names are Al-Quddūs and As-Salām, that is: the Magnified, exalted above all attributes of deficiency and above anyone of creation being like Him"
@@ -2205,19 +4102,63 @@
     },
     "deep.3": {
      "tr": "And part of the completeness of His being exalted above that is the affirmation of the attributes of grandeur and greatness for Him"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "56": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Qadīr: perfect in power; by His power He brought what exists into being, by His power He managed it, by His power He formed it and perfected it, and by His power He gives life and causes death, and raises the servants for recompense"
+    },
+    "meaning.1": {
+     "tr": "«Indeed, Allah is over all things competent» so nothing is beyond Him, and part of His power is that when He wills something He does it, with no one to prevent or oppose Him.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, Allah is over all things competent",
+       "source": "quran:2:20",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Qadīr is perfect in power: by it He brought all creatures into being and manages them.",
      "basis": {
       "tr": "Al-Qadīr: perfect in power; by His power He brought what exists into being, by His power He managed it"
+     }
+    },
+    "easy.1": {
+     "tr": "And «when He intends a thing that He says to it, \"Be,\" and it is».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "when He intends a thing that He says to it, \"Be,\" and it is",
+       "source": "quran:36:82",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The One who, «when He intends a thing that He says to it, \"Be,\" and it is»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "when He intends a thing that He says to it, \"Be,\" and it is",
+        "source": "quran:36:82",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -2234,12 +4175,34 @@
     },
     "deep.3": {
      "tr": "Among the effects of His power and mercy is what He brings about for the people of the Fire and the people of Paradise of kinds of punishment and kinds of continuous, abundant, successive bliss that never ends and has no limit"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "57": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«And He is the Powerful, the Exalted in Might» the One who has all strength, so no one among creatures has any might or power except through Him, to whom all things submitted.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And He is the Powerful, the Exalted in Might",
+       "source": "quran:42:19",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "So the three meanings of might are all perfect for Allah, the Great: the might of strength, to which point, among"
     },
@@ -2264,13 +4227,46 @@
       "tr": "Part of His power and strength is that He raises the dead after decay has torn them apart"
      }
     },
+    "deep.1": {
+     "tr": "«the firm possessor of strength» that is: the One who has all strength and power, by which He brought into being the great bodies, lower and upper",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "the firm possessor of strength",
+       "source": "quran:51:58",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "So part of His strength and ability is that He «created the heavens and the earth and what is between them in six days»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "created the heavens and the earth and what is between them in six days",
+       "source": "quran:25:59",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "none of them moves and no one acts except by His might, His strength and His permission"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "58": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Qahhār: of the whole upper and lower world, the Subduer of everything, before whom creatures are humble, by His might, His strength and the perfection of His ability"
@@ -2301,11 +4297,33 @@
     },
     "deep.2": {
      "tr": "And it is known that the One with this description is better than the scattered gods that are mere names, with no perfection and no acts."
+    },
+    "deep.3": {
+     "tr": "All creation is in need of Allah, helpless: «not possessing [even] for themselves any benefit or any harm»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "not possessing [even] for themselves any benefit or any harm",
+       "source": "quran:13:16",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "59": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Kabīr is the One who has grandeur in His essence and attributes, and has grandeur in the hearts of the people of the heavens and the earth"
@@ -2328,6 +4346,28 @@
       "tr": "and He has grandeur in the hearts of the people of the heavens and the earth"
      }
     },
+    "easy.2": {
+     "tr": "Part of His greatness is that the earth «entirely will be [within] His grip on the Day of Resurrection».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "entirely will be [within] His grip on the Day of Resurrection",
+       "source": "quran:39:67",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The One of whose greatness and grandeur it is that the earth «will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand",
+        "source": "quran:39:67",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "And part of His grandeur is that His Kursi encompasses the heavens and the earth, and part of His greatness and grandeur is that the forelocks of the servants are in His hand, so they act only by His will"
     },
@@ -2342,11 +4382,33 @@
     },
     "deep.5": {
      "tr": "So everything is under His subjugation, His authority and His greatness; there is no god but He and no Lord besides Him"
+    },
+    "deep.6": {
+     "tr": "and the reality of grandeur: «none knows them except Him»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "none knows them except Him",
+       "source": "quran:6:59",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "60": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Karīm: abundant in good, with which He embraces both the thankful and the ungrateful, except that thanking for His blessings calls for more of them, and ingratitude for them calls for their loss"
@@ -2366,6 +4428,26 @@
       "tr": "except that thanking for His blessings calls for more of them, and ingratitude for them calls for their loss"
      }
     },
+    "easy.2": {
+     "tr": "And it is not right for a person to be deceived by the generosity of his Lord and disobey Him.",
+     "basis": {
+      "tr": "Rather the meaning in this verse is: «what has deceived you», son of Adam, «concerning your Lord, the Generous», that is, the Great, so that you dared to disobey Him and met Him with what is not fitting",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "what has deceived you",
+        "source": "quran:82:6",
+        "translator": "Sahih International"
+       },
+       {
+        "kind": "human",
+        "text": "concerning your Lord, the Generous",
+        "source": "quran:82:6",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "The Exalted says, rebuking the human being who falls short in his Lord's right and is bold about what angers Him"
     },
@@ -2380,11 +4462,22 @@
     },
     "deep.5": {
      "tr": "These names point to the vastness of His mercy and of His gifts, with which He has covered all existence according to what His wisdom requires."
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "61": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Muʾmin is the One who praised Himself with attributes of perfection and with the perfection of majesty and beauty, who sent His messengers and sent down His books with signs and proofs, and confirmed His messengers with every sign and proof that shows their truthfulness and the soundness of what they brought"
@@ -2421,11 +4514,22 @@
     },
     "deep.3": {
      "tr": "who sent His messengers and sent down His books with signs and proofs"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "62": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Mutaʿāl is the Most Exalted over all His creation by His essence, His power and His subjugation."
@@ -2465,11 +4569,22 @@
     },
     "deep.4": {
      "tr": "Al-Kabīr in His essence, His names and His attributes"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "63": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Mutakabbir, exalted above evil, deficiency and faults, because of His greatness and grandeur"
@@ -2501,14 +4616,47 @@
     "deep.1": {
      "tr": "A fourth meaning may also be meant: that is, Al-Mutakabbir above every evil and deficiency, above being like anyone, and above having an equal, a rival, a namesake or a partner in His particular qualities and His rights"
     },
+    "deep.2": {
+     "tr": "«Exalted is Allah above whatever they associate with Him» and this is a general declaration of His being exalted above everything with which those who associated others with Him and opposed Him described Him.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Exalted is Allah above whatever they associate with Him",
+       "source": "quran:52:43",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "Al-Kabīr is the One who has grandeur in His essence and attributes, and has grandeur in the hearts of the people of the heavens and the earth"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "64": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«the firm possessor of strength» that is: the One who has all strength and power, by which He brought into being the great bodies, lower and upper, and by which He disposes of the outward and the inward",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "the firm possessor of strength",
+       "source": "quran:51:58",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "His names, Al-Qawiyy, Al-Matīn, and it is His great attribute to which the strength of creatures, however great, is not compared"
     },
@@ -2533,19 +4681,52 @@
     "deep.1": {
      "tr": "Part of His power and strength is that He raises the dead after decay has torn them apart, the winds have scattered their dust, and birds and beasts have swallowed them"
     },
+    "deep.2": {
+     "tr": "So none of them escapes Him, and He knows «what the earth diminishes of them», so glory be to Al-Qawiyy, Al-Matīn.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "what the earth diminishes of them",
+       "source": "quran:50:4",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "and His will has been carried out among all creatures, so what Allah wills is, and what He does not will is not"
     },
     "deep.4": {
      "tr": "These great names have close meanings: He, the Exalted, is perfect in strength, great in power, and all-embracing in might"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "65": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names is Al-Mujīb, who answers the call of those who call, the request of those who ask, and His responding servants, and His answering is of two kinds"
+    },
+    "meaning.1": {
+     "tr": "«Indeed, my Lord is near and responsive» that is: near to the one who calls upon Him, whether in a prayer of asking or a prayer of worship, answering him by giving him what he asks and accepting his worship",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, my Lord is near and responsive",
+       "source": "quran:11:61",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Mujīb answers the call of whoever calls on Him, and gives to whoever asks Him.",
@@ -2565,6 +4746,17 @@
       "tr": "and seeking nearness to Allah by the means most beloved to Him of His names, His attributes and His blessings"
      }
     },
+    "deep.1": {
+     "tr": "A general answer to everyone who calls upon Him with a prayer of worship or a prayer of asking. The Exalted said: «And your Lord says, \"Call upon Me; I will respond to you.\"»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And your Lord says, \"Call upon Me; I will respond to you.\"",
+       "source": "quran:40:60",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "And the reason for that is intense need of Allah, the strength of brokenness, and the severing of one's attachment to creatures"
     },
@@ -2573,11 +4765,22 @@
     },
     "deep.4": {
      "tr": "That is why His name Al-Mujīb is joined with His name Al-Qarīb"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "66": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Majīd is the One who has great glory, and glory is the greatness of the attributes,"
@@ -2594,25 +4797,108 @@
       "tr": "Al-Majīd is the One who has great glory, and glory is the greatness of the attributes,"
      }
     },
+    "easy.1": {
+     "tr": "So every one of His attributes is great: His knowledge is perfect, His mercy «encompasses all things», and nothing overcomes His power.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "encompasses all things",
+       "source": "quran:7:156",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "He is Al-ʿAlīm, perfect in His knowledge, Ar-Rahīm whose mercy encompasses everything, Al-Qadīr whom nothing overcomes"
+     }
+    },
     "easy.2": {
      "tr": "And of every attribute of perfection He has the most perfect and most complete.",
      "basis": {
       "tr": "And of every attribute of perfection He has the most perfect, most complete and most comprehensive."
      }
     },
+    "deep.1": {
+     "tr": "«Indeed, He is Praiseworthy and Honorable» that is: praiseworthy in attributes, because His attributes are attributes of perfection, praiseworthy in acts, because His acts are kindness, generosity, goodness, wisdom, justice and fairness.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is Praiseworthy and Honorable",
+       "source": "quran:11:73",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "that is: His mercy, His kindness and His blessings never cease, and these are an increase of His good and kindness, and the descent of divine good upon the servant"
     },
     "deep.3": {
      "tr": "Like Al-Hamīd, Al-Majīd: for Al-Hamīd is the name that points to all praises and perfections of Allah, the Exalted, and Al-Majīd is the one that points to attributes of greatness and majesty"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "67": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Muhīt: «Allah has encompassed all things in knowledge», and in power, mercy and subjugation",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah has encompassed all things in knowledge",
+       "source": "quran:65:12",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "And this noble verse contains a statement that Allah, the Exalted, encompasses all things"
+    },
+    "easy.0": {
+     "tr": "Al-Muhīt: «Allah has encompassed all things in knowledge» and in power, mercy and subjugation.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah has encompassed all things in knowledge",
+       "source": "quran:65:12",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "Al-Muhīt: «Allah has encompassed all things in knowledge», and in power, mercy and subjugation",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Allah has encompassed all things in knowledge",
+        "source": "quran:65:12",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "«To Allah belongs whatever is in the heavens and whatever is on the earth», all of them His possession and His servants.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "To Allah belongs whatever is in the heavens and whatever is on the earth",
+       "source": "quran:3:109",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "that is: all of them are His possession and His servants; they are the owned and He is the Owner, alone in managing them"
+     }
     },
     "easy.2": {
      "tr": "His knowledge encompasses everything known, His sight everything seen, and His hearing everything heard.",
@@ -2623,16 +4909,38 @@
     "deep.1": {
      "tr": "His will and power have been carried out over all that exists, His mercy has encompassed the people of the earth and the heavens, and by His might and His subjugation He has overpowered every creature, and all things submitted to Him."
     },
+    "deep.2": {
+     "tr": "and that there is not absent from Him «any [part] of an atom's weight within the earth or within the heaven or [anything] smaller than that or greater», and that He is not heedless and does not forget",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "any [part] of an atom's weight within the earth or within the heaven or [anything] smaller than that or greater",
+       "source": "quran:10:61",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "And with this He is aware of their states, witnesses them and manages their affairs, outward and inward"
     },
     "deep.4": {
      "tr": "He, the Exalted, encompasses them in power and knowledge, so they cannot escape Him or defeat Him; rather He keeps a record of their deeds and repays them for them with the fullest recompense."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "68": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Khāliq, Al-Bāriʾ, Al-Musawwir, who created all that exists and brought it into being, fashioned it by His wisdom, and shaped it by His praise and wisdom"
@@ -2653,6 +4961,28 @@
      "tr": "And He shaped creatures with His praise and wisdom.",
      "basis": {
       "tr": "and shaped them with His praise and wisdom"
+     }
+    },
+    "easy.2": {
+     "tr": "And «when He intends a thing», it is in the form He chooses.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "when He intends a thing",
+       "source": "quran:36:82",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The One who, «when He intends a thing that He says to it, \"Be,\" and it is», in the form He wills and the shape He chooses",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "when He intends a thing that He says to it, \"Be,\" and it is",
+        "source": "quran:36:82",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "deep.1": {
@@ -2677,14 +5007,64 @@
     },
     "deep.5": {
      "tr": "Not everyone who decrees something and arranges it is able to carry it out and bring it into being, except Allah, the Mighty and Majestic"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "69": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«near a Sovereign, Perfect in Ability» that is: with the great King, the Creator of all things and their Determiner, and He is able to do whatever He wills of what they ask and want",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "near a Sovereign, Perfect in Ability",
+       "source": "quran:54:55",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Qadīr: perfect in power; by His power He brought what exists into being, by His power He managed it, and by His power He formed it and perfected it"
+    },
+    "easy.0": {
+     "tr": "Al-Muqtadir is perfect in power, «He does what He wills».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He does what He wills",
+       "source": "quran:3:40",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "and He is able to do whatever He wills of what they ask and want"
+     }
+    },
+    "easy.1": {
+     "tr": "And the people of Paradise are with Him «In a seat of honor», giving them of His honor and generosity.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "In a seat of honor",
+       "source": "quran:54:55",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "So do not ask after this about what their Lord gives them of His honor and generosity, and supplies them with of His kindness and favor"
+     }
     },
     "easy.2": {
      "tr": "And by His power He gives life and causes death, and raises the servants for recompense.",
@@ -2692,19 +5072,52 @@
       "tr": "and by His power He gives life and causes death, and raises the servants for recompense"
      }
     },
+    "deep.1": {
+     "tr": "«In a seat of honor» that is: in the abode of Allah's honor, pleasure, bounty, favor, generosity and kindness",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "In a seat of honor",
+       "source": "quran:54:55",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us."
     },
     "deep.3": {
      "tr": "These great names have close meanings: He, the Exalted, is perfect in strength, great in power, and all-embracing in might"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "70": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Muqīt is the One who delivered to everything that exists what it lives on, delivered to them their provisions and directed them as He wills by His judgment and His praise"
+    },
+    "meaning.1": {
+     "tr": "«And ever is Allah, over all things, a Keeper» that is: a witness, a guardian and a reckoner over these deeds, so He repays each what he deserves.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And ever is Allah, over all things, a Keeper",
+       "source": "quran:4:85",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "meaning.2": {
      "tr": "Ibn Abbas, Ata, Atiyyah, Qatadah and Matar al-Warraq said: muqīt means: guardian. And Mujahid said: witness"
@@ -2727,22 +5140,72 @@
       "tr": "So whoever intercedes for another and stands with him in a matter of good... has a share of his intercession according to his effort, his deed and his benefit... and whoever helps another in a matter of evil bears a portion of the sin"
      }
     },
+    "deep.1": {
+     "tr": "So in this is a great encouragement to cooperate «in righteousness and piety», and a great warning against cooperating «in sin and aggression»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "in righteousness and piety",
+       "source": "quran:5:2",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "in sin and aggression",
+       "source": "quran:5:2",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "And Sa'id ibn Jubayr, al-Suddi and Ibn Zayd said: powerful"
     },
     "deep.3": {
      "tr": "And al-Dahhak said: Al-Muqīt: Ar-Razzāq"
+    },
+    "deep.4": {
+     "tr": "«Whoever intercedes for a good cause will have a reward therefrom» that is: whoever strives in a matter and good results from it has a share of that",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Whoever intercedes for a good cause will have a reward therefrom",
+       "source": "quran:4:85",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "71": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Malik, Al-Mālik: the One to whom dominion belongs, so He is described with the attribute of"
     },
     "meaning.1": {
      "tr": "kingship, and these are the attributes of greatness, grandeur, subjugation and management; the One who has absolute disposal over creation, command and recompense"
+    },
+    "meaning.2": {
+     "tr": "«He is Allah, other than whom there is no deity, the Sovereign» that is: the Owner of all things, who disposes of them with no one to prevent or oppose Him",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is Allah, other than whom there is no deity, the Sovereign",
+       "source": "quran:59:23",
+       "translator": "Sahih International"
+      }
+     ]
     },
     "easy.0": {
      "tr": "Al-Malik has all dominion; He disposes of His creation and His command as He wills.",
@@ -2767,12 +5230,34 @@
     },
     "deep.2": {
      "tr": "And of the meaning of kingship He has the most beautiful names that He deserves, such as Al-ʿAzīz, Al-Jabbār, Al-Mutakabbir, Al-Hakam, Al-ʿAdl"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "72": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«near a Sovereign, Perfect in Ability» that is: with the great King, the Creator of all things and their Determiner",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "near a Sovereign, Perfect in Ability",
+       "source": "quran:54:55",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "kingship, and these are the attributes of greatness, grandeur, subjugation and management; the One who has absolute disposal over creation, command and recompense"
     },
@@ -2780,6 +5265,28 @@
      "tr": "Al-Malīk is the mighty King, Creator of all things and the One who decreed their measure.",
      "basis": {
       "tr": "that is: with the great King, the Creator of all things and their Determiner"
+     }
+    },
+    "easy.1": {
+     "tr": "And the God-fearing are with Him «In a seat of honor», in the abode of His honor and pleasure.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "In a seat of honor",
+       "source": "quran:54:55",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "«In a seat of honor» that is: in the abode of Allah's honor, pleasure, bounty, favor, generosity and kindness",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "In a seat of honor",
+        "source": "quran:54:55",
+        "translator": "Sahih International"
+       }
+      ]
      }
     },
     "easy.2": {
@@ -2796,11 +5303,22 @@
     },
     "deep.3": {
      "tr": "May Allah make us among them, and not deprive us of the good that is with Him because of the evil that is with us."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "73": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Then He informed that He is their protector and helper, so in it is a report to them of that and a glad tidings that He will take charge of their affairs by His gentleness and protect them from kinds of evil."
@@ -2839,12 +5357,45 @@
     },
     "deep.2": {
      "tr": "He is Al-Waliyy who takes charge of His servants with kinds of management, and takes charge of the interests of their religion and their worldly life."
+    },
+    "deep.3": {
+     "tr": "Part of His gentleness with His believing servants is that He takes charge of them by His gentleness and «He brings them out from darknesses into the light»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He brings them out from darknesses into the light",
+       "source": "quran:2:257",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "74": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Al-Muhaymin: the One aware of the hidden matters and the secrets of the chests, who «has encompassed all things in knowledge»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "has encompassed all things in knowledge",
+       "source": "quran:65:12",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Al-Muhaymin: Ibn Abbas and more than one said: that is, the Witness over His creation of their deeds, meaning: He is Raqīb over them"
     },
@@ -2860,16 +5411,82 @@
       "tr": "that is: the Witness over His creation of their deeds, meaning: He is Raqīb over them"
      }
     },
+    "easy.2": {
+     "tr": "And He «has encompassed all things in knowledge».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "has encompassed all things in knowledge",
+       "source": "quran:65:12",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "The One who «has encompassed all things in knowledge»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "has encompassed all things in knowledge",
+        "source": "quran:65:12",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "as in His saying: «and Allah is, over all things, Witness»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "and Allah is, over all things, Witness",
+       "source": "quran:58:6",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "and His saying: «Then is He who is a maintainer of every soul, [knowing] what it has earned, [like any other]»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Then is He who is a maintainer of every soul, [knowing] what it has earned, [like any other]",
+       "source": "quran:13:33",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "So when the servant knows that Allah's knowledge has encompassed his outward and inward movements and keeps that knowledge present in all his states, it brings him an inner guarding against every thought and whisper Allah dislikes"
     },
+    "deep.4": {
+     "tr": "Ar-Raqīb is also the One aware of what the chests conceal, who is «a maintainer of every soul, [knowing] what it has earned»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "a maintainer of every soul, [knowing] what it has earned",
+       "source": "quran:13:33",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.5": {
      "tr": "the Holy, free from every fault, flaw and deficiency, the Magnified, the Glorified"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "75": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "and a Helper who helps you against your enemies and repels from you everything disliked in the matter of religion and the world, so be content with Him and rely on Him."
@@ -2895,6 +5512,17 @@
       "tr": "so be content with Him and rely on Him."
      }
     },
+    "deep.1": {
+     "tr": "«But sufficient is your Lord as a guide»: He guides you, so you obtain what you seek and the interests of your religion and your worldly life.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "But sufficient is your Lord as a guide",
+       "source": "quran:25:31",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "Among the effects of His power is what He mentioned in His Book of His helping His close servants, few in number and equipment, against their enemies"
     },
@@ -2903,11 +5531,22 @@
     },
     "deep.4": {
      "tr": "because the polytheists used to turn people away from following the Qurʾān, so that no one would be guided by it, and so that their way would prevail over the way of the Qurʾān"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "76": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Wāhid, Al-Ahad is the One who is unique in all perfections and alone in every perfection, glory, majesty, beauty, praise, wisdom, mercy and the other attributes of perfection, so He has in them no like and no equal"
@@ -2944,11 +5583,22 @@
     },
     "deep.4": {
      "tr": "unique and alone in His essence, His names, His attributes and His acts"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "77": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "and We are the Inheritors, as in His saying: «Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.»",
@@ -2961,6 +5611,76 @@
       }
      ]
     },
+    "meaning.1": {
+     "tr": "And He, the Exalted, informed that «it is We who will inherit the earth and whoever is on it, and to Us they will be returned».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "it is We who will inherit the earth and whoever is on it, and to Us they will be returned",
+       "source": "quran:19:40",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "«you are the best of inheritors» that is: the best of those who remain, and the best of those who succeed me in good",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "you are the best of inheritors",
+       "source": "quran:21:89",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Wārith is the One who remains after creation passes away; the earth and all upon it return to Him.",
+     "basis": {
+      "tr": "And He, the Exalted, informed that «it is We who will inherit the earth and whoever is on it, and to Us they will be returned».",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "it is We who will inherit the earth and whoever is on it, and to Us they will be returned",
+        "source": "quran:19:40",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "easy.1": {
+     "tr": "He is the One who gives life to creation and causes it to die.",
+     "basis": {
+      "tr": "that is: He is the One «alone without any partner» who gives life to creation from nothing after «he was not a thing [even] mentioned», and causes it to die at the terms He decreed",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "alone without any partner",
+        "source": "hadith:3008",
+        "translator": "HadeethEnc"
+       },
+       {
+        "kind": "human",
+        "text": "he was not a thing [even] mentioned",
+        "source": "quran:76:1",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "And Zakariyya, peace be upon him, called upon Him by this name: «you are the best of inheritors».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "you are the best of inheritors",
+       "source": "quran:21:89",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "that is: the best of those who remain, and the best of those who succeed me in good, and You are more merciful to Your servants than I am"
+     }
+    },
     "deep.1": {
      "tr": "A report of His power, the Exalted, to begin creation and repeat it, and that He is the One who gave life to creation from nothing, then causes it to die, then raises all of them for the Day of Gathering."
     },
@@ -2969,11 +5689,22 @@
     },
     "deep.3": {
      "tr": "and that is not hard or impossible for Allah"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "78": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Wāsiʿ is the One whose attributes and qualities and what relates to them are so vast that no one can count praise of Him; rather He is as He praised Himself, vast in greatness, authority and dominion, vast in bounty and kindness, great in generosity and nobility"
@@ -2999,16 +5730,38 @@
       "tr": "So by His vastness and knowledge He made the matter wide for you and accepted from you what was commanded, so to Him belong praise and thanks."
      }
     },
+    "deep.1": {
+     "tr": "«And ever is Allah Encompassing» that is: abundant in bounty, vast in mercy; His mercy and kindness reach as far as His knowledge reaches.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "And ever is Allah Encompassing",
+       "source": "quran:4:130",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "Vast in bounty, great in kindness, Knowing of what comes from you of spending, little and much, secret and open, so He repays you for it from His vastness, His bounty and His kindness"
     },
     "deep.3": {
      "tr": "And in every case, whatever direction one faces is not outside the dominion of his Lord."
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "79": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Wadūd is the Loving, the Beloved, in the sense of loving and being loved: He is the One who loves His prophets, His messengers and their followers, and they love Him, so He is dearer to them than everything"
@@ -3045,11 +5798,22 @@
     },
     "deep.4": {
      "tr": "That is why love for Him is the root of servitude, and it is the love that precedes all loves and prevails over them"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "80": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-Waliyy who takes charge of His servants with kinds of management, and takes charge of the interests of their religion and their worldly life."
@@ -3069,17 +5833,70 @@
       "tr": "so He makes the easy path easy for them and keeps them from the hard one"
      }
     },
+    "easy.2": {
+     "tr": "Part of His guardianship is that He sends down the rain after people have despaired.",
+     "basis": {
+      "tr": "«it is He who sends down the rain» that is: the abundant rain by which He relieves lands and servants, «after they had despaired»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "it is He who sends down the rain",
+        "source": "quran:42:28",
+        "translator": "Sahih International"
+       },
+       {
+        "kind": "human",
+        "text": "after they had despaired",
+        "source": "quran:42:28",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "Al-Hamīd in His guardianship and His management, praiseworthy for the perfection He has and for the kinds of bounty He delivered to His creation."
     },
+    "deep.2": {
+     "tr": "Part of His gentleness with His believing servants is that He takes charge of them by His gentleness and «He brings them out from darknesses into the light»: from the darkness of ignorance, disbelief, innovation and sins into the light of knowledge, faith and obedience",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He brings them out from darknesses into the light",
+       "source": "quran:2:257",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.3": {
      "tr": "and a glad tidings that He will take charge of their affairs by His gentleness and protect them from kinds of evil."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "81": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "«Indeed, You are the Bestower» that is: vast in gifts and bestowals, abundant in kindness, whose generosity has covered all creatures.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, You are the Bestower",
+       "source": "quran:3:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "meaning.1": {
      "tr": "Among His names, the Exalted: Al-Barr, Al-Wahhāb, Al-Karīm, whose kindness, gifts and generosity cover all beings"
     },
@@ -3095,6 +5912,39 @@
       "tr": "You whose generosity has covered all creatures."
      }
     },
+    "easy.2": {
+     "tr": "And «those firm in knowledge» ask Him to grant them mercy that grants them success in good and protects them from evil.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "those firm in knowledge",
+       "source": "quran:3:7",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "«grant us from Yourself mercy» that is: great, by which You grant us success in good deeds and protect us from wrongs",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "grant us from Yourself mercy",
+        "source": "quran:3:8",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "«Our Lord, let not our hearts deviate after You have guided us» that is: do not turn them away from the truth out of ignorance and stubbornness on our part, but make us upright, guiding and guided",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Our Lord, let not our hearts deviate after You have guided us",
+       "source": "quran:3:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.2": {
      "tr": "and vast in gifts; His attribute is goodness, and the effects of this attribute are all the blessings, outward and inward"
     },
@@ -3106,11 +5956,22 @@
     },
     "deep.5": {
      "tr": "These names point to the vastness of His mercy and of His gifts, with which He has covered all existence according to what His wisdom requires."
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "82": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Jamīl is the One who has the qualities of beauty and kindness, for He is beautiful in His essence, His names, His attributes and His acts, so no creature can express even some of the beauty of His essence"
@@ -3150,11 +6011,22 @@
     },
     "deep.5": {
      "tr": "So the One who gave them hearing, sight, life, knowledge, power and beauty is more deserving of that than they are."
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "83": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Jawād: that is, He, the Exalted, is the Absolutely Generous, whose generosity covered all beings, and filled them with His bounty, His nobility and His varied blessings"
@@ -3189,14 +6061,89 @@
     "deep.1": {
      "tr": "And of His vast generosity is what He prepared for His close servants in the abode of bliss"
     },
+    "deep.2": {
+     "tr": "He is also Al-Jawād whose generosity embraced the people of the heavens and the earth, so «whatever you have of favor - it is from Allah», and He is the One who, «when adversity touches you, to Him» they return, and before Him they humbly entreat",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "whatever you have of favor - it is from Allah",
+       "source": "quran:16:53",
+       "translator": "Sahih International"
+      },
+      {
+       "kind": "human",
+       "text": "when adversity touches you, to Him",
+       "source": "quran:16:53",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "«Indeed, You are the Bestower» that is: vast in gifts and bestowals, abundant in kindness, whose generosity has covered all creatures.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, You are the Bestower",
+       "source": "quran:3:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.4": {
      "tr": "For He, the Exalted, is Al-Jawād, the Absolute, whose generosity and nobility have no end, and He loves being generous to His servants, and among the greatest of what He has given them is making Himself known to them by His most beautiful names and highest attributes"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "84": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Among His names are Al-Hakam, Al-ʿAdl, who judges between His servants in this world and the Hereafter by His justice and fairness; He «does not do injustice, [even] as much as an atom's weight», and burdens no one with another's burden",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "does not do injustice, [even] as much as an atom's weight",
+       "source": "quran:4:40",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«is it other than Allah I should seek as judge» I take my judgment to Him, and hold to His commands and prohibitions. For everyone other than Allah is judged, not a judge.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "is it other than Allah I should seek as judge",
+       "source": "quran:6:114",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Hakam judges between His servants with justice, and wrongs no one even the weight of an atom.",
+     "basis": {
+      "tr": "The One who judges between His servants in this world and the Hereafter by His justice and fairness, and «does not do injustice, [even] as much as an atom's weight»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "does not do injustice, [even] as much as an atom's weight",
+        "source": "quran:4:40",
+        "translator": "Sahih International"
+       }
+      ]
+     }
+    },
     "easy.1": {
      "tr": "And He delivers every right to its owner.",
      "basis": {
@@ -3220,11 +6167,22 @@
     },
     "deep.4": {
      "tr": "because judgment belongs to Allah alone, for He is the One who commands and forbids, lays down laws and sets rulings"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "85": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "that is: among the names of Allah, the Exalted, are Al-Hayiyy, As-Sittīr, so He, glory be to Him, «loves modesty and concealment»",
@@ -3268,6 +6226,28 @@
       "tr": "And His modesty, the Exalted, is an attribute that befits Him, unlike the modesty of creatures"
      }
     },
+    "easy.2": {
+     "tr": "And He is shy «of His slave to let him go empty-handed when raising his hands to Him».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "of His slave to let him go empty-handed when raising his hands to Him",
+       "source": "hadith:5499",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "And He is shy «of His slave to let him go empty-handed when raising his hands to Him», and He calls His servants to call upon Him and promises them an answer.",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "of His slave to let him go empty-handed when raising his hands to Him",
+        "source": "hadith:5499",
+        "translator": "HadeethEnc"
+       }
+      ]
+     }
+    },
     "deep.1": {
      "tr": "And the Lord, despite His complete independence of all creation, out of His generosity is shy of exposing him, shaming him and bringing punishment upon him, so He covers him with the causes of covering He pours out for him, pardons him and forgives him"
     },
@@ -3285,11 +6265,22 @@
     },
     "deep.6": {
      "tr": "The obligation of covering oneself when washing."
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "86": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Ar-Rabb is the One who nurtures all His servants by management and kinds of blessings."
@@ -3348,17 +6339,61 @@
     },
     "deep.4": {
      "tr": "And they thank Him for that by devoting all worship to Him alone"
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "87": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names is Ar-Rafīq in His acts and His law"
     },
     "meaning.1": {
      "tr": "Allah, the Exalted, is gentle in His acts: He created all creatures gradually, little by little, according to His wisdom and gentleness, although He is able to create them all at once in a single moment"
+    },
+    "meaning.2": {
+     "tr": "And that Allah is gentle and kind with His servants, «Allah intends for you ease and does not intend for you hardship», so He does not burden them beyond their capacity",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah intends for you ease and does not intend for you hardship",
+       "source": "quran:2:185",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Ar-Rafīq is gentle with His servants, «Allah intends for you ease», and does not burden them beyond their capacity.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah intends for you ease",
+       "source": "quran:2:185",
+       "translator": "Sahih International"
+      }
+     ],
+     "basis": {
+      "tr": "«Allah intends for you ease and does not intend for you hardship», so He does not burden them beyond their capacity",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Allah intends for you ease and does not intend for you hardship",
+        "source": "quran:2:185",
+        "translator": "Sahih International"
+       }
+      ]
+     }
     },
     "easy.1": {
      "tr": "And He loves that His servant be gentle in manner, neither harsh nor coarse.",
@@ -3380,11 +6415,22 @@
     },
     "deep.3": {
      "tr": "And that Allah, the Exalted, gives for gentleness and softness in this world fine praise, the attainment of aims and the easing of purposes, and in the Hereafter abundant reward"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "88": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "As-Subbūh is among the most beautiful names of Allah, that is, the One glorified."
@@ -3451,11 +6497,22 @@
     },
     "deep.5": {
      "tr": "It is recommended to supplicate to Allah by His highest attributes that point to His perfection and majesty."
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "89": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "So the Prophet, peace and blessings be upon him, said to them: As-Sayyid is Allah, so to Him belongs complete lordship over His creation, and they are His servants."
@@ -3492,11 +6549,22 @@
     },
     "deep.3": {
      "tr": "He is the One turned to, sought in all needs and calamities"
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "90": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "The Prophet, peace and blessings be upon him, informed that «Allah is good», holy, exalted above deficiencies and faults and described with perfections",
@@ -3557,11 +6625,22 @@
     },
     "deep.4": {
      "tr": "The second kind: that Allah makes His servant independent by what is lawful of what is forbidden, and by His bounty of everyone else."
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "91": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "These noble names are among the paired, opposing names, which Allah is not to be praised by except each one together with the other, because absolute perfection is in the joining of the two attributes: He is Al-Qābid of provisions, spirits and souls, and Al-Bāsit of provisions, mercy and hearts"
@@ -3596,6 +6675,17 @@
     "deep.3": {
      "tr": "Al-Bāsit and Ar-Razzāq are among the names of Allah, the Exalted, and Allah is described by restricting and expanding."
     },
+    "deep.5": {
+     "tr": "«it is Allah who withholds and grants abundance» that is: He widens provision for whom He wills and restricts it from whom He wills, so all disposal is in His hands and the course of matters goes back to Him; withholding does not widen provision, and spending does not restrict it",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "it is Allah who withholds and grants abundance",
+       "source": "quran:2:245",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.6": {
      "tr": "So the one who spends in the way of Allah does not fear poverty: withholding does not widen provision, and spending does not restrict it.",
      "basis": {
@@ -3607,11 +6697,22 @@
      "basis": {
       "tr": "and relying on his Lord in obtaining what he loves, and striving in doing the beneficial means, for they are the place of Allah's wisdom"
      }
+    },
+    "deep.8": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "92": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Muqaddim and Al-Muʾakhkhir are among His most beautiful paired, opposing names, of which one is not applied to Allah alone unless joined with the other, for perfection is in the joining of the two: He, the Exalted, is Al-Muqaddim of whom He wills and Al-Muʾakhkhir of whom He wills, by His wisdom"
@@ -3651,6 +6752,17 @@
     "deep.2": {
      "tr": "Seeking forgiveness after obedience signals that the servant should be with Allah and not with his deed, so he is not deceived by what he did."
     },
+    "deep.3": {
+     "tr": "Allah, glory be to Him, raises whom He wills and lowers whom He wills, «He is not questioned about what He does».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "He is not questioned about what He does",
+       "source": "quran:21:23",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.4": {
      "tr": "Allah, the Exalted, knows the human being better than he knows himself, so he should entrust his matter to Allah, because he may err without knowing."
     },
@@ -3662,11 +6774,22 @@
     },
     "deep.7": {
      "tr": "It is recommended to draw near to Allah with this supplication between the tashahhud and the salam."
+    },
+    "deep.8": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "93": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and it is Him that people desire them from, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
@@ -3745,13 +6868,35 @@
     "deep.2": {
      "tr": "So the servant must acknowledge Allah's wisdom, just as he must acknowledge His favor and thank Him with his tongue, heart and limbs."
     },
+    "deep.3": {
+     "tr": "«Indeed, You are the Bestower» that is: vast in gifts and bestowals, abundant in kindness, whose generosity has covered all creatures.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, You are the Bestower",
+       "source": "quran:3:8",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "deep.4": {
      "tr": "Part of the perfection of His self-sufficiency and generosity is that He commands His servants to call upon Him, promises them that He will answer their prayers, grant all they wish, and give them of His bounty what they asked and what they did not ask"
+    },
+    "deep.5": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "94": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Al-Muhsin, Al-Muʿtī, Al-Mannān, Al-Witr"
@@ -3788,11 +6933,33 @@
     },
     "deep.2": {
      "tr": "and gives them of His bounty what they asked and what they did not ask"
+    },
+    "deep.3": {
+     "tr": "Whatever the servants have «of favor - it is from Allah», and none but He repels evils, so He deserves that they praise Him at all times",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "of favor - it is from Allah",
+       "source": "quran:16:53",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "95": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Witr, that is: Allah is one, with no partner, and He loves the odd number, meaning: He prefers it in deeds and many acts of obedience"
@@ -3826,11 +6993,22 @@
     },
     "deep.3": {
      "tr": "The odd number, that is the single number, is preferred in deeds and many acts of obedience."
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "96": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "that is: among the names of Allah, the Exalted, are Al-Hayiyy, As-Sittīr, so He, glory be to Him, «loves modesty and concealment»",
@@ -3913,12 +7091,45 @@
      "basis": {
       "tr": "This is what we chose by tracing: eighty-one names in the Book of Allah, the Exalted, and eighteen names in the Sunnah of the Messenger of Allah, peace and blessings be upon him"
      }
+    },
+    "deep.6": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "97": {
-   "complete": false,
+   "complete": true,
    "items": {
+    "meaning.0": {
+     "tr": "Although we hesitate to include (Al-Hafiyy), because it came only in a restricted form in the saying of the Exalted about Ibrahim: «Indeed, He is ever gracious to me»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is ever gracious to me",
+       "source": "quran:19:47",
+       "translator": "Sahih International"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Indeed, He is ever gracious to me» that is: merciful and compassionate toward my state, caring for me",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Indeed, He is ever gracious to me",
+       "source": "quran:19:47",
+       "translator": "Sahih International"
+      }
+     ]
+    },
     "easy.0": {
      "tr": "Al-Hafiyy is the One merciful and compassionate toward His servant, caring for him.",
      "basis": {
@@ -3948,11 +7159,22 @@
      "basis": {
       "tr": "And patience with the harm the caller receives from people in word and deed, meeting it with forgiveness and pardon, indeed with kindness in word and deed"
      }
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "98": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "Among His names, the Exalted, is Al-Muhsin, that is: the Bountiful, the Bestower of blessings, the Merciful, the Compassionate, for He, glory be to Him, loves bounty, bestowing blessings, mercy and compassion in everything"
@@ -3986,11 +7208,22 @@
     },
     "deep.3": {
      "tr": "One should do good to all creation, be gentle with them and have compassion for them."
+    },
+    "deep.4": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   },
   "99": {
-   "complete": false,
+   "complete": true,
    "items": {
     "meaning.0": {
      "tr": "He is Al-Muʿtī, Al-Māniʿ: «none can withhold what You give and none can give what You withhold», so all interests and benefits are sought from Him, and it is Him that people desire them from, and He is the One who gives them to whom He wills and withholds them from whom He wills by His wisdom and mercy",
@@ -4094,6 +7327,17 @@
     },
     "deep.6": {
      "tr": "And this requires the servant to uphold the oneness of Allah and rely on his Lord in obtaining what he loves, and to strive in doing the beneficial means, for they are the place of Allah's wisdom"
+    },
+    "deep.7": {
+     "tr": "Part of the perfection of their being the most beautiful is that He is called only by them, and so He said: «so invoke Him by them». This covers the supplication of worship and the supplication of asking: in every request He is called by the name that suits that request.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "so invoke Him by them",
+       "source": "quran:7:180",
+       "translator": "Sahih International"
+      }
+     ]
     }
    }
   }
