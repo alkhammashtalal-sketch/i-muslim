@@ -39,7 +39,7 @@ function contrast(fg: string, bg: string) {
 }
 
 for (const lang of ['ar', 'en'] as const)
-  test(`the twenty designs in one row, named, the chosen one in the fan (${lang})`, async ({ page }) => {
+  test(`every design in one row, named, the chosen one in the fan (${lang})`, async ({ page }) => {
     const group = await open(page, lang)
     const radios = group.getByRole('radio')
     await expect(radios).toHaveCount(NAMES[lang].length)
@@ -72,7 +72,7 @@ for (const lang of ['ar', 'en'] as const)
     await page.keyboard.press('End')
     await expect(radios.nth(NAMES[lang].length - 1)).toHaveAttribute('aria-checked', 'true')
     // the chosen design is the fan's: no larger copy of it under the choices (add-on 0072-add169 §١)
-    await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-style', 'nastaliq')
+    await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-style', 'madinah') // the last («المسجد النبوي», add-on 0072-add204)
     await expect(page.getByTestId('cards-preview')).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
     await expect(page.getByTestId('cards-style-preview')).toHaveCount(0)
     const shot = lang === 'ar' ? process.env.CARDS_PICKER_SHOT : process.env.CARDS_PICKER_SHOT_EN
