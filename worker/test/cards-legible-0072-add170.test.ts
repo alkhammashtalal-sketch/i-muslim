@@ -120,7 +120,8 @@ async function check(kind: Kind, lang: L3, style: Style, shape: Shape, opt: Card
       if (model.isStory(shape) && (b.y0 < band.top - 0.5 || b.y1 > H - band.bottom + 0.5 || b.x0 < band.side - 0.5 || b.x1 > model.SIZES[shape].w - band.side + 0.5)) add('band', `${t} ink [${Math.round(b.x0)},${Math.round(b.x1)}]×[${Math.round(b.y0)},${Math.round(b.y1)}] in the app's band`)
       // the contrast on the ground it lies on (the art designs' covers and closing cards: their picture, measured on its
       // pixels by web/e2e/v2-0072-cards-158.spec.ts; «المخطوطة»'s name on the shamsa's picture: cards-legible-0072-add162)
-      const onPicture = (art && page.kind !== 'body') || (style === 'manuscript' && page.kind === 'cover' && r.fill === '#1e3a6b')
+      // (and «الليل»'s title in the shamsa's disc since add-on 0072-add193, as «المخطوطة»'s name and title there)
+      const onPicture = (art && page.kind !== 'body') || ((style === 'manuscript' || style === 'night') && page.kind === 'cover' && r.fill === '#1e3a6b')
       if (onPicture) continue
       const c = contrastOf(r, canvas)
       if (c === null) {

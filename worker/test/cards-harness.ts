@@ -855,6 +855,8 @@ export function groundsFor(style: Style, page: Page, tone: Tone, r: Rec, deck: D
     if (page.kind === 'cover' && emblem && deck.shamsaName && squash(deck.shamsaName).includes(squash(r.text))) return [emblem.split('|')[1]]
     // a cover with no name: its kicker in the emblem's shape, in the name's ink (add-on 0072-add170, decision 61)
     if (page.kind === 'cover' && emblem && !deck.shamsaName && deck.kicker && r.fill === emblem.split('|')[0] && squash(deck.kicker).includes(squash(r.text))) return [emblem.split('|')[1]]
+    // a round's cover: its title in the emblem's shape, in the emblem's ink (add-ons 0072-add192 to 0072-add204)
+    if (page.kind === 'cover' && emblem && !deck.shamsaName && kit.look.round && r.fill === emblem.split('|')[0] && squash(deck.title).includes(squash(r.text))) return [emblem.split('|')[1]]
     if (kit.look.chip && r.fill === kit.look.chip.ink) return [kit.look.chip.fill]
     return page.kind === 'body' ? g.body : page.kind === 'cover' ? g.cover : g.closing
   }

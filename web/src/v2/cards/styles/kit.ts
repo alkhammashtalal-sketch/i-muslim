@@ -85,7 +85,10 @@ export type Palette = {
 /** Where a card is drawn: its size, the bands of the apps (a story's: `safe` the heights of the top and bottom bands
  *  and the side band's width, ../legible.ts SAFE; 0 on the post and the square), its kind, its colour (a tone), its
  *  reading side. */
-export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean }
+export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: { top: number; bottom: number; side: number }; kind: 'cover' | 'body' | 'closing'; tone: Tone; rtl: boolean; pics?: LookPics }
+/** The app's pictures a design may draw with (loaded by ../draw.ts for the designs that use them): the welcome
+ *  painting's starless lapis (art/sky-lapis.png), the shamsa (art/medallion.png), the sky's gold (art/sky-gold-mask.png). */
+export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null }
 /** The place of a card's text and its head and foot lines. */
 export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
 
@@ -119,7 +122,11 @@ export type Look = {
   /** the face of the card's number, where the design's own face would mislead (Aref Ruqaa's «١» reads as an alif) */
   numFace?: Face
   /** the separator between a large saying and its source (draw.ts HERO), the design's own ornament */
-  heroSep?: (ctx: CanvasRenderingContext2D, cx: number, y: number) => void
+  heroSep?: (ctx: CanvasRenderingContext2D, cx: number, y: number, f?: Frame) => void
+  /** a rim round the closing card's tile of the code, in this colour */
+  qrRim?: string
+  /** an ornament drawn round a large saying once it is placed, clear of its ink's box (from its heading to its source) */
+  around?: (ctx: CanvasRenderingContext2D, f: Frame, ink: { x0: number; x1: number; y0: number; y1: number }) => void
 }
 
 /** A round's cover: the emblem's side and the middle of the emblem (its box's top + side / 2) at a size, the kicker's
@@ -130,6 +137,8 @@ export type LookRound = {
   cy?: (f: Frame) => number
   kick: { px: number; face?: Face; ink?: string; gap: number; y?: (f: Frame) => number }
   title: { from: (size: number) => number; face?: Face; ink?: string }
+  /** how far over and under its middle the emblem draws (its rays), where it passes its side's half */
+  reach?: (size: number) => number
   /** «مسلم»'s middle on the cover (else the layout's foot) */
   signY?: (f: Frame) => number
 }

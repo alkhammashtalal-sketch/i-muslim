@@ -187,7 +187,9 @@ export function lookLayout(look: Look, f: Frame): Layout {
   }
   return out
 }
-const frameOf = (d: Spec, kind: Frame['kind'], tone: Tone, rtl: boolean): Frame => ({ W: d.W, H: d.H, shape: d.shape, story: isStory(d.shape), safe: { ...SAFE[d.shape] }, kind, tone, rtl })
+/** The pictures of the card being drawn, for a design of ./styles that draws with them (add-on 0072-add193). */
+let pagePics: Frame['pics'] = undefined
+const frameOf = (d: Spec, kind: Frame['kind'], tone: Tone, rtl: boolean): Frame => ({ W: d.W, H: d.H, shape: d.shape, story: isStory(d.shape), safe: { ...SAFE[d.shape] }, kind, tone, rtl, pics: pagePics })
 
 export function spec(style: Style, shape: Shape, opt: CardOpts = DEFAULT_OPTS): Spec {
   const { w: W, h: H } = SIZES[shape]
@@ -1100,14 +1102,17 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
 }
 
 /** `art`: the illuminated design's crop (./illuminated.ts), loaded only for that design. */
-type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null }
+type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null }
 
 /** The app's lapis paper (add-on 0072-add180 §٤ 9): the welcome painting's starless lapis as the widgets carry it
  *  (public/art/sky-lapis.png, 1121 × 253), at the card's width, every other row mirrored so no seam shows, never
  *  stretched (one scale across and down). */
 const LAPIS_PAPER_SRC = '/art/sky-lapis.png'
 /** The designs on the lapis paper. */
-const ON_LAPIS: Style[] = ['manuscript']
+const ON_LAPIS: Style[] = ['manuscript', 'night']
+/** The sky's gold, its rays and lilies (add-on 0072-add193): «الليل». */
+const SKY_GOLD_SRC = '/art/sky-gold-mask.png'
+const ON_GOLD: Style[] = ['night']
 function lapisPaper(ctx: CanvasRenderingContext2D, W: number, H: number, img: HTMLImageElement | null | undefined, under = LAPIS_SOLID) {
   ctx.fillStyle = under
   ctx.fillRect(0, 0, W, H)
@@ -2374,8 +2379,10 @@ export type HeroCfg = {
   /** a light halo round the letters, in this colour (add-on 0072-add184 §٣), or a faint shadow under them */
   halo?: string
   shadow?: string
-  /** the space between words, a part of the size (Reem Kufi's own is narrow: add-on 0072-add190 §٢) */
+  /** the space between words, a part of the size (Reem Kufi's own is narrow: add-on 0072-add190 §٢); `spaceAll`: on
+   *  the by-line and the source too (Amiri's narrow space in «الليل», add-on 0072-add193 §5) */
   wordSpacing?: number
+  spaceAll?: boolean
   /** the foot («مسلم» and the card's number side by side) under the source; `slot`: in the window's own foot slot (the
    *  arch's foot, add-on 0072-add188 §7) */
   foot?: { face: Face; px: number; ink: string; slot?: boolean }
@@ -2465,18 +2472,26 @@ function drawHero(ctx: CanvasRenderingContext2D, plan: HeroPlan, x: number, y: n
   y += plan.q.length * plan.qLh
   c.sep?.(ctx, sepX, y + (c.sepH * k) / 2)
   y += c.sepH * k
+  const all = spaced && c.spaceAll
   if (plan.by.length) {
     y += plan.gapBy
+    if (all) ctx.wordSpacing = `${(c.wordSpacing! * pxIn(plan.byFont)).toFixed(1)}px`
     draw(ctx, 'ref', plan.by, x, y + plan.byLh / 2, plan.byLh, plan.byFont, c.ink.by, align)
     y += plan.by.length * plan.byLh
   }
   y += plan.gapSrc
+  if (all) ctx.wordSpacing = `${(c.wordSpacing! * pxIn(plan.srcFont)).toFixed(1)}px`
   draw(ctx, 'source', plan.src, x, y + plan.srcLh / 2, plan.srcLh, plan.srcFont, c.ink.src, align)
+  if (all) ctx.wordSpacing = ws
   return y + plan.src.length * plan.srcLh
 }
 
 /** Each design's large saying (the rounds of add-ons 0072-add180 to 0072-add204). */
 const HERO: Partial<Record<Style, HeroCfg>> = {
+  // add-on 0072-add193 §4, §5: «من أقوال السلف» over the saying with more room, three even lines in Amiri bold, the small
+  // shamsa between two gold rules, the by-line gold at 42, the source on two lines in a cream at 70% at 36; the words
+  // 0.18 of the size apart in every Amiri line (its own space is narrow: «عمرو بن», «ولو مرة»)
+  night: { max: 74, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 42, srcPx: 36, byFace: FACES.amiri, srcFace: FACES.amiri, sepH: 84, gapBy: 0, gapSrc: 8, wordSpacing: 0.18, spaceAll: true, ink: { quote: '#f3ecd9', by: '#e0c078', src: 'rgba(240, 232, 208, 0.7)' } },
   // add-on 0072-add192 §3: the head as it is; three even lines in the middle (it was from the side); the red rosette from
   // the card's corner a separator between two fine rules; the by-line in Ruqaa, the source on two lines in Amiri bold
   ruqaa: { max: 70, lines: [3, 4], fill: 0.62, lh: 1.6, byPx: 44, srcPx: 34, byFace: FACES.ruqaaB, srcFace: FACES.amiriB, sepH: 76, gapBy: 0, gapSrc: 6, ink: { quote: '#3d2716', by: '#3d2716', src: '#644629' } },
@@ -2591,14 +2606,24 @@ function heroCard(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Extrac
   const head = headHeight(d)
   const frameH = d.H - 2 * writingFrame(d.style, d.shape).rects[0].top
   // the design's own separator where the round names none
-  const plan = heroPlan(ctx, d, b, width, room, frameH, d.look?.heroSep && !cfg.sep ? { ...cfg, sep: d.look.heroSep } : cfg, head)
+  const own = d.look?.heroSep
+  const plan = heroPlan(ctx, d, b, width, room, frameH, own && !cfg.sep ? { ...cfg, sep: (c, x, y) => own(c, x, y, frameOf(d, 'body', 'ayah', o.deck.dir === 'rtl')) } : cfg, head)
   if (!plan) return false
   let y = box.top + (room - plan.h) / 2
   if (d.headInFlow) {
     text(ctx, p.section.heading, d.W / 2, y + cpx(d.label) * 0.7, metaFont(d, p.section.heading, cpx(d.label), o.deck.lang), '#e8c97c', 'center', o.deck.dir)
     y += head
   }
-  drawHero(ctx, plan, d.W / 2, y, 'center')
+  const end = drawHero(ctx, plan, d.W / 2, y, 'center')
+  // the design's ornament round the block, clear of its ink (add-on 0072-add193 §6: «الليل»'s stars)
+  if (d.look?.around) {
+    const wide = (font: string, ls: string[]) => {
+      ctx.font = font
+      return Math.max(0, ...ls.map((l) => nrWidth(ctx, l)))
+    }
+    const w = Math.max(wide(plan.qFont, plan.q) * (1 + (cfg.wordSpacing ?? 0) * 0.3), wide(plan.byFont, plan.by), wide(plan.srcFont, plan.src))
+    d.look.around(ctx, frameOf(d, 'body', 'ayah', o.deck.dir === 'rtl'), { x0: d.W / 2 - w / 2, x1: d.W / 2 + w / 2, y0: Math.min(box.top - 60, box.top + (room - plan.h) / 2), y1: end })
+  }
   return true
 }
 
@@ -2724,15 +2749,16 @@ export type { DrawOpts }
 
 const loadPics = async (style?: Style): Promise<Pics> => {
   const shp = style && isIlluminated(style) ? illShape(style, 'post', 1080, 1440) : null
-  const [painting, shamsa, icon, artImg, art2, lapisImg] = await Promise.all([
+  const [painting, shamsa, icon, artImg, art2, lapisImg, goldImg] = await Promise.all([
     useB4() ? loadImage(PAINTING_SRC) : Promise.resolve(null),
     loadImage(SHAMSA_SRC),
     loadImage(ICON_SRC),
     shp?.src ? loadImage(shp.src) : Promise.resolve(null),
     shp?.src2 ? loadImage(shp.src2) : Promise.resolve(null),
     !style || ON_LAPIS.includes(style) ? loadImage(LAPIS_PAPER_SRC) : Promise.resolve(null),
+    !style || ON_GOLD.includes(style) ? loadImage(SKY_GOLD_SRC) : Promise.resolve(null),
   ])
-  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg }
+  return { painting, shamsa, icon, art: artImg, art2, lapis: lapisImg, gold: goldImg }
 }
 
 /** The cover alone, small: the design's picture in the builder. */
@@ -3045,6 +3071,15 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   ctx.fillStyle = qrLight
   roundRect(ctx, cx - qr / 2 - pad, y, qr + 2 * pad, qr + 2 * pad, ms ? 24 : 18)
   ctx.fill()
+  if (d.look?.qrRim) {
+    // the tile in a gold rim (add-on 0072-add193 §8)
+    ctx.save()
+    ctx.strokeStyle = d.look.qrRim
+    ctx.lineWidth = 3
+    roundRect(ctx, cx - qr / 2 - pad - 6, y - 6, qr + 2 * pad + 12, qr + 2 * pad + 12, 22)
+    ctx.stroke()
+    ctx.restore()
+  }
   drawStoreQr(ctx, o.storeUrl, { x: Math.round(cx - qr / 2), y: Math.round(y + pad), module, dark: qrDark, light: null })
   y += qr + 2 * pad
   if (d.style === 'geometry') text(ctx, cornerOf(deck.lang, o.corner, at, n), cx, d.safe.bottom < H ? d.headY : 90, MF(cornerOf(deck.lang, o.corner, at, n), cpx(32)), '#3a2a14', 'center', deck.dir)
@@ -3166,7 +3201,7 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   const TF = (t: string, px: number) => (R.title.face && katibehFor(t) ? fontIn(R.title.face, px, 'chrome') : titleFont(d, t, px, deck.lang))
   const KF = (t: string, px: number) => (R.kick.face && katibehFor(t) ? fontIn(R.kick.face, px, 'chrome') : MF(t, px))
   const big = name ?? deck.title
-  const size = R.size(fr)
+  let size = R.size(fr)
   const band = lookBand(d, true)
   const signFont = MF(o.appName, SIGN_PX)
   const signY = inkWithin(ctx, o.appName, signFont, deck.dir, R.signY?.(fr) ?? L.footY, band.lo, band.hi)
@@ -3176,23 +3211,48 @@ function lookCoverRound(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: 
   // the emblem's middle: the round's, or the block's in the middle between the top band and «مسلم»
   const top = isStory(d.shape) ? d.safe.top + 20 : 60
   const bottom = signY - SIGN_PX
-  const cy = R.cy?.(fr) ?? top + (bottom - top - size - kickH) / 2 + kickH + size / 2
+  let cy = R.cy?.(fr) ?? top + (bottom - top - size - kickH) / 2 + kickH + size / 2
   // the emblem drawn on the measures' canvas first: whether its shape holds the title
   const probe = look.emblem(measureCtx(), cx - size / 2, cy - size / 2, size, fr, !!name).well
   if (!probe) return false
   const fits = wellText(ctx, big, probe, (px) => TF(big, px), Math.round(R.title.from(size)), '', dirOfText(big), name ? 'name' : 'title', true, !name).fits
-  if (!fits) return false
+  // a title its shape does not hold (a long hadith's): under the emblem and all it draws round it (its reach), the
+  // emblem smaller to make the room, a star in its heart, as the covers before the rounds
+  if (!fits && name) return false
+  // the title under the emblem: a title its shape does not hold, and a name's set (its name in the shape)
+  const under = !fits || !!name
+  let tFit = under ? fitTitle(ctx, deck.title, (px) => MF(deck.title, px), name ? 52 : 52, CHROME, L.x1 - L.x0, name ? 2 : 4) : null
+  const tLh = () => (tFit ? clearLh(MF(deck.title, tFit.px), tFit.lines, tFit.px * Math.max(1.4, faceLh(MF(deck.title, tFit.px))), 'center') : 0)
+  const reach = (sz: number) => R.reach?.(sz) ?? sz / 2
+  if (tFit) {
+    const blockH = () => kickH + 2 * reach(size) + 30 + tFit!.lines.length * tLh()
+    while (blockH() > bottom - top && size > R.size(fr) * 0.6) size -= 20
+    while (blockH() > bottom - top && tFit.px > CHROME) {
+      const next = fitTitle(ctx, deck.title, (px) => MF(deck.title, px), tFit.px - 2, CHROME, L.x1 - L.x0, 4)
+      if (next.px >= tFit.px) break
+      tFit = next
+    }
+    cy = top + (bottom - top - blockH()) / 2 + kickH + reach(size)
+  }
   const e = look.emblem(ctx, cx - size / 2, cy - size / 2, size, fr, !!name)
   const cv = ctx.canvas as HTMLCanvasElement
   if (cv.dataset) cv.dataset.emblem = `${R.title.ink ?? e.color}|${e.ground}`
-  wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name)
-  if (kick) text(ctx, kick, cx, R.kick.y?.(fr) ?? cy - size / 2 - R.kick.gap - (R.kick.px * 1.5) / 2, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
-  // a name's set: its title under the emblem as before
-  if (name) {
-    const t = fitTitle(ctx, deck.title, (px) => MF(deck.title, px), 52, CHROME, L.x1 - L.x0, 2)
-    const lh = clearLh(MF(deck.title, t.px), t.lines, t.px * Math.max(1.4, faceLh(MF(deck.title, t.px))), 'center')
-    textLines(ctx, t.lines, cx, cy + size / 2 + 40 + lh / 2, lh, MF(deck.title, t.px), P.title, 'center', dirOfText(deck.title))
-  }
+  let inkY1 = cy + reach(size)
+  let inkW = 2 * reach(size)
+  if (tFit) {
+    if (name) wellText(ctx, name, e.well!, (px) => TF(name, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, 'rtl', 'name')
+    else star(ctx, e.well!.cx, e.well!.cy, size * 0.08, R.title.ink ?? e.color)
+    const lh = tLh()
+    textLines(ctx, tFit.lines, cx, cy + reach(size) + 30 + lh / 2, lh, MF(deck.title, tFit.px), P.title, 'center', dirOfText(deck.title))
+    inkY1 = cy + reach(size) + 30 + tFit.lines.length * lh
+    ctx.font = MF(deck.title, tFit.px)
+    inkW = Math.max(inkW, ...tFit.lines.map((l) => nrWidth(ctx, l)))
+  } else wellText(ctx, big, e.well!, (px) => TF(big, px), Math.round(R.title.from(size)), R.title.ink ?? e.color, dirOfText(big), name ? 'name' : 'title', false, !name)
+  const kickY = R.kick.y && !tFit ? R.kick.y(fr) : cy - reach(size) - Math.max(0, R.kick.gap - (reach(size) - size / 2)) - (R.kick.px * 1.5) / 2
+  if (kick) text(ctx, kick, cx, kickY, kickFont, R.kick.ink ?? P.kicker, 'center', dirOfText(kick))
+  // the design's ornament round the cover's block once it is placed (add-on 0072-add193 §6: «الليل»'s stars), clear of
+  // the kicker, the emblem with its reach, the title and «مسلم»
+  look.around?.(ctx, fr, { x0: cx - inkW / 2, x1: cx + inkW / 2, y0: kick ? kickY - R.kick.px : cy - reach(size), y1: Math.max(inkY1, signY + SIGN_PX) })
   const part = partLine(o, o.pages[i] ?? { kind: 'cover' })
   if (part) text(ctx, part, cx, inkWithin(ctx, part, MF(part, cpx(32)), deck.dir, L.headY, band.lo, band.hi), MF(part, cpx(32)), P.kicker, 'center', deck.dir)
   text(ctx, o.appName, cx, signY, signFont, P.app, 'center', deck.dir)
@@ -3217,6 +3277,7 @@ function drawPage(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
 }
 
 function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) {
+  pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold }
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
   const d = p.kind === 'body' ? d0 : artSpec(d0)
