@@ -6515,7 +6515,15 @@
    "complete": true,
    "items": {
     "meaning.0": {
-     "tr": "Entonces les dijo, la paz y las bendiciones sean con él: As-Sayyid es Al-lah, pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos."
+     "tr": "Entonces el Profeta, la paz y las bendiciones sean con él, les dijo: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "El Señor es Al-lah",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ]
     },
     "meaning.1": {
      "tr": "As-Samad significa el Señor perfecto y As-Sayyid, el Grande, que no dejó atributo de perfección sin poseerlo"

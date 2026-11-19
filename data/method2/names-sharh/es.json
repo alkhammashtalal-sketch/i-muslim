@@ -24429,7 +24429,7 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "Entonces les dijo, la paz y las bendiciones sean con él: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
+     "tr": "Entonces el Profeta, la paz y las bendiciones sean con él, les dijo: «El Señor es Al-lah», pues a Él pertenece el señorío completo sobre Su creación, y ellos son Sus siervos.",
      "quotes": [
       {
        "kind": "human",
@@ -24438,12 +24438,18 @@
        "translator": "HadeethEnc"
       }
      ],
-     "back": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants.",
+     "back": "Then the Prophet, peace and blessings be upon him, said to them: «The Master (Lord) is Allah», for to Him belongs complete mastery over His creation, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5",
-     "status": "draft",
-     "translatorBack": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants."
+     "status": "reviewed",
+     "translatorBack": "Then he said to them, peace and blessings be upon him: «The Lord is Allah», for to Him belongs complete lordship over His creation, and they are His servants.",
+     "reviewer": "claude-opus-5-5, independent review (es), 2026-11-19",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "decision 161: HadeethEnc's Spanish of 3389 «El Señor es Al-lah», shortest span («Señor» is HadeethEnc's word for «السيد»); fixed: the subject «el Profeta» named, as in en, id, tr and ur"
+     }
     },
     {
      "id": "name-89.meaning.1",
