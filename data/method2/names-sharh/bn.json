@@ -24579,15 +24579,27 @@
      "book": "موسوعة الأحاديث النبوية",
      "ref": "شرح الحديث 3389",
      "url": "https://hadeethenc.com/ar/browse/hadith/3389",
-     "tr": "তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাদের বললেন: আস-সাইয়িদ আল্লাহ, তাই তাঁর সৃষ্টির ওপর তাঁর রয়েছে পূর্ণ সর্দারি, আর তারা তাঁর বান্দা।",
-     "quotes": [],
-     "back": "So he ﷺ said to them: As-Sayyid is Allah; His is complete mastery over His creation, and they are His servants.",
+     "tr": "তখন নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাদের বললেন: «মনিব হলেন আল্লাহ তা‘আলা», তাই তাঁর সৃষ্টির ওপর তাঁর রয়েছে পূর্ণ সর্দারি, আর তারা তাঁর বান্দা।",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "মনিব হলেন আল্লাহ তা‘আলা",
+       "source": "hadith:3389",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "back": "So the Prophet ﷺ said to them: «The Master is Allah the Exalted»; so His is complete mastery over His creation, and they are His servants.",
      "mark": "machine",
      "label": "ترجمة آلية",
      "translator": "Claude Sonnet 5.5 (method 2)",
      "status": "reviewed",
      "reviewer": "claude-opus-5-5, independent review (bn), 2026-11-19",
-     "translatorBack": "Then the Prophet, may Allah's peace and blessings be upon him, said to them: As-Sayyid is Allah, so He has complete lordship over His creation, and they are His servants."
+     "translatorBack": "Then the Prophet, may Allah's peace and blessings be upon him, said to them: As-Sayyid is Allah, so He has complete lordship over His creation, and they are His servants.",
+     "review": {
+      "status": "pass",
+      "fixed": true,
+      "note": "item: «السيدُ الله» is the Prophet's whole answer in HadeethEnc 3389 (FORCE, decision 161), so it is quoted from 3389's Bengali («মনিব হলেন আল্লাহ তা‘আলা»), not translated by us"
+     }
     },
     {
      "id": "name-89.meaning.1",
