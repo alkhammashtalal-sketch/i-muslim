@@ -2330,7 +2330,12 @@
   "stepByStep": "Passo a passo",
   "lessonSub": "Cada passo com seu texto e sua referência",
   "fastingOpen": "Os dias de jejum com suas evidências, no calendário",
-  "qiblaDeg": "{deg} a partir do norte"
+  "qiblaDeg": "{deg} a partir do norte",
+  "shareTitle": "Compartilhe a recompensa",
+  "shareSub": "Compartilhe o bem com quem você ama",
+  "shareApp": "Compartilhe o app Muslim",
+  "shareInvite": "O app Muslim: o Alcorão, os hadiths e os adhkar, com seus textos e referências.",
+  "copied": "Copiado, com o link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Idioma",

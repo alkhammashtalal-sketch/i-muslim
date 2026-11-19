@@ -11,7 +11,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { ALL_LANGS, langEntry, PACK_LANGS } from '../../shared/langs'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { flatten, loadTables } from '../../scripts/i18n/pack-lib'
-import { PLAY_STORE_NAME, storeLink, storeName } from '../../web/src/native/share-text'
+import { APP_STORE_URL, appInviteText, PLAY_STORE_NAME, storeLink, storeName } from '../../web/src/native/share-text'
 import { storeMark } from '../../web/src/v2/reading/store-mark'
 // @ts-expect-error the site's plain JavaScript module (no types)
 import { playButton } from '../../site/src/stores.js'
@@ -144,5 +144,8 @@ describe('the store’s name in each language (share-text.ts PLAY_STORE_NAME)', 
       expect(storeMark(l, false, PLAY).line.endsWith('App Store'), l).toBe(true)
     }
     expect(storeMark('ar', true, PLAY).line).toBe('«مسلم» ✦ بلاي ستور')
+    // the invitation of «شارك تطبيق مسلم» follows the same store
+    expect(appInviteText('x', true, PLAY)).toBe(`x\n${PLAY}`)
+    expect(appInviteText('x', true, null)).toBe(`x\n${APP_STORE_URL}`)
   })
 })

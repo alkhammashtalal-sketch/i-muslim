@@ -3,8 +3,8 @@
 // On the web what is shared is unchanged: the text as written by the caller and the link to the web page. In the app
 // (reply 0037 §3.3) it is the caller's text with its reference, the app's line and the App Store link, and no link to
 // our server (./share-text.ts).
-import { isNative } from './platform'
-import { appShareData, type AppShare, type ShareData } from './share-text'
+import { isAndroid, isNative } from './platform'
+import { appInviteText, appShareData, type AppShare, type ShareData } from './share-text'
 
 export type { AppShare, ShareData }
 /** 'shared' (also when the person closed the sheet), or 'none' when this device has no share sheet. */
@@ -62,4 +62,27 @@ export async function shareImage(blob: Blob, fileName: string, title: string): P
     // dismissed
   }
   return 'shared'
+}
+
+/** «شارك تطبيق مسلم» (add-on 0072-add179 §2): the invitation and the store's link (share-text.ts appInviteText) as one
+ *  text, through the system's share sheet in the app and the Web Share API in a browser; 'none' where there is neither
+ *  (the caller copies the same text). Never a URL of ours. */
+export async function shareApp(title: string, invite: string): Promise<{ shared: Shared; text: string }> {
+  const text = appInviteText(invite, isNative() && isAndroid())
+  if (isNative()) {
+    const { Share } = await import('@capacitor/share')
+    try {
+      await Share.share({ title, text, dialogTitle: title })
+    } catch {
+      // closed by the person
+    }
+    return { shared: 'shared', text }
+  }
+  if (typeof navigator === 'undefined' || !navigator.share) return { shared: 'none', text }
+  try {
+    await navigator.share({ title, text })
+  } catch {
+    // dismissed
+  }
+  return { shared: 'shared', text }
 }

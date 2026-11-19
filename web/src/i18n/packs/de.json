@@ -2283,7 +2283,12 @@
   "stepByStep": "Schritt für Schritt",
   "lessonSub": "Jeder Schritt mit seinem Text und seiner Quelle",
   "fastingOpen": "Die Fastentage mit ihren Belegen, im Kalender",
-  "qiblaDeg": "{deg} von Norden"
+  "qiblaDeg": "{deg} von Norden",
+  "shareTitle": "Teilen Sie den Lohn",
+  "shareSub": "Teilen Sie das Gute mit denen, die Sie lieben",
+  "shareApp": "Teilen Sie die App „Muslim“",
+  "shareInvite": "Die App „Muslim“: der Quran, Hadithe und Adhkar, mit ihren Texten und Quellen.",
+  "copied": "Kopiert, mit dem Link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Sprache",

@@ -2216,7 +2216,12 @@
   "stepByStep": "Tallaabo tallaabo",
   "lessonSub": "Tallaabo kasta oo leh qoraalkeeda iyo tixraaceeda",
   "fastingOpen": "Maalmaha soonka iyo daliilkooda, jadwalka taariikhda",
-  "qiblaDeg": "{deg} waqooyiga laga bilaabo"
+  "qiblaDeg": "{deg} waqooyiga laga bilaabo",
+  "shareTitle": "La wadaag ajarka",
+  "shareSub": "Khayrka la wadaag kuwa aad jeceshahay",
+  "shareApp": "La wadaag barnaamijka Muslim",
+  "shareInvite": "Barnaamijka Muslim: Quraanka, Xadiiska iyo Adkaarta, oo wata qoraalladooda iyo tixraacyadooda.",
+  "copied": "Waa la koobiyeeyay, iyo xiriirka"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Luqadda",

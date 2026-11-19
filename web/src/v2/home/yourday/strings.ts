@@ -44,6 +44,13 @@ const en = {
   lessonSub: 'Each step with its text and reference',
   fastingOpen: 'Fasting days with their evidence, in the calendar',
   qiblaDeg: '{deg} from north',
+  // «شاركهم الأجر» (add-on 0072-add179 §2): its title, the line under it, «شارك تطبيق مسلم», the text that button
+  // shares (with the store's link after it), and the line when a browser has no share sheet and the text is copied
+  shareTitle: 'Share the reward',
+  shareSub: 'Share what is good with those you love',
+  shareApp: 'Share the Muslim app',
+  shareInvite: 'The Muslim app: the Quran, hadith and adhkar, with their texts and references.',
+  copied: 'Copied, with the link',
 }
 export type HomeCardStrings = typeof en
 
@@ -85,6 +92,11 @@ const ar: HomeCardStrings = {
   lessonSub: 'كل خطوة بنصها ومرجعها',
   fastingOpen: 'أيام الصيام بأدلتها في التقويم',
   qiblaDeg: '{deg} من الشمال',
+  shareTitle: 'شاركهم الأجر',
+  shareSub: 'شارك الخير مع من تحب',
+  shareApp: 'شارك تطبيق مسلم',
+  shareInvite: 'تطبيق «مسلم»: القرآن والحديث والأذكار، بنصوصها ومراجعها.',
+  copied: 'نُسخ النص مع الرابط',
 }
 
 const ur: HomeCardStrings = {
@@ -125,6 +137,11 @@ const ur: HomeCardStrings = {
   lessonSub: 'ہر قدم اپنے متن اور حوالے کے ساتھ',
   fastingOpen: 'روزوں کے دن ان کے دلائل کے ساتھ، کیلنڈر میں',
   qiblaDeg: 'شمال سے {deg}',
+  shareTitle: 'انہیں بھی اجر میں شریک کریں',
+  shareSub: 'جن سے محبت کرتے ہیں، ان کے ساتھ خیر بانٹیں',
+  shareApp: 'مسلم ایپ شیئر کریں',
+  shareInvite: '«مسلم» ایپ: قرآن، حدیث اور اذکار، اپنے متن اور حوالوں کے ساتھ۔',
+  copied: 'متن لنک کے ساتھ کاپی ہو گیا',
 }
 
 const id: HomeCardStrings = {
@@ -165,6 +182,11 @@ const id: HomeCardStrings = {
   lessonSub: 'Setiap langkah dengan teks dan rujukannya',
   fastingOpen: 'Hari-hari puasa beserta dalilnya, di kalender',
   qiblaDeg: '{deg} dari utara',
+  shareTitle: 'Ajak mereka meraih pahala',
+  shareSub: 'Bagikan kebaikan kepada orang-orang yang Anda cintai',
+  shareApp: 'Bagikan aplikasi Muslim',
+  shareInvite: 'Aplikasi Muslim: Al-Qur’an, hadis, dan zikir, lengkap dengan teks dan rujukannya.',
+  copied: 'Disalin, beserta tautannya',
 }
 
 const ms: HomeCardStrings = {
@@ -205,6 +227,11 @@ const ms: HomeCardStrings = {
   lessonSub: 'Setiap langkah dengan teks dan rujukannya',
   fastingOpen: 'Hari-hari puasa berserta dalilnya, dalam kalendar',
   qiblaDeg: '{deg} dari utara',
+  shareTitle: 'Ajak mereka meraih pahala',
+  shareSub: 'Kongsi kebaikan dengan insan yang anda sayangi',
+  shareApp: 'Kongsi aplikasi Muslim',
+  shareInvite: 'Aplikasi Muslim: Al-Quran, hadis dan zikir, berserta teks dan rujukannya.',
+  copied: 'Disalin, berserta pautannya',
 }
 
 const tr: HomeCardStrings = {
@@ -245,6 +272,11 @@ const tr: HomeCardStrings = {
   lessonSub: 'Her adım metni ve kaynağıyla',
   fastingOpen: 'Oruç günleri delilleriyle, takvimde',
   qiblaDeg: 'Kuzeyden {deg}',
+  shareTitle: 'Onları da sevaba ortak et',
+  shareSub: 'Sevdiklerinle hayrı paylaş',
+  shareApp: 'Muslim uygulamasını paylaş',
+  shareInvite: 'Muslim uygulaması: Kur’an, hadis ve zikirler, metinleri ve kaynaklarıyla.',
+  copied: 'Bağlantısıyla birlikte kopyalandı',
 }
 
 const fr: HomeCardStrings = {
@@ -285,6 +317,11 @@ const fr: HomeCardStrings = {
   lessonSub: 'Chaque étape avec son texte et sa référence',
   fastingOpen: 'Les jours de jeûne avec leurs preuves, dans le calendrier',
   qiblaDeg: '{deg} depuis le nord',
+  shareTitle: 'Partagez la récompense',
+  shareSub: 'Partagez le bien avec ceux que vous aimez',
+  shareApp: 'Partagez l’application Muslim',
+  shareInvite: 'L’application Muslim : le Coran, les hadiths et les adhkar, avec leurs textes et leurs références.',
+  copied: 'Copié, avec le lien',
 }
 
 const es: HomeCardStrings = {
@@ -325,6 +362,11 @@ const es: HomeCardStrings = {
   lessonSub: 'Cada paso con su texto y su referencia',
   fastingOpen: 'Los días de ayuno con sus pruebas, en el calendario',
   qiblaDeg: '{deg} desde el norte',
+  shareTitle: 'Comparte la recompensa',
+  shareSub: 'Comparte el bien con quienes amas',
+  shareApp: 'Comparte la aplicación Muslim',
+  shareInvite: 'La aplicación Muslim: el Corán, los hadices y los adhkar, con sus textos y referencias.',
+  copied: 'Copiado, con el enlace',
 }
 
 const bn: HomeCardStrings = {
@@ -365,6 +407,11 @@ const bn: HomeCardStrings = {
   lessonSub: 'প্রতিটি ধাপ তার পাঠ ও সূত্রসহ',
   fastingOpen: 'রোজার দিনগুলো তাদের দলিলসহ, ক্যালেন্ডারে',
   qiblaDeg: 'উত্তর থেকে {deg}',
+  shareTitle: 'তাদেরও সওয়াবের অংশীদার করুন',
+  shareSub: 'যাদের ভালোবাসেন, তাদের সঙ্গে কল্যাণ ভাগ করে নিন',
+  shareApp: 'মুসলিম অ্যাপ শেয়ার করুন',
+  shareInvite: 'মুসলিম অ্যাপ: কুরআন, হাদীস ও যিকির, মূল পাঠ ও সূত্রসহ।',
+  copied: 'লিংকসহ কপি হয়েছে',
 }
 
 const hi: HomeCardStrings = {
@@ -405,6 +452,11 @@ const hi: HomeCardStrings = {
   lessonSub: 'हर क़दम अपने पाठ और संदर्भ के साथ',
   fastingOpen: 'रोज़ों के दिन उनके प्रमाणों के साथ, कैलेंडर में',
   qiblaDeg: 'उत्तर से {deg}',
+  shareTitle: 'उन्हें भी सवाब में शामिल करें',
+  shareSub: 'जिनसे आप प्यार करते हैं, उनके साथ भलाई बाँटें',
+  shareApp: 'मुस्लिम ऐप साझा करें',
+  shareInvite: 'मुस्लिम ऐप: क़ुरआन, हदीस और अज़कार, अपने पाठ और संदर्भ के साथ।',
+  copied: 'लिंक के साथ कॉपी हो गया',
 }
 
 export const HOME_CARDS: Record<Lang, HomeCardStrings> = withPacks<HomeCardStrings>('web/src/v2/home/yourday/strings.ts#HOME_CARDS', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

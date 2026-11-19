@@ -2273,7 +2273,12 @@
   "stepByStep": "Từng bước một",
   "lessonSub": "Mỗi bước kèm văn bản và nguồn của nó",
   "fastingOpen": "Các ngày nhịn chay cùng bằng chứng, trong lịch",
-  "qiblaDeg": "{deg} từ hướng bắc"
+  "qiblaDeg": "{deg} từ hướng bắc",
+  "shareTitle": "Cùng chia sẻ phần thưởng",
+  "shareSub": "Chia sẻ điều tốt đẹp với những người bạn thương yêu",
+  "shareApp": "Chia sẻ ứng dụng Muslim",
+  "shareInvite": "Ứng dụng Muslim: Kinh Qur'an, Hadith và Azkar, kèm văn bản và nguồn dẫn.",
+  "copied": "Đã sao chép, kèm liên kết"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ngôn ngữ",

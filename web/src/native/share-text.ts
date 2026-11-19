@@ -79,3 +79,9 @@ export const appShareData = (title: string | undefined, app: AppShare): ShareDat
   ...(title ? { title } : {}),
   text: appShareText(app.text, app.lang),
 })
+
+/** «شارك تطبيق مسلم» (add-on 0072-add179 §2): the invitation in the interface language (HOME_CARDS.shareInvite), then
+ *  the store's link, one per line: the App Store, or in the Android app the Play Store once it has one. Never a link to
+ *  our server. */
+export const appInviteText = (invite: string, android = false, play: string | null = PLAY_STORE_URL): string =>
+  [invite.trim(), storeLink(android, play).url].filter(Boolean).join('\n')

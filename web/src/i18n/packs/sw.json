@@ -2224,7 +2224,12 @@
   "stepByStep": "Hatua kwa hatua",
   "lessonSub": "Kila hatua pamoja na maandishi na marejeo yake",
   "fastingOpen": "Siku za kufunga pamoja na dalili zake, kwenye kalenda",
-  "qiblaDeg": "{deg} kutoka kaskazini"
+  "qiblaDeg": "{deg} kutoka kaskazini",
+  "shareTitle": "Washirikishe katika thawabu",
+  "shareSub": "Shiriki wema na unaowapenda",
+  "shareApp": "Shiriki programu ya «Muslim»",
+  "shareInvite": "Programu ya «Muslim»: Qur'ani, Hadithi na Adhkari, pamoja na matini na marejeo yake.",
+  "copied": "Imenakiliwa pamoja na kiungo"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lugha",

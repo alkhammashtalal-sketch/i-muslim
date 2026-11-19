@@ -32,16 +32,18 @@ const REF = path.resolve(import.meta.dirname, 'fixtures/home-dom-9a44ce3f.json')
 const DAY = new Date('2026-10-25T10:00:00+03:00')
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const KEY = 'muslim.home.cards.v1'
-/** The reader's «وسّع الكل» on the default (add-on 0072-add177 §0: the default is every card compact). */
+/** The reader's «وسّع الكل» on the default (add-on 0072-add177 §0: the default is every card compact), with
+ *  «شاركهم الأجر» (add-on 0072-add179 §2, after the reference build) hidden, so the page compares with 9a44ce3f's. */
 const EXPANDED = {
-  cards: ['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather'].map((id, k) => ({ id, on: k < 8, size: k < 8 ? 'expanded' : 'compact' })),
+  cards: ['wird', 'shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'salaf', 'shareAjr', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather'].map((id, k) => ({ id, on: k < 8, size: k < 8 ? 'expanded' : 'compact' })),
   tilesOff: [],
   v: 2,
 }
 const SAMPLES = path.resolve(import.meta.dirname, '../../data/samples')
 /** The cards drawn by default on the fixed day: «رمضان» has its frame (out of season it draws nothing); «من أقوال
- *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan. */
-const DEFAULT_ORDER = (lang: string) => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : [])]
+ *  السلف» is in the Arabic interface only; «وِردي اليوم» waits for the reading plan; «شاركهم الأجر» last (add-on
+ *  0072-add179 §2), but in EXPANDED. */
+const DEFAULT_ORDER = (lang: string, share = true) => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', ...(lang === 'ar' ? ['salaf'] : []), ...(share ? ['shareAjr'] : [])]
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],
@@ -205,7 +207,7 @@ for (const [lang, width] of COMBOS) {
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
       expect(at(/\[yd-add\]/)).toBeLessThan(at(/home-footer/))
       await expect(page.locator('.yd-kc')).toHaveCount(0)
-      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang))
+      expect(await cardOrder(page)).toEqual(DEFAULT_ORDER(lang, false))
       const add = page.getByTestId('yd-add')
       await expect(add).toHaveText(H.addCard)
       const box = (await add.boundingBox())!

@@ -2249,7 +2249,12 @@
   "stepByStep": "Igbesẹ kọọkan",
   "lessonSub": "Igbesẹ kọọkan pẹlu ọrọ ati itọkasi rẹ",
   "fastingOpen": "Awọn ọjọ aawẹ pẹlu ẹri wọn, ninu kalẹnda",
-  "qiblaDeg": "{deg} lati ariwa"
+  "qiblaDeg": "{deg} lati ariwa",
+  "shareTitle": "Ẹ jẹ́ kí wọ́n pín nínú ẹ̀san",
+  "shareSub": "Ẹ pín oore pẹ̀lú àwọn tí ẹ fẹ́ràn",
+  "shareApp": "Ẹ pín ohun elo Muslim",
+  "shareInvite": "Ohun elo Muslim: Al-Kuraani, Hadiisi àti Awọn iranti, pẹ̀lú ọ̀rọ̀ àti orísun wọn.",
+  "copied": "A ti daakọ rẹ̀, pẹ̀lú ìjápọ̀ náà"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Ede",

@@ -2214,7 +2214,12 @@
   "stepByStep": "Korak po korak",
   "lessonSub": "Svaki korak sa svojim tekstom i izvorom",
   "fastingOpen": "Dani posta sa svojim dokazima, u kalendaru",
-  "qiblaDeg": "{deg} od sjevera"
+  "qiblaDeg": "{deg} od sjevera",
+  "shareTitle": "Učini ih sudionicima u nagradi",
+  "shareSub": "Podijeli dobro s onima koje voliš",
+  "shareApp": "Podijeli aplikaciju „Muslim“",
+  "shareInvite": "Aplikacija „Muslim“: Kur'an, hadisi i zikrovi, s njihovim tekstovima i izvorima.",
+  "copied": "Kopirano, zajedno s linkom"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Jezik",

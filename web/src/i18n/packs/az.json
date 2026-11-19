@@ -2194,7 +2194,12 @@
   "stepByStep": "Addım-addım",
   "lessonSub": "Hər addım öz mətni və istinadı ilə",
   "fastingOpen": "Oruc günləri dəlilləri ilə, təqvimdə",
-  "qiblaDeg": "Şimaldan {deg}"
+  "qiblaDeg": "Şimaldan {deg}",
+  "shareTitle": "Onları da savaba şərik edin",
+  "shareSub": "Sevdiklərinizlə xeyri paylaşın",
+  "shareApp": "Muslim tətbiqini paylaşın",
+  "shareInvite": "Muslim tətbiqi: Quran, hədis və zikrlər, mətnləri və mənbələri ilə.",
+  "copied": "Keçidlə birlikdə kopyalandı"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Dil",

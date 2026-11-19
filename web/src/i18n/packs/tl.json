@@ -2265,7 +2265,12 @@
   "stepByStep": "Hakbang-hakbang",
   "lessonSub": "Bawat hakbang kasama ang teksto at sanggunian nito",
   "fastingOpen": "Ang mga araw ng pag-aayuno kasama ang mga patunay, sa kalendaryo",
-  "qiblaDeg": "{deg} mula sa hilaga"
+  "qiblaDeg": "{deg} mula sa hilaga",
+  "shareTitle": "Ibahagi ang gantimpala",
+  "shareSub": "Ibahagi ang kabutihan sa mga mahal mo",
+  "shareApp": "Ibahagi ang app na Muslim",
+  "shareInvite": "Ang app na Muslim: ang Qur'ān, Ḥadīth, at Adhkār, kasama ang kanilang teksto at sanggunian.",
+  "copied": "Nakopya, kasama ang link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Wika",

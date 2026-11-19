@@ -2171,7 +2171,12 @@
   "stepByStep": "ደረጃ በደረጃ",
   "lessonSub": "እያንዳንዱ ደረጃ ከጽሑፉና ከማጣቀሻው ጋር",
   "fastingOpen": "የጾም ቀናት ከማስረጃዎቻቸው ጋር፣ በቀን መቁጠሪያው ውስጥ",
-  "qiblaDeg": "ከሰሜን {deg}"
+  "qiblaDeg": "ከሰሜን {deg}",
+  "shareTitle": "የምንዳው ተካፋይ ያድርጓቸው",
+  "shareSub": "መልካምን ከሚወዷቸው ጋር ያጋሩ",
+  "shareApp": "የ«ሙስሊም» መተግበሪያን ያጋሩ",
+  "shareInvite": "የ«ሙስሊም» መተግበሪያ፦ ቁርኣን፣ ሐዲሥ እና አዝካር ከጽሑፋቸውና ከምንጫቸው ጋር።",
+  "copied": "ከሊንኩ ጋር ተቀድቷል"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "ቋንቋ",

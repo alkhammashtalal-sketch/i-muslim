@@ -2321,7 +2321,12 @@
   "stepByStep": "Passo dopo passo",
   "lessonSub": "Ogni passo con il suo testo e il suo riferimento",
   "fastingOpen": "I giorni di digiuno con le loro prove, nel calendario",
-  "qiblaDeg": "{deg} da nord"
+  "qiblaDeg": "{deg} da nord",
+  "shareTitle": "Condividi la ricompensa",
+  "shareSub": "Condividi il bene con chi ami",
+  "shareApp": "Condividi l’app Muslim",
+  "shareInvite": "L’app Muslim: il Corano, gli hadith e gli adhkar, con i loro testi e riferimenti.",
+  "copied": "Copiato, con il link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Lingua",

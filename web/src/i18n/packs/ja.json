@@ -2158,7 +2158,12 @@
   "stepByStep": "一歩ずつ",
   "lessonSub": "各ステップに本文と出典つき",
   "fastingOpen": "断食の日とその根拠、カレンダーで",
-  "qiblaDeg": "北から{deg}"
+  "qiblaDeg": "北から{deg}",
+  "shareTitle": "報奨を分かち合う",
+  "shareSub": "大切な人と善きことを分かち合いましょう",
+  "shareApp": "アプリ「ムスリム」を共有",
+  "shareInvite": "アプリ「ムスリム」：クルアーン、ハディース、ズィクルを、本文と出典とともに。",
+  "copied": "リンクと一緒にコピーしました"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "言語",
