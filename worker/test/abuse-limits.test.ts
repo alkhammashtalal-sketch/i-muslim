@@ -219,13 +219,13 @@ describe('the limits the reports quote (out/0033-abuse.md; reply 0037 §5): chan
   })
 
   it('the budget is priced at the configured model’s published price, with its source and date', () => {
-    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4-flash-0731')
-    expect((limits.llmPriceUsdPerMTokens as Record<string, unknown>)[llmConfig.model]).toEqual({ input: 0.44, output: 1.32 })
+    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4.1-flash-1017')
+    expect((limits.llmPriceUsdPerMTokens as Record<string, unknown>)[llmConfig.model]).toEqual({ input: 0.3, output: 1.2 })
     expect(limits.pricesSource).toBe('https://developers.cloudflare.com/workers-ai/platform/pricing/')
-    expect(limits.pricesReadOn).toBe('2026-10-13')
-    // The measured average question (out/0033-abuse.md §4: 3,769 tokens in, 40 out) costs about $0.00171.
-    expect(spentUsd(3769, 40)).toBeCloseTo(0.00171, 5)
-    expect(spentUsd(1_000_000, 1_000_000)).toBeCloseTo(1.76, 10)
+    expect(limits.pricesReadOn).toBe('2026-11-19')
+    // The measured average question (out/0033-abuse.md §4: 3,769 tokens in, 40 out) costs about $0.00118 (was $0.00171).
+    expect(spentUsd(3769, 40)).toBeCloseTo(0.00118, 5)
+    expect(spentUsd(1_000_000, 1_000_000)).toBeCloseTo(1.5, 10)
   })
 
   it('the burst binding is in env.next and env v11 (each its own namespace), with the limit limits.json names; scripts/wr.sh decides as before', () => {

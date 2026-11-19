@@ -418,17 +418,17 @@ describe('POST /api/ask', () => {
       )
     env.ADMIN_ENABLED = 'false'
     const closed = (await (await withToken('كيف أتوضأ؟', 'secret-token-for-tests-0123456789')).json()) as Record<string, unknown>
-    expect(seen.at(-1)).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4-flash-0731' }) // ignored
+    expect(seen.at(-1)).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4.1-flash-1017' }) // ignored
     expect(closed.eval).toBeUndefined()
     env.ADMIN_ENABLED = 'true'
     const open = (await (await withToken('ما الصيام؟', 'secret-token-for-tests-0123456789')).json()) as Record<string, unknown>
-    expect(seen.at(-1)).toEqual({ model: '@cf/deepseek-ai/deepseek-v4-pro-0813', reasoningEffort: 'low', thinking: true })
-    expect(open.eval).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4-pro-0813', usage: { in: 10, out: 2 } })
+    expect(seen.at(-1)).toEqual({ model: '@cf/deepseek-ai/deepseek-v4.1-flash-1017', reasoningEffort: 'low', thinking: true })
+    expect(open.eval).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4.1-flash-1017', usage: { in: 10, out: 2 } })
     expect(db.db.prepare('SELECT count(*) AS n FROM cache').get()).toEqual({ n: 1 }) // only the closed-admin answer
     await withToken('ما الصيام؟', 'secret-token-for-tests-0123456789')
     expect(seen).toHaveLength(3) // not served from the cache
     await withToken('ما الصيام؟', 'wrong-token-wrong-token-wrong-tok')
-    expect(seen.at(-1)).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4-flash-0731' }) // wrong token: ignored
+    expect(seen.at(-1)).toMatchObject({ model: '@cf/deepseek-ai/deepseek-v4.1-flash-1017' }) // wrong token: ignored
   })
 
   it('an approved FAQ shows the approval date but never the reviewer name (rule 14)', async () => {

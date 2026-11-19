@@ -35,8 +35,8 @@ const usageRow = (env: Env) => (env.DB as unknown as SqliteD1).db.prepare('SELEC
 describe('llm on Workers AI', () => {
   it('the configuration is Workers AI with the Flash model; the openai path keeps its base URL', () => {
     expect(llmConfig.provider).toBe('workers-ai')
-    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4-flash-0731')
-    expect(llmConfig.altModel).toBe('@cf/deepseek-ai/deepseek-v4-pro-0813')
+    expect(llmConfig.model).toBe('@cf/deepseek-ai/deepseek-v4.1-flash-1017')
+    expect(llmConfig.altModel).toBe('@cf/deepseek-ai/deepseek-v4.1-flash-1017') // no other pro model that is not retired (19 Nov 2026)
     expect(llmConfig.temperature).toBe(0)
     expect(llmConfig.maxTokens).toBe(700)
     expect(llmConfig.baseUrl).toBe('https://api.deepseek.com')

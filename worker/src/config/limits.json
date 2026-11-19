@@ -4,13 +4,13 @@
   "_newAnswers": "Reply 0037 §5. newAnswersPerDevice: new model calls a device may cause in a Riyadh day (/api/ask and /api/explain together; a cached answer, the FAQ, a referral or an apology is not one). burstPerMinute: the same calls in a minute, enforced by the Workers Rate Limiting binding BURST in env.next of worker/wrangler.jsonc (its simple.limit must equal this; worker/test/abuse-limits.test.ts checks).",
   "newAnswersPerDevice": 60,
   "burstPerMinute": 6,
-  "_budget": "Reply 0037 §5: the global monthly cap is a dollar budget, replacing the 30,000-call cap. Spent = usage_monthly.tokens_in × input + tokens_out × output, at the configured model's published price per million tokens (worker/src/config/llm.json \"model\"). Cached input ($0.014/M) is not told apart in the recorded usage, so every input token is priced at the full rate. Source: https://developers.cloudflare.com/workers-ai/platform/pricing/ (read 13 October 2026): @cf/deepseek-ai/deepseek-v4-flash-0731 «$0.440 per M input tokens», «$1.320 per M output tokens».",
+  "_budget": "Reply 0037 §5: the global monthly cap is a dollar budget, replacing the 30,000-call cap. Spent = usage_monthly.tokens_in × input + tokens_out × output, at the configured model's published price per million tokens (worker/src/config/llm.json \"model\"). Cached input ($0.014/M) is not told apart in the recorded usage, so every input token is priced at the full rate. Source: https://developers.cloudflare.com/workers-ai/platform/pricing/ (read 19 November 2026): @cf/deepseek-ai/deepseek-v4.1-flash-1017 $0.300 per M input tokens, $0.006 per M cached input tokens, $1.200 per M output tokens (the model's page: «$0.30 per M input tokens, $1.20 per M output tokens, $0.006 per M cached input tokens»). Before: deepseek-v4-flash-0731 at $0.440 / $1.320 (read 13 October 2026), retired 20 November 2026; the month's spent is priced at the configured model's rate, so this month's tokens from before the change are counted at the new, lower rate.",
   "monthlyBudgetUsd": 50,
   "llmPriceUsdPerMTokens": {
-    "@cf/deepseek-ai/deepseek-v4-flash-0731": { "input": 0.44, "output": 1.32 }
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": { "input": 0.3, "output": 1.2 }
   },
   "pricesSource": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
-  "pricesReadOn": "2026-10-13",
+  "pricesReadOn": "2026-11-19",
   "_recordings": "Reply 0037 §5: a global monthly cap on /api/transcribe (Whisper large v3 turbo, $0.0005 per audio minute at the same source; 20,000 recordings of at most 30 s is at most $5), counted in usage_monthly.recordings (migration 0015).",
   "monthlyRecordings": 20000,
   "reportsPerDay": 10,
