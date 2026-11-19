@@ -1155,6 +1155,48 @@
    "back": "Ibn Zayd",
    "how": "transliteration"
   },
+  "name.ata": {
+   "ar": "عطاء",
+   "translit": "ʿAṭāʾ",
+   "render": "Ata'",
+   "back": "Ata'",
+   "how": "transliteration"
+  },
+  "name.atiyyah": {
+   "ar": "عطية",
+   "translit": "ʿAṭiyyah",
+   "render": "Atiyyah",
+   "back": "Atiyyah",
+   "how": "transliteration"
+  },
+  "name.matar": {
+   "ar": "مطر الوراق",
+   "translit": "Maṭar al-Warrāq",
+   "render": "Matar al-Warraq",
+   "back": "Matar al-Warraq",
+   "how": "transliteration"
+  },
+  "name.saidjubayr": {
+   "ar": "سعيد بن جبير",
+   "translit": "Saʿīd ibn Jubayr",
+   "render": "Sa'id bin Jubair",
+   "back": "Sa'id bin Jubair",
+   "how": "transliteration"
+  },
+  "name.suddi": {
+   "ar": "السدي",
+   "translit": "al-Suddī",
+   "render": "As-Suddi",
+   "back": "As-Suddi",
+   "how": "transliteration"
+  },
+  "name.zakariyya": {
+   "ar": "زكريا",
+   "translit": "Zakariyyā",
+   "render": "Nabi Zakaria",
+   "back": "Nabi Zakaria",
+   "how": "transliteration"
+  },
   "topic.tawbah": {
    "ar": "التوبة",
    "translit": "al-tawbah",
