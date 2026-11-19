@@ -2035,6 +2035,20 @@
    "render": "Ikrimah",
    "back": "Ikrimah",
    "how": "transliteration"
+  },
+  "name.yaqub": {
+   "ar": "يعقوب",
+   "translit": "Yaʿqūb",
+   "render": "Ya’qub",
+   "back": "Ya’qub",
+   "how": "transliteration"
+  },
+  "name.adam": {
+   "ar": "آدم",
+   "translit": "Ādam",
+   "render": "Adam",
+   "back": "Adam",
+   "how": "transliteration"
   }
  },
  "templates": {
