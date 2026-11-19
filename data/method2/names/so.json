@@ -430,10 +430,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "reviewNote": "redrafted (batch 4) after the failed review: the second clause is QuranEnc Somali (Yacob) 64:6 «Alle uma baahna (cidna)» -> «cidna uma baahna»; the first clause uses «iskiis» (the reflexive, 2:158 per the review) and «ku sugan» (2:255 «ku sugan»), with no «isagu ku taagan». Awaiting Opus review",
-   "back": "Al-Qayyum is the One who stands by Himself; He needs no one."
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
+   "reviewNote": "redrafted (batch 4) after the failed review: the second clause is QuranEnc Somali (Yacob) 64:6 «Alle uma baahna (cidna)» -> «cidna uma baahna»; the first clause uses «iskiis» (the reflexive, 2:158 per the review) and «ku sugan» (2:255 «ku sugan»), with no «isagu ku taagan».; passed by Opus (batch 4): «iskiis» is QuranEnc Somali (Yacob) for on one's own (2:158 «iskiis u falana khayr», 33:37), «ku sugan» its word for being established in or upon (2:5, 2:255, 3:5); together they say subsisting on His own, قائم بنفسه, with no word for will or choice; QuranEnc has no unit for قائم بنفسه (2:255 and 3:2 give القيوم as «Daryeelaha … waxa uunka jira»), so the clause is composed from its words; «cidna uma baahna» is 64:6 «Alle uma baahna (cidna)». A Somali speaker's look stays welcome",
+   "back": "Al-Qayyūm is the One established on His own (by Himself), and He needs no one."
   },
   {
    "id": "name-32.meaning",

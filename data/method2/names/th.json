@@ -429,10 +429,10 @@
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
-   "status": "draft",
-   "reviewer": null,
-   "back": "Al-Qayyūm subsists by Himself and has no need of reliance.",
-   "reviewNote": "redrafted (batch 4): «ไม่ทรงต้องการผู้ใด» replaced by «ไม่ทรงต้องการการพึ่งพา» as QuranEnc Thai (Rwwad) 3:97 «ทรงมั่งคั่งไม่ต้องการการพึ่งพา». Awaiting Opus review"
+   "status": "reviewed",
+   "reviewer": "claude-opus-5-5, independent review (batch 4), 2026-11-19",
+   "back": "Al-Qayyūm subsists by Himself and has no need of support.",
+   "reviewNote": "redrafted (batch 4): «ไม่ทรงต้องการผู้ใด» replaced by «ไม่ทรงต้องการการพึ่งพา» as QuranEnc Thai (Rwwad) 3:97 «ทรงมั่งคั่งไม่ต้องการการพึ่งพา».; passed by Opus (batch 4): «ทรงดำรงอยู่ด้วยพระองค์เอง» is قائم بنفسه; «ไม่ทรงต้องการการพึ่งพา» is QuranEnc Thai (Rwwad) 3:97 for «غني عن العالمين», which carries «عن كل أحد» as the general need of nothing"
   },
   {
    "id": "name-32.meaning",
