@@ -3743,6 +3743,724 @@
      ]
     }
    }
+  },
+  "51": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Maka Dialah Al-Ghaniyy dengan Zat-Nya, yang bagi-Nya kekayaan yang sempurna lagi mutlak dari segala segi dan pertimbangan, kerana kesempurnaan-Nya dan kesempurnaan sifat-sifat-Nya."
+    },
+    "meaning.1": {
+     "tr": "Kerana kekayaan-Nya ialah sesuatu yang tidak terpisah daripada Zat-Nya, sebagaimana Dia tidak lain melainkan pencipta, berkuasa, pemberi rezeki lagi berbuat baik; maka Dia tidak memerlukan sesiapa dari sebarang segi."
+    },
+    "meaning.2": {
+     "tr": "«Allah Dia lah sahaja Yang Maha Kaya, lagi Maha Terpuji» iaitu: yang bagi-Nya kekayaan yang sempurna dari segala segi, maka Dia tidak memerlukan apa yang diperlukan oleh makhluk-Nya dan tidak berhajat kepada sesuatu pun daripada apa yang dihajati oleh makhluk",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Allah Dia lah sahaja Yang Maha Kaya, lagi Maha Terpuji",
+       "source": "quran:35:15",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Ghaniyy tidak memerlukan sesiapa dalam apa pun, dan kekayaan-Nya sempurna dari setiap segi.",
+     "basis": {
+      "tr": "Maka Dia tidak memerlukan sesiapa dari sebarang segi."
+     }
+    },
+    "easy.1": {
+     "tr": "Dan di tangan-Nya «perbendaharaan langit dan bumi», dan dunia dan akhirat.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "perbendaharaan langit dan bumi",
+       "source": "quran:63:7",
+       "translator": "Basmeih"
+      }
+     ],
+     "basis": {
+      "tr": "Maka Dialah Al-Ghaniyy yang di tangan-Nya «perbendaharaan langit dan bumi», dan perbendaharaan dunia dan akhirat",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "perbendaharaan langit dan bumi",
+        "source": "quran:63:7",
+        "translator": "Basmeih"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Dan sekiranya Dia memberi seluruh makhluk apa yang mereka minta, «ia tidak akan mengurangkan apa-apa pun daripada kerajaan-Ku».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "ia tidak akan mengurangkan apa-apa pun daripada kerajaan-Ku",
+       "source": "hadith:4810",
+       "translator": "HadeethEnc"
+      }
+     ],
+     "basis": {
+      "tr": "Lalu Dia memberi setiap seorang daripada mereka apa yang dimintanya dan apa yang dicapai oleh angan-angannya, namun tidak berkurang daripada kerajaan-Nya seberat zarah pun"
+     }
+    },
+    "deep.1": {
+     "tr": "Dan antara kesempurnaan kekayaan-Nya dan kemurahan-Nya ialah Dia memerintahkan hamba-hamba-Nya berdoa kepada-Nya, menjanjikan mereka perkenan doa mereka dan pemenuhan semua hajat mereka, dan memberi mereka daripada kurnia-Nya apa yang mereka minta dan apa yang tidak mereka minta"
+    },
+    "deep.2": {
+     "tr": "Tetapi orang yang diberi taufik antara mereka ialah yang sentiasa menyaksikan kefakirannya dalam setiap keadaan urusan agama dan dunianya, merendah diri kepada-Nya, dan memohon agar Dia tidak menyerahkannya kepada dirinya sendiri walau sekelip mata"
+    },
+    "deep.3": {
+     "tr": "Maka orang ini lebih layak mendapat pertolongan yang sempurna daripada Tuhannya dan sembahannya, yang lebih mengasihaninya daripada seorang ibu terhadap anaknya."
+    },
+    "deep.4": {
+     "tr": "Dan antara kesempurnaan kekayaan-Nya ialah bahawa «tertinggilah kebesaran dan keagungan Tuhan kita daripada beristeri atau beranak» «dan tiada bagiNya sekutu dalam urusan kerajaanNya, dan tiada bagiNya penolong disebabkan sesuatu kelemahanNya»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tertinggilah kebesaran dan keagungan Tuhan kita daripada beristeri atau beranak",
+       "source": "quran:72:3",
+       "translator": "Basmeih"
+      },
+      {
+       "kind": "human",
+       "text": "dan tiada bagiNya sekutu dalam urusan kerajaanNya, dan tiada bagiNya penolong disebabkan sesuatu kelemahanNya",
+       "source": "quran:17:111",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.5": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "52": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Fattāh: yang menghukum antara hamba-hamba-Nya dengan hukum-hukum syariat-Nya, hukum-hukum takdir-Nya dan hukum-hukum balasan, yang dengan kelembutan-Nya membuka mata hati orang-orang yang benar, dan membuka"
+    },
+    "meaning.1": {
+     "tr": "hati mereka untuk mengenali-Nya, mencintai-Nya dan kembali kepada-Nya, dan Dia membuka bagi hamba-hamba-Nya pintu-pintu rahmat dan pelbagai rezeki"
+    },
+    "meaning.2": {
+     "tr": "«dan Dia lah jua Hakim yang seadil-adilnya, lagi Yang Maha Mengetahui segala-galanya» iaitu: Hakim yang adil, yang mengetahui hakikat segala urusan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "dan Dia lah jua Hakim yang seadil-adilnya, lagi Yang Maha Mengetahui segala-galanya",
+       "source": "quran:34:26",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Fattāh menghukum antara hamba-hamba-Nya dengan kebenaran.",
+     "basis": {
+      "tr": "iaitu: Dia menghukum antara kami dengan suatu hukuman yang dengannya jelas orang yang benar daripada yang berdusta, dan orang yang berhak mendapat pahala daripada yang berhak mendapat hukuman"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan Dia membuka hati-hati untuk mengenali-Nya dan mencintai-Nya, dan membuka bagi hamba-hamba-Nya pintu-pintu rahmat dan rezeki.",
+     "basis": {
+      "tr": "hati mereka untuk mengenali-Nya, mencintai-Nya dan kembali kepada-Nya, dan Dia membuka bagi hamba-hamba-Nya pintu-pintu rahmat dan pelbagai rezeki"
+     }
+    },
+    "easy.2": {
+     "tr": "«Apa jua jenis rahmat yang dibukakan oleh Allah kepada manusia, maka tidak ada sesuatupun yang dapat menahannya».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Apa jua jenis rahmat yang dibukakan oleh Allah kepada manusia, maka tidak ada sesuatupun yang dapat menahannya",
+       "source": "quran:35:2",
+       "translator": "Basmeih"
+      }
+     ],
+     "basis": {
+      "tr": "Firman-Nya Taala: «Apa jua jenis rahmat yang dibukakan oleh Allah kepada manusia, maka tidak ada sesuatupun yang dapat menahannya»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Apa jua jenis rahmat yang dibukakan oleh Allah kepada manusia, maka tidak ada sesuatupun yang dapat menahannya",
+        "source": "quran:35:2",
+        "translator": "Basmeih"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Maka pembukaan-Nya dengan hukum agama-Nya ialah syariat-Nya melalui lidah rasul-rasul-Nya, merangkumi segala yang diperlukan oleh para mukalaf dan yang dengannya mereka lurus di atas jalan yang lurus"
+    },
+    "deep.2": {
+     "tr": "Maka Tuhan Taala ialah Al-Fattāh Al-ʿAlīm yang membuka bagi hamba-hamba-Nya yang taat perbendaharaan kedermawanan-Nya dan kemurahan-Nya"
+    },
+    "deep.3": {
+     "tr": "dan Dia menyediakan bagi mereka sebab-sebab yang dengannya mereka memperoleh kebaikan dunia dan akhirat"
+    },
+    "deep.4": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "53": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "iaitu: Dia Taala berkuasa menghantar azab kepada kamu dari setiap arah."
+    },
+    "meaning.1": {
+     "tr": "Nama-nama yang agung ini maknanya berdekatan; maka Dia Taala sempurna kekuatan, agung kekuasaan dan menyeluruh keperkasaan"
+    },
+    "meaning.2": {
+     "tr": "Al-Qadīr: sempurna kekuasaan-Nya; dengan kekuasaan-Nya Dia mengadakan segala yang ada, dengan kekuasaan-Nya Dia mentadbirnya, dengan kekuasaan-Nya Dia menyempurnakan dan memperkukuhkannya"
+    },
+    "easy.0": {
+     "tr": "Al-Qādir tidak dapat dilemahkan oleh sesuatu pun, dan kekuasaan-Nya sempurna.",
+     "basis": {
+      "tr": "Maka Dia Taala sempurna kekuatan, agung kekuasaan dan menyeluruh keperkasaan"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan antara rahmat-Nya ialah Dia mengangkat daripada umat ini azab pemusnahan walaupun Dia berkuasa atasnya.",
+     "basis": {
+      "tr": "Tetapi antara rahmat-Nya ialah Dia mengangkat daripada umat ini azab dari atas mereka berupa rejam dan hujan batu serta seumpamanya, dan dari bawah kaki mereka berupa penenggelaman ke dalam bumi"
+     }
+    },
+    "easy.2": {
+     "tr": "Maka hendaklah hamba berwaspada daripada terus-menerus melakukan maksiat.",
+     "basis": {
+      "tr": "Maka Dia berkuasa atas semua itu, maka berwaspadalah daripada terus-menerus melakukan maksiat kepada-Nya"
+     }
+    },
+    "deep.1": {
+     "tr": "Maka apa yang Allah kehendaki berlaku, dan apa yang tidak Dia kehendaki tidak berlaku, «ولا حول ولا قوة إلا به»",
+     "quotes": [
+      {
+       "kind": "arabic",
+       "text": "ولا حول ولا قوة إلا به",
+       "source": "hadith:3504",
+       "en": {
+        "text": "there is no might and no power save in Allah",
+        "source": "hadeethenc:3504",
+        "translator": "HadeethEnc"
+       }
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Dan antara kesan kekuasaan-Nya ialah apa yang Dia sebut dalam Kitab-Nya tentang pertolongan-Nya kepada kekasih-kekasih-Nya, walaupun sedikit bilangan dan peralatan mereka, ke atas musuh-musuh mereka"
+    },
+    "deep.3": {
+     "tr": "«Lihatlah bagaimana Kami berulang-ulang menerangkan tanda-tanda kebesaran Kami (dengan berbagai cara)» iaitu: Kami menganekakannya dan mendatangkannya dalam banyak cara, dan semuanya menunjukkan kebenaran.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Lihatlah bagaimana Kami berulang-ulang menerangkan tanda-tanda kebesaran Kami (dengan berbagai cara)",
+       "source": "quran:6:46",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "54": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«Dan Dia lah yang Berkuasa atas sekalian hambaNya (dangan tadbir dan takdir)», maka tiada yang bertindak daripada mereka, tiada yang bergerak dan tiada yang diam melainkan dengan kehendak-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dan Dia lah yang Berkuasa atas sekalian hambaNya (dangan tadbir dan takdir)",
+       "source": "quran:6:18",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "«Dan Dia lah yang Berkuasa atas sekalian hambaNya (dangan tadbir dan takdir)» iaitu: Dialah yang kepada-Nya tunduk leher-leher, hina kepada-Nya para penguasa yang sombong, tertunduk kepada-Nya wajah-wajah, Dia menundukkan segala sesuatu dan seluruh makhluk patuh kepada-Nya",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Dan Dia lah yang Berkuasa atas sekalian hambaNya (dangan tadbir dan takdir)",
+       "source": "quran:6:18",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "meaning.2": {
+     "tr": "Al-Qahhār: bagi seluruh alam atas dan alam bawah, Al-Qahhār bagi segala sesuatu yang kepada-Nya tunduk makhluk-makhluk, dan itu kerana keperkasaan-Nya, kekuatan-Nya dan kesempurnaan kekuasaan-Nya"
+    },
+    "easy.0": {
+     "tr": "Al-Qāhir: tiada sesuatu yang bergerak dan tiada yang diam melainkan dengan kehendak-Nya.",
+     "basis": {
+      "tr": "Maka tiada yang bertindak daripada mereka, tiada yang bergerak dan tiada yang diam melainkan dengan kehendak-Nya"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan raja-raja dan selain mereka tidak keluar daripada kerajaan-Nya dan kekuasaan-Nya.",
+     "basis": {
+      "tr": "Dan raja-raja dan selain mereka tidak boleh keluar daripada kerajaan-Nya dan kekuasaan-Nya, bahkan mereka ditadbir lagi ditundukkan"
+     }
+    },
+    "easy.2": {
+     "tr": "Maka hanya Dia yang berhak disembah, kerana selain-Nya ditundukkan.",
+     "basis": {
+      "tr": "Maka apabila Dialah Al-Qāhir dan selain-Nya ditundukkan, Dialah yang berhak disembah."
+     }
+    },
+    "deep.1": {
+     "tr": "Dan segala sesuatu merendah diri kepada keagungan keluhuran-Nya, kebesaran-Nya, keagungan-Nya, ketinggian-Nya dan kekuasaan-Nya, tunduk dan mengecil di hadapan-Nya dan di bawah hukum-Nya dan penundukan-Nya"
+    },
+    "deep.2": {
+     "tr": "Dan seluruh makhluk memerlukan Allah lagi lemah, «tidak dapat mendatangkan sebarang manfaat bagi dirinya sendiri, dan tidak dapat menolak sesuatu bahaya», dan tidak pula memiliki kebaikan mahupun keburukan",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tidak dapat mendatangkan sebarang manfaat bagi dirinya sendiri, dan tidak dapat menolak sesuatu bahaya",
+       "source": "quran:13:16",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "Dan Dialah Al-Hakīm dalam apa yang Dia perintahkan dan larang, dalam pemberian pahala dan hukuman, dan dalam apa yang Dia cipta dan takdirkan."
+    },
+    "deep.4": {
+     "tr": "Dan Dialah yang menundukkan seluruh yang ada, dan seluruh makhluk tunduk hina kepada-Nya atau patuh kepada kekuasaan-Nya, dan bahan-bahan serta unsur-unsur alam atas dan alam bawah tunduk kepada kehendak-Nya"
+    },
+    "deep.5": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "55": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Dan antara nama-Nya ialah Al-Quddūs As-Salām, iaitu yang diagungkan, yang disucikan daripada semua sifat kekurangan dan daripada disamai oleh sesiapa pun daripada makhluk"
+    },
+    "meaning.1": {
+     "tr": "Kerana Al-Quddūs menunjukkan penyucian daripada setiap kekurangan dan pengagungan bagi Allah pada sifat-sifat-Nya dan keluhuran-Nya."
+    },
+    "meaning.2": {
+     "tr": "Al-Quddūs, Wahb bin Munabbih berkata: iaitu Yang Suci. Dan Mujahid dan Qatadah berkata: iaitu Yang Diberkati"
+    },
+    "easy.0": {
+     "tr": "Al-Quddūs disucikan daripada setiap kekurangan, diagungkan pada sifat-sifat-Nya dan keluhuran-Nya.",
+     "basis": {
+      "tr": "Kerana Al-Quddūs menunjukkan penyucian daripada setiap kekurangan dan pengagungan bagi Allah pada sifat-sifat-Nya dan keluhuran-Nya."
+     }
+    },
+    "easy.1": {
+     "tr": "Dan tiada sesiapa daripada makhluk-Nya yang menyamai-Nya.",
+     "basis": {
+      "tr": "dan daripada disamai oleh sesiapa pun daripada makhluk"
+     }
+    },
+    "easy.2": {
+     "tr": "Apabila hamba berkata: Maha Suci Allah, dia telah memuji-Nya dengan keselamatan daripada setiap kekurangan.",
+     "basis": {
+      "tr": "Apabila hamba berkata ketika memuji Tuhannya: Maha Suci Allah, atau Maha Kudus Allah, atau Maha Tinggi Allah dan sebagainya, dia memuji-Nya dengan keselamatan daripada setiap kekurangan dan penetapan setiap kesempurnaan"
+     }
+    },
+    "deep.1": {
+     "tr": "Maka Al-Quddūs seperti As-Salām, keduanya menafikan setiap kekurangan dari semua"
+    },
+    "deep.2": {
+     "tr": "segi, dan keduanya mengandungi kesempurnaan mutlak dari segala segi, kerana apabila kekurangan dinafikan, tetaplah seluruh kesempurnaan"
+    },
+    "deep.3": {
+     "tr": "Dan antara kesempurnaan penyucian-Nya daripada itu ialah menetapkan sifat-sifat kebesaran dan keagungan bagi-Nya"
+    },
+    "deep.5": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "56": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Qadīr: sempurna kekuasaan-Nya; dengan kekuasaan-Nya Dia mengadakan segala yang ada, dengan kekuasaan-Nya Dia mentadbirnya, dengan kekuasaan-Nya Dia menyempurnakan dan memperkukuhkannya, dan dengan kekuasaan-Nya Dia menghidupkan dan mematikan, dan membangkitkan para hamba untuk pembalasan"
+    },
+    "meaning.1": {
+     "tr": "«sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu», maka tiada sesuatu pun yang melemahkan-Nya, dan antara kekuasaan-Nya ialah apabila Dia menghendaki sesuatu, Dia melakukannya tanpa penghalang dan tanpa penentang.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu",
+       "source": "quran:2:20",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "easy.0": {
+     "tr": "Al-Qadīr sempurna kekuasaan-Nya: dengannya Dia mengadakan makhluk-makhluk dan mentadbirnya.",
+     "basis": {
+      "tr": "Al-Qadīr: sempurna kekuasaan-Nya; dengan kekuasaan-Nya Dia mengadakan segala yang ada, dan dengan kekuasaan-Nya Dia mentadbirnya"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan «apabila Ia menghendaki adanya sesuatu, hanyalah Ia berfirman kepada (hakikat) benda itu: \" Jadilah engkau! \". Maka ia terus menjadi».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "apabila Ia menghendaki adanya sesuatu, hanyalah Ia berfirman kepada (hakikat) benda itu: \" Jadilah engkau! \". Maka ia terus menjadi",
+       "source": "quran:36:82",
+       "translator": "Basmeih"
+      }
+     ],
+     "basis": {
+      "tr": "Zat yang «apabila Ia menghendaki adanya sesuatu, hanyalah Ia berfirman kepada (hakikat) benda itu: \" Jadilah engkau! \". Maka ia terus menjadi»",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "apabila Ia menghendaki adanya sesuatu, hanyalah Ia berfirman kepada (hakikat) benda itu: \" Jadilah engkau! \". Maka ia terus menjadi",
+        "source": "quran:36:82",
+        "translator": "Basmeih"
+       }
+      ]
+     }
+    },
+    "easy.2": {
+     "tr": "Dan dengan kekuasaan-Nya Dia membolak-balikkan hati sebagaimana yang Dia kehendaki.",
+     "basis": {
+      "tr": "Dan dengan kekuasaan-Nya Dia membolak-balikkan hati dan memalingkannya menurut apa yang Dia kehendaki dan inginkan"
+     }
+    },
+    "deep.1": {
+     "tr": "Dan dalam ayat ini dan yang seumpamanya terdapat bantahan terhadap golongan Qadariyyah yang berpendapat bahawa perbuatan mereka tidak termasuk dalam kekuasaan Allah Taala"
+    },
+    "deep.2": {
+     "tr": "Dan antara kesempurnaan keperkasaan-Nya dan kekuasaan-Nya serta keluasan kedua-duanya ialah bahawa sebagaimana Dia Al-Khāliq bagi para hamba, maka Dia juga pencipta amal perbuatan mereka"
+    },
+    "deep.3": {
+     "tr": "Dan antara kesan kekuasaan-Nya dan rahmat-Nya ialah apa yang Dia adakan bagi penghuni Neraka dan penghuni Syurga, berupa pelbagai jenis hukuman dan pelbagai jenis kenikmatan yang berterusan, banyak dan berturut-turut, yang tidak terputus dan tidak berpenghujung"
+    },
+    "deep.5": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "57": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "«dan Dia lah Yang Maha Kuat, lagi Maha Kuasa», yang bagi-Nya seluruh kekuatan, maka tiada daya dan tiada kekuatan bagi sesiapa pun daripada makhluk melainkan dengan-Nya, yang kepada-Nya tunduk segala sesuatu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "dan Dia lah Yang Maha Kuat, lagi Maha Kuasa",
+       "source": "quran:42:19",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "meaning.1": {
+     "tr": "Maka makna-makna keperkasaan yang tiga semuanya sempurna bagi Allah Al-ʿAzīm: keperkasaan kekuatan yang ditunjukkan oleh"
+    },
+    "meaning.2": {
+     "tr": "nama-nama-Nya Al-Qawiyy Al-Matīn, dan ia sifat-Nya yang agung yang kekuatan makhluk, walaupun besar, tidak dapat dinisbahkan kepadanya"
+    },
+    "easy.0": {
+     "tr": "Al-Qawiyy memiliki seluruh kekuatan, dan tiada kekuatan bagi sesiapa pun melainkan dengan-Nya.",
+     "basis": {
+      "tr": "yang bagi-Nya seluruh kekuatan, maka tiada daya dan tiada kekuatan bagi sesiapa pun daripada makhluk melainkan dengan-Nya"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan kekuatan makhluk, betapa besar pun, tidak dapat dibandingkan dengan kekuatan-Nya.",
+     "basis": {
+      "tr": "dan ia sifat-Nya yang agung yang kekuatan makhluk, walaupun besar, tidak dapat dinisbahkan kepadanya"
+     }
+    },
+    "easy.2": {
+     "tr": "Dan antara kekuatan-Nya ialah Dia membangkitkan orang mati setelah mereka bercerai-berai.",
+     "basis": {
+      "tr": "Dan antara kekuasaan-Nya dan kekuatan-Nya ialah Dia membangkitkan orang mati setelah mereka dicarik-carik oleh kereputan"
+     }
+    },
+    "deep.1": {
+     "tr": "«Yang Mempunyai Kekuasaan yang tidak terhingga, lagi Yang Maha Kuat Kukuh kekuasaanNya» iaitu: yang bagi-Nya seluruh kekuatan dan kekuasaan, yang dengannya Dia mengadakan jasad-jasad yang besar, yang bawah dan yang atas",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "Yang Mempunyai Kekuasaan yang tidak terhingga, lagi Yang Maha Kuat Kukuh kekuasaanNya",
+       "source": "quran:51:58",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.2": {
+     "tr": "Maka antara kekuatan-Nya dan kekuasaan-Nya ialah bahawa Dia «menciptakan langit dan bumi serta segala yang ada di antara keduanya, dalam enam masa»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "menciptakan langit dan bumi serta segala yang ada di antara keduanya, dalam enam masa",
+       "source": "quran:25:59",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.3": {
+     "tr": "tiada yang bergerak daripadanya dan tiada yang bertindak melainkan dengan daya-Nya, kekuatan-Nya dan izin-Nya"
+    },
+    "deep.4": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "58": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Qahhār: bagi seluruh alam atas dan alam bawah, Al-Qahhār bagi segala sesuatu yang kepada-Nya tunduk makhluk-makhluk, dan itu kerana keperkasaan-Nya, kekuatan-Nya dan kesempurnaan kekuasaan-Nya"
+    },
+    "meaning.1": {
+     "tr": "Al-Qahhār yang segala sesuatu patuh kepada penundukan-Nya dan kekuasaan-Nya; maka apa yang Dia kehendaki berlaku dan apa yang tidak Dia kehendaki tidak berlaku"
+    },
+    "easy.0": {
+     "tr": "Al-Qahhār menundukkan segala sesuatu, maka makhluk-makhluk tunduk kepada-Nya.",
+     "basis": {
+      "tr": "Dan Dialah yang menundukkan seluruh yang ada, dan seluruh makhluk tunduk hina kepada-Nya"
+     }
+    },
+    "easy.1": {
+     "tr": "Maka tiada sesuatu yang diam dan tiada yang bergerak melainkan dengan izin-Nya; apa yang Dia kehendaki berlaku, dan apa yang tidak Dia kehendaki tidak berlaku.",
+     "basis": {
+      "tr": "tiada yang diam melainkan dengan izin-Nya; apa yang Dia kehendaki berlaku, dan apa yang tidak Dia kehendaki tidak berlaku"
+     }
+    },
+    "easy.2": {
+     "tr": "Dan segala yang disembah selain-Nya lemah lagi tidak berdaya, tidak memberi manfaat dan tidak memudaratkan.",
+     "basis": {
+      "tr": "iaitu: tuhan-tuhan yang lemah lagi tidak berdaya, tidak memberi manfaat dan tidak memudaratkan, tidak memberi dan tidak menahan"
+     }
+    },
+    "deep.1": {
+     "tr": "Kemudian penundukan-Nya menuntut kehidupan-Nya, keperkasaan-Nya dan kekuasaan-Nya; maka penundukan-Nya terhadap makhluk tidak sempurna melainkan dengan kesempurnaan kehidupan-Nya, kekuatan keperkasaan-Nya dan kekuasaan-Nya"
+    },
+    "deep.2": {
+     "tr": "Dan telah diketahui bahawa yang demikian keadaan-Nya dan sifat-Nya lebih baik daripada tuhan-tuhan yang bercerai-berai yang hanyalah nama-nama semata-mata, tidak memiliki kesempurnaan dan tidak ada perbuatan pada mereka."
+    },
+    "deep.3": {
+     "tr": "Dan seluruh makhluk memerlukan Allah lagi lemah, «tidak dapat mendatangkan sebarang manfaat bagi dirinya sendiri, dan tidak dapat menolak sesuatu bahaya»",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tidak dapat mendatangkan sebarang manfaat bagi dirinya sendiri, dan tidak dapat menolak sesuatu bahaya",
+       "source": "quran:13:16",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.4": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "59": {
+   "complete": false,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Kabīr: yang bagi-Nya kebesaran pada Zat-Nya dan sifat-sifat-Nya, dan bagi-Nya kebesaran dalam hati penghuni langit dan bumi"
+    },
+    "meaning.1": {
+     "tr": "Al-Kabīr pada Zat-Nya, nama-nama-Nya dan sifat-sifat-Nya"
+    },
+    "meaning.2": {
+     "tr": "Al-Kabīr yang tiada yang lebih besar daripada-Nya"
+    },
+    "easy.0": {
+     "tr": "Al-Kabīr memiliki kebesaran pada Zat-Nya dan sifat-sifat-Nya.",
+     "basis": {
+      "tr": "Al-Kabīr: yang bagi-Nya kebesaran pada Zat-Nya dan sifat-sifat-Nya"
+     }
+    },
+    "easy.1": {
+     "tr": "Dan bagi-Nya kebesaran dalam hati penghuni langit dan bumi.",
+     "basis": {
+      "tr": "Dan bagi-Nya kebesaran dalam hati penghuni langit dan bumi"
+     }
+    },
+    "deep.1": {
+     "tr": "Dan antara kebesaran-Nya ialah Kursi-Nya meliputi langit dan bumi, dan antara keagungan-Nya dan kebesaran-Nya ialah ubun-ubun para hamba di tangan-Nya, maka mereka tidak bertindak melainkan dengan kehendak-Nya"
+    },
+    "deep.2": {
+     "tr": "Dan seperti itu nama-Nya Al-ʿAzīm Al-Kabīr yang bagi-Nya semua makna keagungan dan kebesaran pada Zat-Nya, nama-nama-Nya dan sifat-sifat-Nya, dan bagi-Nya semua makna pengagungan daripada golongan pilihan makhluk-Nya."
+    },
+    "deep.3": {
+     "tr": "Al-Mutaʿāl, yang tinggi di atas seluruh makhluk-Nya dengan Zat-Nya, kekuasaan-Nya dan penundukan-Nya."
+    },
+    "deep.4": {
+     "tr": "Dan orang-orang yang mengenal mengetahui bahawa keagungan segala sesuatu, walaupun besar sifatnya, lenyap di sisi keagungan Al-ʿAliyy, Al-ʿAzīm"
+    },
+    "deep.5": {
+     "tr": "Maka segala sesuatu di bawah penundukan-Nya, kekuasaan-Nya dan keagungan-Nya; tiada tuhan melainkan Dia, dan tiada pemelihara selain-Nya"
+    },
+    "deep.6": {
+     "tr": "Dan hakikat kebesaran itu, «tiada sesiapa yang mengetahuinya melainkan Dia lah sahaja».",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "tiada sesiapa yang mengetahuinya melainkan Dia lah sahaja",
+       "source": "quran:6:59",
+       "translator": "Basmeih"
+      }
+     ]
+    },
+    "deep.7": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
+  },
+  "60": {
+   "complete": true,
+   "items": {
+    "meaning.0": {
+     "tr": "Al-Karīm: yang banyak kebaikan-Nya, yang dengannya Dia merangkumi orang yang bersyukur dan orang yang kufur, hanya sahaja bersyukur atas nikmat-nikmat-Nya membawa kepada tambahannya, dan mengingkarinya membawa kepada lenyapnya"
+    },
+    "meaning.1": {
+     "tr": "Al-Barr, Al-Wahhāb, Al-Karīm, yang meliputi seluruh makhluk dengan kebajikan-Nya, pemberian-Nya dan kemurahan-Nya"
+    },
+    "easy.0": {
+     "tr": "Al-Karīm yang banyak kebaikan-Nya, yang dengannya Dia merangkumi orang yang bersyukur dan orang yang kufur.",
+     "basis": {
+      "tr": "Al-Karīm: yang banyak kebaikan-Nya, yang dengannya Dia merangkumi orang yang bersyukur dan orang yang kufur"
+     }
+    },
+    "easy.1": {
+     "tr": "Bersyukur atas nikmat-nikmat-Nya ialah sebab bertambahnya, dan mengingkarinya ialah sebab lenyapnya.",
+     "basis": {
+      "tr": "hanya sahaja bersyukur atas nikmat-nikmat-Nya membawa kepada tambahannya, dan mengingkarinya membawa kepada lenyapnya"
+     }
+    },
+    "easy.2": {
+     "tr": "Dan tidak patut manusia tertipu oleh kemurahan Tuhannya lalu menderhakai-Nya.",
+     "basis": {
+      "tr": "Bahkan maknanya dalam ayat ini ialah «Apakah yang memperdayakanmu» wahai anak cucu Nabi Adam «kepada Tuhanmu yang Maha Pemurah» - iaitu Al-ʿAzīm - sehingga engkau berani menderhakai-Nya dan membalas-Nya dengan apa yang tidak layak",
+      "quotes": [
+       {
+        "kind": "human",
+        "text": "Apakah yang memperdayakanmu",
+        "source": "quran:82:6",
+        "translator": "Basmeih"
+       },
+       {
+        "kind": "human",
+        "text": "kepada Tuhanmu yang Maha Pemurah",
+        "source": "quran:82:6",
+        "translator": "Basmeih"
+       }
+      ]
+     }
+    },
+    "deep.1": {
+     "tr": "Dia Taala berfirman sambil menegur manusia yang cuai dalam hak Tuhannya, yang berani melakukan perkara yang mendatangkan kemurkaan-Nya"
+    },
+    "deep.2": {
+     "tr": "Ini ialah ancaman, bukan sebagaimana yang disangka oleh sebahagian orang bahawa ia bimbingan kepada jawapan"
+    },
+    "deep.3": {
+     "tr": "maka tiada makhluk yang terlepas daripada keperluan kepada ihsan-Nya dan kebajikan-Nya walau sekelip mata"
+    },
+    "deep.4": {
+     "tr": "Adakah kerana engkau memandang ringan hak-hak-Nya? Atau kerana engkau meremehkan azab-Nya? Atau kerana engkau tidak beriman dengan balasan-Nya?"
+    },
+    "deep.5": {
+     "tr": "Nama-nama ini menunjukkan keluasan rahmat-Nya dan kurnia-Nya yang meliputi seluruh yang ada, mengikut apa yang dituntut oleh hikmah-Nya."
+    },
+    "deep.6": {
+     "tr": "Antara kesempurnaan nama-nama itu sebagai nama-nama yang terindah ialah bahawa Dia tidak diseru melainkan dengannya, kerana itu Dia berfirman: «serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu». Ini merangkumi doa ibadah dan doa permohonan: dalam setiap permintaan Dia diseru dengan nama yang sesuai dengan permintaan itu.",
+     "quotes": [
+      {
+       "kind": "human",
+       "text": "serulah (dan berdoalah) kepadaNya dengan menyebut nama-nama itu",
+       "source": "quran:7:180",
+       "translator": "Basmeih"
+      }
+     ]
+    }
+   }
   }
  }
 }
