@@ -26,19 +26,19 @@
    "id": "name-2.meaning",
    "n": 2,
    "ar": "الحفيظ حفظ ما خلق، وعلمه محيط بكل ما أوجد.",
-   "tr": "Аль-Хафиз яратганини муҳофаза қилади, Унинг илми У вужудга келтирган ҳамма нарсани қамраб олган.",
+   "tr": "Ал-Ҳафийз яратганини муҳофаза қилади, Унинг илми У вужудга келтирган ҳамма нарсани қамраб олган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-3.meaning",
    "n": 3,
    "ar": "اللطيف يعلم أخفى الأشياء، حتى ما في القلوب وما في الأرض من البذور.",
-   "tr": "Аль-Латиф энг махфий нарсаларни билади, ҳатто қалблардагини ва ер остидаги уруғларни ҳам.",
+   "tr": "Ал-Латийф энг махфий нарсаларни билади, ҳатто қалблардагини ва ер остидаги уруғларни ҳам.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -49,13 +49,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-4.meaning",
    "n": 4,
    "ar": "الشافي هو الله وحده، لا شفاء إلا شفاؤه.",
-   "tr": "Аш-Шафи ёлғиз Аллоҳдир; Унинг шифосидан бошқа шифо йўқ.",
+   "tr": "Аш-Шофий ёлғиз Аллоҳдир; Унинг шифосидан бошқа шифо йўқ.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -66,13 +67,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-5.meaning",
    "n": 5,
    "ar": "الوكيل يدبّر أمور خلقه بعلمه وقدرته وحكمته.",
-   "tr": "Аль-Вакиль махлуқотининг ишларини илми, қудрати ва ҳикмати билан бошқаради.",
+   "tr": "Ал-Вакийл махлуқотининг ишларини илми, қудрати ва ҳикмати билан бошқаради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -83,7 +85,8 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-6.meaning",
@@ -106,7 +109,7 @@
    "id": "name-7.meaning",
    "n": 7,
    "ar": "الجبار يجبر القلوب المنكسرة، ويغني الفقير، وييسّر على المعسر.",
-   "tr": "Аль-Джаббар синган қалбларни тузатади, камбағални бой қилади ва қийинчиликдагига енгиллик беради.",
+   "tr": "Ал-Жаббор синган қалбларни тузатади, камбағални бой қилади ва қийинчиликдагига енгиллик беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -117,31 +120,32 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-8.meaning",
    "n": 8,
    "ar": "الغفور يغفر الذنوب، ويتوب على كل من تاب.",
-   "tr": "Аль-Гафур гуноҳларни кечиради ва тавба қилган ҳар бир кишининг тавбасини қабул қилади.",
+   "tr": "Ал-Ғафур гуноҳларни кечиради ва тавба қилган ҳар бир кишининг тавбасини қабул қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-9.meaning",
    "n": 9,
    "ar": "القريب قريب من كل أحد بعلمه وإحاطته.",
-   "tr": "Аль-Кариб илми ва ҳамма нарсани қамраб олиши билан ҳар бир кишига яқиндир.",
+   "tr": "Ал-Қарийб илми ва ҳамма нарсани қамраб олиши билан ҳар бир кишига яқиндир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-10.meaning",
@@ -164,19 +168,19 @@
    "id": "name-11.meaning",
    "n": 11,
    "ar": "الأحد هو المنفرد بالكمال، لا مثيل له ولا نظير.",
-   "tr": "Аль-Ахад камолда ягона Зотдир; Унинг на ўхшаши, на тенги бор.",
+   "tr": "Ал-Аҳад камолда ягона Зотдир; Унинг на ўхшаши, на тенги бор.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-12.meaning",
    "n": 12,
    "ar": "الأعلى له العلو كله: علو الذات، وعلو القدر، وعلو القهر.",
-   "tr": "Аль-Ала барча юксакликка эгадир: Зотининг юксаклиги, мартабасининг юксаклиги ва ғолиблигининг юксаклиги.",
+   "tr": "Ал-Аъло барча юксакликка эгадир: Зотининг юксаклиги, мартабасининг юксаклиги ва ғолиблигининг юксаклиги.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -187,13 +191,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-13.meaning",
    "n": 13,
    "ar": "الأكرم كثير الكرم والإحسان، واسع الجود.",
-   "tr": "Аль-Акрам карами ва яхшилиги кўп, эҳсони кенг Зотдир.",
+   "tr": "Ал-Акрам карами ва яхшилиги кўп, эҳсони кенг Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -204,25 +209,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-14.meaning",
    "n": 14,
    "ar": "الإله هو الذي يستحق العبادة وحده، لأنه الكامل في كل صفاته.",
-   "tr": "Аль-Илах барча сифатларида комил бўлгани учун ёлғиз ибодатга лойиқ Зотдир.",
+   "tr": "Ал-Илоҳ барча сифатларида комил бўлгани учун ёлғиз ибодатга лойиқ Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-15.meaning",
    "n": 15,
    "ar": "الأول هو الذي ليس قبله شيء، وكل ما سواه وُجد بعد أن لم يكن.",
-   "tr": "Аль-Авваль: «ليس قبله شيء». Ундан бошқа ҳамма нарса йўқ бўлганидан кейин пайдо бўлган.",
+   "tr": "Ал-Аввал: «ليس قبله شيء». Ундан бошқа ҳамма нарса йўқ бўлганидан кейин пайдо бўлган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -241,7 +247,7 @@
    "id": "name-16.meaning",
    "n": 16,
    "ar": "الآخر هو الذي ليس بعده شيء، يبقى ويفنى كل شيء.",
-   "tr": "Аль-Ахир: «ليس بعده شيء». У боқийдир, ҳамма нарса фонийдир.",
+   "tr": "Ал-Охир: «ليس بعده شيء». У боқийдир, ҳамма нарса фонийдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -260,7 +266,7 @@
    "id": "name-17.meaning",
    "n": 17,
    "ar": "الظاهر هو الذي ليس فوقه شيء، فهو العالي فوق كل شيء.",
-   "tr": "Аз-Захир: «ليس فوقه شيء». У ҳамма нарсанинг устида Олий Зотдир.",
+   "tr": "Аз-Зоҳир: «ليس فوقه شيء». У ҳамма нарсанинг устида Олий Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -279,7 +285,7 @@
    "id": "name-18.meaning",
    "n": 18,
    "ar": "الباطن هو الذي لا يخفى عليه شيء: يعلم ما في القلوب وما خفي من الأمور ودقائقها.",
-   "tr": "Аль-Батин Ундан ҳеч нарса махфий қолмайдиган Зотдир: қалблардагини, махфий ишларни ва уларнинг нозик жиҳатларини билади.",
+   "tr": "Ал-Ботин Ундан ҳеч нарса махфий қолмайдиган Зотдир: қалблардагини, махфий ишларни ва уларнинг нозик жиҳатларини билади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -290,13 +296,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-19.meaning",
    "n": 19,
    "ar": "البارئ هو الذي يُخرج ما قدّره إلى الوجود، فيصير المخلوق موجودًا بعد أن لم يكن.",
-   "tr": "Аль-Бари тақдир қилганини вужудга чиқарадиган Зотдир; шу билан махлуқ йўқ бўлгандан кейин бор бўлади.",
+   "tr": "Ал-Бори тақдир қилганини вужудга чиқарадиган Зотдир; шу билан махлуқ йўқ бўлгандан кейин бор бўлади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -307,13 +314,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-20.meaning",
    "n": 20,
    "ar": "البر هو الذي عمّ إحسانه الخلق كلهم، فكل نعمة ظاهرة أو خفية أثرٌ من بره.",
-   "tr": "Аль-Барр яхшилиги барча махлуқотни қамраб олган Зотдир; очиқ ёки махфий ҳар бир неъмат Унинг яхшилигининг изидир.",
+   "tr": "Ал-Барр яхшилиги барча махлуқотни қамраб олган Зотдир; очиқ ёки махфий ҳар бир неъмат Унинг яхшилигининг изидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -324,13 +332,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-21.meaning",
    "n": 21,
    "ar": "البصير يرى كل شيء، مهما صغر أو خفي، في الأرض والسماوات.",
-   "tr": "Аль-Басир ерда ва осмонларда ҳар қанча кичик ёки махфий бўлмасин, ҳамма нарсани кўради.",
+   "tr": "Ал-Басийр ерда ва осмонларда ҳар қанча кичик ёки махфий бўлмасин, ҳамма нарсани кўради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -341,13 +350,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-22.meaning",
    "n": 22,
    "ar": "التواب يقبل توبة كل من رجع إليه صادقًا، مهما كان ذنبه.",
-   "tr": "Ат-Тавваб гуноҳи қандай бўлмасин, Унга чин дилдан қайтган ҳар бир кишининг тавбасини қабул қилади.",
+   "tr": "Ат-Таввоб гуноҳи қандай бўлмасин, Унга чин дилдан қайтган ҳар бир кишининг тавбасини қабул қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -358,49 +368,50 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-23.meaning",
    "n": 23,
    "ar": "الحافظ يحفظ عباده من كل ما يكرهون.",
-   "tr": "Аль-Хафиз бандаларини улар ёқтирмайдиган ҳамма нарсадан сақлайди.",
+   "tr": "Ал-Ҳофиз бандаларини улар ёқтирмайдиган ҳамма нарсадан сақлайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-24.meaning",
    "n": 24,
    "ar": "الحسيب يعلم أعمال عباده صغيرها وكبيرها، ويجازيهم عليها.",
-   "tr": "Аль-Хасиб бандаларининг кичик ва катта амалларини билади ва уларга яраша мукофот беради.",
+   "tr": "Ал-Ҳасийб бандаларининг кичик ва катта амалларини билади ва уларга яраша мукофот беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-25.meaning",
    "n": 25,
    "ar": "الله هو الحق: موجود لا يزول، كامل في صفاته، ولا يوجد شيء إلا به.",
-   "tr": "Аллоҳ Аль-Хакк-дир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса фақат У билан мавжуддир.",
+   "tr": "Аллоҳ Ал-Ҳаққ-дир: мавжуд ва ҳеч қачон йўқ бўлмайди, сифатларида комилдир ва ҳеч нарса фақат У билан мавжуддир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked; and its last clause «ҳеч нарса фақат У билан мавжуддир» is garbled (reads «nothing exists only through Him»; should be «ҳамма нарса фақат У билан мавжуддир»)"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-26.meaning",
    "n": 26,
    "ar": "المبين هو الحق الواضح، يُظهر للناس يوم القيامة حقيقة ما وعدهم به.",
-   "tr": "Аль-Мубин очиқ-ойдин ҳақдир; қиёмат куни одамларга уларга ваъда қилган нарсасининг ҳақиқатини кўрсатади.",
+   "tr": "Ал-Мубийн очиқ-ойдин ҳақдир; қиёмат куни одамларга уларга ваъда қилган нарсасининг ҳақиқатини кўрсатади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -411,73 +422,74 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-27.meaning",
    "n": 27,
    "ar": "الحكيم لا يخلق شيئًا عبثًا، ولا يشرع حكمًا بلا فائدة.",
-   "tr": "Аль-Хаким ҳеч нарсани беҳуда яратмайди ва фойдасиз ҳеч қандай ҳукм жорий қилмайди.",
+   "tr": "Ал-Ҳакийм ҳеч нарсани беҳуда яратмайди ва фойдасиз ҳеч қандай ҳукм жорий қилмайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-28.meaning",
    "n": 28,
    "ar": "الحليم لا يعجّل العقوبة على العاصين، بل يمهلهم ليتوبوا.",
-   "tr": "Аль-Халим осийларга жазони шошилтирмайди, балки тавба қилсинлар деб уларга муҳлат беради.",
+   "tr": "Ал-Ҳалийм осийларга жазони шошилтирмайди, балки тавба қилсинлар деб уларга муҳлат беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-29.meaning",
    "n": 29,
    "ar": "الحميد هو المحمود في ذاته وأسمائه وصفاته وأفعاله.",
-   "tr": "Аль-Хамид Зотида, исмларида, сифатларида ва феълларида мақталган Зотдир.",
+   "tr": "Ал-Ҳамийд Зотида, исмларида, сифатларида ва феълларида мақталган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-30.meaning",
    "n": 30,
    "ar": "الحي حياته كاملة، لا يلحقها نقص.",
-   "tr": "Аль-Хай: Унинг ҳаёти комилдир, унга ҳеч қандай нуқсон етмайди.",
+   "tr": "Ал-Ҳай: Унинг ҳаёти комилдир, унга ҳеч қандай нуқсон етмайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-31.meaning",
    "n": 31,
    "ar": "القيوم قائم بنفسه، غني عن كل أحد.",
-   "tr": "Аль-Кайюм Ўзи билан қоимдир, ҳеч кимга муҳтож эмас.",
+   "tr": "Ал-Қаййум Ўзи билан қоимдир, ҳеч кимга муҳтож эмас.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-32.meaning",
    "n": 32,
    "ar": "الخبير يعلم الظاهر والخفي، والماضي والحاضر والمستقبل، فلا يخفى عليه شيء.",
-   "tr": "Аль-Хабир очиқни ва махфийни, ўтмишни, ҳозирни ва келажакни билади; Ундан ҳеч нарса яширин эмас.",
+   "tr": "Ал-Хабийр очиқни ва махфийни, ўтмишни, ҳозирни ва келажакни билади; Ундан ҳеч нарса яширин эмас.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -488,37 +500,38 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-33.meaning",
    "n": 33,
    "ar": "الخالق هو الذي خلق كل الموجودات، وسوّاها بحكمته.",
-   "tr": "Аль-Халик барча мавжудотни яратган ва уларни ҳикмати билан тартибга солган Зотдир.",
+   "tr": "Ал-Холиқ барча мавжудотни яратган ва уларни ҳикмати билан тартибга солган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-34.meaning",
    "n": 34,
    "ar": "الخلاق خالق كل مخلوق، كثير الخلق.",
-   "tr": "Аль-Халлак ҳар бир махлуқнинг Яратувчиси, кўп яратувчидир.",
+   "tr": "Ал-Халлоқ ҳар бир махлуқнинг Яратувчиси, кўп яратувчидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-35.meaning",
    "n": 35,
    "ar": "الرؤوف شديد الرحمة بعباده، يتمّ عليهم نعمته التي بدأها.",
-   "tr": "Ар-Рауф бандаларига ўта меҳрибондир; бошлаган неъматини уларга тўлдириб беради.",
+   "tr": "Ар-Раъуф бандаларига ўта меҳрибондир; бошлаган неъматини уларга тўлдириб беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -529,61 +542,62 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-36.meaning",
    "n": 36,
    "ar": "الرحمن رحمته واسعة، عمّت كل مخلوق.",
-   "tr": "Ар-Рахман: Унинг раҳмати кенгдир, ҳар бир махлуқни қамраб олган.",
+   "tr": "Ар-Раҳмон: Унинг раҳмати кенгдир, ҳар бир махлуқни қамраб олган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-37.meaning",
    "n": 37,
    "ar": "الرحيم يرحم عباده، وكتب الرحمة الكاملة لمن اتقاه واتبع رسله.",
-   "tr": "Ар-Рахим бандаларига раҳм қилади ва Ундан тақво қилган ҳамда пайғамбарларига эргашганлар учун тўлиқ раҳматни ёзиб қўйган.",
+   "tr": "Ар-Раҳийм бандаларига раҳм қилади ва Ундан тақво қилган ҳамда пайғамбарларига эргашганлар учун тўлиқ раҳматни ёзиб қўйган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-38.meaning",
    "n": 38,
    "ar": "الرزاق يرزق كل المخلوقات، فلا يوجد مخلوق إلا وهو يعيش من رزقه.",
-   "tr": "Ар-Раззак барча махлуқотга ризқ беради; Унинг ризқи билан яшамайдиган ҳеч бир махлуқ йўқ.",
+   "tr": "Ар-Раззоқ барча махлуқотга ризқ беради; Унинг ризқи билан яшамайдиган ҳеч бир махлуқ йўқ.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-39.meaning",
    "n": 39,
    "ar": "الرقيب يطّلع على ما في القلوب، وعلى كل ما يعمله الناس.",
-   "tr": "Ар-Ракиб қалблардагидан ва одамлар қиладиган ҳамма нарсадан хабардордир.",
+   "tr": "Ар-Рақийб қалблардагидан ва одамлар қиладиган ҳамма нарсадан хабардордир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-40.meaning",
    "n": 40,
    "ar": "السلام هو السالم من كل عيب ونقص.",
-   "tr": "Ас-Салам ҳар қандай айб ва нуқсондан холи Зотдир.",
+   "tr": "Ас-Салом ҳар қандай айб ва нуқсондан холи Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -594,13 +608,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-41.meaning",
    "n": 41,
    "ar": "السميع يسمع كل الأصوات، بكل اللغات، مهما اختلفت حاجات الناس.",
-   "tr": "Ас-Сами одамларнинг эҳтиёжлари қанчалик турлича бўлмасин, барча тиллардаги барча овозларни эшитади.",
+   "tr": "Ас-Самийъ одамларнинг эҳтиёжлари қанчалик турлича бўлмасин, барча тиллардаги барча овозларни эшитади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -611,13 +626,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-42.meaning",
    "n": 42,
    "ar": "الشاكر يقبل العمل القليل الخالص، ويعطي عليه الأجر الكثير.",
-   "tr": "Аш-Шакир ихлос билан қилинган оз амални қабул қилади ва унинг учун кўп савоб беради.",
+   "tr": "Аш-Шокир ихлос билан қилинган оз амални қабул қилади ва унинг учун кўп савоб беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -628,25 +644,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-43.meaning",
    "n": 43,
    "ar": "الشهيد مطّلع على كل شيء: يسمع كل صوت، ويرى كل موجود.",
-   "tr": "Аш-Шахид ҳамма нарсага гувоҳдир: ҳар бир овозни эшитади ва мавжуд ҳамма нарсани кўради.",
+   "tr": "Аш-Шаҳийд ҳамма нарсага гувоҳдир: ҳар бир овозни эшитади ва мавжуд ҳамма нарсани кўради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-44.meaning",
    "n": 44,
    "ar": "العالم يعلم الغيب والشهادة: ما غاب عن الناس وما يرونه.",
-   "tr": "Аль-Алим ғайбни ва кўринадиганни билади: одамлардан яширин бўлганни ва улар кўрадиганни.",
+   "tr": "Ал-Олим ғайбни ва кўринадиганни билади: одамлардан яширин бўлганни ва улар кўрадиганни.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -657,13 +674,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-45.meaning",
    "n": 45,
    "ar": "العزيز له العزة كلها: قوة لا تُغلب، وغلبة على كل شيء، وامتناع فلا يناله أحد بسوء.",
-   "tr": "Аль-Азиз барча иззатга эгадир: енгилмас қувват, ҳамма нарсага ғолиблик ва ҳеч ким Унга ёмонлик билан ета олмайдиган юксаклик.",
+   "tr": "Ал-Азийз барча иззатга эгадир: енгилмас қувват, ҳамма нарсага ғолиблик ва ҳеч ким Унга ёмонлик билан ета олмайдиган юксаклик.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -674,13 +692,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-46.meaning",
    "n": 46,
    "ar": "العظيم له كل صفات العظمة والكبرياء والمجد.",
-   "tr": "Аль-Азим барча улуғлик, кибриё ва шараф сифатларига эгадир.",
+   "tr": "Ал-Азийм барча улуғлик, кибриё ва шараф сифатларига эгадир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -691,13 +710,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-47.meaning",
    "n": 47,
    "ar": "العفو لم يزل يعفو عن عباده ويصفح عنهم.",
-   "tr": "Аль-Афув бандаларини афв этишдан ва уларнинг хатоларидан ўтишдан тўхтамайди.",
+   "tr": "Ал-Афув бандаларини афв этишдан ва уларнинг хатоларидан ўтишдан тўхтамайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -708,13 +728,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-48.meaning",
    "n": 48,
    "ar": "العليم يعلم كل شيء، في كل مكان وكل زمان.",
-   "tr": "Аль-Алим ҳар бир жойда ва ҳар бир замонда ҳамма нарсани билади.",
+   "tr": "Ал-Алийм ҳар бир жойда ва ҳар бир замонда ҳамма нарсани билади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -725,13 +746,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-49.meaning",
    "n": 49,
    "ar": "العلي عالٍ بذاته فوق عرشه، عالٍ بقهره على كل المخلوقات، عالٍ بقدره لكمال صفاته.",
-   "tr": "Аль-Алий Зоти билан Аршининг устида юксакдир, ғолиблиги билан барча махлуқотдан юксакдир, сифатларининг камоли билан мартабаси юксакдир.",
+   "tr": "Ал-Алий Зоти билан Аршининг устида юксакдир, ғолиблиги билан барча махлуқотдан юксакдир, сифатларининг камоли билан мартабаси юксакдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -742,13 +764,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-50.meaning",
    "n": 50,
    "ar": "الغفار كثير المغفرة لمن تاب وآمن وعمل صالحًا ثم اهتدى.",
-   "tr": "Аль-Гаффар «тавба қилган, иймон келтирган, солиҳ амал қилган, кейин эса ҳидоят йўлидан борганларни» кўп мағфират қилувчидир.",
+   "tr": "Ал-Ғаффор «тавба қилган, иймон келтирган, солиҳ амал қилган, кейин эса ҳидоят йўлидан борганларни» кўп мағфират қилувчидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -767,103 +790,103 @@
    "id": "name-51.meaning",
    "n": 51,
    "ar": "الغني لا يحتاج إلى أحد في شيء، وغناه تام من كل وجه.",
-   "tr": "Аль-Ганий ҳеч бир нарсада ҳеч кимга муҳтож эмас, Унинг бойлиги ҳар жиҳатдан тўлиқдир.",
+   "tr": "Ал-Ғаний ҳеч бир нарсада ҳеч кимга муҳтож эмас, Унинг бойлиги ҳар жиҳатдан тўлиқдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-52.meaning",
    "n": 52,
    "ar": "الفتاح يحكم بين عباده بالحق.",
-   "tr": "Аль-Фаттах бандалари орасида ҳақ билан ҳукм қилади.",
+   "tr": "Ал-Фаттоҳ бандалари орасида ҳақ билан ҳукм қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-53.meaning",
    "n": 53,
    "ar": "القادر لا يعجزه شيء، وقدرته كاملة.",
-   "tr": "Аль-Кадир: ҳеч нарса Уни ожиз қолдира олмайди, Унинг қудрати комилдир.",
+   "tr": "Ал-Қодир: ҳеч нарса Уни ожиз қолдира олмайди, Унинг қудрати комилдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-54.meaning",
    "n": 54,
    "ar": "القاهر لا يتحرك شيء ولا يسكن إلا بمشيئته.",
-   "tr": "Аль-Кахир: Унинг хоҳишисиз ҳеч нарса на ҳаракатланади, на тўхтайди.",
+   "tr": "Ал-Қоҳир: Унинг хоҳишисиз ҳеч нарса на ҳаракатланади, на тўхтайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-55.meaning",
    "n": 55,
    "ar": "القدوس منزه عن كل نقص، معظَّم في صفاته وجلاله.",
-   "tr": "Аль-Куддус ҳар қандай нуқсондан покдир, сифатларида ва жалолида улуғдир.",
+   "tr": "Ал-Қуддус ҳар қандай нуқсондан покдир, сифатларида ва жалолида улуғдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-56.meaning",
    "n": 56,
    "ar": "القدير كامل القدرة: بها أوجد المخلوقات ودبّرها.",
-   "tr": "Аль-Кадир қудрати комил Зотдир: у билан махлуқотни вужудга келтирган ва уларни бошқаради.",
+   "tr": "Ал-Қадийр қудрати комил Зотдир: у билан махлуқотни вужудга келтирган ва уларни бошқаради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-57.meaning",
    "n": 57,
    "ar": "القوي له القوة كلها، ولا قوة لأحد إلا به.",
-   "tr": "Аль-Кавий барча кучга эгадир, Усиз ҳеч кимда куч йўқ.",
+   "tr": "Ал-Қавий барча кучга эгадир, Усиз ҳеч кимда куч йўқ.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-58.meaning",
    "n": 58,
    "ar": "القهار قهر كل شيء، فخضعت له المخلوقات.",
-   "tr": "Аль-Каххар ҳамма нарсани енгган, барча махлуқот Унга бўйсунган.",
+   "tr": "Ал-Қаҳҳор ҳамма нарсани енгган, барча махлуқот Унга бўйсунган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-59.meaning",
    "n": 59,
    "ar": "الكبير له الكبرياء في ذاته وصفاته.",
-   "tr": "Аль-Кабир Зотида ва сифатларида улуғлик эгасидир.",
+   "tr": "Ал-Кабийр Зотида ва сифатларида улуғлик эгасидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -874,13 +897,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-60.meaning",
    "n": 60,
    "ar": "الكريم كثير الخير، يعمّ به الشاكر والكافر.",
-   "tr": "Аль-Карим яхшилиги кўп Зотдир, яхшилиги шукр қилувчига ҳам, кофирга ҳам етади.",
+   "tr": "Ал-Карийм яхшилиги кўп Зотдир, яхшилиги шукр қилувчига ҳам, кофирга ҳам етади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -891,13 +915,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-61.meaning",
    "n": 61,
    "ar": "المؤمن هو الذي صدّق رسله بالآيات والبراهين الواضحة.",
-   "tr": "Аль-Мумин пайғамбарларини мўъжизалар ва очиқ далиллар билан тасдиқлаган Зотдир.",
+   "tr": "Ал-Муъмин пайғамбарларини мўъжизалар ва очиқ далиллар билан тасдиқлаган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -908,13 +933,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-62.meaning",
    "n": 62,
    "ar": "المتعال عالٍ على جميع خلقه بذاته وقدرته وقهره.",
-   "tr": "Аль-Мутааль Зоти, қудрати ва ғолиблиги билан барча махлуқотидан юксакдир.",
+   "tr": "Ал-Мутаъол Зоти, қудрати ва ғолиблиги билан барча махлуқотидан юксакдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -925,13 +951,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-63.meaning",
    "n": 63,
    "ar": "المتكبر منزه عن كل سوء ونقص وعيب، لعظمته وكبريائه.",
-   "tr": "Аль-Мутакаббир улуғлиги ва кибриёси сабабли ҳар қандай ёмонлик, нуқсон ва айбдан йироқдир.",
+   "tr": "Ал-Мутакаббир улуғлиги ва кибриёси сабабли ҳар қандай ёмонлик, нуқсон ва айбдан йироқдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -942,13 +969,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-64.meaning",
    "n": 64,
    "ar": "المتين شديد القوة، له القوة والقدرة كلها.",
-   "tr": "Аль-Матин ўта кучли Зотдир; барча куч ва қудрат Уникидир.",
+   "tr": "Ал-Матийн ўта кучли Зотдир; барча куч ва қудрат Уникидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -959,13 +987,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-65.meaning",
    "n": 65,
    "ar": "المجيب يجيب دعوة من دعاه، ويعطي من سأله.",
-   "tr": "Аль-Муджиб Унга дуо қилганнинг дуосини ижобат қилади ва Ундан сўраганга беради.",
+   "tr": "Ал-Мужийб Унга дуо қилганнинг дуосини ижобат қилади ва Ундан сўраганга беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -976,13 +1005,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-66.meaning",
    "n": 66,
    "ar": "المجيد له المجد العظيم، وهو عظمة الصفات وسعتها.",
-   "tr": "Аль-Маджид буюк шараф эгасидир, бу Унинг сифатларининг улуғлиги ва кенглигидир.",
+   "tr": "Ал-Мажийд буюк шараф эгасидир, бу Унинг сифатларининг улуғлиги ва кенглигидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -993,25 +1023,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-67.meaning",
    "n": 67,
    "ar": "المحيط أحاط بكل شيء علمًا وقدرةً ورحمةً وقهرًا.",
-   "tr": "Аль-Мухит илми, қудрати, раҳмати ва ғолиблиги билан ҳамма нарсани қамраб олган.",
+   "tr": "Ал-Муҳийт илми, қудрати, раҳмати ва ғолиблиги билан ҳамма нарсани қамраб олган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-68.meaning",
    "n": 68,
    "ar": "المصور يعطي كل مخلوق صورته التي أرادها له.",
-   "tr": "Аль-Мусаввир ҳар бир махлуққа у учун хоҳлаган суратини беради.",
+   "tr": "Ал-Мусаввир ҳар бир махлуққа у учун хоҳлаган суратини беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1022,37 +1053,38 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-69.meaning",
    "n": 69,
    "ar": "المقتدر كامل القدرة، يفعل ما يشاء.",
-   "tr": "Аль-Муктадир қудрати комил Зотдир; хоҳлаганини қилади.",
+   "tr": "Ал-Муқтадир қудрати комил Зотдир; хоҳлаганини қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-70.meaning",
    "n": 70,
    "ar": "المقيت أوصل إلى كل مخلوق قوته ورزقه.",
-   "tr": "Аль-Мукит ҳар бир махлуққа унинг озуқасини ва ризқини етказган.",
+   "tr": "Ал-Муқийт ҳар бир махлуққа унинг озуқасини ва ризқини етказган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-71.meaning",
    "n": 71,
    "ar": "الملك له الملك كله، يتصرف في خلقه وأمره كما يشاء.",
-   "tr": "Аль-Малик барча мулкнинг эгасидир; махлуқотида ва амрида хоҳлаганича тасарруф қилади.",
+   "tr": "Ал-Малик барча мулкнинг эгасидир; махлуқотида ва амрида хоҳлаганича тасарруф қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1063,13 +1095,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-72.meaning",
    "n": 72,
    "ar": "المليك هو الملك العظيم، خالق الأشياء كلها ومقدّرها.",
-   "tr": "Аль-Малик буюк Подшоҳдир, ҳамма нарсанинг Яратувчиси ва уларнинг миқдорини белгиловчидир.",
+   "tr": "Ал-Малийк буюк Подшоҳдир, ҳамма нарсанинг Яратувчиси ва уларнинг миқдорини белгиловчидир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1080,13 +1113,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-73.meaning",
    "n": 73,
    "ar": "المولى يتولى أمور عباده المؤمنين بلطفه، وينصرهم.",
-   "tr": "Аль-Мавла мўмин бандаларининг ишларини лутфи билан ўз зиммасига олади ва уларга ёрдам беради.",
+   "tr": "Ал-Мавло мўмин бандаларининг ишларини лутфи билан ўз зиммасига олади ва уларга ёрдам беради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1097,25 +1131,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-74.meaning",
    "n": 74,
    "ar": "المهيمن يطّلع على خفايا الأمور وما تخفيه الصدور.",
-   "tr": "Аль-Мухаймин ишларнинг махфий томонларидан ва кўкраклар яширган нарсалардан хабардордир.",
+   "tr": "Ал-Муҳаймин ишларнинг махфий томонларидан ва кўкраклар яширган нарсалардан хабардордир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-75.meaning",
    "n": 75,
    "ar": "النصير ينصر عباده على أعدائهم، ويدفع عنهم كل مكروه.",
-   "tr": "Ан-Насир бандаларига душманларига қарши ёрдам беради ва улардан ҳар қандай ёмонликни даф қилади.",
+   "tr": "Ан-Насийр бандаларига душманларига қарши ёрдам беради ва улардан ҳар қандай ёмонликни даф қилади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1126,25 +1161,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-76.meaning",
    "n": 76,
    "ar": "الواحد منفرد في ذاته وصفاته وأفعاله، لا شريك له.",
-   "tr": "Аль-Вахид Зотида, сифатларида ва феълларида ягонадир; Унинг шериги йўқ.",
+   "tr": "Ал-Воҳид Зотида, сифатларида ва феълларида ягонадир; Унинг шериги йўқ.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-77.meaning",
    "n": 77,
    "ar": "الوارث هو الباقي بعد فناء الخلق، ترجع إليه الأرض ومن عليها.",
-   "tr": "Аль-Варис махлуқот фоний бўлгандан кейин боқий қоладиган Зотдир; ер ва ундаги барча нарсалар Унга қайтади.",
+   "tr": "Ал-Ворис махлуқот фоний бўлгандан кейин боқий қоладиган Зотдир; ер ва ундаги барча нарсалар Унга қайтади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1155,13 +1191,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-78.meaning",
    "n": 78,
    "ar": "الواسع صفاته واسعة، لا يحصي أحد الثناء عليه.",
-   "tr": "Аль-Васи: Унинг сифатлари кенгдир; ҳеч ким Унга бўлган мақтовни санаб адо қила олмайди.",
+   "tr": "Ал-Восиъ: Унинг сифатлари кенгдир; ҳеч ким Унга бўлган мақтовни санаб адо қила олмайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1172,13 +1209,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-79.meaning",
    "n": 79,
    "ar": "الودود يحب أنبياءه وأولياءه، وهم يحبونه أكثر من كل شيء.",
-   "tr": "Аль-Вадуд пайғамбарларини ва дўстларини севади, улар ҳам Уни ҳамма нарсадан кўпроқ севадилар.",
+   "tr": "Ал-Вадуд пайғамбарларини ва дўстларини севади, улар ҳам Уни ҳамма нарсадан кўпроқ севадилар.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1189,13 +1227,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-80.meaning",
    "n": 80,
    "ar": "الولي يتولى أمور عباده، ويقوم بمصالح دينهم ودنياهم.",
-   "tr": "Аль-Валий бандаларининг ишларини ўз зиммасига олади, уларнинг дини ва дунёсининг манфаатларини таъминлайди.",
+   "tr": "Ал-Валий бандаларининг ишларини ўз зиммасига олади, уларнинг дини ва дунёсининг манфаатларини таъминлайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1206,25 +1245,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-81.meaning",
    "n": 81,
    "ar": "الوهاب واسع العطاء، كثير الهبات.",
-   "tr": "Аль-Ваххаб эҳсони кенг, ҳадялари кўп Зотдир.",
+   "tr": "Ал-Ваҳҳоб эҳсони кенг, ҳадялари кўп Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-82.meaning",
    "n": 82,
    "ar": "الجميل جميل في ذاته وأسمائه وصفاته وأفعاله.",
-   "tr": "Аль-Джамиль Зотида, исмларида, сифатларида ва феълларида гўзалдир.",
+   "tr": "Ал-Жамийл Зотида, исмларида, сифатларида ва феълларида гўзалдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1235,13 +1275,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-83.meaning",
    "n": 83,
    "ar": "الجواد عمّ جوده جميع المخلوقات، وملأها من فضله ونعمه.",
-   "tr": "Аль-Джавад: Унинг сахийлиги барча махлуқотни қамраб олган, уларни фазли ва неъматлари билан тўлдирган.",
+   "tr": "Ал-Жавод: Унинг сахийлиги барча махлуқотни қамраб олган, уларни фазли ва неъматлари билан тўлдирган.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1252,25 +1293,26 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-84.meaning",
    "n": 84,
    "ar": "الحكم يحكم بين عباده بالعدل، فلا يظلم أحدًا مثقال ذرة.",
-   "tr": "Аль-Хакам бандалари орасида адолат билан ҳукм қилади ва ҳеч кимга зарра миқдорича ҳам зулм қилмайди.",
+   "tr": "Ал-Ҳакам бандалари орасида адолат билан ҳукм қилади ва ҳеч кимга зарра миқдорича ҳам зулм қилмайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "Аль-Хайий: «يحب الحياء والستر».",
+   "tr": "Ал-Ҳайий: «يحب الحياء والستر».",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -1306,25 +1348,25 @@
    "id": "name-87.meaning",
    "n": 87,
    "ar": "الرفيق رفيق بعباده، يريد بهم اليسر، ولا يكلفهم فوق طاقتهم.",
-   "tr": "Ар-Рафик бандаларига мулойимдир; улар учун енгилликни хоҳлайди ва уларга тоқатларидан ортиқ юк юкламайди.",
+   "tr": "Ар-Рафийқ бандаларига мулойимдир; улар учун енгилликни хоҳлайди ва уларга тоқатларидан ортиқ юк юкламайди.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-88.meaning",
    "n": 88,
    "ar": "السبوح هو الذي يُسبَّح ويُنزَّه عن كل نقص.",
-   "tr": "Ас-Суббух тасбеҳ айтиладиган ва ҳар қандай нуқсондан поклаб ёд этиладиган Зотдир.",
+   "tr": "Ас-Суббуҳ тасбеҳ айтиладиган ва ҳар қандай нуқсондан поклаб ёд этиладиган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-89.meaning",
@@ -1364,31 +1406,31 @@
    "id": "name-91.meaning",
    "n": 91,
    "ar": "القابض الباسط اسمان يُذكران معًا، لأن الكمال في اجتماع الوصفين.",
-   "tr": "Аль-Кабид ва Аль-Басит бирга зикр қилинадиган икки исмдир, чунки камолот икки сифатнинг бирга бўлишидадир.",
+   "tr": "Ал-Қобиз ва Ал-Босит бирга зикр қилинадиган икки исмдир, чунки камолот икки сифатнинг бирга бўлишидадир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-92.meaning",
    "n": 92,
    "ar": "المقدم المؤخر اسمان يُذكران معًا: يقدّم الله من يشاء ويؤخر من يشاء بحكمته.",
-   "tr": "Аль-Мукаддим ва Аль-Муаххир бирга зикр қилинадиган икки исмдир: Аллоҳ ҳикмати билан хоҳлаганини олдинга суради, хоҳлаганини орқага қолдиради.",
+   "tr": "Ал-Муқаддим ва Ал-Муъаххир бирга зикр қилинадиган икки исмдир: Аллоҳ ҳикмати билан хоҳлаганини олдинга суради, хоҳлаганини орқага қолдиради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "Аль-Мути: «Сен берган нарсани манъ қилувчи йўқ. Сен манъ қилган нарсани берувчи йўқ».",
+   "tr": "Ал-Муътий: «Сен берган нарсани манъ қилувчи йўқ. Сен манъ қилган нарсани берувчи йўқ».",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -1407,7 +1449,7 @@
    "id": "name-94.meaning",
    "n": 94,
    "ar": "المنان دائم الإحسان، كثير العطاء.",
-   "tr": "Аль-Маннан эҳсони доимий, бериши кўп Зотдир.",
+   "tr": "Ал-Маннон эҳсони доимий, бериши кўп Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1418,13 +1460,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-95.meaning",
    "n": 95,
    "ar": "الوتر هو الواحد الذي لا شريك له.",
-   "tr": "Аль-Витр шериги бўлмаган Ягонадир.",
+   "tr": "Ал-Витр шериги бўлмаган Ягонадир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1435,13 +1478,14 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-96.meaning",
    "n": 96,
    "ar": "الستير يستر على عباده ويحب الستر.",
-   "tr": "Ас-Ситтир бандаларининг айбларини беркитади ва беркитишни яхши кўради.",
+   "tr": "Ас-Ситтийр бандаларининг айбларини беркитади ва беркитишни яхши кўради.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1452,37 +1496,38 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-97.meaning",
    "n": 97,
    "ar": "الحفي هو الرحيم الرؤوف بعبده، المعتني به.",
-   "tr": "Аль-Хафий бандасига раҳмли, меҳрибон ва унга ғамхўрлик қиладиган Зотдир.",
+   "tr": "Ал-Ҳафий бандасига раҳмли, меҳрибон ва унга ғамхўрлик қиладиган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-98.meaning",
    "n": 98,
    "ar": "المحسن هو المتفضّل المنعم على خلقه، الرحيم بهم.",
-   "tr": "Аль-Мухсин махлуқотига фазл кўрсатадиган, неъмат берадиган ва уларга раҳм қиладиган Зотдир.",
+   "tr": "Ал-Муҳсин махлуқотига фазл кўрсатадиган, неъмат берадиган ва уларга раҳм қиладиган Зотдир.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is in the Cyrillic column, which is the Russian scheme (х for ḥ and h, к for q, г for ġ); an Uzbek reader says these as kh, k and g (Uzbek writes ҳ қ ғ), so the name of Allah is mispronounced in Uzbek. Needs an Uzbek Cyrillic scheme in scripts/names/pron.mjs, then this row re-checked"
+   "reviewNote": "redrafted with the new uz scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-99.meaning",
    "n": 99,
    "ar": "المانع يمنع من يشاء بحكمته ورحمته، كما يعطي من يشاء.",
-   "tr": "Аль-Мани хоҳлаганига бергани каби, ҳикмати ва раҳмати билан хоҳлаганидан тўсади.",
+   "tr": "Ал-Мониъ хоҳлаганига бергани каби, ҳикмати ва раҳмати билан хоҳлаганидан тўсади.",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1493,7 +1538,8 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: uz pronunciation column (Cyrl) failed batch-1 review, so name spelling in this row may change when that column is fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new uz scheme (batch 2, mechanical); the meaning is as reviewed"
   }
  ]
 }

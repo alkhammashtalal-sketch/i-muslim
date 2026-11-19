@@ -196,13 +196,13 @@
    "id": "name-12.meaning",
    "n": 12,
    "ar": "الأعلى له العلو كله: علو الذات، وعلو القدر، وعلو القهر.",
-   "tr": "আল-আআলা সমস্ত উচ্চতার অধিকারী: সত্তার উচ্চতা, মর্যাদার উচ্চতা এবং প্রতাপের উচ্চতা।",
+   "tr": "আল-আ’লা সমস্ত উচ্চতার অধিকারী: সত্তার উচ্চতা, মর্যাদার উচ্চতা এবং প্রতাপের উচ্চতা।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-আআলা»: the coda ʿayn written as a full vowel আ, read «al-ā-ālā»)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-13.meaning",
@@ -826,13 +826,13 @@
    "id": "name-49.meaning",
    "n": 49,
    "ar": "العلي عالٍ بذاته فوق عرشه، عالٍ بقهره على كل المخلوقات، عالٍ بقدره لكمال صفاته.",
-   "tr": "আল-আলিই তাঁর সত্তায় আরশের ঊর্ধ্বে সমুন্নত, তাঁর প্রতাপে সমস্ত সৃষ্টির ওপর সমুন্নত, এবং তাঁর গুণাবলির পূর্ণতায় মর্যাদায় সমুন্নত।",
+   "tr": "আল-আলী তাঁর সত্তায় আরশের ঊর্ধ্বে সমুন্নত, তাঁর প্রতাপে সমস্ত সৃষ্টির ওপর সমুন্নত, এবং তাঁর গুণাবলির পূর্ণতায় মর্যাদায় সমুন্নত।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-আলিই» for al-ʿaliyy)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-50.meaning",
@@ -857,13 +857,13 @@
    "id": "name-51.meaning",
    "n": 51,
    "ar": "الغني لا يحتاج إلى أحد في شيء، وغناه تام من كل وجه.",
-   "tr": "আল-গানিই কোনো বিষয়ে কারো মুখাপেক্ষী নন, এবং তাঁর অমুখাপেক্ষিতা সব দিক থেকে পরিপূর্ণ।",
+   "tr": "আল-গানী কোনো বিষয়ে কারো মুখাপেক্ষী নন, এবং তাঁর অমুখাপেক্ষিতা সব দিক থেকে পরিপূর্ণ।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-গানিই» for al-ġaniyy)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-52.meaning",
@@ -954,13 +954,13 @@
    "id": "name-57.meaning",
    "n": 57,
    "ar": "القوي له القوة كلها، ولا قوة لأحد إلا به.",
-   "tr": "আল-কাউইই সমস্ত শক্তির অধিকারী, এবং তাঁর মাধ্যম ছাড়া কারো কোনো শক্তি নেই।",
+   "tr": "আল-কাওয়ী সমস্ত শক্তির অধিকারী, এবং তাঁর মাধ্যম ছাড়া কারো কোনো শক্তি নেই।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-কাউইই» for al-qawiyy)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-58.meaning",
@@ -1017,13 +1017,13 @@
    "id": "name-61.meaning",
    "n": 61,
    "ar": "المؤمن هو الذي صدّق رسله بالآيات والبراهين الواضحة.",
-   "tr": "আল-মুআমিন তিনি, যিনি তাঁর রাসূলদের নিদর্শন ও সুস্পষ্ট প্রমাণ দিয়ে সত্যায়ন করেছেন।",
+   "tr": "আল-মু’মিন তিনি, যিনি তাঁর রাসূলদের নিদর্শন ও সুস্পষ্ট প্রমাণ দিয়ে সত্যায়ন করেছেন।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-মুআমিন»: the hamza read as a full vowel, «mu-ā-min»)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-62.meaning",
@@ -1131,13 +1131,13 @@
    "id": "name-68.meaning",
    "n": 68,
    "ar": "المصور يعطي كل مخلوق صورته التي أرادها له.",
-   "tr": "আল-মুসাউইর প্রতিটি সৃষ্টিকে সেই আকৃতি দেন, যা তিনি তার জন্য চেয়েছেন।",
+   "tr": "আল-মুসাওয়্যির প্রতিটি সৃষ্টিকে সেই আকৃতি দেন, যা তিনি তার জন্য চেয়েছেন।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-মুসাউইর» for al-muṣawwir)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-69.meaning",
@@ -1330,13 +1330,13 @@
    "id": "name-80.meaning",
    "n": 80,
    "ar": "الولي يتولى أمور عباده، ويقوم بمصالح دينهم ودنياهم.",
-   "tr": "আল-ওয়ালিই তাঁর বান্দাদের বিষয়াদি দেখাশোনা করেন, এবং তাদের দীন ও দুনিয়ার কল্যাণের ব্যবস্থা করেন।",
+   "tr": "আল-ওয়ালী তাঁর বান্দাদের বিষয়াদি দেখাশোনা করেন, এবং তাদের দীন ও দুনিয়ার কল্যাণের ব্যবস্থা করেন।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-ওয়ালিই» for al-waliyy)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-81.meaning",
@@ -1410,7 +1410,7 @@
    "id": "name-85.meaning",
    "n": 85,
    "ar": "الحيي يحب الحياء والستر.",
-   "tr": "আল-হায়িই: «তিনি লজ্জা ও গোপন করাকে পছন্দ করেন»।",
+   "tr": "আল-হায়ী: «তিনি লজ্জা ও গোপন করাকে পছন্দ করেন»।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -1548,7 +1548,7 @@
    "id": "name-93.meaning",
    "n": 93,
    "ar": "المعطي لا مانع لما أعطى، ولا معطي لما منع.",
-   "tr": "আল-মুআতী: «আপনি যা প্রদান করতে চান তা রোধ করার কেউ নেই, আর আপনি যা রোধ করেন তা প্রদান করার কেউ নেই»।",
+   "tr": "আল-মু’তী: «আপনি যা প্রদান করতে চান তা রোধ করার কেউ নেই, আর আপনি যা রোধ করেন তা প্রদান করার কেউ নেই»।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-sonnet-5-5",
@@ -1584,7 +1584,7 @@
    "id": "name-95.meaning",
    "n": 95,
    "ar": "الوتر هو الواحد الذي لا شريك له.",
-   "tr": "আল-উইতর সেই একক, যাঁর কোনো শরিক নেই।",
+   "tr": "আল-ওয়িতর সেই একক, যাঁর কোনো শরিক নেই।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
@@ -1595,7 +1595,8 @@
     "status": "pass",
     "reviewer": "claude-sonnet-5-5, 2026-11-19",
     "note": "Meaning faithful; note: bn pronunciation column failed batch-1 review (final -iyy etc.), name spelling may change when fixed."
-   }
+   },
+   "reviewNote": "name respelled by the new bn scheme (batch 2, mechanical); the meaning is as reviewed"
   },
   {
    "id": "name-96.meaning",
@@ -1618,13 +1619,13 @@
    "id": "name-97.meaning",
    "n": 97,
    "ar": "الحفي هو الرحيم الرؤوف بعبده، المعتني به.",
-   "tr": "আল-হাফিই তাঁর বান্দার প্রতি দয়ালু ও স্নেহশীল, তার যত্ন নেন।",
+   "tr": "আল-হাফী তাঁর বান্দার প্রতি দয়ালু ও স্নেহশীল, তার যত্ন নেন।",
    "mark": "machine",
    "label": "ترجمة آلية",
    "translator": "claude-opus-5-5",
    "status": "draft",
    "reviewer": null,
-   "reviewNote": "failed: the name is written by the Bengali column, which failed review for this name (see the Beng note in data/names-pron.json); fix the scheme, then re-check this row («আল-হাফিই» for al-ḥafiyy)"
+   "reviewNote": "redrafted with the new bn scheme (batch 2): the name respelled, the meaning as before"
   },
   {
    "id": "name-98.meaning",

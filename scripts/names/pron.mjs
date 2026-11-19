@@ -227,9 +227,9 @@ export function latn(ph) {
     .join(' ')
 }
 
-/** Cyrillic (ru, uz-Cyrl): the Russian Islamic books' style, «Ар-Рахман», «Аль-Хафиз»: no length mark, ʿayn and hamza
+/** Cyrillic (ru): the Russian Islamic books' style, «Ар-Рахман», «Аль-Хафиз»: no length mark, ʿayn and hamza
  *  unwritten, х for ḥ ḫ h, к for q, г for ġ, з for ḏ z ẓ, с for ṯ s ṣ, a soft sign after an l with no vowel («аль-»,
- *  «мульк»), я and ю for ya and yu. Letters both alphabets share, so the Uzbek reader reads it as written. */
+ *  «мульк»), я and ю for ya and yu. Uzbek has its own scheme (`cyrlUz`). */
 const CYRL = { ʾ: '', b: 'б', t: 'т', ṯ: 'с', j: 'дж', ḥ: 'х', ḫ: 'х', d: 'д', ḏ: 'з', r: 'р', z: 'з', s: 'с', š: 'ш', ṣ: 'с', ḍ: 'д', ṭ: 'т', ẓ: 'з', ʿ: '', ġ: 'г', f: 'ф', q: 'к', k: 'к', l: 'л', m: 'м', n: 'н', h: 'х', w: 'в', y: 'й' }
 const CYRL_V = { a: 'а', i: 'и', u: 'у' }
 export function cyrl(ph) {
@@ -245,6 +245,34 @@ export function cyrl(ph) {
   return s
     .split(' ')
     .map((w, i) => w.split('-').map((p, j) => (j > 0 || i === 0 || !/^(аль|валь|зуль)$/.test(p) ? p.charAt(0).toUpperCase() + p.slice(1) : p)).join('-'))
+    .join(' ')
+}
+
+/** Uzbek Cyrillic (uz): the Uzbek Islamic books' style, «Ар-Роҳман», «Ал-Қодир», «Ал-Ғаффор», «Аллоҳ» (the Uzbek
+ *  glossary's own rendering): ҳ for ḥ and h, х for ḫ, қ for q, ғ for ġ, ж for j, о for the long ā, ий for ī, у for u and ū,
+ *  ъ for ʿayn and for a hamza inside a word (none at a word's start), з for ḏ z ḍ ẓ, с for ṯ s ṣ, и, а as written, no soft
+ *  sign («Ал-», not «Аль-»), я and ю for ya and yu. Russian keeps its own scheme (`cyrl`): the Russian Islamic books drop
+ *  length and write х к г, which an Uzbek reader would say as kh, k, g. */
+const CYRLUZ = { ʾ: 'ъ', b: 'б', t: 'т', ṯ: 'с', j: 'ж', ḥ: 'ҳ', ḫ: 'х', d: 'д', ḏ: 'з', r: 'р', z: 'з', s: 'с', š: 'ш', ṣ: 'с', ḍ: 'з', ṭ: 'т', ẓ: 'з', ʿ: 'ъ', ġ: 'ғ', f: 'ф', q: 'қ', k: 'к', l: 'л', m: 'м', n: 'н', h: 'ҳ', w: 'в', y: 'й' }
+const CYRLUZ_V = { a: ['а', 'о'], i: ['и', 'ий'], u: ['у', 'у'] }
+export function cyrlUz(ph) {
+  if (ph === 'allāh') return 'Аллоҳ'
+  let s = ''
+  for (const x of walk(ph)) {
+    if (x.kind === 'sep') s += x.sep
+    else if (x.kind === 'v') s += CYRLUZ_V[x.v][+x.long]
+    else if (x.kind === 'cv') {
+      if (x.c === 'ʾ' || x.c === 'ʿ') s += (x.atStart ? '' : 'ъ') + CYRLUZ_V[x.v][+x.long]
+      else if (x.c === 'y' && !x.long) s += { a: 'я', i: 'йи', u: 'ю' }[x.v]
+      else s += CYRLUZ[x.c] + CYRLUZ_V[x.v][+x.long]
+    } else if (x.c === 'ʾ' && x.end) continue
+    // a doubled y or w at a word's end is written once («Ал-Алий», «Ал-Афув»)
+    else if (x.end && (x.c === 'y' || x.c === 'w') && x.prev?.kind === 'coda' && x.prev.c === x.c) continue
+    else s += CYRLUZ[x.c]
+  }
+  return s
+    .split(' ')
+    .map((w, i) => w.split('-').map((p, j) => (j > 0 || i === 0 || !/^(ал|вал|зул)$/.test(p) ? p.charAt(0).toUpperCase() + p.slice(1) : p)).join('-'))
     .join(' ')
 }
 
@@ -280,21 +308,38 @@ export function beng(ph) {
   let s = ''
   let lastV = ''
   const steps = walk(ph)
+  // a word's final -iyy (الحي is -ayy, not this): the consonant's vowel is written as the long ী («আল-আলী», «আল-ওয়ালী»)
+  const finalIyy = (i) => steps[i].v === 'i' && !steps[i].long && steps[i + 1]?.kind === 'coda' && steps[i + 1].c === 'y' && steps[i + 1].gem && steps[i + 2]?.kind === 'coda' && steps[i + 2].c === 'y' && steps[i + 2].end
   for (let i = 0; i < steps.length; i++) {
     const x = steps[i]
     if (x.kind === 'v' || x.kind === 'cv') lastV = x.v
     if (x.kind === 'sep') s += x.sep
     else if (x.kind === 'v') s += BENG_IND[x.v][+x.long]
-    else if (x.c === 'ʾ' || x.c === 'ʿ') s += x.kind === 'cv' ? BENG_IND[x.v][+x.long] : x.end ? '' : 'আ'
+    // ʿayn and a hamza: a full vowel letter where a vowel follows; a coda inside a word as an apostrophe (the books'
+    // «আল-আ’লা», «আল-মু’মিন»), none at a word's end
+    else if (x.c === 'ʾ' || x.c === 'ʿ') s += x.kind === 'cv' ? BENG_IND[x.v][+x.long] : x.end ? '' : '’'
     else if (x.c === 'w') {
-      if (x.kind === 'cv') s += x.v === 'a' ? 'ওয়া' : x.v === 'i' ? (x.long ? 'উঈ' : 'উই') : 'উ'
+      if (x.kind === 'cv') {
+        // a doubled w before its i: «ওয়্যি» («আল-মুসাওয়্যির»); w before a: «ওয়া»
+        const doubled = x.prev?.kind === 'coda' && x.prev.c === 'w' && x.prev.gem
+        if (x.v === 'a') s += 'ওয়া'
+        else if (x.v === 'i') s += doubled ? 'ওয়্যি'.replace('ি', finalIyy(i) || x.long ? 'ী' : 'ি') : 'ওয়' + (finalIyy(i) || x.long ? 'ী' : 'ি')
+        else s += 'উ'
+        if (x.v === 'i' && finalIyy(i)) i += 2
+      }
       // a doubled w before its vowel: «ওয়া» carries it («আওয়াল»); at a word's end, said once («আফুউ»)
       else if (!(x.gem && steps[i + 1]?.kind === 'cv') && !(x.end && x.prev?.kind === 'coda' && x.prev.c === 'w')) s += lastV === 'u' ? 'উ' : 'ও'
     } else if (x.c === 'y') {
-      if (x.kind === 'cv') s += (x.atStart ? 'ই' : 'য়') + (x.atStart && x.v === 'i' ? '' : BENG_SIGN[x.v][+x.long])
-      else if (!(x.end && x.prev?.kind === 'coda' && x.prev.c === 'y')) s += 'ই'
-    } else if (x.kind === 'cv') s += BENG[x.c] + BENG_SIGN[x.v][+x.long]
-    else s += BENG[x.c] + (x.gem ? '্' : '')
+      if (x.kind === 'cv') {
+        const iyy = finalIyy(i)
+        s += (x.atStart ? 'ই' : 'য়') + (x.atStart && x.v === 'i' ? '' : iyy ? 'ী' : BENG_SIGN[x.v][+x.long])
+        if (iyy) i += 2
+      } else if (!(x.end && x.prev?.kind === 'coda' && x.prev.c === 'y')) s += 'ই'
+    } else if (x.kind === 'cv') {
+      const iyy = finalIyy(i)
+      s += BENG[x.c] + (iyy ? 'ী' : BENG_SIGN[x.v][+x.long])
+      if (iyy) i += 2
+    } else s += BENG[x.c] + (x.gem ? '্' : '')
   }
   return s
 }
@@ -372,13 +417,17 @@ export function kana(ph) {
   return s
 }
 
-/** Thai (th): the Thai Muslim writing of Arabic: the vowel a closed by a consonant as ั, open as ะ, ā า, i ิ, ī ี,
- *  u ุ, ū ู; the letters Thai Muslims give the Arabic sounds (ษ ṯ, ญ j, ห ḥ, ค ḫ, ซ ḏ z ẓ, ศ ṣ, ฎ ḍ, ฏ ṭ, อ ʿ and
- *  the hamza, ฆ ġ, ก q k, ฮ h), a closing consonant with the phinthu ( ฺ ) where Thai would not say it as written, and
- *  «อัลลอฮ์» for Allah, as the app's Thai glossary writes it. Held with the Thai method 2 rows until a Thai Muslim
- *  speaker reads it (decisions-1.3 #113). */
+/** Thai (th): the Thai Muslim writing of Arabic, as the Thai Quran translations write it («อัร-เราะห์มาน», «อัศ-เศาะมัด»,
+ *  «อัล-ก็อดีร», «อัล-คอลิก», «อัล-ฆ็อฟฟาร», «อัล-มุอ์มิน», «อัส-สะมีอฺ», «อัล-อะอฺลา»): the letters Thai Muslims give the Arabic
+ *  sounds (ษ ṯ, ญ j, ห ḥ, ค ḫ, ซ ḏ z ẓ, ศ ṣ, ฎ ḍ, ฏ ṭ, อ ʿ and the hamza, ฆ ġ, ก q k, ฮ h); the vowel after r, ṣ ḍ ṭ ẓ is «เ-าะ»
+ *  for a, after q ḫ ġ «-็อ», and the long ā after them «อ»; ʿayn closing a syllable is «อฺ» and a hamza «อ์», other closing
+ *  letters Thai cannot end a syllable with take the thanthakhat (์), the article's consonant none, a doubled consonant is
+ *  written plain twice («ฆ็อฟฟาร») or once at a word's end, and «อัลลอฮ์» for Allah, as the app's Thai glossary writes it.
+ *  Held for a Thai Muslim speaker's reading as an improvement (decisions-1.3 #113, #132: shown, marked «ترجمة آلية»). */
 const THAI = { ʾ: 'อ', b: 'บ', t: 'ต', ṯ: 'ษ', j: 'ญ', ḥ: 'ห', ḫ: 'ค', d: 'ด', ḏ: 'ซ', r: 'ร', z: 'ซ', s: 'ส', š: 'ช', ṣ: 'ศ', ḍ: 'ฎ', ṭ: 'ฏ', ẓ: 'ซ', ʿ: 'อ', ġ: 'ฆ', f: 'ฟ', q: 'ก', k: 'ก', l: 'ล', m: 'ม', n: 'น', h: 'ฮ', w: 'ว', y: 'ย' }
-const THAI_FINAL_OK = new Set(['บ', 'ด', 'ต', 'ก', 'ม', 'น', 'ว', 'ย'])
+const THAI_FINAL_OK = new Set(['บ', 'ด', 'ต', 'ก', 'ม', 'น', 'ว', 'ย', 'ร', 'ล'])
+const THAI_HEAVY_A = new Set([...'rṣḍṭẓ']) // short a: «เ-าะ»
+const THAI_HEAVY_O = new Set([...'qḫġ']) // short a: «-็อ»
 export function thai(ph) {
   if (ph === 'allāh') return 'อัลลอฮ์'
   const steps = walk(ph)
@@ -387,12 +436,26 @@ export function thai(ph) {
     const x = steps[i]
     if (x.kind === 'sep') s += '-'
     else if (x.kind === 'coda') {
-      const l = x.c === 'ʾ' || x.c === 'ʿ' ? '' : THAI[x.c]
-      s += l && !THAI_FINAL_OK.has(l) ? l + 'ฺ' : l
+      const nx = steps[i + 1]
+      if (x.gem && nx?.end) continue // a doubled consonant at a word's end, once
+      if (x.c === 'ʿ') s += 'อฺ'
+      else if (x.c === 'ʾ') s += 'อ์'
+      else {
+        const l = THAI[x.c]
+        // before the hyphen (the article's consonant) and the plain half of a doubled consonant: no mark
+        s += nx?.kind === 'sep' || x.gem || THAI_FINAL_OK.has(l) ? l : l + '์'
+      }
     } else {
       const c = x.kind === 'v' ? 'อ' : THAI[x.c]
-      const closed = steps[i + 1]?.kind === 'coda'
-      s += x.v === 'a' ? (x.long ? c + 'า' : closed ? c + 'ั' : c + 'ะ') : x.v === 'i' ? c + (x.long ? 'ี' : 'ิ') : c + (x.long ? 'ู' : 'ุ')
+      const nx = steps[i + 1]
+      const closed = nx?.kind === 'coda'
+      const glottal = closed && (nx.c === 'ʿ' || nx.c === 'ʾ')
+      if (x.v === 'a') {
+        if (x.kind === 'cv' && THAI_HEAVY_A.has(x.c) && !x.long) s += 'เ' + c + 'าะ'
+        else if (x.kind === 'cv' && THAI_HEAVY_O.has(x.c)) s += x.long ? c + 'อ' : c + '็อ'
+        else if (x.kind === 'cv' && THAI_HEAVY_A.has(x.c)) s += c + 'อ'
+        else s += x.long ? c + 'า' : closed && !glottal ? c + 'ั' : c + 'ะ'
+      } else s += x.v === 'i' ? c + (x.long ? 'ี' : 'ิ') : c + (x.long ? 'ู' : 'ุ')
     }
   }
   return s
@@ -400,14 +463,19 @@ export function thai(ph) {
 
 /** Tamil (ta): the Tamil Muslim writing, «அர்-ரஹ்மான்»: the Grantha letters for the sounds Tamil lacks (ஜ j, ஹ ḥ h,
  *  ஸ ṯ s ṣ ḏ z ẓ, ஷ š), க for ḫ ġ q k, த for t ṭ d ḍ, ப for b, ஃப for f; the pulli on every consonant with no vowel;
- *  ன for n inside or at the end of a word, ந at its start. */
-const TAML = { b: 'ப', t: 'த', ṯ: 'ஸ', j: 'ஜ', ḥ: 'ஹ', ḫ: 'க', d: 'த', ḏ: 'ஸ', r: 'ர', z: 'ஸ', s: 'ஸ', š: 'ஷ', ṣ: 'ஸ', ḍ: 'த', ṭ: 'த', ẓ: 'ஸ', ġ: 'க', f: 'ஃப', q: 'க', k: 'க', l: 'ல', m: 'ம', n: 'ன', h: 'ஹ', w: 'வ', y: 'ய' }
+ *  ன for n inside or at the end of a word, ந at its start. A doubled consonant at a word's end is written once («அல்-ஹய்», «அல்-பர்»); ḫ is ஹ («அல்-ஹபீர்», so
+ *  it is not read as the kaf's «கபீர்»); ḏ is த («துல்-ஜலாலி»), as Tamil Muslims write it. */
+const TAML = { b: 'ப', t: 'த', ṯ: 'ஸ', j: 'ஜ', ḥ: 'ஹ', ḫ: 'ஹ', d: 'த', ḏ: 'த', r: 'ர', z: 'ஸ', s: 'ஸ', š: 'ஷ', ṣ: 'ஸ', ḍ: 'த', ṭ: 'த', ẓ: 'ஸ', ġ: 'க', f: 'ஃப', q: 'க', k: 'க', l: 'ல', m: 'ம', n: 'ன', h: 'ஹ', w: 'வ', y: 'ய' }
 const TAML_IND = { a: ['அ', 'ஆ'], i: ['இ', 'ஈ'], u: ['உ', 'ஊ'] }
 const TAML_SIGN = { a: ['', 'ா'], i: ['ி', 'ீ'], u: ['ு', 'ூ'] }
 export function taml(ph) {
   let s = ''
-  for (const x of walk(ph)) {
+  const steps = walk(ph)
+  for (let i = 0; i < steps.length; i++) {
+    const x = steps[i]
     if (x.kind === 'sep') s += x.sep
+    // a doubled consonant that ends the word is written once
+    else if (x.kind === 'coda' && x.gem && steps[i + 1]?.end) continue
     else if (x.kind === 'v') s += TAML_IND[x.v][+x.long]
     else if (x.c === 'ʾ' || x.c === 'ʿ') s += x.kind === 'cv' ? TAML_IND[x.v][+x.long] : ''
     else {
@@ -466,7 +534,8 @@ export function ethi(ph) {
 /** The script each language reads, and its scheme. Arabic script: the name with its vowel marks (`voc`). */
 export const SCRIPT_OF = {
   en: 'Latn', id: 'Latn', ms: 'Latn', tr: 'Latn', fr: 'Latn', es: 'Latn', sw: 'Latn', ha: 'Latn', de: 'Latn', bs: 'Latn', so: 'Latn', yo: 'Latn', tl: 'Latn', vi: 'Latn', pt: 'Latn', it: 'Latn', az: 'Latn',
-  ru: 'Cyrl', uz: 'Cyrl',
+  ru: 'Cyrl',
+  uz: 'CyrlUz',
   hi: 'Deva',
   bn: 'Beng',
   ur: 'Arab', fa: 'Arab', ps: 'Arab', ku: 'Arab',
@@ -477,7 +546,7 @@ export const SCRIPT_OF = {
   ml: 'Mlym',
   am: 'Ethi',
 }
-export const SCHEMES = { Latn: latn, Cyrl: cyrl, Deva: deva, Beng: beng, Hani: hani, Kana: kana, Thai: thai, Taml: taml, Mlym: mlym, Ethi: ethi }
+export const SCHEMES = { Latn: latn, Cyrl: cyrl, CyrlUz: cyrlUz, Deva: deva, Beng: beng, Hani: hani, Kana: kana, Thai: thai, Taml: taml, Mlym: mlym, Ethi: ethi }
 
 /** The pronunciation of an entry in a script. */
 export function pronIn(entry, script) {
@@ -489,7 +558,7 @@ export function pronIn(entry, script) {
 /** The file: per name its form and its spelling in each script; `status` "draft" until an independent review reads
  *  each script's column (then "reviewed" with the reviewer), `held` a script whose publishing waits for a speaker. */
 export function build(prev) {
-  const scripts = ['Latn', 'Cyrl', 'Deva', 'Beng', 'Arab', 'Hani', 'Kana', 'Thai', 'Taml', 'Mlym', 'Ethi']
+  const scripts = ['Latn', 'Cyrl', 'CyrlUz', 'Deva', 'Beng', 'Arab', 'Hani', 'Kana', 'Thai', 'Taml', 'Mlym', 'Ethi']
   const review = prev?.review ?? Object.fromEntries(scripts.map((s) => [s, { status: 'draft', reviewer: null }]))
   return {
     _about:
