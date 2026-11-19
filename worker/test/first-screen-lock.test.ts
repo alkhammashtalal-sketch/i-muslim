@@ -18,6 +18,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   from: string
   files: Record<string, string>
   add177?: { approval: string; relay: string; date: string; files: string[]; above: string }
+  add179?: { approval: string; relay: string; date: string; words: string; files: string[]; above: string }
 }
 
 describe('the first screens are locked to their approved references', () => {
@@ -48,6 +49,18 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.add177?.relay).toBe('relay/w1/0072-add177.md §0')
     expect(LOCK.add177?.date).toMatch(/^2026-11-15T20:44/)
     expect(LOCK.add177?.files.sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
+  })
+  // Add-on 0072-add179 §2 (Talal, 17 November 10:42): the «شاركهم الأجر» card of «يومك» after «من أقوال السلف» moves the
+  // folded cards under the date card down; the two references of add177 taken again under the coordinator's line for
+  // its effect there, above the date card still build 17's to the pixel.
+  it('the «شاركهم الأجر» card under the date card: the two references again under Talal’s line of 17 November 10:42 and the coordinator’s (add179 §2)', () => {
+    expect(LOCK.add179?.approval).toBe('قرار طلال 17/11 10:42 (0072-add179 §٢)، واعتماد المنسّق w1 لأثره على كروت ما تحت بطاقة التاريخ')
+    expect(LOCK.add179?.relay).toBe('relay/w1/0072-add179.md §2')
+    expect(LOCK.add179?.date).toMatch(/^2026-11-17T10:42/)
+    expect(LOCK.add179?.words).toMatch(/موافق، حقق كل شيء طلبته بدون أي نقص/)
+    expect(LOCK.add179?.words).toMatch(/شاركهم الأجر/)
+    expect(LOCK.add179?.files.sort()).toEqual(['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png'])
+    expect(LOCK.add179?.above).toMatch(/0 of 267,520 pixels \(16 Pro Max\) and 0 of 211,125 \(SE\)/)
   })
   it('the eight references (three screens of build 17 and the folded cards, two phones) are there, each with the hash the record approves', () => {
     const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.png')).sort()

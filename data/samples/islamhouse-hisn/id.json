@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/hisn-meanings/id.json with where each stands in the staged text (data/raw/staging-1.3/islamhouse-hisn/id/risala_id_hisnulmuslim.pdf.txt, outside git): for worker/test/hisn-meanings-1.3.test.ts. IslamHouse item 2846946, https://islamhouse.com/id/books/2846946/.",
+ "lang": "id",
+ "staged": "data/raw/staging-1.3/islamhouse-hisn/id/risala_id_hisnulmuslim.pdf.txt",
+ "rows": [
+  {
+   "key": "10904",
+   "text": "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku dari kesalahan-kesalahanku sebagaimana kain putih yang dibersihkan dari noda. Ya Allah, basuhlah aku dari kesalahan-kesalahanku dengan salju, air, dan embun.",
+   "line": 713,
+   "arLine": 696
+  },
+  {
+   "key": "3104",
+   "text": "Ya Allah, jauhkanlah antara aku dan kesalahan-kesalahanku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku dari kesalahan-kesalahanku sebagaimana kain putih yang dibersihkan dari noda. Ya Allah, basuhlah aku dari kesalahan-kesalahanku dengan salju, air, dan embun.",
+   "line": 713,
+   "arLine": 696
+  },
+  {
+   "key": "3492",
+   "text": "Semoga Allah membekalimu dengan ketakwaan, mengampuni dosamu, dan memudahkanmu meraih kebaikan di mana pun engkau berada.",
+   "line": 4127,
+   "arLine": 4124
+  },
+  {
+   "key": "3504",
+   "text": "Dengan nama Allah, aku bertawakal kepada Allah, dan tidak ada daya dan kekuatan kecuali dengan pertolongan Allah.",
+   "line": 485,
+   "arLine": 482
+  },
+  {
+   "key": "3518",
+   "text": "Ya Allah, bantulah aku untuk berzikir kepada-Mu, bersyukur kepada-Mu, dan beribadah dengan benar kepada-Mu.",
+   "line": 1268,
+   "arLine": 1265
+  },
+  {
+   "key": "4949",
+   "text": "Cukuplah Allah bagi kami, dan Allah adalah sebaik-baik pelindung.",
+   "line": 2852,
+   "arLine": 2850
+  },
+  {
+   "key": "5141",
+   "text": "Tidak ada tuhan (yang berhak disembah) selain Allah Yang Maha Agung lagi Maha Lembut. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan Arasy yang agung. Tidak ada tuhan (yang berhak disembah) selain Allah, Tuhan langit, Tuhan bumi, dan Tuhan Arasy yang mulia.",
+   "line": 2780,
+   "arLine": 2774
+  },
+  {
+   "key": "5431",
+   "text": "Segala puji hanya bagi Allah yang telah memberikan makanan ini kepadaku sebagai rezeki dari-Nya tanpa daya dan kekuatan dariku.",
+   "line": 3638,
+   "arLine": 3635
+  },
+  {
+   "key": "5473",
+   "text": "Ya Allah, sesungguhnya kami menjadikan-Mu di leher mereka, dan kami berlindung kepada-Mu dari kejahatan mereka.",
+   "line": 2829,
+   "arLine": 2826
+  },
+  {
+   "key": "5882",
+   "text": "Segala puji bagi Allah yang telah memberi kami makan, minum, kecukupan, dan perlindungan. Betapa banyak orang yang tidak memiliki pemberi kecukupan dan pelindung baginya.",
+   "line": 2520,
+   "arLine": 2515
+  },
+  {
+   "key": "5884",
+   "text": "Ya Allah, cukupkanlah aku dengan rezeki-Mu yang halal dari yang haram, dan cukupkanlah aku dengan karunia-Mu dari selain-Mu.",
+   "line": 2966,
+   "arLine": 2963
+  },
+  {
+   "key": "6203",
+   "text": "Tidak ada tuhan (yang berhak disembah) selain Allah semata, tidak ada sekutu bagi-Nya. Hanya milik-Nya semua kerajaan dan hanya bagi-Nya seluruh pujian, dan Dia Maha Kuasa atas segala sesuatu. Tidak ada upaya dan kekuatan kecuali dengan pertolongan Allah. Tidak ada tuhan (yang berhak disembah) selain Allah. Kita tidak beribadah kecuali hanya kepada-Nya. Hanya milik-Nya semua nikmat, hanya milik-Nya semua kebaikan, dan hanya milik - Nya semua pujian yang baik. Tidak ada tuhan (yang berhak disembah) selain Allah, dengan memurnikan ibadah seluruhnya hanya kepada-Nya, walaupun orang-orang kafir tidak menyukainya.",
+   "line": 1466,
+   "arLine": 1454
+  },
+  {
+   "key": "65461",
+   "text": "Ya Allah, sungguh aku telah menzalimi diriku dengan kezaliman yang banyak, dan tidak ada yang mengampuni dosa kecuali Engkau, maka berilah aku ampunan dari sisi-Mu dan rahmati aku. Sesungguhnya Engkau Maha Pengampun, Maha Penyayang.",
+   "line": 1237,
+   "arLine": 1231
+  },
+  {
+   "key": "65511",
+   "text": "Telah hilang dahaga, urat-urat sudah basah, dan pahala pun telah diraih, dengan kehendak Allah.",
+   "line": 3585,
+   "arLine": 3582
+  },
+  {
+   "key": "65527",
+   "text": "Ya Allah, jadikanlah hujan ini bermanfaat.",
+   "line": 3546,
+   "arLine": 3535
+  },
+  {
+   "key": "65873",
+   "text": "Ya Allah, turunkanlah kepada kami hujan yang menolong, yang baik dan nikmat, yang mendatangkan manfaat bukan mudarat, yang segera tidak tertunda.",
+   "line": 3517,
+   "arLine": 3503
+  },
+  {
+   "key": "8294",
+   "text": "Aku berlindung kepada Allah Yang Maha Agung, dengan wajah-Nya yang Maha Mulia, dan dengan kekuasaan-Nya yang azali, dari setan yang terkutuk.",
+   "line": 592,
+   "arLine": 569
+  },
+  {
+   "key": "8956",
+   "text": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikannya, kebaikan yang terkandung di dalamnya, dan kebaikan yang dengannya ia dikirim. Aku berlindung kepada-Mu dari keburukannya, keburukan yang terkandung di dalamnya, serta keburukan yang dengannya ia dikirim.",
+   "line": 3489,
+   "arLine": 3474
+  },
+  {
+   "key": "evening:6093",
+   "text": "Dengan nama Allah yang tidak akan berbahaya sesuatu apa pun di bumi dan di langit bersama nama-Nya, dan Dia Maha Mendengar lagi Maha Mengetahui. Dibaca 3 kali.",
+   "line": 2067,
+   "arLine": 2063
+  },
+  {
+   "key": "morning:3008",
+   "text": "Kami memasuki waktu pagi dan seluruh kerajaan milik Allah, segala puji milik Allah. Tidak ada tuhan yang berhak disembah kecuali Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Hanya milik - Nya seluruh kerajaan dan hanya milik-Nya seluruh pujian, dan Dia Maha Kuasa atas segala sesuatu. Ya Tuhanku, Aku memohon kepada-Mu kebaikan yang ada pada hari ini dan kebaikan yang ada setelahnya. Aku berlindung kepada-Mu dari keburukan yang ada pada hari ini dan keburukan yang ada setelahnya. Ya Tuhanku, aku berlindung kepada-Mu dari kemalasan dan kejelekan umur tua. Aku berlindung kepada-Mu dari siksa di neraka dan siksa di kubur.",
+   "line": 1783,
+   "arLine": 1770
+  }
+ ]
+}

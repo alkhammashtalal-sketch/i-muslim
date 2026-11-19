@@ -570,6 +570,9 @@
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "来自“穆斯林”应用"
  },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play 商店"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "收听",
   "listenAyah": "收听这节经文",
@@ -2142,7 +2145,12 @@
   "stepByStep": "逐步",
   "lessonSub": "每一步都附有原文和出处",
   "fastingOpen": "斋戒日及其依据，见日历",
-  "qiblaDeg": "自北起{deg}"
+  "qiblaDeg": "自北起{deg}",
+  "shareTitle": "与他们共享回赐",
+  "shareSub": "与你所爱的人分享美好",
+  "shareApp": "分享“穆斯林”应用",
+  "shareInvite": "“穆斯林”应用：《古兰经》、圣训和记念词，附原文与出处。",
+  "copied": "已连同链接一起复制"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "语言",
@@ -2260,7 +2268,7 @@
   "sources.alifta.take": "我们将教法裁决问题和个人情况转介给它，不引用它的任何文本",
   "sources.mp3quran.take": "诵读者的诵读录音，以及经文时间",
   "sources.mp3quran.terms": "来自其公开的应用程序接口；音频在您点按时从其服务器播放，我们从不托管。",
-  "sources.adhan-doha.take": "来自多哈的五番礼拜宣礼录音，其中包括晨礼专用的宣礼",
+  "sources.adhan-doha.take": "来自多哈的五番礼拜宣礼录音，其中包括晨礼专用的宣礼。第三声大赞词中的一处中断，已用该宣礼员本人的录音修补",
   "sources.photo-alqatami.name": "纳赛尔·盖塔米谢赫的照片",
   "sources.photo-alqatami.take": "他在诵读者页面、收听部分和设置中的照片，裁剪至头肩部，置于白色背景上",
   "sources.photo-alqatami.published": "Wikimedia Commons（维基共享资源）",
@@ -2349,7 +2357,7 @@
   "sources.photo-lesson-prayer-sujud.take": "礼拜课两个“叩头”步骤下方的真实照片，裁剪至叩头的人",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons（维基共享资源）",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih，CC BY-SA 4.0，经由 Wikimedia Commons",
-  "sources.islamhouse.take": "您的语言的《穆斯林的堡垒》，人工翻译：凡文字与我们一致的记念词，其意思都在阿拉伯文原文之下",
+  "sources.islamhouse.take": "您的语言的《穆斯林的堡垒》、脑威《四十段圣训》和《正义者园地》，人工翻译：凡编号与阿拉伯文原文与我们一致的记念词和圣训，其意思都在阿拉伯文原文之下",
   "sources.islamhouse.terms": "他们的书面政策允许在无需事先许可的情况下转载，包括在应用中使用，但有条件，其中包括：不改动文本；注明出处及译者或出版者；保留并更新版本；在古兰经和圣训旁不放置不当广告。"
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

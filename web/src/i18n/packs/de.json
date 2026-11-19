@@ -136,7 +136,8 @@
    "web/src/v2/cards/strings.ts#CARDS/nastaliq",
    "web/src/v2/cards/strings.ts#CARDS/snap",
    "web/src/v2/cards/strings.ts#CARDS/sizeNormal",
-   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq"
+   "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
+   "web/src/native/share-text.ts#PLAY_STORE_NAME/"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -695,6 +696,9 @@
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Aus der App „Muslim“"
+ },
+ "web/src/native/share-text.ts#PLAY_STORE_NAME": {
+  "": "Play Store"
  },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Anhören",
@@ -2279,7 +2283,12 @@
   "stepByStep": "Schritt für Schritt",
   "lessonSub": "Jeder Schritt mit seinem Text und seiner Quelle",
   "fastingOpen": "Die Fastentage mit ihren Belegen, im Kalender",
-  "qiblaDeg": "{deg} von Norden"
+  "qiblaDeg": "{deg} von Norden",
+  "shareTitle": "Teilen Sie den Lohn",
+  "shareSub": "Teilen Sie das Gute mit denen, die Sie lieben",
+  "shareApp": "Teilen Sie die App „Muslim“",
+  "shareInvite": "Die App „Muslim“: der Quran, Hadithe und Adhkar, mit ihren Texten und Quellen.",
+  "copied": "Kopiert, mit dem Link"
  },
  "web/src/v2/lang/strings.ts#LANG_PICKER": {
   "title": "Sprache",
@@ -2398,7 +2407,7 @@
   "sources.alifta.take": "Wir verweisen Fatwa-Fragen und persönliche Fälle dorthin und zitieren keinen Text daraus",
   "sources.mp3quran.take": "Rezitationen mit den Stimmen der Rezitatoren und die Verszeiten",
   "sources.mp3quran.terms": "Aus ihrer öffentlichen Schnittstelle; das Audio wird auf Ihren Druck von ihren Servern abgespielt, und wir hosten es nie.",
-  "sources.adhan-doha.take": "Die Adhan-Aufnahmen aus Doha für die fünf Gebete, darunter der eigene Adhan des Fadschr",
+  "sources.adhan-doha.take": "Die Adhan-Aufnahmen aus Doha für die fünf Gebete, darunter der eigene Adhan des Fadschr. Eine Unterbrechung im dritten Takbir wurde aus der Aufnahme desselben Muezzins behoben",
   "sources.photo-alqatami.name": "Foto von Scheich Nasser Alqatami",
   "sources.photo-alqatami.take": "Sein Foto auf der Seite der Rezitatoren, im Hörbereich und in den Einstellungen, auf Kopf und Schultern zugeschnitten und auf weißen Hintergrund gesetzt",
   "sources.photo-alqatami.published": "Wikimedia Commons",
@@ -2487,7 +2496,7 @@
   "sources.photo-lesson-prayer-sujud.take": "Ein echtes Foto unter den Schritten „Niederwerfung“ in der Lektion zum Gebet, auf den sich Niederwerfenden zugeschnitten",
   "sources.photo-lesson-prayer-sujud.published": "Wikimedia Commons",
   "sources.photo-lesson-prayer-sujud.credit": "Muhamad Izzul Fiqih, CC BY-SA 4.0, über Wikimedia Commons",
-  "sources.islamhouse.take": "Die Festung des Muslims in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr unter seinem arabischen Text, wo seine Worte mit unseren übereinstimmen",
+  "sources.islamhouse.take": "Die Festung des Muslims, die Vierzig Hadithe von an-Nawawi und Riyad as-Salihin in Ihrer Sprache, von Menschen übersetzt: die Bedeutung jedes Dhikr und jedes Hadith unter seinem arabischen Text, wo seine Nummer und sein arabischer Text mit unseren übereinstimmen",
   "sources.islamhouse.terms": "Ihre schriftliche Richtlinie erlaubt die Weiterveröffentlichung, auch in Apps, ohne vorherige Erlaubnis, unter Bedingungen, darunter: der Text bleibt unverändert; die Quelle wird mit Übersetzer oder Verlag genannt; die Version wird bewahrt und aktualisiert; und keine unpassende Werbung neben Koran und Hadith."
  },
  "web/src/v2/sources/strings.ts#SOURCES_UI": {

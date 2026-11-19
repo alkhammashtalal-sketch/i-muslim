@@ -40,6 +40,9 @@ const LETTER = /\p{L}/u
 // Maps whose values are not interface text (locale tags, codes), named; everything else found is listed.
 export const NOT_TEXT = new Set([
   'web/src/voice/speaker.ts#PREFERRED', // speech locale tags
+  // IslamHouse's edition marks by language code (data/sources.json, the source «islamhouse»; add-on 0072-add177 §3أ):
+  // «en24v5.0 - 04/10/2026», the source's own version, shown as it is
+  'data/sources.json#sources.10.versions',
 ])
 // Files keyed by language codes that are not the interface's text: the language picker's names and aliases (each
 // language's own name, its Arabic and English names), and Android's app name and identifiers («مسلم» in every

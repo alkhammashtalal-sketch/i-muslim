@@ -187,7 +187,7 @@ describe('the pages', () => {
     }
   })
 
-  it('the store buttons: App Store first with its link, then Google Play from site/src/stores.js (add-on 0072-add81 §2.2)', () => {
+  it('the store buttons: App Store first with its link, then the Play Store from site/src/stores.js (add-on 0072-add81 §2.2)', () => {
     expect(SITE_APP_STORE_URL).toBe(APP_STORE_URL)
     for (const file of ['index.html', 'en/index.html', 'get.html', 'en/get.html']) {
       const html = read(file)
@@ -196,11 +196,11 @@ describe('the pages', () => {
       const tags = html.match(/<(a|span)\b[^>]*data-store="[^"]+"[^>]*>/g) ?? []
       expect(tags.map((t) => t.match(/data-store="([^"]+)"/)![1]), file).toEqual(['app-store', 'google-play'])
       expect(tags[0]).toBe(`<a class="btn btn-primary" data-store="app-store" href="${APP_STORE_URL}" rel="noopener noreferrer">`)
-      // Google Play: until PLAY_STORE_URL is set, a pill with no link, «قيد الاختبار»; then a link to the store.
+      // The Play Store (add-on 0072-add179 §3): until PLAY_STORE_URL is set, a pill with no link, «قيد الاختبار»; then a link.
       expect(html, file).toContain(playButton(lang))
       if (SITE_PLAY_STORE_URL === null) {
         expect(tags[1]).not.toMatch(/\shref=/)
-        expect(visibleText(html)).toContain(lang === 'ar' ? 'جوجل بلاي: قيد الاختبار' : 'Google Play: in testing')
+        expect(visibleText(html)).toContain(lang === 'ar' ? 'بلاي ستور: قيد الاختبار' : 'Play Store: in testing')
       } else expect(tags[1]).toMatch(/href="https:\/\/play\.google\.com\//)
       // No hidden store button is left on any page.
       expect(html).not.toMatch(/data-store="[^"]+"[^>]*\shidden\b/)

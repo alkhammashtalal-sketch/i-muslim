@@ -136,7 +136,11 @@ const NAMES_KEPT = [
   'Content Sync',
   'Amiri Quran',
   'Google Maps',
-  'Google Play',
+  // Google's store by its own label where a language keeps the word (add-on 0072-add179 §3)
+  'Play Маркет',
+  'Play ストア',
+  'Play Store',
+  'Play 商店',
   'Umm al-Qura',
   'CC BY 4\.0',
   'Cloudflare',

@@ -4,9 +4,9 @@
 // site/wrangler.jsonc runs it first for /get alone (assets.run_worker_first); every other path is the static files, as
 // before, and never reaches this code.
 //   - iPhone, iPad, iPod: 302 to the App Store.
-//   - Android: 302 to Google Play once PLAY_STORE_URL (site/src/stores.js) is set; until then the download page, 200,
-//     whose Google Play button is disabled and reads «جوجل بلاي: قيد الاختبار».
-//   - Anything else (a computer): the download page, 200, App Store first, then Google Play.
+//   - Android: 302 to the Play Store once PLAY_STORE_URL (site/src/stores.js) is set; until then the download page, 200,
+//     whose Play Store button is disabled and reads «بلاي ستور: قيد الاختبار».
+//   - Anything else (a computer): the download page, 200, App Store first, then the Play Store.
 // The page is get.html in Arabic and en/get.html in English, as the rest of the site: Arabic when the browser's first
 // language is Arabic, or when it sends none; English for every other language (web/src/v2/site/links.ts sitePage does
 // the same for the app's links). ?lang=ar or ?lang=en, the pages' own language link, chooses the page outright and shows

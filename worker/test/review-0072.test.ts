@@ -49,13 +49,16 @@ describe('§3 the foot of the share images', () => {
     expect(storeMark('xx', false).line).toBe('«مسلم» ✦ App Store')
   })
 
-  it('Android: the App Store link until a Google Play link exists, then Google Play', () => {
+  it('Android: the App Store link until a Play Store link exists, then the Play Store by its name (add-on 0072-add179 §3)', () => {
     expect(PLAY_STORE_URL).toBeNull()
     expect(storeLink(true)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
     expect(storeMark('ar', true).line).toBe('«مسلم» ✦ App Store')
     const play = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
-    expect(storeLink(true, play)).toEqual({ url: play, store: 'Google Play' })
+    expect(storeLink(true, play)).toEqual({ url: play, store: 'Play Store' })
     expect(storeLink(false, play)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
+    expect(storeMark('ar', true, play)).toEqual({ line: '«مسلم» ✦ بلاي ستور', rtl: true, url: play })
+    expect(storeMark('en', true, play).line).toBe('Muslim · Play Store')
+    expect(storeMark('ur', true, play).line).toBe('مسلم · پلے اسٹور')
   })
 
   it('the QR code: version 3 (29 modules) for the App Store link, inside the frame with its quiet zone, by day and night', () => {

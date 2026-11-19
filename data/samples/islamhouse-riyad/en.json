@@ -1,0 +1,127 @@
+{
+ "_about": "Up to 20 rows of data/processed/riyad-meanings/en.json with where each stands in the staged text (outside git), for worker/test/riyad-meanings-1.3.test.ts. IslamHouse item 290639, https://islamhouse.com/en/books/290639/.",
+ "lang": "en",
+ "staged": "data/raw/staging-1.3/islamhouse-riyad/en/en_Riyad_us_Saliheen.pdf.txt",
+ "rows": [
+  {
+   "id": "4797",
+   "n": 17,
+   "text": "Abu Hurairah (May Allah be pleased with him) narrated: Messenger of Allah (PBUH) said, \"He who repents before the sun rises from the west, Allah will forgive him\". [Muslim].",
+   "line": 399
+  },
+  {
+   "id": "4310",
+   "n": 20,
+   "text": "Abu Sa`id Al-Khudri (May Allah be pleased with him) reported: Prophet of Allah (PBUH) said: \"There was a man from among a nation before you who killed ninety-nine people and then made an inquiry about the most learned person on the earth. He was directed to a monk. He came to him and told him that he had killed ninety-nine people and asked him if there was any chance for his repentance to be accepted. He replied in the negative and the man killed him also completing one hundred. He then asked about the most learned man in the earth. He was directed to a scholar. He told him that he had killed one hundred people and asked him if there was any chance for his repentance to be accepted. He replied in the affirmative and asked, `Who stands between you and repentance? Go to such and such land; there (you will find) people devoted to prayer and worship of Allah, join them in worship, and do not come back to your land because it is an evil place.' So he went away and hardly had he covered half the distance when death overtook him; and there was a dispute between the angels of mercy and the angels of torment. The angels of mercy pleaded, 'This man has come with a repenting heart to Allah,' and the angels of punishment argued, 'He never did a virtuous deed in his life.' Then there appeared another angel in the form of a human being and the contending angels agreed to make him arbiter between them. He said, `Measure the distance between the two lands. He will be considered belonging to the land to which he is nearer.' They measured and found him closer to the land (land of piety) where he intended to go, and so the angels of mercy collected his soul\". [Al-Bukhari and Muslim]. In another version: \"He was found to be nearer to the locality of the pious by a cubit and was thus included among them\". Another version says: \"Allah commanded (the land which he wanted to leave) to move away and commanded the other land (his destination) to draw nearer and then He said: \"Now measure the distance between them.' It was found that he was nearer to his goal by a hand's span and was thus forgiven\". It is also narrated that he drew closer by a slight movement on his chest.",
+   "line": 480
+  },
+  {
+   "id": "3380",
+   "n": 22,
+   "text": "Imran bin Al-Husain Al-Khuza`i (May Allah be pleased with him) reported: A woman from the tribe Juhainah came to Messenger of Allah (PBUH) while she was pregnant from (Zina) adultery and said to him: \"O Messenger of Allah! I have committed an offense liable to Hadd (prescribed punishment), so exact the execution of the sentence.'' Messenger of Allah (PBUH) called her guardian and said to him, \"Treat her kindly. Bring her to me after the delivery of the child.'' That man complied with the orders. At last the Prophet (PBUH) commanded to carry out the sentence. Her clothes were secured around her and she was stoned to death. The Prophet (PBUH) led her funeral prayers. `Umar submitted: \"O Messenger of Allah! She committed Zina and you have performed funeral prayer for her?'' He replied, \"Verily, she made repentance which would suffice for seventy of the people of Al-Madinah if it is divided among them. Can there be any higher degree of repentance than that she sacrificed her life voluntarily to win the Pleasure of Allah, the Exalted?''. [Muslim].",
+   "line": 794
+  },
+  {
+   "id": "5461",
+   "n": 24,
+   "text": "Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (PBUH) said, \"Allah, the Exalted, smiles at two men, one of them killed the other and both will enter Jannah. The first is killed by the other while he is fighting in the Cause of Allah, and thereafter Allah will turn in mercy to the second and guide him to accept Islam and then he dies as a Shaheed (martyr) fighting in the Cause of Allah.'' [Al-Bukhari and Muslim]",
+   "line": 832
+  },
+  {
+   "id": "3298",
+   "n": 27,
+   "text": "Abu Yahya Suhaib bin Sinan (May Allah be pleased with him) reported that: The Messenger of Allah (PBUH) said, \"How wonderful is the case of a believer; there is good for him in everything and this applies only to a believer. If prosperity attends him, he expresses gratitude to Allah and that is good for him; and if adversity befalls him, he endures it patiently and that is better for him\". [Muslim].",
+   "line": 903
+  },
+  {
+   "id": "3290",
+   "n": 29,
+   "text": "Usamah bin Zaid (May Allah be pleased with them) narrated: The daughter of the Prophet (PBUH) sent for him as her child was dying, but the Prophet (PBUH) returned the messenger and sent her good wishes saying, \"Whatever Allah takes away or gives, belongs to Him, and everything with Him has a limited fixed term (in this world), and so she should be patient and anticipate Allah's reward.'' She again sent for him adjuring him for the sake of Allah to come. The Messenger of Allah, accompanied with Sa`d bin `Ubadah, Mu`adh bin Jabal, Ubayy bin Ka`b, Zaid bin Thabit and some other men went to see her. The child was lifted up to the Messenger of Allah while his breath was disturbed in his chest. On seeing that, the eyes of the Prophet (PBUH) streamed with tears. Sa`d said, \"O Messenger of Allah! What is this?'' He replied, \"It is compassion which Allah has placed in the hearts of His slaves, Allah is Compassionate only to those among His slaves who are compassionate (to others)\". Another version says: Messenger of Allah (PBUH) said, \"Allah shows compassion only to those among His slaves who are compassionate\". [Al-Bukhari and Muslim].",
+   "line": 941
+  },
+  {
+   "id": "3594",
+   "n": 36,
+   "text": "`Abdullah bin Mas`ud (May Allah be pleased with him) reported: I can still recall as if I am seeing the Messenger of Allah (PBUH) resembling one of the Prophets whose people scourged him and shed his blood, while he wiped blood from his face, he said: \"O Allah! Forgive my people, because they certainly do not know\". [Al-Bukhari and Muslim].",
+   "line": 1149
+  },
+  {
+   "id": "4204",
+   "n": 39,
+   "text": "Abu Hurairah (May Allah be pleased with him) reported that: The Messenger of Allah (PBUH) said: \"He whom Allah intends good, He makes him to suffer from some affliction\". [Al-Bukhari].",
+   "line": 1194
+  },
+  {
+   "id": "4246",
+   "n": 41,
+   "text": "Khabbab bin Al-Aratt (May Allah be pleased with him) reported: We complained to the Messenger of Allah (PBUH) regarding the persecution inflicted upon us by the disbelievers while he was lying in the shade of the Ka`bah, having made a pillow of his cloak. We submitted: \"Why do you not supplicate for our prevalence (over the opponents)?''. He (PBUH) replied, \"Among those people before you, a man would be seized and held in a pit dug for him in the ground and he would be sawed into two halves from his head, and his flesh torn away from his bones with an iron comb; but, in spite of this, he would not wean away from his Faith. By Allah, Allah will bring this matter to its consummation until a rider will travel from San`a' to Hadramout fearing none except Allah, and except the wolf for his sheep, but you are in too much of a hurry\". [Al-Bukhari]. Another narration is: He (PBUH) had placed his cloak under his head and we had been tortured by the polytheists.",
+   "line": 1224
+  },
+  {
+   "id": "3743",
+   "n": 42,
+   "text": "Ibn Mas`ud (May Allah be pleased with him) reported: After the battle of Hunain, Messenger of Allah (PBUH) favoured some people in the distribution of spoils (for consolation). He gave Al-Aqra` bin Habis and `Uyainah bin Hisn a hundred camels each and showed favour also to some more honourable persons among the Arabs. Someone said: \"This division is not based on justice and it was not intended to win the Pleasure of Allah.'' I said to myself: \"By Allah! I will inform Messenger of Allah (PBUH) of this.'' I went to him and informed him. His face became red and he said, \"Who will do justice if Allah and His Messenger do not?'' Then he said, \"May Allah have mercy on (Prophet) Musa (Moses); he was caused more distress than this but he remained patient.'' Having heard this I said to myself: \"I shall never convey anything of this kind to him in future\". [Al-Bukhari and Muslim].",
+   "line": 1251
+  },
+  {
+   "id": "6612",
+   "n": 44,
+   "text": "Anas (May Allah be pleased with him) reported: One of the sons of Abu Talhah (May Allah be pleased with him) was ailing. Abu Talhah went out and the boy died in his absence. When he came back, he inquired, \"How is the boy?''. Umm Sulaim, the mother of the boy, replied, \"Better than before\". Then she placed his evening meal before him and he ate it; and thereafter slept with her. At last, she said to him: \"Arrange for the burial of the boy\". In the morning, Abu Talhah went to Messenger of Allah (PBUH) and informed him of the event. He enquired, \"Did you sleep together last night?'' Abu Talhah replied in the affirmative, on which the Prophet (PBUH) supplicated, \"O Allah bless them.'' Thereafter, she gave birth to a boy. Abu Talhah said to me: \"Take up the boy and carry him to the Prophet (PBUH)''; and he sent some dates with him. The Prophet (PBUH) enquired, \"Is there anything with him?'' He said; \"Yes, some dates\". The Prophet (PBUH) took a date, chewed it and put it in the mouth of the baby and rubbed the chewed date around the baby's gum and named him `Abdullah. [Al-Bukhari and Muslim]. The narration in Bukhari adds: Ibn `Uyainah relates that a man from the Ansar told him that he had seen nine sons of this `Abdullah, every one of whom had committed the Noble Qur'an to memory. The narration of Muslim says: The son of Abu Talhah (May Allah be pleased with him) who was born of Umm Sulaim died. She (Umm Sulaim) said to the members of the family: \"Do not tell Abu Talhah about his son until I mention it to him myself.'' Abu Talhah came (home) and she gave him supper. He ate and drank. She then beautified herself the best way she ever did and he slept with her. When she saw that he was satisfied after sexual intercourse with her, she said, \"O Abu Talhah! If some people borrow something from another family and then (the members of the family) ask for its return, would they refuse to give it back to them.'' He said, \"No\". She said, \"Then hope reward for your son\". Abu Talhah got angry, and said; \"You left me uninformed until I stained myself (with sexual intercourse) and then you told me about my son. \"He went to Messenger of Allah (PBUH) and informed him about the matter. Thereupon Messenger of Allah (PBUH) said, \"May Allah bless the night you spent together!'' He (the narrator) said: She conceived. (One day) Messenger of Allah (PBUH) was in the course of a journey and she was along with him. When Messenger of Allah (PBUH) used to come back to Al-Madinah from a journey, he would not enter it (during the night). When the people came near Al-Madinah, she felt labour pains. He (Abu Talhah) remained with her and Messenger of Allah (PBUH) proceeded on. Abu Talhah said: \"O Rubb, You know that I love to go along with Messenger of Allah (PBUH) when he goes out and enter along with him when he enters, and I have been detained as You see.'' Umm Sulaim then said: \"O Abu Talhah, I do not feel (so much pain) as I was feeling earlier, so we better proceed on. So we proceeded on and she felt the labour of delivery as they reached (Al-Madinah). She gave birth to a male child. My mother said to me: \"O Anas, none should suckle him until you go to Messenger of Allah (PBUH) tomorrow morning.'' The next morning I carried the baby with me to Messenger of Allah (PBUH), and narrated the rest of the story. [Al-Bukhari and Muslim].",
+   "line": 1305
+  },
+  {
+   "id": "3287",
+   "n": 47,
+   "text": "Mu`adh bin Anas (May Allah be pleased with him) reported: The Prophet (PBUH) said, \"The one who suppresses anger and has the power to give effect to it, will be called out by Allah, the Exalted, to the forefront of the creatures on the Day of Resurrection and he will be asked to choose any of the virgins (Hur) of his liking\". [Abu Dawud and At-Tirmidhi].",
+   "line": 1379
+  },
+  {
+   "id": "3156",
+   "n": 51,
+   "text": "Ibn Mas`ud (May Allah be pleased with him) reported: Messenger of Allah (PBUH) said, \"You will see after me favouritism and things which you will disapprove of.'' They submitted: \"What do you order us to do (under such circumstances)?'' He replied, \"Discharge your obligations and ask your rights from Allah\". [Al-Bukhari and Muslim].",
+   "line": 1454
+  },
+  {
+   "id": "3288",
+   "n": 58,
+   "text": "Abu Hurairah (May Allah be pleased with him) reported that the Messenger of Allah (PBUH) said: \"One of the earlier Prophets who was out on an expedition proclaimed among his people that no man should follow him who had married a woman with whom he wished to cohabit but had not yet done so, or who had built houses on which he had not yet put the roofs, or who had bought sheep or pregnant she-camels and was expecting them to produce young. He, then, went on the expedition and approached the town at the time of the 'Asr prayer or little before it. He then told the sun that both it and he were under command and prayed Allah to hold it back for them, so it was held back till Allah gave him victory. He collected the spoils and it (meaning fire) came to devour these, but did not. He said that among the people there was a man who stole from the booty. He told them that a man from every tribe must swear allegiance to him, and when a man's hand stuck to his, he said: \"There is thief among you and every individual of your tribe must swear allegiance to me\". (In course of swearing of allegiance,) hands of two or three persons stuck to his hand. He said: \"The thief is among you\". They brought him a head of gold like a cow's head and when he laid it down, the fire came and devoured the spoils. Spoils were not allowed to anyone before us, then Allah allowed spoils to us as He saw our weakness and incapacity and allowed them to us\". [Al-Bukhari and Muslim].",
+   "line": 1579
+  },
+  {
+   "id": "5926",
+   "n": 65,
+   "text": "Abu Hurairah (May Allah be pleased with him) said that: He heard the Prophet (PBUH) said: \"There were three men among the Banu Israel, one leper, one bald and one blind. Allah wanted to test them. He therefore, sent to them an angel who came to the leper and asked him what he would like best. He replied: \"A good colour, a good skin and to be rid of what makes me loathsome to people\". He (the angel) rubbed him and his loathsomeness vanished and he was given a good colour and a good skin. He then asked him what type of property he would like best. The leper replied that he would like camels - [or perhaps he said cattle, for Ishaq (one of the subnarrator of the Hadith) was uncertain, either said: 'Camels,' or: 'Cattle']. He was given a pregnant she-camel. The angel invoked for Allah's Blessing on it. The angel then went to the bald man and asked him what he would like best and he replied: \"Good hair and to be rid of what makes me loathsome to people\". The angel ran his hand over him and he was given good hair. He then asked him what property he would like best. He replied that he would like cattle, so he was given a pregnant cow. The angel invoked Allah's Blessing on it. The angel then went to the blind man and asked him what he would like best, and he replied: \"I wish that Allah restore my sight to me so that I may see people.'' Thereupon the angel ran his hand over him and Allah restored his sight. The angel then asked what property he would like best. He replied that he would like sheep, so he was given a pregnant ewe. Flocks and herds were produced for the three men, the first having a valley full of camels, the second one, a valley full of cows and the third one full of sheep. Then the angel came in the form of a leper, to the one who had been a leper, and said: \"I am a poor man and my resources have been exhausted in my journey, and my only means of reaching my destination are dependent on Allah and then on you, so I ask you by Him Who gave you the good colour, the good skin and the property, for a camel by which I may get to my destination\". He replied: \"I have many dues to pay.'' The angel then said: \"I think I recognize you. Were you not a leper whom people found loathsome and a poor man to whom Allah gave property?'' He replied: \"I inherited this property through generations\". The angel said: \"If you are telling a lie, may Allah return you to your former condition\". The angel went in the form of a bald man to the one who had been bald, and said the same as he had said to the former and received a similar reply. So he said: \"If you are telling a lie, may Allah return you to your former condition\". The angel then went to the one who had been blind and said: \"I am a poor traveller and my resources have been exhausted in my journey. My only means of reaching my destination are dependant on Allah and then on you, so I ask you by Him Who restored your eyesight for a sheep by which I may get to the end of my journey\". He replied: \"Yes, I was blind. Allah restored my eyesight, so take what you wish and leave what you wish. I swear by Allah that I shall not argue with you today to return anything you take, as I give it for Allah's sake\". The angel said: \"Keep your property. You have all simply been put to a test, and Allah is pleased with you and displeased with both of your companions\". [Al-Bukhari and Muslim].",
+   "line": 1770
+  },
+  {
+   "id": "3069",
+   "n": 69,
+   "text": "Abu Hurairah (May Allah be pleased with him) reported: It was asked, \"O Messenger of Allah! Who is the most honourable amongst mankind?'' He (PBUH) said, \"The most honourable of them is one who is the most pious of them.'' They said, \"We are not asking about this\". He said, \"Then, the most honourable of men was Yusuf (Joseph), the Prophet of Allah, the son of Allah's Prophet, who was the son of the Prophet of Allah, who was the son of the Khalil of Allah (i.e., Ibrahim (PBUH))' They said, \"We are not asking you about this.'' He enquired, \"Are you then asking me about the classes of the Arabs? The best of them in the Pre-Islamic Period of Ignorance are the best of them in Islam, provided they comprehend the religious knowledge\". [Al-Bukhari and Muslim].",
+   "line": 1873
+  },
+  {
+   "id": "3054",
+   "n": 72,
+   "text": "`Adi bin Hatim At-Ta'i (May Allah be pleased with him) said: I heard the Messenger of Allah (PBUH) say: \"He who has taken an oath (to do something) but found something else better than that (which brings him closer to Allah), then he should do that which is better in piety (and he should expiate for the breaking of oath)\". [Muslim].",
+   "line": 1920
+  },
+  {
+   "id": "3056",
+   "n": 75,
+   "text": "Ibn `Abbas (May Allah be pleased with them) reported that the Messenger of Allah (PBUH) used to supplicate: \"O Allah! To You I have submitted, and in You do I believe, and in You I put my trust, to You do I turn, and for You I argued. O Allah, I seek refuge with You through Your Power; there is none worthy of worship except You Alone; that You safeguard me against going astray. You are the Ever Living, the One Who sustains and protects all that exists; the One Who never dies, whereas human beings and jinn will all die\". [Al-Bukhari and Muslim].",
+   "line": 2003
+  },
+  {
+   "id": "3598",
+   "n": 75,
+   "text": "Ibn `Abbas (May Allah be pleased with them) reported that the Messenger of Allah (PBUH) used to supplicate: \"O Allah! To You I have submitted, and in You do I believe, and in You I put my trust, to You do I turn, and for You I argued. O Allah, I seek refuge with You through Your Power; there is none worthy of worship except You Alone; that You safeguard me against going astray. You are the Ever Living, the One Who sustains and protects all that exists; the One Who never dies, whereas human beings and jinn will all die\". [Al-Bukhari and Muslim].",
+   "line": 2003
+  },
+  {
+   "id": "6967",
+   "n": 78,
+   "text": "Jabir (May Allah be pleased with him) reported: I went in an expedition along with the Prophet (PBUH) in the direction of Najd. When Messenger of Allah (PBUH) returned, I also returned with him. Then the mid-day sleep overtook us in a valley full of prickly shrubs. Messenger of Allah (PBUH) got down and the people scattered around seeking shade under the trees. Messenger of Allah (PBUH) hang up his sword on the branch of a tree. We were enjoying a sleep when Messenger of Allah (PBUH) called us, and lo! There was a desert Arab bedouin near him. He (PBUH) said, \"This man brandished my sword over me while I was asleep. I woke up and saw it in his hand unsheathed. He asked: `Who will protect you from me?' I replied: 'Allah' - thrice\". He did not punish him and sat down. [Al-Bukhari and Muslim]. In another narration, Jabir (May Allah be pleased with him) said: We accompanied Messenger of Allah (PBUH) in the campaign of Dhat-ur-Riqa`. We left Messenger of Allah (PBUH) to take rest under a shady tree. One of the polytheists came to him. The sword of Messenger of Allah (PBUH) was hanging on a tree. He drew it and said: \"Are you afraid of me?'' Messenger of Allah (PBUH) said, \"No\". Then he said: \"Who will then protect you from me?'' Messenger of Allah (PBUH) replied, \"Allah\". And in a narration of Abu Bakr Al-Isma`ili, the polytheist asked: \"Who will protect you from me?'' Messenger of Allah (PBUH) replied, \"Allah.'' As soon as he said this, the sword fell down from his hand and Messenger of Allah (PBUH) catching the sword, asked him, \"Who will protect you from me.'' He said, \"Please forgive me.'' Messenger of Allah (PBUH) said, \"On condition you testify that there is none worthy of worship but Allah and that I am His Messenger.'' He said, \"No, but I promise you that I shall not fight against you, nor shall I be with those who fight with you\". The Prophet (PBUH) let him go. He then went back to his companions and said: \"I have come to you from one of the best of mankind\".",
+   "line": 2048
+  }
+ ]
+}

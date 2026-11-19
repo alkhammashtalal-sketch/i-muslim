@@ -1,0 +1,524 @@
+{
+ "lang": "tl",
+ "tag": "fil",
+ "script": "Latn",
+ "pron": {
+  "الصمد": "As-Samad",
+  "الحفيظ": "Al-Hafīz",
+  "اللطيف": "Al-Latīf",
+  "الشافي": "Ash-Shāfī",
+  "الوكيل": "Al-Wakīl",
+  "الشكور": "Ash-Shakūr",
+  "الجبار": "Al-Jabbār",
+  "الغفور": "Al-Ghafūr",
+  "القريب": "Al-Qarīb",
+  "الله": "Allāh",
+  "الأحد": "Al-Ahad",
+  "الأعلى": "Al-Aʿlā",
+  "الأكرم": "Al-Akram",
+  "الإله": "Al-Ilāh",
+  "الأول": "Al-Awwal",
+  "الآخر": "Al-Ākhir",
+  "الظاهر": "Az-Zāhir",
+  "الباطن": "Al-Bātin",
+  "البارئ": "Al-Bāriʾ",
+  "البر": "Al-Barr",
+  "البصير": "Al-Basīr",
+  "التواب": "At-Tawwāb",
+  "الحافظ": "Al-Hāfiz",
+  "الحسيب": "Al-Hasīb",
+  "الحق": "Al-Haqq",
+  "المبين": "Al-Mubīn",
+  "الحكيم": "Al-Hakīm",
+  "الحليم": "Al-Halīm",
+  "الحميد": "Al-Hamīd",
+  "الحي": "Al-Hayy",
+  "القيوم": "Al-Qayyūm",
+  "الخبير": "Al-Khabīr",
+  "الخالق": "Al-Khāliq",
+  "الخلاق": "Al-Khallāq",
+  "الرؤوف": "Ar-Raʾūf",
+  "الرحمن": "Ar-Rahmān",
+  "الرحيم": "Ar-Rahīm",
+  "الرزاق": "Ar-Razzāq",
+  "الرقيب": "Ar-Raqīb",
+  "السلام": "As-Salām",
+  "السميع": "As-Samīʿ",
+  "الشاكر": "Ash-Shākir",
+  "الشهيد": "Ash-Shahīd",
+  "العالم": "Al-ʿĀlim",
+  "العزيز": "Al-ʿAzīz",
+  "العظيم": "Al-ʿAzīm",
+  "العفو": "Al-ʿAfuww",
+  "العليم": "Al-ʿAlīm",
+  "العلي": "Al-ʿAliyy",
+  "الغفار": "Al-Ghaffār",
+  "الغني": "Al-Ghaniyy",
+  "الفتاح": "Al-Fattāh",
+  "القادر": "Al-Qādir",
+  "القاهر": "Al-Qāhir",
+  "القدوس": "Al-Quddūs",
+  "القدير": "Al-Qadīr",
+  "القوي": "Al-Qawiyy",
+  "القهار": "Al-Qahhār",
+  "الكبير": "Al-Kabīr",
+  "الكريم": "Al-Karīm",
+  "المؤمن": "Al-Muʾmin",
+  "المتعال": "Al-Mutaʿāl",
+  "المتعالي": "Al-Mutaʿālī",
+  "المتكبر": "Al-Mutakabbir",
+  "المتين": "Al-Matīn",
+  "المجيب": "Al-Mujīb",
+  "المجيد": "Al-Majīd",
+  "المحيط": "Al-Muhīt",
+  "المصور": "Al-Musawwir",
+  "المقتدر": "Al-Muqtadir",
+  "المقيت": "Al-Muqīt",
+  "الملك": "Al-Malik",
+  "المليك": "Al-Malīk",
+  "المولى": "Al-Mawlā",
+  "المهيمن": "Al-Muhaymin",
+  "النصير": "An-Nasīr",
+  "الواحد": "Al-Wāhid",
+  "الوارث": "Al-Wārith",
+  "الواسع": "Al-Wāsiʿ",
+  "الودود": "Al-Wadūd",
+  "الولي": "Al-Waliyy",
+  "الوهاب": "Al-Wahhāb",
+  "الجميل": "Al-Jamīl",
+  "الجواد": "Al-Jawād",
+  "الحكم": "Al-Hakam",
+  "الحيي": "Al-Hayiyy",
+  "الحييُ": "Al-Hayiyy",
+  "الرب": "Ar-Rabb",
+  "الرفيق": "Ar-Rafīq",
+  "السبوح": "As-Subbūh",
+  "السُّبوح": "As-Subbūh",
+  "السيد": "As-Sayyid",
+  "الطيب": "At-Tayyib",
+  "القابض": "Al-Qābid",
+  "الباسط": "Al-Bāsit",
+  "القابض الباسط": "Al-Qābid al-Bāsit",
+  "المقدم": "Al-Muqaddim",
+  "المؤخر": "Al-Muʾakhkhir",
+  "المقدم المؤخر": "Al-Muqaddim al-Muʾakhkhir",
+  "المعطي": "Al-Muʿtī",
+  "المنان": "Al-Mannān",
+  "الوتر": "Al-Witr",
+  "الستير": "As-Sittīr",
+  "الحفي": "Al-Hafiyy",
+  "المحسن": "Al-Muhsin",
+  "المانع": "Al-Māniʿ",
+  "الهادي": "Al-Hādī",
+  "المسعر": "Al-Musaʿʿir",
+  "مالك الملك": "Mālik al-Mulk",
+  "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
+ },
+ "meaning": {
+  "1": {
+   "text": "Si As-Samad ang Siyang dinudulugan ng lahat ng nilikha sa lahat ng kanilang pangangailangan."
+  },
+  "2": {
+   "text": "Iniingatan ni Al-Hafīz ang Kanyang nilikha, at saklaw ng Kanyang kaalaman ang lahat ng Kanyang pinairal."
+  },
+  "3": {
+   "text": "Nalalaman ni Al-Latīf ang pinakanakatagong mga bagay, maging ang nasa mga puso at ang mga binhi sa loob ng lupa."
+  },
+  "4": {
+   "text": "Si Ash-Shāfī ay si Allāh lamang; walang lunas maliban sa Kanyang lunas."
+  },
+  "5": {
+   "text": "Pinangangasiwaan ni Al-Wakīl ang mga gawain ng Kanyang nilikha sa pamamagitan ng Kanyang kaalaman, kapangyarihan at karunungan."
+  },
+  "6": {
+   "text": "Tinatanggap ni Ash-Shakūr ang kaunting gawang taos-puso, at pinapatawad ang maraming pagkakamali."
+  },
+  "7": {
+   "text": "Pinaghihilom ni Al-Jabbār ang mga wasak na puso, pinayayaman ang dukha, at pinagagaan ang nasa kagipitan."
+  },
+  "8": {
+   "text": "Pinapatawad ni Al-Ghafūr ang mga kasalanan, at tinatanggap ang pagbabalik-loob ng bawat nagbabalik-loob."
+  },
+  "9": {
+   "text": "Si Al-Qarīb ay malapit sa bawat isa sa pamamagitan ng Kanyang kaalaman at pagsaklaw sa lahat ng bagay."
+  },
+  "10": {
+   "text": "Si Allāh ang Sinasamba, na minamahal at sinasamba ng mga puso dahil sa Kanyang pagkaganap."
+  },
+  "11": {
+   "text": "Si Al-Ahad ang Nag-iisa sa pagkaganap; wala Siyang katulad at walang kapantay."
+  },
+  "12": {
+   "text": "Kay Al-Aʿlā ang lahat ng kataasan: kataasan ng Kanyang Sarili, kataasan ng kalagayan, at kataasan ng paggapi."
+  },
+  "13": {
+   "text": "Si Al-Akram ay sagana sa kabutihang-loob at kabutihan, malawak ang pagbibigay."
+  },
+  "14": {
+   "text": "Si Al-Ilāh ang tanging karapat-dapat sambahin, sapagkat ganap Siya sa lahat ng Kanyang katangian."
+  },
+  "15": {
+   "text": "Al-Awwal: «walang anuman bago Mo». Ang lahat maliban sa Kanya ay nagkaroon ng pag-iral matapos na hindi ito umiral."
+  },
+  "16": {
+   "text": "Al-Ākhir: «walang anuman matapos Mo». Nananatili Siya, at ang lahat ay nawawala."
+  },
+  "17": {
+   "text": "Az-Zāhir: «walang anuman sa ibabaw Mo». Siya ang Pinakamataas, sa ibabaw ng lahat."
+  },
+  "18": {
+   "text": "Si Al-Bātin ang Siyang walang anumang naitatago sa Kanya: nalalaman Niya ang nasa mga puso at ang mga nakatagong bagay at ang mga detalye nito."
+  },
+  "19": {
+   "text": "Si Al-Bāriʾ ang Siyang nagpapairal sa Kanyang itinakda, kaya ang nilikha ay umiiral matapos na hindi umiral."
+  },
+  "20": {
+   "text": "Si Al-Barr ang Siyang ang kabutihan ay sumasaklaw sa lahat ng nilikha; ang bawat biyaya, hayag man o nakatago, ay bakas ng Kanyang kabutihan."
+  },
+  "21": {
+   "text": "Nakikita ni Al-Basīr ang lahat ng bagay, gaano man kaliit o katago, sa lupa at sa mga langit."
+  },
+  "22": {
+   "text": "Tinatanggap ni At-Tawwāb ang pagbabalik-loob ng bawat taos-pusong bumabalik sa Kanya, anuman ang kanyang kasalanan."
+  },
+  "23": {
+   "text": "Iniingatan ni Al-Hāfiz ang Kanyang mga lingkod mula sa lahat ng kanilang kinasusuklaman."
+  },
+  "24": {
+   "text": "Nalalaman ni Al-Hasīb ang mga gawa ng Kanyang mga lingkod, maliit man o malaki, at ginagantihan Niya sila rito."
+  },
+  "25": {
+   "text": "Si Allāh ay si Al-Haqq: umiiral at hindi naglalaho, ganap sa Kanyang mga katangian, at walang anumang umiiral kundi dahil sa Kanya."
+  },
+  "26": {
+   "text": "Si Al-Mubīn ang malinaw na Katotohanan; sa Araw ng Pagbangon, ipakikita Niya sa mga tao ang katotohanan ng Kanyang ipinangako sa kanila."
+  },
+  "27": {
+   "text": "Walang nililikha si Al-Hakīm nang walang kabuluhan, at walang itinatakdang batas nang walang pakinabang."
+  },
+  "28": {
+   "text": "Hindi minamadali ni Al-Halīm ang parusa sa mga sumusuway, bagkus binibigyan Niya sila ng palugit upang magbalik-loob."
+  },
+  "29": {
+   "text": "Si Al-Hamīd ang Pinupuri sa Kanyang Sarili, mga pangalan, mga katangian at mga gawa."
+  },
+  "30": {
+   "text": "Si Al-Hayy: ang Kanyang buhay ay ganap, walang kakulangang dumarapo rito."
+  },
+  "31": {
+   "text": "Si Al-Qayyūm ay umiiral sa Kanyang Sarili, hindi nangangailangan ng sinuman."
+  },
+  "32": {
+   "text": "Nalalaman ni Al-Khabīr ang hayag at ang lingid, ang nakaraan, ang kasalukuyan at ang hinaharap; walang anumang naitatago sa Kanya."
+  },
+  "33": {
+   "text": "Si Al-Khāliq ang Siyang lumikha ng lahat ng umiiral, at inayos ito sa pamamagitan ng Kanyang karunungan."
+  },
+  "34": {
+   "text": "Si Al-Khallāq ang Lumikha ng bawat nilikha, ang madalas lumikha."
+  },
+  "35": {
+   "text": "Si Ar-Raʾūf ay lubhang mahabagin sa Kanyang mga lingkod; binubuo Niya para sa kanila ang biyayang Kanyang sinimulan."
+  },
+  "36": {
+   "text": "Si Ar-Rahmān: malawak ang Kanyang awa, at sumaklaw sa bawat nilikha."
+  },
+  "37": {
+   "text": "Kinaaawaan ni Ar-Rahīm ang Kanyang mga lingkod, at itinakda Niya ang ganap na awa para sa mga may takot sa Kanya at sumusunod sa Kanyang mga sugo."
+  },
+  "38": {
+   "text": "Tinutustusan ni Ar-Razzāq ang lahat ng nilikha; walang nilikhang hindi nabubuhay sa Kanyang panustos."
+  },
+  "39": {
+   "text": "Batid ni Ar-Raqīb ang nasa mga puso, at ang lahat ng ginagawa ng mga tao."
+  },
+  "40": {
+   "text": "Si As-Salām ang Siyang ligtas sa bawat kapintasan at kakulangan."
+  },
+  "41": {
+   "text": "Naririnig ni As-Samīʿ ang lahat ng tinig, sa lahat ng wika, gaano man nagkakaiba ang mga pangangailangan ng mga tao."
+  },
+  "42": {
+   "text": "Tinatanggap ni Ash-Shākir ang kaunting gawang taos-puso, at nagbibigay rito ng malaking gantimpala."
+  },
+  "43": {
+   "text": "Si Ash-Shahīd ay saksi sa lahat ng bagay: naririnig Niya ang bawat tinig at nakikita ang lahat ng umiiral."
+  },
+  "44": {
+   "text": "Nalalaman ni Al-ʿĀlim ang lingid at ang hayag: ang nakatago sa mga tao at ang kanilang nakikita."
+  },
+  "45": {
+   "text": "Kay Al-ʿAzīz ang lahat ng karangalan: lakas na hindi nagagapi, paggapi sa lahat ng bagay, at hindi Siya maaabot ng sinuman upang Siya ay mapinsala."
+  },
+  "46": {
+   "text": "Kay Al-ʿAzīm ang lahat ng katangian ng kadakilaan, kamaharlikaan at kaluwalhatian."
+  },
+  "47": {
+   "text": "Si Al-ʿAfuww ay hindi tumitigil sa pagpapaumanhin sa Kanyang mga lingkod at sa paglampas sa kanilang mga pagkakamali."
+  },
+  "48": {
+   "text": "Nalalaman ni Al-ʿAlīm ang lahat ng bagay, sa bawat lugar at sa bawat panahon."
+  },
+  "49": {
+   "text": "Si Al-ʿAliyy ay mataas sa Kanyang Sarili sa ibabaw ng Kanyang Trono, mataas sa Kanyang paggapi sa lahat ng nilikha, at mataas sa kalagayan dahil sa pagkaganap ng Kanyang mga katangian."
+  },
+  "50": {
+   "text": "Al-Ghaffār ay labis na nagpapatawad sa «sinumang nagbalik-loob, sumampalataya, at gumawa ng maayos, pagkatapos napatnubayan»."
+  },
+  "51": {
+   "text": "Si Al-Ghaniyy ay hindi nangangailangan ng sinuman sa anumang bagay, at ang Kanyang kayamanan ay ganap sa lahat ng aspeto."
+  },
+  "52": {
+   "text": "Humahatol si Al-Fattāh sa pagitan ng Kanyang mga lingkod ayon sa katotohanan."
+  },
+  "53": {
+   "text": "Si Al-Qādir: walang anumang makapagpapahina sa Kanya, at ganap ang Kanyang kapangyarihan."
+  },
+  "54": {
+   "text": "Si Al-Qāhir: walang anumang gumagalaw o tumitigil maliban sa Kanyang kalooban."
+  },
+  "55": {
+   "text": "Si Al-Quddūs ay malayo sa bawat kakulangan, dinadakila sa Kanyang mga katangian at kamaharlikaan."
+  },
+  "56": {
+   "text": "Si Al-Qadīr ay ganap ang kapangyarihan: sa pamamagitan nito pinairal Niya ang mga nilikha at pinangangasiwaan sila."
+  },
+  "57": {
+   "text": "Kay Al-Qawiyy ang lahat ng lakas, at walang sinumang may lakas kundi sa pamamagitan Niya."
+  },
+  "58": {
+   "text": "Ginapi ni Al-Qahhār ang lahat ng bagay, kaya nagpasakop sa Kanya ang lahat ng nilikha."
+  },
+  "59": {
+   "text": "Kay Al-Kabīr ang kadakilaan sa Kanyang Sarili at sa Kanyang mga katangian."
+  },
+  "60": {
+   "text": "Si Al-Karīm ay sagana sa kabutihan, na umaabot sa nagpapasalamat at sa tumatangging sumampalataya."
+  },
+  "61": {
+   "text": "Si Al-Muʾmin ang Siyang nagpatotoo sa Kanyang mga sugo sa pamamagitan ng mga tanda at malinaw na mga patunay."
+  },
+  "62": {
+   "text": "Si Al-Mutaʿāl ay mataas sa ibabaw ng lahat ng Kanyang nilikha sa Kanyang Sarili, kapangyarihan at paggapi."
+  },
+  "63": {
+   "text": "Si Al-Mutakabbir ay malayo sa bawat kasamaan, kakulangan at kapintasan, dahil sa Kanyang kadakilaan at kamaharlikaan."
+  },
+  "64": {
+   "text": "Si Al-Matīn ay matindi ang lakas; sa Kanya ang lahat ng lakas at kapangyarihan."
+  },
+  "65": {
+   "text": "Tinutugon ni Al-Mujīb ang panalangin ng sinumang dumadalangin sa Kanya, at binibigyan ang sinumang humihingi sa Kanya."
+  },
+  "66": {
+   "text": "Kay Al-Majīd ang dakilang kaluwalhatian, na siyang kadakilaan at kalawakan ng Kanyang mga katangian."
+  },
+  "67": {
+   "text": "Sinasaklaw ni Al-Muhīt ang lahat ng bagay sa kaalaman, kapangyarihan, awa at paggapi."
+  },
+  "68": {
+   "text": "Ibinibigay ni Al-Musawwir sa bawat nilikha ang anyong Kanyang ninais para rito."
+  },
+  "69": {
+   "text": "Si Al-Muqtadir ay ganap ang kapangyarihan; ginagawa Niya ang Kanyang naisin."
+  },
+  "70": {
+   "text": "Inihatid ni Al-Muqīt sa bawat nilikha ang pagkain at panustos nito."
+  },
+  "71": {
+   "text": "Kay Al-Malik ang lahat ng paghahari; pinangangasiwaan Niya ang Kanyang nilikha at ang Kanyang utos ayon sa Kanyang naisin."
+  },
+  "72": {
+   "text": "Si Al-Malīk ang dakilang Hari, ang Lumikha ng lahat ng bagay at ang nagtakda ng sukat nito."
+  },
+  "73": {
+   "text": "Inaasikaso ni Al-Mawlā ang mga gawain ng Kanyang mga mananampalatayang lingkod sa Kanyang kabaitan, at pinagtatagumpay sila."
+  },
+  "74": {
+   "text": "Batid ni Al-Muhaymin ang mga lihim na bagay at ang ikinukubli ng mga dibdib."
+  },
+  "75": {
+   "text": "Pinagtatagumpay ni An-Nasīr ang Kanyang mga lingkod laban sa kanilang mga kaaway, at itinataboy sa kanila ang bawat kasamaan."
+  },
+  "76": {
+   "text": "Si Al-Wāhid ay nag-iisa sa Kanyang Sarili, mga katangian at mga gawa; wala Siyang katambal."
+  },
+  "77": {
+   "text": "Si Al-Wārith ang Siyang nananatili matapos maglaho ang nilikha; ang lupa at ang lahat ng nasa ibabaw nito ay babalik sa Kanya."
+  },
+  "78": {
+   "text": "Si Al-Wāsiʿ: malawak ang Kanyang mga katangian; walang sinumang makabibilang sa papuring nauukol sa Kanya."
+  },
+  "79": {
+   "text": "Minamahal ni Al-Wadūd ang Kanyang mga propeta at mga katangkilik, at minamahal nila Siya nang higit sa lahat."
+  },
+  "80": {
+   "text": "Inaasikaso ni Al-Waliyy ang mga gawain ng Kanyang mga lingkod, at pinangangalagaan ang kapakanan ng kanilang relihiyon at makamundong buhay."
+  },
+  "81": {
+   "text": "Si Al-Wahhāb ay malawak ang pagbibigay, sagana sa mga kaloob."
+  },
+  "82": {
+   "text": "Si Al-Jamīl ay maganda sa Kanyang Sarili, mga pangalan, mga katangian at mga gawa."
+  },
+  "83": {
+   "text": "Si Al-Jawād: ang Kanyang kagandahang-loob ay sumasaklaw sa lahat ng nilikha, at pinuno Niya sila ng Kanyang kabutihang-loob at mga biyaya."
+  },
+  "84": {
+   "text": "Humahatol si Al-Hakam sa pagitan ng Kanyang mga lingkod nang makatarungan, at hindi Niya inaapi ang sinuman kahit kasimbigat ng isang atomo."
+  },
+  "85": {
+   "text": "Al-Hayiyy: «naiibigan ang hiya at ang pagtatakip»."
+  },
+  "86": {
+   "text": "Inaalagaan ni Ar-Rabb ang Kanyang mga lingkod sa pamamagitan ng Kanyang pangangasiwa at mga biyaya."
+  },
+  "87": {
+   "text": "Si Ar-Rafīq ay banayad sa Kanyang mga lingkod; nais Niya para sa kanila ang kaginhawahan, at hindi Niya sila binibigyan ng pasaning higit sa kanilang kakayahan."
+  },
+  "88": {
+   "text": "Si As-Subbūh ang Siyang niluluwalhati at itinuturing na malayo sa bawat kakulangan."
+  },
+  "89": {
+   "text": "Si As-Sayyid ay si Allāh; Siya ang may ganap na pamamahala sa Kanyang nilikha, at sila ay Kanyang mga lingkod."
+  },
+  "90": {
+   "text": "Si At-Tayyib ay malayo sa bawat kakulangan at kapintasan, inilalarawan ng pagkaganap."
+  },
+  "91": {
+   "text": "Ang Al-Qābid at Al-Bāsit ay dalawang pangalang binabanggit nang magkasama, sapagkat ang pagkaganap ay nasa pagsasama ng dalawang katangian."
+  },
+  "92": {
+   "text": "Ang Al-Muqaddim at Al-Muʾakhkhir ay dalawang pangalang binabanggit nang magkasama: inuuna ni Allāh ang sinumang naisin Niya at inihuhuli ang sinumang naisin Niya, ayon sa Kanyang karunungan."
+  },
+  "93": {
+   "text": "Al-Muʿtī: «walang tagapigil sa anumang ibinigay Mo, walang tagabigay sa anumang pinigil Mo»."
+  },
+  "94": {
+   "text": "Si Al-Mannān ay laging gumagawa ng kabutihan, sagana sa pagbibigay."
+  },
+  "95": {
+   "text": "Si Al-Witr ang Nag-iisa na walang katambal."
+  },
+  "96": {
+   "text": "Tinatakpan ni As-Sittīr ang mga kapintasan ng Kanyang mga lingkod, at iniibig Niya ang pagtatakip."
+  },
+  "97": {
+   "text": "Si Al-Hafiyy ang Maawain, ang Mahabagin sa Kanyang lingkod, na kumakalinga sa kanya."
+  },
+  "98": {
+   "text": "Si Al-Muhsin ang nagkakaloob ng kabutihang-loob at mga biyaya sa Kanyang nilikha, at naaawa sa kanila."
+  },
+  "99": {
+   "text": "Pinagkakaitan ni Al-Māniʿ ang sinumang naisin Niya, ayon sa Kanyang karunungan at awa, gaya ng pagbibigay Niya sa sinumang naisin Niya."
+  }
+ },
+ "cardOf": {
+  "الصمد": 1,
+  "الحفيظ": 2,
+  "اللطيف": 3,
+  "الشافي": 4,
+  "الوكيل": 5,
+  "الشكور": 6,
+  "الجبار": 7,
+  "الغفور": 8,
+  "القريب": 9,
+  "الله": 10,
+  "الأحد": 11,
+  "الأعلى": 12,
+  "الأكرم": 13,
+  "الإله": 14,
+  "الأول": 15,
+  "الآخر": 16,
+  "الظاهر": 17,
+  "الباطن": 18,
+  "البارئ": 19,
+  "البر": 20,
+  "البصير": 21,
+  "التواب": 22,
+  "الحافظ": 23,
+  "الحسيب": 24,
+  "الحق": 25,
+  "المبين": 26,
+  "الحكيم": 27,
+  "الحليم": 28,
+  "الحميد": 29,
+  "الحي": 30,
+  "القيوم": 31,
+  "الخبير": 32,
+  "الخالق": 33,
+  "الخلاق": 34,
+  "الرؤوف": 35,
+  "الرحمن": 36,
+  "الرحيم": 37,
+  "الرزاق": 38,
+  "الرقيب": 39,
+  "السلام": 40,
+  "السميع": 41,
+  "الشاكر": 42,
+  "الشهيد": 43,
+  "العالم": 44,
+  "العزيز": 45,
+  "العظيم": 46,
+  "العفو": 47,
+  "العليم": 48,
+  "العلي": 49,
+  "الغفار": 50,
+  "الغني": 51,
+  "الفتاح": 52,
+  "القادر": 53,
+  "القاهر": 54,
+  "القدوس": 55,
+  "القدير": 56,
+  "القوي": 57,
+  "القهار": 58,
+  "الكبير": 59,
+  "الكريم": 60,
+  "المؤمن": 61,
+  "المتعال": 62,
+  "المتعالي": 62,
+  "المتكبر": 63,
+  "المتين": 64,
+  "المجيب": 65,
+  "المجيد": 66,
+  "المحيط": 67,
+  "المصور": 68,
+  "المقتدر": 69,
+  "المقيت": 70,
+  "الملك": 71,
+  "المليك": 72,
+  "المولى": 73,
+  "المهيمن": 74,
+  "النصير": 75,
+  "الواحد": 76,
+  "الوارث": 77,
+  "الواسع": 78,
+  "الودود": 79,
+  "الولي": 80,
+  "الوهاب": 81,
+  "الجميل": 82,
+  "الجواد": 83,
+  "الحكم": 84,
+  "الحيي": 85,
+  "الحييُ": 85,
+  "الرب": 86,
+  "الرفيق": 87,
+  "السبوح": 88,
+  "السُّبوح": 88,
+  "السيد": 89,
+  "الطيب": 90,
+  "القابض الباسط": 91,
+  "القابض": 91,
+  "الباسط": 91,
+  "المقدم المؤخر": 92,
+  "المقدم": 92,
+  "المؤخر": 92,
+  "المعطي": 93,
+  "المنان": 94,
+  "الوتر": 95,
+  "الستير": 96,
+  "الحفي": 97,
+  "المحسن": 98,
+  "المانع": 99
+ }
+}

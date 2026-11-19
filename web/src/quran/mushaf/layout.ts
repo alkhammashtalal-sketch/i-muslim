@@ -74,6 +74,18 @@ export const OPENING = { pitch: 64.2, widest: 479, hw: 595, hh: 106, gap: 108 } 
 /** The font size (px) that sets a page's widest line at `fill` of the measure. `natural`: widths at 100 px. */
 export const fitSize = (natural: number[], measure: number, fill: number) => (natural.length ? (fill * measure * 100) / Math.max(...natural) : 0)
 
+/**
+ * When the reader shows two facing pages (add-on 0072-add174 #11): its page box (after the safe areas) in landscape and
+ * at least SPREAD_MIN_W CSS px wide. In landscape the box's height sets a page's type (fitPage: fifteen lines in the
+ * height), so a single page there is no larger than each page of a spread, only stretched across the screen.
+ * 780 px parts the screens as the add-on asks: every iPad (the smallest, the mini, is 1133 px in landscape), the
+ * Max and Plus iPhones (814–832 px once the side safe areas of 47–62 px are taken off 926–956), and the Android phones
+ * of 412 dp (about 880–915 px) show the spread; the 6.1–6.3-inch iPhones (734–750 px), the minis (712), the SE (667)
+ * and the Android phones of 360 dp (about 715–755 px) keep one page. A portrait box never spreads.
+ */
+export const SPREAD_MIN_W = 780
+export const spreadFits = (w: number, h: number) => w > h && w >= SPREAD_MIN_W
+
 /** The two pages of an iPad spread (add130 §1.5): the printed mushaf opens from the right, odd page on the right. */
 export const spreadOf = (page: number): [right: number, left: number | null] => {
   const r = page % 2 === 1 ? page : page - 1

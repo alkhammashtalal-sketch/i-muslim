@@ -176,6 +176,182 @@
    "was": 38,
    "now": 49,
    "why": "Decision 40 (decisions-1.3): the salaf card went from 38 to 49 sayings (the 13 of batch 2 that passed the independent Opus review of 14 Nov 2026, decisions 50 and 51, less cards 34 and 45 withdrawn by decision 51). In this draft language the card is not shown at all (decision 8: method 2 stays Arabic until a speaker reviews it), so every card counts as absent; the reader lost nothing, the count follows the number of cards. The 23 reviewed languages keep their lines (decision 38)."
+  },
+  {
+   "lang": "en",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 52,
+   "now": 58,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "id",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 52,
+   "now": 57,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "ms",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 166,
+   "now": 179,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "tr",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 55,
+   "now": 59,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "fr",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 110,
+   "now": 113,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "es",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 52,
+   "now": 58,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "hi",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 67,
+   "now": 69,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "fa",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 50,
+   "now": 55,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "ru",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 56,
+   "now": 59,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "sw",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 104,
+   "now": 115,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "ha",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 180,
+   "now": 183,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "de",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 138,
+   "now": 141,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "uz",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 154,
+   "now": 166,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "bs",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 63,
+   "now": 65,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "so",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 354,
+   "now": 357,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "am",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 237,
+   "now": 246,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "tl",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 57,
+   "now": 62,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "th",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 104,
+   "now": 115,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "ja",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 180,
+   "now": 183,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "pt",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 98,
+   "now": 107,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "it",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 146,
+   "now": 161,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
+  },
+  {
+   "lang": "az",
+   "kind": "adhkar",
+   "count": "arabicOnly",
+   "was": 139,
+   "now": 152,
+   "why": "The audit counted a dhikr of the other categories (data/hisn-meanings/<code>.json by its id) as translated by people whenever its Hisn al-Muslim row existed. The app shows that row only under the dhikr's box, and the Worker sends the box only with a reviewed highlight (worker/src/adhkar-rules.ts highlightFor; web/src/v2/daily/adhkar/Adhkar.tsx): 286 of the 347 such rows wait on highlights still proposed (0031-add17) or held, so they are not on screen. Counted now with the Worker's own rule (heavy check of islamhouse-1.3-0072, 19 Nov 2026); the rows stay in the files and show once their highlight is reviewed."
   }
  ],
  "written": "2026-11-11",
@@ -300,7 +476,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 68,
+    "arabicOnly": 58,
     "absent": 0,
     "latinLeak": 0
    },
@@ -496,7 +672,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 68,
+    "arabicOnly": 57,
     "absent": 0,
     "latinLeak": 0
    },
@@ -581,7 +757,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 824,
+    "englishOnly": 716,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -594,7 +770,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 216,
+    "arabicOnly": 179,
     "absent": 0,
     "latinLeak": 0
    },
@@ -692,7 +868,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 55,
+    "arabicOnly": 59,
     "absent": 0,
     "latinLeak": 0
    },
@@ -790,7 +966,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 110,
+    "arabicOnly": 113,
     "absent": 0,
     "latinLeak": 0
    },
@@ -888,7 +1064,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 71,
+    "arabicOnly": 58,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1084,7 +1260,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 70,
+    "arabicOnly": 69,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1182,7 +1358,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 50,
+    "arabicOnly": 55,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1280,7 +1456,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 56,
+    "arabicOnly": 59,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1378,7 +1554,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 69,
+    "arabicOnly": 67,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1476,7 +1652,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 133,
+    "arabicOnly": 115,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1574,7 +1750,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 180,
+    "arabicOnly": 183,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1659,7 +1835,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 1601,
+    "englishOnly": 1597,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -1672,7 +1848,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 148,
+    "arabicOnly": 141,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1868,7 +2044,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 154,
+    "arabicOnly": 166,
     "absent": 0,
     "latinLeak": 0
    },
@@ -1966,7 +2142,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 63,
+    "arabicOnly": 65,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2064,7 +2240,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 363,
+    "arabicOnly": 357,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2162,7 +2338,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 267,
+    "arabicOnly": 246,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2358,7 +2534,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 76,
+    "arabicOnly": 62,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2750,7 +2926,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 104,
+    "arabicOnly": 115,
     "absent": 0,
     "latinLeak": 0
    },
@@ -2946,7 +3122,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 200,
+    "arabicOnly": 183,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3031,7 +3207,7 @@
     "latinLeak": 0
    },
    "tafsir": {
-    "englishOnly": 804,
+    "englishOnly": 802,
     "arabicOnly": 0,
     "absent": 0,
     "latinLeak": 0
@@ -3044,7 +3220,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 122,
+    "arabicOnly": 107,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3142,7 +3318,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 146,
+    "arabicOnly": 161,
     "absent": 0,
     "latinLeak": 0
    },
@@ -3240,7 +3416,7 @@
    },
    "adhkar": {
     "englishOnly": 0,
-    "arabicOnly": 139,
+    "arabicOnly": 152,
     "absent": 0,
     "latinLeak": 0
    },

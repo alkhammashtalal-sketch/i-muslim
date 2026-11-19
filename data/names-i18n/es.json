@@ -1,0 +1,524 @@
+{
+ "lang": "es",
+ "tag": "es",
+ "script": "Latn",
+ "pron": {
+  "الصمد": "As-Samad",
+  "الحفيظ": "Al-Hafīz",
+  "اللطيف": "Al-Latīf",
+  "الشافي": "Ash-Shāfī",
+  "الوكيل": "Al-Wakīl",
+  "الشكور": "Ash-Shakūr",
+  "الجبار": "Al-Jabbār",
+  "الغفور": "Al-Ghafūr",
+  "القريب": "Al-Qarīb",
+  "الله": "Allāh",
+  "الأحد": "Al-Ahad",
+  "الأعلى": "Al-Aʿlā",
+  "الأكرم": "Al-Akram",
+  "الإله": "Al-Ilāh",
+  "الأول": "Al-Awwal",
+  "الآخر": "Al-Ākhir",
+  "الظاهر": "Az-Zāhir",
+  "الباطن": "Al-Bātin",
+  "البارئ": "Al-Bāriʾ",
+  "البر": "Al-Barr",
+  "البصير": "Al-Basīr",
+  "التواب": "At-Tawwāb",
+  "الحافظ": "Al-Hāfiz",
+  "الحسيب": "Al-Hasīb",
+  "الحق": "Al-Haqq",
+  "المبين": "Al-Mubīn",
+  "الحكيم": "Al-Hakīm",
+  "الحليم": "Al-Halīm",
+  "الحميد": "Al-Hamīd",
+  "الحي": "Al-Hayy",
+  "القيوم": "Al-Qayyūm",
+  "الخبير": "Al-Khabīr",
+  "الخالق": "Al-Khāliq",
+  "الخلاق": "Al-Khallāq",
+  "الرؤوف": "Ar-Raʾūf",
+  "الرحمن": "Ar-Rahmān",
+  "الرحيم": "Ar-Rahīm",
+  "الرزاق": "Ar-Razzāq",
+  "الرقيب": "Ar-Raqīb",
+  "السلام": "As-Salām",
+  "السميع": "As-Samīʿ",
+  "الشاكر": "Ash-Shākir",
+  "الشهيد": "Ash-Shahīd",
+  "العالم": "Al-ʿĀlim",
+  "العزيز": "Al-ʿAzīz",
+  "العظيم": "Al-ʿAzīm",
+  "العفو": "Al-ʿAfuww",
+  "العليم": "Al-ʿAlīm",
+  "العلي": "Al-ʿAliyy",
+  "الغفار": "Al-Ghaffār",
+  "الغني": "Al-Ghaniyy",
+  "الفتاح": "Al-Fattāh",
+  "القادر": "Al-Qādir",
+  "القاهر": "Al-Qāhir",
+  "القدوس": "Al-Quddūs",
+  "القدير": "Al-Qadīr",
+  "القوي": "Al-Qawiyy",
+  "القهار": "Al-Qahhār",
+  "الكبير": "Al-Kabīr",
+  "الكريم": "Al-Karīm",
+  "المؤمن": "Al-Muʾmin",
+  "المتعال": "Al-Mutaʿāl",
+  "المتعالي": "Al-Mutaʿālī",
+  "المتكبر": "Al-Mutakabbir",
+  "المتين": "Al-Matīn",
+  "المجيب": "Al-Mujīb",
+  "المجيد": "Al-Majīd",
+  "المحيط": "Al-Muhīt",
+  "المصور": "Al-Musawwir",
+  "المقتدر": "Al-Muqtadir",
+  "المقيت": "Al-Muqīt",
+  "الملك": "Al-Malik",
+  "المليك": "Al-Malīk",
+  "المولى": "Al-Mawlā",
+  "المهيمن": "Al-Muhaymin",
+  "النصير": "An-Nasīr",
+  "الواحد": "Al-Wāhid",
+  "الوارث": "Al-Wārith",
+  "الواسع": "Al-Wāsiʿ",
+  "الودود": "Al-Wadūd",
+  "الولي": "Al-Waliyy",
+  "الوهاب": "Al-Wahhāb",
+  "الجميل": "Al-Jamīl",
+  "الجواد": "Al-Jawād",
+  "الحكم": "Al-Hakam",
+  "الحيي": "Al-Hayiyy",
+  "الحييُ": "Al-Hayiyy",
+  "الرب": "Ar-Rabb",
+  "الرفيق": "Ar-Rafīq",
+  "السبوح": "As-Subbūh",
+  "السُّبوح": "As-Subbūh",
+  "السيد": "As-Sayyid",
+  "الطيب": "At-Tayyib",
+  "القابض": "Al-Qābid",
+  "الباسط": "Al-Bāsit",
+  "القابض الباسط": "Al-Qābid al-Bāsit",
+  "المقدم": "Al-Muqaddim",
+  "المؤخر": "Al-Muʾakhkhir",
+  "المقدم المؤخر": "Al-Muqaddim al-Muʾakhkhir",
+  "المعطي": "Al-Muʿtī",
+  "المنان": "Al-Mannān",
+  "الوتر": "Al-Witr",
+  "الستير": "As-Sittīr",
+  "الحفي": "Al-Hafiyy",
+  "المحسن": "Al-Muhsin",
+  "المانع": "Al-Māniʿ",
+  "الهادي": "Al-Hādī",
+  "المسعر": "Al-Musaʿʿir",
+  "مالك الملك": "Mālik al-Mulk",
+  "ذو الجلال والإكرام": "Dhul-Jalāli wal-Ikrām"
+ },
+ "meaning": {
+  "1": {
+   "text": "As-Samad es Aquel a quien acuden todas las criaturas en todas sus necesidades."
+  },
+  "2": {
+   "text": "Al-Hafīz preserva lo que creó, y Su conocimiento abarca todo lo que hizo existir."
+  },
+  "3": {
+   "text": "Al-Latīf conoce lo más oculto de las cosas, incluso lo que hay en los corazones y las semillas dentro de la tierra."
+  },
+  "4": {
+   "text": "Ash-Shāfī es Al-lah solo; no hay curación sino Su curación."
+  },
+  "5": {
+   "text": "Al-Wakīl dirige los asuntos de Su creación con Su conocimiento, Su poder y Su sabiduría."
+  },
+  "6": {
+   "text": "Ash-Shakūr acepta la obra pequeña hecha con sinceridad, y perdona muchos tropiezos."
+  },
+  "7": {
+   "text": "Al-Jabbār repara los corazones rotos, enriquece al pobre y facilita las cosas a quien está en apuros."
+  },
+  "8": {
+   "text": "Al-Ghafūr perdona los pecados y acepta el arrepentimiento de todo el que se arrepiente."
+  },
+  "9": {
+   "text": "Al-Qarīb está cerca de cada uno por Su conocimiento y porque lo abarca todo."
+  },
+  "10": {
+   "text": "Al-lah es el Adorado, a quien los corazones aman y adoran, por Su perfección."
+  },
+  "11": {
+   "text": "Al-Ahad es el Único en la perfección; no tiene semejante ni igual."
+  },
+  "12": {
+   "text": "Al-Aʿlā posee toda la altura: la altura de Su Ser, la altura de Su rango y la altura de Su dominio."
+  },
+  "13": {
+   "text": "Al-Akram es abundante en generosidad y bondad, amplio en Sus dádivas."
+  },
+  "14": {
+   "text": "Al-Ilāh es el único que merece la adoración, porque es perfecto en todos Sus atributos."
+  },
+  "15": {
+   "text": "Al-Awwal: «nada hubo antes de Ti». Todo lo que existe fuera de Él llegó a existir después de no haber sido."
+  },
+  "16": {
+   "text": "Al-Ākhir: «nada hay después de Ti». Él permanece y todo perece."
+  },
+  "17": {
+   "text": "Az-Zāhir: «nada hay sobre Ti». Él es el Altísimo, por encima de todo."
+  },
+  "18": {
+   "text": "Al-Bātin es Aquel a quien nada se le oculta: conoce lo que hay en los corazones y los asuntos ocultos con sus detalles."
+  },
+  "19": {
+   "text": "Al-Bāriʾ es Aquel que hace existir lo que decretó, y así lo creado existe después de no haber sido."
+  },
+  "20": {
+   "text": "Al-Barr es Aquel cuya bondad alcanza a toda la creación; cada bendición, visible u oculta, es una huella de Su bondad."
+  },
+  "21": {
+   "text": "Al-Basīr ve todas las cosas, por pequeñas u ocultas que sean, en la tierra y en los cielos."
+  },
+  "22": {
+   "text": "At-Tawwāb acepta el arrepentimiento de todo el que vuelve a Él con sinceridad, sea cual sea su pecado."
+  },
+  "23": {
+   "text": "Al-Hāfiz protege a Sus siervos de todo lo que detestan."
+  },
+  "24": {
+   "text": "Al-Hasīb conoce las obras de Sus siervos, pequeñas y grandes, y los retribuye por ellas."
+  },
+  "25": {
+   "text": "Al-lah es Al-Haqq: existe y nunca deja de existir, es perfecto en Sus atributos, y nada existe sino por Él."
+  },
+  "26": {
+   "text": "Al-Mubīn es la Verdad evidente; el Día de la Resurrección mostrará a la gente la realidad de lo que les prometió."
+  },
+  "27": {
+   "text": "Al-Hakīm no crea nada en vano, ni establece ninguna norma sin beneficio."
+  },
+  "28": {
+   "text": "Al-Halīm no apresura el castigo de los desobedientes, sino que les concede un plazo para que se arrepientan."
+  },
+  "29": {
+   "text": "Al-Hamīd es el Alabado en Su Ser, Sus nombres, Sus atributos y Sus actos."
+  },
+  "30": {
+   "text": "Al-Hayy: Su vida es perfecta, no la alcanza ninguna deficiencia."
+  },
+  "31": {
+   "text": "Al-Qayyūm subsiste por Sí mismo y no necesita de nadie."
+  },
+  "32": {
+   "text": "Al-Khabīr conoce lo manifiesto y lo oculto, el pasado, el presente y el futuro; nada se le oculta."
+  },
+  "33": {
+   "text": "Al-Khāliq es Aquel que creó todo lo que existe y lo dispuso con Su sabiduría."
+  },
+  "34": {
+   "text": "Al-Khallāq es el Creador de toda criatura, el que crea abundantemente."
+  },
+  "35": {
+   "text": "Ar-Raʾūf es intensamente compasivo con Sus siervos; completa para ellos la bendición que comenzó."
+  },
+  "36": {
+   "text": "Ar-Rahmān: Su misericordia es inmensa y ha abarcado a toda criatura."
+  },
+  "37": {
+   "text": "Ar-Rahīm tiene misericordia de Sus siervos, y ha prescrito la misericordia completa para quien Le teme y sigue a Sus mensajeros."
+  },
+  "38": {
+   "text": "Ar-Razzāq provee el sustento a todas las criaturas; no hay criatura que no viva de Su provisión."
+  },
+  "39": {
+   "text": "Ar-Raqīb ve lo que hay en los corazones y todo lo que hace la gente."
+  },
+  "40": {
+   "text": "As-Salām es Aquel que está libre de todo defecto e imperfección."
+  },
+  "41": {
+   "text": "As-Samīʿ oye todas las voces, en todas las lenguas, por diferentes que sean las necesidades de la gente."
+  },
+  "42": {
+   "text": "Ash-Shākir acepta la obra pequeña hecha con sinceridad y da por ella una gran recompensa."
+  },
+  "43": {
+   "text": "Ash-Shahīd es testigo de todo: oye cada voz y ve todo lo que existe."
+  },
+  "44": {
+   "text": "Al-ʿĀlim conoce lo oculto y lo visible: lo que se oculta a la gente y lo que ellos ven."
+  },
+  "45": {
+   "text": "Al-ʿAzīz posee todo el poderío: una fuerza que nunca es vencida, dominio sobre todas las cosas, e inaccesibilidad, de modo que nadie puede alcanzarle con daño."
+  },
+  "46": {
+   "text": "Al-ʿAzīm posee todos los atributos de grandeza, majestad y gloria."
+  },
+  "47": {
+   "text": "Al-ʿAfuww no ha dejado nunca de perdonar a Sus siervos y de pasar por alto sus faltas."
+  },
+  "48": {
+   "text": "Al-ʿAlīm conoce todas las cosas, en todo lugar y en todo tiempo."
+  },
+  "49": {
+   "text": "Al-ʿAliyy es Altísimo en Su Ser sobre Su Trono, Altísimo por Su dominio sobre todas las criaturas y Altísimo en rango por la perfección de Sus atributos."
+  },
+  "50": {
+   "text": "Al-Ghaffār perdona abundantemente a «quienes se arrepienten, creen, obran rectamente y se encaminan [por el sendero recto]»."
+  },
+  "51": {
+   "text": "Al-Ghaniyy no necesita de nadie para nada, y Su riqueza es completa en todos los sentidos."
+  },
+  "52": {
+   "text": "Al-Fattāh juzga entre Sus siervos con la verdad."
+  },
+  "53": {
+   "text": "Al-Qādir: nada Le resulta imposible, y Su poder es perfecto."
+  },
+  "54": {
+   "text": "Al-Qāhir: nada se mueve ni se detiene sino por Su voluntad."
+  },
+  "55": {
+   "text": "Al-Quddūs está libre de toda imperfección, enaltecido en Sus atributos y Su majestad."
+  },
+  "56": {
+   "text": "Al-Qadīr es perfecto en poder: con él hizo existir a las criaturas y las gobierna."
+  },
+  "57": {
+   "text": "Al-Qawiyy posee toda la fuerza, y nadie tiene fuerza sino por Él."
+  },
+  "58": {
+   "text": "Al-Qahhār ha sometido todas las cosas, y todas las criaturas se Le someten."
+  },
+  "59": {
+   "text": "Al-Kabīr posee la grandeza en Su Ser y en Sus atributos."
+  },
+  "60": {
+   "text": "Al-Karīm es abundante en bien, que alcanza tanto al agradecido como al incrédulo."
+  },
+  "61": {
+   "text": "Al-Muʾmin es Aquel que confirmó a Sus mensajeros con signos y pruebas evidentes."
+  },
+  "62": {
+   "text": "Al-Mutaʿāl está por encima de toda Su creación con Su Ser, Su poder y Su dominio."
+  },
+  "63": {
+   "text": "Al-Mutakabbir está libre de todo mal, imperfección y defecto, por Su grandeza y Su majestad."
+  },
+  "64": {
+   "text": "Al-Matīn es de fuerza intensa; toda la fuerza y todo el poder Le pertenecen."
+  },
+  "65": {
+   "text": "Al-Mujīb responde a la súplica de quien Le invoca, y da a quien Le pide."
+  },
+  "66": {
+   "text": "Al-Majīd posee una gloria inmensa, que es la grandeza y amplitud de Sus atributos."
+  },
+  "67": {
+   "text": "Al-Muhīt abarca todas las cosas con Su conocimiento, Su poder, Su misericordia y Su dominio."
+  },
+  "68": {
+   "text": "Al-Musawwir da a cada criatura la forma que quiso para ella."
+  },
+  "69": {
+   "text": "Al-Muqtadir es perfecto en poder; hace lo que quiere."
+  },
+  "70": {
+   "text": "Al-Muqīt ha hecho llegar a cada criatura su alimento y su sustento."
+  },
+  "71": {
+   "text": "Al-Malik posee todo el reino; dispone de Su creación y de Su mandato como quiere."
+  },
+  "72": {
+   "text": "Al-Malīk es el Rey inmenso, Creador de todas las cosas y Quien les fijó su medida."
+  },
+  "73": {
+   "text": "Al-Mawlā se encarga de los asuntos de Sus siervos creyentes con Su bondad, y les da la victoria."
+  },
+  "74": {
+   "text": "Al-Muhaymin ve los asuntos ocultos y lo que esconden los pechos."
+  },
+  "75": {
+   "text": "An-Nasīr da a Sus siervos la victoria sobre sus enemigos y aparta de ellos todo mal."
+  },
+  "76": {
+   "text": "Al-Wāhid es único en Su Ser, Sus atributos y Sus actos; no tiene asociado."
+  },
+  "77": {
+   "text": "Al-Wārith es Aquel que permanece tras la desaparición de la creación; la tierra y quienes están en ella vuelven a Él."
+  },
+  "78": {
+   "text": "Al-Wāsiʿ: Sus atributos son inmensos; nadie puede contar las alabanzas que Le corresponden."
+  },
+  "79": {
+   "text": "Al-Wadūd ama a Sus profetas y a Sus aliados, y ellos Le aman más que a todo."
+  },
+  "80": {
+   "text": "Al-Waliyy se encarga de los asuntos de Sus siervos y vela por el bien de su religión y de su vida en este mundo."
+  },
+  "81": {
+   "text": "Al-Wahhāb es amplio en Sus dádivas, abundante en Sus dones."
+  },
+  "82": {
+   "text": "Al-Jamīl es bello en Su Ser, Sus nombres, Sus atributos y Sus actos."
+  },
+  "83": {
+   "text": "Al-Jawād: Su generosidad alcanza a todas las criaturas, y las ha colmado de Su favor y Sus bendiciones."
+  },
+  "84": {
+   "text": "Al-Hakam juzga entre Sus siervos con justicia, y no oprime a nadie ni en el peso de un átomo."
+  },
+  "85": {
+   "text": "Al-Hayiyy: «ama el pudor y la discreción»."
+  },
+  "86": {
+   "text": "Ar-Rabb cría a Sus siervos con Su gobierno y Sus bendiciones."
+  },
+  "87": {
+   "text": "Ar-Rafīq es benévolo con Sus siervos; quiere para ellos la facilidad y no les impone más de lo que pueden."
+  },
+  "88": {
+   "text": "As-Subbūh es Aquel que es glorificado y declarado libre de toda imperfección."
+  },
+  "89": {
+   "text": "As-Sayyid es Al-lah; posee el señorío completo sobre Su creación, y ellos son Sus siervos."
+  },
+  "90": {
+   "text": "At-Tayyib está libre de toda imperfección y defecto, descrito con la perfección."
+  },
+  "91": {
+   "text": "Al-Qābid y Al-Bāsit son dos nombres que se mencionan juntos, porque la perfección está en la unión de ambos atributos."
+  },
+  "92": {
+   "text": "Al-Muqaddim y Al-Muʾakhkhir son dos nombres que se mencionan juntos: Al-lah adelanta a quien quiere y retrasa a quien quiere, con Su sabiduría."
+  },
+  "93": {
+   "text": "Al-Muʿtī: «nadie puede impedir lo que Tú das y nadie puede dar lo que Tú niegas»."
+  },
+  "94": {
+   "text": "Al-Mannān es constante en Su bondad, abundante en Sus dádivas."
+  },
+  "95": {
+   "text": "Al-Witr es el Único que no tiene asociado."
+  },
+  "96": {
+   "text": "As-Sittīr cubre las faltas de Sus siervos y ama el encubrimiento."
+  },
+  "97": {
+   "text": "Al-Hafiyy es el Misericordioso, el Compasivo con Su siervo, que cuida de él."
+  },
+  "98": {
+   "text": "Al-Muhsin es el que concede Su favor y Sus bendiciones a Su creación, misericordioso con ella."
+  },
+  "99": {
+   "text": "Al-Māniʿ retiene Sus dones a quien quiere, con Su sabiduría y Su misericordia, así como da a quien quiere."
+  }
+ },
+ "cardOf": {
+  "الصمد": 1,
+  "الحفيظ": 2,
+  "اللطيف": 3,
+  "الشافي": 4,
+  "الوكيل": 5,
+  "الشكور": 6,
+  "الجبار": 7,
+  "الغفور": 8,
+  "القريب": 9,
+  "الله": 10,
+  "الأحد": 11,
+  "الأعلى": 12,
+  "الأكرم": 13,
+  "الإله": 14,
+  "الأول": 15,
+  "الآخر": 16,
+  "الظاهر": 17,
+  "الباطن": 18,
+  "البارئ": 19,
+  "البر": 20,
+  "البصير": 21,
+  "التواب": 22,
+  "الحافظ": 23,
+  "الحسيب": 24,
+  "الحق": 25,
+  "المبين": 26,
+  "الحكيم": 27,
+  "الحليم": 28,
+  "الحميد": 29,
+  "الحي": 30,
+  "القيوم": 31,
+  "الخبير": 32,
+  "الخالق": 33,
+  "الخلاق": 34,
+  "الرؤوف": 35,
+  "الرحمن": 36,
+  "الرحيم": 37,
+  "الرزاق": 38,
+  "الرقيب": 39,
+  "السلام": 40,
+  "السميع": 41,
+  "الشاكر": 42,
+  "الشهيد": 43,
+  "العالم": 44,
+  "العزيز": 45,
+  "العظيم": 46,
+  "العفو": 47,
+  "العليم": 48,
+  "العلي": 49,
+  "الغفار": 50,
+  "الغني": 51,
+  "الفتاح": 52,
+  "القادر": 53,
+  "القاهر": 54,
+  "القدوس": 55,
+  "القدير": 56,
+  "القوي": 57,
+  "القهار": 58,
+  "الكبير": 59,
+  "الكريم": 60,
+  "المؤمن": 61,
+  "المتعال": 62,
+  "المتعالي": 62,
+  "المتكبر": 63,
+  "المتين": 64,
+  "المجيب": 65,
+  "المجيد": 66,
+  "المحيط": 67,
+  "المصور": 68,
+  "المقتدر": 69,
+  "المقيت": 70,
+  "الملك": 71,
+  "المليك": 72,
+  "المولى": 73,
+  "المهيمن": 74,
+  "النصير": 75,
+  "الواحد": 76,
+  "الوارث": 77,
+  "الواسع": 78,
+  "الودود": 79,
+  "الولي": 80,
+  "الوهاب": 81,
+  "الجميل": 82,
+  "الجواد": 83,
+  "الحكم": 84,
+  "الحيي": 85,
+  "الحييُ": 85,
+  "الرب": 86,
+  "الرفيق": 87,
+  "السبوح": 88,
+  "السُّبوح": 88,
+  "السيد": 89,
+  "الطيب": 90,
+  "القابض الباسط": 91,
+  "القابض": 91,
+  "الباسط": 91,
+  "المقدم المؤخر": 92,
+  "المقدم": 92,
+  "المؤخر": 92,
+  "المعطي": 93,
+  "المنان": 94,
+  "الوتر": 95,
+  "الستير": 96,
+  "الحفي": 97,
+  "المحسن": 98,
+  "المانع": 99
+ }
+}

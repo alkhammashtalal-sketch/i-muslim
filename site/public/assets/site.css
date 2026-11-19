@@ -439,7 +439,7 @@ ul.shots img {
   opacity: 0.45;
   cursor: not-allowed;
 }
-/* Google Play until the app is on the store (add-on 0072-add81 §2.2): the same pill with no link, a dashed border, and
+/* The Play Store until the app is on the store (add-on 0072-add81 §2.2): the same pill with no link, a dashed border, and
  * a light ground of its own, so its label «قيد الاختبار» stays AA wherever it lies on the sky (no opacity). */
 .btn[aria-disabled='true'] {
   border-style: dashed;
