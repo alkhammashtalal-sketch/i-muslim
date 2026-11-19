@@ -6655,6 +6655,17 @@
      "ref": "HadeethEnc 8311 (رواه مسلم, صحيح): the Prophet's words, as the Muyassar gives them"
     }
    ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "8311",
+     "lang": "ha",
+     "ar": "اهدني لما اختُلِف فيه من الحق بإذنك، إنك تهدي مَن تشاء إلى صراط مستقيم",
+     "text": "ka shiryar da ni cikin abunda suka sava a cikinsa na gaskiya da ikonka, lallai kai ne Mai shiryar da wanda ka so zuwa tafarki madaidaici",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/8311"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -27196,6 +27207,17 @@
      "ref": "HadeethEnc 8345 (متفق عليه, صحيح): the Prophet's words, as the Muyassar gives them"
     }
    ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "8345",
+     "lang": "ha",
+     "ar": "الأولين والآخرين في صعيد واحد",
+     "text": "na farko da na ƙarshe a bigire ɗaya",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/8345"
+    }
+   ],
    "mark": "machine",
    "label": "ترجمة آلية",
    "status": "draft",
@@ -34528,6 +34550,17 @@
      "ref": "HadeethEnc 3421 (رواه البخاري, صحيح): Ibn Abbas's words (a companion's report), as the Muyassar gives them"
     }
    ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "3421",
+     "lang": "ha",
+     "ar": "أوحى الشيطان إلى قومهم أن",
+     "text": "shaidan yayi musu wahayi ga Mutanensu kan",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/3421"
+    }
+   ],
    "partialQuotes": [
     {
      "ref": "71:23",
@@ -34576,6 +34609,17 @@
      "hadith": "3421",
      "url": "https://hadeethenc.com/ar/browse/hadith/3421",
      "ref": "HadeethEnc 3421 (رواه البخاري, صحيح): Ibn Abbas's words (a companion's report), as the Muyassar gives them"
+    }
+   ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "3421",
+     "lang": "ha",
+     "ar": "أوحى الشيطان إلى قومهم أن",
+     "text": "shaidan yayi musu wahayi ga Mutanensu kan",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/3421"
     }
    ],
    "partialQuotes": [
@@ -34628,6 +34672,17 @@
      "ref": "HadeethEnc 3421 (رواه البخاري, صحيح): Ibn Abbas's words (a companion's report), as the Muyassar gives them"
     }
    ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "3421",
+     "lang": "ha",
+     "ar": "أوحى الشيطان إلى قومهم أن",
+     "text": "shaidan yayi musu wahayi ga Mutanensu kan",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/3421"
+    }
+   ],
    "partialQuotes": [
     {
      "ref": "71:23",
@@ -34678,6 +34733,17 @@
      "ref": "HadeethEnc 3421 (رواه البخاري, صحيح): Ibn Abbas's words (a companion's report), as the Muyassar gives them"
     }
    ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "3421",
+     "lang": "ha",
+     "ar": "أوحى الشيطان إلى قومهم أن",
+     "text": "shaidan yayi musu wahayi ga Mutanensu kan",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/3421"
+    }
+   ],
    "partialQuotes": [
     {
      "ref": "71:23",
@@ -34726,6 +34792,17 @@
      "hadith": "3421",
      "url": "https://hadeethenc.com/ar/browse/hadith/3421",
      "ref": "HadeethEnc 3421 (رواه البخاري, صحيح): Ibn Abbas's words (a companion's report), as the Muyassar gives them"
+    }
+   ],
+   "hadithHuman": [
+    {
+     "kind": "hadith-human",
+     "hadith": "3421",
+     "lang": "ha",
+     "ar": "أوحى الشيطان إلى قومهم أن",
+     "text": "shaidan yayi musu wahayi ga Mutanensu kan",
+     "source": "HadeethEnc",
+     "url": "https://hadeethenc.com/ha/browse/hadith/3421"
     }
    ],
    "partialQuotes": [
