@@ -571,8 +571,9 @@ export async function audit(opts = {}) {
 
   // == salaf: «من أقوال السلف» on the home (web/src/v2/daily/salaf/salaf-model.ts salafShown): in Arabic, and in each
   // language whose method 2 rows are reviewed (data/method2/web/index.json), the Arabic saying with its meaning under
-  // it: HadeethEnc's own words where it has them (human), else ours, marked (machine); a card whose saying is not
-  // reviewed yet shows its Arabic alone. Elsewhere the card is not shown (absent).
+  // it: HadeethEnc's own words where it has them (human), else ours, marked (machine). A card whose saying is not
+  // reviewed yet is never the day's card in that language (salafOfDayIn, add-on 0072-add177 §2: «never one without
+  // it»), so it is not shown there (absent), never its Arabic alone. Where no card is wired, none is shown (absent).
   {
     const salaf = readJson(P('data/salaf-daily.json'))
     const shownIn = salaf.show_when_interface_lang
@@ -584,7 +585,7 @@ export async function audit(opts = {}) {
         }
         const w = M2[l].salaf
         const m = w?.cards?.[String(c.n)]
-        T.add(l, 'salaf', 'card', !w ? 'absent' : !m ? 'arabicOnly' : m.human ? 'human' : 'machine')
+        T.add(l, 'salaf', 'card', !w || !m ? 'absent' : m.human ? 'human' : 'machine')
       }
   }
 
