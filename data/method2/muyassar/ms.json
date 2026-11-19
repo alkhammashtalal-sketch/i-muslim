@@ -3944,6 +3944,284 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:148",
+   "ar": "ولكل أمة من الأمم قبلة يتوجَّه إليها كل واحد منها في صلاته، فبادروا - أيها المؤمنون- متسابقين إلى فِعْل الأعمال الصالحة التي شرعها الله لكم في دين الإسلام. وسيجمعكم الله جميعا يوم القيامة من أي موضع كنتم فيه. إن الله على كل شيء قدير.",
+   "sentences": [
+    "Dan bagi setiap umat daripada umat-umat ada kiblat yang masing-masing daripadanya menghadap ke arahnya dalam solatnya, maka bersegeralah -wahai orang-orang beriman- berlumba-lumba melakukan amalan soleh yang Allah syariatkan kepada kamu dalam agama Islam.",
+    "Dan Allah akan mengumpulkan kamu semua pada Hari Kiamat dari mana-mana tempat kamu berada.",
+    "“sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu” [al-Baqarah 2:148, terjemahan makna Basmeih]."
+   ],
+   "text": "Dan bagi setiap umat daripada umat-umat ada kiblat yang masing-masing daripadanya menghadap ke arahnya dalam solatnya, maka bersegeralah -wahai orang-orang beriman- berlumba-lumba melakukan amalan soleh yang Allah syariatkan kepada kamu dalam agama Islam. Dan Allah akan mengumpulkan kamu semua pada Hari Kiamat dari mana-mana tempat kamu berada. “sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu” [al-Baqarah 2:148, terjemahan makna Basmeih].",
+   "backSentences": [
+    "And for every nation among the nations there is a direction that each of them faces in its prayer, so hasten -O believers- competing to do the righteous deeds that Allah legislated for you in the religion of Islam.",
+    "And Allah will gather you all on the Day of Resurrection from wherever you were.",
+    "\"indeed, Allah is over all things competent\" [2:148, in the Sahih International translation]."
+   ],
+   "backTranslation": "And for every nation among the nations there is a direction that each of them faces in its prayer, so hasten -O believers- competing to do the righteous deeds that Allah legislated for you in the religion of Islam. And Allah will gather you all on the Day of Resurrection from wherever you were. \"indeed, Allah is over all things competent\" [2:148, in the Sahih International translation].",
+   "glossaryTerms": [
+    "m.allah",
+    "m.islam",
+    "m.muminun",
+    "m.qiyamah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:148",
+     "sura": 2,
+     "aya": 148,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "sesungguhnya Allah Maha Kuasa atas tiap-tiap sesuatu",
+     "ar": "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:149",
+   "ar": "ومن أي مكان خَرَجْتَ -أيها النبي- مسافرًا، وأردت الصلاة، فوجِّه وجهك نحو المسجد الحرام. وإنَّ توجُّهك إليه لهو الحق الثابت من ربك. وما الله بغافل عما تعملونه، وسيجازيكم على ذلك.",
+   "sentences": [
+    "Dan dari mana-mana tempat engkau keluar -wahai Nabi- sebagai musafir, dan engkau hendak solat, maka hadapkanlah wajahmu ke arah Masjidilharam.",
+    "Dan penghadapanmu kepadanya ialah kebenaran yang tetap “dari Tuhanmu” [al-Baqarah 2:149, terjemahan makna Basmeih].",
+    "“Dan (ingatlah), Allah tidak sekali-kali lalai akan segala apa yang kamu lakukan” [al-Baqarah 2:149, terjemahan makna Basmeih], dan Dia akan membalas kamu."
+   ],
+   "text": "Dan dari mana-mana tempat engkau keluar -wahai Nabi- sebagai musafir, dan engkau hendak solat, maka hadapkanlah wajahmu ke arah Masjidilharam. Dan penghadapanmu kepadanya ialah kebenaran yang tetap “dari Tuhanmu” [al-Baqarah 2:149, terjemahan makna Basmeih]. “Dan (ingatlah), Allah tidak sekali-kali lalai akan segala apa yang kamu lakukan” [al-Baqarah 2:149, terjemahan makna Basmeih], dan Dia akan membalas kamu.",
+   "backSentences": [
+    "And from wherever you go out -O Prophet- travelling, and you want to pray, turn your face toward the Sacred Mosque.",
+    "And indeed your turning to it is the firm truth \"from your Lord\" [2:149, in the Sahih International translation].",
+    "\"And Allah is not unaware of what you do\" [2:149, in the Sahih International translation], and He will recompense you."
+   ],
+   "backTranslation": "And from wherever you go out -O Prophet- travelling, and you want to pray, turn your face toward the Sacred Mosque. And indeed your turning to it is the firm truth \"from your Lord\" [2:149, in the Sahih International translation]. \"And Allah is not unaware of what you do\" [2:149, in the Sahih International translation], and He will recompense you.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.nabi",
+    "m.rabb",
+    "m.salah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:149",
+     "sura": 2,
+     "aya": 149,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dari Tuhanmu",
+     "ar": "مِن رَّبِّكَ",
+     "span": true
+    },
+    {
+     "kind": "ayah",
+     "ref": "2:149",
+     "sura": 2,
+     "aya": 149,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Dan (ingatlah), Allah tidak sekali-kali lalai akan segala apa yang kamu lakukan",
+     "ar": "وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:150",
+   "ar": "ومن أى مكان خرجت -أيها النبي- فتوجَّه إلى المسجد الحرام، وحيثما كنتم -أيها المسلمون-، بأي قطر من أقطار الأرض فولُّوا وجوهكم نحو المسجد الحرام؛ لكي لا يكون للناس المخالفين لكم احتجاج عليكم بالمخاصمة والمجادلة، بعد هذا التوجه إليه، إلا أهل الظلم والعناد منهم، فسيظلُّون على جدالهم، فلا تخافوهم وخافوني بامتثال أمري، واجتناب نهيي؛ ولكي أتم نعمتي عليكم باختيار أكمل الشرائع لكم، ولعلكم تهتدون إلى الحق والصواب.",
+   "sentences": [
+    "Dan dari mana-mana tempat engkau keluar -wahai Nabi- maka menghadaplah ke Masjidilharam, dan di mana sahaja kamu berada -wahai orang-orang Islam- di mana-mana pelosok bumi maka hadapkanlah wajah kamu ke arah Masjidilharam;",
+    "supaya tidak ada bagi manusia yang menyalahi kamu sebarang hujah terhadap kamu dengan perbalahan dan perdebatan, selepas penghadapan kepadanya ini, kecuali orang-orang yang zalim dan berdegil daripada mereka, maka mereka akan terus berdebat, maka janganlah kamu takut kepada mereka dan takutlah kepada-Ku dengan mematuhi perintah-Ku dan menjauhi larangan-Ku;",
+    "dan supaya Aku sempurnakan nikmat-Ku ke atas kamu dengan memilihkan syariat yang paling sempurna untuk kamu, dan semoga kamu mendapat petunjuk kepada kebenaran dan yang betul."
+   ],
+   "text": "Dan dari mana-mana tempat engkau keluar -wahai Nabi- maka menghadaplah ke Masjidilharam, dan di mana sahaja kamu berada -wahai orang-orang Islam- di mana-mana pelosok bumi maka hadapkanlah wajah kamu ke arah Masjidilharam; supaya tidak ada bagi manusia yang menyalahi kamu sebarang hujah terhadap kamu dengan perbalahan dan perdebatan, selepas penghadapan kepadanya ini, kecuali orang-orang yang zalim dan berdegil daripada mereka, maka mereka akan terus berdebat, maka janganlah kamu takut kepada mereka dan takutlah kepada-Ku dengan mematuhi perintah-Ku dan menjauhi larangan-Ku; dan supaya Aku sempurnakan nikmat-Ku ke atas kamu dengan memilihkan syariat yang paling sempurna untuk kamu, dan semoga kamu mendapat petunjuk kepada kebenaran dan yang betul.",
+   "backSentences": [
+    "And from wherever you go out -O Prophet- turn toward the Sacred Mosque, and wherever you are -O Muslims- in any region of the earth turn your faces toward the Sacred Mosque;",
+    "so that the people who oppose you have no argument against you through quarrelling and disputing, after this turning to it, except the wrongdoers and obstinate among them, who will continue disputing, so do not fear them and fear Me by complying with My command and avoiding My prohibition;",
+    "and so that I complete My favour upon you by choosing the most perfect laws for you, and that you may be guided to the truth and the right."
+   ],
+   "backTranslation": "And from wherever you go out -O Prophet- turn toward the Sacred Mosque, and wherever you are -O Muslims- in any region of the earth turn your faces toward the Sacred Mosque; so that the people who oppose you have no argument against you through quarrelling and disputing, after this turning to it, except the wrongdoers and obstinate among them, who will continue disputing, so do not fear them and fear Me by complying with My command and avoiding My prohibition; and so that I complete My favour upon you by choosing the most perfect laws for you, and that you may be guided to the truth and the right.",
+   "glossaryTerms": [
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:151",
+   "ar": "كما أنعمنا عليكم باستقبال الكعبة أرسلنا فيكم رسولا منكم يتلو عليكم الآيات المبينة للحق من الباطل، ويطهركم من دنس الشرك وسوء الأخلاق، ويعلمكم الكتاب والسنة وأحكام الشريعة، ويعلمكم من أخبار الأنبياء، وقصص الأمم السابقة ما كنتم تجهلونه.",
+   "sentences": [
+    "Sebagaimana Kami mengurniakan nikmat kepada kamu dengan menghadap Kaabah, “Kami mengutuskan kepada kamu seorang Rasul dari kalangan kamu (iaitu Muhammad), yang membacakan ayat-ayat Kami kepada kamu” [al-Baqarah 2:151, terjemahan makna Basmeih], iaitu ayat-ayat yang menjelaskan kebenaran daripada kebatilan, dan menyucikan kamu daripada kekotoran syirik dan akhlak yang buruk, dan mengajarkan kamu al-Kitab dan sunnah serta hukum-hukum syariat, dan mengajarkan kamu daripada khabar nabi-nabi dan kisah umat terdahulu apa yang kamu tidak ketahui."
+   ],
+   "text": "Sebagaimana Kami mengurniakan nikmat kepada kamu dengan menghadap Kaabah, “Kami mengutuskan kepada kamu seorang Rasul dari kalangan kamu (iaitu Muhammad), yang membacakan ayat-ayat Kami kepada kamu” [al-Baqarah 2:151, terjemahan makna Basmeih], iaitu ayat-ayat yang menjelaskan kebenaran daripada kebatilan, dan menyucikan kamu daripada kekotoran syirik dan akhlak yang buruk, dan mengajarkan kamu al-Kitab dan sunnah serta hukum-hukum syariat, dan mengajarkan kamu daripada khabar nabi-nabi dan kisah umat terdahulu apa yang kamu tidak ketahui.",
+   "backSentences": [
+    "Just as We favoured you with facing the Kaaba, \"We have sent among you a Messenger from yourselves (namely Muhammad), who recites to you Our verses\" [2:151, in the Sahih International translation], namely verses that make clear the truth from falsehood, and purifies you from the filth of polytheism and bad character, and teaches you the Book and the Sunnah and the rulings of the law, and teaches you of the news of the prophets and the stories of earlier nations what you did not know."
+   ],
+   "backTranslation": "Just as We favoured you with facing the Kaaba, \"We have sent among you a Messenger from yourselves (namely Muhammad), who recites to you Our verses\" [2:151, in the Sahih International translation], namely verses that make clear the truth from falsehood, and purifies you from the filth of polytheism and bad character, and teaches you the Book and the Sunnah and the rulings of the law, and teaches you of the news of the prophets and the stories of earlier nations what you did not know.",
+   "glossaryTerms": [
+    "m.kabah",
+    "m.nabi",
+    "m.shirk"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:151",
+     "sura": 2,
+     "aya": 151,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "Kami mengutuskan kepada kamu seorang Rasul dari kalangan kamu (iaitu Muhammad), yang membacakan ayat-ayat Kami kepada kamu",
+     "ar": "أَرْسَلْنَا فِيكُمْ رَسُولًا مِّنكُمْ يَتْلُو عَلَيْكُمْ آيَاتِنَا",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:152",
+   "ar": "أمر تعالى المؤمنين بذكره، ووعد عليه أفضل الجزاء، وهو الثناء في الملأ الأعلى على مَنْ ذكره، وخصوني -أيها المؤمنون- بالشكر قولا وعملا ولا تجحدوا نعمي عليكم.",
+   "sentences": [
+    "Allah Taala memerintahkan orang-orang beriman supaya mengingati-Nya, dan menjanjikan atasnya balasan yang terbaik, iaitu pujian di kalangan perhimpunan yang paling tinggi ke atas orang yang mengingati-Nya, dan khususkanlah kepada-Ku -wahai orang-orang beriman- kesyukuran dengan perkataan dan perbuatan, dan janganlah kamu mengingkari nikmat-Ku ke atas kamu."
+   ],
+   "text": "Allah Taala memerintahkan orang-orang beriman supaya mengingati-Nya, dan menjanjikan atasnya balasan yang terbaik, iaitu pujian di kalangan perhimpunan yang paling tinggi ke atas orang yang mengingati-Nya, dan khususkanlah kepada-Ku -wahai orang-orang beriman- kesyukuran dengan perkataan dan perbuatan, dan janganlah kamu mengingkari nikmat-Ku ke atas kamu.",
+   "backSentences": [
+    "Allah the Exalted commanded the believers to remember Him, and promised for it the best reward, which is praise in the highest assembly upon the one who remembers Him, and single Me out -O believers- with thanks in word and deed, and do not deny My favours upon you."
+   ],
+   "backTranslation": "Allah the Exalted commanded the believers to remember Him, and promised for it the best reward, which is praise in the highest assembly upon the one who remembers Him, and single Me out -O believers- with thanks in word and deed, and do not deny My favours upon you.",
+   "glossaryTerms": [
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:153",
+   "ar": "يا أيها المؤمنون اطلبوا العون من الله في كل أموركم: بالصبر على النوائب والمصائب، وترك المعاصي والذنوب، والصبر على الطاعات والقربات، والصلاة التي تطمئن بها النفس، وتنهى عن الفحشاء والمنكر. إن الله مع الصابرين بعونه وتوفيقه وتسديده. وفي الآية: إثبات معيَّة الله الخاصة بالمؤمنين، المقتضية لما سلف ذكره؛ أما المعية العامة، المقتضية للعلم والإحاطة فهي لجميع الخلق.",
+   "sentences": [
+    "Wahai orang-orang beriman, mohonlah pertolongan daripada Allah dalam semua urusan kamu: dengan bersabar atas kesusahan dan musibah, dan meninggalkan maksiat dan dosa, dan bersabar atas ketaatan dan perbuatan mendekatkan diri, dan solat yang dengannya jiwa menjadi tenang, dan yang mencegah daripada kekejian dan kemungkaran.",
+    "Sesungguhnya Allah bersama orang-orang yang sabar dengan pertolongan-Nya, taufik-Nya dan bimbingan-Nya.",
+    "Dan dalam ayat ini: penetapan kebersamaan Allah yang khusus bagi orang-orang beriman, yang menuntut apa yang telah disebut;",
+    "adapun kebersamaan umum, yang menuntut ilmu dan liputan, maka ia bagi semua makhluk."
+   ],
+   "text": "Wahai orang-orang beriman, mohonlah pertolongan daripada Allah dalam semua urusan kamu: dengan bersabar atas kesusahan dan musibah, dan meninggalkan maksiat dan dosa, dan bersabar atas ketaatan dan perbuatan mendekatkan diri, dan solat yang dengannya jiwa menjadi tenang, dan yang mencegah daripada kekejian dan kemungkaran. Sesungguhnya Allah bersama orang-orang yang sabar dengan pertolongan-Nya, taufik-Nya dan bimbingan-Nya. Dan dalam ayat ini: penetapan kebersamaan Allah yang khusus bagi orang-orang beriman, yang menuntut apa yang telah disebut; adapun kebersamaan umum, yang menuntut ilmu dan liputan, maka ia bagi semua makhluk.",
+   "backSentences": [
+    "O believers, seek help from Allah in all your affairs: through patience over calamities and misfortunes, and abandoning disobedience and sins, and patience over acts of obedience and nearness, and the prayer by which the soul is at ease and which forbids immorality and wrongdoing.",
+    "Indeed Allah is with the patient by His help, success and guidance.",
+    "And in the verse: the affirmation of Allah's special companionship for the believers, which requires what was mentioned;",
+    "as for the general companionship, which requires knowledge and encompassing, it is for all creation."
+   ],
+   "backTranslation": "O believers, seek help from Allah in all your affairs: through patience over calamities and misfortunes, and abandoning disobedience and sins, and patience over acts of obedience and nearness, and the prayer by which the soul is at ease and which forbids immorality and wrongdoing. Indeed Allah is with the patient by His help, success and guidance. And in the verse: the affirmation of Allah's special companionship for the believers, which requires what was mentioned; as for the general companionship, which requires knowledge and encompassing, it is for all creation.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun",
+    "m.salah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:154",
+   "ar": "ولا تقولوا -أيها المؤمنون- فيمن يُقتلون مجاهدين في سبيل الله: هم أموات، بل هم أحياء حياة خاصة بهم في قبورهم، لا يعلم كيفيتها إلا الله - تعالى-، ولكنكم لا تُحسُّون بها. وفي هذا دليل على نعيم القبر.",
+   "sentences": [
+    "Dan janganlah kamu berkata -wahai orang-orang beriman- tentang orang-orang yang terbunuh sebagai pejuang di jalan Allah: Mereka mati, bahkan mereka hidup dengan kehidupan khas bagi mereka di dalam kubur mereka, yang tidak diketahui caranya melainkan Allah -Taala-, tetapi kamu tidak merasainya.",
+    "Dan dalam ini terdapat bukti tentang nikmat kubur."
+   ],
+   "text": "Dan janganlah kamu berkata -wahai orang-orang beriman- tentang orang-orang yang terbunuh sebagai pejuang di jalan Allah: Mereka mati, bahkan mereka hidup dengan kehidupan khas bagi mereka di dalam kubur mereka, yang tidak diketahui caranya melainkan Allah -Taala-, tetapi kamu tidak merasainya. Dan dalam ini terdapat bukti tentang nikmat kubur.",
+   "backSentences": [
+    "And do not say -O believers- about those killed striving in the way of Allah: They are dead, rather they are alive with a life special to them in their graves, whose manner none knows but Allah -the Exalted-, but you do not sense it.",
+    "And in this is evidence of the bliss of the grave."
+   ],
+   "backTranslation": "And do not say -O believers- about those killed striving in the way of Allah: They are dead, rather they are alive with a life special to them in their graves, whose manner none knows but Allah -the Exalted-, but you do not sense it. And in this is evidence of the bliss of the grave.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:155",
+   "ar": "ولنختبرنكم بشيء يسير من الخوف، ومن الجوع، وبنقص من الأموال بتعسر الحصول عليها، أو ذهابها، ومن الأنفس: بالموت أو الشهادة في سبيل الله، وبنقص من ثمرات النخيل والأعناب والحبوب، بقلَّة ناتجها أو فسادها. وبشِّر -أيها النبي- الصابرين على هذا وأمثاله بما يفرحهم ويَسُرُّهم من حسن العاقبة في الدنيا والآخرة.",
+   "sentences": [
+    "Dan Kami pasti menguji kamu dengan sedikit ketakutan, dan kelaparan, dan kekurangan harta dengan kesukaran memperolehnya atau kehilangannya, dan daripada jiwa: dengan kematian atau syahid di jalan Allah, dan kekurangan hasil tamar, anggur dan bijirin, dengan sedikit hasilnya atau rosaknya.",
+    "Dan berilah khabar gembira -wahai Nabi- kepada orang-orang yang sabar atas ini dan seumpamanya dengan apa yang menggembirakan dan menyenangkan mereka daripada kesudahan yang baik di dunia dan akhirat."
+   ],
+   "text": "Dan Kami pasti menguji kamu dengan sedikit ketakutan, dan kelaparan, dan kekurangan harta dengan kesukaran memperolehnya atau kehilangannya, dan daripada jiwa: dengan kematian atau syahid di jalan Allah, dan kekurangan hasil tamar, anggur dan bijirin, dengan sedikit hasilnya atau rosaknya. Dan berilah khabar gembira -wahai Nabi- kepada orang-orang yang sabar atas ini dan seumpamanya dengan apa yang menggembirakan dan menyenangkan mereka daripada kesudahan yang baik di dunia dan akhirat.",
+   "backSentences": [
+    "And We will surely test you with a little fear, and hunger, and a decrease in wealth through the difficulty of obtaining it or its loss, and of lives: through death or martyrdom in the way of Allah, and a decrease in the fruits of dates, grapes and grains, through the smallness of their yield or their spoiling.",
+    "And give good news -O Prophet- to the patient over this and the like of what delights and pleases them of a good outcome in this world and the Hereafter."
+   ],
+   "backTranslation": "And We will surely test you with a little fear, and hunger, and a decrease in wealth through the difficulty of obtaining it or its loss, and of lives: through death or martyrdom in the way of Allah, and a decrease in the fruits of dates, grapes and grains, through the smallness of their yield or their spoiling. And give good news -O Prophet- to the patient over this and the like of what delights and pleases them of a good outcome in this world and the Hereafter.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.nabi"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:156",
+   "ar": "من صفة هؤلاء الصابرين أنهم إذا أصابهم شيء يكرهونه قالوا: إنَّا عبيد مملوكون لله، مدبَّرون بأمره وتصريفه، يفعل بنا ما يشاء، وإنا إليه راجعون بالموت، ثم بالبعث للحساب والجزاء.",
+   "sentences": [
+    "Di antara sifat orang-orang yang sabar ini ialah apabila sesuatu yang tidak mereka sukai menimpa mereka, mereka berkata: Sesungguhnya kami hamba-hamba yang dimiliki Allah, yang diurus dengan perintah-Nya dan pengaturan-Nya, Dia melakukan terhadap kami apa yang Dia kehendaki, dan sesungguhnya kami kembali kepada-Nya dengan kematian, kemudian dengan kebangkitan untuk hisab dan balasan."
+   ],
+   "text": "Di antara sifat orang-orang yang sabar ini ialah apabila sesuatu yang tidak mereka sukai menimpa mereka, mereka berkata: Sesungguhnya kami hamba-hamba yang dimiliki Allah, yang diurus dengan perintah-Nya dan pengaturan-Nya, Dia melakukan terhadap kami apa yang Dia kehendaki, dan sesungguhnya kami kembali kepada-Nya dengan kematian, kemudian dengan kebangkitan untuk hisab dan balasan.",
+   "backSentences": [
+    "Among the attributes of these patient ones is that when something they dislike befalls them they say: We are servants owned by Allah, managed by His command and disposal, He does with us what He wills, and we return to Him through death, then through resurrection for reckoning and recompense."
+   ],
+   "backTranslation": "Among the attributes of these patient ones is that when something they dislike befalls them they say: We are servants owned by Allah, managed by His command and disposal, He does with us what He wills, and we return to Him through death, then through resurrection for reckoning and recompense.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.bath",
+    "m.hisab"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:157",
+   "ar": "أولئك الصابرون لهم ثناء من ربهم ورحمة عظيمة منه سبحانه، وأولئك هم المهتدون إلى الرشاد.",
+   "sentences": [
+    "Orang-orang yang sabar itu mendapat pujian daripada Tuhan mereka dan rahmat yang besar daripada-Nya -Maha Suci Dia-, dan merekalah orang-orang yang mendapat petunjuk kepada kebenaran."
+   ],
+   "text": "Orang-orang yang sabar itu mendapat pujian daripada Tuhan mereka dan rahmat yang besar daripada-Nya -Maha Suci Dia-, dan merekalah orang-orang yang mendapat petunjuk kepada kebenaran.",
+   "backSentences": [
+    "Those patient ones have praise from their Lord and great mercy from Him -glorified is He-, and they are the ones guided to the right way."
+   ],
+   "backTranslation": "Those patient ones have praise from their Lord and great mercy from Him -glorified is He-, and they are the ones guided to the right way.",
+   "glossaryTerms": [
+    "m.rabb"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:158",
    "ar": "إن الصفا والمروة- وهما جبلان صغيران قرب الكعبة من جهة الشرق- من معالم دين الله الظاهرة التي تعبَّد الله عباده بالسعي بينهما. فمَن قصد الكعبة حاجًّا أو معتمرًا، فلا إثم عليه ولا حرج في أن يسعى بينهما، بل يجب عليه ذلك، ومن فعل الطاعات طواعية من نفسه مخلصًا بها لله تعالى، فإن الله تعالى شاكر يثيب على القليل بالكثير، عليم بأعمال عباده فلا يضعها، ولا يبخس أحدًا مثقال ذرة.",
    "sentences": [
@@ -3966,6 +4244,113 @@
    "reviewer": null
   },
   {
+   "id": "quran:2:159",
+   "ar": "إن الذين يُخْفون ما أنزلنا من الآيات الواضحات الدالة على نبوة محمد صلى الله عليه وسلم وما جاء به، وهم أحبار اليهود وعلماء النصارى وغيرهم ممن يكتم ما أنزل الله من بعد ما أظهرناه للناس في التوراة والإنجيل، أولئك يطردهم الله من رحمته، ويدعو عليهم باللعنة جميع الخليقة.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang menyembunyikan apa yang Kami turunkan daripada tanda-tanda yang jelas yang menunjukkan kenabian Muhammad ﷺ dan apa yang dibawanya, iaitu pendeta Yahudi dan ulama Nasrani dan lain-lain yang menyembunyikan apa yang Allah turunkan selepas Kami menzahirkannya kepada manusia dalam Taurat dan Injil, mereka itulah yang Allah singkirkan daripada rahmat-Nya, dan seluruh makhluk mendoakan atas mereka laknat."
+   ],
+   "text": "Sesungguhnya orang-orang yang menyembunyikan apa yang Kami turunkan daripada tanda-tanda yang jelas yang menunjukkan kenabian Muhammad ﷺ dan apa yang dibawanya, iaitu pendeta Yahudi dan ulama Nasrani dan lain-lain yang menyembunyikan apa yang Allah turunkan selepas Kami menzahirkannya kepada manusia dalam Taurat dan Injil, mereka itulah yang Allah singkirkan daripada rahmat-Nya, dan seluruh makhluk mendoakan atas mereka laknat.",
+   "backSentences": [
+    "Indeed those who conceal what We sent down of the clear signs that indicate the prophethood of Muhammad ﷺ and what he brought, namely the rabbis of the Jews, the scholars of the Christians and others who conceal what Allah sent down after We made it apparent to people in the Torah and the Gospel, those Allah drives away from His mercy, and all creation invokes a curse upon them."
+   ],
+   "backTranslation": "Indeed those who conceal what We sent down of the clear signs that indicate the prophethood of Muhammad ﷺ and what he brought, namely the rabbis of the Jews, the scholars of the Christians and others who conceal what Allah sent down after We made it apparent to people in the Torah and the Gospel, those Allah drives away from His mercy, and all creation invokes a curse upon them.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:160",
+   "ar": "إلا الذين رجعوا مستغفرين الله من خطاياهم، وأصلحوا ما أفسدوه، وبَيَّنوا ما كتموه، فأولئك أقبل توبتهم وأجازيهم بالمغفرة، وأنا التواب على من تاب من عبادي، الرحيم بهم؛ إذ وفقتُهم للتوبة وقبلتها منهم.",
+   "sentences": [
+    "Kecuali orang-orang yang kembali memohon ampun kepada Allah daripada kesalahan mereka, dan memperbaiki apa yang mereka rosakkan, dan menjelaskan apa yang mereka sembunyikan, maka merekalah yang Aku terima taubat mereka dan Aku balas mereka dengan keampunan, dan Akulah Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Ku, Maha Penyayang terhadap mereka;",
+    "kerana Aku memberi mereka taufik bertaubat dan menerimanya."
+   ],
+   "text": "Kecuali orang-orang yang kembali memohon ampun kepada Allah daripada kesalahan mereka, dan memperbaiki apa yang mereka rosakkan, dan menjelaskan apa yang mereka sembunyikan, maka merekalah yang Aku terima taubat mereka dan Aku balas mereka dengan keampunan, dan Akulah Penerima taubat bagi sesiapa yang bertaubat daripada hamba-hamba-Ku, Maha Penyayang terhadap mereka; kerana Aku memberi mereka taufik bertaubat dan menerimanya.",
+   "backSentences": [
+    "Except those who returned seeking Allah's forgiveness for their errors, and repaired what they corrupted, and made clear what they concealed, those I accept their repentance and recompense them with forgiveness, and I am the Accepter of repentance from whoever repents among My servants, the Merciful to them;",
+    "because I granted them success to repent and accepted it from them."
+   ],
+   "backTranslation": "Except those who returned seeking Allah's forgiveness for their errors, and repaired what they corrupted, and made clear what they concealed, those I accept their repentance and recompense them with forgiveness, and I am the Accepter of repentance from whoever repents among My servants, the Merciful to them; because I granted them success to repent and accepted it from them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:161",
+   "ar": "إن الذين جحدوا الإيمان وكتموا الحق، واستمروا على ذلك حتى ماتوا، أولئك عليهم لعنة الله والملائكة والناس أجمعين بالطرد من رحمته.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang menolak iman dan menyembunyikan kebenaran, dan berterusan atas yang demikian sehingga mati, “mereka itulah orang-orang yang ditimpa laknat Allah dan malaikat serta manusia sekaliannya” [al-Baqarah 2:161, terjemahan makna Basmeih] dengan disingkirkan daripada rahmat-Nya."
+   ],
+   "text": "Sesungguhnya orang-orang yang menolak iman dan menyembunyikan kebenaran, dan berterusan atas yang demikian sehingga mati, “mereka itulah orang-orang yang ditimpa laknat Allah dan malaikat serta manusia sekaliannya” [al-Baqarah 2:161, terjemahan makna Basmeih] dengan disingkirkan daripada rahmat-Nya.",
+   "backSentences": [
+    "Indeed those who rejected faith and concealed the truth, and continued on that until they died, \"those are the ones upon whom is the curse of Allah and the angels and the people, all together\" [2:161, in the Sahih International translation] by being driven away from His mercy."
+   ],
+   "backTranslation": "Indeed those who rejected faith and concealed the truth, and continued on that until they died, \"those are the ones upon whom is the curse of Allah and the angels and the people, all together\" [2:161, in the Sahih International translation] by being driven away from His mercy.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.iman",
+    "m.malaikah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:161",
+     "sura": 2,
+     "aya": 161,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "mereka itulah orang-orang yang ditimpa laknat Allah dan malaikat serta manusia sekaliannya",
+     "ar": "أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:162",
+   "ar": "دائمين في اللعنة والنار، لا يخفف عنهم العذاب، ولا هم يمهلون بمعذرة يعتذرون بها.",
+   "sentences": [
+    "Mereka kekal dalam laknat dan neraka, “tidak diringankan azab sengsara dari mereka dan mereka pula tidak diberikan tempoh atau perhatian” [al-Baqarah 2:162, terjemahan makna Basmeih] dengan keuzuran yang mereka berdalih dengannya."
+   ],
+   "text": "Mereka kekal dalam laknat dan neraka, “tidak diringankan azab sengsara dari mereka dan mereka pula tidak diberikan tempoh atau perhatian” [al-Baqarah 2:162, terjemahan makna Basmeih] dengan keuzuran yang mereka berdalih dengannya.",
+   "backSentences": [
+    "They remain in the curse and the Fire, \"the punishment will not be lightened for them, nor will they be given respite or attention\" [2:162, in the Sahih International translation] with an excuse by which they plead."
+   ],
+   "backTranslation": "They remain in the curse and the Fire, \"the punishment will not be lightened for them, nor will they be given respite or attention\" [2:162, in the Sahih International translation] with an excuse by which they plead.",
+   "glossaryTerms": [
+    "m.nar"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:162",
+     "sura": 2,
+     "aya": 162,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "tidak diringankan azab sengsara dari mereka dan mereka pula tidak diberikan tempoh atau perhatian",
+     "ar": "لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
    "id": "quran:2:163",
    "ar": "وإلهكم -أيها الناس- إله واحد متفرد في ذاته وأسمائه وصفاته وأفعاله وعبودية خلقه له، لا معبود بحق إلا هو، الرحمن المتصف بالرحمة في ذاته وأفعاله لجميع الخلق، الرحيم بالمؤمنين.",
    "sentences": [
@@ -3978,6 +4363,298 @@
    "backTranslation": "Your God, O people, is One God, unique in His essence, His names, His attributes, His deeds and in the servitude of creation to Him; there is none truly worshipped but He, the Most Gracious, characterised by mercy in His essence and deeds towards all creation, the Most Merciful to the believers.",
    "glossaryTerms": [
     "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:164",
+   "ar": "إن في خلق السماوات بارتفاعها واتساعها، والأرض بجبالها وسهولها وبحارها، وفي اختلاف الليل والنهار من الطول والقصر، والظلمة والنور، وتعاقبهما بأن يخلف كل منهما الآخر، وفي السفن الجارية في البحار، التي تحمل ما ينفع الناس، وما أنزل الله من السماء من ماء المطر، فأحيا به الأرض، فصارت مخضرَّة ذات بهجة بعد أن كانت يابسة لا نبات فيها، وما نشره الله فيها من كل ما دبَّ على وجه الأرض، وما أنعم به عليكم من تقليب الرياح وتوجيهها، والسحاب المسيَّر بين السماء والأرض -إن في كل الدلائل السابقة لآياتٍ على وحدانية الله، وجليل نعمه، لقوم يعقلون مواضع الحجج، ويفهمون أدلته سبحانه على وحدانيته، واستحقاقه وحده للعبادة.",
+   "sentences": [
+    "Sesungguhnya dalam penciptaan langit dengan ketinggian dan keluasannya, dan bumi dengan gunung-ganang, dataran dan lautannya, dan dalam pertukaran malam dan siang daripada panjang dan pendek, kegelapan dan cahaya, dan pergantian keduanya dengan masing-masing menggantikan yang lain, dan dalam kapal-kapal yang belayar di lautan, yang “dengan membawa benda-benda yang bermanfaat kepada manusia; demikian juga (pada) air hujan yang Allah turunkan dari langit” [al-Baqarah 2:164, terjemahan makna Basmeih], lalu Dia menghidupkan dengannya bumi, maka ia menjadi menghijau lagi berseri selepas ia kering tiada tumbuhan padanya, dan apa yang Allah sebarkan padanya daripada setiap yang bergerak di muka bumi, dan apa yang Dia kurniakan kepada kamu daripada pergerakan angin dan pengarahannya, dan awan yang digerakkan antara langit dan bumi -sesungguhnya dalam semua bukti yang lalu terdapat tanda-tanda tentang keesaan Allah, dan nikmat-nikmat-Nya yang agung, bagi kaum yang memahami tempat-tempat hujah, dan memahami bukti-bukti-Nya -Maha Suci Dia- atas keesaan-Nya, dan hak-Nya semata-mata menerima ibadah."
+   ],
+   "text": "Sesungguhnya dalam penciptaan langit dengan ketinggian dan keluasannya, dan bumi dengan gunung-ganang, dataran dan lautannya, dan dalam pertukaran malam dan siang daripada panjang dan pendek, kegelapan dan cahaya, dan pergantian keduanya dengan masing-masing menggantikan yang lain, dan dalam kapal-kapal yang belayar di lautan, yang “dengan membawa benda-benda yang bermanfaat kepada manusia; demikian juga (pada) air hujan yang Allah turunkan dari langit” [al-Baqarah 2:164, terjemahan makna Basmeih], lalu Dia menghidupkan dengannya bumi, maka ia menjadi menghijau lagi berseri selepas ia kering tiada tumbuhan padanya, dan apa yang Allah sebarkan padanya daripada setiap yang bergerak di muka bumi, dan apa yang Dia kurniakan kepada kamu daripada pergerakan angin dan pengarahannya, dan awan yang digerakkan antara langit dan bumi -sesungguhnya dalam semua bukti yang lalu terdapat tanda-tanda tentang keesaan Allah, dan nikmat-nikmat-Nya yang agung, bagi kaum yang memahami tempat-tempat hujah, dan memahami bukti-bukti-Nya -Maha Suci Dia- atas keesaan-Nya, dan hak-Nya semata-mata menerima ibadah.",
+   "backSentences": [
+    "Indeed in the creation of the heavens with their height and breadth, and the earth with its mountains, plains and seas, and in the alternation of night and day in length and shortness, darkness and light, and their succession with each following the other, and in the ships sailing in the seas, which \"carry what benefits people; and likewise the rain water that Allah sent down from the sky\" [2:164, in the Sahih International translation], then He gave life with it to the earth, so it became green and lovely after being dry with no plants in it, and what Allah spread in it of every creature that moves on the face of the earth, and what He favoured you with of the turning of winds and their directing, and the clouds driven between the sky and the earth -indeed in all the preceding evidences are signs of Allah's oneness and His great favours, for a people who understand the places of the proofs, and understand His evidences -glorified is He- for His oneness and His sole right to worship."
+   ],
+   "backTranslation": "Indeed in the creation of the heavens with their height and breadth, and the earth with its mountains, plains and seas, and in the alternation of night and day in length and shortness, darkness and light, and their succession with each following the other, and in the ships sailing in the seas, which \"carry what benefits people; and likewise the rain water that Allah sent down from the sky\" [2:164, in the Sahih International translation], then He gave life with it to the earth, so it became green and lovely after being dry with no plants in it, and what Allah spread in it of every creature that moves on the face of the earth, and what He favoured you with of the turning of winds and their directing, and the clouds driven between the sky and the earth -indeed in all the preceding evidences are signs of Allah's oneness and His great favours, for a people who understand the places of the proofs, and understand His evidences -glorified is He- for His oneness and His sole right to worship.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.ibadah"
+   ],
+   "humanQuotes": [
+    {
+     "kind": "ayah",
+     "ref": "2:164",
+     "sura": 2,
+     "aya": 164,
+     "sourceKey": "ms_basmeih",
+     "source": "the ms_basmeih translation of the meanings in our data (quran.ksu.edu.sa, source أ)",
+     "text": "dengan membawa benda-benda yang bermanfaat kepada manusia; demikian juga (pada) air hujan yang Allah turunkan dari langit",
+     "ar": "بِمَا يَنفَعُ النَّاسَ وَمَا أَنزَلَ اللَّهُ مِنَ السَّمَاءِ مِن مَّاءٍ",
+     "span": true
+    }
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:165",
+   "ar": "ومع هذه البراهين القاطعة يتخذ فريق من الناس من دون الله أصنامًا وأوثانًا وأولياء يجعلونهم نظراء لله تعالى، ويعطونهم من المحبة والتعظيم والطاعة، ما لا يليق إلا بالله وحده. والمؤمنون أعظم حبا لله من حب هؤلاء الكفار لله ولآلهتهم؛ لأن المؤمنين أخلصوا المحبة كلها لله، وأولئك أشركوا في المحبة. ولو يعلم الذين ظلموا أنفسهم بالشرك في الحياة الدنيا، حين يشاهدون عذاب الآخرة، أن الله هو المتفرد بالقوة جميعًا، وأن الله شديد العذاب، لما اتخذوا من دون الله آلهة يعبدونهم من دونه، ويتقربون بهم إليه.",
+   "sentences": [
+    "Dan walaupun adanya bukti-bukti yang tegas ini, sebahagian manusia mengambil selain Allah berhala-berhala, patung-patung dan pelindung-pelindung yang mereka jadikan setara dengan Allah Taala, dan memberikan kepada mereka daripada kasih sayang, pengagungan dan ketaatan apa yang tidak layak melainkan bagi Allah semata-mata.",
+    "Dan orang-orang beriman lebih besar kasih mereka kepada Allah daripada kasih orang-orang kafir ini kepada Allah dan tuhan-tuhan mereka;",
+    "kerana orang-orang beriman mengikhlaskan seluruh kasih kepada Allah, sedangkan mereka itu mempersekutukan dalam kasih.",
+    "Dan sekiranya orang-orang yang menzalimi diri mereka dengan syirik dalam kehidupan dunia, ketika mereka menyaksikan azab akhirat, mengetahui bahawa Allah semata-mata memiliki kekuatan seluruhnya, dan bahawa Allah amat berat azab-Nya, nescaya mereka tidak mengambil selain Allah tuhan-tuhan yang mereka sembah selain-Nya, dan mendekatkan diri dengan mereka kepada-Nya."
+   ],
+   "text": "Dan walaupun adanya bukti-bukti yang tegas ini, sebahagian manusia mengambil selain Allah berhala-berhala, patung-patung dan pelindung-pelindung yang mereka jadikan setara dengan Allah Taala, dan memberikan kepada mereka daripada kasih sayang, pengagungan dan ketaatan apa yang tidak layak melainkan bagi Allah semata-mata. Dan orang-orang beriman lebih besar kasih mereka kepada Allah daripada kasih orang-orang kafir ini kepada Allah dan tuhan-tuhan mereka; kerana orang-orang beriman mengikhlaskan seluruh kasih kepada Allah, sedangkan mereka itu mempersekutukan dalam kasih. Dan sekiranya orang-orang yang menzalimi diri mereka dengan syirik dalam kehidupan dunia, ketika mereka menyaksikan azab akhirat, mengetahui bahawa Allah semata-mata memiliki kekuatan seluruhnya, dan bahawa Allah amat berat azab-Nya, nescaya mereka tidak mengambil selain Allah tuhan-tuhan yang mereka sembah selain-Nya, dan mendekatkan diri dengan mereka kepada-Nya.",
+   "backSentences": [
+    "And despite these decisive proofs, a group of people take besides Allah idols, statues and patrons whom they make equal to Allah the Exalted, and give them of love, veneration and obedience what is fitting only for Allah alone.",
+    "And the believers have greater love for Allah than these disbelievers' love for Allah and their gods;",
+    "because the believers made all their love sincere for Allah, while those associated others in love.",
+    "And if those who wronged themselves by polytheism in the life of this world, when they witness the punishment of the Hereafter, knew that Allah alone has all the power, and that Allah is severe in punishment, they would not have taken gods besides Allah whom they worship besides Him, and draw near through them to Him."
+   ],
+   "backTranslation": "And despite these decisive proofs, a group of people take besides Allah idols, statues and patrons whom they make equal to Allah the Exalted, and give them of love, veneration and obedience what is fitting only for Allah alone. And the believers have greater love for Allah than these disbelievers' love for Allah and their gods; because the believers made all their love sincere for Allah, while those associated others in love. And if those who wronged themselves by polytheism in the life of this world, when they witness the punishment of the Hereafter, knew that Allah alone has all the power, and that Allah is severe in punishment, they would not have taken gods besides Allah whom they worship besides Him, and draw near through them to Him.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.allah",
+    "m.dunya",
+    "m.kuffar",
+    "m.muminun",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:166",
+   "ar": "عند معاينتهم عذاب الآخرة يتبرأ الرؤساء المتبوعون ممن اتبعهم على الشرك، وتنقطع بينهم كل الصلات التي ارتبطوا بها في الدنيا: من القرابة، والاتِّباع، والدين، وغير ذلك.",
+   "sentences": [
+    "Ketika mereka menyaksikan azab akhirat, para pemimpin yang diikuti berlepas diri daripada orang-orang yang mengikut mereka dalam syirik, dan terputuslah antara mereka segala hubungan yang mereka ikat di dunia: daripada kekerabatan, pengikutan, agama dan lain-lain."
+   ],
+   "text": "Ketika mereka menyaksikan azab akhirat, para pemimpin yang diikuti berlepas diri daripada orang-orang yang mengikut mereka dalam syirik, dan terputuslah antara mereka segala hubungan yang mereka ikat di dunia: daripada kekerabatan, pengikutan, agama dan lain-lain.",
+   "backSentences": [
+    "When they witness the punishment of the Hereafter, the leaders who were followed disown those who followed them in polytheism, and there is cut off between them every tie by which they were bound in the world: of kinship, following, religion and others."
+   ],
+   "backTranslation": "When they witness the punishment of the Hereafter, the leaders who were followed disown those who followed them in polytheism, and there is cut off between them every tie by which they were bound in the world: of kinship, following, religion and others.",
+   "glossaryTerms": [
+    "m.akhirah",
+    "m.dunya",
+    "m.shirk"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:167",
+   "ar": "وقال التابعون: يا ليت لنا عودة إلى الدنيا، فنعلن براءتنا من هؤلاء الرؤساء، كما أعلنوا براءتهم مِنَّا. وكما أراهم الله شدة عذابه يوم القيامة يريهم أعمالهم الباطلة ندامات عليهم، وليسوا بخارجين من النار أبدًا.",
+   "sentences": [
+    "Dan orang-orang yang mengikut berkata: Alangkah baiknya kalau kami dapat kembali ke dunia, lalu kami mengisytiharkan lepas tangan kami daripada pemimpin-pemimpin ini, sebagaimana mereka mengisytiharkan lepas tangan mereka daripada kami.",
+    "Dan sebagaimana Allah memperlihatkan kepada mereka kedahsyatan azab-Nya pada Hari Kiamat, Dia memperlihatkan kepada mereka amalan-amalan batil mereka sebagai penyesalan ke atas mereka, dan mereka tidak akan keluar daripada neraka selama-lamanya."
+   ],
+   "text": "Dan orang-orang yang mengikut berkata: Alangkah baiknya kalau kami dapat kembali ke dunia, lalu kami mengisytiharkan lepas tangan kami daripada pemimpin-pemimpin ini, sebagaimana mereka mengisytiharkan lepas tangan mereka daripada kami. Dan sebagaimana Allah memperlihatkan kepada mereka kedahsyatan azab-Nya pada Hari Kiamat, Dia memperlihatkan kepada mereka amalan-amalan batil mereka sebagai penyesalan ke atas mereka, dan mereka tidak akan keluar daripada neraka selama-lamanya.",
+   "backSentences": [
+    "And the followers said: If only we had a return to the world, so we could declare our disavowal of these leaders, as they declared their disavowal of us.",
+    "And as Allah showed them the severity of His punishment on the Day of Resurrection, He shows them their false deeds as regrets upon them, and they will never leave the Fire."
+   ],
+   "backTranslation": "And the followers said: If only we had a return to the world, so we could declare our disavowal of these leaders, as they declared their disavowal of us. And as Allah showed them the severity of His punishment on the Day of Resurrection, He shows them their false deeds as regrets upon them, and they will never leave the Fire.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.nar",
+    "m.qiyamah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:168",
+   "ar": "يا أيها الناس كلوا من رزق الله الذي أباحه لكم في الأرض، وهو الطاهر غير النجس، النافع غير الضار، ولا تتبعوا طرق الشيطان في التحليل والتحريم، والبدع والمعاصي. إنه عدو لكم ظاهر العداوة.",
+   "sentences": [
+    "Wahai manusia, makanlah daripada rezeki Allah yang Dia halalkan kepada kamu di bumi, iaitu yang suci bukan najis, yang bermanfaat bukan yang memudaratkan, dan janganlah kamu mengikut jalan-jalan syaitan dalam menghalalkan dan mengharamkan, bidaah-bidaah dan maksiat.",
+    "Sesungguhnya dia musuh yang nyata permusuhannya bagi kamu."
+   ],
+   "text": "Wahai manusia, makanlah daripada rezeki Allah yang Dia halalkan kepada kamu di bumi, iaitu yang suci bukan najis, yang bermanfaat bukan yang memudaratkan, dan janganlah kamu mengikut jalan-jalan syaitan dalam menghalalkan dan mengharamkan, bidaah-bidaah dan maksiat. Sesungguhnya dia musuh yang nyata permusuhannya bagi kamu.",
+   "backSentences": [
+    "O people, eat of Allah's provision that He made lawful for you on the earth, which is the pure not the filthy, the beneficial not the harmful, and do not follow the ways of Satan in making lawful and unlawful, innovations and disobedience.",
+    "Indeed he is an enemy to you of evident enmity."
+   ],
+   "backTranslation": "O people, eat of Allah's provision that He made lawful for you on the earth, which is the pure not the filthy, the beneficial not the harmful, and do not follow the ways of Satan in making lawful and unlawful, innovations and disobedience. Indeed he is an enemy to you of evident enmity.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:169",
+   "ar": "إنما يأمركم الشيطان بكل ذنب قبيح يسوءُكم، وبكل معصية بالغة القبح، وبأن تفتروا على الله الكذب من تحريم الحلال وغيره بدون علم.",
+   "sentences": [
+    "Sesungguhnya syaitan hanya menyuruh kamu dengan setiap dosa yang keji yang memburukkan kamu, dan dengan setiap maksiat yang sangat keji, dan supaya kamu mereka-reka dusta ke atas Allah daripada mengharamkan yang halal dan lain-lain tanpa ilmu."
+   ],
+   "text": "Sesungguhnya syaitan hanya menyuruh kamu dengan setiap dosa yang keji yang memburukkan kamu, dan dengan setiap maksiat yang sangat keji, dan supaya kamu mereka-reka dusta ke atas Allah daripada mengharamkan yang halal dan lain-lain tanpa ilmu.",
+   "backSentences": [
+    "Satan only commands you to every ugly sin that harms you, and every extremely ugly disobedience, and that you fabricate lies about Allah by forbidding the lawful and others without knowledge."
+   ],
+   "backTranslation": "Satan only commands you to every ugly sin that harms you, and every extremely ugly disobedience, and that you fabricate lies about Allah by forbidding the lawful and others without knowledge.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.shaytan"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:170",
+   "ar": "وإذا قال المؤمنون ناصحين أهل الضلال: اتبعوا ما أنزل الله من القرآن والهدى، أصرُّوا على تقليد أسلافهم المشركين قائلين: لا نتبع دينكم، بل نتبع ما وجدنا عليه آباءنا. أيتبعون آباءهم ولو كانوا لا يعقلون عن الله شيئًا، ولا يدركون رشدًا؟",
+   "sentences": [
+    "Dan apabila orang-orang beriman menasihati ahli kesesatan sambil berkata: Ikutilah apa yang Allah turunkan daripada al-Quran dan petunjuk, mereka berkeras dalam mengikut nenek moyang mereka yang musyrik sambil berkata: Kami tidak mengikut agama kamu, bahkan kami mengikut apa yang kami dapati nenek moyang kami berada di atasnya.",
+    "Adakah mereka mengikut nenek moyang mereka walaupun mereka tidak memahami sesuatu pun daripada Allah, dan tidak menyedari petunjuk yang betul?"
+   ],
+   "text": "Dan apabila orang-orang beriman menasihati ahli kesesatan sambil berkata: Ikutilah apa yang Allah turunkan daripada al-Quran dan petunjuk, mereka berkeras dalam mengikut nenek moyang mereka yang musyrik sambil berkata: Kami tidak mengikut agama kamu, bahkan kami mengikut apa yang kami dapati nenek moyang kami berada di atasnya. Adakah mereka mengikut nenek moyang mereka walaupun mereka tidak memahami sesuatu pun daripada Allah, dan tidak menyedari petunjuk yang betul?",
+   "backSentences": [
+    "And when the believers, advising the people of error, said: Follow what Allah sent down of the Quran and guidance, they insisted on imitating their polytheist forefathers saying: We do not follow your religion, rather we follow what we found our fathers upon.",
+    "Would they follow their fathers even though they understand nothing from Allah, and do not perceive right guidance?"
+   ],
+   "backTranslation": "And when the believers, advising the people of error, said: Follow what Allah sent down of the Quran and guidance, they insisted on imitating their polytheist forefathers saying: We do not follow your religion, rather we follow what we found our fathers upon. Would they follow their fathers even though they understand nothing from Allah, and do not perceive right guidance?",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.muminun",
+    "m.mushrikun",
+    "m.quran"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:171",
+   "ar": "وصفة الذين كفروا وداعيهم إلى الهدى والإيمان كصفة الراعي الذي يصيح بالبهائم ويزجرها، وهي لا تفهم معاني كلامه، وإنما تسمع النداء ودَوِيَّ الصوت فقط. هؤلاء الكفار صُمٌّ سدُّوا أسماعهم عن الحق، بُكْم أخرسوا ألسنتهم عن النطق به، عُمْي لا ترى أعينهم براهينه الباهرة، فهم لا يعملون عقولهم فيما ينفعهم.",
+   "sentences": [
+    "Dan perumpamaan orang-orang yang kufur dan penyeru mereka kepada petunjuk dan iman ialah seperti perumpamaan penggembala yang menjerit kepada binatang ternakan dan menghalaunya, sedangkan ia tidak memahami makna kata-katanya, ia hanya mendengar seruan dan gema suara sahaja.",
+    "Orang-orang kafir ini pekak, mereka menutup pendengaran mereka daripada kebenaran, bisu, mereka mendiamkan lidah mereka daripada menuturkannya, buta, mata mereka tidak melihat bukti-buktinya yang mengagumkan, maka mereka tidak menggunakan akal mereka dalam apa yang memberi manfaat kepada mereka."
+   ],
+   "text": "Dan perumpamaan orang-orang yang kufur dan penyeru mereka kepada petunjuk dan iman ialah seperti perumpamaan penggembala yang menjerit kepada binatang ternakan dan menghalaunya, sedangkan ia tidak memahami makna kata-katanya, ia hanya mendengar seruan dan gema suara sahaja. Orang-orang kafir ini pekak, mereka menutup pendengaran mereka daripada kebenaran, bisu, mereka mendiamkan lidah mereka daripada menuturkannya, buta, mata mereka tidak melihat bukti-buktinya yang mengagumkan, maka mereka tidak menggunakan akal mereka dalam apa yang memberi manfaat kepada mereka.",
+   "backSentences": [
+    "And the likeness of those who disbelieved and the one who calls them to guidance and faith is like the likeness of the shepherd who shouts at the animals and drives them, while they do not understand the meanings of his words, they only hear the call and the sound of the noise.",
+    "These disbelievers are deaf, having closed their hearing to the truth, mute, having silenced their tongues from speaking it, blind, their eyes not seeing its dazzling proofs, so they do not use their minds in what benefits them."
+   ],
+   "backTranslation": "And the likeness of those who disbelieved and the one who calls them to guidance and faith is like the likeness of the shepherd who shouts at the animals and drives them, while they do not understand the meanings of his words, they only hear the call and the sound of the noise. These disbelievers are deaf, having closed their hearing to the truth, mute, having silenced their tongues from speaking it, blind, their eyes not seeing its dazzling proofs, so they do not use their minds in what benefits them.",
+   "glossaryTerms": [
+    "m.huda",
+    "m.iman",
+    "m.kuffar"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:172",
+   "ar": "يا أيها المؤمنون كلوا من الأطعمة المستلَذَّة الحلال التي رزقناكم، ولا تكونوا كالكفار الذين يحرمون الطيبات، ويستحِلُّون الخبائث، واشكروا لله نعمه العظيمة عليكم بقلوبكم وألسنتكم وجوارحكم، إن كنتم حقًا منقادين لأمره، سامعين مطيعين له، تعبدونه وحده لا شريك له.",
+   "sentences": [
+    "Wahai orang-orang beriman, makanlah daripada makanan yang lazat lagi halal yang Kami rezekikan kepada kamu, dan janganlah kamu menjadi seperti orang-orang kafir yang mengharamkan yang baik-baik dan menghalalkan yang buruk-buruk, dan bersyukurlah kepada Allah atas nikmat-nikmat-Nya yang agung ke atas kamu dengan hati, lidah dan anggota kamu, jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, menyembah-Nya semata-mata tiada sekutu bagi-Nya."
+   ],
+   "text": "Wahai orang-orang beriman, makanlah daripada makanan yang lazat lagi halal yang Kami rezekikan kepada kamu, dan janganlah kamu menjadi seperti orang-orang kafir yang mengharamkan yang baik-baik dan menghalalkan yang buruk-buruk, dan bersyukurlah kepada Allah atas nikmat-nikmat-Nya yang agung ke atas kamu dengan hati, lidah dan anggota kamu, jika kamu benar-benar tunduk kepada perintah-Nya, mendengar lagi taat kepada-Nya, menyembah-Nya semata-mata tiada sekutu bagi-Nya.",
+   "backSentences": [
+    "O believers, eat of the delicious lawful foods We provided you, and do not be like the disbelievers who forbid the good things and make lawful the filthy things, and be grateful to Allah for His great favours upon you with your hearts, tongues and limbs, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner."
+   ],
+   "backTranslation": "O believers, eat of the delicious lawful foods We provided you, and do not be like the disbelievers who forbid the good things and make lawful the filthy things, and be grateful to Allah for His great favours upon you with your hearts, tongues and limbs, if you are truly submissive to His command, hearing and obedient to Him, worshipping Him alone with no partner.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.kuffar",
+    "m.muminun"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:173",
+   "ar": "إنما حرم الله عليكم ما يضركم كالميتة التي لم تذبح بطريقة شرعية، والدم المسفوح، ولحم الخنزير، والذبائح التي ذبحت لغير الله. ومِنْ فَضْلِ الله عليكم وتيسيره أنه أباح لكم أكل هذه المحرمات عند الضرورة. فمن ألجأته الضرورة إلى أكل شيء منها، غير ظالم في أكله فوق حاجته، ولا متجاوز حدود الله فيما أُبيح له، فلا ذنب عليه في ذلك. إن الله غفور لعباده، رحيم بهم.",
+   "sentences": [
+    "Allah hanya mengharamkan ke atas kamu apa yang memudaratkan kamu seperti bangkai yang tidak disembelih dengan cara yang disyariatkan, darah yang mengalir, daging babi, dan sembelihan yang disembelih untuk selain Allah.",
+    "Dan daripada kurnia Allah ke atas kamu dan kemudahan-Nya bahawa Dia membolehkan kamu memakan perkara-perkara yang diharamkan ini ketika darurat.",
+    "Maka sesiapa yang darurat memaksanya memakan sesuatu daripadanya, tidak zalim dalam makannya melebihi keperluannya, dan tidak melampaui batas-batas Allah dalam apa yang dibolehkan baginya, maka tiada dosa ke atasnya dalam yang demikian.",
+    "Sesungguhnya Allah Maha Pengampun kepada hamba-hamba-Nya, Maha Penyayang terhadap mereka."
+   ],
+   "text": "Allah hanya mengharamkan ke atas kamu apa yang memudaratkan kamu seperti bangkai yang tidak disembelih dengan cara yang disyariatkan, darah yang mengalir, daging babi, dan sembelihan yang disembelih untuk selain Allah. Dan daripada kurnia Allah ke atas kamu dan kemudahan-Nya bahawa Dia membolehkan kamu memakan perkara-perkara yang diharamkan ini ketika darurat. Maka sesiapa yang darurat memaksanya memakan sesuatu daripadanya, tidak zalim dalam makannya melebihi keperluannya, dan tidak melampaui batas-batas Allah dalam apa yang dibolehkan baginya, maka tiada dosa ke atasnya dalam yang demikian. Sesungguhnya Allah Maha Pengampun kepada hamba-hamba-Nya, Maha Penyayang terhadap mereka.",
+   "backSentences": [
+    "Allah has only forbidden you what harms you, such as carrion not slaughtered in the lawful way, flowing blood, pork, and what was slaughtered for other than Allah.",
+    "And from Allah's favour upon you and His ease is that He permitted you to eat these forbidden things in necessity.",
+    "So whoever is forced by necessity to eat something of them, not unjust in eating more than his need, nor transgressing Allah's limits in what is permitted for him, there is no sin upon him in that.",
+    "Indeed Allah is Forgiving to His servants, Merciful to them."
+   ],
+   "backTranslation": "Allah has only forbidden you what harms you, such as carrion not slaughtered in the lawful way, flowing blood, pork, and what was slaughtered for other than Allah. And from Allah's favour upon you and His ease is that He permitted you to eat these forbidden things in necessity. So whoever is forced by necessity to eat something of them, not unjust in eating more than his need, nor transgressing Allah's limits in what is permitted for him, there is no sin upon him in that. Indeed Allah is Forgiving to His servants, Merciful to them.",
+   "glossaryTerms": [
+    "m.allah"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:174",
+   "ar": "إن الذين يُخْفون ما أنزل الله في كتبه من صفة محمد صلى الله عليه وسلم وغير ذلك من الحق، ويحرصون على أخذ عوض قليل من عرض الحياة الدنيا مقابل هذا الإخفاء، هؤلاء ما يأكلون في مقابلة كتمان الحق إلا نار جهنم تتأجج في بطونهم، ولا يكلمهم الله يوم القيامة لغضبه وسخطه عليهم، ولا يطهرهم من دنس ذنوبهم وكفرهم، ولهم عذاب موجع.",
+   "sentences": [
+    "Sesungguhnya orang-orang yang menyembunyikan apa yang Allah turunkan dalam kitab-kitab-Nya tentang sifat Muhammad ﷺ dan lain-lain daripada kebenaran, dan bersungguh-sungguh mengambil ganjaran yang sedikit daripada harta benda kehidupan dunia sebagai balasan penyembunyian ini, mereka itu tidak memakan sebagai balasan menyembunyikan kebenaran melainkan api neraka Jahanam yang menyala-nyala dalam perut mereka, dan Allah tidak bercakap kepada mereka pada Hari Kiamat kerana murka dan kemarahan-Nya ke atas mereka, dan tidak menyucikan mereka daripada kekotoran dosa dan kekufuran mereka, dan bagi mereka azab yang menyakitkan."
+   ],
+   "text": "Sesungguhnya orang-orang yang menyembunyikan apa yang Allah turunkan dalam kitab-kitab-Nya tentang sifat Muhammad ﷺ dan lain-lain daripada kebenaran, dan bersungguh-sungguh mengambil ganjaran yang sedikit daripada harta benda kehidupan dunia sebagai balasan penyembunyian ini, mereka itu tidak memakan sebagai balasan menyembunyikan kebenaran melainkan api neraka Jahanam yang menyala-nyala dalam perut mereka, dan Allah tidak bercakap kepada mereka pada Hari Kiamat kerana murka dan kemarahan-Nya ke atas mereka, dan tidak menyucikan mereka daripada kekotoran dosa dan kekufuran mereka, dan bagi mereka azab yang menyakitkan.",
+   "backSentences": [
+    "Indeed those who conceal what Allah sent down in His books of the description of Muhammad ﷺ and other truth, and are eager to take a small payment from the goods of the life of this world in return for this concealing, these eat in return for concealing the truth only the fire of Hell blazing in their bellies, and Allah will not speak to them on the Day of Resurrection because of His anger and wrath at them, and will not purify them from the filth of their sins and disbelief, and they will have a painful punishment."
+   ],
+   "backTranslation": "Indeed those who conceal what Allah sent down in His books of the description of Muhammad ﷺ and other truth, and are eager to take a small payment from the goods of the life of this world in return for this concealing, these eat in return for concealing the truth only the fire of Hell blazing in their bellies, and Allah will not speak to them on the Day of Resurrection because of His anger and wrath at them, and will not purify them from the filth of their sins and disbelief, and they will have a painful punishment.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.dunya",
+    "m.jahannam",
+    "m.qiyamah",
+    "m.saw"
+   ],
+   "mark": "machine",
+   "label": "ترجمة آلية",
+   "status": "draft",
+   "reviewer": null
+  },
+  {
+   "id": "quran:2:175",
+   "ar": "أولئك المتصفون بهذه الصفات استبدلوا الضلالة بالهدى وعذاب الله بمغفرته، فما أشد جراءتهم على النار بعملهم أعمال أهل النار!! يعجب الله من إقدامهم على ذلك، فاعجبوا -أيها الناس- من جراءتهم، ومن صبرهم على النار ومكثهم فيها. وهذا على وجه الاستهانة بهم، والاستخفاف بأمرهم.",
+   "sentences": [
+    "Mereka yang bersifat dengan sifat-sifat ini menukar kesesatan dengan petunjuk dan azab Allah dengan keampunan-Nya, maka alangkah beraninya mereka terhadap neraka dengan mereka melakukan amalan penghuni neraka.",
+    "Allah hairan dengan keberanian mereka melakukan yang demikian, maka berasa hairanlah -wahai manusia- dengan keberanian mereka, dan dengan kesabaran mereka atas neraka dan tinggal mereka di dalamnya.",
+    "Dan ini dari sudut menghinakan mereka dan memperkecil-kecilkan urusan mereka."
+   ],
+   "text": "Mereka yang bersifat dengan sifat-sifat ini menukar kesesatan dengan petunjuk dan azab Allah dengan keampunan-Nya, maka alangkah beraninya mereka terhadap neraka dengan mereka melakukan amalan penghuni neraka. Allah hairan dengan keberanian mereka melakukan yang demikian, maka berasa hairanlah -wahai manusia- dengan keberanian mereka, dan dengan kesabaran mereka atas neraka dan tinggal mereka di dalamnya. Dan ini dari sudut menghinakan mereka dan memperkecil-kecilkan urusan mereka.",
+   "backSentences": [
+    "Those described with these attributes exchanged error for guidance and Allah's punishment for His forgiveness, so how bold they are toward the Fire by doing the deeds of the people of the Fire.",
+    "Allah is amazed at their venturing to do that, so be amazed -O people- at their boldness, and at their endurance of the Fire and their remaining in it.",
+    "And this is in the sense of belittling them and treating their affair lightly."
+   ],
+   "backTranslation": "Those described with these attributes exchanged error for guidance and Allah's punishment for His forgiveness, so how bold they are toward the Fire by doing the deeds of the people of the Fire. Allah is amazed at their venturing to do that, so be amazed -O people- at their boldness, and at their endurance of the Fire and their remaining in it. And this is in the sense of belittling them and treating their affair lightly.",
+   "glossaryTerms": [
+    "m.allah",
+    "m.huda",
+    "m.nar"
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
