@@ -48310,15 +48310,15 @@
    "id": "quran:35:41",
    "ar": "إن الله يمسك السماوات والأرض أن تزولا عن مكانهما، ولئن زالت السماوات والأرض عن مكانهما ما يمسكهما من أحد من بعده. إن الله كان حليمًا في تأخير العقوبة عن الكافرين والعصاة، غفورًا لمن تاب من ذنبه ورجع إليه.",
    "sentences": [
-    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) von ihrem Ort, und wenn die Himmel und die Erde von ihrem Ort wichen, könnte sie niemand nach Ihm halten.",
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – nämlich sie davon abzuhalten, von ihrem Ort zu weichen, und wenn die Himmel und die Erde von ihrem Ort wichen, könnte sie niemand nach Ihm halten.",
     "Allah ist milde im Aufschub der Strafe von den Ungläubigen und Sündern, vergebend dem, der von seiner Sünde umkehrt und zu Ihm zurückkehrt."
    ],
-   "text": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) von ihrem Ort, und wenn die Himmel und die Erde von ihrem Ort wichen, könnte sie niemand nach Ihm halten. Allah ist milde im Aufschub der Strafe von den Ungläubigen und Sündern, vergebend dem, der von seiner Sünde umkehrt und zu Ihm zurückkehrt.",
+   "text": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – nämlich sie davon abzuhalten, von ihrem Ort zu weichen, und wenn die Himmel und die Erde von ihrem Ort wichen, könnte sie niemand nach Ihm halten. Allah ist milde im Aufschub der Strafe von den Ungläubigen und Sündern, vergebend dem, der von seiner Sünde umkehrt und zu Ihm zurückkehrt.",
    "backSentences": [
-    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him.",
+    "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – namely to keep them from moving from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him.",
     "Allah is forbearing in postponing punishment from the disbelievers and sinners, forgiving the one who turns from his sin and returns to Him."
    ],
-   "backTranslation": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him. Allah is forbearing in postponing punishment from the disbelievers and sinners, forgiving the one who turns from his sin and returns to Him.",
+   "backTranslation": "(inna llaha yumsiku s-samawati wa-l-arda an tazula) – namely to keep them from moving from their place, and if the heavens and the earth were to move from their place, no one could hold them after Him. Allah is forbearing in postponing punishment from the disbelievers and sinners, forgiving the one who turns from his sin and returns to Him.",
    "glossaryTerms": [
     "m.allah",
     "m.kuffar"
@@ -48769,16 +48769,26 @@
    "id": "quran:36:16",
    "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
    "sentences": [
-    "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat, weiß, dass wir gewiss zu euch gesandt sind, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs."
+    "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – er weiß es, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs."
    ],
-   "text": "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat, weiß, dass wir gewiss zu euch gesandt sind, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs.",
+   "text": "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – er weiß es, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs.",
    "backSentences": [
-    "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
    ],
-   "backTranslation": "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
@@ -48789,16 +48799,26 @@
    "id": "quran:36:17",
    "ar": "قال المرسلون مؤكدين: ربُّنا الذي أرسلنا يعلم إنا إليكم لمرسلون، وما علينا إلا تبليغ الرسالة بوضوح، ولا نملك هدايتكم، فالهداية بيد الله وحده.",
    "sentences": [
-    "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat, weiß, dass wir gewiss zu euch gesandt sind, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs."
+    "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – er weiß es, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs."
    ],
-   "text": "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat, weiß, dass wir gewiss zu euch gesandt sind, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs.",
+   "text": "Die Gesandten sagten bekräftigend: Unser Herr, der uns gesandt hat (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – er weiß es, und uns obliegt nur die klare Übermittlung der Botschaft, und wir haben nicht die Macht, euch rechtzuleiten, denn die Rechtleitung liegt allein in der Hand Allahs.",
    "backSentences": [
-    "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
+    "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone."
    ],
-   "backTranslation": "The messengers said, affirming: Our Lord who sent us knows that we are surely sent to you, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
+   "backTranslation": "The messengers said, affirming: Our Lord who sent us (ya'lamu inna ilaykum lamursalun), (wa-ma 'alayna illa) – He knows it, and on us is only the clear conveying of the message, and we do not have the power to guide you, for guidance is in Allah's hand alone.",
    "glossaryTerms": [
     "m.allah",
     "m.rabb"
+   ],
+   "partialQuotes": [
+    {
+     "ref": "36:16",
+     "ar": "يعلم إنا إليكم لمرسلون"
+    },
+    {
+     "ref": "36:17",
+     "ar": "وما علينا إلا"
+    }
    ],
    "mark": "machine",
    "label": "ترجمة آلية",
